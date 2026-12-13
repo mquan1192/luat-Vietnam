@@ -56,8 +56,6 @@ fetched_at: 2026-12-13T06:05:02.369667610+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 18.05.2016 16:10:05 +07:00 CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
-
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -85,8 +83,6 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
 Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” Luật số 106/2016/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế, có căn cứ ban hành như sau:
-
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
 
 ### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
@@ -128,8 +124,6 @@ Doanh nghiệp, hợp tác xã mua sản phẩm trồng trọt, chăn nuôi, th�
 
 Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 70/2014/QH13, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13 và Luật số 71/2014/QH13.” Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 106/2016/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
-
 3. Tưới, tiêu nước; cày, bừa đất; nạo vét kênh, mương nội đồng phục vụ sản xuất nông nghiệp; dịch vụ thu hoạch sản phẩm nông nghiệp.
 
 3a.3 Phân bón; máy móc, thiết bị chuyên dùng phục vụ cho sản xuất nông nghiệp; tàu đánh bắt xa bờ; thức ăn gia súc, gia cầm và thức ăn cho vật nuôi khác.
@@ -161,8 +155,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
 
 đ) Bán nợ;
 
@@ -198,7 +190,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016 dùng và vật tư thuộc loại trong nước chưa sản xuất được cần nhập khẩu để tiến hành hoạt động tìm kiếm, thăm dò, phát triển mỏ dầu, khí đốt; tàu bay, dàn khoan, tàu thủy thuộc loại trong nước chưa sản xuất được cần nhập khẩu để tạo tài sản cố định của doanh nghiệp hoặc thuê của nước ngoài để sử dụng cho sản xuất, kinh doanh, cho thuê, cho thuê lại.
+dùng và vật tư thuộc loại trong nước chưa sản xuất được cần nhập khẩu để tiến hành hoạt động tìm kiếm, thăm dò, phát triển mỏ dầu, khí đốt; tàu bay, dàn khoan, tàu thủy thuộc loại trong nước chưa sản xuất được cần nhập khẩu để tạo tài sản cố định của doanh nghiệp hoặc thuê của nước ngoài để sử dụng cho sản xuất, kinh doanh, cho thuê, cho thuê lại.
 
 18. Vũ khí, khí tài chuyên dùng phục vụ quốc phòng, an ninh.
 
@@ -224,7 +216,7 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 
 Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 1 Điều 1 của Luật số 106/2016/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016 25.12 Hàng hóa, dịch vụ của hộ, cá nhân kinh doanh có mức doanh thu hàng năm từ một trăm triệu đồng trở xuống.
+25.12 Hàng hóa, dịch vụ của hộ, cá nhân kinh doanh có mức doanh thu hàng năm từ một trăm triệu đồng trở xuống.
 
 Cơ sở kinh doanh hàng hóa, dịch vụ không chịu thuế giá trị gia tăng quy định tại Điều này không được khấu trừ và hoàn thuế giá trị gia tăng đầu vào, trừ trường hợp áp dụng mức thuế suất 0% quy định tại khoản 1 Điều 8 của Luật này.
 
@@ -258,7 +250,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016 Trường hợp cho thuê theo hình thức trả tiền thuê từng kỳ hoặc trả trước tiền thuê cho thời hạn thuê thì giá tính thuế là số tiền cho thuê trả từng kỳ hoặc trả trước cho thời hạn thuê chưa có thuế giá trị gia tăng;
+Trường hợp cho thuê theo hình thức trả tiền thuê từng kỳ hoặc trả trước tiền thuê cho thời hạn thuê thì giá tính thuế là số tiền cho thuê trả từng kỳ hoặc trả trước cho thời hạn thuê chưa có thuế giá trị gia tăng;
 
 đ) Đối với hàng hóa bán theo phương thức trả góp, trả chậm là giá tính theo giá bán trả một lần chưa có thuế giá trị gia tăng của hàng hóa đó, không bao gồm khoản lãi trả góp, lãi trả chậm;
 
@@ -288,7 +280,7 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 
 Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 2 Điều 1 của Luật số 106/2016/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016 quốc tế và hàng hóa, dịch vụ không chịu thuế giá trị gia tăng quy định tại Điều 5 của Luật này khi xuất khẩu, trừ các trường hợp sau đây:
+quốc tế và hàng hóa, dịch vụ không chịu thuế giá trị gia tăng quy định tại Điều 5 của Luật này khi xuất khẩu, trừ các trường hợp sau đây:
 
 a) Chuyển giao công nghệ, chuyển nhượng quyền sở hữu trí tuệ ra nước ngoài;
 
@@ -327,8 +319,6 @@ Hàng hóa, dịch vụ xuất khẩu là hàng hóa, dịch vụ được tiêu
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 3 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Điểm này được bãi bỏ theo quy định tại khoản 3 Điều 3 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
 
 e) Mủ cao su sơ chế; nhựa thông sơ chế; lưới, dây giềng và sợi để đan lưới đánh cá;
 
@@ -374,8 +364,6 @@ a) Số thuế giá trị gia tăng phải nộp theo phương pháp khấu tr�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
-
 b) Số thuế giá trị gia tăng đầu ra bằng tổng số thuế giá trị gia tăng của hàng hóa, dịch vụ bán ra ghi trên hóa đơn giá trị gia tăng.
 
 Thuế giá trị gia tăng của hàng hóa, dịch vụ bán ra ghi trên hóa đơn giá trị gia tăng bằng giá tính thuế của hàng hóa, dịch vụ chịu thuế bán ra nhân với thuế suất thuế giá trị gia tăng của hàng hóa, dịch vụ đó.
@@ -410,8 +398,6 @@ a) Đối tượng áp dụng:
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
-
 - Tổ chức, cá nhân nước ngoài kinh doanh không có cơ sở thường trú tại Việt Nam nhưng có doanh thu phát sinh tại Việt Nam chưa thực hiện đầy đủ chế độ kế toán, hóa đơn, chứng từ, trừ tổ chức, cá nhân nước ngoài cung cấp hàng hóa, dịch vụ để tiến hành hoạt động tìm kiếm, thăm dò, phát triển và khai thác dầu, khí nộp thuế theo phương pháp khấu trừ do bên Việt Nam khấu trừ nộp thay;
 
 - Tổ chức kinh tế khác, trừ trường hợp đăng ký nộp thuế theo phương pháp khấu trừ thuế quy định tại khoản 2 Điều 10 của Luật này;
@@ -444,8 +430,6 @@ d) Thuế giá trị gia tăng đầu vào của hàng hóa, dịch vụ sử d�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
-
 đ) Thuế giá trị gia tăng đầu vào phát sinh trong tháng nào được kê khai, khấu trừ khi xác định số thuế phải nộp của tháng đó. Trường hợp cơ sở kinh doanh phát hiện số thuế giá trị gia tăng đầu vào khi kê khai, khấu trừ bị sai sót thì được kê khai, khấu trừ bổ sung trước khi cơ quan thuế công bố quyết định kiểm tra thuế, thanh tra thuế tại trụ sở người nộp thuế.
 
 2. Điều kiện khấu trừ thuế giá trị gia tăng đầu vào được quy định như sau:
@@ -474,7 +458,7 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 
 Trường hợp cơ sở kinh doanh đã đăng ký nộp thuế giá trị gia tăng theo phương pháp khấu trừ có dự án đầu tư mới, đang trong giai đoạn đầu tư có số thuế giá trị gia tăng của hàng hóa, dịch vụ mua vào sử dụng cho đầu tư mà chưa được khấu trừ và có số thuế còn lại từ ba trăm triệu đồng trở lên thì được hoàn thuế giá trị gia tăng.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 3 Điều 1 của Luật số 106/2016/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016 Trường hợp cơ sở kinh doanh đã đăng ký nộp thuế giá trị gia tăng theo phương pháp khấu trừ có dự án đầu tư mới, đang trong giai đoạn đầu tư có số thuế giá trị gia tăng của hàng hóa, dịch vụ mua vào sử dụng cho đầu tư mà chưa được khấu trừ và có số thuế còn lại từ ba trăm triệu đồng trở lên thì được hoàn thuế giá trị gia tăng.
+Trường hợp cơ sở kinh doanh đã đăng ký nộp thuế giá trị gia tăng theo phương pháp khấu trừ có dự án đầu tư mới, đang trong giai đoạn đầu tư có số thuế giá trị gia tăng của hàng hóa, dịch vụ mua vào sử dụng cho đầu tư mà chưa được khấu trừ và có số thuế còn lại từ ba trăm triệu đồng trở lên thì được hoàn thuế giá trị gia tăng.
 
 Cơ sở kinh doanh không được hoàn thuế giá trị gia tăng mà được kết chuyển số thuế chưa được khấu trừ của dự án đầu tư theo quy định của pháp luật về đầu tư sang kỳ tiếp theo đối với các trường hợp:
 
@@ -491,8 +475,6 @@ Chính phủ quy định chi tiết khoản này.
 Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy định tại khoản 7 Điều 1 của Luật số 31/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, có hiệu lực kể từ ngày 01 tháng 01 năm 2014 như sau:
 
 “2. Cơ sở kinh doanh trong tháng, quý có hàng hóa, dịch vụ xuất khẩu nếu có số thuế giá trị gia tăng đầu vào chưa được khấu trừ từ ba trăm triệu đồng trở lên thì được hoàn thuế giá trị gia tăng theo tháng, quý.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 3 Điều 1 của Luật số 106/2016/QH13 sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
-
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
 
 4. Người nước ngoài, người Việt Nam định cư ở nước ngoài mang hộ chiếu hoặc giấy tờ nhập cảnh do cơ quan có thẩm quyền nước ngoài cấp được hoàn thuế đối với hàng hóa mua tại Việt Nam mang theo người khi xuất cảnh.
 
@@ -517,8 +499,6 @@ a) Cơ sở kinh doanh nộp thuế theo phương pháp khấu trừ thuế sử
 b) Cơ sở kinh doanh nộp thuế theo phương pháp tính trực tiếp trên giá trị gia tăng sử dụng hóa đơn bán hàng.
 
 2. Đối với các loại tem, vé là chứng từ thanh toán in sẵn giá thanh toán thì giá thanh toán tem, vé đó đã bao gồm thuế giá trị gia tăng.
-
-CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
 
 ### Chương IV. ĐIỀU KHOẢN THI HÀNH29
 
@@ -568,7 +548,7 @@ e) Khoản 4 Điều 86 của Luật hải quan số 54/2014/QH13.
 
 2. Khoản 4 Điều 3 của Luật này có hiệu lực thi hành từ ngày 01 tháng 9 năm 2016.
 
-3. Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 333 + 334/Ngày 15-5-2016
+3. Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.”
 
 ##### Điều 15. Hiệu lực thi hành
 

@@ -42,7 +42,7 @@
     ]
   },
   "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/36-vbhn-vpqh-2023.md",
-  "so_dieu": 36,
+  "so_dieu": 52,
   "cau_truc": [
     {
       "kind": "mo_dau",
@@ -638,7 +638,249 @@
       "noi_dung": [
         "1. Trong trường hợp khẩn cấp gây nguy hiểm đến tính mạng con người và tài sản, tổ chức, cá nhân có thể sử dụng tạm thời tần số và thiết bị vô tuyến điện chưa được cấp giấy phép để phục vụ cho việc gọi cấp cứu và phải thông báo cho cơ quan quản lý chuyên ngành tần số vô tuyến điện.",
         "2. Tổ chức, cá nhân sử dụng đài vô tuyến điện gửi thông tin, tín hiệu cấp cứu được phát sóng để thu hút sự chú ý ở cả tần số vô tuyến điện không dành riêng cho gọi cứu nạn.",
-        "3. Tổ chức, cá nhân sử dụng đài vô tuyến điện nhận được thông tin, tín hiệu cấp cứu phải lắng nghe trên tần số vô tuyến điện phát gọi cấp cứu, trả lời và thực hiện ngay mọi hỗ trợ cần thiết, đồng thời thông báo cho cơ quan tìm kiếm, cứu nạn."
+        "3. Tổ chức, cá nhân sử dụng đài vô tuyến điện nhận được thông tin, tín hiệu cấp cứu phải lắng nghe trên tần số vô tuyến điện phát gọi cấp cứu, trả lời và thực hiện ngay mọi hỗ trợ cần thiết, đồng thời thông báo cho cơ quan tìm kiếm, cứu nạn.",
+        "VĂN BẢN PHÁP LUẬT KHÁC",
+        "VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI",
+        "Văn bản hợp nhất số 36/VBHN-VPQH ngày 27 tháng 12 năm 2023",
+        "hợp nhất Luật Tần số vô tuyến điện"
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "V",
+      "tieu_de": "KIỂM TRA, KIỂM SOÁT TẦN SỐ VÔ TUYẾN ĐIỆN VÀ XỬ LÝ NHIỄU CÓ HẠI"
+    },
+    {
+      "kind": "dieu",
+      "so": "34",
+      "tieu_de": "Đối tượng chịu sự kiểm tra, kiểm soát tần số vô tuyến điện",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Tổ chức, cá nhân sử dụng tần số và thiết bị vô tuyến điện trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam phải chịu sự kiểm tra, kiểm soát tần số vô tuyến điện của cơ quan nhà nước có thẩm quyền.",
+        "2. Người trực tiếp khai thác thiết bị vô tuyến điện, thiết bị vô tuyến điện lắp đặt trên tàu biển, tàu bay của Việt Nam và của nước ngoài khi vào lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam phải tuân theo quy định của pháp luật Việt Nam, thỏa thuận quốc tế, điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và phải chịu sự kiểm tra, kiểm soát tần số vô tuyến điện của cơ quan nhà nước có thẩm quyền."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "35",
+      "tieu_de": "Trách nhiệm về kiểm tra, kiểm soát tần số vô tuyến điện",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Bộ Thông tin và Truyền thông tổ chức kiểm tra, kiểm soát tần số vô tuyến điện trong phạm vi cả nước; quy định việc thành lập đoàn kiểm tra, nội dung kiểm tra, thủ tục kiểm tra, trách nhiệm của đối tượng chịu sự kiểm tra.",
+        "2. Bộ Quốc phòng, Bộ Công an tổ chức kiểm tra, kiểm soát tần số vô tuyến điện dành riêng cho mục đích quốc phòng, an ninh.",
+        "3. Kết quả kiểm tra, kiểm soát tần số vô tuyến điện, thu, đo tham số kỹ thuật thiết bị vô tuyến điện của cơ quan nhà nước có thẩm quyền kiểm tra, kiểm soát tần số vô tuyến điện là bằng chứng để xác định và xử lý hành vi vi phạm pháp luật về tần số vô tuyến điện và xử lý nhiễu có hại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "36",
+      "tieu_de": "Các hình thức kiểm tra",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Kiểm tra định kỳ được thực hiện theo chương trình, kế hoạch kiểm tra đã được cơ quan nhà nước có thẩm quyền quy định tại khoản 1 và khoản 2 Điều 35 của Luật này phê duyệt.",
+        "2. Kiểm tra đột xuất được thực hiện khi giải quyết nhiễu có hại hoặc khi có dấu hiệu vi phạm pháp luật về tần số vô tuyến điện."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "37",
+      "tieu_de": "Biện pháp hạn chế nhiễu có hại",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "Tổ chức, cá nhân được cấp giấy phép sử dụng tần số vô tuyến điện phải thực hiện đúng quy định của giấy phép và thực hiện các biện pháp sau đây để hạn chế nhiễu có hại:",
+        "1. Duy trì tần số vô tuyến điện phát trong phạm vi sai lệch tần số vô tuyến điện cho phép theo quy định của Bộ Thông tin và Truyền thông;",
+        "2. Giảm mức phát xạ vô tuyến điện không mong muốn xuống trị số thấp nhất;",
+        "3. Sử dụng phương thức phát có độ rộng băng tần chiếm dụng nhỏ nhất tương ứng với công nghệ sử dụng;",
+        "4. Hạn chế thu, phát sóng vô tuyến điện ở những hướng không cần thiết;",
+        "5. Sử dụng mức công suất nhỏ nhất đủ để bảo đảm chất lượng thông tin."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "38",
+      "tieu_de": "Nguyên tắc xử lý nhiễu có hại",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Cơ quan quản lý chuyên ngành tần số vô tuyến điện xử lý nhiễu có hại theo nguyên tắc sau đây:",
+        "a) Ưu tiên phát xạ vô tuyến điện trong độ rộng băng tần cần thiết đối với đài vô tuyến điện, hạn chế ở mức thấp nhất phát xạ vô tuyến điện không mong muốn;",
+        "b) Ưu tiên nghiệp vụ chính hơn nghiệp vụ phụ trong việc thay đổi tần số vô tuyến điện hoặc các tham số kỹ thuật phát sóng để xử lý nhiễu có hại;",
+        "c) Yêu cầu tổ chức, cá nhân sử dụng đài vô tuyến điện gây nhiễu có hại áp dụng biện pháp thay đổi tần số vô tuyến điện, hạn chế công suất phát, thay đổi chiều cao, phân cực, đặc tính hướng của ăng-ten phát, phân chia lại thời gian làm việc và các biện pháp cần thiết khác đối với đài vô tuyến điện gây nhiễu để khắc phục nhiễu;",
+        "d) Yêu cầu tổ chức, cá nhân sử dụng thiết bị điện, điện tử, thiết bị ứng dụng sóng vô tuyến điện gây nhiễu có hại thực hiện các biện pháp để loại bỏ nhiễu;",
+        "đ) Yêu cầu tổ chức, cá nhân sử dụng thiết bị điện, điện tử, thiết bị ứng dụng sóng vô tuyến điện ngừng sử dụng các thiết bị này nếu gây nhiễu có hại cho thông tin vô tuyến dẫn đường, an toàn, tìm kiếm, cứu hộ, cứu nạn, quốc phòng, an ninh cho đến khi đã khắc phục được nhiễu có hại;",
+        "e) Tổ chức, cá nhân gây nhiễu do không thực hiện đúng quy định của giấy phép phải chịu chi phí cho việc chuyển đổi tần số vô tuyến điện, chuyển đổi thiết bị vô tuyến điện, xử lý nhiễu có hại; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật;",
+        "g) Tổ chức, cá nhân sử dụng thiết bị vô tuyến điện gây nhiễu có hại vi phạm pháp luật về tần số vô tuyến điện phải khắc phục nhiễu có hại và bị xử lý theo quy định của pháp luật.",
+        "2. Tổ chức, cá nhân đề nghị cơ quan quản lý chuyên ngành tần số vô tuyến điện giải quyết nhiễu có hại phải cung cấp đầy đủ thông tin về nhiễu có hại; nếu cung cấp thông tin, chứng cứ giả thì bị xử lý theo quy định của pháp luật."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "39",
+      "tieu_de": "Thủ tục xử lý nhiễu có hại",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Tổ chức, cá nhân được cấp giấy phép sử dụng tần số vô tuyến điện khi bị nhiễu có hại phải thực hiện các thủ tục sau đây để xử lý:",
+        "a) Thông báo về nhiễu có hại cho cơ quan quản lý chuyên ngành tần số vô tuyến điện;",
+        "b) Thực hiện theo hướng dẫn của cơ quan quản lý chuyên ngành tần số vô tuyến điện để xác định nguồn gây nhiễu, nguyên nhân gây nhiễu và thực hiện các biện pháp để xử lý nhiễu có hại.",
+        "2. Trong khi tìm nguyên nhân gây nhiễu có hại, cơ quan quản lý chuyên ngành tần số vô tuyến điện có quyền và trách nhiệm:",
+        "a) Đo trực tiếp thông số kỹ thuật của thiết bị vô tuyến điện hoặc thiết bị điện, điện tử, thiết bị ứng dụng sóng vô tuyến điện có thể là nguyên nhân gây nhiễu có hại;",
+        "b) Yêu cầu tạm dừng việc khai thác thiết bị vô tuyến điện hoặc thiết bị điện, điện tử, thiết bị ứng dụng sóng vô tuyến điện để xác định chính xác nguồn gây nhiễu có hại trong trường hợp cần thiết;",
+        "c) Hạn chế ảnh hưởng tới sự vận hành bình thường của thiết bị vô tuyến điện trong quá trình đo trực tiếp hoặc tạm dừng việc khai thác thiết bị để tìm nguyên nhân gây nhiễu có hại.",
+        "3. Tổ chức, cá nhân sử dụng tần số và thiết bị vô tuyến điện, thiết bị điện, điện tử, thiết bị ứng dụng sóng vô tuyến điện trong khu vực nhiễu có hại có trách nhiệm phối hợp với cơ quan quản lý chuyên ngành tần số vô tuyến điện và tạo điều kiện thuận lợi cho việc phát hiện nguồn nhiễu nhanh chóng, chính xác và xử lý nhiễu có hiệu quả.",
+        "4. Tổ chức, cá nhân sở hữu thiết bị gây nhiễu có hại phải tiến hành sửa chữa, cải thiện tính năng, dừng hoạt động của thiết bị gây nhiễu có hại và các biện pháp khác theo yêu cầu của cơ quan quản lý chuyên ngành tần số vô tuyến điện để bảo đảm chấm dứt việc gây nhiễu có hại."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "40",
+      "tieu_de": "Hành lang an toàn kỹ thuật của đài vô tuyến điện",
+      "vi_tri": "Chương V",
+      "noi_dung": [
+        "1. Hành lang an toàn kỹ thuật của đài vô tuyến điện là khoảng không gian cần thiết theo hướng thu, phát để bảo đảm tính năng hoạt động bình thường của đài vô tuyến điện.",
+        "2. Chính phủ ban hành quy định về hành lang an toàn kỹ thuật của đài vô tuyến điện; ban hành Danh sách đài vô tuyến điện có hành lang an toàn kỹ thuật được bảo đảm kèm theo địa chỉ, địa điểm lắp đặt."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VI",
+      "tieu_de": "ĐĂNG KÝ, PHỐI HỢP QUỐC TẾ VỀ TẦN SỐ VÔ TUYẾN ĐIỆN, QUỸ ĐẠO VỆ TINH"
+    },
+    {
+      "kind": "dieu",
+      "so": "41",
+      "tieu_de": "Các trường hợp đăng ký, phối hợp quốc tế về tần số vô tuyến điện, quỹ đạo vệ tinh",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "Tổ chức sử dụng tần số vô tuyến điện phải tham gia thực hiện việc đăng ký, phối hợp quốc tế về tần số vô tuyến điện, quỹ đạo vệ tinh trong các trường hợp sau đây:",
+        "1. Sử dụng tần số và thiết bị vô tuyến điện có khả năng gây nhiễu có hại cho nghiệp vụ vô tuyến điện của quốc gia khác;",
+        "2. Sử dụng tần số vô tuyến điện cho hệ thống thông tin vô tuyến điện quốc tế;",
+        "3. Sử dụng tần số vô tuyến điện đã được tổ chức quốc tế phân bổ cho các quốc gia;",
+        "4. Sử dụng tần số vô tuyến điện thuộc các trường hợp phải thực hiện việc phối hợp quốc tế về tần số vô tuyến điện theo thỏa thuận quốc tế, điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên;",
+        "5. Có nhu cầu được bảo vệ để không bị nhiễu có hại từ hệ thống thông tin vô tuyến điện từ các quốc gia khác."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "42",
+      "tieu_de": "Đăng ký, phối hợp quốc tế về tần số vô tuyến điện và quỹ đạo vệ tinh cho hệ thống vệ tinh",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Việc đăng ký, phối hợp quốc tế về tần số vô tuyến điện và quỹ đạo vệ tinh cho hệ thống vệ tinh được thực hiện theo quy định của Liên minh Viễn thông quốc tế.",
+        "2. Bộ Thông tin và Truyền thông có trách nhiệm:",
+        "a) Kiểm tra tính hợp lệ của hồ sơ đăng ký tần số vô tuyến điện và quỹ đạo vệ tinh, thực hiện đăng ký với Liên minh Viễn thông quốc tế;",
+        "b) Tổ chức việc phối hợp tần số vô tuyến điện và quỹ đạo vệ tinh với cơ quan quản lý tần số vô tuyến điện của các quốc gia theo quy định của Liên minh Viễn thông quốc tế;",
+        "c) Phê duyệt kết quả phối hợp quốc tế về tần số vô tuyến điện và quỹ đạo vệ tinh;",
+        "d) Kiểm tra, thông báo cho Liên minh Viễn thông quốc tế về đăng ký tần số vô tuyến điện, quỹ đạo vệ tinh của nước ngoài có khả năng ảnh hưởng đến hệ thống vệ tinh của Việt Nam.",
+        "3. Tổ chức sử dụng tần số vô tuyến điện và quỹ đạo vệ tinh có trách nhiệm:",
+        "a) Thực hiện các quy định về đăng ký, phối hợp quốc tế về tần số vô tuyến điện và quỹ đạo vệ tinh của Luật này và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên;",
+        "b) Trực tiếp phối hợp tần số vô tuyến điện với tổ chức nước ngoài theo quy định tại Điều 44 của Luật này;",
+        "c) Tham gia phối hợp tần số vô tuyến điện và quỹ đạo vệ tinh với cơ quan quản lý tần số vô tuyến điện của các quốc gia do Bộ Thông tin và Truyền thông chủ trì;",
+        "d) Nộp phí đăng ký tần số vô tuyến điện và quỹ đạo vệ tinh theo quy định của Liên minh Viễn thông quốc tế;",
+        "đ) Thực hiện các biện pháp cần thiết để xử lý nhiễu có hại với hệ thống vệ tinh khác theo quy định của Liên minh Viễn thông quốc tế.",
+        "e) Kiểm tra, báo cáo Bộ Thông tin và Truyền thông kết quả kiểm tra các đăng ký tần số vô tuyến điện và quỹ đạo vệ tinh của nước ngoài được Liên minh Viễn thông quốc tế công bố có khả năng ảnh hưởng đến vệ tinh đã được cấp giấy phép sử dụng tần số vô tuyến điện và quỹ đạo vệ tinh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "43",
+      "tieu_de": "Đăng ký, phối hợp quốc tế về tần số vô tuyến điện cho hệ thống thông tin vô tuyến điện mặt đất",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Bộ Thông tin và Truyền thông có trách nhiệm:",
+        "a) Tổ chức việc phối hợp quốc tế về tần số vô tuyến điện với các quốc gia có chung đường biên giới với Việt Nam;",
+        "b) Tổ chức việc phối hợp quốc tế về tần số vô tuyến điện với các quốc gia theo quy định của Liên minh Viễn thông quốc tế;",
+        "c) Kiểm tra tính hợp lệ của hồ sơ đăng ký tần số vô tuyến điện, thực hiện đăng ký với Liên minh Viễn thông quốc tế;",
+        "d) Phê duyệt kết quả phối hợp quốc tế về tần số vô tuyến điện.",
+        "2. Tổ chức sử dụng tần số vô tuyến điện có trách nhiệm:",
+        "a) Thực hiện quy định của pháp luật về đăng ký, phối hợp quốc tế về tần số vô tuyến điện;",
+        "b) Trực tiếp phối hợp tần số vô tuyến điện với tổ chức nước ngoài theo quy định tại Điều 44 của Luật này;",
+        "c) Tham gia phối hợp tần số vô tuyến điện với cơ quan quản lý tần số vô tuyến điện của các quốc gia do Bộ Thông tin và Truyền thông chủ trì;",
+        "d) Nộp phí đăng ký tần số vô tuyến điện theo quy định của Liên minh Viễn thông quốc tế;",
+        "đ) Thực hiện các biện pháp cần thiết để xử lý nhiễu có hại với hệ thống thông tin vô tuyến điện của các quốc gia theo quy định của Liên minh Viễn thông quốc tế."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "44",
+      "tieu_de": "Phối hợp tần số vô tuyến điện, quỹ đạo vệ tinh trực tiếp với tổ chức sử dụng tần số vô tuyến điện, quỹ đạo vệ tinh của nước ngoài",
+      "vi_tri": "Chương VI",
+      "noi_dung": [
+        "1. Tổ chức sử dụng tần số vô tuyến điện, quỹ đạo vệ tinh quy định tại Điều 41 của Luật này trực tiếp phối hợp với tổ chức sử dụng tần số vô tuyến điện, quỹ đạo vệ tinh của nước ngoài khi được phép của Bộ Thông tin và Truyền thông.",
+        "2. Việc phối hợp tần số vô tuyến điện, quỹ đạo vệ tinh với tổ chức sử dụng tần số vô tuyến điện, quỹ đạo vệ tinh của nước ngoài phải bảo đảm lợi ích quốc gia và phù hợp với quy định của Liên minh Viễn thông quốc tế.",
+        "3. Kết quả phối hợp tần số vô tuyến điện, quỹ đạo vệ tinh có hiệu lực khi được Bộ Thông tin và Truyền thông phê duyệt."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VII",
+      "tieu_de": "QUẢN LÝ VÀ SỬ DỤNG TẦN SỐ VÔ TUYẾN ĐIỆN PHỤC VỤ MỤC ĐÍCH QUỐC PHÒNG, AN NINH"
+    },
+    {
+      "kind": "dieu",
+      "so": "45",
+      "tieu_de": "Phân bổ tần số vô tuyến điện phục vụ mục đích quốc phòng, an ninh",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "1. Bộ Thông tin và Truyền thông chủ trì phối hợp với Bộ Quốc phòng, Bộ Công an đề xuất việc phân bổ tần số vô tuyến điện phục vụ mục đích quốc phòng, an ninh trong từng thời kỳ trên cơ sở Quy hoạch phổ tần số vô tuyến điện quốc gia trình Thủ tướng Chính phủ phê duyệt.",
+        "2. Trường hợp Bộ Quốc phòng, Bộ Công an có yêu cầu sử dụng tần số vô tuyến điện cho mục đích quốc phòng, an ninh ngoài các tần số vô tuyến điện đã được phân bổ riêng thì Bộ Thông tin và Truyền thông xem xét, chấp thuận, trừ băng tần, kênh tần số quy định tại khoản 2 và khoản 3 Điều 18 của Luật này phải thực hiện phân bổ theo quy định tại khoản 1 Điều này.",
+        "3. Trường hợp có tình huống ảnh hưởng trực tiếp đến chủ quyền, an ninh quốc gia thì thực hiện như sau:",
+        "a) Bộ Quốc phòng, Bộ Công an được quyền quyết định việc sử dụng thiết bị vô tuyến điện và việc sử dụng tần số vô tuyến điện ngoài các tần số vô tuyến điện đã được phân bổ cho mục đích quốc phòng, an ninh và thông báo cho Bộ Thông tin và Truyền thông;",
+        "b) Nếu có khả năng gây nhiễu có hại cho tần số và thiết bị vô tuyến điện của Bộ Quốc phòng, Bộ Công an thì Bộ Thông tin và Truyền thông thông báo cho tổ chức, cá nhân phải ngừng sử dụng tần số và thiết bị vô tuyến điện cho đến khi kết thúc tình huống quy định tại khoản này."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "46",
+      "tieu_de": "Quản lý, sử dụng tần số vô tuyến điện phục vụ mục đích quốc phòng, an ninh",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "1. Bộ Quốc phòng, Bộ Công an có trách nhiệm:",
+        "a) Quy định việc quản lý, sử dụng tần số vô tuyến điện được phân bổ phục vụ mục đích quốc phòng, an ninh bảo đảm sử dụng hiệu quả, tiết kiệm, đúng mục đích, phù hợp với quy hoạch tần số vô tuyến điện;",
+        "b) Xây dựng và áp dụng tiêu chuẩn về thiết bị vô tuyến điện, phát xạ vô tuyến điện và tương thích điện từ trong hoạt động sử dụng tần số vô tuyến điện phục vụ mục đích quốc phòng, an ninh, bảo đảm phù hợp với quy chuẩn kỹ thuật quốc gia tương ứng;",
+        "c) Cấp, sửa đổi, bổ sung, gia hạn, thu hồi giấy phép sử dụng tần số vô tuyến điện, Chứng chỉ vô tuyến điện viên trong lĩnh vực quốc phòng, an ninh;",
+        "d) Kiểm tra, kiểm soát tần số vô tuyến điện, xử lý nhiễu có hại; thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp luật về tần số vô tuyến điện trong lĩnh vực quốc phòng, an ninh;",
+        "đ) Chỉ định cơ quan chuyên trách quản lý tần số vô tuyến điện chịu trách nhiệm tham mưu giúp Bộ trưởng tổ chức quản lý, kiểm tra, kiểm soát tần số vô tuyến điện được phân bổ phục vụ mục đích quốc phòng, an ninh;",
+        "e) Chỉ đạo, kiểm tra, thanh tra doanh nghiệp nhà nước trực tiếp phục vụ quốc phòng, an ninh được cấp phép theo quy định tại điểm d khoản 4 Điều 18 về việc thực hiện đề án đã được Thủ tướng Chính phủ phê duyệt, các quy định khác của Luật này và quy định khác của pháp luật có liên quan.",
+        "2. Bộ Thông tin và Truyền thông chủ trì phối hợp với Bộ Quốc phòng, Bộ Công an xây dựng cơ chế phối hợp trình Thủ tướng Chính phủ phê duyệt các nội dung sau đây:",
+        "a) Quản lý, sử dụng các băng tần dùng chung cho mục đích quốc phòng, an ninh, kinh tế - xã hội;",
+        "b) Xử lý nhiễu có hại giữa đài vô tuyến điện phục vụ kinh tế - xã hội với đài vô tuyến điện phục vụ mục đích quốc phòng, an ninh;",
+        "c) Sử dụng tần số vô tuyến điện ngoài các tần số vô tuyến điện được phân bổ trong trường hợp khẩn cấp về quốc phòng, an ninh."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "47",
+      "tieu_de": "Quản lý và sử dụng thiết bị gây nhiễu",
+      "vi_tri": "Chương VII",
+      "noi_dung": [
+        "1. Bộ Quốc phòng, Bộ Công an được sử dụng thiết bị gây nhiễu để thực hiện nhiệm vụ bảo vệ Tổ quốc, phòng ngừa, ngăn chặn, đấu tranh làm thất bại hoạt động xâm phạm an ninh quốc gia, trật tự, an toàn xã hội.",
+        "Cơ quan, tổ chức không thuộc Bộ Quốc phòng, Bộ Công an, trong trường hợp đặc biệt cần thiết sử dụng thiết bị gây nhiễu phải được Thủ tướng Chính phủ cho phép.",
+        "2. Cơ quan, tổ chức quy định tại khoản 1 Điều này khi sử dụng thiết bị gây nhiễu phải thực hiện các quy định về quản lý và sử dụng thiết bị gây nhiễu.",
+        "3. Thủ tướng Chính phủ quy định chi tiết việc quản lý và sử dụng thiết bị gây nhiễu."
+      ]
+    },
+    {
+      "kind": "chuong",
+      "so": "VIII",
+      "tieu_de": "ĐIỀU KHOẢN THI HÀNH"
+    },
+    {
+      "kind": "dieu",
+      "so": "48",
+      "tieu_de": "Hiệu lực thi hành",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
+        "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2010.",
+        "2. Các quy định về tần số vô tuyến điện của Pháp lệnh Bưu chính, viễn thông số 43/2002/PL-UBTVQH10 hết hiệu lực kể từ ngày Luật này có hiệu lực."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "49",
+      "tieu_de": "Quy định chi tiết và hướng dẫn thi hành",
+      "vi_tri": "Chương VIII",
+      "noi_dung": [
+        "Chính phủ và các cơ quan có thẩm quyền quy định chi tiết và hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước./.",
+        "| VĂN PHÒNG QUỐC HỘI Số: 36/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 27 tháng 12 năm 2023 CHỦ NHIỆM Bùi Văn Cường |"
       ]
     }
   ],

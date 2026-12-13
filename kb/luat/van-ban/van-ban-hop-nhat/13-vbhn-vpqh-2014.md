@@ -77,8 +77,6 @@ fetched_at: 2026-12-13T06:05:43.515778211+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:04:55 +07:00 CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -121,7 +119,7 @@ Luật đầu tư số 67/2014/QH13 có căn cứ ban hành như sau:
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật đầu tư.” CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
+Quốc hội ban hành Luật đầu tư.”
 
 2. Hoạt động công nghệ cao là hoạt động nghiên cứu, phát triển, tìm kiếm, chuyển giao, ứng dụng công nghệ cao; đào tạo nhân lực công nghệ cao; ươm tạo công nghệ cao, ươm tạo doanh nghiệp công nghệ cao; sản xuất sản phẩm, cung ứng dịch vụ công nghệ cao; phát triển công nghiệp công nghệ cao.
 
@@ -148,8 +146,6 @@ _13/VBHN-VPQH · Chương I_
 1. Huy động các nguồn lực đầu tư, áp dụng đồng bộ các cơ chế, biện pháp khuyến khích, ưu đãi ở mức cao nhất về đất đai, thuế và ưu đãi khác cho hoạt động công nghệ cao nhằm phát huy vai trò chủ đạo của công nghệ cao trong phát triển khoa học và công nghệ phục vụ phát triển kinh tế - xã hội, quốc phòng, an ninh, bảo vệ môi trường và nâng cao chất lượng cuộc sống của nhân dân.
 
 2. Đẩy nhanh việc ứng dụng, nghiên cứu, làm chủ và tạo ra công nghệ cao, sản phẩm công nghệ cao; hình thành và phát triển một số ngành công nghiệp công nghệ cao; nâng cao năng lực cạnh tranh của sản phẩm, tham gia vào những khâu có giá trị gia tăng cao trong hệ thống cung ứng toàn cầu.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 3. Tập trung đầu tư phát triển nhân lực công nghệ cao đạt trình độ khu vực và quốc tế; áp dụng cơ chế, chính sách ưu đãi đặc biệt để đào tạo, thu hút, sử dụng có hiệu quả nhân lực công nghệ cao trong nước và ngoài nước, lực lượng trẻ tài năng trong hoạt động nghiên cứu, giảng dạy, ươm tạo công nghệ cao, ươm tạo doanh nghiệp công nghệ cao và các hoạt động công nghệ cao khác.
 
@@ -189,8 +185,6 @@ _13/VBHN-VPQH · Chương I_
 
 1. Sản phẩm công nghệ cao được khuyến khích phát triển là sản phẩm công nghệ cao được tạo ra từ công nghệ thuộc Danh mục công nghệ cao được ưu tiên đầu tư phát triển và đáp ứng các điều kiện sau đây:
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 a) Có tỷ trọng giá trị gia tăng cao trong cơ cấu giá trị sản phẩm;
 
 b) Có tính cạnh tranh cao và hiệu quả kinh tế - xã hội lớn;
@@ -228,8 +222,6 @@ _13/VBHN-VPQH · Chương I_
 5. Giả mạo, gian dối để được hưởng chính sách ưu đãi của Nhà nước trong hoạt động công nghệ cao.
 
 6. Cản trở trái pháp luật hoạt động công nghệ cao.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ### Chương II. ỨNG DỤNG, NGHIÊN CỨU VÀ PHÁT TRIỂN CÔNG NGHỆ CAO
 
@@ -275,8 +267,6 @@ b) Nghiên cứu tạo ra công nghệ cao thay thế công nghệ nhập khẩu
 
 c) Nghiên cứu sáng tạo công nghệ cao mới.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 ##### Điều 12. Biện pháp thúc đẩy nghiên cứu và phát triển công nghệ cao
 
 _13/VBHN-VPQH · Chương II_
@@ -309,8 +299,6 @@ _13/VBHN-VPQH · Chương II_
 
 2. Nhà nước dành kinh phí nhập khẩu một số công nghệ cao, máy móc, thiết bị công nghệ cao trong nước chưa tạo ra được để thực hiện dự án quan trọng về kinh tế - xã hội, quốc phòng, an ninh.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 ##### Điều 14. Phát triển thị trường công nghệ cao, thông tin, dịch vụ hỗ trợ hoạt động công nghệ cao
 
 _13/VBHN-VPQH · Chương II_
@@ -342,8 +330,6 @@ d) Xây dựng công nghiệp phụ trợ phục vụ phát triển công nghi�
 Điều 6 của Luật này, Bộ Công Thương chủ trì phối hợp với Bộ Khoa học và Công nghệ, bộ, cơ quan ngang bộ có liên quan trình Thủ tướng Chính phủ phê duyệt kế hoạch phát triển một số ngành công nghiệp công nghệ cao, công nghiệp phụ trợ phục vụ phát triển công nghiệp công nghệ cao và tổ chức thực hiện kế hoạch đã được phê duyệt.
 
 3. Bộ, cơ quan ngang bộ, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương tổ chức thực hiện kế hoạch phát triển ngành công nghiệp công nghệ cao và công nghiệp phụ trợ phục vụ phát triển công nghiệp công nghệ cao đã được Thủ tướng Chính phủ phê duyệt thuộc lĩnh vực, địa phương mình quản lý.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ##### Điều 16. Phát triển công nghệ cao trong nông nghiệp
 
@@ -389,8 +375,6 @@ a) Sản xuất sản phẩm công nghệ cao thuộc Danh mục sản phẩm c�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại Điều 75 của Luật đầu tư số 67/2014/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 b) Áp dụng các biện pháp thân thiện môi trường, tiết kiệm năng lượng trong sản xuất và quản lý chất lượng sản phẩm đạt tiêu chuẩn, quy chuẩn kỹ thuật của Việt Nam; trường hợp chưa có tiêu chuẩn, quy chuẩn kỹ thuật của Việt Nam thì áp dụng tiêu chuẩn của tổ chức quốc tế chuyên ngành;
 
 c) Tiêu chí khác theo quy định của Thủ tướng Chính phủ.
@@ -427,8 +411,6 @@ b) Được xem xét hỗ trợ kinh phí nghiên cứu, thử nghiệm, đào t
 
 3. Khuyến khích tổ chức, cá nhân thành lập doanh nghiệp nông nghiệp ứng dụng công nghệ cao.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 4. Bộ Nông nghiệp và Phát triển nông thôn chủ trì phối hợp với Bộ Khoa học và Công nghệ, bộ, cơ quang ngang bộ có liên quan trình Thủ tướng Chính phủ quy định thẩm quyền, thủ tục công nhận có thời hạn đối với doanh nghiệp nông nghiệp ứng dụng công nghệ cao.
 
 ##### Điều 20. Khuyến khích thành lập doanh nghiệp công nghệ cao
@@ -462,8 +444,6 @@ b) Đội ngũ chuyên gia tư vấn về công nghệ, sở hữu trí tuệ, p
 c) Khả năng liên kết với các cơ sở sản xuất, nghiên cứu, đào tạo phục vụ hoạt động ươm tạo công nghệ cao, ươm tạo doanh nghiệp công nghệ cao.
 
 3. Bộ Khoa học và Công nghệ quy định cụ thể các điều kiện đối với cơ sở ươm tạo công nghệ cao, ươm tạo doanh nghiệp công nghệ cao.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ##### Điều 22. Các biện pháp thúc đẩy ươm tạo công nghệ cao, ươm tạo doanh nghiệp công nghệ cao
 
@@ -499,8 +479,6 @@ a) Xây dựng lộ trình, biện pháp ứng dụng, phát triển công ngh�
 
 b) Lựa chọn đề tài, dự án, đề án để thực hiện các nhiệm vụ quy định tại điểm a khoản này;
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 c) Phát triển nhân lực công nghệ cao;
 
 d) Hỗ trợ tổ chức, cá nhân thực hiện hoạt động công nghệ cao theo mục tiêu, nhiệm vụ của Chương trình quốc gia phát triển công nghệ cao;
@@ -531,7 +509,7 @@ _13/VBHN-VPQH · Chương III_
 
 1. Đầu tư mạo hiểm cho phát triển công nghệ cao là đầu tư cho nghiên cứu phát triển công nghệ cao, hình thành và phát triển doanh nghiệp ứng dụng, sản xuất sản phẩm, cung ứng dịch vụ công nghệ cao, được thực hiện bằng hình thức góp vốn và tư vấn cho tổ chức, cá nhân nhận đầu tư.
 
-2. Nhà nước khuyến khích, tạo điều kiện thuận lợi cho tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài, tổ chức CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 quốc tế tham gia hoạt động đầu tư mạo hiểm cho phát triển công nghệ cao, thành lập quỹ đầu tư mạo hiểm công nghệ cao tại Việt Nam.
+2. Nhà nước khuyến khích, tạo điều kiện thuận lợi cho tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài, tổ chức quốc tế tham gia hoạt động đầu tư mạo hiểm cho phát triển công nghệ cao, thành lập quỹ đầu tư mạo hiểm công nghệ cao tại Việt Nam.
 
 3. Tổ chức, cá nhân thực hiện đầu tư mạo hiểm cho phát triển công nghệ cao thuộc Danh mục công nghệ cao được ưu tiên đầu tư phát triển được hưởng mức ưu đãi cao nhất về thuế thu nhập doanh nghiệp theo quy định của pháp luật về thuế.
 
@@ -567,8 +545,6 @@ _13/VBHN-VPQH · Chương IV_
 
 2. Đào tạo nhân lực công nghệ cao phải gắn với thực tiễn, nhiệm vụ ứng dụng, phát triển công nghệ cao đáp ứng nhu cầu sự nghiệp công nghiệp hóa, hiện đại hóa; bảo đảm về số lượng, chất lượng và cơ cấu nhân lực công nghệ cao; sử dụng hiệu quả và đãi ngộ thỏa đáng.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 3. Nhân lực công nghệ cao được đào tạo đồng bộ về cơ cấu, trình độ bao gồm nhà khoa học, nghiên cứu viên, chuyên gia công nghệ, cán bộ quản lý, kỹ thuật viên, công nhân kỹ thuật.
 
 4. Nhà nước tạo điều kiện thuận lợi cho tổ chức, cá nhân trong nước, tổ chức, cá nhân nước ngoài tham gia phát triển nhân lực công nghệ cao; dành ngân sách, các nguồn lực, áp dụng mức ưu đãi cao nhất theo quy định của pháp luật để phát triển nhân lực công nghệ cao.
@@ -602,8 +578,6 @@ c) Chương trình quốc gia phát triển công nghệ cao xem xét hỗ trợ
 3. Tổ chức nghiên cứu khoa học và phát triển công nghệ, trường đại học thực hiện đào tạo nhân lực công nghệ cao được Nhà nước xem xét hỗ trợ kinh phí đào tạo.
 
 4. Nhà nước tập trung đầu tư xây dựng một số cơ sở đào tạo nhân lực công nghệ cao đạt tiêu chuẩn quốc tế.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 5. Bộ Khoa học và Công nghệ chủ trì phối hợp với Bộ Giáo dục và Đào tạo, Bộ Lao động, Thương binh và Xã hội và bộ, cơ quan ngang bộ có liên quan trình Thủ tướng Chính phủ quy định thẩm quyền, điều kiện, thủ tục xác nhận cơ sở đào tạo nhân lực công nghệ cao được hưởng ưu đãi, hỗ trợ quy định tại khoản 2 Điều này và phê duyệt kế hoạch đầu tư xây dựng một số cơ sở đào tạo nhân lực công nghệ cao đạt tiêu chuẩn quốc tế.
 
@@ -642,8 +616,6 @@ _13/VBHN-VPQH · Chương V_
 _13/VBHN-VPQH · Chương V_
 
 1. Khu công nghệ cao là nơi tập trung, liên kết hoạt động nghiên cứu và phát triển, ứng dụng công nghệ cao; ươm tạo công nghệ cao, ươm tạo doanh nghiệp công nghệ cao; đào tạo nhân lực công nghệ cao; sản xuất và kinh doanh sản phẩm công nghệ cao, cung ứng dịch vụ công nghệ cao.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 2. Khu công nghệ cao có các nhiệm vụ sau đây:
 
@@ -685,8 +657,6 @@ b) Liên kết các hoạt động nghiên cứu, ứng dụng công nghệ cao,
 
 c) Đào tạo nhân lực công nghệ cao trong lĩnh vực nông nghiệp;
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 d) Tổ chức hội chợ, triển lãm, trình diễn sản phẩm nông nghiệp ứng dụng công nghệ cao;
 
 đ) Thu hút nguồn đầu tư, nhân lực công nghệ cao trong nước và ngoài nước thực hiện hoạt động ứng dụng công nghệ cao trong nông nghiệp.
@@ -716,8 +686,6 @@ _13/VBHN-VPQH · Chương V_
 4. Ưu đãi khác do Chính phủ quy định theo thẩm quyền.
 
 5. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong phạm vi quyền hạn, nhiệm vụ của mình có trách nhiệm giải phóng mặt bằng, tạo điều kiện thuận lợi cho tổ chức, cá nhân đầu tư vào khu công nghệ cao, khu nông nghiệp ứng dụng công nghệ cao.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ### Chương VI. ĐIỀU KHOẢN THI HÀNH3
 

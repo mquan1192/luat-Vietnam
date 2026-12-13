@@ -86,7 +86,9 @@ fetched_at: 2026-12-13T06:06:48.543308159+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.03.2015 09:59:06 +07:00 CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
 
 PHÁP LỆNH
 
@@ -116,7 +118,7 @@ Pháp lệnh số 08/2008/UBTVQH12 sửa đổi Điều 10 của Pháp lệnh d�
 
 Căn cứ Nghị quyết số 27/2008/QH12 về Chương trình xây dựng luật, pháp lệnh năm 2009 và bổ sung Chương trình xây dựng luật, pháp lệnh của Quốc hội nhiệm kỳ khóa XII (2007 - 2011);
 
-Ủy ban thường vụ Quốc hội ban hành Pháp lệnh sửa đổi Điều 10 của Pháp lệnh dân số số 06/2003/PL-UBTVQH11.” CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
+Ủy ban thường vụ Quốc hội ban hành Pháp lệnh sửa đổi Điều 10 của Pháp lệnh dân số số 06/2003/PL-UBTVQH11.”
 
 1. Pháp lệnh này quy định về quy mô dân số, cơ cấu dân số, phân bố dân cư, chất lượng dân số, các biện pháp thực hiện công tác dân số và quản lý nhà nước về dân số.
 
@@ -154,8 +156,6 @@ Trong Pháp lệnh này, các từ ngữ dưới đây được hiểu như sau:
 
 8. Sức khỏe sinh sản là sự thể hiện các trạng thái về thể chất, tinh thần và xã hội liên quan đến hoạt động và chức năng sinh sản của mỗi người.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 9. Kế hoạch hóa gia đình là nỗ lực của Nhà nước, xã hội để mỗi cá nhân, cặp vợ chồng chủ động, tự nguyện quyết định số con, thời gian sinh con và khoảng cách giữa các lần sinh nhằm bảo vệ sức khỏe, nuôi dạy con có trách nhiệm, phù hợp với chuẩn mực xã hội và điều kiện sống của gia đình.
 
 10. Công tác dân số là việc quản lý và tổ chức thực hiện các hoạt động tác động đến quy mô dân số, cơ cấu dân số, phân bố dân cư và nâng cao chất lượng dân số.
@@ -191,8 +191,6 @@ a) Thực hiện kế hoạch hóa gia đình; xây dựng quy mô gia đình í
 b) Thực hiện các biện pháp phù hợp để nâng cao thể chất, trí tuệ, tinh thần của bản thân và các thành viên trong gia đình;
 
 c) Tôn trọng lợi ích của Nhà nước, xã hội, cộng đồng trong việc điều chỉnh quy mô dân số, cơ cấu dân số, phân bố dân cư, nâng cao chất lượng dân số;
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 d) Thực hiện các quy định của Pháp lệnh này và các quy định khác của pháp luật có liên quan đến công tác dân số.
 
@@ -242,8 +240,6 @@ Nghiêm cấm các hành vi sau đây:
 
 3. Sản xuất, kinh doanh, nhập khẩu, cung cấp phương tiện tránh thai giả, không bảo đảm tiêu chuẩn chất lượng, quá hạn sử dụng, chưa được phép lưu hành;
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 4. Di cư và cư trú trái pháp luật;
 
 5. Tuyên truyền, phổ biến hoặc đưa ra những thông tin có nội dung trái với chính sách dân số, truyền thống đạo đức tốt đẹp của dân tộc, có ảnh hưởng xấu đến công tác dân số và đời sống xã hội;
@@ -277,8 +273,6 @@ b) Cung cấp các dịch vụ kế hoạch hóa gia đình bảo đảm chất 
 c) Khuyến khích lợi ích vật chất và tinh thần, thực hiện các chính sách bảo hiểm để tạo động lực thúc đẩy việc thực hiện kế hoạch hóa gia đình sâu rộng trong nhân dân.
 
 3. Nhà nước hỗ trợ và tạo điều kiện thuận lợi cho việc thực hiện các chương trình, dự án về kế hoạch hóa gia đình; ưu tiên đối với vùng có điều kiện kinh tế xã hội đặc biệt khó khăn, vùng có điều kiện kinh tế - xã hội khó khăn, người nghèo, người có hoàn cảnh khó khăn và người chưa đến tuổi thành niên.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 ##### Điều 10. Quyền và nghĩa vụ của mỗi cặp vợ chồng, cá nhân trong việc thực hiện cuộc vận động dân số và kế hoạch hóa gia đình, chăm sóc sức khỏe sinh sản2
 
@@ -318,8 +312,6 @@ _14/VBHN-VPQH · Chương II > Mục 2_
 
 Điều này được sửa đổi, bổ sung theo quy định tại Điều 1 của Pháp lệnh số 08/2008/UBTVQH12 sửa đổi Điều 10 của Pháp lệnh dân số, có hiệu lực kể từ ngày 01 tháng 02 năm 2009.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 2. Việc điều chỉnh cơ cấu dân số được thực hiện thông qua các chương trình, dự án phát triển kinh tế - xã hội của cả nước và từng địa phương. Nhà nước có chính sách; cơ quan, tổ chức có biện pháp phát triển các dịch vụ xã hội phù hợp với cơ cấu dân số già trong tương lai.
 
 ##### Điều 14. Bảo đảm cơ cấu dân số hợp lý
@@ -349,8 +341,6 @@ _14/VBHN-VPQH · Chương II > Mục 3_
 1. Nhà nước thực hiện việc phân bố dân cư hợp lý giữa các khu vực, vùng địa lý kinh tế và các đơn vị hành chính bằng các chương trình, dự án khai thác tiềm năng đất đai, tài nguyên để phát huy thế mạnh của từng nơi về phát triển kinh tế xã hội và bảo vệ an ninh, quốc phòng.
 
 2. Cơ quan nhà nước có thẩm quyền có trách nhiệm lập quy hoạch, kế hoạch phân bố dân cư phù hợp với các khu vực, vùng địa lý kinh tế và các đơn vị hành chính, ưu tiên đầu tư cho những vùng có điều kiện kinh tế - xã hội đặc biệt khó khăn, vùng có điều kiện kinh tế - xã hội khó khăn, mật độ dân số thấp nhằm tạo việc làm và điều kiện sống tốt để thu hút lao động.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 ##### Điều 17. Phân bố dân cư nông thôn
 
@@ -394,7 +384,7 @@ _14/VBHN-VPQH · Chương III_
 
 Các biện pháp nâng cao chất lượng dân số bao gồm:
 
-1. Bảo đảm quyền cơ bản của con người; quyền phát triển đầy đủ, bình đẳng về thể chất, trí tuệ, tinh thần; hỗ trợ nâng cao những chỉ số cơ bản về chiều cao, CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 cân nặng, sức bền; tăng tuổi thọ bình quân; nâng cao trình độ học vấn và tăng thu nhập bình quân đầu người.
+1. Bảo đảm quyền cơ bản của con người; quyền phát triển đầy đủ, bình đẳng về thể chất, trí tuệ, tinh thần; hỗ trợ nâng cao những chỉ số cơ bản về chiều cao, cân nặng, sức bền; tăng tuổi thọ bình quân; nâng cao trình độ học vấn và tăng thu nhập bình quân đầu người.
 
 2. Tuyên truyền, tư vấn và giúp đỡ nhân dân hiểu và chủ động, tự nguyện thực hiện các biện pháp nâng cao chất lượng dân số.
 
@@ -426,7 +416,7 @@ _14/VBHN-VPQH · Chương III_
 
 _14/VBHN-VPQH · Chương III_
 
-1. Nhà nước có chính sách và biện pháp nhằm loại trừ mọi hình thức phân biệt giới, phân biệt đối xử giữa con trai và con gái, bảo đảm phụ nữ và nam giới có CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 quyền lợi, nghĩa vụ như nhau trong việc xây dựng gia đình no ấm, bình đẳng, tiến bộ, hạnh phúc và bền vững.
+1. Nhà nước có chính sách và biện pháp nhằm loại trừ mọi hình thức phân biệt giới, phân biệt đối xử giữa con trai và con gái, bảo đảm phụ nữ và nam giới có quyền lợi, nghĩa vụ như nhau trong việc xây dựng gia đình no ấm, bình đẳng, tiến bộ, hạnh phúc và bền vững.
 
 2. Nhà nước có chính sách khuyến khích duy trì gia đình nhiều thế hệ; mở rộng các dịch vụ xã hội phù hợp với các hình thái gia đình, bảo đảm cho mọi thành viên trong gia đình được hưởng các quyền lợi và thực hiện đầy đủ các nghĩa vụ.
 
@@ -463,8 +453,6 @@ Nhà nước thực hiện xã hội hóa công tác dân số bằng việc huy
 _14/VBHN-VPQH · Chương IV_
 
 1. Nhà nước có chính sách và cơ chế huy động nguồn lực đầu tư cho công tác dân số.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 2. Quỹ dân số được thành lập ở trung ương và do cơ quan quản lý nhà nước về dân số quản lý.
 
@@ -512,8 +500,6 @@ _14/VBHN-VPQH · Chương IV_
 
 2. Ủy ban nhân dân các cấp có trách nhiệm tạo điều kiện thuận lợi cho cán bộ làm công tác dân số, ổn định đội ngũ cán bộ chuyên trách, cộng tác viên dân số ở cơ sở phù hợp với đặc điểm kinh tế - xã hội của mỗi địa phương.
 
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
-
 ##### Điều 32. Nghiên cứu khoa học về dân số
 
 _14/VBHN-VPQH · Chương IV_
@@ -551,8 +537,6 @@ Nội dung quản lý nhà nước về dân số bao gồm:
 9. Thực hiện hợp tác quốc tế trong lĩnh vực dân số.
 
 10. Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp luật về dân số.
-
-CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013
 
 ##### Điều 34. Cơ quan quản lý nhà nước về dân số
 
@@ -600,7 +584,7 @@ _14/VBHN-VPQH · Chương VI_
 
 _14/VBHN-VPQH · Chương VI_
 
-1. Người nào có hành vi vi phạm các quy định của Pháp lệnh này và các quy định khác của pháp luật có liên quan đến công tác dân số thì tùy theo tính chất, CÔNG BÁO/Số 463 + 464/Ngày 08-8-2013 mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
+1. Người nào có hành vi vi phạm các quy định của Pháp lệnh này và các quy định khác của pháp luật có liên quan đến công tác dân số thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
 2. Người nào lợi dụng chức vụ, quyền hạn vi phạm quy định của Pháp lệnh này và các quy định khác của pháp luật có liên quan đến công tác dân số thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
@@ -639,8 +623,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

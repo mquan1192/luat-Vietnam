@@ -84,8 +84,6 @@ fetched_at: 2026-12-13T06:06:58.550172402+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 17.03.2015 15:25:08 +07:00 CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc LUẬT Cư trú Luật cư trú số 81/2006/QH11 ngày 29 tháng 11 năm 2006 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2007, được sửa đổi, bổ sung bởi:
@@ -116,7 +114,7 @@ Luật số 36/2013/QH13 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật cư trú số 81/2006/QH11.” CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật cư trú số 81/2006/QH11.”
 
 ##### Điều 3. Quyền tự do cư trú của công dân
 
@@ -164,8 +162,6 @@ _03/VBHN-VPQH · Chương I_
 
 Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện hợp tác quốc tế về quản lý cư trú phù hợp với pháp luật Việt Nam và pháp luật quốc tế; thực hiện điều ước quốc tế liên quan đến quản lý cư trú mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 ##### Điều 8. Các hành vi bị nghiêm cấm
 
 _03/VBHN-VPQH · Chương I_
@@ -205,8 +201,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 �
 Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 36/2013/QH13 sửa đổi, bổ sung một số điều của Luật cư trú, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
 Khoản này được bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 36/2013/QH13 sửa đổi, bổ sung một số điều của Luật cư trú, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 2. Được cấp, cấp lại, đổi sổ hộ khẩu, sổ tạm trú, giấy tờ khác liên quan đến cư trú.
 
@@ -253,8 +247,6 @@ Nơi thường trú là nơi công dân sinh sống thường xuyên, ổn đị
 Nơi tạm trú là nơi công dân sinh sống ngoài nơi đăng ký thường trú và đã đăng ký tạm trú.
 
 2. Trường hợp không xác định được nơi cư trú của công dân theo quy định tại khoản 1 Điều này thì nơi cư trú của công dân là nơi người đó đang sinh sống.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 ##### Điều 13. Nơi cư trú của người chưa thành niên
 
@@ -304,8 +296,6 @@ _03/VBHN-VPQH · Chương III_
 
 Đăng ký thường trú là việc công dân đăng ký nơi thường trú của mình với cơ quan nhà nước có thẩm quyền và được cơ quan này làm thủ tục đăng ký thường trú, cấp sổ hộ khẩu cho họ.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 ##### Điều 19. Điều kiện đăng ký thường trú tại tỉnh
 
 _03/VBHN-VPQH · Chương III_
@@ -339,8 +329,6 @@ e) Ông, bà nội, ngoại về ở với cháu ruột;
 4. Trước đây đã đăng ký thường trú tại thành phố trực thuộc Trung ương, nay trở về thành phố đó sinh sống tại chỗ ở hợp pháp của mình;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 36/2013/QH13 sửa đổi, bổ sung một số điều của Luật cư trú, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 5. Trường hợp quy định tại các khoản 1, 3 và 4 Điều này đăng ký thường trú vào chỗ ở hợp pháp do thuê, mượn, ở nhờ của cá nhân, tổ chức thì phải có đủ các điều kiện sau đây:
 
@@ -388,8 +376,6 @@ d) Ra nước ngoài để định cư;
 
 đ) Đã đăng ký thường trú ở nơi cư trú mới; trong trường hợp này, cơ quan đã làm thủ tục đăng ký thường trú cho công dân ở nơi cư trú mới có trách nhiệm thông báo ngay cho cơ quan đã cấp giấy chuyển hộ khẩu để xóa đăng ký thường trú ở nơi cư trú cũ.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 2. Cơ quan có thẩm quyền đăng ký thường trú thì cũng có thẩm quyền xóa đăng ký thường trú.
 
 3. Thủ tục cụ thể xóa đăng ký thường trú và điều chỉnh hồ sơ, tài liệu, sổ sách có liên quan do Bộ trưởng Bộ Công an quy định.
@@ -425,8 +411,6 @@ Những người ở chung một chỗ ở hợp pháp và có quan hệ gia đ�
 3. Người không thuộc trường hợp quy định tại đoạn 2 khoản 1 Điều này nếu có đủ điều kiện quy định tại Điều 19 và Điều 20 của Luật này và được chủ hộ đồng ý cho nhập vào sổ hộ khẩu cấp cho hộ gia đình thì được nhập chung vào sổ hộ khẩu đó.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 36/2013/QH13 sửa đổi, bổ sung một số điều của Luật cư trú, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 ##### Điều 26. Sổ hộ khẩu cấp cho cá nhân
 
@@ -478,8 +462,6 @@ a) Trưởng Công an xã, thị trấn cấp giấy chuyển hộ khẩu cho tr
 
 b) Trưởng Công an huyện, quận, thị xã của thành phố trực thuộc Trung ương, Trưởng Công an thị xã, thành phố thuộc tỉnh cấp giấy chuyển hộ khẩu cho trường hợp quy định tại điểm b khoản 2 Điều này.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 4. Hồ sơ cấp giấy chuyển hộ khẩu bao gồm sổ hộ khẩu và phiếu báo thay đổi hộ khẩu, nhân khẩu.
 
 5. Trong thời hạn ba ngày làm việc, kể từ ngày nhận đủ hồ sơ, cơ quan có thẩm quyền phải cấp giấy chuyển hộ khẩu cho công dân.
@@ -508,7 +490,7 @@ _03/VBHN-VPQH · Chương III_
 
 3. Trường hợp có thay đổi địa giới hành chính, đơn vị hành chính, đường phố, số nhà thì cơ quan quản lý cư trú có thẩm quyền căn cứ vào quyết định thay đổi địa giới hành chính, đơn vị hành chính, đường phố, số nhà của cơ quan nhà nước có thẩm quyền để đính chính trong sổ hộ khẩu.
 
-4. Trường hợp chuyển đến chỗ ở hợp pháp mới trong phạm vi xã, thị trấn của huyện thuộc tỉnh; chuyển đi trong cùng một huyện, quận, thị xã của thành phố trực thuộc Trung ương; chuyển đi trong cùng một thị xã, thành phố thuộc tỉnh thì chủ CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013 hộ hoặc người trong hộ hoặc người được ủy quyền phải làm thủ tục điều chỉnh.
+4. Trường hợp chuyển đến chỗ ở hợp pháp mới trong phạm vi xã, thị trấn của huyện thuộc tỉnh; chuyển đi trong cùng một huyện, quận, thị xã của thành phố trực thuộc Trung ương; chuyển đi trong cùng một thị xã, thành phố thuộc tỉnh thì chủ hộ hoặc người trong hộ hoặc người được ủy quyền phải làm thủ tục điều chỉnh.
 
 Người đến làm thủ tục điều chỉnh phải nộp phiếu báo thay đổi hộ khẩu, nhân khẩu;
 
@@ -536,7 +518,7 @@ Sổ tạm trú được cấp cho hộ gia đình hoặc cá nhân đã đăng 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 36/2013/QH13 sửa đổi, bổ sung một số điều của Luật cư trú, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013 Trong thời hạn ba mươi ngày trước ngày hết thời hạn tạm trú, công dân đến cơ quan Công an nơi cấp sổ tạm trú để làm thủ tục gia hạn.
+Trong thời hạn ba mươi ngày trước ngày hết thời hạn tạm trú, công dân đến cơ quan Công an nơi cấp sổ tạm trú để làm thủ tục gia hạn.
 
 Việc điều chỉnh thay đổi về sổ tạm trú được thực hiện theo quy định tại Điều 29 của Luật này. Sổ tạm trú bị hư hỏng thì được đổi, bị mất thì được cấp lại. Trường hợp đến tạm trú tại xã, phường, thị trấn khác thì phải đăng ký lại.
 
@@ -563,8 +545,6 @@ _03/VBHN-VPQH · Chương IV_
 người bị áp dụng biện pháp đưa vào cơ sở giáo dục, cơ sở chữa bệnh, trường giáo dưỡng nhưng đang được hoãn chấp hành hoặc tạm đình chỉ thi hành khi đi khỏi nơi cư trú từ một ngày trở lên có trách nhiệm khai báo tạm vắng.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 36/2013/QH13 sửa đổi, bổ sung một số điều của Luật cư trú, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 2. Người trong độ tuổi làm nghĩa vụ quân sự, dự bị động viên đi khỏi huyện, quận, thị xã, thành phố thuộc tỉnh nơi mình cư trú từ ba tháng trở lên có trách nhiệm khai báo tạm vắng.
 
@@ -614,8 +594,6 @@ _03/VBHN-VPQH · Chương V_
 
 2. Bố trí cán bộ có năng lực, phẩm chất đạo đức tốt làm công tác đăng ký, quản lý cư trú.
 
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
-
 3. Cấp sổ hộ khẩu, sổ tạm trú, giấy tờ khác liên quan đến cư trú đúng thời hạn cho công dân theo quy định của Luật này.
 
 4. Quản lý, lưu trữ hồ sơ, tài liệu về đăng ký, quản lý cư trú.
@@ -653,8 +631,6 @@ c) Bảo vệ an ninh thông tin về cư trú trên mạng máy tính; bảo đ
 3. Việc khai thác, sử dụng cơ sở dữ liệu về cư trú phải bảo đảm các yêu cầu sau đây:
 
 a) Mọi sự truy nhập đến cơ sở dữ liệu về cư trú phải được sự phê duyệt của thủ trưởng cơ quan quản lý cư trú;
-
-CÔNG BÁO/Số 441 + 442/Ngày 29-7-2013
 
 b) Việc cung cấp, trao đổi thông tin, tài liệu từ cơ sở dữ liệu về cư trú cho các cơ quan, tổ chức, cá nhân do Bộ trưởng Bộ Công an quy định;
 

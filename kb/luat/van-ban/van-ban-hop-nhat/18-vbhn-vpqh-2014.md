@@ -51,8 +51,6 @@ fetched_at: 2026-12-13T06:05:37.407427774+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:09:03 +07:00 CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -95,7 +93,7 @@ Luật số 71/2014/QH13 ngày 26 tháng 11 năm 2014 sửa đổi, bổ sung m�
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 7.2 Nước thiên nhiên, bao gồm nước mặt và nước dưới đất, trừ nước thiên nhiên dùng cho nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp.
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” 7.2 Nước thiên nhiên, bao gồm nước mặt và nước dưới đất, trừ nước thiên nhiên dùng cho nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp.
 
 8. Yến sào thiên nhiên.
 
@@ -135,8 +133,6 @@ _18/VBHN-VPQH · Chương II_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 4 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 4. Đối với nước thiên nhiên dùng cho sản xuất thủy điện thì sản lượng tài nguyên tính thuế là sản lượng điện của cơ sở sản xuất thủy điện bán cho bên mua điện theo hợp đồng mua bán điện hoặc sản lượng điện giao nhận trong trường hợp không có hợp đồng mua bán điện được xác định theo hệ thống đo đếm đạt tiêu chuẩn đo lường chất lượng Việt Nam, có xác nhận của bên mua, bên bán hoặc bên giao, bên nhận.
 
 5. Đối với nước khoáng thiên nhiên, nước nóng thiên nhiên, nước thiên nhiên dùng cho mục đích công nghiệp thì sản lượng tài nguyên tính thuế được xác định bằng mét khối (m3) hoặc lít (l) theo hệ thống đo đếm đạt tiêu chuẩn đo lường chất lượng Việt Nam.
@@ -167,7 +163,7 @@ c) Đối với tài nguyên khai thác không tiêu thụ trong nước mà xu�
 
 d) Đối với dầu thô, khí thiên nhiên, khí than là giá bán tại điểm giao nhận.
 
-Điểm giao nhận là điểm được thỏa thuận trong hợp đồng dầu khí mà ở đó dầu thô, CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 khí thiên nhiên, khí than được chuyển giao quyền sở hữu cho các bên tham gia hợp đồng dầu khí.
+Điểm giao nhận là điểm được thỏa thuận trong hợp đồng dầu khí mà ở đó dầu thô, khí thiên nhiên, khí than được chuyển giao quyền sở hữu cho các bên tham gia hợp đồng dầu khí.
 
 4. Ủy ban nhân dân cấp tỉnh quy định cụ thể giá tính thuế đối với tài nguyên chưa xác định được giá bán đơn vị sản phẩm tài nguyên, trừ dầu thô, khí thiên nhiên, khí than và nước thiên nhiên dùng cho sản xuất thủy điện.
 
@@ -179,13 +175,13 @@ _18/VBHN-VPQH · Chương II_
 
 1. Biểu khung thuế suất thuế tài nguyên được quy định như sau:
 
-Số thứ tự I II Nhóm, loại tài nguyên Khoáng sản kim loại Sắt, măng-gan (mangan) Ti-tan (titan) Vàng Đất hiếm Bạch kim, bạc, thiếc Vôn-phờ-ram (wolfram), ăng-ti-moan (antimoan) Chì, kẽm, nhôm, bô-xít (bouxite), đồng, ni-ken (niken) Cô-ban (coban), mô-lip-đen (molipden), thủy ngân, ma-nhê (magie), va-na-đi (vanadi) Khoáng sản kim loại khác Khoáng sản không kim loại Đất khai thác để san lấp, xây dựng công trình Đá, trừ đá nung vôi và sản xuất xi măng; sỏi; cát, trừ cát làm thủy tinh Đất làm gạch Gờ-ra-nít (granite), sét chịu lửa Đô-lô-mít (dolomite), quắc-zít (quartzite) Cao lanh, mi-ca (mica), thạch anh kỹ thuật, cát làm thủy tinh Pi-rít (pirite), phốt-pho-rít (phosphorite), đá nung vôi và sản xuất xi măng A-pa-tít (apatit), séc-păng-tin (secpentin) Than an-tra-xít (antraxit) hầm lò Than an-tra-xít (antraxit) lộ thiên Thuế suất (%) 7-20 7-20 9-25 12-25 7-25 7-25 7-25 7-25 5-25 3-10 5-15 5-15 7-20 7-20 7-15 5-15 3-10 4-20 6-20 CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 Số Nhóm, loại tài nguyên Thuế suất (%) thứ tự Than nâu, than mỡ 6-20 Than khác 4-20 Kim cương, ru-bi (rubi), sa-phia (sapphire) 16-30 E-mô-rốt (emerald), a-lếch-xan-đờ-rít (alexandrite), 16-30 ô-pan (opan) quý màu đen Adít, rô-đô-lít (rodolite), py-rốp (pyrope), bê-rin 12-25 (berin), sờ-pi-nen (spinen), tô-paz (topaz) Thạch anh tinh thể màu tím xanh, vàng lục, da cam;
+Số thứ tự I II Nhóm, loại tài nguyên Khoáng sản kim loại Sắt, măng-gan (mangan) Ti-tan (titan) Vàng Đất hiếm Bạch kim, bạc, thiếc Vôn-phờ-ram (wolfram), ăng-ti-moan (antimoan) Chì, kẽm, nhôm, bô-xít (bouxite), đồng, ni-ken (niken) Cô-ban (coban), mô-lip-đen (molipden), thủy ngân, ma-nhê (magie), va-na-đi (vanadi) Khoáng sản kim loại khác Khoáng sản không kim loại Đất khai thác để san lấp, xây dựng công trình Đá, trừ đá nung vôi và sản xuất xi măng; sỏi; cát, trừ cát làm thủy tinh Đất làm gạch Gờ-ra-nít (granite), sét chịu lửa Đô-lô-mít (dolomite), quắc-zít (quartzite) Cao lanh, mi-ca (mica), thạch anh kỹ thuật, cát làm thủy tinh Pi-rít (pirite), phốt-pho-rít (phosphorite), đá nung vôi và sản xuất xi măng A-pa-tít (apatit), séc-păng-tin (secpentin) Than an-tra-xít (antraxit) hầm lò Than an-tra-xít (antraxit) lộ thiên Thuế suất (%) 7-20 7-20 9-25 12-25 7-25 7-25 7-25 7-25 5-25 3-10 5-15 5-15 7-20 7-20 7-15 5-15 3-10 4-20 6-20 Số Nhóm, loại tài nguyên Thuế suất (%) thứ tự Than nâu, than mỡ 6-20 Than khác 4-20 Kim cương, ru-bi (rubi), sa-phia (sapphire) 16-30 E-mô-rốt (emerald), a-lếch-xan-đờ-rít (alexandrite), 16-30 ô-pan (opan) quý màu đen Adít, rô-đô-lít (rodolite), py-rốp (pyrope), bê-rin 12-25 (berin), sờ-pi-nen (spinen), tô-paz (topaz) Thạch anh tinh thể màu tím xanh, vàng lục, da cam;
 
 cờ-ri-ô-lít (cryolite); ô-pan (opan) quý màu trắng, đỏ lửa;
 
 12-25
 
-phen-sờ-phát (fenspat); birusa; nê-phờ-rít (nefrite) Khoáng sản không kim loại khác 4-25 III Dầu thô 6-40 IV Khí thiên nhiên, khí than 1-30 V Sản phẩm của rừng tự nhiên Gỗ nhóm I 25-35 Gỗ nhóm II 20-30 Gỗ nhóm III, IV 15-20 Gỗ nhóm V, VI, VII, VIII và các loại gỗ khác 10-15 Cành, ngọn, gốc, rễ 10-20 Củi 1-5 Tre, trúc, nứa, mai, giang, tranh, vầu, lồ ô 10-15 Trầm hương, kỳ nam 25-30 Hồi, quế, sa nhân, thảo quả 10-15 Sản phẩm khác của rừng tự nhiên 5-15 VI Hải sản tự nhiên Ngọc trai, bào ngư, hải sâm 6-10 Hải sản tự nhiên khác 1-5 VII Nước thiên nhiên Nước khoáng thiên nhiên, nước nóng thiên nhiên, nước 8-10 thiên nhiên tinh lọc đóng chai, đóng hộp Nước thiên nhiên dùng cho sản xuất thủy điện 2-5 Nước thiên nhiên dùng cho sản xuất, kinh doanh, trừ nước quy định tại điểm 1 và điểm 2 Nhóm này CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 Số thứ tự 3.1 3.2 VIII IX Nhóm, loại tài nguyên Thuế suất (%) Nước mặt Nước dưới đất Yến sào thiên nhiên Tài nguyên khác
+phen-sờ-phát (fenspat); birusa; nê-phờ-rít (nefrite) Khoáng sản không kim loại khác 4-25 III Dầu thô 6-40 IV Khí thiên nhiên, khí than 1-30 V Sản phẩm của rừng tự nhiên Gỗ nhóm I 25-35 Gỗ nhóm II 20-30 Gỗ nhóm III, IV 15-20 Gỗ nhóm V, VI, VII, VIII và các loại gỗ khác 10-15 Cành, ngọn, gốc, rễ 10-20 Củi 1-5 Tre, trúc, nứa, mai, giang, tranh, vầu, lồ ô 10-15 Trầm hương, kỳ nam 25-30 Hồi, quế, sa nhân, thảo quả 10-15 Sản phẩm khác của rừng tự nhiên 5-15 VI Hải sản tự nhiên Ngọc trai, bào ngư, hải sâm 6-10 Hải sản tự nhiên khác 1-5 VII Nước thiên nhiên Nước khoáng thiên nhiên, nước nóng thiên nhiên, nước 8-10 thiên nhiên tinh lọc đóng chai, đóng hộp Nước thiên nhiên dùng cho sản xuất thủy điện 2-5 Nước thiên nhiên dùng cho sản xuất, kinh doanh, trừ nước quy định tại điểm 1 và điểm 2 Nhóm này Số thứ tự 3.1 3.2 VIII IX Nhóm, loại tài nguyên Thuế suất (%) Nước mặt Nước dưới đất Yến sào thiên nhiên Tài nguyên khác
 
 1-3 3-8 10-20 1-20
 
@@ -222,8 +218,6 @@ _18/VBHN-VPQH · Chương III_
 5.3 Miễn thuế đối với nước thiên nhiên do hộ gia đình, cá nhân khai thác phục vụ sinh hoạt.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 4 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 6. Miễn thuế đối với đất khai thác và sử dụng tại chỗ trên diện tích đất được giao, được thuê; đất khai thác để san lấp, xây dựng công trình an ninh, quân sự, đê điều.
 
@@ -269,7 +263,7 @@ e) Khoản 4 Điều 86 của Luật hải quan số 54/2014/QH13.
 
 4. Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản 1 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21 của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13.
 
-5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
+5. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.”
 
 ##### Điều 11. Quy định chi tiết và hướng dẫn thi hành
 

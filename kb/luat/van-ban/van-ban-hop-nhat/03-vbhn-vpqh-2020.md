@@ -150,6 +150,114 @@ fetched_at: 2026-12-13T05:58:49.672662726+00:00
   - Điều 95. Cưỡng chế phá dỡ nhà ở
   - Điều 96. Chỗ ở của chủ sở hữu khi nhà ở bị phá dỡ
   - Điều 97. Phá dỡ nhà ở đang cho thuê
+- **Chương VII. QUẢN LÝ, SỬ DỤNG NHÀ CHUNG CƯ**
+- **Mục 1. QUẢN LÝ, SỬ DỤNG, BẢO TRÌ NHÀ CHUNG CƯ**
+  - Điều 98. Phân hạng nhà chung cư
+  - Điều 99. Thời hạn sử dụng nhà chung cư
+  - Điều 100. Phần sở hữu riêng và phần sở hữu chung của nhà chung cư
+  - Điều 101. Chỗ để xe và việc xác định diện tích sử dụng căn hộ, diện tích khác trong nhà chung cư
+  - Điều 102. Hội nghị nhà chung cư
+  - Điều 103. Ban quản trị nhà chung cư
+  - Điều 104. Quyền và trách nhiệm của Ban quản trị nhà chung cư
+  - Điều 105. Quản lý vận hành nhà chung cư
+  - Điều 106. Giá dịch vụ quản lý vận hành nhà chung cư
+  - Điều 107. Bảo trì nhà chung cư
+  - Điều 108. Kinh phí bảo trì phần sở hữu chung của nhà chung cư có nhiều chủ sở hữu
+  - Điều 109. Quản lý, sử dụng kinh phí bảo trì phần sở hữu chung của nhà chung cư có nhiều chủ sở hữu
+- **Mục 2. PHÁ DỠ NHÀ CHUNG CƯ ĐỂ CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ**
+  - Điều 110. Các trường hợp phá dỡ nhà chung cư để cải tạo, xây dựng lại nhà chung cư
+  - Điều 111. Lập kế hoạch cải tạo, xây dựng lại nhà chung cư
+  - Điều 112. Yêu cầu đối với việc phá dỡ nhà chung cư để cải tạo, xây dựng lại nhà chung cư
+  - Điều 113. Các hình thức cải tạo, xây dựng lại nhà chung cư
+  - Điều 114. Chủ đầu tư dự án cải tạo, xây dựng lại nhà chung cư
+  - Điều 115. Phương án bố trí tái định cư khi phá dỡ nhà chung cư
+  - Điều 116. Bố trí nhà ở tái định cư
+- **Chương VIII. GIAO DỊCH VỀ NHÀ Ở**
+- **Mục 1. QUY ĐỊNH CHUNG VỀ CÁC GIAO DỊCH VỀ NHÀ Ở**
+  - Điều 117. Các hình thức giao dịch về nhà ở
+  - Điều 118. Điều kiện của nhà ở tham gia giao dịch
+  - Điều 119. Điều kiện của các bên tham gia giao dịch về nhà ở
+  - Điều 120. Trình tự, thủ tục thực hiện giao dịch về nhà ở
+  - Điều 121. Hợp đồng về nhà ở
+  - Điều 122. Công chứng, chứng thực hợp đồng và thời điểm có hiệu lực của hợp đồng về nhà ở
+- **Mục 2. MUA BÁN NHÀ Ở, CHUYỂN NHƯỢNG HỢP ĐỒNG MUA BÁN NHÀ Ở**
+  - Điều 123. Giao dịch mua bán nhà ở, chuyển nhượng hợp đồng mua bán nhà ở thương mại
+  - Điều 124. Giá mua bán nhà ở, giá chuyển nhượng hợp đồng mua bán nhà ở thương mại
+  - Điều 125. Mua bán nhà ở trả chậm, trả dần
+  - Điều 126. Mua bán nhà ở thuộc sở hữu chung
+  - Điều 127. Mua bán nhà ở đang cho thuê
+  - Điều 128. Mua trước nhà ở
+- **Mục 3. CHO THUÊ NHÀ Ở**
+  - Điều 129. Thời hạn thuê và giá thuê nhà ở
+  - Điều 130. Cho thuê nhà ở thuộc sở hữu chung
+  - Điều 131. Các trường hợp chấm dứt hợp đồng thuê nhà ở
+  - Điều 132. Đơn phương chấm dứt thực hiện hợp đồng thuê nhà ở
+  - Điều 133. Quyền tiếp tục thuê nhà ở
+- **Mục 4. THUÊ MUA NHÀ Ở XÃ HỘI**
+  - Điều 134. Thủ tục thuê mua nhà ở xã hội
+  - Điều 135. Quyền và nghĩa vụ của bên thuê mua nhà ở xã hội
+  - Điều 136. Các trường hợp chấm dứt hợp đồng thuê mua và thu hồi nhà ở xã hội cho thuê mua
+- **Mục 5. TẶNG CHO NHÀ Ở**
+  - Điều 137. Tặng cho nhà ở thuộc sở hữu chung
+  - Điều 138. Tặng cho nhà ở đang cho thuê
+- **Mục 6. ĐỔI NHÀ Ở**
+  - Điều 139. Đổi nhà ở thuộc sở hữu chung
+  - Điều 140. Đổi nhà ở đang cho thuê
+  - Điều 141. Thanh toán giá trị chênh lệch
+- **Mục 7. THỪA KẾ NHÀ Ở**
+  - Điều 142. Thừa kế nhà ở thuộc sở hữu chung hợp nhất
+  - Điều 143. Thừa kế nhà ở thuộc sở hữu chung theo phần
+- **Mục 8. THẾ CHẤP NHÀ Ở**
+  - Điều 144. Bên thế chấp và bên nhận thế chấp nhà ở
+  - Điều 145. Thế chấp nhà ở thuộc sở hữu chung
+  - Điều 146. Thế chấp nhà ở đang cho thuê
+  - Điều 147. Thế chấp dự án đầu tư xây dựng nhà ở và thế chấp nhà ở hình thành trong tương lai
+  - Điều 148. Điều kiện thế chấp dự án đầu tư xây dựng nhà ở và thế chấp nhà ở hình thành trong tương lai
+  - Điều 149. Xử lý tài sản nhà ở, dự án đầu tư xây dựng nhà ở thế chấp
+- **Mục 9. GÓP VỐN BẰNG NHÀ Ở**
+  - Điều 150. Điều kiện, thủ tục góp vốn bằng nhà ở
+  - Điều 151. Góp vốn bằng nhà ở thuộc sở hữu chung
+  - Điều 152. Góp vốn bằng nhà ở đang cho thuê
+- **Mục 10. CHO MƯỢN, CHO Ở NHỜ NHÀ Ở**
+  - Điều 153. Cho mượn, cho ở nhờ nhà ở thuộc sở hữu chung
+  - Điều 154. Các trường hợp chấm dứt hợp đồng cho mượn, cho ở nhờ nhà ở
+- **Mục 11. ỦY QUYỀN QUẢN LÝ NHÀ Ở**
+  - Điều 155. Nội dung, phạm vi ủy quyền quản lý nhà ở
+  - Điều 156. Ủy quyền quản lý nhà ở thuộc sở hữu chung
+  - Điều 157. Các trường hợp chấm dứt hợp đồng ủy quyền quản lý nhà ở
+  - Điều 158. Đơn phương chấm dứt thực hiện hợp đồng ủy quyền quản lý nhà ở
+- **Chương IX. QUYỀN SỞ HỮU NHÀ Ở TẠI VIỆT NAM CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI**
+  - Điều 159. Đối tượng được sở hữu nhà ở và hình thức sở hữu nhà ở tại Việt Nam của tổ chức, cá nhân nước ngoài
+  - Điều 160. Điều kiện tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại Việt Nam
+  - Điều 161. Quyền của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài
+  - Điều 162. Nghĩa vụ của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài
+- **Chương X. HỆ THỐNG THÔNG TIN VÀ CƠ SỞ DỮ LIỆU VỀ NHÀ Ở**
+  - Điều 163. Hệ thống thông tin về nhà ở
+  - Điều 164. Cơ sở dữ liệu về nhà ở
+  - Điều 165. Thẩm quyền, trách nhiệm xây dựng hệ thống thông tin và cơ sở dữ liệu nhà ở
+  - Điều 166. Quản lý, khai thác thông tin và cơ sở dữ liệu nhà ở
+- **Chương XI. QUẢN LÝ NHÀ NƯỚC VỀ NHÀ Ở**
+  - Điều 167. Nội dung quản lý nhà nước về nhà ở
+  - Điều 168. Xây dựng Chiến lược phát triển nhà ở quốc gia
+  - Điều 169. Thông qua, phê duyệt chương trình, kế hoạch phát triển nhà ở
+  - Điều 170. Quyết định chủ trương đầu tư dự án xây dựng nhà ở
+  - Điều 171. (được bãi bỏ)
+  - Điều 172. Nghiên cứu, ứng dụng khoa học, công nghệ và hợp tác quốc tế trong lĩnh vực nhà ở
+  - Điều 173. Đào tạo, bồi dưỡng kiến thức, chuyên môn, nghiệp vụ về phát triển, quản lý nhà ở
+  - Điều 174. Cơ quan quản lý nhà nước về nhà ở
+  - Điều 175. Trách nhiệm của Bộ Xây dựng
+  - Điều 176. Thanh tra nhà ở
+- **Chương XII. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở**
+- **Mục 1. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ NHÀ Ở**
+  - Điều 177. Giải quyết tranh chấp về nhà ở
+  - Điều 178. Khiếu nại, tố cáo và giải quyết khiếu nại, tố cáo về nhà ở
+- **Mục 2. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở**
+  - Điều 179. Xử lý đối với người vi phạm pháp luật về nhà ở
+  - Điều 180. Xử lý vi phạm pháp luật về nhà ở khi gây thiệt hại cho Nhà nước, tổ chức, hộ gia đình, cá nhân
+- **Chương XIII. ĐIỀU KHOẢN THI HÀNH**
+  - Điều 181. Hiệu lực thi hành
+  - Điều 182. Điều khoản chuyển tiếp
+  - Điều 183. Quy định chi tiết
 
 ## Toàn văn
 
@@ -1736,4 +1844,1217 @@ _03/VBHN-VPQH · Chương VI > Mục 4_
 
 2. Trường hợp phá dỡ để xây dựng lại nhà ở mà thời hạn thuê vẫn còn thì bên cho thuê có trách nhiệm bố trí cho bên thuê chỗ ở khác trong thời gian phá dỡ và xây dựng lại nhà ở, trừ trường hợp bên thuê thỏa thuận tự lo chỗ ở. Sau khi xây dựng xong nhà ở, bên thuê được tiếp tục thuê đến hết hạn hợp đồng, trừ trường hợp bên thuê không có nhu cầu tiếp tục thuê nhà ở đó; trường hợp bên thuê tự lo chỗ ở thì không phải trả tiền thuê nhà ở trong thời gian phá dỡ và xây dựng lại, thời gian phá dỡ và xây dựng lại không tính vào thời hạn của hợp đồng thuê nhà ở.
 
-(Xem tiếp Công báo số 1049 + 1050)
+### Chương VII. QUẢN LÝ, SỬ DỤNG NHÀ CHUNG CƯ
+
+#### Mục 1. QUẢN LÝ, SỬ DỤNG, BẢO TRÌ NHÀ CHUNG CƯ
+
+##### Điều 98. Phân hạng nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Nhà chung cư được phân thành nhiều hạng khác nhau để xác định giá trị của nhà chung cư khi thực hiện quản lý hoặc giao dịch trên thị trường.
+
+2. Bộ trưởng Bộ Xây dựng quy định việc phân hạng và công nhận phân hạng nhà chung cư.
+
+##### Điều 99. Thời hạn sử dụng nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Thời hạn sử dụng nhà chung cư được xác định căn cứ vào cấp công trình xây dựng và kết luận kiểm định chất lượng của cơ quan quản lý nhà ở cấp tỉnh nơi có nhà chung cư theo quy định tại khoản 2 Điều này. Ủy ban nhân dân cấp tỉnh bố trí kinh phí để thực hiện kiểm định chất lượng nhà ở.
+
+2. Khi nhà chung cư hết niên hạn sử dụng theo quy định của pháp luật về xây dựng hoặc bị hư hỏng nặng, có nguy cơ sập đổ, không bảo đảm an toàn cho người sử dụng thì cơ quan quản lý nhà ở cấp tỉnh phải tổ chức kiểm định chất lượng công trình nhà chung cư này để xử lý theo quy định sau đây:
+
+a) Trường hợp nhà chung cư còn bảo đảm chất lượng và an toàn cho người sử dụng thì chủ sở hữu được tiếp tục sử dụng theo thời hạn ghi trong kết luận kiểm định, trừ trường hợp quy định tại khoản 2 và khoản 3 Điều 110 của Luật này;
+
+b) Trường hợp nhà chung cư bị hư hỏng nặng, có nguy cơ sập đổ, không còn bảo đảm an toàn cho người sử dụng thì cơ quan quản lý nhà ở cấp tỉnh phải ban hành kết luận kiểm định chất lượng và báo cáo Ủy ban nhân dân cấp tỉnh để thông báo bằng văn bản cho chủ sở hữu nhà ở; nội dung văn bản thông báo phải được công bố công khai trên Cổng thông tin điện tử của Ủy ban nhân dân và cơ quan quản lý nhà ở cấp tỉnh, trên phương tiện thông tin đại chúng của địa phương.
+
+Chủ sở hữu nhà chung cư có trách nhiệm phá dỡ để cải tạo, xây dựng lại nhà chung cư mới hoặc bàn giao cho cơ quan có thẩm quyền để phá dỡ và xây dựng công trình khác theo quy định tại khoản 3 Điều này.
+
+3. Việc xử lý nhà chung cư và quyền sử dụng đất có nhà chung cư thuộc diện quy định tại điểm b khoản 2 Điều này được quy định như sau:
+
+a) Trường hợp khu đất có nhà chung cư vẫn phù hợp với quy hoạch xây dựng nhà ở thì chủ sở hữu được cải tạo, xây dựng lại nhà chung cư mới theo quy định tại Mục 2 Chương này;
+
+b) Trường hợp khu đất có nhà chung cư không còn phù hợp với quy hoạch xây dựng nhà ở thì chủ sở hữu nhà chung cư phải bàn giao lại nhà chung cư này cho cơ quan có thẩm quyền để phá dỡ và xây dựng công trình khác theo quy hoạch được duyệt;
+
+c) Trường hợp chủ sở hữu nhà chung cư không chấp hành việc phá dỡ hoặc không bàn giao nhà ở thì Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định cưỡng chế phá dỡ hoặc cưỡng chế di chuyển để bàn giao nhà ở;
+
+d) Việc giải quyết chỗ ở cho các chủ sở hữu có nhà chung cư bị phá dỡ được thực hiện theo quy định tại Điều 116 của Luật này.
+
+Trường hợp phá dỡ để xây dựng lại nhà chung cư thì các chủ sở hữu được tiếp tục thực hiện quyền sử dụng đất có nhà chung cư đó; trường hợp phá dỡ để xây dựng công trình khác thì việc xử lý quyền sử dụng đất có nhà chung cư này được thực hiện theo quy định của pháp luật về đất đai.
+
+##### Điều 100. Phần sở hữu riêng và phần sở hữu chung của nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Phần sở hữu riêng trong nhà chung cư bao gồm:
+
+a) Phần diện tích bên trong căn hộ bao gồm cả diện tích ban công, lô gia gắn liền với căn hộ đó;
+
+b) Phần diện tích khác trong nhà chung cư được công nhận là sở hữu riêng cho chủ sở hữu nhà chung cư;
+
+c) Hệ thống trang thiết bị kỹ thuật sử dụng riêng gắn liền với căn hộ hoặc gắn liền với phần diện tích khác thuộc sở hữu riêng.
+
+2. Phần sở hữu chung của nhà chung cư bao gồm:
+
+a) Phần diện tích còn lại của nhà chung cư ngoài phần diện tích thuộc sở hữu riêng quy định tại khoản 1 Điều này; nhà sinh hoạt cộng đồng của nhà chung cư;
+
+b) Không gian và hệ thống kết cấu chịu lực, trang thiết bị kỹ thuật dùng chung trong nhà chung cư bao gồm khung, cột, tường chịu lực, tường bao ngôi nhà, tường phân chia các căn hộ, sàn, mái, sân thượng, hành lang, cầu thang bộ, thang máy, đường thoát hiểm, lồng xả rác, hộp kỹ thuật, hệ thống cấp điện, cấp nước, cấp ga, hệ thống thông tin liên lạc, phát thanh, truyền hình, thoát nước, bể phốt, thu lôi, cứu hỏa và các phần khác không thuộc phần sở hữu riêng của chủ sở hữu nhà chung cư;
+
+c) Hệ thống hạ tầng kỹ thuật bên ngoài nhưng được kết nối với nhà chung cư đó, trừ hệ thống hạ tầng kỹ thuật sử dụng vào mục đích công cộng hoặc thuộc diện phải bàn giao cho Nhà nước hoặc giao cho chủ đầu tư quản lý theo nội dung dự án đã được phê duyệt;
+
+d) Các công trình công cộng trong khu vực nhà chung cư nhưng không thuộc diện đầu tư xây dựng để kinh doanh hoặc phải bàn giao cho Nhà nước theo nội dung dự án đã được duyệt bao gồm sân chung, vườn hoa, công viên và các công trình khác được xác định trong nội dung của dự án đầu tư xây dựng nhà ở được phê duyệt.
+
+##### Điều 101. Chỗ để xe và việc xác định diện tích sử dụng căn hộ, diện tích khác trong nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Chỗ để xe phục vụ cho các chủ sở hữu, người sử dụng nhà chung cư bao gồm xe ô tô, xe động cơ hai bánh, xe động cơ ba bánh, xe đạp và xe cho người khuyết tật thì chủ đầu tư phải xây dựng theo tiêu chuẩn, quy chuẩn xây dựng, thiết kế được phê duyệt và phải được sử dụng đúng mục đích. Việc xác định quyền sở hữu, quyền sử dụng đối với chỗ để xe được quy định như sau:
+
+a) Đối với chỗ để xe đạp, xe dùng cho người khuyết tật, xe động cơ hai bánh, xe động cơ ba bánh cho các chủ sở hữu, người sử dụng nhà chung cư thì thuộc quyền sở hữu chung, sử dụng chung của các chủ sở hữu nhà chung cư;
+
+b) Đối với chỗ để xe ô tô dành cho các chủ sở hữu nhà chung cư thì người mua, thuê mua căn hộ hoặc diện tích khác trong nhà chung cư quyết định mua hoặc thuê; trường hợp không mua hoặc không thuê thì chỗ để xe ô tô này thuộc quyền quản lý của chủ đầu tư và chủ đầu tư không được tính vào giá bán, giá thuê mua chi phí đầu tư xây dựng chỗ để xe này. Việc bố trí chỗ để xe ô tô của khu nhà chung cư phải bảo đảm nguyên tắc ưu tiên cho các chủ sở hữu nhà chung cư trước sau đó mới dành chỗ để xe công cộng.
+
+2. Diện tích sử dụng căn hộ hoặc phần diện tích khác trong nhà chung cư thuộc sở hữu riêng của chủ sở hữu nhà chung cư được tính theo kích thước thông thủy bao gồm cả phần diện tích tường ngăn các phòng bên trong căn hộ, diện tích ban công, lô gia (nếu có) và không tính diện tích tường bao ngôi nhà, tường phân chia các căn hộ, diện tích sàn có cột, hộp kỹ thuật nằm bên trong căn hộ. Khi tính diện tích ban công thì tính toàn bộ diện tích sàn; trường hợp ban công có phần diện tích tường chung thì tính từ mép trong của tường chung.
+
+##### Điều 102. Hội nghị nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Hội nghị nhà chung cư là hội nghị của các chủ sở hữu, người sử dụng nhà chung cư nếu chủ sở hữu nhà chung cư không tham dự.
+
+2. Hội nghị nhà chung cư được tổ chức họp để quyết định các nội dung quy định tại khoản 3 hoặc khoản 4 Điều này khi có đủ điều kiện theo Quy chế quản lý, sử dụng nhà chung cư do Bộ trưởng Bộ Xây dựng ban hành.
+
+3. Đối với nhà chung cư có nhiều chủ sở hữu thì Hội nghị nhà chung cư được tổ chức họp để quyết định các vấn đề sau đây:
+
+a) Đề cử, bầu, bãi miễn các thành viên Ban quản trị nhà chung cư; thông qua, bổ sung, sửa đổi Bản nội quy quản lý, sử dụng nhà chung cư;
+
+b) Thông qua, bổ sung, sửa đổi Quy chế hoạt động của Ban quản trị nhà chung cư; quyết định mức phụ cấp trách nhiệm của các thành viên Ban quản trị và các chi phí hợp lý khác phục vụ hoạt động của Ban quản trị;
+
+c) Thông qua mức giá dịch vụ quản lý vận hành nhà chung cư theo quy định tại Điều 106 của Luật này và việc sử dụng kinh phí bảo trì phần sở hữu chung của nhà chung cư;
+
+d) Quyết định lựa chọn đơn vị quản lý vận hành nhà chung cư trong trường hợp chủ đầu tư không có chức năng, năng lực quản lý vận hành nhà chung cư hoặc có chức năng, năng lực quản lý vận hành nhưng không tham gia quản lý vận hành hoặc tham gia quản lý vận hành nhưng không đáp ứng được các yêu cầu như đã thỏa thuận trong hợp đồng cung cấp dịch vụ ký với Ban quản trị nhà chung cư;
+
+đ) Thông qua báo cáo về hoạt động quản lý vận hành, hoạt động bảo trì phần sở hữu chung của nhà chung cư;
+
+e) Quyết định các nội dung khác có liên quan đến việc quản lý, sử dụng nhà chung cư.
+
+4. Đối với nhà chung cư có một chủ sở hữu thì Hội nghị nhà chung cư được tổ chức họp để quyết định các vấn đề quy định tại các điểm a, b và e khoản 3 Điều này.
+
+5. Mọi quyết định của Hội nghị nhà chung cư về các vấn đề quy định tại khoản 3 Điều này được thông qua theo nguyên tắc đa số bằng hình thức biểu quyết hoặc bỏ phiếu, được lập thành biên bản có chữ ký của các thành viên chủ trì cuộc họp và thư ký cuộc họp Hội nghị nhà chung cư.
+
+##### Điều 103. Ban quản trị nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Đối với nhà chung cư có một chủ sở hữu hoặc nhà chung cư có nhiều chủ sở hữu nhưng có dưới 20 căn hộ thì chủ sở hữu, người sử dụng nhà chung cư thống nhất quyết định việc thành lập Ban quản trị nhà chung cư hoặc không thành lập Ban quản trị nhà chung cư; trường hợp thành lập Ban quản trị nhà chung cư được thực hiện như sau:
+
+a) Đối với nhà chung cư có một chủ sở hữu, thành phần Ban quản trị bao gồm đại diện chủ sở hữu và người sử dụng nhà chung cư;
+
+b) Đối với nhà chung cư có nhiều chủ sở hữu, thành phần Ban quản trị nhà chung cư thực hiện theo quy định tại khoản 2 Điều này.
+
+2. Đối với nhà chung cư có nhiều chủ sở hữu mà có từ 20 căn hộ trở lên phải thành lập Ban quản trị nhà chung cư. Thành phần Ban quản trị nhà chung cư gồm đại diện các chủ sở hữu nhà chung cư, đại diện chủ đầu tư (nếu có); trường hợp người sử dụng nhà chung cư tham gia Hội nghị nhà chung cư thì thành phần Ban quản trị nhà chung cư có thể gồm cả người sử dụng.
+
+3. Ban quản trị nhà chung cư có một chủ sở hữu được tổ chức theo mô hình tự quản. Ban quản trị nhà chung cư có nhiều chủ sở hữu được tổ chức và hoạt động theo mô hình Hội đồng quản trị của công ty cổ phần hoặc mô hình Ban chủ nhiệm của hợp tác xã, có tư cách pháp nhân, có con dấu và thực hiện các quyền, trách nhiệm quy định tại khoản 1 Điều 104 của Luật này.
+
+Khi bầu, bãi miễn thành viên Ban quản trị nhà chung cư, các chủ sở hữu, người sử dụng nhà chung cư không phải thành lập công ty cổ phần hoặc thành lập hợp tác xã; việc bầu, bãi miễn thành viên Ban quản trị được thực hiện thông qua Hội nghị nhà chung cư theo Quy chế quản lý, sử dụng nhà chung cư do Bộ trưởng Bộ Xây dựng ban hành.
+
+##### Điều 104. Quyền và trách nhiệm của Ban quản trị nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Đối với nhà chung cư có nhiều chủ sở hữu thì Ban quản trị nhà chung cư có quyền và trách nhiệm sau đây:
+
+a) Đôn đốc, nhắc nhở các chủ sở hữu, người sử dụng nhà chung cư trong việc thực hiện nội quy, quy chế quản lý, sử dụng nhà chung cư;
+
+b) Quản lý, sử dụng kinh phí bảo trì phần sở hữu chung của nhà chung cư theo quy định của Luật này và quyết định của Hội nghị nhà chung cư; báo cáo Hội nghị nhà chung cư việc thu, chi khoản kinh phí này;
+
+c) Đề nghị Hội nghị nhà chung cư thông qua mức giá dịch vụ quản lý vận hành nhà chung cư;
+
+d) Ký hợp đồng cung cấp dịch vụ quản lý vận hành nhà chung cư với chủ đầu tư hoặc đơn vị có chức năng, năng lực quản lý vận hành nhà chung cư sau khi đã được Hội nghị nhà chung cư lựa chọn theo quy định tại điểm d khoản 3 Điều 102 của Luật này.
+
+Trường hợp nhà chung cư không yêu cầu phải có đơn vị quản lý vận hành theo quy định tại điểm b khoản 1 Điều 105 của Luật này và được Hội nghị nhà chung cư giao cho Ban quản trị thực hiện quản lý vận hành thì Ban quản trị nhà chung cư thực hiện việc thu, chi kinh phí quản lý vận hành theo quyết định của Hội nghị nhà chung cư;
+
+đ) Ký kết hợp đồng với đơn vị có năng lực bảo trì nhà ở theo quy định của pháp luật về xây dựng để bảo trì phần sở hữu chung của nhà chung cư và giám sát hoạt động bảo trì. Việc bảo trì phần sở hữu chung có thể do đơn vị đang quản lý vận hành nhà chung cư hoặc đơn vị khác có năng lực bảo trì theo quy định của pháp luật về xây dựng thực hiện;
+
+e) Thu thập, tổng hợp ý kiến, kiến nghị của người sử dụng nhà chung cư về việc quản lý, sử dụng và cung cấp các dịch vụ nhà chung cư để phối hợp với cơ quan chức năng, tổ chức, cá nhân có liên quan xem xét, giải quyết;
+
+g) Phối hợp với chính quyền địa phương, tổ dân phố trong việc xây dựng nếp sống văn minh, giữ gìn trật tự, an toàn xã hội trong nhà chung cư;
+
+h) Thực hiện đúng quy chế hoạt động của Ban quản trị nhà chung cư đã được Hội nghị nhà chung cư thông qua, không được tự bãi miễn hoặc bổ sung thành viên Ban quản trị nhà chung cư;
+
+i) Được hưởng thù lao trách nhiệm và các chi phí hợp lý khác theo quyết định của Hội nghị nhà chung cư;
+
+k) Chịu trách nhiệm trước pháp luật, trước chủ sở hữu, người sử dụng nhà chung cư khi thực hiện quyền và trách nhiệm không đúng với quy định tại khoản này;
+
+l) Thực hiện các công việc khác do Hội nghị nhà chung cư giao mà không trái với quy định pháp luật.
+
+2. Đối với nhà chung cư có một chủ sở hữu thì Ban quản trị nhà chung cư thực hiện quyền và trách nhiệm quy định tại các điểm a, e, g, h, i, k và l khoản 1 Điều này.
+
+##### Điều 105. Quản lý vận hành nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Việc quản lý vận hành nhà chung cư được quy định như sau:
+
+a) Đối với nhà chung cư có thang máy thì do đơn vị có chức năng, năng lực quản lý vận hành nhà chung cư thực hiện;
+
+b) Đối với nhà chung cư không có thang máy thì Hội nghị nhà chung cư họp quyết định tự quản lý vận hành hoặc thuê đơn vị có chức năng, năng lực quản lý vận hành nhà chung cư thực hiện.
+
+2. Đơn vị quản lý vận hành nhà chung cư phải có đủ điều kiện về chức năng và năng lực theo quy định sau đây:
+
+a) Được thành lập, hoạt động theo quy định của Luật Doanh nghiệp hoặc Luật Hợp tác xã và có chức năng quản lý vận hành nhà chung cư;
+
+b) Phải có các bộ phận chuyên môn nghiệp vụ về quản lý vận hành nhà chung cư bao gồm bộ phận kỹ thuật, dịch vụ, bảo vệ an ninh, vệ sinh, môi trường;
+
+c) Có đội ngũ cán bộ, nhân viên đáp ứng yêu cầu về quản lý vận hành nhà ở bao gồm lĩnh vực xây dựng, kỹ thuật điện, nước, phòng cháy, chữa cháy, vận hành trang thiết bị gắn với nhà chung cư và có giấy chứng nhận đã được đào tạo, bồi dưỡng kiến thức chuyên môn nghiệp vụ về quản lý vận hành nhà chung cư theo quy định của Bộ trưởng Bộ Xây dựng.
+
+3. Đơn vị quản lý vận hành nhà chung cư thực hiện việc quản lý vận hành hệ thống kỹ thuật, trang thiết bị, cung cấp các dịch vụ cho nhà chung cư, bảo trì nhà chung cư nếu có năng lực thực hiện bảo trì và thực hiện các công việc khác liên quan đến việc quản lý vận hành nhà chung cư.
+
+4. Đơn vị quản lý vận hành nhà chung cư được thu kinh phí quản lý vận hành của các chủ sở hữu, người sử dụng nhà chung cư theo mức giá quy định tại khoản 3 và khoản 4 Điều 106 của Luật này; đối với nhà chung cư thuộc sở hữu nhà nước thì giá dịch vụ quản lý vận hành được thực hiện theo quy định tại điểm a khoản 5 Điều 106 của Luật này.
+
+5. Đơn vị quản lý vận hành nhà chung cư được quản lý, vận hành nhiều nhà chung cư tại một hoặc nhiều địa bàn khác nhau.
+
+##### Điều 106. Giá dịch vụ quản lý vận hành nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Việc xác định giá dịch vụ quản lý vận hành nhà chung cư phải công khai, minh bạch và căn cứ vào nội dung các công việc cần quản lý vận hành, dịch vụ sử dụng đối với từng loại nhà chung cư.
+
+2. Giá dịch vụ quản lý vận hành nhà chung cư không bao gồm kinh phí bảo trì phần sở hữu chung, chi phí trông giữ xe, chi phí sử dụng nhiên liệu, năng lượng, nước sinh hoạt, dịch vụ truyền hình, thông tin liên lạc và các chi phí dịch vụ khác phục vụ cho việc sử dụng riêng của chủ sở hữu, người sử dụng nhà chung cư.
+
+3. Đối với nhà chung cư có nhiều chủ sở hữu thì giá dịch vụ quản lý vận hành nhà chung cư được quy định như sau:
+
+a) Trường hợp chưa tổ chức được Hội nghị nhà chung cư lần đầu thì giá dịch vụ quản lý vận hành nhà chung cư thực hiện theo thỏa thuận trong hợp đồng mua bán, thuê mua nhà ở;
+
+b) Trường hợp đã tổ chức được Hội nghị nhà chung cư thì giá dịch vụ quản lý vận hành nhà chung cư do Hội nghị nhà chung cư quyết định.
+
+4. Đối với nhà chung cư có một chủ sở hữu thì giá dịch vụ quản lý nhà chung cư được thực hiện theo thỏa thuận giữa chủ sở hữu và người sử dụng nhà chung cư; trường hợp nhà chung cư thuộc sở hữu nhà nước thì giá dịch vụ quản lý nhà chung cư được thực hiện theo quy định tại khoản 5 Điều này.
+
+5. Ủy ban nhân dân cấp tỉnh có trách nhiệm ban hành khung giá dịch vụ quản lý vận hành nhà chung cư để áp dụng cho các trường hợp sau đây:
+
+a) Thu kinh phí quản lý vận hành nhà chung cư thuộc sở hữu nhà nước trên địa bàn;
+
+b) Làm cơ sở để các bên thỏa thuận trong hợp đồng mua bán, hợp đồng thuê mua nhà ở hoặc trong trường hợp có tranh chấp về giá dịch vụ giữa đơn vị quản lý vận hành nhà chung cư với chủ sở hữu, người sử dụng nhà chung cư; trường hợp không thỏa thuận được giá dịch vụ quản lý vận hành nhà chung cư thì áp dụng mức giá trong khung giá dịch vụ do Ủy ban nhân dân cấp tỉnh ban hành.
+
+##### Điều 107. Bảo trì nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Bảo trì nhà chung cư bao gồm bảo trì phần sở hữu riêng và bảo trì phần sở hữu chung. Chủ sở hữu nhà chung cư có trách nhiệm bảo trì phần sở hữu riêng và đóng góp kinh phí để thực hiện bảo trì phần sở hữu chung của nhà chung cư.
+
+2. Việc đóng góp kinh phí bảo trì phần sở hữu chung của nhà chung cư có nhiều chủ sở hữu được thực hiện theo quy định tại Điều 108 của Luật này; việc sử dụng kinh phí bảo trì phần sở hữu chung có nhiều chủ sở hữu được thực hiện theo quy định tại Điều 109 của Luật này.
+
+3. Nội dung bảo trì, quy trình bảo trì và việc quản lý hồ sơ bảo trì nhà chung cư được thực hiện theo quy định của pháp luật về xây dựng.
+
+##### Điều 108. Kinh phí bảo trì phần sở hữu chung của nhà chung cư có nhiều chủ sở hữu
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Kinh phí bảo trì phần sở hữu chung của nhà chung cư có nhiều chủ sở hữu được quy định như sau:
+
+a) Đối với căn hộ, phần diện tích khác trong nhà chung cư mà chủ đầu tư bán, cho thuê mua thì chủ đầu tư phải đóng 2% giá trị căn hộ hoặc diện tích khác bán, cho thuê mua; khoản tiền này được tính vào tiền bán, tiền thuê mua nhà mà người mua, thuê mua phải đóng khi nhận bàn giao và được quy định rõ trong hợp đồng mua bán, hợp đồng thuê mua;
+
+b) Đối với căn hộ, phần diện tích khác trong nhà chung cư mà chủ đầu tư giữ lại không bán, không cho thuê mua hoặc chưa bán, chưa cho thuê mua tính đến thời điểm bàn giao đưa nhà chung cư vào sử dụng, trừ phần diện tích thuộc sở hữu chung thì chủ đầu tư phải đóng 2% giá trị căn hộ, phần diện tích giữ lại; phần giá trị này được tính theo giá bán căn hộ có giá cao nhất của nhà chung cư đó.
+
+2. Trường hợp kinh phí bảo trì quy định tại khoản 1 Điều này không đủ để thực hiện bảo trì phần sở hữu chung của nhà chung cư thì các chủ sở hữu nhà chung cư có trách nhiệm đóng góp thêm kinh phí tương ứng với phần diện tích thuộc sở hữu riêng của từng chủ sở hữu.
+
+3. Trường hợp chủ đầu tư ký hợp đồng mua bán, thuê mua căn hộ hoặc diện tích khác trong nhà chung cư trước ngày 01 tháng 7 năm 2006 mà chưa thu kinh phí bảo trì phần sở hữu chung thì các chủ sở hữu nhà chung cư họp Hội nghị nhà chung cư để thống nhất mức đóng góp kinh phí này; mức đóng góp kinh phí có thể được nộp hằng tháng vào tài khoản tiền gửi tại tổ chức tín dụng đang hoạt động tại Việt Nam do Ban quản trị nhà chung cư lập hoặc được đóng khi phát sinh công việc cần bảo trì.
+
+4. Trường hợp chủ đầu tư ký hợp đồng mua bán, thuê mua căn hộ hoặc diện tích khác trong nhà chung cư sau ngày 01 tháng 7 năm 2006 mà trong hợp đồng mua bán, thuê mua nhà ở không có thỏa thuận về kinh phí bảo trì thì chủ đầu tư phải đóng khoản tiền này; trường hợp trong hợp đồng mua bán, thuê mua nhà ở mà giá mua, giá thuê mua chưa tính kinh phí bảo trì thì chủ sở hữu thực hiện đóng khoản kinh phí bảo trì phần sở hữu chung theo quy định tại khoản 3 Điều này.
+
+5. Trường hợp nhà chung cư có mục đích sử dụng hỗn hợp để ở và kinh doanh mà phân chia được riêng biệt các khu chức năng khác nhau trong cùng một tòa nhà bao gồm khu chức năng căn hộ, khu chức năng kinh doanh, dịch vụ và mỗi khu chức năng này có phần sở hữu chung được tách biệt với phần sở hữu chung của cả tòa nhà, được quản lý, vận hành độc lập thì chủ đầu tư và người mua, thuê mua căn hộ hoặc diện tích khác trong nhà chung cư thỏa thuận trong hợp đồng mua bán, thuê mua việc phân chia tỷ lệ kinh phí bảo trì phần sở hữu chung thành nhiều phần để quản lý, sử dụng theo quy định tại khoản 4 Điều 109 của Luật này.
+
+##### Điều 109. Quản lý, sử dụng kinh phí bảo trì phần sở hữu chung của nhà chung cư có nhiều chủ sở hữu
+
+_03/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Đối với kinh phí bảo trì quy định tại khoản 1 Điều 108 của Luật này thì trong thời hạn 07 ngày, kể từ ngày thu kinh phí của người mua, thuê mua căn hộ hoặc diện tích khác trong nhà chung cư, chủ đầu tư có trách nhiệm gửi vào tài khoản tiền gửi tiết kiệm mở tại tổ chức tín dụng đang hoạt động tại Việt Nam để quản lý kinh phí này và thông báo cho cơ quan quản lý nhà ở cấp tỉnh nơi có nhà chung cư biết.
+
+Trong thời hạn 07 ngày, kể từ ngày Ban quản trị nhà chung cư được thành lập, chủ đầu tư phải chuyển giao kinh phí bảo trì bao gồm cả lãi suất tiền gửi cho Ban quản trị để thực hiện quản lý, sử dụng theo quy định của Luật này và có thông báo cho cơ quan quản lý nhà ở cấp tỉnh biết; trường hợp chủ đầu tư không bàn giao kinh phí này thì Ban quản trị nhà chung cư có quyền yêu cầu Ủy ban nhân dân cấp tỉnh nơi có nhà chung cư thực hiện cưỡng chế buộc chủ đầu tư phải thực hiện bàn giao theo quy định của Chính phủ.
+
+2. Kinh phí bảo trì quy định tại Điều 108 của Luật này chỉ được sử dụng để bảo trì các phần sở hữu chung của nhà chung cư, không được sử dụng cho việc quản lý vận hành nhà chung cư và các mục đích khác; trường hợp nhà chung cư phải phá dỡ mà kinh phí bảo trì chưa sử dụng hết thì được sử dụng để hỗ trợ tái định cư hoặc đưa vào quỹ bảo trì phần sở hữu chung của nhà chung cư mới sau khi được xây dựng lại.
+
+3. Ban quản trị nhà chung cư có trách nhiệm quản lý, sử dụng kinh phí bảo trì đúng mục đích, đúng hạng mục cần bảo trì theo kế hoạch bảo trì đã được Hội nghị nhà chung cư thông qua hằng năm. Việc sử dụng kinh phí bảo trì phần sở hữu chung phải có hóa đơn tài chính, có thanh toán, quyết toán theo quy định của pháp luật về tài chính và phải báo cáo Hội nghị nhà chung cư.
+
+Thành viên Ban quản trị nhà chung cư có quyết định sử dụng kinh phí không đúng quy định tại khoản 2 Điều này và khoản này thì bị xử lý theo quy định của pháp luật và phải bồi thường thiệt hại.
+
+4. Việc quản lý, sử dụng phần kinh phí bảo trì quy định tại khoản 5 Điều 108 của Luật này được quy định như sau:
+
+a) Đối với phần kinh phí để bảo trì phần sở hữu chung của cả tòa nhà và phần sở hữu chung của khu căn hộ thì được chuyển vào tài khoản do Ban quản trị nhà chung cư lập để quản lý, sử dụng theo quy định tại Điều này;
+
+b) Đối với phần kinh phí để bảo trì phần sở hữu chung của khu kinh doanh, dịch vụ thì chủ sở hữu khu kinh doanh, dịch vụ được tự quản lý, sử dụng để bảo trì phần sở hữu chung của khu chức năng này.
+
+#### Mục 2. PHÁ DỠ NHÀ CHUNG CƯ ĐỂ CẢI TẠO, XÂY DỰNG LẠI NHÀ CHUNG CƯ
+
+##### Điều 110. Các trường hợp phá dỡ nhà chung cư để cải tạo, xây dựng lại nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Nhà chung cư thuộc diện phải phá dỡ để cải tạo, xây dựng lại nhà chung cư theo quy định tại điểm b khoản 2 Điều 99 của Luật này.
+
+2. Nhà chung cư bị hư hỏng mà chưa thuộc diện bị phá dỡ nhưng nằm trong khu vực phải thực hiện cải tạo, xây dựng đồng bộ với khu nhà ở thuộc diện bị phá dỡ theo quy định tại khoản 1 Điều này theo quy hoạch xây dựng được phê duyệt.
+
+3. Nhà chung cư không thuộc diện quy định tại khoản 1 và khoản 2 Điều này nhưng được tất cả các chủ sở hữu thống nhất phá dỡ để xây dựng lại nhà chung cư mới thông qua Hội nghị nhà chung cư.
+
+##### Điều 111. Lập kế hoạch cải tạo, xây dựng lại nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Ủy ban nhân dân cấp tỉnh nơi có nhà chung cư có trách nhiệm tổ chức rà soát, thống kê các loại nhà chung cư trên địa bàn; lập và phê duyệt kế hoạch cải tạo, xây dựng lại các nhà chung cư thuộc diện quy định tại khoản 1 và khoản 2 Điều 110 của Luật này.
+
+2. Kế hoạch cải tạo, xây dựng lại nhà chung cư có thể được lập và phê duyệt riêng hoặc được xác định trong kế hoạch phát triển nhà ở của địa phương và phải được công bố công khai trên phương tiện thông tin đại chúng của địa phương, trên Cổng thông tin điện tử của Ủy ban nhân dân cấp tỉnh, cơ quan quản lý nhà ở cấp tỉnh và thông báo đến khu dân cư, Ủy ban nhân dân cấp xã nơi có nhà chung cư.
+
+##### Điều 112. Yêu cầu đối với việc phá dỡ nhà chung cư để cải tạo, xây dựng lại nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Việc phá dỡ để cải tạo, xây dựng lại nhà chung cư phải thuộc trường hợp quy định tại Điều 110 của Luật này, phù hợp với quy hoạch xây dựng và chương trình, kế hoạch phát triển nhà ở của địa phương đã được phê duyệt.
+
+2. Trước khi thực hiện phá dỡ để cải tạo, xây dựng lại nhà chung cư thì chủ đầu tư phải tổ chức lập phương án tái định cư để báo cáo Ủy ban nhân dân cấp tỉnh nơi có nhà chung cư phê duyệt. Phương án tái định cư phải được thông báo đến khu dân cư nơi có nhà chung cư bị phá dỡ, được công bố công khai trên các phương tiện thông tin đại chúng của địa phương, trên Cổng thông tin điện tử của Ủy ban nhân dân và cơ quan quản lý nhà ở cấp tỉnh.
+
+3. Việc cải tạo, xây dựng lại nhà chung cư phải được thực hiện theo dự án; khi phá dỡ để cải tạo, xây dựng lại nhà chung cư phải kết hợp cải tạo lại khu nhà ở trong khu vực của dự án theo quy hoạch xây dựng được phê duyệt.
+
+4. Trường hợp cải tạo, xây dựng lại nhà chung cư thuộc sở hữu nhà nước thì phải được cơ quan có thẩm quyền phê duyệt và phải tuân thủ quy định về cải tạo, xây dựng lại nhà ở thuộc sở hữu nhà nước.
+
+##### Điều 113. Các hình thức cải tạo, xây dựng lại nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Doanh nghiệp kinh doanh bất động sản đầu tư vốn hoặc góp vốn cùng các chủ sở hữu có nhà chung cư quy định tại Điều 110 của Luật này để cải tạo, xây dựng lại nhà chung cư, trừ trường hợp chủ sở hữu nhà chung cư quy định tại khoản 1 và khoản 2 Điều 110 của Luật này không chấp hành việc phá dỡ.
+
+2. Nhà nước thực hiện cưỡng chế phá dỡ và trực tiếp đầu tư cải tạo, xây dựng lại nhà chung cư bằng nguồn vốn hoặc hình thức quy định tại khoản 3 Điều 36 của Luật này đối với trường hợp quy định tại khoản 1 và khoản 2 Điều 110 của Luật này mà chủ sở hữu nhà chung cư không chấp hành việc phá dỡ.
+
+##### Điều 114. Chủ đầu tư dự án cải tạo, xây dựng lại nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Việc lựa chọn chủ đầu tư dự án cải tạo, xây dựng lại nhà chung cư được thực hiện như sau:
+
+a) Trường hợp Nhà nước đầu tư bằng nguồn vốn quy định tại khoản 3 Điều 36 của Luật này để cải tạo, xây dựng lại nhà chung cư thì cơ quan quản lý nhà ở cấp tỉnh báo cáo người có thẩm quyền quyết định đầu tư quyết định lựa chọn chủ đầu tư;
+
+b) (được bãi bỏ)
+
+c) Trường hợp doanh nghiệp kinh doanh bất động sản tham gia góp vốn đầu tư cải tạo, xây dựng lại nhà chung cư thì chủ sở hữu nhà chung cư và doanh nghiệp thỏa thuận về đơn vị làm chủ đầu tư và đề nghị cơ quan quản lý nhà ở cấp tỉnh báo cáo Ủy ban nhân dân cấp tỉnh chấp thuận.
+
+2. Việc lựa chọn chủ đầu tư dự án cải tạo, xây dựng lại nhà chung cư chỉ được thực hiện sau khi có kế hoạch cải tạo, xây dựng lại nhà chung cư được Ủy ban nhân dân cấp tỉnh phê duyệt.
+
+3. Trường hợp cải tạo, xây dựng lại nhà chung cư quy định tại điểm b và điểm c khoản 1 Điều này thì chủ đầu tư phải có đủ điều kiện theo quy định tại Điều 21 của Luật này.
+
+##### Điều 115. Phương án bố trí tái định cư khi phá dỡ nhà chung cư
+
+_03/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Trường hợp nhà chung cư có một chủ sở hữu mà đang cho thuê thì việc bố trí chỗ ở cho người đang thuê được thực hiện theo thỏa thuận giữa chủ sở hữu và người thuê nhà.
+
+2. Trường hợp nhà chung cư có nhiều chủ sở hữu mà có sự tham gia đầu tư của doanh nghiệp kinh doanh bất động sản thì chủ sở hữu nhà chung cư và doanh nghiệp này thỏa thuận phương án bố trí tái định cư theo nguyên tắc quy định tại Điều 116 của Luật này để báo cáo Ủy ban nhân dân cấp tỉnh nơi có nhà chung cư phê duyệt.
+
+Các chủ sở hữu nhà chung cư phải tổ chức cuộc họp Hội nghị nhà chung cư để thống nhất phương án bố trí tái định cư trước khi báo cáo Ủy ban nhân dân cấp tỉnh nơi có nhà chung cư phê duyệt.
+
+3. Trường hợp nhà chung cư thuộc diện quy định tại khoản 1 và khoản 2 Điều 110 của Luật này mà chủ sở hữu không chấp hành việc phá dỡ thì Ủy ban nhân dân cấp tỉnh nơi có nhà ở thực hiện cưỡng chế phá dỡ và tổ chức lập, phê duyệt phương án bố trí tái định cư theo nguyên tắc quy định tại Điều 116 của Luật này.
+
+##### Điều 116. Bố trí nhà ở tái định cư
+
+_03/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Việc bố trí tái định cư cho các chủ sở hữu có nhà chung cư thuộc diện phá dỡ để cải tạo, xây dựng lại nhà chung cư được thực hiện như sau:
+
+a) Trường hợp chủ sở hữu không có nhu cầu tái định cư tại chỗ thì tùy theo điều kiện cụ thể của địa phương mà được bố trí nhà ở, đất ở tái định cư theo quy định tại Điều 36 của Luật này;
+
+b) Trường hợp chủ sở hữu có nhu cầu tái định cư tại chỗ thì được bố trí nhà ở mới có diện tích tối thiểu bằng hoặc lớn hơn diện tích nhà ở cũ.
+
+Trường hợp Nhà nước đầu tư cải tạo, xây dựng lại nhà chung cư mà có chênh lệch về giá trị giữa nhà ở cũ và nhà ở mới thì việc thanh toán giá trị chênh lệch được thực hiện theo phương án bố trí tái định cư đã được phê duyệt; nếu doanh nghiệp kinh doanh bất động sản và chủ sở hữu thỏa thuận đầu tư cải tạo, xây dựng lại nhà chung cư thì việc thanh toán giá trị chênh lệch được thực hiện theo thỏa thuận giữa các bên;
+
+c) Việc bố trí tái định cư bằng nhà ở được thực hiện thông qua hợp đồng cho thuê, cho thuê mua, mua bán nhà ở ký giữa người được bố trí tái định cư với đơn vị được giao bố trí tái định cư nếu do Nhà nước đầu tư; ký với chủ đầu tư dự án nếu do doanh nghiệp kinh doanh bất động sản đầu tư xây dựng;
+
+d) Ngoài việc được bố trí tái định cư theo quy định tại khoản này, người được bố trí tái định cư còn được xem xét hỗ trợ theo quy định của pháp luật về bồi thường, hỗ trợ, tái định cư.
+
+2. Việc bố trí tái định cư cho các chủ sở hữu có nhà chung cư phải phá dỡ để xây dựng công trình khác được thực hiện theo quy định tại Điều 36 của Luật này.
+
+3. Trường hợp Nhà nước đầu tư cải tạo, xây dựng lại nhà chung cư thì chủ đầu tư dự án phải lo chỗ ở tạm thời hoặc thanh toán tiền để người được tái định cư tự lo chỗ ở trong thời gian cải tạo, xây dựng lại; trường hợp doanh nghiệp kinh doanh bất động sản và chủ sở hữu thỏa thuận đầu tư cải tạo, xây dựng lại nhà chung cư thì các bên thỏa thuận về chỗ ở tạm thời của chủ sở hữu trong thời gian cải tạo, xây dựng lại.
+
+4. Chính phủ quy định chi tiết việc phá dỡ nhà chung cư để cải tạo, xây dựng lại nhà chung cư và việc bố trí nhà ở cho người được tái định cư.
+
+### Chương VIII. GIAO DỊCH VỀ NHÀ Ở
+
+#### Mục 1. QUY ĐỊNH CHUNG VỀ CÁC GIAO DỊCH VỀ NHÀ Ở
+
+##### Điều 117. Các hình thức giao dịch về nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 1_
+
+Giao dịch về nhà ở bao gồm các hình thức mua bán, cho thuê, cho thuê mua nhà ở, chuyển nhượng hợp đồng mua bán nhà ở thương mại, tặng cho, đổi, thừa kế, thế chấp, góp vốn, cho mượn, cho ở nhờ và ủy quyền quản lý nhà ở.
+
+##### Điều 118. Điều kiện của nhà ở tham gia giao dịch
+
+_03/VBHN-VPQH · Chương VIII > Mục 1_
+
+1. Giao dịch về mua bán, cho thuê mua, tặng cho, đổi, thế chấp, góp vốn bằng nhà ở thì nhà ở phải có đủ điều kiện sau đây:
+
+a) Có Giấy chứng nhận theo quy định của pháp luật, trừ trường hợp quy định tại khoản 2 Điều này;
+
+b) Không thuộc diện đang có tranh chấp, khiếu nại, khiếu kiện về quyền sở hữu; đang trong thời hạn sở hữu nhà ở đối với trường hợp sở hữu nhà ở có thời hạn;
+
+c) Không bị kê biên để thi hành án hoặc không bị kê biên để chấp hành quyết định hành chính đã có hiệu lực pháp luật của cơ quan nhà nước có thẩm quyền;
+
+d) Không thuộc diện đã có quyết định thu hồi đất, có thông báo giải tỏa, phá dỡ nhà ở của cơ quan có thẩm quyền.
+
+Các điều kiện quy định tại điểm b và điểm c khoản này không áp dụng đối với trường hợp mua bán, thuê mua nhà ở hình thành trong tương lai.
+
+2. Giao dịch về nhà ở sau đây thì nhà ở không bắt buộc phải có Giấy chứng nhận:
+
+a) Mua bán, thế chấp nhà ở hình thành trong tương lai;
+
+b) Tổ chức thực hiện tặng cho nhà tình nghĩa, nhà tình thương;
+
+c) Mua bán, thuê mua nhà ở thuộc sở hữu nhà nước; mua bán, thuê mua nhà ở xã hội, nhà ở để phục vụ tái định cư không thuộc sở hữu nhà nước; bán nhà ở quy định tại khoản 4 Điều 62 của Luật này;
+
+d) Cho thuê, cho mượn, cho ở nhờ, ủy quyền quản lý nhà ở;
+
+đ) Nhận thừa kế nhà ở;
+
+e) Chuyển nhượng hợp đồng mua bán nhà ở thương mại được xây dựng trong dự án đầu tư xây dựng nhà ở bao gồm cả trường hợp đã nhận bàn giao nhà ở từ chủ đầu tư nhưng chưa nộp hồ sơ đề nghị cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận đối với nhà ở đó.
+
+Các giấy tờ chứng minh điều kiện nhà ở tham gia giao dịch quy định tại khoản này thực hiện theo quy định của Chính phủ.
+
+3. Trường hợp nhà ở cho thuê thì ngoài các điều kiện quy định tại các điểm b, c và d khoản 1 Điều này, nhà ở còn phải bảo đảm chất lượng, an toàn cho bên thuê nhà ở, có đầy đủ hệ thống điện, cấp, thoát nước, bảo đảm vệ sinh môi trường.
+
+##### Điều 119. Điều kiện của các bên tham gia giao dịch về nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 1_
+
+1. Bên bán, cho thuê, cho thuê mua nhà ở, chuyển nhượng hợp đồng mua bán nhà ở thương mại, tặng cho, đổi, để thừa kế, thế chấp, góp vốn, cho mượn, cho ở nhờ, ủy quyền quản lý nhà ở phải có điều kiện sau đây:
+
+a) Là chủ sở hữu nhà ở hoặc người được chủ sở hữu cho phép, ủy quyền để thực hiện giao dịch về nhà ở theo quy định của Luật này và pháp luật về dân sự; trường hợp chuyển nhượng hợp đồng mua bán nhà ở thương mại thì phải là người đã mua nhà ở của chủ đầu tư hoặc người đã nhận chuyển nhượng hợp đồng mua bán nhà ở;
+
+b) Nếu là cá nhân thì phải có đầy đủ năng lực hành vi dân sự để thực hiện giao dịch về nhà ở theo quy định của pháp luật dân sự; nếu là tổ chức thì phải có tư cách pháp nhân, trừ trường hợp tổ chức tặng cho nhà tình nghĩa, nhà tình thương.
+
+2. Bên mua, thuê, thuê mua nhà ở, bên nhận chuyển nhượng hợp đồng mua bán nhà ở thương mại, nhận đổi, nhận tặng cho, nhận thừa kế, nhận góp vốn, nhận thế chấp, mượn, ở nhờ, được ủy quyền quản lý nhà ở là cá nhân thì phải có điều kiện sau đây:
+
+a) Nếu là cá nhân trong nước thì phải có đủ năng lực hành vi dân sự để thực hiện các giao dịch về nhà ở theo quy định của pháp luật dân sự và không bắt buộc phải có đăng ký thường trú tại nơi có nhà ở được giao dịch;
+
+b) Nếu là cá nhân nước ngoài, người Việt Nam định cư ở nước ngoài thì phải có đủ năng lực hành vi dân sự để thực hiện giao dịch về nhà ở theo quy định của pháp luật Việt Nam, phải thuộc đối tượng được sở hữu nhà ở tại Việt Nam theo quy định của Luật này và không bắt buộc phải có đăng ký tạm trú hoặc đăng ký thường trú tại nơi có nhà ở được giao dịch.
+
+3. Bên mua, thuê, thuê mua nhà ở, bên nhận chuyển nhượng hợp đồng mua bán nhà ở thương mại, nhận đổi, nhận tặng cho, nhận thừa kế, nhận thế chấp, nhận góp vốn, được ủy quyền quản lý nhà ở là tổ chức thì phải có tư cách pháp nhân và không phụ thuộc vào nơi đăng ký kinh doanh, nơi thành lập; trường hợp là tổ chức nước ngoài thì phải thuộc đối tượng được sở hữu nhà ở tại Việt Nam theo quy định của Luật này; nếu tổ chức được ủy quyền quản lý nhà ở thì phải có chức năng kinh doanh dịch vụ bất động sản và đang hoạt động tại Việt Nam theo quy định của pháp luật về kinh doanh bất động sản.
+
+##### Điều 120. Trình tự, thủ tục thực hiện giao dịch về nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 1_
+
+1. Các bên tham gia giao dịch nhà ở thỏa thuận lập hợp đồng mua bán, cho thuê, thuê mua, tặng cho, đổi, thế chấp, góp vốn, cho mượn, cho ở nhờ, ủy quyền quản lý nhà ở hoặc văn bản chuyển nhượng hợp đồng mua bán nhà ở thương mại (sau đây gọi chung là hợp đồng về nhà ở) có các nội dung quy định tại Điều 121 của Luật này; trường hợp tổ chức tặng cho nhà tình nghĩa, nhà tình thương thì chỉ cần lập văn bản tặng cho.
+
+2. Các bên thỏa thuận để một bên thực hiện nộp hồ sơ đề nghị cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận đối với nhà ở đó; trường hợp mua, thuê mua nhà ở của chủ đầu tư dự án thì chủ đầu tư có trách nhiệm làm thủ tục để cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận cho bên mua, bên thuê mua, trừ trường hợp bên mua, bên thuê mua tự nguyện làm thủ tục đề nghị cấp Giấy chứng nhận.
+
+3. Cơ quan nhà nước có thẩm quyền khi thực hiện cấp Giấy chứng nhận cho bên mua, bên thuê mua, bên nhận tặng cho, nhận đổi, nhận góp vốn, nhận thừa kế nhà ở cùng với nhận chuyển quyền sử dụng đất ở hợp pháp có nhà ở đó thì đồng thời công nhận quyền sở hữu nhà ở và quyền sử dụng đất ở cho bên nhận quyền sở hữu nhà ở.
+
+##### Điều 121. Hợp đồng về nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 1_
+
+Hợp đồng về nhà ở do các bên thỏa thuận và phải được lập thành văn bản bao gồm các nội dung sau đây:
+
+1. Họ và tên của cá nhân, tên của tổ chức và địa chỉ của các bên;
+
+2. Mô tả đặc điểm của nhà ở giao dịch và đặc điểm của thửa đất ở gắn với nhà ở đó. Đối với hợp đồng mua bán, hợp đồng thuê mua căn hộ chung cư thì các bên phải ghi rõ phần sở hữu chung, sử dụng chung; diện tích sử dụng thuộc quyền sở hữu riêng; diện tích sàn xây dựng căn hộ; mục đích sử dụng của phần sở hữu chung, sử dụng chung trong nhà chung cư theo đúng mục đích thiết kế đã được phê duyệt ban đầu;
+
+3. Giá trị góp vốn, giá giao dịch nhà ở nếu hợp đồng có thỏa thuận về giá; trường hợp mua bán, cho thuê, cho thuê mua nhà ở mà Nhà nước có quy định về giá thì các bên phải thực hiện theo quy định đó;
+
+4. Thời hạn và phương thức thanh toán tiền nếu là trường hợp mua bán, cho thuê, cho thuê mua, chuyển nhượng hợp đồng mua bán nhà ở;
+
+5. Thời gian giao nhận nhà ở; thời gian bảo hành nhà ở nếu là mua, thuê mua nhà ở được đầu tư xây dựng mới; thời hạn cho thuê, cho thuê mua, thế chấp, cho mượn, cho ở nhờ, ủy quyền quản lý nhà ở; thời hạn góp vốn;
+
+6. Quyền và nghĩa vụ của các bên;
+
+7. Cam kết của các bên;
+
+8. Các thỏa thuận khác;
+
+9. Thời điểm có hiệu lực của hợp đồng;
+
+10. Ngày, tháng, năm ký kết hợp đồng;
+
+11. Chữ ký và ghi rõ họ, tên của các bên, nếu là tổ chức thì phải đóng dấu (nếu có) và ghi rõ chức vụ của người ký.
+
+##### Điều 122. Công chứng, chứng thực hợp đồng và thời điểm có hiệu lực của hợp đồng về nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 1_
+
+1. Trường hợp mua bán, tặng cho, đổi, góp vốn, thế chấp nhà ở, chuyển nhượng hợp đồng mua bán nhà ở thương mại thì phải thực hiện công chứng, chứng thực hợp đồng, trừ trường hợp quy định tại khoản 2 Điều này.
+
+Đối với các giao dịch quy định tại khoản này thì thời điểm có hiệu lực của hợp đồng là thời điểm công chứng, chứng thực hợp đồng.
+
+2. Đối với trường hợp tổ chức tặng cho nhà tình nghĩa, nhà tình thương; mua bán, cho thuê mua nhà ở thuộc sở hữu nhà nước; mua bán, cho thuê mua nhà ở xã hội, nhà ở phục vụ tái định cư; góp vốn bằng nhà ở mà có một bên là tổ chức; cho thuê, cho mượn, cho ở nhờ, ủy quyền quản lý nhà ở thì không bắt buộc phải công chứng, chứng thực hợp đồng, trừ trường hợp các bên có nhu cầu.
+
+Đối với các giao dịch quy định tại khoản này thì thời điểm có hiệu lực của hợp đồng là do các bên thỏa thuận; trường hợp các bên không có thỏa thuận thì thời điểm có hiệu lực của hợp đồng là thời điểm ký kết hợp đồng.
+
+3. Văn bản thừa kế nhà ở được công chứng hoặc chứng thực theo quy định của pháp luật về dân sự.
+
+4. Việc công chứng hợp đồng về nhà ở được thực hiện tại tổ chức hành nghề công chứng; việc chứng thực hợp đồng về nhà ở được thực hiện tại Ủy ban nhân dân cấp xã nơi có nhà ở.
+
+#### Mục 2. MUA BÁN NHÀ Ở, CHUYỂN NHƯỢNG HỢP ĐỒNG MUA BÁN NHÀ Ở
+
+##### Điều 123. Giao dịch mua bán nhà ở, chuyển nhượng hợp đồng mua bán nhà ở thương mại
+
+_03/VBHN-VPQH · Chương VIII > Mục 2_
+
+1. Việc mua bán nhà ở phải được lập thành hợp đồng có các nội dung quy định tại Điều 121 của Luật này. Các bên có thể thỏa thuận về việc bên bán thực hiện bán nhà ở, chuyển nhượng quyền sử dụng đất ở gắn với nhà ở đó trong một thời hạn nhất định cho bên mua theo quy định của Chính phủ.
+
+2. Trường hợp bên mua nhà ở thương mại của chủ đầu tư nếu thuộc diện chưa nộp hồ sơ đề nghị cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận đối với nhà ở đó và có nhu cầu thì được chuyển nhượng hợp đồng mua bán nhà ở; bên nhận chuyển nhượng hợp đồng có trách nhiệm thực hiện đầy đủ nghĩa vụ theo hợp đồng mua bán nhà ở đã ký với chủ đầu tư.
+
+Trình tự, thủ tục chuyển nhượng, nội dung và mẫu văn bản chuyển nhượng hợp đồng mua bán nhà ở được thực hiện theo quy định của Bộ trưởng Bộ Xây dựng; bên chuyển nhượng hợp đồng phải nộp thuế, lệ phí theo quy định của pháp luật về thuế, lệ phí.
+
+##### Điều 124. Giá mua bán nhà ở, giá chuyển nhượng hợp đồng mua bán nhà ở thương mại
+
+_03/VBHN-VPQH · Chương VIII > Mục 2_
+
+Giá mua bán nhà ở, giá chuyển nhượng hợp đồng mua bán nhà ở do các bên thỏa thuận và được ghi rõ trong hợp đồng mua bán nhà ở, văn bản chuyển nhượng hợp đồng mua bán nhà ở; trường hợp Nhà nước có quy định về giá mua bán nhà ở thì các bên phải thực hiện theo quy định đó.
+
+##### Điều 125. Mua bán nhà ở trả chậm, trả dần
+
+_03/VBHN-VPQH · Chương VIII > Mục 2_
+
+1. Việc mua bán nhà ở trả chậm, trả dần do các bên thỏa thuận và được ghi rõ trong hợp đồng mua bán nhà ở; trong thời gian trả chậm, trả dần, bên mua nhà ở được quyền sử dụng nhà ở và có trách nhiệm bảo trì nhà ở đó, trừ trường hợp nhà ở còn trong thời hạn bảo hành theo quy định của Luật này hoặc các bên có thỏa thuận khác.
+
+2. Bên mua nhà ở trả chậm, trả dần chỉ được thực hiện các giao dịch mua bán, tặng cho, đổi, thế chấp, góp vốn nhà ở này với người khác sau khi đã thanh toán đủ tiền mua nhà ở, trừ trường hợp các bên có thỏa thuận khác.
+
+Trường hợp trong thời hạn trả chậm, trả dần mà bên mua nhà ở chết thì người thừa kế hợp pháp được thực hiện tiếp các quyền, nghĩa vụ của bên mua nhà ở và được cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận sau khi người thừa kế đã trả đủ tiền mua nhà cho bên bán.
+
+3. Trường hợp bên mua nhà ở có nhu cầu trả lại nhà ở đã mua trong thời gian trả chậm, trả dần và được bên bán nhà ở đồng ý thì hai bên thỏa thuận phương thức trả lại nhà ở và việc thanh toán lại tiền mua nhà ở đó.
+
+##### Điều 126. Mua bán nhà ở thuộc sở hữu chung
+
+_03/VBHN-VPQH · Chương VIII > Mục 2_
+
+1. Việc bán nhà ở thuộc sở hữu chung phải có sự đồng ý của tất cả các chủ sở hữu; trường hợp có chủ sở hữu chung không đồng ý bán thì các chủ sở hữu chung khác có quyền yêu cầu Tòa án giải quyết theo quy định của pháp luật. Các chủ sở hữu chung được quyền ưu tiên mua, nếu các chủ sở hữu chung không mua thì nhà ở đó được bán cho người khác.
+
+Trường hợp có chủ sở hữu chung đã có tuyên bố mất tích của Tòa án thì các chủ sở hữu chung còn lại được quyền bán nhà ở đó; phần giá trị quyền sở hữu nhà ở của người bị tuyên bố mất tích được xử lý theo quy định của pháp luật.
+
+2. Trường hợp chủ sở hữu chung bán phần quyền sở hữu của mình thì các chủ sở hữu chung khác được quyền ưu tiên mua; trong thời hạn 30 ngày, kể từ ngày nhận được thông báo về việc bán phần quyền sở hữu nhà ở và điều kiện bán mà không có chủ sở hữu chung nào mua thì phần quyền đó được bán cho người khác; trường hợp vi phạm quyền ưu tiên mua thì xử lý theo quy định của pháp luật về dân sự.
+
+##### Điều 127. Mua bán nhà ở đang cho thuê
+
+_03/VBHN-VPQH · Chương VIII > Mục 2_
+
+1. Trường hợp chủ sở hữu bán nhà ở đang cho thuê thì phải thông báo bằng văn bản cho bên thuê nhà ở biết về việc bán và các điều kiện bán nhà ở; bên thuê nhà ở được quyền ưu tiên mua nếu đã thanh toán đầy đủ tiền thuê nhà cho bên cho thuê tính đến thời điểm bên cho thuê có thông báo về việc bán nhà cho thuê, trừ trường hợp nhà ở thuộc sở hữu chung; trong thời hạn 30 ngày, kể từ ngày bên thuê nhà ở nhận được thông báo mà không mua thì chủ sở hữu nhà ở được quyền bán nhà ở đó cho người khác, trừ trường hợp các bên có thỏa thuận khác về thời hạn.
+
+2. Trường hợp bán nhà ở đang cho thuê thuộc sở hữu nhà nước thì thực hiện theo quy định tại Mục 2 Chương VI của Luật này.
+
+##### Điều 128. Mua trước nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 2_
+
+Khi các bên đã ký kết hợp đồng mua bán nhà ở nhưng Nhà nước có nhu cầu mua nhà ở đó để sử dụng vào mục đích quốc phòng, an ninh, lợi ích quốc gia, lợi ích công cộng thì Chủ tịch Ủy ban nhân dân cấp tỉnh ban hành quyết định mua trước nhà ở đó. Giá mua bán, điều kiện và phương thức thanh toán tiền mua nhà ở được thực hiện theo thỏa thuận trong hợp đồng mua bán nhà ở mà các bên đã ký kết. Nhà nước bồi thường thiệt hại cho các bên (nếu có). Hợp đồng mua bán nhà ở do các bên đã ký kết không còn giá trị pháp lý.
+
+#### Mục 3. CHO THUÊ NHÀ Ở
+
+##### Điều 129. Thời hạn thuê và giá thuê nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 3_
+
+1. Bên cho thuê và bên thuê nhà ở được thỏa thuận về thời hạn thuê, giá thuê và hình thức trả tiền thuê nhà theo định kỳ hoặc trả một lần; trường hợp Nhà nước có quy định về giá thuê nhà ở thì các bên phải thực hiện theo quy định đó.
+
+2. Trường hợp chưa hết hạn hợp đồng thuê nhà ở mà bên cho thuê thực hiện cải tạo nhà ở và được bên thuê đồng ý thì bên cho thuê được quyền điều chỉnh giá thuê nhà ở. Giá thuê nhà ở mới do các bên thỏa thuận; trường hợp không thỏa thuận được thì bên cho thuê có quyền đơn phương chấm dứt hợp đồng thuê nhà ở và phải bồi thường cho bên thuê theo quy định của pháp luật.
+
+3. Bên cho thuê và bên thuê nhà ở được Nhà nước bảo hộ các quyền và lợi ích hợp pháp trong quá trình thuê và cho thuê nhà ở.
+
+##### Điều 130. Cho thuê nhà ở thuộc sở hữu chung
+
+_03/VBHN-VPQH · Chương VIII > Mục 3_
+
+1. Việc cho thuê nhà ở thuộc sở hữu chung phải có sự đồng ý của tất cả các chủ sở hữu nhà ở đó, trừ trường hợp chủ sở hữu chung cho thuê phần nhà ở thuộc quyền sở hữu của mình.
+
+2. Các chủ sở hữu chung có thể ủy quyền cho người đại diện ký hợp đồng thuê nhà ở.
+
+##### Điều 131. Các trường hợp chấm dứt hợp đồng thuê nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 3_
+
+1. Trường hợp thuê nhà ở thuộc sở hữu nhà nước thì việc chấm dứt hợp đồng thuê nhà được thực hiện khi có một trong các trường hợp quy định tại khoản 1 Điều 84 của Luật này.
+
+2. Trường hợp thuê nhà ở không thuộc sở hữu nhà nước thì việc chấm dứt hợp đồng thuê nhà ở được thực hiện khi có một trong các trường hợp sau đây:
+
+a) Hợp đồng thuê nhà ở hết hạn; trường hợp trong hợp đồng không xác định thời hạn thì hợp đồng chấm dứt sau 90 ngày, kể từ ngày bên cho thuê nhà ở thông báo cho bên thuê nhà ở biết việc chấm dứt hợp đồng;
+
+b) Hai bên thỏa thuận chấm dứt hợp đồng;
+
+c) Nhà ở cho thuê không còn;
+
+d) Bên thuê nhà ở chết hoặc có tuyên bố mất tích của Tòa án mà khi chết, mất tích không có ai đang cùng chung sống;
+
+đ) Nhà ở cho thuê bị hư hỏng nặng, có nguy cơ sập đổ hoặc thuộc khu vực đã có quyết định thu hồi đất, giải tỏa nhà ở hoặc có quyết định phá dỡ của cơ quan nhà nước có thẩm quyền; nhà ở cho thuê thuộc diện bị Nhà nước trưng mua, trưng dụng để sử dụng vào các mục đích khác.
+
+Bên cho thuê phải thông báo bằng văn bản cho bên thuê biết trước 30 ngày về việc chấm dứt hợp đồng thuê nhà ở quy định tại điểm này, trừ trường hợp các bên có thỏa thuận khác;
+
+e) Chấm dứt theo quy định tại Điều 132 của Luật này.
+
+##### Điều 132. Đơn phương chấm dứt thực hiện hợp đồng thuê nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 3_
+
+1. Trong thời hạn thuê nhà ở theo thỏa thuận trong hợp đồng, bên cho thuê không được đơn phương chấm dứt hợp đồng thuê nhà và thu hồi nhà ở đang cho thuê, trừ các trường hợp quy định tại khoản 2 Điều này.
+
+2. Bên cho thuê nhà ở có quyền đơn phương chấm dứt thực hiện hợp đồng thuê nhà và thu hồi nhà ở đang cho thuê khi thuộc một trong các trường hợp sau đây:
+
+a) Bên cho thuê nhà ở thuộc sở hữu nhà nước, nhà ở xã hội cho thuê không đúng thẩm quyền, không đúng đối tượng, không đúng điều kiện theo quy định của Luật này;
+
+b) Bên thuê không trả tiền thuê nhà ở theo thỏa thuận từ 03 tháng trở lên mà không có lý do chính đáng;
+
+c) Bên thuê sử dụng nhà ở không đúng mục đích như đã thỏa thuận trong hợp đồng;
+
+d) Bên thuê tự ý đục phá, cơi nới, cải tạo, phá dỡ nhà ở đang thuê;
+
+đ) Bên thuê chuyển đổi, cho mượn, cho thuê lại nhà ở đang thuê mà không có sự đồng ý của bên cho thuê;
+
+e) Bên thuê làm mất trật tự, vệ sinh môi trường, ảnh hưởng nghiêm trọng đến sinh hoạt của những người xung quanh đã được bên cho thuê nhà ở hoặc tổ trưởng tổ dân phố, trưởng thôn, làng, ấp, bản, buôn, phum, sóc lập biên bản đến lần thứ ba mà vẫn không khắc phục;
+
+g) Thuộc trường hợp quy định tại khoản 2 Điều 129 của Luật này.
+
+3. Bên thuê nhà ở có quyền đơn phương chấm dứt thực hiện hợp đồng thuê nhà ở khi bên cho thuê nhà ở có một trong các hành vi sau đây:
+
+a) Không sửa chữa nhà ở khi có hư hỏng nặng;
+
+b) Tăng giá thuê nhà ở bất hợp lý hoặc tăng giá thuê mà không thông báo cho bên thuê nhà ở biết trước theo thỏa thuận;
+
+c) Khi quyền sử dụng nhà ở bị hạn chế do lợi ích của người thứ ba.
+
+4. Bên đơn phương chấm dứt thực hiện hợp đồng thuê nhà ở phải thông báo cho bên kia biết trước ít nhất 30 ngày, trừ trường hợp các bên có thỏa thuận khác; nếu vi phạm quy định tại khoản này mà gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
+
+##### Điều 133. Quyền tiếp tục thuê nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 3_
+
+1. Trường hợp chủ sở hữu nhà ở chết mà thời hạn thuê nhà ở vẫn còn thì bên thuê nhà ở được tiếp tục thuê đến hết hạn hợp đồng. Người thừa kế có trách nhiệm tiếp tục thực hiện hợp đồng thuê nhà ở đã ký kết trước đó, trừ trường hợp các bên có thỏa thuận khác. Trường hợp chủ sở hữu không có người thừa kế hợp pháp theo quy định của pháp luật thì nhà ở đó thuộc quyền sở hữu của Nhà nước và người đang thuê nhà ở được tiếp tục thuê theo quy định về quản lý, sử dụng nhà ở thuộc sở hữu nhà nước.
+
+2. Trường hợp chủ sở hữu nhà ở chuyển quyền sở hữu nhà ở đang cho thuê cho người khác mà thời hạn thuê nhà ở vẫn còn thì bên thuê nhà ở được tiếp tục thuê đến hết hạn hợp đồng; chủ sở hữu nhà ở mới có trách nhiệm tiếp tục thực hiện hợp đồng thuê nhà ở đã ký kết trước đó, trừ trường hợp các bên có thỏa thuận khác.
+
+3. Khi bên thuê nhà ở chết mà thời hạn thuê nhà ở vẫn còn thì người đang cùng sinh sống với bên thuê nhà ở được tiếp tục thuê đến hết hạn hợp đồng thuê nhà ở, trừ trường hợp thuê nhà ở công vụ hoặc các bên có thỏa thuận khác hoặc pháp luật có quy định khác.
+
+#### Mục 4. THUÊ MUA NHÀ Ở XÃ HỘI
+
+##### Điều 134. Thủ tục thuê mua nhà ở xã hội
+
+_03/VBHN-VPQH · Chương VIII > Mục 4_
+
+1. Việc thuê mua nhà ở xã hội phải lập thành hợp đồng có các nội dung quy định tại Điều 121 của Luật này; trường hợp thuê mua nhà ở xã hội do các tổ chức, cá nhân đầu tư xây dựng thì hợp đồng thuê mua được ký kết giữa chủ đầu tư với bên thuê mua; trường hợp thuê mua nhà ở xã hội thuộc sở hữu nhà nước thì việc ký kết hợp đồng thuê mua được thực hiện theo quy định tại điểm a khoản 2 Điều 83 của Luật này.
+
+2. Khi kết thúc thời hạn thuê mua nhà ở theo hợp đồng và bên thuê mua đã thanh toán hết tiền thuê mua theo thỏa thuận thì bên cho thuê mua phải làm thủ tục đề nghị cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận cho người thuê mua, trừ trường hợp bên thuê mua tự nguyện làm thủ tục đề nghị cấp Giấy chứng nhận.
+
+##### Điều 135. Quyền và nghĩa vụ của bên thuê mua nhà ở xã hội
+
+_03/VBHN-VPQH · Chương VIII > Mục 4_
+
+1. Bên thuê mua nhà ở xã hội phải thực hiện quy định tại Điều 62 của Luật này và các nghĩa vụ khác theo thỏa thuận trong hợp đồng thuê mua nhà ở.
+
+Trường hợp chấm dứt hợp đồng thuê mua nhà ở mà bên thuê mua đã nhận bàn giao nhà ở thì bên thuê mua phải trả lại nhà ở này cho bên cho thuê mua; bên thuê mua được hoàn lại số tiền đã nộp lần đầu, trừ trường hợp quy định tại điểm e và điểm h khoản 1 Điều 84 và khoản 2 Điều 136 của Luật này.
+
+2. Trường hợp bên thuê mua nhà ở chết thì giải quyết như sau:
+
+a) Nếu có người thừa kế hợp pháp đang cùng sinh sống tại nhà ở đó thì người thừa kế hợp pháp đó được tiếp tục thuê mua nhà ở, trừ trường hợp người thừa kế hợp pháp tự nguyện trả lại nhà ở thuê mua;
+
+b) Nếu có người thừa kế hợp pháp nhưng không cùng sinh sống tại nhà ở đó mà bên thuê mua nhà ở đã thực hiện được hai phần ba thời hạn thuê mua thì người thừa kế hợp pháp được thanh toán hết số tiền tương ứng với một phần ba thời hạn thuê mua còn lại và được cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận đối với nhà ở đó;
+
+c) Nếu có người thừa kế hợp pháp nhưng không thuộc diện quy định tại điểm a và điểm b khoản này thì bên cho thuê mua được quyền thu hồi nhà ở và người thừa kế hợp pháp được hoàn trả số tiền mà bên thuê mua nhà ở đã nộp lần đầu có tính lãi suất theo quy định về lãi suất không kỳ hạn liên ngân hàng tại thời điểm hoàn trả;
+
+d) Nếu không có người thừa kế hợp pháp thì số tiền thuê mua đã nộp lần đầu thuộc sở hữu của Nhà nước và bên cho thuê mua được thu hồi nhà ở thuê mua để ký hợp đồng thuê, thuê mua với đối tượng thuộc diện được thuê, thuê mua nhà ở xã hội theo quy định của Luật này.
+
+##### Điều 136. Các trường hợp chấm dứt hợp đồng thuê mua và thu hồi nhà ở xã hội cho thuê mua
+
+_03/VBHN-VPQH · Chương VIII > Mục 4_
+
+1. Trường hợp thuê mua nhà ở xã hội thuộc sở hữu nhà nước thì việc chấm dứt hợp đồng thuê mua và thu hồi nhà ở được thực hiện khi thuộc một trong các trường hợp quy định tại các điểm a, b, c, e, g và h khoản 1 Điều 84 của Luật này.
+
+2. Trường hợp thuê mua nhà ở xã hội không thuộc sở hữu nhà nước thì bên cho thuê mua được chấm dứt hợp đồng thuê mua nhà ở, được thu hồi nhà ở đang cho thuê mua khi thuộc một trong các trường hợp sau đây:
+
+a) Bên thuê mua tự ý cho thuê hoặc bán nhà ở thuê mua cho người khác trong thời hạn thuê mua;
+
+b) Bên thuê mua không trả tiền thuê nhà từ 03 tháng trở lên mà không có lý do chính đáng;
+
+c) Bên thuê mua tự ý đục phá, cơi nới, cải tạo, phá dỡ nhà ở thuê mua;
+
+d) Bên thuê mua sử dụng nhà ở không đúng mục đích như đã thỏa thuận trong hợp đồng thuê mua;
+
+đ) Thuộc trường hợp quy định tại điểm d khoản 2 Điều 135 của Luật này;
+
+e) Các trường hợp khác theo thỏa thuận của các bên.
+
+3. Bên thuê mua nhà ở xã hội không thuộc diện quy định tại khoản 1 Điều này được chấm dứt hợp đồng thuê mua theo thỏa thuận trong hợp đồng; trường hợp đã nhận bàn giao nhà ở thì phải trả lại nhà ở này cho bên cho thuê mua.
+
+#### Mục 5. TẶNG CHO NHÀ Ở
+
+##### Điều 137. Tặng cho nhà ở thuộc sở hữu chung
+
+_03/VBHN-VPQH · Chương VIII > Mục 5_
+
+1. Trường hợp tặng cho nhà ở thuộc sở hữu chung hợp nhất thì phải được sự đồng ý bằng văn bản của tất cả các chủ sở hữu nhà ở thuộc sở hữu chung.
+
+2. Trường hợp tặng cho nhà ở thuộc sở hữu chung theo phần thì chủ sở hữu chỉ được tặng cho phần nhà ở thuộc quyền sở hữu của mình và không được làm ảnh hưởng đến quyền và lợi ích hợp pháp của các chủ sở hữu nhà ở thuộc sở hữu chung khác. Sau khi nhận tặng cho phần sở hữu chung thì chủ sở hữu nhà ở mới không được làm ảnh hưởng đến các quyền và lợi ích hợp pháp của các chủ sở hữu chung khác.
+
+##### Điều 138. Tặng cho nhà ở đang cho thuê
+
+_03/VBHN-VPQH · Chương VIII > Mục 5_
+
+1. Chủ sở hữu nhà ở đang cho thuê phải thông báo bằng văn bản cho bên thuê nhà ở biết trước về việc tặng cho nhà ở.
+
+2. Bên thuê nhà ở được tiếp tục thuê nhà ở đến hết hạn hợp đồng thuê nhà đã ký với bên tặng cho, trừ trường hợp các bên có thỏa thuận khác.
+
+#### Mục 6. ĐỔI NHÀ Ở
+
+##### Điều 139. Đổi nhà ở thuộc sở hữu chung
+
+_03/VBHN-VPQH · Chương VIII > Mục 6_
+
+1. Việc đổi nhà ở thuộc sở hữu chung hợp nhất phải được sự đồng ý của tất cả các chủ sở hữu nhà ở thuộc sở hữu chung.
+
+2. Trường hợp đổi nhà ở thuộc sở hữu chung theo phần thì chủ sở hữu nhà ở thuộc sở hữu chung chỉ được đổi phần nhà ở thuộc quyền sở hữu của mình và bảo đảm không làm ảnh hưởng đến quyền và lợi ích hợp pháp của các chủ sở hữu chung khác. Sau khi nhận đổi phần nhà ở thuộc sở hữu chung thì chủ sở hữu nhà ở mới không được làm ảnh hưởng đến các quyền và lợi ích hợp pháp của các chủ sở hữu chung khác.
+
+##### Điều 140. Đổi nhà ở đang cho thuê
+
+_03/VBHN-VPQH · Chương VIII > Mục 6_
+
+1. Chủ sở hữu nhà ở đang cho thuê phải thông báo bằng văn bản cho bên thuê nhà ở biết trước về việc đổi nhà ở.
+
+2. Bên thuê nhà ở được tiếp tục thuê nhà ở đến hết hạn hợp đồng thuê nhà ở đã ký với chủ sở hữu nhà ở cũ, trừ trường hợp các bên có thỏa thuận khác
+
+##### Điều 141. Thanh toán giá trị chênh lệch
+
+_03/VBHN-VPQH · Chương VIII > Mục 6_
+
+Khi đổi nhà ở và chuyển quyền sở hữu nhà ở cho nhau, nếu có chênh lệch về giá trị nhà ở thì các bên đổi nhà ở phải thanh toán giá trị chênh lệch đó, trừ trường hợp các bên có thỏa thuận khác.
+
+#### Mục 7. THỪA KẾ NHÀ Ở
+
+##### Điều 142. Thừa kế nhà ở thuộc sở hữu chung hợp nhất
+
+_03/VBHN-VPQH · Chương VIII > Mục 7_
+
+Nhà ở thuộc sở hữu chung hợp nhất mà người thừa kế là một hoặc các chủ sở hữu nhà ở thuộc sở hữu chung còn lại thì những người này được thừa kế nhà ở đó theo di chúc hoặc theo pháp luật; trường hợp có người thừa kế không phải là chủ sở hữu nhà ở thuộc sở hữu chung hợp nhất thì người thừa kế được thanh toán phần giá trị nhà ở mà họ được thừa kế, trừ trường hợp các bên có thỏa thuận khác.
+
+##### Điều 143. Thừa kế nhà ở thuộc sở hữu chung theo phần
+
+_03/VBHN-VPQH · Chương VIII > Mục 7_
+
+Nhà ở thuộc sở hữu chung theo phần thì phần nhà ở của người để lại thừa kế được chia cho những người thừa kế theo di chúc hoặc theo pháp luật; nếu nhà ở được bán để chia giá trị thì những người thừa kế được ưu tiên mua; nếu những người thừa kế không mua thì các chủ sở hữu nhà ở thuộc sở hữu chung khác được quyền ưu tiên mua phần thừa kế nhà ở đó và thanh toán cho những người thừa kế giá trị nhà ở đã mua.
+
+#### Mục 8. THẾ CHẤP NHÀ Ở
+
+##### Điều 144. Bên thế chấp và bên nhận thế chấp nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 8_
+
+1. Chủ sở hữu nhà ở là tổ chức được thế chấp nhà ở tại tổ chức tín dụng đang hoạt động tại Việt Nam.
+
+2. Chủ sở hữu nhà ở là cá nhân được thế chấp nhà ở tại tổ chức tín dụng, tổ chức kinh tế đang hoạt động tại Việt Nam hoặc cá nhân theo quy định của pháp luật.
+
+##### Điều 145. Thế chấp nhà ở thuộc sở hữu chung
+
+_03/VBHN-VPQH · Chương VIII > Mục 8_
+
+Việc thế chấp nhà ở thuộc sở hữu chung phải được sự đồng ý bằng văn bản của các chủ sở hữu nhà ở thuộc sở hữu chung, trừ trường hợp thế chấp nhà ở thuộc sở hữu chung theo phần. Các chủ sở hữu nhà ở thuộc sở hữu chung hợp nhất có trách nhiệm liên đới trong việc thực hiện nghĩa vụ của bên thế chấp nhà ở theo quy định của Bộ luật Dân sự.
+
+##### Điều 146. Thế chấp nhà ở đang cho thuê
+
+_03/VBHN-VPQH · Chương VIII > Mục 8_
+
+1. Chủ sở hữu nhà ở có quyền thế chấp nhà ở đang cho thuê nhưng phải thông báo bằng văn bản cho bên thuê nhà ở biết trước về việc thế chấp. Bên thuê nhà ở được tiếp tục thuê đến hết hạn hợp đồng thuê nhà ở.
+
+2. Trường hợp nhà ở đang thuê bị xử lý để thực hiện nghĩa vụ của bên thế chấp nhà ở thì bên thuê nhà ở được tiếp tục thuê đến hết hạn hợp đồng, trừ trường hợp bên thuê nhà ở vi phạm các quy định tại khoản 2 Điều 132 của Luật này hoặc các bên có thỏa thuận khác.
+
+##### Điều 147. Thế chấp dự án đầu tư xây dựng nhà ở và thế chấp nhà ở hình thành trong tương lai
+
+_03/VBHN-VPQH · Chương VIII > Mục 8_
+
+1. Chủ đầu tư dự án xây dựng nhà ở được thế chấp dự án hoặc nhà ở xây dựng trong dự án tại tổ chức tín dụng đang hoạt động tại Việt Nam để vay vốn cho việc đầu tư dự án hoặc xây dựng nhà ở đó; trường hợp chủ đầu tư đã thế chấp nhà ở mà có nhu cầu huy động vốn góp để phân chia nhà ở theo quy định của pháp luật về nhà ở hoặc có nhu cầu bán, cho thuê mua nhà ở đó thì phải giải chấp nhà ở này trước khi ký hợp đồng huy động vốn góp, hợp đồng mua bán, thuê mua nhà ở với khách hàng, trừ trường hợp được bên góp vốn, bên mua, thuê mua nhà ở và bên nhận thế chấp đồng ý.
+
+Việc xác định nhà ở đã được giải chấp trước khi ký hợp đồng huy động vốn góp, hợp đồng mua bán, thuê mua nhà ở với khách hàng theo quy định tại khoản này được nêu rõ trong văn bản thông báo nhà ở đủ điều kiện được bán của cơ quan quản lý nhà ở cấp tỉnh nơi có nhà ở.
+
+2. Tổ chức, cá nhân xây dựng nhà ở hình thành trong tương lai trên thửa đất ở hợp pháp của mình; tổ chức, cá nhân mua nhà ở hình thành trong tương lai trong dự án đầu tư xây dựng nhà ở của chủ đầu tư được thế chấp nhà ở này tại tổ chức tín dụng đang hoạt động tại Việt Nam để vay vốn phục vụ cho xây dựng nhà ở hoặc để mua chính nhà ở đó.
+
+##### Điều 148. Điều kiện thế chấp dự án đầu tư xây dựng nhà ở và thế chấp nhà ở hình thành trong tương lai
+
+_03/VBHN-VPQH · Chương VIII > Mục 8_
+
+1. Điều kiện thế chấp dự án đầu tư xây dựng nhà ở, thế chấp nhà ở hình thành trong tương lai được quy định như sau:
+
+a) Trường hợp chủ đầu tư thế chấp một phần hoặc toàn bộ dự án đầu tư xây dựng nhà ở thì phải có hồ sơ dự án, có thiết kế kỹ thuật của dự án được phê duyệt và đã có Giấy chứng nhận hoặc quyết định giao đất, cho thuê đất của cơ quan nhà nước có thẩm quyền;
+
+b) Trường hợp chủ đầu tư thế chấp nhà ở hình thành trong tương lai xây dựng trong dự án thì ngoài điều kiện quy định tại điểm a khoản này, nhà ở thế chấp phải thuộc diện đã xây dựng xong phần móng theo quy định của pháp luật về xây dựng và không nằm trong phần dự án hoặc toàn bộ dự án mà chủ đầu tư đã thế chấp theo quy định tại điểm a khoản này;
+
+c) Trường hợp tổ chức, cá nhân thế chấp nhà ở quy định tại khoản 2 Điều 147 của Luật này thì phải có giấy tờ chứng nhận quyền sử dụng đất ở hợp pháp theo quy định của pháp luật về đất đai, Giấy phép xây dựng nếu thuộc diện phải có Giấy phép xây dựng.
+
+Trường hợp người thế chấp nhà ở hình thành trong tương lai mua nhà ở của chủ đầu tư trong dự án đầu tư xây dựng nhà ở thì phải có hợp đồng mua bán nhà ở ký kết với chủ đầu tư, có văn bản chuyển nhượng hợp đồng mua bán nhà ở nếu là bên nhận chuyển nhượng hợp đồng mua bán nhà ở theo quy định, có giấy tờ chứng minh đã đóng tiền mua nhà ở cho chủ đầu tư theo tiến độ thỏa thuận trong hợp đồng mua bán và không thuộc diện đang có khiếu nại, khiếu kiện, tranh chấp về hợp đồng mua bán nhà ở hoặc về việc chuyển nhượng hợp đồng mua bán nhà ở này.
+
+2. Việc thế chấp dự án đầu tư xây dựng nhà ở và thế chấp nhà ở hình thành trong tương lai chỉ được thực hiện theo quy định tại Luật này; các trường hợp thế chấp tài sản là dự án đầu tư xây dựng nhà ở hoặc nhà ở hình thành trong tương lai không đúng với quy định tại Luật này thì không có giá trị pháp lý.
+
+##### Điều 149. Xử lý tài sản nhà ở, dự án đầu tư xây dựng nhà ở thế chấp
+
+_03/VBHN-VPQH · Chương VIII > Mục 8_
+
+1. Việc xử lý tài sản thế chấp là nhà ở bao gồm cả xử lý thế chấp nhà ở hình thành trong tương lai được thực hiện theo quy định của Luật này, pháp luật về dân sự và pháp luật có liên quan.
+
+2. Việc xử lý tài sản thế chấp là dự án đầu tư xây dựng nhà ở được thực hiện theo quy định của pháp luật về dân sự và pháp luật có liên quan; tổ chức, cá nhân nhận chuyển nhượng dự án phải có đủ điều kiện làm chủ đầu tư dự án theo quy định của Luật này và phải đăng ký với cơ quan nhà nước có thẩm quyền giao dự án theo quy định của pháp luật về kinh doanh bất động sản.
+
+#### Mục 9. GÓP VỐN BẰNG NHÀ Ở
+
+##### Điều 150. Điều kiện, thủ tục góp vốn bằng nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 9_
+
+1. Chủ sở hữu nhà ở hoặc chủ đầu tư dự án xây dựng nhà ở thương mại có quyền góp vốn bằng nhà ở để tham gia hoạt động kinh doanh trong các lĩnh vực mà pháp luật không cấm kinh doanh tại nhà ở đó. Việc góp vốn bằng nhà ở phải thông qua hợp đồng có các nội dung theo quy định tại Điều 121 của Luật này.
+
+2. Nhà ở đưa vào góp vốn phải là nhà ở có sẵn và đáp ứng đủ các điều kiện quy định tại khoản 1 Điều 118 của Luật này.
+
+##### Điều 151. Góp vốn bằng nhà ở thuộc sở hữu chung
+
+_03/VBHN-VPQH · Chương VIII > Mục 9_
+
+1. Việc góp vốn bằng nhà ở thuộc sở hữu chung phải được sự đồng ý của tất cả các chủ sở hữu chung.
+
+2. Các chủ sở hữu nhà ở thuộc sở hữu chung cùng ký vào hợp đồng góp vốn bằng nhà ở hoặc có thể thỏa thuận bằng văn bản cử người đại diện ký hợp đồng góp vốn bằng nhà ở.
+
+##### Điều 152. Góp vốn bằng nhà ở đang cho thuê
+
+_03/VBHN-VPQH · Chương VIII > Mục 9_
+
+1. Chủ sở hữu nhà ở đang cho thuê phải thông báo bằng văn bản cho bên thuê nhà ở biết trước về việc góp vốn bằng nhà ở.
+
+2. Bên thuê nhà ở được tiếp tục thuê nhà ở đến hết hạn hợp đồng thuê nhà đã ký với bên góp vốn, trừ trường hợp các bên có thỏa thuận khác.
+
+#### Mục 10. CHO MƯỢN, CHO Ở NHỜ NHÀ Ở
+
+##### Điều 153. Cho mượn, cho ở nhờ nhà ở thuộc sở hữu chung
+
+_03/VBHN-VPQH · Chương VIII > Mục 10_
+
+1. Việc cho mượn, cho ở nhờ nhà ở thuộc sở hữu chung hợp nhất phải được sự đồng ý của tất cả các chủ sở hữu nhà ở đó; trường hợp chủ sở hữu nhà ở thuộc sở hữu chung theo phần thì có quyền cho mượn, cho ở nhờ thuộc phần sở hữu của mình nhưng không được làm ảnh hưởng đến quyền lợi của các chủ sở hữu chung khác. Bên cho mượn nhà ở có quyền đòi lại nhà ở, bên cho ở nhờ có quyền chấm dứt việc cho ở nhờ khi chấm dứt hợp đồng theo quy định tại Điều 154 của Luật này và theo thỏa thuận trong hợp đồng.
+
+2. Các chủ sở hữu nhà ở thuộc sở hữu chung có thể ủy quyền cho người đại diện ký hợp đồng cho mượn, cho ở nhờ nhà ở.
+
+##### Điều 154. Các trường hợp chấm dứt hợp đồng cho mượn, cho ở nhờ nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 10_
+
+1. Thời hạn cho mượn, cho ở nhờ đã hết.
+
+2. Nhà ở cho mượn, cho ở nhờ không còn.
+
+3. Bên mượn, bên ở nhờ nhà ở chết hoặc mất tích theo tuyên bố của Tòa án.
+
+4. Nhà ở cho mượn, cho ở nhờ có nguy cơ sập đổ hoặc thuộc diện đã có quyết định giải tỏa, phá dỡ hoặc thu hồi đất của cơ quan nhà nước có thẩm quyền.
+
+5. Theo thỏa thuận của các bên.
+
+#### Mục 11. ỦY QUYỀN QUẢN LÝ NHÀ Ở
+
+##### Điều 155. Nội dung, phạm vi ủy quyền quản lý nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 11_
+
+1. Ủy quyền quản lý nhà ở là việc chủ sở hữu nhà ở ủy quyền cho tổ chức, cá nhân khác thực hiện các quyền và nghĩa vụ của chủ sở hữu nhà ở trong việc quản lý, sử dụng nhà ở trong thời hạn được ủy quyền. Việc ủy quyền quản lý nhà ở chỉ được thực hiện đối với nhà ở có sẵn.
+
+2. Nội dung, thời hạn ủy quyền quản lý, sử dụng nhà ở do các bên thỏa thuận và được ghi trong hợp đồng ủy quyền; nếu các bên không có thỏa thuận về thời hạn ủy quyền thì hợp đồng ủy quyền có hiệu lực 01 năm, kể từ ngày ký hợp đồng ủy quyền.
+
+3. Bên ủy quyền quản lý nhà ở phải trả chi phí quản lý, trừ trường hợp các bên có thỏa thuận khác.
+
+##### Điều 156. Ủy quyền quản lý nhà ở thuộc sở hữu chung
+
+_03/VBHN-VPQH · Chương VIII > Mục 11_
+
+1. Việc ủy quyền quản lý nhà ở thuộc sở hữu chung hợp nhất phải được các chủ sở hữu nhà ở thuộc sở hữu chung đồng ý; trường hợp chủ sở hữu nhà ở thuộc sở hữu chung theo phần thì có quyền ủy quyền cho người khác quản lý phần quyền sở hữu của mình nhưng không được làm ảnh hưởng đến quyền lợi của các chủ sở hữu chung khác.
+
+2. Chủ sở hữu nhà ở thuộc sở hữu chung có trách nhiệm thông báo cho chủ sở hữu khác biết việc ủy quyền quản lý nhà ở, trừ trường hợp người được ủy quyền quản lý nhà ở đồng thời là chủ sở hữu chung của nhà ở đó.
+
+##### Điều 157. Các trường hợp chấm dứt hợp đồng ủy quyền quản lý nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 11_
+
+1. Hợp đồng ủy quyền hết hạn.
+
+2. Nội dung ủy quyền đã được thực hiện.
+
+3. Nhà ở được ủy quyền quản lý không còn.
+
+4. Bên ủy quyền hoặc bên được ủy quyền đơn phương chấm dứt hợp đồng ủy quyền quản lý nhà ở theo quy định tại Điều 158 của Luật này.
+
+5. Bên ủy quyền hoặc bên được ủy quyền quản lý nhà ở chết.
+
+6. Bên được ủy quyền quản lý nhà ở mất tích hoặc bị mất năng lực hành vi dân sự theo quyết định của Tòa án.
+
+7. Theo thỏa thuận của các bên.
+
+##### Điều 158. Đơn phương chấm dứt thực hiện hợp đồng ủy quyền quản lý nhà ở
+
+_03/VBHN-VPQH · Chương VIII > Mục 11_
+
+1. Bên ủy quyền quản lý nhà ở đơn phương chấm dứt hợp đồng ủy quyền thuộc một trong các trường hợp sau đây:
+
+a) Nếu việc ủy quyền có chi phí quản lý thì bên ủy quyền không phải báo trước cho bên được ủy quyền biết về việc đơn phương chấm dứt thực hiện hợp đồng ủy quyền nhưng phải thanh toán cho bên được ủy quyền chi phí quản lý tương ứng với công việc mà bên được ủy quyền đã thực hiện và phải bồi thường thiệt hại cho bên được ủy quyền;
+
+b) Nếu việc ủy quyền không có chi phí quản lý thì bên ủy quyền phải thông báo cho bên được ủy quyền biết trước ít nhất 30 ngày về việc đơn phương chấm dứt thực hiện hợp đồng ủy quyền, trừ trường hợp các bên có thỏa thuận khác.
+
+2. Bên được ủy quyền đơn phương chấm dứt hợp đồng ủy quyền thuộc một trong các trường hợp sau đây:
+
+a) Nếu việc ủy quyền có chi phí quản lý thì không phải báo trước cho bên ủy quyền biết về việc đơn phương chấm dứt thực hiện hợp đồng ủy quyền nhưng phải bồi thường thiệt hại cho bên ủy quyền (nếu có);
+
+b) Nếu việc ủy quyền không có chi phí quản lý thì phải thông báo cho bên ủy quyền biết trước ít nhất 30 ngày về việc đơn phương chấm dứt thực hiện hợp đồng ủy quyền, trừ trường hợp các bên có thỏa thuận khác.
+
+3. Bên ủy quyền và bên được ủy quyền phải thông báo cho bên thứ ba có liên quan biết về việc đơn phương chấm dứt thực hiện hợp đồng ủy quyền quản lý nhà ở.
+
+### Chương IX. QUYỀN SỞ HỮU NHÀ Ở TẠI VIỆT NAM CỦA TỔ CHỨC, CÁ NHÂN NƯỚC NGOÀI
+
+##### Điều 159. Đối tượng được sở hữu nhà ở và hình thức sở hữu nhà ở tại Việt Nam của tổ chức, cá nhân nước ngoài
+
+_03/VBHN-VPQH · Chương IX_
+
+1. Đối tượng tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại Việt Nam bao gồm:
+
+a) Tổ chức, cá nhân nước ngoài đầu tư xây dựng nhà ở theo dự án tại Việt Nam theo quy định của Luật này và pháp luật có liên quan;
+
+b) Doanh nghiệp có vốn đầu tư nước ngoài, chi nhánh, văn phòng đại diện của doanh nghiệp nước ngoài, quỹ đầu tư nước ngoài và chi nhánh ngân hàng nước ngoài đang hoạt động tại Việt Nam (sau đây gọi chung là tổ chức nước ngoài);
+
+c) Cá nhân nước ngoài được phép nhập cảnh vào Việt Nam.
+
+2. Tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại Việt Nam thông qua các hình thức sau đây:
+
+a) Đầu tư xây dựng nhà ở theo dự án tại Việt Nam theo quy định của Luật này và pháp luật có liên quan;
+
+b) Mua, thuê mua, nhận tặng cho, nhận thừa kế nhà ở thương mại bao gồm căn hộ chung cư và nhà ở riêng lẻ trong dự án đầu tư xây dựng nhà ở, trừ khu vực bảo đảm quốc phòng, an ninh theo quy định của Chính phủ.
+
+##### Điều 160. Điều kiện tổ chức, cá nhân nước ngoài được sở hữu nhà ở tại Việt Nam
+
+_03/VBHN-VPQH · Chương IX_
+
+1. Đối với tổ chức, cá nhân nước ngoài quy định tại điểm a khoản 1 Điều 159 của Luật này thì phải có Giấy chứng nhận đầu tư và có nhà ở được xây dựng trong dự án theo quy định của Luật này và pháp luật có liên quan.
+
+2. Đối với tổ chức nước ngoài quy định tại điểm b khoản 1 Điều 159 của Luật này thì phải có Giấy chứng nhận đầu tư hoặc giấy tờ liên quan đến việc được phép hoạt động tại Việt Nam (sau đây gọi chung là Giấy chứng nhận đầu tư) do cơ quan nhà nước có thẩm quyền của Việt Nam cấp.
+
+3. Đối với cá nhân nước ngoài quy định tại điểm c khoản 1 Điều 159 của Luật này thì phải được phép nhập cảnh vào Việt Nam và không thuộc diện được hưởng quyền ưu đãi, miễn trừ ngoại giao, lãnh sự theo quy định của pháp luật.
+
+4. Chính phủ quy định chi tiết giấy tờ chứng minh đối tượng, điều kiện tổ chức, cá nhân nước ngoài thuộc diện được sở hữu nhà ở tại Việt Nam.
+
+##### Điều 161. Quyền của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài
+
+_03/VBHN-VPQH · Chương IX_
+
+1. Tổ chức, cá nhân nước ngoài quy định tại điểm a khoản 1 Điều 159 của Luật này được thực hiện các quyền của chủ sở hữu nhà ở theo quy định tại Điều 10 của Luật này; trường hợp xây dựng nhà ở trên đất thuê thì chỉ được quyền cho thuê nhà ở.
+
+2. Tổ chức, cá nhân nước ngoài quy định tại điểm b và điểm c khoản 1 Điều 159 của Luật này có các quyền của chủ sở hữu nhà ở như công dân Việt Nam nhưng phải tuân thủ các quy định sau đây:
+
+a) Chỉ được mua, thuê mua, nhận tặng cho, nhận thừa kế và sở hữu không quá 30% số lượng căn hộ trong một tòa nhà chung cư; nếu là nhà ở riêng lẻ bao gồm nhà biệt thự, nhà ở liền kề thì trên một khu vực có số dân tương đương một đơn vị hành chính cấp phường chỉ được mua, thuê mua, nhận tặng cho, nhận thừa kế và sở hữu không quá hai trăm năm mươi căn nhà.
+
+Trường hợp trong một khu vực có số dân tương đương một đơn vị hành chính cấp phường mà có nhiều nhà chung cư hoặc đối với nhà ở riêng lẻ trên một tuyến phố thì Chính phủ quy định cụ thể số lượng căn hộ, số lượng nhà ở riêng lẻ mà tổ chức, cá nhân nước ngoài được mua, thuê mua, nhận tặng cho, nhận thừa kế và sở hữu;
+
+b) Trường hợp được tặng cho, được thừa kế nhà ở không thuộc diện quy định tại điểm b khoản 2 Điều 159 của Luật này hoặc vượt quá số lượng nhà ở quy định tại điểm a khoản này thì chỉ được hưởng giá trị của nhà ở đó;
+
+c) Đối với cá nhân nước ngoài thì được sở hữu nhà ở theo thỏa thuận trong các giao dịch hợp đồng mua bán, thuê mua, tặng cho nhận thừa kế nhà ở nhưng tối đa không quá 50 năm, kể từ ngày được cấp Giấy chứng nhận và có thể được gia hạn thêm theo quy định của Chính phủ nếu có nhu cầu; thời hạn sở hữu nhà ở phải được ghi rõ trong Giấy chứng nhận.
+
+Trường hợp cá nhân nước ngoài kết hôn với công dân Việt Nam hoặc kết hôn với người Việt Nam định cư ở nước ngoài thì được sở hữu nhà ở ổn định, lâu dài và có các quyền của chủ sở hữu nhà ở như công dân Việt Nam;
+
+d) Đối với tổ chức nước ngoài thì được sở hữu nhà ở theo thỏa thuận trong các giao dịch hợp đồng mua bán, thuê mua, tặng cho, nhận thừa kế nhà ở nhưng tối đa không vượt quá thời hạn ghi trong Giấy chứng nhận đầu tư cấp cho tổ chức đó, bao gồm cả thời gian được gia hạn thêm; thời hạn sở hữu nhà ở được tính từ ngày tổ chức được cấp Giấy chứng nhận và được ghi rõ trong Giấy chứng nhận này;
+
+đ) Trước khi hết hạn sở hữu nhà ở theo quy định của Luật này, chủ sở hữu có thể tặng cho hoặc bán nhà ở này cho các đối tượng thuộc diện được sở hữu nhà ở tại Việt Nam; nếu quá thời hạn được sở hữu nhà ở mà chủ sở hữu không thực hiện bán, tặng cho thì nhà ở đó thuộc sở hữu nhà nước.
+
+##### Điều 162. Nghĩa vụ của chủ sở hữu nhà ở là tổ chức, cá nhân nước ngoài
+
+_03/VBHN-VPQH · Chương IX_
+
+1. Tổ chức, cá nhân nước ngoài quy định tại điểm a khoản 1 Điều 159 của Luật này có các nghĩa vụ của chủ sở hữu nhà ở theo quy định tại Điều 11 của Luật này.
+
+2. Tổ chức, cá nhân nước ngoài quy định tại điểm b và điểm c khoản 1 Điều 159 của Luật này có các nghĩa vụ của chủ sở hữu nhà ở như công dân Việt Nam nhưng phải tuân thủ các quy định sau đây:
+
+a) Đối với chủ sở hữu là cá nhân nước ngoài thì được cho thuê nhà ở để sử dụng vào các mục đích mà pháp luật không cấm nhưng trước khi cho thuê nhà ở, chủ sở hữu phải có văn bản thông báo về việc cho thuê nhà ở với cơ quan quản lý nhà ở cấp huyện nơi có nhà ở theo quy định của Bộ trưởng Bộ Xây dựng và phải nộp thuế từ hoạt động cho thuê nhà ở này theo quy định của pháp luật.
+
+Trường hợp cá nhân nước ngoài kết hôn với công dân Việt Nam hoặc kết hôn với người Việt Nam định cư ở nước ngoài thì có các nghĩa vụ của chủ sở hữu nhà ở như công dân Việt Nam;
+
+b) Đối với chủ sở hữu là tổ chức nước ngoài thì chỉ được sử dụng nhà ở để bố trí cho những người đang làm việc tại tổ chức đó ở, không được dùng nhà ở để cho thuê, làm văn phòng hoặc sử dụng vào mục đích khác;
+
+c) Thực hiện thanh toán tiền mua, thuê mua nhà ở thông qua tổ chức tín dụng đang hoạt động tại Việt Nam.
+
+### Chương X. HỆ THỐNG THÔNG TIN VÀ CƠ SỞ DỮ LIỆU VỀ NHÀ Ở
+
+##### Điều 163. Hệ thống thông tin về nhà ở
+
+_03/VBHN-VPQH · Chương X_
+
+Hệ thống thông tin về nhà ở bao gồm:
+
+1. Hạ tầng kỹ thuật công nghệ thông tin nhà ở;
+
+2. Hệ thống phần mềm hệ điều hành, phần mềm hệ thống và phần mềm ứng dụng;
+
+3. Cơ sở dữ liệu về nhà ở.
+
+##### Điều 164. Cơ sở dữ liệu về nhà ở
+
+_03/VBHN-VPQH · Chương X_
+
+1. Cơ sở dữ liệu về nhà ở phải được xây dựng và quản lý thống nhất từ trung ương đến địa phương, được kết nối với cơ sở dữ liệu và thông tin về đất đai.
+
+2. Cơ sở dữ liệu về nhà ở bao gồm các nội dung sau đây:
+
+a) Cơ sở dữ liệu về hệ thống các văn bản quy phạm pháp luật về nhà ở;
+
+b) Cơ sở dữ liệu về phát triển nhà ở bao gồm chương trình, kế hoạch phát triển nhà ở, điều tra, thống kê về nhà ở, các thông tin cơ bản về dự án đầu tư xây dựng nhà ở, số lượng, loại nhà ở, diện tích nhà ở, diện tích đất để đầu tư xây dựng nhà ở;
+
+c) Cơ sở dữ liệu về các biến động liên quan đến quá trình quản lý, sử dụng nhà ở;
+
+d) Các cơ sở dữ liệu khác có liên quan về nhà ở.
+
+3. Định kỳ 10 năm một lần, Chính phủ tổ chức điều tra, thống kê nhà ở cùng với tổng điều tra dân số trong cả nước. Giữa kỳ điều tra, thống kê dân số và nhà ở quốc gia, Chính phủ tổ chức điều tra, thống kê điểm về nhà ở làm cơ sở cho việc hoạch định chính sách về nhà ở.
+
+4. Các chỉ tiêu thống kê cơ bản về nhà ở phải được đưa vào bộ chỉ tiêu thống kê chung của quốc gia.
+
+5. Kinh phí điều tra, thống kê về nhà ở do ngân sách nhà nước bảo đảm.
+
+##### Điều 165. Thẩm quyền, trách nhiệm xây dựng hệ thống thông tin và cơ sở dữ liệu nhà ở
+
+_03/VBHN-VPQH · Chương X_
+
+1. Bộ Xây dựng có trách nhiệm xây dựng và quản lý, khai thác hệ thống thông tin, cơ sở dữ liệu nhà ở quốc gia; các Bộ, ngành và Ủy ban nhân dân cấp tỉnh có trách nhiệm phối hợp cung cấp dữ liệu về nhà ở để Bộ Xây dựng cập nhật vào hệ thống thông tin nhà ở quốc gia.
+
+2. Ủy ban nhân dân cấp tỉnh có trách nhiệm tổ chức xây dựng, quản lý, khai thác hệ thống thông tin và cơ sở dữ liệu về nhà ở tại địa phương, bảo đảm công khai, thống nhất giữa thông tin về nhà ở và thông tin về đất ở gắn với nhà ở đó.
+
+3. Nhà nước bố trí vốn ngân sách để đầu tư xây dựng hệ thống cơ sở dữ liệu, thông tin về nhà ở và việc vận hành, duy trì hệ thống cơ sở dữ liệu và thông tin về nhà ở; Bộ Xây dựng đề xuất Thủ tướng Chính phủ quyết định cấp vốn ngân sách cho việc xây dựng, quản lý, vận hành, duy trì hệ thống này.
+
+4. Chính phủ quy định chi tiết việc xây dựng, cấu trúc cơ sở dữ liệu, các thông tin, chỉ tiêu thống kê và việc quản lý, vận hành, khai thác hệ thống cơ sở dữ liệu, thông tin về nhà ở.
+
+##### Điều 166. Quản lý, khai thác thông tin và cơ sở dữ liệu nhà ở
+
+_03/VBHN-VPQH · Chương X_
+
+1. Cơ sở dữ liệu về nhà ở phải được quản lý chặt chẽ, bảo đảm khai thác, sử dụng có hiệu quả, đúng mục đích.
+
+2. Các thông tin trong cơ sở dữ liệu về nhà ở được cơ quan có thẩm quyền cung cấp có giá trị pháp lý như hồ sơ, văn bản giấy.
+
+3. Cơ quan quản lý cơ sở dữ liệu, thông tin về nhà ở quy định tại khoản 4 Điều này phải tạo điều kiện thuận lợi cho tổ chức, cá nhân khi có nhu cầu khai thác, sử dụng thông tin nhà ở theo đúng trình tự, thủ tục quy định.
+
+Tổ chức, cá nhân khi có nhu cầu thì được cung cấp thông tin về nhà ở và phải nộp kinh phí khai thác sử dụng thông tin theo quy định, trừ trường hợp cung cấp thông tin theo yêu cầu của cơ quan nhà nước có thẩm quyền để phục vụ cho công tác quản lý nhà nước, phục vụ hoạt động điều tra, xác minh, xử lý hành vi vi phạm pháp luật.
+
+4. Bộ Xây dựng thống nhất quản lý hệ thống cơ sở dữ liệu và thông tin về nhà ở trên toàn quốc. Cơ quan quản lý nhà ở cấp tỉnh, cấp huyện thực hiện quản lý hệ thống cơ sở dữ liệu và thông tin về nhà ở trên địa bàn.
+
+### Chương XI. QUẢN LÝ NHÀ NƯỚC VỀ NHÀ Ở
+
+##### Điều 167. Nội dung quản lý nhà nước về nhà ở
+
+_03/VBHN-VPQH · Chương XI_
+
+1. Xây dựng và chỉ đạo thực hiện các chiến lược, đề án, chương trình, kế hoạch phát triển, quản lý nhà ở.
+
+2. Ban hành và tổ chức thực hiện văn bản pháp luật về nhà ở, cơ chế, chính sách cho phát triển và quản lý nhà ở.
+
+3. Xây dựng và ban hành tiêu chuẩn, quy chuẩn kỹ thuật, phân loại nhà ở và quản lý chất lượng nhà ở.
+
+4. Quyết định chủ trương đầu tư dự án xây dựng nhà ở; thẩm định, phê duyệt, điều chỉnh, đình chỉ thực hiện dự án đầu tư xây dựng nhà ở.
+
+5. Quản lý hồ sơ nhà ở; quản lý quỹ nhà ở thuộc sở hữu nhà nước; quản lý các dự án đầu tư xây dựng nhà ở.
+
+6. Điều tra, thống kê, xây dựng hệ thống cơ sở dữ liệu, thông tin về nhà ở, quản lý, vận hành, khai thác và cung cấp cơ sở dữ liệu, thông tin về nhà ở.
+
+7. Nghiên cứu, ứng dụng khoa học, công nghệ, phổ biến kiến thức pháp luật trong lĩnh vực nhà ở.
+
+8. Đào tạo, bồi dưỡng nguồn nhân lực phục vụ yêu cầu phát triển và quản lý nhà ở.
+
+9. Quản lý các hoạt động dịch vụ công về nhà ở.
+
+10. Công nhận cơ sở đào tạo, bồi dưỡng chuyên môn, nghiệp vụ quản lý vận hành nhà chung cư; cấp giấy chứng nhận hoàn thành khóa đào tạo về quản lý vận hành nhà chung cư; công nhận việc phân hạng nhà chung cư; cấp, thu hồi giấy chứng nhận đào tạo, bồi dưỡng kiến thức, chuyên môn, nghiệp vụ trong lĩnh vực nhà ở.
+
+11. Hướng dẫn, đôn đốc, kiểm tra, thanh tra, giải quyết khiếu nại, tranh chấp, tố cáo và xử lý vi phạm trong lĩnh vực nhà ở.
+
+12. Hợp tác quốc tế trong lĩnh vực nhà ở.
+
+##### Điều 168. Xây dựng Chiến lược phát triển nhà ở quốc gia
+
+_03/VBHN-VPQH · Chương XI_
+
+1. Trên cơ sở chiến lược phát triển kinh tế - xã hội của đất nước trong từng giai đoạn, Bộ Xây dựng có trách nhiệm xây dựng và trình Thủ tướng Chính phủ phê duyệt Chiến lược phát triển nhà ở quốc gia cho từng thời kỳ.
+
+2. Chiến lược phát triển nhà ở quốc gia bao gồm các nội dung sau đây:
+
+a) Quan điểm phát triển nhà ở;
+
+b) Mục tiêu phát triển nhà ở bao gồm diện tích nhà ở tối thiểu, diện tích nhà ở bình quân đầu người tại đô thị, nông thôn và toàn quốc; tỷ lệ phát triển các loại nhà ở; nhu cầu diện tích nhà ở xã hội cho các đối tượng có khó khăn về nhà ở;
+
+c) Nhiệm vụ và giải pháp để phát triển nhà ở, trong đó xác định rõ các chương trình mục tiêu phát triển nhà ở cho từng nhóm đối tượng thuộc diện được hưởng chính sách nhà ở xã hội;
+
+d) Trách nhiệm của cơ quan chức năng ở trung ương và Ủy ban nhân dân cấp tỉnh trong việc phát triển và quản lý nhà ở;
+
+đ) Các nội dung khác có liên quan.
+
+3. Các chỉ tiêu cơ bản về phát triển nhà ở trong Chiến lược phát triển nhà ở quốc gia bao gồm diện tích nhà ở bình quân đầu người; số lượng nhà ở; diện tích sàn nhà ở xây dựng mới; chất lượng nhà ở tại đô thị, nông thôn và toàn quốc; đối tượng có khó khăn về nhà ở được Nhà nước hỗ trợ về nhà ở phải được đưa vào nhiệm vụ phát triển kinh tế - xã hội của đất nước trong từng giai đoạn.
+
+##### Điều 169. Thông qua, phê duyệt chương trình, kế hoạch phát triển nhà ở
+
+_03/VBHN-VPQH · Chương XI_
+
+1. Việc thông qua và phê duyệt chương trình, kế hoạch phát triển nhà ở của địa phương được thực hiện như sau:
+
+a) Đối với thành phố trực thuộc Trung ương thì Ủy ban nhân dân thành phố xây dựng chương trình phát triển nhà ở theo quy định tại Điều 15 của Luật này và gửi lấy ý kiến của Bộ Xây dựng trước khi trình Hội đồng nhân dân cùng cấp thông qua. Ủy ban nhân dân thành phố phê duyệt và triển khai thực hiện chương trình sau khi Hội đồng nhân dân cùng cấp thông qua.
+
+Nội dung lấy ý kiến Bộ Xây dựng bao gồm quy hoạch, bố trí quỹ đất để xây dựng nhà ở và phương án giải quyết chỗ ở cho từng nhóm đối tượng; chỉ tiêu diện tích nhà ở bình quân đầu người; số lượng, diện tích, tỷ lệ các loại nhà ở cần đầu tư xây dựng; dự kiến các nguồn vốn đầu tư; các cơ chế ưu đãi để phát triển nhà ở; trách nhiệm của các cơ quan liên quan trong việc triển khai thực hiện chương trình phát triển nhà ở;
+
+b) Đối với tỉnh thì Ủy ban nhân dân tỉnh tổ chức xây dựng chương trình phát triển nhà ở theo quy định tại Điều 15 của Luật này để trình Hội đồng nhân dân cùng cấp thông qua;
+
+c) Trên cơ sở chương trình phát triển nhà ở đã được phê duyệt, Ủy ban nhân dân cấp tỉnh có trách nhiệm xây dựng và phê duyệt kế hoạch phát triển nhà ở của địa phương theo quy định tại Điều 15 của Luật này; trường hợp trong kế hoạch có sử dụng nguồn vốn ngân sách để phát triển nhà ở thì phải lấy ý kiến của Hội đồng nhân dân cùng cấp trước khi phê duyệt.
+
+2. Trình tự, thủ tục xây dựng và nội dung chương trình, kế hoạch phát triển nhà ở của địa phương được thực hiện theo quy định của Chính phủ.
+
+##### Điều 170. Quyết định chủ trương đầu tư dự án xây dựng nhà ở
+
+_03/VBHN-VPQH · Chương XI_
+
+1. Đối với dự án đầu tư xây dựng nhà ở để phục vụ tái định cư, nhà ở xã hội, nhà ở công vụ bằng vốn đầu tư công thì trước khi lập, phê duyệt dự án, việc quyết định chủ trương đầu tư dự án thực hiện theo quy định của Luật Đầu tư công. Trường hợp dự án đầu tư bằng nguồn vốn trung ương thì phải có ý kiến thẩm định của Bộ Xây dựng; trường hợp dự án đầu tư bằng nguồn vốn địa phương thì phải có ý kiến thẩm định của cơ quan quản lý nhà ở cấp tỉnh.
+
+2. Đối với dự án xây dựng nhà ở khác thuộc diện chấp thuận chủ trương đầu tư theo quy định của Luật Đầu tư thì thực hiện theo quy định của Luật Đầu tư.
+
+##### Điều 171. (được bãi bỏ)
+
+_03/VBHN-VPQH · Chương XI_
+
+##### Điều 172. Nghiên cứu, ứng dụng khoa học, công nghệ và hợp tác quốc tế trong lĩnh vực nhà ở
+
+_03/VBHN-VPQH · Chương XI_
+
+1. Nhà nước có chính sách khuyến khích và tạo điều kiện cho việc nghiên cứu, ứng dụng khoa học, công nghệ và hợp tác quốc tế phục vụ yêu cầu phát triển và quản lý nhà ở.
+
+2. Nhà nước hỗ trợ kinh phí cho việc ứng dụng công nghệ mới, vật liệu mới trong xây dựng nhà ở bảo đảm chất lượng, tiến độ, tiết kiệm năng lượng và giảm chi phí xây dựng.
+
+##### Điều 173. Đào tạo, bồi dưỡng kiến thức, chuyên môn, nghiệp vụ về phát triển, quản lý nhà ở
+
+_03/VBHN-VPQH · Chương XI_
+
+1. Công chức, viên chức làm việc trong lĩnh vực quản lý, phát triển nhà ở của các cấp, ngành phải tham gia khóa đào tạo, bồi dưỡng chuyên môn, nghiệp vụ về phát triển, quản lý nhà ở. Đối với cá nhân tham gia quản lý, điều hành, làm việc trong đơn vị quản lý vận hành nhà chung cư thì phải tham dự khóa đào tạo, bồi dưỡng kiến thức về quản lý vận hành nhà chung cư và phải có Giấy chứng nhận hoàn thành khóa đào tạo theo quy định của Bộ trưởng Bộ Xây dựng.
+
+2. Bộ trưởng Bộ Xây dựng quy định chương trình, nội dung đào tạo, bồi dưỡng chuyên môn, nghiệp vụ về phát triển, quản lý nhà ở cho công chức, viên chức làm việc trong lĩnh vực quản lý, phát triển nhà ở trên phạm vi cả nước.
+
+##### Điều 174. Cơ quan quản lý nhà nước về nhà ở
+
+_03/VBHN-VPQH · Chương XI_
+
+1. Chính phủ thống nhất quản lý nhà nước về nhà ở trong phạm vi cả nước.
+
+2. Bộ Xây dựng chịu trách nhiệm trước Chính phủ thực hiện thống nhất quản lý nhà nước về nhà ở trên phạm vi cả nước.
+
+3. Các Bộ, ngành có liên quan trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình thực hiện trách nhiệm quản lý nhà nước về nhà ở và phối hợp với Bộ Xây dựng để thực hiện các quy định của pháp luật về nhà ở.
+
+4. Ủy ban nhân dân các cấp có trách nhiệm thực hiện quản lý nhà nước về nhà ở trên địa bàn theo quy định của Luật này và phân cấp của Chính phủ.
+
+##### Điều 175. Trách nhiệm của Bộ Xây dựng
+
+_03/VBHN-VPQH · Chương XI_
+
+1. Chủ trì xây dựng và trình Chính phủ, Thủ tướng Chính phủ văn bản pháp luật, chiến lược, đề án, chương trình, kế hoạch phát triển nhà ở.
+
+2. Ban hành và tổ chức thực hiện các văn bản pháp luật về nhà ở theo thẩm quyền; quy định tiêu chuẩn, quy chuẩn kỹ thuật, phân loại về nhà ở, phương pháp, cách thức xác định giá thuê, giá thuê mua, giá bán nhà ở xã hội, nhà ở để phục vụ tái định cư, nhà ở thuộc sở hữu nhà nước; quy định nội dung, mẫu hợp đồng mua bán, cho thuê, cho thuê mua nhà ở xã hội, nhà ở để phục vụ tái định cư, nhà ở thuộc sở hữu nhà nước.
+
+3. Cho ý kiến về chương trình phát triển nhà ở của các thành phố trực thuộc Trung ương; tổ chức thẩm định, trình Thủ tướng Chính phủ kế hoạch phát triển nhà ở công vụ của cơ quan trung ương, thẩm định chủ trương đầu tư dự án xây dựng nhà ở; điều chỉnh hoặc đình chỉ thực hiện dự án đầu tư xây dựng nhà ở không theo quy định của Luật này.
+
+4. Quản lý nhà ở, lưu trữ hồ sơ nhà ở thuộc sở hữu nhà nước của cơ quan trung ương.
+
+5. Điều tra, thống kê, xây dựng hệ thống cơ sở dữ liệu, thông tin về nhà ở quốc gia và tổ chức quản lý, vận hành, khai thác, cung cấp cơ sở dữ liệu, thông tin về nhà ở quốc gia.
+
+6. Tổ chức nghiên cứu, ứng dụng khoa học, công nghệ, phổ biến kiến thức pháp luật trong lĩnh vực nhà ở.
+
+7. Tổ chức đào tạo, bồi dưỡng chuyên môn, nghiệp vụ về phát triển và quản lý nhà ở; quy định việc cấp giấy chứng nhận hoàn thành khóa đào tạo về quản lý vận hành nhà chung cư; quy định và công nhận việc phân hạng nhà chung cư.
+
+8. Hướng dẫn, đôn đốc, theo dõi, thanh tra, kiểm tra, giải quyết khiếu nại, tranh chấp, tố cáo và xử lý vi phạm trong lĩnh vực nhà ở.
+
+9. Hợp tác quốc tế trong lĩnh vực nhà ở.
+
+10. Thực hiện các nhiệm vụ khác trong lĩnh vực nhà ở được quy định trong Luật này hoặc được Chính phủ, Thủ tướng Chính phủ giao.
+
+##### Điều 176. Thanh tra nhà ở
+
+_03/VBHN-VPQH · Chương XI_
+
+1. Thanh tra xây dựng thuộc Bộ Xây dựng, Sở Xây dựng thực hiện chức năng thanh tra hành chính và thanh tra chuyên ngành về nhà ở đối với tổ chức, hộ gia đình, cá nhân tham gia phát triển và quản lý, sử dụng nhà ở.
+
+2. Thanh tra chuyên ngành về nhà ở bao gồm:
+
+a) Thanh tra việc chấp hành pháp luật của tổ chức, hộ gia đình, cá nhân trong phát triển và quản lý, sử dụng nhà ở;
+
+b) Phát hiện, ngăn chặn và xử lý theo thẩm quyền hoặc kiến nghị cơ quan nhà nước có thẩm quyền xử lý các vi phạm pháp luật về nhà ở.
+
+3. Bộ Xây dựng chịu trách nhiệm chỉ đạo, tổ chức thực hiện thanh tra chuyên ngành về nhà ở trong phạm vi cả nước. Sở Xây dựng chịu trách nhiệm tổ chức thanh tra chuyên ngành về nhà ở tại địa phương.
+
+4. Chính phủ quy định chi tiết Điều này.
+
+### Chương XII. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở
+
+#### Mục 1. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ NHÀ Ở
+
+##### Điều 177. Giải quyết tranh chấp về nhà ở
+
+_03/VBHN-VPQH · Chương XII > Mục 1_
+
+1. Nhà nước khuyến khích các bên giải quyết tranh chấp về nhà ở thông qua hòa giải.
+
+2. Tranh chấp về quyền sở hữu, quyền sử dụng nhà ở thuộc sở hữu của tổ chức, cá nhân, tranh chấp liên quan đến hợp đồng về nhà ở, hợp đồng quản lý vận hành nhà chung cư do Tòa án nhân dân giải quyết theo quy định của pháp luật.
+
+3. Tranh chấp về quản lý, sử dụng nhà ở thuộc sở hữu nhà nước do Ủy ban nhân dân cấp tỉnh giải quyết đối với nhà ở được giao cho địa phương quản lý, Bộ Xây dựng giải quyết đối với nhà ở được giao cho cơ quan trung ương quản lý; trường hợp không đồng ý với quyết định của Ủy ban nhân dân cấp tỉnh hoặc Bộ Xây dựng thì có quyền khởi kiện tại Tòa án nhân dân theo quy định của pháp luật về tố tụng hành chính.
+
+4. Tranh chấp về kinh phí quản lý vận hành nhà chung cư, quản lý, sử dụng kinh phí bảo trì phần sở hữu chung của nhà chung cư do Ủy ban nhân dân cấp tỉnh nơi có nhà ở đó giải quyết; trường hợp không đồng ý với quyết định của Ủy ban nhân dân cấp tỉnh thì có quyền khởi kiện tại Tòa án nhân dân theo quy định của pháp luật về tố tụng hành chính.
+
+##### Điều 178. Khiếu nại, tố cáo và giải quyết khiếu nại, tố cáo về nhà ở
+
+_03/VBHN-VPQH · Chương XII > Mục 1_
+
+1. Việc khiếu nại, tố cáo và giải quyết khiếu nại, tố cáo liên quan đến phát triển và quản lý nhà ở được thực hiện theo quy định của Luật Khiếu nại, Luật Tố cáo.
+
+2. Khi có quyết định giải quyết khiếu nại, tố cáo của cơ quan nhà nước có thẩm quyền về nhà ở hoặc bản án, quyết định của Tòa án đã có hiệu lực pháp luật thì các bên có liên quan phải thi hành các quyết định hoặc bản án đó.
+
+#### Mục 2. XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở
+
+##### Điều 179. Xử lý đối với người vi phạm pháp luật về nhà ở
+
+_03/VBHN-VPQH · Chương XII > Mục 2_
+
+1. Người có hành vi vi phạm pháp luật về nhà ở thì tùy theo tính chất, mức độ vi phạm mà bị xử lý hành chính hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
+
+2. Người có hành vi vi phạm sau đây khi thi hành công vụ thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành chính hoặc bị truy cứu trách nhiệm hình sự:
+
+a) Lợi dụng chức vụ, quyền hạn làm trái quy định của pháp luật trong việc quyết định chủ trương đầu tư dự án xây dựng nhà ở; thẩm định, phê duyệt dự án xây dựng nhà ở; quyết định, thẩm định giá bán, giá thuê, giá thuê mua nhà ở; thực hiện chính sách hỗ trợ về nhà ở; xác định nghĩa vụ tài chính về nhà ở; quản lý, cung cấp thông tin về nhà ở và quy định khác trong việc phát triển, quản lý, giao dịch về nhà ở quy định tại Luật này;
+
+b) Thiếu trách nhiệm trong quản lý để xảy ra vi phạm pháp luật về nhà ở hoặc có hành vi vi phạm khác gây thiệt hại đến lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, hộ gia đình, cá nhân tham gia phát triển nhà ở, của chủ sở hữu nhà ở và người sử dụng hợp pháp nhà ở;
+
+c) Vi phạm quy định về trình tự, thủ tục hành chính trong lĩnh vực nhà ở, quy định về báo cáo, thống kê trong phát triển và quản lý nhà ở.
+
+3. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 180. Xử lý vi phạm pháp luật về nhà ở khi gây thiệt hại cho Nhà nước, tổ chức, hộ gia đình, cá nhân
+
+_03/VBHN-VPQH · Chương XII > Mục 2_
+
+Người có hành vi vi phạm pháp luật về nhà ở nếu gây thiệt hại đến lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, hộ gia đình, cá nhân thì ngoài việc bị xử lý theo quy định tại Điều 179 của Luật này còn phải bồi thường thiệt hại cho Nhà nước hoặc cho người bị thiệt hại.
+
+### Chương XIII. ĐIỀU KHOẢN THI HÀNH
+
+##### Điều 181. Hiệu lực thi hành
+
+_03/VBHN-VPQH · Chương XIII_
+
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2015.
+
+2. Luật Nhà ở số 56/2005/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 34/2009/QH12 và Luật số 38/2009/QH12, Nghị quyết số 19/2008/QH12 của Quốc hội về thí điểm cho tổ chức, cá nhân nước ngoài mua và sở hữu nhà ở tại Việt Nam hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.
+
+##### Điều 182. Điều khoản chuyển tiếp
+
+_03/VBHN-VPQH · Chương XIII_
+
+1. Các dự án đầu tư xây dựng nhà ở được phê duyệt trước ngày Luật này có hiệu lực thì không phải thực hiện phê duyệt lại theo quy định của Luật này, trừ trường hợp thuộc diện phải điều chỉnh lại nội dung của dự án do Nhà nước điều chỉnh lại quy hoạch đã phê duyệt hoặc trường hợp phải dành diện tích đất trong dự án đầu tư xây dựng nhà ở thương mại để xây dựng nhà ở xã hội hoặc phải dành diện tích nhà ở xã hội để cho thuê theo quy định của Luật này.
+
+Đối với dự án phát triển nhà ở xã hội không có trong chương trình, kế hoạch phát triển nhà ở của địa phương nhưng đã được chấp thuận chủ trương đầu tư dự án thì được tiếp tục thực hiện theo quy định của Luật này.
+
+2. Trường hợp đã nhận bàn giao nhà ở thương mại từ chủ đầu tư nhưng đến ngày Luật này có hiệu lực mà chưa nộp hồ sơ đề nghị cơ quan nhà nước có thẩm quyền cấp Giấy chứng nhận đối với nhà ở đó thì được chuyển nhượng hợp đồng mua bán nhà ở theo quy định của Luật này.
+
+3. Đối với nhà chung cư đã thành lập Ban quản trị trước ngày Luật này có hiệu lực thì các chủ sở hữu có thể tổ chức bầu lại Ban quản trị để hoạt động theo mô hình quy định tại Luật này hoặc giữ nguyên mô hình để hoạt động đến hết nhiệm kỳ của Ban quản trị.
+
+4. Đối với trường hợp ký hợp đồng mua bán, hợp đồng thuê mua nhà ở trước ngày Luật này có hiệu lực mà các bên thỏa thuận về thời hạn bảo hành nhà ở, diện tích mua bán, thuê mua nhà ở khác với quy định của Luật này thì các bên tiếp tục thực hiện theo thỏa thuận trong hợp đồng đã ký hoặc thỏa thuận lại theo quy định của Luật này.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 183. Quy định chi tiết
+
+_03/VBHN-VPQH · Chương XIII_
+
+Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật./.
+
+| VĂN PHÒNG QUỐC HỘI Số: 03/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 7 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
+|---|---|

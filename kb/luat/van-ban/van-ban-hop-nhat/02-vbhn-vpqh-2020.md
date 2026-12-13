@@ -162,6 +162,80 @@ fetched_at: 2026-12-13T05:58:59.737879520+00:00
   - Điều 104. Trách nhiệm của cơ quan có thẩm quyền cấp giấy phép xây dựng
   - Điều 105. Trách nhiệm của cơ quan, tổ chức liên quan đến cấp giấy phép xây dựng
   - Điều 106. Quyền và nghĩa vụ của người đề nghị cấp giấy phép xây dựng
+- **Chương VI. XÂY DỰNG CÔNG TRÌNH**
+- **Mục 1. CHUẨN BỊ XÂY DỰNG CÔNG TRÌNH**
+  - Điều 107. Điều kiện khởi công xây dựng công trình
+  - Điều 108. Chuẩn bị mặt bằng xây dựng
+  - Điều 109. Yêu cầu đối với công trường xây dựng
+  - Điều 110. Vật liệu xây dựng
+- **Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH**
+  - Điều 111. Yêu cầu đối với thi công xây dựng công trình
+  - Điều 112. Quyền và nghĩa vụ của chủ đầu tư trong việc thi công xây dựng công trình
+  - Điều 113. Quyền và nghĩa vụ của nhà thầu thi công xây dựng
+  - Điều 114. Quyền và nghĩa vụ của nhà thầu thiết kế trong việc thi công xây dựng
+  - Điều 115. An toàn trong thi công xây dựng công trình
+  - Điều 116. Bảo vệ môi trường trong thi công xây dựng công trình
+  - Điều 117. Di dời công trình xây dựng
+  - Điều 118. Phá dỡ công trình xây dựng
+  - Điều 119. Sự cố công trình xây dựng
+- **Mục 3. GIÁM SÁT THI CÔNG XÂY DỰNG, NGHIỆM THU, BÀN GIAO CÔNG TRÌNH XÂY DỰNG**
+  - Điều 120. Giám sát thi công xây dựng công trình
+  - Điều 121. Quyền và nghĩa vụ của chủ đầu tư trong việc giám sát thi công xây dựng công trình
+  - Điều 122. Quyền và nghĩa vụ của nhà thầu giám sát thi công xây dựng công trình
+  - Điều 123. Nghiệm thu công trình xây dựng
+  - Điều 124. Bàn giao công trình xây dựng
+- **Mục 4. BẢO HÀNH, BẢO TRÌ CÔNG TRÌNH XÂY DỰNG**
+  - Điều 125. Bảo hành công trình xây dựng
+  - Điều 126. Bảo trì công trình xây dựng
+  - Điều 127. Dừng khai thác sử dụng công trình xây dựng
+- **Mục 5. XÂY DỰNG CÔNG TRÌNH ĐẶC THÙ**
+  - Điều 128. Công trình xây dựng đặc thù
+  - Điều 129. Xây dựng công trình bí mật nhà nước
+  - Điều 130. Xây dựng công trình khẩn cấp
+  - Điều 131. Xây dựng công trình tạm
+- **Chương VII. CHI PHÍ ĐẦU TƯ XÂY DỰNG VÀ HỢP ĐỒNG XÂY DỰNG**
+- **Mục 1. QUẢN LÝ CHI PHÍ ĐẦU TƯ XÂY DỰNG**
+  - Điều 132. Nguyên tắc quản lý chi phí đầu tư xây dựng
+  - Điều 133. Nội dung quản lý chi phí đầu tư xây dựng
+  - Điều 134. Tổng mức đầu tư xây dựng
+  - Điều 135. Dự toán xây dựng
+  - Điều 136. Định mức, giá xây dựng công trình và chỉ số giá xây dựng
+  - Điều 137. Thanh toán, quyết toán dự án đầu tư xây dựng
+- **Mục 2. HỢP ĐỒNG XÂY DỰNG**
+  - Điều 138. Quy định chung về hợp đồng xây dựng
+  - Điều 139. Hiệu lực của hợp đồng xây dựng
+  - Điều 140. Các loại hợp đồng xây dựng
+  - Điều 141. Nội dung hợp đồng xây dựng
+  - Điều 142. Hồ sơ hợp đồng xây dựng
+  - Điều 143. Điều chỉnh hợp đồng xây dựng
+  - Điều 144. Thanh toán hợp đồng xây dựng
+  - Điều 145. Tạm dừng và chấm dứt hợp đồng xây dựng
+  - Điều 146. Thưởng, phạt hợp đồng xây dựng, bồi thường thiệt hại do vi phạm và giải quyết tranh chấp hợp đồng xây dựng
+  - Điều 147. Quyết toán, thanh lý hợp đồng xây dựng
+- **Chương VIII. ĐIỀU KIỆN NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG**
+  - Điều 148. Quy định chung về điều kiện năng lực của tổ chức, cá nhân hoạt động xây dựng
+  - Điều 149. Chứng chỉ hành nghề hoạt động xây dựng
+  - Điều 150. Điều kiện của tổ chức lập thiết kế quy hoạch xây dựng
+  - Điều 151. (được bãi bỏ)
+  - Điều 152. Điều kiện của tổ chức tư vấn quản lý dự án, Ban quản lý dự án đầu tư xây dựng
+  - Điều 153. Điều kiện của tổ chức khảo sát xây dựng
+  - Điều 154. Điều kiện của tổ chức thiết kế, thẩm tra thiết kế xây dựng công trình
+  - Điều 155. Điều kiện của tổ chức tư vấn giám sát thi công xây dựng công trình, kiểm định xây dựng
+  - Điều 156. Điều kiện của tổ chức quản lý chi phí đầu tư xây dựng
+  - Điều 157. Điều kiện của tổ chức thi công xây dựng công trình
+  - Điều 158. Điều kiện của cá nhân hành nghề độc lập
+  - Điều 159. Quản lý năng lực hoạt động xây dựng
+- **Chương IX. TRÁCH NHIỆM QUẢN LÝ HOẠT ĐỘNG ĐẦU TƯ XÂY DỰNG CỦA CÁC CƠ QUAN NHÀ NƯỚC**
+  - Điều 160. Nội dung quản lý nhà nước về hoạt động đầu tư xây dựng
+  - Điều 161. Trách nhiệm của Chính phủ
+  - Điều 162. Trách nhiệm của Bộ Xây dựng
+  - Điều 163. Trách nhiệm của các bộ, cơ quan ngang bộ
+  - Điều 164. Trách nhiệm của Ủy ban nhân dân các cấp
+  - Điều 165. Thanh tra xây dựng
+- **Chương X. ĐIỀU KHOẢN THI HÀNH**
+  - Điều 166. Điều khoản chuyển tiếp
+  - Điều 167. Hiệu lực thi hành
+  - Điều 168. Quy định chi tiết
 
 ## Toàn văn
 
@@ -2378,3 +2452,1232 @@ b) Chịu trách nhiệm về tính chính xác, trung thực của nội dung h
 c) Thông báo ngày khởi công xây dựng theo quy định tại điểm e khoản 1 Điều 107 của Luật này;
 
 d) Thực hiện đúng nội dung của giấy phép xây dựng.
+
+VĂN BẢN PHÁP LUẬT KHÁC
+
+VĂN BẢN HỢP NHẤT - VĂN PHÒNG QUỐC HỘI
+
+Văn bản hợp nhất số 02/VBHN-VPQH ngày 15 tháng 7 năm 2020
+
+hợp nhất Luật Xây dựng
+
+### Chương VI. XÂY DỰNG CÔNG TRÌNH
+
+#### Mục 1. CHUẨN BỊ XÂY DỰNG CÔNG TRÌNH
+
+##### Điều 107. Điều kiện khởi công xây dựng công trình
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
+
+1. Việc khởi công xây dựng công trình phải bảo đảm các điều kiện sau:
+
+a) Có mặt bằng xây dựng để bàn giao toàn bộ hoặc từng phần theo tiến độ xây dựng;
+
+b) Có giấy phép xây dựng đối với công trình phải có giấy phép xây dựng theo quy định tại Điều 89 của Luật này;
+
+c) Có thiết kế bản vẽ thi công của hạng mục công trình, công trình khởi công đã được phê duyệt;
+
+d) Chủ đầu tư đã ký kết hợp đồng với nhà thầu thực hiện các hoạt động xây dựng liên quan đến công trình được khởi công theo quy định của pháp luật;
+
+đ) Có biện pháp bảo đảm an toàn, bảo vệ môi trường trong quá trình thi công xây dựng;
+
+e) Chủ đầu tư đã gửi thông báo về ngày khởi công xây dựng đến cơ quan quản lý nhà nước về xây dựng tại địa phương trước thời điểm khởi công xây dựng ít nhất là 03 ngày làm việc.
+
+2. Việc khởi công xây dựng nhà ở riêng lẻ chỉ cần đáp ứng điều kiện quy định tại điểm b khoản 1 Điều này.
+
+##### Điều 108. Chuẩn bị mặt bằng xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
+
+1. Việc thu hồi đất, giao đất, cho thuê đất, bồi thường, giải phóng mặt bằng xây dựng được thực hiện theo quy định của pháp luật về đất đai. Ủy ban nhân dân các cấp chỉ đạo và tổ chức thực hiện công tác bồi thường, hỗ trợ giải phóng mặt bằng, tái định cư đối với dự án đầu tư xây dựng theo quy định của pháp luật.
+
+2. Thời hạn giải phóng mặt bằng xây dựng phải đáp ứng yêu cầu tiến độ thực hiện dự án đã được phê duyệt hoặc quyết định của người có thẩm quyền.
+
+3. Việc bàn giao toàn bộ hoặc một phần mặt bằng xây dựng để thi công theo thỏa thuận giữa chủ đầu tư và nhà thầu thi công xây dựng.
+
+4. Bảo đảm kinh phí cho bồi thường, hỗ trợ giải phóng mặt bằng, tái định cư (nếu có).
+
+##### Điều 109. Yêu cầu đối với công trường xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
+
+1. Chủ đầu tư có trách nhiệm lắp đặt biển báo công trình tại công trường xây dựng, trừ trường hợp nhà ở riêng lẻ có quy mô dưới 07 tầng. Nội dung biển báo gồm:
+
+a) Tên, quy mô công trình;
+
+b) Ngày khởi công, ngày hoàn thành;
+
+c) Tên, địa chỉ, số điện thoại của chủ đầu tư, nhà thầu thi công, tổ chức thiết kế xây dựng và tổ chức hoặc cá nhân giám sát thi công xây dựng;
+
+d) Bản vẽ phối cảnh công trình.
+
+2. Nhà thầu thi công xây dựng có trách nhiệm quản lý toàn bộ công trường xây dựng theo quy định của pháp luật, trừ trường hợp chủ đầu tư tổ chức quản lý. Nội dung quản lý công trường xây dựng bao gồm:
+
+a) Xung quanh khu vực công trường xây dựng phải có rào ngăn, trạm gác, biển báo dễ nhìn, dễ thấy để bảo đảm ngăn cách giữa phạm vi công trường với bên ngoài;
+
+b) Việc bố trí công trường trong phạm vi thi công của công trình phải phù hợp với bản vẽ thiết kế tổng mặt bằng thi công được duyệt và điều kiện cụ thể của địa điểm xây dựng;
+
+c) Vật tư, vật liệu, thiết bị chờ lắp đặt phải được sắp xếp gọn gàng theo thiết kế tổng mặt bằng thi công;
+
+d) Trong phạm vi công trường xây dựng phải có các biển báo chỉ dẫn về sơ đồ tổng mặt bằng công trình, an toàn, phòng, chống cháy, nổ và các biển báo cần thiết khác.
+
+3. Nhà thầu thi công xây dựng phải có các biện pháp bảo đảm an toàn cho người và phương tiện ra vào công trường, tập kết và xử lý chất thải xây dựng phù hợp, không gây ảnh hưởng xấu đến môi trường xung quanh khu vực công trường xây dựng.
+
+##### Điều 110. Vật liệu xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 1_
+
+1. Phát triển, sản xuất và sử dụng vật liệu xây dựng phải bảo đảm an toàn, hiệu quả, thân thiện với môi trường và sử dụng hợp lý tài nguyên.
+
+2. Vật liệu, cấu kiện sử dụng cho công trình xây dựng phải theo đúng thiết kế xây dựng, chỉ dẫn kỹ thuật (nếu có) đã được phê duyệt, bảo đảm chất lượng theo quy định của pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật và pháp luật về chất lượng sản phẩm, hàng hóa.
+
+3. Vật liệu xây dựng được sử dụng để sản xuất, chế tạo, gia công bán thành phẩm phải phù hợp với quy định tại khoản 1 và khoản 2 Điều này.
+
+4. Ưu tiên sử dụng vật liệu xây dựng tại chỗ; vật liệu xây dựng và sản phẩm xây dựng được sản xuất, chế tạo trong nước; sản phẩm có tỷ lệ nội địa hóa cao.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+#### Mục 2. THI CÔNG XÂY DỰNG CÔNG TRÌNH
+
+##### Điều 111. Yêu cầu đối với thi công xây dựng công trình
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Tuân thủ thiết kế xây dựng được duyệt, tiêu chuẩn, quy chuẩn kỹ thuật áp dụng cho công trình, quy định của pháp luật về sử dụng vật liệu xây dựng; bảo đảm an toàn chịu lực, an toàn trong sử dụng, mỹ quan, bảo vệ môi trường, phòng, chống cháy, nổ và điều kiện an toàn khác theo quy định của pháp luật.
+
+2. Bảo đảm an toàn cho công trình xây dựng, người, thiết bị thi công, công trình ngầm và các công trình liền kề; có biện pháp cần thiết hạn chế thiệt hại về người và tài sản khi xảy ra sự cố gây mất an toàn trong quá trình thi công xây dựng.
+
+3. Thực hiện các biện pháp kỹ thuật an toàn riêng đối với những hạng mục công trình, công việc có yêu cầu nghiêm ngặt về an toàn lao động, phòng, chống cháy, nổ.
+
+4. Sử dụng vật tư, vật liệu đúng chủng loại quy cách, số lượng theo yêu cầu của thiết kế xây dựng, bảo đảm tiết kiệm trong quá trình thi công xây dựng.
+
+5. Thực hiện kiểm tra, giám sát và nghiệm thu công việc xây dựng, giai đoạn chuyển bước thi công quan trọng khi cần thiết, nghiệm thu hạng mục công trình, công trình xây dựng hoàn thành để đưa vào khai thác, sử dụng.
+
+6. Nhà thầu thi công xây dựng công trình phải có đủ điều kiện năng lực phù hợp với loại, cấp công trình và công việc xây dựng.
+
+##### Điều 112. Quyền và nghĩa vụ của chủ đầu tư trong việc thi công xây dựng công trình
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Chủ đầu tư có các quyền sau:
+
+a) Tự thực hiện thi công xây dựng công trình khi có đủ năng lực hoạt động thi công xây dựng công trình phù hợp hoặc lựa chọn nhà thầu thi công xây dựng;
+
+b) Đàm phán, ký kết hợp đồng thi công xây dựng; giám sát và yêu cầu nhà thầu thi công xây dựng thực hiện đúng hợp đồng đã ký kết; xem xét, chấp thuận biện pháp thi công, biện pháp bảo đảm an toàn, vệ sinh môi trường do nhà thầu trình;
+
+c) Đình chỉ thực hiện hoặc chấm dứt hợp đồng với nhà thầu thi công xây dựng theo quy định của pháp luật và của hợp đồng xây dựng;
+
+d) Dừng thi công xây dựng công trình, yêu cầu nhà thầu thi công xây dựng khắc phục hậu quả khi vi phạm các quy định về chất lượng công trình, an toàn và bảo vệ môi trường;
+
+đ) Yêu cầu tổ chức, cá nhân có liên quan phối hợp để thực hiện các công việc trong quá trình thi công xây dựng công trình;
+
+e) Các quyền khác theo quy định của pháp luật.
+
+2. Chủ đầu tư có các nghĩa vụ sau:
+
+a) Lựa chọn nhà thầu có đủ điều kiện năng lực hoạt động thi công xây dựng phù hợp với loại, cấp công trình và công việc thi công xây dựng;
+
+b) Phối hợp, tham gia với Ủy ban nhân dân các cấp thực hiện việc bồi thường thiệt hại, giải phóng mặt bằng xây dựng để bàn giao cho nhà thầu thi công xây dựng;
+
+c) Tổ chức giám sát và quản lý chất lượng trong thi công xây dựng phù hợp với hình thức quản lý dự án, hợp đồng xây dựng;
+
+d) Kiểm tra biện pháp thi công, biện pháp bảo đảm an toàn, vệ sinh môi trường;
+
+đ) Tổ chức nghiệm thu, thanh toán, quyết toán công trình;
+
+e) Thuê tổ chức tư vấn có đủ năng lực hoạt động xây dựng để kiểm định chất lượng công trình khi cần thiết;
+
+g) Xem xét, quyết định các đề xuất liên quan đến thiết kế của nhà thầu trong quá trình thi công xây dựng;
+
+h) Lưu trữ hồ sơ xây dựng công trình;
+
+i) Chịu trách nhiệm về chất lượng, nguồn gốc của vật tư, nguyên liệu, vật liệu, thiết bị, sản phẩm xây dựng do mình cung cấp sử dụng vào công trình;
+
+k) Bồi thường thiệt hại do vi phạm hợp đồng và hành vi vi phạm khác do mình gây ra;
+
+l) Các nghĩa vụ khác theo quy định của pháp luật.
+
+##### Điều 113. Quyền và nghĩa vụ của nhà thầu thi công xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Nhà thầu thi công xây dựng có các quyền sau:
+
+a) Từ chối thực hiện những yêu cầu trái pháp luật;
+
+b) Đề xuất sửa đổi thiết kế xây dựng cho phù hợp với thực tế thi công để bảo đảm chất lượng và hiệu quả;
+
+c) Yêu cầu thanh toán giá trị khối lượng xây dựng hoàn thành theo đúng hợp đồng;
+
+d) Dừng thi công xây dựng khi có nguy cơ gây mất an toàn cho người và công trình hoặc bên giao thầu không thực hiện đúng cam kết trong hợp đồng;
+
+đ) Yêu cầu bồi thường thiệt hại do bên giao thầu xây dựng gây ra;
+
+e) Các quyền khác theo quy định của hợp đồng và quy định của pháp luật có liên quan.
+
+2. Nhà thầu thi công xây dựng có các nghĩa vụ sau:
+
+a) Chỉ được nhận thầu thi công xây dựng, công việc phù hợp với điều kiện năng lực hoạt động xây dựng của mình và thực hiện theo đúng hợp đồng đã ký kết;
+
+b) Lập và trình chủ đầu tư chấp thuận biện pháp thi công, trong đó quy định cụ thể biện pháp bảo đảm an toàn, vệ sinh môi trường;
+
+c) Thi công xây dựng theo đúng thiết kế, tiêu chuẩn áp dụng, quy chuẩn kỹ thuật, bảo đảm chất lượng, tiến độ, an toàn và bảo vệ môi trường;
+
+d) Có hệ thống quản lý chất lượng phù hợp và thiết lập hồ sơ quản lý chất lượng công trình;
+
+đ) Tuân thủ yêu cầu đối với công trường xây dựng;
+
+e) Chịu trách nhiệm về chất lượng, nguồn gốc của vật tư, nguyên liệu, vật liệu, thiết bị, sản phẩm xây dựng do mình cung cấp sử dụng vào công trình;
+
+g) Quản lý lao động trên công trường xây dựng, bảo đảm an ninh, trật tự, bảo vệ môi trường;
+
+h) Lập bản vẽ hoàn công, tham gia nghiệm thu công trình;
+
+i) Bảo hành công trình;
+
+k) Bồi thường thiệt hại khi vi phạm hợp đồng, sử dụng vật liệu không đúng chủng loại, không bảo đảm yêu cầu theo thiết kế được duyệt, thi công không bảo đảm chất lượng, gây ô nhiễm môi trường và hành vi vi phạm khác do mình gây ra;
+
+l) Chịu trách nhiệm về chất lượng thi công xây dựng theo thiết kế, kể cả phần việc do nhà thầu phụ thực hiện (nếu có); nhà thầu phụ chịu trách nhiệm về chất lượng đối với phần việc do mình thực hiện trước nhà thầu chính và trước pháp luật;
+
+m) Các nghĩa vụ khác theo quy định của hợp đồng và quy định của pháp luật có liên quan.
+
+##### Điều 114. Quyền và nghĩa vụ của nhà thầu thiết kế trong việc thi công xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Nhà thầu thiết kế có các quyền sau:
+
+a) Các quyền quy định tại khoản 1 Điều 86 của Luật này;
+
+b) Yêu cầu chủ đầu tư, nhà thầu thi công xây dựng thực hiện theo đúng thiết kế;
+
+c) Từ chối những yêu cầu thay đổi thiết kế bất hợp lý của chủ đầu tư;
+
+d) Từ chối nghiệm thu công trình, hạng mục công trình khi thi công không theo đúng thiết kế;
+
+đ) Các quyền khác theo quy định của hợp đồng và quy định của pháp luật có liên quan.
+
+2. Nhà thầu thiết kế có các nghĩa vụ sau:
+
+a) Các nghĩa vụ quy định tại khoản 2 Điều 86 của Luật này;
+
+b) Cử người có đủ năng lực để giám sát tác giả thiết kế theo quy định của hợp đồng, người thực hiện nhiệm vụ này phải chịu trách nhiệm trước pháp luật về những hành vi vi phạm của mình và phải chịu trách nhiệm bồi thường thiệt hại do mình gây ra;
+
+c) Tham gia nghiệm thu công trình xây dựng theo hợp đồng thiết kế xây dựng với chủ đầu tư;
+
+d) Xem xét xử lý theo đề nghị của chủ đầu tư về những bất hợp lý trong thiết kế xây dựng;
+
+đ) Khi phát hiện việc thi công sai thiết kế được phê duyệt thì phải thông báo kịp thời cho chủ đầu tư và kiến nghị biện pháp xử lý;
+
+e) Các nghĩa vụ khác theo quy định của hợp đồng và quy định của pháp luật có liên quan.
+
+##### Điều 115. An toàn trong thi công xây dựng công trình
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Nhà thầu thi công xây dựng có trách nhiệm bảo đảm an toàn cho con người, công trình xây dựng, tài sản, thiết bị, phương tiện trong quá trình thi công xây dựng công trình, phòng, chống cháy, nổ và bảo vệ môi trường.
+
+2. Chủ đầu tư phải tổ chức giám sát việc thực hiện các quy định về an toàn của nhà thầu thi công xây dựng; tạm dừng hoặc đình chỉ thi công khi phát hiện dấu hiệu vi phạm quy định về an toàn, có sự cố gây mất an toàn công trình; phối hợp với các nhà thầu xử lý, khắc phục khi xảy ra sự cố hoặc tai nạn lao động; thông báo kịp thời với cơ quan nhà nước có thẩm quyền khi xảy ra sự cố công trình, tai nạn lao động gây chết người.
+
+3. Nhà thầu thi công xây dựng có trách nhiệm xác định vùng nguy hiểm trong thi công xây dựng công trình; tổ chức lập, trình chủ đầu tư chấp thuận biện pháp bảo đảm an toàn cho con người, công trình xây dựng, tài sản, thiết bị, phương tiện trong vùng nguy hiểm trong thi công xây dựng công trình; rà soát biện pháp bảo đảm an toàn định kỳ, đột xuất để điều chỉnh cho phù hợp với thực tế thi công trên công trường.
+
+4. Trường hợp vùng nguy hiểm trong thi công xây dựng công trình có ảnh hưởng lớn đến an toàn cộng đồng, chủ đầu tư có trách nhiệm báo cáo cơ quan chuyên môn về xây dựng biện pháp bảo đảm an toàn đã được chấp thuận để kiểm tra trong quá trình thi công xây dựng.
+
+5. Máy, thiết bị, vật tư phục vụ thi công xây dựng có yêu cầu nghiêm ngặt về an toàn phải được kiểm định trước khi đưa vào sử dụng.
+
+6. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 116. Bảo vệ môi trường trong thi công xây dựng công trình
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
+
+Trong quá trình thi công xây dựng công trình, nhà thầu thi công xây dựng có trách nhiệm:
+
+1. Lập và thực hiện các biện pháp bảo vệ môi trường trong quá trình thi công xây dựng bao gồm môi trường không khí, môi trường nước, chất thải rắn, tiếng ồn và yêu cầu khác theo quy định của pháp luật về bảo vệ môi trường.
+
+2. Bồi thường thiệt hại do vi phạm về bảo vệ môi trường do mình gây ra.
+
+##### Điều 117. Di dời công trình xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Việc di dời công trình xây dựng từ vị trí này đến vị trí khác phải phù hợp với quy hoạch xây dựng được duyệt, bảo đảm chất lượng, an toàn công trình, không làm ảnh hưởng đến công trình lân cận và bảo đảm giữ nguyên kiến trúc đối với công trình có yêu cầu cần phải bảo tồn.
+
+2. Khi di dời công trình xây dựng, chủ đầu tư hoặc chủ sở hữu công trình phải có giấy phép di dời công trình xây dựng.
+
+3. Nhà thầu thực hiện di dời công trình xây dựng phải thực hiện các biện pháp bảo đảm an toàn lao động, an toàn đối với công trình được di dời và các công trình lân cận, bảo vệ môi trường.
+
+##### Điều 118. Phá dỡ công trình xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Việc phá dỡ công trình xây dựng được thực hiện trong các trường hợp sau:
+
+a) Để giải phóng mặt bằng xây dựng công trình mới hoặc công trình xây dựng tạm;
+
+b) Công trình có nguy cơ sụp đổ ảnh hưởng đến cộng đồng và công trình lân cận; công trình phải phá dỡ khẩn cấp nhằm kịp thời phòng, chống, khắc phục hậu quả thiên tai, thảm họa, dịch bệnh, các nhiệm vụ cấp bách để bảo đảm quốc phòng, an ninh, đối ngoại theo quyết định của cơ quan nhà nước có thẩm quyền;
+
+c) Công trình xây dựng trong khu vực cấm xây dựng theo quy định tại khoản 3 Điều 12 của Luật này;
+
+d) Công trình xây dựng sai quy hoạch xây dựng, công trình xây dựng không có giấy phép xây dựng đối với công trình theo quy định phải có giấy phép hoặc xây dựng sai với nội dung quy định trong giấy phép xây dựng;
+
+đ) Công trình xây dựng lấn chiếm đất công, đất thuộc quyền sử dụng hợp pháp của tổ chức, cá nhân; công trình xây dựng sai với thiết kế xây dựng được phê duyệt đối với trường hợp được miễn giấy phép xây dựng;
+
+e) Nhà ở riêng lẻ có nhu cầu phá dỡ để xây dựng mới.
+
+2. Việc phá dỡ công trình xây dựng phải bảo đảm an toàn, bảo vệ môi trường và thực hiện theo trình tự như sau:
+
+a) Lập phương án, giải pháp phá dỡ công trình xây dựng. Trường hợp công trình thuộc diện phải có quyết định phá dỡ, cưỡng chế phá dỡ thì phải có quyết định phá dỡ hoặc quyết định cưỡng chế phá dỡ công trình xây dựng;
+
+b) Thẩm tra, phê duyệt thiết kế phương án, giải pháp phá dỡ công trình xây dựng đối với công trình xây dựng ảnh hưởng lớn đến an toàn, lợi ích cộng đồng;
+
+c) Tổ chức thi công phá dỡ công trình xây dựng;
+
+d) Tổ chức giám sát, nghiệm thu công tác phá dỡ công trình xây dựng.
+
+3. Trách nhiệm của các bên trong việc phá dỡ công trình xây dựng được quy định như sau:
+
+a) Chủ đầu tư, chủ sở hữu, người quản lý, sử dụng công trình hoặc người được giao nhiệm vụ chủ trì phá dỡ công trình có trách nhiệm tổ chức thực hiện theo trình tự quy định tại khoản 2 Điều này; tự thực hiện nếu có đủ điều kiện năng lực hoặc thuê tổ chức tư vấn có năng lực, kinh nghiệm để thực hiện lập, thẩm tra thiết kế phương án, giải pháp phá dỡ công trình xây dựng và thực hiện thi công phá dỡ công trình xây dựng; chịu trách nhiệm trước pháp luật và bồi thường thiệt hại do lỗi của mình gây ra;
+
+b) Nhà thầu được giao thực hiện việc phá dỡ công trình có trách nhiệm lập biện pháp thi công phá dỡ công trình phù hợp với phương án, giải pháp phá dỡ được phê duyệt; thực hiện thi công phá dỡ công trình theo đúng biện pháp thi công và quyết định phá dỡ hoặc quyết định cưỡng chế phá dỡ công trình xây dựng (nếu có); thực hiện theo dõi, quan trắc công trình; bảo đảm an toàn cho con người, tài sản, công trình và các công trình lân cận; chịu trách nhiệm trước pháp luật và bồi thường thiệt hại do lỗi của mình gây ra;
+
+c) Người có thẩm quyền quyết định phá dỡ công trình chịu trách nhiệm trước pháp luật về hậu quả do không ban hành quyết định, ban hành quyết định không kịp thời hoặc ban hành quyết định trái với quy định của pháp luật;
+
+d) Tổ chức, cá nhân sở hữu hoặc đang sử dụng công trình thuộc trường hợp phải phá dỡ phải chấp hành quyết định phá dỡ của cơ quan nhà nước có thẩm quyền; trường hợp không chấp hành thì bị cưỡng chế và chịu mọi chi phí cho việc phá dỡ.
+
+4. Chính phủ quy định chi tiết về phá dỡ công trình xây dựng và phá dỡ công trình xây dựng trong trường hợp khẩn cấp.
+
+##### Điều 119. Sự cố công trình xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 2_
+
+1. Trong quá trình thi công xây dựng, vận hành, khai thác sử dụng công trình nếu phát hiện nguy cơ mất an toàn, nguy cơ xảy ra sự cố công trình ảnh hưởng đến an toàn tính mạng, công trình lân cận và cộng đồng thì chủ đầu tư, nhà thầu thi công xây dựng, chủ quản lý sử dụng công trình, cơ quan nhà nước có thẩm quyền có trách nhiệm sau:
+
+a) Kịp thời yêu cầu dừng thi công, vận hành, khai thác sử dụng công trình và thực hiện các biện pháp để bảo đảm an toàn cho người và tài sản;
+
+b) Thực hiện các biện pháp cần thiết để hạn chế và ngăn ngừa các nguy hiểm có thể xảy ra đối với công trình; thông báo kịp thời cho tổ chức, cá nhân có thẩm quyền có liên quan;
+
+c) Bảo vệ hiện trường, trừ trường hợp phải khắc phục khẩn cấp để ngăn chặn thiệt hại.
+
+2. Khi phát hiện, được thông báo về sự cố công trình, cơ quan nhà nước có thẩm quyền, tổ chức, cá nhân có liên quan trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm sau:
+
+a) Thực hiện ngay các biện pháp khẩn cấp để khắc phục sự cố;
+
+b) Cơ quan nhà nước có thẩm quyền tổ chức giám định nguyên nhân sự cố, làm rõ trách nhiệm của tổ chức, cá nhân gây ra sự cố công trình.
+
+3. Công trình có sự cố chỉ được thi công xây dựng hoặc tiếp tục vận hành, khai thác sử dụng khi được cơ quan nhà nước có thẩm quyền giải quyết sự cố cho phép.
+
+4. Tổ chức, cá nhân gây ra sự cố công trình có trách nhiệm bồi thường thiệt hại và chịu chi phí có liên quan, bị xử lý vi phạm hành chính; cá nhân bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
+
+#### Mục 3. GIÁM SÁT THI CÔNG XÂY DỰNG, NGHIỆM THU, BÀN GIAO CÔNG TRÌNH XÂY DỰNG
+
+##### Điều 120. Giám sát thi công xây dựng công trình
+
+_02/VBHN-VPQH · Chương VI > Mục 3_
+
+1. Công trình xây dựng phải được giám sát về chất lượng, khối lượng, tiến độ, an toàn lao động và bảo vệ môi trường trong quá trình thi công.
+
+Nhà nước khuyến khích việc giám sát thi công xây dựng nhà ở riêng lẻ.
+
+2. Việc giám sát thi công xây dựng công trình phải bảo đảm các yêu cầu sau:
+
+a) Thực hiện trong suốt quá trình thi công từ khi khởi công xây dựng, trong thời gian thực hiện cho đến khi hoàn thành và nghiệm thu công việc, công trình xây dựng;
+
+b) Giám sát thi công công trình đúng thiết kế xây dựng được phê duyệt, tiêu chuẩn áp dụng, quy chuẩn kỹ thuật, quy định về quản lý, sử dụng vật liệu xây dựng, chỉ dẫn kỹ thuật và hợp đồng xây dựng;
+
+c) Trung thực, khách quan, không vụ lợi.
+
+3. Nhà thầu giám sát thi công xây dựng được lựa chọn phải có đề xuất về giải pháp giám sát và quy trình kiểm soát chất lượng, khối lượng, tiến độ, an toàn lao động, bảo vệ môi trường, quy trình kiểm tra và nghiệm thu, biện pháp quản lý hồ sơ tài liệu trong quá trình giám sát và nội dung cần thiết khác.
+
+##### Điều 121. Quyền và nghĩa vụ của chủ đầu tư trong việc giám sát thi công xây dựng công trình
+
+_02/VBHN-VPQH · Chương VI > Mục 3_
+
+1. Chủ đầu tư có các quyền sau:
+
+a) Tự thực hiện giám sát thi công xây dựng công trình khi có đủ điều kiện năng lực giám sát thi công xây dựng và tự chịu trách nhiệm về việc giám sát của mình;
+
+b) Đàm phán, ký kết hợp đồng giám sát thi công xây dựng công trình; theo dõi, giám sát và yêu cầu nhà thầu giám sát thi công xây dựng công trình thực hiện đúng hợp đồng đã ký kết;
+
+c) Thay đổi hoặc yêu cầu tổ chức tư vấn thay đổi người giám sát trong trường hợp người giám sát không thực hiện đúng quy định;
+
+d) Đình chỉ thực hiện hoặc chấm dứt hợp đồng giám sát thi công xây dựng công trình theo quy định của pháp luật;
+
+đ) Các quyền khác theo quy định của hợp đồng và quy định của pháp luật có liên quan.
+
+2. Chủ đầu tư có các nghĩa vụ sau:
+
+a) Lựa chọn tư vấn giám sát có đủ điều kiện năng lực phù hợp với loại, cấp công trình xây dựng để ký kết hợp đồng giám sát thi công xây dựng công trình trong trường hợp không tự thực hiện giám sát thi công xây dựng;
+
+b) Thông báo cho các bên liên quan về quyền và nghĩa vụ của tư vấn giám sát;
+
+c) Xử lý kịp thời những đề xuất của người giám sát;
+
+d) Thực hiện đầy đủ các nghĩa vụ đã thỏa thuận trong hợp đồng giám sát thi công xây dựng công trình;
+
+đ) Lưu trữ kết quả giám sát thi công xây dựng công trình;
+
+e) Bồi thường thiệt hại khi lựa chọn tư vấn giám sát không đủ điều kiện năng lực giám sát thi công xây dựng công trình, nghiệm thu khối lượng không đúng, sai thiết kế và các hành vi vi phạm khác gây thiệt hại do mình gây ra;
+
+g) Các nghĩa vụ khác theo quy định của hợp đồng và quy định của pháp luật có liên quan.
+
+##### Điều 122. Quyền và nghĩa vụ của nhà thầu giám sát thi công xây dựng công trình
+
+_02/VBHN-VPQH · Chương VI > Mục 3_
+
+1. Nhà thầu giám sát thi công xây dựng công trình có các quyền sau:
+
+a) Tham gia nghiệm thu, xác nhận công việc, công trình đã hoàn thành thi công xây dựng;
+
+b) Yêu cầu nhà thầu thi công xây dựng công trình thực hiện đúng thiết kế được phê duyệt và hợp đồng thi công xây dựng đã ký kết;
+
+c) Bảo lưu ý kiến đối với công việc giám sát do mình đảm nhận;
+
+d) Tạm dừng thi công trong trường hợp phát hiện công trình có nguy cơ xảy ra mất an toàn hoặc nhà thầu thi công sai thiết kế và thông báo kịp thời cho chủ đầu tư để xử lý;
+
+đ) Từ chối yêu cầu bất hợp lý của các bên có liên quan;
+
+e) Các quyền khác theo quy định của hợp đồng và quy định của pháp luật có liên quan.
+
+2. Nhà thầu giám sát thi công xây dựng công trình có các nghĩa vụ sau:
+
+a) Thực hiện giám sát theo đúng hợp đồng;
+
+b) Không nghiệm thu khối lượng không bảo đảm chất lượng; không phù hợp với tiêu chuẩn áp dụng, quy chuẩn kỹ thuật và theo yêu cầu của thiết kế công trình;
+
+c) Từ chối nghiệm thu khi công trình không đạt yêu cầu chất lượng;
+
+d) Đề xuất với chủ đầu tư những bất hợp lý về thiết kế xây dựng;
+
+đ) Giám sát việc thực hiện các quy định về an toàn, bảo vệ môi trường;
+
+e) Bồi thường thiệt hại khi làm sai lệch kết quả giám sát đối với khối lượng thi công không đúng thiết kế, không tuân theo tiêu chuẩn áp dụng, quy chuẩn kỹ thuật, nhưng người giám sát không báo cáo với chủ đầu tư hoặc người có thẩm quyền xử lý và hành vi vi phạm khác do mình gây ra;
+
+g) Các nghĩa vụ khác theo quy định của hợp đồng và quy định của pháp luật có liên quan.
+
+##### Điều 123. Nghiệm thu công trình xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 3_
+
+1. Việc nghiệm thu công trình xây dựng gồm:
+
+a) Nghiệm thu công việc xây dựng trong quá trình thi công và nghiệm thu các giai đoạn chuyển bước thi công khi cần thiết;
+
+b) Nghiệm thu hoàn thành hạng mục công trình, hoàn thành công trình xây dựng để đưa vào khai thác, sử dụng.
+
+2. Hạng mục công trình, công trình xây dựng hoàn thành chỉ được phép đưa vào khai thác, sử dụng sau khi được nghiệm thu bảo đảm yêu cầu của thiết kế xây dựng, tiêu chuẩn áp dụng, quy chuẩn kỹ thuật cho công trình, quy định về quản lý sử dụng vật liệu xây dựng và được nghiệm thu theo quy định của Luật này.
+
+3. Chủ đầu tư có trách nhiệm tổ chức nghiệm thu công trình xây dựng. Tổ chức, cá nhân tham gia nghiệm thu chịu trách nhiệm về sản phẩm do mình xác nhận khi nghiệm thu công trình xây dựng.
+
+4. Công trình xây dựng thuộc dự án quan trọng quốc gia, công trình có quy mô lớn, kỹ thuật phức tạp; công trình ảnh hưởng lớn đến an toàn, lợi ích cộng đồng; công trình sử dụng vốn đầu tư công phải được kiểm tra công tác nghiệm thu trong quá trình thi công và khi hoàn thành thi công xây dựng công trình. Trách nhiệm tổ chức kiểm tra công tác nghiệm thu được quy định như sau:
+
+a) Hội đồng do Thủ tướng Chính phủ thành lập tổ chức kiểm tra công tác nghiệm thu đối với công trình xây dựng thuộc dự án quan trọng quốc gia, công trình có quy mô lớn, kỹ thuật phức tạp;
+
+b) Cơ quan chuyên môn về xây dựng tổ chức kiểm tra công tác nghiệm thu của chủ đầu tư đối với công trình xây dựng không thuộc trường hợp quy định tại điểm a khoản này.
+
+5. Chính phủ quy định chi tiết về quản lý chất lượng, nghiệm thu, giải quyết sự cố công trình xây dựng và công trình có quy mô lớn, kỹ thuật phức tạp.
+
+##### Điều 124. Bàn giao công trình xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 3_
+
+1. Việc bàn giao công trình xây dựng phải tuân thủ các quy định sau:
+
+a) Đã thực hiện nghiệm thu công trình xây dựng theo đúng quy định của pháp luật về xây dựng;
+
+b) Bảo đảm an toàn trong vận hành, khai thác khi đưa công trình vào sử dụng;
+
+c) Đối với dự án đầu tư xây dựng khu đô thị, có thể bàn giao toàn bộ hoặc một số công trình thuộc dự án để đưa vào sử dụng nhưng trước khi bàn giao phải hoàn thành đầu tư xây dựng bảo đảm đồng bộ hạ tầng kỹ thuật, hạ tầng xã hội theo phân kỳ đầu tư, thiết kế xây dựng đã được phê duyệt, bảo đảm kết nối với hạ tầng kỹ thuật chung của khu vực, phù hợp với nội dung dự án và quy hoạch đã được phê duyệt.
+
+2. Chủ đầu tư có trách nhiệm tiếp nhận công trình theo đúng hợp đồng đã ký kết với nhà thầu. Người tham gia bàn giao công trình phải chịu trách nhiệm về sản phẩm do mình xác nhận trong quá trình bàn giao công trình xây dựng. Trường hợp chủ đầu tư không đồng thời là người quản lý sử dụng công trình thì chủ đầu tư có trách nhiệm bàn giao công trình xây dựng cho chủ quản lý sử dụng công trình sau khi đã tổ chức nghiệm thu công trình xây dựng. Việc bàn giao công trình xây dựng phải được lập thành biên bản.
+
+3. Khi bàn giao công trình xây dựng, nhà thầu thi công xây dựng phải giao cho chủ đầu tư các tài liệu gồm bản vẽ hoàn công, quy trình hướng dẫn vận hành, quy trình bảo trì công trình, danh mục các thiết bị, phụ tùng, vật tư dự trữ thay thế và các tài liệu cần thiết khác có liên quan.
+
+4. Trường hợp chưa bàn giao được công trình cho chủ quản lý sử dụng thì chủ đầu tư có trách nhiệm tạm thời quản lý, vận hành công trình xây dựng.
+
+5. Đối với dự án đầu tư xây dựng khu đô thị, ngoài quy định tại các khoản 1, 2, 3 và 4 Điều này, chủ đầu tư có trách nhiệm bàn giao công trình hạ tầng kỹ thuật, hạ tầng xã hội và các công trình khác theo quy định của Chính phủ.
+
+#### Mục 4. BẢO HÀNH, BẢO TRÌ CÔNG TRÌNH XÂY DỰNG
+
+##### Điều 125. Bảo hành công trình xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 4_
+
+1. Nhà thầu thi công xây dựng có trách nhiệm bảo hành công trình do mình thi công. Nhà thầu cung ứng thiết bị công trình, thiết bị công nghệ có trách nhiệm bảo hành thiết bị do mình cung cấp.
+
+2. Nội dung bảo hành công trình gồm khắc phục, sửa chữa, thay thế thiết bị hư hỏng, khiếm khuyết do lỗi của nhà thầu gây ra.
+
+3. Thời gian bảo hành công trình, thiết bị công trình, thiết bị công nghệ được xác định theo loại, cấp công trình xây dựng và quy định của nhà sản xuất hoặc hợp đồng cung cấp thiết bị.
+
+4. Chính phủ quy định chi tiết về bảo hành công trình xây dựng.
+
+##### Điều 126. Bảo trì công trình xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 4_
+
+1. Yêu cầu về bảo trì công trình xây dựng được quy định như sau:
+
+a) Công trình, hạng mục công trình xây dựng khi đưa vào sử dụng phải được bảo trì;
+
+b) Quy trình bảo trì phải được chủ đầu tư tổ chức lập và phê duyệt trước khi đưa công trình, hạng mục công trình xây dựng vào sử dụng; phù hợp với mục đích sử dụng, loại và cấp công trình xây dựng, hạng mục công trình, thiết bị được xây dựng và lắp đặt vào công trình;
+
+c) Việc bảo trì phải bảo đảm an toàn đối với con người, tài sản và công trình.
+
+2. Chủ sở hữu hoặc người quản lý sử dụng công trình có trách nhiệm bảo trì công trình xây dựng, máy, thiết bị công trình.
+
+3. Việc bảo trì công trình xây dựng, thiết bị công trình phải được thực hiện theo kế hoạch bảo trì và quy trình bảo trì được phê duyệt.
+
+4. Công trình quy mô lớn, kỹ thuật phức tạp, công trình ảnh hưởng lớn đến an toàn, lợi ích cộng đồng phải được tổ chức đánh giá định kỳ về an toàn của công trình xây dựng trong quá trình vận hành và sử dụng.
+
+5. Chính phủ quy định chi tiết về bảo trì, đánh giá định kỳ về an toàn của công trình xây dựng trong quá trình sử dụng và trách nhiệm công bố công trình xây dựng hết thời hạn sử dụng.
+
+##### Điều 127. Dừng khai thác sử dụng công trình xây dựng
+
+_02/VBHN-VPQH · Chương VI > Mục 4_
+
+1. Chủ đầu tư, chủ quản lý khai thác sử dụng công trình hoặc cơ quan nhà nước có thẩm quyền quyết định việc dừng khai thác sử dụng công trình xây dựng khi công trình hết thời hạn sử dụng, có nguy cơ gây mất an toàn, gây sự cố công trình ảnh hưởng đến an toàn của người sử dụng, an toàn của công trình lân cận, môi trường và của cộng đồng.
+
+2. Khi quyết định dừng khai thác sử dụng đối với công trình sử dụng chung, chủ đầu tư, chủ quản lý sử dụng hoặc cơ quan nhà nước có thẩm quyền phải có văn bản thông báo bằng văn bản đến các tổ chức, cá nhân, hộ gia đình sử dụng công trình về quyết định của mình.
+
+3. Việc khai thác sử dụng công trình xây dựng chỉ được tiếp tục khi đã được khắc phục sự cố hoặc được loại bỏ các nguy cơ gây mất an toàn. Trường hợp công trình hết thời hạn sử dụng, nếu có yêu cầu tiếp tục sử dụng thì chủ sở hữu hoặc chủ sử dụng phải thực hiện kiểm định chất lượng, gia cố, cải tạo, sửa chữa hư hỏng (nếu có) bảo đảm an toàn, công năng sử dụng của công trình.
+
+#### Mục 5. XÂY DỰNG CÔNG TRÌNH ĐẶC THÙ
+
+##### Điều 128. Công trình xây dựng đặc thù
+
+_02/VBHN-VPQH · Chương VI > Mục 5_
+
+1. Công trình xây dựng đặc thù gồm:
+
+a) Công trình bí mật nhà nước;
+
+b) Công trình được xây dựng theo lệnh khẩn cấp;
+
+c) Công trình xây dựng tạm.
+
+2. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 129. Xây dựng công trình bí mật nhà nước
+
+_02/VBHN-VPQH · Chương VI > Mục 5_
+
+1. Công trình bí mật nhà nước được xây dựng theo yêu cầu phải bảo đảm bí mật trong các hoạt động đầu tư xây dựng thuộc các lĩnh vực quốc phòng, an ninh, đối ngoại, kinh tế, khoa học, công nghệ và các lĩnh vực khác.
+
+2. Cơ quan, tổ chức, cá nhân được giao quản lý, thực hiện xây dựng công trình bí mật nhà nước có quyền quyết định và chịu trách nhiệm về việc thực hiện và tổ chức thực hiện xây dựng các công trình từ giai đoạn lập dự án, khảo sát, thiết kế, thi công, giám sát thi công xây dựng công trình đến giai đoạn nghiệm thu đưa công trình vào sử dụng.
+
+3. Chính phủ quyết định việc xây dựng công trình bí mật nhà nước.
+
+##### Điều 130. Xây dựng công trình khẩn cấp
+
+_02/VBHN-VPQH · Chương VI > Mục 5_
+
+1. Công trình xây dựng khẩn cấp gồm:
+
+a) Công trình được xây dựng mới hoặc sửa chữa, cải tạo nhằm kịp thời phòng, chống, khắc phục hậu quả thiên tai, thảm họa, dịch bệnh, các nhiệm vụ cấp bách để bảo đảm quốc phòng, an ninh, đối ngoại theo quyết định của cấp có thẩm quyền;
+
+b) Công trình được xây dựng mới hoặc sửa chữa, cải tạo phải thực hiện nhanh để kịp thời đáp ứng yêu cầu giải quyết các vấn đề bức thiết về bảo đảm an ninh năng lượng, nguồn nước, ứng phó sự cố môi trường, phát triển hệ thống công trình kết cấu hạ tầng kỹ thuật theo quyết định của Thủ tướng Chính phủ.
+
+2. Người đứng đầu Bộ, cơ quan trung ương, Chủ tịch Ủy ban nhân dân các cấp có thẩm quyền quyết định việc xây dựng đối với công trình quy định tại điểm a khoản 1 Điều này thuộc phạm vi quản lý. Người được giao quản lý, thực hiện xây dựng công trình được tự quyết định toàn bộ công việc trong hoạt động đầu tư xây dựng để tổ chức thực hiện xây dựng công trình bảo đảm tiến độ, chất lượng công trình và phải chịu trách nhiệm về quyết định của mình. Đối với công trình xây dựng khẩn cấp sử dụng vốn đầu tư công, trình tự, thủ tục quyết định đầu tư được thực hiện theo quy định của pháp luật về đầu tư công.
+
+3. Thủ tướng Chính phủ quyết định các cơ chế đặc thù đối với từng công trình quy định tại điểm b khoản 1 Điều này bao gồm khảo sát, thiết kế xây dựng công trình; hình thức lựa chọn nhà thầu và các cơ chế đặc thù khác theo thẩm quyền để đẩy nhanh tiến độ triển khai thực hiện đầu tư xây dựng. Người được giao quản lý, thực hiện xây dựng công trình có trách nhiệm tổ chức thực hiện các cơ chế đặc thù theo quyết định của Thủ tướng Chính phủ và triển khai các công việc liên quan khác đến quá trình đầu tư xây dựng theo quy định của pháp luật có liên quan.
+
+4. Sau khi kết thúc thi công xây dựng công trình khẩn cấp, người được giao xây dựng công trình khẩn cấp phải thực hiện các công việc sau:
+
+a) Kiểm tra, đánh giá lại chất lượng công trình đã được xây dựng và thực hiện bảo hành công trình;
+
+b) Hoàn thiện hồ sơ hoàn thành công trình và lưu trữ hồ sơ, tài liệu theo quy định của pháp luật về xây dựng;
+
+c) Quyết toán công trình theo quy định của pháp luật.
+
+5. Người được giao quản lý sử dụng công trình phải lập kế hoạch quản lý sử dụng công trình hoặc phá dỡ công trình để hoàn trả lại mặt bằng nếu công trình xây dựng khẩn cấp không phù hợp với quy hoạch xây dựng theo quy định của Luật này.
+
+##### Điều 131. Xây dựng công trình tạm
+
+_02/VBHN-VPQH · Chương VI > Mục 5_
+
+1. Công trình xây dựng tạm là công trình được xây dựng có thời hạn phục vụ các mục đích sau:
+
+a) Thi công xây dựng công trình chính;
+
+b) Sử dụng cho việc tổ chức các sự kiện hoặc hoạt động khác trong thời gian quy định tại khoản 2 Điều này.
+
+2. Đối với công trình quy định tại điểm b khoản 1 Điều này phải được Ủy ban nhân dân cấp tỉnh hoặc Ủy ban nhân dân cấp huyện chấp thuận về địa điểm, quy mô xây dựng công trình và thời gian tồn tại của công trình tạm.
+
+3. Chủ đầu tư, nhà thầu xây dựng tự tổ chức thẩm định, phê duyệt thiết kế, dự toán xây dựng và thực hiện xây dựng công trình tạm. Trường hợp công trình ảnh hưởng lớn đến an toàn, lợi ích cộng đồng, thiết kế xây dựng công trình phải được thẩm tra về điều kiện bảo đảm an toàn và gửi cơ quan chuyên môn về xây dựng tại địa phương để theo dõi và kiểm tra theo quy định.
+
+4. Công trình xây dựng tạm phải được phá dỡ khi đưa công trình chính của dự án đầu tư xây dựng vào khai thác sử dụng hoặc khi hết thời gian tồn tại của công trình. Chủ đầu tư được đề nghị Ủy ban nhân dân cấp tỉnh hoặc Ủy ban nhân dân cấp huyện chấp thuận việc tiếp tục khai thác sử dụng công trình xây dựng tạm quy định tại điểm a khoản 1 Điều này nếu công trình phù hợp với quy hoạch; bảo đảm các yêu cầu về an toàn chịu lực, phòng, chống cháy, nổ, bảo vệ môi trường và quy định của pháp luật có liên quan.
+
+### Chương VII. CHI PHÍ ĐẦU TƯ XÂY DỰNG VÀ HỢP ĐỒNG XÂY DỰNG
+
+#### Mục 1. QUẢN LÝ CHI PHÍ ĐẦU TƯ XÂY DỰNG
+
+##### Điều 132. Nguyên tắc quản lý chi phí đầu tư xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Quản lý chi phí đầu tư xây dựng phải bảo đảm mục tiêu đầu tư, hiệu quả dự án, phù hợp với trình tự đầu tư xây dựng, nguồn vốn sử dụng. Chi phí đầu tư xây dựng phải được tính đúng, tính đủ theo từng dự án, công trình, gói thầu xây dựng phù hợp với yêu cầu thiết kế, điều kiện xây dựng và mặt bằng giá thị trường.
+
+2. Nhà nước thực hiện quản lý chi phí đầu tư xây dựng bằng việc ban hành, hướng dẫn, kiểm tra việc thực hiện các quy định pháp luật; quy định việc áp dụng các công cụ cần thiết trong công tác quản lý chi phí đầu tư xây dựng.
+
+3. Chủ đầu tư chịu trách nhiệm quản lý chi phí đầu tư xây dựng từ giai đoạn chuẩn bị dự án đến khi kết thúc xây dựng đưa dự án vào vận hành, khai thác sử dụng trong phạm vi tổng mức đầu tư của dự án được phê duyệt. Chủ đầu tư được thuê tổ chức, cá nhân tư vấn quản lý chi phí đủ điều kiện năng lực để lập, thẩm tra và kiểm soát chi phí đầu tư xây dựng.
+
+4. Việc thanh tra, kiểm tra, kiểm toán chi phí đầu tư xây dựng phải được thực hiện trên cơ sở điều kiện, cách thức xác định chi phí đầu tư xây dựng đã được người quyết định đầu tư, chủ đầu tư chấp thuận phù hợp với các quy định, hướng dẫn về lập, quản lý chi phí đầu tư xây dựng và trình tự đầu tư xây dựng.
+
+5. Chi phí đầu tư xây dựng của các dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công phải được xác định theo quy định về lập và quản lý chi phí đầu tư xây dựng.
+
+##### Điều 133. Nội dung quản lý chi phí đầu tư xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Nội dung quản lý chi phí đầu tư xây dựng gồm tổng mức đầu tư, dự toán xây dựng, giá gói thầu xây dựng, giá hợp đồng xây dựng, định mức và giá xây dựng, chi phí quản lý dự án và tư vấn đầu tư xây dựng; thanh toán và quyết toán hợp đồng xây dựng, thanh toán và quyết toán vốn đầu tư xây dựng công trình; quyền và nghĩa vụ của người quyết định đầu tư, chủ đầu tư, nhà thầu xây dựng trong quản lý chi phí đầu tư xây dựng.
+
+2. Chính phủ quy định chi tiết về quản lý chi phí đầu tư xây dựng.
+
+##### Điều 134. Tổng mức đầu tư xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Tổng mức đầu tư xây dựng là toàn bộ chi phí đầu tư xây dựng của dự án được xác định phù hợp với thiết kế cơ sở và các nội dung của Báo cáo nghiên cứu khả thi đầu tư xây dựng. Trường hợp phải lập Báo cáo nghiên cứu tiền khả thi đầu tư xây dựng thì việc xác định sơ bộ tổng mức đầu tư theo thiết kế sơ bộ là cơ sở để ước tính chi phí đầu tư xây dựng.
+
+2. Nội dung tổng mức đầu tư xây dựng gồm chi phí xây dựng, thiết bị, bồi thường, hỗ trợ và tái định cư, quản lý dự án, tư vấn đầu tư xây dựng, chi phí khác và chi phí dự phòng cho khối lượng phát sinh và trượt giá. Đối với dự án chỉ yêu cầu lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, tổng mức đầu tư xây dựng bao gồm các chi phí trong dự toán xây dựng công trình theo quy định tại Điều 135 của Luật này, chi phí bồi thường, hỗ trợ, tái định cư và chi phí khác.
+
+3. Tổng mức đầu tư xây dựng được xác định từ khối lượng xây dựng tính theo thiết kế cơ sở và các yêu cầu cần thiết khác của dự án hoặc được xác định theo suất vốn đầu tư xây dựng hoặc từ dữ liệu về chi phí của các công trình tương tự đã thực hiện.
+
+4. Tổng mức đầu tư xây dựng phải được thẩm định, phê duyệt và là cơ sở để quản lý chi phí của dự án. Đối với dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công, tổng mức đầu tư xây dựng được phê duyệt là mức chi phí tối đa mà chủ đầu tư được phép sử dụng để thực hiện dự án.
+
+5. Tổng mức đầu tư xây dựng được phê duyệt của dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công chỉ được điều chỉnh khi điều chỉnh dự án theo quy định tại khoản 1 Điều 61 của Luật này. Đối với dự án sử dụng vốn khác, việc điều chỉnh tổng mức đầu tư do người quyết định đầu tư quyết định.
+
+##### Điều 135. Dự toán xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Dự toán xây dựng là chi phí cần thiết để xây dựng công trình, thực hiện gói thầu, công việc xây dựng được xác định trên cơ sở khối lượng tính toán từ thiết kế kỹ thuật, thiết kế bản vẽ thi công, yêu cầu công việc phải thực hiện và định mức, giá xây dựng.
+
+2. Nội dung dự toán xây dựng gồm chi phí về xây dựng, thiết bị, quản lý dự án, tư vấn đầu tư xây dựng, chi phí khác và dự phòng.
+
+3. Dự toán xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công được phê duyệt theo quy định tại khoản 1, khoản 2 Điều 82 của Luật này là cơ sở xác định giá gói thầu và đàm phán, ký kết hợp đồng xây dựng.
+
+4. Dự toán xây dựng được phê duyệt của dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công chỉ được điều chỉnh trong các trường hợp sau:
+
+a) Điều chỉnh tổng mức đầu tư xây dựng theo quy định tại khoản 1 Điều 61 của Luật này;
+
+b) Được phép thay đổi, bổ sung thiết kế không trái với thiết kế cơ sở hoặc thay đổi cơ cấu chi phí dự toán xây dựng nhưng không vượt tổng mức đầu tư xây dựng được phê duyệt;
+
+c) Việc điều chỉnh dự toán xây dựng công trình phải được thẩm định, phê duyệt theo quy định của pháp luật về xây dựng.
+
+5. Việc điều chỉnh dự toán xây dựng các dự án sử dụng vốn khác do người quyết định đầu tư, chủ đầu tư quyết định.
+
+##### Điều 136. Định mức, giá xây dựng công trình và chỉ số giá xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Hệ thống định mức xây dựng gồm định mức kinh tế - kỹ thuật và định mức chi phí. Giá xây dựng công trình gồm đơn giá xây dựng chi tiết và giá xây dựng tổng hợp cho nhóm, loại công tác xây dựng, đơn vị kết cấu, bộ phận công trình hoặc công trình.
+
+2. Đơn giá xây dựng công trình được xác định trên cơ sở giá thị trường hoặc định mức xây dựng và giá vật liệu, nhân công, máy thi công, các yếu tố chi phí cần thiết khác phù hợp với mặt bằng giá thị trường tại khu vực xây dựng.
+
+3. Việc áp dụng hoặc tham khảo hệ thống định mức xây dựng quy định tại khoản 1 Điều này do Bộ trưởng Bộ quản lý công trình xây dựng chuyên ngành, Chủ tịch Ủy ban nhân dân cấp tỉnh ban hành được quy định như sau:
+
+a) Đối với dự án sử dụng vốn đầu tư công, chủ đầu tư căn cứ quy định về quản lý chi phí, áp dụng hệ thống định mức được ban hành để xác định và quản lý chi phí đầu tư xây dựng;
+
+b) Đối với dự án sử dụng vốn nhà nước ngoài đầu tư công, dự án PPP, chủ đầu tư căn cứ quy định về quản lý chi phí, tham khảo hệ thống định mức được ban hành để xác định và quản lý chi phí đầu tư xây dựng;
+
+c) Đối với dự án sử dụng vốn khác, chủ đầu tư tham khảo hệ thống định mức được ban hành để xác định và quản lý chi phí đầu tư xây dựng.
+
+4. Chỉ số giá xây dựng là chỉ tiêu phản ánh mức độ biến động của giá xây dựng công trình theo thời gian và làm cơ sở cho việc xác định, điều chỉnh tổng mức đầu tư, dự toán xây dựng, giá hợp đồng xây dựng và quản lý chi phí đầu tư xây dựng.
+
+Bộ Xây dựng công bố chỉ số giá xây dựng quốc gia; Ủy ban nhân dân cấp tỉnh công bố giá xây dựng công trình và chỉ số giá xây dựng tại địa phương.
+
+5. Chính phủ quy định kỳ rà soát, cập nhật, điều chỉnh hệ thống định mức xây dựng đã ban hành.
+
+6. Bộ trưởng Bộ Xây dựng quy định việc xác định các định mức xây dựng mới, điều chỉnh định mức xây dựng không phù hợp với yêu cầu đặc thù của công trình; quy định việc xác định chỉ số giá xây dựng công trình nằm trên địa bàn hai đơn vị hành chính cấp tỉnh trở lên.
+
+##### Điều 137. Thanh toán, quyết toán dự án đầu tư xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 1_
+
+1. Việc thanh toán, quyết toán dự án đầu tư xây dựng được thực hiện theo quy định của pháp luật về quản lý vốn đầu tư. Việc thanh toán, quyết toán các dự án sử dụng vốn đầu tư công được thực hiện theo quy định của Luật này và quy định của pháp luật về đầu tư công. Chủ đầu tư chịu trách nhiệm trước pháp luật về tính chính xác, hợp pháp của các đơn giá, khối lượng và giá trị đề nghị thanh toán, quyết toán trong hồ sơ thanh toán, quyết toán.
+
+2. Công trình xây dựng sau khi hoàn thành được nghiệm thu bàn giao đưa vào sử dụng phải thực hiện quyết toán dự án đầu tư xây dựng. Đối với dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công, người quyết định đầu tư phê duyệt quyết toán dự án đầu tư trong giới hạn tổng mức đầu tư được phê duyệt. Thời hạn quyết toán dự án đầu tư xây dựng theo quy định của Chính phủ.
+
+3. Thanh toán, quyết toán hợp đồng xây dựng thực hiện theo quy định tại Điều 144 và Điều 147 của Luật này.
+
+#### Mục 2. HỢP ĐỒNG XÂY DỰNG
+
+##### Điều 138. Quy định chung về hợp đồng xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Hợp đồng xây dựng là hợp đồng dân sự được thỏa thuận bằng văn bản giữa bên giao thầu và bên nhận thầu để thực hiện một phần hay toàn bộ công việc trong hoạt động đầu tư xây dựng.
+
+2. Nguyên tắc ký kết hợp đồng xây dựng gồm:
+
+a) Tự nguyện, bình đẳng, hợp tác, không trái pháp luật và đạo đức xã hội;
+
+b) Bảo đảm có đủ vốn để thanh toán theo thỏa thuận của hợp đồng;
+
+c) Đã hoàn thành việc lựa chọn nhà thầu và kết thúc quá trình đàm phán hợp đồng;
+
+d) Trường hợp bên nhận thầu là liên danh nhà thầu thì phải có thỏa thuận liên danh. Các thành viên trong liên danh phải ký tên, đóng dấu (nếu có) vào hợp đồng xây dựng, trừ trường hợp các bên có thỏa thuận khác.
+
+3. Nguyên tắc thực hiện hợp đồng xây dựng gồm:
+
+a) Các bên hợp đồng phải thực hiện đúng các cam kết trong hợp đồng về phạm vi công việc, yêu cầu chất lượng, số lượng, chủng loại, thời hạn, phương thức và các thỏa thuận khác;
+
+b) Trung thực, hợp tác và đúng pháp luật;
+
+c) Không xâm phạm đến lợi ích của Nhà nước, cộng đồng và lợi ích hợp pháp của tổ chức, cá nhân khác.
+
+4. Ngôn ngữ sử dụng trong hợp đồng xây dựng là tiếng Việt. Trường hợp hợp đồng xây dựng có sự tham gia của bên nước ngoài thì ngôn ngữ sử dụng là tiếng Việt và ngôn ngữ khác do các bên hợp đồng thỏa thuận.
+
+5. Hợp đồng xây dựng phải được ký kết và thực hiện phù hợp với quy định của Luật này và quy định của pháp luật có liên quan.
+
+##### Điều 139. Hiệu lực của hợp đồng xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Hợp đồng xây dựng có hiệu lực khi đáp ứng đủ các điều kiện sau:
+
+a) Người ký kết hợp đồng phải có đủ năng lực hành vi dân sự, đúng thẩm quyền theo quy định của pháp luật;
+
+b) Bảo đảm các nguyên tắc ký kết hợp đồng xây dựng quy định tại điểm a khoản 2 Điều 138 của Luật này;
+
+c) Bên nhận thầu phải có đủ điều kiện năng lực hoạt động, năng lực hành nghề xây dựng theo quy định của Luật này.
+
+2. Thời điểm có hiệu lực của hợp đồng xây dựng là thời điểm ký kết hợp đồng hoặc thời điểm cụ thể khác do các bên hợp đồng thỏa thuận.
+
+##### Điều 140. Các loại hợp đồng xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Hợp đồng xây dựng được phân loại theo tính chất, nội dung công việc thực hiện và giá hợp đồng áp dụng.
+
+2. Theo tính chất, nội dung công việc thực hiện, hợp đồng xây dựng gồm:
+
+a) Hợp đồng tư vấn xây dựng;
+
+b) Hợp đồng thi công xây dựng công trình;
+
+c) Hợp đồng cung cấp thiết bị lắp đặt vào công trình xây dựng;
+
+d) Hợp đồng thiết kế - mua sắm vật tư, thiết bị - thi công xây dựng, hợp đồng chìa khoá trao tay;
+
+đ) Hợp đồng xây dựng khác.
+
+3. Theo hình thức giá hợp đồng áp dụng, hợp đồng xây dựng gồm:
+
+a) Hợp đồng trọn gói;
+
+b) Hợp đồng theo đơn giá cố định;
+
+c) Hợp đồng theo đơn giá điều chỉnh;
+
+d) Hợp đồng theo thời gian;
+
+đ) Hợp đồng theo chi phí cộng phí;
+
+e) Hợp đồng theo giá kết hợp;
+
+g) Hợp đồng xây dựng khác;
+
+h) (được bãi bỏ)
+
+##### Điều 141. Nội dung hợp đồng xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Hợp đồng xây dựng gồm các nội dung sau:
+
+a) Căn cứ pháp lý áp dụng;
+
+b) Ngôn ngữ áp dụng;
+
+c) Nội dung và khối lượng công việc;
+
+d) Chất lượng, yêu cầu kỹ thuật của công việc, nghiệm thu và bàn giao;
+
+đ) Thời gian và tiến độ thực hiện hợp đồng;
+
+e) Giá hợp đồng, tạm ứng, đồng tiền sử dụng trong thanh toán và thanh toán hợp đồng xây dựng;
+
+g) Bảo đảm thực hiện hợp đồng, bảo lãnh tạm ứng hợp đồng;
+
+h) Điều chỉnh hợp đồng xây dựng;
+
+i) Quyền và nghĩa vụ của các bên tham gia hợp đồng xây dựng;
+
+k) Trách nhiệm do vi phạm hợp đồng, thưởng và phạt vi phạm hợp đồng;
+
+l) Tạm ngừng và chấm dứt hợp đồng xây dựng;
+
+m) Giải quyết tranh chấp hợp đồng xây dựng;
+
+n) Rủi ro và bất khả kháng;
+
+o) Quyết toán và thanh lý hợp đồng xây dựng;
+
+p) Các nội dung khác.
+
+2. Đối với hợp đồng tổng thầu xây dựng ngoài các nội dung quy định tại khoản 1 Điều này còn phải được bổ sung về nội dung và trách nhiệm quản lý của tổng thầu xây dựng.
+
+3. Chính phủ quy định chi tiết về hợp đồng xây dựng.
+
+##### Điều 142. Hồ sơ hợp đồng xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Hồ sơ hợp đồng xây dựng gồm hợp đồng có nội dung theo quy định tại Điều 141 của Luật này và các tài liệu kèm theo hợp đồng.
+
+2. Tài liệu kèm theo hợp đồng xây dựng gồm một số hoặc toàn bộ các tài liệu sau:
+
+a) Văn bản thông báo trúng thầu hoặc chỉ định thầu;
+
+b) Điều kiện cụ thể của hợp đồng hoặc Điều khoản tham chiếu đối với hợp đồng tư vấn xây dựng;
+
+c) Điều kiện chung của hợp đồng;
+
+d) Hồ sơ mời thầu hoặc hồ sơ yêu cầu của bên giao thầu;
+
+đ) Các bản vẽ thiết kế và các chỉ dẫn kỹ thuật;
+
+e) Hồ sơ dự thầu hoặc hồ sơ đề xuất của bên nhận thầu;
+
+g) Biên bản đàm phán hợp đồng, văn bản sửa đổi, bổ sung hợp đồng;
+
+h) Các phụ lục của hợp đồng;
+
+i) Các tài liệu khác có liên quan.
+
+3. Thứ tự ưu tiên áp dụng các tài liệu kèm theo hợp đồng xây dựng do các bên tham gia hợp đồng thỏa thuận. Trường hợp các bên tham gia hợp đồng không thỏa thuận thì áp dụng theo thứ tự quy định tại khoản 2 điều này.
+
+##### Điều 143. Điều chỉnh hợp đồng xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Điều chỉnh hợp đồng xây dựng gồm điều chỉnh về khối lượng, tiến độ, đơn giá hợp đồng và các nội dung khác do các bên thỏa thuận trong hợp đồng. Điều chỉnh hợp đồng xây dựng chỉ được áp dụng trong thời gian thực hiện hợp đồng.
+
+2. Các trường hợp được điều chỉnh hợp đồng xây dựng:
+
+a) Do các bên thỏa thuận trong hợp đồng phù hợp với các quy định của Luật này và pháp luật khác có liên quan;
+
+b) Khi Nhà nước thay đổi các chính sách làm ảnh hưởng trực tiếp đến việc thực hiện hợp đồng, trừ trường hợp các bên hợp đồng có thỏa thuận khác;
+
+c) Khi dự án được điều chỉnh có ảnh hưởng đến hợp đồng, trừ trường hợp các bên hợp đồng có thỏa thuận khác;
+
+d) Các trường hợp bất khả kháng theo quy định của pháp luật.
+
+3. Ngoài các quy định nêu tại khoản 1 và khoản 2 Điều này, việc điều chỉnh giá hợp đồng xây dựng thuộc dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công còn phải tuân thủ các quy định sau:
+
+a) Việc điều chỉnh đơn giá thực hiện hợp đồng chỉ áp dụng đối với hợp đồng theo đơn giá điều chỉnh và hợp đồng theo thời gian;
+
+b) Đơn giá trong hợp đồng được điều chỉnh theo nội dung, phạm vi, phương pháp và căn cứ điều chỉnh hợp đồng được các bên thỏa thuận trong hợp đồng phù hợp với quy định của pháp luật;
+
+c) Khi điều chỉnh hợp đồng làm thay đổi mục tiêu đầu tư, thời gian thực hiện hợp đồng, làm vượt dự toán gói thầu xây dựng được duyệt thì phải được người quyết định đầu tư cho phép.
+
+##### Điều 144. Thanh toán hợp đồng xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Việc thanh toán hợp đồng xây dựng phải phù hợp với loại hợp đồng, giá hợp đồng và các điều kiện trong hợp đồng mà các bên đã ký kết.
+
+2. Các bên hợp đồng thỏa thuận về phương thức thanh toán, thời gian thanh toán, hồ sơ thanh toán và điều kiện thanh toán.
+
+3. Bên giao thầu phải thanh toán đủ giá trị của từng lần thanh toán cho bên nhận thầu sau khi đã giảm trừ tiền tạm ứng, tiền bảo hành công trình theo thỏa thuận hợp đồng, trừ trường hợp các bên có thỏa thuận khác.
+
+4. Đối với hợp đồng trọn gói, việc thanh toán được thực hiện theo tỷ lệ phần trăm giá hợp đồng hoặc giá công trình, hạng mục công trình, khối lượng công việc tương ứng với giai đoạn thanh toán được các bên thỏa thuận trong hợp đồng.
+
+5. Đối với hợp đồng theo đơn giá cố định và đơn giá điều chỉnh, việc thanh toán trên cơ sở khối lượng thực tế hoàn thành được nghiệm thu và đơn giá hợp đồng hoặc đơn giá điều chỉnh theo thỏa thuận hợp đồng.
+
+6. Đối với hợp đồng theo thời gian, việc thanh toán chi phí chuyên gia tư vấn được xác định trên cơ sở mức tiền lương chuyên gia và các chi phí liên quan đến hoạt động của chuyên gia tư vấn nhân với thời gian làm việc thực tế được nghiệm thu (theo tháng, tuần, ngày, giờ).
+
+7. Đối với hợp đồng theo chi phí, cộng phí việc thanh toán được thực hiện trên cơ sở chi phí trực tiếp thực hiện công việc của hợp đồng và các chi phí quản lý, lợi nhuận của bên nhận thầu theo thỏa thuận.
+
+8. Việc thanh toán đối với khối lượng phát sinh chưa có đơn giá trong hợp đồng xây dựng được thực hiện theo thỏa thuận hợp đồng.
+
+9. Đồng tiền sử dụng trong thanh toán hợp đồng xây dựng là Đồng Việt Nam; trường hợp sử dụng ngoại tệ để thanh toán do các bên hợp đồng thỏa thuận nhưng không trái với quy định của pháp luật về quản lý ngoại hối.
+
+##### Điều 145. Tạm dừng và chấm dứt hợp đồng xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Các bên hợp đồng có quyền tạm dừng thực hiện hợp đồng xây dựng trong trường hợp sau:
+
+a) Bên giao thầu có quyền tạm dừng thực hiện hợp đồng xây dựng khi bên nhận thầu không đáp ứng yêu cầu về chất lượng, an toàn lao động và tiến độ theo hợp đồng đã ký kết;
+
+b) Bên nhận thầu có quyền tạm dừng thực hiện hợp đồng xây dựng khi bên giao thầu vi phạm các thỏa thuận về thanh toán.
+
+2. Bên giao thầu có quyền chấm dứt thực hiện hợp đồng trong trường hợp sau:
+
+a) Bên nhận thầu bị phá sản hoặc giải thể;
+
+b) Bên nhận thầu từ chối hoặc liên tục không thực hiện công việc theo hợp đồng dẫn đến vi phạm tiến độ thực hiện theo thỏa thuận hợp đồng.
+
+3. Bên nhận thầu có quyền chấm dứt hợp đồng trong trường hợp sau:
+
+a) Bên giao thầu bị phá sản hoặc giải thể;
+
+b) Do lỗi của bên giao thầu dẫn tới công việc bị dừng liên tục vượt quá thời hạn đã thỏa thuận của các bên, trừ trường hợp các bên có thỏa thuận khác;
+
+c) Bên giao thầu không thanh toán cho bên nhận thầu vượt quá thời hạn đã thỏa thuận của các bên kể từ ngày bên giao thầu nhận đủ hồ sơ thanh toán hợp lệ, trừ trường hợp các bên có thỏa thuận khác.
+
+4. Trước khi một bên tạm dừng, chấm dứt thực hiện hợp đồng xây dựng theo quy định tại các khoản 1, 2 và 3 Điều này thì phải thông báo cho bên kia bằng văn bản, trong đó nêu rõ lý do tạm dừng, chấm dứt hợp đồng; trường hợp không thông báo mà gây thiệt hại cho bên kia thì phải bồi thường thiệt hại.
+
+##### Điều 146. Thưởng, phạt hợp đồng xây dựng, bồi thường thiệt hại do vi phạm và giải quyết tranh chấp hợp đồng xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Thưởng, phạt hợp đồng xây dựng phải được các bên thỏa thuận và ghi trong hợp đồng.
+
+2. Đối với công trình xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công, mức phạt hợp đồng không vượt quá 12% giá trị phần hợp đồng bị vi phạm. Ngoài mức phạt theo thỏa thuận, bên vi phạm hợp đồng còn phải bồi thường thiệt hại cho bên kia, bên thứ ba (nếu có) theo quy định của Luật này và pháp luật có liên quan khác.
+
+3. Bên nhận thầu phải bồi thường thiệt hại cho bên giao thầu trong các trường hợp sau:
+
+a) Chất lượng công việc không bảo đảm với thỏa thuận trong hợp đồng hoặc kéo dài thời hạn hoàn thành do lỗi của bên nhận thầu gây ra;
+
+b) Do nguyên nhân của bên nhận thầu dẫn tới gây thiệt hại cho người và tài sản trong thời hạn bảo hành.
+
+4. Bên giao thầu phải bồi thường cho bên nhận thầu trong các trường hợp sau:
+
+a) Do nguyên nhân của bên giao thầu dẫn tới công việc theo hợp đồng bị gián đoạn, thực hiện chậm tiến độ, gặp rủi ro, điều phối máy, thiết bị, vật liệu và cấu kiện tồn kho cho bên nhận thầu;
+
+b) Bên giao thầu cung cấp tài liệu, điều kiện cần thiết cho công việc không đúng với các thỏa thuận trong hợp đồng làm cho bên nhận thầu phải thi công lại, tạm dừng hoặc sửa đổi công việc;
+
+c) Trường hợp trong hợp đồng xây dựng quy định bên giao thầu cung cấp nguyên vật liệu, thiết bị, các yêu cầu khác mà cung cấp không đúng thời gian và yêu cầu theo quy định;
+
+d) Bên giao thầu chậm thanh toán theo thỏa thuận trong hợp đồng.
+
+5. Trường hợp một bên không thực hiện nghĩa vụ hợp đồng hoặc thực hiện nghĩa vụ hợp đồng không phù hợp với quy định thì sau khi thực hiện nghĩa vụ hoặc áp dụng biện pháp sửa chữa còn phải chịu trách nhiệm bồi thường thiệt hại nếu bên kia còn bị những thiệt hại khác, mức bồi thường thiệt hại phải tương đương với mức tổn thất của bên kia.
+
+6. Trường hợp một bên vi phạm hợp đồng do nguyên nhân của bên thứ ba, bên vi phạm phải chịu trách nhiệm vi phạm hợp đồng trước bên kia. Tranh chấp giữa bên vi phạm với bên thứ ba được giải quyết theo quy định của pháp luật.
+
+7. Trường hợp hành vi vi phạm hợp đồng của một bên xâm hại tới thân thể, quyền lợi, tài sản của bên kia, bên bị tổn hại có quyền yêu cầu bên kia gánh chịu trách nhiệm vi phạm hợp đồng theo thỏa thuận trong hợp đồng và quy định của pháp luật có liên quan.
+
+8. Nguyên tắc và trình tự giải quyết tranh chấp hợp đồng xây dựng được quy định như sau:
+
+a) Tôn trọng các thỏa thuận hợp đồng và các cam kết trong quá trình thực hiện hợp đồng, bảo đảm bình đằng và hợp tác;
+
+b) Các bên hợp đồng có trách nhiệm tự thương lượng giải quyết tranh chấp. Trường hợp các bên hợp đồng không tự thương lượng được thì tranh chấp được giải quyết thông qua hòa giải, trọng tài thương mại hoặc tòa án theo quy định của pháp luật.
+
+##### Điều 147. Quyết toán, thanh lý hợp đồng xây dựng
+
+_02/VBHN-VPQH · Chương VII > Mục 2_
+
+1. Bên nhận thầu có trách nhiệm quyết toán hợp đồng xây dựng với bên giao thầu phù hợp với loại hợp đồng và hình thức giá hợp đồng áp dụng. Nội dung quyết toán hợp đồng xây dựng phải phù hợp với thỏa thuận trong hợp đồng xây dựng.
+
+2. Thời hạn thực hiện quyết toán hợp đồng xây dựng do các bên thỏa thuận. Riêng đối với hợp đồng xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công, thời hạn quyết toán hợp đồng không vượt quá 60 ngày, kể từ ngày nghiệm thu hoàn thành toàn bộ công việc của hợp đồng, bao gồm cả phần công việc phát sinh (nếu có). Trường hợp hợp đồng xây dựng có quy mô lớn thì được phép kéo dài thời hạn thực hiện quyết toán hợp đồng nhưng không vượt quá 120 ngày.
+
+3. Hợp đồng xây dựng được thanh lý trong trường hợp sau:
+
+a) Các bên đã hoàn thành nghĩa vụ theo hợp đồng;
+
+b) Hợp đồng xây dựng bị chấm dứt hoặc hủy bỏ theo quy định của pháp luật.
+
+4. Thời hạn thanh lý hợp đồng xây dựng do các bên hợp đồng thỏa thuận. Đối với hợp đồng xây dựng sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công, thời hạn thanh lý hợp đồng là 45 ngày kể từ ngày các bên hợp đồng hoàn thành các nghĩa vụ theo hợp đồng hoặc hợp đồng bị chấm dứt theo quy định tại khoản 2 Điều 145 của Luật này. Đối với hợp đồng xây dựng có quy mô lớn, việc thanh lý hợp đồng có thể được kéo dài nhưng không quá 90 ngày.
+
+### Chương VIII. ĐIỀU KIỆN NĂNG LỰC HOẠT ĐỘNG XÂY DỰNG
+
+##### Điều 148. Quy định chung về điều kiện năng lực của tổ chức, cá nhân hoạt động xây dựng
+
+_02/VBHN-VPQH · Chương VIII_
+
+1. Cá nhân tham gia hoạt động xây dựng phải có văn bằng, chứng chỉ đào tạo phù hợp với công việc đảm nhận do các cơ sở đào tạo hợp pháp cấp.
+
+2. Nhà thầu là tổ chức, cá nhân nước ngoài hoạt động xây dựng tại Việt Nam phải tuân thủ quy định của pháp luật về đấu thầu và được cơ quan quản lý nhà nước về xây dựng cấp giấy phép hoạt động.
+
+3. Những chức danh, cá nhân hành nghề hoạt động xây dựng phải có chứng chỉ hành nghề theo quy định của Luật này bao gồm giám đốc quản lý dự án đầu tư xây dựng; chủ nhiệm, chủ trì lập thiết kế quy hoạch xây dựng; chủ nhiệm khảo sát xây dựng; chủ nhiệm, chủ trì thiết kế, thẩm tra thiết kế xây dựng; tư vấn giám sát thi công xây dựng; chủ trì lập, thẩm tra và quản lý chi phí đầu tư xây dựng. Chứng chỉ hành nghề được phân thành hạng I, hạng II và hạng III.
+
+4. Tổ chức tham gia hoạt động xây dựng phải có chứng chỉ năng lực theo quy định của Luật này bao gồm tư vấn quản lý dự án đầu tư xây dựng; khảo sát xây dựng; lập thiết kế quy hoạch xây dựng; thiết kế, thẩm tra thiết kế xây dựng; thi công xây dựng công trình; tư vấn giám sát thi công xây dựng công trình. Chứng chỉ năng lực của tổ chức được phân thành hạng I, hạng II và hạng III. Cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng cấp chứng chỉ năng lực hạng I; Sở Xây dựng, tổ chức xã hội - nghề nghiệp có đủ điều kiện theo quy định của Chính phủ cấp chứng chỉ năng lực các hạng còn lại.
+
+4a. Tổ chức, cá nhân hành nghề kiến trúc thực hiện theo quy định của pháp luật về kiến trúc.
+
+5. Chính phủ quy định chi tiết về điều kiện năng lực của tổ chức, cá nhân tham gia hoạt động xây dựng; quy định về chương trình, nội dung, hình thức tổ chức sát hạch cấp chứng chỉ hành nghề; quy định về cấp, cấp lại, chuyển đổi, thu hồi chứng chỉ hành nghề; quy định về điều kiện, thẩm quyền, trình tự, thủ tục cấp, thu hồi giấy phép hoạt động xây dựng đối với nhà thầu là tổ chức, cá nhân nước ngoài.
+
+##### Điều 149. Chứng chỉ hành nghề hoạt động xây dựng
+
+_02/VBHN-VPQH · Chương VIII_
+
+1. Chứng chỉ hành nghề hoạt động xây dựng là văn bản xác nhận năng lực hành nghề, do cơ quan có thẩm quyền cấp cho cá nhân quy định tại khoản 3 Điều 148 của Luật này có đủ trình độ chuyên môn và kinh nghiệm nghề nghiệp về lĩnh vực hành nghề.
+
+2. Cá nhân được cấp chứng chỉ hành nghề hoạt động xây dựng phải đáp ứng các điều kiện sau:
+
+a) Có trình độ chuyên môn phù hợp với nội dung đề nghị cấp chứng chỉ hành nghề;
+
+b) Có thời gian và kinh nghiệm tham gia công việc phù hợp với nội dung đề nghị cấp chứng chỉ hành nghề;
+
+c) Đã qua sát hạch kiểm tra kinh nghiệm nghề nghiệp và kiến thức pháp luật liên quan đến lĩnh vực hành nghề.
+
+3. Thẩm quyền sát hạch, cấp chứng chỉ hành nghề hoạt động xây dựng được quy định như sau:
+
+a) Cơ quan chuyên môn thuộc Bộ Xây dựng có thẩm quyền sát hạch, cấp chứng chỉ hành nghề hoạt động xây dựng hạng I;
+
+b) Sở Xây dựng, tổ chức xã hội - nghề nghiệp có đủ điều kiện theo quy định của Chính phủ có thẩm quyền sát hạch, cấp chứng chỉ hành nghề hoạt động xây dựng các hạng còn lại.
+
+4. Chứng chỉ hành nghề kiến trúc thực hiện theo quy định của pháp luật về kiến trúc.
+
+##### Điều 150. Điều kiện của tổ chức lập thiết kế quy hoạch xây dựng
+
+_02/VBHN-VPQH · Chương VIII_
+
+1. Có đủ điều kiện năng lực lập thiết kế quy hoạch xây dựng phù hợp.
+
+2. Cá nhân đảm nhận chức danh chủ nhiệm, chủ trì thiết kế đồ án quy hoạch xây dựng phải có chứng chỉ hành nghề và năng lực phù hợp với từng loại quy hoạch xây dựng.
+
+##### Điều 151. (được bãi bỏ)
+
+_02/VBHN-VPQH · Chương VIII_
+
+##### Điều 152. Điều kiện của tổ chức tư vấn quản lý dự án, Ban quản lý dự án đầu tư xây dựng
+
+_02/VBHN-VPQH · Chương VIII_
+
+1. Tổ chức tư vấn quản lý dự án đầu tư xây dựng phải đáp ứng các điều kiện sau:
+
+a) Có đủ điều kiện năng lực hoạt động xây dựng phù hợp với công việc quản lý dự án theo quy mô, loại dự án;
+
+b) Cá nhân đảm nhận chức danh giám đốc quản lý dự án đầu tư xây dựng, cá nhân phụ trách các lĩnh vực chuyên môn của công tác quản lý dự án phải có chuyên môn phù hợp, được đào tạo, có kinh nghiệm công tác và chứng chỉ hành nghề phù hợp với quy mô, loại dự án.
+
+2. Ban quản lý dự án đầu tư xây dựng phải đáp ứng các điều kiện sau:
+
+a) Có quyết định thành lập của cơ quan, tổ chức có thẩm quyền đối với Ban quản lý dự án đầu tư xây dựng chuyên ngành, Ban quản lý dự án đầu tư xây dựng khu vực hoặc của chủ đầu tư đối với Ban quản lý dự án do mình thành lập;
+
+b) Có đủ điều kiện năng lực hoạt động xây dựng phù hợp với công việc quản lý dự án theo quy mô, loại dự án;
+
+c) Có cơ cấu tổ chức phù hợp với yêu cầu nhiệm vụ quản lý dự án; có trụ sở, văn phòng làm việc ổn định;
+
+d) Cá nhân đảm nhận chức danh giám đốc quản lý dự án đầu tư xây dựng, cá nhân phụ trách các lĩnh vực chuyên môn của công tác quản lý dự án phải có chuyên môn phù hợp, được đào tạo, có kinh nghiệm công tác và chứng chỉ hành nghề phù hợp với quy mô, loại dự án.
+
+##### Điều 153. Điều kiện của tổ chức khảo sát xây dựng
+
+_02/VBHN-VPQH · Chương VIII_
+
+1. Có đủ năng lực khảo sát xây dựng.
+
+2. Mỗi nhiệm vụ khảo sát xây dựng phải có chủ nhiệm khảo sát xây dựng do nhà thầu khảo sát xây dựng chỉ định. Chủ nhiệm khảo sát xây dựng phải có đủ năng lực hành nghề khảo sát xây dựng và chứng chỉ hành nghề phù hợp. Cá nhân tham gia từng công việc khảo sát xây dựng phải có chuyên môn phù hợp với công việc được giao.
+
+3. Máy, thiết bị phục vụ khảo sát xây dựng phải đáp ứng yêu cầu về chất lượng, bảo đảm an toàn cho công tác khảo sát và bảo vệ môi trường.
+
+4. Phòng thí nghiệm phục vụ khảo sát xây dựng phải đủ tiêu chuẩn theo quy định và được cơ quan quản lý nhà nước có thẩm quyền về xây dựng công nhận.
+
+##### Điều 154. Điều kiện của tổ chức thiết kế, thẩm tra thiết kế xây dựng công trình
+
+_02/VBHN-VPQH · Chương VIII_
+
+1. Có đủ điều kiện năng lực hoạt động thiết kế, thẩm tra thiết kế xây dựng công trình.
+
+2. Cá nhân đảm nhận chức danh chủ nhiệm, chủ trì thiết kế, thẩm tra thiết kế xây dựng phải có năng lực hành nghề thiết kế xây dựng và chứng chỉ hành nghề phù hợp với yêu cầu của loại, cấp công trình.
+
+##### Điều 155. Điều kiện của tổ chức tư vấn giám sát thi công xây dựng công trình, kiểm định xây dựng
+
+_02/VBHN-VPQH · Chương VIII_
+
+1. Có đủ điều kiện năng lực phù hợp với công việc giám sát thi công xây dựng công trình, kiểm định xây dựng.
+
+2. Cá nhân tư vấn giám sát thi công xây dựng công trình, kiểm định xây dựng phải có chứng chỉ hành nghề phù hợp với công việc thực hiện.
+
+##### Điều 156. Điều kiện của tổ chức quản lý chi phí đầu tư xây dựng
+
+_02/VBHN-VPQH · Chương VIII_
+
+1. Có đủ điều kiện năng lực hoạt động quản lý chi phí đầu tư xây dựng.
+
+2. Cá nhân chủ trì việc lập, thẩm tra và quản lý chi phí đầu tư xây dựng phải có chứng chỉ hành nghề định giá xây dựng.
+
+##### Điều 157. Điều kiện của tổ chức thi công xây dựng công trình
+
+_02/VBHN-VPQH · Chương VIII_
+
+1. Có đủ năng lực hoạt động thi công xây dựng công trình tương ứng với loại, cấp công trình xây dựng.
+
+2. Chỉ huy trưởng công trường có chuyên môn và năng lực hành nghề thi công xây dựng công trình phù hợp.
+
+3. Có thiết bị thi công đáp ứng yêu cầu về an toàn và chất lượng xây dựng công trình.
+
+##### Điều 158. Điều kiện của cá nhân hành nghề độc lập
+
+_02/VBHN-VPQH · Chương VIII_
+
+Cá nhân hành nghề độc lập về lập thiết kế quy hoạch xây dựng, khảo sát xây dựng, thiết kế xây dựng công trình, tư vấn quản lý dự án đầu tư xây dựng, tư vấn giám sát thi công xây dựng công trình, lập, thẩm tra và quản lý chi phí đầu tư xây dựng phải đáp ứng các điều kiện sau:
+
+1. Có đăng ký hoạt động các lĩnh vực phù hợp với nội dung hành nghề;
+
+2. Có chứng chỉ hành nghề và năng lực phù hợp với công việc thực hiện.
+
+##### Điều 159. Quản lý năng lực hoạt động xây dựng
+
+_02/VBHN-VPQH · Chương VIII_
+
+1. Thông tin năng lực hoạt động xây dựng của tổ chức, cá nhân đã được cấp chứng chỉ phải được đăng tải công khai trên trang thông tin điện tử do cơ quan có thẩm quyền cấp chứng chỉ quản lý và tích hợp trên cổng thông tin điện tử của Bộ Xây dựng.
+
+2. Cơ quan có thẩm quyền cấp chứng chỉ có trách nhiệm đăng tải thông tin về năng lực hoạt động xây dựng của tổ chức, cá nhân trên trang thông tin điện tử do mình quản lý, đồng thời gửi thông tin đến cơ quan chuyên môn về xây dựng thuộc Bộ Xây dựng để tích hợp trên cổng thông tin điện tử của Bộ Xây dựng. Thời gian thực hiện đăng tải thông tin năng lực hoạt động xây dựng không quá 05 ngày làm việc kể từ ngày cấp chứng chỉ. Thời gian thực hiện tích hợp thông tin trên trang thông tin điện tử của Bộ Xây dựng không quá 03 ngày làm việc kể từ ngày nhận được thông tin của cơ quan có thẩm quyền cấp chứng chỉ.
+
+3. Bộ Xây dựng, Sở Xây dựng có trách nhiệm kiểm tra, xử lý vi phạm trong việc chấp hành các quy định về điều kiện năng lực hoạt động của chủ đầu tư, tổ chức, cá nhân tham gia hoạt động xây dựng.
+
+### Chương IX. TRÁCH NHIỆM QUẢN LÝ HOẠT ĐỘNG ĐẦU TƯ XÂY DỰNG CỦA CÁC CƠ QUAN NHÀ NƯỚC
+
+##### Điều 160. Nội dung quản lý nhà nước về hoạt động đầu tư xây dựng
+
+_02/VBHN-VPQH · Chương IX_
+
+1. Xây dựng và chỉ đạo thực hiện các chiến lược, đề án, quy hoạch, kế hoạch phát triển thị trường xây dựng và năng lực ngành xây dựng.
+
+2. Ban hành và tổ chức thực hiện các văn bản quy phạm pháp luật về xây dựng.
+
+3. Xây dựng và ban hành tiêu chuẩn, quy chuẩn kỹ thuật về xây dựng.
+
+4. Tổ chức, quản lý thống nhất quy hoạch xây dựng, hoạt động quản lý dự án, thẩm định dự án, thiết kế xây dựng; ban hành, công bố các định mức và giá xây dựng.
+
+5. Hướng dẫn, kiểm tra và đánh giá việc thực hiện công tác quản lý chất lượng công trình xây dựng; quản lý chi phí đầu tư xây dựng và hợp đồng xây dựng; quản lý năng lực hoạt động xây dựng, thực hiện quản lý công tác đấu thầu trong hoạt động xây dựng; quản lý an toàn, vệ sinh lao động, bảo vệ môi trường trong thi công xây dựng công trình.
+
+6. Quản lý công tác cấp, cấp lại, điều chỉnh, chuyển đổi, thu hồi giấy phép, chứng chỉ, chứng nhận và các kết quả giải quyết thủ tục hành chính khác trong hoạt động đầu tư xây dựng.
+
+7. Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm trong hoạt động đầu tư xây dựng.
+
+8. Tổ chức nghiên cứu, ứng dụng khoa học, công nghệ, phổ biến kiến thức, pháp luật về xây dựng.
+
+9. Đào tạo nguồn nhân lực tham gia hoạt động đầu tư xây dựng.
+
+10. Quản lý, cung cấp thông tin phục vụ hoạt động đầu tư xây dựng.
+
+11. Quản lý, lưu trữ hồ sơ công trình xây dựng.
+
+12. Hợp tác quốc tế trong lĩnh vực hoạt động đầu tư xây dựng.
+
+##### Điều 161. Trách nhiệm của Chính phủ
+
+_02/VBHN-VPQH · Chương IX_
+
+1. Thống nhất quản lý nhà nước về hoạt động đầu tư xây dựng trong phạm vi cả nước; phân công, phân cấp quản lý nhà nước cho các bộ, ngành, địa phương, Bộ quản lý công trình xây dựng chuyên ngành; chỉ đạo các bộ, ngành, địa phương thực hiện pháp luật về xây dựng; chỉ đạo giải quyết những vấn đề quan trọng, phức tạp, vướng mắc trong quá trình quản lý hoạt động đầu tư xây dựng.
+
+2. Ban hành hoặc trình cơ quan có thẩm quyền ban hành văn bản quy phạm pháp luật về xây dựng; ban hành, chỉ đạo xây dựng và thực hiện chính sách, chiến lược, kế hoạch bảo đảm đầu tư xây dựng hiệu quả, nâng cao năng suất lao động, tiết kiệm năng lượng, tài nguyên, phát triển bền vững; quy định việc thực hiện dự án đầu tư xây dựng do cơ quan, tổ chức, cá nhân trong nước đầu tư tại nước ngoài và việc xây dựng, quản lý hệ thống thông tin, cơ sở dữ liệu quốc gia về hoạt động xây dựng.
+
+##### Điều 162. Trách nhiệm của Bộ Xây dựng
+
+_02/VBHN-VPQH · Chương IX_
+
+Bộ Xây dựng chịu trách nhiệm trước Chính phủ thực hiện thống nhất quản lý nhà nước trong hoạt động đầu tư xây dựng và có trách nhiệm sau:
+
+1. Chủ trì xây dựng, trình Chính phủ, Thủ tướng Chính phủ văn bản quy phạm pháp luật, chiến lược, đề án, quy hoạch, kế hoạch phát triển thị trường xây dựng và năng lực ngành xây dựng.
+
+2. Ban hành và tổ chức thực hiện văn bản quy phạm pháp luật theo thẩm quyền về xây dựng; ban hành quy chuẩn kỹ thuật quốc gia về xây dựng, văn bản hướng dẫn kỹ thuật xây dựng theo thẩm quyền và tiêu chí về công trình xây dựng sử dụng tiết kiệm, hiệu quả năng lượng, tài nguyên, đô thị sinh thái, đô thị thông minh.
+
+3. Tổ chức, quản lý quy hoạch xây dựng, hoạt động quản lý dự án đầu tư xây dựng, thẩm định dự án, thiết kế xây dựng; quy định việc xác định và quản lý chi phí đầu tư xây dựng, hợp đồng xây dựng, định mức và giá xây dựng.
+
+4. Chỉ đạo, hướng dẫn, kiểm tra và đánh giá việc thực hiện công tác quản lý chất lượng công trình xây dựng; theo dõi, kiểm tra, kiến nghị xử lý chất lượng và an toàn của các công trình quan trọng quốc gia, công trình quy mô lớn, kỹ thuật phức tạp trong quá trình đầu tư xây dựng và khai thác sử dụng; quản lý chi phí đầu tư xây dựng và hợp đồng xây dựng; quản lý năng lực hoạt động xây dựng, thực hiện quản lý công tác đấu thầu trong hoạt động xây dựng; tổ chức và xét duyệt giải thưởng chất lượng công trình xây dựng.
+
+5. Quản lý công tác cấp, cấp lại, điều chỉnh, chuyển đổi, thu hồi giấy phép, chứng chỉ, chứng nhận và các kết quả giải quyết thủ tục hành chính khác trong hoạt động đầu tư xây dựng theo thẩm quyền.
+
+6. Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm trong hoạt động đầu tư xây dựng.
+
+7. Tổ chức nghiên cứu, ứng dụng khoa học, công nghệ, phổ biến kiến thức, pháp luật về xây dựng.
+
+8. Tổ chức đào tạo, bồi dưỡng chuyên môn nghiệp vụ về hoạt động xây dựng cho cán bộ, công chức của các cơ quan quản lý nhà nước về xây dựng.
+
+9. Hướng dẫn, kiểm tra việc thực hiện công tác quản lý an toàn, vệ sinh lao động, môi trường trong thi công xây dựng công trình; thực hiện công tác quản lý an toàn, vệ sinh lao động, môi trường trong thi công xây dựng công trình thuộc chuyên ngành quản lý.
+
+10. Phối hợp với các bộ, ngành, địa phương có liên quan trong kiểm tra, đánh giá việc thực hiện các dự án.
+
+11. Xây dựng, quản lý hệ thống thông tin, cơ sở dữ liệu quốc gia về hoạt động xây dựng; quản lý, cung cấp thông tin phục vụ hoạt động đầu tư xây dựng.
+
+12. Quản lý, lưu trữ hồ sơ công trình xây dựng.
+
+13. Hợp tác quốc tế trong lĩnh vực hoạt động đầu tư xây dựng.
+
+14. Thực hiện các nhiệm vụ khác về hoạt động đầu tư xây dựng được Chính phủ giao.
+
+##### Điều 163. Trách nhiệm của các bộ, cơ quan ngang bộ
+
+_02/VBHN-VPQH · Chương IX_
+
+1. Bộ quản lý công trình xây dựng chuyên ngành, trong phạm vi quyền hạn của mình, có trách nhiệm sau:
+
+a) Phối hợp với Bộ Xây dựng thực hiện quản lý nhà nước về hoạt động đầu tư xây dựng; chịu trách nhiệm về quản lý chất lượng công trình xây dựng và quản lý an toàn, vệ sinh lao động, môi trường trong thi công xây dựng công trình thuộc chuyên ngành quản lý theo quy định của Luật này;
+
+b) Nghiên cứu ban hành, hướng dẫn, kiểm tra việc thực hiện các tiêu chuẩn, quy chuẩn kỹ thuật, định mức kinh tế - kỹ thuật cho công tác xây dựng đặc thù của chuyên ngành theo hướng dẫn của Bộ Xây dựng và quy định của Bộ trưởng Bộ Xây dựng; tổ chức đào tạo, bồi dưỡng chuyên môn nghiệp vụ về đầu tư xây dựng cho cán bộ, công chức của các cơ quan, đơn vị trực thuộc;
+
+c) Theo dõi, kiểm tra và tổng hợp tình hình thực hiện giám sát đánh giá đầu tư xây dựng công trình chuyên ngành thuộc phạm vi quản lý theo quy định của pháp luật;
+
+d) Phối hợp và hỗ trợ các bộ, cơ quan, tổ chức khác có liên quan và Ủy ban nhân dân các cấp trong quá trình triển khai thực hiện các dự án đầu tư xây dựng chuyên ngành về những vấn đề thuộc phạm vi quản lý của mình.
+
+2. Các bộ, cơ quan ngang bộ có trách nhiệm sau:
+
+a) Thực hiện chức năng quản lý nhà nước theo nhiệm vụ, quyền hạn được phân công; ban hành văn bản theo thẩm quyền; chỉ đạo tổ chức thực hiện và kiểm tra việc thực hiện quy hoạch xây dựng, kế hoạch đầu tư xây dựng thuộc phạm vi quản lý được phân công;
+
+b) Phối hợp với Bộ Xây dựng, cơ quan, tổ chức khác có liên quan và Ủy ban nhân dân các cấp trong quá trình triển khai thực hiện hoạt động đầu tư xây dựng về những vấn đề thuộc phạm vi quản lý được phân công;
+
+c) Tổng hợp tình hình, thực hiện kiểm tra, đánh giá hoạt động đầu tư xây dựng; chịu trách nhiệm về quản lý chất lượng công trình xây dựng và quản lý an toàn, vệ sinh lao động, môi trường trong thi công xây dựng công trình thuộc phạm vi quản lý được phân công;
+
+d) Thực hiện việc báo cáo định kỳ và hàng năm về tình hình quản lý hoạt động đầu tư xây dựng của mình gửi Bộ Xây dựng để tổng hợp, theo dõi;
+
+đ) Thực hiện các nhiệm vụ khác theo quy định của pháp luật.
+
+##### Điều 164. Trách nhiệm của Ủy ban nhân dân các cấp
+
+_02/VBHN-VPQH · Chương IX_
+
+1. Ủy ban nhân dân cấp tỉnh có trách nhiệm sau:
+
+a) Thực hiện quản lý nhà nước về hoạt động đầu tư xây dựng theo phân cấp của Chính phủ; quản lý trật tự xây dựng trên địa bàn theo quy hoạch, thiết kế xây dựng và giấy phép xây dựng theo quy định của Chính phủ; ban hành văn bản theo thẩm quyền; chỉ đạo tổ chức thực hiện quy hoạch xây dựng, kế hoạch đầu tư xây dựng; được phân cấp, ủy quyền cho Ủy ban nhân dân cấp huyện, Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế tổ chức lập, thẩm định, phê duyệt nhiệm vụ, đồ án quy hoạch phân khu xây dựng, quy hoạch chi tiết xây dựng khu chức năng; tổ chức hướng dẫn, kiểm tra, giải quyết khiếu nại, tố cáo, xử lý vi phạm pháp luật trong hoạt động đầu tư xây dựng;
+
+b) Phối hợp và hỗ trợ các bộ, cơ quan ngang bộ khác tổ chức triển khai thực hiện, theo dõi, kiểm tra và giám sát các dự án đầu tư xây dựng trên địa bàn do mình quản lý. Chịu trách nhiệm về quản lý chất lượng công trình xây dựng thuộc phạm vi quản lý được phân công;
+
+c) Nghiên cứu ban hành, hướng dẫn, kiểm tra việc thực hiện các tiêu chuẩn, quy chuẩn kỹ thuật, định mức kinh tế - kỹ thuật cho công tác xây dựng đặc thù của địa phương theo hướng dẫn của Bộ Xây dựng và quy định của Bộ trưởng Bộ Xây dựng; thực hiện báo cáo định kỳ và hàng năm về tình hình quản lý hoạt động đầu tư xây dựng của địa phương gửi Bộ Xây dựng để tổng hợp, theo dõi;
+
+d) Tổ chức đào tạo, bồi dưỡng chuyên môn nghiệp vụ về đầu tư xây dựng cho cán bộ, công chức của các cơ quan, đơn vị trực thuộc;
+
+đ) Chỉ đạo cơ quan chuyên môn thực hiện việc thông báo các thông tin về định mức, giá xây dựng, chỉ số giá xây dựng theo tháng, quý hoặc năm, bảo đảm kịp thời với những biến động giá trên thị trường xây dựng.
+
+2. Ủy ban nhân dân cấp huyện, cấp xã có trách nhiệm sau:
+
+a) Thực hiện quản lý nhà nước về hoạt động đầu tư xây dựng trên địa bàn theo phân cấp; tổ chức đào tạo, bồi dưỡng chuyên môn nghiệp vụ về đầu tư xây dựng cho cán bộ, công chức của các cơ quan, đơn vị trực thuộc;
+
+b) Phối hợp, hỗ trợ Ủy ban nhân dân cấp trên tổ chức triển khai thực hiện, theo dõi, kiểm tra và giám sát các dự án đầu tư xây dựng trên địa bàn do mình quản lý. Chịu trách nhiệm về quản lý chất lượng công trình xây dựng thuộc phạm vi quản lý được phân công;
+
+c) Thực hiện báo cáo định kỳ và hàng năm về tình hình quản lý hoạt động đầu tư xây dựng của địa phương gửi Ủy ban nhân dân cấp trên để tổng hợp, theo dõi;
+
+d) Thực hiện các nhiệm vụ khác theo quy định của pháp luật.
+
+##### Điều 165. Thanh tra xây dựng
+
+_02/VBHN-VPQH · Chương IX_
+
+1. Thanh tra xây dựng thuộc Bộ Xây dựng, Sở Xây dựng thực hiện chức năng thanh tra hành chính và thanh tra chuyên ngành về xây dựng đối với tổ chức, cá nhân tham gia hoạt động đầu tư xây dựng.
+
+2. Bộ Xây dựng chịu trách nhiệm chỉ đạo, tổ chức thực hiện thanh tra chuyên ngành về hoạt động đầu tư xây dựng trong phạm vi cả nước. Sở Xây dựng chịu trách nhiệm tổ chức thực hiện thanh tra chuyên ngành về hoạt động đầu tư xây dựng tại địa phương.
+
+3. Thanh tra chuyên ngành trong hoạt động đầu tư xây dựng gồm:
+
+a) Thanh tra việc chấp hành pháp luật của cơ quan, tổ chức, cá nhân trong hoạt động đầu tư xây dựng;
+
+b) Phát hiện, ngăn chặn và xử lý theo thẩm quyền hoặc kiến nghị cơ quan nhà nước có thẩm quyền xử lý các vi phạm pháp luật về xây dựng.
+
+4. Chính phủ quy định chi tiết về thanh tra xây dựng.
+
+### Chương X. ĐIỀU KHOẢN THI HÀNH
+
+##### Điều 166. Điều khoản chuyển tiếp
+
+_02/VBHN-VPQH · Chương X_
+
+1. Dự án đầu tư xây dựng đã được phê duyệt trước ngày Luật này có hiệu lực thì không phải phê duyệt lại, các hoạt động tiếp theo chưa được thực hiện thì thực hiện theo quy định của Luật này.
+
+2. Ban quản lý dự án đầu tư xây dựng một dự án sử dụng vốn đầu tư công, vốn nhà nước ngoài đầu tư công được thành lập trước ngày Luật này có hiệu lực thì không phải chuyển đổi hình thức tổ chức quản lý dự án theo quy định tại khoản 1 và khoản 2 Điều 62 của Luật này.
+
+3. Công trình được xây dựng trước thời điểm Luật này có hiệu lực đang tồn tại phù hợp với quy hoạch xây dựng nhưng sau khi giải phóng mặt bằng không còn phù hợp về kiến trúc thì được phép tồn tại theo hiện trạng; trường hợp cải tạo, sửa chữa, nâng cấp công trình thì phải thực hiện theo quy định của Luật này.
+
+4. Chính phủ quy định chi tiết khoản 1 Điều này.
+
+##### Điều 167. Hiệu lực thi hành
+
+_02/VBHN-VPQH · Chương X_
+
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2015.
+
+2. Luật Xây dựng số 16/2003/QH11 và Điều 1 của Luật sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản số 38/2009/QH12 hết liệu lực thi hành kể từ ngày Luật này có hiệu lực.
+
+##### Điều 168. Quy định chi tiết
+
+_02/VBHN-VPQH · Chương X_
+
+Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật./.
+
+| VĂN PHÒNG QUỐC HỘI Số: 02/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 15 tháng 7 năm 2020 CHỦ NHIỆM Nguyễn Hạnh Phúc |
+|---|---|

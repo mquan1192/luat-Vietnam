@@ -223,8 +223,6 @@ fetched_at: 2026-12-13T06:06:29.547573913+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.01.2015 14:50:21 +07:00 CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -255,7 +253,7 @@ Quốc hội ban hành Luật sửa đổi, bổ sung Điều 126 của Luật n
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều liên quan đến đầu tư xây dựng cơ bản của Luật xây dựng số 16/2003/QH11, Luật đấu thầu số 61/2005/QH11, Luật doanh nghiệp số 60/2005/QH11, Luật đất đai số 13/2003/QH11 và Luật nhà ở số 56/2005/QH11.” CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014 Luật này quy định về sở hữu nhà ở, phát triển, quản lý việc sử dụng, giao dịch về nhà ở và quản lý nhà nước về nhà ở.
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều liên quan đến đầu tư xây dựng cơ bản của Luật xây dựng số 16/2003/QH11, Luật đấu thầu số 61/2005/QH11, Luật doanh nghiệp số 60/2005/QH11, Luật đất đai số 13/2003/QH11 và Luật nhà ở số 56/2005/QH11.” Luật này quy định về sở hữu nhà ở, phát triển, quản lý việc sử dụng, giao dịch về nhà ở và quản lý nhà nước về nhà ở.
 
 Nhà ở theo quy định của Luật này là công trình xây dựng với mục đích để ở và phục vụ các nhu cầu sinh hoạt của hộ gia đình, cá nhân.
 
@@ -296,8 +294,6 @@ _20/VBHN-VPQH · Chương I_
 2. Nhà nước khuyến khích tổ chức, cá nhân thuộc các thành phần kinh tế tham gia đầu tư phát triển nhà ở để bán, cho thuê, cho thuê mua đáp ứng nhu cầu nhà ở của người có thu nhập thấp và các tầng lớp dân cư trong xã hội.
 
 3. Nhà nước chủ động đầu tư phát triển quỹ nhà ở thuộc sở hữu nhà nước để cho thuê, cho thuê mua, phục vụ nhu cầu điều động, luân chuyển cán bộ, công chức; có chính sách hỗ trợ trực tiếp đối với một số đối tượng thuộc diện chính sách xã hội cải thiện nhà ở.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 ##### Điều 7. Trách nhiệm của Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên của Mặt trận
 
@@ -346,8 +342,6 @@ _20/VBHN-VPQH · Chương II_
 Tổ chức, cá nhân có các điều kiện sau đây được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất2:
 
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 1. Thuộc đối tượng quy định tại khoản 2 Điều 9 của Luật này;
 
@@ -407,8 +401,6 @@ _20/VBHN-VPQH · Chương II_
 
 Điều này được bãi bỏ theo quy định tại khoản 7 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 ##### Điều 20. 12 (được bãi bỏ)
 
 _20/VBHN-VPQH · Chương II_
@@ -449,8 +441,6 @@ Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay
 
 Cụm từ “theo quy định của Luật này” được bãi bỏ theo quy định tại khoản 5 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 3. Thực hiện đầy đủ các thủ tục theo quy định của pháp luật khi bán, cho thuê, tặng cho, đổi, để thừa kế, cho mượn, cho ở nhờ, ủy quyền quản lý, thế chấp nhà ở.
 
 4. Thực hiện nghĩa vụ tài chính theo quy định của pháp luật khi được Nhà nước cấp mới, cấp đổi, cấp lại Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất17, xác nhận thay đổi sau khi cấp giấy chứng nhận và trong quá trình sử dụng nhà ở.
@@ -480,8 +470,6 @@ _20/VBHN-VPQH · Chương III > Mục 1_
 1. Tuân thủ các quy định về quy hoạch phát triển kinh tế - xã hội, quy hoạch xây dựng đô thị bảo đảm việc bố trí, tái bố trí dân cư, chỉnh trang đô thị, kiến trúc, cảnh quan, môi trường, các quy chuẩn, tiêu chuẩn xây dựng và sử dụng đất theo quy định của pháp luật.
 
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 2. Nhà ở xây dựng mới trong các dự án phát triển nhà ở phải bảo đảm yêu cầu sau đây:
 
@@ -524,8 +512,6 @@ _20/VBHN-VPQH · Chương III > Mục 1_
 4. Nhà nước khuyến khích việc hợp tác giúp nhau xây dựng nhà ở.
 
 5. Nhà nước đầu tư cho việc nghiên cứu, ứng dụng và chuyển giao các tiến bộ khoa học và công nghệ phục vụ yêu cầu phát triển nhà ở phù hợp với phong tục, tập quán của từng dân tộc, điều kiện tự nhiên của từng vùng, miền.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 ##### Điều 28. Hình thức phát triển nhà ở
 
@@ -575,7 +561,7 @@ Chính phủ quy định cụ thể nội dung và việc quản lý vận hành
 
 _20/VBHN-VPQH · Chương III > Mục 1_
 
-1. Quy hoạch xây dựng đô thị, điểm dân cư nông thôn và các dự án xây dựng khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao, trường đại học, CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014 cao đẳng, trung cấp chuyên nghiệp, trung cấp nghề, trường học ở miền núi phải xác định nhu cầu về nhà ở, đất để xây dựng nhà ở và hệ thống hạ tầng phục vụ nhu cầu ở.
+1. Quy hoạch xây dựng đô thị, điểm dân cư nông thôn và các dự án xây dựng khu kinh tế, khu công nghiệp, khu chế xuất, khu công nghệ cao, trường đại học, cao đẳng, trung cấp chuyên nghiệp, trung cấp nghề, trường học ở miền núi phải xác định nhu cầu về nhà ở, đất để xây dựng nhà ở và hệ thống hạ tầng phục vụ nhu cầu ở.
 
 2. Khi phê duyệt các quy hoạch quy định tại khoản 1 Điều này cơ quan có thẩm quyền phải đồng thời phê duyệt quy hoạch phát triển nhà ở.
 
@@ -615,8 +601,6 @@ _20/VBHN-VPQH · Chương III > Mục 2_
 
 2. Tổ chức, cá nhân trong nước đầu tư phát triển nhà ở thương mại phải có đăng ký kinh doanh nhà ở; đối với tổ chức, cá nhân nước ngoài thì phải có Giấy chứng nhận đầu tư theo quy định của pháp luật về đầu tư.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 ##### Điều 35. Đối tượng được mua, thuê nhà ở thương mại
 
 _20/VBHN-VPQH · Chương III > Mục 2_
@@ -652,8 +636,6 @@ _20/VBHN-VPQH · Chương III > Mục 2_
 3. Việc đấu thầu để lựa chọn chủ đầu tư, đấu giá quyền sử dụng đất được thực hiện theo quy định của pháp luật.
 
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 ##### Điều 38. Nguồn vốn để phát triển nhà ở thương mại
 
@@ -705,8 +687,6 @@ _20/VBHN-VPQH · Chương III > Mục 3_
 
 a) Tự xây dựng nhà ở;
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 b) Thuê tổ chức, cá nhân khác xây dựng nhà ở;
 
 c) Hợp tác giúp nhau xây dựng nhà ở tại khu vực nông thôn.
@@ -750,8 +730,6 @@ _20/VBHN-VPQH · Chương III > Mục 4_
 1. Nhà nước có cơ chế, chính sách phát triển quỹ nhà ở xã hội để các đối tượng quy định tại Điều 53 và Điều 54 của Luật này thuê, thuê mua.
 
 2. Nhà nước khuyến khích tổ chức, cá nhân thuộc các thành phần kinh tế trong nước và nước ngoài đầu tư phát triển quỹ nhà ở xã hội.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 3. Tổ chức, cá nhân phát triển quỹ nhà ở xã hội được Nhà nước miễn tiền sử dụng đất, tiền thuê đất đối với đất xây dựng nhà ở xã hội; được miễn, giảm các khoản thuế liên quan theo quy định của pháp luật.
 
@@ -803,8 +781,6 @@ _20/VBHN-VPQH · Chương III > Mục 4_
 
 1. Ủy ban nhân dân cấp tỉnh lựa chọn chủ đầu tư dự án phát triển nhà ở xã hội thuộc sở hữu nhà nước để cho thuê, thuê mua trên địa bàn.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 2. Tổ chức, cá nhân phát triển nhà ở xã hội cho các đối tượng quy định tại Điều 53 và Điều 54 của Luật này thuê, thuê mua là chủ đầu tư đối với các dự án phát triển nhà ở do mình đầu tư.
 
 3. Chủ đầu tư có trách nhiệm sau đây:
@@ -848,8 +824,6 @@ c) Ngân sách nhà nước đầu tư;
 d) Tiền hỗ trợ, tiền đóng góp tự nguyện của tổ chức, cá nhân trong và ngoài nước;
 
 đ) Tiền huy động từ các nguồn vốn hợp pháp khác theo quy định của pháp luật.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 2. Chính phủ quy định cụ thể các nguồn vốn đầu tư xây dựng quỹ nhà ở xã hội, đơn vị quản lý quỹ phát triển nhà ở và nội dung quản lý sử dụng quỹ này bảo đảm nguyên tắc bảo toàn vốn.
 
@@ -895,8 +869,6 @@ b) Bù đắp đủ các chi phí quản lý, duy tu bảo dưỡng, sửa chữ
 
 2. Chính phủ quy định khung giá làm cơ sở để Ủy ban nhân dân cấp tỉnh ban hành giá cho thuê, thuê mua nhà ở trên địa bàn.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 ##### Điều 57. Nguyên tắc thuê, thuê mua nhà ở xã hội
 
 _20/VBHN-VPQH · Chương III > Mục 4_
@@ -934,8 +906,6 @@ _20/VBHN-VPQH · Chương III > Mục 5_
 3. Ủy ban nhân dân cấp tỉnh tổ chức thực hiện đầu tư xây dựng và quản lý vận hành quỹ nhà ở công vụ trên địa bàn.
 
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 ##### Điều 60. Đối tượng được thuê nhà ở công vụ
 
@@ -985,8 +955,6 @@ _20/VBHN-VPQH · Chương III > Mục 6_
 
 Nhà nước, tổ chức kinh tế, tổ chức xã hội, cộng đồng dân cư thực hiện việc hỗ trợ, tạo điều kiện để các đối tượng thuộc diện chính sách xã hội được cải thiện nhà ở theo một trong các hình thức sau đây:
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 1. Hỗ trợ kinh phí để họ mua nhà ở trả chậm, trả dần hoặc thuê nhà ở;
 
 2. Miễn, giảm tiền sử dụng đất khi mua nhà ở thuộc sở hữu nhà nước hoặc được Nhà nước giao đất làm nhà ở.
@@ -1022,8 +990,6 @@ a) Đối với nhà ở tại đô thị được tạo lập kể từ ngày L
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “một trong các giấy tờ quy định tại Điều 15 của Luật này” được thay thế bởi cụm từ “giấy tờ chứng minh tạo lập hợp pháp” theo quy định tại khoản 3 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 b) Đối với nhà ở tại nông thôn được tạo lập kể từ ngày Luật này có hiệu lực thi hành thì hồ sơ nhà ở bao gồm các nội dung: tên và địa chỉ chủ nhà; giấy tờ chứng minh tạo lập hợp pháp22; bản vẽ thiết kế hoặc bản vẽ sơ đồ nhà ở, đất ở (nếu có);
 
@@ -1061,8 +1027,6 @@ Cụm từ “một trong các giấy tờ quy định tại Điều 15 của Lu
 
 Cụm từ “một trong các giấy tờ quy định tại Điều 15 của Luật này” được thay thế bởi cụm từ “giấy tờ chứng minh tạo lập hợp pháp” theo quy định tại khoản 3 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 #### Mục 2. QUẢN LÝ VIỆC SỬ DỤNG NHÀ CHUNG CƯ
 
 ##### Điều 70. Phần sở hữu riêng và phần sở hữu chung trong nhà chung cư
@@ -1098,8 +1062,6 @@ Trong thời hạn không quá mười hai tháng, kể từ ngày nhà chung c�
 Khi chưa thành lập được Ban quản trị thì chủ đầu tư có trách nhiệm thực hiện các công việc của Ban quản trị.
 
 2. Ban quản trị nhà chung cư gồm đại diện các chủ sở hữu, người sử dụng nhà chung cư đó.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 3. Số lượng thành viên Ban quản trị do Hội nghị nhà chung cư quyết định.
 
@@ -1141,7 +1103,7 @@ Doanh nghiệp quản lý vận hành nhà chung cư thực hiện việc quản
 
 2. Doanh nghiệp quản lý vận hành nhà chung cư được tổ chức để quản lý nhà chung cư ở các địa bàn khác nhau.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014 Trong trường hợp địa phương chưa có doanh nghiệp quản lý vận hành nhà chung cư thì Ban quản trị có thể ký hợp đồng với doanh nghiệp quản lý vận hành nhà chung cư ở địa phương khác thực hiện quản lý nhà chung cư hoặc chủ đầu tư có trách nhiệm thực hiện việc quản lý và cung cấp các dịch vụ cho nhà chung cư.
+Trong trường hợp địa phương chưa có doanh nghiệp quản lý vận hành nhà chung cư thì Ban quản trị có thể ký hợp đồng với doanh nghiệp quản lý vận hành nhà chung cư ở địa phương khác thực hiện quản lý nhà chung cư hoặc chủ đầu tư có trách nhiệm thực hiện việc quản lý và cung cấp các dịch vụ cho nhà chung cư.
 
 3. Dịch vụ quản lý vận hành nhà chung cư được hưởng các chế độ như đối với dịch vụ công ích.
 
@@ -1181,8 +1143,6 @@ _20/VBHN-VPQH · Chương IV > Mục 3_
 
 1. Cải tạo nhà ở là việc nâng cấp hoặc mở rộng diện tích nhà ở hiện có.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 2. Chủ sở hữu nhà ở được cải tạo nhà ở của mình; người không phải là chủ sở hữu nhà ở chỉ được phép cải tạo nhà ở trong trường hợp được chủ sở hữu nhà ở đồng ý bằng văn bản. Việc cải tạo nhà ở phải thực hiện theo quy định của Luật này và các quy định của pháp luật về xây dựng.
 
 ##### Điều 77. Yêu cầu về bảo trì, cải tạo nhà ở
@@ -1217,8 +1177,6 @@ Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay
 
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 ##### Điều 79. Bảo trì, cải tạo nhà ở đang cho thuê
 
 _20/VBHN-VPQH · Chương IV > Mục 3_
@@ -1251,7 +1209,7 @@ _20/VBHN-VPQH · Chương IV > Mục 3_
 
 1. Chủ sở hữu nhà chung cư chịu trách nhiệm bảo trì phần sở hữu riêng của mình; có trách nhiệm thực hiện nghĩa vụ trong việc bảo trì phần sở hữu chung.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014 Chính phủ quy định cụ thể kinh phí để thực hiện bảo trì phần sở hữu chung của nhà chung cư.
+Chính phủ quy định cụ thể kinh phí để thực hiện bảo trì phần sở hữu chung của nhà chung cư.
 
 2. Việc cải tạo nhà chung cư cao tầng phải có thiết kế và dự toán được cơ quan có thẩm quyền phê duyệt; trường hợp mở rộng diện tích thì phải được tối thiểu hai phần ba tổng số chủ sở hữu nhà chung cư đồng ý.
 
@@ -1290,8 +1248,6 @@ _20/VBHN-VPQH · Chương IV > Mục 4_
 2. Chủ sở hữu nhà ở tự thực hiện việc phá dỡ nếu có đủ năng lực theo quy định của pháp luật về xây dựng hoặc thuê tổ chức, cá nhân có năng lực về xây dựng phá dỡ.
 
 3. Việc phá dỡ nhà chung cư từ hai tầng trở lên và nhà ở khác từ bốn tầng trở lên phải do doanh nghiệp có năng lực về xây dựng thực hiện và phải có phương án phá dỡ cụ thể được cơ quan nhà nước có thẩm quyền phê duyệt, trừ trường hợp khẩn cấp.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 4. Ủy ban nhân dân cấp xã có trách nhiệm theo dõi, đôn đốc việc phá dỡ nhà ở trên địa bàn.
 
@@ -1339,8 +1295,6 @@ _20/VBHN-VPQH · Chương IV > Mục 4_
 
 1. Bên cho thuê nhà ở phải thông báo bằng văn bản cho bên thuê nhà ở biết trước thời gian phá dỡ, quyền và nghĩa vụ của bên thuê nhà ở trong quá trình phá dỡ ít nhất là ba tháng trước khi thực hiện phá dỡ, trừ trường hợp khẩn cấp.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 2. Trường hợp phá dỡ để xây dựng lại nhà ở mà thời hạn thuê vẫn còn thì bên cho thuê nhà ở có trách nhiệm bố trí cho bên thuê nhà ở chỗ ở khác trong thời gian phá dỡ và xây dựng lại nhà ở, trừ trường hợp bên thuê nhà ở thỏa thuận tự lo chỗ ở.
 
 Sau khi xây dựng xong, bên thuê nhà ở được tiếp tục thuê đến hết hạn hợp đồng.
@@ -1384,8 +1338,6 @@ c) Không bị kê biên để thi hành án hoặc để chấp hành quyết �
 3. Trong trường hợp nhà ở thuê mua phải bảo đảm các tiêu chuẩn quy định tại
 
 #### Mục 4. Chương III của Luật này.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 ##### Điều 92. Điều kiện của các bên tham gia giao dịch về nhà ở
 
@@ -1437,8 +1389,6 @@ c) Thuê mua nhà ở xã hội;
 
 d) Bên tặng cho nhà ở là tổ chức.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 4. Một trong các bên theo thỏa thuận thực hiện nộp thuế và lệ phí theo quy định của pháp luật.
 
 5. Bên mua, bên nhận tặng cho, bên đổi, bên được thừa kế nhà ở có trách nhiệm nộp hồ sơ để được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất26 theo quy định của Chính phủ27, trừ trường hợp bên bán nhà ở là tổ chức có chức năng kinh doanh nhà ở hoặc các bên có thỏa thuận khác. Quyền sở hữu nhà ở được chuyển cho bên mua, bên nhận tặng cho, bên thuê mua, bên nhận đổi nhà ở kể từ thời điểm hợp đồng được công chứng đối với giao dịch về nhà ở giữa cá nhân với cá nhân hoặc đã giao nhận nhà ở theo thỏa thuận trong hợp đồng đối với giao dịch về nhà ở mà một bên là tổ chức kinh doanh nhà ở hoặc từ thời điểm mở thừa kế trong trường hợp nhận thừa kế nhà ở.
@@ -1462,8 +1412,6 @@ Cụm từ “theo trình tự quy định tại Điều 16 của Luật này”
 “theo quy định của Chính phủ” theo quy định tại khoản 4 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 ##### Điều 95. Mua bán nhà ở trả chậm, trả dần
 
@@ -1491,7 +1439,7 @@ Trường hợp có chủ sở hữu nhà ở thuộc sở hữu chung vắng m�
 
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014 được quyền ưu tiên mua; trong thời hạn ba tháng, kể từ ngày nhận được thông báo về việc bán phần quyền sở hữu nhà ở và điều kiện bán mà không có chủ sở hữu nhà ở thuộc sở hữu chung nào mua thì phần quyền đó được bán cho người khác. Trong trường hợp vi phạm quyền ưu tiên mua thì xử lý theo quy định của pháp luật dân sự.
+được quyền ưu tiên mua; trong thời hạn ba tháng, kể từ ngày nhận được thông báo về việc bán phần quyền sở hữu nhà ở và điều kiện bán mà không có chủ sở hữu nhà ở thuộc sở hữu chung nào mua thì phần quyền đó được bán cho người khác. Trong trường hợp vi phạm quyền ưu tiên mua thì xử lý theo quy định của pháp luật dân sự.
 
 ##### Điều 97. Mua bán nhà ở đang cho thuê
 
@@ -1522,8 +1470,6 @@ _20/VBHN-VPQH · Chương V > Mục 3_
 1. Việc cho thuê nhà ở thuộc sở hữu chung phải có sự đồng ý bằng văn bản của tất cả các chủ sở hữu nhà ở đó, trừ trường hợp chủ sở hữu nhà ở thuộc sở hữu chung cho thuê phần nhà ở thuộc sở hữu của mình.
 
 2. Các chủ sở hữu nhà ở thuộc sở hữu chung có thể thỏa thuận cử người đại diện ký hợp đồng cho thuê nhà ở.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 ##### Điều 101. Cho thuê nhà ở thuộc sở hữu nhà nước
 
@@ -1571,8 +1517,6 @@ c) Khi quyền sử dụng nhà ở bị hạn chế do lợi ích của ngườ
 
 3. Bên đơn phương chấm dứt thực hiện hợp đồng thuê nhà ở phải thông báo cho bên kia biết trước ít nhất một tháng, trừ trường hợp các bên có thỏa thuận khác.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 4. Bên đơn phương chấm dứt hợp đồng thuê nhà ở vi phạm quy định tại khoản 3 Điều này, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
 ##### Điều 104. Quyền tiếp tục thuê nhà ở
@@ -1607,7 +1551,7 @@ _20/VBHN-VPQH · Chương V > Mục 4_
 
 Cụm từ “theo quy định tại Điều 16 của Luật này” được bãi bỏ theo quy định tại khoản 6 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014 Đơn vị quản lý quỹ nhà ở xã hội được quyền thu hồi nhà ở nếu người thuê mua nhà ở xã hội chuyển nhượng quyền thuê mua cho người khác mà không phải hoàn trả số tiền người thuê mua nhà ở xã hội đã trả lần đầu.
+Đơn vị quản lý quỹ nhà ở xã hội được quyền thu hồi nhà ở nếu người thuê mua nhà ở xã hội chuyển nhượng quyền thuê mua cho người khác mà không phải hoàn trả số tiền người thuê mua nhà ở xã hội đã trả lần đầu.
 
 2. Trường hợp người thuê mua nhà ở xã hội chết thì giải quyết như sau:
 
@@ -1634,8 +1578,6 @@ _20/VBHN-VPQH · Chương V > Mục 5_
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “theo quy định của Luật này” được bãi bỏ theo quy định tại khoản 5 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 ##### Điều 108. Tặng cho nhà ở đang cho thuê
 
@@ -1682,8 +1624,6 @@ Nhà ở thuộc sở hữu chung hợp nhất mà người thừa kế là mộ
 _20/VBHN-VPQH · Chương V > Mục 7_
 
 Nhà ở thuộc sở hữu chung theo phần thì phần nhà ở của người để lại thừa kế được chia cho những người thừa kế theo di chúc hoặc theo pháp luật; nếu nhà ở được bán để chia giá trị thì những người thừa kế được ưu tiên mua; nếu những người thừa kế không mua thì các chủ sở hữu nhà ở thuộc sở hữu chung khác được quyền ưu tiên mua phần thừa kế nhà ở đó và thanh toán cho những người thừa kế giá trị nhà ở đã mua.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 #### Mục 8. THẾ CHẤP NHÀ Ở
 
@@ -1733,8 +1673,6 @@ _20/VBHN-VPQH · Chương V > Mục 8_
 
 _20/VBHN-VPQH · Chương V > Mục 9_
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 1. Việc cho mượn, cho ở nhờ nhà ở thuộc sở hữu chung phải được sự đồng ý bằng văn bản của tất cả các chủ sở hữu nhà ở đó, trừ trường hợp cho mượn, cho ở nhờ phần nhà ở thuộc sở hữu riêng. Bên cho mượn nhà ở có quyền đòi lại nhà ở theo quy định của Bộ luật dân sự.
 
 2. Các chủ sở hữu nhà ở thuộc sở hữu chung có thể thỏa thuận cử người đại diện ký hợp đồng cho mượn, cho ở nhờ nhà ở.
@@ -1781,8 +1719,6 @@ _20/VBHN-VPQH · Chương V > Mục 10_
 
 2. Nội dung ủy quyền đã được thực hiện.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 3. Bên ủy quyền hoặc bên được ủy quyền đơn phương chấm dứt hợp đồng ủy quyền quản lý nhà ở theo quy định tại Điều 124 của Luật này.
 
 4. Bên ủy quyền hoặc bên được ủy quyền quản lý nhà ở chết hoặc bị Tòa án tuyên là đã chết.
@@ -1817,8 +1753,6 @@ b) Nếu việc ủy quyền không có chi phí quản lý thì phải thông b
 
 _20/VBHN-VPQH · Chương VI > Mục 1_
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 1. Tổ chức, cá nhân nước ngoài đầu tư xây dựng nhà ở để cho thuê tại Việt Nam được cơ quan nhà nước có thẩm quyền cấp giấy chứng nhận quyền sở hữu đối với nhà ở đó. Thời hạn được sở hữu nhà ở là thời hạn quy định trong Giấy chứng nhận đầu tư và được ghi rõ trong Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất34.
 
 2. Tổ chức, cá nhân nước ngoài đầu tư xây dựng nhà ở để bán, sau khi hoàn thành việc xây dựng theo dự án, chủ đầu tư được quyền bán nhà ở này cho các đối tượng thuộc diện được sở hữu nhà ở tại Việt Nam quy định tại khoản 2 Điều 9 của Luật này. Người mua nhà ở của tổ chức, cá nhân quy định tại khoản này được cơ quan có thẩm quyền cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất35 36.
@@ -1842,8 +1776,6 @@ Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay
 Cụm từ “theo quy định của Luật này” được bãi bỏ theo quy định tại khoản 5 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Điều này được sửa đổi, bổ sung theo quy định tại Điều 1 của Luật số 34/2009/QH12 sửa đổi, bổ sung Điều 126 của Luật nhà ở và Điều 121 của Luật đất đai, có hiệu lực kể từ ngày 01 tháng 9 năm 2009.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 2. Người gốc Việt Nam không thuộc các đối tượng quy định tại điểm b khoản 1 Điều này được cơ quan có thẩm quyền của Việt Nam cấp Giấy miễn thị thực và được phép cư trú tại Việt Nam từ ba tháng trở lên thì có quyền sở hữu một nhà ở riêng lẻ hoặc một căn hộ chung cư tại Việt Nam để bản thân và các thành viên trong gia đình sinh sống tại Việt Nam.
 
@@ -1883,7 +1815,7 @@ _20/VBHN-VPQH · Chương VI > Mục 2_
 
 Điều này được bãi bỏ theo quy định tại khoản 7 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014 Tổ chức, cá nhân nước ngoài được phép vào Việt Nam có thời hạn từ ba tháng liên tục trở lên và người Việt Nam định cư ở nước ngoài được thuê nhà ở tại Việt Nam.
+Tổ chức, cá nhân nước ngoài được phép vào Việt Nam có thời hạn từ ba tháng liên tục trở lên và người Việt Nam định cư ở nước ngoài được thuê nhà ở tại Việt Nam.
 
 ##### Điều 132. Điều kiện của nhà ở cho thuê
 
@@ -1931,8 +1863,6 @@ _20/VBHN-VPQH · Chương VII_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 9. Đào tạo nguồn nhân lực phục vụ yêu cầu phát triển và quản lý nhà ở.
 
 10. Quản lý hoạt động môi giới nhà ở.
@@ -1973,8 +1903,6 @@ _20/VBHN-VPQH · Chương VII_
 
 4. Việc xây dựng, cải tạo nhà ở không tuân thủ các quy định tại các khoản 1, 2 và 3 Điều này thì cơ quan có thẩm quyền phê duyệt dự án phát triển nhà ở, cấp phép xây dựng có quyền đình chỉ việc xây dựng, cải tạo nhà ở.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 ##### Điều 138. 42 (được bãi bỏ)
 
 _20/VBHN-VPQH · Chương VII_
@@ -2012,8 +1940,6 @@ _20/VBHN-VPQH · Chương VII_
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “Giấy chứng nhận quyền sở hữu nhà ở” được thay thế bởi cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 2 Điều 5 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 ##### Điều 142. Đào tạo nguồn nhân lực cho phát triển và quản lý nhà ở
 
@@ -2065,8 +1991,6 @@ _20/VBHN-VPQH · Chương VII_
 
 Chính phủ quy định mô hình tổ chức phát triển và quản lý nhà ở bảo đảm thực hiện có hiệu quả mục tiêu phát triển nhà ở quy định tại Luật này.
 
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
-
 ### Chương VIII. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VÀ XỬ LÝ VI PHẠM PHÁP LUẬT VỀ NHÀ Ở
 
 #### Mục 1. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ NHÀ Ở
@@ -2098,8 +2022,6 @@ _20/VBHN-VPQH · Chương VIII > Mục 2_
 2. Tổ chức, cá nhân xây dựng nhà ở sai quy hoạch, không có giấy phép xây dựng đối với trường hợp phải có giấy phép hoặc xây dựng sai với giấy phép thì phải bị xử lý theo quy định của pháp luật.
 
 3. Người nào lợi dụng chức vụ, quyền hạn làm trái các quy định của pháp luật về nhà ở, thiếu trách nhiệm trong quản lý để xảy ra vi phạm hoặc có hành vi vi phạm khác làm thiệt hại đến quyền và lợi ích của chủ sở hữu nhà ở, người sử dụng hợp pháp nhà ở thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử lý hành chính hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
-
-CÔNG BÁO/Số 37 + 38/Ngày 07-01-2014
 
 ##### Điều 150. Xử lý vi phạm pháp luật về nhà ở khi gây thiệt hại cho Nhà nước, tổ chức, cá nhân
 
@@ -2156,8 +2078,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

@@ -95,7 +95,9 @@ fetched_at: 2026-12-13T06:05:35.371995527+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:09:47 +07:00 CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
 
 LUẬT SĨ QUAN QUÂN ĐỘI NHÂN DÂN VIỆT NAM
 
@@ -119,7 +121,7 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam số 16/1999/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số 19/2008/QH12.” CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam số 16/1999/QH10 đã được sửa đổi, bổ sung một số điều theo Luật số 19/2008/QH12.”
 
 ### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
@@ -163,8 +165,6 @@ Những người sau đây được tuyển chọn bổ sung cho đội ngũ sĩ
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 4. Cán bộ, công chức ngoài quân đội và những người tốt nghiệp đại học trở lên được điều động vào phục vụ trong quân đội đã được đào tạo, bồi dưỡng chương trình quân sự theo quy định của Bộ trưởng Bộ Quốc phòng;
 
 5. Sĩ quan dự bị.
@@ -203,7 +203,7 @@ Khoản này được sắp xếp lại theo quy định tại Điều 2 của L
 
 Khoản này được sắp xếp lại theo quy định tại Điều 2 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 7.7 Sĩ quan kỹ thuật là sĩ quan đảm nhiệm công tác bảo đảm về kỹ thuật vũ khí, trang thiết bị.
+7.7 Sĩ quan kỹ thuật là sĩ quan đảm nhiệm công tác bảo đảm về kỹ thuật vũ khí, trang thiết bị.
 
 8.8 Sĩ quan chuyên môn khác là sĩ quan đảm nhiệm công tác trong các ngành không thuộc các nhóm ngành sĩ quan quy định tại các khoản 4, 5, 6 và 7 Điều này.
 
@@ -235,7 +235,7 @@ Khoản này được sắp xếp lại theo quy định tại Điều 2 của L
 
 Khoản này được sắp xếp lại theo quy định tại Điều 2 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 16.15 (được bãi bỏ) 15.16 Giải ngạch sĩ quan dự bị là chuyển ra khỏi ngạch sĩ quan dự bị.
+16.15 (được bãi bỏ) 15.16 Giải ngạch sĩ quan dự bị là chuyển ra khỏi ngạch sĩ quan dự bị.
 
 ##### Điều 8. Ngạch sĩ quan
 
@@ -288,8 +288,6 @@ Thượng tá;
 Khoản này được sắp xếp lại theo quy định tại Điều 2 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
 Khoản này được sắp xếp lại theo quy định tại Điều 2 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 3. Cấp Tướng có bốn bậc:
 
@@ -345,8 +343,6 @@ l) Bộ trưởng Bộ Quốc phòng.
 
 2. Chức vụ tương đương với chức vụ quy định tại điểm h và điểm i khoản 1 Điều này do Thủ tướng Chính phủ quy định; chức vụ tương đương với chức vụ quy định tại các điểm a, b, c, d, đ, e và g do Bộ trưởng Bộ Quốc phòng quy định.” Điều này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 1 Điều 1 của Luật số 72/2014/QH13 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 đ) Tư lệnh Quân đoàn, Chính ủy Quân đoàn; Tư lệnh Binh chủng, Chính ủy Binh chủng; Tư lệnh Vùng Hải quân, Chính ủy Vùng Hải quân;
 
 e) Sư đoàn trưởng, Chính ủy Sư đoàn; Chỉ huy trưởng Bộ chỉ huy quân sự tỉnh, thành phố trực thuộc Trung ương (sau đây gọi là cấp tỉnh), Chính ủy Bộ chỉ huy quân sự cấp tỉnh; Chỉ huy trưởng Bộ chỉ huy Bộ đội Biên phòng cấp tỉnh, Chính ủy Bộ chỉ huy Bộ đội Biên phòng cấp tỉnh;
@@ -380,8 +376,6 @@ c) Có trình độ chính trị, khoa học quân sự và khả năng vận d�
 tốt nghiệp chương trình đào tạo theo quy định đối với từng chức vụ;
 
 d) Có lý lịch rõ ràng, tuổi đời và sức khỏe phù hợp với chức vụ, cấp bậc quân hàm mà sĩ quan đảm nhiệm.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 2. Tiêu chuẩn cụ thể đối với từng chức vụ của sĩ quan do cấp có thẩm quyền quy định.
 
@@ -430,8 +424,6 @@ Trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình, các cơ 
 Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy định tại khoản 3 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008 như sau:
 
 “3. Hạn tuổi cao nhất của sĩ quan giữ chức vụ chỉ huy, quản lý đơn vị quy định tại các điểm a, b, c, d, đ, e và g khoản 1 Điều 11 do Bộ trưởng Bộ Quốc phòng quy định nhưng không vượt quá hạn tuổi cao nhất của sĩ quan quy định tại khoản 1 Điều này.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 2 Điều 1 của Luật số 72/2014/QH13 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ### Chương II. QUÂN HÀM, CHỨC VỤ SĨ QUAN
 
@@ -499,8 +491,6 @@ l) Bộ trưởng Bộ Quốc phòng:
 
 3. Sĩ quan ở lực lượng quân sự địa phương cấp tỉnh, cấp huyện thuộc địa bàn trọng yếu về quân sự, quốc phòng theo quy định của Chính phủ hoặc sĩ quan ở đơn vị có nhiệm vụ đặc biệt do Bộ trưởng Bộ Quốc phòng quy định và có quá trình cống hiến xuất sắc thì được thăng quân hàm cao hơn một bậc so với cấp bậc quân hàm cao nhất quy định tại khoản 1 Điều này.” Điều này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 3 Điều 1 của Luật số 72/2014/QH13 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 b) Thượng tướng, Đô đốc Hải quân:
 
 Thứ trưởng Bộ Quốc phòng có cấp bậc quân hàm cao nhất là Thượng tướng, Đô đốc Hải quân không quá sáu;
@@ -535,7 +525,7 @@ d) Thiếu tướng, Chuẩn Đô đốc Hải quân:
 
 Tư lệnh, Chính ủy: Quân đoàn, Binh chủng, Vùng Hải quân, Vùng Cảnh sát biển;
 
-Cục trưởng các cục: Bảo vệ an ninh Quân đội, Khoa học quân sự, Tài chính, Kế hoạch và Đầu tư, Quân y, Điều tra hình sự, Tiêu chuẩn - Đo lường - Chất lượng, Dân vận, Chính sách, Kinh tế, Cơ yếu, Doanh trại, Quản lý công nghệ, Bản đồ, CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 Quân nhu, Xăng dầu, Vận tải, Quân khí, Xe - Máy, Kỹ thuật binh chủng, Huấn luyện - Đào tạo, Phòng không Lục quân, Trinh sát, Phòng chống ma túy, Quản lý kỹ thuật nghiệp vụ mật mã; các cục 11, 12, 16, 25 và 71;
+Cục trưởng các cục: Bảo vệ an ninh Quân đội, Khoa học quân sự, Tài chính, Kế hoạch và Đầu tư, Quân y, Điều tra hình sự, Tiêu chuẩn - Đo lường - Chất lượng, Dân vận, Chính sách, Kinh tế, Cơ yếu, Doanh trại, Quản lý công nghệ, Bản đồ, Quân nhu, Xăng dầu, Vận tải, Quân khí, Xe - Máy, Kỹ thuật binh chủng, Huấn luyện - Đào tạo, Phòng không Lục quân, Trinh sát, Phòng chống ma túy, Quản lý kỹ thuật nghiệp vụ mật mã; các cục 11, 12, 16, 25 và 71;
 
 Viện trưởng: Viện Khoa học và Công nghệ quân sự, Viện Lịch sử quân sự Việt Nam, Viện 26, Viện 70;
 
@@ -569,7 +559,7 @@ Trợ lý Bộ trưởng Bộ Quốc phòng, Vụ trưởng Vụ Pháp chế, Ch
 
 Chức vụ cấp phó của cấp trưởng quy định tại điểm c khoản này có cấp bậc quân hàm cao nhất là Thiếu tướng, số lượng như sau: của Chính ủy là một; của Chủ nhiệm Tổng cục, Tổng cục trưởng, Tư lệnh Quân khu không quá bốn; của Tư lệnh Quân chủng không quá sáu; của Tư lệnh Bộ đội Biên phòng không quá năm;
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 của Cục trưởng Cục Tác chiến, Cục Quân huấn không quá ba; của Giám đốc Học viện Lục quân, Học viện Chính trị, Học viện Kỹ thuật quân sự, Học viện Hậu cần, Học viện Quân y không quá ba; của Hiệu trưởng Trường Sĩ quan Lục quân I, Trường Sĩ quan Lục quân II, Trường Sĩ quan Chính trị không quá ba; của Trưởng Ban Cơ yếu Chính phủ, Tư lệnh Bộ Tư lệnh Thủ đô Hà Nội, Tư lệnh Bộ Tư lệnh thành phố Hồ Chí Minh, Tư lệnh Bộ Tư lệnh Cảnh sát biển Việt Nam, Chánh Thanh tra Bộ Quốc phòng không quá ba; của Cục trưởng Cục Quân lực, Cục Dân quân tự vệ, Cục Tổ chức, Cục Cán bộ, Cục Tuyên huấn, Cục Nhà trường, Cục Tác chiến điện tử, Cục Công nghệ thông tin, Cục Cứu hộ - Cứu nạn, Cục Đối ngoại, Chánh án Tòa án Quân sự Trung ương, Viện trưởng Viện Kiểm sát quân sự Trung ương, Chánh Văn phòng Quân ủy Trung ương - Văn phòng Bộ Quốc phòng, Viện trưởng Viện Chiến lược quốc phòng không quá hai; của Giám đốc Bệnh viện Trung ương Quân đội 108 là một;
+của Cục trưởng Cục Tác chiến, Cục Quân huấn không quá ba; của Giám đốc Học viện Lục quân, Học viện Chính trị, Học viện Kỹ thuật quân sự, Học viện Hậu cần, Học viện Quân y không quá ba; của Hiệu trưởng Trường Sĩ quan Lục quân I, Trường Sĩ quan Lục quân II, Trường Sĩ quan Chính trị không quá ba; của Trưởng Ban Cơ yếu Chính phủ, Tư lệnh Bộ Tư lệnh Thủ đô Hà Nội, Tư lệnh Bộ Tư lệnh thành phố Hồ Chí Minh, Tư lệnh Bộ Tư lệnh Cảnh sát biển Việt Nam, Chánh Thanh tra Bộ Quốc phòng không quá ba; của Cục trưởng Cục Quân lực, Cục Dân quân tự vệ, Cục Tổ chức, Cục Cán bộ, Cục Tuyên huấn, Cục Nhà trường, Cục Tác chiến điện tử, Cục Công nghệ thông tin, Cục Cứu hộ - Cứu nạn, Cục Đối ngoại, Chánh án Tòa án Quân sự Trung ương, Viện trưởng Viện Kiểm sát quân sự Trung ương, Chánh Văn phòng Quân ủy Trung ương - Văn phòng Bộ Quốc phòng, Viện trưởng Viện Chiến lược quốc phòng không quá hai; của Giám đốc Bệnh viện Trung ương Quân đội 108 là một;
 
 đ) Đại tá:
 
@@ -595,7 +585,7 @@ Trung đội trưởng.
 
 2. Phó Chủ nhiệm và Ủy viên chuyên trách Ủy ban Kiểm tra Quân ủy Trung ương có cấp bậc quân hàm cấp tướng thực hiện theo quy định của cơ quan có thẩm quyền.
 
-3. Sĩ quan Quân đội nhân dân biệt phái là Ủy viên Thường trực Ủy ban Quốc phòng và An ninh của Quốc hội hoặc được bổ nhiệm chức vụ Tổng cục trưởng hoặc tương đương có cấp bậc quân hàm cao nhất là Thiếu tướng; sĩ quan Quân đội nhân dân biệt phái là Phó Chủ nhiệm Ủy ban Quốc phòng và An ninh của Quốc hội hoặc được bổ nhiệm chức vụ Thứ trưởng hoặc tương đương có cấp bậc quân hàm CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 cao nhất là Trung tướng; sĩ quan Quân đội nhân dân biệt phái có chức vụ cao hơn được thăng quân hàm cấp tướng theo quy định của cơ quan có thẩm quyền.
+3. Sĩ quan Quân đội nhân dân biệt phái là Ủy viên Thường trực Ủy ban Quốc phòng và An ninh của Quốc hội hoặc được bổ nhiệm chức vụ Tổng cục trưởng hoặc tương đương có cấp bậc quân hàm cao nhất là Thiếu tướng; sĩ quan Quân đội nhân dân biệt phái là Phó Chủ nhiệm Ủy ban Quốc phòng và An ninh của Quốc hội hoặc được bổ nhiệm chức vụ Thứ trưởng hoặc tương đương có cấp bậc quân hàm cao nhất là Trung tướng; sĩ quan Quân đội nhân dân biệt phái có chức vụ cao hơn được thăng quân hàm cấp tướng theo quy định của cơ quan có thẩm quyền.
 
 4. Cấp bậc quân hàm cao nhất đối với chức vụ, chức danh của sĩ quan là cấp tướng của đơn vị thành lập mới do Ủy ban thường vụ Quốc hội quyết định.
 
@@ -643,7 +633,7 @@ Thượng úy lên Đại úy:
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 72/2014/QH13 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 Thiếu tá lên Trung tá:
+Thiếu tá lên Trung tá:
 
 4 năm;
 
@@ -680,8 +670,6 @@ Sĩ quan được xét thăng quân hàm trước thời hạn quy định tại
 2. Hoàn thành tốt chức trách, nhiệm vụ mà cấp bậc quân hàm hiện tại thấp hơn cấp bậc quân hàm cao nhất quy định đối với chức vụ mà sĩ quan đang đảm nhiệm từ hai bậc trở lên hoặc cấp bậc quân hàm hiện tại thấp hơn cấp bậc quân hàm cao nhất đối với chức vụ chỉ huy, quản lý.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ##### Điều 19. Kéo dài thời hạn xét thăng quân hàm sĩ quan24
 
@@ -729,7 +717,7 @@ _20/VBHN-VPQH · Chương II_
 
 Sĩ quan có cấp bậc quân hàm cao hơn là cấp trên của sĩ quan có cấp bậc quân hàm thấp hơn; trường hợp sĩ quan có chức vụ cao hơn nhưng có cấp bậc quân hàm Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 bằng hoặc thấp hơn cấp bậc quân hàm của sĩ quan thuộc quyền thì sĩ quan có chức vụ cao hơn là cấp trên.
+bằng hoặc thấp hơn cấp bậc quân hàm của sĩ quan thuộc quyền thì sĩ quan có chức vụ cao hơn là cấp trên.
 
 ##### Điều 23. Quyền tạm đình chỉ chức vụ đối với sĩ quan trong trường hợp khẩn cấp
 
@@ -765,8 +753,6 @@ d) Việc bổ nhiệm các chức vụ thuộc ngành Kiểm sát, Toà án, Th
 
 2. Cấp có thẩm quyền quyết định bổ nhiệm, phong, thăng quân hàm đến chức vụ, cấp bậc nào thì có quyền quyết định kéo dài thời hạn phục vụ tại ngũ, nâng lương, điều động, biệt phái, miễn nhiệm, giao chức vụ thấp hơn, giáng chức, cách chức, tước quân hàm, giáng cấp bậc quân hàm sĩ quan, cho thôi phục vụ tại ngũ, chuyển ngạch và giải ngạch sĩ quan dự bị đến chức vụ, cấp bậc đó.” Điều này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 5 Điều 1 của Luật số 72/2014/QH13 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 a) Chủ tịch nước bổ nhiệm, miễn nhiệm, cách chức Tổng Tham mưu trưởng, Chủ nhiệm Tổng cục Chính trị; phong, thăng, giáng, tước quân hàm cấp tướng, Chuẩn Đô đốc, Phó Đô đốc, Đô đốc Hải quân;
 
 b) Thủ tướng Chính phủ bổ nhiệm, miễn nhiệm, cách chức Thứ trưởng; Phó Tổng Tham mưu trưởng, Phó Chủ nhiệm Tổng cục Chính trị; Giám đốc, Chính ủy Học viện Quốc phòng; Chủ nhiệm Tổng cục, Tổng cục trưởng, Chính ủy Tổng cục; Tư lệnh, Chính ủy Quân khu; Tư lệnh, Chính ủy Quân chủng; Tư lệnh, Chính ủy Bộ đội Biên phòng; Tư lệnh, Chính ủy Cảnh sát biển Việt Nam;
@@ -790,8 +776,6 @@ Việc thăng, giáng, tước quân hàm cấp tướng của sĩ quan Quân đ
 2. Trình tự, thủ tục phong, thăng, giáng, tước cấp bậc quân hàm đối với sĩ quan cấp tá, cấp úy và nâng lương sĩ quan do Bộ trưởng Bộ Quốc phòng quy định.
 
 Điều này được bổ sung theo quy định tại Khoản 6 Điều 1 của Luật số 72/2014/QH13 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ### Chương III. NGHĨA VỤ, TRÁCH NHIỆM VÀ QUYỀN LỢI CỦA SĨ QUAN
 
@@ -822,8 +806,6 @@ Sĩ quan có trách nhiệm sau đây:
 2. Lãnh đạo, chỉ huy, quản lý, tổ chức thực hiện mọi nhiệm vụ của đơn vị theo chức trách được giao; bảo đảm cho đơn vị chấp hành triệt để đường lối, chủ trương của Đảng, chính sách, pháp luật của Nhà nước, điều lệnh, điều lệ, chế độ, quy định của quân đội, sẵn sàng chiến đấu và hoàn thành tốt mọi nhiệm vụ trong bất kỳ hoàn cảnh, điều kiện nào;
 
 3. Khi nhận mệnh lệnh của người chỉ huy, nếu sĩ quan có căn cứ cho là mệnh lệnh đó trái pháp luật thì phải báo cáo ngay với người ra mệnh lệnh; trong trường hợp vẫn phải chấp hành mệnh lệnh thì báo cáo kịp thời lên cấp trên trực tiếp của người ra mệnh lệnh và không phải chịu trách nhiệm về hậu quả của việc thi hành mệnh lệnh đó.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ##### Điều 28. Những việc sĩ quan không được làm
 
@@ -861,7 +843,7 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 
 “1. Chế độ tiền lương và phụ cấp do Chính phủ quy định; bảng lương của sĩ quan căn cứ vào cấp bậc quân hàm và chức vụ được quy định phù hợp với tính chất, nhiệm vụ của quân đội là ngành lao động đặc biệt; thâm niên tính theo mức lương hiện hưởng và thời gian phục vụ tại ngũ. Sĩ quan được hưởng phụ cấp, trợ cấp như đối với cán bộ, công chức có cùng điều kiện làm việc và phụ cấp, trợ cấp có tính chất đặc thù quân sự;” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 7 Điều 1 của Luật số 72/2014/QH13 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 hưởng phụ cấp, trợ cấp như đối với cán bộ, công chức có cùng điều kiện làm việc và phụ cấp, trợ cấp có tính chất đặc thù quân sự;
+hưởng phụ cấp, trợ cấp như đối với cán bộ, công chức có cùng điều kiện làm việc và phụ cấp, trợ cấp có tính chất đặc thù quân sự;
 
 2. Đủ tiêu chuẩn, đến thời hạn xét thăng quân hàm nhưng đã có bậc quân hàm cao nhất của chức vụ đang đảm nhiệm hoặc đã có bậc quân hàm Đại tá, cấp Tướng 4 năm trở lên mà chưa được thăng cấp bậc quân hàm cao hơn thì được nâng lương theo chế độ tiền lương của sĩ quan;
 
@@ -892,8 +874,6 @@ _20/VBHN-VPQH · Chương III_
 Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy định tại khoản 10 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008 như sau:
 
 “7. Được bảo đảm nhà ở, đăng ký hộ khẩu theo quy định của Chính phủ.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 7 Điều 1 của Luật số 72/2014/QH13 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2015.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 2. Bố, mẹ, người nuôi dưỡng hợp pháp của chồng và của vợ, vợ hoặc chồng và con dưới 18 tuổi của sĩ quan tại ngũ không có chế độ bảo hiểm y tế thì được khám bệnh, chữa bệnh miễn hoặc giảm viện phí tại các cơ sở quân y và dân y theo quy định của Chính phủ.
 
@@ -939,7 +919,7 @@ Sĩ quan được nghỉ hưu khi:
 
 2. Trong trường hợp chưa đủ điều kiện nghỉ hưu theo quy định tại khoản 1 Điều này, quân đội không còn nhu cầu bố trí sĩ quan, quân nhân chuyên nghiệp, Điều này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 công chức quốc phòng hoặc không chuyển ngành được, nếu nam sĩ quan có đủ 25 năm và nữ sĩ quan có đủ 20 năm phục vụ trong quân đội trở lên thì được nghỉ hưu.
+công chức quốc phòng hoặc không chuyển ngành được, nếu nam sĩ quan có đủ 25 năm và nữ sĩ quan có đủ 20 năm phục vụ trong quân đội trở lên thì được nghỉ hưu.
 
 ##### Điều 37. Quyền lợi của sĩ quan thôi phục vụ tại ngũ và sĩ quan tại ngũ hy sinh, từ trần32
 
@@ -972,8 +952,6 @@ d) Các quyền lợi quy định tại điểm c khoản 1 Điều này;
 đ) Trường hợp do nhu cầu điều động trở lại phục vụ trong quân đội, thì thời gian chuyển ngành được tính vào thời gian công tác liên tục để xét thăng cấp bậc quân hàm và thâm niên công tác.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 3. Sĩ quan phục viên được hưởng quyền lợi sau đây:
 
@@ -1029,8 +1007,6 @@ Cấp Tướng:
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 ##### Điều 39. Đối tượng đăng ký sĩ quan dự bị
 
 _20/VBHN-VPQH · Chương IV_
@@ -1064,8 +1040,6 @@ b) Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định đối với s�
 3. Gọi sĩ quan dự bị làm nhiệm vụ khẩn cấp nhưng chưa đến mức động viên cục bộ và gọi sĩ quan dự bị vào phục vụ tại ngũ trong thời bình thời hạn là 2 năm do Bộ trưởng Bộ Quốc phòng quyết định.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ##### Điều 41. Bổ nhiệm chức vụ, phong, thăng quân hàm sĩ quan dự bị
 
@@ -1103,7 +1077,7 @@ _20/VBHN-VPQH · Chương IV_
 
 Sĩ quan dự bị có quyền lợi sau đây:
 
-1. Được hưởng phụ cấp trách nhiệm quản lý đơn vị dự bị động viên; trong thời gian tập trung huấn luyện, kiểm tra sẵn sàng động viên, kiểm tra sẵn sàng chiến đấu được hưởng lương, phụ cấp, trợ cấp, được khám bệnh, chữa bệnh tại các cơ sở CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015 quân y và được hưởng các chế độ khác do Chính phủ quy định; được miễn thực hiện nghĩa vụ lao động công ích.
+1. Được hưởng phụ cấp trách nhiệm quản lý đơn vị dự bị động viên; trong thời gian tập trung huấn luyện, kiểm tra sẵn sàng động viên, kiểm tra sẵn sàng chiến đấu được hưởng lương, phụ cấp, trợ cấp, được khám bệnh, chữa bệnh tại các cơ sở quân y và được hưởng các chế độ khác do Chính phủ quy định; được miễn thực hiện nghĩa vụ lao động công ích.
 
 2. Sĩ quan dự bị được gọi vào phục vụ tại ngũ trong thời bình, khi hết thời hạn được trở về cơ quan hoặc địa phương trước khi nhập ngũ và tiếp tục phục vụ trong ngạch dự bị; trường hợp quân đội có nhu cầu, sĩ quan có đủ tiêu chuẩn thì được chuyển sang ngạch sĩ quan tại ngũ.
 
@@ -1141,8 +1115,6 @@ _20/VBHN-VPQH · Chương V_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 19/2008/QH12 sửa đổi, bổ sung một số điều của Luật sĩ quan Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7 năm 2008.
 
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
-
 3. Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với Bộ Quốc phòng thực hiện việc quản lý nhà nước về sĩ quan; đào tạo, cung cấp cho quân đội những cán bộ phù hợp với yêu cầu quân sự; ưu tiên tiếp nhận, bố trí việc làm cho sĩ quan đã hoàn thành nhiệm vụ trong quân đội, có đủ điều kiện chuyển ngành theo kế hoạch của Chính phủ; bảo đảm điều kiện để thực hiện chính sách, chế độ đối với sĩ quan tại ngũ, sĩ quan thôi phục vụ tại ngũ và gia đình sĩ quan.
 
 ##### Điều 47. Trách nhiệm của chính quyền địa phương các cấp
@@ -1176,8 +1148,6 @@ _20/VBHN-VPQH · Chương VI_
 2. Sĩ quan tạm thời không được mang quân hàm khi bị khởi tố, tạm giữ, tạm giam; sĩ quan bị phạt tù thì đương nhiên bị tước quân hàm khi bản án có hiệu lực pháp luật.
 
 3. Cơ quan, tổ chức, cá nhân vi phạm Luật này thì bị xử lý theo quy định của pháp luật.
-
-CÔNG BÁO/Số 33 + 34/Ngày 08-01-2015
 
 ### Chương VII. ĐIỀU KHOẢN THI HÀNH36
 
@@ -1215,4 +1185,4 @@ Quân đội nhân dân Việt Nam, có hiệu lực kể từ ngày 01 tháng 7
 
 Các quy định về phong, thăng, giáng, tước quân hàm cấp tướng; bổ nhiệm, miễn nhiệm, cách chức, giáng chức các chức vụ có quân hàm cao nhất là cấp tướng có hiệu lực thi hành từ thời điểm Luật này được công bố.
 
-Điều 3 Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.”
+Điều 3. Chính phủ, cơ quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Luật.”

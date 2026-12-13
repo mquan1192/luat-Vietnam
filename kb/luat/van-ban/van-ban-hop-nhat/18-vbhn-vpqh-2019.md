@@ -1225,7 +1225,7 @@ _18/VBHN-VPQH · Chương V > Mục 1_
 
 6. Được sử dụng các tài liệu, phương tiện, đồ dùng dạy học, thiết bị và cơ sở vật chất của cơ sở hoạt động giáo dục nghề nghiệp để thực hiện nhiệm vụ được giao.
 
-7. Ðược ký hợp đồng thỉnh giảng với các cơ sở giáo dục nghề nghiệp khác theo quy định của pháp luật.
+7. Được ký hợp đồng thỉnh giảng với các cơ sở giáo dục nghề nghiệp khác theo quy định của pháp luật.
 
 8. Được tham gia đóng góp ý kiến về chủ trương, kế hoạch của cơ sở hoạt động giáo dục nghề nghiệp về chương trình, giáo trình, phương pháp giảng dạy và các vấn đề có liên quan đến quyền lợi của nhà giáo.
 

@@ -123,8 +123,6 @@ fetched_at: 2026-12-13T06:06:22.400593984+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.01.2015 15:00:23 +07:00 CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -159,7 +157,7 @@ Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các l
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều liên quan đến đầu tư xây dựng cơ bản của Luật xây dựng số 16/2003/QH11, Luật đấu thầu số 61/2005/QH11, Luật doanh nghiệp số 60/2005/QH11, Luật đất đai số 13/2003/QH11 và Luật nhà ở số 56/2005/QH11.” CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều liên quan đến đầu tư xây dựng cơ bản của Luật xây dựng số 16/2003/QH11, Luật đấu thầu số 61/2005/QH11, Luật doanh nghiệp số 60/2005/QH11, Luật đất đai số 13/2003/QH11 và Luật nhà ở số 56/2005/QH11.”
 
 d) Dự án nghiên cứu khoa học, phát triển công nghệ, hỗ trợ kỹ thuật;
 
@@ -199,8 +197,6 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 2. Đấu thầu là quá trình lựa chọn nhà thầu đáp ứng các yêu cầu của bên mời thầu để thực hiện gói thầu thuộc các dự án quy định tại Điều 1 của Luật này trên cơ sở bảo đảm tính cạnh tranh, công bằng, minh bạch và hiệu quả kinh tế.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 3. Hoạt động đấu thầu bao gồm các hoạt động của các bên liên quan trong quá trình lựa chọn nhà thầu.
 
 4. Trình tự thực hiện đấu thầu gồm các bước chuẩn bị đấu thầu, tổ chức đấu thầu, đánh giá hồ sơ dự thầu, thẩm định và phê duyệt kết quả đấu thầu, thông báo kết quả đấu thầu, thương thảo, hoàn thiện hợp đồng và ký kết hợp đồng.
@@ -228,8 +224,6 @@ CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 14. Nhà thầu cung cấp là nhà thầu tham gia đấu thầu các gói thầu cung cấp hàng hóa quy định tại khoản 35 Điều này.
 
 15. Nhà thầu xây dựng là nhà thầu tham gia đấu thầu các gói thầu xây lắp quy định tại khoản 36 Điều này.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 16. Nhà thầu EPC là nhà thầu tham gia đấu thầu để thực hiện gói thầu EPC quy định tại khoản 21 Điều này.
 
@@ -261,7 +255,7 @@ Trường hợp nhà thầu có thư giảm giá thì giá dự thầu là giá 
 
 29. Giá trúng thầu là giá được phê duyệt trong kết quả lựa chọn nhà thầu làm cơ sở để thương thảo, hoàn thiện và ký kết hợp đồng.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 30.2 Giá đánh giá là giá được xác định trên cùng một mặt bằng về các yếu tố kỹ thuật, tài chính, thương mại và được dùng để so sánh, xếp hạng hồ sơ dự thầu đối với gói thầu mua sắm hàng hóa, xây lắp hoặc gói thầu EPC. Giá đánh giá bao gồm giá dự thầu do nhà thầu đề xuất để thực hiện gói thầu sau khi đã sửa lỗi và hiệu chỉnh sai lệch, cộng với các chi phí cần thiết để vận hành, bảo dưỡng và các chi phí khác liên quan đến tiến độ, chất lượng, nguồn gốc của hàng hóa hoặc công trình thuộc gói thầu trong suốt thời gian sử dụng.
+30.2 Giá đánh giá là giá được xác định trên cùng một mặt bằng về các yếu tố kỹ thuật, tài chính, thương mại và được dùng để so sánh, xếp hạng hồ sơ dự thầu đối với gói thầu mua sắm hàng hóa, xây lắp hoặc gói thầu EPC. Giá đánh giá bao gồm giá dự thầu do nhà thầu đề xuất để thực hiện gói thầu sau khi đã sửa lỗi và hiệu chỉnh sai lệch, cộng với các chi phí cần thiết để vận hành, bảo dưỡng và các chi phí khác liên quan đến tiến độ, chất lượng, nguồn gốc của hàng hóa hoặc công trình thuộc gói thầu trong suốt thời gian sử dụng.
 
 31. Hợp đồng là văn bản ký kết giữa chủ đầu tư và nhà thầu được lựa chọn trên cơ sở thỏa thuận giữa các bên nhưng phải phù hợp với quyết định phê duyệt kết quả lựa chọn nhà thầu.
 
@@ -284,8 +278,6 @@ c) Dịch vụ tư vấn điều hành quản lý dự án, thu xếp tài chín
 37. Kiến nghị trong đấu thầu là việc nhà thầu tham gia đấu thầu đề nghị xem xét lại kết quả lựa chọn nhà thầu và những vấn đề liên quan đến quá trình đấu thầu khi thấy quyền, lợi ích của mình bị ảnh hưởng.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 38. Hệ thống mạng đấu thầu quốc gia là hệ thống ứng dụng công nghệ thông tin do cơ quan quản lý nhà nước về đấu thầu xây dựng và quản lý nhằm mục đích quản lý thống nhất thông tin về đấu thầu phục vụ các hoạt động đấu thầu.
 
@@ -324,8 +316,6 @@ _29/VBHN-VPQH · Chương I_
 1. Kế hoạch đấu thầu phải được người có thẩm quyền phê duyệt bằng văn bản sau khi phê duyệt quyết định đầu tư hoặc phê duyệt đồng thời với quyết định đầu tư trong trường hợp đủ điều kiện để làm cơ sở pháp lý cho chủ đầu tư tổ chức lựa chọn nhà thầu, trừ gói thầu cần thực hiện trước khi có quyết định đầu tư. Người phê duyệt kế hoạch đấu thầu phải chịu trách nhiệm trước pháp luật về quyết định của mình.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 2. Kế hoạch đấu thầu phải lập cho toàn bộ dự án; trường hợp chưa đủ điều kiện và thật cần thiết thì được phép lập kế hoạch đấu thầu cho một số gói thầu để thực hiện trước.
 
@@ -375,8 +365,6 @@ Nhà thầu là cá nhân có tư cách hợp lệ khi có đủ các điều ki
 
 3. Không bị truy cứu trách nhiệm hình sự.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 ##### Điều 9. Yêu cầu đối với bên mời thầu và tổ chuyên gia đấu thầu
 
 _29/VBHN-VPQH · Chương I_
@@ -415,8 +403,6 @@ Nhà thầu tham gia đấu thầu đối với một gói thầu phải có đ�
 
 2. Chỉ được tham gia trong một hồ sơ dự thầu đối với một gói thầu với tư cách là nhà thầu độc lập hoặc là nhà thầu liên danh. Trường hợp liên danh phải có văn bản thỏa thuận giữa các thành viên, trong đó quy định rõ người đứng đầu của liên danh, trách nhiệm chung và trách nhiệm riêng của từng thành viên đối với công việc thuộc gói thầu.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 3. Đáp ứng yêu cầu nêu trong thông báo mời thầu hoặc thư mời thầu của bên mời thầu.
 
 4. Bảo đảm cạnh tranh trong đấu thầu theo quy định tại Điều 11 của Luật này.
@@ -451,8 +437,6 @@ _29/VBHN-VPQH · Chương I_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 6. Tham gia đấu thầu với tư cách là nhà thầu đối với gói thầu do mình làm bên mời thầu.
 
 7. Chia dự án thành các gói thầu trái với quy định tại khoản 4 Điều 6 của Luật này.
@@ -482,8 +466,6 @@ e) Các tài liệu đấu thầu có liên quan khác được đóng dấu b�
 13. Đứng tên tham gia đấu thầu các gói thầu thuộc các dự án do cơ quan, tổ chức mà mình đã công tác trong thời hạn một năm kể từ khi thôi việc tại cơ quan, tổ chức đó.
 
 14. Cho nhà thầu khác sử dụng tư cách của mình để tham gia đấu thầu hoặc chuyển nhượng cho nhà thầu khác thực hiện hợp đồng sau khi trúng thầu.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 15. Lợi dụng việc kiến nghị trong đấu thầu để cản trở quá trình đấu thầu và ký kết hợp đồng, cản trở các nhà thầu khác tham gia đấu thầu.
 
@@ -522,8 +504,6 @@ _29/VBHN-VPQH · Chương I_
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 2. Nhà thầu liên danh khi có thành viên trong liên danh là nhà thầu thuộc quy định tại khoản 1 Điều này đảm nhận công việc có giá trị trên 50% đối với gói thầu dịch vụ tư vấn, xây lắp hoặc gói thầu EPC.
 
@@ -571,8 +551,6 @@ _29/VBHN-VPQH · Chương II > Mục 1_
 
 Điều 1 của Luật này phải áp dụng hình thức đấu thầu rộng rãi, trừ trường hợp quy định tại các điều từ Điều 19 đến Điều 24 của Luật này.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 2. Đối với đấu thầu rộng rãi, không hạn chế số lượng nhà thầu tham dự. Trước khi phát hành hồ sơ mời thầu, bên mời thầu phải thông báo mời thầu theo quy định tại Điều 5 của Luật này để các nhà thầu biết thông tin tham dự. Bên mời thầu phải cung cấp hồ sơ mời thầu cho các nhà thầu có nhu cầu tham gia đấu thầu. Trong hồ sơ mời thầu không được nêu bất cứ điều kiện nào nhằm hạn chế sự tham gia của nhà thầu hoặc nhằm tạo lợi thế cho một hoặc một số nhà thầu gây ra sự cạnh tranh không bình đẳng.
 
 ##### Điều 19. Đấu thầu hạn chế
@@ -603,7 +581,7 @@ d) Gói thầu mua sắm các loại vật tư, thiết bị để phục hồi,
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 đ)8 Gói thầu có giá trị trong hạn mức được chỉ định thầu hoặc do yêu cầu đặc biệt khác theo quy định của Chính phủ.
+đ)8 Gói thầu có giá trị trong hạn mức được chỉ định thầu hoặc do yêu cầu đặc biệt khác theo quy định của Chính phủ.
 
 2. Khi thực hiện chỉ định thầu, phải lựa chọn một nhà thầu được xác định là có đủ năng lực và kinh nghiệm đáp ứng các yêu cầu của gói thầu và phải tuân thủ quy trình thực hiện chỉ định thầu do Chính phủ quy định.
 
@@ -636,8 +614,6 @@ b) Nội dung mua sắm là những hàng hóa thông dụng, sẵn có trên th
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 ##### Điều 23. Tự thực hiện
 
@@ -675,8 +651,6 @@ _29/VBHN-VPQH · Chương II > Mục 2_
 
 2. Phương thức đấu thầu hai túi hồ sơ được áp dụng đối với đấu thầu rộng rãi và đấu thầu hạn chế trong đấu thầu cung cấp dịch vụ tư vấn. Nhà thầu nộp đề xuất về kỹ thuật và đề xuất về tài chính riêng biệt theo yêu cầu của hồ sơ mời thầu. Việc mở thầu được tiến hành hai lần; trong đó, đề xuất về kỹ thuật sẽ được mở trước để đánh giá, đề xuất về tài chính của tất cả các nhà thầu có đề xuất kỹ thuật được đánh giá là đáp ứng yêu cầu được mở sau để đánh giá tổng hợp. Trường hợp gói thầu có yêu cầu kỹ thuật cao thì đề xuất về tài chính của nhà thầu đạt số điểm kỹ thuật cao nhất sẽ được mở để xem xét, thương thảo.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 3. Phương thức đấu thầu hai giai đoạn được áp dụng đối với hình thức đấu thầu rộng rãi, đấu thầu hạn chế cho gói thầu mua sắm hàng hóa, xây lắp, gói thầu EPC có kỹ thuật, công nghệ mới, phức tạp, đa dạng và được thực hiện theo trình tự sau đây:
 
 a) Trong giai đoạn một, theo hồ sơ mời thầu giai đoạn một, các nhà thầu nộp đề xuất về kỹ thuật, phương án tài chính nhưng chưa có giá dự thầu; trên cơ sở trao đổi với từng nhà thầu tham gia giai đoạn này sẽ xác định hồ sơ mời thầu giai đoạn hai;
@@ -704,8 +678,6 @@ Trường hợp áp dụng phương thức đấu thầu hai giai đoạn, nhà 
 a) Rút hồ sơ dự thầu sau khi đóng thầu mà hồ sơ dự thầu vẫn còn hiệu lực;
 
 b) Trong thời hạn ba mươi ngày kể từ khi nhận được thông báo trúng thầu của bên mời thầu mà không tiến hành hoặc từ chối tiến hành thương thảo, hoàn thiện hợp đồng hoặc đã thương thảo, hoàn thiện xong nhưng từ chối ký hợp đồng mà không có lý do chính đáng;
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 c) Không thực hiện biện pháp bảo đảm thực hiện hợp đồng theo quy định tại
 
@@ -735,7 +707,7 @@ b) Đối với gói thầu dịch vụ tư vấn có yêu cầu kỹ thuật ca
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 3.11 Đối với gói thầu mua sắm hàng hóa, xây lắp, gói thầu EPC thì sử dụng phương pháp chấm điểm hoặc phương pháp đánh giá theo tiêu chí “đạt”, “không đạt” để đánh giá về kỹ thuật; khi xây dựng tiêu chuẩn đánh giá về kỹ thuật là thang điểm, phải xác định mức yêu cầu tối thiểu về kỹ thuật, bảo đảm không được quy định thấp hơn 70% tổng số điểm về kỹ thuật; trường hợp yêu cầu về kỹ thuật cao thì mức yêu cầu tối thiểu không được quy định thấp hơn 80%; đối với các hồ sơ dự thầu đã vượt qua đánh giá về kỹ thuật thì căn cứ vào giá đánh giá trên cùng một mặt bằng về kỹ thuật, tài chính, thương mại để so sánh, xếp hạng. Hồ sơ dự thầu của nhà thầu có giá đánh giá thấp nhất trên cùng một mặt bằng được xếp thứ nhất.
+3.11 Đối với gói thầu mua sắm hàng hóa, xây lắp, gói thầu EPC thì sử dụng phương pháp chấm điểm hoặc phương pháp đánh giá theo tiêu chí “đạt”, “không đạt” để đánh giá về kỹ thuật; khi xây dựng tiêu chuẩn đánh giá về kỹ thuật là thang điểm, phải xác định mức yêu cầu tối thiểu về kỹ thuật, bảo đảm không được quy định thấp hơn 70% tổng số điểm về kỹ thuật; trường hợp yêu cầu về kỹ thuật cao thì mức yêu cầu tối thiểu không được quy định thấp hơn 80%; đối với các hồ sơ dự thầu đã vượt qua đánh giá về kỹ thuật thì căn cứ vào giá đánh giá trên cùng một mặt bằng về kỹ thuật, tài chính, thương mại để so sánh, xếp hạng. Hồ sơ dự thầu của nhà thầu có giá đánh giá thấp nhất trên cùng một mặt bằng được xếp thứ nhất.
 
 Chính phủ quy định cụ thể về đánh giá hồ sơ dự thầu.
 
@@ -763,7 +735,7 @@ Căn cứ vào tính chất của từng gói thầu, người có thẩm quyề
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 5.12 Thời gian đánh giá hồ sơ dự thầu tối đa là bốn mươi lăm ngày đối với đấu thầu trong nước, sáu mươi ngày đối với đấu thầu quốc tế, kể từ ngày mở thầu đến ngày bên mời thầu trình chủ đầu tư phê duyệt kết quả đấu thầu.
+5.12 Thời gian đánh giá hồ sơ dự thầu tối đa là bốn mươi lăm ngày đối với đấu thầu trong nước, sáu mươi ngày đối với đấu thầu quốc tế, kể từ ngày mở thầu đến ngày bên mời thầu trình chủ đầu tư phê duyệt kết quả đấu thầu.
 
 6. Thời gian thẩm định tối đa là hai mươi ngày cho việc thực hiện đối với từng nội dung về kế hoạch đấu thầu, hồ sơ mời thầu, kết quả lựa chọn nhà thầu. Đối với gói thầu thuộc thẩm quyền phê duyệt của Thủ tướng Chính phủ, thời gian thẩm định tối đa là ba mươi ngày cho việc thực hiện đối với từng nội dung về kế hoạch đấu thầu, kết quả lựa chọn nhà thầu.
 
@@ -791,7 +763,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 6 �
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 Đối với gói thầu mua sắm hàng hóa, bao gồm yêu cầu về phạm vi cung cấp, số lượng, chất lượng hàng hóa được xác định thông qua đặc tính, thông số kỹ thuật, tiêu chuẩn công nghệ, tiêu chuẩn sản xuất, thời gian bảo hành, yêu cầu về môi trường và các yêu cầu cần thiết khác;
+Đối với gói thầu mua sắm hàng hóa, bao gồm yêu cầu về phạm vi cung cấp, số lượng, chất lượng hàng hóa được xác định thông qua đặc tính, thông số kỹ thuật, tiêu chuẩn công nghệ, tiêu chuẩn sản xuất, thời gian bảo hành, yêu cầu về môi trường và các yêu cầu cần thiết khác;
 
 Đối với gói thầu xây lắp, bao gồm yêu cầu theo hồ sơ thiết kế kỹ thuật kèm theo bảng tiên lượng, chỉ dẫn kỹ thuật và các yêu cầu cần thiết khác.
 
@@ -819,7 +791,7 @@ Trường hợp hồ sơ mời thầu cần sửa đổi sau khi phát hành th�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 Thông tin chính nêu trong hồ sơ dự thầu của từng nhà thầu phải được công bố trong buổi mở thầu, được ghi lại trong biên bản mở thầu có chữ ký xác nhận của đại diện bên mời thầu, đại diện nhà thầu và đại diện cơ quan liên quan tham dự.
+Thông tin chính nêu trong hồ sơ dự thầu của từng nhà thầu phải được công bố trong buổi mở thầu, được ghi lại trong biên bản mở thầu có chữ ký xác nhận của đại diện bên mời thầu, đại diện nhà thầu và đại diện cơ quan liên quan tham dự.
 
 ##### Điều 34. Làm rõ hồ sơ mời thầu
 
@@ -855,7 +827,7 @@ _29/VBHN-VPQH · Chương II > Mục 3_
 
 2. Sau khi mở thầu, nhà thầu có trách nhiệm làm rõ hồ sơ dự thầu khi có yêu cầu của bên mời thầu. Việc làm rõ hồ sơ dự thầu được thực hiện dưới hình thức Điểm này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 trao đổi trực tiếp hoặc gián tiếp, nhưng phải bảo đảm không làm thay đổi nội dung cơ bản của hồ sơ dự thầu đã nộp, không thay đổi giá dự thầu. Nội dung làm rõ hồ sơ dự thầu phải thể hiện bằng văn bản và được bên mời thầu bảo quản như một phần của hồ sơ dự thầu.
+trao đổi trực tiếp hoặc gián tiếp, nhưng phải bảo đảm không làm thay đổi nội dung cơ bản của hồ sơ dự thầu đã nộp, không thay đổi giá dự thầu. Nội dung làm rõ hồ sơ dự thầu phải thể hiện bằng văn bản và được bên mời thầu bảo quản như một phần của hồ sơ dự thầu.
 
 3. Việc làm rõ hồ sơ dự thầu chỉ được thực hiện giữa bên mời thầu và nhà thầu có hồ sơ dự thầu cần phải làm rõ.
 
@@ -898,8 +870,6 @@ _29/VBHN-VPQH · Chương II > Mục 3_
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 2. Cơ quan, tổ chức thẩm định có trách nhiệm lập báo cáo thẩm định kết quả đấu thầu trên cơ sở báo cáo của bên mời thầu để trình chủ đầu tư xem xét, quyết định.
 
@@ -947,8 +917,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 12 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 d) Các nội dung nêu trong hồ sơ dự thầu và giải thích làm rõ hồ sơ dự thầu của nhà thầu trúng thầu (nếu có);
 
 đ) Các nội dung cần được thương thảo, hoàn thiện hợp đồng giữa bên mời thầu và nhà thầu trúng thầu.
@@ -984,8 +952,6 @@ _29/VBHN-VPQH · Chương II > Mục 4_
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 2. Trường hợp hủy đấu thầu vì lý do thay đổi mục tiêu, phạm vi đầu tư thì chi phí đền bù do người có thẩm quyền quyết định và lấy từ chi phí của dự án. Trường hợp vì các lý do khác do lỗi của bên mời thầu gây ra thì cá nhân có liên quan thuộc bên mời thầu chịu trách nhiệm thanh toán.
 
@@ -1032,8 +998,6 @@ _29/VBHN-VPQH · Chương III_
 5. Hình thức hợp đồng.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 6. Thời gian và tiến độ thực hiện.
 
@@ -1093,8 +1057,6 @@ _29/VBHN-VPQH · Chương III_
 
 1. Hình thức theo tỷ lệ phần trăm được áp dụng cho những phần công việc tư vấn thông thường, đơn giản.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 2. Giá hợp đồng không thay đổi trong suốt thời gian thực hiện hợp đồng. Giá hợp đồng được tính theo phần trăm giá trị của công trình hoặc khối lượng công việc. Chủ đầu tư thanh toán cho nhà thầu bằng đúng giá ghi trong hợp đồng khi nhà thầu hoàn thành các nghĩa vụ theo hợp đồng.
 
 ##### Điều 53. Nhiều hợp đồng bộ phận trong một hợp đồng chung
@@ -1141,7 +1103,7 @@ _29/VBHN-VPQH · Chương III_
 
 Hợp đồng có nội dung về mua sắm hàng hóa, xây lắp thì phải quy định về bảo hành. Thời hạn bảo hành, mức tiền bảo hành và các nội dung khác về bảo hành được quy định trong hợp đồng phải căn cứ theo quy định của pháp luật.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 Chính phủ quy định cụ thể về bảo hành đối với nội dung mua sắm hàng hóa, xây lắp trong hợp đồng.
+Chính phủ quy định cụ thể về bảo hành đối với nội dung mua sắm hàng hóa, xây lắp trong hợp đồng.
 
 ##### Điều 57. Điều chỉnh hợp đồng
 
@@ -1168,8 +1130,6 @@ Giá hợp đồng và các điều khoản cụ thể về thanh toán được
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 ##### Điều 59. Giám sát thực hiện, nghiệm thu, thanh lý hợp đồng
 
@@ -1210,8 +1170,6 @@ _29/VBHN-VPQH · Chương IV_
 3. Giải quyết kiến nghị trong đấu thầu.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 4. Xử lý vi phạm pháp luật về đấu thầu theo quy định tại Điều 75 của Luật này và các quy định khác của pháp luật có liên quan.
 
@@ -1255,7 +1213,7 @@ Khoản này được bổ sung theo quy định tại khoản 19 Điều 2 củ
 
 Khoản này được bổ sung theo quy định tại khoản 19 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014 15.28 Quyết định xử lý tình huống trong đấu thầu.
+15.28 Quyết định xử lý tình huống trong đấu thầu.
 
 ##### Điều 62. Quyền và nghĩa vụ của bên mời thầu
 
@@ -1302,8 +1260,6 @@ _29/VBHN-VPQH · Chương IV_
 6. Thực hiện quyền và nghĩa vụ khác theo quy định của pháp luật.
 
 Khoản này được bổ sung theo quy định tại khoản 19 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 ##### Điều 64. Quyền và nghĩa vụ của nhà thầu
 
@@ -1357,8 +1313,6 @@ _29/VBHN-VPQH · Chương V_
 
 6. Kiểm tra, thanh tra, giải quyết kiến nghị, khiếu nại, tố cáo trong đấu thầu và xử lý vi phạm pháp luật về đấu thầu theo quy định của Luật này và quy định của pháp luật có liên quan.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 ##### Điều 67. Trách nhiệm và quyền hạn của Chính phủ, Thủ tướng Chính phủ
 
 _29/VBHN-VPQH · Chương V_
@@ -1407,8 +1361,6 @@ Trong phạm vi quyền hạn, nhiệm vụ của mình, Bộ, cơ quan ngang B�
 
 2. Tổ chức các hoạt động đào tạo, bồi dưỡng cán bộ, công chức làm công tác đấu thầu.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 3. Tổng kết và đánh giá về tình hình thực hiện hoạt động đấu thầu.
 
 4. Thực hiện báo cáo về hoạt động đấu thầu theo quy định của Chính phủ.
@@ -1455,8 +1407,6 @@ _29/VBHN-VPQH · Chương V_
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 20 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 2. Thanh tra đấu thầu là thanh tra chuyên ngành trong lĩnh vực đấu thầu. Tổ chức và hoạt động của thanh tra đấu thầu được thực hiện theo quy định của pháp luật về thanh tra.
 
 ##### Điều 72. Giải quyết kiến nghị trong đấu thầu
@@ -1487,8 +1437,6 @@ c) Người có thẩm quyền có trách nhiệm giải quyết kiến nghị t
 
 a) Theo quy định tại điểm a khoản 1 Điều này;
 
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
-
 b) Theo quy định tại điểm b khoản 1 Điều này. Riêng trường hợp chủ đầu tư không giải quyết được hoặc nhà thầu không đồng ý với giải quyết của chủ đầu tư thì nhà thầu được quyền gửi đơn đồng thời đến người có thẩm quyền và Chủ tịch Hội đồng tư vấn về giải quyết kiến nghị để xem xét, giải quyết theo quy định tại điểm c khoản này;
 
 c) Hội đồng tư vấn về giải quyết kiến nghị (sau đây gọi là Hội đồng tư vấn) có trách nhiệm yêu cầu nhà thầu, chủ đầu tư, các cơ quan liên quan đến gói thầu cung cấp các thông tin, tài liệu, ý kiến cần thiết để hình thành Báo cáo kết quả làm việc.
@@ -1514,8 +1462,6 @@ _29/VBHN-VPQH · Chương V_
 a)30 Cảnh cáo được áp dụng trong trường hợp tổ chức, cá nhân vi phạm các quy định của Luật này, trừ trường hợp quy định tại Điều 12 của Luật này; nhà thầu trúng thầu nhưng cố tình không tiến hành thương thảo, hoàn thiện hợp đồng hoặc đã thương thảo, hoàn thiện hợp đồng nhưng không ký; nhà thầu đã ký hợp đồng nhưng cố tình không thực hiện một phần hay toàn bộ hợp đồng; nhà thầu thực hiện gói thầu dịch vụ tư vấn, mua sắm hàng hóa, xây lắp hoặc gói thầu EPC không bảo đảm chất lượng và tiến độ theo thỏa thuận trong hợp đồng;
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 21 Điều 2 của Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 43 + 44/Ngày 08-01-2014
 
 b) Phạt tiền được áp dụng đối với tổ chức, cá nhân có hành vi vi phạm Luật đấu thầu gây hậu quả làm thiệt hại đến lợi ích của các bên có liên quan;
 
@@ -1564,8 +1510,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

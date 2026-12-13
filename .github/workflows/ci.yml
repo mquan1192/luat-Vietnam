@@ -26,4 +26,6 @@ jobs:
       - name: KB khớp với raw/
         run: |
           cargo run --release --quiet -- build
-          git diff --exit-code kb data
+          git diff --exit-code kb data docs/KIEM_TRA.md
+      - name: Kho không có văn bản bị cắt, thiếu điều
+        run: cargo run --release --quiet -- kiem-tra

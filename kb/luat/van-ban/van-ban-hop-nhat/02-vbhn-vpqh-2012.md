@@ -56,21 +56,25 @@ fetched_at: 2026-12-13T06:07:14.560709195+00:00
   - Điều 20
 - **Chương III. HỘI ĐỒNG DÂN TỘC VÀ CÁC ỦY BAN CỦA QUỐC HỘI**
   - Điều 21
+  - Điều 22
   - Điều 23
   - Điều 24
   - Điều 25
   - Điều 26
+  - Điều 27
+  - Điều 28
   - Điều 29
   - Điều 30
   - Điều 31
   - Điều 32
   - Điều 33
+  - Điều 34
   - Điều 35
   - Điều 36
   - Điều 37. Chương trình hoạt động của Hội đồng dân tộc và các Ủy ban của Quốc hội do
   - Điều 38
   - Điều 39
-  - Điều 40. Hội đồng dân tộc và các Ủy ban của Quốc hội có quyền kiến nghị với Thủ tướng Chính phủ và các thành viên khác của Chính phủ, Chánh án Tòa án nhân
+  - Điều 40
   - Điều 41
   - Điều 42
 - **Chương IV. ĐẠI BIỂU QUỐC HỘI VÀ ĐOÀN ĐẠI BIỂU QUỐC HỘI**
@@ -83,7 +87,7 @@ fetched_at: 2026-12-13T06:07:14.560709195+00:00
   - Điều 49
   - Điều 50. Đại biểu Quốc hội có quyền kiến nghị với Ủy ban thường vụ Quốc hội xem xét trình Quốc hội việc bỏ phiếu tín nhiệm đối với những người giữ các chức vụ do
   - Điều 51
-  - Điều 52. Đại biểu Quốc hội có trách nhiệm tiếp công dân. Khi nhận được kiến nghị, khiếu nại, tố cáo của công dân, đại biểu Quốc hội có trách nhiệm nghiên cứu, kịp
+  - Điều 52
   - Điều 53
   - Điều 54
   - Điều 55
@@ -134,8 +138,6 @@ fetched_at: 2026-12-13T06:07:14.560709195+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 15.09.2015 09:46:24 +07:00 CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 VĂN PHÒNG QUỐC HỘI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -166,7 +168,7 @@ Luật số 83/2007/QH11 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ vào Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khóa X, kỳ họp thứ 10;
 
-Luật này sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam thông qua ngày 25 tháng 12 năm 2001.” CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 Quốc hội thực hiện quyền giám sát tối cao đối với toàn bộ hoạt động của Nhà nước.
+Luật này sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội đã được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam thông qua ngày 25 tháng 12 năm 2001.” Quốc hội thực hiện quyền giám sát tối cao đối với toàn bộ hoạt động của Nhà nước.
 
 ##### Điều 2
 
@@ -197,8 +199,6 @@ thành lập mới, nhập, chia, điều chỉnh địa giới tỉnh, thành p
 10. Quyết định đại xá;
 
 11. Quy định hàm, cấp trong các lực lượng vũ trang nhân dân, hàm, cấp ngoại giao và những hàm, cấp nhà nước khác; quy định huân chương, huy chương và danh hiệu vinh dự nhà nước;
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 12. Quyết định vấn đề chiến tranh và hòa bình; quy định về tình trạng khẩn cấp, các biện pháp đặc biệt khác bảo đảm quốc phòng và an ninh quốc gia;
 
@@ -242,8 +242,6 @@ _02/VBHN-VPQH · Chương II_
 
 Số Phó Chủ tịch Quốc hội và số Ủy viên Ủy ban thường vụ Quốc hội do Quốc hội quyết định.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 3. Thành viên Ủy ban thường vụ Quốc hội không thể đồng thời là thành viên Chính phủ, làm việc theo chế độ chuyên trách.
 
 4. Ủy ban thường vụ Quốc hội mỗi khóa thực hiện nhiệm vụ, quyền hạn của mình cho đến khi Quốc hội khóa mới bầu ra Ủy ban thường vụ Quốc hội mới.
@@ -281,8 +279,6 @@ _02/VBHN-VPQH · Chương II_
 _02/VBHN-VPQH · Chương II_
 
 Trong việc chuẩn bị, triệu tập và chủ trì các kỳ họp của Quốc hội, Ủy ban thường vụ Quốc hội có những nhiệm vụ và quyền hạn sau đây:
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 1. Dự kiến chương trình kỳ họp căn cứ vào nghị quyết của Quốc hội, đề nghị của Chủ tịch nước, Thủ tướng Chính phủ, Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Hội đồng dân tộc, các Ủy ban của Quốc hội và các đại biểu Quốc hội;
 
@@ -324,7 +320,7 @@ _02/VBHN-VPQH · Chương II_
 
 Ủy ban thường vụ Quốc hội giám sát hoạt động của Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao trong việc thi hành Hiến pháp, luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban thường vụ Quốc hội.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 Ủy ban thường vụ Quốc hội quyết định và tổ chức thực hiện chương trình giám sát hàng quý và hàng năm; có thể giao cho Hội đồng dân tộc và Ủy ban hữu quan của Quốc hội thực hiện một số nhiệm vụ thuộc chương trình giám sát của Ủy ban thường vụ Quốc hội; xem xét, thảo luận các báo cáo và kiến nghị trong hoạt động giám sát; yêu cầu cá nhân, tổ chức và cơ quan nhà nước hữu quan thực hiện những kiến nghị mà Ủy ban thường vụ Quốc hội xét thấy cần thiết.
+Ủy ban thường vụ Quốc hội quyết định và tổ chức thực hiện chương trình giám sát hàng quý và hàng năm; có thể giao cho Hội đồng dân tộc và Ủy ban hữu quan của Quốc hội thực hiện một số nhiệm vụ thuộc chương trình giám sát của Ủy ban thường vụ Quốc hội; xem xét, thảo luận các báo cáo và kiến nghị trong hoạt động giám sát; yêu cầu cá nhân, tổ chức và cơ quan nhà nước hữu quan thực hiện những kiến nghị mà Ủy ban thường vụ Quốc hội xét thấy cần thiết.
 
 ##### Điều 12
 
@@ -355,8 +351,6 @@ Viện kiểm sát nhân dân tối cao trái với Hiến pháp, luật, nghị
 _02/VBHN-VPQH · Chương II_
 
 Trong trường hợp Quốc hội không thể họp được, theo đề nghị của Hội đồng quốc phòng và an ninh, Ủy ban thường vụ Quốc hội quyết định việc tuyên bố tình trạng chiến tranh khi nước nhà bị xâm lược và báo cáo Quốc hội xem xét, quyết định tại kỳ họp gần nhất; quyết định tổng động viên hoặc động viên cục bộ, ban bố tình trạng khẩn cấp trong cả nước hoặc ở từng địa phương.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 ##### Điều 16
 
@@ -398,8 +392,6 @@ Chủ tịch Quốc hội có những nhiệm vụ và quyền hạn sau đây:
 
 3. Triệu tập và chủ tọa hội nghị Chủ tịch Hội đồng dân tộc, Chủ nhiệm Ủy ban của Quốc hội bàn chương trình hoạt động của Quốc hội, của Hội đồng dân tộc và các Ủy ban của Quốc hội; tham dự phiên họp của Hội đồng dân tộc và các Ủy ban của Quốc hội khi xét thấy cần thiết;
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 4. Giữ mối quan hệ với các đại biểu Quốc hội;
 
 5. Chỉ đạo việc thực hiện kinh phí hoạt động của Quốc hội;
@@ -422,15 +414,15 @@ Hội đồng dân tộc, Ủy ban của Quốc hội có quyền kiến nghị 
 
 Hội đồng dân tộc, các Ủy ban của Quốc hội chịu trách nhiệm và báo cáo công tác trước Quốc hội; trong thời gian Quốc hội không họp thì báo cáo công tác trước Ủy ban thường vụ Quốc hội.
 
-Điều 222.
+##### Điều 22
+
+_02/VBHN-VPQH · Chương III_
 
 Quốc hội thành lập Hội đồng dân tộc và các Ủy ban sau đây:
 
 1. Ủy ban pháp luật;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 83/2007/QH11 sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội số 30/2001/QH10, có hiệu lực kể từ ngày 01 tháng 7 năm 2007.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 2. Ủy ban tư pháp;
 
@@ -488,7 +480,7 @@ _02/VBHN-VPQH · Chương III_
 
 1. Ủy ban của Quốc hội gồm có Chủ nhiệm, các Phó Chủ nhiệm và các ủy viên. Số Phó Chủ nhiệm và số ủy viên Ủy ban do Quốc hội quyết định.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 Thành viên Ủy ban của Quốc hội do Quốc hội bầu trong số các đại biểu Quốc hội. Số thành viên hoạt động chuyên trách do Ủy ban thường vụ Quốc hội quyết định.
+Thành viên Ủy ban của Quốc hội do Quốc hội bầu trong số các đại biểu Quốc hội. Số thành viên hoạt động chuyên trách do Ủy ban thường vụ Quốc hội quyết định.
 
 2. Chủ nhiệm Ủy ban của Quốc hội có những nhiệm vụ và quyền hạn sau đây:
 
@@ -518,9 +510,9 @@ Hội đồng dân tộc có những nhiệm vụ và quyền hạn sau đây:
 
 4. Kiến nghị với Quốc hội, Ủy ban thường vụ Quốc hội các vấn đề về chính sách dân tộc của Nhà nước; các vấn đề liên quan đến tổ chức, hoạt động của các cơ quan hữu quan; kiến nghị với Chính phủ, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ và các cơ quan khác của Nhà nước ở Trung ương và địa phương về những vấn đề có liên quan đến dân tộc thiểu số.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
+##### Điều 27
 
-Điều 273.
+_02/VBHN-VPQH · Chương III_
 
 Ủy ban pháp luật có những nhiệm vụ và quyền hạn sau đây:
 
@@ -550,8 +542,6 @@ thành lập hoặc giải thể đơn vị hành chính - kinh tế đặc bi�
 
 Điều này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 83/2007/QH11 sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội số 30/2001/QH10, có hiệu lực kể từ ngày 01 tháng 7 năm 2007.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 2. Thẩm tra các báo cáo của Chính phủ về công tác phòng ngừa và chống vi phạm pháp luật và tội phạm, công tác thi hành án; thẩm tra các báo cáo công tác của Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao; chủ trì thẩm tra báo cáo của Chính phủ về công tác phòng, chống tham nhũng;
 
 3. Giám sát việc thực hiện luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban thường vụ Quốc hội về hình sự, tố tụng hình sự, tố tụng dân sự, tố tụng hành chính, thi hành án, bổ trợ tư pháp, tổ chức bộ máy của các cơ quan tư pháp;
@@ -564,7 +554,9 @@ giám sát hoạt động của Chính phủ, Tòa án nhân dân tối cao, Vi�
 
 6. Kiến nghị các vấn đề liên quan đến tổ chức, hoạt động của các cơ quan hữu quan và các vấn đề về hình sự, tố tụng hình sự, tố tụng dân sự, tố tụng hành chính, thi hành án, bổ trợ tư pháp, tổ chức bộ máy của các cơ quan tư pháp.
 
-Điều 285.
+##### Điều 28
+
+_02/VBHN-VPQH · Chương III_
 
 Ủy ban kinh tế có những nhiệm vụ và quyền hạn sau đây:
 
@@ -575,8 +567,6 @@ giám sát hoạt động của Chính phủ, Tòa án nhân dân tối cao, Vi�
 3. Giám sát việc thực hiện luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban thường vụ Quốc hội thuộc lĩnh vực quản lý kinh tế, tiền tệ, ngân hàng, hoạt động kinh doanh; chủ trì giám sát hoạt động của Chính phủ, các bộ, cơ quan ngang bộ trong việc thực hiện chương trình, dự án, kế hoạch nhà nước về phát triển kinh tế - xã hội và việc thực hiện chính sách kinh tế, tiền tệ, ngân hàng;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 83/2007/QH11 sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội số 30/2001/QH10, có hiệu lực kể từ ngày 01 tháng 7 năm 2007.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 4. Giám sát văn bản quy phạm pháp luật của Chính phủ, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, văn bản quy phạm pháp luật liên tịch giữa các cơ quan nhà nước có thẩm quyền ở trung ương hoặc giữa cơ quan nhà nước có thẩm quyền với cơ quan trung ương của tổ chức chính trị - xã hội thuộc lĩnh vực Ủy ban phụ trách;
 
@@ -608,8 +598,6 @@ _02/VBHN-VPQH · Chương III_
 
 Điều này được bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 83/2007/QH11 sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội số 30/2001/QH10, có hiệu lực kể từ ngày 01 tháng 7 năm 2007.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 3. Giám sát văn bản quy phạm pháp luật của Chính phủ, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, văn bản quy phạm pháp luật liên tịch giữa các cơ quan nhà nước có thẩm quyền ở trung ương hoặc giữa cơ quan nhà nước có thẩm quyền với cơ quan trung ương của tổ chức chính trị - xã hội thuộc lĩnh vực Ủy ban phụ trách;
 
 4. Kiến nghị các vấn đề liên quan đến tổ chức, hoạt động của các cơ quan hữu quan và các vấn đề về chính sách quốc phòng và an ninh, những biện pháp cần thiết nhằm thực hiện nhiệm vụ, quyền hạn của Quốc hội và Ủy ban thường vụ Quốc hội trong lĩnh vực quốc phòng và an ninh.
@@ -636,7 +624,7 @@ _02/VBHN-VPQH · Chương III_
 
 1. Thẩm tra dự án luật, dự án pháp lệnh thuộc lĩnh vực lao động, y tế, xã hội, tôn giáo và các dự án khác do Quốc hội, Ủy ban thường vụ Quốc hội giao;
 
-2. Giám sát việc thực hiện luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban thường vụ Quốc hội thuộc lĩnh vực các vấn đề xã hội; giám sát hoạt CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 động của Chính phủ, các bộ, cơ quan ngang bộ trong việc thực hiện chính sách về các vấn đề xã hội trong các kế hoạch, chương trình phát triển kinh tế - xã hội của đất nước;
+2. Giám sát việc thực hiện luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban thường vụ Quốc hội thuộc lĩnh vực các vấn đề xã hội; giám sát hoạt động của Chính phủ, các bộ, cơ quan ngang bộ trong việc thực hiện chính sách về các vấn đề xã hội trong các kế hoạch, chương trình phát triển kinh tế - xã hội của đất nước;
 
 3. Giám sát văn bản quy phạm pháp luật của Chính phủ, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, văn bản quy phạm pháp luật liên tịch giữa các cơ quan nhà nước có thẩm quyền ở trung ương hoặc giữa cơ quan nhà nước có thẩm quyền với cơ quan trung ương của tổ chức chính trị - xã hội thuộc lĩnh vực Ủy ban phụ trách;
 
@@ -664,8 +652,6 @@ _02/VBHN-VPQH · Chương III_
 
 1. Thẩm tra dự án luật, dự án pháp lệnh thuộc lĩnh vực hoạt động đối ngoại của Nhà nước và các dự án khác do Quốc hội, Ủy ban thường vụ Quốc hội giao; thẩm tra điều ước quốc tế thuộc thẩm quyền phê chuẩn của Quốc hội, báo cáo của Chính phủ về công tác đối ngoại trình Quốc hội;
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 2. Giám sát việc thực hiện luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban thường vụ Quốc hội thuộc lĩnh vực đối ngoại; giám sát hoạt động của Chính phủ, các bộ, cơ quan ngang bộ trong việc thực hiện chính sách đối ngoại của Nhà nước, hoạt động đối ngoại của các ngành và địa phương; giám sát việc thực hiện chính sách của Nhà nước đối với người Việt Nam định cư ở nước ngoài;
 
 3. Giám sát văn bản quy phạm pháp luật của Chính phủ, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang bộ, văn bản quy phạm pháp luật liên tịch giữa các cơ quan nhà nước có thẩm quyền ở trung ương hoặc giữa cơ quan nhà nước có thẩm quyền với cơ quan trung ương của tổ chức chính trị - xã hội thuộc lĩnh vực Ủy ban phụ trách;
@@ -674,7 +660,9 @@ CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 5. Kiến nghị các vấn đề liên quan đến tổ chức, hoạt động của các cơ quan hữu quan và các vấn đề về chính sách đối ngoại của Nhà nước, về quan hệ với Quốc hội các nước, với các tổ chức liên nghị viện thế giới và khu vực, với các tổ chức quốc tế khác, về chính sách đối với người Việt Nam định cư ở nước ngoài.
 
-Điều 347.
+##### Điều 34
+
+_02/VBHN-VPQH · Chương III_
 
 Hội đồng dân tộc, các Ủy ban của Quốc hội trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm sau đây:
 
@@ -685,8 +673,6 @@ Hội đồng dân tộc, các Ủy ban của Quốc hội trong phạm vi nhi�
 3. Tham gia với Ủy ban pháp luật thẩm tra đề án về thành lập, bãi bỏ các bộ, cơ quan ngang bộ; thành lập mới, nhập, chia, điều chỉnh địa giới tỉnh, thành phố trực thuộc Trung ương; thành lập hoặc giải thể đơn vị hành chính - kinh tế đặc biệt; báo cáo của Chính phủ về công tác giải quyết khiếu nại, tố cáo của công dân;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 83/2007/QH11 sửa đổi, bổ sung một số điều của Luật Tổ chức Quốc hội số 30/2001/QH10, có hiệu lực kể từ ngày 01 tháng 7 năm 2007.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 4. Tham gia với Ủy ban tư pháp thẩm tra báo cáo của Chính phủ về công tác phòng, chống tham nhũng;
 
@@ -724,11 +710,11 @@ _02/VBHN-VPQH · Chương III_
 
 Khi cần thiết, Hội đồng dân tộc và các Ủy ban của Quốc hội cử các thành viên của mình đến cơ quan, tổ chức hữu quan để xem xét, xác minh về vấn đề mà Hội đồng hoặc Ủy ban quan tâm. Cơ quan, tổ chức hữu quan có trách nhiệm tạo điều kiện để thành viên của Hội đồng hoặc Ủy ban thực hiện nhiệm vụ.
 
-##### Điều 40. Hội đồng dân tộc và các Ủy ban của Quốc hội có quyền kiến nghị với Thủ tướng Chính phủ và các thành viên khác của Chính phủ, Chánh án Tòa án nhân
+##### Điều 40
 
 _02/VBHN-VPQH · Chương III_
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương về những vấn đề thuộc nhiệm vụ, quyền hạn của Hội đồng, Ủy ban. Người nhận được kiến nghị có trách nhiệm xem xét và trả lời trong thời hạn chậm nhất là mười lăm ngày, kể từ ngày nhận được kiến nghị.
+Hội đồng dân tộc và các Ủy ban của Quốc hội có quyền kiến nghị với Thủ tướng Chính phủ và các thành viên khác của Chính phủ, Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương về những vấn đề thuộc nhiệm vụ, quyền hạn của Hội đồng, Ủy ban. Người nhận được kiến nghị có trách nhiệm xem xét và trả lời trong thời hạn chậm nhất là mười lăm ngày, kể từ ngày nhận được kiến nghị.
 
 Quá thời hạn này mà người nhận được kiến nghị không trả lời hoặc trong trường hợp Hội đồng, Ủy ban không tán thành với nội dung trả lời, thì Hội đồng hoặc Ủy ban có quyền kiến nghị với Chủ tịch Quốc hội yêu cầu trả lời tại phiên họp Ủy ban thường vụ Quốc hội hoặc tại kỳ họp Quốc hội gần nhất.
 
@@ -755,8 +741,6 @@ Trưởng tiểu ban phải là thành viên của Hội đồng hoặc Ủy ban
 _02/VBHN-VPQH · Chương IV_
 
 Đại biểu Quốc hội là người đại diện cho ý chí và nguyện vọng của nhân dân, không chỉ đại diện cho nhân dân ở đơn vị bầu cử ra mình mà còn đại diện cho nhân dân cả nước; là người thay mặt nhân dân thực hiện quyền lực nhà nước trong Quốc hội.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 ##### Điều 44. Nhiệm kỳ của đại biểu mỗi khóa Quốc hội bắt đầu từ kỳ họp thứ nhất của khóa
 
@@ -798,8 +782,6 @@ _02/VBHN-VPQH · Chương IV_
 
 Đại biểu Quốc hội có quyền trình dự án luật, kiến nghị về luật ra trước Quốc hội, dự án pháp lệnh ra trước Ủy ban thường vụ Quốc hội theo trình tự và thủ tục do pháp luật quy định.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 ##### Điều 49
 
 _02/VBHN-VPQH · Chương IV_
@@ -830,11 +812,11 @@ _02/VBHN-VPQH · Chương IV_
 
 Mỗi năm ít nhất một lần đại biểu Quốc hội phải báo cáo trước cử tri về việc thực hiện nhiệm vụ đại biểu của mình. Cử tri có thể trực tiếp hoặc thông qua Mặt trận Tổ quốc yêu cầu đại biểu báo cáo công tác và có thể nhận xét đối với việc thực hiện nhiệm vụ của đại biểu Quốc hội.
 
-##### Điều 52. Đại biểu Quốc hội có trách nhiệm tiếp công dân. Khi nhận được kiến nghị, khiếu nại, tố cáo của công dân, đại biểu Quốc hội có trách nhiệm nghiên cứu, kịp
+##### Điều 52
 
 _02/VBHN-VPQH · Chương IV_
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 thời chuyển đến người có thẩm quyền giải quyết và thông báo cho người kiến nghị, khiếu nại, tố cáo biết; đôn đốc và theo dõi việc giải quyết. Người có thẩm quyền giải quyết phải thông báo cho đại biểu Quốc hội về kết quả giải quyết kiến nghị, khiếu nại, tố cáo đó trong thời hạn theo quy định của pháp luật về khiếu nại, tố cáo.
+Đại biểu Quốc hội có trách nhiệm tiếp công dân. Khi nhận được kiến nghị, khiếu nại, tố cáo của công dân, đại biểu Quốc hội có trách nhiệm nghiên cứu, kịp thời chuyển đến người có thẩm quyền giải quyết và thông báo cho người kiến nghị, khiếu nại, tố cáo biết; đôn đốc và theo dõi việc giải quyết. Người có thẩm quyền giải quyết phải thông báo cho đại biểu Quốc hội về kết quả giải quyết kiến nghị, khiếu nại, tố cáo đó trong thời hạn theo quy định của pháp luật về khiếu nại, tố cáo.
 
 Trong trường hợp xét thấy việc giải quyết kiến nghị, khiếu nại, tố cáo không thỏa đáng, đại biểu Quốc hội có quyền gặp người đứng đầu cơ quan hữu quan để tìm hiểu, yêu cầu xem xét lại. Khi cần thiết, đại biểu Quốc hội có quyền yêu cầu người đứng đầu cơ quan hữu quan cấp trên của cơ quan đó giải quyết.
 
@@ -864,7 +846,7 @@ _02/VBHN-VPQH · Chương IV_
 
 Đại biểu Quốc hội không còn xứng đáng với sự tín nhiệm của nhân dân thì tùy mức độ phạm sai lầm mà bị Quốc hội hoặc cử tri bãi nhiệm.
 
-Ủy ban thường vụ Quốc hội quyết định việc đưa ra Quốc hội bãi nhiệm hoặc cử tri nơi bầu ra đại biểu bãi nhiệm đại biểu Quốc hội theo đề nghị của Ủy ban CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 trung ương Mặt trận Tổ quốc Việt Nam, Ủy ban Mặt trận Tổ quốc tỉnh, thành phố trực thuộc Trung ương hoặc của cử tri nơi bầu ra đại biểu Quốc hội đó.
+Ủy ban thường vụ Quốc hội quyết định việc đưa ra Quốc hội bãi nhiệm hoặc cử tri nơi bầu ra đại biểu bãi nhiệm đại biểu Quốc hội theo đề nghị của Ủy ban trung ương Mặt trận Tổ quốc Việt Nam, Ủy ban Mặt trận Tổ quốc tỉnh, thành phố trực thuộc Trung ương hoặc của cử tri nơi bầu ra đại biểu Quốc hội đó.
 
 Trong trường hợp Quốc hội bãi nhiệm đại biểu Quốc hội thì việc bãi nhiệm phải được ít nhất hai phần ba tổng số đại biểu Quốc hội biểu quyết tán thành.
 
@@ -898,7 +880,7 @@ _02/VBHN-VPQH · Chương IV_
 
 Khi đại biểu Quốc hội hoạt động chuyên trách thôi làm nhiệm vụ đại biểu thì cơ quan, tổ chức có thẩm quyền có trách nhiệm bố trí công tác cho đại biểu Quốc hội.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 Thời gian đại biểu Quốc hội hoạt động chuyên trách được tính vào thời gian công tác liên tục.
+Thời gian đại biểu Quốc hội hoạt động chuyên trách được tính vào thời gian công tác liên tục.
 
 Lương, các chế độ khác của đại biểu Quốc hội hoạt động chuyên trách và các khoản phụ cấp của đại biểu Quốc hội do Ủy ban thường vụ Quốc hội quy định.
 
@@ -942,7 +924,7 @@ _02/VBHN-VPQH · Chương V_
 
 Quốc hội họp thường lệ mỗi năm hai kỳ.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 Trong trường hợp Chủ tịch nước, Thủ tướng Chính phủ hoặc ít nhất một phần ba tổng số đại biểu Quốc hội yêu cầu hoặc theo quyết định của mình, Ủy ban thường vụ Quốc hội triệu tập kỳ họp bất thường.
+Trong trường hợp Chủ tịch nước, Thủ tướng Chính phủ hoặc ít nhất một phần ba tổng số đại biểu Quốc hội yêu cầu hoặc theo quyết định của mình, Ủy ban thường vụ Quốc hội triệu tập kỳ họp bất thường.
 
 ##### Điều 63. Ủy ban thường vụ Quốc hội dự kiến chương trình làm việc của các kỳ họp
 
@@ -988,8 +970,6 @@ _02/VBHN-VPQH · Chương V_
 
 Đoàn đại biểu Quốc hội.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 ##### Điều 69. Thành viên Chính phủ không phải là đại biểu Quốc hội được mời dự các kỳ họp Quốc hội, có trách nhiệm tham dự các phiên họp toàn thể của Quốc hội khi
 
 _02/VBHN-VPQH · Chương V_
@@ -1030,7 +1010,7 @@ Quốc hội xem xét, thông qua dự án luật tại một hoặc nhiều k�
 
 Quốc hội thảo luận về dự án luật sau khi cơ quan, tổ chức, cá nhân trình dự án luật thuyết trình về nội dung dự án, Hội đồng dân tộc hoặc Ủy ban hữu quan của Quốc hội trình bày báo cáo thẩm tra.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 Ủy ban thường vụ Quốc hội chỉ đạo các cơ quan hữu quan tiếp thu ý kiến của đại biểu Quốc hội và chỉnh lý dự thảo luật.
+Ủy ban thường vụ Quốc hội chỉ đạo các cơ quan hữu quan tiếp thu ý kiến của đại biểu Quốc hội và chỉnh lý dự thảo luật.
 
 Quốc hội nghe báo cáo về việc tiếp thu ý kiến đại biểu Quốc hội, nghe đọc dự thảo đã được chỉnh lý và xem xét, thông qua dự thảo luật.
 
@@ -1071,8 +1051,6 @@ _02/VBHN-VPQH · Chương V_
 Hội đồng dân tộc, các Ủy ban của Quốc hội, Chính phủ, Tòa án nhân dân tối cao và Viện kiểm sát nhân dân tối cao tại kỳ họp cuối năm. Tại kỳ họp giữa năm, các cơ quan này gửi báo cáo công tác đến các đại biểu Quốc hội, khi cần thiết Quốc hội có thể xem xét, thảo luận.
 
 Quốc hội có thể ra nghị quyết về công tác của các cơ quan đã báo cáo.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 ##### Điều 78. Tại kỳ họp cuối cùng của mỗi khóa Quốc hội, Quốc hội xem xét, thảo luận báo cáo công tác cả nhiệm kỳ của Quốc hội, Chủ tịch nước, Ủy ban thường vụ Quốc hội, Hội đồng dân tộc, các Ủy ban của Quốc hội, Thủ tướng Chính phủ, Chánh án
 
@@ -1115,8 +1093,6 @@ _02/VBHN-VPQH · Chương V_
 Quốc hội giới thiệu.
 
 Số Phó Chủ tịch và số ủy viên Hội đồng dân tộc do Quốc hội quyết định.
-
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
 
 ##### Điều 83
 
@@ -1168,8 +1144,6 @@ _02/VBHN-VPQH · Chương V_
 
 1. Quốc hội bỏ phiếu tín nhiệm đối với những người giữ các chức vụ do Quốc hội bầu hoặc phê chuẩn do Ủy ban thường vụ Quốc hội đề nghị theo trình tự sau đây:
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012
-
 a) Ủy ban thường vụ Quốc hội trình Quốc hội về việc bỏ phiếu tín nhiệm;
 
 b) Người được đưa ra bỏ phiếu tín nhiệm có quyền trình bày ý kiến của mình trước Quốc hội;
@@ -1210,7 +1184,7 @@ _02/VBHN-VPQH · Chương VI_
 
 Ủy ban thường vụ Quốc hội tổ chức bộ máy giúp việc của Quốc hội, Ủy ban thường vụ Quốc hội, của Hội đồng dân tộc, các Ủy ban của Quốc hội.
 
-CÔNG BÁO/Số 577 + 578/Ngày 31-08-2012 Tổ chức, nhiệm vụ của các cơ quan này do Ủy ban thường vụ Quốc hội quy định.
+Tổ chức, nhiệm vụ của các cơ quan này do Ủy ban thường vụ Quốc hội quy định.
 
 ##### Điều 93
 
@@ -1243,8 +1217,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

@@ -190,8 +190,6 @@ fetched_at: 2026-12-13T06:06:19.402135973+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 13.01.2015 09:55:54 +07:00 CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -227,8 +225,6 @@ Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
 Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật chứng khoán số 70/2006/QH11.” Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ##### Điều 3
 
@@ -272,7 +268,7 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 hiện dưới hình thức chứng chỉ, bút toán ghi sổ hoặc dữ liệu điện tử, bao gồm các loại sau đây:
+hiện dưới hình thức chứng chỉ, bút toán ghi sổ hoặc dữ liệu điện tử, bao gồm các loại sau đây:
 
 a) Cổ phiếu, trái phiếu, chứng chỉ quỹ;
 
@@ -301,8 +297,6 @@ d) Các loại chứng khoán khác do Bộ Tài chính quy định.
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 9. Cổ đông lớn là cổ đông sở hữu trực tiếp hoặc gián tiếp từ năm phần trăm trở lên số cổ phiếu có quyền biểu quyết của tổ chức phát hành.
 
@@ -336,8 +330,6 @@ Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 19. Kinh doanh chứng khoán là việc thực hiện nghiệp vụ môi giới chứng khoán, tự doanh chứng khoán, bảo lãnh phát hành chứng khoán, tư vấn đầu tư chứng khoán, lưu ký chứng khoán, quản lý quỹ đầu tư chứng khoán, quản lý danh mục đầu tư chứng khoán.
 
 20.9 Môi giới chứng khoán là việc làm trung gian thực hiện mua, bán chứng khoán cho khách hàng.
@@ -364,7 +356,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 �
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 27a.13 Quỹ đầu tư bất động sản là quỹ đầu tư chứng khoán được đầu tư chủ yếu vào bất động sản.
+27a.13 Quỹ đầu tư bất động sản là quỹ đầu tư chứng khoán được đầu tư chủ yếu vào bất động sản.
 
 28. Quỹ đại chúng là quỹ đầu tư chứng khoán thực hiện chào bán chứng chỉ quỹ ra công chúng.
 
@@ -400,8 +392,6 @@ b) Tổ chức mà trong đó có cá nhân là nhân viên, Giám đốc hoặc
 
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 c) Thành viên Hội đồng quản trị, Ban kiểm soát, Giám đốc hoặc Tổng giám đốc, Phó Giám đốc hoặc Phó Tổng giám đốc và các chức danh quản lý khác của tổ chức đó;
 
 d) Người mà trong mối quan hệ với người khác trực tiếp, gián tiếp kiểm soát hoặc bị kiểm soát bởi người đó hoặc cùng với người đó chịu chung một sự kiểm soát;
@@ -436,7 +426,7 @@ _27/VBHN-VPQH · Chương I_
 
 a) Cấp, gia hạn, thu hồi giấy phép, giấy chứng nhận liên quan đến hoạt động chứng khoán và thị trường chứng khoán; chấp thuận những thay đổi liên quan đến hoạt động chứng khoán và thị trường chứng khoán;
 
-b) Quản lý, giám sát hoạt động của Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán, Trung tâm lưu ký chứng khoán và các tổ chức phụ trợ; tạm đình chỉ hoạt động giao dịch, hoạt động lưu ký của Sở giao dịch chứng khoán, CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 Trung tâm giao dịch chứng khoán, Trung tâm lưu ký chứng khoán trong trường hợp có dấu hiệu ảnh hưởng đến quyền và lợi ích hợp pháp của nhà đầu tư;
+b) Quản lý, giám sát hoạt động của Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán, Trung tâm lưu ký chứng khoán và các tổ chức phụ trợ; tạm đình chỉ hoạt động giao dịch, hoạt động lưu ký của Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán, Trung tâm lưu ký chứng khoán trong trường hợp có dấu hiệu ảnh hưởng đến quyền và lợi ích hợp pháp của nhà đầu tư;
 
 c) Thanh tra, giám sát, xử phạt vi phạm hành chính và giải quyết khiếu nại, tố cáo trong hoạt động chứng khoán và thị trường chứng khoán;
 
@@ -465,8 +455,6 @@ _27/VBHN-VPQH · Chương I_
 5.14 Thực hiện nghiệp vụ kinh doanh chứng khoán khi chưa được Ủy ban Chứng khoán Nhà nước cấp phép hoặc chấp thuận.
 
 Khoản này được bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ### Chương II. CHÀO BÁN CHỨNG KHOÁN15
 
@@ -506,8 +494,6 @@ Tên Chương này được sửa đổi theo quy định tại khoản 5 Điề
 
 Điều này được bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 ##### Điều 12. Điều kiện chào bán chứng khoán ra công chúng
 
 _27/VBHN-VPQH · Chương II_
@@ -541,8 +527,6 @@ b) Có phương án phát hành và phương án đầu tư số vốn thu đư�
 4. Chính phủ quy định điều kiện chào bán chứng khoán ra công chúng đối với doanh nghiệp nhà nước, doanh nghiệp có vốn đầu tư nước ngoài chuyển đổi thành công ty cổ phần, doanh nghiệp thành lập mới thuộc lĩnh vực cơ sở hạ tầng hoặc công nghệ cao; chào bán chứng khoán ra nước ngoài và các trường hợp cụ thể khác.
 
 Điểm này được bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ##### Điều 13. Đăng ký chào bán chứng khoán ra công chúng
 
@@ -588,8 +572,6 @@ d) Quyết định của Hội đồng quản trị hoặc Hội đồng thành 
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 đ) Cam kết thực hiện nghĩa vụ của tổ chức phát hành đối với nhà đầu tư về điều kiện phát hành, thanh toán, bảo đảm quyền và lợi ích hợp pháp của nhà đầu tư và các điều kiện khác;
 
 e) Cam kết bảo lãnh phát hành (nếu có).
@@ -623,8 +605,6 @@ _27/VBHN-VPQH · Chương II_
 a) Thông tin tóm tắt về tổ chức phát hành bao gồm mô hình tổ chức bộ máy, hoạt động kinh doanh, tài sản, tình hình tài chính, Hội đồng quản trị hoặc Hội đồng thành viên hoặc Chủ sở hữu công ty, Giám đốc hoặc Tổng giám đốc, Phó Giám đốc hoặc Phó Tổng giám đốc và cơ cấu cổ đông (nếu có);
 
 b) Thông tin về đợt chào bán và chứng khoán chào bán bao gồm điều kiện chào bán, các yếu tố rủi ro, dự kiến kế hoạch lợi nhuận và cổ tức của năm gần nhất sau khi phát hành chứng khoán, phương án phát hành và phương án sử dụng tiền thu được từ đợt chào bán;
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 c) Báo cáo tài chính của tổ chức phát hành trong hai năm gần nhất theo quy định tại Điều 16 của Luật này;
 
@@ -662,8 +642,6 @@ _27/VBHN-VPQH · Chương II_
 
 3. Báo cáo tài chính năm phải được kiểm toán bởi tổ chức kiểm toán được chấp thuận.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 4. Trường hợp hồ sơ được nộp trước ngày 01 tháng 3 hàng năm, báo cáo tài chính năm của năm trước đó trong hồ sơ ban đầu có thể là báo cáo chưa có kiểm toán, nhưng phải có báo cáo tài chính được kiểm toán của hai năm trước liền kề.
 
 5. Trường hợp ngày kết thúc kỳ kế toán của báo cáo tài chính gần nhất cách thời điểm gửi hồ sơ đăng ký chào bán chứng khoán ra công chúng hợp lệ cho Ủy ban Chứng khoán Nhà nước quá chín mươi ngày, tổ chức phát hành phải lập báo cáo tài chính bổ sung đến tháng hoặc quý gần nhất.
@@ -691,8 +669,6 @@ _27/VBHN-VPQH · Chương II_
 4. Văn bản sửa đổi, bổ sung gửi cho Ủy ban Chứng khoán Nhà nước phải có chữ ký của những người đã ký trong hồ sơ đăng ký chào bán chứng khoán ra công chúng hoặc của những người có cùng chức danh với những người đó.
 
 5. Thời hạn xem xét hồ sơ đối với các trường hợp quy định tại khoản 1 và khoản 2 Điều này được tính từ ngày Ủy ban Chứng khoán Nhà nước nhận được văn bản sửa đổi, bổ sung.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ##### Điều 19. Thông tin trước khi chào bán chứng khoán ra công chúng
 
@@ -724,8 +700,6 @@ Trường hợp số lượng chứng khoán đăng ký mua vượt quá số l�
 
 3. Tiền mua chứng khoán phải được chuyển vào tài khoản phong tỏa mở tại ngân hàng cho đến khi hoàn tất đợt chào bán và báo cáo Ủy ban Chứng khoán Nhà nước.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 4. Tổ chức phát hành phải hoàn thành việc phân phối chứng khoán trong thời hạn chín mươi ngày, kể từ ngày Giấy chứng nhận chào bán chứng khoán ra công chúng có hiệu lực. Trường hợp tổ chức phát hành không thể hoàn thành việc phân phối chứng khoán ra công chúng trong thời hạn này, Ủy ban Chứng khoán Nhà nước xem xét gia hạn việc phân phối chứng khoán nhưng tối đa không quá ba mươi ngày.
 
 Trường hợp đăng ký chào bán chứng khoán cho nhiều đợt thì khoảng cách giữa đợt chào bán sau với đợt chào bán trước không quá mười hai tháng.
@@ -756,7 +730,7 @@ b) Việc phân phối chứng khoán không thực hiện đúng quy định t�
 
 _27/VBHN-VPQH · Chương II_
 
-1. Quá thời hạn đình chỉ quy định tại khoản 1 Điều 22 của Luật này, nếu những thiếu sót dẫn đến việc đình chỉ đợt chào bán chứng khoán ra công chúng CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 không được khắc phục, Ủy ban Chứng khoán Nhà nước hủy bỏ đợt chào bán và cấm bán chứng khoán đó.
+1. Quá thời hạn đình chỉ quy định tại khoản 1 Điều 22 của Luật này, nếu những thiếu sót dẫn đến việc đình chỉ đợt chào bán chứng khoán ra công chúng không được khắc phục, Ủy ban Chứng khoán Nhà nước hủy bỏ đợt chào bán và cấm bán chứng khoán đó.
 
 2. Trong thời hạn bảy ngày, kể từ ngày đợt chào bán chứng khoán ra công chúng bị hủy bỏ, tổ chức phát hành phải công bố việc hủy bỏ chào bán chứng khoán ra công chúng theo phương thức quy định tại khoản 3 Điều 20 của Luật này và phải thu hồi các chứng khoán đã phát hành, đồng thời hoàn trả tiền cho nhà đầu tư trong thời hạn mười lăm ngày, kể từ ngày đợt chào bán bị hủy bỏ. Quá thời hạn này, tổ chức phát hành phải bồi thường thiệt hại cho nhà đầu tư theo các điều khoản đã cam kết với nhà đầu tư.
 
@@ -785,8 +759,6 @@ b) Công ty có cổ phiếu được niêm yết tại Sở giao dịch chứng
 c) Công ty có cổ phiếu được ít nhất một trăm nhà đầu tư sở hữu, không kể nhà đầu tư chứng khoán chuyên nghiệp và có vốn điều lệ đã góp từ mười tỷ đồng Việt Nam trở lên.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 2. Công ty cổ phần theo quy định tại điểm c khoản 1 Điều này phải nộp hồ sơ công ty đại chúng quy định tại khoản 1 Điều 26 của Luật này cho Ủy ban Chứng khoán Nhà nước trong thời hạn chín mươi ngày, kể từ ngày trở thành công ty đại chúng.
 
@@ -834,8 +806,6 @@ a) Bảo đảm cơ cấu quản trị hợp lý; bảo đảm hiệu quả ho�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 b) Bảo đảm quyền lợi của cổ đông, những người có liên quan;
 
 c) Bảo đảm đối xử công bằng giữa các cổ đông;
@@ -876,7 +846,7 @@ c) Nguồn vốn để mua lại;
 
 d) Thời gian thực hiện.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 Việc công ty đại chúng mua lại cổ phiếu của chính mình, bán lại số cổ phiếu đã mua được thực hiện theo quy định của Bộ Tài chính.
+Việc công ty đại chúng mua lại cổ phiếu của chính mình, bán lại số cổ phiếu đã mua được thực hiện theo quy định của Bộ Tài chính.
 
 ##### Điều 31. Thu hồi lợi nhuận đối với các giao dịch không công bằng
 
@@ -904,7 +874,7 @@ a) Mua cổ phiếu, chứng chỉ quỹ mới phát hành dẫn đến việc s
 
 b) Nhận chuyển nhượng cổ phiếu có quyền biểu quyết, chứng chỉ quỹ dẫn đến việc sở hữu từ hai mươi lăm phần trăm trở lên cổ phiếu có quyền biểu quyết, Điều này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 chứng chỉ quỹ của một công ty đại chúng, quỹ đóng đã được Đại hội đồng cổ đông công ty đại chúng, Ban đại diện quỹ đóng thông qua;
+chứng chỉ quỹ của một công ty đại chúng, quỹ đóng đã được Đại hội đồng cổ đông công ty đại chúng, Ban đại diện quỹ đóng thông qua;
 
 c) Chuyển nhượng cổ phiếu giữa các công ty trong doanh nghiệp được tổ chức theo mô hình công ty mẹ, công ty con;
 
@@ -939,8 +909,6 @@ _27/VBHN-VPQH · Chương IV_
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
 Khoản này được bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 2. Thủ tướng Chính phủ quyết định việc thành lập, giải thể, chuyển đổi cơ cấu tổ chức, hình thức sở hữu của Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán theo đề nghị của Bộ trưởng Bộ Tài chính.
 
@@ -977,8 +945,6 @@ c) Vốn điều lệ; cách thức tăng vốn, giảm vốn hoặc chuyển nh
 d) Tên, địa chỉ và các thông tin cơ bản của cổ đông sáng lập hoặc thành viên góp vốn hoặc Chủ sở hữu;
 
 đ) Phần vốn góp hoặc số cổ phần và giá trị vốn góp của cổ đông sáng lập hoặc thành viên góp vốn;
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 e) Người đại diện theo pháp luật;
 
@@ -1020,8 +986,6 @@ _27/VBHN-VPQH · Chương IV_
 
 9. Thu phí theo quy định của Bộ Tài chính.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 ##### Điều 38. Nghĩa vụ của Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán
 
 _27/VBHN-VPQH · Chương IV_
@@ -1062,8 +1026,6 @@ d) Đề xuất và kiến nghị các vấn đề liên quan đến hoạt đ�
 
 a) Tuân thủ các nghĩa vụ quy định tại Điều 71 của Luật này;
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 b) Chịu sự giám sát của Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán;
 
 c) Nộp phí thành viên, phí giao dịch và các phí dịch vụ khác theo quy định của Bộ Tài chính;
@@ -1095,8 +1057,6 @@ a) Sở giao dịch chứng khoán tổ chức giao dịch chứng khoán niêm 
 b) Chứng khoán niêm yết tại Sở giao dịch chứng khoán không được giao dịch bên ngoài Sở giao dịch chứng khoán, trừ trường hợp quy định tại Quy chế giao dịch chứng khoán của Sở giao dịch chứng khoán.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 2. Giao dịch chứng khoán tại Trung tâm giao dịch chứng khoán:
 
@@ -1131,8 +1091,6 @@ _27/VBHN-VPQH · Chương V_
 2. Chủ tịch Hội đồng quản trị, Giám đốc Trung tâm lưu ký chứng khoán do Bộ trưởng Bộ Tài chính phê chuẩn theo đề nghị của Hội đồng quản trị sau khi có ý kiến của Chủ tịch Ủy ban Chứng khoán Nhà nước.
 
 3. Quyền và nhiệm vụ của Hội đồng quản trị, Giám đốc, Phó Giám đốc và Ban kiểm soát được quy định tại Điều lệ Trung tâm lưu ký chứng khoán.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ##### Điều 44. Điều lệ Trung tâm lưu ký chứng khoán
 
@@ -1188,8 +1146,6 @@ _27/VBHN-VPQH · Chương V_
 
 1. Bảo đảm cơ sở vật chất, kỹ thuật phục vụ cho các hoạt động đăng ký, lưu ký, bù trừ và thanh toán chứng khoán.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 2. Xây dựng quy trình hoạt động và quản lý rủi ro cho từng nghiệp vụ.
 
 3. Quản lý tách biệt tài sản của khách hàng.
@@ -1227,8 +1183,6 @@ c) Các quyền khác theo quy định của pháp luật và theo quy chế c�
 a) Tuân thủ các nghĩa vụ quy định tại Điều 46 của Luật này;
 
 b) Đóng góp quỹ hỗ trợ thanh toán theo quy định tại quy chế của Trung tâm lưu ký chứng khoán;
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 c) Các nghĩa vụ khác theo quy định của pháp luật và theo quy chế của Trung tâm lưu ký chứng khoán.
 
@@ -1276,8 +1230,6 @@ _27/VBHN-VPQH · Chương V_
 
 1. Thành viên lưu ký bị đình chỉ hoạt động lưu ký chứng khoán tối đa là chín mươi ngày trong các trường hợp sau đây:
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 a) Thường xuyên vi phạm nghĩa vụ của thành viên lưu ký do Trung tâm lưu ký chứng khoán quy định;
 
 b) Để xảy ra thiếu sót gây tổn thất nghiêm trọng cho khách hàng.
@@ -1316,8 +1268,6 @@ _27/VBHN-VPQH · Chương V_
 
 3. Trung tâm lưu ký chứng khoán được nhận lưu ký riêng biệt đối với chứng khoán ghi danh và các tài sản khác theo yêu cầu của người sở hữu.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 ##### Điều 54. Chuyển quyền sở hữu chứng khoán
 
 _27/VBHN-VPQH · Chương V_
@@ -1355,8 +1305,6 @@ _27/VBHN-VPQH · Chương V_
 2. Quy định tại khoản 1 Điều này không áp dụng đối với các trường hợp sau đây:
 
 a) Kiểm toán viên thực hiện kiểm toán báo cáo tài chính của Trung tâm lưu ký chứng khoán hoặc báo cáo tài chính của thành viên lưu ký;
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 b) Khách hàng của Trung tâm lưu ký chứng khoán hoặc thành viên lưu ký muốn biết thông tin liên quan đến sở hữu chứng khoán của chính họ;
 
@@ -1398,7 +1346,7 @@ d) Tư vấn đầu tư chứng khoán.
 
 2. Công ty chứng khoán chỉ được phép thực hiện nghiệp vụ bảo lãnh phát hành chứng khoán khi thực hiện nghiệp vụ tự doanh chứng khoán.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 3.25 Ngoài nghiệp vụ kinh doanh chứng khoán quy định tại khoản 1 Điều này, công ty chứng khoán được nhận ủy thác quản lý tài khoản giao dịch chứng khoán của nhà đầu tư cá nhân, cung cấp dịch vụ tư vấn tài chính và các dịch vụ tài chính khác theo quy định của Bộ Tài chính.
+3.25 Ngoài nghiệp vụ kinh doanh chứng khoán quy định tại khoản 1 Điều này, công ty chứng khoán được nhận ủy thác quản lý tài khoản giao dịch chứng khoán của nhà đầu tư cá nhân, cung cấp dịch vụ tư vấn tài chính và các dịch vụ tài chính khác theo quy định của Bộ Tài chính.
 
 ##### Điều 61
 
@@ -1434,7 +1382,7 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 14 
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 Các cổ đông sáng lập hoặc thành viên sáng lập phải sử dụng nguồn vốn của chính mình để góp vốn thành lập công ty chứng khoán, công ty quản lý quỹ.
+Các cổ đông sáng lập hoặc thành viên sáng lập phải sử dụng nguồn vốn của chính mình để góp vốn thành lập công ty chứng khoán, công ty quản lý quỹ.
 
 ##### Điều 63. Hồ sơ đề nghị cấp Giấy phép thành lập và hoạt động của công ty chứng khoán, công ty quản lý quỹ
 
@@ -1469,8 +1417,6 @@ b) Quyền và nghĩa vụ của công ty chứng khoán, công ty quản lý qu
 c) Các quy định về cấm và hạn chế đối với công ty chứng khoán, công ty quản lý quỹ và Giám đốc hoặc Tổng giám đốc, người hành nghề chứng khoán của công ty chứng khoán, công ty quản lý quỹ.
 
 2. Bộ Tài chính ban hành mẫu Điều lệ công ty chứng khoán, công ty quản lý quỹ.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ##### Điều 65. Thời hạn cấp Giấy phép thành lập và hoạt động
 
@@ -1514,8 +1460,6 @@ c) Điều lệ sửa đổi, bổ sung đã được Đại hội đồng cổ 
 
 d) Quyết định của Đại hội đồng cổ đông và Hội đồng quản trị hoặc quyết định của Hội đồng thành viên hoặc Chủ sở hữu công ty về việc bổ sung nghiệp vụ kinh doanh chứng khoán.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 3. Trong thời hạn hai mươi ngày, kể từ ngày nhận được hồ sơ hợp lệ, Ủy ban Chứng khoán Nhà nước cấp bổ sung Giấy phép thành lập và hoạt động. Trường hợp từ chối, Ủy ban Chứng khoán Nhà nước phải trả lời bằng văn bản và nêu rõ lý do.
 
 4. Công ty chứng khoán được cấp bổ sung Giấy phép thành lập và hoạt động phải công bố Giấy phép bổ sung trong thời hạn và theo phương thức quy định tại khoản 1 Điều 66 của Luật này.
@@ -1547,8 +1491,6 @@ _27/VBHN-VPQH · Chương VI_
 Trường hợp từ chối, Ủy ban Chứng khoán Nhà nước phải trả lời bằng văn bản và nêu rõ lý do.
 
 2. Hồ sơ, thủ tục chấp thuận việc chia, tách, sáp nhập, hợp nhất, chuyển đổi được thực hiện theo quy định của Bộ Tài chính.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 3. Công ty chứng khoán, công ty quản lý quỹ thực hiện việc chia, tách, sáp nhập, hợp nhất, chuyển đổi theo quy định của Luật doanh nghiệp.
 
@@ -1582,7 +1524,7 @@ d) Giải thể, phá sản.
 
 3. Đối với trường hợp thu hồi Giấy phép thành lập và hoạt động quy định tại điểm b khoản 2 Điều này, Ủy ban Chứng khoán Nhà nước có thể chỉ định công ty chứng khoán khác thay thế để hoàn tất các giao dịch, hợp đồng của công ty bị thu hồi Giấy phép thành lập và hoạt động; trong trường hợp này, quan hệ ủy quyền mặc nhiên được xác lập giữa hai công ty.
 
-4. Khi bị thu hồi Giấy phép thành lập và hoạt động, công ty chứng khoán, công ty quản lý quỹ phải chấm dứt ngay mọi hoạt động ghi trong Giấy phép và thông báo trên một tờ báo điện tử hoặc báo viết trong ba số liên tiếp. Ủy ban Chứng CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 khoán Nhà nước có trách nhiệm công bố về việc thu hồi Giấy phép thành lập và hoạt động của công ty chứng khoán, công ty quản lý quỹ trên phương tiện thông tin của Ủy ban Chứng khoán Nhà nước.
+4. Khi bị thu hồi Giấy phép thành lập và hoạt động, công ty chứng khoán, công ty quản lý quỹ phải chấm dứt ngay mọi hoạt động ghi trong Giấy phép và thông báo trên một tờ báo điện tử hoặc báo viết trong ba số liên tiếp. Ủy ban Chứng khoán Nhà nước có trách nhiệm công bố về việc thu hồi Giấy phép thành lập và hoạt động của công ty chứng khoán, công ty quản lý quỹ trên phương tiện thông tin của Ủy ban Chứng khoán Nhà nước.
 
 ##### Điều 71. Nghĩa vụ của công ty chứng khoán
 
@@ -1622,8 +1564,6 @@ _27/VBHN-VPQH · Chương VI_
 
 2. Thực hiện hoạt động quản lý quỹ đầu tư chứng khoán, quản lý danh mục đầu tư chứng khoán theo quy định của Luật này, Điều lệ quỹ đầu tư chứng khoán, hợp đồng ký với khách hàng ủy thác đầu tư và hợp đồng ký với ngân hàng giám sát.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 3. Thực hiện việc xác định giá trị tài sản ròng của quỹ đầu tư chứng khoán theo quy định tại Điều 88 của Luật này, Điều lệ quỹ đầu tư chứng khoán và hợp đồng ký với khách hàng ủy thác đầu tư.
 
 ##### Điều 73. Quy định về hạn chế đối với công ty chứng khoán, công ty quản lý quỹ
@@ -1655,8 +1595,6 @@ _27/VBHN-VPQH · Chương VI_
 2. Việc phá sản công ty chứng khoán, công ty quản lý quỹ được thực hiện theo quy định của pháp luật về phá sản đối với các doanh nghiệp hoạt động trong lĩnh vực tài chính, ngân hàng.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ##### Điều 76. Cấp Giấy phép thành lập và hoạt động của công ty chứng khoán, công ty quản lý quỹ có vốn đầu tư nước ngoài tại Việt Nam
 
@@ -1698,8 +1636,6 @@ d) Lý lịch của người dự kiến được bổ nhiệm làm Trưởng v�
 
 3. Trong thời hạn bảy ngày, kể từ ngày nhận được hồ sơ hợp lệ, Ủy ban Chứng khoán Nhà nước cấp Giấy chứng nhận đăng ký hoạt động của văn phòng đại diện công ty chứng khoán, công ty quản lý quỹ nước ngoài tại Việt Nam. Trường hợp từ chối, Ủy ban Chứng khoán Nhà nước phải trả lời bằng văn bản và nêu rõ lý do.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 4. Phạm vi hoạt động của văn phòng đại diện bao gồm một, một số hoặc toàn bộ nội dung sau đây:
 
 a) Thực hiện chức năng văn phòng liên lạc và nghiên cứu thị trường;
@@ -1740,8 +1676,6 @@ a) Giấy đề nghị cấp Chứng chỉ hành nghề chứng khoán;
 
 b) Sơ yếu lý lịch có xác nhận của cơ quan có thẩm quyền của nước mà người đó mang quốc tịch kèm theo bản sao Hộ chiếu;
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 c) Bản sao chứng chỉ chuyên môn hoặc tài liệu chứng minh đã hành nghề chứng khoán hợp pháp ở nước ngoài.
 
 4. Trong thời hạn bảy ngày, kể từ ngày nhận được hồ sơ hợp lệ, Ủy ban Chứng khoán Nhà nước cấp Chứng chỉ hành nghề chứng khoán. Trường hợp từ chối, Ủy ban Chứng khoán Nhà nước phải trả lời và nêu rõ lý do bằng văn bản.
@@ -1781,8 +1715,6 @@ c) Đồng thời làm Giám đốc hoặc Tổng giám đốc của một tổ 
 3. Người hành nghề chứng khoán không được sử dụng tiền, chứng khoán trên tài khoản của khách hàng khi không được khách hàng ủy thác.
 
 4. Người hành nghề chứng khoán phải tham gia các khóa tập huấn về pháp luật, hệ thống giao dịch, loại chứng khoán mới do Ủy ban Chứng khoán Nhà nước, Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán tổ chức.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ### Chương VII. QUỸ ĐẦU TƯ CHỨNG KHOÁN, CÔNG TY ĐẦU TƯ CHỨNG KHOÁN VÀ NGÂN HÀNG GIÁM SÁT
 
@@ -1838,8 +1770,6 @@ _27/VBHN-VPQH · Chương VII > Mục 1_
 
 1. Đại hội nhà đầu tư quỹ đầu tư chứng khoán gồm tất cả các nhà đầu tư, là cơ quan quyết định cao nhất của quỹ đầu tư chứng khoán.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 2. Đại hội nhà đầu tư quỹ đầu tư chứng khoán có các quyền và nhiệm vụ sau đây:
 
 a) Bầu, miễn nhiệm, bãi nhiệm Chủ tịch và thành viên Ban đại diện quỹ đầu tư chứng khoán;
@@ -1881,8 +1811,6 @@ b) Ngày thành lập quỹ đầu tư chứng khoán;
 c) Mục tiêu hoạt động; lĩnh vực đầu tư; thời hạn hoạt động của quỹ đầu tư chứng khoán;
 
 d) Vốn góp và quy định về tăng vốn của quỹ đầu tư chứng khoán;
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 đ) Quyền và nghĩa vụ của công ty quản lý quỹ, ngân hàng giám sát; các trường hợp thay đổi công ty quản lý quỹ, ngân hàng giám sát; quy định về việc ủy quyền cho công ty quản lý quỹ ký hợp đồng giám sát với ngân hàng giám sát;
 
@@ -1930,8 +1858,6 @@ b) Đại hội nhà đầu tư quyết định giải thể quỹ đầu tư ch
 
 a) Nghĩa vụ tài chính với Nhà nước;
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 b) Các khoản phải trả cho công ty quản lý quỹ, ngân hàng giám sát, các khoản phải trả khác và chi phí giải thể quỹ đầu tư chứng khoán;
 
 c) Phần còn lại được dùng để thanh toán cho nhà đầu tư tương ứng với tỷ lệ góp vốn của nhà đầu tư trong quỹ.
@@ -1968,7 +1894,7 @@ _27/VBHN-VPQH · Chương VII > Mục 1_
 
 _27/VBHN-VPQH · Chương VII > Mục 2_
 
-1. Việc huy động vốn của quỹ đại chúng được công ty quản lý quỹ thực hiện trong thời hạn chín mươi ngày, kể từ ngày Giấy chứng nhận chào bán chứng chỉ quỹ ra công chúng có hiệu lực. Quỹ đại chúng được thành lập nếu có ít nhất một CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 trăm nhà đầu tư, không kể nhà đầu tư chứng khoán chuyên nghiệp mua chứng chỉ quỹ và tổng giá trị chứng chỉ quỹ đã bán đạt ít nhất là năm mươi tỷ đồng Việt Nam.
+1. Việc huy động vốn của quỹ đại chúng được công ty quản lý quỹ thực hiện trong thời hạn chín mươi ngày, kể từ ngày Giấy chứng nhận chào bán chứng chỉ quỹ ra công chúng có hiệu lực. Quỹ đại chúng được thành lập nếu có ít nhất một trăm nhà đầu tư, không kể nhà đầu tư chứng khoán chuyên nghiệp mua chứng chỉ quỹ và tổng giá trị chứng chỉ quỹ đã bán đạt ít nhất là năm mươi tỷ đồng Việt Nam.
 
 2. Toàn bộ vốn góp của nhà đầu tư phải được phong tỏa tại một tài khoản riêng đặt dưới sự kiểm soát của ngân hàng giám sát và không được sử dụng cho đến khi hoàn tất đợt huy động vốn. Công ty quản lý quỹ phải báo cáo Ủy ban Chứng khoán Nhà nước kết quả huy động vốn có xác nhận của ngân hàng giám sát trong thời hạn mười ngày, kể từ ngày kết thúc việc huy động vốn.
 
@@ -1998,7 +1924,7 @@ b) Đầu tư vào chứng khoán của một tổ chức phát hành quá mư�
 
 c) Đầu tư quá hai mươi phần trăm tổng giá trị tài sản của quỹ vào chứng khoán đang lưu hành của một tổ chức phát hành;
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 d)28 Đầu tư quá mười phần trăm tổng giá trị tài sản của quỹ đóng vào bất động sản, trừ trường hợp là quỹ đầu tư bất động sản; đầu tư vốn của quỹ mở vào bất động sản;
+d)28 Đầu tư quá mười phần trăm tổng giá trị tài sản của quỹ đóng vào bất động sản, trừ trường hợp là quỹ đầu tư bất động sản; đầu tư vốn của quỹ mở vào bất động sản;
 
 đ) Đầu tư quá ba mươi phần trăm tổng giá trị tài sản của quỹ đại chúng vào các công ty trong cùng một nhóm công ty có quan hệ sở hữu với nhau;
 
@@ -2027,8 +1953,6 @@ b) Công ty quản lý quỹ không thể xác định giá trị tài sản rò
 c) Các sự kiện khác do Điều lệ quỹ quy định.
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 17 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 4. Công ty quản lý quỹ báo cáo Ủy ban Chứng khoán Nhà nước trong thời hạn hai mươi bốn giờ, kể từ khi xảy ra một trong các sự kiện quy định tại khoản 3 Điều này và phải tiếp tục thực hiện việc mua lại chứng chỉ quỹ mở sau khi các sự kiện này chấm dứt.
 
@@ -2078,8 +2002,6 @@ _27/VBHN-VPQH · Chương VII > Mục 3_
 
 2. Ủy ban Chứng khoán Nhà nước cấp Giấy phép thành lập và hoạt động của công ty đầu tư chứng khoán. Giấy phép này đồng thời là Giấy chứng nhận đăng ký kinh doanh.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 ##### Điều 97. Thành lập và hoạt động của công ty đầu tư chứng khoán
 
 _27/VBHN-VPQH · Chương VII > Mục 3_
@@ -2124,8 +2046,6 @@ c) Giám sát để bảo đảm công ty quản lý quỹ quản lý quỹ đ�
 
 d) Thực hiện hoạt động thu, chi, thanh toán và chuyển giao tiền, chứng khoán liên quan đến hoạt động của quỹ đại chúng, công ty đầu tư chứng khoán theo yêu cầu hợp pháp của công ty quản lý quỹ hoặc Giám đốc hoặc Tổng giám đốc công ty đầu tư chứng khoán;
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 đ) Xác nhận báo cáo do công ty quản lý quỹ, công ty đầu tư chứng khoán lập có liên quan đến quỹ đại chúng, công ty đầu tư chứng khoán;
 
 e) Giám sát việc tuân thủ chế độ báo cáo và công bố thông tin của công ty quản lý quỹ, công ty đầu tư chứng khoán theo quy định của Luật này;
@@ -2156,7 +2076,7 @@ _27/VBHN-VPQH · Chương VIII_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 3.30 Việc công bố thông tin phải do người đại diện theo pháp luật hoặc người được ủy quyền và người có liên quan thực hiện.
+3.30 Việc công bố thông tin phải do người đại diện theo pháp luật hoặc người được ủy quyền và người có liên quan thực hiện.
 
 4. Việc công bố thông tin được thực hiện qua các phương tiện thông tin đại chúng, ấn phẩm của tổ chức, công ty và các phương tiện thông tin của Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán.
 
@@ -2185,8 +2105,6 @@ d) Quyết định của Hội đồng quản trị về việc mua lại, bán 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 18 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 đ) Quyết định thay đổi phương pháp kế toán áp dụng; ý kiến ngoại trừ hoặc từ chối đưa ra ý kiến của tổ chức kiểm toán đối với báo cáo tài chính, việc thay đổi công ty kiểm toán;
 
@@ -2219,8 +2137,6 @@ _27/VBHN-VPQH · Chương VIII_
 _27/VBHN-VPQH · Chương VIII_
 
 Điều này được bãi bỏ theo quy định tại Điều 2 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ##### Điều 104. Công bố thông tin của công ty chứng khoán, công ty quản lý quỹ
 
@@ -2261,8 +2177,6 @@ b) Tài sản của quỹ đại chúng hàng tháng, quý và hàng năm;
 c) Tình hình và kết quả hoạt động đầu tư của quỹ đại chúng hàng tháng, quý và hàng năm.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 3. Trong thời hạn hai mươi bốn giờ, kể từ khi xảy ra một trong các sự kiện sau đây của quỹ đại chúng, công ty quản lý quỹ phải báo cáo Sở giao dịch chứng khoán hoặc Trung tâm giao dịch chứng khoán để các tổ chức này công bố thông tin theo quy định tại khoản 2 Điều 107 của Luật này:
 
@@ -2311,8 +2225,6 @@ Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán phải c�
 _27/VBHN-VPQH · Chương IX > Mục 1_
 
 Khoản này được bãi bỏ theo quy định tại Điều 2 của Luật số 62/2010/QH12 sửa đổi, bổ sung một số điều của Luật chứng khoán, có hiệu lực kể từ ngày 01 tháng 7 năm 2011.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 1. Thanh tra chứng khoán là thanh tra chuyên ngành về chứng khoán và thị trường chứng khoán.
 
@@ -2365,8 +2277,6 @@ _27/VBHN-VPQH · Chương IX > Mục 1_
 1. Thanh tra theo chương trình, kế hoạch đã được Chủ tịch Ủy ban Chứng khoán Nhà nước phê duyệt.
 
 2. Thanh tra đột xuất được tiến hành khi phát hiện tổ chức, cá nhân tham gia đầu tư và hoạt động trên thị trường chứng khoán có dấu hiệu vi phạm pháp luật về chứng khoán và thị trường chứng khoán; theo yêu cầu của việc giải quyết khiếu nại, tố cáo hoặc do Chủ tịch Ủy ban Chứng khoán Nhà nước giao.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ##### Điều 111. Thẩm quyền, căn cứ ra quyết định thanh tra
 
@@ -2424,8 +2334,6 @@ b) Bảo lưu ý kiến trong biên bản thanh tra;
 
 c) Từ chối cung cấp thông tin, tài liệu thuộc bí mật nhà nước khi pháp luật có quy định và thông tin, tài liệu không liên quan đến nội dung thanh tra;
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 d) Khiếu nại với người ra quyết định thanh tra về quyết định, hành vi của Trưởng Đoàn thanh tra, thành viên Đoàn thanh tra trong quá trình thanh tra khi có căn cứ cho rằng quyết định, hành vi đó trái pháp luật; khiếu nại với Chủ tịch Ủy ban Chứng khoán Nhà nước về kết luận thanh tra, quyết định xử lý thanh tra khi có căn cứ cho rằng kết luận, quyết định đó là trái pháp luật. Trong thời gian chờ giải quyết thì người khiếu nại vẫn phải chấp hành kết luận thanh tra và quyết định xử lý thanh tra;
 
 đ) Yêu cầu bồi thường thiệt hại theo quy định của pháp luật;
@@ -2457,8 +2365,6 @@ c) Trưng cầu giám định về những vấn đề có liên quan đến n�
 d) Yêu cầu người có thẩm quyền niêm phong, tạm giữ tài liệu, chứng từ, chứng khoán, dữ liệu điện tử liên quan đến hành vi vi phạm pháp luật về chứng khoán và thị trường chứng khoán khi xét thấy cần ngăn chặn ngay hành vi vi phạm hoặc để xác minh tình tiết làm chứng cứ cho kết luận thanh tra;
 
 đ) Yêu cầu người có thẩm quyền phong tỏa tài khoản tiền, tài khoản chứng khoán và tài sản thế chấp, cầm cố có liên quan đến hành vi vi phạm pháp luật về chứng khoán và thị trường chứng khoán khi xét thấy cần xác minh tình tiết làm căn cứ quyết định xử lý vi phạm hoặc ngăn chặn ngay hành vi tẩu tán tiền, chứng khoán và tài sản thế chấp, cầm cố có liên quan đến hành vi vi phạm pháp luật về chứng khoán và thị trường chứng khoán;
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 e) Tạm đình chỉ hoặc kiến nghị người có thẩm quyền đình chỉ việc làm khi xét thấy việc làm đó gây thiệt hại nghiêm trọng đến lợi ích của Nhà nước, quyền và lợi ích hợp pháp của tổ chức, cá nhân tham gia thị trường;
 
@@ -2496,8 +2402,6 @@ e) Khi thực hiện nhiệm vụ, quyền hạn quy định tại khoản 1 Đi
 
 a) Thực hiện nhiệm vụ theo sự phân công của Trưởng Đoàn thanh tra;
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 b) Yêu cầu đối tượng thanh tra cung cấp thông tin, tài liệu, báo cáo bằng văn bản, giải trình về những vấn đề liên quan đến nội dung thanh tra; yêu cầu cơ quan, tổ chức, cá nhân có thông tin, tài liệu liên quan đến nội dung thanh tra cung cấp thông tin, tài liệu đó;
 
 c) Kiến nghị việc xử lý về những vấn đề liên quan đến nội dung thanh tra;
@@ -2530,7 +2434,7 @@ d) Các biện pháp xử lý theo thẩm quyền đã được áp dụng; ki�
 
 _27/VBHN-VPQH · Chương IX > Mục 2_
 
-1. Tổ chức, cá nhân có hành vi vi phạm quy định của Luật này và các quy định khác của pháp luật có liên quan đến hoạt động chứng khoán và thị trường chứng khoán thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
+1. Tổ chức, cá nhân có hành vi vi phạm quy định của Luật này và các quy định khác của pháp luật có liên quan đến hoạt động chứng khoán và thị trường chứng khoán thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử phạt hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật.
 
 2. Người nào lợi dụng chức vụ, quyền hạn cản trở hoạt động chứng khoán và thị trường chứng khoán; có hành vi sách nhiễu, gây phiền hà đối với tổ chức, cá nhân tham gia thị trường chứng khoán; không giải quyết kịp thời yêu cầu của tổ chức, cá nhân theo quy định; không thực thi các công vụ khác do pháp luật quy định thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự.
 
@@ -2572,8 +2476,6 @@ c) Áp dụng các hình thức xử phạt bổ sung và biện pháp khắc ph
 
 3. Chính phủ quy định cụ thể thẩm quyền và mức độ xử phạt đối với từng hành vi vi phạm hành chính trong hoạt động chứng khoán và thị trường chứng khoán quy định tại các điều từ Điều 121 đến Điều 130 của Luật này.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 ##### Điều 121. Xử lý hành vi vi phạm quy định về hoạt động chào bán chứng khoán ra công chúng
 
 _27/VBHN-VPQH · Chương IX > Mục 2_
@@ -2596,7 +2498,7 @@ _27/VBHN-VPQH · Chương IX > Mục 2_
 
 _27/VBHN-VPQH · Chương IX > Mục 2_
 
-1. Tổ chức niêm yết, Giám đốc hoặc Tổng giám đốc, Phó Giám đốc hoặc Phó Tổng giám đốc, Kế toán trưởng và người khác có liên quan của tổ chức niêm yết, tổ chức tư vấn niêm yết, tổ chức kiểm toán được chấp thuận, người ký báo cáo CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 kiểm toán, tổ chức, cá nhân xác nhận hồ sơ niêm yết có sự giả mạo trong hồ sơ niêm yết, gây hiểu nhầm nghiêm trọng thì bị phạt cảnh cáo, phạt tiền, hủy bỏ niêm yết hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
+1. Tổ chức niêm yết, Giám đốc hoặc Tổng giám đốc, Phó Giám đốc hoặc Phó Tổng giám đốc, Kế toán trưởng và người khác có liên quan của tổ chức niêm yết, tổ chức tư vấn niêm yết, tổ chức kiểm toán được chấp thuận, người ký báo cáo kiểm toán, tổ chức, cá nhân xác nhận hồ sơ niêm yết có sự giả mạo trong hồ sơ niêm yết, gây hiểu nhầm nghiêm trọng thì bị phạt cảnh cáo, phạt tiền, hủy bỏ niêm yết hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
 2. Tổ chức niêm yết không chấp hành đầy đủ các quy định về thời gian, nội dung và phương tiện công bố thông tin về việc niêm yết thì bị phạt cảnh cáo, phạt tiền và buộc chấp hành đúng các quy định của pháp luật về việc niêm yết.
 
@@ -2616,7 +2518,7 @@ _27/VBHN-VPQH · Chương IX > Mục 2_
 
 2. Công ty chứng khoán không thực hiện đúng quy định của Luật này về quản lý tài sản tiền, chứng khoán của khách hàng; không duy trì bảo đảm mức vốn khả dụng theo quy định; đầu tư hoặc tham gia góp vốn vượt quá mức quy định; làm trái lệnh của người đầu tư; không thực hiện chế độ bảo mật thông tin của khách hàng thì bị phạt cảnh cáo, phạt tiền, đình chỉ hoạt động hoặc thu hồi Giấy phép thành lập và hoạt động.
 
-3. Công ty chứng khoán và người hành nghề chứng khoán của công ty lợi dụng chức trách, nhiệm vụ để cho mượn tiền, chứng khoán trên tài khoản của khách hàng; cầm cố hoặc sử dụng tiền, chứng khoán trên tài khoản của khách hàng khi CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014 chưa được khách hàng ủy thác thì bị phạt cảnh cáo, phạt tiền và tịch thu các khoản thu trái pháp luật hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
+3. Công ty chứng khoán và người hành nghề chứng khoán của công ty lợi dụng chức trách, nhiệm vụ để cho mượn tiền, chứng khoán trên tài khoản của khách hàng; cầm cố hoặc sử dụng tiền, chứng khoán trên tài khoản của khách hàng khi chưa được khách hàng ủy thác thì bị phạt cảnh cáo, phạt tiền và tịch thu các khoản thu trái pháp luật hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
 4. Công ty quản lý quỹ và người hành nghề chứng khoán của công ty trong quá trình thực hiện quản lý quỹ nếu không tách biệt việc quản lý từng quỹ, không tuân theo Điều lệ quỹ đầu tư chứng khoán và bảo vệ quyền và lợi ích hợp pháp của nhà đầu tư, không thực hiện kiểm soát nội bộ theo quy định, dùng vốn và tài sản của quỹ đầu tư chứng khoán để đầu tư hoặc mua tài sản của quỹ đầu tư khác; vi phạm các quy định về tham gia góp vốn, nắm giữ cổ phần, vay hoặc cho vay đối với công ty quản lý quỹ và ngược lại thì bị phạt cảnh cáo, phạt tiền và buộc chấp hành đúng các quy định pháp luật về quản lý quỹ đầu tư chứng khoán.
 
@@ -2635,8 +2537,6 @@ _27/VBHN-VPQH · Chương IX > Mục 2_
 4. Nhân viên nghiệp vụ của Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán, công ty chứng khoán nếu cố ý cung cấp tài liệu giả, làm giả, làm sai lệch hoặc tiêu hủy tài liệu giao dịch để lừa đảo; dụ dỗ khách hàng mua, bán chứng khoán thì bị phạt tiền, thu hồi Chứng chỉ hành nghề chứng khoán hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
 5. Tổ chức, cá nhân tạo dựng và tuyên truyền thông tin sai sự thật gây ảnh hưởng nghiêm trọng đến thị trường chứng khoán, gây lũng đoạn thị trường giao dịch chứng khoán thì bị phạt tiền hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 6. Tổ chức, cá nhân thực hiện hành vi chào mua công khai mà không gửi đăng ký chào mua đến Ủy ban Chứng khoán Nhà nước; không chào mua công khai theo quy định hoặc thay đổi, điều chỉnh so với đăng ký chào mua mà không báo cáo theo quy định; không áp dụng các điều kiện chào mua công khai cho tất cả cổ đông của công ty đại chúng; từ chối mua cổ phiếu từ bất kỳ cổ đông nào theo điều kiện đã công bố; không chấp hành đúng thời hạn chào mua công khai thì bị phạt tiền và buộc phải chấp hành đúng quy định của pháp luật về chào mua công khai.
 
@@ -2659,8 +2559,6 @@ Tổ chức phát hành, công ty đại chúng, tổ chức niêm yết, công 
 _27/VBHN-VPQH · Chương IX > Mục 2_
 
 Sở giao dịch chứng khoán, Trung tâm giao dịch chứng khoán, Trung tâm lưu ký chứng khoán, công ty đại chúng, công ty chứng khoán, công ty quản lý quỹ, công ty đầu tư chứng khoán, ngân hàng giám sát báo cáo không đầy đủ nội dung theo quy định; báo cáo không đúng thời gian theo quy định; báo cáo không đúng mẫu biểu quy định; ngừng hoạt động mà không báo cáo hoặc đã báo cáo nhưng chưa được sự chấp thuận của Ủy ban Chứng khoán Nhà nước; không báo cáo hoặc báo cáo không kịp thời khi xảy ra sự kiện bất thường có thể ảnh hưởng nghiêm trọng đến khả năng tài chính và hoạt động kinh doanh, dịch vụ chứng khoán thì bị phạt cảnh cáo hoặc phạt tiền và buộc chấp hành đúng quy định của pháp luật về chế độ báo cáo.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 ##### Điều 130. Xử lý hành vi cản trở việc thanh tra
 
@@ -2694,8 +2592,6 @@ _27/VBHN-VPQH · Chương X_
 
 2. Trong thời hạn khiếu nại, tố cáo, khởi kiện, tổ chức, cá nhân vẫn phải thi hành quyết định hành chính của Ủy ban Chứng khoán Nhà nước; khi có quyết định giải quyết khiếu nại, tố cáo của cơ quan nhà nước có thẩm quyền về chứng khoán và thị trường chứng khoán hoặc quyết định, bản án của Tòa án đã có hiệu lực pháp luật thì thi hành theo quyết định, bản án đó.
 
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
-
 3. Ủy ban Chứng khoán Nhà nước có trách nhiệm thụ lý đơn khiếu nại, tố cáo của tổ chức, cá nhân thuộc thẩm quyền giải quyết của mình; trong trường hợp nhận được khiếu nại, tố cáo không thuộc thẩm quyền giải quyết của mình, phải kịp thời chuyển đến cơ quan, tổ chức, cá nhân có thẩm quyền để giải quyết và thông báo bằng văn bản cho người khiếu nại, tố cáo biết.
 
 4. Thời hạn giải quyết tố cáo là sáu mươi ngày, kể từ ngày thụ lý đơn; đối với vụ việc phức tạp thì thời hạn giải quyết tố cáo có thể kéo dài nhưng không quá chín mươi ngày, kể từ ngày thụ lý đơn.
@@ -2717,8 +2613,6 @@ _27/VBHN-VPQH · Chương XI_
 2. Công ty chứng khoán, công ty quản lý quỹ đã thành lập và hoạt động theo giấy phép hoạt động kinh doanh, dịch vụ chứng khoán đáp ứng yêu cầu theo quy định của Luật này không phải thực hiện thủ tục xin cấp lại Giấy phép thành lập và hoạt động.
 
 3. Văn phòng đại diện của công ty chứng khoán, công ty quản lý quỹ nước ngoài đã hoạt động theo Giấy phép thành lập văn phòng đại diện không do Ủy ban Chứng khoán Nhà nước cấp trước ngày Luật này có hiệu lực thi hành phải làm thủ tục đăng ký lại với Ủy ban Chứng khoán Nhà nước.
-
-CÔNG BÁO/Số 49 + 50/Ngày 09-01-2014
 
 4. Công ty chứng khoán đang thực hiện nghiệp vụ quản lý danh mục đầu tư, phải thực hiện thủ tục đổi lại Giấy phép thành lập và hoạt động trong thời hạn một năm, kể từ ngày Luật này có hiệu lực thi hành.
 
@@ -2755,8 +2649,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

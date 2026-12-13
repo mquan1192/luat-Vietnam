@@ -50,8 +50,6 @@ fetched_at: 2026-12-13T05:36:01.597363492+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 15.07.2016 09:10:57 +07:00 CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016
-
 BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc Số: 10/2016/TT-BTNMT Hà Nội, ngày 16 tháng 5 năm 2016
@@ -85,8 +83,6 @@ _10/2016/TT-BTNMT · Chương I_
 _10/2016/TT-BTNMT · Chương I_
 
 1. Báo cáo của bộ, ngành về tình hình quản lý hoạt động điều tra cơ bản, nghiên cứu khoa học, khai thác, sử dụng tài nguyên, bảo vệ môi trường biển và hải đảo trong phạm vi ngành, lĩnh vực được giao quản lý.
-
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016
 
 2. Báo cáo của Ủy ban nhân dân cấp tỉnh về tình hình quản lý hoạt động điều tra cơ bản, nghiên cứu khoa học, khai thác, sử dụng tài nguyên biển và hải đảo, quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo trong phạm vi quản lý.
 
@@ -129,8 +125,6 @@ d) Thực hiện quy hoạch tổng thể khai thác, sử dụng bền vững t
 e) Quản lý hoạt động khai thác, sử dụng tài nguyên biển và hải đảo;
 
 g) Công tác kiểm soát ô nhiễm môi trường biển và hải đảo;
-
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016
 
 h) Công tác phòng ngừa, ứng phó, khắc phục sự cố tràn dầu, hóa chất độc trên biển;
 
@@ -184,8 +178,6 @@ _10/2016/TT-BTNMT · Chương II_
 
 a) Báo cáo của bộ, ngành và Báo cáo của Ủy ban nhân dân cấp tỉnh được lập theo Mẫu số 01 tại Phụ lục ban hành kèm theo Thông tư này;
 
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016
-
 b) Báo cáo của Bộ Tài nguyên và Môi trường trình Chính phủ được lập theo Mẫu số 02 tại Phụ lục ban hành kèm theo Thông tư này.
 
 2. Hình thức báo cáo:
@@ -226,17 +218,15 @@ _10/2016/TT-BTNMT · Chương III_
 
 2. Thông tư số 28/2012/TT-BTNMT ngày 28 tháng 12 năm 2012 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định về nội dung, chế độ báo cáo tình hình quản lý hoạt động điều tra cơ bản, khai thác, sử dụng tài nguyên và bảo vệ môi trường biển, hải đảo hết hiệu lực thi hành kể từ ngày Thông tư này có hiệu lực thi hành.
 
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016
-
 3. Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
 
 4. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài nguyên và Môi trường để nghiên cứu, xem xét, giải quyết./.
 
 KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
-Nguyễn Linh Ngọc CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016
+Nguyễn Linh Ngọc
 
-Phụ lục MẪU CÁC VĂN BẢN BÁO CÁO VỀ QUẢN LÝ TỔNG HỢP TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO (Ban hành kèm theo Thông tư số 10/2016/TT-BTNMT ngày 16 tháng 5 năm 2016 của Bộ trưởng Bộ Tài nguyên và Môi trường) Mẫu số Tên mẫu Mẫu số 01 Báo cáo tình hình quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo (Áp dụng đối với báo cáo của Bộ, ngành, Ủy ban nhân dân cấp tỉnh) Mẫu số 02 Báo cáo về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo (Áp dụng đối với báo cáo của Bộ Tài nguyên và Môi trường trình Chính phủ) Mẫu số 03 Tình hình quản lý, thực hiện các dự án, đề án, nhiệm vụ điều tra cơ bản, nghiên cứu khoa học về tài nguyên, môi trường biển và hải đảo Mẫu số 04 Tình hình quản lý hoạt động khai thác, sử dụng tài nguyên biển và hải đảo Mẫu số 05 Tình hình thực hiện chương trình quản lý tổng hợp tài nguyên vùng bờ Mẫu số 06 Tình hình lập và quản lý hồ sơ tài nguyên hải đảo CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016 Mẫu số 01 (CƠ QUAN BÁO CÁO)
+Phụ lục MẪU CÁC VĂN BẢN BÁO CÁO VỀ QUẢN LÝ TỔNG HỢP TÀI NGUYÊN VÀ BẢO VỆ MÔI TRƯỜNG BIỂN VÀ HẢI ĐẢO (Ban hành kèm theo Thông tư số 10/2016/TT-BTNMT ngày 16 tháng 5 năm 2016 của Bộ trưởng Bộ Tài nguyên và Môi trường) Mẫu số Tên mẫu Mẫu số 01 Báo cáo tình hình quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo (Áp dụng đối với báo cáo của Bộ, ngành, Ủy ban nhân dân cấp tỉnh) Mẫu số 02 Báo cáo về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo (Áp dụng đối với báo cáo của Bộ Tài nguyên và Môi trường trình Chính phủ) Mẫu số 03 Tình hình quản lý, thực hiện các dự án, đề án, nhiệm vụ điều tra cơ bản, nghiên cứu khoa học về tài nguyên, môi trường biển và hải đảo Mẫu số 04 Tình hình quản lý hoạt động khai thác, sử dụng tài nguyên biển và hải đảo Mẫu số 05 Tình hình thực hiện chương trình quản lý tổng hợp tài nguyên vùng bờ Mẫu số 06 Tình hình lập và quản lý hồ sơ tài nguyên hải đảo Mẫu số 01 (CƠ QUAN BÁO CÁO)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -260,8 +250,6 @@ II. Kết quả triển khai thực hiện1
 
 Báo cáo của bộ, ngành gồm các nội dung từ (1) đến (12); báo cáo của Ủy ban nhân dân cấp tỉnh gồm tất cả các nội dung từ (1) đến (17).
 
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016
-
 4. Thực hiện quy hoạch tổng thể khai thác, sử dụng bền vững tài nguyên vùng bờ: nêu rõ tình hình thực hiện các giải pháp, chương trình thực hiện quy hoạch;
 
 việc sửa đổi, bổ sung quy hoạch khai thác, sử dụng tài nguyên, quy hoạch phát triển ngành, địa phương có nội dung liên quan đến khai thác, sử dụng tài nguyên trong phạm vi vùng bờ để phù hợp với nội dung của quy hoạch tổng thể khai thác, sử dụng bền vững tài nguyên vùng bờ đã được phê duyệt.
@@ -281,8 +269,6 @@ Phụ lục ban hành kèm theo Thông tư này.
 10. Hợp tác quốc tế về tài nguyên, môi trường biển, hải đảo: nêu cụ thể tên, số lượng các chương trình, dự án và các hoạt động có vốn tài trợ nước ngoài hoặc có yếu tố nước ngoài về tài nguyên, môi trường biển và hải đảo; các điều ước và thỏa thuận quốc tế đã tham gia ký kết và kết quả triển khai thực hiện.
 
 11. Công tác tuyên truyền về biển và hải đảo; phổ biến, giáo dục pháp luật về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo: nêu cụ thể hình thức, nội dung, đối tượng tuyên truyền về biển và hải đảo; phổ biến, giáo dục pháp luật về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo; tình hình tổ chức hưởng ứng Tuần lễ Biển và Hải đảo Việt Nam.
-
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016
 
 12. Thanh tra, kiểm tra, xử lý vi phạm trong hoạt động khai thác, sử dụng tài nguyên, bảo vệ môi trường biển và hải đảo: nêu rõ đối tượng thanh tra, kiểm tra, số lượng các hành vi vi phạm, hình thức xử lý; việc thực hiện kết luận thanh tra, kiểm tra.
 
@@ -306,7 +292,7 @@ III. Khó khăn, vướng mắc và đề xuất, kiến nghị
 
 2. Đề xuất, kiến nghị 2.1. Đề xuất sửa đổi, bổ sung hoặc ban hành mới các văn bản quy phạm pháp luật thuộc phạm vi ngành, lĩnh vực được giao quản lý hoặc của ngành, lĩnh vực khác về quản lý hoạt động điều tra cơ bản, nghiên cứu khoa học, khai thác, sử dụng tài nguyên biển và hải đảo, quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo.
 
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016 2.2. Đề xuất các cơ chế phối hợp cụ thể để quản lý, kiểm tra, giám sát hoạt động điều tra cơ bản, nghiên cứu khoa học, khai thác, sử dụng tài nguyên, bảo vệ môi trường biển và hải đảo.
+2.2. Đề xuất các cơ chế phối hợp cụ thể để quản lý, kiểm tra, giám sát hoạt động điều tra cơ bản, nghiên cứu khoa học, khai thác, sử dụng tài nguyên, bảo vệ môi trường biển và hải đảo.
 
 2.3. Đề xuất hình thức, phương thức thu hút các nguồn lực phục vụ cho công tác điều tra cơ bản, nghiên cứu khoa học, khai thác, sử dụng tài nguyên, bảo vệ môi trường biển và hải đảo.
 
@@ -322,7 +308,7 @@ Nơi nhận:
 
 THỦ TRƯỞNG CƠ QUAN BÁO CÁO
 
-(Ký tên, đóng dấu) CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016 Mẫu số 02 BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Số:... /...
+(Ký tên, đóng dấu) Mẫu số 02 BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Số:... /...
 
 Hà Nội, ngày.... tháng... năm....
 
@@ -364,8 +350,6 @@ II. Kết quả triển khai thực hiện
 
 15. Hợp tác quốc tế về tài nguyên, môi trường biển và hải đảo.
 
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016
-
 16. Công tác tuyên truyền về biển và hải đảo; phổ biến, giáo dục pháp luật về quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo.
 
 17. Thanh tra, kiểm tra, xử lý vi phạm trong quản lý tổng hợp tài nguyên và bảo vệ môi trường biển và hải đảo.
@@ -386,7 +370,7 @@ Nơi nhận:
 
 BỘ TRƯỞNG
 
-(Ký tên, đóng dấu) CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016 Mẫu số 03 CƠ QUAN BÁO CÁO
+(Ký tên, đóng dấu) Mẫu số 03 CƠ QUAN BÁO CÁO
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -404,7 +388,7 @@ NGHIÊN CỨU KHOA HỌC VỀ TÀI NGUYÊN, MÔI TRƯỜNG BIỂN VÀ HẢI Đ�
 
 Nội dung Kinh phí thực Kết quả thực Địa bàn Đối tượng TT nghiên hiện trong năm nghiên hiện trong nghiên cứu[1] [2] cứu báo cáo cứu năm báo cáo … II [1] Đối tượng điều tra, nghiên cứu khoa học gồm các lĩnh vực: đất đai trên vùng đất ven biển và hải đảo; nước mặt và nước ngầm trên vùng đất ven biển và hải đảo; địa chất khoáng sản biển; đo đạc bản đồ biển; đa dạng sinh học biển; môi trường biển; khí tượng thủy văn biển; công trình biển và ven biển; hàng hải; du lịch biển và hải đảo… [2] Địa bàn điều tra, nghiên cứu khoa học: nêu rõ tọa độ, địa danh khu vực, diện tích khu vực điều tra, nghiên cứu khoa học.
 
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016 Mẫu số 04 CƠ QUAN BÁO CÁO
+Mẫu số 04 CƠ QUAN BÁO CÁO
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -434,7 +418,7 @@ Loại tài nguyên khai TT thác, sử dụng [1] Địa bàn triển khai [2] 
 
 [5] Giá trị tài nguyên khai thác, sử dụng trong năm quy đổi ra triệu đồng. Đối với hoạt động bảo tồn: ghi chi phí đầu tư/giá trị mang lại của hoạt động.
 
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016 Mẫu số 05 CƠ QUAN BÁO CÁO
+Mẫu số 05 CƠ QUAN BÁO CÁO
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -478,7 +462,7 @@ II. Kết quả thực hiện 2.1. Kết quả thực hiện mục tiêu của c
 
 Đánh giá cụ thể kết quả thực hiện so với mục tiêu tổng quát và mục tiêu cụ thể của chương trình.
 
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016 2.2. Kết quả thực hiện các nội dung chính của chương trình QLTHVB:
+2.2. Kết quả thực hiện các nội dung chính của chương trình QLTHVB:
 
 Mô tả tiến độ và kết quả thực hiện các giải pháp, nhiệm vụ/hoạt động để giải quyết các vấn đề; đánh giá kết quả đạt được so với các chỉ số đánh giá kết quả thực hiện chương trình đã được phê duyệt.
 
@@ -510,7 +494,7 @@ khả năng ứng dụng của các nghiên cứu khoa học và công nghệ c�
 
 III. Khó khăn, vướng mắc và đề xuất, kiến nghị Những khó khăn, vướng mắc trong quá trình lập và tổ chức thực hiện chương trình QLTHVB; đề xuất, kiến nghị các giải pháp khắc phục./.
 
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016 Mẫu số 06 CƠ QUAN BÁO CÁO
+Mẫu số 06 CƠ QUAN BÁO CÁO
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -558,7 +542,7 @@ II. Tình hình lập và quản lý hồ sơ tài nguyên hải đảo
 
 - Kinh phí thực hiện.
 
-CÔNG BÁO/Số 467 + 468/Ngày 11-7-2016 III. Kế hoạch thực hiện việc lập và quản lý hồ sơ tài nguyên hải đảo năm sau
+III. Kế hoạch thực hiện việc lập và quản lý hồ sơ tài nguyên hải đảo năm sau
 
 1. Đối với các hải đảo đã lập hồ sơ
 

@@ -52,8 +52,6 @@ fetched_at: 2026-12-13T05:36:09.633564936+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 02.07.2015 09:39:48 +07:00 CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
-
 BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -90,7 +88,7 @@ _22/2015/TT-BNNPTNT · Chương I_
 
 _22/2015/TT-BNNPTNT · Chương II_
 
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015 Việc lập quy hoạch tổng thể di dân, tái định cư các dự án thủy lợi, thủy điện (sau đây viết tắt là quy hoạch tổng thể) quy định tại điểm a khoản 2 Điều 4 Quyết định số 64/2014/QĐ-TTg, thực hiện như sau:
+Việc lập quy hoạch tổng thể di dân, tái định cư các dự án thủy lợi, thủy điện (sau đây viết tắt là quy hoạch tổng thể) quy định tại điểm a khoản 2 Điều 4 Quyết định số 64/2014/QĐ-TTg, thực hiện như sau:
 
 1. Nội dung quy hoạch tổng thể, bao gồm:
 
@@ -121,8 +119,6 @@ e) Xác định các giải pháp về cơ chế, chính sách và tổ chức t
 a) Thu thập tài liệu đã có, kết hợp với điều tra, khảo sát thực địa để xây dựng đề cương và dự toán kinh phí xây dựng quy hoạch trình cấp có thẩm quyền phê duyệt;
 
 b) Tổ chức nghiên cứu, xây dựng và lựa chọn phương án quy hoạch theo các nội dung quy định tại khoản 1 Điều này;
-
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
 
 c) Trình cấp có thẩm quyền thẩm định, phê duyệt quy hoạch;
 
@@ -164,8 +160,6 @@ Việc lập quy hoạch chi tiết khu, điểm tái định cư (sau đây vi�
 
 a) Thu thập tài liệu đã có kết hợp khảo sát thực địa để xây dựng đề cương và dự toán kinh phí xây dựng quy hoạch chi tiết trình cấp có thẩm quyền thẩm định, phê duyệt;
 
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
-
 b) Tổ chức lập quy hoạch chi tiết theo nội dung quy định tại khoản 1 Điều này;
 
 c) Lấy ý kiến tham gia của người dân và các cấp chính quyền nơi đi và nơi tái định cư về phương án quy hoạch;
@@ -203,8 +197,6 @@ c) Thời gian thẩm định, phê duyệt quy hoạch chi tiết: 45 (bốn m�
 _22/2015/TT-BNNPTNT · Chương II_
 
 Đối với những nơi thuộc vùng ngập lòng hồ không thể di chuyển bằng thủ công hoặc bằng các phương tiện vận chuyển khác, được hỗ trợ làm đường tạm để di chuyển người và tài sản, quy định tại khoản 1 Điều 8 Quyết định số 64/2014/QĐ-TTg, thực hiện như sau:
-
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
 
 1. Đường tạm (đường công vụ): về quy mô thiết kế, các chỉ tiêu kỹ thuật của đường vận dụng theo đường giao thông cấp VI trong TCVN 4054-2005 (có châm trước độ dốc dọc, bán kính cong).
 
@@ -244,7 +236,7 @@ _22/2015/TT-BNNPTNT · Chương II_
 
 1. Lập dự án theo các nội dung trong đề cương xây dựng dự án được cơ quan có thẩm quyền phê duyệt.
 
-2. Nguyên tắc xác định nội dung hỗ trợ đầu tư CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
+2. Nguyên tắc xác định nội dung hỗ trợ đầu tư
 
 a) Các nội dung hỗ trợ đầu tư phù hợp với các loại quy hoạch sau: phát triển kinh tế - xã hội; sử dụng đất; sản xuất đối với từng loại cây trồng; nông thôn mới và phù hợp với Đề án tái cơ cấu ngành Nông nghiệp và Phát triển nông thôn và các ngành, lĩnh vực khác có liên quan của địa phương;
 
@@ -275,8 +267,6 @@ a) Tờ trình của Ủy ban nhân dân cấp tỉnh;
 b) Báo cáo tổng hợp Dự án đã hoàn thiện sau khi lấy ý kiến của các cơ quan có liên quan của tỉnh (nội dung báo cáo theo quy định tại khoản 1 Điều 8 Thông tư này);
 
 c) Các văn bản tham gia ý kiến của các Sở, ban ngành và Ủy ban nhân dân cấp huyện có liên quan của tỉnh và Báo cáo giải trình tiếp thu ý kiến của cơ quan lập dự án;
-
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
 
 d) Các loại bản đồ, bao gồm: bản đồ hiện trạng kinh tế - xã hội vùng tái định cư dự án thủy lợi, thủy điện, tỷ lệ 1:25.000; bản đồ đầu tư và ổn định đời sống, sản xuất vùng tái định cư dự án thủy lợi, thủy điện, tỷ lệ 1:25.000; các phụ lục số liệu kèm theo (nếu có);
 
@@ -314,8 +304,6 @@ b) Các Tổng Cục: Lâm nghiệp, Thủy sản, Thủy lợi và các Cục: 
 
 Điều 19 Quyết định số 64/2014/QĐ-TTg;
 
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
-
 - Tổ chức kiểm tra, hướng dẫn quá trình triển khai thực hiện dự án theo các lĩnh vực quản lý chuyên ngành tại các địa phương.
 
 2. Trách nhiệm của Ủy ban nhân dân cấp tỉnh
@@ -340,7 +328,7 @@ _22/2015/TT-BNNPTNT · Chương III_
 
 BỘ TRƯỞNG
 
-Cao Đức Phát CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
+Cao Đức Phát
 
 Phụ lục I NỘI DUNG QUY HOẠCH CHI TIẾT KHU, ĐIỂM TÁI ĐỊNH CƯ (Ban hành kèm theo Thông tư số 22/2015/TT-BNNPTNT ngày 10/6/2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) Quy hoạch chi tiết khu, điểm tái định cư, bao gồm các nội dung sau:
 
@@ -372,7 +360,7 @@ d) Đánh giá khả năng dung nạp số hộ di chuyển đến khu, điểm 
 
 a) Quy hoạch chi tiết sử dụng đất: xác định vị trí, tổng diện tích các loại đất, bao gồm: đất ở; đất sản xuất nông nghiệp; đất lâm nghiệp; đất nuôi trồng thủy sản;
 
-đất chuyên dùng; đất dự phòng; các loại đất khác. Diện tích bình quân từng loại đất CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015 trên cho các hộ tái định cư và hộ sở tại bị ảnh hưởng (nếu có), đảm bảo định mức tối thiểu theo chính sách hiện hành;
+đất chuyên dùng; đất dự phòng; các loại đất khác. Diện tích bình quân từng loại đất trên cho các hộ tái định cư và hộ sở tại bị ảnh hưởng (nếu có), đảm bảo định mức tối thiểu theo chính sách hiện hành;
 
 b) Quy hoạch chi tiết điểm dân cư xác định: vị trí, địa điểm, quy mô dân số;
 
@@ -393,8 +381,6 @@ d) Quy hoạch chi tiết phát triển sản xuất: xác định diện tích 
 10. Dự kiến tiến độ xây dựng khu, điểm tái định cư.
 
 11. Đánh giá sơ bộ hiệu quả kinh tế - xã hội và môi trường: các chỉ tiêu phát triển kinh tế - xã hội; thu nhập, việc làm, chăm sóc sức khỏe, giáo dục, văn hóa, an ninh, quốc phòng; tác động môi trường.
-
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
 
 Phụ lục II ĐỀ CƯƠNG XÂY DỰNG DỰ ÁN ĐẦU TƯ ỔN ĐỊNH ĐỜI SỐNG VÀ SẢN XUẤT CHO NGƯỜI DÂN SAU TÁI ĐỊNH CƯ DỰ ÁN THỦY LỢI, THỦY ĐIỆN (Ban hành kèm theo Thông tư số 22/2015/TT-BNNPTNT ngày 10/6/2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) Đề cương xây dựng Dự án, bao gồm các nội dung sau:
 
@@ -432,8 +418,6 @@ c) Tổng hợp, phân tích kết quả điều tra, khảo sát thực trạng
 
 - Phương pháp điều tra, khảo sát;
 
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
-
 - Địa bàn điều tra, khảo sát, gồm: các khu, điểm tái định cư và các thôn (làng, ấp, bản, buôn, bon, phum, sóc) có số hộ bị Nhà nước thu hồi đất để xây dựng khu, điểm tái định cư các dự án thủy lợi, thủy điện, nhưng không phải di chuyển chỗ ở (sau đây gọi tắt là thôn bị ảnh hưởng);
 
 - Tổng hợp, đánh giá kết quả điều tra, khảo sát tại các khu, điểm tái định cư, bao gồm hiện trạng: sử dụng đất; dân số, lao động; đời sống của người dân; sản xuất nông, lâm nghiệp, thủy sản; công nghiệp, tiểu thủ công nghiệp; thương mại và dịch vụ; các tổ chức sản xuất; y tế, giáo dục, văn hóa, môi trường và cơ sở hạ tầng;
@@ -460,8 +444,6 @@ b) Hỗ trợ bảo vệ rừng, phát triển rừng và sản xuất nông, l�
 
 - Xác định số hộ nhận khoán bảo vệ rừng phòng hộ, rừng sản xuất là rừng tự nhiên có trữ lượng giàu, trung bình nhưng không được khai thác theo chỉ đạo của Thủ tướng Chính phủ; xác định diện tích khoán bảo vệ rừng phòng hộ theo từng khu, điểm tái định cư và thôn bị ảnh hưởng;
 
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
-
 - Xác định số hộ được giao đất trồng rừng sản xuất, diện tích trồng rừng sản xuất, theo từng khu, điểm tái định cư và thôn bị ảnh hưởng.
 
 c) Hỗ trợ đào tạo nghề cho người lao động: xác định số lao động thuộc các hộ sau tái định cư và hộ bị ảnh hưởng có nhu cầu đào tạo chuyển đổi nghề nghiệp và việc làm theo từng khu, điểm tái định cư và thôn bị ảnh hưởng;
@@ -481,8 +463,6 @@ d) Sửa chữa, nâng cấp các công trình cơ sở hạ tầng thiết yế
 11. Đánh giá hiệu quả kinh tế - xã hội và môi trường.
 
 12. Kết luận, kiến nghị.
-
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
 
 Phụ lục III ĐƠN ĐĂNG KÝ THAM GIA DỰ ÁN ỔN ĐỊNH ĐỜI SỐNG VÀ SẢN XUẤT CHO NGƯỜI DÂN SAU TÁI ĐỊNH CƯ DỰ ÁN THỦY LỢI (THỦY ĐIỆN)......
 
@@ -514,8 +494,6 @@ Họ và tên chủ hộ:.......................................................
 
 ...............................................................................................................................
 
-CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
-
 - Căn cứ nội dung hỗ trợ của dự án, tôi cam kết có đủ nguồn lực (đất đai, nhân công, chuồng trại... v v) để thực hiện các hoạt động nói trên và cam kết thực hiện đầy đủ các nội dung, quy định của dự án.
 
 Tôi xin cam đoan thực hiện đầy đủ các điều đã cam kết nêu trên, nếu sai tôi xin hoàn toàn chịu trách nhiệm trước pháp luật./.
@@ -526,7 +504,7 @@ XÁC NHẬN CỦA UBND CẤP XÃ
 
 CHỦ HỘ ĐĂNG KÝ
 
-(Ký, ghi rõ họ và tên) CÔNG BÁO/Số 633 + 634/Ngày 28-6-2015
+(Ký, ghi rõ họ và tên)
 
 Phụ lục IV ĐƠN XIN DI CHUYỂN TÁI ĐỊNH CƯ (Ban hành kèm theo Thông tư số 22/2015/TT-BNNPTNT ngày 10/6/2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN ĐĂNG KÝ DI CHUYỂN TÁI ĐỊNH CƯ Kính gửi: Ủy ban nhân dân xã:.............................................................................
 

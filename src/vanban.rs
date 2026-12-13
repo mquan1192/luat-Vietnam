@@ -325,6 +325,8 @@ fn so_da_co(store: &Store) -> Result<HashSet<String>> {
         .as_array()
         .map(|a| {
             a.iter()
+                // Văn bản chưa có điều nào (file nguồn chỉ có trang bìa) vẫn lấy thêm từ đây.
+                .filter(|d| d["so_dieu"].as_u64().unwrap_or(0) > 0)
                 .filter_map(|d| d["so_ky_hieu"].as_str().map(crate::thieu::norm))
                 .collect()
         })

@@ -159,8 +159,6 @@ fetched_at: 2026-12-13T06:07:05.407329247+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.10.2015 16:33:59 +07:00 CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 VĂN PHÒNG QUỐC HỘI VĂN PHÒNG QUỐC HỘI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -193,7 +191,7 @@ Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của L
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng số 55/2005/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 01/2007/QH12.” CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
+Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng số 55/2005/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 01/2007/QH12.”
 
 1. Luật này quy định về phòng ngừa, phát hiện, xử lý người có hành vi tham nhũng và trách nhiệm của cơ quan, tổ chức, đơn vị, cá nhân trong phòng, chống tham nhũng.
 
@@ -236,8 +234,6 @@ _10/VBHN-VPQH · Chương I_
 2. Nhận hối lộ.
 
 3. Lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 4. Lợi dụng chức vụ, quyền hạn trong khi thi hành nhiệm vụ, công vụ vì vụ lợi.
 
@@ -283,8 +279,6 @@ a) Tổ chức thực hiện văn bản quy phạm pháp luật về phòng, ch�
 
 b) Tiếp nhận, xử lý kịp thời báo cáo, tố giác, tố cáo và thông tin khác về hành vi tham nhũng;
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 c) Bảo vệ quyền và lợi ích hợp pháp của người phát hiện, báo cáo, tố giác, tố cáo hành vi tham nhũng;
 
 d) Chủ động phòng ngừa, phát hiện hành vi tham nhũng; kịp thời cung cấp thông tin, tài liệu và thực hiện yêu cầu của cơ quan, tổ chức, cá nhân có thẩm quyền trong quá trình phát hiện, xử lý người có hành vi tham nhũng.
@@ -318,8 +312,6 @@ _10/VBHN-VPQH · Chương I_
 Cơ quan thanh tra, kiểm toán nhà nước, điều tra, Viện kiểm sát, Tòa án trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm phối hợp với nhau và phối hợp với cơ quan, tổ chức, đơn vị hữu quan trong việc phát hiện hành vi tham nhũng, xử lý người có hành vi tham nhũng và phải chịu trách nhiệm trước pháp luật về kết luận, quyết định của mình trong quá trình thanh tra, kiểm toán, điều tra, truy tố, xét xử vụ việc tham nhũng.
 
 Cơ quan, tổ chức, đơn vị hữu quan có trách nhiệm tạo điều kiện, cộng tác với cơ quan thanh tra, kiểm toán nhà nước, điều tra, Viện kiểm sát, Tòa án trong việc phát hiện, xử lý người có hành vi tham nhũng.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 8. Trách nhiệm của Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên
 
@@ -367,8 +359,6 @@ a) Công bố tại cuộc họp của cơ quan, tổ chức, đơn vị;
 
 b) Niêm yết tại trụ sở làm việc của cơ quan, tổ chức, đơn vị;
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 c) Thông báo bằng văn bản đến cơ quan, tổ chức, đơn vị, cá nhân có liên quan;
 
 d) Phát hành ấn phẩm;
@@ -404,8 +394,6 @@ e) Thẩm quyền, thủ tục tiếp nhận và giải quyết khiếu nại, t
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
 Điểm này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 14. Công khai, minh bạch trong quản lý dự án đầu tư xây dựng4
 
@@ -445,8 +433,6 @@ c) Cơ sở xác định mức hỗ trợ và số tiền ngân sách nhà nư�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 a) Việc phân bổ vốn đầu tư trong dự toán ngân sách nhà nước được giao hằng năm cho các dự án;
 
 b) Dự toán ngân sách của dự án đầu tư theo kế hoạch đầu tư được duyệt, mức vốn đầu tư của dự án được giao trong dự toán ngân sách năm;
@@ -482,8 +468,6 @@ _10/VBHN-VPQH · Chương II > Mục 1_
 4. Công trình cơ sở hạ tầng tại xã, phường, thị trấn sử dụng các khoản đóng góp của nhân dân phải công khai các nội dung sau đây:
 
 Khoản này được bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 a) Nội dung phải công khai quy định tại khoản 3 Điều này;
 
@@ -531,7 +515,7 @@ h) Họ, tên, nhiệm vụ, lương và các khoản thu nhập khác của ng�
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 Hàng năm, doanh nghiệp nhà nước do Bộ trưởng thành lập phải báo cáo bằng văn bản các nội dung quy định tại khoản 1 Điều này với Bộ Tài chính, bộ quản lý nhà nước về ngành, lĩnh vực kinh doanh chính, Thanh tra Chính phủ và Thanh tra bộ chủ quản.
+Hàng năm, doanh nghiệp nhà nước do Bộ trưởng thành lập phải báo cáo bằng văn bản các nội dung quy định tại khoản 1 Điều này với Bộ Tài chính, bộ quản lý nhà nước về ngành, lĩnh vực kinh doanh chính, Thanh tra Chính phủ và Thanh tra bộ chủ quản.
 
 Hằng năm, doanh nghiệp nhà nước do Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương thành lập phải báo cáo bằng văn bản các nội dung quy định tại khoản 1 Điều này với Sở tài chính, sở quản lý nhà nước về ngành, lĩnh vực kinh doanh chính và Thanh tra tỉnh, thành phố trực thuộc Trung ương.
 
@@ -567,8 +551,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 6 �
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 a) Công tác quy hoạch, kế hoạch sử dụng đất. Trong quá trình lập và điều chỉnh quy hoạch, kế hoạch sử dụng đất, cơ quan, tổ chức thực hiện việc lập quy hoạch, kế hoạch đó phải công khai cho nhân dân địa phương nơi được quy hoạch, điều chỉnh biết;
 
 b) Quy hoạch, kế hoạch sử dụng đất, việc thu hồi đất, giải phóng mặt bằng, mức bồi thường, hỗ trợ và tái định cư khi thu hồi đất sau khi được cơ quan nhà nước có thẩm quyền quyết định, phê duyệt hoặc điều chỉnh;
@@ -602,8 +584,6 @@ _10/VBHN-VPQH · Chương II > Mục 1_
 1. Thẩm quyền, trình tự, thủ tục và việc cấp giấy phép xây dựng nhà ở và giấy chứng nhận quyền sở hữu nhà ở phải được công khai.
 
 2. Việc hóa giá nhà ở thuộc sở hữu nhà nước, đối tượng được hóa giá nhà ở và các khoản tiền phải nộp khi hóa giá nhà ở phải được công khai.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 3. Việc bán nhà ở cho người tái định cư, người có thu nhập thấp và những đối tượng ưu tiên khác phải được công khai.
 
@@ -641,7 +621,7 @@ Cơ quan quản lý thể dục, thể thao, Ủy ban Ô-lim-pích Việt Nam, c
 
 Khoản này được bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 ngân sách, tài sản của Nhà nước, các khoản thu từ hoạt động và dịch vụ thể dục, thể thao, khoản tài trợ, hỗ trợ, đóng góp của tổ chức, cá nhân trong nước và nước ngoài cho hoạt động thể dục, thể thao.
+ngân sách, tài sản của Nhà nước, các khoản thu từ hoạt động và dịch vụ thể dục, thể thao, khoản tài trợ, hỗ trợ, đóng góp của tổ chức, cá nhân trong nước và nước ngoài cho hoạt động thể dục, thể thao.
 
 ##### Điều 26a. Công khai, minh bạch trong lĩnh vực văn hóa, thông tin, truyền thông12
 
@@ -678,8 +658,6 @@ Trong việc thực hiện chính sách an sinh xã hội, phải công khai, mi
 Điều này được bổ sung theo quy định tại khoản 10 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
 Điều này được bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 2. Việc thực hiện chính sách, pháp luật về bảo hiểm xã hội, bảo hiểm y tế, bảo trợ xã hội, ưu đãi đối với người có công.
 
@@ -719,7 +697,7 @@ _10/VBHN-VPQH · Chương II > Mục 1_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 giải quyết đúng thời hạn, đúng pháp luật và đúng yêu cầu hợp pháp của cơ quan, tổ chức, đơn vị, cá nhân.
+giải quyết đúng thời hạn, đúng pháp luật và đúng yêu cầu hợp pháp của cơ quan, tổ chức, đơn vị, cá nhân.
 
 2. Cơ quan, tổ chức, đơn vị, cá nhân có quyền đề nghị với cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết công việc của mình giải thích rõ những nội dung có liên quan. Khi nhận được đề nghị của cơ quan, tổ chức, đơn vị, cá nhân thì cơ quan, tổ chức, cá nhân có thẩm quyền phải kịp thời giải thích công khai.
 
@@ -757,8 +735,6 @@ _10/VBHN-VPQH · Chương II > Mục 1_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 2. Trong thời hạn mười ngày, kể từ ngày nhận được yêu cầu, cơ quan, tổ chức, đơn vị được yêu cầu phải cung cấp thông tin, trừ trường hợp nội dung thông tin đã được công khai trên các phương tiện thông tin đại chúng, được phát hành ấn phẩm hoặc niêm yết công khai; trường hợp không cung cấp hoặc chưa cung cấp được thì phải trả lời bằng văn bản cho cơ quan, tổ chức yêu cầu biết và nêu rõ lý do.
 
 ##### Điều 32. Quyền yêu cầu cung cấp thông tin của cá nhân
@@ -790,8 +766,6 @@ _10/VBHN-VPQH · Chương II > Mục 1_
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
 Điều này được bổ sung theo quy định tại khoản 16 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 #### Mục 2. XÂY DỰNG VÀ THỰC HIỆN CÁC CHẾ ĐỘ, ĐỊNH MỨC, TIÊU CHUẨN
 
@@ -829,8 +803,6 @@ _10/VBHN-VPQH · Chương II > Mục 2_
 
 _10/VBHN-VPQH · Chương II > Mục 3_
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 1. Quy tắc ứng xử là các chuẩn mực xử sự của cán bộ, công chức, viên chức trong thi hành nhiệm vụ, công vụ và trong quan hệ xã hội, bao gồm những việc phải làm hoặc không được làm, phù hợp với đặc thù công việc của từng nhóm cán bộ, công chức, viên chức và từng lĩnh vực hoạt động công vụ, nhằm bảo đảm sự liêm chính và trách nhiệm của cán bộ, công chức, viên chức.
 
 2. Quy tắc ứng xử của cán bộ, công chức, viên chức được công khai để nhân dân giám sát việc chấp hành.
@@ -857,7 +829,7 @@ d) Kinh doanh trong lĩnh vực mà trước đây mình có trách nhiệm qu�
 
 4. Người đứng đầu, cấp phó của người đứng đầu cơ quan không được để vợ hoặc chồng, bố, mẹ, con kinh doanh trong phạm vi do mình quản lý trực tiếp.
 
-5. Cán bộ, công chức, viên chức là thành viên Hội đồng quản trị, Tổng giám đốc, Phó tổng giám đốc, Giám đốc, Phó giám đốc, Kế toán trưởng và những cán bộ quản lý khác trong doanh nghiệp của Nhà nước không được ký kết hợp đồng với doanh nghiệp thuộc sở hữu của vợ hoặc chồng, bố, mẹ, con, anh, chị, em ruột; cho phép doanh nghiệp thuộc sở hữu của vợ hoặc chồng, bố, mẹ, con, anh, chị, em ruột CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 tham dự các gói thầu của doanh nghiệp mình; bố trí vợ hoặc chồng, bố, mẹ, con, anh, chị, em ruột giữ chức vụ quản lý về tổ chức nhân sự, kế toán - tài vụ, làm thủ quỹ, thủ kho trong doanh nghiệp hoặc giao dịch, mua bán vật tư, hàng hóa, ký kết hợp đồng cho doanh nghiệp.
+5. Cán bộ, công chức, viên chức là thành viên Hội đồng quản trị, Tổng giám đốc, Phó tổng giám đốc, Giám đốc, Phó giám đốc, Kế toán trưởng và những cán bộ quản lý khác trong doanh nghiệp của Nhà nước không được ký kết hợp đồng với doanh nghiệp thuộc sở hữu của vợ hoặc chồng, bố, mẹ, con, anh, chị, em ruột; cho phép doanh nghiệp thuộc sở hữu của vợ hoặc chồng, bố, mẹ, con, anh, chị, em ruột tham dự các gói thầu của doanh nghiệp mình; bố trí vợ hoặc chồng, bố, mẹ, con, anh, chị, em ruột giữ chức vụ quản lý về tổ chức nhân sự, kế toán - tài vụ, làm thủ quỹ, thủ kho trong doanh nghiệp hoặc giao dịch, mua bán vật tư, hàng hóa, ký kết hợp đồng cho doanh nghiệp.
 
 6. Quy định tại các khoản 1, 2, 3 và 4 Điều này cũng được áp dụng đối với các đối tượng sau đây:
 
@@ -888,8 +860,6 @@ _10/VBHN-VPQH · Chương II > Mục 3_
 2. Cán bộ, công chức, viên chức không được nhận tiền, tài sản hoặc lợi ích vật chất khác của cơ quan, tổ chức, đơn vị, cá nhân liên quan đến công việc do mình giải quyết hoặc thuộc phạm vi quản lý của mình.
 
 3. Nghiêm cấm lợi dụng việc tặng quà, nhận quà tặng để hối lộ hoặc thực hiện các hành vi khác vì vụ lợi.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 4. Chính phủ quy định chi tiết việc tặng quà, nhận quà tặng và nộp lại quà tặng của cán bộ, công chức, viên chức.
 
@@ -922,8 +892,6 @@ _10/VBHN-VPQH · Chương II > Mục 3_
 3. Việc chuyển đổi vị trí công tác quy định tại khoản 1 và khoản 2 Điều này chỉ áp dụng đối với cán bộ, công chức, viên chức không giữ chức vụ quản lý. Việc luân chuyển cán bộ, công chức giữ chức vụ quản lý thực hiện theo quy định về luân chuyển cán bộ.
 
 4. Chính phủ ban hành Danh mục các vị trí công tác và thời hạn định kỳ chuyển đổi quy định tại khoản 1 Điều này.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 #### Mục 4. MINH BẠCH TÀI SẢN, THU NHẬP
 
@@ -969,8 +937,6 @@ _10/VBHN-VPQH · Chương II > Mục 4_
 
 3. Bản kê khai tài sản được nộp cho cơ quan, tổ chức, đơn vị có thẩm quyền quản lý người có nghĩa vụ kê khai tài sản.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 ##### Điều 46a. Công khai bản kê khai tài sản20
 
 _10/VBHN-VPQH · Chương II > Mục 4_
@@ -1007,8 +973,6 @@ a) Khi có tố cáo về việc không trung thực trong kê khai tài sản c
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 19 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 b) Khi xét thấy cần có thêm thông tin phục vụ cho việc bầu cử, bổ nhiệm, cách chức, miễn nhiệm, bãi nhiệm hoặc kỷ luật đối với người có nghĩa vụ kê khai tài sản;
 
 c) Khi có căn cứ cho rằng việc giải trình về nguồn gốc tài sản tăng thêm không hợp lý;
@@ -1037,7 +1001,7 @@ e) Ủy ban thường vụ Quốc hội có quyền yêu cầu xác minh tài s�
 
 2. Cơ quan thanh tra, Kiểm toán Nhà nước, cơ quan điều tra, Viện kiểm sát và cơ quan, tổ chức có thẩm quyền khác có quyền yêu cầu xác minh tài sản nếu Điều này được bổ sung theo quy định tại khoản 20 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 trong quá trình tiến hành kiểm tra, thanh tra, kiểm toán, điều tra, kiểm sát có kết luận về trách nhiệm của người có nghĩa vụ kê khai tài sản liên quan đến hành vi tham nhũng.
+trong quá trình tiến hành kiểm tra, thanh tra, kiểm toán, điều tra, kiểm sát có kết luận về trách nhiệm của người có nghĩa vụ kê khai tài sản liên quan đến hành vi tham nhũng.
 
 ##### Điều 48. Thủ tục xác minh tài sản
 
@@ -1075,8 +1039,6 @@ a) Trong cơ quan, tổ chức, đơn vị nơi người có nghĩa vụ kê kha
 
 Khoản này được bổ sung theo quy định tại khoản 21 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 b) Tại hội nghị cử tri nơi công tác, nơi cư trú đối với người ứng cử đại biểu Quốc hội, đại biểu Hội đồng nhân dân;
 
 c) Tại cơ quan, tổ chức, đơn vị nơi người được đề nghị để Quốc hội, Hội đồng nhân dân hoặc Đại hội của tổ chức chính trị, tổ chức chính trị - xã hội bầu, phê chuẩn.
@@ -1111,8 +1073,6 @@ _10/VBHN-VPQH · Chương II > Mục 5_
 
 Điều này được bổ sung theo quy định tại khoản 22 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 1. Khi có căn cứ cho rằng cán bộ, công chức, viên chức có hành vi vi phạm pháp luật liên quan đến tham nhũng, người đứng đầu cơ quan, tổ chức, đơn vị theo thẩm quyền hoặc đề nghị người có thẩm quyền quản lý cán bộ, công chức, viên chức tạm đình chỉ công tác hoặc tạm thời chuyển sang vị trí công tác khác đối với cán bộ, công chức, viên chức để xác minh, làm rõ hành vi tham nhũng nếu xét thấy người đó tiếp tục làm việc có thể gây khó khăn cho việc xem xét, xử lý.
 
 2. Người đứng đầu cơ quan, tổ chức, đơn vị hoặc người có thẩm quyền quản lý cán bộ, công chức, viên chức phải xem xét việc tạm đình chỉ công tác hoặc tạm thời chuyển sang vị trí công tác khác đối với cán bộ, công chức, viên chức khi nhận được yêu cầu của cơ quan thanh tra, Kiểm toán Nhà nước, cơ quan điều tra, Viện kiểm sát nếu trong quá trình thanh tra, kiểm toán, điều tra, kiểm sát phát hiện có căn cứ cho rằng người đó có hành vi tham nhũng để xác minh, làm rõ hành vi tham nhũng.
@@ -1132,8 +1092,6 @@ Người đứng đầu cơ quan, tổ chức, đơn vị phải chịu trách n
 2. Cấp phó của người đứng đầu cơ quan, tổ chức, đơn vị phải chịu trách nhiệm trực tiếp về việc để xảy ra hành vi tham nhũng trong lĩnh vực công tác và trong đơn vị do mình trực tiếp phụ trách.
 
 Người đứng đầu cơ quan, tổ chức, đơn vị phải chịu trách nhiệm liên đới về việc để xảy ra hành vi tham nhũng trong lĩnh vực công tác và trong đơn vị do cấp phó của mình trực tiếp phụ trách.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 3. Người đứng đầu đơn vị trực thuộc cơ quan, tổ chức phải chịu trách nhiệm trực tiếp về việc để xảy ra hành vi tham nhũng trong đơn vị do mình quản lý.
 
@@ -1162,8 +1120,6 @@ c) Bao che cho người có hành vi tham nhũng.
 Kết luận, báo cáo phải được gửi cho cơ quan, tổ chức, cá nhân có thẩm quyền quản lý cán bộ.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 23 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 #### Mục 6. CẢI CÁCH HÀNH CHÍNH, ĐỔI MỚI CÔNG NGHỆ QUẢN LÝ VÀ PHƯƠNG THỨC THANH TOÁN
 
@@ -1201,8 +1157,6 @@ _10/VBHN-VPQH · Chương III > Mục 1_
 
 1. Thủ trưởng cơ quan quản lý nhà nước có trách nhiệm thường xuyên tổ chức kiểm tra việc chấp hành pháp luật của cơ quan, tổ chức, đơn vị, cá nhân thuộc phạm vi quản lý của mình nhằm kịp thời phát hiện hành vi tham nhũng.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 2. Khi phát hiện có hành vi tham nhũng, thủ trưởng cơ quan quản lý nhà nước phải kịp thời xử lý theo thẩm quyền hoặc thông báo cho cơ quan thanh tra, điều tra, Viện kiểm sát có thẩm quyền.
 
 ##### Điều 60. Công tác tự kiểm tra của cơ quan, tổ chức, đơn vị
@@ -1237,8 +1191,6 @@ _10/VBHN-VPQH · Chương III > Mục 2_
 
 Quốc hội, các cơ quan của Quốc hội, Đoàn đại biểu Quốc hội, Hội đồng nhân dân, đại biểu Quốc hội, đại biểu Hội đồng nhân dân thông qua hoạt động giám sát có trách nhiệm phát hiện hành vi tham nhũng, yêu cầu hoặc kiến nghị việc xử lý theo quy định của pháp luật.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 #### Mục 3. TỐ CÁO VÀ GIẢI QUYẾT TỐ CÁO VỀ HÀNH VI THAM NHŨNG
 
 ##### Điều 64. Tố cáo hành vi tham nhũng và trách nhiệm của người tố cáo
@@ -1270,8 +1222,6 @@ Cơ quan điều tra, Viện kiểm sát nhận được tố cáo về hành vi
 _10/VBHN-VPQH · Chương III > Mục 3_
 
 Trong phạm vi nhiệm vụ, quyền hạn của mình, cơ quan, tổ chức, đơn vị, cá nhân phải tạo điều kiện, cộng tác với cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tố cáo để phát hiện, ngăn chặn và xử lý kịp thời hành vi tham nhũng, hạn chế thiệt hại do hành vi tham nhũng gây ra.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 67. Khen thưởng người tố cáo
 
@@ -1313,8 +1263,6 @@ _10/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Cơ quan, tổ chức có thẩm quyền phải áp dụng các biện pháp cần thiết để thu hồi, tịch thu tài sản tham nhũng.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 2. Tài sản tham nhũng phải được trả lại cho chủ sở hữu, người quản lý hợp pháp hoặc sung quỹ nhà nước.
 
 3. Người đưa hối lộ mà chủ động khai báo trước khi bị phát hiện hành vi đưa hối lộ thì được trả lại tài sản đã dùng để hối lộ.
@@ -1347,8 +1295,6 @@ _10/VBHN-VPQH · Chương V > Mục 1_
 
 Luật số 01/2007/QH12 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 17 tháng 8 năm 2007 như sau:
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 ##### Điều 74. Giám sát công tác phòng, chống tham nhũng28
 
 _10/VBHN-VPQH · Chương V > Mục 1_
@@ -1380,8 +1326,6 @@ _10/VBHN-VPQH · Chương V > Mục 1_
 3. Tổ chức, nhiệm vụ, quyền hạn và quy chế hoạt động của Ban chỉ đạo Trung ương về phòng, chống tham nhũng, Ban chỉ đạo tỉnh, thành phố trực thuộc Trung ương về phòng, chống tham nhũng do Ủy ban thường vụ Quốc hội quy định theo đề nghị của Thủ tướng Chính phủ.” Điều này được bãi bỏ theo quy định tại khoản 25 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 01/2007/QH12 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 17 tháng 8 năm 2007.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 76. Trách nhiệm của Thanh tra Chính phủ
 
@@ -1427,8 +1371,6 @@ Cơ quan thanh tra, kiểm toán nhà nước, điều tra, Viện kiểm sát, 
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 24 Điều 1 của Luật số 27/2012/QH13 sửa đổi, bổ sung một số điều của Luật Phòng, chống tham nhũng, có hiệu lực kể từ ngày 01 tháng 02 năm 2013.
 
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
-
 ##### Điều 81. Phối hợp công tác giữa cơ quan thanh tra, kiểm toán nhà nước với cơ quan điều tra
 
 _10/VBHN-VPQH · Chương V > Mục 1_
@@ -1457,7 +1399,7 @@ Tòa án
 
 2. Người đứng đầu cơ quan thanh tra, kiểm toán nhà nước, điều tra, Viện kiểm sát, Tòa án phải tăng cường quản lý cán bộ, công chức, viên chức; chỉ đạo công tác thanh tra, kiểm tra nội bộ nhằm ngăn chặn hành vi vi phạm pháp luật trong hoạt động chống tham nhũng.
 
-3. Cán bộ, công chức, viên chức của cơ quan thanh tra, kiểm toán nhà nước, điều tra, Viện kiểm sát, Tòa án có hành vi vi phạm pháp luật trong hoạt động CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012 chống tham nhũng thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường, bồi hoàn theo quy định của pháp luật.
+3. Cán bộ, công chức, viên chức của cơ quan thanh tra, kiểm toán nhà nước, điều tra, Viện kiểm sát, Tòa án có hành vi vi phạm pháp luật trong hoạt động chống tham nhũng thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường, bồi hoàn theo quy định của pháp luật.
 
 ##### Điều 84. Giải quyết tố cáo đối với cán bộ, công chức, viên chức của cơ quan thanh tra, kiểm toán nhà nước, điều tra, Viện kiểm sát, Tòa án
 
@@ -1484,8 +1426,6 @@ c) Cung cấp thông tin và phối hợp với cơ quan, tổ chức, cá nhân
 d) Giám sát việc thực hiện pháp luật về phòng, chống tham nhũng.
 
 2. Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên có quyền yêu cầu cơ quan, tổ chức, cá nhân có thẩm quyền áp dụng biện pháp phòng ngừa tham nhũng, xác minh vụ việc tham nhũng, xử lý người có hành vi tham nhũng; cơ quan, tổ chức, cá nhân có thẩm quyền phải xem xét, trả lời trong thời hạn mười lăm ngày, kể từ ngày nhận được yêu cầu; trường hợp vụ việc phức tạp thì thời hạn trên có thể kéo dài nhưng không quá ba mươi ngày.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 ##### Điều 86. Vai trò và trách nhiệm của báo chí
 
@@ -1518,8 +1458,6 @@ _10/VBHN-VPQH · Chương VI_
 _10/VBHN-VPQH · Chương VI_
 
 1. Công dân tự mình, thông qua Ban thanh tra nhân dân hoặc thông qua tổ chức mà mình là thành viên tham gia phòng, chống tham nhũng.
-
-CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
 
 2. Ban thanh tra nhân dân tại xã, phường, thị trấn, trong cơ quan nhà nước, đơn vị sự nghiệp, doanh nghiệp của Nhà nước trong phạm vi nhiệm vụ, quyền hạn của mình giám sát việc thực hiện các quy định của pháp luật về phòng, chống tham nhũng.
 
@@ -1555,7 +1493,7 @@ _10/VBHN-VPQH · Chương VIII_
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2013.
 
-2. Chính phủ quy định chi tiết, hướng dẫn thi hành những điều, khoản được giao trong Luật.” CÔNG BÁO/Số 781 + 782/Ngày 30-12-2012
+2. Chính phủ quy định chi tiết, hướng dẫn thi hành những điều, khoản được giao trong Luật.”
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 6 năm 2006.
 

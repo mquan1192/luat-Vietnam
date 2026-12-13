@@ -44,8 +44,6 @@ fetched_at: 2026-12-13T05:37:01.752908186+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 15.07.2016 08:45:29 +07:00 CÔNG BÁO/Số 465 + 466/Ngày 10-7-2016
-
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM BỘ NÔNG NGHIỆP
 
 Độc lập - Tự do - Hạnh phúc VÀ PHÁT TRIỂN NÔNG THÔN Số: 15/2016/TT-BNNPTNT Hà Nội, ngày 10 tháng 6 năm 2016
@@ -81,8 +79,6 @@ Thông tư này áp dụng đối với các hợp tác xã nông nghiệp cung 
 a) Xưởng sơ chế, bảo quản, chế biến sản phẩm nông nghiệp;
 
 b) Cơ sở giết mổ gia súc, gia cầm tập trung.
-
-CÔNG BÁO/Số 465 + 466/Ngày 10-7-2016
 
 4. Công trình điện, nước sinh hoạt, chợ:
 
@@ -120,8 +116,6 @@ Góp vốn đối ứng theo dự án được phê duyệt nhưng tối thiểu
 
 a) Có hợp đồng liên kết tiêu thụ nông sản với các doanh nghiệp có giá trị tối thiểu 300 triệu đồng/năm;
 
-CÔNG BÁO/Số 465 + 466/Ngày 10-7-2016
-
 b) Tổ chức cho các thành viên sản xuất theo quy trình thực hành sản xuất nông nghiệp tốt hoặc được cấp giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm;
 
 áp dụng khoa học, công nghệ tiên tiến hoặc sử dụng hệ thống tưới tiết kiệm;
@@ -157,8 +151,6 @@ b) Công trình nước sinh hoạt: Hệ thống cấp nước sinh hoạt ph�
 c) Chợ đầu mối, đấu giá nông sản:
 
 Hợp tác xã nông nghiệp được nhận hỗ trợ đầu tư xây dựng mới hoặc cải tạo, sửa chữa, nâng cấp chợ đầu mối nông sản phải đáp ứng các quy định tại Điều 4 Thông tư số 24/2014/TT-BNNPTNT ngày 19/8/2014 của Bộ Nông nghiệp và Phát triển nông thôn về điều kiện bảo đảm an toàn thực phẩm đối với chợ đầu mối, đấu giá nông sản.
-
-CÔNG BÁO/Số 465 + 466/Ngày 10-7-2016
 
 5. Hỗ trợ về công trình thủy lợi, giao thông nội đồng trong lĩnh vực trồng trọt, lâm nghiệp, diêm nghiệp
 

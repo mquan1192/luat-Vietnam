@@ -149,7 +149,7 @@ impl Numbering {
                         match name {
                             b"start" => l.start = val.parse().unwrap_or(1),
                             b"numFmt" => l.fmt = val,
-                            b"lvlText" => l.text = val,
+                            b"lvlText" => l.text = crate::tcvn3::convert_if_marked(&val),
                             _ => l.restart = val.parse().ok(),
                         }
                     }
@@ -305,6 +305,8 @@ fn parse_with_numbering(xml: &str, mut num: Numbering) -> Result<Vec<Block>> {
                 b"ilvl" if in_ppr => p_lvl = attr(&e, b"val").and_then(|x| x.parse().ok()),
                 b"pStyle" if in_ppr => p_style = attr(&e, b"val"),
                 b"tab" => para.push(' '),
+                // Gạch nối mềm: giữ lại dạng U+00AD; phông TCVN3 dùng mã này cho chữ "ư".
+                b"softHyphen" => para.push('\u{ad}'),
                 b"br" | b"cr" => para.push('\n'),
                 _ => {}
             },

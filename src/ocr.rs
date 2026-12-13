@@ -133,10 +133,15 @@ pub fn run(store: &Store, dpi: u32, limit: Option<usize>) -> Result<usize> {
 /// nửa cặp ngoặc, làm bộ tách tưởng cả phần sau là đoạn trích dẫn).
 pub fn clean(text: &str) -> String {
     static LEAD: std::sync::LazyLock<regex::Regex> = std::sync::LazyLock::new(|| {
-        regex::Regex::new(r"^[\s_\-—–|.,'`~¬]+((?:Điều|Điêu|Điểu|Điễu|Diều|Ðiều)\s+\d)").unwrap()
+        regex::Regex::new(r#"^[^\p{L}\p{N}"]+((?:Điều|Điêu|Điểu|Điễu|Diều|Ðiều|Điếu)\s+[\dIl])"#)
+            .unwrap()
     });
     static DIEU: std::sync::LazyLock<regex::Regex> = std::sync::LazyLock::new(|| {
         regex::Regex::new(r"^(?:Điêu|Điểu|Điễu|Diều|Ðiều|Điếu)(\s+\d+[a-zđ]?\.)").unwrap()
+    });
+    // OCR đọc nhầm chữ số trong số điều: "Điều 4I." → "Điều 41.".
+    static SO: std::sync::LazyLock<regex::Regex> = std::sync::LazyLock::new(|| {
+        regex::Regex::new(r"^Điều ([\dIlO|]*\d[\dIlO|]*|[\dIl|]*[Il|][\dIl|]*)\.").unwrap()
     });
     static TAIL: std::sync::LazyLock<regex::Regex> =
         std::sync::LazyLock::new(|| regex::Regex::new(r"[\s_|—–`~¬]+$").unwrap());
@@ -145,6 +150,17 @@ pub fn clean(text: &str) -> String {
         let l = line.replace(['“', '”'], "\"");
         let l = LEAD.replace(&l, "$1");
         let l = DIEU.replace(&l, "Điều$1");
+        let l = SO.replace(&l, |c: &regex::Captures| {
+            let so: String = c[1]
+                .chars()
+                .map(|ch| match ch {
+                    'I' | 'l' | '|' => '1',
+                    'O' => '0',
+                    x => x,
+                })
+                .collect();
+            format!("Điều {so}.")
+        });
         let l = TAIL.replace(&l, "");
         out.push_str(&l);
         out.push('\n');
@@ -156,10 +172,12 @@ pub fn clean(text: &str) -> String {
 mod tests {
     #[test]
     fn lam_sach() {
-        let t = super::clean("_ Điều 7. Xây dựng quan hệ lao động |\nĐiêu 8. Hành vi bị nghiêm cấm\n“Điều 6. Quy hoạch”");
+        let t = super::clean("_ Điều 7. Xây dựng quan hệ lao động |\nĐiêu 8. Hành vi bị nghiêm cấm\n“Điều 6. Quy hoạch”\nĐiều 4I. Nghĩa vụ\n„_ Điều 194. Thời hiệu");
         let l: Vec<&str> = t.lines().collect();
         assert_eq!(l[0], "Điều 7. Xây dựng quan hệ lao động");
         assert_eq!(l[1], "Điều 8. Hành vi bị nghiêm cấm");
         assert_eq!(l[2], "\"Điều 6. Quy hoạch\"");
+        assert_eq!(l[3], "Điều 41. Nghĩa vụ");
+        assert_eq!(l[4], "Điều 194. Thời hiệu");
     }
 }

@@ -1,0 +1,423 @@
+{
+  "so_van_ban": 1275,
+  "so_loi": 0,
+  "so_canh_bao": 52,
+  "van_de": [
+    {
+      "id": "congbao-19602",
+      "so_ky_hieu": "03/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/03-vbhn-vpqh-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 4"
+    },
+    {
+      "id": "vanban-198549",
+      "so_ky_hieu": "53/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/53-2019-qh14.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 3"
+    },
+    {
+      "id": "vanban-198550",
+      "so_ky_hieu": "48/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/48-2019-qh14.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
+      "id": "vanban-202608",
+      "so_ky_hieu": "67/2020/QH14",
+      "kb_path": "kb/luat/van-ban/luat/67-2020-qh14.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
+      "id": "congbao-19933",
+      "so_ky_hieu": "10/2016/L-CTN",
+      "kb_path": "kb/luat/van-ban/lenh/10-2016-l-ctn.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19934",
+      "so_ky_hieu": "144/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/144-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28156",
+      "so_ky_hieu": "24/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/24-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28157",
+      "so_ky_hieu": "26/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/26-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28160",
+      "so_ky_hieu": "30/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/30-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28161",
+      "so_ky_hieu": "32/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/32-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28187",
+      "so_ky_hieu": "33/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/33-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28188",
+      "so_ky_hieu": "35/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/35-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28192",
+      "so_ky_hieu": "37/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/37-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28193",
+      "so_ky_hieu": "40/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/40-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28198",
+      "so_ky_hieu": "42/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/42-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28202",
+      "so_ky_hieu": "44/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/44-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28203",
+      "so_ky_hieu": "45/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/45-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28204",
+      "so_ky_hieu": "47/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/47-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-28209",
+      "so_ky_hieu": "53/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/53-vbhn-vpqh-2018.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-3701",
+      "so_ky_hieu": "37/CT-TTg",
+      "kb_path": "kb/luat/van-ban/chi-thi/37-ct-ttg-2014.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-1032",
+      "so_ky_hieu": "16/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/16-vbhn-vpqh-2013.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 62–63, thiếu Điều 80"
+    },
+    {
+      "id": "congbao-19611",
+      "so_ky_hieu": "102/2016/QH13",
+      "kb_path": "kb/luat/van-ban/luat/102-2016-qh13.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 5, thiếu Điều 102"
+    },
+    {
+      "id": "congbao-19612",
+      "so_ky_hieu": "103/2016/QH13",
+      "kb_path": "kb/luat/van-ban/luat/103-2016-qh13.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 13"
+    },
+    {
+      "id": "congbao-40485",
+      "so_ky_hieu": "27/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/27-vbhn-vpqh-2023.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 76"
+    },
+    {
+      "id": "congbao-42972",
+      "so_ky_hieu": "30/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/30-vbhn-vpqh-2024.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 3"
+    },
+    {
+      "id": "congbao-469594",
+      "so_ky_hieu": "111/VBHN-VPQH",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/111-vbhn-vpqh-2026.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 5"
+    },
+    {
+      "id": "congbao-53",
+      "so_ky_hieu": "56/2010/QH12",
+      "kb_path": "kb/luat/van-ban/luat/56-2010-qh12.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 53"
+    },
+    {
+      "id": "vanban-171264",
+      "so_ky_hieu": ".",
+      "kb_path": "kb/luat/van-ban/hien-phap/-2013.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 3–4"
+    },
+    {
+      "id": "vanban-198540",
+      "so_ky_hieu": "45/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/45-2019-qh14.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 49"
+    },
+    {
+      "id": "vanban-198541",
+      "so_ky_hieu": "54/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/54-2019-qh14.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 3–4, thiếu Điều 25, thiếu Điều 36, thiếu Điều 89, thiếu Điều 101, thiếu Điều 114"
+    },
+    {
+      "id": "vanban-198549",
+      "so_ky_hieu": "53/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/53-2019-qh14.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 7–8, thiếu Điều 10–11, thiếu Điều 27, thiếu Điều 39"
+    },
+    {
+      "id": "vanban-198550",
+      "so_ky_hieu": "48/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/48-2019-qh14.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 43"
+    },
+    {
+      "id": "vanban-206103",
+      "so_ky_hieu": "35/2018/QH14",
+      "kb_path": "kb/luat/van-ban/luat/35-2018-qh14.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 11"
+    },
+    {
+      "id": "vanban-30036",
+      "so_ky_hieu": "77/2006/QH11",
+      "kb_path": "kb/luat/van-ban/luat/77-2006-qh11.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 18"
+    },
+    {
+      "id": "vanban-3327",
+      "so_ky_hieu": "07/1997/QHX",
+      "kb_path": "kb/luat/van-ban/luat/07-1997-qhx.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 10, thiếu Điều 106"
+    },
+    {
+      "id": "vanban-3342",
+      "so_ky_hieu": "07/1997/QH",
+      "kb_path": "kb/luat/van-ban/luat/07-1997-qh.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 106"
+    },
+    {
+      "id": "vanban-5604",
+      "so_ky_hieu": "08/1998/QH",
+      "kb_path": "kb/luat/van-ban/luat/08-1998-qh.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 48"
+    },
+    {
+      "id": "vanban-7231",
+      "so_ky_hieu": "16/1999/QH10",
+      "kb_path": "kb/luat/van-ban/luat/16-1999-qh10.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 15, thiếu Điều 47"
+    },
+    {
+      "id": "vanban-92348",
+      "so_ky_hieu": "40/2009/QH12",
+      "kb_path": "kb/luat/van-ban/luat/40-2009-qh12.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 36"
+    },
+    {
+      "id": "vanban-1671",
+      "so_ky_hieu": "68/LCT/HĐNN8",
+      "kb_path": "kb/luat/van-ban/hien-phap/68-lct-hdnn8-1992.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 147)"
+    },
+    {
+      "id": "vanban-190507",
+      "so_ky_hieu": "12/2017/QH14",
+      "kb_path": "kb/luat/van-ban/luat/12-2017-qh14.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 3)"
+    },
+    {
+      "id": "vanban-198540",
+      "so_ky_hieu": "45/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/45-2019-qh14.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 220)"
+    },
+    {
+      "id": "vanban-198542",
+      "so_ky_hieu": "55/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/55-2019-qh14.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 3)"
+    },
+    {
+      "id": "vanban-198544",
+      "so_ky_hieu": "47/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/47-2019-qh14.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 4)"
+    },
+    {
+      "id": "vanban-198545",
+      "so_ky_hieu": "51/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/51-2019-qh14.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 2)"
+    },
+    {
+      "id": "vanban-198547",
+      "so_ky_hieu": "46/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/46-2019-qh14.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 52)"
+    },
+    {
+      "id": "vanban-198549",
+      "so_ky_hieu": "53/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/53-2019-qh14.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 41)"
+    },
+    {
+      "id": "vanban-198550",
+      "so_ky_hieu": "48/2019/QH14",
+      "kb_path": "kb/luat/van-ban/luat/48-2019-qh14.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 50)"
+    },
+    {
+      "id": "vanban-202608",
+      "so_ky_hieu": "67/2020/QH14",
+      "kb_path": "kb/luat/van-ban/luat/67-2020-qh14.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 2)"
+    },
+    {
+      "id": "vanban-202612",
+      "so_ky_hieu": "71/2020/QH14",
+      "kb_path": "kb/luat/van-ban/luat/71-2020-qh14.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 2)"
+    },
+    {
+      "id": "vanban-214577",
+      "so_ky_hieu": "81/2025/QH15",
+      "kb_path": "kb/luat/van-ban/luat/81-2025-qh15.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 3)"
+    },
+    {
+      "id": "vanban-214589",
+      "so_ky_hieu": "92/2025/QH15",
+      "kb_path": "kb/luat/van-ban/luat/92-2025-qh15.md",
+      "muc": "thieu_cau_ket",
+      "loi": false,
+      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 27)"
+    }
+  ]
+}

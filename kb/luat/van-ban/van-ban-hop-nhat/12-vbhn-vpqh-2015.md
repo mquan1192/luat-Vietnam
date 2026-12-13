@@ -325,8 +325,6 @@ fetched_at: 2026-12-13T06:05:08.365947655+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 04.02.2016 09:30:56 +07:00 CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -373,7 +371,7 @@ Bộ luật tố tụng dân sự số 92/2015/QH13 ngày 25 tháng 11 năm 2015
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Bộ luật tố tụng dân sự.” CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
+Quốc hội ban hành Bộ luật tố tụng dân sự.”
 
 2. Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng lao động theo hợp đồng lao động; nếu là cá nhân thì phải có năng lực hành vi dân sự đầy đủ.
 
@@ -402,8 +400,6 @@ _12/VBHN-VPQH · Chương I_
 1. Bảo đảm quyền và lợi ích chính đáng của người lao động; khuyến khích những thỏa thuận bảo đảm cho người lao động có những điều kiện thuận lợi hơn so với quy định của pháp luật về lao động; có chính sách để người lao động mua cổ phần, góp vốn phát triển sản xuất, kinh doanh.
 
 2. Bảo đảm quyền và lợi ích hợp pháp của người sử dụng lao động, quản lý lao động đúng pháp luật, dân chủ, công bằng, văn minh và nâng cao trách nhiệm xã hội.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 3. Tạo điều kiện thuận lợi đối với hoạt động tạo ra việc làm, tự tạo việc làm, dạy nghề và học nghề để có việc làm; hoạt động sản xuất, kinh doanh thu hút nhiều lao động.
 
@@ -438,8 +434,6 @@ a) Thực hiện hợp đồng lao động, thỏa ước lao động tập th�
 b) Chấp hành kỷ luật lao động, nội quy lao động, tuân theo sự điều hành hợp pháp của người sử dụng lao động;
 
 c) Thực hiện các quy định của pháp luật về bảo hiểm xã hội và pháp luật về bảo hiểm y tế.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 6. Quyền và nghĩa vụ của người sử dụng lao động
 
@@ -485,8 +479,6 @@ _12/VBHN-VPQH · Chương I_
 
 2. Ngược đãi người lao động, quấy rối tình dục tại nơi làm việc.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 3. Cưỡng bức lao động.
 
 4. Lợi dụng danh nghĩa dạy nghề, tập nghề để trục lợi, bóc lột sức lao động hoặc dụ dỗ, ép buộc người học nghề, người tập nghề vào hoạt động trái pháp luật.
@@ -531,8 +523,6 @@ Căn cứ điều kiện kinh tế - xã hội trong từng thời kỳ, Chính 
 
 2. Có chính sách bảo hiểm thất nghiệp, các chính sách khuyến khích để người lao động tự tạo việc làm; hỗ trợ người sử dụng lao động sử dụng nhiều lao động nữ, lao động là người khuyết tật, lao động là người dân tộc ít người để giải quyết việc làm.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 3. Khuyến khích, tạo điều kiện thuận lợi cho các tổ chức, cá nhân trong nước và nước ngoài đầu tư phát triển sản xuất, kinh doanh để tạo việc làm cho người lao động.
 
 4. Hỗ trợ người sử dụng lao động, người lao động tìm kiếm và mở rộng thị trường lao động ở nước ngoài.
@@ -571,8 +561,6 @@ _12/VBHN-VPQH · Chương III > Mục 1_
 
 Hợp đồng lao động là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả lương, điều kiện làm việc, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 ##### Điều 16. Hình thức hợp đồng lao động
 
 _12/VBHN-VPQH · Chương III > Mục 1_
@@ -608,8 +596,6 @@ _12/VBHN-VPQH · Chương III > Mục 1_
 1. Người sử dụng lao động phải cung cấp thông tin cho người lao động về công việc, địa điểm làm việc, điều kiện làm việc, thời giờ làm việc, thời giờ nghỉ ngơi, an toàn lao động, vệ sinh lao động, tiền lương, hình thức trả lương, bảo hiểm xã hội, bảo hiểm y tế, quy định về bảo vệ bí mật kinh doanh, bí mật công nghệ và vấn đề khác liên quan trực tiếp đến việc giao kết hợp đồng lao động mà người lao động yêu cầu.
 
 2. Người lao động phải cung cấp thông tin cho người sử dụng lao động về họ tên, tuổi, giới tính, nơi cư trú, trình độ học vấn, trình độ kỹ năng nghề, tình trạng sức khỏe và vấn đề khác liên quan trực tiếp đến việc giao kết hợp đồng lao động mà người sử dụng lao động yêu cầu.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 20. Những hành vi người sử dụng lao động không được làm khi giao kết, thực hiện hợp đồng lao động
 
@@ -648,8 +634,6 @@ c) Hợp đồng lao động theo mùa vụ hoặc theo một công việc nhấ
 Trường hợp hai bên ký kết hợp đồng lao động mới là hợp đồng xác định thời hạn thì cũng chỉ được ký thêm 01 lần, sau đó nếu người lao động vẫn tiếp tục làm việc thì phải ký kết hợp đồng lao động không xác định thời hạn.
 
 3. Không được giao kết hợp đồng lao động theo mùa vụ hoặc theo một công việc nhất định có thời hạn dưới 12 tháng để làm những công việc có tính chất thường xuyên từ 12 tháng trở lên, trừ trường hợp phải tạm thời thay thế người lao động đi làm nghĩa vụ quân sự, nghỉ theo chế độ thai sản, ốm đau, tai nạn lao động hoặc nghỉ việc có tính chất tạm thời khác.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 23. Nội dung hợp đồng lao động
 
@@ -694,8 +678,6 @@ _12/VBHN-VPQH · Chương III > Mục 1_
 Trường hợp phụ lục hợp đồng lao động quy định chi tiết một số điều, khoản của hợp đồng lao động mà dẫn đến cách hiểu khác với hợp đồng lao động thì thực hiện theo nội dung của hợp đồng lao động.
 
 Trường hợp phụ lục hợp đồng lao động dùng để sửa đổi, bổ sung hợp đồng lao động thì phải ghi rõ nội dung những điều khoản sửa đổi, bổ sung và thời điểm có hiệu lực.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 25. Hiệu lực của hợp đồng lao động
 
@@ -747,8 +729,6 @@ _12/VBHN-VPQH · Chương III > Mục 2_
 
 Công việc theo hợp đồng lao động phải do người lao động đã giao kết hợp đồng thực hiện. Địa điểm làm việc được thực hiện theo hợp đồng lao động hoặc theo thỏa thuận khác giữa hai bên.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 ##### Điều 31. Chuyển người lao động làm công việc khác so với hợp đồng lao động
 
 _12/VBHN-VPQH · Chương III > Mục 2_
@@ -786,8 +766,6 @@ _12/VBHN-VPQH · Chương III > Mục 2_
 1. Người lao động làm việc không trọn thời gian là người lao động có thời gian làm việc ngắn hơn so với thời gian làm việc bình thường theo ngày hoặc theo tuần được quy định trong pháp luật về lao động, thỏa ước lao động tập thể doanh nghiệp, thỏa ước lao động tập thể ngành hoặc quy định của người sử dụng lao động.
 
 2. Người lao động có thể thỏa thuận với người sử dụng lao động làm việc không trọn thời gian khi giao kết hợp đồng lao động.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 3. Người lao động làm việc không trọn thời gian được hưởng lương, các quyền và nghĩa vụ như người lao động làm việc trọn thời gian, quyền bình đẳng về cơ hội, không bị phân biệt đối xử, bảo đảm an toàn lao động, vệ sinh lao động.
 
@@ -827,8 +805,6 @@ _12/VBHN-VPQH · Chương III > Mục 3_
 
 Điều 37 của Bộ luật này.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 10. Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động theo quy định tại Điều 38 của Bộ luật này; người sử dụng lao động cho người lao động thôi việc do thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế hoặc do sáp nhật, hợp nhất, chia tách doanh nghiệp, hợp tác xã.
 
 ##### Điều 37. Quyền đơn phương chấm dứt hợp đồng lao động của người lao động
@@ -858,8 +834,6 @@ a) Ít nhất 3 ngày làm việc đối với các trường hợp quy định 
 b) Ít nhất 30 ngày nếu là hợp đồng lao động xác định thời hạn; ít nhất 03 ngày làm việc nếu là hợp đồng lao động theo mùa vụ hoặc theo một công việc nhất định có thời hạn dưới 12 tháng đối với các trường hợp quy định tại điểm d và điểm đ khoản 1 Điều này;
 
 c) Đối với trường hợp quy định tại điểm e khoản 1 Điều này thời hạn báo trước cho người sử dụng lao động được thực hiện theo thời hạn quy định tại Điều 156 của Bộ luật này.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 3. Người lao động làm việc theo hợp đồng lao động không xác định thời hạn có quyền đơn phương chấm dứt hợp đồng lao động, nhưng phải báo cho người sử dụng lao động biết trước ít nhất 45 ngày, trừ trường hợp quy định tại Điều 156 của Bộ luật này.
 
@@ -897,8 +871,6 @@ _12/VBHN-VPQH · Chương III > Mục 3_
 
 2. Người lao động đang nghỉ hàng năm, nghỉ việc riêng và những trường hợp nghỉ khác được người sử dụng lao động đồng ý.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 3. Lao động nữ quy định tại khoản 3 Điều 155 của Bộ luật này.
 
 4. Người lao động nghỉ việc hưởng chế độ thai sản theo quy định của pháp luật về bảo hiểm xã hội.
@@ -935,8 +907,6 @@ _12/VBHN-VPQH · Chương III > Mục 3_
 
 1. Không được trợ cấp thôi việc và phải bồi thường cho người sử dụng lao động nửa tháng tiền lương theo hợp đồng lao động.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 2. Nếu vi phạm quy định về thời hạn báo trước thì phải bồi thường cho người sử dụng lao động một khoản tiền tương ứng với tiền lương của người lao động trong những ngày không báo trước.
 
 3. Phải hoàn trả chi phí đào tạo cho người sử dụng lao động theo quy định tại
@@ -968,8 +938,6 @@ _12/VBHN-VPQH · Chương III > Mục 3_
 Trong trường hợp không sử dụng hết số lao động hiện có, thì người sử dụng lao động kế tiếp có trách nhiệm xây dựng và thực hiện phương án sử dụng lao động theo quy định tại Điều 46 của Bộ luật này.
 
 2. Trong trường hợp chuyển quyền sở hữu hoặc quyền sử dụng tài sản của doanh nghiệp, thì người sử dụng lao động trước đó phải lập phương án sử dụng lao động theo quy định tại Điều 46 của Bộ luật này.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 3. Trong trường hợp người sử dụng lao động cho người lao động thôi việc theo quy định tại Điều này, thì phải trả trợ cấp mất việc làm cho người lao động theo quy định tại Điều 49 của Bộ luật này.
 
@@ -1008,8 +976,6 @@ _12/VBHN-VPQH · Chương III > Mục 3_
 1. Khi hợp đồng lao động chấm dứt theo quy định tại các khoản 1, 2, 3, 5, 6, 7, 9 và 10 Điều 36 của Bộ luật này thì người sử dụng lao động có trách nhiệm chi trả trợ cấp thôi việc cho người lao động đã làm việc thường xuyên từ đủ 12 tháng trở lên, mỗi năm làm việc được trợ cấp một nửa tháng tiền lương.
 
 2. Thời gian làm việc để tính trợ cấp thôi việc là tổng thời gian người lao động đã làm việc thực tế cho người sử dụng lao động trừ đi thời gian người lao động đã tham gia bảo hiểm thất nghiệp theo quy định của Luật bảo hiểm xã hội và thời gian làm việc đã được người sử dụng lao động chi trả trợ cấp thôi việc.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 3. Tiền lương để tính trợ cấp thôi việc là tiền lương bình quân theo hợp đồng lao động của 06 tháng liền kề trước khi người lao động thôi việc.
 
@@ -1050,8 +1016,6 @@ _12/VBHN-VPQH · Chương III > Mục 4_
 Tòa án nhân dân có quyền tuyên bố hợp đồng lao động vô hiệu.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 516 của Bộ luật tố tụng dân sự số 92/2015/QH13, có hiệu lực kể từ ngày từ ngày 01 tháng 7 năm 2016.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 52. Xử lý hợp đồng lao động vô hiệu
 
@@ -1101,8 +1065,6 @@ _12/VBHN-VPQH · Chương III > Mục 5_
 
 a) Nơi làm việc, vị trí việc làm cần sử dụng lao động thuê lại, nội dung cụ thể của công việc, yêu cầu cụ thể đối với người lao động thuê lại;
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 b) Thời hạn thuê lại lao động; thời gian bắt đầu làm việc của người lao động;
 
 c) Thời giờ làm việc, thời giờ nghỉ ngơi, điều kiện an toàn lao động, vệ sinh lao động tại nơi làm việc;
@@ -1143,8 +1105,6 @@ _12/VBHN-VPQH · Chương III > Mục 5_
 
 4. Không được chuyển người lao động đã thuê lại cho người sử dụng lao động khác.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 5. Thỏa thuận với người lao động thuê lại và doanh nghiệp cho thuê lại lao động để tuyển dụng chính thức người lao động thuê lại làm việc cho mình trong trường hợp hợp đồng lao động của người lao động với doanh nghiệp cho thuê lại lao động chưa chấm dứt.
 
 6. Trả lại doanh nghiệp cho thuê lại lao động người lao động không đáp ứng yêu cầu như đã thỏa thuận hoặc vi phạm kỷ luật lao động.
@@ -1176,8 +1136,6 @@ _12/VBHN-VPQH · Chương IV_
 1. Người lao động được lựa chọn nghề, học nghề tại nơi làm việc phù hợp với nhu cầu việc làm của mình.
 
 2. Nhà nước khuyến khích người sử dụng lao động có đủ điều kiện thành lập cơ sở dạy nghề hoặc mở lớp dạy nghề tại nơi làm việc để đào tạo, đào tạo lại, bồi dưỡng, nâng cao trình độ, kỹ năng nghề cho người lao động đang làm việc cho mình và đào tạo nghề cho người học nghề khác theo quy định của pháp luật dạy nghề.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 60. Trách nhiệm của người sử dụng lao động về đào tạo, bồi dưỡng, nâng cao trình độ kỹ năng nghề
 
@@ -1219,8 +1177,6 @@ b) Địa điểm đào tạo, thời hạn đào tạo;
 
 c) Chi phí đào tạo;
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 d) Thời hạn người lao động cam kết phải làm việc cho người sử dụng lao động sau khi được đào tạo;
 
 đ) Trách nhiệm hoàn trả chi phí đào tạo;
@@ -1258,8 +1214,6 @@ _12/VBHN-VPQH · Chương V > Mục 1_
 5. Yêu cầu của người sử dụng lao động với người lao động, tập thể lao động.
 
 6. Nội dung khác mà hai bên quan tâm.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 65. Tiến hành đối thoại tại nơi làm việc
 
@@ -1302,8 +1256,6 @@ _12/VBHN-VPQH · Chương V > Mục 2_
 2. Trường hợp một bên không thể tham gia phiên họp thương lượng đúng thời điểm bắt đầu thương lượng theo thỏa thuận, thì có quyền đề nghị hoãn, nhưng thời điểm bắt đầu thương lượng không quá 30 ngày kể từ ngày nhận được yêu cầu thương lượng tập thể.
 
 3. Trường hợp một bên từ chối thương lượng hoặc không tiến hành thương lượng trong thời hạn quy định tại Điều này thì bên kia có quyền tiến hành các thủ tục yêu cầu giải quyết tranh chấp lao động theo quy định của pháp luật.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 69. Đại diện thương lượng tập thể
 
@@ -1355,7 +1307,7 @@ a) Tổ chức phiên họp thương lượng tập thể.
 
 Người sử dụng lao động chịu trách nhiệm tổ chức phiên họp thương lượng tập thể theo thời gian, địa điểm do hai bên đã thỏa thuận.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016 Việc thương lượng tập thể phải được lập biên bản, trong đó phải có những nội dung đã được hai bên thống nhất, thời gian dự kiến ký kết về các nội dung đã đạt được thỏa thuận; những nội dung còn ý kiến khác nhau;
+Việc thương lượng tập thể phải được lập biên bản, trong đó phải có những nội dung đã được hai bên thống nhất, thời gian dự kiến ký kết về các nội dung đã đạt được thỏa thuận; những nội dung còn ý kiến khác nhau;
 
 b) Biên bản phiên họp thương lượng tập thể phải có chữ ký của đại diện tập thể lao động, của người sử dụng lao động và của người ghi biên bản.
 
@@ -1392,8 +1344,6 @@ _12/VBHN-VPQH · Chương V > Mục 3_
 1. Thỏa ước lao động tập thể được ký kết giữa đại diện tập thể lao động với người sử dụng lao động hoặc đại diện người sử dụng lao động.
 
 2. Thỏa ước lao động tập thể chỉ được ký kết khi các bên đã đạt được thỏa thuận tại phiên họp thương lượng tập thể và:
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 a) Có trên 50% số người của tập thể lao động biểu quyết tán thành nội dung thương lượng tập thể đã đạt được trong trường hợp ký thỏa ước lao động tập thể doanh nghiệp;
 
@@ -1436,8 +1386,6 @@ b) Sau 06 tháng thực hiện đối với thỏa ước lao động tập th�
 Trong thời gian tiến hành sửa đổi, bổ sung thỏa ước lao động tập thể thì quyền lợi của người lao động được thực hiện theo quy định của pháp luật.
 
 3. Việc sửa đổi, bổ sung thỏa ước lao động tập thể được tiến hành như việc ký kết thỏa ước lao động tập thể.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 78. Thỏa ước lao động tập thể vô hiệu
 
@@ -1491,8 +1439,6 @@ a) Bên tập thể lao động là đại diện tập thể lao động tại 
 
 b) Bên người sử dụng lao động là người sử dụng lao động hoặc người đại diện của người sử dụng lao động.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 2. Thỏa ước lao động tập thể doanh nghiệp phải làm thành 05 bản, trong đó:
 
 a) Mỗi bên ký kết giữ 01 bản;
@@ -1526,8 +1472,6 @@ _12/VBHN-VPQH · Chương V > Mục 4_
 1. Trong trường hợp chuyển quyền sở hữu, quyền quản lý, quyền sử dụng doanh nghiệp, sáp nhập, hợp nhất, chia, tách doanh nghiệp thì người sử dụng lao động kế tiếp và đại diện tập thể lao động căn cứ vào phương án sử dụng lao động để xem xét lựa chọn việc tiếp tục thực hiện, sửa đổi, bổ sung thỏa ước lao động tập thể cũ hoặc thương lượng để ký thỏa ước lao động tập thể mới.
 
 2. Trong trường hợp thỏa ước lao động tập thể hết hiệu lực do người sử dụng lao động chấm dứt hoạt động thì quyền lợi của người lao động được giải quyết theo quy định của pháp luật về lao động.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 #### Mục 5. THỎA ƯỚC LAO ĐỘNG TẬP THỂ NGÀNH
 
@@ -1573,7 +1517,7 @@ _12/VBHN-VPQH · Chương VI_
 
 1. Tiền lương là khoản tiền mà người sử dụng lao động trả cho người lao động để thực hiện công việc theo thỏa thuận.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016 Tiền lương bao gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác.
+Tiền lương bao gồm mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác.
 
 Mức lương của người lao động không được thấp hơn mức lương tối thiểu do Chính phủ quy định.
 
@@ -1608,8 +1552,6 @@ _12/VBHN-VPQH · Chương VI_
 1. Trên cơ sở các nguyên tắc xây dựng thang lương, bảng lương và định mức lao động do Chính phủ quy định, người sử dụng lao động có trách nhiệm xây dựng thang lương, bảng lương, định mức lao động làm cơ sở để tuyển dụng, sử dụng lao động, thỏa thuận mức lương ghi trong hợp đồng lao động và trả lương cho người lao động.
 
 2. Khi xây dựng thang lương, bảng lương, định mức lao động người sử dụng lao động phải tham khảo ý kiến tổ chức đại diện tập thể lao động tại cơ sở và công bố công khai tại nơi làm việc của người lao động trước khi thực hiện, đồng thời gửi cơ quan quản lý nhà nước về lao động cấp huyện nơi đặt cơ sở sản xuất, kinh doanh của người sử dụng lao động.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 94. Hình thức trả lương
 
@@ -1653,8 +1595,6 @@ c) Vào ngày nghỉ lễ, ngày nghỉ có hưởng lương, ít nhất bằng 
 
 3. Người lao động làm thêm giờ vào ban đêm thì ngoài việc trả lương theo quy định tại khoản 1 và khoản 2 Điều này, người lao động còn được trả thêm 20% tiền lương tính theo đơn giá tiền lương hoặc tiền lương theo công việc làm vào ban ngày.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 ##### Điều 98. Tiền lương ngừng việc
 
 _12/VBHN-VPQH · Chương VI_
@@ -1692,8 +1632,6 @@ _12/VBHN-VPQH · Chương VI_
 1. Người sử dụng lao động chỉ được khấu trừ tiền lương của người lao động để bồi thường thiệt hại do làm hư hỏng dụng cụ, thiết bị của người sử dụng lao động theo quy định tại Điều 130 của Bộ luật này.
 
 2. Người lao động có quyền được biết lý do khấu trừ tiền lương của mình.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 3. Mức khấu trừ tiền lương hàng tháng không được quá 30% tiền lương hàng tháng của người lao động sau khi trích nộp các khoản bảo hiểm xã hội bắt buộc, bảo hiểm y tế, bảo hiểm thất nghiệp, thuế thu nhập.
 
@@ -1739,8 +1677,6 @@ _12/VBHN-VPQH · Chương VII > Mục 1_
 
 1. Làm thêm giờ là khoảng thời gian làm việc ngoài thời giờ làm việc bình thường được quy định trong pháp luật, thỏa ước lao động tập thể hoặc theo nội quy lao động.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 2. Người sử dụng lao động được sử dụng người lao động làm thêm giờ khi đáp ứng đủ các điều kiện sau đây:
 
 a) Được sự đồng ý của người lao động;
@@ -1778,8 +1714,6 @@ _12/VBHN-VPQH · Chương VII > Mục 2_
 _12/VBHN-VPQH · Chương VII > Mục 2_
 
 Người lao động làm việc theo ca được nghỉ ít nhất 12 giờ trước khi chuyển sang ca làm việc khác.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 110. Nghỉ hàng tuần
 
@@ -1821,7 +1755,7 @@ _12/VBHN-VPQH · Chương VII > Mục 2_
 
 2. Tiền tàu xe và tiền lương những ngày đi đường do hai bên thỏa thuận.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016 Đối với người lao động miền xuôi làm việc ở vùng cao, vùng sâu, vùng xa, biên giới, hải đảo và người lao động ở vùng cao, vùng sâu, vùng xa, biên giới, hải đảo làm việc ở miền xuôi thì được người sử dụng lao động thanh toán tiền tàu xe và tiền lương những ngày đi đường.
+Đối với người lao động miền xuôi làm việc ở vùng cao, vùng sâu, vùng xa, biên giới, hải đảo và người lao động ở vùng cao, vùng sâu, vùng xa, biên giới, hải đảo làm việc ở miền xuôi thì được người sử dụng lao động thanh toán tiền tàu xe và tiền lương những ngày đi đường.
 
 ##### Điều 114. Thanh toán tiền lương những ngày chưa nghỉ
 
@@ -1867,8 +1801,6 @@ b) Con kết hôn: nghỉ 01 ngày;
 
 c) Bố đẻ, mẹ đẻ, bố vợ, mẹ vợ hoặc bố chồng, mẹ chồng chết; vợ chết hoặc chồng chết; con chết: nghỉ 03 ngày.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 2. Người lao động được nghỉ không hưởng lương 01 ngày và phải thông báo với người sử dụng lao động khi ông nội, bà nội, ông ngoại, bà ngoại, anh, chị, em ruột chết; bố hoặc mẹ kết hôn; anh, chị, em ruột kết hôn.
 
 3. Ngoài quy định tại khoản 1 và khoản 2 Điều này người lao động có thể thỏa thuận với người sử dụng lao động để nghỉ không hưởng lương.
@@ -1908,8 +1840,6 @@ _12/VBHN-VPQH · Chương VIII > Mục 1_
 2. Nội dung nội quy lao động không được trái với pháp luật về lao động và quy định khác của pháp luật có liên quan. Nội quy lao động bao gồm những nội dung chủ yếu sau đây:
 
 a) Thời giờ làm việc, thời giờ nghỉ ngơi;
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 b) Trật tự tại nơi làm việc;
 
@@ -1963,8 +1893,6 @@ a) Người sử dụng lao động phải chứng minh được lỗi của ng�
 
 b) Phải có sự tham gia của tổ chức đại diện tập thể lao động tại cơ sở;
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 c) Người lao động phải có mặt và có quyền tự bào chữa, nhờ luật sư hoặc người khác bào chữa; trường hợp là người dưới 18 tuổi thì phải có sự tham gia của cha, mẹ hoặc người đại diện theo pháp luật;
 
 d) Việc xử lý kỷ luật lao động phải được lập thành biên bản.
@@ -1996,8 +1924,6 @@ _12/VBHN-VPQH · Chương VIII > Mục 1_
 Khi hết thời gian quy định tại điểm d khoản 4 Điều 123, mà thời hiệu xử lý kỷ luật lao động đã hết thì được kéo dài thời hiệu xử lý kỷ luật lao động nhưng tối đa không quá 60 ngày kể từ ngày hết thời gian nêu trên.
 
 3. Quyết định xử lý kỷ luật lao động phải được ban hành trong thời hạn quy định tại khoản 1 và khoản 2 Điều này.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 125. Hình thức xử lý kỷ luật lao động
 
@@ -2043,8 +1969,6 @@ _12/VBHN-VPQH · Chương VIII > Mục 1_
 
 3. Xử lý kỷ luật lao động đối với người lao động có hành vi vi phạm không được quy định trong nội quy lao động.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 ##### Điều 129. Tạm đình chỉ công việc
 
 _12/VBHN-VPQH · Chương VIII > Mục 1_
@@ -2074,8 +1998,6 @@ Trường hợp người lao động gây thiệt hại không nghiêm trọng d
 trường hợp có hợp đồng trách nhiệm thì phải bồi thường theo hợp đồng trách nhiệm;
 
 trường hợp do thiên tai, hỏa hoạn, địch họa, dịch bệnh, thảm họa, sự kiện xảy ra khách quan không thể lường trước được và không thể khắc phục được mặc dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép thì không phải bồi thường.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 131. Nguyên tắc và trình tự, thủ tục xử lý bồi thường thiệt hại
 
@@ -2123,8 +2045,6 @@ _12/VBHN-VPQH · Chương IX > Mục 1_
 
 1. Bộ Lao động - Thương binh và Xã hội chủ trì, phối hợp với các bộ, ngành, địa phương xây dựng, ban hành và hướng dẫn tổ chức thực hiện các quy chuẩn kỹ thuật quốc gia về an toàn lao động, vệ sinh lao động.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 2. Người sử dụng lao động căn cứ tiêu chuẩn, quy chuẩn kỹ thuật quốc gia, quy chuẩn kỹ thuật địa phương về an toàn lao động, vệ sinh lao động để xây dựng nội quy, quy trình làm việc bảo đảm an toàn lao động, vệ sinh lao động phù hợp với từng loại máy, thiết bị, nơi làm việc.
 
 ##### Điều 137. Bảo đảm an toàn lao động, vệ sinh lao động tại nơi làm việc
@@ -2156,8 +2076,6 @@ e) Lấy ý kiến tổ chức đại diện tập thể lao động tại cơ s
 2. Người lao động có nghĩa vụ sau đây:
 
 a) Chấp hành các quy định, quy trình, nội quy về an toàn lao động, vệ sinh lao động có liên quan đến công việc, nhiệm vụ được giao;
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 b) Sử dụng và bảo quản các phương tiện bảo vệ cá nhân đã được trang cấp; các thiết bị an toàn lao động, vệ sinh lao động nơi làm việc;
 
@@ -2194,8 +2112,6 @@ Người sử dụng lao động không được buộc người lao động ti�
 _12/VBHN-VPQH · Chương IX > Mục 2_
 
 Người làm việc trong điều kiện có yếu tố nguy hiểm, độc hại được người sử dụng lao động bồi dưỡng bằng hiện vật theo quy định của Bộ Lao động - Thương binh và Xã hội.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 142. Tai nạn lao động
 
@@ -2239,8 +2155,6 @@ _12/VBHN-VPQH · Chương IX > Mục 2_
 
 Việc chi trả có thể thực hiện một lần hoặc hàng tháng theo thỏa thuận của các bên.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 3. Người lao động bị tai nạn lao động, bệnh nghề nghiệp mà không do lỗi của người lao động và bị suy giảm khả năng lao động từ 5% trở lên thì được người sử dụng lao động bồi thường với mức như sau:
 
 a) Ít nhất bằng 1,5 tháng tiền lương theo hợp đồng lao động nếu bị suy giảm từ 5,0% đến 10% khả năng lao động; sau đó cứ tăng 1,0% được cộng thêm 0,4 tháng tiền lương theo hợp đồng lao động nếu bị suy giảm khả năng lao động từ 11% đến 80%;
@@ -2283,8 +2197,6 @@ _12/VBHN-VPQH · Chương IX > Mục 3_
 
 2. Phương tiện bảo vệ cá nhân phải đạt tiêu chuẩn về chất lượng.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 ##### Điều 150. Huấn luyện về an toàn lao động, vệ sinh lao động
 
 _12/VBHN-VPQH · Chương IX > Mục 3_
@@ -2316,8 +2228,6 @@ _12/VBHN-VPQH · Chương IX > Mục 3_
 4. Người lao động bị tai nạn lao động, bệnh nghề nghiệp phải được giám định y khoa để xếp hạng thương tật, xác định mức độ suy giảm khả năng lao động và được điều trị, điều dưỡng, phục hồi chức năng lao động đúng theo quy định của pháp luật.
 
 5. Người lao động sau khi bị tai nạn lao động, bệnh nghề nghiệp nếu còn tiếp tục làm việc, thì được sắp xếp công việc phù hợp với sức khỏe theo kết luận của Hội đồng giám định y khoa lao động.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 6. Người sử dụng lao động phải quản lý hồ sơ sức khỏe của người lao động và hồ sơ theo dõi tổng hợp theo quy định của Bộ Y tế.
 
@@ -2359,8 +2269,6 @@ _12/VBHN-VPQH · Chương X_
 
 1. Người sử dụng lao động không được sử dụng lao động nữ làm việc ban đêm, làm thêm giờ và đi công tác xa trong các trường hợp sau đây:
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 a) Mang thai từ tháng thứ 07 hoặc từ tháng thứ 06 nếu làm việc ở vùng cao, vùng sâu, vùng xa, biên giới, hải đảo;
 
 b) Đang nuôi con dưới 12 tháng tuổi.
@@ -2395,7 +2303,7 @@ Thời gian nghỉ trước khi sinh tối đa không quá 02 tháng.
 
 4. Trước khi hết thời gian nghỉ thai sản theo quy định tại khoản 1 Điều này, nếu có nhu cầu, có xác nhận của cơ sở khám bệnh, chữa bệnh có thẩm quyền về việc đi làm sớm không có hại cho sức khỏe của người lao động và được người sử dụng lao động đồng ý, lao động nữ có thể trở lại làm việc khi đã nghỉ ít nhất được 04 tháng.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016 Trong trường hợp này, ngoài tiền lương của những ngày làm việc do người sử dụng lao động trả, lao động nữ vẫn tiếp tục được hưởng trợ cấp thai sản theo quy định của pháp luật về bảo hiểm xã hội.
+Trong trường hợp này, ngoài tiền lương của những ngày làm việc do người sử dụng lao động trả, lao động nữ vẫn tiếp tục được hưởng trợ cấp thai sản theo quy định của pháp luật về bảo hiểm xã hội.
 
 ##### Điều 158. Bảo đảm việc làm cho lao động nữ nghỉ thai sản
 
@@ -2436,8 +2344,6 @@ _12/VBHN-VPQH · Chương XI > Mục 1_
 1. Người sử dụng lao động chỉ được sử dụng người lao động chưa thành niên vào những công việc phù hợp với sức khỏe để bảo đảm sự phát triển thể lực, trí lực, nhân cách và có trách nhiệm quan tâm chăm sóc người lao động chưa thành niên về các mặt lao động, tiền lương, sức khoẻ, học tập trong quá trình lao động.
 
 2. Khi sử dụng người lao động chưa thành niên, người sử dụng lao động phải lập sổ theo dõi riêng, ghi đầy đủ họ tên, ngày tháng năm sinh, công việc đang làm, kết quả những lần kiểm tra sức khỏe định kỳ và xuất trình khi cơ quan nhà nước có thẩm quyền yêu cầu.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 163. Nguyên tắc sử dụng lao động là người chưa thành niên
 
@@ -2480,8 +2386,6 @@ _12/VBHN-VPQH · Chương XI > Mục 1_
 1. Cấm sử dụng người chưa thành niên làm các công việc sau đây:
 
 a) Mang, vác, nâng các vật nặng vượt quá thể trạng của người chưa thành niên;
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 b) Sản xuất, sử dụng hoặc vận chuyển hóa chất, khí gas, chất nổ;
 
@@ -2529,8 +2433,6 @@ _12/VBHN-VPQH · Chương XI > Mục 2_
 
 2. Khi đã nghỉ hưu, nếu làm việc theo hợp đồng lao động mới, thì ngoài quyền lợi đang hưởng theo chế độ hưu trí, người lao động cao tuổi vẫn được hưởng quyền lợi đã thỏa thuận theo hợp đồng lao động.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 3. Không được sử dụng người lao động cao tuổi làm những công việc nặng nhọc, độc hại, nguy hiểm có ảnh hưởng xấu tới sức khỏe người lao động cao tuổi, trừ trường hợp đặc biệt theo quy định của Chính phủ.
 
 4. Người sử dụng lao động có trách nhiệm quan tâm chăm sóc sức khỏe của người lao động cao tuổi tại nơi làm việc.
@@ -2564,8 +2466,6 @@ c) Không phải là người phạm tội hoặc bị truy cứu trách nhiệm
 d) Có giấy phép lao động do cơ quan nhà nước có thẩm quyền của Việt Nam cấp, trừ các trường hợp theo quy định tại Điều 172 của Bộ luật này.
 
 2. Lao động là công dân nước ngoài làm việc tại Việt Nam phải tuân theo pháp luật lao động Việt Nam, điều ước quốc tế mà Việt Nam là thành viên có quy định khác và được pháp luật Việt Nam bảo vệ.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 170. Điều kiện tuyển dụng lao động là công dân nước ngoài
 
@@ -2606,8 +2506,6 @@ _12/VBHN-VPQH · Chương XI > Mục 3_
 8. Là học sinh, sinh viên học tập tại Việt Nam làm việc tại Việt Nam nhưng người sử dụng lao động phải báo trước 07 ngày với cơ quan quản lý nhà nước về lao động cấp tỉnh.
 
 9. Các trường hợp khác theo quy định của Chính phủ.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 173. Thời hạn của giấy phép lao động
 
@@ -2657,8 +2555,6 @@ _12/VBHN-VPQH · Chương XI > Mục 4_
 
 1. Người sử dụng lao động phải bảo đảm về điều kiện lao động, công cụ lao động, an toàn lao động, vệ sinh lao động phù hợp với lao động là người khuyết tật và thường xuyên chăm sóc sức khỏe của họ.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 2. Người sử dụng lao động phải tham khảo ý kiến lao động là người khuyết tật khi quyết định những vấn đề liên quan đến quyền và lợi ích của họ.
 
 ##### Điều 178. Các hành vi bị cấm khi sử dụng lao động là người khuyết tật
@@ -2700,8 +2596,6 @@ _12/VBHN-VPQH · Chương XI > Mục 5_
 2. Trả cho người giúp việc gia đình khoản tiền bảo hiểm xã hội, bảo hiểm y tế theo quy định của pháp luật để người lao động tự lo bảo hiểm.
 
 3. Tôn trọng danh dự, nhân phẩm của người giúp việc gia đình.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 4. Bố trí chỗ ăn, ở sạch sẽ, hợp vệ sinh cho người giúp việc gia đình, nếu có thỏa thuận.
 
@@ -2747,8 +2641,6 @@ _12/VBHN-VPQH · Chương XI > Mục 6_
 
 2. Người lao động làm việc tại nhà theo hình thức gia công không thuộc đối tượng áp dụng của Bộ luật này.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 ### Chương XII. BẢO HIỂM XÃ HỘI
 
 ##### Điều 186. Tham gia bảo hiểm xã hội, bảo hiểm y tế
@@ -2781,7 +2673,7 @@ _12/VBHN-VPQH · Chương XII_
 
 _12/VBHN-VPQH · Chương XIII_
 
-1. Công đoàn cơ sở thực hiện vai trò đại diện, bảo vệ quyền và lợi ích hợp pháp, chính đáng của đoàn viên công đoàn, người lao động; tham gia, thương lượng, ký kết và giám sát việc thực hiện thỏa ước lao động tập thể, thang lương, bảng lương, CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016 định mức lao động, quy chế trả lương, quy chế thưởng, nội quy lao động, quy chế dân chủ ở doanh nghiệp, cơ quan, tổ chức; tham gia, hỗ trợ giải quyết tranh chấp lao động; đối thoại, hợp tác với người sử dụng lao động xây dựng quan hệ lao động hài hòa, ổn định, tiến bộ tại doanh nghiệp, cơ quan, tổ chức.
+1. Công đoàn cơ sở thực hiện vai trò đại diện, bảo vệ quyền và lợi ích hợp pháp, chính đáng của đoàn viên công đoàn, người lao động; tham gia, thương lượng, ký kết và giám sát việc thực hiện thỏa ước lao động tập thể, thang lương, bảng lương, định mức lao động, quy chế trả lương, quy chế thưởng, nội quy lao động, quy chế dân chủ ở doanh nghiệp, cơ quan, tổ chức; tham gia, hỗ trợ giải quyết tranh chấp lao động; đối thoại, hợp tác với người sử dụng lao động xây dựng quan hệ lao động hài hòa, ổn định, tiến bộ tại doanh nghiệp, cơ quan, tổ chức.
 
 2. Công đoàn cấp trên trực tiếp cơ sở có trách nhiệm hỗ trợ công đoàn cơ sở thực hiện các chức năng, nhiệm vụ theo quy định tại khoản 1 Điều này; tuyên truyền giáo dục, nâng cao hiểu biết về pháp luật về lao động, pháp luật về công đoàn cho người lao động.
 
@@ -2819,8 +2711,6 @@ _12/VBHN-VPQH · Chương XIII_
 
 1. Gặp người sử dụng lao động để đối thoại, trao đổi, thương lượng về những vấn đề lao động và sử dụng lao động.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 2. Đến các nơi làm việc để gặp gỡ người lao động trong phạm vi trách nhiệm mà mình đại diện.
 
 3. Những nơi chưa thành lập tổ chức công đoàn cơ sở, cán bộ công đoàn cấp trên trực tiếp cơ sở được thực hiện các quyền hạn quy định tại Điều này.
@@ -2855,8 +2745,6 @@ _12/VBHN-VPQH · Chương XIII_
 
 2. Cán bộ công đoàn không chuyên trách được sử dụng thời gian trong giờ làm việc để hoạt động công đoàn theo quy định của Luật công đoàn và được người sử dụng lao động trả lương.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 3. Cán bộ công đoàn chuyên trách tại doanh nghiệp, cơ quan, tổ chức do công đoàn trả lương, được người sử dụng lao động bảo đảm phúc lợi tập thể như người lao động làm việc trong doanh nghiệp, cơ quan, tổ chức theo thỏa ước lao động tập thể hoặc quy chế của người sử dụng lao động.
 
 ### Chương XIV. GIẢI QUYẾT TRANH CHẤP LAO ĐỘNG
@@ -2888,8 +2776,6 @@ _12/VBHN-VPQH · Chương XIV > Mục 1_
 2. Bộ Lao động - Thương binh và Xã hội tổ chức việc tập huấn, nâng cao năng lực chuyên môn của hòa giải viên lao động, trọng tài viên lao động trong giải quyết tranh chấp lao động.
 
 3. Cơ quan nhà nước có thẩm quyền phải chủ động, kịp thời tiến hành giải quyết tranh chấp lao động tập thể về quyền.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 196. Quyền và nghĩa vụ của hai bên trong giải quyết tranh chấp lao động
 
@@ -2937,8 +2823,6 @@ a) Tranh chấp lao động tập thể về lợi ích;
 
 b) Tranh chấp lao động tập thể xảy ra tại các đơn vị sử dụng lao động không được đình công thuộc danh mục do Chính phủ quy định.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 3. Hội đồng trọng tài lao động quyết định theo đa số bằng hình thức bỏ phiếu kín.
 
 4. Ủy ban nhân dân cấp tỉnh bảo đảm điều kiện cần thiết cho hoạt động của Hội đồng trọng tài lao động.
@@ -2977,7 +2861,7 @@ Hòa giải viên lao động có trách nhiệm hướng dẫn các bên thươ
 
 Trường hợp hai bên không thỏa thuận được, hòa giải viên lao động đưa ra phương án hòa giải để hai bên xem xét. Trường hợp hai bên chấp nhận phương án hòa giải, hòa giải viên lao động lập biên bản hòa giải thành.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016 Trường hợp hai bên không chấp nhận phương án hòa giải hoặc một bên tranh chấp đã được triệu tập hợp lệ đến lần thứ hai mà vẫn vắng mặt không có lý do chính đáng, thì hòa giải viên lao động lập biên bản hòa giải không thành.
+Trường hợp hai bên không chấp nhận phương án hòa giải hoặc một bên tranh chấp đã được triệu tập hợp lệ đến lần thứ hai mà vẫn vắng mặt không có lý do chính đáng, thì hòa giải viên lao động lập biên bản hòa giải không thành.
 
 Biên bản có chữ ký của bên tranh chấp có mặt và hòa giải viên lao động.
 
@@ -3013,8 +2897,6 @@ a) Hòa giải viên lao động;
 
 b) Hội đồng trọng tài lao động.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 ##### Điều 204. Trình tự giải quyết tranh chấp lao động tập thể tại cơ sở
 
 _12/VBHN-VPQH · Chương XIV > Mục 3_
@@ -3049,8 +2931,6 @@ Chủ tịch Ủy ban nhân dân cấp huyện căn cứ vào pháp luật về 
 
 3. Trong trường hợp các bên không đồng ý với quyết định của Chủ tịch Ủy ban nhân dân cấp huyện hoặc quá thời hạn mà Chủ tịch Ủy ban nhân dân cấp huyện không giải quyết thì các bên có quyền yêu cầu Tòa án giải quyết.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 ##### Điều 206. Giải quyết tranh chấp lao động tập thể về lợi ích của Hội đồng trọng tài lao động
 
 _12/VBHN-VPQH · Chương XIV > Mục 3_
@@ -3084,8 +2964,6 @@ Thời hiệu yêu cầu giải quyết tranh chấp lao động tập thể v�
 _12/VBHN-VPQH · Chương XIV > Mục 3_
 
 Khi vụ việc tranh chấp lao động tập thể đang được cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết trong thời hạn theo quy định của Bộ luật này thì không bên nào được hành động đơn phương chống lại bên kia.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 #### Mục 4. ĐÌNH CÔNG VÀ GIẢI QUYẾT ĐÌNH CÔNG
 
@@ -3137,8 +3015,6 @@ _12/VBHN-VPQH · Chương XIV > Mục 4_
 
 1. Khi có trên 50% số người được lấy ý kiến đồng ý với phương án của Ban chấp hành công đoàn đưa ra thì Ban chấp hành công đoàn ra quyết định đình công bằng văn bản.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 2. Quyết định đình công phải có các nội dung sau đây:
 
 a) Kết quả lấy ý kiến đình công;
@@ -3188,8 +3064,6 @@ _12/VBHN-VPQH · Chương XIV > Mục 4_
 4. Tiến hành tại doanh nghiệp không được đình công thuộc danh mục do Chính phủ quy định.
 
 5. Khi đã có quyết định hoãn hoặc ngừng đình công.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 216. Thông báo quyết định đóng cửa tạm thời nơi làm việc
 
@@ -3245,8 +3119,6 @@ _12/VBHN-VPQH · Chương XIV > Mục 4_
 
 1. Không được đình công ở đơn vị sử dụng lao động hoạt động thiết yếu cho nền kinh tế quốc dân mà việc đình công có thể đe dọa đến an ninh, quốc phòng, sức khỏe, trật tự công cộng theo danh mục do Chính phủ quy định.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 2. Cơ quan quản lý nhà nước phải định kỳ tổ chức lắng nghe ý kiến của tập thể người lao động và người sử dụng lao động để kịp thời giúp đỡ và giải quyết các yêu cầu chính đáng của tập thể lao động.
 
 ##### Điều 221. Quyết định hoãn, ngừng đình công
@@ -3298,8 +3170,6 @@ _12/VBHN-VPQH · Chương XIV > Mục 5_
 Điều này được bãi bỏ theo quy định tại khoản 2 Điều 516 của Bộ luật tố tụng dân sự số 92/2015/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
 Điều này được bãi bỏ theo quy định tại khoản 2 Điều 516 của Bộ luật tố tụng dân sự số 92/2015/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 228. 8 (được bãi bỏ)
 
@@ -3357,8 +3227,6 @@ Quản lý nhà nước về lao động bao gồm những nội dung chủ yế
 
 Điều này được bãi bỏ theo quy định tại khoản 2 Điều 516 của Bộ luật tố tụng dân sự số 92/2015/QH13, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.
 
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
-
 2. Theo dõi, thống kê, cung cấp thông tin về cung cầu và sự biến động cung cầu lao động; quyết định chính sách, quy hoạch, kế hoạch về nguồn nhân lực, dạy nghề, phát triển kỹ năng nghề, xây dựng khung trình độ nghề quốc gia, phân bố và sử dụng lao động toàn xã hội. Quy định danh mục những nghề chỉ được sử dụng lao động đã qua đào tạo nghề hoặc có chứng chỉ kỹ năng nghề quốc gia;
 
 3. Tổ chức và tiến hành nghiên cứu khoa học về lao động, thống kê, thông tin về lao động và thị trường lao động, về mức sống, thu nhập của người lao động;
@@ -3398,8 +3266,6 @@ Thanh tra Bộ Lao động - Thương binh và Xã hội, Thanh tra Sở Lao đ�
 4. Giải quyết khiếu nại, tố cáo về lao động theo quy định của pháp luật.
 
 5. Xử lý theo thẩm quyền và kiến nghị các cơ quan có thẩm quyền xử lý các vi phạm pháp luật về lao động.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 ##### Điều 238. Thanh tra lao động
 
@@ -3444,8 +3310,6 @@ d) Quy định liên quan đến pháp nhân là người đại diện, ngườ
 Điều 192 tiếp tục có hiệu lực thi hành đến hết ngày 31 tháng 12 năm 2016.”
 
 Việc thi hành Bộ luật tố tụng dân sự số 92/2015/QH13 được quy định tại Nghị quyết số 103/2015/QH13 ngày 25 tháng 11 năm 2015 của Quốc hội về việc thi hành Bộ luật tố tụng dân sự.
-
-CÔNG BÁO/Số 157 + 158/Ngày 03-02-2016
 
 2. Kể từ ngày Bộ luật này có hiệu lực thi hành:
 

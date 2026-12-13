@@ -235,8 +235,6 @@ fetched_at: 2026-12-13T06:04:49.163566075+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 19.01.2017 14:25:36 +07:00 CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -277,7 +275,7 @@ Luật số 03/2016/QH14 sửa đổi, bổ sung Điều 6 và Phụ lục 4 v�
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung Điều 6 và Phụ lục 4 về Danh mục ngành, nghề đầu tư kinh doanh có điều kiện của Luật đầu tư số 67/2014/QH13.” CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
+Quốc hội ban hành Luật sửa đổi, bổ sung Điều 6 và Phụ lục 4 về Danh mục ngành, nghề đầu tư kinh doanh có điều kiện của Luật đầu tư số 67/2014/QH13.”
 
 1. Báo cáo nghiên cứu tiền khả thi đầu tư xây dựng là tài liệu trình bày các nội dung nghiên cứu sơ bộ về sự cần thiết, tính khả thi và hiệu quả của việc đầu tư xây dựng, làm cơ sở xem xét, quyết định chủ trương đầu tư xây dựng.
 
@@ -301,8 +299,6 @@ Quốc hội ban hành Luật sửa đổi, bổ sung Điều 6 và Phụ lục 
 
 11. Cốt xây dựng là cao độ xây dựng tối thiểu bắt buộc phải tuân thủ được chọn phù hợp với quy hoạch về cao độ nền và thoát nước mưa.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 12. Cơ quan quản lý nhà nước về xây dựng gồm Bộ Xây dựng, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương (sau đây gọi chung là Ủy ban nhân dân cấp tỉnh) và Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh (sau đây gọi chung là Ủy ban nhân dân cấp huyện).
 
 13. Cơ quan chuyên môn về xây dựng là cơ quan chuyên môn trực thuộc Bộ Xây dựng, Bộ quản lý công trình xây dựng chuyên ngành; Sở Xây dựng, Sở quản lý công trình xây dựng chuyên ngành; Phòng có chức năng quản lý xây dựng thuộc Ủy ban nhân dân cấp huyện.
@@ -325,8 +321,6 @@ CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 22. Hệ thống công trình hạ tầng kỹ thuật gồm công trình giao thông, thông tin liên lạc, cung cấp năng lượng, chiếu sáng công cộng, cấp nước, thu gom và xử lý nước thải, chất thải rắn, nghĩa trang và công trình khác.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 23. Hệ thống công trình hạ tầng xã hội gồm công trình y tế, văn hóa, giáo dục, thể thao, thương mại, dịch vụ công cộng, cây xanh, công viên và công trình khác.
 
 24. Hoạt động tư vấn đầu tư xây dựng gồm lập quy hoạch xây dựng, lập dự án đầu tư xây dựng công trình, khảo sát, thiết kế xây dựng, thẩm tra, kiểm định, thí nghiệm, quản lý dự án, giám sát thi công và công việc tư vấn khác có liên quan đến hoạt động đầu tư xây dựng.
@@ -346,8 +340,6 @@ CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 31. Quy hoạch xây dựng vùng là việc tổ chức hệ thống đô thị, nông thôn, khu chức năng đặc thù và hệ thống công trình hạ tầng kỹ thuật, hạ tầng xã hội trong địa giới hành chính của một tỉnh hoặc một huyện, liên tỉnh, liên huyện phù hợp với yêu cầu phát triển kinh tế - xã hội trong từng thời kỳ.
 
 32. Quy hoạch xây dựng khu chức năng đặc thù là việc tổ chức không gian kiến trúc cảnh quan, hệ thống công trình hạ tầng kỹ thuật, hạ tầng xã hội trong phạm vi một khu chức năng đặc thù. Quy hoạch xây dựng khu chức năng đặc thù gồm quy hoạch chung xây dựng, quy hoạch phân khu xây dựng và quy hoạch chi tiết xây dựng.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 33. Quy hoạch xây dựng nông thôn là việc tổ chức không gian, sử dụng đất, hệ thống công trình hạ tầng kỹ thuật, hạ tầng xã hội của nông thôn. Quy hoạch xây dựng nông thôn gồm quy hoạch chung xây dựng xã và quy hoạch chi tiết xây dựng điểm dân cư nông thôn.
 
@@ -370,8 +362,6 @@ CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 42. Thiết kế kỹ thuật là thiết kế cụ thể hóa thiết kế cơ sở sau khi dự án đầu tư xây dựng công trình được phê duyệt nhằm thể hiện đầy đủ các giải pháp, thông số kỹ thuật và vật liệu sử dụng phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật được áp dụng, là cơ sở để triển khai thiết kế bản vẽ thi công.
 
 43. Thiết kế bản vẽ thi công là thiết kế thể hiện đầy đủ các thông số kỹ thuật, vật liệu sử dụng và chi tiết cấu tạo phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật được áp dụng, bảo đảm đủ điều kiện để triển khai thi công xây dựng công trình.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 44. Thời hạn quy hoạch xây dựng là khoảng thời gian được xác định để làm cơ sở dự báo, tính toán các chỉ tiêu kinh tế - kỹ thuật cho việc lập đồ án quy hoạch xây dựng.
 
@@ -408,8 +398,6 @@ _07/VBHN-VPQH · Chương I_
 3. Cấp công trình được xác định theo từng loại công trình căn cứ vào quy mô, mục đích, tầm quan trọng, thời hạn sử dụng, vật liệu sử dụng và yêu cầu kỹ thuật xây dựng công trình.
 
 Cấp công trình gồm cấp đặc biệt, cấp I, cấp II, cấp III, cấp IV và các cấp khác theo quy định của Chính phủ.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 ##### Điều 6. Áp dụng tiêu chuẩn, quy chuẩn kỹ thuật trong hoạt động đầu tư xây dựng
 
@@ -448,8 +436,6 @@ c) Đối với dự án thực hiện theo hình thức hợp đồng dự án,
 d) Dự án không thuộc đối tượng quy định tại các điểm a, b và c khoản này do tổ chức, cá nhân sở hữu vốn làm chủ đầu tư.
 
 3. Căn cứ điều kiện cụ thể của dự án sử dụng vốn ngân sách nhà nước, người quyết định đầu tư dự án giao cho Ban quản lý dự án đầu tư xây dựng chuyên ngành, Ban quản lý dự án đầu tư xây dựng khu vực làm chủ đầu tư; trường hợp không có Ban quản lý dự án thì người quyết định đầu tư lựa chọn cơ quan, tổ chức có đủ điều kiện để làm chủ đầu tư.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 4. Chủ đầu tư chịu trách nhiệm trước pháp luật và người quyết định đầu tư trong phạm vi các quyền và nghĩa vụ của mình theo quy định của Luật này và quy định khác của pháp luật có liên quan.
 
@@ -495,8 +481,6 @@ c) Nhà thầu thi công xây dựng mua bảo hiểm đối với người lao 
 
 3. Khuyến khích chủ đầu tư, nhà thầu tư vấn, nhà thầu xây dựng mua các loại bảo hiểm trong hoạt động đầu tư xây dựng, trừ trường hợp quy định tại khoản 2 Điều này.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 4. Chính phủ quy định chi tiết về trách nhiệm mua bảo hiểm bắt buộc, điều kiện, mức phí, số tiền bảo hiểm tối thiểu mà tổ chức, cá nhân tham gia bảo hiểm và doanh nghiệp bảo hiểm có nghĩa vụ thực hiện.
 
 ##### Điều 10. Chính sách khuyến khích trong hoạt động đầu tư xây dựng
@@ -526,8 +510,6 @@ _07/VBHN-VPQH · Chương I_
 2. Khởi công xây dựng công trình khi chưa đủ điều kiện khởi công theo quy định của Luật này.
 
 3. Xây dựng công trình trong khu vực cấm xây dựng; xây dựng công trình lấn chiếm hành lang bảo vệ công trình quốc phòng, an ninh, giao thông, thuỷ lợi, đê điều, năng lượng, khu di tích lịch sử - văn hóa và khu vực bảo vệ công trình khác theo quy định của pháp luật; xây dựng công trình ở khu vực đã được cảnh báo về nguy cơ lở đất, lũ quét, lũ ống, trừ công trình xây dựng để khắc phục những hiện tượng này.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 4. Xây dựng công trình không đúng quy hoạch xây dựng, trừ trường hợp có giấy phép xây dựng có thời hạn; vi phạm chỉ giới xây dựng, cốt xây dựng; xây dựng công trình không đúng với giấy phép xây dựng được cấp.
 
@@ -569,8 +551,6 @@ c) Quy hoạch khu chức năng đặc thù;
 
 d) Quy hoạch nông thôn.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 2. Quy hoạch xây dựng được lập căn cứ vào các nội dung sau:
 
 a) Chiến lược, quy hoạch tổng thể phát triển kinh tế - xã hội, quốc phòng, an ninh, quy hoạch ngành, định hướng quy hoạch tổng thể hệ thống đô thị quốc gia, quy hoạch xây dựng có liên quan đã được phê duyệt;
@@ -607,7 +587,7 @@ b) Cấp độ quy hoạch xây dựng phải bảo đảm thống nhất và ph
 
 _07/VBHN-VPQH · Chương II > Mục 1_
 
-1. Quy hoạch xây dựng phải được định kỳ xem xét, rà soát, đánh giá quá trình thực hiện để kịp thời điều chỉnh phù hợp với tình hình phát triển kinh tế - xã hội CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017 trong từng giai đoạn. Định kỳ rà soát quy hoạch xây dựng là 10 năm đối với quy hoạch vùng, 05 năm đối với quy hoạch chung và quy hoạch phân khu, 03 năm đối với quy hoạch chi tiết kể từ ngày quy hoạch xây dựng được phê duyệt.
+1. Quy hoạch xây dựng phải được định kỳ xem xét, rà soát, đánh giá quá trình thực hiện để kịp thời điều chỉnh phù hợp với tình hình phát triển kinh tế - xã hội trong từng giai đoạn. Định kỳ rà soát quy hoạch xây dựng là 10 năm đối với quy hoạch vùng, 05 năm đối với quy hoạch chung và quy hoạch phân khu, 03 năm đối với quy hoạch chi tiết kể từ ngày quy hoạch xây dựng được phê duyệt.
 
 2. Ủy ban nhân dân các cấp có trách nhiệm rà soát quy hoạch xây dựng đã được phê duyệt.
 
@@ -637,7 +617,7 @@ _07/VBHN-VPQH · Chương II > Mục 1_
 
 4. Thời gian lấy ý kiến về quy hoạch xây dựng ít nhất là 20 ngày đối với cơ quan, 40 ngày đối với tổ chức, cá nhân, cộng đồng dân cư.
 
-5. Cơ quan, tổ chức lập quy hoạch xây dựng có trách nhiệm tiếp thu ý kiến của cơ quan, tổ chức, cộng đồng dân cư được lấy ý kiến để hoàn thiện nhiệm vụ và đồ CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017 án quy hoạch xây dựng; trường hợp không tiếp thu thì phải trả lời bằng văn bản và nêu rõ lý do trước khi phê duyệt quy hoạch.
+5. Cơ quan, tổ chức lập quy hoạch xây dựng có trách nhiệm tiếp thu ý kiến của cơ quan, tổ chức, cộng đồng dân cư được lấy ý kiến để hoàn thiện nhiệm vụ và đồ án quy hoạch xây dựng; trường hợp không tiếp thu thì phải trả lời bằng văn bản và nêu rõ lý do trước khi phê duyệt quy hoạch.
 
 6. Chính phủ quy định chi tiết việc lấy ý kiến về nhiệm vụ và đồ án quy hoạch xây dựng của các cơ quan, tổ chức, cá nhân và cộng đồng dân cư có liên quan.
 
@@ -680,8 +660,6 @@ _07/VBHN-VPQH · Chương II > Mục 1_
 1. Cơ quan, tổ chức, chủ đầu tư lập quy hoạch xây dựng phải thực hiện việc lưu trữ hồ sơ đồ án quy hoạch xây dựng được phê duyệt theo quy định của pháp luật về lưu trữ.
 
 2. Cơ quan quản lý nhà nước về quy hoạch xây dựng, cơ quan quản lý đất đai các cấp có trách nhiệm lưu giữ hồ sơ quy hoạch xây dựng và cung cấp tài liệu lưu giữ này cho cá nhân, tổ chức, cơ quan nhà nước có thẩm quyền theo quy định của pháp luật.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 #### Mục 2. QUY HOẠCH XÂY DỰNG VÙNG
 
@@ -729,7 +707,7 @@ d) Xác định yêu cầu về tổ chức không gian đối với hệ thốn
 
 2. Nội dung đồ án quy hoạch xây dựng vùng gồm:
 
-a) Quy hoạch xây dựng vùng liên tỉnh, vùng tỉnh, vùng liên huyện, vùng huyện phải xác định và phân tích tiềm năng, động lực phát triển vùng; dự báo về tốc độ CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017 đô thị hoá; giải pháp phân vùng chức năng, phân bố hệ thống đô thị và điểm dân cư nông thôn; xác định khu vực chức năng chuyên ngành, cơ sở sản xuất, hệ thống công trình đầu mối hạ tầng kỹ thuật và hạ tầng xã hội có ý nghĩa vùng;
+a) Quy hoạch xây dựng vùng liên tỉnh, vùng tỉnh, vùng liên huyện, vùng huyện phải xác định và phân tích tiềm năng, động lực phát triển vùng; dự báo về tốc độ đô thị hoá; giải pháp phân vùng chức năng, phân bố hệ thống đô thị và điểm dân cư nông thôn; xác định khu vực chức năng chuyên ngành, cơ sở sản xuất, hệ thống công trình đầu mối hạ tầng kỹ thuật và hạ tầng xã hội có ý nghĩa vùng;
 
 b) Quy hoạch xây dựng vùng chức năng đặc thù được hình thành trên cơ sở tiềm năng về kinh tế - xã hội, quốc phòng, an ninh, di sản văn hóa, cảnh quan thiên nhiên; xác định và phân tích tiềm năng phát triển, khả năng khai thác, phân vùng chức năng, bố trí dân cư và tổ chức hệ thống công trình hạ tầng kỹ thuật phù hợp với tính chất và mục tiêu phát triển vùng;
 
@@ -762,8 +740,6 @@ c) Khu du lịch, khu sinh thái;
 d) Khu bảo tồn; khu di tích lịch sử - văn hóa, cách mạng;
 
 đ) Khu nghiên cứu, đào tạo; khu thể dục thể thao;
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 e) Cảng hàng không, cảng biển;
 
@@ -803,7 +779,7 @@ c) Đối với quy hoạch chung xây dựng, cải tạo khu chức năng đ�
 
 2. Đồ án quy hoạch chung xây dựng khu chức năng đặc thù gồm:
 
-a) Nội dung đồ án quy hoạch chung xây dựng khu chức năng đặc thù bao gồm việc xác định mục tiêu, động lực phát triển, quy mô dân số, đất đai, chỉ tiêu về hạ tầng kỹ thuật, hạ tầng xã hội; mô hình phát triển, định hướng phát triển không gian các khu chức năng, trung tâm hành chính, dịch vụ, thương mại, văn hóa, giáo dục, CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017 đào tạo, y tế, công viên cây xanh, thể dục, thể thao; hệ thống công trình hạ tầng kỹ thuật khung trên cao, trên mặt đất, dưới mặt nước và ngầm dưới mặt đất; đánh giá môi trường chiến lược; kế hoạch ưu tiên đầu tư và nguồn lực thực hiện;
+a) Nội dung đồ án quy hoạch chung xây dựng khu chức năng đặc thù bao gồm việc xác định mục tiêu, động lực phát triển, quy mô dân số, đất đai, chỉ tiêu về hạ tầng kỹ thuật, hạ tầng xã hội; mô hình phát triển, định hướng phát triển không gian các khu chức năng, trung tâm hành chính, dịch vụ, thương mại, văn hóa, giáo dục, đào tạo, y tế, công viên cây xanh, thể dục, thể thao; hệ thống công trình hạ tầng kỹ thuật khung trên cao, trên mặt đất, dưới mặt nước và ngầm dưới mặt đất; đánh giá môi trường chiến lược; kế hoạch ưu tiên đầu tư và nguồn lực thực hiện;
 
 b) Bản vẽ của đồ án quy hoạch chung xây dựng khu chức năng đặc thù được thể hiện theo tỷ lệ 1/5.000 hoặc 1/10.000;
 
@@ -834,8 +810,6 @@ b) Bản vẽ của đồ án quy hoạch phân khu xây dựng khu chức năng
 c) Thời hạn quy hoạch đối với quy hoạch phân khu xây dựng khu chức năng đặc thù được xác định trên cơ sở thời hạn quy hoạch chung và yêu cầu quản lý, phát triển của khu chức năng đặc thù;
 
 d) Đồ án quy hoạch phân khu xây dựng khu chức năng đặc thù được phê duyệt là cơ sở để xác định các dự án đầu tư xây dựng trong khu chức năng đặc thù và lập quy hoạch chi tiết xây dựng.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 ##### Điều 28. Quy hoạch chi tiết xây dựng trong khu chức năng đặc thù
 
@@ -879,7 +853,7 @@ b) Quy hoạch chi tiết xây dựng được lập cho điểm dân cư nông 
 
 _07/VBHN-VPQH · Chương II > Mục 4_
 
-1. Nhiệm vụ quy hoạch chung xây dựng xã gồm mục tiêu, phạm vi ranh giới xã; tính chất, chức năng của xã; xác định yếu tố tác động đến phát triển kinh tế - xã hội của xã; dự báo quy mô dân số, lao động; quy mô đất đai, chỉ tiêu kinh tế - kỹ thuật chủ yếu; yêu cầu về nguyên tắc tổ chức phân bố khu chức năng sản xuất CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017 nông nghiệp, công nghiệp, tiểu thủ công nghiệp, làng nghề, nhà ở, dịch vụ và hệ thống công trình hạ tầng kỹ thuật.
+1. Nhiệm vụ quy hoạch chung xây dựng xã gồm mục tiêu, phạm vi ranh giới xã; tính chất, chức năng của xã; xác định yếu tố tác động đến phát triển kinh tế - xã hội của xã; dự báo quy mô dân số, lao động; quy mô đất đai, chỉ tiêu kinh tế - kỹ thuật chủ yếu; yêu cầu về nguyên tắc tổ chức phân bố khu chức năng sản xuất nông nghiệp, công nghiệp, tiểu thủ công nghiệp, làng nghề, nhà ở, dịch vụ và hệ thống công trình hạ tầng kỹ thuật.
 
 2. Đồ án quy hoạch chung xây dựng xã gồm:
 
@@ -917,8 +891,6 @@ _07/VBHN-VPQH · Chương II > Mục 5_
 
 2. Cơ quan quản lý quy hoạch xây dựng thuộc Ủy ban nhân dân cấp tỉnh thẩm định nhiệm vụ và đồ án quy hoạch xây dựng thuộc thẩm quyền phê duyệt của Ủy ban nhân dân cùng cấp.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 3. Cơ quan quản lý quy hoạch xây dựng thuộc Ủy ban nhân dân cấp huyện thẩm định nhiệm vụ và đồ án quy hoạch xây dựng thuộc thẩm quyền phê duyệt của Ủy ban nhân dân cùng cấp.
 
 ##### Điều 33. Hội đồng thẩm định và nội dung thẩm định nhiệm vụ và đồ án quy hoạch xây dựng
@@ -954,8 +926,6 @@ _07/VBHN-VPQH · Chương II > Mục 5_
 a) Quy hoạch xây dựng vùng liên tỉnh, quy hoạch xây dựng vùng tỉnh, quy hoạch xây dựng vùng chức năng đặc thù và quy hoạch xây dựng vùng dọc tuyến đường cao tốc, hành lang kinh tế liên tỉnh; quy hoạch chuyên ngành hạ tầng kỹ thuật vùng liên tỉnh;
 
 b) Quy hoạch chung xây dựng khu kinh tế, quy hoạch chung xây dựng khu công nghệ cao;
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 c) Quy hoạch chung xây dựng khu du lịch, khu sinh thái, khu bảo tồn, khu di tích lịch sử - văn hóa, cách mạng, khu nghiên cứu, đào tạo, khu thể dục thể thao, khu chức năng đặc thù khác cấp quốc gia;
 
@@ -995,8 +965,6 @@ b) Có thay đổi về điều kiện địa lý tự nhiên, địa giới hà
 
 2. Quy hoạch xây dựng khu chức năng đặc thù được điều chỉnh khi có một trong các trường hợp sau:
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 a) Có điều chỉnh quy hoạch tổng thể phát triển kinh tế - xã hội, quy hoạch xây dựng, quy hoạch phát triển ngành của vùng;
 
 b) Hình thành dự án trọng điểm có ý nghĩa quốc gia làm ảnh hưởng lớn đến sử dụng đất, môi trường, bố cục không gian của khu chức năng;
@@ -1035,8 +1003,6 @@ a) Điều chỉnh tổng thể quy hoạch xây dựng được tiến hành kh
 
 b) Điều chỉnh tổng thể quy hoạch xây dựng phải bảo đảm đáp ứng yêu cầu thực tế, phù hợp xu thế phát triển kinh tế - xã hội và định hướng phát triển của vùng, của khu vực trong tương lai, nâng cao chất lượng môi trường sống, cơ sở hạ tầng và cảnh quan, bảo đảm tính kế thừa và không ảnh hưởng lớn đến các dự án đầu tư xây dựng đang triển khai.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 2. Điều chỉnh cục bộ quy hoạch xây dựng được quy định như sau:
 
 a) Điều chỉnh cục bộ quy hoạch xây dựng chỉ áp dụng đối với khu chức năng đặc thù;
@@ -1064,8 +1030,6 @@ _07/VBHN-VPQH · Chương II > Mục 6_
 2. Cơ quan, cá nhân có thẩm quyền phê duyệt quy hoạch xây dựng quyết định việc điều chỉnh cục bộ bằng văn bản trên cơ sở ý kiến của cơ quan thẩm định quy hoạch xây dựng.
 
 3. Cơ quan tổ chức lập quy hoạch xây dựng có trách nhiệm cập nhật và thể hiện trong hồ sơ quy hoạch xây dựng những nội dung điều chỉnh. Nội dung điều chỉnh quy hoạch xây dựng phải được công bố công khai theo quy định tại Điều 42 của Luật này.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 #### Mục 7. TỔ CHỨC THỰC HIỆN QUY HOẠCH XÂY DỰNG
 
@@ -1100,8 +1064,6 @@ b) Ủy ban nhân dân các cấp có trách nhiệm tổ chức công bố đ�
 3. Ủy ban nhân dân các cấp có trách nhiệm tổ chức công bố đồ án quy hoạch xây dựng phân khu và quy hoạch chi tiết xây dựng khu chức năng đặc thù được phê duyệt thuộc địa giới hành chính do mình quản lý để mọi người thực hiện và giám sát việc thực hiện.
 
 4. Ủy ban nhân dân xã tổ chức công bố quy hoạch xây dựng xã và điểm dân cư nông thôn.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 5. Trong thời hạn 30 ngày kể từ ngày quy hoạch xây dựng được phê duyệt, Ủy ban nhân dân các cấp có trách nhiệm tổ chức công bố quy hoạch xây dựng.
 
@@ -1143,8 +1105,6 @@ Chậm nhất là 15 ngày kể từ ngày có yêu cầu, cơ quan quản lý q
 
 4. Cơ quan, tổ chức cung cấp thông tin phải chịu trách nhiệm trước pháp luật về thời gian cung cấp thông tin và độ chính xác của các tài liệu, số liệu đã cung cấp.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 ##### Điều 44. Cắm mốc giới xây dựng ngoài thực địa
 
 _07/VBHN-VPQH · Chương II > Mục 7_
@@ -1178,8 +1138,6 @@ c) Ủy ban nhân dân cấp xã thực hiện cắm mốc giới xây dựng đ
 9. Khi quy hoạch xây dựng được điều chỉnh thì thực hiện điều chỉnh mốc giới theo quy hoạch điều chỉnh.
 
 10. Người nào có hành vi cắm mốc chỉ giới, cốt xây dựng sai vị trí, di dời, phá hoại mốc chỉ giới, cốt xây dựng thì tùy theo tính chất, mức độ vi phạm, bị xử lý kỷ luật, xử phạt vi phạm hành chính, truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường thiệt hại theo quy định của pháp luật.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 #### Mục 8. QUẢN LÝ XÂY DỰNG THEO QUY HOẠCH XÂY DỰNG
 
@@ -1219,8 +1177,6 @@ b) Ủy ban nhân dân cấp huyện cấp giấy phép quy hoạch xây dựng 
 
 6. Chính phủ quy định chi tiết nội dung, trình tự cấp giấy phép quy hoạch xây dựng.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 ##### Điều 48. Tổ chức quản lý thực hiện quy hoạch xây dựng
 
 _07/VBHN-VPQH · Chương II > Mục 8_
@@ -1259,8 +1215,6 @@ _07/VBHN-VPQH · Chương III > Mục 1_
 
 1. Trình tự đầu tư xây dựng có 03 giai đoạn gồm chuẩn bị dự án, thực hiện dự án và kết thúc xây dựng đưa công trình của dự án vào khai thác sử dụng, trừ trường hợp xây dựng nhà ở riêng lẻ.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 2. Dự án quan trọng quốc gia, dự án nhóm A gồm nhiều dự án thành phần trong đó mỗi dự án thành phần có thể vận hành độc lập, khai thác sử dụng hoặc được phân kỳ đầu tư để thực hiện thì dự án thành phần được quản lý thực hiện như một dự án độc lập. Việc phân chia dự án thành phần hoặc phân kỳ đầu tư phải được quy định trong nội dung quyết định đầu tư.
 
 3. Căn cứ điều kiện cụ thể của dự án, người quyết định đầu tư quyết định việc thực hiện tuần tự hoặc kết hợp, xen kẽ các công việc trong giai đoạn thực hiện dự án và kết thúc xây dựng đưa công trình vào khai thác sử dụng.
@@ -1296,8 +1250,6 @@ _07/VBHN-VPQH · Chương III > Mục 2_
 a) Công trình xây dựng sử dụng cho mục đích tôn giáo;
 
 b) Công trình xây dựng quy mô nhỏ và công trình khác do Chính phủ quy định.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 4. Khi xây dựng nhà ở riêng lẻ, chủ đầu tư không phải lập dự án hoặc Báo cáo kinh tế - kỹ thuật đầu tư xây dựng.
 
@@ -1340,8 +1292,6 @@ e) Tiêu chuẩn, quy chuẩn kỹ thuật được áp dụng và kết quả k
 a) Sự cần thiết và chủ trương đầu tư, mục tiêu đầu tư xây dựng, địa điểm xây dựng và diện tích sử dụng đất, quy mô công suất và hình thức đầu tư xây dựng;
 
 b) Khả năng bảo đảm các yếu tố để thực hiện dự án như sử dụng tài nguyên, lựa chọn công nghệ thiết bị, sử dụng lao động, hạ tầng kỹ thuật, tiêu thụ sản phẩm, yêu cầu trong khai thác sử dụng, thời gian thực hiện, phương án giải phóng mặt bằng xây dựng, tái định cư (nếu có), giải pháp tổ chức quản lý thực hiện dự án, vận hành, sử dụng công trình và bảo vệ môi trường;
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 c) Đánh giá tác động của dự án liên quan đến việc thu hồi đất, giải phóng mặt bằng, tái định cư; bảo vệ cảnh quan, môi trường sinh thái, an toàn trong xây dựng, phòng, chống cháy, nổ và các nội dung cần thiết khác;
 
@@ -1387,8 +1337,6 @@ a) Cơ quan chuyên môn về xây dựng theo phân cấp chủ trì thẩm đ�
 
 b) Cơ quan chuyên môn trực thuộc người quyết định đầu tư chủ trì thẩm định thiết kế công nghệ (nếu có), các nội dung khác của Báo cáo nghiên cứu khả thi đầu tư xây dựng.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 4. Đối với dự án sử dụng vốn khác thì thẩm quyền thẩm định dự án đầu tư xây dựng được quy định như sau:
 
 a) Cơ quan chuyên môn về xây dựng theo phân cấp thẩm định thiết kế cơ sở của dự án đầu tư xây dựng đối với công trình cấp đặc biệt, cấp I, công trình công cộng, công trình có ảnh hưởng lớn đến cảnh quan, môi trường và an toàn của cộng đồng. Cơ quan chuyên môn trực thuộc người quyết định đầu tư chủ trì tổ chức thẩm định thiết kế công nghệ (nếu có), các nội dung khác của Báo cáo nghiên cứu khả thi đầu tư xây dựng;
@@ -1408,8 +1356,6 @@ c) Trường hợp sử dụng vốn khác thì người quyết định đầu 
 6. Dự án đầu tư xây dựng có yêu cầu về phòng, chống cháy, nổ, bảo vệ môi trường, bảo đảm quốc phòng, an ninh phải được cơ quan nhà nước có thẩm quyền thẩm định.
 
 7. Cơ quan chuyên môn về xây dựng, người quyết định đầu tư được mời tổ chức, cá nhân có chuyên môn, kinh nghiệm tham gia thẩm định dự án hoặc yêu cầu chủ đầu tư lựa chọn tổ chức, cá nhân có đủ điều kiện năng lực hoạt động xây dựng, năng lực hành nghề xây dựng đã được đăng ký trên trang thông tin điện tử về năng lực hoạt động xây dựng theo quy định của Luật này để thẩm tra dự án làm cơ sở cho việc thẩm định, phê duyệt dự án. Chi phí thẩm tra, phí thẩm định dự án và thiết kế cơ sở được tính trong tổng mức đầu tư của dự án.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 8. Cơ quan chủ trì thẩm định có trách nhiệm tổng hợp kết quả thẩm định dự án trình người có thẩm quyền quyết định đầu tư xem xét, quyết định.
 
@@ -1445,8 +1391,6 @@ b) Đánh giá yếu tố bảo đảm tính khả thi của dự án gồm sự
 
 c) Đánh giá yếu tố bảo đảm tính hiệu quả của dự án gồm tổng mức đầu tư, tiến độ thực hiện dự án; chi phí khai thác vận hành; khả năng huy động vốn theo tiến độ, phân tích rủi ro, hiệu quả tài chính và hiệu quả kinh tế - xã hội của dự án.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 4. Đối với dự án chỉ cần lập Báo cáo kinh tế - kỹ thuật đầu tư xây dựng quy định tại khoản 3 Điều 52 của Luật này thì nội dung thẩm định gồm:
 
 a) Đánh giá về sự cần thiết đầu tư, quy mô; thời gian thực hiện; tổng mức đầu tư, hiệu quả về kinh tế - xã hội;
@@ -1481,7 +1425,7 @@ Thời gian thẩm định dự án được tính từ ngày cơ quan, tổ ch�
 
 _07/VBHN-VPQH · Chương III > Mục 2_
 
-1. Đối với dự án sử dụng vốn ngân sách nhà nước, vốn công trái quốc gia, vốn trái phiếu Chính phủ, vốn trái phiếu chính quyền địa phương, vốn hỗ trợ phát triển chính thức, vốn vay ưu đãi của nhà tài trợ nước ngoài, vốn tín dụng đầu tư phát CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017 triển của Nhà nước, vốn đầu tư từ nguồn thu để lại cho đầu tư nhưng chưa đưa vào cân đối ngân sách nhà nước, các khoản vốn vay khác của ngân sách địa phương để đầu tư thì thẩm quyền quyết định đầu tư xây dựng được thực hiện theo quy định của pháp luật về đầu tư công.
+1. Đối với dự án sử dụng vốn ngân sách nhà nước, vốn công trái quốc gia, vốn trái phiếu Chính phủ, vốn trái phiếu chính quyền địa phương, vốn hỗ trợ phát triển chính thức, vốn vay ưu đãi của nhà tài trợ nước ngoài, vốn tín dụng đầu tư phát triển của Nhà nước, vốn đầu tư từ nguồn thu để lại cho đầu tư nhưng chưa đưa vào cân đối ngân sách nhà nước, các khoản vốn vay khác của ngân sách địa phương để đầu tư thì thẩm quyền quyết định đầu tư xây dựng được thực hiện theo quy định của pháp luật về đầu tư công.
 
 2. Đối với dự án sử dụng vốn tín dụng do Chính phủ bảo lãnh, vốn vay được bảo đảm bằng tài sản nhà nước, vốn đầu tư phát triển của doanh nghiệp nhà nước, vốn từ quỹ phát triển hoạt động sự nghiệp, giá trị quyền sử dụng đất của cơ quan, tổ chức, doanh nghiệp nhà nước góp vốn để đầu tư xây dựng thì thẩm quyền quyết định đầu tư xây dựng được quy định như sau:
 
@@ -1515,8 +1459,6 @@ d) Khi chỉ số giá xây dựng do Bộ Xây dựng, Ủy ban nhân dân cấ
 
 6. Chính phủ quy định chi tiết về lập, thẩm định, phê duyệt, điều chỉnh dự án đầu tư xây dựng.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 #### Mục 3. QUẢN LÝ THỰC HIỆN DỰ ÁN ĐẦU TƯ XÂY DỰNG
 
 ##### Điều 62. Hình thức tổ chức quản lý dự án đầu tư xây dựng
@@ -1548,8 +1490,6 @@ _07/VBHN-VPQH · Chương III > Mục 3_
 3. Ban quản lý dự án đầu tư xây dựng chuyên ngành, Ban quản lý dự án đầu tư xây dựng khu vực có trách nhiệm sau:
 
 a) Thực hiện quyền và nghĩa vụ của chủ đầu tư theo quy định tại Điều 68 của Luật này, trực tiếp quản lý đối với những dự án do người quyết định đầu tư giao và thực hiện quyền, nghĩa vụ theo quy định tại Điều 69 của Luật này;
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 b) Bàn giao công trình cho cơ quan, đơn vị quản lý vận hành, khai thác sử dụng; trường hợp cần thiết được người quyết định đầu tư giao thì trực tiếp quản lý vận hành, khai thác sử dụng công trình.
 
@@ -1586,8 +1526,6 @@ _07/VBHN-VPQH · Chương III > Mục 3_
 1. Người quyết định đầu tư quyết định thời gian, tiến độ thực hiện khi phê duyệt dự án. Đối với công trình thuộc dự án sử dụng vốn ngân sách nhà nước thì tiến độ thi công xây dựng không được vượt quá thời gian thi công xây dựng công trình đã được người quyết định đầu tư phê duyệt.
 
 2. Chủ đầu tư, nhà thầu thi công xây dựng công trình phải lập kế hoạch tiến độ, biện pháp thi công xây dựng và quản lý thực hiện dự án theo tiến độ thi công xây dựng được duyệt.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 3. Chủ đầu tư có trách nhiệm tạm ứng, thanh toán khối lượng hoàn thành theo tiến độ thực hiện hợp đồng xây dựng.
 
@@ -1628,8 +1566,6 @@ e) Kiểm tra, giám sát việc thực hiện dự án; định kỳ báo cáo 
 g) Thu hồi vốn, trả nợ vốn vay đối với dự án có yêu cầu về thu hồi vốn, trả nợ vốn vay;
 
 h) Các nghĩa vụ khác theo quy định của pháp luật.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 ##### Điều 69. Quyền và nghĩa vụ của ban quản lý dự án đầu tư xây dựng
 
@@ -1687,8 +1623,6 @@ _07/VBHN-VPQH · Chương III > Mục 4_
 
 a) Yêu cầu chủ đầu tư, tổ chức và cá nhân có liên quan cung cấp thông tin phục vụ công tác thẩm định dự án và giải trình trong trường hợp cần thiết;
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 b) Thu phí thẩm định dự án theo quy định của pháp luật về phí và lệ phí;
 
 c) Yêu cầu chủ đầu tư thuê tổ chức tư vấn hoặc mời chuyên gia tư vấn có đủ năng lực kinh nghiệm tham gia thẩm định dự án khi cần thiết;
@@ -1743,8 +1677,6 @@ _07/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Khảo sát địa hình.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 2. Khảo sát địa chất công trình.
 
 3. Khảo sát địa chất thủy văn.
@@ -1795,8 +1727,6 @@ d) Điều chỉnh nhiệm vụ khảo sát xây dựng theo yêu cầu hợp l�
 
 e) Các quyền khác theo quy định của pháp luật.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 2. Chủ đầu tư có các nghĩa vụ sau:
 
 a) Lựa chọn nhà thầu khảo sát xây dựng, giám sát khảo sát xây dựng trong trường hợp không tự thực hiện khảo sát xây dựng, giám sát khảo sát xây dựng;
@@ -1839,8 +1769,6 @@ d) Bồi thường thiệt hại khi thực hiện không đúng nhiệm vụ kh
 
 đ) Các nghĩa vụ khác theo quy định của hợp đồng và của pháp luật có liên quan.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 #### Mục 2. THIẾT KẾ XÂY DỰNG
 
 ##### Điều 78. Quy định chung về thiết kế xây dựng
@@ -1875,7 +1803,7 @@ _07/VBHN-VPQH · Chương IV > Mục 2_
 
 3. Tuân thủ tiêu chuẩn áp dụng, quy chuẩn kỹ thuật, quy định của pháp luật về sử dụng vật liệu xây dựng, đáp ứng yêu cầu về công năng sử dụng, công nghệ áp dụng (nếu có); bảo đảm an toàn chịu lực, an toàn trong sử dụng, mỹ quan, bảo vệ môi trường, ứng phó với biến đổi khí hậu, phòng, chống cháy, nổ và điều kiện an toàn khác.
 
-4. Có giải pháp thiết kế phù hợp và chi phí xây dựng hợp lý; bảo đảm đồng bộ trong từng công trình và với các công trình liên quan; bảo đảm điều kiện về tiện nghi, vệ sinh, sức khỏe cho người sử dụng; tạo điều kiện cho người khuyết tật, CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017 người cao tuổi, trẻ em sử dụng công trình. Khai thác lợi thế và hạn chế tác động bất lợi của điều kiện tự nhiên; ưu tiên sử dụng vật liệu tại chỗ, vật liệu thân thiện với môi trường.
+4. Có giải pháp thiết kế phù hợp và chi phí xây dựng hợp lý; bảo đảm đồng bộ trong từng công trình và với các công trình liên quan; bảo đảm điều kiện về tiện nghi, vệ sinh, sức khỏe cho người sử dụng; tạo điều kiện cho người khuyết tật, người cao tuổi, trẻ em sử dụng công trình. Khai thác lợi thế và hạn chế tác động bất lợi của điều kiện tự nhiên; ưu tiên sử dụng vật liệu tại chỗ, vật liệu thân thiện với môi trường.
 
 5. Thiết kế xây dựng phải được thẩm định, phê duyệt theo quy định của Luật này, trừ trường hợp quy định tại khoản 7 Điều này.
 
@@ -1921,8 +1849,6 @@ _07/VBHN-VPQH · Chương IV > Mục 2_
 
 3. Tác giả của thiết kế kiến trúc công trình xây dựng khi trúng tuyển hoặc được tuyển chọn được bảo hộ quyền tác giả, được ưu tiên lựa chọn để lập dự án đầu tư xây dựng và thiết kế xây dựng khi có đủ điều kiện năng lực theo quy định.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 4. Chính phủ quy định chi tiết về thi tuyển, tuyển chọn thiết kế kiến trúc công trình xây dựng.
 
 ##### Điều 82. Thẩm quyền thẩm định, phê duyệt thiết kế kỹ thuật, thiết kế bản vẽ thi công và dự toán xây dựng
@@ -1949,7 +1875,7 @@ b) Cơ quan chuyên môn trực thuộc người quyết định đầu tư th�
 
 c) Người quyết định đầu tư, chủ đầu tư phê duyệt thiết kế, dự toán xây dựng.
 
-4. Cơ quan chuyên môn về xây dựng, người quyết định đầu tư được mời tổ chức, cá nhân có chuyên môn, kinh nghiệm tham gia thẩm định thiết kế xây dựng hoặc yêu cầu chủ đầu tư lựa chọn tổ chức, cá nhân tư vấn đủ điều kiện năng lực CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017 hoạt động, năng lực hành nghề đã được đăng ký trên trang thông tin điện tử về năng lực hoạt động xây dựng để thẩm tra thiết kế, dự toán xây dựng làm cơ sở cho việc thẩm định, phê duyệt thiết kế, dự toán xây dựng. Chi phí thẩm tra, phí thẩm định thiết kế, dự toán xây dựng được tính trong tổng mức đầu tư của dự án.
+4. Cơ quan chuyên môn về xây dựng, người quyết định đầu tư được mời tổ chức, cá nhân có chuyên môn, kinh nghiệm tham gia thẩm định thiết kế xây dựng hoặc yêu cầu chủ đầu tư lựa chọn tổ chức, cá nhân tư vấn đủ điều kiện năng lực hoạt động, năng lực hành nghề đã được đăng ký trên trang thông tin điện tử về năng lực hoạt động xây dựng để thẩm tra thiết kế, dự toán xây dựng làm cơ sở cho việc thẩm định, phê duyệt thiết kế, dự toán xây dựng. Chi phí thẩm tra, phí thẩm định thiết kế, dự toán xây dựng được tính trong tổng mức đầu tư của dự án.
 
 5. Cơ quan nhà nước có thẩm quyền theo quy định của pháp luật có trách nhiệm thẩm định về môi trường, phòng, chống cháy, nổ và nội dung khác theo quy định của pháp luật khi thẩm định thiết kế xây dựng.
 
@@ -1990,8 +1916,6 @@ _07/VBHN-VPQH · Chương IV > Mục 2_
 a) Khi điều chỉnh dự án đầu tư xây dựng có yêu cầu điều chỉnh thiết kế xây dựng;
 
 b) Trong quá trình thi công xây dựng có yêu cầu phải điều chỉnh thiết kế xây dựng để bảo đảm chất lượng công trình và hiệu quả của dự án.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 2. Khi điều chỉnh thiết kế xây dựng theo quy định tại khoản 1 Điều này mà có thay đổi về địa chất công trình, tải trọng thiết kế, giải pháp kết cấu, vật liệu của kết cấu chịu lực, biện pháp tổ chức thi công ảnh hưởng đến an toàn chịu lực của công trình thì việc điều chỉnh thiết kế xây dựng phải được thẩm định và phê duyệt theo quy định tại Điều 82 của Luật này.
 
@@ -2039,8 +1963,6 @@ a) Yêu cầu chủ đầu tư và các bên liên quan cung cấp thông tin, t
 
 b) Từ chối thực hiện yêu cầu ngoài nhiệm vụ thiết kế xây dựng và ngoài hợp đồng thiết kế xây dựng;
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 c) Quyền tác giả đối với thiết kế xây dựng;
 
 d) Thuê nhà thầu phụ thực hiện thiết kế xây dựng theo quy định của hợp đồng thiết kế xây dựng;
@@ -2076,8 +1998,6 @@ b) Thu phí thẩm định thiết kế, dự toán xây dựng theo quy định
 c) Mời chuyên gia tham gia thẩm định hoặc yêu cầu chủ đầu tư lựa chọn tổ chức tư vấn có đủ năng lực kinh nghiệm để thẩm tra thiết kế, dự toán xây dựng làm cơ sở thẩm định khi cần thiết;
 
 d) Bảo lưu ý kiến thẩm định, từ chối yêu cầu làm sai lệch kết quả thẩm định thiết kế, dự toán xây dựng.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 2. Cơ quan, tổ chức thẩm định thiết kế, dự toán xây dựng có trách nhiệm sau:
 
@@ -2121,8 +2041,6 @@ d) Công trình xây dựng theo tuyến ngoài đô thị nhưng phù hợp v�
 
 đ) Công trình xây dựng thuộc dự án khu công nghiệp, khu chế xuất, khu công nghệ cao có quy hoạch chi tiết 1/500 đã được cơ quan nhà nước có thẩm quyền phê duyệt và được thẩm định thiết kế xây dựng theo quy định của Luật này;
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 e) Nhà ở thuộc dự án phát triển đô thị, dự án phát triển nhà ở có quy mô dưới 7 tầng và tổng diện tích sàn dưới 500 m2 có quy hoạch chi tiết 1/500 đã được cơ quan nhà nước có thẩm quyền phê duyệt;
 
 g) Công trình sửa chữa, cải tạo, lắp đặt thiết bị bên trong công trình không làm thay đổi kết cấu chịu lực, không làm thay đổi công năng sử dụng, không làm ảnh hưởng tới môi trường, an toàn công trình;
@@ -2165,8 +2083,6 @@ _07/VBHN-VPQH · Chương V_
 
 7. Mật độ xây dựng (nếu có).
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 8. Hệ số sử dụng đất (nếu có).
 
 9. Đối với công trình dân dụng, công trình công nghiệp, nhà ở riêng lẻ, ngoài các nội dung quy định từ khoản 1 đến khoản 8 Điều này còn phải có nội dung về tổng diện tích xây dựng, diện tích xây dựng tầng 1 (tầng trệt), số tầng (bao gồm cả tầng hầm, tầng áp mái, tầng kỹ thuật, tum), chiều cao tối đa toàn công trình.
@@ -2205,8 +2121,6 @@ a) Phù hợp với mục đích sử dụng đất theo quy hoạch sử dụng
 
 b) Bảo đảm an toàn cho công trình, công trình lân cận và yêu cầu về bảo vệ môi trường, phòng, chống cháy, nổ; bảo đảm an toàn hạ tầng kỹ thuật, hành lang bảo vệ công trình thủy lợi, đê điều, năng lượng, giao thông, khu di sản văn hóa, di tích lịch sử - văn hóa; bảo đảm khoảng cách an toàn đến công trình dễ cháy, nổ, độc hại và công trình quan trọng có liên quan đến quốc phòng, an ninh;
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 c) Thiết kế xây dựng nhà ở riêng lẻ được thực hiện theo quy định tại khoản 7
 
 Điều 79 của Luật này;
@@ -2238,8 +2152,6 @@ c) Chủ đầu tư cam kết tự phá dỡ công trình khi hết thời hạn
 4. Đối với công trình, nhà ở riêng lẻ được cấp giấy phép xây dựng có thời hạn, khi hết thời hạn mà kế hoạch thực hiện quy hoạch xây dựng chưa được triển khai thì cơ quan đã cấp giấy phép xây dựng có trách nhiệm thông báo cho chủ sở hữu công trình hoặc người được giao sử dụng công trình về điều chỉnh quy hoạch xây dựng và thực hiện gia hạn giấy phép xây dựng có thời hạn.
 
 5. Đối với công trình, nhà ở riêng lẻ thuộc khu vực đã có quy hoạch phân khu xây dựng được cơ quan nhà nước có thẩm quyền phê duyệt và có kế hoạch sử dụng đất hàng năm của cấp huyện thì không cấp giấy phép xây dựng có thời hạn cho việc xây dựng mới mà chỉ cấp giấy phép xây dựng có thời hạn để sửa chữa, cải tạo.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 ##### Điều 95. Hồ sơ đề nghị cấp giấy phép xây dựng mới
 
@@ -2291,8 +2203,6 @@ b) Bản sao giấy phép hoặc văn bản chấp thuận về sự cần thi�
 
 a) Các tài liệu quy định tại khoản 2 Điều này; trường hợp thuê đất hoặc công trình để thực hiện quảng cáo thì phải có bản sao hợp đồng thuê đất hoặc hợp đồng thuê công trình;
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 b) Bản sao giấy phép hoặc văn bản chấp thuận về sự cần thiết xây dựng và quy mô công trình của cơ quan quản lý nhà nước có thẩm quyền về quảng cáo.
 
 7. Hồ sơ đề nghị cấp giấy phép xây dựng đối với công trình của cơ quan ngoại giao và tổ chức quốc tế theo quy định của Chính phủ.
@@ -2334,8 +2244,6 @@ b) Phần bản vẽ biện pháp thi công di dời công trình.
 _07/VBHN-VPQH · Chương V_
 
 1. Trong quá trình xây dựng, trường hợp có điều chỉnh thiết kế làm thay đổi một trong các nội dung dưới đây thì chủ đầu tư phải đề nghị điều chỉnh giấy phép xây dựng:
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 a) Thay đổi hình thức kiến trúc mặt ngoài của công trình đối với công trình trong đô thị thuộc khu vực có yêu cầu về quản lý kiến trúc;
 
@@ -2379,8 +2287,6 @@ a) Đơn đề nghị cấp lại giấy phép xây dựng;
 
 b) Bản chính giấy phép xây dựng đã được cấp đối với trường hợp giấy phép xây dựng bị rách, nát.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 ##### Điều 101. Thu hồi, hủy giấy phép xây dựng
 
 _07/VBHN-VPQH · Chương V_
@@ -2405,7 +2311,7 @@ b) Cơ quan có thẩm quyền cấp giấy phép xây dựng có trách nhiệm
 
 c) Trong thời hạn 07 ngày làm việc kể từ ngày nhận được hồ sơ, cơ quan có thẩm quyền cấp giấy phép xây dựng phải tổ chức thẩm định hồ sơ, kiểm tra thực địa. Khi thẩm định hồ sơ, cơ quan có thẩm quyền phải xác định tài liệu còn thiếu, tài liệu không đúng theo quy định hoặc không đúng với thực tế để thông báo một lần bằng văn bản cho chủ đầu tư bổ sung, hoàn chỉnh hồ sơ. Trường hợp hồ sơ bổ sung chưa đáp ứng được yêu cầu theo văn bản thông báo thì trong thời hạn 05 ngày làm việc, cơ quan có thẩm quyền có trách nhiệm thông báo bằng văn bản hướng dẫn cho chủ đầu tư tiếp tục hoàn thiện hồ sơ. Chủ đầu tư có trách nhiệm bổ sung, hoàn thiện hồ sơ theo văn bản thông báo. Trường hợp việc bổ sung hồ sơ vẫn không đáp ứng được các nội dung theo thông báo thì trong thời hạn 03 ngày làm việc, cơ quan có thẩm quyền có trách nhiệm thông báo đến chủ đầu tư về lý do không cấp giấy phép;
 
-d) Căn cứ quy mô, tính chất, loại công trình và địa điểm xây dựng công trình có trong hồ sơ đề nghị cấp giấy phép xây dựng, cơ quan có thẩm quyền cấp giấy phép xây dựng có trách nhiệm đối chiếu các điều kiện theo quy định tại Luật này CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017 để gửi văn bản lấy ý kiến của các cơ quan quản lý nhà nước về những lĩnh vực liên quan đến công trình xây dựng theo quy định của pháp luật;
+d) Căn cứ quy mô, tính chất, loại công trình và địa điểm xây dựng công trình có trong hồ sơ đề nghị cấp giấy phép xây dựng, cơ quan có thẩm quyền cấp giấy phép xây dựng có trách nhiệm đối chiếu các điều kiện theo quy định tại Luật này để gửi văn bản lấy ý kiến của các cơ quan quản lý nhà nước về những lĩnh vực liên quan đến công trình xây dựng theo quy định của pháp luật;
 
 đ) Trong thời gian 12 ngày đối với công trình và nhà ở riêng lẻ kể từ ngày nhận được hồ sơ, các cơ quan quản lý nhà nước được hỏi ý kiến có trách nhiệm trả lời bằng văn bản về những nội dung thuộc chức năng quản lý của mình. Sau thời hạn trên, nếu các cơ quan này không có ý kiến thì được coi là đã đồng ý và phải chịu trách nhiệm về những nội dung thuộc chức năng quản lý của mình; cơ quan cấp giấy phép xây dựng căn cứ các quy định hiện hành để quyết định việc cấp giấy phép xây dựng;
 
@@ -2426,8 +2332,6 @@ b) Chủ đầu tư có trách nhiệm nộp lệ phí theo quy định khi nộ
 4. Trường hợp hồ sơ không đủ điều kiện để cấp giấy phép xây dựng trong thời hạn quy định tại khoản 2 Điều này, cơ quan có thẩm quyền cấp phép xây dựng phải thông báo bằng văn bản và nêu rõ lý do cho chủ đầu tư biết. Nếu quá thời hạn ghi trong giấy biên nhận mà cơ quan có thẩm quyền không trả lời thì chủ đầu tư được phép xây dựng công trình theo hồ sơ thiết kế đã được thẩm định, phê duyệt theo quy định có trong hồ sơ đề nghị cấp giấy phép xây dựng.
 
 5. Chính phủ quy định chi tiết về hồ sơ đề nghị cấp giấy phép xây dựng, điều chỉnh, gia hạn, cấp lại, thu hồi giấy phép xây dựng đối với từng loại giấy phép xây dựng, từng loại công trình.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 6. Bộ trưởng Bộ Xây dựng quy định chi tiết mẫu đơn đề nghị, bản vẽ thiết kế trong hồ sơ đề nghị cấp giấy phép xây dựng.
 
@@ -2466,8 +2370,6 @@ _07/VBHN-VPQH · Chương V_
 _07/VBHN-VPQH · Chương V_
 
 1. Thực hiện trách nhiệm theo quy định tại điểm đ khoản 1 Điều 102 của Luật này.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 2. Thực hiện các biện pháp cần thiết khi nhận được thông báo của cơ quan có thẩm quyền xử lý vi phạm đối với công trình xây dựng sai quy hoạch, xây dựng không có giấy phép hoặc không đúng với giấy phép xây dựng được cấp.
 
@@ -2515,8 +2417,6 @@ d) Có hợp đồng thi công xây dựng được ký giữa chủ đầu tư 
 
 e) Có biện pháp bảo đảm an toàn, bảo vệ môi trường trong quá trình thi công xây dựng.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 2. Việc khởi công xây dựng nhà ở riêng lẻ chỉ cần đáp ứng điều kiện quy định tại điểm b khoản 1 Điều này.
 
 ##### Điều 108. Chuẩn bị mặt bằng xây dựng
@@ -2557,8 +2457,6 @@ d) Trong phạm vi công trường xây dựng phải có các biển báo chỉ
 
 3. Nhà thầu thi công xây dựng phải có các biện pháp bảo đảm an toàn cho người và phương tiện ra vào công trường, tập kết và xử lý chất thải xây dựng phù hợp, không gây ảnh hưởng xấu đến môi trường xung quanh khu vực công trường xây dựng.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 ##### Điều 110. Yêu cầu về sử dụng vật liệu xây dựng
 
 _07/VBHN-VPQH · Chương VI > Mục 1_
@@ -2594,8 +2492,6 @@ _07/VBHN-VPQH · Chương VI > Mục 2_
 _07/VBHN-VPQH · Chương VI > Mục 2_
 
 1. Chủ đầu tư có các quyền sau:
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 a) Tự thực hiện thi công xây dựng công trình khi có đủ năng lực hoạt động thi công xây dựng công trình phù hợp hoặc lựa chọn nhà thầu thi công xây dựng;
 
@@ -2641,8 +2537,6 @@ _07/VBHN-VPQH · Chương VI > Mục 2_
 
 a) Từ chối thực hiện những yêu cầu trái pháp luật;
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 b) Đề xuất sửa đổi thiết kế xây dựng cho phù hợp với thực tế thi công để bảo đảm chất lượng và hiệu quả;
 
 c) Yêu cầu thanh toán giá trị khối lượng xây dựng hoàn thành theo đúng hợp đồng;
@@ -2685,8 +2579,6 @@ _07/VBHN-VPQH · Chương VI > Mục 2_
 
 1. Nhà thầu thiết kế có các quyền sau:
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 a) Các quyền quy định tại khoản 1 Điều 86 của Luật này;
 
 b) Yêu cầu chủ đầu tư, nhà thầu thi công xây dựng thực hiện theo đúng thiết kế;
@@ -2720,8 +2612,6 @@ _07/VBHN-VPQH · Chương VI > Mục 2_
 2. Chủ đầu tư phải bố trí người có đủ năng lực theo dõi, kiểm tra việc thực hiện các quy định về an toàn của nhà thầu thi công xây dựng; tạm dừng hoặc đình chỉ thi công khi phát hiện có sự cố gây mất an toàn công trình, dấu hiệu vi phạm quy định về an toàn; phối hợp với nhà thầu xử lý, khắc phục khi xảy ra sự cố hoặc tai nạn lao động; thông báo kịp thời với cơ quan chức năng có thẩm quyền khi xảy ra sự cố công trình, tai nạn lao động gây chết người.
 
 3. Nhà thầu thi công xây dựng phải đề xuất, thực hiện các biện pháp bảo đảm an toàn cho người, máy, thiết bị, tài sản, công trình đang xây dựng, công trình ngầm và các công trình liền kề; máy, thiết bị, vật tư phục vụ thi công có yêu cầu nghiêm ngặt về an toàn lao động phải được kiểm định về an toàn trước khi đưa vào sử dụng.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 ##### Điều 116. Bảo vệ môi trường trong thi công xây dựng công trình
 
@@ -2769,8 +2659,6 @@ a) Phá dỡ công trình chỉ được thực hiện theo quyết định củ
 
 b) Phá dỡ công trình phải được thực hiện theo phương án, giải pháp phá dỡ được duyệt, bảo đảm an toàn và bảo vệ môi trường.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 3. Trách nhiệm của các bên trong việc phá dỡ công trình xây dựng được quy định như sau:
 
 a) Tổ chức, cá nhân được giao tổ chức thực hiện việc phá dỡ công trình phải chịu trách nhiệm về việc thực hiện các quy định tại khoản 2 Điều này; chịu trách nhiệm trước pháp luật và bồi thường thiệt hại do mình gây ra;
@@ -2800,8 +2688,6 @@ b) Cơ quan nhà nước có thẩm quyền tổ chức giám định nguyên nh
 3. Công trình có sự cố chỉ được thi công xây dựng hoặc tiếp tục vận hành, khai thác sử dụng khi được cơ quan nhà nước có thẩm quyền giải quyết sự cố cho phép.
 
 4. Tổ chức, cá nhân gây ra sự cố công trình có trách nhiệm bồi thường thiệt hại và chịu chi phí có liên quan, bị xử lý vi phạm hành chính; cá nhân bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 #### Mục 3. GIÁM SÁT THI CÔNG XÂY DỰNG, NGHIỆM THU, BÀN GIAO CÔNG TRÌNH XÂY DỰNG
 
@@ -2842,8 +2728,6 @@ d) Đình chỉ thực hiện hoặc chấm dứt hợp đồng giám sát thi c
 2. Chủ đầu tư có các nghĩa vụ sau:
 
 a) Lựa chọn tư vấn giám sát có đủ điều kiện năng lực phù hợp với loại, cấp công trình xây dựng để ký kết hợp đồng giám sát thi công xây dựng công trình trong trường hợp không tự thực hiện giám sát thi công xây dựng;
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 b) Thông báo cho các bên liên quan về quyền và nghĩa vụ của tư vấn giám sát;
 
@@ -2891,8 +2775,6 @@ e) Bồi thường thiệt hại khi làm sai lệch kết quả giám sát đ�
 
 g) Các nghĩa vụ khác theo quy định của hợp đồng và quy định của pháp luật có liên quan.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 ##### Điều 123. Nghiệm thu công trình xây dựng
 
 _07/VBHN-VPQH · Chương VI > Mục 3_
@@ -2926,8 +2808,6 @@ a) Đã thực hiện nghiệm thu công trình xây dựng theo đúng quy đ�
 b) Bảo đảm an toàn trong vận hành, khai thác khi đưa công trình vào sử dụng.
 
 2. Chủ đầu tư có trách nhiệm tiếp nhận công trình theo đúng hợp đồng đã ký kết với nhà thầu. Người tham gia bàn giao công trình phải chịu trách nhiệm về sản phẩm do mình xác nhận trong quá trình bàn giao công trình xây dựng. Trường hợp chủ đầu tư không đồng thời là người quản lý sử dụng công trình thì chủ đầu tư có trách nhiệm bàn giao công trình xây dựng cho chủ quản lý sử dụng công trình sau khi đã tổ chức nghiệm thu công trình xây dựng. Việc bàn giao công trình xây dựng phải được lập thành biên bản.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 3. Khi bàn giao công trình xây dựng, nhà thầu thi công xây dựng phải giao cho chủ đầu tư các tài liệu gồm bản vẽ hoàn công, quy trình hướng dẫn vận hành, quy trình bảo trì công trình, danh mục các thiết bị, phụ tùng, vật tư dự trữ thay thế và các tài liệu cần thiết khác có liên quan.
 
@@ -2964,8 +2844,6 @@ c) Việc bảo trì công trình phải bảo đảm an toàn đối với côn
 3. Việc bảo trì công trình xây dựng, thiết bị công trình phải được thực hiện theo kế hoạch bảo trì và quy trình bảo trì được phê duyệt.
 
 4. Chính phủ quy định chi tiết về bảo trì công trình xây dựng và trách nhiệm công bố công trình xây dựng hết thời hạn sử dụng.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 ##### Điều 127. Dừng khai thác sử dụng công trình xây dựng
 
@@ -3009,8 +2887,6 @@ _07/VBHN-VPQH · Chương VI > Mục 5_
 
 1. Công trình xây dựng theo lệnh khẩn cấp được xây dựng nhằm đáp ứng kịp thời các yêu cầu khẩn cấp về phòng, chống thiên tai, địch họa và các yêu cầu khẩn cấp khác.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 2. Cơ quan, tổ chức, cá nhân được giao quản lý thực hiện xây dựng công trình theo lệnh khẩn cấp được tự quyết định trình tự khảo sát, thiết kế, thi công xây dựng phù hợp với yêu cầu về tình trạng khẩn cấp; chịu trách nhiệm tổ chức thực hiện xây dựng công trình, bảo đảm đáp ứng kịp thời yêu cầu, tiến độ thực hiện nhằm hạn chế tối đa thiệt hại về người và tài sản có thể xảy ra.
 
 ##### Điều 131. Xây dựng công trình tạm
@@ -3036,8 +2912,6 @@ _07/VBHN-VPQH · Chương VII > Mục 1_
 2. Nhà nước thực hiện quản lý chi phí đầu tư xây dựng thông qua việc ban hành, hướng dẫn, kiểm tra việc thực hiện các quy định pháp luật; hướng dẫn phương pháp lập và quản lý chi phí đầu tư xây dựng, đo bóc khối lượng công trình, giá ca máy và thiết bị thi công, điều chỉnh dự toán xây dựng, chỉ số giá xây dựng, kiểm soát chi phí trong đầu tư xây dựng; hướng dẫn và quản lý việc cấp chứng chỉ định giá xây dựng; công bố các chỉ tiêu, định mức xây dựng, chỉ số giá xây dựng.
 
 3. Chủ đầu tư chịu trách nhiệm quản lý chi phí đầu tư xây dựng từ giai đoạn chuẩn bị dự án đến khi kết thúc xây dựng đưa dự án vào vận hành, khai thác sử dụng trong phạm vi tổng mức đầu tư của dự án được phê duyệt. Chủ đầu tư được thuê tổ chức, cá nhân tư vấn quản lý chi phí đủ điều kiện năng lực để lập, thẩm tra và kiểm soát chi phí đầu tư xây dựng.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 4. Việc thanh tra, kiểm tra, kiểm toán chi phí đầu tư xây dựng phải được thực hiện trên cơ sở điều kiện, cách thức xác định chi phí đầu tư xây dựng đã được người quyết định đầu tư, chủ đầu tư chấp thuận phù hợp với các quy định, hướng dẫn về lập, quản lý chi phí đầu tư xây dựng và trình tự đầu tư xây dựng.
 
@@ -3066,8 +2940,6 @@ _07/VBHN-VPQH · Chương VII > Mục 1_
 4. Tổng mức đầu tư xây dựng phải được thẩm định, phê duyệt và là cơ sở để quản lý chi phí của dự án. Đối với dự án sử dụng vốn nhà nước, tổng mức đầu tư xây dựng được phê duyệt là mức chi phí tối đa mà chủ đầu tư được phép sử dụng để thực hiện dự án.
 
 5. Tổng mức đầu tư xây dựng được phê duyệt của dự án sử dụng vốn nhà nước chỉ được điều chỉnh khi điều chỉnh dự án theo quy định tại khoản 1 Điều 61 của Luật này. Đối với dự án sử dụng vốn khác, việc điều chỉnh tổng mức đầu tư do người quyết định đầu tư quyết định.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 ##### Điều 135. Dự toán xây dựng
 
@@ -3102,8 +2974,6 @@ _07/VBHN-VPQH · Chương VII > Mục 1_
 4. Chỉ số giá xây dựng là chỉ tiêu phản ánh mức độ biến động của giá xây dựng công trình theo thời gian và làm cơ sở cho việc xác định, điều chỉnh tổng mức đầu tư, dự toán xây dựng công trình, giá hợp đồng xây dựng và quản lý chi phí đầu tư xây dựng công trình.
 
 Bộ Xây dựng công bố chỉ số giá xây dựng quốc gia, Ủy ban nhân dân cấp tỉnh công bố chỉ số giá xây dựng tại địa phương.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 ##### Điều 137. Thanh toán, quyết toán dự án đầu tư xây dựng
 
@@ -3144,8 +3014,6 @@ b) Trung thực, hợp tác và đúng pháp luật;
 c) Không xâm phạm đến lợi ích của Nhà nước, cộng đồng và lợi ích hợp pháp của tổ chức, cá nhân khác.
 
 4. Ngôn ngữ sử dụng trong hợp đồng xây dựng là tiếng Việt. Trường hợp hợp đồng xây dựng có sự tham gia của bên nước ngoài thì ngôn ngữ sử dụng là tiếng Việt và ngôn ngữ khác do các bên hợp đồng thỏa thuận.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 5. Hợp đồng xây dựng phải được ký kết và thực hiện phù hợp với quy định của Luật này và quy định của pháp luật có liên quan.
 
@@ -3204,8 +3072,6 @@ h) Hợp đồng xây dựng sử dụng vốn nhà nước chỉ áp dụng cá
 _07/VBHN-VPQH · Chương VII > Mục 2_
 
 1. Hợp đồng xây dựng gồm các nội dung sau:
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 a) Căn cứ pháp lý áp dụng;
 
@@ -3269,8 +3135,6 @@ h) Các phụ lục của hợp đồng;
 
 i) Các tài liệu khác có liên quan.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 3. Thứ tự ưu tiên áp dụng các tài liệu kèm theo hợp đồng xây dựng do các bên tham gia hợp đồng thỏa thuận. Trường hợp các bên tham gia hợp đồng không thỏa thuận thì áp dụng theo thứ tự quy định tại khoản 2 điều này.
 
 ##### Điều 143. Điều chỉnh hợp đồng xây dựng
@@ -3308,8 +3172,6 @@ _07/VBHN-VPQH · Chương VII > Mục 2_
 3. Bên giao thầu phải thanh toán đủ giá trị của từng lần thanh toán cho bên nhận thầu sau khi đã giảm trừ tiền tạm ứng, tiền bảo hành công trình theo thỏa thuận hợp đồng, trừ trường hợp các bên có thỏa thuận khác.
 
 4. Đối với hợp đồng trọn gói, việc thanh toán được thực hiện theo tỷ lệ phần trăm giá hợp đồng hoặc giá công trình, hạng mục công trình, khối lượng công việc tương ứng với giai đoạn thanh toán được các bên thỏa thuận trong hợp đồng.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 5. Đối với hợp đồng theo đơn giá cố định và đơn giá điều chỉnh, việc thanh toán trên cơ sở khối lượng thực tế hoàn thành được nghiệm thu và đơn giá hợp đồng hoặc đơn giá điều chỉnh theo thỏa thuận hợp đồng.
 
@@ -3349,8 +3211,6 @@ c) Bên giao thầu không thanh toán cho bên nhận thầu vượt quá thờ
 
 4. Trước khi một bên tạm dừng, chấm dứt thực hiện hợp đồng xây dựng theo quy định tại các khoản 1, 2 và 3 Điều này thì phải thông báo cho bên kia bằng văn bản, trong đó nêu rõ lý do tạm dừng, chấm dứt hợp đồng; trường hợp không thông báo mà gây thiệt hại cho bên kia thì phải bồi thường thiệt hại.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 ##### Điều 146. Thưởng, phạt hợp đồng xây dựng, bồi thường thiệt hại do vi phạm và giải quyết tranh chấp hợp đồng xây dựng
 
 _07/VBHN-VPQH · Chương VII > Mục 2_
@@ -3380,8 +3240,6 @@ d) Bên giao thầu chậm thanh toán theo thỏa thuận trong hợp đồng.
 6. Trường hợp một bên vi phạm hợp đồng do nguyên nhân của bên thứ ba, bên vi phạm phải chịu trách nhiệm vi phạm hợp đồng trước bên kia. Tranh chấp giữa bên vi phạm với bên thứ ba được giải quyết theo quy định của pháp luật.
 
 7. Trường hợp hành vi vi phạm hợp đồng của một bên xâm hại tới thân thể, quyền lợi, tài sản của bên kia, bên bị tổn hại có quyền yêu cầu bên kia gánh chịu trách nhiệm vi phạm hợp đồng theo thỏa thuận trong hợp đồng và quy định của pháp luật có liên quan.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 8. Nguyên tắc và trình tự giải quyết tranh chấp hợp đồng xây dựng được quy định như sau:
 
@@ -3419,8 +3277,6 @@ _07/VBHN-VPQH · Chương VIII_
 
 2. Nhà thầu là tổ chức, cá nhân nước ngoài hoạt động xây dựng tại Việt Nam phải tuân thủ quy định của pháp luật về đấu thầu và được cơ quan quản lý nhà nước về xây dựng cấp giấy phép hoạt động.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 3. Những chức danh, cá nhân hành nghề hoạt động xây dựng độc lập phải có chứng chỉ hành nghề theo quy định gồm an toàn lao động; giám đốc quản lý dự án, cá nhân trực tiếp tham gia quản lý dự án; chủ trì thiết kế quy hoạch xây dựng; chủ nhiệm khảo sát xây dựng; chủ nhiệm, chủ trì thiết kế, thẩm tra thiết kế xây dựng;
 
 chỉ huy trưởng công trường; giám sát thi công xây dựng; kiểm định xây dựng; định giá xây dựng. Chứng chỉ hành nghề được phân thành hạng I, hạng II, hạng III.
@@ -3454,8 +3310,6 @@ b) Sở Xây dựng, tổ chức xã hội - nghề nghiệp có đủ điều k
 _07/VBHN-VPQH · Chương VIII_
 
 1. Có đủ điều kiện năng lực lập thiết kế quy hoạch xây dựng phù hợp.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 2. Cá nhân đảm nhận chức danh chủ nhiệm, chủ trì thiết kế đồ án quy hoạch xây dựng phải có chứng chỉ hành nghề và năng lực phù hợp với từng loại quy hoạch xây dựng.
 
@@ -3496,8 +3350,6 @@ _07/VBHN-VPQH · Chương VIII_
 4. Phòng thí nghiệm phục vụ khảo sát xây dựng phải đủ tiêu chuẩn theo quy định và được cơ quan quản lý nhà nước có thẩm quyền về xây dựng công nhận.
 
 Điều này được bãi bỏ theo quy định tại điểm b khoản 3 Điều 2 của Luật số 03/2016/QH14 sửa đổi, bổ sung Điều 6 và Phụ lục 4 về Danh mục ngành, nghề đầu tư kinh doanh có điều kiện của Luật đầu tư, có hiệu lực kể từ ngày 01 tháng 01 năm 2017.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 ##### Điều 154. Điều kiện của tổ chức thiết kế, thẩm tra thiết kế xây dựng công trình
 
@@ -3551,8 +3403,6 @@ _07/VBHN-VPQH · Chương VIII_
 
 2. Cá nhân hành nghề độc lập trong hoạt động xây dựng có trách nhiệm đăng ký thông tin về năng lực hành nghề của mình với Sở Xây dựng nơi thường trú.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 3. Bộ Xây dựng, Sở Xây dựng có trách nhiệm hướng dẫn việc đăng ký thông tin năng lực hoạt động xây dựng của tổ chức, năng lực hành nghề của cá nhân để đăng tải trên trang thông tin điện tử do mình quản lý; kiểm tra, xử lý vi phạm trong việc chấp hành các quy định về điều kiện năng lực hoạt động của các chủ đầu tư, tổ chức, cá nhân tham gia hoạt động xây dựng.
 
 4. Chủ đầu tư có trách nhiệm kiểm tra, đánh giá việc kê khai năng lực hoạt động xây dựng, năng lực hành nghề xây dựng của nhà thầu dự thầu phù hợp với yêu cầu của gói thầu và thông tin về năng lực hoạt động xây dựng đã được đăng ký theo quy định tại Điều này.
@@ -3587,8 +3437,6 @@ _07/VBHN-VPQH · Chương IX_
 
 12. Hợp tác quốc tế trong lĩnh vực hoạt động đầu tư xây dựng.
 
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
-
 ##### Điều 161. Trách nhiệm của Chính phủ
 
 _07/VBHN-VPQH · Chương IX_
@@ -3620,8 +3468,6 @@ Bộ Xây dựng chịu trách nhiệm trước Chính phủ thực hiện thố
 8. Tổ chức đào tạo, bồi dưỡng chuyên môn nghiệp vụ về hoạt động xây dựng cho cán bộ, công chức của các cơ quan quản lý nhà nước về xây dựng.
 
 9. Hướng dẫn, kiểm tra, đánh giá việc thực hiện công tác quản lý an toàn, vệ sinh lao động, môi trường trong thi công xây dựng công trình.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 10. Phối hợp với các bộ, ngành, địa phương có liên quan trong kiểm tra, đánh giá việc thực hiện các dự án.
 
@@ -3658,8 +3504,6 @@ c) Tổng hợp tình hình, thực hiện, kiểm tra, đánh giá hoạt độ
 d) Thực hiện việc báo cáo định kỳ và hàng năm về tình hình quản lý hoạt động đầu tư xây dựng của mình gửi Bộ Xây dựng để tổng hợp, theo dõi;
 
 đ) Thực hiện các nhiệm vụ khác theo quy định của pháp luật.
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 ##### Điều 164. Trách nhiệm của Ủy ban nhân dân các cấp
 
@@ -3700,8 +3544,6 @@ _07/VBHN-VPQH · Chương IX_
 3. Thanh tra chuyên ngành trong hoạt động đầu tư xây dựng gồm:
 
 a) Thanh tra việc chấp hành pháp luật của cơ quan, tổ chức, cá nhân trong hoạt động đầu tư xây dựng;
-
-CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
 
 b) Phát hiện, ngăn chặn và xử lý theo thẩm quyền hoặc kiến nghị cơ quan nhà nước có thẩm quyền xử lý các vi phạm pháp luật về xây dựng.
 
@@ -3745,7 +3587,7 @@ Chính phủ quy định việc áp dụng chuyển tiếp đối với tổ ch�
 
 a) Khoản 1 Điều 19 của Luật đấu thầu số 43/2013/QH13;
 
-b) Điều 151 của Luật xây dựng số 50/2014/QH13.” CÔNG BÁO/Số 49 + 50/Ngày 14-01-2017
+b) Điều 151 của Luật xây dựng số 50/2014/QH13.”
 
 2. Luật xây dựng số 16/2003/QH11 và Điều 1 của Luật sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản số 38/2009/QH12 hết liệu lực thi hành kể từ ngày Luật này có hiệu lực.
 

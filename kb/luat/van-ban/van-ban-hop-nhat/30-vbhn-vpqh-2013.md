@@ -208,8 +208,6 @@ fetched_at: 2026-12-13T06:06:20.400260323+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.01.2015 15:02:43 +07:00 CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -242,7 +240,7 @@ Quốc hội ban hành Luật sửa đổi, bổ sung Điều 126 của Luật n
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều liên quan đến đầu tư xây dựng cơ bản của Luật xây dựng số 16/2003/QH11, Luật đấu thầu số 61/2005/QH11, Luật doanh nghiệp số 60/2005/QH11, Luật đất đai số 13/2003/QH11 và Luật nhà ở số 56/2005/QH11.” CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều liên quan đến đầu tư xây dựng cơ bản của Luật xây dựng số 16/2003/QH11, Luật đấu thầu số 61/2005/QH11, Luật doanh nghiệp số 60/2005/QH11, Luật đất đai số 13/2003/QH11 và Luật nhà ở số 56/2005/QH11.”
 
 ##### Điều 2. Đối tượng áp dụng
 
@@ -286,8 +284,6 @@ Trong Luật này, các từ ngữ dưới đây được hiểu như sau:
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 7. Hỗ trợ khi Nhà nước thu hồi đất là việc Nhà nước giúp đỡ người bị thu hồi đất thông qua đào tạo nghề mới, bố trí việc làm mới, cấp kinh phí để di dời đến địa điểm mới.
 
 8. Hồ sơ địa giới hành chính là hồ sơ phục vụ quản lý nhà nước đối với địa giới hành chính.
@@ -316,7 +312,7 @@ CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 20.3 Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất là giấy chứng nhận do cơ quan nhà nước có thẩm quyền cấp cho Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 người có quyền sử dụng đất, quyền sở hữu nhà ở, quyền sở hữu tài sản khác gắn liền với đất để bảo hộ quyền và lợi ích hợp pháp của người có quyền sử dụng đất, quyền sở hữu nhà ở, quyền sở hữu tài sản khác gắn liền với đất.
+người có quyền sử dụng đất, quyền sở hữu nhà ở, quyền sở hữu tài sản khác gắn liền với đất để bảo hộ quyền và lợi ích hợp pháp của người có quyền sử dụng đất, quyền sở hữu nhà ở, quyền sở hữu tài sản khác gắn liền với đất.
 
 21. Thống kê đất đai là việc Nhà nước tổng hợp, đánh giá trên hồ sơ địa chính về hiện trạng sử dụng đất tại thời điểm thống kê và tình hình biến động đất đai giữa hai lần thống kê.
 
@@ -349,8 +345,6 @@ b) Quy định về hạn mức giao đất và thời hạn sử dụng đất;
 c) Quyết định giao đất, cho thuê đất, thu hồi đất, cho phép chuyển mục đích sử dụng đất;
 
 d) Định giá đất.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 3. Nhà nước thực hiện quyền điều tiết các nguồn lợi từ đất đai thông qua các chính sách tài chính về đất đai như sau:
 
@@ -394,8 +388,6 @@ l) Thanh tra, kiểm tra việc chấp hành các quy định của pháp luật
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 m) Giải quyết tranh chấp về đất đai; giải quyết khiếu nại, tố cáo các vi phạm trong việc quản lý và sử dụng đất đai;
 
 n) Quản lý các hoạt động dịch vụ công về đất đai.
@@ -432,8 +424,6 @@ Người sử dụng đất quy định trong Luật này bao gồm:
 
 2. Hộ gia đình, cá nhân trong nước (sau đây gọi chung là hộ gia đình, cá nhân) được Nhà nước giao đất, cho thuê đất hoặc công nhận quyền sử dụng đất, nhận chuyển quyền sử dụng đất.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 3. Cộng đồng dân cư gồm cộng đồng người Việt Nam sinh sống trên cùng địa bàn thôn, làng, ấp, bản, buôn, phum, sóc và các điểm dân cư tương tự có cùng phong tục, tập quán hoặc có chung dòng họ được Nhà nước giao đất hoặc công nhận quyền sử dụng đất.
 
 4. Cơ sở tôn giáo gồm chùa, nhà thờ, thánh thất, thánh đường, tu viện, trường đào tạo riêng của tôn giáo, trụ sở của tổ chức tôn giáo và các cơ sở khác của tôn giáo được Nhà nước công nhận quyền sử dụng đất hoặc giao đất.
@@ -463,8 +453,6 @@ Việc sử dụng đất phải bảo đảm các nguyên tắc sau đây:
 1. Đúng quy hoạch, kế hoạch sử dụng đất và đúng mục đích sử dụng đất.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 2. Tiết kiệm, có hiệu quả, bảo vệ môi trường và không làm tổn hại đến lợi ích chính đáng của người sử dụng đất xung quanh;
 
@@ -518,8 +506,6 @@ d) Đất sản xuất, kinh doanh phi nông nghiệp gồm đất xây dựng k
 
 đ) Đất sử dụng vào mục đích công cộng gồm đất giao thông, thủy lợi; đất xây dựng các công trình văn hóa, y tế, giáo dục và đào tạo, thể dục thể thao phục vụ lợi ích công cộng; đất có di tích lịch sử - văn hóa, danh lam thắng cảnh; đất xây dựng các công trình công cộng khác theo quy định của Chính phủ;
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 e) Đất do các cơ sở tôn giáo sử dụng;
 
 g) Đất có công trình là đình, đền, miếu, am, từ đường, nhà thờ họ;
@@ -564,7 +550,7 @@ _30/VBHN-VPQH · Chương II > Mục 1_
 
 1. Chính phủ chỉ đạo việc xác định địa giới hành chính, lập và quản lý hồ sơ địa giới hành chính các cấp trong phạm vi cả nước.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 Bộ Nội vụ quy định về trình tự, thủ tục xác định địa giới hành chính, quản lý mốc địa giới và hồ sơ địa giới hành chính.
+Bộ Nội vụ quy định về trình tự, thủ tục xác định địa giới hành chính, quản lý mốc địa giới và hồ sơ địa giới hành chính.
 
 Bộ Tài nguyên và Môi trường quy định về kỹ thuật và định mức kinh tế trong việc cắm mốc địa giới hành chính, lập hồ sơ địa giới hành chính các cấp.
 
@@ -610,8 +596,6 @@ _30/VBHN-VPQH · Chương II > Mục 1_
 
 a) Bộ Tài nguyên và Môi trường chỉ đạo việc lập bản đồ hành chính các cấp trong phạm vi cả nước và tổ chức thực hiện việc lập bản đồ hành chính toàn quốc, tỉnh, thành phố trực thuộc Trung ương;
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 b) Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương tổ chức thực hiện việc lập bản đồ hành chính huyện, quận, thị xã, thành phố thuộc tỉnh.
 
 ##### Điều 19. Bản đồ địa chính
@@ -649,8 +633,6 @@ Bản đồ quy hoạch sử dụng đất của xã, phường, thị trấn đ
 _30/VBHN-VPQH · Chương II > Mục 2_
 
 Việc lập quy hoạch, kế hoạch sử dụng đất phải bảo đảm các nguyên tắc sau đây:
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 1. Phù hợp với chiến lược, quy hoạch tổng thể, kế hoạch phát triển kinh tế - xã hội, quốc phòng, an ninh.
 
@@ -708,8 +690,6 @@ _30/VBHN-VPQH · Chương II > Mục 2_
 
 a) Điều tra, nghiên cứu, phân tích, tổng hợp điều kiện tự nhiên, kinh tế, xã hội và hiện trạng sử dụng đất; đánh giá tiềm năng đất đai;
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 b) Xác định phương hướng, mục tiêu sử dụng đất trong kỳ quy hoạch;
 
 c) Xác định diện tích các loại đất phân bổ cho nhu cầu phát triển kinh tế - xã hội, quốc phòng, an ninh;
@@ -754,8 +734,6 @@ _30/VBHN-VPQH · Chương II > Mục 2_
 
 Ủy ban nhân dân huyện, quận thuộc thành phố trực thuộc Trung ương, Ủy ban nhân dân thị xã, thành phố thuộc tỉnh tổ chức thực hiện việc lập quy hoạch, kế hoạch sử dụng đất của địa phương và quy hoạch, kế hoạch sử dụng đất của các đơn vị hành chính cấp dưới, trừ trường hợp quy định tại khoản 4 Điều này.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 4. Ủy ban nhân dân xã không thuộc khu vực quy hoạch phát triển đô thị trong kỳ quy hoạch sử dụng đất tổ chức thực hiện việc lập quy hoạch, kế hoạch sử dụng đất của địa phương.
 
 5. Quy hoạch sử dụng đất của xã, phường, thị trấn được lập chi tiết gắn với thửa đất (sau đây gọi là quy hoạch sử dụng đất chi tiết); trong quá trình lập quy hoạch sử dụng đất chi tiết, cơ quan tổ chức thực hiện việc lập quy hoạch sử dụng đất phải lấy ý kiến đóng góp của nhân dân.
@@ -794,8 +772,6 @@ d) Có sự điều chỉnh địa giới hành chính của địa phương.
 
 2. Việc điều chỉnh kế hoạch sử dụng đất chỉ được thực hiện khi có sự điều chỉnh quy hoạch sử dụng đất hoặc có sự thay đổi về khả năng thực hiện kế hoạch sử dụng đất.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 3. Nội dung điều chỉnh quy hoạch sử dụng đất là một phần của nội dung quy hoạch sử dụng đất. Nội dung điều chỉnh kế hoạch sử dụng đất là một phần của nội dung kế hoạch sử dụng đất.
 
 4. Cơ quan nhà nước có thẩm quyền quyết định, xét duyệt quy hoạch, kế hoạch sử dụng đất của cấp nào thì có thẩm quyền quyết định, xét duyệt điều chỉnh quy hoạch, kế hoạch sử dụng đất của cấp đó.
@@ -824,7 +800,7 @@ _30/VBHN-VPQH · Chương II > Mục 2_
 
 2. Trường hợp quy hoạch, kế hoạch sử dụng đất đã được công bố có diện tích đất phải thu hồi mà Nhà nước chưa thực hiện việc thu hồi đất, bồi thường, giải phóng mặt bằng thì người sử dụng đất được tiếp tục sử dụng theo mục đích đã xác định trước khi công bố quy hoạch, kế hoạch sử dụng đất; nếu người sử dụng đất không còn nhu cầu sử dụng thì Nhà nước thu hồi đất và bồi thường hoặc hỗ trợ theo quy định của pháp luật.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 Nhà nước nghiêm cấm mọi hoạt động tự ý xây dựng, đầu tư bất động sản trong khu vực đất phải thu hồi để thực hiện quy hoạch, kế hoạch sử dụng đất. Trường hợp có nhu cầu cải tạo, sửa chữa nhà ở, công trình gắn liền với đất phải thu hồi mà làm thay đổi quy mô, cấp công trình hiện có thì phải được cơ quan nhà nước có thẩm quyền cho phép.
+Nhà nước nghiêm cấm mọi hoạt động tự ý xây dựng, đầu tư bất động sản trong khu vực đất phải thu hồi để thực hiện quy hoạch, kế hoạch sử dụng đất. Trường hợp có nhu cầu cải tạo, sửa chữa nhà ở, công trình gắn liền với đất phải thu hồi mà làm thay đổi quy mô, cấp công trình hiện có thì phải được cơ quan nhà nước có thẩm quyền cho phép.
 
 3. Diện tích đất ghi trong kế hoạch sử dụng đất đã được công bố phải thu hồi để thực hiện dự án, công trình hoặc phải chuyển mục đích sử dụng đất mà sau ba năm không được thực hiện theo kế hoạch thì cơ quan nhà nước có thẩm quyền xét duyệt kế hoạch sử dụng đất phải điều chỉnh hoặc hủy bỏ và công bố.
 
@@ -862,8 +838,6 @@ Nhà nước giao đất không thu tiền sử dụng đất trong các trườ
 
 1. Hộ gia đình, cá nhân trực tiếp lao động nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối được giao đất nông nghiệp trong hạn mức quy định tại Điều 70 của Luật này.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 2. Tổ chức sử dụng đất vào mục đích nghiên cứu, thí nghiệm, thực nghiệm về nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối.
 
 3. Đơn vị vũ trang nhân dân được Nhà nước giao đất để sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối hoặc sản xuất kết hợp với nhiệm vụ quốc phòng, an ninh.
@@ -895,8 +869,6 @@ Nhà nước giao đất có thu tiền sử dụng đất trong các trường 
 6. Tổ chức kinh tế được giao đất để sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối.
 
 7. Người Việt Nam định cư ở nước ngoài được giao đất để thực hiện các dự án đầu tư.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 ##### Điều 35. Cho thuê đất
 
@@ -932,8 +904,6 @@ _30/VBHN-VPQH · Chương II > Mục 3_
 
 Việc chuyển mục đích sử dụng đất giữa các loại đất quy định tại Điều 13 của Luật này được thực hiện như sau:
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 1. Trường hợp chuyển mục đích sử dụng đất phải được phép của cơ quan nhà nước có thẩm quyền bao gồm:
 
 a) Chuyển đất chuyên trồng lúa nước sang đất trồng cây lâu năm, đất trồng rừng, đất nuôi trồng thủy sản;
@@ -959,8 +929,6 @@ b) Nộp tiền sử dụng đất theo loại đất sau khi được chuyển 
 c) Nộp tiền sử dụng đất theo loại đất sau khi được chuyển mục đích sử dụng trừ đi tiền sử dụng đất theo loại đất trước khi chuyển mục đích sử dụng đối với trường hợp chuyển đất phi nông nghiệp không phải là đất ở sang đất ở;
 
 d) Trả tiền thuê đất theo loại đất sau khi chuyển mục đích sử dụng đối với trường hợp người sử dụng đất lựa chọn hình thức thuê đất;
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 đ) Việc tính giá trị quyền sử dụng đất được áp dụng chế độ miễn, giảm tiền sử dụng đất theo quy định của Chính phủ.
 
@@ -1004,8 +972,6 @@ b) Đất không được chuyển quyền sử dụng đất theo quy định c
 
 8. Người sử dụng đất tự nguyện trả lại đất.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 9. Người sử dụng đất cố ý không thực hiện nghĩa vụ đối với Nhà nước.
 
 10. Đất được Nhà nước giao, cho thuê có thời hạn mà không được gia hạn khi hết thời hạn.
@@ -1034,8 +1000,6 @@ _30/VBHN-VPQH · Chương II > Mục 4_
 
 Việc thu hồi đất được thực hiện theo quy định tại Điều 39 của Luật này.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 2. Đối với dự án sản xuất, kinh doanh phù hợp với quy hoạch sử dụng đất đã được xét duyệt thì nhà đầu tư được nhận chuyển nhượng, thuê quyền sử dụng đất, nhận góp vốn bằng quyền sử dụng đất của các tổ chức kinh tế, hộ gia đình, cá nhân mà không phải thực hiện thủ tục thu hồi đất.
 
 ##### Điều 41. Việc thu hồi đất và quản lý quỹ đất đã thu hồi
@@ -1059,8 +1023,6 @@ _30/VBHN-VPQH · Chương II > Mục 4_
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 3. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương lập và thực hiện các dự án tái định cư trước khi thu hồi đất để bồi thường bằng nhà ở, đất ở cho người bị thu hồi đất ở mà phải di chuyển chỗ ở. Khu tái định cư được quy hoạch chung cho nhiều dự án trên cùng một địa bàn và phải có điều kiện phát triển bằng hoặc tốt hơn nơi ở cũ.
 
@@ -1087,8 +1049,6 @@ c) Đất nông nghiệp do cộng đồng dân cư sử dụng;
 d) Đất được Nhà nước giao có thu tiền sử dụng đất, nhận chuyển nhượng quyền sử dụng đất mà tiền sử dụng đất, tiền nhận chuyển nhượng quyền sử dụng đất có nguồn gốc từ ngân sách nhà nước;
 
 đ) Đất thuê của Nhà nước;
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 e) Trường hợp không đủ điều kiện cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất8 quy định tại Điều 50 của Luật này;
 
@@ -1126,7 +1086,7 @@ _30/VBHN-VPQH · Chương II > Mục 4_
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 Hết thời hạn trưng dụng đất hoặc đã thực hiện xong mục đích trưng dụng đất, Nhà nước trả lại đất và bồi thường thiệt hại cho người bị trưng dụng đất do việc trưng dụng đất gây ra.
+Hết thời hạn trưng dụng đất hoặc đã thực hiện xong mục đích trưng dụng đất, Nhà nước trả lại đất và bồi thường thiệt hại cho người bị trưng dụng đất do việc trưng dụng đất gây ra.
 
 2. Chính phủ quy định cụ thể về việc trưng dụng đất.
 
@@ -1153,8 +1113,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 ##### Điều 47. Lập và quản lý hồ sơ địa chính
 
@@ -1196,7 +1154,7 @@ _30/VBHN-VPQH · Chương II > Mục 5_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 quyền sở hữu công trình xây dựng đã được cấp theo quy định của pháp luật về đất đai, pháp luật về nhà ở, pháp luật về xây dựng và pháp luật về dân sự trước ngày 01 tháng 8 năm 2009 vẫn có giá trị pháp lý và không phải đổi sang Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất theo quy định của Luật này; trường hợp người đã được cấp giấy chứng nhận có nhu cầu cấp đổi thì được đổi sang loại giấy mới theo quy định của Luật này và không phải nộp lệ phí.
+quyền sở hữu công trình xây dựng đã được cấp theo quy định của pháp luật về đất đai, pháp luật về nhà ở, pháp luật về xây dựng và pháp luật về dân sự trước ngày 01 tháng 8 năm 2009 vẫn có giá trị pháp lý và không phải đổi sang Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất theo quy định của Luật này; trường hợp người đã được cấp giấy chứng nhận có nhu cầu cấp đổi thì được đổi sang loại giấy mới theo quy định của Luật này và không phải nộp lệ phí.
 
 Khi chuyển quyền sử dụng đất, quyền sở hữu nhà ở, tài sản khác gắn liền với đất thì người nhận quyền sử dụng đất, quyền sở hữu nhà ở, tài sản khác gắn liền với đất được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất theo quy định của Luật này.
 
@@ -1219,8 +1177,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 3. Người đang sử dụng đất theo quy định tại Điều 50 và Điều 51 của Luật này mà chưa được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất17.
 
@@ -1252,8 +1208,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 a) Những giấy tờ về quyền được sử dụng đất đai trước ngày 15 tháng 10 năm 1993 do cơ quan có thẩm quyền cấp trong quá trình thực hiện chính sách đất đai của Nhà nước Việt Nam dân chủ cộng hòa, Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam và Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
 b) Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất21 tạm thời được cơ quan nhà nước có thẩm quyền cấp hoặc có tên trong sổ đăng ký ruộng đất, sổ địa chính;
@@ -1276,8 +1230,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 4. Hộ gia đình, cá nhân đang sử dụng đất không có các loại giấy tờ quy định tại khoản 1 Điều này nhưng đất đã được sử dụng ổn định từ trước ngày 15 tháng 10 năm 1993, nay được Ủy ban nhân dân xã, phường, thị trấn xác nhận là đất không có tranh chấp, phù hợp với quy hoạch sử dụng đất đã được xét duyệt đối với nơi đã có quy hoạch sử dụng đất thì được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất24 và không phải nộp tiền sử dụng đất.
 
 5. Hộ gia đình, cá nhân được sử dụng đất theo bản án hoặc quyết định của Tòa án nhân dân, quyết định thi hành án của cơ quan thi hành án, quyết định giải quyết tranh chấp đất đai của cơ quan nhà nước có thẩm quyền đã được thi hành thì được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất25 sau khi thực hiện nghĩa vụ tài chính theo quy định của pháp luật.
@@ -1292,7 +1244,7 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 hữu nhà ở và tài sản khác gắn liền với đất28; trường hợp chưa thực hiện nghĩa vụ tài chính thì phải thực hiện theo quy định của pháp luật.
+hữu nhà ở và tài sản khác gắn liền với đất28; trường hợp chưa thực hiện nghĩa vụ tài chính thì phải thực hiện theo quy định của pháp luật.
 
 8. Cộng đồng dân cư đang sử dụng đất có các công trình là đình, đền, miếu, am, từ đường, nhà thờ họ được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất29 khi có các điều kiện sau đây:
 
@@ -1320,8 +1272,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 a) Nhà nước thu hồi phần diện tích đất không sử dụng, sử dụng không đúng mục đích, sử dụng không hiệu quả;
 
 b) Tổ chức phải bàn giao phần diện tích đã sử dụng làm đất ở cho Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh để quản lý; trường hợp doanh nghiệp nhà nước sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối đã được Nhà nước giao đất mà doanh nghiệp đó cho hộ gia đình, cá nhân sử dụng một phần quỹ đất làm đất ở thì phải bố trí lại diện tích đất ở thành khu dân cư trình Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương nơi có đất xét duyệt trước khi bàn giao cho địa phương quản lý.
@@ -1347,8 +1297,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 2. Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất cho hộ gia đình, cá nhân, cộng đồng dân cư, người Việt Nam định cư ở nước ngoài sở hữu nhà ở gắn liền với quyền sử dụng đất ở.
 
@@ -1389,8 +1337,6 @@ d) Chính phủ báo cáo Quốc hội kết quả kiểm kê đất đai năm n
 _30/VBHN-VPQH · Chương II > Mục 6_
 
 1. Nguồn thu ngân sách nhà nước từ đất đai bao gồm:
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 a) Tiền sử dụng đất trong các trường hợp giao đất có thu tiền sử dụng đất, chuyển mục đích sử dụng đất từ đất được Nhà nước giao không thu tiền sử dụng đất sang đất được Nhà nước giao có thu tiền sử dụng đất, chuyển từ hình thức thuê đất sang hình thức được Nhà nước giao đất có thu tiền sử dụng đất;
 
@@ -1436,8 +1382,6 @@ c) Đất tại khu vực giáp ranh giữa các tỉnh, thành phố trực thu
 
 2. Chính phủ quy định phương pháp xác định giá đất; khung giá các loại đất cho từng vùng, theo từng thời gian; trường hợp phải điều chỉnh giá đất và việc xử lý chênh lệch giá đất liền kề giữa các tỉnh, thành phố trực thuộc Trung ương.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 3. Căn cứ vào nguyên tắc định giá đất quy định tại khoản 1 Điều này, phương pháp xác định giá đất và khung giá các loại đất do Chính phủ quy định, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương xây dựng giá đất cụ thể tại địa phương trình Hội đồng nhân dân cùng cấp cho ý kiến trước khi quyết định.
 
 4. Giá đất do Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương quy định được công bố công khai vào ngày 01 tháng 01 hàng năm được sử dụng làm căn cứ để tính thuế sử dụng đất, thuế thu nhập từ chuyển quyền sử dụng đất; tính tiền sử dụng đất và tiền thuê đất khi giao đất, cho thuê đất không thông qua đấu giá quyền sử dụng đất hoặc đấu thầu dự án có sử dụng đất; tính giá trị quyền sử dụng đất khi giao đất không thu tiền sử dụng đất, lệ phí trước bạ, bồi thường khi Nhà nước thu hồi đất; tính tiền bồi thường đối với người có hành vi vi phạm pháp luật về đất đai mà gây thiệt hại cho Nhà nước.
@@ -1474,8 +1418,6 @@ e) Các trường hợp khác do Chính phủ quy định.
 
 3. Giá trúng đấu giá quyền sử dụng đất hoặc trúng đấu thầu dự án có sử dụng đất không được thấp hơn giá đất do Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương quy định.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 4. Việc đấu giá quyền sử dụng đất hoặc đấu thầu dự án có sử dụng đất quy định tại khoản 1 và khoản 2 Điều này được thực hiện theo quy định của pháp luật về đấu giá, đấu thầu.
 
 ##### Điều 59. Giá trị quyền sử dụng đất trong tài sản của tổ chức được Nhà nước giao đất không thu tiền sử dụng đất và trong tài sản của doanh nghiệp nhà nước
@@ -1509,8 +1451,6 @@ d) Nhà máy, xí nghiệp phải di dời theo quy hoạch;
 e) Các trường hợp khác theo quy định của Chính phủ.
 
 2. Chính phủ quy định cụ thể việc miễn, giảm tiền sử dụng đất, tiền thuê đất.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 #### Mục 7. QUYỀN SỬ DỤNG ĐẤT TRONG THỊ TRƯỜNG BẤT ĐỘNG SẢN
 
@@ -1562,7 +1502,7 @@ _30/VBHN-VPQH · Chương II > Mục 8_
 
 Cơ quan quản lý đất đai ở địa phương được thành lập ở tỉnh, thành phố trực thuộc Trung ương; huyện, quận, thị xã, thành phố thuộc tỉnh.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 Cơ quan quản lý đất đai cấp nào trực thuộc cơ quan hành chính nhà nước cấp đó.
+Cơ quan quản lý đất đai cấp nào trực thuộc cơ quan hành chính nhà nước cấp đó.
 
 Cơ quan quản lý đất đai ở địa phương có văn phòng đăng ký quyền sử dụng đất là cơ quan dịch vụ công thực hiện chức năng quản lý hồ sơ địa chính gốc, chỉnh lý thống nhất hồ sơ địa chính, phục vụ người sử dụng đất thực hiện các quyền và nghĩa vụ.
 
@@ -1608,8 +1548,6 @@ Người sử dụng đất được sử dụng đất ổn định lâu dài t
 
 10. Đất làm nghĩa trang, nghĩa địa.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 ##### Điều 67. Đất sử dụng có thời hạn
 
 _30/VBHN-VPQH · Chương III > Mục 1_
@@ -1629,8 +1567,6 @@ Khi hết thời hạn, người sử dụng đất được Nhà nước tiếp
 3. Thời hạn giao đất, cho thuê đất đối với tổ chức kinh tế để sử dụng vào mục đích sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối; tổ chức kinh tế, hộ gia đình, cá nhân để sử dụng đất làm mặt bằng xây dựng cơ sở sản xuất, kinh doanh; tổ chức kinh tế để thực hiện các dự án đầu tư; người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài để thực hiện các dự án đầu tư tại Việt Nam được xem xét, quyết định trên cơ sở dự án đầu tư hoặc đơn xin giao đất, thuê đất nhưng không quá năm mươi năm; đối với dự án có vốn đầu tư lớn nhưng thu hồi vốn chậm, dự án đầu tư vào địa bàn có điều kiện kinh tế - xã hội khó khăn, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn mà cần thời hạn dài hơn thì thời hạn giao đất, cho thuê đất là không quá bảy mươi năm.
 
 Khi hết thời hạn, người sử dụng đất được Nhà nước xem xét gia hạn sử dụng đất nếu có nhu cầu tiếp tục sử dụng, chấp hành đúng pháp luật về đất đai trong quá trình sử dụng và việc sử dụng đất đó phù hợp với quy hoạch sử dụng đất đã được xét duyệt.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 4. Thời hạn cho thuê đất để xây dựng trụ sở làm việc của tổ chức nước ngoài có chức năng ngoại giao quy định tại khoản 5 Điều 9 của Luật này là không quá chín mươi chín năm.
 
@@ -1656,7 +1592,7 @@ d) Trường hợp chuyển đất nông nghiệp sang sử dụng vào mục đ
 
 đ) Trường hợp chuyển mục đích sử dụng từ đất phi nông nghiệp sử dụng ổn định lâu dài sang đất phi nông nghiệp sử dụng có thời hạn hoặc từ đất phi nông nghiệp sử dụng có thời hạn sang đất phi nông nghiệp sử dụng ổn định lâu dài thì hộ gia đình, cá nhân được sử dụng đất ổn định lâu dài.
 
-2. Thời hạn sử dụng đất đối với tổ chức kinh tế, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài thực hiện dự án đầu tư không thuộc khu CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 công nghiệp, khu công nghệ cao khi chuyển mục đích sử dụng đất được xác định theo dự án đầu tư quy định tại khoản 3 Điều 67 của Luật này.
+2. Thời hạn sử dụng đất đối với tổ chức kinh tế, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài thực hiện dự án đầu tư không thuộc khu công nghiệp, khu công nghệ cao khi chuyển mục đích sử dụng đất được xác định theo dự án đầu tư quy định tại khoản 3 Điều 67 của Luật này.
 
 3. Tổ chức kinh tế chuyển mục đích sử dụng từ đất phi nông nghiệp sử dụng ổn định lâu dài sang đất phi nông nghiệp sử dụng có thời hạn hoặc từ đất phi nông nghiệp sử dụng có thời hạn sang đất phi nông nghiệp sử dụng ổn định lâu dài thì tổ chức kinh tế được sử dụng đất ổn định lâu dài.
 
@@ -1686,7 +1622,7 @@ Trường hợp hộ gia đình, cá nhân được giao thêm đất trồng c�
 
 Trường hợp hộ gia đình, cá nhân được giao thêm đất rừng sản xuất thì tổng hạn mức giao đất rừng sản xuất là không quá hai mươi lăm héc ta.
 
-5. Hạn mức giao đất trống, đồi núi trọc, đất có mặt nước thuộc nhóm đất chưa sử dụng cho hộ gia đình, cá nhân đưa vào sử dụng theo quy hoạch để sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối không quá hạn mức giao CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 đất quy định tại các khoản 1, 2 và 3 Điều này và không tính vào hạn mức giao đất nông nghiệp cho hộ gia đình, cá nhân quy định tại các khoản 1, 2 và 3 Điều này.
+5. Hạn mức giao đất trống, đồi núi trọc, đất có mặt nước thuộc nhóm đất chưa sử dụng cho hộ gia đình, cá nhân đưa vào sử dụng theo quy hoạch để sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối không quá hạn mức giao đất quy định tại các khoản 1, 2 và 3 Điều này và không tính vào hạn mức giao đất nông nghiệp cho hộ gia đình, cá nhân quy định tại các khoản 1, 2 và 3 Điều này.
 
 6. Chính phủ quy định cụ thể hạn mức giao đất đối với từng loại đất của từng vùng.
 
@@ -1720,7 +1656,7 @@ _30/VBHN-VPQH · Chương III > Mục 2_
 
 1. Căn cứ vào quỹ đất, đặc điểm và nhu cầu của địa phương, mỗi xã, phường, thị trấn được lập quỹ đất nông nghiệp sử dụng vào mục đích công ích không quá 5% tổng diện tích đất trồng cây hàng năm, đất trồng cây lâu năm, đất nuôi trồng thủy sản để phục vụ cho các nhu cầu công ích của địa phương.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 Đất nông nghiệp do tổ chức, hộ gia đình, cá nhân trả lại hoặc tặng cho quyền sử dụng cho Nhà nước, đất khai hoang, đất nông nghiệp thu hồi là nguồn để hình thành hoặc bổ sung cho quỹ đất nông nghiệp sử dụng vào mục đích công ích của xã, phường, thị trấn.
+Đất nông nghiệp do tổ chức, hộ gia đình, cá nhân trả lại hoặc tặng cho quyền sử dụng cho Nhà nước, đất khai hoang, đất nông nghiệp thu hồi là nguồn để hình thành hoặc bổ sung cho quỹ đất nông nghiệp sử dụng vào mục đích công ích của xã, phường, thị trấn.
 
 Đối với những nơi đã để lại quỹ đất nông nghiệp sử dụng vào mục đích công ích vượt quá 5% thì diện tích ngoài mức 5% được sử dụng để xây dựng hoặc bồi thường khi sử dụng đất khác để xây dựng các công trình công cộng của địa phương; giao cho hộ gia đình, cá nhân trực tiếp sản xuất nông nghiệp, nuôi trồng thủy sản tại địa phương chưa được giao đất hoặc thiếu đất sản xuất.
 
@@ -1741,8 +1677,6 @@ Người Việt Nam định cư ở nước ngoài có dự án đầu tư vào 
 Tổ chức, cá nhân nước ngoài có dự án đầu tư vào lĩnh vực nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối đã được cơ quan nhà nước có thẩm quyền xét duyệt thì được Nhà nước cho thuê đất thu tiền thuê đất một lần cho cả thời gian thuê hoặc thu tiền thuê đất hàng năm để thực hiện dự án đầu tư.
 
 2. Doanh nghiệp nhà nước đã được Nhà nước giao đất không thu tiền sử dụng đất để sử dụng vào mục đích sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối trước ngày 01 tháng 01 năm 1999 phải chuyển sang thuê đất hoặc được giao đất có thu tiền sử dụng đất.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 3. Tổ chức được Nhà nước giao đất để sử dụng vào mục đích sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản, làm muối nhưng không sử dụng, sử dụng không đúng mục đích hoặc sử dụng không có hiệu quả thì Nhà nước thu hồi đất để giao cho địa phương đưa vào sử dụng theo quy định của Luật này.
 
@@ -1771,8 +1705,6 @@ _30/VBHN-VPQH · Chương III > Mục 2_
 3. Tổ chức kinh tế, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài sử dụng đất rừng sản xuất được kết hợp kinh doanh cảnh quan, du lịch sinh thái - môi trường dưới tán rừng.
 
 4. Đất rừng sản xuất tập trung ở những nơi xa khu dân cư không thể giao trực tiếp cho hộ gia đình, cá nhân thì được Nhà nước giao cho tổ chức để bảo vệ và phát triển rừng kết hợp với sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 ##### Điều 76. Đất rừng phòng hộ
 
@@ -1810,8 +1742,6 @@ _30/VBHN-VPQH · Chương III > Mục 2_
 
 4. Ủy ban nhân dân cấp có thẩm quyền giao đất, cho thuê đất quyết định giao đất, cho thuê đất vùng đệm của rừng đặc dụng đối với tổ chức, hộ gia đình, cá nhân để sử dụng vào mục đích sản xuất, nghiên cứu, thí nghiệm về lâm nghiệp hoặc kết hợp quốc phòng, an ninh theo quy hoạch phát triển rừng của vùng đệm.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 5. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương quyết định cho tổ chức kinh tế thuê đất rừng đặc dụng thuộc khu vực được kết hợp với kinh doanh cảnh quan, du lịch sinh thái - môi trường dưới tán rừng.
 
 6. Chính phủ quy định cụ thể việc giao khoán đất rừng đặc dụng; quyền, nghĩa vụ và lợi ích của tổ chức, hộ gia đình, cá nhân được giao khoán đất rừng đặc dụng;
@@ -1843,8 +1773,6 @@ _30/VBHN-VPQH · Chương III > Mục 2_
 2. Việc sử dụng đất có mặt nước ven biển để nuôi trồng thủy sản, sản xuất nông nghiệp, lâm nghiệp, làm muối theo quy định sau đây:
 
 a) Đúng quy hoạch, kế hoạch sử dụng đất đã được xét duyệt;
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 b) Bảo vệ đất, làm tăng sự bồi tụ đất ven biển;
 
@@ -1884,8 +1812,6 @@ _30/VBHN-VPQH · Chương III > Mục 2_
 
 2. Những vùng đất làm muối có năng suất, chất lượng cao phải được bảo vệ và ưu tiên cho việc sản xuất muối.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 3. Nhà nước khuyến khích việc sử dụng những vùng đất có khả năng làm muối để sản xuất muối phục vụ cho nhu cầu công nghiệp và đời sống.
 
 ##### Điều 82. Đất sử dụng cho kinh tế trang trại
@@ -1914,7 +1840,7 @@ c) Trường hợp sử dụng đất do được Nhà nước cho thuê, nhận
 
 _30/VBHN-VPQH · Chương III > Mục 3_
 
-1. Đất ở của hộ gia đình, cá nhân tại nông thôn bao gồm đất để xây dựng nhà ở, xây dựng các công trình phục vụ đời sống, vườn, ao trong cùng một thửa đất CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 thuộc khu dân cư nông thôn, phù hợp với quy hoạch xây dựng điểm dân cư nông thôn đã được cơ quan nhà nước có thẩm quyền xét duyệt.
+1. Đất ở của hộ gia đình, cá nhân tại nông thôn bao gồm đất để xây dựng nhà ở, xây dựng các công trình phục vụ đời sống, vườn, ao trong cùng một thửa đất thuộc khu dân cư nông thôn, phù hợp với quy hoạch xây dựng điểm dân cư nông thôn đã được cơ quan nhà nước có thẩm quyền xét duyệt.
 
 2. Căn cứ vào quỹ đất của địa phương và quy hoạch phát triển nông thôn đã được cơ quan nhà nước có thẩm quyền xét duyệt, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương quy định hạn mức đất giao cho mỗi hộ gia đình, cá nhân để làm nhà ở tại nông thôn phù hợp với điều kiện và tập quán tại địa phương.
 
@@ -1940,7 +1866,7 @@ b) Cho thuê đất ở thu tiền thuê đất hàng năm đối với người
 
 c) Cho thuê đất ở thu tiền thuê đất một lần cho cả thời gian thuê đối với người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài thực hiện dự án đầu tư xây dựng nhà ở để bán hoặc cho thuê theo quy định của Chính phủ.
 
-5. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương căn cứ vào quy hoạch xây dựng đô thị và quỹ đất của địa phương quy định hạn mức đất ở giao cho CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 mỗi hộ gia đình, cá nhân tự xây dựng nhà ở đối với trường hợp chưa đủ điều kiện để giao đất theo dự án đầu tư xây dựng nhà ở.
+5. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương căn cứ vào quy hoạch xây dựng đô thị và quỹ đất của địa phương quy định hạn mức đất ở giao cho mỗi hộ gia đình, cá nhân tự xây dựng nhà ở đối với trường hợp chưa đủ điều kiện để giao đất theo dự án đầu tư xây dựng nhà ở.
 
 6. Việc chuyển đất ở sang đất làm mặt bằng xây dựng cơ sở sản xuất, kinh doanh phải bảo đảm phù hợp với quy hoạch xây dựng đô thị và tuân thủ các quy định về trật tự, an toàn, bảo vệ môi trường đô thị.
 
@@ -1966,7 +1892,7 @@ _30/VBHN-VPQH · Chương III > Mục 3_
 
 3. Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương tổ chức việc lập và giao cho tổ chức kinh tế, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài thực hiện dự án theo quy định của pháp luật về đầu tư để chỉnh trang hoặc xây dựng khu đô thị mới, khu dân cư nông thôn mới. Đất cho các dự án này phải được phân bổ đồng bộ trong quy hoạch, kế hoạch sử dụng đất cho toàn khu vực, bao gồm đất sử dụng để xây dựng kết cấu hạ tầng, đất ở, đất xây dựng các công trình công cộng, công trình sự nghiệp, đất làm mặt bằng xây dựng cơ sở sản xuất, kinh doanh. Đất cho dự án chỉnh trang, xây dựng khu đô thị, khu dân cư nông thôn mới bao gồm đất để mở rộng, xây dựng đường và đất hai bên đường phù hợp với yêu cầu bảo đảm cảnh quan đô thị hiện đại.
 
-4. Cộng đồng dân cư xây dựng, chỉnh trang các công trình phục vụ lợi ích chung của cộng đồng bằng nguồn vốn do nhân dân đóng góp hoặc Nhà nước hỗ trợ CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 thì việc tự nguyện góp quyền sử dụng đất, bồi thường hoặc hỗ trợ do cộng đồng dân cư và người sử dụng đất đó thỏa thuận.
+4. Cộng đồng dân cư xây dựng, chỉnh trang các công trình phục vụ lợi ích chung của cộng đồng bằng nguồn vốn do nhân dân đóng góp hoặc Nhà nước hỗ trợ thì việc tự nguyện góp quyền sử dụng đất, bồi thường hoặc hỗ trợ do cộng đồng dân cư và người sử dụng đất đó thỏa thuận.
 
 ##### Điều 87. Xác định diện tích đất ở đối với trường hợp có vườn, ao
 
@@ -1997,8 +1923,6 @@ _30/VBHN-VPQH · Chương III > Mục 3_
 a) Đất xây dựng trụ sở cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị xã hội, tổ chức sự nghiệp công;
 
 b) Đất xây dựng trụ sở của các tổ chức khác do Chính phủ quyết định, trừ trường hợp quy định tại điểm a khoản này;
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 c) Đất xây dựng các công trình sự nghiệp thuộc các ngành và lĩnh vực về kinh tế, văn hóa, xã hội, khoa học và công nghệ, ngoại giao của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức sự nghiệp công.
 
@@ -2040,8 +1964,6 @@ l) Đất xây dựng các công trình quốc phòng, an ninh khác do Chính p
 
 Bộ Quốc phòng, Bộ Công an phối hợp với Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương trong việc lập quy hoạch, kế hoạch sử dụng đất vào mục đích quốc phòng, an ninh bảo đảm phù hợp với yêu cầu phát triển kinh tế - xã hội, củng cố quốc phòng, an ninh.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 3. Đối với những khu vực nằm trong quy hoạch sử dụng đất vào mục đích quốc phòng, an ninh nhưng chưa có nhu cầu sử dụng thì người đang sử dụng đất được tiếp tục sử dụng đến khi có quyết định thu hồi đất của cơ quan nhà nước có thẩm quyền nhưng không được làm biến dạng địa hình tự nhiên.
 
 ##### Điều 90. Đất khu công nghiệp
@@ -2060,7 +1982,7 @@ _30/VBHN-VPQH · Chương III > Mục 3_
 
 Người Việt Nam định cư ở nước ngoài đầu tư vào sản xuất, kinh doanh trong khu công nghiệp được lựa chọn hình thức nhận giao đất có thu tiền sử dụng đất, thuê đất của Nhà nước trả tiền thuê đất một lần cho cả thời gian thuê hoặc trả tiền thuê đất hàng năm; thuê đất, thuê lại đất gắn với kết cấu hạ tầng của tổ chức kinh tế, người Việt Nam định cư ở nước ngoài khác đầu tư xây dựng kinh doanh kết cấu hạ tầng khu công nghiệp; thuê lại đất gắn với kết cấu hạ tầng của tổ chức, cá nhân nước ngoài đầu tư xây dựng kinh doanh kết cấu hạ tầng khu công nghiệp.
 
-Tổ chức, cá nhân nước ngoài đầu tư vào sản xuất, kinh doanh trong khu công nghiệp được lựa chọn hình thức thuê đất của Nhà nước trả tiền thuê đất một lần CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 cho cả thời gian thuê hoặc trả tiền thuê đất hàng năm; thuê đất, thuê lại đất gắn với kết cấu hạ tầng của tổ chức kinh tế, người Việt Nam định cư ở nước ngoài đầu tư xây dựng kinh doanh kết cấu hạ tầng khu công nghiệp; thuê lại đất gắn với kết cấu hạ tầng của tổ chức, cá nhân nước ngoài khác đầu tư xây dựng kinh doanh kết cấu hạ tầng khu công nghiệp.
+Tổ chức, cá nhân nước ngoài đầu tư vào sản xuất, kinh doanh trong khu công nghiệp được lựa chọn hình thức thuê đất của Nhà nước trả tiền thuê đất một lần cho cả thời gian thuê hoặc trả tiền thuê đất hàng năm; thuê đất, thuê lại đất gắn với kết cấu hạ tầng của tổ chức kinh tế, người Việt Nam định cư ở nước ngoài đầu tư xây dựng kinh doanh kết cấu hạ tầng khu công nghiệp; thuê lại đất gắn với kết cấu hạ tầng của tổ chức, cá nhân nước ngoài khác đầu tư xây dựng kinh doanh kết cấu hạ tầng khu công nghiệp.
 
 5. Người sử dụng đất trong khu công nghiệp phải sử dụng đất đúng mục đích đã được xác định, được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất37 và có các quyền, nghĩa vụ theo quy định của Luật này.
 
@@ -2079,8 +2001,6 @@ _30/VBHN-VPQH · Chương III > Mục 3_
 Người sử dụng đất được Ban quản lý khu công nghệ cao giao lại đất trong khu công nghệ cao có các quyền và nghĩa vụ như được Nhà nước giao đất theo quy định của Luật này; người sử dụng đất được Ban quản lý khu công nghệ cao cho thuê đất trong khu công nghệ cao có các quyền và nghĩa vụ như được Nhà nước cho thuê đất theo quy định của Luật này.
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 3. Quy hoạch sử dụng đất chi tiết, kế hoạch sử dụng đất chi tiết được lập chung cho toàn khu công nghệ cao.
 
@@ -2108,8 +2028,6 @@ người sử dụng đất được Ban quản lý khu kinh tế cho thuê đ�
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 3. Quy hoạch sử dụng đất chi tiết, kế hoạch sử dụng đất chi tiết được lập chung cho toàn khu kinh tế.
 
 4. Nhà nước khuyến khích đầu tư xây dựng kinh doanh kết cấu hạ tầng trong khu kinh tế và khuyến khích sử dụng đất vào mục đích phát triển kinh tế.
@@ -2131,8 +2049,6 @@ _30/VBHN-VPQH · Chương III > Mục 3_
 Người Việt Nam định cư ở nước ngoài sử dụng đất làm mặt bằng xây dựng cơ sở sản xuất, kinh doanh được lựa chọn hình thức nhận giao đất có thu tiền sử dụng đất, thuê đất của Nhà nước trả tiền thuê đất một lần cho cả thời gian thuê hoặc trả tiền thuê đất hàng năm; thuê đất, thuê lại đất của tổ chức kinh tế, hộ gia đình, cá nhân, người Việt Nam định cư ở nước ngoài khác; thuê lại đất gắn với kết cấu hạ tầng của tổ chức, cá nhân nước ngoài. Người Việt Nam định cư ở nước ngoài thuộc đối tượng quy định tại khoản 1 Điều 121 của Luật này còn được nhận thừa kế, được tặng cho quyền sử dụng đất để làm mặt bằng xây dựng cơ sở sản xuất, kinh doanh.
 
 Tổ chức, cá nhân nước ngoài sử dụng đất làm mặt bằng xây dựng cơ sở sản xuất, kinh doanh được lựa chọn hình thức thuê đất của Nhà nước trả tiền thuê đất một lần cho cả thời gian thuê hoặc trả tiền thuê đất hàng năm; thuê đất, thuê lại đất của tổ chức kinh tế, người Việt Nam định cư ở nước ngoài; thuê lại đất gắn với kết cấu hạ tầng của tổ chức, cá nhân nước ngoài khác.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 ##### Điều 94. Đất sử dụng cho hoạt động khoáng sản
 
@@ -2168,8 +2084,6 @@ _30/VBHN-VPQH · Chương III > Mục 3_
 
 a) Có quyết định cho thuê đất vào mục đích khai thác nguyên liệu hoặc quyết định giao đất, cho thuê đất để chế biến, sản xuất vật liệu xây dựng, làm đồ gốm của cơ quan nhà nước có thẩm quyền;
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 b) Thực hiện các biện pháp cần thiết để không gây thiệt hại cho sản xuất, đời sống và ảnh hưởng xấu đến môi trường;
 
 c) Khi kết thúc việc khai thác nguyên liệu, người sử dụng đất có trách nhiệm trả lại đất đúng với trạng thái được quy định trong hợp đồng thuê đất.
@@ -2198,7 +2112,7 @@ Trường hợp việc sử dụng đất gây ảnh hưởng đến việc bả
 
 4. Cơ quan, tổ chức trực tiếp quản lý công trình có hành lang bảo vệ an toàn có trách nhiệm công bố công khai mốc giới hành lang bảo vệ an toàn công trình, chịu trách nhiệm chính về việc bảo vệ an toàn công trình; trường hợp hành lang bảo vệ an toàn công trình bị lấn, chiếm, sử dụng trái phép thì phải kịp thời báo cáo và yêu cầu Ủy ban nhân dân xã, phường, thị trấn nơi có hành lang bảo vệ an toàn bị lấn, chiếm, sử dụng trái phép để xử lý.
 
-5. Ủy ban nhân dân các cấp nơi có công trình có hành lang bảo vệ an toàn có trách nhiệm phối hợp với cơ quan, tổ chức trực tiếp quản lý công trình tuyên CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 truyền, phổ biến pháp luật về bảo vệ an toàn công trình; công bố mốc giới sử dụng đất trong hành lang bảo vệ an toàn công trình; kịp thời xử lý những trường hợp lấn, chiếm, sử dụng trái phép hành lang bảo vệ an toàn công trình.
+5. Ủy ban nhân dân các cấp nơi có công trình có hành lang bảo vệ an toàn có trách nhiệm phối hợp với cơ quan, tổ chức trực tiếp quản lý công trình tuyên truyền, phổ biến pháp luật về bảo vệ an toàn công trình; công bố mốc giới sử dụng đất trong hành lang bảo vệ an toàn công trình; kịp thời xử lý những trường hợp lấn, chiếm, sử dụng trái phép hành lang bảo vệ an toàn công trình.
 
 ##### Điều 98. Đất có di tích lịch sử - văn hóa, danh lam thắng cảnh
 
@@ -2240,8 +2154,6 @@ _30/VBHN-VPQH · Chương III > Mục 3_
 
 a) Nhà nước giao cho tổ chức để quản lý kết hợp sử dụng, khai thác đất có mặt nước chuyên dùng vào mục đích phi nông nghiệp hoặc phi nông nghiệp kết hợp với nuôi trồng và khai thác thủy sản;
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 b) Nhà nước cho thuê đất sông, ngòi, kênh, rạch, suối thu tiền thuê đất hàng năm đối với tổ chức kinh tế, hộ gia đình, cá nhân để nuôi trồng thủy sản;
 
 c) Nhà nước cho thuê đất sông, ngòi, kênh, rạch, suối thu tiền thuê đất hàng năm đối với người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài để thực hiện dự án đầu tư nuôi trồng thủy sản.
@@ -2277,8 +2189,6 @@ _30/VBHN-VPQH · Chương III > Mục 4_
 _30/VBHN-VPQH · Chương IV > Mục 1_
 
 Người sử dụng đất có các quyền chung sau đây:
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 1. Được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất39.
 
@@ -2322,8 +2232,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 2. Đăng ký quyền sử dụng đất, làm đầy đủ thủ tục khi chuyển đổi, chuyển nhượng, cho thuê, cho thuê lại, thừa kế, tặng cho quyền sử dụng đất; thế chấp, bảo lãnh, góp vốn bằng quyền sử dụng đất theo quy định của pháp luật.
 
 3. Thực hiện nghĩa vụ tài chính theo quy định của pháp luật.
@@ -2355,8 +2263,6 @@ _30/VBHN-VPQH · Chương IV > Mục 1_
 _30/VBHN-VPQH · Chương IV > Mục 2_
 
 1. Tổ chức được Nhà nước giao đất không thu tiền sử dụng đất có các quyền và nghĩa vụ quy định tại Điều 105 và Điều 107 của Luật này.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 2. Tổ chức được Nhà nước giao đất không thu tiền sử dụng đất không có quyền chuyển đổi, chuyển nhượng, tặng cho, cho thuê quyền sử dụng đất; thế chấp, bảo lãnh, góp vốn bằng quyền sử dụng đất.
 
@@ -2392,8 +2298,6 @@ a) Các quyền và nghĩa vụ quy định tại Điều 105 và Điều 107 c�
 
 b) Thế chấp, bảo lãnh bằng tài sản thuộc sở hữu của mình gắn liền với đất thuê tại các tổ chức tín dụng được phép hoạt động tại Việt Nam để vay vốn sản xuất, kinh doanh theo quy định của pháp luật;
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 c) Bán tài sản, góp vốn bằng tài sản thuộc sở hữu của mình gắn liền với đất thuê; người mua tài sản được Nhà nước tiếp tục cho thuê đất theo mục đích đã được xác định;
 
 d) Cho thuê lại đất đã được xây dựng xong kết cấu hạ tầng trong trường hợp được phép đầu tư xây dựng kinh doanh kết cấu hạ tầng tại khu công nghiệp, khu công nghệ cao, khu kinh tế;
@@ -2418,7 +2322,7 @@ Trường hợp nhận chuyển nhượng quyền sử dụng đất mà tiền 
 
 a) Trường hợp tiền sử dụng đất đã trả cho việc chuyển mục đích sử dụng đất không có nguồn gốc từ ngân sách nhà nước mà tổ chức kinh tế sử dụng đất chọn hình thức giao đất có thu tiền sử dụng đất thì có các quyền và nghĩa vụ quy định tại khoản 2 Điều 110 của Luật này;
 
-b) Trường hợp tiền sử dụng đất đã trả cho việc chuyển mục đích sử dụng đất không có nguồn gốc từ ngân sách nhà nước mà tổ chức kinh tế sử dụng đất chọn CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 hình thức thuê đất thì có các quyền và nghĩa vụ quy định tại các điểm b, c và d khoản 1 Điều 111 của Luật này;
+b) Trường hợp tiền sử dụng đất đã trả cho việc chuyển mục đích sử dụng đất không có nguồn gốc từ ngân sách nhà nước mà tổ chức kinh tế sử dụng đất chọn hình thức thuê đất thì có các quyền và nghĩa vụ quy định tại các điểm b, c và d khoản 1 Điều 111 của Luật này;
 
 c) Trường hợp tiền sử dụng đất đã trả cho việc chuyển mục đích sử dụng đất có nguồn gốc từ ngân sách nhà nước thì có các quyền và nghĩa vụ quy định tại khoản 2 và khoản 3 Điều 109 của Luật này.
 
@@ -2449,8 +2353,6 @@ Trường hợp người được thừa kế là người Việt Nam định c�
 7. Thế chấp, bảo lãnh bằng quyền sử dụng đất tại tổ chức tín dụng được phép hoạt động tại Việt Nam, tại tổ chức kinh tế hoặc cá nhân để vay vốn sản xuất, kinh doanh.
 
 8. Góp vốn bằng quyền sử dụng đất với tổ chức, hộ gia đình, cá nhân, người Việt Nam định cư ở nước ngoài để hợp tác sản xuất, kinh doanh.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 ##### Điều 114. Quyền và nghĩa vụ của hộ gia đình, cá nhân sử dụng đất thuê
 
@@ -2483,8 +2385,6 @@ _30/VBHN-VPQH · Chương IV > Mục 3_
 a) Trường hợp chọn hình thức giao đất có thu tiền sử dụng đất thì có các quyền và nghĩa vụ quy định tại các khoản 2, 3, 4, 5, 6, 7 và 8 Điều 113 của Luật này;
 
 b) Trường hợp chọn hình thức thuê đất thì có các quyền và nghĩa vụ quy định tại các điểm b, c và d khoản 1 Điều 114 của Luật này.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 ##### Điều 116. Giải quyết trường hợp Nhà nước đã mượn đất của hộ gia đình, cá nhân
 
@@ -2528,8 +2428,6 @@ Tổ chức nước ngoài có chức năng ngoại giao sử dụng đất tạ
 
 3. Sở hữu công trình do mình xây dựng trên đất thuê trong thời hạn thuê đất.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 4. Ngoài các quyền quy định tại các khoản 1, 2 và 3 Điều này còn được hưởng các quyền theo điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam đã ký kết hoặc gia nhập; được hưởng các quyền khác ghi trong hợp đồng thuê đất.
 
 ##### Điều 119. Quyền và nghĩa vụ của người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài sử dụng đất để thực hiện các dự án đầu tư tại Việt Nam
@@ -2564,8 +2462,6 @@ d) Thế chấp, bảo lãnh bằng quyền sử dụng đất thuê và tài s�
 
 đ) Góp vốn bằng quyền sử dụng đất thuê và tài sản thuộc sở hữu của mình gắn liền với đất để hợp tác sản xuất, kinh doanh trong thời hạn thuê đất;
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 e) Trường hợp được phép đầu tư xây dựng kinh doanh nhà ở thì có quyền bán hoặc cho thuê nhà ở theo quy định của Chính phủ; người mua nhà ở được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất41 theo quy định của Luật này.
 
 ##### Điều 120. Quyền và nghĩa vụ của người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài sử dụng đất trong khu công nghiệp, khu công nghệ cao, khu kinh tế
@@ -2598,8 +2494,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Điều này được sửa đổi, bổ sung theo quy định tại Điều 2 của Luật số 34/2009/QH12 sửa đổi, bổ sung Điều 126 của Luật nhà ở và Điều 121 của Luật đất đai, có hiệu lực kể từ ngày 01 tháng 9 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 2. Người Việt Nam định cư ở nước ngoài được sở hữu nhà ở gắn liền với quyền sử dụng đất ở tại Việt Nam có các quyền và nghĩa vụ sau đây:
 
 a) Các quyền và nghĩa vụ quy định tại Điều 105 và Điều 107 của Luật này;
@@ -2628,8 +2522,6 @@ b) Hồ sơ xin giao đất, thuê đất gồm đơn xin giao đất, thuê đ�
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 2. Việc giao đất, cho thuê đất đối với đất đã được giải phóng mặt bằng được quy định như sau:
 
 a) Trong thời hạn không quá mười ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ, cơ quan tiếp nhận hồ sơ có trách nhiệm trích lục bản đồ địa chính hoặc trích đo địa chính khu đất xin giao, xin thuê; xác định mức thu tiền sử dụng đất, tiền thuê đất; thực hiện các thủ tục về giao đất, cho thuê đất, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất44 theo quy định và trao quyết định giao đất hoặc cho thuê đất cho người được giao đất, thuê đất;
@@ -2650,7 +2542,7 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 tài chính theo quy định của pháp luật, cơ quan quản lý đất đai ký hợp đồng thuê đất đối với trường hợp thuê đất; tổ chức bàn giao đất trên thực địa và trao Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất47 cho người được giao đất, thuê đất.
+tài chính theo quy định của pháp luật, cơ quan quản lý đất đai ký hợp đồng thuê đất đối với trường hợp thuê đất; tổ chức bàn giao đất trên thực địa và trao Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất47 cho người được giao đất, thuê đất.
 
 ##### Điều 123. 48 (được bãi bỏ)
 
@@ -2672,7 +2564,7 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 với đất52 đã chỉnh lý đến nơi đã nhận hồ sơ để trả lại người đăng ký chuyển mục đích sử dụng đất.
+với đất52 đã chỉnh lý đến nơi đã nhận hồ sơ để trả lại người đăng ký chuyển mục đích sử dụng đất.
 
 ##### Điều 125. Trình tự, thủ tục chuyển mục đích sử dụng đất đối với trường hợp phải xin phép
 
@@ -2695,8 +2587,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 ##### Điều 126. Trình tự, thủ tục chuyển đổi quyền sử dụng đất của hộ gia đình, cá nhân
 
@@ -2728,8 +2618,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 a) Hồ sơ chuyển nhượng quyền sử dụng đất nộp tại văn phòng đăng ký quyền sử dụng đất; trường hợp hộ gia đình, cá nhân sử dụng đất tại nông thôn thì nộp tại Ủy ban nhân dân xã nơi có đất để chuyển cho văn phòng đăng ký quyền sử dụng đất;
 
 b) Hồ sơ chuyển nhượng quyền sử dụng đất gồm hợp đồng chuyển nhượng quyền sử dụng đất và Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất58.
@@ -2749,8 +2637,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 ##### Điều 128. Trình tự, thủ tục đăng ký cho thuê, cho thuê lại quyền sử dụng đất
 
@@ -2780,7 +2666,7 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 Tòa án nhân dân đã có hiệu lực pháp luật và Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất65; trường hợp người được nhận thừa kế là người duy nhất thì hồ sơ thừa kế gồm đơn đề nghị và Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất66.
+Tòa án nhân dân đã có hiệu lực pháp luật và Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất65; trường hợp người được nhận thừa kế là người duy nhất thì hồ sơ thừa kế gồm đơn đề nghị và Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất66.
 
 Hồ sơ tặng cho quyền sử dụng đất gồm văn bản cam kết tặng cho hoặc hợp đồng tặng cho hoặc quyết định của tổ chức tặng cho quyền sử dụng đất và Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất67.
 
@@ -2800,7 +2686,7 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 Trong thời hạn không quá năm ngày làm việc, kể từ ngày thực hiện xong nghĩa vụ tài chính, người nhận quyền sử dụng đất nhận Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất70 tại nơi đã nộp hồ sơ.
+Trong thời hạn không quá năm ngày làm việc, kể từ ngày thực hiện xong nghĩa vụ tài chính, người nhận quyền sử dụng đất nhận Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất70 tại nơi đã nộp hồ sơ.
 
 ##### Điều 130. Trình tự, thủ tục đăng ký, xóa đăng ký thế chấp, bảo lãnh bằng quyền sử dụng đất và xử lý quyền sử dụng đất đã thế chấp, đã bảo lãnh để thu hồi nợ
 
@@ -2824,8 +2710,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 2. Việc xóa đăng ký thế chấp, xóa đăng ký bảo lãnh bằng quyền sử dụng đất được quy định như sau:
 
 a) Sau khi hoàn thành nghĩa vụ trả nợ, người đã thế chấp, đã được bảo lãnh bằng quyền sử dụng đất gửi đơn xin xóa đăng ký thế chấp, xóa đăng ký bảo lãnh đến nơi đã đăng ký thế chấp, bảo lãnh;
@@ -2841,8 +2725,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 b) Người nhận quyền sử dụng đất quy định tại điểm a khoản này được cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất77, được sử dụng đất theo mục đích đã xác định và có các quyền, nghĩa vụ theo quy định của Luật này trong thời hạn sử dụng đất còn lại; đối với đất ở thì người sử dụng đất được sử dụng ổn định lâu dài.
 
@@ -2862,7 +2744,7 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 gắn liền với đất80 để cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất81 cho pháp nhân mới đó.
+gắn liền với đất80 để cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất81 cho pháp nhân mới đó.
 
 2. Việc góp vốn bằng quyền sử dụng đất chấm dứt trong các trường hợp sau đây:
 
@@ -2890,7 +2772,7 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 liền với đất83 khi chấm dứt góp vốn thì văn phòng đăng ký quyền sử dụng đất gửi hồ sơ đến cơ quan quản lý đất đai thuộc Ủy ban nhân dân cấp có thẩm quyền cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất84 để làm thủ tục thu hồi hoặc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất85.
+liền với đất83 khi chấm dứt góp vốn thì văn phòng đăng ký quyền sử dụng đất gửi hồ sơ đến cơ quan quản lý đất đai thuộc Ủy ban nhân dân cấp có thẩm quyền cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất84 để làm thủ tục thu hồi hoặc cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất85.
 
 4. Việc xử lý quyền sử dụng đất khi chấm dứt việc góp vốn được quy định như sau:
 
@@ -2913,8 +2795,6 @@ Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 d) Trường hợp cá nhân tham gia hợp đồng góp vốn chết thì quyền sử dụng đất đã góp vốn được để thừa kế theo quy định của pháp luật về dân sự;
 
@@ -2955,8 +2835,6 @@ b) Phát hiện, ngăn chặn và xử lý theo thẩm quyền hoặc kiến ngh
 _30/VBHN-VPQH · Chương VI > Mục 1_
 
 1. Đoàn thanh tra và thanh tra viên đất đai khi tiến hành thanh tra có quyền hạn sau đây:
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 a) Yêu cầu cơ quan nhà nước, người sử dụng đất và các đối tượng khác có liên quan cung cấp tài liệu và giải trình những vấn đề cần thiết cho việc thanh tra;
 
@@ -3000,8 +2878,6 @@ b) Cung cấp tài liệu, giải trình các vấn đề cần thiết liên qu
 
 c) Thực hiện các nghĩa vụ khác theo quy định của pháp luật về thanh tra.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
-
 #### Mục 2. GIẢI QUYẾT TRANH CHẤP, KHIẾU NẠI, TỐ CÁO VỀ ĐẤT ĐAI
 
 ##### Điều 135. Hòa giải tranh chấp đất đai
@@ -3032,7 +2908,7 @@ Tranh chấp đất đai đã được hòa giải tại Ủy ban nhân dân xã
 
 a) Trường hợp Chủ tịch Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh giải quyết lần đầu mà một bên hoặc các bên đương sự không đồng ý với quyết Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
 
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 định giải quyết thì có quyền khiếu nại đến Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương giải quyết; quyết định của Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương là quyết định giải quyết cuối cùng;
+định giải quyết thì có quyền khiếu nại đến Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương giải quyết; quyết định của Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương là quyết định giải quyết cuối cùng;
 
 b) Trường hợp Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương giải quyết lần đầu mà một bên hoặc các bên đương sự không đồng ý với quyết định giải quyết thì có quyền khiếu nại đến Bộ trưởng Bộ Tài nguyên và Môi trường; quyết định của Bộ trưởng Bộ Tài nguyên và Môi trường là quyết định giải quyết cuối cùng.
 
@@ -3059,8 +2935,6 @@ _30/VBHN-VPQH · Chương VI > Mục 2_
 a) Trường hợp khiếu nại quyết định hành chính, hành vi hành chính về quản lý đất đai do Chủ tịch Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh giải quyết lần đầu mà người khiếu nại không đồng ý với quyết định giải quyết thì có quyền khởi kiện tại Tòa án nhân dân hoặc tiếp tục khiếu nại đến Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương. Trong trường hợp khiếu nại đến Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương thì quyết định của Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương là quyết định giải quyết cuối cùng;
 
 b) Trường hợp khiếu nại quyết định hành chính, hành vi hành chính về quản lý đất đai do Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương giải quyết lần đầu mà người khiếu nại không đồng ý với quyết định giải quyết thì có quyền khởi kiện tại Tòa án nhân dân;
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 c) Thời hiệu khiếu nại quyết định hành chính, hành vi hành chính về quản lý đất đai là ba mươi ngày, kể từ ngày nhận được quyết định hành chính hoặc biết được có hành vi hành chính đó. Trong thời hạn bốn mươi lăm ngày, kể từ ngày nhận được quyết định giải quyết khiếu nại lần đầu mà người khiếu nại không đồng ý thì có quyền khiếu nại đến cơ quan nhà nước có thẩm quyền hoặc khởi kiện tại Tòa án nhân dân.
 
@@ -3090,7 +2964,7 @@ Chính phủ quy định cụ thể các hành vi vi phạm pháp luật về đ
 
 _30/VBHN-VPQH · Chương VI > Mục 3_
 
-Người nào lợi dụng chức vụ, quyền hạn làm trái với quy định của pháp luật trong giao đất, cho thuê đất, thu hồi đất, chuyển mục đích sử dụng đất, chuyển quyền sử dụng đất, thực hiện quy hoạch, kế hoạch sử dụng đất, xác định nghĩa vụ CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 tài chính về đất đai, quản lý hồ sơ địa chính, ra quyết định hành chính trong quản lý đất đai; thiếu trách nhiệm trong quản lý để xảy ra vi phạm pháp luật về đất đai hoặc có hành vi khác gây thiệt hại đến tài nguyên đất đai, quyền và nghĩa vụ của người sử dụng đất thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
+Người nào lợi dụng chức vụ, quyền hạn làm trái với quy định của pháp luật trong giao đất, cho thuê đất, thu hồi đất, chuyển mục đích sử dụng đất, chuyển quyền sử dụng đất, thực hiện quy hoạch, kế hoạch sử dụng đất, xác định nghĩa vụ tài chính về đất đai, quản lý hồ sơ địa chính, ra quyết định hành chính trong quản lý đất đai; thiếu trách nhiệm trong quản lý để xảy ra vi phạm pháp luật về đất đai hoặc có hành vi khác gây thiệt hại đến tài nguyên đất đai, quyền và nghĩa vụ của người sử dụng đất thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự theo quy định của pháp luật.
 
 ##### Điều 142. Xử lý vi phạm pháp luật về đất đai gây thiệt hại cho Nhà nước, cho người khác
 
@@ -3113,8 +2987,6 @@ _30/VBHN-VPQH · Chương VI > Mục 3_
 1. Tổ chức, cá nhân khi phát hiện công chức, viên chức thuộc cơ quan quản lý đất đai các cấp, cán bộ địa chính xã, phường, thị trấn vi phạm các quy định về trình tự, thủ tục, thời hạn đối với việc giao đất, cho thuê đất, cho phép chuyển mục đích sử dụng đất, thu hồi đất, làm thủ tục thực hiện các quyền của người sử dụng đất, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất87 thì có quyền gửi đơn kiến nghị đến người có thẩm quyền theo quy định sau:
 
 Cụm từ “Giấy chứng nhận quyền sử dụng đất” được thay thế bằng cụm từ “Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất” theo quy định tại khoản 6 Điều 4 Luật số 38/2009/QH12 sửa đổi, bổ sung một số điều của các luật liên quan đến đầu tư xây dựng cơ bản, có hiệu lực kể từ ngày 01 tháng 8 năm 2009.
-
-CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014
 
 a) Đối với vi phạm của cán bộ địa chính xã, phường, thị trấn thì gửi kiến nghị đến Chủ tịch Ủy ban nhân dân xã, phường, thị trấn;
 
@@ -3152,7 +3024,7 @@ Luật này thay thế Luật đất đai năm 1993; Luật sửa đổi, bổ s
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2009.
 
-2. Chính phủ quy định chi tiết và hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước.” CÔNG BÁO/Số 47 + 48/Ngày 08-01-2014 Bãi bỏ Pháp lệnh về quyền và nghĩa vụ của tổ chức, cá nhân nước ngoài thuê đất tại Việt Nam năm 1994.
+2. Chính phủ quy định chi tiết và hướng dẫn thi hành các điều, khoản được giao trong Luật; hướng dẫn những nội dung cần thiết khác của Luật này để đáp ứng yêu cầu quản lý nhà nước.” Bãi bỏ Pháp lệnh về quyền và nghĩa vụ của tổ chức, cá nhân nước ngoài thuê đất tại Việt Nam năm 1994.
 
 ##### Điều 146. Hướng dẫn thi hành
 
@@ -3179,8 +3051,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

@@ -1,0 +1,27 @@
+{
+  "source": "vanban",
+  "id": "214589",
+  "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214589&classid=1",
+  "fetched_at": "2026-12-13T11:33:50.674301271Z",
+  "page_sha256": "bc9f03cda34c67dc80571fda49091778fd8025045db1cd899e39edf3438a616a",
+  "attrs": {
+    "Cơ quan ban hành": "Quốc hội",
+    "Loại văn bản": "Luật",
+    "Nguồn": "Hệ thống văn bản Chính phủ (vanban.chinhphu.vn)",
+    "Ngày ban hành": "26/06/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "92/2025/QH15",
+    "Trích yếu": "Luật Tham gia lực lượng gìn giữ hòa bình của Liên hợp quốc"
+  },
+  "files": [
+    {
+      "name": "92-qh.signed.pdf",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/92-qh.signed.pdf",
+      "path": "raw/vanban/214589/92-qh.signed.pdf",
+      "sha256": "e94d384b28ed21f3175ff388fda968c2c9fc13ada28c0b9b83b83d54d521dd49",
+      "bytes": 622502,
+      "content_type": "application/pdf"
+    }
+  ]
+}

@@ -70,8 +70,6 @@ fetched_at: 2026-12-13T05:37:24.749929684+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 23.09.2015 09:10:23 +07:00 CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
-
 TÒA ÁN NHÂN DÂN TỐI CAO VIỆN KIẾM SÁT NHÂN DÂN TỐI CAO - BỘ TƯ PHÁP CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 TÒA ÁN NHÂN DÂN TỐI CAO Độc lập - Tự do - Hạnh phúc VIỆN KIẾM SÁT NHÂN DÂN TỐI CAO BỘ TƯ PHÁP Hà Nội, ngày 18 tháng 9 năm 2012 Số: 01/2012/TTLT-TANDTCVKSNDTC-BTP
@@ -96,7 +94,7 @@ _01/2012/TTLT-TANDTC-VKSNDTC-BTP · Chương I_
 
 Tòa án có trách nhiệm bồi thường trong hoạt động tố tụng dân sự, tố tụng hành chính trong các trường hợp sau đây:
 
-1. Áp dụng biện pháp khẩn cấp tạm thời (sau đây viết tắt là BPKCTT) trong hoạt động tố tụng dân sự, tố tụng hành chính (trong các trường hợp được quy định tại các khoản 1, 2 và 3 Điều 28 Luật TNBTCNN) CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
+1. Áp dụng biện pháp khẩn cấp tạm thời (sau đây viết tắt là BPKCTT) trong hoạt động tố tụng dân sự, tố tụng hành chính (trong các trường hợp được quy định tại các khoản 1, 2 và 3 Điều 28 Luật TNBTCNN)
 
 a) Áp dụng BPKCTT trong hoạt động tố tụng dân sự a1) Người đã tiến hành tố tụng tự mình ra quyết định áp dụng BPKCTT không thuộc một trong các trường hợp quy định tại các khoản 1, 2, 3, 4 và 5 Điều 102 Bộ luật tố tụng dân sự số 24/2004/QH11 ngày 15 tháng 6 năm 2004 đã được sửa đổi, bổ sung theo Luật Sửa đổi, bổ sung một số điều của Bộ Luật tố tụng dân sự số 65/2011/QH12 ngày 29 tháng 3 năm 2011 (sau đây viết tắt là BLTTDS).
 
@@ -110,7 +108,7 @@ Ví dụ: Trong quá trình giải quyết vụ án dân sự, nguyên đơn có
 
 a4) Người đã tiến hành tố tụng ra quyết định áp dụng BPKCTT vượt quá yêu cầu áp dụng BPKCTT của cá nhân, cơ quan, tổ chức.
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Ví dụ: Công ty A có đơn yêu cầu Tòa án áp dụng BPKCTT theo quy định tại khoản 10 Điều 102 và Điều 112 BLTTDS về việc phong tỏa tài khoản năm trăm triệu đồng tại Ngân hàng Z của Công ty B. Tuy nhiên, Tòa án đã ra quyết định áp dụng BPKCTT phong tỏa toàn bộ tài khoản 10 tỷ đồng của Công ty B tại Ngân hàng Z. Công ty B có đơn khiếu nại quyết định áp dụng BPKCTT của Tòa án, Tòa án có thẩm quyền đã ra quyết định hủy bỏ quyết định áp dụng BPKCTT nêu trên.
+Ví dụ: Công ty A có đơn yêu cầu Tòa án áp dụng BPKCTT theo quy định tại khoản 10 Điều 102 và Điều 112 BLTTDS về việc phong tỏa tài khoản năm trăm triệu đồng tại Ngân hàng Z của Công ty B. Tuy nhiên, Tòa án đã ra quyết định áp dụng BPKCTT phong tỏa toàn bộ tài khoản 10 tỷ đồng của Công ty B tại Ngân hàng Z. Công ty B có đơn khiếu nại quyết định áp dụng BPKCTT của Tòa án, Tòa án có thẩm quyền đã ra quyết định hủy bỏ quyết định áp dụng BPKCTT nêu trên.
 
 Trong trường hợp này, nếu người bị thiệt hại yêu cầu bồi thường thiệt hại và có thiệt hại thực tế phát sinh do Tòa án áp dụng BPKCTT vượt quá yêu cầu của người yêu cầu, thì Tòa án có trách nhiệm xem xét việc giải quyết bồi thường thiệt hại cho người bị thiệt hại.
 
@@ -125,8 +123,6 @@ Ví dụ: Ủy ban nhân dân tỉnh N ra quyết định cấp giấy chứng n
 a) Bản án, quyết định giải quyết vụ việc dân sự, vụ án hành chính đã bị hủy theo thủ tục giám đốc thẩm, tái thẩm;
 
 b) Có văn bản xác định hành vi trái pháp luật quy định tại khoản 2 Điều 3 Thông tư liên tịch này.
-
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
 
 ##### Điều 3. Văn bản xác định hành vi trái pháp luật của người đã tiến hành tố tụng
 
@@ -150,7 +146,7 @@ d) Quyết định xử lý kỷ luật cán bộ, công chức đối với ng�
 
 _01/2012/TTLT-TANDTC-VKSNDTC-BTP · Chương I_
 
-1. Trường hợp người bị thiệt hại cho rằng mình bị thiệt hại do hành vi ra bản án mà biết rõ là trái pháp luật hoặc ra quyết định mà biết rõ là trái pháp luật hoặc cố ý làm sai lệch hồ sơ vụ án của người đã tiến hành tố tụng nhưng người đã tiến CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 hành tố tụng chưa bị khởi tố hoặc đang trong quá trình bị điều tra, truy tố, xét xử về những hành vi này thì bị chết, thì người bị thiệt hại có quyền khiếu nại, tố cáo tới Chánh án Tòa án quản lý người đã tiến hành tố tụng.
+1. Trường hợp người bị thiệt hại cho rằng mình bị thiệt hại do hành vi ra bản án mà biết rõ là trái pháp luật hoặc ra quyết định mà biết rõ là trái pháp luật hoặc cố ý làm sai lệch hồ sơ vụ án của người đã tiến hành tố tụng nhưng người đã tiến hành tố tụng chưa bị khởi tố hoặc đang trong quá trình bị điều tra, truy tố, xét xử về những hành vi này thì bị chết, thì người bị thiệt hại có quyền khiếu nại, tố cáo tới Chánh án Tòa án quản lý người đã tiến hành tố tụng.
 
 2. Trong thời hạn 10 ngày, kể từ ngày nhận được văn bản khiếu nại, tố cáo của người khiếu nại, tố cáo, Chánh án Tòa án quản lý người đã tiến hành tố tụng xét thấy việc khiếu nại, tố cáo của người khiếu nại, tố cáo là có căn cứ, thì ban hành quyết định thành lập Hội đồng tư vấn gồm ít nhất ba thành viên giúp Chánh án xem xét hành vi ra bản án mà biết rõ là trái pháp luật hoặc ra quyết định mà biết rõ là trái pháp luật hoặc cố ý làm sai lệch hồ sơ vụ án của người đã tiến hành tố tụng bị khiếu nại, tố cáo.
 
@@ -166,7 +162,7 @@ Chánh án Tòa án ban hành quyết định giải quyết khiếu nại theo 
 
 Quyết định giải quyết khiếu nại, kết luận nội dung tố cáo này phải được gửi ngay cho người khiếu nại, tố cáo và người đã tiến hành tố tụng bị khiếu nại, tố cáo.
 
-5. Trong thời hạn 15 ngày, kể từ ngày nhận được quyết định giải quyết khiếu nại, kết luận nội dung tố cáo của Chánh án Tòa án cấp huyện hoặc Chánh án Tòa án cấp tỉnh, người khiếu nại, tố cáo và người đã tiến hành tố tụng bị khiếu nại, tố cáo có quyền khiếu nại tới Chánh án Tòa án cấp trên trực tiếp của Chánh án Tòa án đã ban hành quyết định giải quyết khiếu nại, kết luận nội dung tố cáo. Trong thời hạn 15 ngày, kể từ ngày nhận được khiếu nại của người khiếu nại, tố cáo hoặc CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 người đã tiến hành tố tụng bị khiếu nại, tố cáo, Chánh án Tòa án cấp trên trực tiếp phải ban hành quyết định giải quyết khiếu nại. Quyết định của Chánh án Tòa án cấp trên trực tiếp là quyết định cuối cùng và phải được gửi ngay cho người khiếu nại, tố cáo, người đã tiến hành tố tụng bị khiếu nại, tố cáo và Tòa án đã ban hành quyết định giải quyết khiếu nại, tố cáo.
+5. Trong thời hạn 15 ngày, kể từ ngày nhận được quyết định giải quyết khiếu nại, kết luận nội dung tố cáo của Chánh án Tòa án cấp huyện hoặc Chánh án Tòa án cấp tỉnh, người khiếu nại, tố cáo và người đã tiến hành tố tụng bị khiếu nại, tố cáo có quyền khiếu nại tới Chánh án Tòa án cấp trên trực tiếp của Chánh án Tòa án đã ban hành quyết định giải quyết khiếu nại, kết luận nội dung tố cáo. Trong thời hạn 15 ngày, kể từ ngày nhận được khiếu nại của người khiếu nại, tố cáo hoặc người đã tiến hành tố tụng bị khiếu nại, tố cáo, Chánh án Tòa án cấp trên trực tiếp phải ban hành quyết định giải quyết khiếu nại. Quyết định của Chánh án Tòa án cấp trên trực tiếp là quyết định cuối cùng và phải được gửi ngay cho người khiếu nại, tố cáo, người đã tiến hành tố tụng bị khiếu nại, tố cáo và Tòa án đã ban hành quyết định giải quyết khiếu nại, tố cáo.
 
 Đối với quyết định giải quyết khiếu nại, kết luận nội dung tố cáo của Chánh án Tòa án nhân dân tối cao giải quyết khiếu nại, tố cáo về hành vi ra bản án mà biết rõ là trái pháp luật hoặc ra quyết định mà biết rõ là trái pháp luật hoặc cố ý làm sai lệch hồ sơ vụ án của người đã tiến hành tố tụng thuộc Tòa án nhân dân tối cao, thì quyết định giải quyết khiếu nại, kết luận nội dung tố cáo của Chánh án Tòa án nhân dân tối cao là quyết định cuối cùng.
 
@@ -196,8 +192,6 @@ b) Ban hành quyết định giải quyết bồi thường;
 
 c) Người bị thiệt hại khởi kiện yêu cầu Tòa án giải quyết tranh chấp về bồi thường nhà nước;
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
-
 d) Thực hiện thủ tục chi trả tiền bồi thường;
 
 e) Thực hiện trách nhiệm hoàn trả của người đã tiến hành tố tụng.
@@ -224,7 +218,7 @@ _01/2012/TTLT-TANDTC-VKSNDTC-BTP · Chương II_
 
 1. Thiệt hại do thu nhập thực tế bị mất hoặc bị giảm sút của cá nhân Thu nhập thực tế của cá nhân quy định tại Điều 46 Luật TNBTCNN được xác định như sau:
 
-Trường hợp trước khi xảy ra thiệt hại mà người bị thiệt hại có thu nhập ổn định từ tiền lương trong biên chế, tiền công từ hợp đồng lao động thì căn cứ vào mức CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 lương, tiền công của tháng liền kề của người đó trước khi xảy ra thiệt hại làm căn cứ để xác định khoản thu nhập thực tế.
+Trường hợp trước khi xảy ra thiệt hại mà người bị thiệt hại có thu nhập ổn định từ tiền lương trong biên chế, tiền công từ hợp đồng lao động thì căn cứ vào mức lương, tiền công của tháng liền kề của người đó trước khi xảy ra thiệt hại làm căn cứ để xác định khoản thu nhập thực tế.
 
 Trường hợp trước khi xảy ra thiệt hại mà người bị thiệt hại có việc làm và hàng tháng có thu nhập nhưng không ổn định thì lấy mức thu nhập trung bình của ba tháng liền kề trước thời điểm xảy ra thiệt hại làm căn cứ để xác định khoản thu nhập thực tế.
 
@@ -254,7 +248,7 @@ a) Đơn yêu cầu bồi thường theo Mẫu số 04a hoặc Mẫu số 04b ba
 
 b) Tài liệu, chứng cứ kèm theo bao gồm:
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 b1) Trường hợp yêu cầu bồi thường theo quy định tại các khoản 1, 2 và 3 Điều 28 Luật TNBTCNN thì hồ sơ yêu cầu bồi thường phải có một trong các văn bản quy định tại khoản 1 Điều 3 của Thông tư liên tịch này.
+b1) Trường hợp yêu cầu bồi thường theo quy định tại các khoản 1, 2 và 3 Điều 28 Luật TNBTCNN thì hồ sơ yêu cầu bồi thường phải có một trong các văn bản quy định tại khoản 1 Điều 3 của Thông tư liên tịch này.
 
 b2) Trường hợp yêu cầu bồi thường theo quy định tại khoản 4 Điều 28 Luật TNBTCNN thì hồ sơ yêu cầu bồi thường phải có một trong các văn bản quy định tại khoản 2 Điều 3 Thông tư liên tịch này và quyết định giám đốc thẩm hoặc quyết định tái thẩm hủy bản án, quyết định trái pháp luật do người đã tiến hành tố tụng đã ban hành.
 
@@ -279,8 +273,6 @@ b) Gửi đến Tòa án qua đường bưu điện.
 3. Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được đơn yêu cầu bồi thường và các tài liệu, chứng cứ hợp lệ, nếu xác định yêu cầu bồi thường thuộc trách nhiệm giải quyết của mình thì Tòa án đã nhận hồ sơ phải thụ lý và thông báo cho người yêu cầu bồi thường, người đã tiến hành tố tụng có hành vi trái pháp luật gây ra thiệt hại theo Mẫu số 05 ban hành kèm theo Thông tư liên tịch này.
 
 Trường hợp Tòa án đã nhận hồ sơ yêu cầu bồi thường, sau đó xét thấy không thuộc trách nhiệm giải quyết bồi thường của mình thì thông báo trả lại hồ sơ yêu cầu bồi thường thiệt hại theo Mẫu số 06 ban hành kèm theo Thông tư liên tịch này và hướng dẫn người yêu cầu bồi thường gửi đơn đến Tòa án có trách nhiệm giải quyết.
-
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
 
 ##### Điều 12. Phân công cán bộ giải quyết bồi thường
 
@@ -308,7 +300,7 @@ _01/2012/TTLT-TANDTC-VKSNDTC-BTP · Chương III_
 
 1. Trong thời hạn 05 ngày làm việc, kể từ ngày thụ lý đơn yêu cầu bồi thường, người đại diện phải tổ chức việc xác minh thiệt hại. Thời hạn xác minh thiệt hại là 20 ngày, kể từ ngày thụ lý đơn yêu cầu bồi thường; trường hợp có nhiều tình tiết phức tạp hoặc phải xác minh tại nhiều địa điểm thì thời hạn xác minh có thể kéo dài nhưng không quá 40 ngày, kể từ ngày thụ lý đơn yêu cầu bồi thường.
 
-2. Việc xác minh thiệt hại được thực hiện theo quy định tại Điều 18 Luật TNBTCNN. Trường hợp cần phải tiến hành định giá tài sản, giám định thiệt hại về CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 tài sản để xác định thiệt hại về tài sản, thì Tòa án có trách nhiệm giải quyết bồi thường áp dụng tương tự quy định tại Điều 90 và Điều 92 BLTTDS và các văn bản pháp luật có liên quan. Chi phí định giá, giám định được thực hiện theo quy định của Pháp Lệnh chi phí giám định, định giá; chi phí cho người làm chứng, người phiên dịch trong tố tụng và được bảo đảm từ ngân sách Nhà nước.
+2. Việc xác minh thiệt hại được thực hiện theo quy định tại Điều 18 Luật TNBTCNN. Trường hợp cần phải tiến hành định giá tài sản, giám định thiệt hại về tài sản để xác định thiệt hại về tài sản, thì Tòa án có trách nhiệm giải quyết bồi thường áp dụng tương tự quy định tại Điều 90 và Điều 92 BLTTDS và các văn bản pháp luật có liên quan. Chi phí định giá, giám định được thực hiện theo quy định của Pháp Lệnh chi phí giám định, định giá; chi phí cho người làm chứng, người phiên dịch trong tố tụng và được bảo đảm từ ngân sách Nhà nước.
 
 ##### Điều 14. Thương lượng việc bồi thường
 
@@ -343,8 +335,6 @@ _01/2012/TTLT-TANDTC-VKSNDTC-BTP · Chương III_
 _01/2012/TTLT-TANDTC-VKSNDTC-BTP · Chương III_
 
 Người bị thiệt hại có quyền khởi kiện yêu cầu Tòa án giải quyết tranh chấp về bồi thường nhà nước trong các trường hợp sau đây:
-
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
 
 1. Người bị thiệt hại không đồng ý với quyết định giải quyết bồi thường của Tòa án có trách nhiệm bồi thường được ban hành theo quy định tại khoản 1 Điều 20 Luật TNBTCNN.
 
@@ -384,7 +374,7 @@ Trường hợp Chánh án Tòa án là người đã tiến hành tố tụng �
 
 a) Chủ tịch Hội đồng là Chánh án Tòa án có trách nhiệm bồi thường.
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Trường hợp Chánh án Tòa án là người đã tiến hành tố tụng gây ra thiệt hại hoặc là người thân thích của người đã tiến hành tố tụng gây ra thiệt hại hoặc của người bị thiệt hại thì tập thể lãnh đạo Tòa án có trách nhiệm bồi thường cùng thảo luận, thống nhất cử một Phó Chánh án là Chủ tịch Hội đồng;
+Trường hợp Chánh án Tòa án là người đã tiến hành tố tụng gây ra thiệt hại hoặc là người thân thích của người đã tiến hành tố tụng gây ra thiệt hại hoặc của người bị thiệt hại thì tập thể lãnh đạo Tòa án có trách nhiệm bồi thường cùng thảo luận, thống nhất cử một Phó Chánh án là Chủ tịch Hội đồng;
 
 b) Đại diện tổ chức công đoàn của Tòa án có trách nhiệm bồi thường;
 
@@ -422,8 +412,6 @@ Trường hợp Chánh án Tòa án là người đã tiến hành tố tụng g
 
 2. Trường hợp người có thẩm quyền ban hành quyết định hoàn trả có ý kiến khác với kiến nghị của Hội đồng thì có quyền tự quyết định và chịu trách nhiệm trước pháp luật về quyết định đó.
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
-
 ##### Điều 24. Thu, nộp, quản lý và sử dụng tiền hoàn trả
 
 _01/2012/TTLT-TANDTC-VKSNDTC-BTP · Chương IV_
@@ -452,7 +440,7 @@ _01/2012/TTLT-TANDTC-VKSNDTC-BTP · Chương IV_
 
 Trường hợp Tòa án có trách nhiệm bồi thường đã ban hành quyết định hoàn trả mà người có trách nhiệm hoàn trả bị chết, thì những người thừa kế di sản của người có trách nhiệm hoàn trả phải thực hiện nghĩa vụ của người có trách nhiệm hoàn trả.
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Trường hợp những người thừa kế di sản của người có trách nhiệm hoàn trả không thực hiện nghĩa vụ, thì Tòa án có trách nhiệm bồi thường thực hiện các biện pháp thu hồi khoản tiền hoàn trả theo quy định của pháp luật.
+Trường hợp những người thừa kế di sản của người có trách nhiệm hoàn trả không thực hiện nghĩa vụ, thì Tòa án có trách nhiệm bồi thường thực hiện các biện pháp thu hồi khoản tiền hoàn trả theo quy định của pháp luật.
 
 ### Chương V. ĐIỀU KHOẢN THI HÀNH
 
@@ -478,7 +466,7 @@ KT. VIỆN TRƯỞNG VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO PHÓ VIỆN TRƯỞ
 
 KT. BỘ TRƯỞNG BỘ TƯ PHÁP THỨ TRƯỞNG
 
-Tống Anh Hào Nguyễn Thị Thủy Khiêm Phạm Quý Tỵ CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 01 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1)………..
+Tống Anh Hào Nguyễn Thị Thủy Khiêm Phạm Quý Tỵ Mẫu số 01 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1)………..
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -520,7 +508,7 @@ Nơi nhận:
 
 - Lưu: VT, hồ sơ vụ việc.
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Hướng dẫn sử dụng Mẫu số 01:
+Hướng dẫn sử dụng Mẫu số 01:
 
 (1)
 
@@ -550,7 +538,7 @@ Ghi họ tên, chức vụ, đơn vị công tác của những thành viên H�
 
 Ghi họ tên của người khiếu nại/tố cáo. Cần lưu ý, tùy theo độ tuổi mà ghi Ông hoặc Bà, Anh hoặc Chị trước khi ghi họ tên (ví dụ: Kính gửi: Bà Trần Thị Q).
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 02 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN …..(1)
+Mẫu số 02 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN …..(1)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -595,8 +583,6 @@ Từ các căn cứ nêu trên, QUYẾT ĐỊNH:
 Điều 1. Xác định(10) ..........................................................................................
 
 ...........................................................................................................................
-
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
 
 Điều 2.(11) .........................................................................................................
 
@@ -662,7 +648,7 @@ Ghi kết luận rõ nội dung khiếu nại là đúng, đúng một phần ha
 
 (10)
 
-Ghi họ tên, chức vụ, đơn vị công tác của người đã tiến hành tố tụng bị khiếu nại và xác định người này có hay không có hành vi trái pháp luật bị khiếu nại. Cần lưu CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 ý, tùy theo độ tuổi mà ghi Ông hoặc Bà, Anh hoặc Chị trước khi ghi họ tên (ví dụ: Bà Trần Thị Q).
+Ghi họ tên, chức vụ, đơn vị công tác của người đã tiến hành tố tụng bị khiếu nại và xác định người này có hay không có hành vi trái pháp luật bị khiếu nại. Cần lưu ý, tùy theo độ tuổi mà ghi Ông hoặc Bà, Anh hoặc Chị trước khi ghi họ tên (ví dụ: Bà Trần Thị Q).
 
 (11)
 
@@ -692,7 +678,7 @@ Ghi họ tên của người đã tiến hành tố tụng bị khiếu nại. C
 
 Ghi tên của Tòa án cấp trên trực tiếp của Tòa án ban hành quyết định giải quyết khiếu nại. Nếu là Tòa án nhân dân tỉnh, thành phố trực thuộc trung ương, thì ghi rõ Tòa án nhân dân tỉnh (thành phố) nào (ví dụ: Tòa án nhân dân thành phố Hà Nội).
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 03 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN …..(1)
+Mẫu số 03 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN …..(1)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -742,7 +728,7 @@ Nơi nhận:
 
 CHÁNH ÁN
 
-(Ký, đóng dấu và ghi rõ họ tên) CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Hướng dẫn sử dụng Mẫu số 03:
+(Ký, đóng dấu và ghi rõ họ tên) Hướng dẫn sử dụng Mẫu số 03:
 
 (1)
 
@@ -788,7 +774,7 @@ Ghi tên của người đã tiến hành tố tụng bị khiếu nại. Cần 
 
 Ghi tên của Tòa án cấp trên trực tiếp của Tòa án ban hành kết luận nội dung tố cáo. Nếu là Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương, thì ghi rõ Tòa án nhân dân tỉnh (thành phố) nào (ví dụ: Tòa án nhân dân thành phố Hà Nội).
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 04a (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN YÊU CẦU TÒA ÁN BỒI THƯỜNG THIỆT HẠI (đối với cá nhân bị thiệt hại) Kính gửi : ............................................................................................................
+Mẫu số 04a (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN YÊU CẦU TÒA ÁN BỒI THƯỜNG THIỆT HẠI (đối với cá nhân bị thiệt hại) Kính gửi : ............................................................................................................
 
 Tôi tên là: .............................................................................................................
 
@@ -824,7 +810,7 @@ Thiệt hại do việc không sử dụng, khai thác tài sản (nếu có): .
 
 ...............................................................................................................................
 
-(Kèm theo tài liệu, chứng cứ chứng minh thu nhập thực tế bị mất hoặc bị giảm sút) (1) CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
+(Kèm theo tài liệu, chứng cứ chứng minh thu nhập thực tế bị mất hoặc bị giảm sút) (1)
 
 3. Thiệt hại khác (nếu có) ...............................................................................................................................
 
@@ -862,7 +848,7 @@ Ghi tên của Cơ quan có thẩm quyền (Cơ quan điều tra/Viện kiểm s
 
 Ghi trích yếu nội dung văn bản xác định hành vi trái pháp luật của người đã tiến hành tố tụng quy định tại Điều 3 Thông tư liên tịch số 01/2012/TTLT-TANDTCVKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính.
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 04b (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN YÊU CẦU TÒA ÁN BỒI THƯỜNG THIỆT HẠI (đối với tổ chức bị thiệt hại) (1) Kính gửi : ...........................................................................................................
+Mẫu số 04b (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ĐƠN YÊU CẦU TÒA ÁN BỒI THƯỜNG THIỆT HẠI (đối với tổ chức bị thiệt hại) (1) Kính gửi : ...........................................................................................................
 
 Tên tổ chức: ........................................................................................................ .
 
@@ -906,7 +892,7 @@ Thiệt hại do việc không sử dụng, khai thác tài sản (nếu có): .
 
 3. Thiệt hại khác (nếu có) ..............................................................................................................................
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 (Kèm theo tài liệu, chứng cứ chứng minh)
+(Kèm theo tài liệu, chứng cứ chứng minh)
 
 4. Tổng thiệt hại Tổng số tiền:.........................................................................................................
 
@@ -946,7 +932,7 @@ Ghi tên của tổ chức yêu cầu bồi thường.
 
 Ghi chức danh của người đại diện hợp pháp của tổ chức yêu cầu bồi thường.
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 05 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1).......
+Mẫu số 05 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1).......
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1000,7 +986,7 @@ Nơi nhận:
 
 CHÁNH ÁN
 
-(Ký, ghi rõ họ tên và đóng dấu) CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Hướng dẫn sử dụng Mẫu số 05:
+(Ký, ghi rõ họ tên và đóng dấu) Hướng dẫn sử dụng Mẫu số 05:
 
 (1)
 
@@ -1032,7 +1018,7 @@ Ghi rõ những tài liệu, chứng cứ mà người được thông báo ph�
 
 Ghi tên người đã tiến hành tố tụng có hành vi trái pháp luật gây ra thiệt hại. Cần lưu ý, tùy theo độ tuổi mà ghi Ông hoặc Bà, Anh hoặc Chị trước khi ghi họ tên (ví dụ: Bà Trần Thị Q).
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 06 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1).........
+Mẫu số 06 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1).........
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1066,7 +1052,7 @@ Nơi nhận:
 
 CHÁNH ÁN
 
-(Ký, ghi rõ họ tên và đóng dấu) CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Hướng dẫn sử dụng Mẫu số 06:
+(Ký, ghi rõ họ tên và đóng dấu) Hướng dẫn sử dụng Mẫu số 06:
 
 (1)
 
@@ -1096,7 +1082,7 @@ Trả lại hồ sơ yêu cầu bồi thường thuộc trường hợp nào th�
 
 Căn cứ vào quy định về việc hướng dẫn khi thụ lý yêu cầu bồi thường để hướng dẫn người yêu cầu bổ sung hoặc gửi đơn đến cơ quan có thẩm quyền.
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 07 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1)………..
+Mẫu số 07 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1)………..
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1132,7 +1118,7 @@ Nơi nhận:
 
 CHÁNH ÁN
 
-(Ký, ghi rõ họ tên và đóng dấu) CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Hướng dẫn sử dụng Mẫu số 07:
+(Ký, ghi rõ họ tên và đóng dấu) Hướng dẫn sử dụng Mẫu số 07:
 
 (1), (7)
 
@@ -1154,7 +1140,7 @@ Ghi họ tên của người yêu cầu Tòa án bồi thường thiệt hại. 
 
 Ghi họ tên của người đã tiến hành tố tụng có hành vi trái pháp luật gây ra thiệt hại. Cần lưu ý, tùy theo độ tuổi mà ghi Ông hoặc Bà, Anh hoặc Chị trước khi ghi họ tên (ví dụ: Bà Trần Thị Q).
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 08 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN THƯƠNG LƯỢNG VIỆC BỒI THƯỜNG THIỆT HẠI Hôm nay, ngày… tháng… năm…., tại .................................................................
+Mẫu số 08 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc BIÊN BẢN THƯƠNG LƯỢNG VIỆC BỒI THƯỜNG THIỆT HẠI Hôm nay, ngày… tháng… năm…., tại .................................................................
 
 .............................................................................................. , chúng tôi gồm:
 
@@ -1181,8 +1167,6 @@ Có sự tham gia của Ông (Bà) …………………………………. là 
 ..............................................................................................................................
 
 2. Ý kiến của người đã tiến hành tố tụng gây ra thiệt hại (nếu có) ..............................................................................................................................
-
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
 
 ..............................................................................................................................
 
@@ -1216,7 +1200,7 @@ Ghi tên của Tòa án có trách nhiệm bồi thường. Nếu là Tòa án n
 
 Nếu là cá nhân, thì ghi họ tên, địa chỉ của người yêu cầu Tòa án bồi thường thiệt hại; nếu là cơ quan, tổ chức, thì ghi tên, địa chỉ của cơ quan, tổ chức yêu cầu Tòa án bồi thường thiệt hại (ghi theo đơn yêu cầu). Cần lưu ý đối với cá nhân, thì tùy theo độ tuổi mà ghi Ông hoặc Bà, Anh hoặc Chị trước khi ghi họ tên (ví dụ: Kính gửi: Anh Trần Văn B).
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 09 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN …..(1)
+Mẫu số 09 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 của Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao, Bộ Tư pháp hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN …..(1)
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -1250,7 +1234,7 @@ QUYẾT ĐỊNH:
 
 Số tiền là: .......................................................................................................... ...
 
-(bằng chữ: ......................................................................................................... ..) CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
+(bằng chữ: ......................................................................................................... ..)
 
 Điều 2. Trong thời hạn 15 ngày, kể từ ngày nhận được quyết định, nếu không đồng ý với quyết định giải quyết bồi thường,(10).……………………. có quyền khởi kiện yêu cầu Tòa án có thẩm quyền giải quyết tranh chấp về bồi thường Nhà nước.
 
@@ -1296,7 +1280,9 @@ Ghi họ tên, địa chỉ của cá nhân, tổ chức yêu cầu bồi thư�
 
 Anh Trần Văn B).
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 (6) Ghi tóm tắt quá trình áp dụng BPKCTT hoặc giải quyết vụ việc dân sự, vụ án hành chính dẫn tới hành vi trái pháp luật của người đã tiến hành tố tụng; những lý do mà cá nhân, tổ chức bị thiệt hại yêu cầu Tòa án bồi thường; những thiệt hại, tài liệu, chứng cứ chứng minh cho thiệt hại của cá nhân, tổ chức bị thiệt hại; quá trình thụ lý đơn yêu cầu Tòa án bồi thường thiệt và quá trình xác minh thiệt hại và thương lượng bồi thường thiệt hại.
+(6)
+
+Ghi tóm tắt quá trình áp dụng BPKCTT hoặc giải quyết vụ việc dân sự, vụ án hành chính dẫn tới hành vi trái pháp luật của người đã tiến hành tố tụng; những lý do mà cá nhân, tổ chức bị thiệt hại yêu cầu Tòa án bồi thường; những thiệt hại, tài liệu, chứng cứ chứng minh cho thiệt hại của cá nhân, tổ chức bị thiệt hại; quá trình thụ lý đơn yêu cầu Tòa án bồi thường thiệt và quá trình xác minh thiệt hại và thương lượng bồi thường thiệt hại.
 
 (7)
 
@@ -1314,7 +1300,7 @@ Ghi tên của Tòa án cấp trên trực tiếp của Tòa án ban hành quy�
 
 Ghi họ tên của người đã tiến hành tố tụng có hành vi trái pháp luật gây ra thiệt hại.
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 10 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1)………..
+Mẫu số 10 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1)………..
 
 Số:
 
@@ -1354,8 +1340,6 @@ Hội đồng xem xét trách nhiệm hoàn trả có các nhiệm vụ, quyền
 
 3. Kiến nghị với Chánh án Tòa án có trách nhiệm bồi thường hoặc Chánh án Tòa án cấp trên trực tiếp nếu Chánh án Tòa án có trách nhiệm bồi thường là người gây ra thiệt hại về mức hoàn trả và phương thức hoàn trả đối với từng người gây ra thiệt hại.
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
-
 Điều 3. Hội đồng tự giải thể sau khi hoàn thành nhiệm vụ nêu tại Điều 2 Quyết định này.
 
 Điều 4. Quyết định này có hiệu lực kể từ ngày ký. Các Ông bà có tên tại Điều 1 chịu trách nhiệm thi hành Quyết định này.
@@ -1394,7 +1378,7 @@ Ghi họ tên người đã tiến hành tố tụng có trách nhiệm hoàn tr
 
 Ghi họ tên, địa chỉ của người bị thiệt hại. Nếu là cá nhân, thì ghi họ tên, địa chỉ của người yêu cầu Tòa án bồi thường thiệt hại; nếu là cơ quan, tổ chức, thì ghi tên, địa chỉ của cơ quan, tổ chức yêu cầu Tòa án bồi thường thiệt hại (ghi theo đơn yêu cầu). Cần lưu ý đối với cá nhân, thì tùy theo độ tuổi mà ghi Ông hoặc Bà, Anh hoặc Chị trước khi ghi họ tên (ví dụ: Kính gửi: Anh Trần Văn B).
 
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012 Mẫu số 11 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1)………..
+Mẫu số 11 (Ban hành kèm theo Thông tư liên tịch số 01/2012/TTLT-TANDTC-VKSNDTC-BTP ngày 18 tháng 9 năm 2012 hướng dẫn thực hiện trách nhiệm bồi thường của Nhà nước trong hoạt động tố tụng dân sự, tố tụng hành chính) TÒA ÁN NHÂN DÂN(1)………..
 
 Số:
 
@@ -1427,8 +1411,6 @@ Xét kiến nghị của Hội đồng xem xét trách nhiệm hoàn trả đư�
 Kho bạc(8) …………………. trước ngày(9) … tháng … năm........................
 
 Điều 3. Các ông bà có tên tại Điều 1 Quyết định này có quyền khiếu nại hoặc khởi kiện Quyết định này theo quy định của Luật Trách nhiệm bồi thường của Nhà nước trong thời hạn 15 ngày, kể từ ngày ký.
-
-CÔNG BÁO/Số 631 + 632/Ngày 20-10-2012
 
 Điều 4. Quyết định này có hiệu lực sau 15 ngày, kể từ ngày ký nếu người thi hành công vụ đã gây ra thiệt hại không có khiếu nại hoặc khởi kiện đối với quyết định này.
 

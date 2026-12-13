@@ -45,12 +45,17 @@ fetched_at: 2026-12-13T06:07:11.564782208+00:00
   - Điều 10
   - Điều 11. Số đơn vị bầu cử đại biểu Hội đồng nhân dân tỉnh, thành phố trực thuộc
   - Điều 12
+  - Điều 13
   - Điều 14
 - **Chương III. CÁC TỔ CHỨC PHỤ TRÁCH BẦU CỬ**
+  - Điều 15
+  - Điều 16
   - Điều 17
+  - Điều 18
   - Điều 19
   - Điều 20
   - Điều 21. Ủy ban Mặt trận Tổ quốc Việt Nam, các cơ quan nhà nước, tổ chức chính trị xã hội, tổ chức xã hội, tổ chức kinh tế, đơn vị vũ trang nhân dân cử cán bộ, nhân viên của mình tham gia vào công tác bầu cử theo yêu cầu của Ủy ban bầu cử12,
+  - Điều 22
 - **Chương IV. DANH SÁCH CỬ TRI**
   - Điều 23. Trong thời gian lập danh sách cử tri, những công dân có quyền bầu cử đại biểu
   - Điều 24
@@ -69,6 +74,7 @@ fetched_at: 2026-12-13T06:07:11.564782208+00:00
   - Điều 34. Trên cơ sở kết quả hiệp thương lần thứ nhất và điều chỉnh của Thường trực
   - Điều 35
   - Điều 36
+  - Điều 37. Hội nghị cử tri ở xã, phường, thị trấn tổ chức theo đơn vị thôn, tổ dân phố do
   - Điều 38
   - Điều 39
 - **Mục 3. DANH SÁCH NHỮNG NGƯỜI ỨNG CỬ**
@@ -77,15 +83,18 @@ fetched_at: 2026-12-13T06:07:11.564782208+00:00
   - Điều 42
   - Điều 43
 - **Mục 4. TUYÊN TRUYỀN, VẬN ĐỘNG BẦU CỬ**
+  - Điều 44
   - Điều 45
   - Điều 46
   - Điều 47
 - **Chương VI. TRÌNH TỰ BẦU CỬ**
+  - Điều 48
   - Điều 49
   - Điều 50
   - Điều 51
   - Điều 52
   - Điều 53
+  - Điều 54. Trong ngày bầu cử, cuộc bỏ phiếu phải được tiến hành liên tục. Trong trường hợp có sự kiện bất ngờ làm gián đoạn việc bỏ phiếu thì Tổ bầu cử phải lập tức
 - **Chương VII. KẾT QUẢ BẦU CỬ**
 - **Mục 1. VIỆC KIỂM PHIẾU**
   - Điều 55
@@ -99,6 +108,7 @@ fetched_at: 2026-12-13T06:07:11.564782208+00:00
 - **Mục 3. VIỆC BẦU CỬ THÊM VÀ BẦU CỬ LẠI**
   - Điều 62. Trong cuộc bầu cử đầu tiên, nếu số người trúng cử chưa đủ hai phần ba số đại biểu đã ấn định cho đơn vị bầu cử thì Ban bầu cử phải ghi rõ vào biên bản xác định kết quả bầu cử và báo cáo ngay cho Ủy ban bầu cử38 quyết định ngày bầu cử thêm
   - Điều 63
+  - Điều 64
   - Điều 65
 - **Mục 4. TỔNG KẾT BẦU CỬ**
   - Điều 66
@@ -106,6 +116,8 @@ fetched_at: 2026-12-13T06:07:11.564782208+00:00
 - **Chương VIII. VIỆC BẦU CỬ BỔ SUNG ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN**
   - Điều 68
   - Điều 69
+  - Điều 70
+  - Điều 71
   - Điều 72
   - Điều 73
   - Điều 74
@@ -120,8 +132,6 @@ fetched_at: 2026-12-13T06:07:11.564782208+00:00
 ## Toàn văn
 
 ### Phần mở đầu
-
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 18.09.2015 14:41:18 +07:00 CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 VĂN PHÒNG QUỐC HỘI
 
@@ -157,7 +167,7 @@ Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội năm 1997 đã được sửa đổi, bổ sung một số điều theo Luật Bầu cử đại biểu Quốc hội số 31/2001/QH10 và Luật Bầu cử đại biểu Hội đồng nhân dân số 12/2003/QH11.” CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
+Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội năm 1997 đã được sửa đổi, bổ sung một số điều theo Luật Bầu cử đại biểu Quốc hội số 31/2001/QH10 và Luật Bầu cử đại biểu Hội đồng nhân dân số 12/2003/QH11.”
 
 ##### Điều 3
 
@@ -203,7 +213,7 @@ _04/VBHN-VPQH · Chương I_
 
 Ngày bầu cử phải là ngày chủ nhật và được công bố chậm nhất là một trăm lẻ năm ngày trước ngày bầu cử.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 Trong trường hợp đặc biệt không thể tiến hành bầu cử theo đúng nhiệm kỳ của Hội đồng nhân dân thì Ủy ban thường vụ Quốc hội xem xét, quyết định.
+Trong trường hợp đặc biệt không thể tiến hành bầu cử theo đúng nhiệm kỳ của Hội đồng nhân dân thì Ủy ban thường vụ Quốc hội xem xét, quyết định.
 
 ##### Điều 8
 
@@ -233,8 +243,6 @@ a) Huyện miền xuôi và quận có từ tám mươi nghìn người trở xu
 
 b) Huyện miền núi và hải đảo có từ bốn mươi nghìn người trở xuống được bầu ba mươi đại biểu, có trên bốn mươi nghìn người thì cứ thêm năm nghìn người được bầu thêm một đại biểu, nhưng tổng số không quá bốn mươi đại biểu;
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 c) Thị xã có từ bảy mươi nghìn người trở xuống được bầu ba mươi đại biểu, có trên bảy mươi nghìn người thì cứ thêm mười nghìn người được bầu thêm một đại biểu, nhưng tổng số không quá bốn mươi đại biểu;
 
 d) Thành phố thuộc tỉnh có từ một trăm nghìn người trở xuống được bầu ba mươi đại biểu, có trên một trăm nghìn người thì cứ thêm mười nghìn người được bầu thêm một đại biểu, nhưng tổng số không quá bốn mươi đại biểu;
@@ -263,15 +271,15 @@ Trung ương (sau đây gọi chung là cấp tỉnh), danh sách các đơn v�
 
 Số đơn vị bầu cử đại biểu Hội đồng nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh (sau đây gọi chung là cấp huyện), xã, phường, thị trấn (sau đây gọi chung là cấp xã), danh sách các đơn vị và số đại biểu được bầu của mỗi đơn vị do Ủy ban nhân dân cùng cấp ấn định và phải được Ủy ban nhân dân cấp trên trực tiếp phê chuẩn.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 ##### Điều 12
 
 _04/VBHN-VPQH · Chương II_
 
 Danh sách các đơn vị bầu cử đại biểu Hội đồng nhân dân cấp nào do Ủy ban nhân dân cấp ấy gửi đến Ủy ban bầu cử2 cùng cấp. Chậm nhất là năm mươi ngày trước ngày bầu cử, Ủy ban bầu cử3 công bố danh sách các đơn vị bầu cử.
 
-Điều 134.
+##### Điều 13
+
+_04/VBHN-VPQH · Chương II_
 
 1. Mỗi đơn vị bầu cử đại biểu Hội đồng nhân dân mỗi cấp chia thành một hoặc nhiều khu vực bỏ phiếu. Khu vực bỏ phiếu bầu cử đại biểu Hội đồng nhân dân đồng thời là khu vực bỏ phiếu bầu cử đại biểu Quốc hội.
 
@@ -291,11 +299,13 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 bảo đảm số lượng thích đáng đại biểu Hội đồng nhân dân là phụ nữ; đối với địa phương có nhiều dân tộc thiểu số cần bảo đảm số lượng thích đáng đại biểu Hội đồng nhân dân là người dân tộc thiểu số.
+bảo đảm số lượng thích đáng đại biểu Hội đồng nhân dân là phụ nữ; đối với địa phương có nhiều dân tộc thiểu số cần bảo đảm số lượng thích đáng đại biểu Hội đồng nhân dân là người dân tộc thiểu số.
 
 ### Chương III. CÁC TỔ CHỨC PHỤ TRÁCH BẦU CỬ
 
-Điều 155.
+##### Điều 15
+
+_04/VBHN-VPQH · Chương III_
 
 Các tổ chức phụ trách bầu cử đại biểu Hội đồng nhân dân bao gồm:
 
@@ -325,11 +335,11 @@ d) Quy định mẫu phiếu bầu cử đại biểu Hội đồng nhân dân;
 
 Điều này được bổ sung theo quy định tại khoản 3 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 đ) Hủy bỏ kết quả bầu cử đại biểu Hội đồng nhân dân và quyết định ngày bầu cử lại ở đơn vị bầu cử đó.
 
-Điều 167.
+##### Điều 16
+
+_04/VBHN-VPQH · Chương III_
 
 1. Việc thành lập Ủy ban bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân cấp tỉnh được thực hiện theo quy định tại khoản 1 Điều 15 của Luật Bầu cử đại biểu Quốc hội.
 
@@ -357,7 +367,7 @@ c) Chỉ đạo công tác thông tin, tuyên truyền và vận động bầu c
 
 d) Nhận và xem xét hồ sơ của những người được tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội, tổ chức kinh tế, đơn vị vũ trang nhân dân, cơ Điều này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 quan nhà nước, thôn, tổ dân phố ở địa phương giới thiệu ứng cử và những người tự ứng cử đại biểu Hội đồng nhân dân; gửi danh sách trích ngang và tiểu sử tóm tắt của những người ứng cử và những người tự ứng cử đại biểu Hội đồng nhân dân đến Ban thường trực Ủy ban Mặt trận Tổ quốc cùng cấp;
+quan nhà nước, thôn, tổ dân phố ở địa phương giới thiệu ứng cử và những người tự ứng cử đại biểu Hội đồng nhân dân; gửi danh sách trích ngang và tiểu sử tóm tắt của những người ứng cử và những người tự ứng cử đại biểu Hội đồng nhân dân đến Ban thường trực Ủy ban Mặt trận Tổ quốc cùng cấp;
 
 đ) Giải quyết những khiếu nại, tố cáo về công tác bầu cử đại biểu Hội đồng nhân dân của các Ban bầu cử, Tổ bầu cử;
 
@@ -385,7 +395,7 @@ Ban bầu cử đại biểu Hội đồng nhân dân cấp tỉnh có từ mư�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 Ban bầu cử đại biểu Hội đồng nhân dân cấp huyện có từ chín đến mười một người.
+Ban bầu cử đại biểu Hội đồng nhân dân cấp huyện có từ chín đến mười một người.
 
 Ban bầu cử đại biểu Hội đồng nhân dân cấp xã có từ bảy đến chín người.
 
@@ -411,7 +421,9 @@ g) Chuyển giao biên bản xác định kết quả bầu cử và hồ sơ, t
 
 h) Tổ chức việc bầu cử thêm, bầu cử lại theo quyết định của Ủy ban bầu cử10.
 
-Điều 1811.
+##### Điều 18
+
+_04/VBHN-VPQH · Chương III_
 
 1. Tổ bầu cử được thành lập ở mỗi khu vực bỏ phiếu để thực hiện công tác bầu cử đại biểu Hội đồng nhân dân các cấp và bầu cử đại biểu Quốc hội.
 
@@ -422,8 +434,6 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ##### Điều 19
 
@@ -443,7 +453,9 @@ _04/VBHN-VPQH · Chương III_
 
 Ban bầu cử, Tổ bầu cử và trong phạm vi chức năng, nhiệm vụ của mình, tạo điều kiện thuận lợi giúp các tổ chức phụ trách bầu cử thực hiện nhiệm vụ, quyền hạn theo quy định của Luật này.
 
-Điều 2213.
+##### Điều 22
+
+_04/VBHN-VPQH · Chương III_
 
 Hội đồng bầu cử hết nhiệm vụ đối với bầu cử đại biểu Hội đồng nhân dân sau khi các Ủy ban bầu cử đã trình biên bản tổng kết cuộc bầu cử và hồ sơ, tài liệu về bầu cử tại kỳ họp thứ nhất của Hội đồng nhân dân khóa mới.
 
@@ -463,7 +475,7 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 7 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 Mỗi cử tri chỉ được ghi tên vào một danh sách cử tri nơi mình cư trú.
+Mỗi cử tri chỉ được ghi tên vào một danh sách cử tri nơi mình cư trú.
 
 Trong thời gian lập danh sách cử tri, những người thay đổi nơi cư trú trong phạm vi một đơn vị hành chính cấp huyện được ghi tên vào danh sách cử tri để bầu đại biểu Hội đồng nhân dân cấp huyện, cấp tỉnh; thay đổi nơi cư trú trong phạm vi một đơn vị hành chính cấp tỉnh được ghi tên vào danh sách cử tri để bầu đại biểu Hội đồng nhân dân cấp tỉnh.
 
@@ -492,8 +504,6 @@ _04/VBHN-VPQH · Chương IV_
 _04/VBHN-VPQH · Chương IV_
 
 Chậm nhất là ba mươi lăm ngày trước ngày bầu cử, cơ quan lập danh sách cử tri niêm yết danh sách đó tại trụ sở Ủy ban nhân dân cấp xã và tại những nơi công cộng của khu vực bỏ phiếu, đồng thời thông báo rộng rãi danh sách cử tri và việc niêm yết để nhân dân kiểm tra.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ##### Điều 27
 
@@ -526,8 +536,6 @@ Người được giới thiệu ứng cử và người tự ứng cử đại 
 2. Sơ yếu lý lịch có chứng nhận của Ủy ban nhân dân cấp xã nơi thường trú hoặc cơ quan, tổ chức, đơn vị nơi người đó làm việc;
 
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 3. Tiểu sử tóm tắt và ba ảnh màu cỡ 4cm x 6cm.
 
@@ -563,8 +571,6 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 #### Mục 2. HIỆP THƯƠNG, GIỚI THIỆU NGƯỜI ỨNG CỬ ĐẠI BIỂU HỘI ĐỒNG NHÂN DÂN
 
 ##### Điều 32. Hội nghị hiệp thương lần thứ nhất ở mỗi cấp do Ban thường trực Ủy ban Mặt trận Tổ quốc Việt Nam cùng cấp tổ chức chậm nhất là tám mươi lăm ngày trước ngày bầu cử. Thành phần Hội nghị hiệp thương lần thứ nhất gồm Ban thường trực
@@ -586,8 +592,6 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ##### Điều 33
 
@@ -611,7 +615,7 @@ Hội đồng nhân dân, căn cứ vào tiêu chuẩn đại biểu Hội đồ
 
 3. Lãnh đạo, chỉ huy đơn vị vũ trang nhân dân dự kiến người của đơn vị mình ứng cử đại biểu Hội đồng nhân dân, tổ chức lấy ý kiến nhận xét của Hội nghị cử tri nơi người đó làm việc. Trên cơ sở ý kiến của Hội nghị cử tri, lãnh đạo, chỉ huy đơn vị tổ chức hội nghị gồm lãnh đạo, chỉ huy đơn vị, đại diện Ban chấp hành công đoàn (nếu có), đại diện quân nhân và chỉ huy cấp dưới trực tiếp để thảo luận, giới thiệu người của đơn vị mình ứng cử đại biểu Hội đồng nhân dân.
 
-4. Ban công tác Mặt trận ở thôn, tổ dân phố dự kiến người của thôn, của tổ dân phố ứng cử đại biểu Hội đồng nhân dân cấp xã và phối hợp với trưởng thôn, tổ CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 trưởng tổ dân phố tổ chức Hội nghị cử tri để thảo luận, giới thiệu người ứng cử đại biểu Hội đồng nhân dân cấp xã.
+4. Ban công tác Mặt trận ở thôn, tổ dân phố dự kiến người của thôn, của tổ dân phố ứng cử đại biểu Hội đồng nhân dân cấp xã và phối hợp với trưởng thôn, tổ trưởng tổ dân phố tổ chức Hội nghị cử tri để thảo luận, giới thiệu người ứng cử đại biểu Hội đồng nhân dân cấp xã.
 
 Việc giới thiệu người ra ứng cử đại biểu Hội đồng nhân dân cấp xã ở thôn, tổ dân phố do Chính phủ phối hợp với Ủy ban trung ương Mặt trận Tổ quốc Việt Nam hướng dẫn.
 
@@ -639,11 +643,11 @@ Biên bản Hội nghị hiệp thương phải ghi rõ thành phần, số lư�
 
 Biên bản Hội nghị hiệp thương ở cấp huyện, cấp xã được gửi ngay đến Thường Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 trực Hội đồng nhân dân, Ủy ban nhân dân, Ủy ban Mặt trận Tổ quốc Việt Nam cấp trên trực tiếp và Thường trực Hội đồng nhân dân, Ủy ban bầu cử21 cùng cấp.
+trực Hội đồng nhân dân, Ủy ban nhân dân, Ủy ban Mặt trận Tổ quốc Việt Nam cấp trên trực tiếp và Thường trực Hội đồng nhân dân, Ủy ban bầu cử21 cùng cấp.
 
-Điều 3722.
+##### Điều 37. Hội nghị cử tri ở xã, phường, thị trấn tổ chức theo đơn vị thôn, tổ dân phố do
 
-Hội nghị cử tri ở xã, phường, thị trấn tổ chức theo đơn vị thôn, tổ dân phố do
+_04/VBHN-VPQH · Chương V > Mục 2_
 
 Ban thường trực Ủy ban Mặt trận Tổ quốc phối hợp với Thường trực Hội đồng nhân dân, Ủy ban nhân dân cùng cấp triệu tập và chủ trì.
 
@@ -667,8 +671,6 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 1. Đối với vụ việc ở nơi làm việc thì cơ quan, tổ chức, đơn vị trực tiếp quản lý người ứng cử có trách nhiệm xác minh và trả lời bằng văn bản cho Ban thường trực Ủy ban Mặt trận Tổ quốc Việt Nam cấp tổ chức hiệp thương.
 
 Trường hợp người ứng cử là người đứng đầu cơ quan, tổ chức, đơn vị thì cơ quan, tổ chức, đơn vị cấp trên trực tiếp có trách nhiệm xác minh và trả lời. Nếu cơ quan, tổ chức, đơn vị không có cấp trên trực tiếp quản lý thì cơ quan có thẩm quyền ra quyết định thành lập cơ quan, tổ chức, đơn vị đó có trách nhiệm xác minh và trả lời;
@@ -690,8 +692,6 @@ Hội nghị hiệp thương căn cứ vào tiêu chuẩn đại biểu Hội đ
 Biên bản Hội nghị hiệp thương lần thứ ba phải ghi rõ thành phần, số lượng người tham dự, diễn biến và kết quả của Hội nghị.
 
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 #### Mục 3. DANH SÁCH NHỮNG NGƯỜI ỨNG CỬ
 
@@ -725,8 +725,6 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 ##### Điều 43
 
 _04/VBHN-VPQH · Chương V > Mục 3_
@@ -753,11 +751,11 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 #### Mục 4. TUYÊN TRUYỀN, VẬN ĐỘNG BẦU CỬ
 
-Điều 4433.
+##### Điều 44
+
+_04/VBHN-VPQH · Chương V > Mục 4_
 
 Hội đồng bầu cử chỉ đạo công tác thông tin, tuyên truyền và vận động bầu cử trong phạm vi cả nước. Các Ủy ban bầu cử chỉ đạo công tác thông tin, tuyên truyền và vận động bầu cử tại địa phương mình.
 
@@ -783,7 +781,9 @@ Việc vận động bầu cử được tiến hành dân chủ, bình đẳng,
 
 ### Chương VI. TRÌNH TỰ BẦU CỬ
 
-Điều 4834.
+##### Điều 48
+
+_04/VBHN-VPQH · Chương VI_
 
 Việc bỏ phiếu bắt đầu từ bảy giờ sáng đến bảy giờ tối. Tùy tình hình địa phương, Tổ bầu cử có thể quyết định cho bắt đầu sớm hơn nhưng không được trước năm giờ sáng hoặc kết thúc muộn hơn nhưng không được quá mười giờ đêm.
 
@@ -791,7 +791,7 @@ Việc bỏ phiếu bắt đầu từ bảy giờ sáng đến bảy giờ tối
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 10 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 Trước khi bỏ phiếu, Tổ bầu cử phải kiểm tra hòm phiếu trước sự chứng kiến của cử tri.
+Trước khi bỏ phiếu, Tổ bầu cử phải kiểm tra hòm phiếu trước sự chứng kiến của cử tri.
 
 ##### Điều 49
 
@@ -831,13 +831,13 @@ _04/VBHN-VPQH · Chương VI_
 
 Khi hết giờ bỏ phiếu, nếu còn cử tri có mặt tại phòng bỏ phiếu mà chưa kịp bỏ phiếu thì chỉ sau khi số cử tri này bỏ phiếu xong, Tổ bầu cử mới được tuyên bố kết thúc cuộc bỏ phiếu.
 
-Điều 5435.
+##### Điều 54. Trong ngày bầu cử, cuộc bỏ phiếu phải được tiến hành liên tục. Trong trường hợp có sự kiện bất ngờ làm gián đoạn việc bỏ phiếu thì Tổ bầu cử phải lập tức
 
-Trong ngày bầu cử, cuộc bỏ phiếu phải được tiến hành liên tục. Trong trường hợp có sự kiện bất ngờ làm gián đoạn việc bỏ phiếu thì Tổ bầu cử phải lập tức
+_04/VBHN-VPQH · Chương VI_
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 niêm phong giấy tờ và hòm phiếu, kịp thời báo cáo cho Ban bầu cử biết, đồng thời phải có những biện pháp cần thiết để cuộc bỏ phiếu được tiếp tục.
+niêm phong giấy tờ và hòm phiếu, kịp thời báo cáo cho Ban bầu cử biết, đồng thời phải có những biện pháp cần thiết để cuộc bỏ phiếu được tiếp tục.
 
 Trong trường hợp đặc biệt cần hoãn ngày bỏ phiếu hoặc bỏ phiếu sớm hơn ngày quy định thì Tổ bầu cử phải kịp thời báo cáo Ban bầu cử để đề nghị Ủy ban bầu cử trình Hội đồng bầu cử xem xét, quyết định.
 
@@ -878,8 +878,6 @@ _04/VBHN-VPQH · Chương VII > Mục 1_
 Nếu có phiếu nào nghi là không hợp lệ thì Tổ trưởng Tổ bầu cử phải đưa ra toàn Tổ giải quyết.
 
 Tổ bầu cử không được gạch xóa hoặc sửa các tên ghi trên phiếu bầu.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ##### Điều 58
 
@@ -929,8 +927,6 @@ d) Số cử tri đã tham gia bỏ phiếu, tỷ lệ so với tổng số cử
 
 đ) Số phiếu phát ra;
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 e) Số phiếu thu vào;
 
 g) Số phiếu hợp lệ;
@@ -963,7 +959,7 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 số đại biểu còn thiếu. Việc bầu cử thêm phải được tiến hành chậm nhất là mười lăm ngày sau ngày bầu cử đầu tiên.
+số đại biểu còn thiếu. Việc bầu cử thêm phải được tiến hành chậm nhất là mười lăm ngày sau ngày bầu cử đầu tiên.
 
 Trong cuộc bầu cử thêm, cử tri chỉ chọn bầu trong danh sách những người đã ứng cử lần đầu nhưng không trúng cử. Nếu bầu cử thêm mà vẫn chưa đủ số đại biểu thì không tổ chức bầu cử thêm lần thứ hai.
 
@@ -975,7 +971,9 @@ _04/VBHN-VPQH · Chương VII > Mục 3_
 
 Trong cuộc bầu cử lại, cử tri chỉ chọn bầu trong danh sách những người đã ứng cử lần đầu. Nếu bầu cử lại mà số cử tri đi bầu vẫn chưa được quá nửa số cử tri ghi trong danh sách thì không tổ chức bầu cử lại lần thứ hai.
 
-Điều 6441.
+##### Điều 64
+
+_04/VBHN-VPQH · Chương VII > Mục 3_
 
 Hội đồng bầu cử huỷ bỏ cuộc bầu cử ở đơn vị bầu cử có những vi phạm pháp luật nghiêm trọng theo đề nghị của Chính phủ và quyết định ngày bầu cử lại ở đơn vị bầu cử đó.
 
@@ -996,8 +994,6 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 1. Ủy ban bầu cử42 kiểm tra biên bản xác định kết quả bầu cử của các Ban bầu cử, giải quyết những khiếu nại và làm biên bản tổng kết cuộc bầu cử đại biểu Hội đồng nhân dân ở đơn vị hành chính của mình. Biên bản tổng kết cuộc bầu cử phải ghi rõ:
 
@@ -1033,7 +1029,7 @@ Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ �
 
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012 Ủy ban thường vụ Quốc hội, Chính phủ, Ủy ban trung ương Mặt trận Tổ quốc Việt Nam.
+Ủy ban thường vụ Quốc hội, Chính phủ, Ủy ban trung ương Mặt trận Tổ quốc Việt Nam.
 
 ##### Điều 67
 
@@ -1065,8 +1061,6 @@ Thể thức bầu cử bổ sung đại biểu Hội đồng nhân dân theo qu
 
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
-
 ##### Điều 69
 
 _04/VBHN-VPQH · Chương VIII_
@@ -1077,7 +1071,9 @@ Thường trực Hội đồng nhân dân cấp tỉnh quyết định việc b�
 
 Ngày bầu cử bổ sung đại biểu Hội đồng nhân dân phải được công bố chậm nhất là ba mươi ngày trước ngày bầu cử.
 
-Điều 7046.
+##### Điều 70
+
+_04/VBHN-VPQH · Chương VIII_
 
 Chậm nhất là hai mươi ngày trước ngày bầu cử bổ sung đại biểu Hội đồng nhân dân cấp nào thì Ủy ban nhân dân, Thường trực Hội đồng nhân dân và Ban thường trực Ủy ban Mặt trận Tổ quốc cấp đó thành lập Ủy ban bầu cử bổ sung từ ba đến năm người và chậm nhất là mười lăm ngày trước ngày bầu cử bổ sung, thành lập ở mỗi đơn vị bầu cử bổ sung một Ban bầu cử bổ sung từ ba đến năm người gồm đại diện cơ quan nhà nước, tổ chức chính trị - xã hội, tổ chức xã hội.
 
@@ -1085,7 +1081,9 @@ Chậm nhất là hai mươi ngày trước ngày bầu cử bổ sung đại bi
 
 Ban bầu cử bổ sung gồm Trưởng ban, Thư ký và ủy viên.
 
-Điều 7147.
+##### Điều 71
+
+_04/VBHN-VPQH · Chương VIII_
 
 Chậm nhất là mười ngày trước ngày bầu cử bổ sung, Ủy ban nhân dân cấp xã thành lập ở mỗi khu vực bỏ phiếu một Tổ bầu cử bổ sung từ năm đến bảy người gồm đại diện cơ quan nhà nước, tổ chức chính trị - xã hội, tổ chức xã hội và tập thể cử tri ở địa phương.
 
@@ -1106,8 +1104,6 @@ Danh sách cử tri do Ủy ban nhân dân cấp xã lập và niêm yết chậ
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 13 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 14 Điều 2 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ##### Điều 74
 
@@ -1140,8 +1136,6 @@ Hội đồng nhân dân.
 Người cản trở hoặc trả thù người tố cáo thì tùy theo tính chất và mức độ vi phạm mà bị xử lý kỷ luật, xử lý hành chính hoặc bị truy cứu trách nhiệm hình sự.
 
 Cụm từ “Hội đồng bầu cử” được thay thế bởi cụm từ “Ủy ban bầu cử” theo quy định tại khoản 2 Điều 3 của Luật số 63/2010/QH12 sửa đổi, bổ sung một số điều của Luật Bầu cử đại biểu Quốc hội và Luật Bầu cử đại biểu Hội đồng nhân dân, có hiệu lực kể từ ngày 01 tháng 01 năm 2011.
-
-CÔNG BÁO/Số 605 + 606/Ngày 27-09-2012
 
 ### Chương X. ĐIỀU KHOẢN THI HÀNH49
 

@@ -66,8 +66,6 @@ fetched_at: 2026-12-13T05:37:31.800069885+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 02.04.2015 10:00:27 +07:00 CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -112,8 +110,6 @@ a) Tài nguyên xác định;
 
 b) Tài nguyên dự báo.
 
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 2. Nhóm tài nguyên xác định phân thành 2 loại: trữ lượng và tài nguyên
 
 a) Loại trữ lượng được phân thành 3 cấp, gồm: cấp trữ lượng 111; cấp trữ lượng 121 và cấp trữ lượng 122;
@@ -156,7 +152,7 @@ _04/2015/TT-BTNMT · Chương II_
 
 1. Mức độ đánh giá địa chất:
 
-a) Xác định được các thông số cơ bản về hình dạng, kích thước, thế nằm, quy luật biến đổi hình thái, cấu tạo bên trong và sự biến đổi chiều dày của các thân CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015 quặng chì - kẽm. Số lượng và kích thước các lớp, thấu kính đá kẹp không đạt chỉ tiêu tính trữ lượng bên trong thân quặng;
+a) Xác định được các thông số cơ bản về hình dạng, kích thước, thế nằm, quy luật biến đổi hình thái, cấu tạo bên trong và sự biến đổi chiều dày của các thân quặng chì - kẽm. Số lượng và kích thước các lớp, thấu kính đá kẹp không đạt chỉ tiêu tính trữ lượng bên trong thân quặng;
 
 b) Phân chia được các kiểu quặng tự nhiên, hạng quặng công nghiệp trên cơ sở đặc điểm về thành phần khoáng vật, cấu tạo, kiến trúc, thành phần hóa học, tính chất cơ lý và tính chất công nghệ của quặng;
 
@@ -198,8 +194,6 @@ a) Xác định được những nét cơ bản về hình dạng, thế nằm, 
 
 b) Xác định sơ bộ được chiều dày, cấu tạo và mức độ ổn định của thân quặng chì - kẽm;
 
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 c) Chất lượng quặng chì - kẽm được xác định sơ bộ theo kết quả lấy mẫu ở các vết lộ tự nhiên, công trình dọn sạch, hào, giếng, khoan hoặc ngoại suy theo tài liệu của khoảnh liền kề có mức độ đánh giá địa chất chi tiết hơn;
 
 d) Các yếu tố tự nhiên quyết định điều kiện khai thác mỏ chưa bắt buộc đánh giá chi tiết, chủ yếu được tìm hiểu sơ bộ và lấy tương tự ở các vùng liền kề đã được đánh giá chi tiết hơn;
@@ -234,8 +228,6 @@ c) Nhóm mỏ phức tạp (III);
 
 d) Nhóm mỏ rất phức tạp (IV).
 
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 3. Điều kiện xếp nhóm mỏ thăm dò:
 
 a) Nhóm mỏ đơn giản (I):
@@ -265,8 +257,6 @@ _04/2015/TT-BTNMT · Chương III_
 3. Trình tự thăm dò được xây dựng trên cơ sở phù hợp với mức độ phức tạp về cấu trúc địa chất, quy mô trữ lượng và giá trị kinh tế mỏ.
 
 4. Thực hiện công tác thăm dò trên toàn bộ diện tích và chiều sâu tồn tại thân quặng trong ranh giới được lựa chọn trong đề án thăm dò.
-
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
 
 ##### Điều 11. Yêu cầu về cơ sở địa hình và công tác trắc địa
 
@@ -306,8 +296,6 @@ e) Các thân quặng có góc cắm lớn, cần áp dụng phương pháp khoa
 
 g) Các công trình thăm dò phải cắt qua hết chiều dày thân quặng.
 
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 2. Bố trí công trình và lựa chọn mật độ mạng lưới thăm dò:
 
 a) Bố trí các công trình thăm dò bảo đảm đánh giá toàn diện các đặc điểm về cấu tạo địa chất, hình thái, kích thước, điều kiện thế nằm, mức độ ổn định về chiều dày và chất lượng của thân quặng;
@@ -345,8 +333,6 @@ _04/2015/TT-BTNMT · Chương III_
 1. Toàn bộ mẫu được đập, nghiền đến cỡ hạt có kích thước nhỏ hơn 01mm, việc gia công và rút gọn tiếp theo được thực hiện theo sơ đồ gia công cho từng mỏ.
 
 2. Chất lượng gia công mẫu phải được kiểm tra một cách có hệ thống ở tất cả các công đoạn, phải kiểm tra sự tuân thủ sơ đồ gia công mẫu. Tất cả mẫu hóa cơ bản trước khi phân tích đều phải gia công đến cỡ hạt 0,074mm.
-
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
 
 ##### Điều 16. Yêu cầu về công tác phân tích mẫu
 
@@ -386,8 +372,6 @@ b) Kết quả thăm dò phải phải đánh giá được các tầng chứa n
 
 c) Đối với các tầng chứa nước phải xác định chiều dày, thành phần thạch học, điều kiện cấp nước, phải xác định được quan hệ giữa các tầng chứa nước với nhau, quan hệ giữa nước mặt, nước ngầm và các thông số liên quan khác;
 
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
-
 d) Phải nghiên cứu thành phần hóa học và vi sinh của nước, đánh giá khả năng ăn mòn bê tông, kim loại, hàm lượng các thành phần có ích, có hại trong nước;
 
 đánh giá ảnh hưởng của việc bơm thoát nước mỏ đến các công trình sử dụng nước ngầm trong vùng, cũng như khả năng sử dụng nước sinh hoạt. Kiến nghị các giải pháp liên quan đến việc cấp, thoát nước và mức độ ảnh hưởng của việc tháo khô mỏ đến môi trường xung quanh.
@@ -423,8 +407,6 @@ _04/2015/TT-BTNMT · Chương III_
 1. Việc tính trữ lượng, tài nguyên quặng chì - kẽm phải căn cứ vào chỉ tiêu tính trữ lượng được luận giải chi tiết trong báo cáo thăm dò khoáng sản cho từng mỏ.
 
 2. Phương pháp tính trữ lượng và tài nguyên quặng chì - kẽm phải được lựa chọn phù hợp đặc điểm cấu trúc thân quặng cho từng mỏ. Khuyến khích áp dụng các phần mềm chuyên dụng để tính trữ lượng.
-
-CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
 
 3. Trữ lượng, tài nguyên quặng chì - kẽm được tính là trữ lượng hiện có trong lòng đất, không tính đến sự tổn thất khi khai thác, chế biến và tính theo đơn vị nghìn tấn cho quặng nguyên khai và tấn cho kim loại chì - kẽm.
 
@@ -462,7 +444,7 @@ _04/2015/TT-BTNMT · Chương IV_
 
 KT. BỘ TRƯỞNG THỨ TRƯỞNG
 
-Trần Hồng Hà CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
+Trần Hồng Hà
 
 Phụ lục 1 Bảng phân cấp trữ lượng và cấp tài nguyên khoáng sản rắn (Kèm theo Thông tư Quy định về thăm dò, phân cấp trữ lượng, cấp tài nguyên khoáng sản chì - kẽm số: 04/2015/TT-BTNMT ngày 13 tháng 02 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường) Mức độ nghiên cứu địa chất Mức độ hiệu quả kinh tế Có hiệu quả kinh tế Có tiềm năng hiệu quả kinh tế Dự báo Chắc chắn Tin cậy Dự tính Suy đoán Phỏng đoán Trữ lượng 111 c Trữ lượng 121 Trữ lượng 222 Tài nguyên 211 c Tài nguyên 221 Tài nguyên 222 Chưa rõ hiệu Tài nguyên 331 quả kinh tế e Tài nguyên e c - Nghiên cứu khả thi.
 
@@ -470,7 +452,7 @@ Phụ lục 1 Bảng phân cấp trữ lượng và cấp tài nguyên khoáng s
 
 e - Nghiên cứu khái quát.
 
-Tài nguyên e Tài Tài nguyên nguyên 334a 334b CÔNG BÁO/Số 363 + 364/Ngày 20-3-2015
+Tài nguyên e Tài Tài nguyên nguyên 334a 334b
 
 Phụ lục 2 Mạng lưới định hướng các công trình thăm dò khoáng sản chì - kẽm (Kèm theo Thông tư Quy định về thăm dò, phân cấp trữ lượng, cấp tài nguyên khoáng sản chì - kẽm số: 04/2015/TT-BTNMT ngày 13 tháng 02 năm 2015 của Bộ trưởng Bộ Tài nguyên và Môi trường) Nhóm mỏ Công trình thăm dò Trên mặt Hào, giếng Dưới sâu Khoan Trên mặt Khoảng cách đối với các cấp trữ lượng (m) Đường phương Hướng dốc Đường phương
 

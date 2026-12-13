@@ -41,10 +41,20 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
                 continue;
             }
             fs::create_dir_all(&tmp)?;
+            // Một số file .rtf của nguồn thiếu dấu "}" đóng nhóm gốc nên LibreOffice không mở được:
+            // chuyển từ bản sao đã đóng đủ ngoặc (file gốc giữ nguyên).
+            let input = match repair_rtf(&src)? {
+                Some(fixed) => {
+                    let t = tmp.join(src.file_name().unwrap());
+                    fs::write(&t, fixed)?;
+                    t
+                }
+                None => src.clone(),
+            };
             let out = Command::new(soffice)
                 .args(["--headless", "--convert-to", "docx", "--outdir"])
                 .arg(&tmp)
-                .arg(&src)
+                .arg(&input)
                 .output()
                 .context("chạy LibreOffice")?;
             let produced = tmp.join(src.with_extension("docx").file_name().unwrap());
@@ -60,6 +70,31 @@ pub fn convert_docs(store: &Store) -> Result<usize> {
     }
     let _ = fs::remove_dir_all(&tmp);
     Ok(n)
+}
+
+/// RTF thiếu ngoặc đóng: trả về nội dung đã thêm đủ "}" (None nếu không cần sửa).
+fn repair_rtf(p: &std::path::Path) -> Result<Option<Vec<u8>>> {
+    if !p.to_string_lossy().to_lowercase().ends_with(".rtf") {
+        return Ok(None);
+    }
+    let b = fs::read(p)?;
+    let mut depth: i64 = 0;
+    let mut i = 0;
+    while i < b.len() {
+        match b[i] {
+            b'\\' => i += 1, // bỏ qua ký tự được thoát (\{ \} \\)
+            b'{' => depth += 1,
+            b'}' => depth -= 1,
+            _ => {}
+        }
+        i += 1;
+    }
+    if depth <= 0 {
+        return Ok(None);
+    }
+    let mut out = b;
+    out.extend(std::iter::repeat_n(b'}', depth as usize));
+    Ok(Some(out))
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -166,16 +201,6 @@ fn finish(nodes: Vec<Node>, note: Option<String>) -> (Vec<Node>, Option<String>)
     }
 }
 
-fn nfc_blocks(blocks: Vec<docx::Block>) -> Vec<docx::Block> {
-    blocks
-        .into_iter()
-        .map(|b| match b {
-            docx::Block::Para(s) => docx::Block::Para(nfc(&s)),
-            docx::Block::Row(r) => docx::Block::Row(r.iter().map(|c| nfc(c)).collect()),
-        })
-        .collect()
-}
-
 /// Trích nội dung theo thứ tự ưu tiên: .docx gốc > bản chuyển từ .doc (LibreOffice) > PDF (pdftotext).
 pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)> {
     let local = |f: &FileRef| {
@@ -185,68 +210,188 @@ pub fn extract(store: &Store, m: &RawMeta) -> Result<(Vec<Node>, Option<String>)
             .filter(|p| p.exists())
     };
     let ext = |f: &FileRef, e: &str| f.name.to_lowercase().ends_with(e);
-    for f in m.files.iter().filter(|f| ext(f, ".docx")) {
-        if let Some(p) = local(f) {
-            let blocks = docx::extract_blocks(&fs::read(&p)?)
-                .with_context(|| format!("đọc {}", p.display()))?;
-            return Ok(finish(structure::split(&nfc_blocks(blocks)), None));
+    // Văn bản dài được Công báo chia thành nhiều số ("Xem tiếp Công báo số ..."): mỗi số một file.
+    // Ghép mọi phần cùng định dạng theo thứ tự trên trang nguồn; thiếu phần nào thì ghi chú rõ.
+    let parts = |e: &[&str]| -> Vec<&FileRef> {
+        m.files
+            .iter()
+            .filter(|f| e.iter().any(|x| ext(f, x)))
+            .collect()
+    };
+    let missing_note = |all: &[&FileRef], got: usize| -> Option<String> {
+        (got < all.len()).then(|| {
+            format!(
+                "THIẾU PHẦN: nguồn chia văn bản thành {} file, mới có {} file trên máy; nội dung dưới đây chưa đủ (chạy `luat bo-sung-pdf`).",
+                all.len(),
+                got
+            )
+        })
+    };
+    let join_notes = |a: Option<String>, b: Option<&str>| -> Option<String> {
+        match (a, b) {
+            (Some(a), Some(b)) => Some(format!("{a} {b}")),
+            (Some(a), None) => Some(a),
+            (None, b) => b.map(String::from),
         }
+    };
+
+    let docx_parts = parts(&[".docx"]);
+    let docx_local: Vec<_> = docx_parts.iter().filter_map(|f| local(f)).collect();
+    if !docx_local.is_empty() {
+        let mut blocks = Vec::new();
+        for p in &docx_local {
+            blocks.extend(
+                docx::extract_blocks(&fs::read(p)?)
+                    .with_context(|| format!("đọc {}", p.display()))?,
+            );
+        }
+        let note = missing_note(&docx_parts, docx_local.len());
+        return Ok(finish(structure::split(&prepare(blocks)), note));
     }
-    let mut doc_unconverted = false;
-    for f in m.files.iter().filter(|f| ext(f, ".doc") || ext(f, ".rtf")) {
-        if let Some(p) = local(f) {
+
+    let doc_parts = parts(&[".doc", ".rtf"]);
+    let doc_local: Vec<_> = doc_parts
+        .iter()
+        .filter_map(|f| local(f).map(|p| (f, p)))
+        .collect();
+    if !doc_local.is_empty() {
+        let mut blocks = Vec::new();
+        let mut converted = 0;
+        for (_, p) in &doc_local {
             let conv = std::path::PathBuf::from(format!("{}{CONVERTED_SUFFIX}", p.display()));
             if conv.exists() {
-                let blocks = docx::extract_blocks(&fs::read(&conv)?)?;
-                let note = if ext(f, ".rtf") {
-                    "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
-                } else {
-                    "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
-                };
-                return Ok(finish(
-                    structure::split(&nfc_blocks(blocks)),
-                    Some(note.into()),
-                ));
+                blocks.extend(docx::extract_blocks(&fs::read(&conv)?)?);
+                converted += 1;
             }
-            doc_unconverted = true;
         }
+        if converted == doc_local.len() {
+            let tcvn = crate::tcvn3::is_tcvn3(blocks.iter().filter_map(|b| match b {
+                docx::Block::Para(p) => Some(p.as_str()),
+                _ => None,
+            }));
+            let mut base = if doc_local.iter().any(|(f, _)| ext(f, ".rtf")) {
+                "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+                    .to_string()
+            } else {
+                "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.".to_string()
+            };
+            if tcvn {
+                base.push_str(" File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.");
+            }
+            let note = join_notes(missing_note(&doc_parts, doc_local.len()), Some(&base));
+            return Ok(finish(structure::split(&prepare(blocks)), note));
+        }
+        return Ok((
+            vec![],
+            Some("Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).".into()),
+        ));
     }
-    for f in m.files.iter().filter(|f| ext(f, ".pdf")) {
-        if let Some(p) = local(f) {
-            let ocr = crate::ocr::ocr_path(&p);
+
+    let pdf_parts = parts(&[".pdf"]);
+    let pdf_local: Vec<_> = pdf_parts.iter().filter_map(|f| local(f)).collect();
+    if !pdf_local.is_empty() {
+        let mut blocks = Vec::new();
+        let (mut ocr_used, mut scanned_missing) = (false, false);
+        for p in &pdf_local {
+            let ocr = crate::ocr::ocr_path(p);
             if ocr.exists() {
-                let blocks = join_pdf_lines(&crate::ocr::clean(&fs::read_to_string(&ocr)?))
-                    .into_iter()
-                    .map(|s| docx::Block::Para(nfc(&s)))
-                    .collect::<Vec<_>>();
-                let note = "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.";
-                return Ok(finish(structure::split(&blocks), Some(note.into())));
-            }
-            if crate::ocr::is_scanned(&p).unwrap_or(false) {
-                return Ok((
-                    vec![],
-                    Some("Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).".into()),
-                ));
-            }
-            match pdf_text(&p) {
-                Ok(paras) => {
-                    let blocks = paras
+                ocr_used = true;
+                blocks.extend(
+                    join_pdf_lines(&crate::ocr::clean(&fs::read_to_string(&ocr)?))
                         .into_iter()
-                        .map(|s| docx::Block::Para(nfc(&s)))
-                        .collect::<Vec<_>>();
-                    let note = "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.";
-                    return Ok(finish(structure::split(&blocks), Some(note.into())));
+                        .map(docx::Block::Para),
+                );
+            } else if crate::ocr::is_scanned(p).unwrap_or(false) {
+                scanned_missing = true;
+            } else {
+                match pdf_text(p) {
+                    Ok(paras) => blocks.extend(paras.into_iter().map(docx::Block::Para)),
+                    Err(e) => {
+                        return Ok((vec![], Some(format!("Không trích được chữ từ PDF: {e:#}"))))
+                    }
                 }
-                Err(e) => return Ok((vec![], Some(format!("Không trích được chữ từ PDF: {e:#}")))),
             }
         }
+        if scanned_missing {
+            return Ok((
+                vec![],
+                Some("Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie).".into()),
+            ));
+        }
+        let base = if ocr_used {
+            "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+        } else {
+            "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+        };
+        let note = join_notes(missing_note(&pdf_parts, pdf_local.len()), Some(base));
+        return Ok(finish(structure::split(&prepare(blocks)), note));
     }
-    let note = if doc_unconverted {
-        "Nguồn chỉ có bản .doc (Word 97), chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
+    let note = if !doc_parts.is_empty() {
+        "Nguồn chỉ có bản .doc (Word 97), chưa tải hoặc chưa chuyển đổi; chạy `luat chuyen-doc` (cần LibreOffice)."
     } else {
         "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
     };
     Ok((vec![], Some(note.into())))
+}
+
+/// Chuẩn hoá khối trước khi tách điều: đổi chữ TCVN3 sang Unicode (nếu cả văn bản là TCVN3), NFC,
+/// "Ð" (eth) thành "Đ", và bỏ đoạn nối giữa hai số Công báo: từ "(Xem tiếp Công báo số ...)" tới
+/// "(Tiếp theo Công báo số ...)" chỉ là chữ ký số, đầu trang, tên văn bản nhắc lại.
+fn prepare(blocks: Vec<docx::Block>) -> Vec<docx::Block> {
+    static RE: std::sync::OnceLock<(regex::Regex, regex::Regex)> = std::sync::OnceLock::new();
+    let (xem, tiep) = RE.get_or_init(|| {
+        (
+            regex::Regex::new(r"(?i)\(\s*xem tiếp công báo số[^)]*\)\s*$").unwrap(),
+            regex::Regex::new(r"(?i)\(\s*tiếp theo công báo số[^)]*\)\s*$").unwrap(),
+        )
+    });
+    let tcvn = crate::tcvn3::is_tcvn3(blocks.iter().filter_map(|b| match b {
+        docx::Block::Para(p) => Some(p.as_str()),
+        _ => None,
+    }));
+    let fix = |s: &str| {
+        let s = if tcvn {
+            crate::tcvn3::convert(s)
+        } else {
+            s.replace('\u{ad}', "")
+        };
+        nfc(&s.replace('\u{d0}', "Đ").replace('\u{f0}', "đ"))
+    };
+    let blocks: Vec<docx::Block> = blocks
+        .into_iter()
+        .map(|b| match b {
+            docx::Block::Para(p) => docx::Block::Para(fix(&p)),
+            docx::Block::Row(cells) => docx::Block::Row(cells.iter().map(|c| fix(c)).collect()),
+        })
+        .collect();
+    let para = |b: &docx::Block| match b {
+        docx::Block::Para(p) => Some(p.clone()),
+        _ => None,
+    };
+    let mut out = Vec::with_capacity(blocks.len());
+    let mut i = 0;
+    while i < blocks.len() {
+        if let Some(p) = para(&blocks[i]) {
+            if let Some(m) = xem.find(&p) {
+                let head = p[..m.start()].trim();
+                if !head.is_empty() {
+                    out.push(docx::Block::Para(head.to_string()));
+                }
+                // Bỏ phần nối nếu gặp "(Tiếp theo ...)" trong vài đoạn kế tiếp.
+                let end = (i + 1..blocks.len().min(i + 16))
+                    .find(|&j| para(&blocks[j]).is_some_and(|q| tiep.is_match(&q)));
+                i = end.unwrap_or(i) + 1;
+                continue;
+            }
+            if tiep.is_match(&p) {
+                i += 1;
+                continue;
+            }
+        }
+        out.push(blocks[i].clone());
+        i += 1;
+    }
+    out
 }
 
 /// Trích chữ PDF bằng pdftotext (poppler), ghép dòng bị ngắt thành đoạn.
@@ -276,14 +421,25 @@ pub fn join_pdf_lines(text: &str) -> Vec<String> {
     let mut blank = false;
     let mut in_title = false;
     let dieu_label = regex::Regex::new(r"^Điều\s+\d+[a-zđ]?\.?$").unwrap();
+    let noise = regex::Regex::new(
+        r"^(?:CÔNG BÁO\s*/\s*Số\b.*|Ký bởi:.*|Email:.*|Cơ quan: Văn phòng Chính phủ|Thời gian ký:.*)$",
+    )
+    .unwrap();
     for raw in text.lines() {
-        let line = raw.split_whitespace().collect::<Vec<_>>().join(" ");
+        let line = nfc(raw)
+            .replace('\u{d0}', "Đ")
+            .split_whitespace()
+            .collect::<Vec<_>>()
+            .join(" ");
         if line.is_empty() {
             blank = true;
             continue;
         }
-        // Bỏ dòng chỉ có số trang.
+        // Bỏ dòng chỉ có số trang, đầu trang Công báo và dấu chữ ký số của bản PDF.
         if line.chars().all(|c| c.is_ascii_digit()) && line.len() <= 4 {
+            continue;
+        }
+        if noise.is_match(&line) {
             continue;
         }
         let ends_sentence = cur.ends_with(['.', ':', ';', '!', '?']);
@@ -309,6 +465,10 @@ pub fn join_pdf_lines(text: &str) -> Vec<String> {
             }
             cur = line;
         } else {
+            // "Điều 1" không có dấu chấm, dòng sau là tiêu đề: thêm dấu chấm để nhận ra điều.
+            if dieu_label.is_match(&cur) && !cur.ends_with('.') && starts_upper {
+                cur.push('.');
+            }
             cur.push(' ');
             cur.push_str(&line);
         }
@@ -374,6 +534,8 @@ pub fn as_of(manifest: &Manifest) -> Option<DateTime<Utc>> {
 }
 
 pub struct BuildStats {
+    pub loi: usize,
+    pub canh_bao: usize,
     pub docs: usize,
     pub dieu: usize,
     pub no_text: usize,
@@ -395,7 +557,7 @@ pub fn build(store: &Store) -> Result<BuildStats> {
         }
         docs.push(to_van_ban(store, &m).with_context(|| format!("dựng {} {}", m.source, m.id))?);
     }
-    // Cùng số hiệu từ nhiều nguồn: giữ một bản theo thứ tự Công báo (có Word) >
+    // Cùng số hiệu từ nhiều nguồn: giữ bản có toàn văn, rồi theo thứ tự Công báo (có Word) >
     // vanban.chinhphu.vn (PDF) > nhập tay. Số hiệu không năm (VBHN) xét kèm năm ban hành.
     let rank = |src: &str| match src {
         "congbao" => 0,
@@ -412,7 +574,10 @@ pub fn build(store: &Store) -> Result<BuildStats> {
         )
     };
     // Chỉ bỏ bản của nguồn kém ưu tiên hơn; trùng trong cùng một nguồn thì giữ cả (thêm hậu tố bên dưới).
-    let src_rank = |d: &VanBan| rank(d.id.split('-').next().unwrap_or(""));
+    // Bản không có toàn văn (vd. file Công báo chỉ có trang bìa) luôn xếp sau bản có toàn văn.
+    let src_rank = |d: &VanBan| {
+        rank(d.id.split('-').next().unwrap_or("")) + if lacks_text(d) { 10 } else { 0 }
+    };
     let mut best: HashMap<String, usize> = HashMap::new();
     for d in docs.iter().filter(|d| !d.so_ky_hieu.is_empty()) {
         let e = best.entry(key(d)).or_insert(usize::MAX);
@@ -458,7 +623,10 @@ pub fn build(store: &Store) -> Result<BuildStats> {
     write_sources(store, &docs)?;
     write_catalog(store, &docs, as_of)?;
     write_version(store, as_of)?;
+    let van_de = crate::kiem::ghi(&store.root, &docs)?;
     Ok(BuildStats {
+        loi: van_de.iter().filter(|v| v.loi).count(),
+        canh_bao: van_de.iter().filter(|v| !v.loi).count(),
         docs: docs.len(),
         dieu: docs.iter().map(|d| d.so_dieu).sum(),
         no_text: docs.iter().filter(|d| lacks_text(d)).count(),

@@ -78,8 +78,6 @@ fetched_at: 2026-12-13T06:07:06.407665340+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 12.10.2015 16:31:11 +07:00 CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 VĂN PHÒNG QUỐC HỘI
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
@@ -118,7 +116,7 @@ Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung một số điều theo Nghị quyết số 51/2001/QH10;
 
-Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân số 04/2007/QH12.” CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
+Quốc hội ban hành Luật Sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân số 04/2007/QH12.”
 
 b) Có nơi ở thường xuyên tại Việt Nam, bao gồm có nơi ở đăng ký thường trú hoặc có nhà thuê để ở tại Việt Nam theo hợp đồng thuê có thời hạn.
 
@@ -160,7 +158,7 @@ c) Thu nhập từ chuyển nhượng vốn dưới các hình thức khác.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 5.3 Thu nhập từ chuyển nhượng bất động sản, bao gồm:
+5.3 Thu nhập từ chuyển nhượng bất động sản, bao gồm:
 
 a) Thu nhập từ chuyển nhượng quyền sử dụng đất và tài sản gắn liền với đất;
 
@@ -204,8 +202,6 @@ _08/VBHN-VPQH · Chương I_
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 3. Thu nhập từ giá trị quyền sử dụng đất của cá nhân được Nhà nước giao đất.
 
 4. Thu nhập từ nhận thừa kế, quà tặng là bất động sản giữa vợ với chồng; cha đẻ, mẹ đẻ với con đẻ; cha nuôi, mẹ nuôi với con nuôi; cha chồng, mẹ chồng với con dâu; cha vợ, mẹ vợ với con rể; ông nội, bà nội với cháu nội; ông ngoại, bà ngoại với cháu ngoại; anh, chị, em ruột với nhau.
@@ -235,8 +231,6 @@ b) Học bổng nhận được từ tổ chức trong nước và ngoài nướ
 14. Thu nhập nhận được từ nguồn viện trợ nước ngoài vì mục đích từ thiện, nhân đạo dưới hình thức chính phủ và phi chính phủ được cơ quan nhà nước có thẩm quyền phê duyệt.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 ##### Điều 5. Giảm thuế
 
@@ -284,8 +278,6 @@ c) Các trường hợp khác theo quyết định của cơ quan nhà nước c
 
 Điểm này được sửa đổi theo quy định tại khoản 3 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 ##### Điều 9. Áp dụng điều ước quốc tế
 
 _08/VBHN-VPQH · Chương I_
@@ -324,8 +316,6 @@ g) Các khoản chi phí khác liên quan đến việc tạo ra thu nhập.
 
 4. Việc xác định doanh thu, chi phí dựa trên cơ sở định mức, tiêu chuẩn, chế độ và chứng từ, sổ kế toán theo quy định của pháp luật.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 5. Trường hợp nhiều người cùng tham gia kinh doanh trong một đăng ký kinh doanh thì thu nhập chịu thuế của mỗi người được xác định theo một trong các nguyên tắc sau đây:
 
 a) Tính theo tỷ lệ vốn góp của từng cá nhân ghi trong đăng ký kinh doanh;
@@ -363,8 +353,6 @@ _08/VBHN-VPQH · Chương II > Mục 1_
 3. Thời điểm xác định thu nhập chịu thuế từ chuyển nhượng vốn là thời điểm giao dịch chuyển nhượng vốn hoàn thành theo quy định của pháp luật.
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Điều này.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 ##### Điều 14. Thu nhập chịu thuế từ chuyển nhượng bất động sản
 
@@ -408,8 +396,6 @@ _08/VBHN-VPQH · Chương II > Mục 1_
 
 1. Thu nhập chịu thuế từ nhượng quyền thương mại là phần thu nhập vượt trên 10 triệu đồng mà đối tượng nộp thuế nhận được theo từng hợp đồng nhượng quyền thương mại.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 2. Thời điểm xác định thu nhập chịu thuế từ nhượng quyền thương mại là thời điểm tổ chức, cá nhân trả thu nhập cho đối tượng nộp thuế.
 
 ##### Điều 18. Thu nhập chịu thuế từ thừa kế, quà tặng
@@ -446,7 +432,7 @@ b) Các cá nhân không có thu nhập hoặc có thu nhập không vượt qu�
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 4 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012 Chính phủ quy định mức thu nhập, kê khai để xác định người phụ thuộc được tính giảm trừ gia cảnh.
+Chính phủ quy định mức thu nhập, kê khai để xác định người phụ thuộc được tính giảm trừ gia cảnh.
 
 ##### Điều 20. Giảm trừ đối với các khoản đóng góp từ thiện, nhân đạo
 
@@ -479,8 +465,6 @@ _08/VBHN-VPQH · Chương II > Mục 2_
 1. Biểu thuế lũy tiến từng phần áp dụng đối với thu nhập tính thuế quy định tại khoản 1 Điều 21 của Luật này.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 2. Biểu thuế lũy tiến từng phần được quy định như sau:
 
@@ -516,8 +500,6 @@ e) Thu nhập từ chuyển nhượng bất động sản quy định tại kho�
 
 Điều 14 của Luật này
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 ##### Điều 24. Trách nhiệm của tổ chức, cá nhân trả thu nhập và trách nhiệm của đối tượng nộp thuế là cá nhân cư trú8
 
 _08/VBHN-VPQH · Chương II > Mục 2_
@@ -549,8 +531,6 @@ Trường hợp thỏa thuận hợp đồng không bao gồm thuế thu nhập 
 a) 1% đối với hoạt động kinh doanh hàng hóa;
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 26/2012/QH13 sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, có hiệu lực kể từ ngày 01 tháng 7 năm 2013.
-
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
 
 b) 5% đối với hoạt động kinh doanh dịch vụ;
 
@@ -596,8 +576,6 @@ _08/VBHN-VPQH · Chương III_
 
 1. Thuế đối với thu nhập từ trúng thưởng, thừa kế, quà tặng của cá nhân không cư trú được xác định bằng thu nhập chịu thuế quy định tại khoản 2 Điều này nhân với thuế suất 10%.
 
-CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
-
 2. Thu nhập chịu thuế từ trúng thưởng của cá nhân không cư trú là phần giá trị giải thưởng vượt trên 10 triệu đồng theo từng lần trúng thưởng tại Việt Nam; thu nhập từ nhận thừa kế, quà tặng là phần giá trị tài sản thừa kế, quà tặng vượt trên 10 triệu đồng theo từng lần phát sinh thu nhập mà cá nhân không cư trú nhận được tại Việt Nam.
 
 ##### Điều 32. Thời điểm xác định thu nhập chịu thuế
@@ -640,7 +618,7 @@ _08/VBHN-VPQH · Chương IV_
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2013.
 
-2. Chính phủ quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật.” CÔNG BÁO/Số 777 + 778/Ngày 29-12-2012
+2. Chính phủ quy định chi tiết, hướng dẫn thi hành các điều, khoản được giao trong Luật.”
 
 a) Pháp lệnh thuế thu nhập đối với người có thu nhập cao số 35/2001/PLUBTVQH10 đã được sửa đổi, bổ sung một số điều theo Pháp lệnh số 14/2004/PLUBTVQH11;
 
@@ -669,8 +647,6 @@ VĂN PHÒNG CHÍNH PHỦ XUẤT BẢN
 Số 1, Hoàng Hoa Thám, Ba Đình, Hà Nội Điện thoại: 080.44946 – 080.44417 Fax:
 
 080.44517
-
-Email:
 
 congbao@chinhphu.vn Website:
 

@@ -105,6 +105,33 @@ fetched_at: 2026-12-13T05:51:47.903595756+00:00
   - Điều 57. Hồ sơ, trình tự, thủ tục chấp thuận chủ trương đầu tư ra nước ngoài của Quốc hội
   - Điều 58. Hồ sơ, trình tự, thủ tục chấp thuận chủ trương đầu tư ra nước ngoài của Thủ tướng Chính phủ
   - Điều 59. Quyết định đầu tư ra nước ngoài
+- **Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI**
+  - Điều 60. Điều kiện cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài
+  - Điều 61. Thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài
+  - Điều 62. Nội dung Giấy chứng nhận đăng ký đầu tư ra nước ngoài
+  - Điều 63. Điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài
+  - Điều 64. Chấm dứt hiệu lực Giấy chứng nhận đăng ký đầu tư ra nước ngoài
+- **Mục 4. TRIỂN KHAI HOẠT ĐỘNG ĐẦU TƯ Ở NƯỚC NGOÀI**
+  - Điều 65. Mở tài khoản vốn đầu tư ra nước ngoài
+  - Điều 66. Chuyển vốn đầu tư ra nước ngoài
+  - Điều 67. Sử dụng lợi nhuận ở nước ngoài
+  - Điều 68. Chuyển lợi nhuận về nước
+- **Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ ĐẦU TƯ**
+  - Điều 69. Trách nhiệm quản lý nhà nước về đầu tư
+  - Điều 70. Giám sát, đánh giá đầu tư
+  - Điều 71. Hệ thống thông tin quốc gia về đầu tư
+  - Điều 72. Chế độ báo cáo hoạt động đầu tư tại Việt Nam
+  - Điều 73. Chế độ báo cáo hoạt động đầu tư ở nước ngoài
+  - Điều 74. Hoạt động xúc tiến đầu tư
+- **Chương VII. ĐIỀU KHOẢN THI HÀNH**
+  - Điều 75. Sửa đổi, bổ sung một số điều của các luật có liên quan đến đầu tư kinh doanh
+  - Điều 76. Điều khoản thi hành
+  - Điều 77. Quy định chuyển tiếp
+- **Phụ lục**
+- **Phụ lục I. CÁC CHẤT MA TÚY CẤM ĐẦU TƯ KINH DOANH**
+- **Phụ lục II. DANH MỤC HÓA CHẤT, KHOÁNG VẬT CẤM**
+- **Phụ lục III. DANH MỤC LOÀI THỰC VẬT RỪNG, ĐỘNG VẬT RỪNG, THỦY SẢN NGUY CẤP, QUÝ, HIẾM NHÓM I DANH MỤC LOÀI THỰC VẬT RỪNG, ĐỘNG VẬT RỪNG NGUY CẤP, QUÝ, HIẾM**
+- **Phụ lục IV. DANH MỤC NGÀNH, NGHỀ ĐẦU TƯ KINH DOANH CÓ ĐIỀU KIỆN**
 
 ## Toàn văn
 
@@ -1508,4 +1535,1208 @@ _08/VBHN-VPQH · Chương V > Mục 2_
 
 3. Nhà đầu tư, cơ quan quyết định việc đầu tư ra nước ngoài quy định tại khoản 1 và khoản 2 Điều này chịu trách nhiệm về quyết định của mình đối với việc đầu tư ra nước ngoài.
 
-(Xem tiếp Công báo số 1151 + 1152)
+#### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI
+
+##### Điều 60. Điều kiện cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài
+
+_08/VBHN-VPQH · Chương V > Mục 3_
+
+1. Hoạt động đầu tư ra nước ngoài phù hợp với nguyên tắc quy định tại Điều 51 của Luật này.
+
+2. Không thuộc ngành, nghề cấm đầu tư ra nước ngoài quy định tại Điều 53 của Luật này và đáp ứng điều kiện đầu tư ra nước ngoài đối với ngành, nghề đầu tư ra nước ngoài có điều kiện quy định tại Điều 54 của Luật này.
+
+3. Nhà đầu tư có cam kết tự thu xếp ngoại tệ hoặc có cam kết thu xếp ngoại tệ để thực hiện hoạt động đầu tư ra nước ngoài của tổ chức tín dụng được phép.
+
+4. Có quyết định đầu tư ra nước ngoài theo quy định tại Điều 59 của Luật này.
+
+5. Có văn bản của cơ quan thuế xác nhận việc thực hiện nghĩa vụ nộp thuế của nhà đầu tư. Thời điểm xác nhận của cơ quan thuế là không quá 03 tháng tính đến ngày nộp hồ sơ dự án đầu tư.
+
+##### Điều 61. Thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài
+
+_08/VBHN-VPQH · Chương V > Mục 3_
+
+1. Đối với các dự án đầu tư thuộc diện chấp thuận chủ trương đầu tư ra nước ngoài, Bộ Kế hoạch và Đầu tư cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài cho nhà đầu tư trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản chấp thuận chủ trương đầu tư và quyết định đầu tư ra nước ngoài theo quy định tại Điều 59 của Luật này.
+
+2. Đối với dự án đầu tư không thuộc trường hợp quy định tại khoản 1 Điều này, nhà đầu tư nộp hồ sơ đề nghị cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài cho Bộ Kế hoạch và Đầu tư. Hồ sơ bao gồm:
+
+a) Văn bản đăng ký đầu tư ra nước ngoài;
+
+b) Tài liệu về tư cách pháp lý của nhà đầu tư;
+
+c) Quyết định đầu tư ra nước ngoài theo quy định tại Điều 59 của Luật này;
+
+d) Văn bản cam kết tự cân đối nguồn ngoại tệ hoặc văn bản cam kết thu xếp ngoại tệ cho nhà đầu tư của tổ chức tín dụng được phép theo quy định tại khoản 3 Điều 60 của Luật này;
+
+đ) Đối với dự án đầu tư ra nước ngoài trong các ngành, nghề quy định tại khoản 1 Điều 54 của Luật này, nhà đầu tư nộp văn bản chấp thuận của cơ quan nhà nước có thẩm quyền về việc đáp ứng điều kiện đầu tư ra nước ngoài theo quy định của pháp luật có liên quan (nếu có).
+
+3. Trường hợp khoản vốn bằng ngoại tệ chuyển ra nước ngoài tương đương 20 tỷ đồng trở lên, Bộ Kế hoạch và Đầu tư lấy ý kiến bằng văn bản của Ngân hàng Nhà nước Việt Nam.
+
+4. Trong thời hạn 15 ngày kể từ ngày nhận được hồ sơ quy định tại khoản 2 Điều này, Bộ Kế hoạch và Đầu tư cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài; trường hợp từ chối cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài thì phải thông báo cho nhà đầu tư bằng văn bản và nêu rõ lý do.
+
+5. Chính phủ quy định chi tiết trình tự, thủ tục thực hiện thẩm định dự án đầu tư ra nước ngoài; cấp, điều chỉnh, chấm dứt hiệu lực của Giấy chứng nhận đăng ký đầu tư ra nước ngoài.
+
+##### Điều 62. Nội dung Giấy chứng nhận đăng ký đầu tư ra nước ngoài
+
+_08/VBHN-VPQH · Chương V > Mục 3_
+
+1. Mã số dự án đầu tư.
+
+2. Nhà đầu tư.
+
+3. Tên dự án đầu tư, tên tổ chức kinh tế ở nước ngoài (nếu có).
+
+4. Mục tiêu, địa điểm đầu tư.
+
+5. Hình thức đầu tư, vốn đầu tư, nguồn vốn đầu tư, hình thức vốn đầu tư, tiến độ thực hiện hoạt động đầu tư ra nước ngoài.
+
+6. Quyền và nghĩa vụ của nhà đầu tư.
+
+7. Ưu đãi và hỗ trợ đầu tư (nếu có).
+
+##### Điều 63. Điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài
+
+_08/VBHN-VPQH · Chương V > Mục 3_
+
+1. Nhà đầu tư thực hiện thủ tục điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài trong các trường hợp sau đây:
+
+a) Thay đổi nhà đầu tư Việt Nam;
+
+b) Thay đổi hình thức đầu tư;
+
+c) Thay đổi vốn đầu tư ra nước ngoài; nguồn vốn đầu tư, hình thức vốn đầu tư;
+
+d) Thay đổi địa điểm thực hiện hoạt động đầu tư đối với các dự án đầu tư yêu cầu phải có địa điểm đầu tư;
+
+đ) Thay đổi mục tiêu chính của hoạt động đầu tư ở nước ngoài;
+
+e) Sử dụng lợi nhuận đầu tư ở nước ngoài theo quy định tại điểm a và điểm b khoản 1 Điều 67 của Luật này.
+
+2. Nhà đầu tư phải cập nhật trên Hệ thống thông tin quốc gia về đầu tư khi thay đổi các nội dung khác với quy định tại khoản 1 Điều này.
+
+3. Hồ sơ điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài bao gồm:
+
+a) Văn bản đề nghị điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài;
+
+b) Tài liệu về tư cách pháp lý của nhà đầu tư;
+
+c) Báo cáo tình hình hoạt động của dự án đầu tư đến thời điểm nộp hồ sơ điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài;
+
+d) Quyết định điều chỉnh hoạt động đầu tư ra nước ngoài theo quy định tại Điều 59 của Luật này hoặc các văn bản quy định tại điểm e khoản 1 Điều 57 của Luật này;
+
+đ) Bản sao Giấy chứng nhận đăng ký đầu tư ra nước ngoài;
+
+e) Văn bản của cơ quan thuế xác nhận việc thực hiện nghĩa vụ nộp thuế của nhà đầu tư trong trường hợp điều chỉnh tăng vốn đầu tư ra nước ngoài. Thời điểm xác nhận của cơ quan thuế là không quá 03 tháng tính đến ngày nộp hồ sơ.
+
+4. Bộ Kế hoạch và Đầu tư điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài trong thời hạn 15 ngày kể từ ngày nhận được hồ sơ quy định tại khoản 3 Điều này.
+
+5. Đối với các dự án đầu tư thuộc diện chấp thuận chủ trương đầu tư ra nước ngoài, khi điều chỉnh các nội dung quy định tại khoản 1 Điều này và khoản 8 Điều 57 của Luật này, Bộ Kế hoạch và Đầu tư thực hiện thủ tục chấp thuận điều chỉnh chủ trương đầu tư ra nước ngoài trước khi điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài.
+
+6. Trường hợp đề nghị điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài dẫn đến dự án đầu tư thuộc diện phải chấp thuận chủ trương đầu tư ra nước ngoài thì phải thực hiện thủ tục chấp thuận chủ trương đầu tư ra nước ngoài trước khi điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài.
+
+7. Cơ quan, người có thẩm quyền chấp thuận chủ trương đầu tư ra nước ngoài thì có thẩm quyền chấp thuận điều chỉnh chủ trương đầu tư ra nước ngoài. Cơ quan, người có thẩm quyền quyết định đầu tư ra nước ngoài thì có thẩm quyền quyết định điều chỉnh nội dung quyết định đầu tư ra nước ngoài.
+
+8. Trường hợp đề nghị điều chỉnh dự án đầu tư dẫn đến dự án đầu tư thuộc thẩm quyền chấp thuận chủ trương đầu tư ra nước ngoài của cấp cao hơn thì cấp đó có thẩm quyền chấp thuận điều chỉnh chủ trương đầu tư ra nước ngoài.
+
+##### Điều 64. Chấm dứt hiệu lực Giấy chứng nhận đăng ký đầu tư ra nước ngoài
+
+_08/VBHN-VPQH · Chương V > Mục 3_
+
+1. Giấy chứng nhận đăng ký đầu tư ra nước ngoài chấm dứt hiệu lực trong trường hợp sau đây:
+
+a) Nhà đầu tư quyết định chấm dứt hoạt động của dự án đầu tư;
+
+b) Hết thời hạn hoạt động của dự án đầu tư theo quy định của pháp luật nước tiếp nhận đầu tư;
+
+c) Theo các điều kiện chấm dứt hoạt động được quy định trong hợp đồng, điều lệ doanh nghiệp;
+
+d) Nhà đầu tư chuyển nhượng toàn bộ vốn đầu tư ở nước ngoài cho nhà đầu tư nước ngoài;
+
+đ) Quá thời hạn 24 tháng kể từ ngày được cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài mà nhà đầu tư không thực hiện hoặc không có khả năng thực hiện dự án đầu tư theo tiến độ đăng ký với cơ quan quản lý nhà nước và không thực hiện thủ tục điều chỉnh tiến độ thực hiện dự án đầu tư;
+
+e) Tổ chức kinh tế ở nước ngoài bị giải thể hoặc phá sản theo quy định của pháp luật nước tiếp nhận đầu tư;
+
+g) Theo bản án, quyết định của Tòa án, phán quyết trọng tài.
+
+2. Nhà đầu tư có trách nhiệm thực hiện thủ tục chấm dứt hoạt động của dự án đầu tư tại nước ngoài theo quy định của pháp luật nước tiếp nhận đầu tư và thực hiện thủ tục chấm dứt hiệu lực của Giấy chứng nhận đăng ký đầu tư ra nước ngoài.
+
+3. Bộ Kế hoạch và Đầu tư thực hiện chấm dứt hiệu lực của Giấy chứng nhận đăng ký đầu tư ra nước ngoài.
+
+#### Mục 4. TRIỂN KHAI HOẠT ĐỘNG ĐẦU TƯ Ở NƯỚC NGOÀI
+
+##### Điều 65. Mở tài khoản vốn đầu tư ra nước ngoài
+
+_08/VBHN-VPQH · Chương V > Mục 4_
+
+1. Nhà đầu tư mở tài khoản vốn đầu tư ra nước ngoài tại một tổ chức tín dụng được phép tại Việt Nam theo quy định của pháp luật về quản lý ngoại hối.
+
+2. Mọi giao dịch chuyển tiền từ Việt Nam ra nước ngoài và từ nước ngoài về Việt Nam liên quan đến hoạt động đầu tư ra nước ngoài phải thực hiện thông qua tài khoản vốn đầu tư quy định tại khoản 1 Điều này theo quy định của pháp luật về quản lý ngoại hối.
+
+##### Điều 66. Chuyển vốn đầu tư ra nước ngoài
+
+_08/VBHN-VPQH · Chương V > Mục 4_
+
+1. Nhà đầu tư được chuyển vốn đầu tư ra nước ngoài để thực hiện hoạt động đầu tư khi đáp ứng các điều kiện sau đây:
+
+a) Đã được cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài, trừ trường hợp quy định tại khoản 3 Điều này;
+
+b) Hoạt động đầu tư đã được cơ quan có thẩm quyền của nước tiếp nhận đầu tư chấp thuận hoặc cấp phép. Trường hợp pháp luật của nước tiếp nhận đầu tư không quy định về việc cấp phép đầu tư hoặc chấp thuận đầu tư, nhà đầu tư phải có tài liệu chứng minh quyền hoạt động đầu tư tại nước tiếp nhận đầu tư;
+
+c) Có tài khoản vốn theo quy định tại Điều 65 của Luật này.
+
+2. Việc chuyển vốn đầu tư ra nước ngoài phải tuân thủ quy định của pháp luật về quản lý ngoại hối, xuất khẩu, chuyển giao công nghệ và quy định khác của pháp luật có liên quan.
+
+3. Nhà đầu tư được chuyển ngoại tệ hoặc hàng hóa, máy móc, thiết bị ra nước ngoài để phục vụ cho hoạt động khảo sát, nghiên cứu, thăm dò thị trường và thực hiện hoạt động chuẩn bị đầu tư khác theo quy định của Chính phủ.
+
+##### Điều 67. Sử dụng lợi nhuận ở nước ngoài
+
+_08/VBHN-VPQH · Chương V > Mục 4_
+
+1. Nhà đầu tư được giữ lại lợi nhuận thu từ đầu tư ở nước ngoài để tái đầu tư trong trường hợp sau đây:
+
+a) Tiếp tục góp vốn đầu tư ở nước ngoài trong trường hợp chưa góp đủ vốn theo đăng ký;
+
+b) Tăng vốn đầu tư ra nước ngoài;
+
+c) Thực hiện dự án đầu tư mới ở nước ngoài.
+
+2. Nhà đầu tư thực hiện thủ tục điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài theo quy định tại Điều 63 của Luật này đối với các trường hợp quy định tại điểm a và điểm b khoản 1 Điều này; thực hiện thủ tục cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài theo quy định tại Điều 61 của Luật này đối với trường hợp quy định tại điểm c khoản 1 Điều này.
+
+##### Điều 68. Chuyển lợi nhuận về nước
+
+_08/VBHN-VPQH · Chương V > Mục 4_
+
+1. Trừ trường hợp giữ lại lợi nhuận theo quy định tại Điều 67 của Luật này, trong thời hạn 06 tháng kể từ ngày có báo cáo quyết toán thuế hoặc văn bản có giá trị pháp lý tương đương theo quy định của pháp luật nước tiếp nhận đầu tư, nhà đầu tư phải chuyển toàn bộ lợi nhuận thu được và các khoản thu nhập khác từ đầu tư ở nước ngoài về Việt Nam.
+
+2. Trong thời hạn quy định tại khoản 1 Điều này mà không chuyển lợi nhuận và các khoản thu nhập khác về Việt Nam thì nhà đầu tư phải thông báo trước bằng văn bản cho Bộ Kế hoạch và Đầu tư và Ngân hàng Nhà nước Việt Nam. Thời hạn chuyển lợi nhuận về nước được kéo dài không quá 12 tháng kể từ ngày hết thời hạn quy định tại khoản 1 Điều này.
+
+3. Trường hợp quá thời hạn quy định tại khoản 1 Điều này mà chưa chuyển lợi nhuận về nước và không thông báo hoặc trường hợp quá thời hạn được kéo dài quy định tại khoản 2 Điều này mà nhà đầu tư chưa chuyển lợi nhuận về nước thì bị xử lý theo quy định của pháp luật.
+
+### Chương VI. QUẢN LÝ NHÀ NƯỚC VỀ ĐẦU TƯ
+
+##### Điều 69. Trách nhiệm quản lý nhà nước về đầu tư
+
+_08/VBHN-VPQH · Chương VI_
+
+1. Chính phủ thống nhất quản lý nhà nước về đầu tư tại Việt Nam và đầu tư từ Việt Nam ra nước ngoài.
+
+2. Bộ Kế hoạch và Đầu tư giúp Chính phủ thống nhất quản lý nhà nước về đầu tư tại Việt Nam và đầu tư từ Việt Nam ra nước ngoài và có nhiệm vụ, quyền hạn sau đây:
+
+a) Trình Chính phủ, Thủ tướng Chính phủ phê duyệt chiến lược, kế hoạch, chính sách về đầu tư tại Việt Nam và đầu tư từ Việt Nam ra nước ngoài;
+
+b) Ban hành hoặc trình cơ quan có thẩm quyền ban hành văn bản quy phạm pháp luật về đầu tư tại Việt Nam và đầu tư từ Việt Nam ra nước ngoài;
+
+c) Ban hành biểu mẫu thực hiện thủ tục đầu tư tại Việt Nam và đầu tư từ Việt Nam ra nước ngoài;
+
+d) Hướng dẫn, phổ biến, tổ chức thực hiện, theo dõi, kiểm tra, đánh giá việc thực hiện văn bản quy phạm pháp luật về đầu tư;
+
+đ) Xây dựng và trình cơ quan có thẩm quyền ban hành cơ chế giải quyết vướng mắc của nhà đầu tư, phòng ngừa tranh chấp giữa Nhà nước và nhà đầu tư;
+
+e) Tổng hợp, đánh giá, báo cáo tình hình đầu tư tại Việt Nam và đầu tư từ Việt Nam ra nước ngoài;
+
+g) Xây dựng, quản lý và vận hành Hệ thống thông tin quốc gia về đầu tư, cơ sở dữ liệu quốc gia về đầu tư;
+
+h) Cấp, điều chỉnh, chấm dứt hiệu lực Giấy chứng nhận đăng ký đầu tư ra nước ngoài;
+
+i) Quản lý nhà nước về khu công nghiệp, khu chế xuất, khu kinh tế;
+
+k) Quản lý nhà nước về xúc tiến đầu tư và điều phối hoạt động xúc tiến đầu tư tại Việt Nam và ở nước ngoài;
+
+l) Kiểm tra, thanh tra, giám sát, đánh giá hoạt động đầu tư, quản lý và phối hợp quản lý hoạt động đầu tư theo thẩm quyền;
+
+m) Đàm phán, ký kết điều ước quốc tế liên quan đến đầu tư theo thẩm quyền;
+
+n) Nhiệm vụ, quyền hạn khác về quản lý nhà nước về đầu tư theo phân công của Chính phủ và Thủ tướng Chính phủ.
+
+3. Các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm phối hợp với Bộ Kế hoạch và Đầu tư thực hiện nhiệm vụ quản lý nhà nước về đầu tư tại Việt Nam và đầu tư từ Việt Nam ra nước ngoài, bao gồm:
+
+a) Phối hợp với Bộ Kế hoạch và Đầu tư, các Bộ, cơ quan ngang Bộ trong việc xây dựng pháp luật, chính sách liên quan đến đầu tư;
+
+b) Chủ trì, phối hợp với các Bộ, cơ quan ngang Bộ trong việc xây dựng và ban hành pháp luật, chính sách, tiêu chuẩn, quy chuẩn kỹ thuật và hướng dẫn thực hiện;
+
+c) Trình Chính phủ ban hành theo thẩm quyền điều kiện đầu tư kinh doanh đối với ngành, nghề quy định tại Điều 7 của Luật này;
+
+d) Chủ trì, phối hợp với Bộ Kế hoạch và Đầu tư xây dựng quy hoạch, kế hoạch, danh mục dự án thu hút vốn đầu tư của ngành; tổ chức vận động, xúc tiến đầu tư chuyên ngành;
+
+đ) Tham gia thẩm định các dự án đầu tư thuộc trường hợp chấp thuận chủ trương đầu tư theo quy định của Luật này và chịu trách nhiệm về nội dung thẩm định thuộc chức năng, nhiệm vụ của mình;
+
+e) Giám sát, đánh giá, thanh tra chuyên ngành việc đáp ứng điều kiện đầu tư và quản lý nhà nước đối với dự án đầu tư thuộc thẩm quyền;
+
+g) Chủ trì, phối hợp với Ủy ban nhân dân cấp tỉnh và các Bộ, cơ quan ngang Bộ giải quyết khó khăn, vướng mắc của dự án đầu tư trong lĩnh vực quản lý nhà nước; hướng dẫn việc phân cấp, ủy quyền cho Ban quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế thực hiện nhiệm vụ quản lý nhà nước trong khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế;
+
+h) Định kỳ đánh giá hiệu quả kinh tế - xã hội của dự án đầu tư thuộc phạm vi quản lý nhà nước và gửi Bộ Kế hoạch và Đầu tư;
+
+i) Cung cấp thông tin liên quan để xây dựng cơ sở dữ liệu quốc gia về đầu tư; duy trì, cập nhật hệ thống thông tin quản lý đầu tư đối với lĩnh vực được phân công và tích hợp vào Hệ thống thông tin quốc gia về đầu tư.
+
+4. Ủy ban nhân dân cấp tỉnh, cơ quan đăng ký đầu tư, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm thực hiện nhiệm vụ quản lý nhà nước về hoạt động đầu tư tại Việt Nam và đầu tư từ Việt Nam ra nước ngoài, bao gồm:
+
+a) Phối hợp với các Bộ, cơ quan ngang Bộ lập và công bố Danh mục dự án thu hút đầu tư tại địa phương;
+
+b) Chủ trì hoặc tham gia thẩm định các dự án đầu tư thuộc trường hợp chấp thuận chủ trương đầu tư theo quy định của Luật này và chịu trách nhiệm về nội dung thẩm định thuộc chức năng, nhiệm vụ của mình; chủ trì thực hiện thủ tục cấp, điều chỉnh và thu hồi Giấy chứng nhận đăng ký đầu tư;
+
+c) Thực hiện chức năng quản lý nhà nước đối với dự án đầu tư tại địa phương;
+
+d) Giải quyết theo thẩm quyền hoặc trình cấp có thẩm quyền giải quyết khó khăn, vướng mắc của nhà đầu tư;
+
+đ) Định kỳ đánh giá hiệu quả hoạt động đầu tư trên địa bàn và báo cáo Bộ Kế hoạch và Đầu tư;
+
+e) Cung cấp thông tin liên quan để xây dựng cơ sở dữ liệu quốc gia về đầu tư; duy trì, cập nhật Hệ thống thông tin quốc gia về đầu tư;
+
+g) Chỉ đạo việc tổ chức, giám sát và đánh giá thực hiện chế độ báo cáo đầu tư.
+
+5. Cơ quan đại diện Việt Nam ở nước ngoài có trách nhiệm theo dõi, hỗ trợ hoạt động đầu tư và bảo vệ quyền, lợi ích hợp pháp của nhà đầu tư Việt Nam tại nước tiếp nhận đầu tư.
+
+##### Điều 70. Giám sát, đánh giá đầu tư
+
+_08/VBHN-VPQH · Chương VI_
+
+1. Hoạt động giám sát, đánh giá đầu tư bao gồm:
+
+a) Giám sát, đánh giá dự án đầu tư;
+
+b) Giám sát, đánh giá tổng thể đầu tư.
+
+2. Trách nhiệm giám sát, đánh giá đầu tư bao gồm:
+
+a) Cơ quan quản lý nhà nước về đầu tư, cơ quan quản lý nhà nước chuyên ngành thực hiện giám sát, đánh giá tổng thể đầu tư và giám sát, đánh giá dự án đầu tư thuộc phạm vi quản lý;
+
+b) Cơ quan đăng ký đầu tư giám sát, đánh giá dự án đầu tư thuộc thẩm quyền cấp Giấy chứng nhận đăng ký đầu tư.
+
+3. Nội dung giám sát, đánh giá dự án đầu tư bao gồm:
+
+a) Đối với dự án đầu tư sử dụng vốn nhà nước để đầu tư kinh doanh, cơ quan quản lý nhà nước về đầu tư, cơ quan quản lý nhà nước chuyên ngành thực hiện giám sát, đánh giá dự án đầu tư theo nội dung và tiêu chí đã được phê duyệt tại quyết định đầu tư;
+
+b) Đối với dự án đầu tư sử dụng nguồn vốn khác, cơ quan quản lý nhà nước về đầu tư, cơ quan quản lý nhà nước chuyên ngành thực hiện giám sát, đánh giá mục tiêu, sự phù hợp của dự án đầu tư với quy hoạch và chủ trương đầu tư đã được cấp có thẩm quyền chấp thuận, tiến độ thực hiện, việc thực hiện các yêu cầu về bảo vệ môi trường, công nghệ, sử dụng đất đai, tài nguyên khác theo quy định của pháp luật;
+
+c) Cơ quan đăng ký đầu tư thực hiện giám sát, đánh giá các nội dung quy định tại Giấy chứng nhận đăng ký đầu tư, văn bản chấp thuận chủ trương đầu tư.
+
+4. Nội dung giám sát, đánh giá tổng thể đầu tư bao gồm:
+
+a) Việc ban hành văn bản quy phạm pháp luật quy định chi tiết và hướng dẫn thi hành; việc thực hiện quy định của pháp luật về đầu tư;
+
+b) Tình hình thực hiện các dự án đầu tư;
+
+c) Đánh giá kết quả thực hiện đầu tư của cả nước, các Bộ, cơ quan ngang Bộ và các địa phương, các dự án đầu tư theo phân cấp;
+
+d) Kiến nghị cơ quan quản lý nhà nước cùng cấp, cơ quan quản lý nhà nước về đầu tư cấp trên về kết quả đánh giá đầu tư và biện pháp xử lý những vướng mắc và vi phạm pháp luật về đầu tư.
+
+5. Cơ quan, tổ chức thực hiện đánh giá tự thực hiện hoặc thuê chuyên gia, tổ chức tư vấn có đủ điều kiện, năng lực để đánh giá đầu tư.
+
+6. Chính phủ quy định chi tiết Điều này.
+
+##### Điều 71. Hệ thống thông tin quốc gia về đầu tư
+
+_08/VBHN-VPQH · Chương VI_
+
+1. Hệ thống thông tin quốc gia về đầu tư bao gồm:
+
+a) Hệ thống thông tin quốc gia về đầu tư trong nước;
+
+b) Hệ thống thông tin quốc gia về đầu tư nước ngoài vào Việt Nam;
+
+c) Hệ thống thông tin quốc gia về đầu tư của Việt Nam ra nước ngoài;
+
+d) Hệ thống thông tin quốc gia về xúc tiến đầu tư;
+
+đ) Hệ thống thông tin quốc gia về khu công nghiệp, khu kinh tế.
+
+2. Bộ Kế hoạch và Đầu tư chủ trì, phối hợp với các cơ quan có liên quan xây dựng và vận hành Hệ thống thông tin quốc gia về đầu tư; xây dựng cơ sở dữ liệu quốc gia về đầu tư; đánh giá việc vận hành hệ thống của cơ quan quản lý nhà nước về đầu tư ở trung ương và địa phương.
+
+3. Cơ quan quản lý nhà nước về đầu tư và nhà đầu tư có trách nhiệm cập nhật đầy đủ, kịp thời, chính xác các thông tin liên quan vào Hệ thống thông tin quốc gia về đầu tư.
+
+4. Thông tin về dự án đầu tư lưu trữ tại Hệ thống thông tin quốc gia về đầu tư có giá trị pháp lý là thông tin gốc về dự án đầu tư.
+
+##### Điều 72. Chế độ báo cáo hoạt động đầu tư tại Việt Nam
+
+_08/VBHN-VPQH · Chương VI_
+
+1. Đối tượng thực hiện chế độ báo cáo bao gồm:
+
+a) Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh;
+
+b) Cơ quan đăng ký đầu tư;
+
+c) Nhà đầu tư, tổ chức kinh tế thực hiện dự án đầu tư theo quy định của Luật này.
+
+2. Chế độ báo cáo định kỳ được thực hiện như sau:
+
+a) Hằng quý, hằng năm, nhà đầu tư, tổ chức kinh tế thực hiện dự án đầu tư báo cáo cơ quan đăng ký đầu tư và cơ quan thống kê trên địa bàn về tình hình thực hiện dự án đầu tư, gồm các nội dung sau: vốn đầu tư thực hiện, kết quả hoạt động đầu tư kinh doanh, thông tin về lao động, nộp ngân sách nhà nước, đầu tư cho nghiên cứu và phát triển, xử lý và bảo vệ môi trường, các chỉ tiêu chuyên ngành theo lĩnh vực hoạt động;
+
+b) Hằng quý, hằng năm, cơ quan đăng ký đầu tư báo cáo Bộ Kế hoạch và Đầu tư và Ủy ban nhân dân cấp tỉnh về tình hình tiếp nhận, cấp, điều chỉnh, thu hồi Giấy chứng nhận đăng ký đầu tư, tình hình hoạt động của các dự án đầu tư thuộc phạm vi quản lý;
+
+c) Hằng quý, hằng năm, Ủy ban nhân dân cấp tỉnh tổng hợp, báo cáo Bộ Kế hoạch và Đầu tư về tình hình đầu tư trên địa bàn;
+
+d) Hằng quý, hằng năm, các Bộ, cơ quan ngang Bộ báo cáo về tình hình cấp, điều chỉnh, thu hồi Giấy chứng nhận đăng ký đầu tư hoặc các giấy tờ có giá trị pháp lý tương đương khác thuộc phạm vi quản lý (nếu có); báo cáo về hoạt động đầu tư liên quan đến phạm vi quản lý của ngành và gửi Bộ Kế hoạch và Đầu tư để tổng hợp báo cáo Thủ tướng Chính phủ;
+
+đ) Hằng năm, Bộ Kế hoạch và Đầu tư báo cáo Thủ tướng Chính phủ về tình hình đầu tư trên phạm vi cả nước và báo cáo đánh giá về tình hình thực hiện chế độ báo cáo đầu tư của các cơ quan quy định tại khoản 1 Điều này.
+
+3. Cơ quan, nhà đầu tư và tổ chức kinh tế thực hiện báo cáo bằng văn bản và thông qua Hệ thống thông tin quốc gia về đầu tư.
+
+4. Cơ quan, nhà đầu tư, tổ chức kinh tế quy định tại khoản 1 Điều này thực hiện báo cáo đột xuất khi có yêu cầu của cơ quan nhà nước có thẩm quyền.
+
+5. Đối với các dự án đầu tư không thuộc diện cấp Giấy chứng nhận đăng ký đầu tư, nhà đầu tư báo cáo cơ quan đăng ký đầu tư trước khi thực hiện dự án đầu tư.
+
+##### Điều 73. Chế độ báo cáo hoạt động đầu tư ở nước ngoài
+
+_08/VBHN-VPQH · Chương VI_
+
+1. Cơ quan, tổ chức, cá nhân thực hiện chế độ báo cáo bao gồm:
+
+a) Bộ, cơ quan ngang Bộ có nhiệm vụ quản lý hoạt động đầu tư ra nước ngoài theo quy định của pháp luật, cơ quan đại diện vốn nhà nước tại doanh nghiệp;
+
+b) Nhà đầu tư thực hiện dự án đầu tư ra nước ngoài theo quy định của Luật này.
+
+2. Chế độ báo cáo đối với các đối tượng quy định tại điểm a khoản 1 Điều này thực hiện như sau:
+
+a) Định kỳ hằng năm, có báo cáo tình hình quản lý đối với hoạt động đầu tư ra nước ngoài theo chức năng, nhiệm vụ của mình gửi Bộ Kế hoạch và Đầu tư tổng hợp, báo cáo Thủ tướng Chính phủ;
+
+b) Định kỳ hằng năm, Bộ Kế hoạch và Đầu tư báo cáo Thủ tướng Chính phủ về tình hình đầu tư ra nước ngoài.
+
+3. Chế độ báo cáo của nhà đầu tư được thực hiện như sau:
+
+a) Trong thời hạn 60 ngày kể từ ngày dự án đầu tư được chấp thuận hoặc cấp phép theo quy định của pháp luật nước tiếp nhận đầu tư, nhà đầu tư phải gửi thông báo bằng văn bản về việc thực hiện hoạt động đầu tư ở nước ngoài kèm theo bản sao văn bản chấp thuận dự án đầu tư hoặc tài liệu chứng minh quyền hoạt động đầu tư tại nước tiếp nhận đầu tư cho Bộ Kế hoạch và Đầu tư, Ngân hàng Nhà nước Việt Nam, Cơ quan đại diện Việt Nam tại nước tiếp nhận đầu tư;
+
+b) Định kỳ hằng quý, hằng năm, nhà đầu tư gửi báo cáo tình hình hoạt động của dự án đầu tư cho Bộ Kế hoạch và Đầu tư, Ngân hàng Nhà nước Việt Nam, Cơ quan đại diện Việt Nam tại nước tiếp nhận đầu tư;
+
+c) Trong thời hạn 06 tháng kể từ ngày có báo cáo quyết toán thuế hoặc văn bản có giá trị pháp lý tương đương theo quy định của pháp luật nước tiếp nhận đầu tư, nhà đầu tư báo cáo tình hình hoạt động của dự án đầu tư kèm theo báo cáo tài chính, báo cáo quyết toán thuế hoặc văn bản có giá trị pháp lý tương đương theo quy định của pháp luật nước tiếp nhận đầu tư gửi Bộ Kế hoạch và Đầu tư, Ngân hàng Nhà nước Việt Nam, Bộ Tài chính, Cơ quan đại diện Việt Nam tại nước tiếp nhận đầu tư và cơ quan quản lý nhà nước có thẩm quyền theo quy định của Luật này và quy định khác của pháp luật có liên quan;
+
+d) Đối với dự án đầu tư ra nước ngoài có sử dụng vốn nhà nước, ngoài việc thực hiện chế độ báo cáo quy định tại các điểm a, b và c khoản này, nhà đầu tư phải thực hiện chế độ báo cáo đầu tư theo quy định của pháp luật về quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp.
+
+4. Báo cáo quy định tại khoản 2 và khoản 3 Điều này được thực hiện bằng văn bản và thông qua Hệ thống thông tin quốc gia về đầu tư.
+
+5. Cơ quan và nhà đầu tư quy định tại khoản 1 Điều này thực hiện báo cáo đột xuất theo yêu cầu của cơ quan nhà nước có thẩm quyền khi có yêu cầu liên quan đến công tác quản lý nhà nước hoặc những vấn đề phát sinh liên quan đến dự án đầu tư.
+
+##### Điều 74. Hoạt động xúc tiến đầu tư
+
+_08/VBHN-VPQH · Chương VI_
+
+1. Chính phủ chỉ đạo xây dựng, tổ chức thực hiện chính sách, định hướng xúc tiến đầu tư nhằm thúc đẩy, tạo thuận lợi cho hoạt động đầu tư theo ngành, vùng và đối tác phù hợp với chiến lược, quy hoạch, kế hoạch và mục tiêu phát triển kinh tế - xã hội trong từng thời kỳ; bảo đảm thực hiện các chương trình, hoạt động xúc tiến đầu tư có tính liên vùng, liên ngành, gắn kết với xúc tiến thương mại và xúc tiến du lịch.
+
+2. Bộ Kế hoạch và Đầu tư xây dựng và tổ chức thực hiện kế hoạch, Chương trình xúc tiến đầu tư quốc gia; điều phối các hoạt động xúc tiến đầu tư liên vùng, liên tỉnh; theo dõi, giám sát và đánh giá hiệu quả xúc tiến đầu tư trên địa bàn cả nước.
+
+3. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh, trong phạm vi nhiệm vụ, quyền hạn của mình, xây dựng và tổ chức thực hiện kế hoạch, chương trình xúc tiến đầu tư trong các lĩnh vực, địa bàn thuộc phạm vi quản lý phù hợp với chiến lược, quy hoạch, kế hoạch phát triển kinh tế - xã hội và Chương trình xúc tiến đầu tư quốc gia.
+
+4. Kinh phí xây dựng và tổ chức thực hiện chương trình xúc tiến đầu tư được bố trí từ ngân sách nhà nước và các nguồn hỗ trợ hợp pháp khác.
+
+5. Chính phủ quy định chi tiết Điều này.
+
+### Chương VII. ĐIỀU KHOẢN THI HÀNH
+
+##### Điều 75. Sửa đổi, bổ sung một số điều của các luật có liên quan đến đầu tư kinh doanh
+
+_08/VBHN-VPQH · Chương VII_
+
+1. Sửa đổi, bổ sung một số điều của Luật Nhà ở số 65/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 40/2019/QH14 như sau:
+
+a) Sửa đổi, bổ sung khoản 2 Điều 21 như sau:
+
+“2. Có vốn ký quỹ hoặc bảo lãnh ngân hàng về nghĩa vụ ký quỹ để thực hiện đối với từng dự án theo quy định của pháp luật về đầu tư.”;
+
+b) Sửa đổi, bổ sung điểm c khoản 2 Điều 22 như sau:
+
+“c) Chấp thuận nhà đầu tư theo quy định của Luật Đầu tư. Trường hợp có nhiều nhà đầu tư được chấp thuận thì việc xác định chủ đầu tư theo quy định của Luật Xây dựng.
+
+Chính phủ quy định chi tiết điểm này.”;
+
+c) (được bãi bỏ)
+
+d) Sửa đổi, bổ sung khoản 2 Điều 170 như sau:
+
+“2. Đối với dự án xây dựng nhà ở khác thuộc diện chấp thuận chủ trương đầu tư theo quy định của Luật Đầu tư thì thực hiện theo quy định của Luật Đầu tư.”;
+
+đ) Sửa đổi, bổ sung khoản 7 Điều 175 như sau:
+
+“7. Tổ chức đào tạo, bồi dưỡng chuyên môn, nghiệp vụ về phát triển và quản lý nhà ở; quy định việc cấp giấy chứng nhận hoàn thành khóa đào tạo về quản lý vận hành nhà chung cư; quy định và công nhận việc phân hạng nhà chung cư.”;
+
+e) Bãi bỏ khoản 3 Điều 22 và Điều 171.
+
+2. Sửa đổi, bổ sung một số điều của Luật Kinh doanh bất động sản số 66/2014/QH13 như sau:
+
+a) Sửa đổi, bổ sung khoản 1 Điều 10 như sau:
+
+“1. Tổ chức, cá nhân kinh doanh bất động sản phải thành lập doanh nghiệp hoặc hợp tác xã (sau đây gọi chung là doanh nghiệp), trừ trường hợp quy định tại khoản 2 Điều này.”;
+
+b) Sửa đổi, bổ sung Điều 50 như sau:
+
+“Điều 50. Thẩm quyền cho phép chuyển nhượng toàn bộ hoặc một phần dự án bất động sản
+
+1. Đối với dự án bất động sản được chấp thuận nhà đầu tư hoặc được cấp Giấy chứng nhận đăng ký đầu tư theo quy định của Luật Đầu tư, thẩm quyền, thủ tục chuyển nhượng toàn bộ hoặc một phần dự án thực hiện theo quy định của Luật Đầu tư.
+
+2. Đối với dự án bất động sản không thuộc trường hợp quy định tại khoản 1 Điều này, thẩm quyền cho phép chuyển nhượng toàn bộ hoặc một phần dự án bất động sản thực hiện như sau:
+
+a) Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương (sau đây gọi là Ủy ban nhân dân cấp tỉnh) quyết định cho phép chuyển nhượng toàn bộ hoặc một phần dự án bất động sản đối với dự án do Ủy ban nhân dân cấp tỉnh quyết định việc đầu tư;
+
+b) Thủ tướng Chính phủ quyết định cho phép chuyển nhượng toàn bộ hoặc một phần dự án bất động sản đối với dự án do Thủ tướng Chính phủ quyết định việc đầu tư.”;
+
+c) Bổ sung đoạn mở đầu vào trước khoản 1 Điều 51 như sau:
+
+“Thủ tục chuyển nhượng toàn bộ hoặc một phần dự án bất động sản quy định tại khoản 2 Điều 50 của Luật này thực hiện như sau:”.
+
+3. Sửa đổi, bổ sung một số điểm của khoản 2 Điều 25 của Luật Bảo vệ môi trường số 55/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 35/2018/QH14 và Luật số 39/2019/QH14 như sau:
+
+a) Sửa đổi, bổ sung điểm a khoản 2 Điều 25 như sau:
+
+“a) Đối với các đối tượng quy định tại Điều 18 của Luật này, cấp có thẩm quyền căn cứ đánh giá sơ bộ tác động môi trường để chấp thuận chủ trương đầu tư; nhà đầu tư chỉ được thực hiện dự án sau khi báo cáo đánh giá tác động môi trường được phê duyệt.
+
+Đối với dự án đầu tư công, cấp có thẩm quyền căn cứ đánh giá sơ bộ tác động môi trường để quyết định chủ trương đầu tư; căn cứ đánh giá tác động môi trường để quyết định đầu tư đối với các đối tượng quy định tại Điều 18 của Luật này. Chính phủ quy định chi tiết đối tượng, nội dung đánh giá sơ bộ tác động môi trường;”;
+
+b) Sửa đổi, bổ sung điểm đ khoản 2 Điều 25 như sau:
+
+“đ) Đối với dự án không thuộc đối tượng quy định tại các điểm a, b, c và d khoản này, cấp có thẩm quyền căn cứ đánh giá sơ bộ tác động môi trường để cấp Giấy chứng nhận đăng ký đầu tư, trừ trường hợp cấp Giấy chứng nhận đăng ký đầu tư theo yêu cầu của nhà đầu tư; nhà đầu tư chỉ được thực hiện dự án sau khi báo cáo đánh giá tác động môi trường được phê duyệt.”.
+
+4. Sửa đổi, bổ sung một số điều của Luật Thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13 và Luật số 71/2014/QH13 như sau:
+
+a) Bổ sung khoản 5a vào sau khoản 5 Điều 13 như sau:
+
+“5a. Đối với các dự án đầu tư quy định tại khoản 2 Điều 20 của Luật Đầu tư, Thủ tướng Chính phủ quyết định áp dụng thuế suất ưu đãi giảm không quá 50% so với thuế suất ưu đãi quy định tại khoản 1 Điều này; thời gian áp dụng thuế suất ưu đãi không quá 1,5 lần so với thời gian áp dụng thuế suất ưu đãi quy định tại khoản 1 Điều này và được kéo dài thêm không quá 15 năm và không vượt quá thời hạn của dự án đầu tư.”;
+
+b) Bổ sung khoản 1a vào sau khoản 1 Điều 14 như sau:
+
+“1a. Đối với các dự án đầu tư quy định tại khoản 2 Điều 20 của Luật Đầu tư, Thủ tướng Chính phủ quyết định áp dụng miễn thuế tối đa không quá 06 năm và giảm 50% số thuế phải nộp tối đa không quá 13 năm tiếp theo.”;
+
+5. Sửa đổi, bổ sung một số điều của Luật Điện ảnh số 62/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2009/QH12 và Luật số 35/2018/QH14 như sau:
+
+a) Bãi bỏ Điều 14, Điều 15 và khoản 3 Điều 30;
+
+b) Bỏ số “14” và dấu “,” ngay sau số “14” tại Điều 55.
+
+6. Bãi bỏ Điều 10 và điểm a khoản 2 Điều 43 của Luật Quy hoạch đô thị số 30/2009/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 77/2015/QH13, Luật số 35/2018/QH14 và Luật số 40/2019/QH14.
+
+##### Điều 76. Điều khoản thi hành
+
+_08/VBHN-VPQH · Chương VII_
+
+1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2021, trừ quy định tại khoản 2 Điều này.
+
+2. Quy định tại khoản 3 Điều 75 của Luật này có hiệu lực thi hành từ ngày 01 tháng 9 năm 2020.
+
+3. Luật Đầu tư số 67/2014/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 90/2015/QH13, Luật số 03/2016/QH14, Luật số 04/2017/QH14, Luật số 28/2018/QH14 và Luật số 42/2019/QH14 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ Điều 75 của Luật Đầu tư số 67/2014/QH14.
+
+4. Cá nhân là công dân Việt Nam được sử dụng số định danh cá nhân thay thế cho bản sao Giấy chứng minh nhân dân, thẻ Căn cước công dân, Hộ chiếu và các giấy tờ chứng thực cá nhân khác khi thực hiện thủ tục hành chính quy định tại Luật Đầu tư và Luật Doanh nghiệp trong trường hợp cơ sở dữ liệu quốc gia về dân cư kết nối với cơ sở dữ liệu quốc gia về đăng ký đầu tư, đăng ký doanh nghiệp.
+
+5. Trường hợp văn bản quy phạm pháp luật dẫn chiếu đến quy định về quyết định phê duyệt dự án, quyết định chủ trương đầu tư theo quy định của Luật Đầu tư thì thực hiện theo quy định về chấp thuận chủ trương đầu tư theo quy định của Luật này.
+
+##### Điều 77. Quy định chuyển tiếp
+
+_08/VBHN-VPQH · Chương VII_
+
+1. Nhà đầu tư đã được cấp Giấy phép đầu tư, Giấy chứng nhận ưu đãi đầu tư, Giấy chứng nhận đầu tư, Giấy chứng nhận đăng ký đầu tư trước ngày Luật này có hiệu lực thi hành được thực hiện dự án đầu tư theo Giấy phép đầu tư, Giấy chứng nhận ưu đãi đầu tư, Giấy chứng nhận đầu tư, Giấy chứng nhận đăng ký đầu tư đã được cấp.
+
+2. Nhà đầu tư không phải thực hiện thủ tục chấp thuận chủ trương đầu tư theo quy định tại Luật này đối với dự án đầu tư thuộc một trong các trường hợp sau đây:
+
+a) Nhà đầu tư được cơ quan nhà nước có thẩm quyền quyết định chủ trương đầu tư, chấp thuận chủ trương đầu tư hoặc chấp thuận đầu tư theo quy định pháp luật về đầu tư, nhà ở, đô thị và xây dựng trước ngày Luật này có hiệu lực thi hành;
+
+b) Dự án đầu tư không thuộc diện chấp thuận chủ trương đầu tư, quyết định chủ trương đầu tư, chấp thuận đầu tư, cấp Giấy chứng nhận đăng ký đầu tư theo quy định của pháp luật về đầu tư, nhà ở, đô thị, xây dựng và nhà đầu tư đã triển khai thực hiện dự án đầu tư theo quy định của pháp luật trước ngày Luật này có hiệu lực thi hành;
+
+c) Nhà đầu tư đã trúng đấu thầu lựa chọn nhà đầu tư, trúng đấu giá quyền sử dụng đất trước ngày Luật này có hiệu lực thi hành;
+
+d) Dự án được cấp Giấy chứng nhận ưu đãi đầu tư, Giấy phép đầu tư, Giấy chứng nhận đầu tư, Giấy chứng nhận đăng ký đầu tư trước ngày Luật này có hiệu lực thi hành.
+
+3. Trường hợp điều chỉnh dự án đầu tư quy định tại khoản 2 Điều này và nội dung điều chỉnh thuộc diện chấp thuận chủ trương đầu tư theo quy định tại Luật này thì phải thực hiện thủ tục chấp thuận chủ trương đầu tư hoặc điều chỉnh chủ trương đầu tư theo quy định của Luật này.
+
+4. Dự án đầu tư đã thực hiện hoặc được chấp thuận, cho phép thực hiện theo quy định của pháp luật trước ngày 01 tháng 7 năm 2015 mà thuộc diện bảo đảm thực hiện dự án đầu tư theo quy định của Luật này thì không phải ký quỹ hoặc bảo lãnh ngân hàng về nghĩa vụ ký quỹ. Trường hợp nhà đầu tư điều chỉnh mục tiêu, tiến độ thực hiện dự án đầu tư, chuyển mục đích sử dụng đất sau khi Luật này có hiệu lực thì phải thực hiện ký quỹ hoặc phải có bảo lãnh ngân hàng về nghĩa vụ ký quỹ theo quy định của Luật này.
+
+5. Hợp đồng cung cấp dịch vụ đòi nợ ký kết trước ngày Luật này có hiệu lực thi hành chấm dứt hiệu lực kể từ ngày Luật này có hiệu lực thi hành; các bên tham gia hợp đồng được thực hiện các hoạt động để thanh lý hợp đồng cung cấp dịch vụ đòi nợ theo quy định của pháp luật về dân sự và quy định khác của pháp luật có liên quan.
+
+6. Tổ chức kinh tế có vốn đầu tư nước ngoài được áp dụng điều kiện tiếp cận thị trường thuận lợi hơn điều kiện quy định tại Danh mục ban hành theo quy định tại Điều 9 của Luật này thì được tiếp tục áp dụng điều kiện theo quy định tại Giấy chứng nhận đăng ký đầu tư đã được cấp.
+
+7. Quy định tại khoản 3 Điều 44 của Luật này áp dụng đối với cả các dự án đầu tư được bàn giao đất trước ngày Luật này có hiệu lực thi hành và các dự án đầu tư chưa được bàn giao đất.
+
+8. Trường hợp pháp luật quy định thành phần hồ sơ thực hiện thủ tục hành chính phải có Giấy chứng nhận đăng ký đầu tư, văn bản chấp thuận chủ trương đầu tư, nhưng dự án đầu tư không thuộc trường hợp cấp Giấy chứng nhận đăng ký đầu tư, chấp thuận chủ trương đầu tư theo quy định của Luật này thì nhà đầu tư không phải nộp Giấy chứng nhận đăng ký đầu tư, văn bản chấp thuận chủ trương đầu tư.
+
+9. Đối với địa phương gặp khó khăn trong bố trí quỹ đất phát triển nhà ở, công trình dịch vụ, tiện ích công cộng cho người lao động làm việc trong khu công nghiệp, cơ quan nhà nước có thẩm quyền được điều chỉnh quy hoạch xây dựng khu công nghiệp (đối với các khu công nghiệp thành lập trước ngày 01 tháng 7 năm 2014) để dành một phần diện tích đất phát triển nhà ở, công trình dịch vụ, tiện ích công cộng cho người lao động làm việc trong khu công nghiệp.
+
+Phần diện tích đất phát triển nhà ở, công trình dịch vụ, tiện ích công cộng cho người lao động làm việc trong khu công nghiệp sau khi điều chỉnh quy hoạch phải nằm ngoài phạm vi ranh giới địa lý của khu công nghiệp và bảo đảm khoảng cách an toàn môi trường theo quy định của pháp luật về xây dựng và quy định khác của pháp luật có liên quan.
+
+10. Việc chuyển tiếp đối với hoạt động đầu tư ra nước ngoài thực hiện theo quy định sau đây:
+
+a) Quy định về thời hạn hoạt động của dự án đầu tư ra nước ngoài tại Giấy phép, Giấy chứng nhận đầu tư ra nước ngoài đã được cấp trước ngày 01 tháng 7 năm 2015 thì hết hiệu lực;
+
+b) Nhà đầu tư được cấp Giấy phép, Giấy chứng nhận đầu tư ra nước ngoài, Giấy chứng nhận đăng ký đầu tư ra nước ngoài để thực hiện đầu tư ra nước ngoài thuộc ngành, nghề đầu tư ra nước ngoài có điều kiện theo quy định của Luật này thì được tiếp tục thực hiện theo Giấy phép, Giấy chứng nhận đầu tư ra nước ngoài, Giấy chứng nhận đăng ký đầu tư ra nước ngoài đã được cấp.
+
+11. Kể từ ngày Luật này có hiệu lực thi hành, hồ sơ hợp lệ đã tiếp nhận và quá thời hạn giải quyết nhưng chưa trả kết quả theo quy định của Luật Đầu tư số 67/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 90/2015/QH13, Luật số 03/2016/QH14, Luật số 04/2017/QH14, Luật số 28/2018/QH14 và Luật số 42/2019/QH14 thì tiếp tục áp dụng theo quy định của Luật Đầu tư số 67/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 90/2015/QH13, Luật số 03/2016/QH14, Luật số 04/2017/QH14, Luật số 28/2018/QH14 và Luật số 42/2019/QH14.
+
+12. Chính phủ quy định chi tiết Điều này./.
+
+| VĂN PHÒNG QUỐC HỘI Số: 08/VBHN-VPQH | XÁC THỰC VĂN BẢN HỢP NHẤT Hà Nội, ngày 16 tháng 9 năm 2024 CHỦ NHIỆM Bùi Văn Cường |
+|---|---|
+
+### Phụ lục
+
+(Ban hành kèm theo Luật Đầu tư số 61/2020/QH14)
+
+### Phụ lục I. CÁC CHẤT MA TÚY CẤM ĐẦU TƯ KINH DOANH
+
+A. Các chất và muối, đồng phân, ester, ether và muối của các đồng phân, ester, ether có thể tồn tại của các chất này
+
+| STT | Tên chất | Tên khoa học | Mã thông tin CAS |
+|---|---|---|---|
+| 1 | Acetorphine | 3-O-acetyltetrahydro - 7 - α - (1 - hydroxyl - 1 - methylbutyl) - 6, 14 - endoetheno - oripavine | 25333-77-1 |
+| 2 | Acetyl-alpha-methylfenanyl | N- [1 - (α - methylphenethyl) - 4 - piperidyl] acetanilide | 101860-00-8 |
+| 3 | Alphacetylmethadol | α - 3 - acetoxy - 6 - dimethylamino - 4,4 - diphenylheptane | 17199-58-5 |
+| 4 | Alpha-methylfentanyl | N- [1 - (α - methylphenethyl) - 4 - peperidyl] propionanilide | 79704-88-4 |
+| 5 | Beta-hydroxyfentanyl | N- [1- (β - hydroxyphenethyl) - 4 - peperidyl] propionanilide | 78995-10-5 |
+| 6 | Beta-hydroxymethyl-3-fentanyl | N- [1 - (β - hydroxyphenethyl) - 3 - methyl - 4 - piperidyl] propinonanilide | 78995-14-9 |
+| 7 | Desomorphine | Dihydrodeoxymorphine | 427-00-9 |
+| 8 | Etorphine | Tetrahydro - 7α - (1 - hydroxy - 1 - methylbutyl) - 6,14 - endoetheno -oripavine | 14521-96-1 |
+| 9 | Heroine | Diacetylmorphine | 561-27-3 |
+| 10 | Ketobemidone | 4 - meta - hydroxyphenyl - 1 - methyl - 4 - propionylpiperidine | 469-79-4 |
+| 11 | 3-methylfentanyl | N- (3 - methyl - 1 - phenethyl - 4 - piperidyl) propionanilide | 42045-86-3 |
+| 12 | 3-methylthiofentanyl | N- [3 - methyl - 1 [2 - (2 - thienyl) ethyl] - 4 - piperidyl] propionanilide | 86052-04-2 |
+| 13 | Morphine methobromide và các chất dẫn xuất của Morphine Nitơ hóa trị V khác | (5α, 6α) - 17 - Methyl - 7,8 -didehydro - 4,5 - epoxymorphinan - 3,6 - diol - bromomethane (1:1) | 125-23-5 |
+| 14 | Para-fluorofentanyl | 4’ - fluoro - N - (1 - phenethyl - 4 - piperidyl) propionanilide | 90736-23-5 |
+| 15 | PEPAP | 1 - phenethyl - 4 - phenyl - 4 - piperidinol acetate | 64-52-8 |
+| 16 | Thiofentanyl | N - (1 [2- (2 - thienyl) ethyl] - 4 - piperidyl] - 4 - propionanilide | 1165-22-6 |
+
+B. Các chất và muối, đồng phân có thể tồn tại của các chất này
+
+| STT | Tên chất | Tên khoa học | Mã thông tin CAS |
+|---|---|---|---|
+| 17 | Brolamphetamine (DOB) | 2,5 - dimethoxy - 4 - bromoamphetamine | 64638-07-9 |
+| 18 | Cathinone | (-) - α - aminopropiophenone | 71031-15-7 |
+| 19 | DET | N, N - diethyltryptamine | 7558-72-7 |
+| 20 | Delta-9-tetrahydrocanabinol | (6aR, 10aR) - 6a, 7, 8, 10a - tetrahydro - 6,6,9 - trimethyl - 3 - pentyl - 6H - dibenzo [b,d] pyran - 1 - ol | 1972-08-3 |
+| 21 | DMA | (±) - 2,5 - dimethoxy - α - methylphenylethylamine | 2801-68-5 |
+| 22 | DMHP | 3 - (1,2 - dimethylheptyl) - 1 - hydroxy - 7, 8, 9, 10 - tetrahydro - 6,6,9 - trimethyl - 6H - dibenzo [b,d] pyran | 32904-22-6 |
+| 23 | DMT | N, N - dimethyltryptamine | 61-50-7 |
+| 24 | DOET | (±) - 4 - ethyl - 2,5 - dimethoxy - α - phenethylamine | 22004-32-6 |
+| 25 | Eticyclidine | N- ethyl - 1 - phenylcylohexylamine | 2201-15-2 |
+| 26 | Etryptamine | 3 - (2 - aminobuty) indole | 2235-90-7 |
+| 27 | MDMA | (±) - N - α - dimethyl - 3,4 - (methylenedioxy) phenethylamine | 42542-10-9 |
+| 28 | Mescalin | 3,4,5 - trimethoxyphenethylamine | 54-04-6 |
+| 29 | Methcathinone | 2 - (methylamino) - 1 - phenylpropan - 1 - one | 5650-44-2 |
+| 30 | 4-methylaminorex | (±) - cis - 2 - amino - 4 - methyl - 5 - phenyl - 2 - oxazoline | 3568-94-3 |
+| 31 | MMDA | (±) - 5 - methoxy - 3,4 - methylenedioxy - α - methylphenylethylamine | 13674-05-0 |
+| 32 | (+)-Lysergide (LSD) | 9,10 - didehydro - N, N - diethyl - 6 - methylergoline - 8β carboxamide | 50-37-3 |
+| 33 | N-hydroxy MDA (MDOH) | (±) - N - hydroxy - [α - methyl - 3,4 - (methylenedyoxy) phenethyl] hydroxylamine | 74698-47-8 |
+| 34 | N-ethyl MDA | (±) N - ethyl - methyl - 3,4 - (methylenedioxy) phenethylamine | 82801-81-8 |
+| 35 | Parahexyl | 3 - hexyl - 7, 8, 9, 10 - tetrahydro - 6, 6, 9 - trimethyl - 6H - dibenzo [b,d] pyran - 1 - ol | 117-51-1 |
+| 36 | PMA | p - methoxy - α - methylphenethylamine | 64-13-1 |
+| 37 | Psilocine, Psilotsin | 3 - [2 - (dimetylamino) ethyl] indol - 4 - ol | 520-53-6 |
+| 38 | Psilocybine | 3 - [2 - dimetylaminoethyl] indol - 4 - yl dihydrogen phosphate | 520-52-5 |
+| 39 | Rolicyclidine | 1 - (1 - phenylcyclohexy) pyrrolidine | 2201-39-0 |
+| 40 | STP, DOM | 2,5 - dimethoxy - 4,α - dimethylphenethylamine | 15588-95-1 |
+| 41 | Tenamfetamine (MDA) | α - methyl - 3,4 - (methylendioxy) phenethylamine | 4764-17-4 |
+| 42 | Tenocyclidine (TCP) | 1 - [1 - (2 - thienyl) cyclohexyl] piperidine | 21500-98-1 |
+| 43 | TMA | (+) - 3,4,5 - trimethoxy - α - methylphenylethylamine | 1082-88-8 |
+
+C. Các chất và muối có thể tồn tại của các chất này
+
+| STT | Tên chất | Tên khoa học | Mã thông tin CAS |
+|---|---|---|---|
+| 44 | MPPP | 1 - methyl - 4 - phenyl - 4 - piperidinol propionate (ester) | 13147-09-6 |
+
+D. Các chất sau
+
+| STT | Tên chất | Tên khoa học | Mã thông tin CAS |
+|---|---|---|---|
+| 45 | Cần sa và các chế phẩm từ cần sa |  | 8063-14-7 |
+| 46 | Lá Khat | Lá cây Catha edulis |  |
+| 47 | Thuốc phiện và các chế phẩm từ thuốc phiện (trừ trường hợp ethyl este của acid béo iod hóa trong dầu hạt thuốc phiện mà không còn chứa chất ma túy từ thuốc phiện) |  |  |
+
+### Phụ lục II. DANH MỤC HÓA CHẤT, KHOÁNG VẬT CẤM
+
+| STT | Tên hóa chất theo tiếng Việt | Tên hóa chất theo tiếng Anh | Mã HS | Mã số CAS |
+|---|---|---|---|---|
+| 1 | Các hợp chất O-Alkyl (< C10, gồm cả cycloalkyl) alkyl (Me, Et, n-Pr hoặc i-Pr)- phosphonofloridat | O-Alkyl (<= C10, incl. cycloalkyl) alkyl (Me, Et, n- Pr or i-Pr)- phosphonofluoridates | 2931.00 |  |
+|  | Ví dụ: | Example: |  |  |
+|  | • Sarin: O-Isopropylmetyl phosphonofloridat | • Sarin: O-Isopropyl methylphosphonofluorid ate | 2931.9080 | 107-44-8 |
+|  | • Soman: O-Pinacolyl metylphosphonofloridat | • Soman: O-Pinacolyl metylphosphonofloridat | 2931.9080 | 96-64-0 |
+| 2 | Các hợp chất O-Alkyl (< C10, gồm cả cycloalkyl) N,N-dialkyl (Me, Et, n-Pr hoặc i-Pr)- phosphoramidocyanidat | O-Alkyl (<= C10, incl. cycloalkyl) N,N-dialkyl (Me, Et, n-Pr or i-Pr) phosphoramidocyanidates | 2931.00 |  |
+|  | Ví dụ: | Example: |  |  |
+|  | Tabun:O-Ethyl N,N-dimetyl phosphoramidocyanidat | Tabun: O-Ethyl N,N- dimethyl phosphoramidocyanidate | 2931.9080 | 77-81-6 |
+| 3 | Các hợp chất O-Alkyl (H hoặc < C10, gồm cả cycloalkyl) S-2- dialkyl (Me, Et, n-Pr hoặc i-Pr)- aminoetyl alkyl (Me, Et, n-Pr hoặc i-Pr) phosphonothiolat và các muối alkyl hóa hoặc proton hóa tương ứng | O-Alkyl (H or <= C10, incl. cycloalkyl) S-2-dialkyl (Me, Et, n-Pr or i-Pr)-aminoethyl alkyl (Me, Et, n-Pr or i-Pr) phosphonothiolates and corresponding alkylated or protonated salts | 2930.90 |  |
+|  | Ví dụ: | Example: |  |  |
+|  | O-Etyl S-2- diisopropylaminoetyl metyl phosphonothiolat | O-Ethyl S-2- diisopropylaminoethyl methyl phosphonothiolate | 2930.9099 | 50782-69-9 |
+| 4 | Các chất khí gây bỏng chứa Lưu huỳnh: | Sulfur mustards: |  |  |
+|  | • 2- Cloroetylchlorometylsulfit | • 2-Chloroethyl chloromethylsulfide | 2930.9099 | 2625-76-5 |
+|  | • Khí gây bỏng: Bis (2- cloroetyl) sulfit | • Mustard gas: Bis(2- chloroethyl) sulfide | 2930.9099 | 505-60-2 |
+|  | • Bis (2-cloroetylthio) metan | • Bis(2- chloroethylthio) methane | 2930.9099 | 63869-13-6 |
+|  | • Sesquimustard: 1,2-Bis (2- cloroetylthio) etan | • Sesquimustard: 1,2- Bis(2- chloroethylthio)ethane | 2930.9099 | 3563-36-8 |
+|  | • 1,3-Bis (2-cloroetylthio) -n-propan | • 1,3-Bis(2-chloroethylthio)-n-propane | 2930.9099 | 63905-10-2 |
+|  | • 1,4-Bis (2-cloroetylthio) -n-butan | • 1,4-Bis(2- chloroethylthio)-n-butane | 2930.9099 | 142868-93-7 |
+|  | • 1,5-Bis (2-cloroetylthio) -n-pentan | • 1,5-Bis(2-chloroethylthio)-n-pentane | 2930.9099 | 142868-94-8 |
+|  | • Bis (2-cloroetylthiometyl) ete | • Bis(2- chloroethylthiomethyl) ether | 2930.9099 | 63918-90-1 |
+|  | • Khí gây bỏng chứa Lưu huỳnh và Oxy: Bis (2-cloroetylthioetyl) ete | • O-Mustard: Bis(2-chloroethylthioethyl) ether | 2930.9099 | 63918-89-8 |
+| 5 | Các hợp chất Lewisit: | Lewisites: |  |  |
+|  | • Lewisit 1: 2- Clorovinyldicloroarsin | • Lewisite 1: 2- Chlorovinyldichloroarsine | 2931.9080 | 541-25-3 |
+|  | • Lewisit 2: Bis (2- chlorovinyl) cloroarsin | • Lewisite 2: Bis(2- chlorovinyl)chloroarsine | 2931.9080 | 40334-69-8 |
+|  | • Lewisit 3: Tris (2- chlorovinyl) arsin | • Lewisite 3: Tris(2- chlorovinyl)arsine | 2931.9080 | 40334-70-1 |
+| 6 | Hơi cay Nitơ: | Nitrogen mustards: |  |  |
+|  | • HN1: Bis (2-chloroethyl) etylamin | • HN1: Bis(2- chloroethyl)ethylamine | 2921.1999 | 538-07-8 |
+|  | • HN2: Bis(2- chloroetyl) metylamin | • HN2: Bis(2- chloroethyl) methylamine | 2921.1999 | 51-75-2 |
+|  | • HN3: Tris(2-cloroetyl)amin | • HN3: Tris(2- chloroethyl) amine | 2921.1999 | 555-77-1 |
+| 7 | Saxitoxin | Saxitoxin | 3002.90 | 35523-89-8 |
+| 8 | Ricin | Ricin | 3002.90 | 9009-86-3 |
+| 9 | Các hợp chất Alkyl (Me, Et, n- Pr or i-Pr) phosphonyldiflorit | Alkyl (Me, Et, n-Pr or i-Pr) phosphonyldifluorides |  |  |
+|  | Ví dụ: | Example: |  |  |
+|  | DF: Metylphosphonyldiflorit | DF: Methylphosphonyldifluoride | 2931.9020 | 676-99-3 |
+| 10 | Các hợp chất O-Alkyl (H hoặc < C10, gồm cả cycloalkyl) O-2- dialkyl (Me, Et, n-Pr hoặc i-Pr)- aminoetyl alkyl(Me, Et, n-Pr hoặc i-Pr) phosphonit và các muối alkyl hóa hoặc proton hóa tương ứng | O-Alkyl (H or <= C10, incl. cycloalkyl) O-2-dalkyl (Me, Et, n-Pr or i-Pr)-aminoethyl alkyl (Me, Et, n-Pr or i-Pr) phosphonites and corresponding alkylated or protonated salts | 2931.00 |  |
+|  | Ví dụ: | Example: |  |  |
+|  | QL: O-Ethyl O-2- diisopropylaminoetyl metylphosphonit | QL: O-Ethyl O-2- diisopropylaminoethyl methylphosphonite | 2931.9080 | 57856-11-8 |
+| 11 | Chlorosarin: O-Isopropyl metylphosphonocloridat | Chlorosarin: O-Isopropyl methylphosphonochloridate | 2931.9080 | 1445-76-7 |
+| 12 | Chlorosoman: O-Pinacolyl metylphosphonocloridat | Chlorosoman: O-Pinacolyl methylphosphonochloridate | 2931.9080 | 7040-57-5 |
+| 13 | Axit dodecyl benzen sunfonic (DBSA) | Dodecyl benzene sulfonic acid (DBSA) | 29041000 | 27176-87-0 |
+| 14 | Amiăng crocidolit | Asbestos crocidolite | 2524.10.00 | 12001-28-4 |
+| 15 | Amiăng amosit | Asbestos amosite | 2524.90.00 | 12172-73-5 |
+| 16 | Amiăng anthophyllit | Asbestos anthophyllite | 2524.90.00 | 17068-78-9 77536-67-5 |
+| 17 | Amiăng actinolit | Asbestos actinolite | 2524.90.00 | 77536-66-4 |
+| 18 | Amiăng tremolit | Asbestos tremolite | 2524.90.00 | 77536-68-6 |
+
+### Phụ lục III. DANH MỤC LOÀI THỰC VẬT RỪNG, ĐỘNG VẬT RỪNG, THỦY SẢN NGUY CẤP, QUÝ, HIẾM NHÓM I DANH MỤC LOÀI THỰC VẬT RỪNG, ĐỘNG VẬT RỪNG NGUY CẤP, QUÝ, HIẾM
+
+IA
+
+| STT | Tên Việt Nam | Tên khoa học |
+|---|---|---|
+|  | LỚP THÔNG | PINOSIDA |
+|  | Họ Hoàng đàn | Cupressaceae |
+| 1 | Bách vàng | Xanthocyparis vietnamensis |
+| 2 | Bách đài loan | Taiwania cryptomerioides |
+| 3 | Hoàng đàn hữu liên | Cupressus tonkinensis |
+| 4 | Sa mộc dầu | Cunninghamia konishii |
+| 5 | Thông nước | Glyptostrobus pensilis |
+|  | Họ Thông | Pinaceae |
+| 6 | Du sam đá vôi | Keteleeria davidiana |
+| 7 | Vân sam fan si pang | Abies delavayi subsp. fansipanensis |
+|  | Họ Hoàng liên gai | Berberidaceae |
+| 8 | Các loài Hoàng liên gai thuộc chi Berberis | Berberis spp. |
+|  | Họ Mao lương | Ranunculaceae |
+| 9 | Hoàng liên chân gà | Coptis quinquesecta |
+| 10 | Hoàng liên bắc | Coptis chinensis |
+|  | Họ Ngũ gia bì | Araliaceae |
+| 11 | Sâm vũ diệp (Vũ diệp tam thất) | Panax bipinnatifidus |
+| 12 | Tam thất hoang | Panax stipuleanatus |
+|  | LỚP HÀNH | LILIOPSIDA |
+|  | Họ lan | Orchidaceae |
+| 13 | Lan kim tuyến | Anoectochilus setaceus |
+| 14 | Lan kim tuyến | Anoectochilus acalcaratus |
+| 15 | Lan kim tuyến | Anoectochilus calcareus |
+| 16 | Lan hài bóng | Paphiopedilum vietnamense |
+| 17 | Lan hài vàng | Paphiopedilum villosum |
+| 18 | Lan hài đài cuộn | Paphiopedilum appletonianum |
+| 19 | Lan hài chai | Paphiopedilum callosum |
+| 20 | Lan hài râu | Paphiopedilum dianthum |
+| 21 | Lan hài hê len | Paphiopedilum helenae |
+| 22 | Lan hài henry | Paphiopedilum henryanum |
+| 23 | Lan hài xanh | Paphiopedilum malipoense |
+| 24 | Lan hài chân tím | Paphiopedilum tranlienianum |
+| 25 | Lan hài lông | Paphiopedilum hirsutissimum |
+| 26 | Lan hài hằng | Paphiopedilum hangianum |
+| 27 | Lan hài đỏ | Paphiopedilum delenatii |
+| 28 | Lan hài trân châu | Paphiopedilum emersonii |
+| 29 | Lan hài hồng | Paphiopedilum micranthum |
+| 30 | Lan hài xuân cảnh | Paphiopedilum canhii |
+| 31 | Lan hài tía | Paphiopedilum purpuratum |
+| 32 | Lan hài trần tuấn | Paphiopedilum trantuanhii |
+| 33 | Lan hài đốm | Paphiopedilum concolor |
+| 34 | Lan hài tam đảo | Paphiopedilum gratrixianum |
+|  | LỚP NGỌC LAN | MAGNOLIOPSIDA |
+|  | Họ Dầu | Dipterocarpaceae |
+| 35 | Chai lá cong | Shorea falcata |
+| 36 | Kiền kiền phú quốc | Hopea pierrei |
+| 37 | Sao hình tim | Hopea cordata |
+| 38 | Sao mạng cà ná | Hopea reticulata |
+|  | Họ Ngũ gia bì | Araliaceae |
+| 39 | Sâm ngọc linh | Panax vietnamensis |
+
+IB
+
+| STT | Tên Việt Nam | Tên khoa học |
+|---|---|---|
+|  | LỚP THÚ | MAMMALIA |
+|  | BỘ LINH TRƯỞNG | PRIMATES |
+| 1 | Cu li lớn | Nycticebus bengalensis |
+| 2 | Cu li nhỏ | Nycticebus pygmaeus |
+| 3 | Chà vá chân đen | Pygathrix nigripes |
+| 4 | Chà vá chân nâu | Pygathrix nemaeus |
+| 5 | Chà vá chân xám | Pygathrix cinerea |
+| 6 | Voọc bạc đông dương | Trachypithecus germaini |
+| 7 | Voọc bạc trường sơn | Trachypithecus margarita |
+| 8 | Voọc cát bà | Trachypithecus poliocephalus |
+| 9 | Voọc đen má trắng | Trachypithecus francoisi |
+| 10 | Voọc hà tĩnh | Trachypithecus hatinhensis |
+| 11 | Voọc mông trắng | Trachypithecus delacouri |
+| 12 | Voọc mũi hếch | Rhinopithecus avunculus |
+| 13 | Voọc xám | Trachypithecus crepusculus |
+| 14 | Vượn cao vít | Nomascus nasutus |
+| 15 | Vượn đen tuyền | Nomascus concolor |
+| 16 | Vượn má hung | Nomascus gabriellae |
+| 17 | Vượn má trắng | Nomascus leucogenys |
+| 18 | Vượn má vàng trung bộ | Nomascus annamensis |
+| 19 | Vượn siki | Nomascus siki |
+|  | BỘ THÚ ĂN THỊT | CARNIVORA |
+| 20 | Sói đỏ (Chó sói lửa) | Cuon alpinus |
+| 21 | Gấu chó | Helarctos malayanus |
+| 22 | Gấu ngựa | Ursus thibetanus |
+| 23 | Rái cá lông mượt | Lutrogale perspicillata |
+| 24 | Rái cá thường | Lutra lutra |
+| 25 | Rái cá vuốt bé | Aonyx cinereus |
+| 26 | Rái cá lông mũi | Lutra sumatrana |
+| 27 | Cầy mực | Arctictis binturong |
+| 28 | Cầy gấm | Prionodon pardicolor |
+| 29 | Báo gấm | Neofelis nebulosa |
+| 30 | Báo hoa mai | Panthera pardus |
+| 31 | Beo lửa | Catopuma temminckii |
+| 32 | Hổ đông dương | Panthera tigris corbetti |
+| 33 | Mèo cá | Prionailurus viverrinus |
+| 34 | Mèo gấm | Pardofelis marmorata |
+|  | BỘ CÓ VÒI | PROBOSCIDEA |
+| 35 | Voi châu á | Elephas maximus |
+|  | BỘ MÓNG GUỐC LẺ | PERISSODACTYLA |
+| 36 | Tê giác một sừng | Rhinoceros sondaicus |
+|  | BỘ MÓNG GUỐC CHẴN | ARTIODACTYLA |
+| 37 | Bò rừng | Bos javanicus |
+| 38 | Bò tót | Bos gaurus |
+| 39 | Hươu vàng | Axis porcinus annamiticus |
+| 40 | Hươu xạ | Moschus berezovskii |
+| 41 | Mang lớn | Megamuntiacus vuquangensis |
+| 42 | Mang trường sơn | Muntiacus truongsonensis |
+| 43 | Nai cà tong | Rucervus eldii |
+| 44 | Sao la | Pseudoryx nghetinhensis |
+| 45 | Sơn dương | Naemorhedus milneedwardsii |
+|  | BỘ TÊ TÊ | PHOLIDOTA |
+| 46 | Tê tê java | Manis javanica |
+| 47 | Tê tê vàng | Manis pentadactyla |
+|  | BỘ THỎ RỪNG | LAGOMORPHA |
+| 48 | Thỏ vằn | Nesolagus timminsi |
+|  | LỚP CHIM | AVES |
+|  | BỘ BỒ NÔNG | PELECANIFORMES |
+| 49 | Bồ nông chân xám | Pelecanus philippensis |
+| 50 | Cò thìa | Platalea minor |
+| 51 | Quắm cánh xanh | Pseudibis davisoni |
+| 52 | Quắm lớn (Cò quắm lớn) | Thaumatibis gigantea |
+| 53 | Vạc hoa | Gorsachius magnificus |
+|  | BỘ CỔ RẮN | SULIFORMES |
+| 54 | Cổ rắn | Anhinga melanogaster |
+|  | BỘ BỒ NÔNG | PELECANIFORMES |
+| 55 | Cò trắng trung quốc | Egretta eulophotes |
+|  | BỘ HẠC | CICONIFORMES |
+| 56 | Già đẫy nhỏ | Leptoptilos javanicus |
+| 57 | Hạc cổ trắng | Ciconia episcopus |
+| 58 | Hạc xám | Mycteria cinerea |
+|  | BỘ ƯNG | ACCIPITRIFORMES |
+| 59 | Đại bàng đầu nâu | Aquila heliaca |
+| 60 | Kền kền ấn độ | Gyps indicus |
+| 61 | Kền kền ben gan | Gyps bengalensis |
+|  | BỘ CẮT | FALCONIFORMES |
+| 62 | Cắt lớn | Falco peregrinus |
+|  | BỘ CHOẮT | CHARADRIIFORMES |
+| 63 | Choắt lớn mỏ vàng | Tringa guttifer |
+|  | BỘ NGỖNG | ANSERIFORMES |
+| 64 | Ngan cánh trắng | Asarcornis scutulata |
+|  | BỘ GÀ | GALLIFORMES |
+| 65 | Gà lôi lam mào trắng | Lophura edwardsi |
+| 66 | Gà lôi tía | Tragopan temminckii |
+| 67 | Gà lôi trắng | Lophura nycthemera |
+| 68 | Gà so cổ hung | Arborophila davidi |
+| 69 | Gà tiền mặt đỏ | Polyplectron germaini |
+| 70 | Gà tiền mặt vàng | Polyplectron bicalcaratum |
+| 71 | Trĩ sao | Rheinardia ocellata |
+|  | BỘ SẾU | GRUIFORMES |
+| 72 | Sếu đầu đỏ (Sếu cổ trụi) | Grus antigone |
+|  | BỘ Ô TÁC | OTIDIFORMES |
+| 73 | Ô tác | Houbaropsis bengalensis |
+|  | BỘ BỒ CÂU | COLUMBIFORMES |
+| 74 | Bồ câu ni cô ba | Caloenas nicobarica |
+|  | BỘ HỒNG HOÀNG | Bucerotiformes |
+| 75 | Hồng hoàng | Buceros bicornis |
+| 76 | Niệc cổ hung | Aceros nipalensis |
+| 77 | Niệc mỏ vằn | Rhyticeros undulatus |
+| 78 | Niệc nâu | Anorrhinus austeni |
+|  | BỘ SẺ | PASSERRIFORMES |
+| 79 | Khướu ngọc linh | Trochalopteron ngoclinhense |
+|  | LỚP BÒ SÁT | REPTILIA |
+|  | BỘ CÓ VẢY | SQUAMATA |
+| 80 | Tắc kè đuôi vàng | Cnemaspis psychedelica |
+| 81 | Thằn lằn cá sấu | Shinisaurus crocodilurus |
+| 82 | Kỳ đà vân | Varanus nebulosus (Varanus bengalensis) |
+| 83 | Rắn hổ chúa | Ophiophagus hannah |
+|  | BỘ RÙA | TESTUDINES |
+| 84 | Rùa ba-ta-gua miền nam | Batagur affinis |
+| 85 | Rùa hộp trán vàng miền trung (Cuora bourreti) | Cuora bourreti |
+| 86 | Rùa hộp trán vàng miền nam (Cuora picturata) | Cuora picturata |
+| 87 | Rùa hộp trán vàng miền bắc | Cuora galbinifrons |
+| 88 | Rùa trung bộ | Mauremys annamensis |
+| 89 | Rùa đầu to | Platysternon megacephalum |
+| 90 | Giải sin-hoe | Rafetus swinhoei |
+| 91 | Giải | Pelochelys cantorii |
+|  | BỘ CÁ SẤU | CROCODILIA |
+| 92 | Cá sấu nước lợ (Cá sấu hoa cà) | Crocodylus porosus |
+| 93 | Cá sấu nước ngọt (Cá sấu xiêm) | Crocodylus siamensis |
+
+DANH MỤC LOÀI THỦY SẢN NGUY CẤP, QUÝ, HIẾM
+
+NHÓM I
+
+| STT | Tên Việt Nam | Tên khoa học |
+|---|---|---|
+| I | LỚP ĐỘNG VẬT CÓ VÚ | MAMMALIAS |
+| 1 | Họ cá heo biển (tất cả các loài, trừ cá heo trắng trung hoa - Sousa chinensis) | Delphinidae |
+| 2 | Họ cá heo chuột (tất cả các loài) | Phocoenidae |
+| 3 | Họ cá heo nước ngọt (tất cả các loài) | Platanistidae |
+| 4 | Họ cá voi lưng gù (tất cả các loài) | Balaenopteridae |
+| 5 | Họ cá voi mõm khoằm (tất cả các loài) | Ziphiidae |
+| 6 | Họ cá voi nhỏ (tất cả các loài) | Physeteridae |
+| II | LỚP CÁ XƯƠNG | OSTEICHTHYES |
+| 7 | Cá chình mun | Anguilla bicolor |
+| 8 | Cá chình nhật | Anguilla japonica |
+| 9 | Cá cháy bắc | Tenualosareevesii |
+| 10 | Cá mòi đường | Albulavulpes |
+| 11 | Cá đé | Ilishaelongata |
+| 12 | Cá thát lát khổng lồ | Chitalalopis |
+| 13 | Cá anh vũ | Semilabeo obscurus |
+| 14 | Cá chép gốc | Procyprismerus |
+| 15 | Cá hô | Catlocarpiosiamensis |
+| 16 | Cá học trò | Balantiocheilosambusticauda |
+| 17 | Cá lợ thân cao (Cá lợ) | Cyprinus hyperdorsalis |
+| 18 | Cá lợ thân thấp | Cyprinus multitaeniata |
+| 19 | Cá măng giả | Luciocyprinuslangsoni |
+| 20 | Cá may | Gyrinocheilusaymonieri |
+| 21 | Cá mè huế | Chanodichthysflavpinnis |
+| 22 | Cá mơn (Cá rồng) | Scleropagesformosus |
+| 23 | Cá pạo (Cá mị) | Sinilabeograffeuilli |
+| 24 | Cá rai | Neolisochilusbenasi |
+| 25 | Cá trốc | Acrossocheilusannamensis |
+| 26 | Cá trữ | Cyprinus dai |
+| 27 | Cá thơm | Plecoglossusaltivelis |
+| 28 | Cá niết cúc phương | Pterocryptiscucphuongensis |
+| 29 | Cá tra dầu | Pangasianodongigas |
+| 30 | Cá chen bầu | Ompokbimaculatus |
+| 31 | Cá vồ cờ | Pangasius sanitwongsei |
+| 32 | Cá sơn đài | Ompokmiostoma |
+| 33 | Cá bám đá | Gyrinocheiluspennocki |
+| 34 | Cá trê tối | Clariasmeladerma |
+| 35 | Cá trê trắng | Clariasbatrachus |
+| 36 | Cá trèo đồi | Chana asiatica |
+| 37 | Cá bàng chài vân sóng | Cheilinusundulatus |
+| 38 | Cá dao cạo | Solenostomus paradoxus |
+| 39 | Cá dây lưng gù | Cyttopsiscypho |
+| 40 | Cá kèn trung quốc | Aulostomuschinensis |
+| 41 | Cá mặt quỷ | Scorpaenopsisdiabolus |
+| 42 | Cá mặt trăng | Molamola |
+| 43 | Cá mặt trăng đuôi nhọn | Masturuslanceolatus |
+| 44 | Cá nòng nọc nhật bản | Ateleopus japonicus |
+| 45 | Cá ngựa nhật | Hippocampus japonicus |
+| 46 | Cá đường (Cá sủ giấy) | Otolithoidesbiauratus |
+| 47 | Cá kẽm chấm vàng | Plectorhynchusflavomaculatus |
+| 48 | Cá kẽm mép vẩy đen | Plectorhynchusgibbosus |
+| 49 | Cá song vân giun | Epinephelusundulatostriatus |
+| 50 | Cá mó đầu u | Bolbometoponmuricatum |
+| 51 | Cá mú dẹt | Cromileptesaltivelis |
+| 52 | Cá mú chấm bé | Plectropomusleopardus |
+| 53 | Cá mú sọc trắng | Anyperodonleucogrammicus |
+| 54 | Cá hoàng đế | Pomacanthus imperator |
+| III | LỚP CÁ SỤN | CHONDRICHTHYES |
+| 55 | Các loài cá đuối nạng | Mobula sp. |
+| 56 | Các loài cá đuối ó mặt quỷ | Manta sp. |
+| 57 | Cá đuối quạt | Okamejeikenojei |
+| 58 | Cá giống mõm tròn | Rhinaancylostoma |
+| 59 | Cá mập đầu bạc | Carcharhinus albimarginatus |
+| 60 | Cá mập đầu búa hình vỏ sò | Sphyrna lewini |
+| 61 | Cá mập đầu búa lớn | Sphyrna mokarran |
+| 62 | Cá mập đầu búa trơn | Sphyrna zygaena |
+| 63 | Cá mập đầu vây trắng | Carcharhinus longimanus |
+| 64 | Cá mập đốm đen đỉnh đuôi | Carcharhinus melanopterus |
+| 65 | Cá mập hiền | Carcharhinus amblyrhynchoides |
+| 66 | Cá mập lơ cát | Carcharhinus leucas |
+| 67 | Cá mập lụa | Carcharhinus falciformis |
+| 68 | Cá mập trắng lớn | Carcharodon carcharias |
+| 69 | Cá nhám lông nhung | Cephaloscyllium umbratile |
+| 70 | Cá nhám nâu | Etmopterus lucifer |
+| 71 | Cá nhám nhu mì | Stegostomafasciatum |
+| 72 | Cá nhám rang | Rhinzoprionodonacutus |
+| 73 | Cá nhám thu | Lamna nasus |
+| 74 | Cá nhám thu/cá mập sâu | Pseudocarchariaskamoharai |
+| 75 | Cá nhám voi | Rhincodon typus |
+| 76 | Các loài cá đao | Pristidae spp. |
+| 77 | Các loài cá mập đuôi dài | Alopias spp. |
+| IV | LỚP HAI MẢNH VỎ | BIVALVIA |
+| 78 | Trai bầu dục cánh cung | Margaritanopsislaosensis |
+| 79 | Trai cóc dày | Gibbosulacrassa |
+| 80 | Trai cóc hình lá | Lamprotulablaisei |
+| 81 | Trai cóc nhẵn | Cuneopsisdemangei |
+| 82 | Trai cóc vuông | Protuniomessageri |
+| 83 | Trai mẫu sơn | Contradensfultoni |
+| 84 | Trai sông bằng | Pseudobaphiabanggiangensis |
+| V | LỚP CHÂN BỤNG | GASTROPODA |
+| 85 | Các loài trai tai tượng | Tridacna spp. |
+| 86 | Họ ốc anh vũ (tất cả các loài) | Nautilidae |
+| 87 | Ốc đụn cái | Tectusniloticus |
+| 88 | Ốc đụn đực | Tectuspyramis |
+| 89 | Ốc mút vệt nâu | Cremnoconchusmessageri |
+| 90 | Ốc sứ mắt trĩ | Cypraeaargus |
+| 91 | Ốc tù và | Charoniatritonis |
+| 92 | Ốc xà cừ | Turbo marmoratus |
+| VI | LỚP SAN HÔ | ANTHOZOA |
+| 93 | Bộ san hô đá (tất cả các loài) | Scleractinia |
+| 94 | Bộ san hô cứng (tất cả các loài) | Stolonifera |
+| 95 | Bộ san hô đen (tất cả các loài) | Antipatharia |
+| 96 | Bộ san hô sừng (tất cả các loài) | Gorgonacea |
+| 97 | Bộ san hô xanh (tất cả các loài) | Helioporacea |
+| VII | NGÀNH DA GAI | ECHINODERMATA |
+| 98 | Cầu gai đá | Heterocentrotusmammillatus |
+| 99 | Hải sâm hổ phách | Thelenotaanax |
+| 100 | Hải sâm lựu | Thelenotaananas |
+| 101 | Hải sâm mít hoa (Hải sâm dừa) | Actinopygamauritiana |
+| 102 | Hải sâm trắng (Hải sâm cát) | Holothuria (Metriatyla) scabra |
+| 103 | Hải sâm vú | Microthelenobilis |
+| VIII | GIỚI THỰC VẬT | PLANTAE |
+| 104 | Cỏ nàn | Halophila beccarii |
+| 105 | Cỏ xoan đơn | Halophila decipiens |
+| 106 | Cỏ lăn biển | Syringodiumizoetifolium |
+| 107 | Rong bắp sú | Kappaphycus striatum |
+| 108 | Rong bong bóng đỏ | Scinaiaboergesenii |
+| 109 | Rong câu chân vịt | Hydropuntiaeucheumoides |
+| 110 | Rong câu cong | Gracilariaarcuata |
+| 111 | Rong câu dẹp | Gracilariatextorii |
+| 112 | Rong câu đỏ | Gracilaria rubra |
+| 113 | Rong câu gậy | Gracilariablodgettii |
+| 114 | Rong chân vịt nhăn | Cryptonemiaundulata |
+| 115 | Rong đông gai dày | Hypneaboergesenii |
+| 116 | Rong đông sao | Hypneacornuta |
+| 117 | Rong hồng mạc nhăn | Halymeniadilatata |
+| 118 | Rong hồng mạc trơn | Halymeniamaculata |
+| 119 | Rong hồng vân | Betaphycusgelatinum |
+| 120 | Rong hồng vân thỏi | Eucheuma arnoldii |
+| 121 | Rong kỳ lân | Kappaphycuscottonii |
+| 122 | Rong mơ | Sargassum quinhonensis |
+| 123 | Rong mơ mềm | Sargassum tenerrimum |
+| 124 | Rong nhớt | Helminthodadiaaustralis |
+| 125 | Rong sụn gai | Eucheuma denticulatum |
+| 126 | Rong tóc tiên | Bangiafuscopurpurea |
+
+### Phụ lục IV. DANH MỤC NGÀNH, NGHỀ ĐẦU TƯ KINH DOANH CÓ ĐIỀU KIỆN
+
+| STT | NGÀNH, NGHỀ |
+|---|---|
+| 1 | Sản xuất con dấu |
+| 2 | Kinh doanh công cụ hỗ trợ (bao gồm cả sửa chữa) |
+| 3 | Kinh doanh các loại pháo, trừ pháo nổ |
+| 4 | Kinh doanh thiết bị, phần mềm ngụy trang dùng để ghi âm, ghi hình, định vị |
+| 5 | Kinh doanh súng bắn sơn |
+| 6 | Kinh doanh quân trang, quân dụng cho lực lượng vũ trang, vũ khí quân dụng, trang thiết bị, kỹ thuật, khí tài, phương tiện chuyên dùng quân sự, công an; linh kiện, bộ phận, phụ tùng, vật tư và trang thiết bị đặc chủng, công nghệ chuyên dùng chế tạo chúng |
+| 7 | Kinh doanh dịch vụ cầm đồ |
+| 8 | Kinh doanh dịch vụ xoa bóp |
+| 9 | Kinh doanh thiết bị phát tín hiệu của xe được quyền ưu tiên |
+| 10 | Kinh doanh dịch vụ bảo vệ |
+| 11 | Kinh doanh dịch vụ phòng cháy, chữa cháy |
+| 12 | Hành nghề luật sư |
+| 13 | Hành nghề công chứng |
+| 14 | Hành nghề giám định tư pháp trong các lĩnh vực tài chính, ngân hàng, xây dựng, cổ vật, di vật, bản quyền tác giả |
+| 15 | Hành nghề đấu giá tài sản |
+| 16 | Hành nghề thừa phát lại |
+| 17 | Hành nghề quản lý, thanh lý tài sản của doanh nghiệp, hợp tác xã trong quá trình giải quyết phá sản |
+| 18 | Kinh doanh dịch vụ kế toán |
+| 19 | Kinh doanh dịch vụ kiểm toán |
+| 20 | Kinh doanh dịch vụ làm thủ tục về thuế |
+| 21 | Kinh doanh dịch vụ làm thủ tục hải quan |
+| 22 | Kinh doanh hàng miễn thuế |
+| 23 | Kinh doanh kho ngoại quan, địa điểm thu gom hàng lẻ |
+| 24 | Kinh doanh địa điểm làm thủ tục hải quan, tập kết, kiểm tra, giám sát hải quan |
+| 25 | Kinh doanh chứng khoán |
+| 26 | Kinh doanh dịch vụ đăng ký, lưu ký, bù trừ và thanh toán chứng khoán của Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam, tổ chức thị trường giao dịch chứng khoán niêm yết và các loại chứng khoán khác |
+| 27 | Kinh doanh bảo hiểm |
+| 28 | Kinh doanh tái bảo hiểm |
+| 29 | Môi giới bảo hiểm |
+| 29a | Dịch vụ phụ trợ bảo hiểm |
+| 30 | Đại lý bảo hiểm |
+| 31 | Kinh doanh dịch vụ thẩm định giá |
+| 32 | Kinh doanh xổ số |
+| 33 | Kinh doanh trò chơi điện tử có thưởng dành cho người nước ngoài |
+| 34 | Kinh doanh dịch vụ xếp hạng tín nhiệm |
+| 35 | Kinh doanh ca-si-nô (casino) |
+| 36 | Kinh doanh đặt cược |
+| 37 | Kinh doanh dịch vụ quản lý quỹ hưu trí tự nguyện |
+| 38 | Kinh doanh xăng dầu |
+| 39 | Kinh doanh khí |
+| 40 | Kinh doanh dịch vụ giám định thương mại |
+| 41 | Kinh doanh vật liệu nổ công nghiệp (bao gồm cả hoạt động tiêu hủy) |
+| 42 | Kinh doanh tiền chất thuốc nổ |
+| 43 | Kinh doanh ngành, nghề có sử dụng vật liệu nổ công nghiệp và tiền chất thuốc nổ |
+| 44 | Kinh doanh dịch vụ nổ mìn |
+| 45 | Kinh doanh hóa chất, trừ hóa chất bị cấm theo Công ước quốc tế về cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học |
+| 46 | Kinh doanh rượu |
+| 47 | Kinh doanh sản phẩm thuốc lá, nguyên liệu thuốc lá, máy móc, thiết bị thuộc chuyên ngành thuốc lá |
+| 48 | Kinh doanh thực phẩm thuộc lĩnh vực quản lý chuyên ngành của Bộ Công Thương |
+| 49 | Hoạt động Sở Giao dịch hàng hóa |
+| 50 | Hoạt động phát điện, truyền tải, phân phối, bán buôn, bán lẻ, tư vấn chuyên ngành điện lực |
+| 51 | Xuất khẩu gạo |
+| 52 | Kinh doanh tạm nhập, tái xuất hàng hóa có thuế tiêu thụ đặc biệt |
+| 53 | Kinh doanh tạm nhập, tái xuất hàng thực phẩm đông lạnh |
+| 54 | Kinh doanh tạm nhập, tái xuất hàng hóa thuộc Danh mục hàng hóa đã qua sử dụng |
+| 55 | Kinh doanh khoáng sản |
+| 56 | Kinh doanh tiền chất công nghiệp |
+| 57 | Hoạt động mua bán hàng hóa và các hoạt động liên quan trực tiếp đến hoạt động mua bán hàng hóa của nhà cung cấp dịch vụ nước ngoài tại Việt Nam |
+| 58 | Kinh doanh theo phương thức bán hàng đa cấp |
+| 59 | Hoạt động thương mại điện tử |
+| 60 | Hoạt động dầu khí |
+| 61 | Kiểm toán năng lượng |
+| 62 | Hoạt động giáo dục nghề nghiệp |
+| 63 | Kiểm định chất lượng giáo dục nghề nghiệp |
+| 64 | Kinh doanh dịch vụ đánh giá kỹ năng nghề |
+| 65 | Kinh doanh dịch vụ kiểm định kỹ thuật an toàn lao động |
+| 66 | Kinh doanh dịch vụ huấn luyện an toàn lao động, vệ sinh lao động |
+| 67 | Kinh doanh dịch vụ việc làm |
+| 68 | Kinh doanh dịch vụ đưa người lao động đi làm việc ở nước ngoài |
+| 69 | Kinh doanh dịch vụ cai nghiện ma túy tự nguyện, cai nghiện thuốc lá, điều trị HIV/AIDS, chăm sóc người cao tuổi, người khuyết tật, trẻ em |
+| 70 | Kinh doanh dịch vụ cho thuê lại lao động |
+| 71 | Kinh doanh vận tải đường bộ |
+| 72 | Kinh doanh dịch vụ bảo hành, bảo dưỡng xe ô tô |
+| 73 | Sản xuất, lắp ráp, nhập khẩu xe ô tô |
+| 74 | Kinh doanh dịch vụ kiểm định xe cơ giới |
+| 75 | Kinh doanh dịch vụ đào tạo lái xe ô tô |
+| 76 | Kinh doanh dịch vụ đào tạo thẩm tra viên an toàn giao thông |
+| 77 | Kinh doanh dịch vụ sát hạch lái xe |
+| 78 | Kinh doanh dịch vụ thẩm tra an toàn giao thông |
+| 79 | Kinh doanh vận tải đường thủy |
+| 80 | Kinh doanh dịch vụ đóng mới, hoán cải, sửa chữa, phục hồi phương tiện thủy nội địa |
+| 81 | Kinh doanh dịch vụ đào tạo thuyền viên và người lái phương tiện thủy nội địa |
+| 82 | Đào tạo, huấn luyện thuyền viên hàng hải và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải |
+| 83 | Kinh doanh dịch vụ bảo đảm an toàn hàng hải |
+| 84 | Kinh doanh vận tải biển |
+| 85 | Kinh doanh dịch vụ lai dắt tàu biển |
+| 86 | Nhập khẩu, phá dỡ tàu biển đã qua sử dụng |
+| 87 | Kinh doanh dịch vụ đóng mới, hoán cải, sửa chữa tàu biển |
+| 88 | Kinh doanh khai thác cảng biển |
+| 89 | Kinh doanh vận tải hàng không |
+| 90 | Kinh doanh dịch vụ thiết kế, sản xuất, bảo dưỡng, thử nghiệm tàu bay, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị tàu bay tại Việt Nam |
+| 91 | Kinh doanh cảng hàng không, sân bay |
+| 92 | Kinh doanh dịch vụ hàng không tại cảng hàng không, sân bay |
+| 93 | Kinh doanh dịch vụ bảo đảm hoạt động bay |
+| 94 | Kinh doanh dịch vụ đào tạo, huấn luyện nghiệp vụ nhân viên hàng không |
+| 95 | Kinh doanh vận tải đường sắt |
+| 96 | Kinh doanh kết cấu hạ tầng đường sắt |
+| 97 | Kinh doanh đường sắt đô thị |
+| 98 | Kinh doanh dịch vụ vận tải đa phương thức |
+| 99 | Kinh doanh dịch vụ vận chuyển hàng nguy hiểm |
+| 100 | Kinh doanh vận tải đường ống |
+| 101 | Kinh doanh bất động sản |
+| 102 | Kinh doanh nước sạch (nước sinh hoạt) |
+| 103 | Kinh doanh dịch vụ kiến trúc |
+| 104 | Kinh doanh dịch vụ tư vấn quản lý dự án đầu tư xây dựng |
+| 105 | Kinh doanh dịch vụ khảo sát xây dựng |
+| 106 | Kinh doanh dịch vụ thiết kế, thẩm tra thiết kế xây dựng |
+| 107 | Kinh doanh dịch vụ tư vấn giám sát thi công xây dựng công trình |
+| 108 | Kinh doanh dịch vụ thi công xây dựng công trình |
+| 109 | Hoạt động xây dựng của nhà thầu nước ngoài |
+| 110 | Kinh doanh dịch vụ quản lý chi phí đầu tư xây dựng |
+| 111 | Kinh doanh dịch vụ kiểm định xây dựng |
+| 112 | Kinh doanh dịch vụ thí nghiệm chuyên ngành xây dựng |
+| 113 | Kinh doanh dịch vụ quản lý vận hành nhà chung cư |
+| 114 | Kinh doanh dịch vụ quản lý, vận hành cơ sở hỏa táng |
+| 115 | Kinh doanh dịch vụ lập thiết kế quy hoạch xây dựng |
+| 116 | Kinh doanh sản phẩm amiang trắng thuộc nhóm Serpentine |
+| 117 | Kinh doanh dịch vụ bưu chính |
+| 118 | Kinh doanh dịch vụ viễn thông |
+| 119 | Kinh doanh dịch vụ tin cậy |
+| 120 | Hoạt động của nhà xuất bản |
+| 121 | Kinh doanh dịch vụ in, trừ in bao bì |
+| 122 | Kinh doanh dịch vụ phát hành xuất bản phẩm |
+| 123 | Kinh doanh dịch vụ mạng xã hội |
+| 124 | Kinh doanh trò chơi trên mạng viễn thông, mạng Internet |
+| 125 | Kinh doanh dịch vụ phát thanh, truyền hình trả tiền |
+| 126 | Kinh doanh dịch vụ thiết lập trang thông tin điện tử tổng hợp |
+| 127 | Dịch vụ gia công, tái chế, sửa chữa, làm mới sản phẩm công nghệ thông tin đã qua sử dụng thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu cho đối tác nước ngoài |
+| 128 | Kinh doanh dịch vụ nội dung thông tin trên mạng viễn thông di động, mạng Internet |
+| 129 | Kinh doanh dịch vụ đăng ký, duy trì tên miền |
+| 130 | Kinh doanh dịch vụ trung tâm dữ liệu |
+| 131 | Kinh doanh dịch vụ xác thực điện tử |
+| 132 | Kinh doanh sản phẩm, dịch vụ an toàn thông tin mạng |
+| 132a | Kinh doanh sản phẩm, dịch vụ an ninh mạng (không bao gồm kinh doanh sản phẩm, dịch vụ an toàn thông tin mạng và kinh doanh sản phẩm, dịch vụ mật mã dân sự) |
+| 133 | Kinh doanh dịch vụ phát hành báo chí nhập khẩu |
+| 134 | Kinh doanh sản phẩm, dịch vụ mật mã dân sự |
+| 135 | Kinh doanh các thiết bị gây nhiễu, phá sóng thông tin di động |
+| 136 | Hoạt động của cơ sở giáo dục mầm non |
+| 137 | Hoạt động của cơ sở giáo dục phổ thông |
+| 138 | Hoạt động của cơ sở giáo dục đại học |
+| 139 | Hoạt động của cơ sở giáo dục có vốn đầu tư nước ngoài, văn phòng đại diện giáo dục nước ngoài tại Việt Nam, phân hiệu cơ sở giáo dục có vốn đầu tư nước ngoài |
+| 140 | Hoạt động của cơ sở giáo dục thường xuyên |
+| 141 | Hoạt động của trường chuyên biệt |
+| 142 | Hoạt động liên kết đào tạo với nước ngoài |
+| 143 | Kiểm định chất lượng giáo dục |
+| 144 | Kinh doanh dịch vụ tư vấn du học |
+| 145 | Khai thác thủy sản |
+| 146 | Kinh doanh thủy sản |
+| 147 | Kinh doanh thức ăn thủy sản, thức ăn chăn nuôi |
+| 148 | Kinh doanh dịch vụ khảo nghiệm thức ăn thủy sản, thức ăn chăn nuôi |
+| 149 | Kinh doanh chế phẩm sinh học, vi sinh vật, hóa chất, chất xử lý môi trường trong nuôi trồng thủy sản, chăn nuôi |
+| 150 | Kinh doanh đóng mới, cải hoán tàu cá |
+| 151 | Đăng kiểm tàu cá |
+| 152 | Đào tạo, bồi dưỡng thuyền viên tàu cá |
+| 153 | Nuôi, trồng các loài thực vật, động vật hoang dã thuộc các Phụ lục của Công ước CITES và danh mục thực vật rừng, động vật rừng, thủy sản nguy cấp, quý, hiếm |
+| 154 | Nuôi động vật rừng thông thường |
+| 155 | Xuất khẩu, nhập khẩu, tái xuất khẩu, quá cảnh và nhập nội từ biển mẫu vật từ tự nhiên của các loài thuộc các Phụ lục của Công ước CITES và danh mục thực vật rừng, động vật rừng, thủy sản nguy cấp, quý, hiếm |
+| 156 | Xuất khẩu, nhập khẩu, tái xuất khẩu mẫu vật nuôi sinh sản, nuôi sinh trưởng, trồng cấy nhân tạo của các loài thuộc các Phụ lục của Công ước CITES và danh mục thực vật rừng, động vật rừng, thủy sản nguy cấp, quý, hiếm |
+| 157 | Chế biến, kinh doanh, vận chuyển, quảng cáo, trưng bày, cất giữ mẫu vật của các loài thực vật, động vật thuộc các Phụ lục của Công ước CITES và danh mục thực vật rừng, động vật rừng, thủy sản nguy cấp, quý, hiếm |
+| 158 | Kinh doanh thuốc bảo vệ thực vật |
+| 159 | Kinh doanh dịch vụ xử lý vật thể thuộc diện kiểm dịch thực vật |
+| 160 | Kinh doanh dịch vụ khảo nghiệm thuốc bảo vệ thực vật |
+| 161 | Kinh doanh dịch vụ bảo vệ thực vật |
+| 162 | Kinh doanh thuốc thú y, vắc xin, chế phẩm sinh học, vi sinh vật, hóa chất dùng trong thú y |
+| 163 | Kinh doanh dịch vụ kỹ thuật về thú y |
+| 164 | Kinh doanh dịch vụ xét nghiệm, phẫu thuật động vật |
+| 165 | Kinh doanh dịch vụ tiêm phòng, chẩn đoán bệnh, kê đơn, chữa bệnh, chăm sóc sức khỏe động vật |
+| 166 | Kinh doanh dịch vụ kiểm nghiệm, khảo nghiệm thuốc thú y (bao gồm thuốc thú y, thuốc thú y thủy sản, vắc xin, chế phẩm sinh học, vi sinh vật, hóa chất dùng trong thú y, thú y thủy sản) |
+| 167 | Kinh doanh chăn nuôi trang trại |
+| 168 | Kinh doanh giết mổ gia súc, gia cầm |
+| 169 | Kinh doanh thực phẩm thuộc lĩnh vực quản lý chuyên ngành của Bộ Nông nghiệp và Phát triển nông thôn |
+| 170 | Kinh doanh dịch vụ cách ly kiểm dịch động vật, sản phẩm động vật |
+| 171 | Kinh doanh phân bón |
+| 172 | Kinh doanh dịch vụ khảo nghiệm phân bón |
+| 173 | Kinh doanh giống cây trồng, giống vật nuôi |
+| 174 | Kinh doanh giống thủy sản |
+| 175 | Kinh doanh dịch vụ khảo nghiệm giống cây trồng, giống vật nuôi |
+| 176 | Kinh doanh dịch vụ khảo nghiệm giống thủy sản |
+| 177 | Kinh doanh dịch vụ thử nghiệm, khảo nghiệm chế phẩm sinh học, vi sinh vật, hóa chất, chất xử lý môi trường trong nuôi trồng thủy sản, chăn nuôi |
+| 178 | Kinh doanh sản phẩm biến đổi gen |
+| 179 | Kinh doanh dịch vụ khám bệnh, chữa bệnh |
+| 180 | Kinh doanh dịch vụ phẫu thuật thẩm mỹ |
+| 181 | Kinh doanh dược |
+| 182 | Sản xuất mỹ phẩm |
+| 183 | Kinh doanh hóa chất, chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng y tế |
+| 184 | Kinh doanh trang thiết bị y tế |
+| 185 | Kinh doanh dịch vụ giám định về sở hữu trí tuệ (bao gồm giám định về quyền tác giả và quyền liên quan, giám định sở hữu công nghiệp và giám định về quyền đối với giống cây trồng) |
+| 186 | Kinh doanh dịch vụ tiến hành công việc bức xạ |
+| 187 | Kinh doanh dịch vụ hỗ trợ ứng dụng năng lượng nguyên tử |
+| 188 | Kinh doanh dịch vụ đánh giá sự phù hợp |
+| 189 | Kinh doanh dịch vụ kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường |
+| 190 | Kinh doanh dịch vụ đánh giá, thẩm định giá và giám định công nghệ |
+| 191 | Kinh doanh dịch vụ đại diện quyền sở hữu trí tuệ (bao gồm dịch vụ đại diện sở hữu công nghiệp và dịch vụ đại diện quyền đối với giống cây trồng) |
+| 192 | Kinh doanh dịch vụ phổ biến phim |
+| 193 | Kinh doanh dịch vụ giám định cổ vật |
+| 194 | Kinh doanh dịch vụ lập quy hoạch dự án, tổ chức thi công, giám sát thi công dự án bảo quản, tu bổ và phục hồi di tích |
+| 195 | Kinh doanh dịch vụ ka-ra-ô-kê (karaoke), vũ trường |
+| 196 | Kinh doanh dịch vụ lữ hành |
+| 197 | Kinh doanh hoạt động thể thao của doanh nghiệp thể thao, câu lạc bộ thể thao chuyên nghiệp |
+| 198 | Kinh doanh dịch vụ biểu diễn nghệ thuật, trình diễn thời trang, tổ chức thi người đẹp, người mẫu |
+| 199 | Kinh doanh bản ghi âm, ghi hình ca múa nhạc, sân khấu |
+| 200 | Kinh doanh dịch vụ lưu trú |
+| 201 | Mua bán di vật, cổ vật, bảo vật quốc gia |
+| 202 | Xuất khẩu di vật, cổ vật không thuộc sở hữu nhà nước, sở hữu của tổ chức chính trị, tổ chức chính trị - xã hội; nhập khẩu hàng hóa văn hóa thuộc diện quản lý chuyên ngành của Bộ Văn hóa, Thể thao và Du lịch |
+| 203 | Kinh doanh dịch vụ bảo tàng |
+| 204 | Kinh doanh trò chơi điện tử (trừ kinh doanh trò chơi điện tử có thưởng dành cho người nước ngoài và kinh doanh trò chơi điện tử có thưởng trên mạng) |
+| 205 | Kinh doanh dịch vụ tư vấn điều tra, đánh giá đất đai |
+| 206 | Kinh doanh dịch vụ về lập quy hoạch, kế hoạch sử dụng đất |
+| 207 | Kinh doanh dịch vụ xây dựng hạ tầng kỹ thuật công nghệ thông tin, xây dựng phần mềm của hệ thống thông tin đất đai |
+| 208 | Kinh doanh dịch vụ xây dựng cơ sở dữ liệu đất đai |
+| 209 | Kinh doanh dịch vụ xác định giá đất |
+| 210 | Kinh doanh dịch vụ đo đạc và bản đồ |
+| 211 | Kinh doanh dịch vụ dự báo, cảnh báo khí tượng thủy văn |
+| 212 | Kinh doanh dịch vụ khoan nước dưới đất, thăm dò nước dưới đất |
+| 213 | Kinh doanh dịch vụ khai thác tài nguyên nước |
+| 214 | Kinh doanh dịch vụ hỗ trợ ra quyết định điều hòa, phân phối tài nguyên nước; dịch vụ hỗ trợ ra quyết định vận hành hồ chứa, liên hồ chứa |
+| 215 | Kinh doanh dịch vụ thăm dò khoáng sản |
+| 216 | Khai thác khoáng sản |
+| 217 | Kinh doanh dịch vụ vận chuyển, xử lý chất thải nguy hại |
+| 218 | Nhập khẩu phế liệu |
+| 219 | Kinh doanh dịch vụ quan trắc môi trường |
+| 220 | Hoạt động kinh doanh của ngân hàng thương mại |
+| 221 | Hoạt động kinh doanh của tổ chức tín dụng phi ngân hàng |
+| 222 | Hoạt động kinh doanh của ngân hàng hợp tác xã, quỹ tín dụng nhân dân, tổ chức tài chính vi mô |
+| 223 | Cung ứng dịch vụ trung gian thanh toán, cung ứng dịch vụ thanh toán không qua tài khoản thanh toán của khách hàng |
+| 224 | Cung ứng dịch vụ thông tin tín dụng |
+| 225 | Hoạt động kinh doanh, cung ứng dịch vụ ngoại hối của tổ chức không phải là tổ chức tín dụng |
+| 226 | Kinh doanh vàng |
+| 227 | Hoạt động in, đúc tiền |
+| 228 | Đào tạo, cấp chứng chỉ vô tuyến điện viên |
+| 229 | Kinh doanh dịch vụ lưu trữ |

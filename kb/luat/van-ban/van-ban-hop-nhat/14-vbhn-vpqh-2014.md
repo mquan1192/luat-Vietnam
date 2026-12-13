@@ -53,12 +53,12 @@ fetched_at: 2026-12-13T06:05:42.414726419+00:00
   - Điều 17. Trích lập Quỹ phát triển khoa học và công nghệ của doanh nghiệp 1.26 Doanh nghiệp thành lập và hoạt động theo quy định của pháp luật Việt
   - Điều 18. Điều kiện áp dụng ưu đãi thuế27
 - **Chương IV. ĐIỀU KHOẢN THI HÀNH28**
+  - Điều 19. Hiệu lực thi hành
+  - Điều 20. Hướng dẫn thi hành
 
 ## Toàn văn
 
 ### Phần mở đầu
-
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 26.01.2015 09:06:06 +07:00 CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
@@ -84,7 +84,7 @@ Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của L
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.” CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
+Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13, Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13, Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật thuế tài nguyên số 45/2009/QH12, Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13, Luật thuế tiêu thụ đặc biệt số 27/2008/QH12, Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11, Luật hải quan số 54/2014/QH13.”
 
 ### Chương I. NHỮNG QUY ĐỊNH CHUNG
 
@@ -124,8 +124,6 @@ d) Doanh nghiệp nước ngoài không có cơ sở thường trú tại Việt
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 1 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 a) Chi nhánh, văn phòng điều hành, nhà máy, công xưởng, phương tiện vận tải, mỏ dầu, mỏ khí, mỏ hoặc địa điểm khai thác tài nguyên thiên nhiên khác tại Việt Nam;
 
 b) Địa điểm xây dựng, công trình xây dựng, lắp đặt, lắp ráp;
@@ -150,7 +148,7 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 
 thu nhập từ quyền sử dụng tài sản, quyền sở hữu tài sản, kể cả thu nhập từ quyền sở hữu trí tuệ theo quy định của pháp luật; thu nhập từ chuyển nhượng, cho thuê, thanh lý tài sản, trong đó có các loại giấy tờ có giá; thu nhập từ lãi tiền gửi, cho vay vốn, bán ngoại tệ; khoản thu từ nợ khó đòi đã xóa nay đòi được; khoản thu từ nợ phải trả không xác định được chủ; khoản thu nhập từ kinh doanh của những năm trước bị bỏ sót và các khoản thu nhập khác, kể cả thu nhập từ hoạt động sản xuất, kinh doanh ở ngoài Việt Nam.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 1 Điều 1 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 Doanh nghiệp Việt Nam đầu tư ở nước ngoài chuyển phần thu nhập sau khi đã nộp thuế thu nhập doanh nghiệp ở nước ngoài của doanh nghiệp về Việt Nam thì đối với các nước mà Việt Nam đã ký Hiệp định tránh đánh thuế hai lần thì thực hiện theo quy định của Hiệp định; đối với các nước mà Việt Nam chưa ký Hiệp định tránh đánh thuế hai lần thì trường hợp thuế thu nhập doanh nghiệp ở các nước mà doanh nghiệp chuyển về có mức thuế suất thuế thu nhập doanh nghiệp thấp hơn thì thu phần chênh lệch so với số thuế thu nhập doanh nghiệp tính theo Luật thuế thu nhập doanh nghiệp của Việt Nam.
+Doanh nghiệp Việt Nam đầu tư ở nước ngoài chuyển phần thu nhập sau khi đã nộp thuế thu nhập doanh nghiệp ở nước ngoài của doanh nghiệp về Việt Nam thì đối với các nước mà Việt Nam đã ký Hiệp định tránh đánh thuế hai lần thì thực hiện theo quy định của Hiệp định; đối với các nước mà Việt Nam chưa ký Hiệp định tránh đánh thuế hai lần thì trường hợp thuế thu nhập doanh nghiệp ở các nước mà doanh nghiệp chuyển về có mức thuế suất thuế thu nhập doanh nghiệp thấp hơn thì thu phần chênh lệch so với số thuế thu nhập doanh nghiệp tính theo Luật thuế thu nhập doanh nghiệp của Việt Nam.
 
 ##### Điều 4
 
@@ -169,8 +167,6 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 “Thu nhập từ trồng trọt, chăn nuôi, nuôi trồng thủy sản, sản xuất muối của hợp tác xã; thu nhập của hợp tác xã hoạt động trong lĩnh vực nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp ở địa bàn có điều kiện kinh tế - xã hội khó khăn hoặc ở địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn; thu nhập của doanh nghiệp từ trồng trọt, chăn nuôi, nuôi trồng thủy sản ở địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn; thu nhập từ hoạt động đánh bắt hải sản.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 2 Điều 1 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 5. Thu nhập từ hoạt động dạy nghề dành riêng cho người dân tộc thiểu số, người tàn tật, trẻ em có hoàn cảnh đặc biệt khó khăn, đối tượng tệ nạn xã hội.
 
@@ -199,8 +195,6 @@ Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
 Khoản này được bổ sung theo quy định tại khoản 3 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 2. Kỳ tính thuế thu nhập doanh nghiệp theo từng lần phát sinh thu nhập áp dụng đối với doanh nghiệp nước ngoài được quy định tại điểm c và điểm d khoản 2
 
@@ -238,8 +232,6 @@ Khoản này được sửa đổi, bổ sung theo quy định tại khoản 4 �
 
 Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại Điều này theo quy định tại điểm a khoản 2 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 ##### Điều 9. Các khoản chi được trừ và không được trừ khi xác định thu nhập chịu thuế12
 
 _14/VBHN-VPQH · Chương II_
@@ -274,8 +266,6 @@ h) Khoản trích trước vào chi phí không đúng quy định của pháp l
 
 “a) Khoản chi thực tế phát sinh liên quan đến hoạt động sản xuất, kinh doanh của doanh nghiệp; khoản chi thực hiện nhiệm vụ quốc phòng, an ninh của doanh nghiệp theo quy định của pháp luật;” Điểm này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 3 Điều 1 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 i) Tiền lương, tiền công của chủ doanh nghiệp tư nhân; thù lao trả cho sáng lập viên doanh nghiệp không trực tiếp tham gia điều hành sản xuất, kinh doanh; tiền lương, tiền công, các khoản hạch toán chi khác để chi trả cho người lao động nhưng thực tế không chi trả hoặc không có hóa đơn, chứng từ theo quy định của pháp luật;
 
 k) Phần chi trả lãi tiền vay vốn tương ứng với phần vốn điều lệ còn thiếu;
@@ -299,8 +289,6 @@ Chính phủ quy định chi tiết và hướng dẫn thi hành Điều này.
 “m) Phần chi quảng cáo, tiếp thị, khuyến mại, hoa hồng môi giới, tiếp tân, khánh tiết, hội nghị, hỗ trợ tiếp thị, hỗ trợ chi phí liên quan trực tiếp đến hoạt động sản xuất, kinh doanh vượt quá 15% tổng số chi được trừ. Tổng số chi được trừ không bao gồm các khoản chi quy định tại điểm này; đối với hoạt động thương mại, tổng số chi được trừ không bao gồm giá mua của hàng hóa bán ra;” Điểm này được bãi bỏ theo quy định tại khoản 4 Điều 1 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
 Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại khoản này theo quy định tại điểm a khoản 2 Điều 6 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ##### Điều 10. Thuế suất16
 
@@ -336,8 +324,6 @@ Chính phủ quy định chi tiết và hướng dẫn thi hành Điều này.
 
 Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 ### Chương III. ƯU ĐÃI THUẾ THU NHẬP DOANH NGHIỆP
 
 ##### Điều 13. Ưu đãi về thuế suất17
@@ -366,8 +352,6 @@ d) Thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới 
 
 Điểm này được bổ sung theo quy định tại khoản 5 Điều 1 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 - Sản phẩm công nghiệp hỗ trợ cho sản xuất sản phẩm các ngành: dệt - may;
 
 da - giầy; điện tử - tin học; sản xuất lắp ráp ô tô; cơ khí chế tạo mà các sản phẩm này tính đến ngày 01 tháng 01 năm 2015 trong nước chưa sản xuất được hoặc sản xuất được nhưng phải đáp ứng được tiêu chuẩn kỹ thuật của Liên minh Châu Âu (EU) hoặc tương đương.
@@ -392,7 +376,7 @@ d)20 Thu nhập của doanh nghiệp từ: trồng, chăm sóc, bảo vệ rừn
 
 Điều 4 của Luật này; đầu tư bảo quản nông sản sau thu hoạch, bảo quản nông sản, thủy sản và thực phẩm;”
 
-Điểm này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 6 Điều 1 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015 CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 muối quy định tại khoản 1 Điều 4 của Luật này; đầu tư bảo quản nông sản sau thu hoạch, bảo quản nông sản, thủy sản và thực phẩm;
+Điểm này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 6 Điều 1 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015 muối quy định tại khoản 1 Điều 4 của Luật này; đầu tư bảo quản nông sản sau thu hoạch, bảo quản nông sản, thủy sản và thực phẩm;
 
 đ) Thu nhập của hợp tác xã hoạt động trong lĩnh vực nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp không thuộc địa bàn có điều kiện kinh tế - xã hội khó khăn hoặc địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn, trừ thu nhập của hợp tác xã quy định tại khoản 1 Điều 4 của Luật này.
 
@@ -424,8 +408,6 @@ Khoản này được sửa đổi, bổ sung lần thứ nhất theo quy địn
 
 “5. Đối với dự án cần đặc biệt thu hút đầu tư có quy mô lớn và công nghệ cao thì thời gian áp dụng thuế suất ưu đãi có thể kéo dài thêm, nhưng thời gian kéo dài thêm không quá mười lăm năm.” Khoản này được sửa đổi, bổ sung lần thứ hai theo quy định tại khoản 8 Điều 1 của Luật số 71/2014/QH13 sửa đổi, bổ sung một số điều của các luật về thuế, có hiệu lực kể từ ngày 01 tháng 01 năm 2015.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
-
 b) Đối với dự án quy định tại điểm e khoản 1 Điều này đáp ứng một trong các tiêu chí sau:
 
 - Sản xuất sản phẩm hàng hóa có khả năng cạnh tranh toàn cầu, doanh thu đạt trên hai mươi nghìn tỷ đồng/năm chậm nhất sau năm năm kể từ khi có doanh thu từ dự án đầu tư;
@@ -450,7 +432,7 @@ _14/VBHN-VPQH · Chương III_
 
 3. Thời gian miễn thuế, giảm thuế đối với thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới quy định tại khoản 1 và khoản 2 Điều này được tính từ năm đầu tiên có thu nhập chịu thuế từ dự án đầu tư, trường hợp không có thu nhập chịu thuế trong ba năm đầu, kể từ năm đầu tiên có doanh thu từ dự án thì thời gian miễn thuế, giảm thuế được tính từ năm thứ tư. Thời gian miễn thuế, giảm thuế đối với Điều này được sửa đổi, bổ sung theo quy định tại khoản 8 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 doanh nghiệp công nghệ cao, doanh nghiệp nông nghiệp ứng dụng công nghệ cao quy định tại điểm c khoản 1 Điều 13 của Luật này được tính từ ngày được cấp giấy chứng nhận là doanh nghiệp công nghệ cao, doanh nghiệp nông nghiệp ứng dụng công nghệ cao.
+doanh nghiệp công nghệ cao, doanh nghiệp nông nghiệp ứng dụng công nghệ cao quy định tại điểm c khoản 1 Điều 13 của Luật này được tính từ ngày được cấp giấy chứng nhận là doanh nghiệp công nghệ cao, doanh nghiệp nông nghiệp ứng dụng công nghệ cao.
 
 4. Doanh nghiệp có dự án đầu tư phát triển dự án đầu tư đang hoạt động thuộc lĩnh vực, địa bàn ưu đãi thuế thu nhập doanh nghiệp theo quy định của Luật này mở rộng quy mô sản xuất, nâng cao công suất, đổi mới công nghệ sản xuất (đầu tư mở rộng) nếu đáp ứng một trong ba tiêu chí quy định tại khoản này thì được lựa chọn hưởng ưu đãi thuế theo dự án đang hoạt động cho thời gian còn lại (nếu có) hoặc được miễn thuế, giảm thuế đối với phần thu nhập tăng thêm do đầu tư mở rộng. Thời gian miễn thuế, giảm thuế đối với thu nhập tăng thêm do đầu tư mở rộng quy định tại khoản này bằng với thời gian miễn thuế, giảm thuế áp dụng đối với dự án đầu tư mới trên cùng địa bàn, lĩnh vực ưu đãi thuế thu nhập doanh nghiệp.
 
@@ -471,8 +453,6 @@ Thời gian miễn thuế, giảm thuế quy định tại khoản này được
 Ưu đãi thuế quy định tại khoản này không áp dụng đối với các trường hợp đầu tư mở rộng do sáp nhập, mua lại doanh nghiệp hoặc dự án đầu tư đang hoạt động.
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành Điều này.
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 ##### Điều 15. Các trường hợp giảm thuế khác
 
@@ -506,7 +486,7 @@ Nam được trích tối đa 10% thu nhập tính thuế hàng năm để lập
 
 Khoản này được sửa đổi, bổ sung theo quy định tại khoản 11 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 thu nhập doanh nghiệp tính trên khoản thu nhập đã trích lập quỹ mà không sử dụng hoặc sử dụng không đúng mục đích và phần lãi phát sinh từ số thuế thu nhập doanh nghiệp đó.
+thu nhập doanh nghiệp tính trên khoản thu nhập đã trích lập quỹ mà không sử dụng hoặc sử dụng không đúng mục đích và phần lãi phát sinh từ số thuế thu nhập doanh nghiệp đó.
 
 Thuế suất thuế thu nhập doanh nghiệp dùng để tính số thuế thu hồi là thuế suất áp dụng cho doanh nghiệp trong thời gian trích lập quỹ.
 
@@ -534,7 +514,7 @@ _14/VBHN-VPQH · Chương III_
 
 a) Thu nhập từ chuyển nhượng vốn, chuyển nhượng quyền góp vốn; thu nhập từ chuyển nhượng bất động sản, trừ nhà ở xã hội quy định tại Điều 13 của Luật Điều này được sửa đổi, bổ sung theo quy định tại khoản 12 Điều 1 của Luật số 32/2013/QH13 sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp, có hiệu lực kể từ ngày 01 tháng 01 năm 2014.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015 này; thu nhập từ chuyển nhượng dự án đầu tư, chuyển nhượng quyền tham gia dự án đầu tư, chuyển nhượng quyền thăm dò, khai thác khoáng sản; thu nhập từ hoạt động sản xuất, kinh doanh ở ngoài Việt Nam;
+này; thu nhập từ chuyển nhượng dự án đầu tư, chuyển nhượng quyền tham gia dự án đầu tư, chuyển nhượng quyền thăm dò, khai thác khoáng sản; thu nhập từ hoạt động sản xuất, kinh doanh ở ngoài Việt Nam;
 
 b) Thu nhập từ hoạt động tìm kiếm, thăm dò, khai thác dầu, khí, tài nguyên quý hiếm khác và thu nhập từ hoạt động khai thác khoáng sản;
 
@@ -567,8 +547,6 @@ b) Khoản 2 Điều 4 của Luật bảo hiểm y tế số 25/2008/QH12;
 c) Khoản 1 Điều 10; khoản 1 Điều 12; khoản 2 Điều 18; khoản 2 Điều 19; khoản 1 và khoản 2
 
 Điều 22; khoản 3 Điều 24 và khoản 2 Điều 28 của Luật công nghệ cao số 21/2008/QH12;
-
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 d) Các khoản 1, 4, 5, 6, 7 và 8 Điều 44, Điều 45 của Luật chuyển giao công nghệ số 80/2006/QH11;
 
@@ -616,9 +594,9 @@ e) Khoản 4 Điều 86 của Luật hải quan số 54/2014/QH13.
 
 3. Bãi bỏ điểm c khoản 1 Điều 49 của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13.
 
-CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
+##### Điều 19. Hiệu lực thi hành
 
-Điều 19. Hiệu lực thi hành
+_14/VBHN-VPQH · Chương IV_
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2009.
 
@@ -628,7 +606,9 @@ CÔNG BÁO/Số 29 + 30/Ngày 07-01-2015
 
 4. Doanh nghiệp thuộc diện hưởng thời gian miễn thuế, giảm thuế theo quy định của Luật thuế thu nhập doanh nghiệp số 09/2003/QH11 mà chưa có thu nhập chịu thuế thì thời điểm bắt đầu tính thời gian miễn thuế, giảm thuế được tính theo quy định của Luật này và kể từ ngày Luật này có hiệu lực.
 
-Điều 20. Hướng dẫn thi hành
+##### Điều 20. Hướng dẫn thi hành
+
+_14/VBHN-VPQH · Chương IV_
 
 Chính phủ quy định chi tiết và hướng dẫn thi hành các Điều 4, 7, 8, 9, 10, 11, 12, 13, 14, 15, 18 và các nội dung cần thiết khác của Luật này theo yêu cầu quản lý./.
 

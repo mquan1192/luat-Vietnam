@@ -1751,8 +1751,8 @@ Danh mục này bao gồm tất cả các muối bất kỳ khi nào có thể t
 | 3 | Các hợp chất O-Alkyl (H or ≤ C10, gồm cả cycloalkyl) S-2-dialkyl (Me, Et, n-Pr hoặc i-Pr)-aminoethyl alkyl (Me, Et, n-Pr hoặc i-Pr) phosphonothiolate và các muối alkyl hóa hoặc proton hóa tương ứng Ví dụ: |  | 2930.90 |
 |  | VX: O-Ethyl S-2-diisopropylaminoethyl methyl phosphonothiolate | 50782-69-9 | 2930.90 |
 | 4 | Các chất khí gây bỏng chứa Lưu huỳnh (Sulfur mustards): |  |  |
-|  | ð 2-Chloroethylchloromethylsulfide ð Khí gây bỏng: Bis(2-chloroethyl)sulfide ð Bis(2-chloroethylthio) methane ð Sesquimustard: 1,2-Bis(2-chloroethylthio)ethane ð 1,3-Bis(2-chloroethylthio)-n-propane ð 1,4-Bis(2-chloroethylthio)-n-butane | 2625-76-5 505-60-2 63869-13-6 3563-36-8 63905-10-2 142868-93-7 | 2930.90 2930.90 2930.90 2930.90 2930.90 2930.90 |
-|  | ð 1,5-Bis(2-chloroethylthio)-n-pentane ð Bis(2-chloroethylthiomethyl)ether ð Khí gây bỏng chứa Lưu huỳnh và Oxy: Bis(2-chloroethylthioethyl) ether | 142868-94-8 63918-90-1 63918-89-8 | 2930.90 2930.90 2930.90 |
+|  | đ 2-Chloroethylchloromethylsulfide đ Khí gây bỏng: Bis(2-chloroethyl)sulfide đ Bis(2-chloroethylthio) methane đ Sesquimustard: 1,2-Bis(2-chloroethylthio)ethane đ 1,3-Bis(2-chloroethylthio)-n-propane đ 1,4-Bis(2-chloroethylthio)-n-butane | 2625-76-5 505-60-2 63869-13-6 3563-36-8 63905-10-2 142868-93-7 | 2930.90 2930.90 2930.90 2930.90 2930.90 2930.90 |
+|  | đ 1,5-Bis(2-chloroethylthio)-n-pentane đ Bis(2-chloroethylthiomethyl)ether đ Khí gây bỏng chứa Lưu huỳnh và Oxy: Bis(2-chloroethylthioethyl) ether | 142868-94-8 63918-90-1 63918-89-8 | 2930.90 2930.90 2930.90 |
 | 5 | Các hợp chất Lewisite (chứa Arsen): Lewisite 1: 2-Chlorovinyldichloroarsine | 541-25-3 | 2931.00 |
 |  | Lewisite 2: Bis(2-chlorovinyl)chloroarsine Lewisite 3: Tris(2-chlorovinyl)arsine | 40334-69-8 40334-70-1 | 2931.00 2931.00 |
 | 6 | Hơi cay Nitơ (Nitrogen mustards): HN1: Bis(2-chloroethyl)ethylamine | 538-07-8 | 2921.19 |

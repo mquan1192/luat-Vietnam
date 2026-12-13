@@ -133,8 +133,6 @@ fetched_at: 2026-12-13T06:05:16.504596801+00:00
 
 ### Phần mở đầu
 
-Ký bởi: Cổng Thông tin điện tử Chính phủ Email: thongtinchinhphu@chinhphu.vn Cơ quan: Văn phòng Chính phủ Thời gian ký: 01.02.2016 15:26:17 +07:00 CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 PHẦN VĂN BẢN KHÁC VĂN BẢN HỢP NHẤT CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
 
 Độc lập - Tự do - Hạnh phúc
@@ -177,7 +175,7 @@ Luật khí tượng thủy văn số 90/2015/QH13 có căn cứ ban hành như 
 
 “Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;
 
-Quốc hội ban hành Luật khí tượng thủy văn.” CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
+Quốc hội ban hành Luật khí tượng thủy văn.”
 
 3. Dự án đầu tư mở rộng là dự án đầu tư phát triển dự án đang hoạt động đầu tư kinh doanh bằng cách mở rộng quy mô, nâng cao công suất, đổi mới công nghệ, giảm ô nhiễm hoặc cải thiện môi trường.
 
@@ -204,8 +202,6 @@ Quốc hội ban hành Luật khí tượng thủy văn.” CÔNG BÁO/Số 141 
 14. Nhà đầu tư nước ngoài là cá nhân có quốc tịch nước ngoài, tổ chức thành lập theo pháp luật nước ngoài thực hiện hoạt động đầu tư kinh doanh tại Việt Nam.
 
 15. Nhà đầu tư trong nước là cá nhân có quốc tịch Việt Nam, tổ chức kinh tế không có nhà đầu tư nước ngoài là thành viên hoặc cổ đông.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 16. Tổ chức kinh tế là tổ chức được thành lập và hoạt động theo quy định của pháp luật Việt Nam, gồm doanh nghiệp, hợp tác xã, liên hiệp hợp tác xã và các tổ chức khác thực hiện hoạt động đầu tư kinh doanh.
 
@@ -238,8 +234,6 @@ _02/VBHN-VPQH · Chương I_
 4. Nhà nước đối xử bình đẳng giữa các nhà đầu tư; có chính sách khuyến khích và tạo điều kiện thuận lợi để nhà đầu tư thực hiện hoạt động đầu tư kinh doanh, phát triển bền vững các ngành kinh tế.
 
 5. Nhà nước tôn trọng và thực hiện các điều ước quốc tế liên quan đến đầu tư kinh doanh mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 ##### Điều 6. Ngành, nghề cấm đầu tư kinh doanh
 
@@ -281,8 +275,6 @@ Phụ lục 4 của Luật này.
 
 6. Chính phủ quy định chi tiết việc công bố và kiểm soát điều kiện đầu tư kinh doanh.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 ##### Điều 8. Sửa đổi, bổ sung ngành, nghề cấm đầu tư kinh doanh, Danh mục ngành, nghề đầu tư kinh doanh có điều kiện
 
 _02/VBHN-VPQH · Chương I_
@@ -322,8 +314,6 @@ e) Cung cấp hàng hóa, dịch vụ tại một địa điểm cụ thể ở 
 g) Đặt trụ sở chính tại địa điểm theo yêu cầu của cơ quan nhà nước có thẩm quyền.
 
 2. Căn cứ định hướng phát triển kinh tế - xã hội, chính sách quản lý ngoại hối và khả năng cân đối ngoại tệ trong từng thời kỳ, Thủ tướng Chính phủ quyết định việc bảo đảm đáp ứng nhu cầu ngoại tệ đối với dự án đầu tư thuộc thẩm quyền quyết định chủ trương đầu tư của Quốc hội, Thủ tướng Chính phủ và những dự án đầu tư phát triển kết cấu hạ tầng quan trọng khác.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 ##### Điều 11. Bảo đảm chuyển tài sản của nhà đầu tư nước ngoài ra nước ngoài
 
@@ -365,8 +355,6 @@ c) Hỗ trợ nhà đầu tư khắc phục thiệt hại.
 
 5. Đối với biện pháp bảo đảm đầu tư quy định tại khoản 4 Điều này, nhà đầu tư phải có yêu cầu bằng văn bản trong thời hạn 03 năm kể từ ngày văn bản pháp luật mới có hiệu lực thi hành.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 ##### Điều 14. Giải quyết tranh chấp trong hoạt động đầu tư kinh doanh
 
 _02/VBHN-VPQH · Chương II_
@@ -406,8 +394,6 @@ b) Miễn thuế nhập khẩu đối với hàng hóa nhập khẩu để tạo
 nguyên liệu, vật tư, linh kiện để thực hiện dự án đầu tư;
 
 c) Miễn, giảm tiền thuê đất, tiền sử dụng đất, thuế sử dụng đất.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 2. Đối tượng được hưởng ưu đãi đầu tư:
 
@@ -451,8 +437,6 @@ g) Thu gom, xử lý, tái chế hoặc tái sử dụng chất thải;
 
 h) Đầu tư phát triển và vận hành, quản lý công trình kết cấu hạ tầng; phát triển vận tải hành khách công cộng tại các đô thị;
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 i) Giáo dục mầm non, giáo dục phổ thông, giáo dục nghề nghiệp;
 
 k) Khám bệnh, chữa bệnh; sản xuất thuốc, nguyên liệu làm thuốc, thuốc chủ yếu, thuốc thiết yếu, thuốc phòng, chống bệnh xã hội, vắc xin, sinh phẩm y tế, thuốc từ dược liệu, thuốc đông y; nghiên cứu khoa học về công nghệ bào chế, công nghệ sinh học để sản xuất các loại thuốc mới;
@@ -484,8 +468,6 @@ _02/VBHN-VPQH · Chương III > Mục 1_
 _02/VBHN-VPQH · Chương III > Mục 1_
 
 Chính phủ trình Quốc hội quyết định áp dụng các ưu đãi đầu tư khác với các ưu đãi đầu tư được quy định trong Luật này và các luật khác trong trường hợp cần khuyến khích phát triển một ngành đặc biệt quan trọng hoặc đơn vị hành chính kinh tế đặc biệt.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 #### Mục 2. HỖ TRỢ ĐẦU TƯ
 
@@ -521,8 +503,6 @@ _02/VBHN-VPQH · Chương III > Mục 2_
 
 3. Nhà nước hỗ trợ một phần vốn đầu tư phát triển từ ngân sách, vốn tín dụng ưu đãi và áp dụng các phương thức huy động vốn khác để xây dựng hệ thống kết cấu hạ tầng kỹ thuật, hạ tầng xã hội trong khu kinh tế, khu công nghệ cao.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 ##### Điều 21. Phát triển nhà ở và công trình dịch vụ, tiện ích công cộng cho người lao động trong khu công nghiệp, khu công nghệ cao, khu kinh tế
 
 _02/VBHN-VPQH · Chương III > Mục 2_
@@ -554,8 +534,6 @@ b) Hình thức đầu tư, phạm vi hoạt động, đối tác Việt Nam tha
 a) Tỷ lệ sở hữu của nhà đầu tư nước ngoài tại công ty niêm yết, công ty đại chúng, tổ chức kinh doanh chứng khoán và các quỹ đầu tư chứng khoán theo quy định của pháp luật về chứng khoán;
 
 b) Tỷ lệ sở hữu của nhà đầu tư nước ngoài trong các doanh nghiệp nhà nước cổ phần hóa hoặc chuyển đổi sở hữu theo hình thức khác thực hiện theo quy định của pháp luật về cổ phần hóa và chuyển đổi doanh nghiệp nhà nước;
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 c) Tỷ lệ sở hữu của nhà đầu tư nước ngoài không thuộc quy định tại điểm a và điểm b khoản này thực hiện theo quy định khác của pháp luật có liên quan và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
 
@@ -590,8 +568,6 @@ _02/VBHN-VPQH · Chương IV > Mục 1_
 _02/VBHN-VPQH · Chương IV > Mục 1_
 
 1. Nhà đầu tư nước ngoài được góp vốn vào tổ chức kinh tế theo các hình thức sau đây:
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 a) Mua cổ phần phát hành lần đầu hoặc cổ phần phát hành thêm của công ty cổ phần;
 
@@ -630,8 +606,6 @@ b) Bản sao chứng minh nhân dân, thẻ căn cước hoặc hộ chiếu đ�
 3. Thủ tục đăng ký góp vốn, mua cổ phần, phần vốn góp:
 
 a) Nhà đầu tư nộp hồ sơ quy định tại khoản 2 Điều này tại Sở Kế hoạch và Đầu tư nơi tổ chức kinh tế đặt trụ sở chính;
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 b) Trường hợp việc góp vốn, mua cổ phần, phần vốn góp của nhà đầu tư nước ngoài đáp ứng điều kiện quy định tại điểm a và điểm b khoản 1 Điều 22 của Luật này, Sở Kế hoạch và Đầu tư thông báo bằng văn bản trong thời hạn 15 ngày kể từ ngày nhận đủ hồ sơ để nhà đầu tư thực hiện thủ tục thay đổi cổ đông, thành viên theo quy định của pháp luật. Trường hợp không đáp ứng điều kiện, Sở Kế hoạch và Đầu tư thông báo bằng văn bản cho nhà đầu tư và nêu rõ lý do.
 
@@ -677,8 +651,6 @@ e) Sửa đổi, chuyển nhượng, chấm dứt hợp đồng;
 
 g) Trách nhiệm do vi phạm hợp đồng, phương thức giải quyết tranh chấp.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 2. Trong quá trình thực hiện hợp đồng BCC, các bên tham gia hợp đồng được thỏa thuận sử dụng tài sản hình thành từ việc hợp tác kinh doanh để thành lập doanh nghiệp theo quy định của pháp luật về doanh nghiệp.
 
 3. Các bên tham gia hợp đồng BCC có quyền thỏa thuận những nội dung khác không trái với quy định của pháp luật.
@@ -716,8 +688,6 @@ Chính phủ Trừ những dự án thuộc thẩm quyền quyết định chủ
 a) Di dân tái định cư từ 10.000 người trở lên ở miền núi, từ 20.000 người trở lên ở vùng khác;
 
 b) Xây dựng và kinh doanh cảng hàng không; vận tải hàng không;
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 c) Xây dựng và kinh doanh cảng biển quốc gia;
 
@@ -759,8 +729,6 @@ a) Văn bản đề nghị thực hiện dự án đầu tư;
 
 b) Bản sao chứng minh nhân dân, thẻ căn cước hoặc hộ chiếu đối với nhà đầu tư là cá nhân; bản sao Giấy chứng nhận thành lập hoặc tài liệu tương đương khác xác nhận tư cách pháp lý đối với nhà đầu tư là tổ chức;
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 c) Đề xuất dự án đầu tư bao gồm các nội dung: nhà đầu tư thực hiện dự án, mục tiêu đầu tư, quy mô đầu tư, vốn đầu tư và phương án huy động vốn, địa điểm, thời hạn, tiến độ đầu tư, nhu cầu về lao động, đề xuất hưởng ưu đãi đầu tư, đánh giá tác động, hiệu quả kinh tế - xã hội của dự án;
 
 d) Bản sao một trong các tài liệu sau: báo cáo tài chính 02 năm gần nhất của nhà đầu tư; cam kết hỗ trợ tài chính của công ty mẹ; cam kết hỗ trợ tài chính của tổ chức tài chính; bảo lãnh về năng lực tài chính của nhà đầu tư; tài liệu thuyết minh năng lực tài chính của nhà đầu tư;
@@ -788,8 +756,6 @@ Trong thời hạn 35 ngày kể từ ngày nhận được hồ sơ dự án đ
 a) Thông tin về dự án gồm: thông tin về nhà đầu tư, mục tiêu, quy mô, địa điểm, tiến độ thực hiện dự án;
 
 b) Đánh giá việc đáp ứng điều kiện đầu tư đối với nhà đầu tư nước ngoài (nếu có);
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 c) Đánh giá sự phù hợp của dự án đầu tư với quy hoạch tổng thể phát triển kinh tế - xã hội, quy hoạch phát triển ngành và quy hoạch sử dụng đất; đánh giá tác động, hiệu quả kinh tế - xã hội của dự án;
 
@@ -839,8 +805,6 @@ d) Đánh giá tác động, hiệu quả kinh tế - xã hội của dự án �
 
 2. Trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ hồ sơ dự án đầu tư theo quy định tại khoản 1 Điều này, cơ quan đăng ký đầu tư gửi hồ sơ cho Bộ Kế hoạch và Đầu tư và gửi hồ sơ lấy ý kiến của cơ quan nhà nước có liên quan đến nội dung quy định tại khoản 6 Điều 33 của Luật này.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 3. Trong thời hạn 15 ngày kể từ ngày nhận được hồ sơ lấy ý kiến, cơ quan được lấy ý kiến có ý kiến về những nội dung thuộc phạm vi quản lý nhà nước, gửi cơ quan đăng ký đầu tư và Bộ Kế hoạch và Đầu tư.
 
 4. Trong thời hạn 25 ngày kể từ ngày nhận được hồ sơ dự án đầu tư, cơ quan đăng ký đầu tư trình Ủy ban nhân dân cấp tỉnh xem xét, có ý kiến thẩm định về hồ sơ dự án đầu tư và gửi Bộ Kế hoạch và Đầu tư.
@@ -881,8 +845,6 @@ a) Tờ trình của Chính phủ;
 
 b) Hồ sơ dự án đầu tư theo quy định tại khoản 1 Điều này;
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 c) Báo cáo thẩm định của Hội đồng thẩm định nhà nước;
 
 d) Tài liệu khác có liên quan.
@@ -922,8 +884,6 @@ e) Cơ chế, chính sách đặc thù; ưu đãi, hỗ trợ đầu tư và đi
 g) Thời hạn hiệu lực của Nghị quyết về chủ trương đầu tư.
 
 9. Chính phủ quy định chi tiết hồ sơ, trình tự, thủ tục thực hiện thẩm định hồ sơ dự án đầu tư của Hội đồng thẩm định Nhà nước.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 #### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ THU HỒI GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ
 
@@ -966,8 +926,6 @@ b) Trong thời hạn 15 ngày kể từ ngày nhận được đủ hồ sơ, c
 _02/VBHN-VPQH · Chương IV > Mục 3_
 
 1. Ban Quản lý khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế tiếp nhận, cấp, điều chỉnh, thu hồi Giấy chứng nhận đăng ký đầu tư đối với các dự án đầu tư trong khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 2. Sở Kế hoạch và Đầu tư tiếp nhận, cấp, điều chỉnh, thu hồi Giấy chứng nhận đăng ký đầu tư đối với các dự án đầu tư ngoài khu công nghiệp, khu chế xuất, khu công nghệ cao, khu kinh tế, trừ trường hợp quy định tại khoản 3 Điều này.
 
@@ -1017,8 +975,6 @@ c) Quyết định về việc điều chỉnh dự án đầu tư của nhà đ
 
 d) Tài liệu quy định tại các điểm b, c, d, đ và e khoản 1 Điều 33 của Luật này liên quan đến các nội dung điều chỉnh.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 3. Trong thời hạn 10 ngày làm việc kể từ ngày nhận đủ hồ sơ theo quy định tại khoản 1 Điều này, cơ quan đăng ký đầu tư điều chỉnh Giấy chứng nhận đăng ký đầu tư; trường hợp từ chối điều chỉnh Giấy chứng nhận đăng ký đầu tư phải thông báo bằng văn bản cho nhà đầu tư và nêu rõ lý do.
 
 4. Đối với các dự án thuộc diện phải quyết định chủ trương đầu tư, khi điều chỉnh dự án đầu tư liên quan đến mục tiêu, địa điểm đầu tư, công nghệ chính, tăng hoặc giảm vốn đầu tư trên 10% tổng vốn đầu tư, thời hạn thực hiện, thay đổi nhà đầu tư hoặc thay đổi điều kiện đối với nhà đầu tư (nếu có), cơ quan đăng ký đầu tư thực hiện thủ tục quyết định chủ trương đầu tư trước khi điều chỉnh Giấy chứng nhận đăng ký đầu tư.
@@ -1057,8 +1013,6 @@ _02/VBHN-VPQH · Chương IV > Mục 4_
 
 Dự án đầu tư thực hiện tại địa bàn có điều kiện kinh tế - xã hội khó khăn, địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn hoặc dự án có vốn đầu tư lớn nhưng thu hồi vốn chậm thì thời hạn dài hơn nhưng không quá 70 năm.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 3. Đối với dự án đầu tư được Nhà nước giao đất, cho thuê đất nhưng nhà đầu tư chậm được bàn giao đất thì thời gian Nhà nước chậm bàn giao đất không tính vào thời hạn hoạt động của dự án đầu tư.
 
 ##### Điều 44. Giám định máy móc, thiết bị, dây chuyền công nghệ
@@ -1096,8 +1050,6 @@ _02/VBHN-VPQH · Chương IV > Mục 4_
 a) Tình hình hoạt động của dự án đầu tư và việc thực hiện nghĩa vụ tài chính với Nhà nước từ khi được cấp Giấy chứng nhận đăng ký đầu tư hoặc quyết định chủ trương đầu tư đến thời điểm giãn tiến độ;
 
 b) Giải trình lý do và thời hạn giãn tiến độ thực hiện dự án;
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 c) Kế hoạch tiếp tục thực hiện dự án, bao gồm kế hoạch góp vốn, tiến độ xây dựng cơ bản và đưa dự án vào hoạt động;
 
@@ -1141,8 +1093,6 @@ c) Hết thời hạn hoạt động của dự án đầu tư;
 
 d) Dự án đầu tư thuộc một trong các trường hợp quy định tại khoản 2 và khoản 3 Điều 47 của Luật này mà nhà đầu tư không có khả năng khắc phục điều kiện ngừng hoạt động;
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 đ) Nhà đầu tư bị Nhà nước thu hồi đất thực hiện dự án đầu tư hoặc không được tiếp tục sử dụng địa điểm đầu tư và không thực hiện thủ tục điều chỉnh địa điểm đầu tư trong thời hạn 06 tháng kể từ ngày có quyết định thu hồi đất hoặc không được tiếp tục sử dụng địa điểm đầu tư;
 
 e) Dự án đầu tư đã ngừng hoạt động và hết thời hạn 12 tháng kể từ ngày ngừng hoạt động, cơ quan đăng ký đầu tư không liên lạc được với nhà đầu tư hoặc đại diện hợp pháp của nhà đầu tư;
@@ -1170,8 +1120,6 @@ _02/VBHN-VPQH · Chương IV > Mục 4_
 4. Hồ sơ đăng ký thành lập văn phòng điều hành:
 
 a) Văn bản đăng ký thành lập văn phòng điều hành gồm tên và địa chỉ văn phòng đại diện tại Việt Nam (nếu có) của nhà đầu tư nước ngoài trong hợp đồng BCC; tên, địa chỉ văn phòng điều hành; nội dung, thời hạn, phạm vi hoạt động của văn phòng điều hành; họ, tên, nơi cư trú, chứng minh nhân dân, thẻ căn cước hoặc hộ chiếu của người đứng đầu văn phòng điều hành;
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 b) Quyết định của nhà đầu tư nước ngoài trong hợp đồng BCC về việc thành lập văn phòng điều hành;
 
@@ -1219,8 +1167,6 @@ _02/VBHN-VPQH · Chương V > Mục 1_
 
 1. Nhà nước khuyến khích nhà đầu tư thực hiện hoạt động đầu tư ra nước ngoài nhằm khai thác, phát triển, mở rộng thị trường; tăng khả năng xuất khẩu hàng hóa, dịch vụ, thu ngoại tệ; tiếp cận công nghệ hiện đại, nâng cao năng lực quản lý và bổ sung nguồn lực phát triển kinh tế - xã hội đất nước.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 2. Nhà đầu tư thực hiện hoạt động đầu tư ở nước ngoài phải tuân thủ quy định của Luật này, quy định khác của pháp luật có liên quan, pháp luật của quốc gia, vùng lãnh thổ tiếp nhận đầu tư (sau đây gọi là nước tiếp nhận đầu tư) và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên; tự chịu trách nhiệm về hiệu quả hoạt động đầu tư ở nước ngoài.
 
 ##### Điều 52. Hình thức đầu tư ra nước ngoài
@@ -1261,8 +1207,6 @@ a) Dự án có vốn đầu tư ra nước ngoài từ 20.000 tỷ đồng tr�
 
 b) Dự án yêu cầu áp dụng cơ chế, chính sách đặc biệt cần được Quốc hội quyết định.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 2. Trừ các trường hợp quy định tại khoản 1 Điều này, Thủ tướng Chính phủ quyết định chủ trương đầu tư ra nước ngoài đối với các dự án đầu tư sau đây:
 
 a) Dự án thuộc lĩnh vực ngân hàng, bảo hiểm, chứng khoán, báo chí, phát thanh, truyền hình, viễn thông có vốn đầu tư ra nước ngoài từ 400 tỷ đồng trở lên;
@@ -1296,8 +1240,6 @@ g) Đối với dự án đầu tư ra nước ngoài trong lĩnh vực ngân h�
 2. Trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ dự án đầu tư, Bộ Kế hoạch và Đầu tư gửi hồ sơ lấy ý kiến thẩm định của cơ quan nhà nước có liên quan.
 
 3. Trong thời hạn 15 ngày kể từ ngày nhận được hồ sơ dự án đầu tư, cơ quan được lấy ý kiến có ý kiến thẩm định về những nội dung thuộc thẩm quyền quản lý.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 4. Trong thời hạn 30 ngày kể từ ngày nhận được hồ sơ dự án đầu tư, Bộ Kế hoạch và Đầu tư tổ chức thẩm định và lập báo cáo thẩm định trình Thủ tướng Chính phủ. Báo cáo thẩm định gồm các nội dung sau đây:
 
@@ -1349,8 +1291,6 @@ d) Tài liệu khác có liên quan.
 
 5. Quốc hội xem xét, thông qua Nghị quyết về chủ trương đầu tư ra nước ngoài bao gồm các nội dung quy định tại khoản 5 Điều 55 của Luật này.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 #### Mục 3. THỦ TỤC CẤP, ĐIỀU CHỈNH VÀ CHẤM DỨT HIỆU LỰC CỦA GIẤY CHỨNG NHẬN ĐĂNG KÝ ĐẦU TƯ RA NƯỚC NGOÀI
 
 ##### Điều 57. Thẩm quyền quyết định đầu tư ra nước ngoài
@@ -1388,8 +1328,6 @@ _02/VBHN-VPQH · Chương V > Mục 3_
 2. Đối với dự án không thuộc trường hợp quy định tại khoản 1 Điều này, nhà đầu tư nộp hồ sơ đề nghị cấp Giấy chứng nhận đăng ký đầu tư cho Bộ Kế hoạch và Đầu tư. Hồ sơ gồm:
 
 a) Văn bản đăng ký đầu tư ra nước ngoài;
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 b) Bản sao chứng minh nhân dân, thẻ căn cước hoặc hộ chiếu đối với nhà đầu tư là cá nhân; bản sao Giấy chứng nhận thành lập hoặc tài liệu tương đương khác xác nhận tư cách pháp lý đối với nhà đầu tư là tổ chức;
 
@@ -1435,8 +1373,6 @@ _02/VBHN-VPQH · Chương V > Mục 3_
 
 a) Văn bản đề nghị điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài;
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 b) Bản sao chứng minh nhân dân, thẻ căn cước hoặc hộ chiếu đối với nhà đầu tư là cá nhân; bản sao Giấy chứng nhận thành lập hoặc tài liệu tương đương khác xác nhận tư cách pháp lý đối với nhà đầu tư là tổ chức;
 
 c) Báo cáo tình hình hoạt động của dự án đầu tư đến thời điểm nộp hồ sơ điều chỉnh Giấy chứng nhận đăng ký đầu tư ra nước ngoài;
@@ -1470,8 +1406,6 @@ d) Nhà đầu tư chuyển nhượng toàn bộ vốn đầu tư ở nước ng
 đ) Quá thời hạn 12 tháng kể từ ngày được cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài mà dự án đầu tư không được nước tiếp nhận đầu tư chấp thuận, hoặc quá thời hạn 12 tháng kể từ ngày dự án đầu tư được cơ quan có thẩm quyền của nước tiếp nhận đầu tư chấp thuận mà dự án đầu tư không được triển khai;
 
 e) Quá thời hạn 12 tháng kể từ ngày được cấp Giấy chứng nhận đăng ký đầu tư mà nhà đầu tư không thực hiện hoặc không có khả năng thực hiện dự án theo tiến độ đăng ký với cơ quan quản lý nhà nước và không thực hiện thủ tục điều chỉnh tiến độ đầu tư;
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 g) Quá thời hạn 12 tháng kể từ ngày có báo cáo quyết toán thuế hoặc văn bản có giá trị pháp lý tương đương theo quy định của pháp luật nước tiếp nhận đầu tư mà nhà đầu tư không có văn bản báo cáo về tình hình hoạt động của dự án đầu tư;
 
@@ -1513,8 +1447,6 @@ _02/VBHN-VPQH · Chương V > Mục 4_
 
 Điều 66 của Luật này, trong thời hạn 06 tháng kể từ ngày có báo cáo quyết toán thuế hoặc văn bản có giá trị pháp lý tương đương theo quy định của pháp luật nước tiếp nhận đầu tư, nhà đầu tư phải chuyển toàn bộ lợi nhuận thu được và các khoản thu nhập khác từ đầu tư ở nước ngoài về Việt Nam.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 2. Trong thời hạn quy định tại khoản 1 Điều này mà chưa chuyển lợi nhuận và các khoản thu nhập khác về Việt Nam, nhà đầu tư phải có văn bản báo cáo Bộ Kế hoạch và Đầu tư và Ngân hàng Nhà nước Việt Nam. Thời hạn chuyển lợi nhuận về nước được gia hạn không quá hai lần, mỗi lần không quá 06 tháng và phải được Bộ Kế hoạch và Đầu tư chấp thuận bằng văn bản.
 
 ##### Điều 66. Sử dụng lợi nhuận để đầu tư ở nước ngoài
@@ -1550,8 +1482,6 @@ _02/VBHN-VPQH · Chương VI_
 9. Hướng dẫn, hỗ trợ, giải quyết vướng mắc, yêu cầu của nhà đầu tư trong thực hiện hoạt động đầu tư; giải quyết khiếu nại, tố cáo, khen thưởng và xử lý vi phạm trong hoạt động đầu tư.
 
 10. Đàm phán, ký kết điều ước quốc tế liên quan đến hoạt động đầu tư.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 ##### Điều 68. Trách nhiệm quản lý nhà nước về đầu tư
 
@@ -1595,8 +1525,6 @@ b) Chủ trì, phối hợp với các bộ, cơ quan ngang bộ trong việc x�
 
 c) Trình Chính phủ ban hành theo thẩm quyền điều kiện đầu tư đối với ngành, nghề quy định tại Điều 7 của Luật này;
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 d) Chủ trì, phối hợp với Bộ Kế hoạch và Đầu tư xây dựng quy hoạch, kế hoạch, danh mục dự án thu hút vốn đầu tư của ngành; tổ chức vận động, xúc tiến đầu tư chuyên ngành;
 
 đ) Tham gia thẩm định các dự án đầu tư thuộc trường hợp quyết định chủ trương đầu tư theo quy định của Luật này;
@@ -1639,8 +1567,6 @@ a) Giám sát, đánh giá dự án đầu tư;
 
 b) Giám sát, đánh giá tổng thể đầu tư.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 2. Trách nhiệm giám sát, đánh giá đầu tư:
 
 a) Quốc hội, Hội đồng nhân dân các cấp thực hiện quyền giám sát đầu tư theo quy định của pháp luật;
@@ -1679,8 +1605,6 @@ _02/VBHN-VPQH · Chương VI_
 
 1. Hệ thống thông tin quốc gia về đầu tư bao gồm:
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 a) Hệ thống thông tin quốc gia về đầu tư trong nước;
 
 b) Hệ thống thông tin quốc gia về đầu tư nước ngoài vào Việt Nam và đầu tư của Việt Nam ra nước ngoài.
@@ -1715,8 +1639,6 @@ d) Hàng quý, hàng năm, các bộ, cơ quan ngang bộ báo cáo về tình h
 
 đ) Hàng quý, hàng năm, Bộ Kế hoạch và Đầu tư báo cáo Thủ tướng Chính phủ về tình hình đầu tư trên phạm vi cả nước và báo cáo đánh giá về tình hình thực hiện chế độ báo cáo đầu tư của các cơ quan quy định tại khoản 1 Điều này.
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 3. Cơ quan, nhà đầu tư và tổ chức kinh tế thực hiện báo cáo bằng văn bản và thông qua Hệ thống thông tin quốc gia về đầu tư.
 
 4. Cơ quan, nhà đầu tư, tổ chức kinh tế quy định tại khoản 1 Điều này thực hiện báo cáo đột xuất khi có yêu cầu của cơ quan nhà nước có thẩm quyền.
@@ -1749,8 +1671,6 @@ b) Định kỳ hàng quý, hàng năm, nhà đầu tư gửi báo cáo tình h�
 
 c) Trong thời hạn 06 tháng kể từ ngày có báo cáo quyết toán thuế hoặc văn bản có giá trị pháp lý tương đương theo quy định của pháp luật nước tiếp nhận đầu tư, nhà đầu tư báo cáo tình hình hoạt động của dự án đầu tư kèm theo báo cáo tài chính, báo cáo quyết toán thuế hoặc văn bản có giá trị pháp lý tương đương theo quy định của pháp luật nước tiếp nhận đầu tư gửi Bộ Kế hoạch và Đầu tư, Ngân hàng Nhà nước Việt Nam, Bộ Tài chính, Cơ quan đại diện Việt Nam tại nước tiếp nhận đầu tư và cơ quan quản lý nhà nước có thẩm quyền theo quy định của Luật này và quy định khác của pháp luật có liên quan;
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 d) Đối với dự án đầu tư ra nước ngoài có sử dụng vốn nhà nước, ngoài việc thực hiện chế độ báo cáo quy định tại các điểm a, b và c khoản này, nhà đầu tư phải thực hiện chế độ báo cáo đầu tư theo quy định của pháp luật về quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp.
 
 4. Báo cáo quy định tại khoản 2 và khoản 3 Điều này được thực hiện bằng văn bản và thông qua Hệ thống thông tin quốc gia về đầu tư.
@@ -1780,8 +1700,6 @@ _02/VBHN-VPQH · Chương VII_
 Điều 7 của Luật này hết hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2016.
 
 4. Chính phủ quy định chi tiết khoản 1 và khoản 2 Điều này.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 ##### Điều 75. Sửa đổi, bổ sung khoản 1 Điều 18 của Luật công nghệ cao số 21/2008/QH12
 
@@ -1819,7 +1737,7 @@ Tên chất 1 Acetorphine 2 Acetyl-alphamethylfenanyl 3 Alphacetylmethadol 4 Alp
 
 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2016.
 
-2. Pháp lệnh khai thác và bảo vệ công trình khí tượng thủy văn năm 1994 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.” CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016 5 Beta-hydroxyfentanyl Mã thông tin CAS 78995-10-5
+2. Pháp lệnh khai thác và bảo vệ công trình khí tượng thủy văn năm 1994 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.” 5 Beta-hydroxyfentanyl Mã thông tin CAS 78995-10-5
 
 78995-14-9
 
@@ -1839,9 +1757,7 @@ Tên chất Tên khoa học N- [1 - (β - hydroxyphenethyl) - 4 piperidyl] propi
 
 TT
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016 Mã thông tin CAS 3 - methylthiofentanyl N- [3 - methyl - 1 [2 - (2 - thienyl) ethyl] - 86052-04-2 4 - piperidyl] propionanilide MMDA (±) - 5 - methoxy - 3,4 - methylenedioxy - 13674-05-0 α - methylphenylethylamine Morphine methobromide (5α,6α)-17-Methyl-7,8-didehydro-4,5125-23-5 và các chất dẫn xuất của epoxymorphinan-3,6-diol - bromomethane Morphine Nitơ hóa trị V (1:1) khác MPPP 1 - methyl - 4 - phenyl - 4 - piperidinol 13147-09-6 propionate (ester) (+) - Lysergide (LSD) 9,10 - didehydro -N,N- diethyl - 6 50-37-3 methylergoline - 8β carboxamide N - hydroxy MDA (±) - N - hydroxy - [α - methyl - 3,4 74698-47-8 (MDOH) (methylenedyoxy) phenethyl] hydroxylamine N-ethyl MDA (±) N - ethyl - methyl - 3,4 82801-81-8 (methylenedioxy) phenethylamine Para - fluorofentanyl 4’ - fluoro - N - (1 - phenethyl - 4 90736-23-5 piperidyl) propionanilide Parahexyl 3 - hexyl - 7, 8, 9, 10 - tetrahydro - 6, 6, 9 - 117-51-1 trimethyl - 6H - dibenzo [b,d] pyran - 1 - ol PEPAP 1 - phenethyl - 4 - phenyl - 4 - piperidinol 64-52-8 acetate PMA p - methoxy - α - methylphenethylamine 64-13-1 Psilocine, Psilotsin 3 - [2 - (dimetylamino) ethyl] indol - 4 - ol 520-53-6 Psilocybine 3 - [2 - dimetylaminoethyl] indol - 4 - yl 520-52-5 dihydrogen phosphate Rolicyclidine 1 - (1 - phenylcyclohexy) pyrrolidine 2201-39-0 STP, DOM 2,5 - dimethoxy - 4, α - dimethylphenethylamine 15588-95-1 Tenamfetamine (MDA) α - methyl - 3,4 - (methylendioxy) 4764-17-4 phenethylamine Tenocyclidine (TCP) 1 - [1 - (2 - thienyl) cyclohexyl] piperidine 21500-98-1 Thiofentanyl N - (1 [2- (2 - thienyl) ethyl] - 4 1165-22-6 piperidyl] - 4 - propionanilide TMA (+) - 3,4,5 - trimethoxy - α 1082-88-8 methylphenylethylamine Tên chất Tên khoa học Danh mục này bao gồm tất cả các muối bất kỳ khi nào có thể tồn tại của các chất thuộc danh mục nêu trên.
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
+Mã thông tin CAS 3 - methylthiofentanyl N- [3 - methyl - 1 [2 - (2 - thienyl) ethyl] - 86052-04-2 4 - piperidyl] propionanilide MMDA (±) - 5 - methoxy - 3,4 - methylenedioxy - 13674-05-0 α - methylphenylethylamine Morphine methobromide (5α,6α)-17-Methyl-7,8-didehydro-4,5125-23-5 và các chất dẫn xuất của epoxymorphinan-3,6-diol - bromomethane Morphine Nitơ hóa trị V (1:1) khác MPPP 1 - methyl - 4 - phenyl - 4 - piperidinol 13147-09-6 propionate (ester) (+) - Lysergide (LSD) 9,10 - didehydro -N,N- diethyl - 6 50-37-3 methylergoline - 8β carboxamide N - hydroxy MDA (±) - N - hydroxy - [α - methyl - 3,4 74698-47-8 (MDOH) (methylenedyoxy) phenethyl] hydroxylamine N-ethyl MDA (±) N - ethyl - methyl - 3,4 82801-81-8 (methylenedioxy) phenethylamine Para - fluorofentanyl 4’ - fluoro - N - (1 - phenethyl - 4 90736-23-5 piperidyl) propionanilide Parahexyl 3 - hexyl - 7, 8, 9, 10 - tetrahydro - 6, 6, 9 - 117-51-1 trimethyl - 6H - dibenzo [b,d] pyran - 1 - ol PEPAP 1 - phenethyl - 4 - phenyl - 4 - piperidinol 64-52-8 acetate PMA p - methoxy - α - methylphenethylamine 64-13-1 Psilocine, Psilotsin 3 - [2 - (dimetylamino) ethyl] indol - 4 - ol 520-53-6 Psilocybine 3 - [2 - dimetylaminoethyl] indol - 4 - yl 520-52-5 dihydrogen phosphate Rolicyclidine 1 - (1 - phenylcyclohexy) pyrrolidine 2201-39-0 STP, DOM 2,5 - dimethoxy - 4, α - dimethylphenethylamine 15588-95-1 Tenamfetamine (MDA) α - methyl - 3,4 - (methylendioxy) 4764-17-4 phenethylamine Tenocyclidine (TCP) 1 - [1 - (2 - thienyl) cyclohexyl] piperidine 21500-98-1 Thiofentanyl N - (1 [2- (2 - thienyl) ethyl] - 4 1165-22-6 piperidyl] - 4 - propionanilide TMA (+) - 3,4,5 - trimethoxy - α 1082-88-8 methylphenylethylamine Tên chất Tên khoa học Danh mục này bao gồm tất cả các muối bất kỳ khi nào có thể tồn tại của các chất thuộc danh mục nêu trên.
 
 ### Phụ lục 2. DANH MỤC HÓA CHẤT, KHOÁNG VẬT STT
 
@@ -1855,9 +1771,9 @@ Ví dụ:
 
 VX: O-Ethyl S-2-diisopropylaminoethyl methyl phosphonothiolate 4 Các chất khí gây bỏng chứa Lưu huỳnh (Sulfur mustards):
 
-ð 2-Chloroethylchloromethylsulfide ð Khí gây bỏng: Bis(2-chloroethyl)sulfide ð Bis(2-chloroethylthio) methane ð Sesquimustard:
+đ 2-Chloroethylchloromethylsulfide đ Khí gây bỏng: Bis(2-chloroethyl)sulfide đ Bis(2-chloroethylthio) methane đ Sesquimustard:
 
-1,2-Bis(2-chloroethylthio)ethane ð 1,3-Bis(2-chloroethylthio)-n-propane ð 1,4-Bis(2-chloroethylthio)-n-butane ð 1,5-Bis(2-chloroethylthio)-n-pentane ð Bis(2-chloroethylthiomethyl)ether ð Khí gây bỏng chứa Lưu huỳnh và Oxy:
+1,2-Bis(2-chloroethylthio)ethane đ 1,3-Bis(2-chloroethylthio)-n-propane đ 1,4-Bis(2-chloroethylthio)-n-butane đ 1,5-Bis(2-chloroethylthio)-n-pentane đ Bis(2-chloroethylthiomethyl)ether đ Khí gây bỏng chứa Lưu huỳnh và Oxy:
 
 Bis(2-chloroethylthioethyl) ether 5 Các hợp chất Lewisite (chứa Arsen): Lewisite 1: 2-Chlorovinyldichloroarsine Lewisite 2: Bis(2-chlorovinyl)chloroarsine Lewisite 3: Tris(2-chlorovinyl)arsine Số CAS Mã số HS 2931.00
 
@@ -1889,8 +1805,6 @@ Bis(2-chloroethylthioethyl) ether 5 Các hợp chất Lewisite (chứa Arsen): L
 
 2931.00 2931.00
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
-
 STT
 
 Tên hóa chất Số CAS 6 Hơi cay Nitơ (Nitrogen mustards): HN1:
@@ -1904,8 +1818,6 @@ QL: O-Ethyl O-2-diisopropylaminoethyl 57856-11-8 methylphosphonite 3 Chlorosarin
 2931.00 2931.00
 
 2931.00 2931.00 2931.00
-
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
 
 ### Phụ lục 3. DANH MỤC CÁC LOÀI HOANG DÃ NGUY CẤP, QUÝ, HIẾM
 
@@ -1929,7 +1841,9 @@ LỚP MỘC LAN
 
 MAGNOLIOPSIDA
 
-Họ dầu Dipterocarpaceae Chai lá cong Shorea falcata Kiền kiền Phú Quốc Hopea pierrei 10 Sao hình tim Hopea cordata 11 Sao mạng Cà Ná Hopea reticulata Họ Hoàng liên gai 12 Hoàng liên gai Họ Mao lương Berberidaceae Berberis julianae Ranunculaceae 13 Hoàng liên chân gà Coptis quinquesecta 14 Hoàng liên Trung Quốc Coptis chinensis Họ Ngũ gia bì Araliaceae 15 Sâm vũ diệp (Vũ diệp tam thất) Panax bipinnatifidus 16 Sâm Ngọc Linh Panax vietnamensis 17 Tam thất hoang Panax stipuleanatus CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016 LỚP HÀNH
+Họ dầu Dipterocarpaceae Chai lá cong Shorea falcata Kiền kiền Phú Quốc Hopea pierrei 10 Sao hình tim Hopea cordata 11 Sao mạng Cà Ná Hopea reticulata Họ Hoàng liên gai 12 Hoàng liên gai Họ Mao lương Berberidaceae Berberis julianae Ranunculaceae 13 Hoàng liên chân gà Coptis quinquesecta 14 Hoàng liên Trung Quốc Coptis chinensis Họ Ngũ gia bì Araliaceae 15 Sâm vũ diệp (Vũ diệp tam thất) Panax bipinnatifidus 16 Sâm Ngọc Linh Panax vietnamensis 17 Tam thất hoang Panax stipuleanatus
+
+LỚP HÀNH
 
 LILIOPSIDA
 
@@ -1937,7 +1851,11 @@ Họ lan Orchidaceae 18 Các loài Lan kim tuyến Anoectochilus spp.
 
 19 Các loài Lan hài Paphiopedilum spp.
 
-I B. Động vật STT Tên Việt Nam LỚP THÚ BỘ CÁNH DA Họ Chồn dơi Chồn bay (Cầy bay) BỘ LINH TRƯỞNG Họ Cu li Cu li lớn Cu li nhỏ Họ Khỉ Voọc bạc Đông Dương Voọc Cát Bà (Voọc đen đầu vàng) Voọc chà vá chân đen Voọc chà vá chân đỏ (Voọc chà vá chân nâu) Voọc chà vá chân xám Voọc đen Hà Tĩnh (Voọc gáy trắng) Voọc đen má trắng Voọc mông trắng Voọc mũi hếch Voọc xám Họ Vượn Vượn đen má hung Vượn đen má trắng Vượn đen tuyền Đông Bắc (Vượn Cao Vít) Vượn đen tuyền Tây Bắc BỘ THÚ ĂN THỊT Họ Chó Sói đỏ (Chó sói lửa) Họ Gấu Tên khoa học MAMMALIA DERMOPTERA Cynocephaliadea Cynocephalus variegatus PRIMATES Loricedea Nycticebus bengalensis Nycticebus pygmaeus Cercopithecidae Trachypithecus villosus Trachypithecus poliocephalus Pygathrix nigripes Pygathrix nemaeus Pygathrix cinerea Trachypithecus hatinhensis Trachypithecus francoisi Trachypithecus delacouri Rhinopithecus avunculus Trachypithecus barbei Hylobatidae Nomascus (Hylobates) gabriellae Nomascus (Hylobates) leucogenys Nomascus (Hylobates) nasutus Nomascus (Hylobates) concolor CARNIVORA Carnidae Cuon alpinus Ursidea CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016 STT 19 Gấu chó Tên Việt Nam Tên khoa học Ursus (Helarctos) malayanus Gấu ngựa Ursus (Selenarctos) thibetanus Họ Chồn Rái cá lông mũi Rái cá lông mượt Mustelidea Lutra sumatrana Lutrogale perspicillata Rái cá thường Rái cá vuốt bé Lutra lutra Aonyx cinereus Họ Cầy Cầy mực (Cầy đen) Họ Mèo Viverridae Arctictis binturong Báo gấm Felidea Neofelis nebulosa Báo hoa mai Beo lửa (Beo vàng) Panthera pardus Catopuma temminckii Hổ Mèo cá Mèo gấm Panthera tigris Prionailurus viverrinus Pardofelis marmorata BỘ CÓ VÒI Voi
+I B. Động vật STT Tên Việt Nam LỚP THÚ BỘ CÁNH DA Họ Chồn dơi Chồn bay (Cầy bay) BỘ LINH TRƯỞNG Họ Cu li Cu li lớn Cu li nhỏ Họ Khỉ Voọc bạc Đông Dương Voọc Cát Bà (Voọc đen đầu vàng) Voọc chà vá chân đen Voọc chà vá chân đỏ (Voọc chà vá chân nâu) Voọc chà vá chân xám Voọc đen Hà Tĩnh (Voọc gáy trắng) Voọc đen má trắng Voọc mông trắng Voọc mũi hếch Voọc xám Họ Vượn Vượn đen má hung Vượn đen má trắng Vượn đen tuyền Đông Bắc (Vượn Cao Vít) Vượn đen tuyền Tây Bắc BỘ THÚ ĂN THỊT Họ Chó Sói đỏ (Chó sói lửa) Họ Gấu Tên khoa học MAMMALIA DERMOPTERA Cynocephaliadea Cynocephalus variegatus PRIMATES Loricedea Nycticebus bengalensis Nycticebus pygmaeus Cercopithecidae Trachypithecus villosus Trachypithecus poliocephalus Pygathrix nigripes Pygathrix nemaeus Pygathrix cinerea Trachypithecus hatinhensis Trachypithecus francoisi Trachypithecus delacouri Rhinopithecus avunculus Trachypithecus barbei Hylobatidae Nomascus (Hylobates) gabriellae Nomascus (Hylobates) leucogenys Nomascus (Hylobates) nasutus Nomascus (Hylobates) concolor CARNIVORA Carnidae Cuon alpinus Ursidea
+
+STT
+
+19 Gấu chó Tên Việt Nam Tên khoa học Ursus (Helarctos) malayanus Gấu ngựa Ursus (Selenarctos) thibetanus Họ Chồn Rái cá lông mũi Rái cá lông mượt Mustelidea Lutra sumatrana Lutrogale perspicillata Rái cá thường Rái cá vuốt bé Lutra lutra Aonyx cinereus Họ Cầy Cầy mực (Cầy đen) Họ Mèo Viverridae Arctictis binturong Báo gấm Felidea Neofelis nebulosa Báo hoa mai Beo lửa (Beo vàng) Panthera pardus Catopuma temminckii Hổ Mèo cá Mèo gấm Panthera tigris Prionailurus viverrinus Pardofelis marmorata BỘ CÓ VÒI Voi
 
 PROBOSCIDEA
 
@@ -1957,7 +1875,7 @@ Họ Hươu nai Hươu vàng Hươu xạ Mang lớn Mang Trường Sơn Nai cà 
 
 ARTIODACTYLA
 
-Cervidea CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
+Cervidea
 
 STT
 
@@ -2015,7 +1933,11 @@ Họ Trĩ
 
 GALLIFORMES
 
-Phasianidea CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016 STT Tên Việt Nam Tên khoa học Gà so cổ hung Arborophila davidi Gà lôi lam mào trắng Lophura edwardsi Gà lôi tía Tragopan temminckii Gà tiền mặt đỏ Polyplectron germaini Gà tiền mặt vàng Polyplectron bicalcaratum
+Phasianidea
+
+STT
+
+Tên Việt Nam Tên khoa học Gà so cổ hung Arborophila davidi Gà lôi lam mào trắng Lophura edwardsi Gà lôi tía Tragopan temminckii Gà tiền mặt đỏ Polyplectron germaini Gà tiền mặt vàng Polyplectron bicalcaratum
 
 BỘ SẾU
 
@@ -2049,7 +1971,7 @@ BỘ RÙA
 
 TESTUDINES
 
-Họ Rùa da Dermochelyidae Rùa da Dermochelys coriacea Họ Vích Cheloniidae Đồi mồi Eretmochelys imbricata Đồi mồi dứa Lepidochelys olivacea Quản đồng Caretta caretta CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
+Họ Rùa da Dermochelyidae Rùa da Dermochelys coriacea Họ Vích Cheloniidae Đồi mồi Eretmochelys imbricata Đồi mồi dứa Lepidochelys olivacea Quản đồng Caretta caretta
 
 STT
 
@@ -2077,7 +1999,7 @@ Họ cá đao Cá đao nước ngọt
 
 PRISTIFORMES
 
-Pristidae Pristis microdon CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
+Pristidae Pristis microdon
 
 ### Phụ lục 4. DANH MỤC NGÀNH, NGHỀ ĐẦU TƯ KINH DOANH CÓ ĐIỀU KIỆN STT
 
@@ -2087,21 +2009,25 @@ Kinh doanh bảo hiểm Kinh doanh tái bảo hiểm Môi giới bảo hiểm Đ
 
 STT
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016 Ngành, nghề Kinh doanh dịch vụ tư vấn xác định giá trị doanh nghiệp để cổ phần hóa Kinh doanh xổ số Kinh doanh trò chơi điện tử có thưởng dành cho người nước ngoài Kinh doanh dịch vụ đòi nợ Kinh doanh dịch vụ mua bán nợ Kinh doanh dịch vụ xếp hạng tín nhiệm Kinh doanh casino Kinh doanh dịch vụ đặt cược Kinh doanh dịch vụ quản lý quỹ hưu trí tự nguyện Kinh doanh xăng dầu Kinh doanh khí Kinh doanh dịch vụ giám định thương mại Kinh doanh vật liệu nổ công nghiệp (bao gồm cả hoạt động tiêu hủy) Kinh doanh tiền chất thuốc nổ Kinh doanh ngành, nghề có sử dụng vật liệu nổ công nghiệp và tiền chất thuốc nổ Kinh doanh dịch vụ nổ mìn Kinh doanh hóa chất trừ hóa chất bị cấm theo Công ước Quốc tế về cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học Kinh doanh phân bón vô cơ Kinh doanh rượu Kinh doanh sản phẩm thuốc lá, nguyên liệu thuốc lá, máy móc thiết bị thuộc chuyên ngành thuốc lá Hoạt động Sở giao dịch hàng hóa Hoạt động phát điện, truyền tải, phân phối, bán buôn, bán lẻ, xuất, nhập khẩu điện, tư vấn chuyên ngành điện lực Kinh doanh thực phẩm thuộc lĩnh vực quản lý chuyên ngành của Bộ Công Thương Xuất khẩu gạo Kinh doanh tạm nhập, tái xuất hàng hóa có thuế tiêu thụ đặc biệt Kinh doanh tạm nhập, tái xuất hàng thực phẩm đông lạnh Kinh doanh tạm nhập, tái xuất hàng hóa thuộc Danh mục hàng hóa đã qua sử dụng Nhượng quyền thương mại Kinh doanh than Kinh doanh dịch vụ Lô-gi-stíc Kinh doanh khoáng sản Kinh doanh tiền chất công nghiệp Hoạt động mua bán hàng hóa và các hoạt động liên quan trực tiếp đến hoạt động mua bán hàng hóa của nhà đầu tư nước ngoài CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
+Ngành, nghề Kinh doanh dịch vụ tư vấn xác định giá trị doanh nghiệp để cổ phần hóa Kinh doanh xổ số Kinh doanh trò chơi điện tử có thưởng dành cho người nước ngoài Kinh doanh dịch vụ đòi nợ Kinh doanh dịch vụ mua bán nợ Kinh doanh dịch vụ xếp hạng tín nhiệm Kinh doanh casino Kinh doanh dịch vụ đặt cược Kinh doanh dịch vụ quản lý quỹ hưu trí tự nguyện Kinh doanh xăng dầu Kinh doanh khí Kinh doanh dịch vụ giám định thương mại Kinh doanh vật liệu nổ công nghiệp (bao gồm cả hoạt động tiêu hủy) Kinh doanh tiền chất thuốc nổ Kinh doanh ngành, nghề có sử dụng vật liệu nổ công nghiệp và tiền chất thuốc nổ Kinh doanh dịch vụ nổ mìn Kinh doanh hóa chất trừ hóa chất bị cấm theo Công ước Quốc tế về cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học Kinh doanh phân bón vô cơ Kinh doanh rượu Kinh doanh sản phẩm thuốc lá, nguyên liệu thuốc lá, máy móc thiết bị thuộc chuyên ngành thuốc lá Hoạt động Sở giao dịch hàng hóa Hoạt động phát điện, truyền tải, phân phối, bán buôn, bán lẻ, xuất, nhập khẩu điện, tư vấn chuyên ngành điện lực Kinh doanh thực phẩm thuộc lĩnh vực quản lý chuyên ngành của Bộ Công Thương Xuất khẩu gạo Kinh doanh tạm nhập, tái xuất hàng hóa có thuế tiêu thụ đặc biệt Kinh doanh tạm nhập, tái xuất hàng thực phẩm đông lạnh Kinh doanh tạm nhập, tái xuất hàng hóa thuộc Danh mục hàng hóa đã qua sử dụng Nhượng quyền thương mại Kinh doanh than Kinh doanh dịch vụ Lô-gi-stíc Kinh doanh khoáng sản Kinh doanh tiền chất công nghiệp Hoạt động mua bán hàng hóa và các hoạt động liên quan trực tiếp đến hoạt động mua bán hàng hóa của nhà đầu tư nước ngoài
 
 STT
 
-Ngành, nghề 65 Hoạt động thương mại điện tử 66 Hoạt động dầu khí 67 Kinh doanh dịch vụ đánh giá sự phù hợp với thiết bị áp lực, thiết bị nâng đặc thù chuyên ngành công nghiệp, hóa chất, vật liệu nổ công nghiệp, trang thiết bị khai thác mỏ, dầu khí, trừ các thiết bị, phương tiện thăm dò, khai thác trên biển 68 Hoạt động dạy nghề 69 Hoạt động liên kết đào tạo nghề trình độ trung cấp, cao đẳng với cơ sở dạy nghề của nước ngoài, cơ sở dạy nghề có vốn đầu tư nước ngoài 70 Kinh doanh dịch vụ phòng cháy, chữa cháy 71 Kinh doanh dịch vụ đánh giá kỹ năng nghề 72 Kinh doanh dịch vụ kiểm định chất lượng chương trình liên kết đào tạo nghề với cơ sở dạy nghề nước ngoài và cơ sở dạy nghề có vốn đầu tư nước ngoài tại Việt Nam 73 Kinh doanh dịch vụ kiểm định kỹ thuật an toàn lao động đối với các máy, thiết bị vật tư có yêu cầu nghiêm ngặt về an toàn lao động 74 Kinh doanh dịch vụ huấn luyện an toàn lao động, vệ sinh lao động 75 Kinh doanh dịch vụ việc làm 76 Kinh doanh dịch vụ đưa người lao động đi làm việc ở nước ngoài 77 Kinh doanh dịch vụ cai nghiện ma túy tự nguyện 78 Kinh doanh dịch vụ chứng nhận và công bố hợp quy 79 Kinh doanh dịch vụ cho thuê lại lao động 80 Kinh doanh vận tải đường bộ 81 Kinh doanh dịch vụ bảo hành, bảo dưỡng xe ô tô 82 Kinh doanh dịch vụ kiểm định xe cơ giới 83 Kinh doanh dịch vụ đào tạo lái xe ô tô 84 Kinh doanh dịch vụ đào tạo thẩm tra viên an toàn giao thông 85 Kinh doanh dịch vụ sát hạch lái xe 86 Kinh doanh dịch vụ thẩm tra an toàn giao thông 87 Kinh doanh vận tải đường thủy 88 Kinh doanh dịch vụ đóng mới, hoán cải, sửa chữa, phục hồi phương tiện thủy nội địa 89 Kinh doanh dịch vụ đào tạo thuyền viên và người lái phương tiện thủy nội địa 90 Kinh doanh vận tải biển, dịch vụ đại lý tàu biển 91 Kinh doanh theo phương thức bán hàng đa cấp 92 Kinh doanh dịch vụ lai dắt tàu biển 93 Nhập khẩu, phá dỡ tàu biển đã qua sử dụng 94 Kinh doanh dịch vụ đóng mới, hoán cải, sửa chữa tàu biển 95 Kinh doanh khai thác cảng biển 96 Kinh doanh vận tải hàng không CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
+Ngành, nghề 65 Hoạt động thương mại điện tử 66 Hoạt động dầu khí 67 Kinh doanh dịch vụ đánh giá sự phù hợp với thiết bị áp lực, thiết bị nâng đặc thù chuyên ngành công nghiệp, hóa chất, vật liệu nổ công nghiệp, trang thiết bị khai thác mỏ, dầu khí, trừ các thiết bị, phương tiện thăm dò, khai thác trên biển 68 Hoạt động dạy nghề 69 Hoạt động liên kết đào tạo nghề trình độ trung cấp, cao đẳng với cơ sở dạy nghề của nước ngoài, cơ sở dạy nghề có vốn đầu tư nước ngoài 70 Kinh doanh dịch vụ phòng cháy, chữa cháy 71 Kinh doanh dịch vụ đánh giá kỹ năng nghề 72 Kinh doanh dịch vụ kiểm định chất lượng chương trình liên kết đào tạo nghề với cơ sở dạy nghề nước ngoài và cơ sở dạy nghề có vốn đầu tư nước ngoài tại Việt Nam 73 Kinh doanh dịch vụ kiểm định kỹ thuật an toàn lao động đối với các máy, thiết bị vật tư có yêu cầu nghiêm ngặt về an toàn lao động 74 Kinh doanh dịch vụ huấn luyện an toàn lao động, vệ sinh lao động 75 Kinh doanh dịch vụ việc làm 76 Kinh doanh dịch vụ đưa người lao động đi làm việc ở nước ngoài 77 Kinh doanh dịch vụ cai nghiện ma túy tự nguyện 78 Kinh doanh dịch vụ chứng nhận và công bố hợp quy 79 Kinh doanh dịch vụ cho thuê lại lao động 80 Kinh doanh vận tải đường bộ 81 Kinh doanh dịch vụ bảo hành, bảo dưỡng xe ô tô 82 Kinh doanh dịch vụ kiểm định xe cơ giới 83 Kinh doanh dịch vụ đào tạo lái xe ô tô 84 Kinh doanh dịch vụ đào tạo thẩm tra viên an toàn giao thông 85 Kinh doanh dịch vụ sát hạch lái xe 86 Kinh doanh dịch vụ thẩm tra an toàn giao thông 87 Kinh doanh vận tải đường thủy 88 Kinh doanh dịch vụ đóng mới, hoán cải, sửa chữa, phục hồi phương tiện thủy nội địa 89 Kinh doanh dịch vụ đào tạo thuyền viên và người lái phương tiện thủy nội địa 90 Kinh doanh vận tải biển, dịch vụ đại lý tàu biển 91 Kinh doanh theo phương thức bán hàng đa cấp 92 Kinh doanh dịch vụ lai dắt tàu biển 93 Nhập khẩu, phá dỡ tàu biển đã qua sử dụng 94 Kinh doanh dịch vụ đóng mới, hoán cải, sửa chữa tàu biển 95 Kinh doanh khai thác cảng biển 96 Kinh doanh vận tải hàng không
 
 STT
 
-Ngành, nghề 97 Kinh doanh dịch vụ thiết kế, sản xuất, bảo dưỡng hoặc thử nghiệm tàu bay, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị tàu bay tại Việt Nam 98 Kinh doanh cảng hàng không, sân bay 99 Kinh doanh dịch vụ hàng không tại cảng hàng không, sân bay 100 Kinh doanh dịch vụ cung cấp bảo đảm hoạt động bay 101 Kinh doanh dịch vụ đào tạo, huấn luyện nghiệp vụ nhân viên hàng không 102 Kinh doanh vận tải đường sắt 103 Kinh doanh kết cấu hạ tầng đường sắt 104 Kinh doanh đường sắt đô thị 105 Kinh doanh dịch vụ vận tải đa phương thức 106 Kinh doanh dịch vụ vận chuyển hàng nguy hiểm bằng phương tiện giao thông đường bộ, đường thủy 107 Kinh doanh vận tải đường ống 108 Kinh doanh dịch vụ bảo đảm hàng hải 109 Kinh doanh bất động sản 110 Kinh doanh dịch vụ đào tạo, bồi dưỡng kiến thức về môi giới bất động sản, định giá bất động sản, quản lý điều hành sàn giao dịch bất động sản 111 Kinh doanh dịch vụ đào tạo, bồi dưỡng kiến thức chuyên môn, nghiệp vụ quản lý vận hành nhà chung cư 112 Kinh doanh dịch vụ bồi dưỡng nghiệp vụ quản lý dự án đầu tư xây dựng công trình 113 Kinh doanh dịch vụ tư vấn quản lý dự án 114 Kinh doanh dịch vụ khảo sát xây dựng 115 Kinh doanh dịch vụ tổ chức thiết kế, thẩm tra thiết kế xây dựng 116 Kinh doanh dịch vụ tư vấn giám sát thi công xây dựng công trình 117 Kinh doanh dịch vụ thi công xây dựng công trình 118 Kinh doanh dịch vụ lập, thẩm tra xây dựng dự án đầu tư xây dựng 119 Hoạt động xây dựng của nhà đầu tư nước ngoài 120 Kinh doanh dịch vụ quản lý chi phí đầu tư xây dựng 121 Kinh doanh dịch vụ kiểm định, chứng nhận sự phù hợp về chất lượng công trình xây dựng 122 Kinh doanh dịch vụ quản lý vận hành hệ thống chiếu sáng, cây xanh 123 Kinh doanh dịch vụ quản lý, vận hành hệ thống cơ sở hạ tầng dùng chung 124 Kinh doanh dịch vụ lập thiết kế quy hoạch xây dựng 125 Kinh doanh dịch vụ lập quy hoạch đô thị do tổ chức, cá nhân nước ngoài thực hiện 126 Kinh doanh sản phẩm amiang trắng thuộc nhóm Serpentine 127 Kinh doanh dịch vụ bưu chính 128 Kinh doanh dịch vụ viễn thông CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016 STT Ngành, nghề Nhập khẩu thiết bị phát, thu phát sóng vô tuyến điện Kinh doanh dịch vụ chứng thực chữ ký số Thành lập, hoạt động nhà xuất bản Kinh doanh dịch vụ in Kinh doanh dịch vụ phát hành xuất bản phẩm Kinh doanh dịch vụ mạng xã hội Kinh doanh trò chơi trên mạng Kinh doanh dịch vụ phát thanh, truyền hình trả tiền Kinh doanh dịch vụ thiết lập trang thông tin điện tử tổng hợp Dịch vụ gia công, tái chế, sửa chữa, làm mới sản phẩm công nghệ thông tin đã qua sử dụng thuộc danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu cho đối tác nước ngoài Kinh doanh dịch vụ truyền hình theo yêu cầu Cung cấp dịch vụ nội dung thông tin, dịch vụ công nghệ thông tin trên mạng viễn thông di động, mạng Internet Kinh doanh các thiết bị gây nhiễu, phá sóng thông tin di động Kinh doanh sản phẩm và dịch vụ an toàn thông tin Hoạt động của cơ sở giáo dục đại học Hoạt động của cơ sở giáo dục có vốn đầu tư nước ngoài, văn phòng đại diện giáo dục nước ngoài tại Việt Nam, phân hiệu cơ sở giáo dục có vốn đầu tư nước ngoài Hoạt động của cơ sở giáo dục thường xuyên Hoạt động của trung tâm giáo dục Quốc phòng - An ninh sinh viên Hoạt động của cơ sở giáo dục phổ thông Hoạt động giáo dục trung cấp chuyên nghiệp Hoạt động của các trường chuyên biệt Hoạt động của cơ sở giáo dục mầm non Hoạt động liên kết đào tạo với nước ngoài Dịch vụ tổ chức dạy thêm học thêm Khai thác thủy sản Kinh doanh ngư cụ và trang thiết bị khai thác thủy sản Kinh doanh thủy sản Kinh doanh thức ăn thủy sản Kinh doanh chế phẩm sinh học, vi sinh vật, hóa chất, chất xử lý cải tạo môi trường trong nuôi trồng thủy sản Kinh doanh dịch vụ khảo nghiệm giống thủy sản Kinh doanh dịch vụ khảo nghiệm thức ăn thủy sản Nuôi sinh sản, nuôi sinh trưởng, trồng cấy nhân tạo các loài động vật, thực vật hoang dã theo Phụ lục của Công ước CITES CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
+Ngành, nghề 97 Kinh doanh dịch vụ thiết kế, sản xuất, bảo dưỡng hoặc thử nghiệm tàu bay, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị tàu bay tại Việt Nam 98 Kinh doanh cảng hàng không, sân bay 99 Kinh doanh dịch vụ hàng không tại cảng hàng không, sân bay 100 Kinh doanh dịch vụ cung cấp bảo đảm hoạt động bay 101 Kinh doanh dịch vụ đào tạo, huấn luyện nghiệp vụ nhân viên hàng không 102 Kinh doanh vận tải đường sắt 103 Kinh doanh kết cấu hạ tầng đường sắt 104 Kinh doanh đường sắt đô thị 105 Kinh doanh dịch vụ vận tải đa phương thức 106 Kinh doanh dịch vụ vận chuyển hàng nguy hiểm bằng phương tiện giao thông đường bộ, đường thủy 107 Kinh doanh vận tải đường ống 108 Kinh doanh dịch vụ bảo đảm hàng hải 109 Kinh doanh bất động sản 110 Kinh doanh dịch vụ đào tạo, bồi dưỡng kiến thức về môi giới bất động sản, định giá bất động sản, quản lý điều hành sàn giao dịch bất động sản 111 Kinh doanh dịch vụ đào tạo, bồi dưỡng kiến thức chuyên môn, nghiệp vụ quản lý vận hành nhà chung cư 112 Kinh doanh dịch vụ bồi dưỡng nghiệp vụ quản lý dự án đầu tư xây dựng công trình 113 Kinh doanh dịch vụ tư vấn quản lý dự án 114 Kinh doanh dịch vụ khảo sát xây dựng 115 Kinh doanh dịch vụ tổ chức thiết kế, thẩm tra thiết kế xây dựng 116 Kinh doanh dịch vụ tư vấn giám sát thi công xây dựng công trình 117 Kinh doanh dịch vụ thi công xây dựng công trình 118 Kinh doanh dịch vụ lập, thẩm tra xây dựng dự án đầu tư xây dựng 119 Hoạt động xây dựng của nhà đầu tư nước ngoài 120 Kinh doanh dịch vụ quản lý chi phí đầu tư xây dựng 121 Kinh doanh dịch vụ kiểm định, chứng nhận sự phù hợp về chất lượng công trình xây dựng 122 Kinh doanh dịch vụ quản lý vận hành hệ thống chiếu sáng, cây xanh 123 Kinh doanh dịch vụ quản lý, vận hành hệ thống cơ sở hạ tầng dùng chung 124 Kinh doanh dịch vụ lập thiết kế quy hoạch xây dựng 125 Kinh doanh dịch vụ lập quy hoạch đô thị do tổ chức, cá nhân nước ngoài thực hiện 126 Kinh doanh sản phẩm amiang trắng thuộc nhóm Serpentine 127 Kinh doanh dịch vụ bưu chính 128 Kinh doanh dịch vụ viễn thông
+
+STT
+
+Ngành, nghề Nhập khẩu thiết bị phát, thu phát sóng vô tuyến điện Kinh doanh dịch vụ chứng thực chữ ký số Thành lập, hoạt động nhà xuất bản Kinh doanh dịch vụ in Kinh doanh dịch vụ phát hành xuất bản phẩm Kinh doanh dịch vụ mạng xã hội Kinh doanh trò chơi trên mạng Kinh doanh dịch vụ phát thanh, truyền hình trả tiền Kinh doanh dịch vụ thiết lập trang thông tin điện tử tổng hợp Dịch vụ gia công, tái chế, sửa chữa, làm mới sản phẩm công nghệ thông tin đã qua sử dụng thuộc danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu cho đối tác nước ngoài Kinh doanh dịch vụ truyền hình theo yêu cầu Cung cấp dịch vụ nội dung thông tin, dịch vụ công nghệ thông tin trên mạng viễn thông di động, mạng Internet Kinh doanh các thiết bị gây nhiễu, phá sóng thông tin di động Kinh doanh sản phẩm và dịch vụ an toàn thông tin Hoạt động của cơ sở giáo dục đại học Hoạt động của cơ sở giáo dục có vốn đầu tư nước ngoài, văn phòng đại diện giáo dục nước ngoài tại Việt Nam, phân hiệu cơ sở giáo dục có vốn đầu tư nước ngoài Hoạt động của cơ sở giáo dục thường xuyên Hoạt động của trung tâm giáo dục Quốc phòng - An ninh sinh viên Hoạt động của cơ sở giáo dục phổ thông Hoạt động giáo dục trung cấp chuyên nghiệp Hoạt động của các trường chuyên biệt Hoạt động của cơ sở giáo dục mầm non Hoạt động liên kết đào tạo với nước ngoài Dịch vụ tổ chức dạy thêm học thêm Khai thác thủy sản Kinh doanh ngư cụ và trang thiết bị khai thác thủy sản Kinh doanh thủy sản Kinh doanh thức ăn thủy sản Kinh doanh chế phẩm sinh học, vi sinh vật, hóa chất, chất xử lý cải tạo môi trường trong nuôi trồng thủy sản Kinh doanh dịch vụ khảo nghiệm giống thủy sản Kinh doanh dịch vụ khảo nghiệm thức ăn thủy sản Nuôi sinh sản, nuôi sinh trưởng, trồng cấy nhân tạo các loài động vật, thực vật hoang dã theo Phụ lục của Công ước CITES
 
 STT
 
 Ngành, nghề 161 Nuôi sinh sản, nuôi sinh trưởng, trồng cấy nhân tạo các loài động vật, thực vật hoang dã, nguy cấp, quý, hiếm không quy định tại các Phụ lục của Công ước CITES 162 Nuôi sinh sản, nuôi sinh trưởng động vật hoang dã thông thường 163 Xuất khẩu, nhập khẩu, tái xuất khẩu, quá cảnh và nhập nội từ biển mẫu vật từ tự nhiên quy định tại các Phụ lục của Công ước CITES 164 Xuất khẩu, nhập khẩu, tái xuất khẩu mẫu vật nuôi sinh sản, nuôi sinh trưởng, trồng cấy nhân tạo quy định tại các Phụ lục của Công ước CITES 165 Kinh doanh thuốc bảo vệ thực vật 166 Kinh doanh dịch vụ xử lý vật thể thuộc diện kiểm dịch thực vật 167 Kinh doanh dịch vụ khảo nghiệm thuốc bảo vệ thực vật 168 Kinh doanh dịch vụ bảo vệ thực vật 169 Kinh doanh thuốc thú y, chế phẩm sinh học, vắc xin, vi sinh vật, hóa chất dùng trong thú y 170 Kinh doanh dịch vụ kỹ thuật về thú y 171 Kinh doanh dịch vụ xét nghiệm, phẫu thuật động vật 172 Kinh doanh dịch vụ tiêm phòng, chẩn đoán bệnh, kê đơn, chữa bệnh, chăm sóc sức khỏe động vật 173 Kinh doanh dịch vụ thử nghiệm, khảo nghiệm thuốc thú y (bao gồm thuốc thú y, thuốc thú y thủy sản, vắc xin, chế phẩm sinh học, vi sinh vật, hóa chất dùng trong thú y, thú y thủy sản) 174 Kinh doanh dịch vụ chăn nuôi tập trung, sản xuất con giống; giết mổ động vật;
 
-cách ly kiểm dịch động vật, sản phẩm động vật; sản xuất nguyên liệu có nguồn gốc động vật để sản xuất thức ăn chăn nuôi, sơ chế, chế biến, bảo quản động vật, sản phẩm động vật; kinh doanh sản phẩm động vật, sơ chế, chế biến, bao gói, bảo quản sản phẩm động vật 175 Kinh doanh thực phẩm thuộc lĩnh vực quản lý chuyên ngành của Bộ Nông nghiệp và Phát triển nông thôn 176 Kinh doanh, khảo nghiệm phân bón hữu cơ 177 Kinh doanh giống cây trồng, vật nuôi 178 Sản xuất thức ăn chăn nuôi 179 Nhập khẩu thức ăn chăn nuôi 180 Xuất khẩu, nhập khẩu động vật, thực vật hoang dã quý hiếm, trên cạn nguy cấp cần kiểm soát theo Phụ lục của Công ước CITES 181 Kinh doanh thực vật rừng, động vật rừng hạn chế khai thác, sử dụng vì mục đích thương mại 182 Kinh doanh cây cảnh, cây bóng mát, cây cổ thụ từ rừng tự nhiên trong nước 183 Kinh doanh củi than từ gỗ hoặc củi có nguồn gốc từ gỗ rừng tự nhiên trong nước 184 Kinh doanh tinh, phôi, trứng giống và ấu trùng CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016
+cách ly kiểm dịch động vật, sản phẩm động vật; sản xuất nguyên liệu có nguồn gốc động vật để sản xuất thức ăn chăn nuôi, sơ chế, chế biến, bảo quản động vật, sản phẩm động vật; kinh doanh sản phẩm động vật, sơ chế, chế biến, bao gói, bảo quản sản phẩm động vật 175 Kinh doanh thực phẩm thuộc lĩnh vực quản lý chuyên ngành của Bộ Nông nghiệp và Phát triển nông thôn 176 Kinh doanh, khảo nghiệm phân bón hữu cơ 177 Kinh doanh giống cây trồng, vật nuôi 178 Sản xuất thức ăn chăn nuôi 179 Nhập khẩu thức ăn chăn nuôi 180 Xuất khẩu, nhập khẩu động vật, thực vật hoang dã quý hiếm, trên cạn nguy cấp cần kiểm soát theo Phụ lục của Công ước CITES 181 Kinh doanh thực vật rừng, động vật rừng hạn chế khai thác, sử dụng vì mục đích thương mại 182 Kinh doanh cây cảnh, cây bóng mát, cây cổ thụ từ rừng tự nhiên trong nước 183 Kinh doanh củi than từ gỗ hoặc củi có nguồn gốc từ gỗ rừng tự nhiên trong nước 184 Kinh doanh tinh, phôi, trứng giống và ấu trùng
 
 STT
 
@@ -2109,7 +2035,11 @@ Ngành, nghề 185 Kinh doanh dịch vụ chế phẩm sinh học, vi sinh vật
 
 STT
 
-CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016 Ngành, nghề Kinh doanh mũ bảo hiểm cho người đi mô tô, xe máy Kinh doanh dịch vụ đánh giá, định giá và giám định công nghệ Kinh doanh dịch vụ đại diện quyền sở hữu trí tuệ Sản xuất phim Kinh doanh dịch vụ giám định cổ vật Kinh doanh dịch vụ lập quy hoạch dự án hoặc tổ chức thi công, giám sát thi công dự án bảo quản, tu bổ và phục hồi di tích Kinh doanh dịch vụ karaoke, vũ trường Kinh doanh dịch vụ lữ hành Kinh doanh hoạt động thể thao Kinh doanh dịch vụ biểu diễn nghệ thuật, trình diễn thời trang, tổ chức thi người đẹp, người mẫu Kinh doanh bản ghi âm, ghi hình ca múa nhạc, sân khấu Kinh doanh dịch vụ tổ chức lễ hội Kinh doanh tác phẩm mỹ thuật, nhiếp ảnh Kinh doanh dịch vụ lưu trú Kinh doanh dịch vụ quảng cáo Mua bán di vật, cổ vật, bảo vật quốc gia Kinh doanh dịch vụ bảo tàng Kinh doanh trò chơi điện tử (trừ kinh doanh trò chơi điện tử có thưởng dành cho người nước ngoài và kinh doanh trò chơi điện tử có thưởng trên mạng) Xuất khẩu di vật, cổ vật không thuộc sở hữu nhà nước, sở hữu của tổ chức chính trị, tổ chức chính trị - xã hội; nhập khẩu hàng hóa văn hóa thuộc diện quản lý chuyên ngành của Bộ Văn hóa, Thể thao và Du lịch Kinh doanh dịch vụ giám định quyền tác giả, quyền liên quan Kinh doanh dịch vụ tư vấn điều tra, đánh giá đất đai Kinh doanh dịch vụ về lập quy hoạch, kế hoạch sử dụng đất Kinh doanh dịch vụ xây dựng hạ tầng kỹ thuật công nghệ thông tin, xây dựng phần mềm của hệ thống thông tin đất đai Kinh doanh dịch vụ xây dựng cơ sở dữ liệu đất đai Kinh doanh dịch vụ xác định giá đất Kinh doanh dịch vụ đấu giá quyền sử dụng đất Kinh doanh dịch vụ đo đạc và bản đồ Kinh doanh dịch vụ khoan nước dưới đất Kinh doanh dịch vụ thăm dò nước dưới đất Kinh doanh dịch vụ khai thác, xử lý và cung cấp nước Kinh doanh dịch vụ thoát nước Kinh doanh dịch vụ thăm dò khoáng sản CÔNG BÁO/Số 141 + 142/Ngày 01-02-2016 STT Ngành, nghề Khai thác khoáng sản Kinh doanh dịch vụ quản lý chất thải nguy hại Nhập khẩu phế liệu Kinh doanh dịch vụ quan trắc môi trường Kinh doanh dịch vụ tư vấn lập báo cáo đánh giá môi trường chiến lược, đánh giá tác động môi trường, đề án bảo vệ môi trường chi tiết 254 Kinh doanh chế phẩm sinh học 255 Kinh doanh dịch vụ thu hồi, vận chuyển, xử lý sản phẩm thải bỏ 256 Hoạt động kinh doanh của các ngân hàng thương mại 257 Hoạt động kinh doanh của các tổ chức tín dụng phi ngân hàng 258 Hoạt động kinh doanh của ngân hàng hợp tác xã, quỹ tín dụng nhân dân, tổ chức tài chính vi mô 259 Cung ứng dịch vụ trung gian thanh toán 260 Cung ứng dịch vụ thông tin tín dụng 261 Hoạt động ngoại hối 262 Kinh doanh mua, bán vàng miếng 263 Sản xuất vàng miếng, xuất khẩu vàng nguyên liệu và nhập khẩu vàng nguyên liệu để sản xuất vàng miếng 264 Sản xuất vàng trang sức, mỹ nghệ 265 Nhập khẩu hàng hóa thuộc diện quản lý chuyên ngành của Ngân hàng Nhà nước (cửa kho tiền) 266 Hoạt động in, đúc tiền 267 Kinh doanh quân trang, quân dụng cho lực lượng vũ trang, vũ khí quân dụng, trang thiết bị, kỹ thuật, khí tài, phương tiện chuyên dùng quân sự, công an; linh kiện, bộ phận, phụ tùng, vật tư và trang thiết bị đặc chủng, công nghệ chuyên dùng chế tạo chúng 268 Dự báo, cảnh báo khí tượng thủy văn VĂN PHÒNG QUỐC HỘI
+Ngành, nghề Kinh doanh mũ bảo hiểm cho người đi mô tô, xe máy Kinh doanh dịch vụ đánh giá, định giá và giám định công nghệ Kinh doanh dịch vụ đại diện quyền sở hữu trí tuệ Sản xuất phim Kinh doanh dịch vụ giám định cổ vật Kinh doanh dịch vụ lập quy hoạch dự án hoặc tổ chức thi công, giám sát thi công dự án bảo quản, tu bổ và phục hồi di tích Kinh doanh dịch vụ karaoke, vũ trường Kinh doanh dịch vụ lữ hành Kinh doanh hoạt động thể thao Kinh doanh dịch vụ biểu diễn nghệ thuật, trình diễn thời trang, tổ chức thi người đẹp, người mẫu Kinh doanh bản ghi âm, ghi hình ca múa nhạc, sân khấu Kinh doanh dịch vụ tổ chức lễ hội Kinh doanh tác phẩm mỹ thuật, nhiếp ảnh Kinh doanh dịch vụ lưu trú Kinh doanh dịch vụ quảng cáo Mua bán di vật, cổ vật, bảo vật quốc gia Kinh doanh dịch vụ bảo tàng Kinh doanh trò chơi điện tử (trừ kinh doanh trò chơi điện tử có thưởng dành cho người nước ngoài và kinh doanh trò chơi điện tử có thưởng trên mạng) Xuất khẩu di vật, cổ vật không thuộc sở hữu nhà nước, sở hữu của tổ chức chính trị, tổ chức chính trị - xã hội; nhập khẩu hàng hóa văn hóa thuộc diện quản lý chuyên ngành của Bộ Văn hóa, Thể thao và Du lịch Kinh doanh dịch vụ giám định quyền tác giả, quyền liên quan Kinh doanh dịch vụ tư vấn điều tra, đánh giá đất đai Kinh doanh dịch vụ về lập quy hoạch, kế hoạch sử dụng đất Kinh doanh dịch vụ xây dựng hạ tầng kỹ thuật công nghệ thông tin, xây dựng phần mềm của hệ thống thông tin đất đai Kinh doanh dịch vụ xây dựng cơ sở dữ liệu đất đai Kinh doanh dịch vụ xác định giá đất Kinh doanh dịch vụ đấu giá quyền sử dụng đất Kinh doanh dịch vụ đo đạc và bản đồ Kinh doanh dịch vụ khoan nước dưới đất Kinh doanh dịch vụ thăm dò nước dưới đất Kinh doanh dịch vụ khai thác, xử lý và cung cấp nước Kinh doanh dịch vụ thoát nước Kinh doanh dịch vụ thăm dò khoáng sản
+
+STT
+
+Ngành, nghề Khai thác khoáng sản Kinh doanh dịch vụ quản lý chất thải nguy hại Nhập khẩu phế liệu Kinh doanh dịch vụ quan trắc môi trường Kinh doanh dịch vụ tư vấn lập báo cáo đánh giá môi trường chiến lược, đánh giá tác động môi trường, đề án bảo vệ môi trường chi tiết 254 Kinh doanh chế phẩm sinh học 255 Kinh doanh dịch vụ thu hồi, vận chuyển, xử lý sản phẩm thải bỏ 256 Hoạt động kinh doanh của các ngân hàng thương mại 257 Hoạt động kinh doanh của các tổ chức tín dụng phi ngân hàng 258 Hoạt động kinh doanh của ngân hàng hợp tác xã, quỹ tín dụng nhân dân, tổ chức tài chính vi mô 259 Cung ứng dịch vụ trung gian thanh toán 260 Cung ứng dịch vụ thông tin tín dụng 261 Hoạt động ngoại hối 262 Kinh doanh mua, bán vàng miếng 263 Sản xuất vàng miếng, xuất khẩu vàng nguyên liệu và nhập khẩu vàng nguyên liệu để sản xuất vàng miếng 264 Sản xuất vàng trang sức, mỹ nghệ 265 Nhập khẩu hàng hóa thuộc diện quản lý chuyên ngành của Ngân hàng Nhà nước (cửa kho tiền) 266 Hoạt động in, đúc tiền 267 Kinh doanh quân trang, quân dụng cho lực lượng vũ trang, vũ khí quân dụng, trang thiết bị, kỹ thuật, khí tài, phương tiện chuyên dùng quân sự, công an; linh kiện, bộ phận, phụ tùng, vật tư và trang thiết bị đặc chủng, công nghệ chuyên dùng chế tạo chúng 268 Dự báo, cảnh báo khí tượng thủy văn VĂN PHÒNG QUỐC HỘI
 
 XÁC THỰC VĂN BẢN HỢP NHẤT
 
