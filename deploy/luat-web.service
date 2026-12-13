@@ -13,7 +13,7 @@ Environment=LUAT_LISTEN=127.0.0.1:8090
 Environment=LUAT_BASE=/luat
 Environment=LUAT_THREADS=2
 # Bật khi đã có kho bản gốc trên R2 (tên miền riêng), xem deploy/r2-dong-bo.sh
-#Environment=LUAT_GOC_BASE=https://goc.qhome.cloud
+#Environment=LUAT_GOC_BASE=https://vanban-luat.qhome.cloud
 ExecStart=/opt/luat/current/luat-web
 Restart=on-failure
 RestartSec=3

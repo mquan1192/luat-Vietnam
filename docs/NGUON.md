@@ -8,6 +8,12 @@ Kiểm tra truy cập ngày 13/12/2026 từ môi trường thu thập (máy ch�
 | CSDL quốc gia về pháp luật, <https://vbpl.vn> | Nguồn đầy đủ nhất, có tình trạng hiệu lực, cấu trúc tới điều / khoản / điểm; vận hành bản mới từ 23/4/2026 | HTTP 403 kèm trang kiểm tra JavaScript chống bot | Chưa dùng |
 | Bộ pháp điển, <https://phapdien.moj.gov.vn> | Pháp điển theo chủ đề | Máy chủ ngắt kết nối (connection reset) | Chưa dùng |
 
+## Độ phủ của Công báo (ghi nhận 13/12/2026)
+
+Danh sách loại "Luật" trên Công báo đã đi hết (435 văn bản) nhưng thiếu nhiều năm: 2018 có 7 luật, 2019 có 7, 2021 không có. `luat thieu` cho thấy 181 số hiệu luật được viện dẫn mà kho chưa có, ví dụ 35/2018/QH14 (120 văn bản nhắc tới). Vậy Công báo không đủ làm nguồn duy nhất.
+
+Ứng viên bổ sung chính thống: Hệ thống văn bản Chính phủ, <https://vanban.chinhphu.vn> (Công báo cũng liên kết tới). Kiểm ngày 13/12/2026: HTTP 200, `robots.txt` cho phép mọi đường dẫn, trang danh sách có số hiệu luật (vd. 136/2024/QH15). Chưa viết bộ đọc; cần xem cấu trúc trang và file đính kèm trước.
+
 ## Hướng xử lý vbpl.vn
 
 Không viết mã để vượt lớp chống bot. Hai hướng hợp lệ, theo thứ tự đề xuất:

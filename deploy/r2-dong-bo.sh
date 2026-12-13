@@ -6,7 +6,7 @@
 # Chuẩn bị một lần (rclone >= 1.60):
 #   rclone config create r2 s3 provider=Cloudflare access_key_id=<KEY> secret_access_key=<SECRET> \
 #     endpoint=https://<ACCOUNT_ID>.r2.cloudflarestorage.com acl=private
-#   Tạo bucket "luat-goc", gắn tên miền riêng (vd. goc.qhome.cloud) trong Cloudflare: R2 > bucket > Settings > Custom Domains.
+#   Tạo bucket "luat-goc", gắn tên miền riêng (đã chốt: vanban-luat.qhome.cloud) trong Cloudflare: R2 > bucket > Settings > Custom Domains.
 #
 # Gói free R2: 10 GB lưu trữ, 1 triệu Class A (ghi), 10 triệu Class B (đọc) mỗi tháng, không tính băng thông.
 # Kho hiện ~1,3 GB, ~1.700 file: một lần đồng bộ đầy đủ dùng ~1.700 lượt ghi.

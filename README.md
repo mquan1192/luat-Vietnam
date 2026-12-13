@@ -56,6 +56,14 @@ cargo build --release
 ./target/release/luat build
 ```
 
+Văn bản được viện dẫn mà kho chưa có:
+
+```bash
+./target/release/luat thieu   # ghi docs/CAN_BO_SUNG.md và data/can-bo-sung.json
+```
+
+Bảng trong `docs/CAN_BO_SUNG.md` xếp theo số văn bản trong kho nhắc tới. Dòng thuộc loại có trên Công báo mà kho chưa thu thập ghi sẵn lệnh `luat crawl --loai ...`. Các dòng khác có link tìm trên Công báo, vbpl.vn và thuvienphapluat để người dùng tự mở và tự tải; công cụ không tải tự động từ trang thương mại.
+
 Quy tắc thu thập:
 
 - Tối đa 1 yêu cầu mỗi giây (`--delay-ms`, không cho đặt dưới 1000).

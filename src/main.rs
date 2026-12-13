@@ -56,6 +56,12 @@ enum Cmd {
         #[arg(long, default_value_t = 1000)]
         delay_ms: u64,
     },
+    /// Lập danh sách văn bản được viện dẫn mà kho chưa có, kèm link tìm (docs/CAN_BO_SUNG.md).
+    Thieu {
+        /// Số dòng hiện trong bảng markdown.
+        #[arg(long, default_value_t = 300)]
+        top: usize,
+    },
     /// In danh sách loại văn bản hỗ trợ.
     Loai,
     /// In văn bản trích từ một file .docx (kiểm tra bộ tách điều).
@@ -132,6 +138,18 @@ fn main() -> Result<()> {
             let n = build::convert_docs(&store)?;
             eprintln!("Đã chuyển {n} file .doc.");
             run_build(&store)?;
+        }
+        Cmd::Thieu { top } => {
+            let manifest = store.load_manifest()?;
+            let as_of = build::as_of(&manifest)
+                .map(|t| build::vn_datetime(&t))
+                .unwrap_or_else(|| "chưa rõ".into());
+            let list = luat::thieu::quet(&store.root.join("data"), &manifest)?;
+            luat::thieu::ghi(&store.root, &list, &as_of, top)?;
+            eprintln!(
+                "{} số hiệu được viện dẫn mà kho chưa có. Xem docs/CAN_BO_SUNG.md.",
+                list.len()
+            );
         }
         Cmd::Loai => {
             for (slug, ten) in congbao::LOAI {

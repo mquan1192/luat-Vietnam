@@ -6,4 +6,5 @@ pub mod docx;
 pub mod http;
 pub mod store;
 pub mod structure;
+pub mod thieu;
 pub mod web;
