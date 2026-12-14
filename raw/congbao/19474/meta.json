@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19474",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-133-2016-qh13-19474.htm",
+  "fetched_at": "2026-12-13T23:54:56.271019116Z",
+  "page_sha256": "1b3aecf50a6952adc44bcf6b932ad16f429251d4e5140be7434d1ccd3d864407",
+  "attrs": {
+    "Công báo": "295 + 296",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2016",
+    "Ngày hiệu lực": "08/04/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "133/2016/QH13",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ miễn nhiệm một số Bộ trưởng và thành viên khác của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-296-19469.htm",
+  "cong_bao_title": "Công báo số 295 + 296 ngày 2016-04-22",
+  "files": [
+    {
+      "name": "133_2016_QH13(13987).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXdse7UqLtVy_U-rSIfgFnTK2aO5FQxAFMttLWuYcjBbm9auuG4lda6z2pCPbkDFD&file_name=133_2016_QH13(13987).pdf",
+      "path": "raw/congbao/19474/133_2016_QH13-13987-.pdf",
+      "sha256": "95a8dd1511617531890de18f61810ee7e2b54f7329a720b43367178cf48142fb",
+      "bytes": 1095561,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

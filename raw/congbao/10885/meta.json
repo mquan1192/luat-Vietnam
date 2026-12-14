@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10885",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-10-nq-cp-10885.htm",
+  "fetched_at": "2026-12-14T00:11:08.091676928Z",
+  "page_sha256": "87ed3b354254145a97fc3bfabec505eac3589ee11c6b7be392479c403c4bac01",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/02/2011",
+    "Ngày hiệu lực": "21/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "10/NQ-CP",
+    "Trích yếu": "về việc giải thể xã, điều chỉnh địa giới hành chính xã và thành lập xã mới thuộc huyện Quỳnh Nhai, tỉnh Sơn La."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-10868.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2011-06-09",
+  "files": [
+    {
+      "name": "2011_361 + 362-10_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_6JgLf3Ku18EWeOJj8q0SqnRpwuOplHQLvlm50yDY-p4PJOtzuVD4MLnEr5bpe3q&file_name=2011_361+%2b+362-10_NQ-CP.pdf",
+      "path": "raw/congbao/10885/2011_361---362-10_NQ-CP.pdf",
+      "sha256": "35bd0bc7a37a2b54ae58cd0c0cb30dadc309947301d3d07d52a7d5eb0b0467e9",
+      "bytes": 268367,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

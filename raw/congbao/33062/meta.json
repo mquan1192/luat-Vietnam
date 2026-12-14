@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33062",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1166-nq-ubtvqh14-33062.htm",
+  "fetched_at": "2026-12-13T23:20:39.354782525Z",
+  "page_sha256": "93db25052482c4cabcf3ab4136a9873af5b11b659b9a1b07afb1ac74ab6b698a",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1166/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Sóc Trăng khóa IX, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-33040.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_129 + 130_1166-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnZl6cPGn0ahD1JhegjvYMlpQsusZe3gNQlbklR-AoqdoiIyKhwR5hu7Bp1GF7g3Cq68KaXdGXPExKD_5jSV04g~~&file_name=2021_129+%2b+130_1166-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_129 + 130_1166-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnZl6cPGn0ahD1JhegjvYMmlck1FSwBxqdeO_nTIRZqpwvWs4oqzkSBW40lE6LVSpRWT0ScFxt6cDQYHqikc19Q~~&file_name=2021_129+%2b+130_1166-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33062/2021_129---130_1166-NQ-UBTVQH14.doc",
+      "sha256": "27af9335c84806a8fd28d3ef18ce59a5fd58182fbb0108890512a56cdd7bc63e",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

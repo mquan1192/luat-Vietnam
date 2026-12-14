@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30047",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-787-nq-ubtvqh14-30047.htm",
+  "fetched_at": "2026-12-13T23:37:33.712921098Z",
+  "page_sha256": "ccdf1d340b6d8828b3b8560389520fc4fcc63b6531d6572095d20e893a2de773",
+  "attrs": {
+    "Công báo": "933 + 934",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/10/2019",
+    "Ngày hiệu lực": "01/12/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "787/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập 03 phường thuộc thành phố Bắc Ninh, tỉnh Bắc Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/933-934-30039.htm",
+  "cong_bao_title": "Công báo số 933 + 934 ngày 2019-12-08",
+  "files": [
+    {
+      "name": "2019_933 + 934_787-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVlWPII6rwsR3q8zZOEchG-wh7wA4Yq5PvbtTLns7sr-dkrwZ7lfmqiLn-a-bG-1q-FvUyBgJHMFMFI_XZ5E1xQ~~&file_name=2019_933+%2b+934_787-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_933 + 934_787-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVlWPII6rwsR3q8zZOEchG-Nfw22DCChay375o6cl0oFrV_rekf9rLtyFPE0i2hXDeYhNUNTNDiWWyDQaJlIdLw~~&file_name=2019_933+%2b+934_787-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30047/2019_933---934_787-NQ-UBTVQH14.doc",
+      "sha256": "aa6ec083d435abc70ef8accccc9052b050a147dafd81fedc973b20ea927105b6",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

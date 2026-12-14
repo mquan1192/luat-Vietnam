@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1962",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2013-tt-btc-1962.htm",
+  "fetched_at": "2026-12-14T00:08:20.580170061Z",
+  "page_sha256": "e3fbe55305d92cfe2a4123368db0bf4f1ce4d884c2a7e331677162753222d24d",
+  "attrs": {
+    "Công báo": "277 + 278",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/04/2013",
+    "Ngày hiệu lực": "09/06/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "44/2013/TT-BTC",
+    "Trích yếu": "sửa đổi thuế suất thuế xuất khẩu đối với một số mặt hàng khoáng sản trong Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/277-278-4774.htm",
+  "cong_bao_title": "Công báo số 277 + 278 ngày 2013-05-19",
+  "files": [
+    {
+      "name": "2013_277 + 278-44_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJrxLtVW6LnspeAhXbSb0GGhPimhinQKfnLi4vGOnWMiK8l6JxXgpLE_19kdJEPYg&file_name=2013_277+%2b+278-44_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1962/2013_277---278-44_2013_TT-BTC.pdf",
+      "sha256": "239dfe4dcc14b8eda351ca972a65db994f54ffa04e4d1c6f59080dc405ac3516",
+      "bytes": 249320,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

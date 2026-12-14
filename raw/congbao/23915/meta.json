@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23915",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-23-ct-ttg-23915.htm",
+  "fetched_at": "2026-12-14T00:21:19.464551845Z",
+  "page_sha256": "748507a116271e6e5c86374d6e55ce0d0193a4d1740c7443ef096a999e6d9d92",
+  "attrs": {
+    "Công báo": "423 + 424",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "26/05/2017",
+    "Ngày hiệu lực": "26/05/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "23/CT-TTg",
+    "Trích yếu": "về việc thực hiện nghiêm quy định số lượng, cơ cấu và quy trình, thủ tục bầu, từ chức, miễn nhiệm, bãi nhiệm, điều động, cách chức thành viên Ủy ban nhân dân các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-23913.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2017-06-08",
+  "files": [
+    {
+      "name": "2017_423 + 424_23-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaZ4aSzn8r_BjoBC4weHUlB5rQaaDHTpYqTum6C26JQPJocJoU7VV8p_ktSk0MiAx&file_name=2017_423+%2b+424_23-CT-TTg.pdf"
+    },
+    {
+      "name": "2017_423 + 424_23-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaZ4aSzn8r_BjoBC4weHUlCAVeeKgbgiEHvdYW85pIzRrK2HB1B22fYjqUSH4Aa4K&file_name=2017_423+%2b+424_23-CT-TTg.doc",
+      "path": "raw/congbao/23915/2017_423---424_23-CT-TTg.doc",
+      "sha256": "cf06f9949818ffa761fe03e4e1f28a3d844fe60ddeb3106d937acf7dcfd5287d",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

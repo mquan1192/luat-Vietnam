@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2403",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2011-qd-ttg-2403.htm",
+  "fetched_at": "2026-12-13T23:59:46.922457001Z",
+  "page_sha256": "2ac39efda113f97e11b3c0e741c9a4bc621120c253f1bb6f0600f8cbb9234381",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/01/2011",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "09/2011/QĐ-TTg",
+    "Trích yếu": "về việc ban hành chuẩn hộ nghèo, hộ cận nghèo áp dụng cho giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-7695.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2011-02-20",
+  "files": [
+    {
+      "name": "2011_99 + 100-09_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQM1VpP73jXI9e-kckZA5KJWjbTMG9bsfGIqRoQhSbEsb-36283OZpBmyVC0tSowh&file_name=2011_99+%2b+100-09_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2403/2011_99---100-09_2011_QĐ-TTg.pdf",
+      "sha256": "aa370908b5717b488f624163404647ee9e50bb38ddcaf8caec73aec1f1a8bd18",
+      "bytes": 266676,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

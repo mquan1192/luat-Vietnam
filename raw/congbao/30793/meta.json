@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30793",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-909-nq-ubtvqh14-30793.htm",
+  "fetched_at": "2026-12-13T23:32:30.808522605Z",
+  "page_sha256": "d699b294c1fa45c7739f6807fd6d9d60e2fec913dca4ea19cf83ffb20276c4d9",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/02/2020",
+    "Ngày hiệu lực": "19/02/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "909/NQ-UBTVQH14",
+    "Trích yếu": "về việc phê chuẩn kết quả bầu Trưởng Đoàn đại biểu Quốc hội khóa XIV thành phố Hà Nội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-30786.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2020-03-01",
+  "files": [
+    {
+      "name": "2020_253 + 254_909-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC-xfymalLdLoJm9Mn0i5F0O3DMSBB2sS9zj_BpKvmX9FvxqeqgTSr2977Ke7KmQMaflkwvhpnRihbi5YoVip1Q~~&file_name=2020_253+%2b+254_909-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_253 + 254_909-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC-xfymalLdLoJm9Mn0i5Fy0N-CU_scNm03tMpAp5eyUwz8PG5jl8sARU-RvStTPRdXtbnQjo8RqLOQsM1gu9_A~~&file_name=2020_253+%2b+254_909-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30793/2020_253---254_909-NQ-UBTVQH14.doc",
+      "sha256": "6e404de17d9bc057485dc309a1176260b5a81102a28a775ca30536da2d09dc88",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

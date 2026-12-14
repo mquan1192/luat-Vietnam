@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2756",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-27-nq-cp-2756.htm",
+  "fetched_at": "2026-12-14T00:05:03.347585120Z",
+  "page_sha256": "39b20d992e174b12911648a70833c8eabaedd4c04222e199b1915509a0e96ec1",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/02/2013",
+    "Ngày hiệu lực": "23/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "27/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm (2011 - 2015) tỉnh Thái Nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-2746.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2013-03-06",
+  "files": [
+    {
+      "name": "2013_135 + 136-27_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiJb1_eB9WmiVoxAbiPK45exyDeKZiUBLfWaZ2tqhOZTqMUcctWw2WfREbUCBcSTN&file_name=2013_135+%2b+136-27_NQ-CP.pdf",
+      "path": "raw/congbao/2756/2013_135---136-27_NQ-CP.pdf",
+      "sha256": "b5f1a56088a4a1ed5997cebb7425f233b3df27f7c61f8a1826e661d868f62e5a",
+      "bytes": 417766,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

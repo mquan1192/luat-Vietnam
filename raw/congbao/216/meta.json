@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "216",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-88-2011-tt-btc-216.htm",
+  "fetched_at": "2026-12-14T00:26:37.560895164Z",
+  "page_sha256": "06b4fb7034c399c8ba52edad36d008736b735146cf4ddaaf10a21c980fec872f",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "88/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế tài chính hỗ trợ từ ngân sách nhà nước để thực hiện chương trình Xúc tiến thương mại quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-11316.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2011-07-08",
+  "files": [
+    {
+      "name": "2011_397 + 398-88_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRppxwkLRcvlgibMJDU9n4RlE6Xm3k5Emm4XTnfax9ANasy6mBA02NlW5cdy_poMS8&file_name=2011_397+%2b+398-88_2011_TT-BTC.pdf",
+      "path": "raw/congbao/216/2011_397---398-88_2011_TT-BTC.pdf",
+      "sha256": "88481b3d825c5884d1cdece71a4ae58510a2be7f51bfc7073268146fe655545b",
+      "bytes": 334672,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

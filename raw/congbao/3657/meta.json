@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3657",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-83-2014-qh13-3657.htm",
+  "fetched_at": "2026-12-14T00:00:50.430259956Z",
+  "page_sha256": "85d0228d54d7e5ba8acc60a561b7abb1ebcaeee7c4882a3345a52aeed8a3c65b",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/11/2014",
+    "Ngày hiệu lực": "28/11/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "83/2014/QH13",
+    "Trích yếu": "về việc phê chuẩn Công ước của Liên hợp quốc về chống tra tấn và các hình thức đối xử hoặc trừng phạt tàn bạo, vô nhân đạo hoặc hạ nhục con người."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-3651.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2015-01-11",
+  "files": [
+    {
+      "name": "2015_43 + 44-83_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzvwy-YP995XSlL9Ixxe7a89o_HIAjAIXzfrObZij2lwDx33vKnLJ4_zGAVbiulAu&file_name=2015_43+%2b+44-83_2014_QH13.pdf",
+      "path": "raw/congbao/3657/2015_43---44-83_2014_QH13.pdf",
+      "sha256": "90c054b328188937852ef2ce32005bb1983722248afed094ebd20a05f00d133d",
+      "bytes": 303296,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

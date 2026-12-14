@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37198",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-05-ct-ttg-37198.htm",
+  "fetched_at": "2026-12-14T00:18:25.681402370Z",
+  "page_sha256": "dd835a03a3a383be6ad9dbb0b168cac07a334395e5f688880b82df6edbe3ad95",
+  "attrs": {
+    "Công báo": "385 + 386",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "18/05/2022",
+    "Ngày hiệu lực": "18/05/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "05/CT-TTg",
+    "Trích yếu": "tăng cường công tác quản lý bảo vệ rừng, xử lý tình trạng phá rừng, lấn chiếm đất rừng trái pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/385-386-37191.htm",
+  "cong_bao_title": "Công báo số 385 + 386 ngày 2022-05-29",
+  "files": [
+    {
+      "name": "2022_385 + 386_05-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbnOYl-TjC9uE15LDPWVhd9-8hn_dRohF1QGEBjK9LrIEfi3MI0x5X5odf5Jt4WJD&file_name=2022_385+%2b+386_05-CT-TTg.pdf"
+    },
+    {
+      "name": "2022_385 + 386_05-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbnOYl-TjC9uE15LDPWVhdyrvK2X7LEUJoxGPv4KG1VC_TpVCYozJs-itXcRsCqiL&file_name=2022_385+%2b+386_05-CT-TTg.doc",
+      "path": "raw/congbao/37198/2022_385---386_05-CT-TTg.doc",
+      "sha256": "6669a4caff85414e8455695797b1cc614c6db562306cd71314ae59062f5d32aa",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

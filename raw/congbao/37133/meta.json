@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37133",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-04-ct-ttg-37133.htm",
+  "fetched_at": "2026-12-14T00:18:27.841779477Z",
+  "page_sha256": "451c1d72651b26cf519804f696d0c4e5d494ac69620e1231583cbe1794d0f9cb",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "17/05/2022",
+    "Ngày hiệu lực": "17/05/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "04/CT-TTg",
+    "Trích yếu": "về một số nhiệm vụ, giải pháp cấp bách để bảo tồn các loài chim hoang dã, di cư tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-37131.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2022-05-27",
+  "files": [
+    {
+      "name": "2022_357 + 358_04-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRStk48HAv-E7SBv--dmaGvvdWpjkqy31oycHFbaBObFFAlYs8veEuz6nmZo0cjnmK&file_name=2022_357+%2b+358_04-CT-TTg.pdf"
+    },
+    {
+      "name": "2022_357 + 358_04-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRStk48HAv-E7SBv--dmaGvnevtX-50bRhbuefGjQKDn7ZQVR_q8Hxqt3WZykNBAR3&file_name=2022_357+%2b+358_04-CT-TTg.doc",
+      "path": "raw/congbao/37133/2022_357---358_04-CT-TTg.doc",
+      "sha256": "c90fbe28368bb0d6d9c02b44dd6ff9e83dc84b89721eccc9dbaf71bd6f9db31a",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

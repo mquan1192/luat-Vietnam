@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26190",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-19-nq-cp-26190.htm",
+  "fetched_at": "2026-12-13T23:48:43.320244572Z",
+  "page_sha256": "089c84738d9c9710d01c0460b8d8e8ab9dcd68f825d72c736af1b074d6823dbd",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/03/2018",
+    "Ngày hiệu lực": "23/03/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "19/NQ-CP",
+    "Trích yếu": "về việc thí điểm thực hiện thanh tra chuyên ngành an toàn thực phẩm tại huyện, quận, thị xã và xã, phường, thị trấn của 07 tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-26185.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2018-03-30",
+  "files": [
+    {
+      "name": "2018_487 + 488_19-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqP11dPVXnRGiJhVlS9qEvEdccYElduR1I6AnVXfMGRE-y-jsdeOGgTLfqn4mcxXN&file_name=2018_487+%2b+488_19-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_487 + 488_19-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqP11dPVXnRGiJhVlS9qEvNu033vPT79zgHsUKpS9J0KwV4gI3qLorYR-FpwlOPHZ&file_name=2018_487+%2b+488_19-NQ-CP.doc",
+      "path": "raw/congbao/26190/2018_487---488_19-NQ-CP.doc",
+      "sha256": "1a99dd6906343b39dc6f85677c66b6f15044bec35cf148f6a6d363a4720526e6",
+      "bytes": 542208,
+      "content_type": "application/msword"
+    }
+  ]
+}

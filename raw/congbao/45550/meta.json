@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45550",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-205-nq-cp-45550.htm",
+  "fetched_at": "2026-12-13T22:44:11.018141348Z",
+  "page_sha256": "1bd5d75c7f1c5f12c8299180e86748b89b23fa9862ff542fc6b09db0b6fc669f",
+  "attrs": {
+    "Công báo": "963 + 964",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/07/2025",
+    "Ngày hiệu lực": "06/07/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "205/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2025 và Hội nghị trực tuyến Chính phủ với địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/963-964-45549.htm",
+  "cong_bao_title": "Công báo số 963 + 964 ngày 2025-07-23",
+  "files": [
+    {
+      "name": "2025_963 + 964_205-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDdBU6Vo9MAhNmAvUew76ZY_k6xrToLQA5W4a0ODnUz_x4thRXoexk0cz2j1aOD4_&file_name=2025_963+%2b+964_205-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_963 + 964_205-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDdBU6Vo9MAhNmAvUew76ZQw3lvZL0JzIU0QL4l6_YjWKP8U_BqMy4ioGOtvOCE55&file_name=2025_963+%2b+964_205-NQ-CP.doc",
+      "path": "raw/congbao/45550/2025_963---964_205-NQ-CP.doc",
+      "sha256": "87e73b70e6021903154fba9f01888c1636708faf0dd81739b2d2b3d4bb8dbbca",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

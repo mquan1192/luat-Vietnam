@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42857",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1191-nq-ubtvqh15-42857.htm",
+  "fetched_at": "2026-12-13T23:01:14.238102278Z",
+  "page_sha256": "1603302cf5d635a39d9e89dcda9f27b2058045a6f4b805cc270d14451d8363d4",
+  "attrs": {
+    "Công báo": "1117 + 1118",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/09/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1191/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp đơn vị hành chính cấp huyện, cấp xã của tỉnh Bắc Giang giai đoạn 2023 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1117-1118-42854.htm",
+  "cong_bao_title": "Công báo số 1117 + 1118 ngày 2024-10-19",
+  "files": [
+    {
+      "name": "2024_1117 + 1118_1191-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAXpsMarLHFaZLz9FfWB1BvRPci2PsqFXwMNAQRyGoCCpePTWqmlIQiOFvtBY5tC_7KcImFHCvIlsILNALOpyBA~~&file_name=2024_1117+%2b+1118_1191-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2024_1117 + 1118_1191-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAXpsMarLHFaZLz9FfWB1Bp3lGWo9SUVCXoxmha3X0csxEsaFhcTqYyT1GvTGK4v6tPrWnY9QsAKav02DUB7blQ~~&file_name=2024_1117+%2b+1118_1191-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/42857/2024_1117---1118_1191-NQ-UBTVQH15.doc",
+      "sha256": "faca6914fd64afde3bc4dee6972a3b293767e8114acbe1dad3dafeedf8bf1dc7",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25365",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-nq-cp-25365.htm",
+  "fetched_at": "2026-12-13T23:49:08.748649666Z",
+  "page_sha256": "b761970c3088409c42dd2b505c70ae06539dcc82e225e5b2fbd231182836c967",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/01/2018",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "01/NQ-CP",
+    "Trích yếu": "về nhiệm vụ, giải pháp chủ yếu thực hiện Kế hoạch phát triển kinh tế - xã hội và Dự toán ngân sách nhà nước năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-25360.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2018-01-01",
+  "files": [
+    {
+      "name": "2018_01 + 02_01-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI7RBL1X_xi8AfoWX9wo5qO44hLSQ6yZFELgSbcIH6gcgGWReN1zX_xj-wnoRCqU5&file_name=2018_01+%2b+02_01-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_01 + 02_01-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI7RBL1X_xi8AfoWX9wo5qPE2GBCFQDAJ8o7koEEKn74oyJAp7xNJC9JA6QljMtXR&file_name=2018_01+%2b+02_01-NQ-CP.doc",
+      "path": "raw/congbao/25365/2018_01---02_01-NQ-CP.doc",
+      "sha256": "a9e489c1612ee071eb93b9f3952f9416e344ec8986cabf9c1d942abfb9490046",
+      "bytes": 1294336,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40215",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-168-nq-cp-40215.htm",
+  "fetched_at": "2026-12-13T23:05:56.793062701Z",
+  "page_sha256": "ce7395fee6847359891aeacd75fd3ff3b2d8b20286ce9bc7bc2e5d4a397ce8d2",
+  "attrs": {
+    "Công báo": "1065 + 1066",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/10/2023",
+    "Ngày hiệu lực": "11/10/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "168/NQ-CP",
+    "Trích yếu": "ban hành Chiến lược quốc gia phòng, chống tham nhũng, tiêu cực đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1065-1066-40210.htm",
+  "cong_bao_title": "Công báo số 1065 + 1066 ngày 2023-10-19",
+  "files": [
+    {
+      "name": "2023_1065 + 1066_168-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM5PyFQYVyAYymxfP04bB0uP24j-y3DP5H4TiNGGjLMbxfn42nsQXZM5ShDrpJgiu9tzkL3HLfeOvxI7MGFezSg~~&file_name=2023_1065+%2b+1066_168-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_1065 + 1066_168-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM5PyFQYVyAYymxfP04bB0kN_oRVR4XaogI0LGvR4kIN-rk0hlnWaT7qlX_2TMgV67ickSXoTnsp456RCutJc-g~~&file_name=2023_1065+%2b+1066_168-NQ-CP.doc",
+      "path": "raw/congbao/40215/2023_1065---1066_168-NQ-CP.doc",
+      "sha256": "f1e41e84bfeeb322c321444860ca0702dd1fc0ee75ffb061115fa248e3e08321",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

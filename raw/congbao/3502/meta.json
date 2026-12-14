@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3502",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-37-nq-cp-3502.htm",
+  "fetched_at": "2026-12-14T00:15:17.405337147Z",
+  "page_sha256": "a9acdc3fab88abf0886f27459b4e9d8fe22f5a36b3c9b807e591a07d16d48729",
+  "attrs": {
+    "Công báo": "591+ 592",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/09/2010",
+    "Ngày hiệu lực": "30/09/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "37/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính xã, thành lập thị trấn Vàm Láng thuộc huyện Gò Công Đông, tỉnh Tiền Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-3490.htm",
+  "cong_bao_title": "Công báo số 591+ 592 ngày 2010-10-15",
+  "files": [
+    {
+      "name": "2010_591+ 592-37_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3FZjivWA1mxP_lg6TLDTFcOPB2DfG7detvTeF30mABR6YQu2t-GIslQbPGzfKHuI&file_name=2010_591%2b+592-37_NQ-CP.pdf",
+      "path": "raw/congbao/3502/2010_591--592-37_NQ-CP.pdf",
+      "sha256": "ec6ef6a552d0fb4bca7e00f6853452e1237a65e4c976d5ad8b019252ac3d6f12",
+      "bytes": 267237,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

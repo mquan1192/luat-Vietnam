@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32372",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-161-nq-cp-32372.htm",
+  "fetched_at": "2026-12-13T23:26:07.424055902Z",
+  "page_sha256": "2423ab9ee9fbccf1e251b44600757926ed5774afb7764cc185c1433b515b4a50",
+  "attrs": {
+    "Công báo": "1051 + 1052",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/10/2020",
+    "Ngày hiệu lực": "29/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "161/NQ-CP",
+    "Trích yếu": "về đẩy mạnh đổi mới, nâng cao hiệu quả hoạt động của doanh nghiệp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-32370.htm",
+  "cong_bao_title": "Công báo số 1051 + 1052 ngày 2020-11-11",
+  "files": [
+    {
+      "name": "2020_1051 + 1052_161-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiQNwnNcf13_8Ldwl1mh7I-BHa8x0RRZ9aIQctuOn_m6tJHaIzI8D7NmiXMTnX3APyhs0skdCIe6bQmJTSd_qsQ~~&file_name=2020_1051+%2b+1052_161-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_1051 + 1052_161-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiQNwnNcf13_8Ldwl1mh7I3Y8rxDbbtl8kjr5L4GoPzqAInpIQ4SLNOVDzZa86FNbngquBq08zsVvoHm164TI4A~~&file_name=2020_1051+%2b+1052_161-NQ-CP.doc",
+      "path": "raw/congbao/32372/2020_1051---1052_161-NQ-CP.doc",
+      "sha256": "ac021e582e192629bf134aeafa588608a4963ae9ef6fd679c7cfb6b7ad68d6ac",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

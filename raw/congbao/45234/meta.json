@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45234",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1695-nq-ubtvqh15-45234.htm",
+  "fetched_at": "2026-12-13T22:48:03.939474140Z",
+  "page_sha256": "41888617992835ba3a5f203ef3b33bab222a6f21c1e9708be6728a3547c5f4d1",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1695/NQ-UBTVQH15",
+    "Trích yếu": "về Đoàn đại biểu Quốc hội và chỉ định Trưởng Đoàn, Phó Trưởng Đoàn đại biểu Quốc hội khóa XV tỉnh Tuyên Quang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_1695-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRafxP0GyELOwFRuOezlzDHbv25mj0J3XSWzgynZm_R-5fv-7p2rZrYs7sJIr_iBCt1AjQ7gu3casazTYn132lBg~~&file_name=2025_849+%2b+850_1695-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_849 + 850_1695-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRafxP0GyELOwFRuOezlzDHRI8ZMqckeevhBawa5LyZm29tTi2AagS1is1G3ZzF28kfbA07jSMVUVA7wS2M9Z8Vg~~&file_name=2025_849+%2b+850_1695-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45234/2025_849---850_1695-NQ-UBTVQH15.doc",
+      "sha256": "032abddecb2f85789e01a22f7bbe7ce5ab1f21615c1c1bfdffae42db621ebd21",
+      "bytes": 4325376,
+      "content_type": "application/msword"
+    }
+  ]
+}

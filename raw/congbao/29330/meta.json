@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29330",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-50-nq-cp-29330.htm",
+  "fetched_at": "2026-12-13T23:39:07.900317595Z",
+  "page_sha256": "87fae105ca2eed9d1a91d89b15979b4724af2a5d7faebf1509df374e275a1546",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/07/2019",
+    "Ngày hiệu lực": "15/07/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "50/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ trực tuyến với các địa phương tháng 6 năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-29322.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2019-07-30",
+  "files": [
+    {
+      "name": "2019_605 + 606_50-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY0U8-7K4lmh1KIr0yEh3lUhPAaQIQ0I84XakHWatB3V4SRBq9-OhvhW7_rCvfgvB&file_name=2019_605+%2b+606_50-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_605 + 606_50-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY0U8-7K4lmh1KIr0yEh3lciuSx3ISD70mPNFJo-ALql5CmsdAGm2WwX_Q2kvEC1I&file_name=2019_605+%2b+606_50-NQ-CP.doc",
+      "path": "raw/congbao/29330/2019_605---606_50-NQ-CP.doc",
+      "sha256": "f0dd87e59c69b552075417db9fbf3151a2c22f7f48070d2a12026a3d3b31de82",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

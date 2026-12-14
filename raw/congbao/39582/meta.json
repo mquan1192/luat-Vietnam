@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39582",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-88-nq-cp-39582.htm",
+  "fetched_at": "2026-12-13T23:07:29.995219903Z",
+  "page_sha256": "42958ffef4c103cc8abc5c4bc8206f99410126bbaae5f861082db862cfeedc92",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2023",
+    "Ngày hiệu lực": "08/06/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "88/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2023 trực tuyến với địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-39579.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2023-06-22",
+  "files": [
+    {
+      "name": "2023_775 + 776_88-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrGVlk1aI-4M6FMNWhIq-kDStM-eHkZrryf-q9-4qmghNa3JjqNHufYockg-UI-PY&file_name=2023_775+%2b+776_88-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_775 + 776_88-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrGVlk1aI-4M6FMNWhIq-kOYWBXowZfGypoKgtVYZRwFVgn0DprCgNaa2rzvVtyYW&file_name=2023_775+%2b+776_88-NQ-CP.doc",
+      "path": "raw/congbao/39582/2023_775---776_88-NQ-CP.doc",
+      "sha256": "0fa62f614cb4d6ce8e3b2d40642ec2552e23b53fb86c3d5a13c0bf9d1341fb66",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

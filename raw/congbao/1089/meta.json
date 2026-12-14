@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1089",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-21-ct-ttg-1089.htm",
+  "fetched_at": "2026-12-14T00:06:08.174929754Z",
+  "page_sha256": "c442be506b805b32908aa7844e34eb646658f17b535022eecedf406a3d0595e1",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "06/08/2012",
+    "Ngày hiệu lực": "06/08/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "21/CT-TTg",
+    "Trích yếu": "về việc triển khai thực hiện Chiến lược phát triển thông tin đối ngoại giai đoạn 2011 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-16529.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2012-08-19",
+  "files": [
+    {
+      "name": "2012_503 + 504-21_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN1Ay8gnEVf6Ih5q2PhPuFBh45940obknSXr4Pjjkyb21Q27EmlB_ZJlAeBLzRBGc&file_name=2012_503+%2b+504-21_CT-TTg.pdf",
+      "path": "raw/congbao/1089/2012_503---504-21_CT-TTg.pdf",
+      "sha256": "3aaec0a2b465758426625ceff6af1d0b9d90e056ca9a05fb16436062cf43d1f4",
+      "bytes": 260458,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

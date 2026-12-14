@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30343",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-844-nq-ubtvqh14-30343.htm",
+  "fetched_at": "2026-12-13T23:34:11.698486451Z",
+  "page_sha256": "f33b8a7d655c323cd1fcc78b6c99996419f9a9bfa17ab8c2ae3c0e2c730c87c7",
+  "attrs": {
+    "Công báo": "23 + 24",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "844/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân tỉnh Lai Châu khóa XIV, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/23-24-30342.htm",
+  "cong_bao_title": "Công báo số 23 + 24 ngày 2020-01-08",
+  "files": [
+    {
+      "name": "2020_23 + 24_844-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRvNaDqUTivFef7U0iaae_2bWuD6Z0pninOsFOKS8afwoKVmPUI6HQkbdQZvDkx-NXSd5zSbvkQYorewohgBqyA~~&file_name=2020_23+%2b+24_844-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_23 + 24_844-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRvNaDqUTivFef7U0iaae_zHeNNmsv-38CYBSYD3-5Yz2PYe_o1B9dNSZZ-JdYGnrTQx5TQY1oG6U2YeRejyIDQ~~&file_name=2020_23+%2b+24_844-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30343/2020_23---24_844-NQ-UBTVQH14.doc",
+      "sha256": "b755345011c25ff22279de3b7c7c4720e828aeeb20f597f4300e378bce0752a8",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

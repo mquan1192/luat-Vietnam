@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25048",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-120-nq-cp-25048.htm",
+  "fetched_at": "2026-12-13T23:49:52.792892198Z",
+  "page_sha256": "86b1f71d6dedd5da9b141906c14f1963b4d3faff598e12eb01f33e4201f9134d",
+  "attrs": {
+    "Công báo": "847 + 848",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/11/2017",
+    "Ngày hiệu lực": "17/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "120/NQ-CP",
+    "Trích yếu": "về phát triển bền vững đồng bằng sông Cửu Long thích ứng với biến đổi khí hậu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-25045.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2017-11-27",
+  "files": [
+    {
+      "name": "2017_847 + 848_120-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyHtfJICxXQLIZr4yDa8Vv6tOcVuf2ns981GE_Vik5DtJGBEFonPaAHF8KzYfwoDU&file_name=2017_847+%2b+848_120-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_847 + 848_120-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyHtfJICxXQLIZr4yDa8Vv9Rvo35eWy4ibmlVkVfofm3P-hmd1qrZHaFw_JW_X70r&file_name=2017_847+%2b+848_120-NQ-CP.doc",
+      "path": "raw/congbao/25048/2017_847---848_120-NQ-CP.doc",
+      "sha256": "b057a6af5f831021add6dadc2d81553bf568779a6127bf08b10c6184051fd8f7",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

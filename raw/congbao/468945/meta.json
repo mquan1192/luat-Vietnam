@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468945",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-6614-2026-nq-cp-468945.htm",
+  "fetched_at": "2026-12-13T22:37:50.214339296Z",
+  "page_sha256": "76f3b7488da9f2d0fd430cf0250305f421db34af87cdb715d09460642c98708a",
+  "attrs": {
+    "Công báo": "122",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/02/2026",
+    "Ngày hiệu lực": "10/02/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "66.14/2026/NQ-CP",
+    "Trích yếu": "Xử lý khó khăn, vướng mắc trong việc xây dựng, quản lý Cơ sở dữ liệu công chứng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/122-47021.htm",
+  "cong_bao_title": "Công báo số 122 ngày 2026-02-26",
+  "files": [
+    {
+      "name": "2026_122_66.14/2026/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw81xlcbszkx_NQmKtmgMU7IOY0Ixu9gi5Xiji8DeK0xhYKDbH5gvn8DZ0G7lHPbPs&file_name=2026_122_66.14%2f2026%2fNQ-CP.docx",
+      "path": "raw/congbao/468945/2026_122_66.14-2026-NQ-CP.docx",
+      "sha256": "d786ae00989112d33a6b2094456b06781b3f752d017b9eae2d51a3d63f4be493",
+      "bytes": 43914,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_122_66.14/2026/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHyAvR30trRci0A6jZCrD5lQlb40xGSH1wWwsq98CJO0CeAz4VV5L77ZwnFxti0Itkd4gNJ2nMvmaiJ78wmPm2w~~&file_name=2026_122_66.14%2f2026%2fNQ-CP.pdf"
+    }
+  ]
+}

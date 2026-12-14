@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "961",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-190-2013-tt-btc-961.htm",
+  "fetched_at": "2026-12-14T00:07:36.088421365Z",
+  "page_sha256": "71eab210e095f669dcdf82da4e2695e1e5439905fbe6c60dcdad4054be872d0a",
+  "attrs": {
+    "Công báo": "23 + 24 , 25 + 26",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2013",
+    "Ngày hiệu lực": "26/01/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "190/2013/TT-BTC",
+    "Trích yếu": "quy định chi tiết thi hành Nghị định số 127/2013/NĐ-CP ngày 15 tháng 10 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/23-24-946.htm",
+  "cong_bao_title": "Công báo số 23 + 24 ngày 2014-01-05",
+  "files": [
+    {
+      "name": "2014_23 + 24-190_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVZonUVF1WA2TtTRV0kEFWXH1kWLRYCUiNHO9ADidfKUi34kPGRA5NUWrZUt8mWMk&file_name=2014_23+%2b+24-190_2013_TT-BTC.pdf",
+      "path": "raw/congbao/961/2014_23---24-190_2013_TT-BTC.pdf",
+      "sha256": "28897acaebbf5fad3eebe355f9b5f4131237b0487b06bb4712dae0f35f407103",
+      "bytes": 811978,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_25 + 26-190_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSEqfzXqWe9mQ2iqrNy6olH3ZWM7y6witMpWUGsvlnda19ElcYFOoGVr662kBtRsG&file_name=2014_25+%2b+26-190_2013_TT-BTC.pdf",
+      "path": "raw/congbao/961/2014_25---26-190_2013_TT-BTC.pdf",
+      "sha256": "68cab7044298f56597b57399c73afc81dbfc14303862516467d639b06113b546",
+      "bytes": 749261,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

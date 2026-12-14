@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29125",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-42-nq-cp-29125.htm",
+  "fetched_at": "2026-12-13T23:39:20.958084413Z",
+  "page_sha256": "0d4230e28de2b2fd59cf56622b0f260e4c3458e7924733ef403fc13ce09a06f6",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/06/2019",
+    "Ngày hiệu lực": "18/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "42/NQ-CP",
+    "Trích yếu": "về việc triển khai một số giải pháp cấp bách trong phòng, chống bệnh Dịch tả lợn Châu Phi theo tinh thần chỉ đạo của Ban Bí thư Trung ương Đảng tại Chỉ thị số 34-CT/TW ngày 20 tháng 5 năm 2019"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-29117.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2019-06-27",
+  "files": [
+    {
+      "name": "2019_511 + 512_42-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6qguRTik3tNmroGe2z-xEkgOw0D7BX6B5y3waHqTV4akt_YZTd_48LHTsRQwc_ND&file_name=2019_511+%2b+512_42-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_511 + 512_42-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6qguRTik3tNmroGe2z-xEi2n61BIMnXEER5Iuq1qRwWo9jnkwTz8c-q9K82zUsQ8&file_name=2019_511+%2b+512_42-NQ-CP.doc",
+      "path": "raw/congbao/29125/2019_511---512_42-NQ-CP.doc",
+      "sha256": "a67c27e8ff31adeaa704e7097afb7f1ccfa2641c543b4de802abf2d8a59f6592",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

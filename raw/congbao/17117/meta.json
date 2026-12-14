@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17117",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-172-2012-tt-btc-17117.htm",
+  "fetched_at": "2026-12-14T00:09:18.147192005Z",
+  "page_sha256": "634ae0c90a4467cf69f0a97b076f6a70def6be08af91d6d409a874839248031b",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/10/2012",
+    "Ngày hiệu lực": "10/12/2012",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "172/2012/TT-BTC",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí bảo đảm công tác cải cách hành chính nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-17105.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2012-11-11",
+  "files": [
+    {
+      "name": "2012_651 + 652-172_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUaNIHE-D8DNRCH5ki7tHYUsyTaULj8_XdS4XXdw-QVCga1PxPUKbJr14w3JhmYpgaJHGSnm38g2cEvrvGdQwWA~~&file_name=2012_651+%2b+652-172_2012_TT-BTC.pdf",
+      "path": "raw/congbao/17117/2012_651---652-172_2012_TT-BTC.pdf",
+      "sha256": "5cb8211ea70dc6d4d084c94b2011956800d96f5a72130fc9aa4ecd2fd276d2d7",
+      "bytes": 292292,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

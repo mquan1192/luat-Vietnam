@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26322",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-29-nq-cp-26322.htm",
+  "fetched_at": "2026-12-13T23:48:36.724478373Z",
+  "page_sha256": "9c44149a89b106a9c16bc9b5fc43bcdd710a427310de23e9bc91188b63f9d52b",
+  "attrs": {
+    "Công báo": "545 + 546",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/04/2018",
+    "Ngày hiệu lực": "24/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "29/NQ-CP",
+    "Trích yếu": "về chế độ đối với người lao động nghỉ hưu trước tuổi tại Ngân hàng Phát triển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/545-546-26320.htm",
+  "cong_bao_title": "Công báo số 545 + 546 ngày 2018-05-04",
+  "files": [
+    {
+      "name": "2018_545 + 546_29-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGz6VdOCD6dhQllym6FB2JKM2o3LnaXYFrR6YKUNMeccg3k86E4MtJm0JvN_nh9FS&file_name=2018_545+%2b+546_29-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_545 + 546_29-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGz6VdOCD6dhQllym6FB2JFrA893gjS2ByWOIbw9bhv-dItTh7izZBHGIxv-FDAH-&file_name=2018_545+%2b+546_29-NQ-CP.doc",
+      "path": "raw/congbao/26322/2018_545---546_29-NQ-CP.doc",
+      "sha256": "c0875aaf783eff3c00858b38ec6e5d88cacbb280c98fdf229c7cf002d4a9ddb8",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

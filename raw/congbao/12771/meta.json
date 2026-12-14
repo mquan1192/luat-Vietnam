@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12771",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-64-nq-cp-12771.htm",
+  "fetched_at": "2026-12-14T00:01:22.045234167Z",
+  "page_sha256": "902184a1d1485f0f70e956c6437a05df0a5370aee37e81bcec3a4fc86b27d189",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/09/2014",
+    "Ngày hiệu lực": "04/09/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "64/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-12766.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2014-09-12",
+  "files": [
+    {
+      "name": "2014_849 + 850-64_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH-vuqlMtUIm6RQMIuTs-Ap7w7ghTTJ-sE8-Ce551uekOiMQswEYlnk2GNYBEH7gX&file_name=2014_849+%2b+850-64_NQ-CP.pdf",
+      "path": "raw/congbao/12771/2014_849---850-64_NQ-CP.pdf",
+      "sha256": "10d8671cf96e5fe74063bef7039e17f254e2d6e16092d961fe2cfcc2f3a04fd3",
+      "bytes": 380017,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

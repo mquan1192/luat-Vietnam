@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38427",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-168-nq-cp-38427.htm",
+  "fetched_at": "2026-12-13T23:09:07.362038019Z",
+  "page_sha256": "c1ae0ea17f97228b42277a1d26ec083acf63cde794dc6c9f3c12db322f66790b",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/12/2022",
+    "Ngày hiệu lực": "29/12/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "168/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 26-NQ/TW ngày 03 tháng 11 năm 2022 của Bộ Chính trị về phát triển kinh tế - xã hội và bảo đảm quốc phòng, an ninh vùng Bắc Trung Bộ và duyên hải Trung Bộ đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-38424.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2023-01-08",
+  "files": [
+    {
+      "name": "2023_09 + 10_168-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmLgei4Q-rkJ9T9Mht-x1VLLt7lO9BUakp9QP4UPxpSgobR-rqqDAFonUkP0mxHV0&file_name=2023_09+%2b+10_168-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_09 + 10_168-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmLgei4Q-rkJ9T9Mht-x1VF7YI-d_D45G41ufc-2bsBz2i4b_gcMCa21SSmpN2Dby&file_name=2023_09+%2b+10_168-NQ-CP.doc",
+      "path": "raw/congbao/38427/2023_09---10_168-NQ-CP.doc",
+      "sha256": "c71ce98d670fcd39be0d61cf48dca0c32ad384f6e41a2c2c7ce85d67de0939c7",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,12 +1,20 @@
 {
-  "so_van_ban": 6060,
+  "so_van_ban": 8590,
   "so_loi": 0,
-  "so_canh_bao": 165,
+  "so_canh_bao": 315,
   "van_de": [
     {
       "id": "congbao-13095",
       "so_ky_hieu": "85/2014/NĐ-CP",
       "kb_path": "kb/luat/van-ban/nghi-dinh/85-2014-nd-cp.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "congbao-19024",
+      "so_ky_hieu": "41/NQ-HĐBCQG",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/41-nq-hdbcqg-2016.md",
       "muc": "chua_co_toan_van",
       "loi": false,
       "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
@@ -18,6 +26,14 @@
       "muc": "chua_co_toan_van",
       "loi": false,
       "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+    },
+    {
+      "id": "congbao-22234",
+      "so_ky_hieu": "334/2017/UBTVQH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/334-2017-ubtvqh14.md",
+      "muc": "chua_co_toan_van",
+      "loi": false,
+      "chi_tiet": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie)."
     },
     {
       "id": "congbao-28964",
@@ -124,6 +140,14 @@
       "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
     },
     {
+      "id": "congbao-18257",
+      "so_ky_hieu": "111/2015/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/111-2015-qh13.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
       "id": "congbao-19602",
       "so_ky_hieu": "03/VBHN-VPQH",
       "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/03-vbhn-vpqh-2016.md",
@@ -148,6 +172,14 @@
       "chi_tiet": "điều đầu tiên là Điều 5"
     },
     {
+      "id": "congbao-20642",
+      "so_ky_hieu": "14/2016/QH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/14-2016-qh14.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 3"
+    },
+    {
       "id": "congbao-21253",
       "so_ky_hieu": "16/VBHN-BTC",
       "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/16-vbhn-btc-2016.md",
@@ -156,12 +188,36 @@
       "chi_tiet": "điều đầu tiên là Điều 3"
     },
     {
+      "id": "congbao-21830",
+      "so_ky_hieu": "32/2016/QH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/32-2016-qh14.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
+      "id": "congbao-22219",
+      "so_ky_hieu": "333/2017/UBTVQH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/333-2017-ubtvqh14.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 2"
+    },
+    {
       "id": "congbao-28727",
       "so_ky_hieu": "26/2019/NĐ-CP",
       "kb_path": "kb/luat/van-ban/nghi-dinh/26-2019-nd-cp.md",
       "muc": "khong_bat_dau_dieu_1",
       "loi": false,
       "chi_tiet": "điều đầu tiên là Điều 6"
+    },
+    {
+      "id": "congbao-30258",
+      "so_ky_hieu": "54/2019/QH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/54-2019-qh14.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 85"
     },
     {
       "id": "congbao-41039",
@@ -228,30 +284,6 @@
       "chi_tiet": "điều đầu tiên là Điều 2"
     },
     {
-      "id": "vanban-198549",
-      "so_ky_hieu": "53/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/53-2019-qh14.md",
-      "muc": "khong_bat_dau_dieu_1",
-      "loi": false,
-      "chi_tiet": "điều đầu tiên là Điều 3"
-    },
-    {
-      "id": "vanban-198550",
-      "so_ky_hieu": "48/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/48-2019-qh14.md",
-      "muc": "khong_bat_dau_dieu_1",
-      "loi": false,
-      "chi_tiet": "điều đầu tiên là Điều 2"
-    },
-    {
-      "id": "vanban-202608",
-      "so_ky_hieu": "67/2020/QH14",
-      "kb_path": "kb/luat/van-ban/luat/67-2020-qh14.md",
-      "muc": "khong_bat_dau_dieu_1",
-      "loi": false,
-      "chi_tiet": "điều đầu tiên là Điều 2"
-    },
-    {
       "id": "vanban-3135",
       "so_ky_hieu": "10/CP",
       "kb_path": "kb/luat/van-ban/nghi-dinh/10-cp-1996.md",
@@ -276,14 +308,6 @@
       "chi_tiet": "điều đầu tiên là Điều 2"
     },
     {
-      "id": "congbao-10595",
-      "so_ky_hieu": "12/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/12-ct-ttg-2014.md",
-      "muc": "nguon_chi_co_bia",
-      "loi": false,
-      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
-    },
-    {
       "id": "congbao-11146",
       "so_ky_hieu": "79/CP-KGVX",
       "kb_path": "kb/luat/van-ban/dinh-chinh/79-cp-kgvx-2011.md",
@@ -300,65 +324,49 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-12243",
-      "so_ky_hieu": "20/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/20-ct-ttg-2014.md",
+      "id": "congbao-18256",
+      "so_ky_hieu": "108/2015/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/108-2015-qh13.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-12578",
-      "so_ky_hieu": "27/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/27-ct-ttg-2014.md",
+      "id": "congbao-18269",
+      "so_ky_hieu": "106/2015/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/106-2015-qh13.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-14565",
-      "so_ky_hieu": "32/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/32-ct-ttg-2014.md",
+      "id": "congbao-18357",
+      "so_ky_hieu": "1074/2015/UBTVQH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1074-2015-ubtvqh13.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-15398",
-      "so_ky_hieu": "08/NQ-CP",
-      "kb_path": "kb/luat/van-ban/nghi-quyet/08-nq-cp-2012.md",
+      "id": "congbao-18475",
+      "so_ky_hieu": "1083/2015/UBTVQH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1083-2015-ubtvqh13.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-15647",
-      "so_ky_hieu": "20/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/20-ct-ttg-2015.md",
+      "id": "congbao-18822",
+      "so_ky_hieu": "1129/2016/UBTVQH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1129-2016-ubtvqh13.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-16721",
-      "so_ky_hieu": "24/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/24-ct-ttg-2015.md",
-      "muc": "nguon_chi_co_bia",
-      "loi": false,
-      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
-    },
-    {
-      "id": "congbao-18163",
-      "so_ky_hieu": "30/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/30-ct-ttg-2015.md",
-      "muc": "nguon_chi_co_bia",
-      "loi": false,
-      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
-    },
-    {
-      "id": "congbao-19048",
-      "so_ky_hieu": "10/NQ-CP",
-      "kb_path": "kb/luat/van-ban/nghi-quyet/10-nq-cp-2016.md",
+      "id": "congbao-18844",
+      "so_ky_hieu": "1130/2016/UBTVQH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1130-2016-ubtvqh13.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -372,17 +380,217 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-19406",
-      "so_ky_hieu": "11/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/11-ct-ttg-2016.md",
+      "id": "congbao-19450",
+      "so_ky_hieu": "114/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/114-2016-qh13.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-19660",
-      "so_ky_hieu": "16/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/16-ct-ttg-2016.md",
+      "id": "congbao-19451",
+      "so_ky_hieu": "115/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/115-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19452",
+      "so_ky_hieu": "116/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/116-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19453",
+      "so_ky_hieu": "117/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/117-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19454",
+      "so_ky_hieu": "118/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/118-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19455",
+      "so_ky_hieu": "119/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/119-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19456",
+      "so_ky_hieu": "120/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/120-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19457",
+      "so_ky_hieu": "121/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/121-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19458",
+      "so_ky_hieu": "122/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/122-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19459",
+      "so_ky_hieu": "123/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/123-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19460",
+      "so_ky_hieu": "124/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/124-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19461",
+      "so_ky_hieu": "125/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/125-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19473",
+      "so_ky_hieu": "132/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/132-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19474",
+      "so_ky_hieu": "133/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/133-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19475",
+      "so_ky_hieu": "136/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/136-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19476",
+      "so_ky_hieu": "137/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/137-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19490",
+      "so_ky_hieu": "126/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/126-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19491",
+      "so_ky_hieu": "127/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/127-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19492",
+      "so_ky_hieu": "128/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/128-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19493",
+      "so_ky_hieu": "129/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/129-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19494",
+      "so_ky_hieu": "130/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/130-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19495",
+      "so_ky_hieu": "131/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/131-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19524",
+      "so_ky_hieu": "139/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/139-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19525",
+      "so_ky_hieu": "140/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/140-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19526",
+      "so_ky_hieu": "141/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/141-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19528",
+      "so_ky_hieu": "143/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/143-2016-qh13.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-19547",
+      "so_ky_hieu": "135/2016/QH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/135-2016-qh13.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -412,17 +620,57 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-19998",
-      "so_ky_hieu": "54/NQ-CP",
-      "kb_path": "kb/luat/van-ban/nghi-quyet/54-nq-cp-2016.md",
+      "id": "congbao-21522",
+      "so_ky_hieu": "28/2016/QH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/28-2016-qh14.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-21522",
-      "so_ky_hieu": "28/2016/QH14",
-      "kb_path": "kb/luat/van-ban/nghi-quyet/28-2016-qh14.md",
+      "id": "congbao-21829",
+      "so_ky_hieu": "31/2016/QH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/31-2016-qh14.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-24378",
+      "so_ky_hieu": "412/2017/UBTVQH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/412-2017-ubtvqh14.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-24996",
+      "so_ky_hieu": "437/NQ-UBTVQH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/437-nq-ubtvqh14-2017.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-25227",
+      "so_ky_hieu": "49/2017/QH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/49-2017-qh14.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-25228",
+      "so_ky_hieu": "50/2017/QH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/50-2017-qh14.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-27276",
+      "so_ky_hieu": "564/2018/UBTVQH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/564-2018-ubtvqh14.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -540,6 +788,14 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
+      "id": "congbao-33305",
+      "so_ky_hieu": "03/2020/NQ-HĐTP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/03-2020-nq-hdtp.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
       "id": "congbao-34803",
       "so_ky_hieu": "98/2021/NĐ-CP",
       "kb_path": "kb/luat/van-ban/nghi-dinh/98-2021-nd-cp.md",
@@ -551,6 +807,14 @@
       "id": "congbao-36412",
       "so_ky_hieu": "122/2021/NĐ-CP",
       "kb_path": "kb/luat/van-ban/nghi-dinh/122-2021-nd-cp.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-36426",
+      "so_ky_hieu": "12/2021/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/12-2021-ubtvqh15.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -588,9 +852,33 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-3701",
-      "so_ky_hieu": "37/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/37-ct-ttg-2014.md",
+      "id": "congbao-37451",
+      "so_ky_hieu": "50/2022/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/50-2022-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-39288",
+      "so_ky_hieu": "73/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/73-nq-cp-2023.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-40571",
+      "so_ky_hieu": "104/2023/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/104-2023-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-40572",
+      "so_ky_hieu": "105/2023/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/105-2023-qh15.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -604,9 +892,857 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
+      "id": "congbao-43056",
+      "so_ky_hieu": "40/CT-TTg",
+      "kb_path": "kb/luat/van-ban/chi-thi/40-ct-ttg-2024.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43184",
+      "so_ky_hieu": "42/CT-TTg",
+      "kb_path": "kb/luat/van-ban/chi-thi/42-ct-ttg-2024.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43205",
+      "so_ky_hieu": "1275/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1275-nq-ubtvqh15-2024.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43218",
+      "so_ky_hieu": "1290/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1290-nq-ubtvqh15-2024.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43377",
+      "so_ky_hieu": "56/2024/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/56-2024-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
       "id": "congbao-4353",
       "so_ky_hieu": "739/BCT-CNN",
       "kb_path": "kb/luat/van-ban/cong-van/739-bct-cnn-2014.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43601",
+      "so_ky_hieu": "05/2024/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/05-2024-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43656",
+      "so_ky_hieu": "47/CT-TTg",
+      "kb_path": "kb/luat/van-ban/chi-thi/47-ct-ttg-2024.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43675",
+      "so_ky_hieu": "1337/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1337-nq-ubtvqh15-2024.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43683",
+      "so_ky_hieu": "1338/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1338-nq-ubtvqh15-2024.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43704",
+      "so_ky_hieu": "1339/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1339-nq-ubtvqh15-2024.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43899",
+      "so_ky_hieu": "11/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/11-nq-cp-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-43979",
+      "so_ky_hieu": "1364/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1364-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44197",
+      "so_ky_hieu": "170/2024/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/170-2024-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44198",
+      "so_ky_hieu": "69/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/69-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44288",
+      "so_ky_hieu": "193/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/193-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44480",
+      "so_ky_hieu": "1546/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1546-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44481",
+      "so_ky_hieu": "1547/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1547-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44488",
+      "so_ky_hieu": "1548/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1548-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44489",
+      "so_ky_hieu": "1549/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1549-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44768",
+      "so_ky_hieu": "1592/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1592-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44769",
+      "so_ky_hieu": "1593/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1593-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44770",
+      "so_ky_hieu": "1605/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1605-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44868",
+      "so_ky_hieu": "1615/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1615-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44869",
+      "so_ky_hieu": "1618/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1618-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44870",
+      "so_ky_hieu": "1619/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1619-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44871",
+      "so_ky_hieu": "1635/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1635-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-44977",
+      "so_ky_hieu": "1639/NQ-UBTVQH5",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1639-nq-ubtvqh5-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45153",
+      "so_ky_hieu": "07/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/07-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45219",
+      "so_ky_hieu": "204/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/204-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45227",
+      "so_ky_hieu": "213/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/213-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45228",
+      "so_ky_hieu": "214/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/214-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45232",
+      "so_ky_hieu": "1691/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1691-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45233",
+      "so_ky_hieu": "1692/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1692-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45234",
+      "so_ky_hieu": "1695/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1695-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45235",
+      "so_ky_hieu": "1696/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1696-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45390",
+      "so_ky_hieu": "216/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/216-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45391",
+      "so_ky_hieu": "217/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/217-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45394",
+      "so_ky_hieu": "205/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/205-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45405",
+      "so_ky_hieu": "218/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/218-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45406",
+      "so_ky_hieu": "222/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/222-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45413",
+      "so_ky_hieu": "226/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/226-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45414",
+      "so_ky_hieu": "227/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/227-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45421",
+      "so_ky_hieu": "85/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/85-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45424",
+      "so_ky_hieu": "1744/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1744-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45425",
+      "so_ky_hieu": "1745/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1745-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45426",
+      "so_ky_hieu": "1751/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1751-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45427",
+      "so_ky_hieu": "1752/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1752-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45610",
+      "so_ky_hieu": "223/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/223-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45640",
+      "so_ky_hieu": "87/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/87-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45641",
+      "so_ky_hieu": "88/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/88-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45642",
+      "so_ky_hieu": "91/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/91-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45648",
+      "so_ky_hieu": "90/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/90-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45742",
+      "so_ky_hieu": "1773/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1773-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45743",
+      "so_ky_hieu": "1776/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1776-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45744",
+      "so_ky_hieu": "1777/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1777-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45840",
+      "so_ky_hieu": "253/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/253-nq-cp-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-45905",
+      "so_ky_hieu": "95/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/95-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46052",
+      "so_ky_hieu": "93/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/93-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46057",
+      "so_ky_hieu": "1801/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1801-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46383",
+      "so_ky_hieu": "1849/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1849-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46384",
+      "so_ky_hieu": "1861/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1861-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46495",
+      "so_ky_hieu": "1865/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1865-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46496",
+      "so_ky_hieu": "1866/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1866-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46497",
+      "so_ky_hieu": "1869/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1869-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46498",
+      "so_ky_hieu": "1870/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1870-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46499",
+      "so_ky_hieu": "1872/NQ-UBTVQH1",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1872-nq-ubtvqh1-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46502",
+      "so_ky_hieu": "101/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/101-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46503",
+      "so_ky_hieu": "107/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/107-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46504",
+      "so_ky_hieu": "108/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/108-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46505",
+      "so_ky_hieu": "1873/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1873-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46508",
+      "so_ky_hieu": "103/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/103-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46511",
+      "so_ky_hieu": "1875/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1875-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46512",
+      "so_ky_hieu": "1876/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1876-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46513",
+      "so_ky_hieu": "1877/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1877-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46514",
+      "so_ky_hieu": "1878/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1878-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46515",
+      "so_ky_hieu": "1879/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1879-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46516",
+      "so_ky_hieu": "1880/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1880-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46519",
+      "so_ky_hieu": "1874/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1874-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46521",
+      "so_ky_hieu": "104/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/104-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46560",
+      "so_ky_hieu": "1881/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1881-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46561",
+      "so_ky_hieu": "1882/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1882-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46562",
+      "so_ky_hieu": "1887/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1887-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46563",
+      "so_ky_hieu": "1888/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1888-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46564",
+      "so_ky_hieu": "1889/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1889-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46565",
+      "so_ky_hieu": "1890/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1890-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46578",
+      "so_ky_hieu": "241/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/241-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46579",
+      "so_ky_hieu": "242/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/242-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46580",
+      "so_ky_hieu": "243/2025/QH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/243-2025-qh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46587",
+      "so_ky_hieu": "1891/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1891-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46663",
+      "so_ky_hieu": "245/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/245-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46664",
+      "so_ky_hieu": "246/2025/UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/246-2025-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46679",
+      "so_ky_hieu": "1905/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1905-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46680",
+      "so_ky_hieu": "1906/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1906-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46681",
+      "so_ky_hieu": "1907/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1907-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46682",
+      "so_ky_hieu": "1908/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1908-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46699",
+      "so_ky_hieu": "1902/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1902-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46700",
+      "so_ky_hieu": "1903/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1903-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46701",
+      "so_ky_hieu": "1909/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1909-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46702",
+      "so_ky_hieu": "1910/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1910-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46703",
+      "so_ky_hieu": "1911/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1911-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46704",
+      "so_ky_hieu": "1912/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1912-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46746",
+      "so_ky_hieu": "1894/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1894-nq-ubtvqh15-2025.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46816",
+      "so_ky_hieu": "1923/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1923-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46817",
+      "so_ky_hieu": "1927/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1927-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46818",
+      "so_ky_hieu": "1928/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1928-nq-ubtvqh15.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-46819",
+      "so_ky_hieu": "1930/NQ-UBTVQH15",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1930-nq-ubtvqh15.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -620,41 +1756,169 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-5464",
-      "so_ky_hieu": "54/2013/NĐ-CP",
-      "kb_path": "kb/luat/van-ban/nghi-dinh/54-2013-nd-cp.md",
+      "id": "congbao-469343",
+      "so_ky_hieu": "99/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/99-nq-cp-2026.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-6504",
-      "so_ky_hieu": "15/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/15-ct-ttg-2013.md",
+      "id": "congbao-469422",
+      "so_ky_hieu": "13/CT-TTg",
+      "kb_path": "kb/luat/van-ban/chi-thi/13-ct-ttg-2026.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-6897",
-      "so_ky_hieu": "269/CĐ-TTg",
-      "kb_path": "kb/luat/van-ban/cong-dien/269-cd-ttg-2015.md",
+      "id": "congbao-469452",
+      "so_ky_hieu": "115/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/115-nq-cp-2026.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-7179",
-      "so_ky_hieu": "16/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/16-ct-ttg-2013.md",
+      "id": "congbao-469546",
+      "so_ky_hieu": "27/2026/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/27-2026-nq-cp.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-8062",
-      "so_ky_hieu": "06/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/06-ct-ttg-2014.md",
+      "id": "congbao-470173",
+      "so_ky_hieu": "66.23/2026/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/66-23-2026-nq-cp.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470174",
+      "so_ky_hieu": "66.24/2026/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/66-24-2026-nq-cp.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470270",
+      "so_ky_hieu": "312/NQ-UBTVQH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/312-nq-ubtvqh16-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470271",
+      "so_ky_hieu": "382/NQ-UBTVQH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/382-nq-ubtvqh16-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470272",
+      "so_ky_hieu": "386/NQ-UBTVQH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/386-nq-ubtvqh16-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470275",
+      "so_ky_hieu": "32/2026/QH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/32-2026-qh16.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470276",
+      "so_ky_hieu": "33/2026/QH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/33-2026-qh16.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470313",
+      "so_ky_hieu": "388/NQ-UBTVQH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/388-nq-ubtvqh16-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470314",
+      "so_ky_hieu": "401/NQ-UBTVQH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/401-nq-ubtvqh16-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470315",
+      "so_ky_hieu": "402/NQ-UBTVQH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/402-nq-ubtvqh16-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470316",
+      "so_ky_hieu": "403/NQ-UBTVQH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/403-nq-ubtvqh16-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470317",
+      "so_ky_hieu": "405/NQ-UBTVQH16",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/405-nq-ubtvqh16-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470551",
+      "so_ky_hieu": "282/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/282-nq-cp-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470803",
+      "so_ky_hieu": "325/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/325-nq-cp-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-470870",
+      "so_ky_hieu": "336/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/336-nq-cp-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-471983",
+      "so_ky_hieu": "404/NQ-CP",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/404-nq-cp-2026.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-8136",
+      "so_ky_hieu": "260/ĐC-TTg",
+      "kb_path": "kb/luat/van-ban/dinh-chinh/260-dc-ttg-2011.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -668,9 +1932,9 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
-      "id": "congbao-9547",
-      "so_ky_hieu": "09/CT-TTg",
-      "kb_path": "kb/luat/van-ban/chi-thi/09-ct-ttg-2014.md",
+      "id": "congbao-9529",
+      "so_ky_hieu": "2103/BNN-VP",
+      "kb_path": "kb/luat/van-ban/cong-van/2103-bnn-vp-2011.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -716,6 +1980,14 @@
       "chi_tiet": "thiếu Điều 2, thiếu Điều 6"
     },
     {
+      "id": "congbao-15901",
+      "so_ky_hieu": "973/2015/UBTVQH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/973-2015-ubtvqh13.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 3–4"
+    },
+    {
       "id": "congbao-1704",
       "so_ky_hieu": "147/2013/NĐ-CP",
       "kb_path": "kb/luat/van-ban/nghi-dinh/147-2013-nd-cp.md",
@@ -730,6 +2002,14 @@
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 17"
+    },
+    {
+      "id": "congbao-18487",
+      "so_ky_hieu": "1075/2015/UBTVQH13",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/1075-2015-ubtvqh13.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 73"
     },
     {
       "id": "congbao-19113",
@@ -754,6 +2034,14 @@
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 13"
+    },
+    {
+      "id": "congbao-1962",
+      "so_ky_hieu": "44/2013/TT-BTC",
+      "kb_path": "kb/luat/van-ban/thong-tu/44-2013-tt-btc.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 2"
     },
     {
       "id": "congbao-20400",
@@ -783,6 +2071,30 @@
       "id": "congbao-21671",
       "so_ky_hieu": "307/2016/TT-BTC",
       "kb_path": "kb/luat/van-ban/thong-tu/307-2016-tt-btc.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 4"
+    },
+    {
+      "id": "congbao-22191",
+      "so_ky_hieu": "326/2016/UBTVQH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/326-2016-ubtvqh14.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 31"
+    },
+    {
+      "id": "congbao-2889",
+      "so_ky_hieu": "03/2013/TT-BCT",
+      "kb_path": "kb/luat/van-ban/thong-tu/03-2013-tt-bct.md",
+      "muc": "nhay_coc",
+      "loi": false,
+      "chi_tiet": "thiếu Điều 31"
+    },
+    {
+      "id": "congbao-30673",
+      "so_ky_hieu": "867/NQ-UBTVQH14",
+      "kb_path": "kb/luat/van-ban/nghi-quyet/867-nq-ubtvqh14-2020.md",
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 4"
@@ -1004,46 +2316,6 @@
       "chi_tiet": "thiếu Điều 3–4"
     },
     {
-      "id": "vanban-198540",
-      "so_ky_hieu": "45/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/45-2019-qh14.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 49"
-    },
-    {
-      "id": "vanban-198541",
-      "so_ky_hieu": "54/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/54-2019-qh14.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 3–4, thiếu Điều 25, thiếu Điều 36, thiếu Điều 89, thiếu Điều 101, thiếu Điều 114"
-    },
-    {
-      "id": "vanban-198549",
-      "so_ky_hieu": "53/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/53-2019-qh14.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 7–8, thiếu Điều 10–11, thiếu Điều 27, thiếu Điều 39"
-    },
-    {
-      "id": "vanban-198550",
-      "so_ky_hieu": "48/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/48-2019-qh14.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 43"
-    },
-    {
-      "id": "vanban-206103",
-      "so_ky_hieu": "35/2018/QH14",
-      "kb_path": "kb/luat/van-ban/luat/35-2018-qh14.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 11"
-    },
-    {
       "id": "vanban-2428",
       "so_ky_hieu": "519/TTg",
       "kb_path": "kb/luat/van-ban/nghi-dinh/519-ttg-1957.md",
@@ -1226,78 +2498,6 @@
       "muc": "thieu_cau_ket",
       "loi": false,
       "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 3)"
-    },
-    {
-      "id": "vanban-198540",
-      "so_ky_hieu": "45/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/45-2019-qh14.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 220)"
-    },
-    {
-      "id": "vanban-198542",
-      "so_ky_hieu": "55/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/55-2019-qh14.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 3)"
-    },
-    {
-      "id": "vanban-198544",
-      "so_ky_hieu": "47/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/47-2019-qh14.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 4)"
-    },
-    {
-      "id": "vanban-198545",
-      "so_ky_hieu": "51/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/51-2019-qh14.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 2)"
-    },
-    {
-      "id": "vanban-198547",
-      "so_ky_hieu": "46/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/46-2019-qh14.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 52)"
-    },
-    {
-      "id": "vanban-198549",
-      "so_ky_hieu": "53/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/53-2019-qh14.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 41)"
-    },
-    {
-      "id": "vanban-198550",
-      "so_ky_hieu": "48/2019/QH14",
-      "kb_path": "kb/luat/van-ban/luat/48-2019-qh14.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 50)"
-    },
-    {
-      "id": "vanban-202608",
-      "so_ky_hieu": "67/2020/QH14",
-      "kb_path": "kb/luat/van-ban/luat/67-2020-qh14.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 2)"
-    },
-    {
-      "id": "vanban-202612",
-      "so_ky_hieu": "71/2020/QH14",
-      "kb_path": "kb/luat/van-ban/luat/71-2020-qh14.md",
-      "muc": "thieu_cau_ket",
-      "loi": false,
-      "chi_tiet": "không thấy câu \"... thông qua ngày ...\" (Điều cuối: 2)"
     },
     {
       "id": "vanban-214577",

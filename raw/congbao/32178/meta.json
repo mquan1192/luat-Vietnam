@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32178",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-37-ct-ttg-32178.htm",
+  "fetched_at": "2026-12-14T00:19:12.049638376Z",
+  "page_sha256": "3dfdc9c19f9acc0bfcaa052f7374a425b8d272b4cb747470c2c9081fa68882e4",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "29/09/2020",
+    "Ngày hiệu lực": "29/09/2020",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "37/CT-TTg",
+    "Trích yếu": "về thúc đẩy phát triển vận tải thủy nội địa và vận tải ven biển bằng phương tiện thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-32170.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2020-10-11",
+  "files": [
+    {
+      "name": "2020_943 + 944_37-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReyCuLFKx2CjpViXBKGYoyPJDtCQ8cJelBQroJEdYTkfczb1aX7tZIvM3hSnlSoSD&file_name=2020_943+%2b+944_37-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_943 + 944_37-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReyCuLFKx2CjpViXBKGYoyDBRHRsmVik7upc-51Qydu5mrt1tTW8TyYcEpOpxcQgR&file_name=2020_943+%2b+944_37-CT-TTg.doc",
+      "path": "raw/congbao/32178/2020_943---944_37-CT-TTg.doc",
+      "sha256": "f9cb9f570b3e469580185a96ac3831a5cbd1589478fb04ad21d6f6bf221ffcb5",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

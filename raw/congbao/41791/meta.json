@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41791",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-52-nq-cp-41791.htm",
+  "fetched_at": "2026-12-13T23:04:02.729875184Z",
+  "page_sha256": "d2cbb5b7b900d3d5221c24c807976839d9d9c78c188e39f15b5abdee15439a4e",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/04/2024",
+    "Ngày hiệu lực": "22/04/2024",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "52/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động và Kế hoạch của Chính phủ triển khai thực hiện Chỉ thị số 32-CT/TW ngày 10 tháng 4 năm 2024 của Ban Bí thư về tăng cường sự lãnh đạo của Đảng đối với công tác chống khai thác thủy sản bất hợp pháp, không báo cáo, không theo quy định và phát triển bền vững ngành thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-41783.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2024-05-06",
+  "files": [
+    {
+      "name": "2024_599 + 600_52-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwgRQ5nzygwtsQ9yyndKDcjm2zxBgH2rAQHo4JXarabYwwtN_e7SUxLa5yehAAcYA&file_name=2024_599+%2b+600_52-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_599 + 600_52-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwgRQ5nzygwtsQ9yyndKDcgH8GQafp8OKoxztOgJY31OU7uaZw6IZnlrbPG_arF2-&file_name=2024_599+%2b+600_52-NQ-CP.doc",
+      "path": "raw/congbao/41791/2024_599---600_52-NQ-CP.doc",
+      "sha256": "c25569ab55fce56bbed9ca4b065eea1aa58ccaee5feb5ff3b2fa612c3e930cd0",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

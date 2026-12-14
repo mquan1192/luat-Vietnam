@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45405",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-218-2025-qh15-45405.htm",
+  "fetched_at": "2026-12-13T22:45:28.493196827Z",
+  "page_sha256": "ef22ccdb6ff1655763bc66fd37840d034b8b9965ba83673ab2e6d8f1ac73509b",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "218/2025/QH15",
+    "Trích yếu": "về phổ cập giáo dục mầm non cho trẻ em từ 3 đến 5 tuổi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-45404.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2025-07-17",
+  "files": [
+    {
+      "name": "2025_913 + 914_218-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCi17AgQwXCnvTyIR3F-Eg2t6AOOpGb5PoVTLE854Kn6g2YopKbMUaOHSbo_JYlgyGqgt9jC-RudTSLPFXrLVaw~~&file_name=2025_913+%2b+914_218-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_913 + 914_218-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCi17AgQwXCnvTyIR3F-Eg641DKW1LUdrsa0snHJVb1F1-yF6uGnjyoQJ1BMcCQscjiFcak6ld2oPkMJR23O-Rg~~&file_name=2025_913+%2b+914_218-2025-QH15.doc",
+      "path": "raw/congbao/45405/2025_913---914_218-2025-QH15.doc",
+      "sha256": "bf6c46c0a7ffcd531a51fed0df38aa34423888085bac2f51499c015daf1b7a88",
+      "bytes": 3381760,
+      "content_type": "application/msword"
+    }
+  ]
+}

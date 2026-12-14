@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32144",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1001-nq-ubtvqh14-32144.htm",
+  "fetched_at": "2026-12-13T23:27:31.688750072Z",
+  "page_sha256": "1967d2a7dcd22f7ca04e06b8b63c309b29d494b0a22aaf06701f1156d8e9f30b",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/09/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1001/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Kiên Giang khóa IX, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-32140.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2020-10-06",
+  "files": [
+    {
+      "name": "2020_935 + 936_1001-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDobLKWOxBoAQYNRka3dD_hzs61nU-YNJGu1H8FkWIP-ejIRPCNxOICE6n5kdiw7h4A-RBeKku9w8s02M8nAbVg~~&file_name=2020_935+%2b+936_1001-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_935 + 936_1001-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDobLKWOxBoAQYNRka3dD_nWX1HfXGqy2hf2xku3TXG0UkPmHxKnG44dkQUWQFv5EDSAFXZ7eBjl4nB-eyAFPCg~~&file_name=2020_935+%2b+936_1001-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32144/2020_935---936_1001-NQ-UBTVQH14.doc",
+      "sha256": "9ce738a90e5deab3b1b5319c2f674947e72da629a8e634c9cc5bfec8d31d123b",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29575",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-749-nq-ubtvqh14-29575.htm",
+  "fetched_at": "2026-12-13T23:38:51.472920464Z",
+  "page_sha256": "3e4316ff529b9b554636bd27e76a8161d3490dd794599951cbd76e0857780d39",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/08/2019",
+    "Ngày hiệu lực": "07/08/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "749/NQ-UBTVQH14",
+    "Trích yếu": "về việc cho thôi làm thành viên Ủy ban Tài chính, Ngân sách của Quốc hội khóa XIV đối với ông Nguyễn Văn Thể."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-29573.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2019-09-05",
+  "files": [
+    {
+      "name": "2019_729 + 730_749-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR39-rtLIfRWhcLEcGaqGanifl8RJ3e7znJA4tM8rAivsKQy3FoYhQNmFnPqBtZvP2K36NqG4CGgi2jasVUpuwWQ~~&file_name=2019_729+%2b+730_749-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_729 + 730_749-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR39-rtLIfRWhcLEcGaqGansl7v1PzIUW4FQBU4_tyceFfG1irWn1yu4_mx3CJStFiXH0oj1EWRFfU7QMrbD-mhQ~~&file_name=2019_729+%2b+730_749-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/29575/2019_729---730_749-NQ-UBTVQH14.doc",
+      "sha256": "c83d2f8b184e5ee8bbd7b21641bd3b73742e8191c71dd27b3710a9c3058042b6",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

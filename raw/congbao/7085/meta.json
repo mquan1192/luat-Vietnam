@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7085",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-26-nq-cp-7085.htm",
+  "fetched_at": "2026-12-14T00:02:06.284461676Z",
+  "page_sha256": "9fdf340c9a0e77ac75fb207601f0eb6f2b556a06b88a9aa20a0bf4f736d62f00",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/07/2012",
+    "Ngày hiệu lực": "09/07/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "26/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-16310.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2012-07-19",
+  "files": [
+    {
+      "name": "2012_455 + 456-26_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIk5yLRnObVFFxrFu27zqRZbPvY5DspFDAHYXDK-bNtnPnw3RwfhjmycBU6kTHimF&file_name=2012_455+%2b+456-26_NQ-CP.pdf",
+      "path": "raw/congbao/7085/2012_455---456-26_NQ-CP.pdf",
+      "sha256": "1d1af00adaa7044f9c7e5a4f2e3b42a41053383956a63ced2b4a9c4473cf1c5b",
+      "bytes": 265356,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42123",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-135-2024-qh15-42123.htm",
+  "fetched_at": "2026-12-13T23:03:20.401202110Z",
+  "page_sha256": "0db0a882d66e99b485b90ba5caf35a3af34d9990f2c6b209b5ff088473880e8a",
+  "attrs": {
+    "Công báo": "769 + 770",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/06/2024",
+    "Ngày hiệu lực": "25/06/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "135/2024/QH15",
+    "Trích yếu": "bầu Ủy viên Ủy ban Thường vụ Quốc hội nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/769-770-42122.htm",
+  "cong_bao_title": "Công báo số 769 + 770 ngày 2024-07-07",
+  "files": [
+    {
+      "name": "2024_769 + 770_135-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW2MM2VuzxZJEe_K3c630oJnzpH3PIZyQD5JYxEid29xwsObVIvWECYR1oXwKLfbhAu_hmsplOmRmusCMs1k55A~~&file_name=2024_769+%2b+770_135-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_769 + 770_135-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW2MM2VuzxZJEe_K3c630oD4rU352BJCUQIRS87pRvLT6KRMT72VwtHbdekXj_rBWfjkGyAaocGD7CU3OxPPX9Q~~&file_name=2024_769+%2b+770_135-2024-QH15.doc",
+      "path": "raw/congbao/42123/2024_769---770_135-2024-QH15.doc",
+      "sha256": "4e68f0825be389356e42bb361e135b185af9050857801b64f66fdce2060f95c4",
+      "bytes": 65536,
+      "content_type": "application/msword"
+    }
+  ]
+}

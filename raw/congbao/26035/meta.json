@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26035",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-16-nq-cp-26035.htm",
+  "fetched_at": "2026-12-13T23:48:47.712478585Z",
+  "page_sha256": "e44145620a082af80589e9ac997af16884793ac0e30c13fbdc5d3b94b4e639a2",
+  "attrs": {
+    "Công báo": "431 + 432",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/02/2018",
+    "Ngày hiệu lực": "27/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "16/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/431-432-26033.htm",
+  "cong_bao_title": "Công báo số 431 + 432 ngày 2018-03-11",
+  "files": [
+    {
+      "name": "2018_431 + 432_16-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvr1MK5udZ4CFGKjz3OwkWulTAR2zUvVo50jMMaBnWFzuB4n2eG1dXp0H6wITnwep&file_name=2018_431+%2b+432_16-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_431 + 432_16-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvr1MK5udZ4CFGKjz3OwkWjfIVGjF1H8qPVAv_w-4h1P25b3druu-VuavXC69je3p&file_name=2018_431+%2b+432_16-NQ-CP.doc",
+      "path": "raw/congbao/26035/2018_431---432_16-NQ-CP.doc",
+      "sha256": "9143784f1c84279a1fdee4c9b7214e271bb793ced8f0e5d36e61c27597fba7c7",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

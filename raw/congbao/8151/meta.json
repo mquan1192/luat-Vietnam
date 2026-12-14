@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8151",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-04-ct-nhnn-8151.htm",
+  "fetched_at": "2026-12-14T00:25:48.315030007Z",
+  "page_sha256": "ce552c2fdbe755e1aa15bcb4f5e3a115160c644493479bf985dc9ab6ce1bddd3",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "17/09/2013",
+    "Ngày hiệu lực": "17/09/2013",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "04/CT-NHNN",
+    "Trích yếu": "về việc phân loại nợ đối với nợ được cơ cấu lại thời hạn trả nợ, xử lý nợ xấu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-8398.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2013-10-06",
+  "files": [
+    {
+      "name": "2013_639 + 640-04_CT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRziNCHOe4nnVgqi9T_CMVfoctWScWBYxbodzwztAz-KjwIepuHqp7rZDUuG-cXooW&file_name=2013_639+%2b+640-04_CT-NHNN.pdf",
+      "path": "raw/congbao/8151/2013_639---640-04_CT-NHNN.pdf",
+      "sha256": "e65421026ccee52b42d501b354d5a917c290e0448191aa9c1757a9e9812b69ca",
+      "bytes": 369203,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

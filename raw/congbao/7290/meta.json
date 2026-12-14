@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7290",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2011-qd-ttg-7290.htm",
+  "fetched_at": "2026-12-14T00:24:53.563523746Z",
+  "page_sha256": "b086d62b040eb4a257c28b8d74bce5ad2f76e92fa681e3c5bf2ab3a7c3266086",
+  "attrs": {
+    "Công báo": "69 + 70",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/01/2011",
+    "Ngày hiệu lực": "25/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "03/2011/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế bảo lãnh cho doanh nghiệp nhỏ và vừa vay vốn tại ngân hàng thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-7285.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2011-01-26",
+  "files": [
+    {
+      "name": "2011_69 + 70-03_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhg14ADlvtxYO2RqJ9Vy-2ug-zU84b92DurDizn4O8sqfVVho6bO08rTAjCiAvOjx&file_name=2011_69+%2b+70-03_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7290/2011_69---70-03_2011_QĐ-TTg.pdf",
+      "sha256": "f9a7c63a28cb6a785c92e6e074d8f1e70683dd581dd2de31385c7dc880231cea",
+      "bytes": 313291,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

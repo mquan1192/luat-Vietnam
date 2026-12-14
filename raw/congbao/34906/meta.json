@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34906",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2021-qh15-34906.htm",
+  "fetched_at": "2026-12-13T23:15:22.093924788Z",
+  "page_sha256": "4d226acef11f43e4918e2c0a62f33354e02fdbda6994464a9be2e9206e803256",
+  "attrs": {
+    "Công báo": "1029 + 1030",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/11/2021",
+    "Ngày hiệu lực": "01/12/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "02/2021/QH15",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1029-1030-34904.htm",
+  "cong_bao_title": "Công báo số 1029 + 1030 ngày 2021-12-10",
+  "files": [
+    {
+      "name": "2021_1029 + 1030_02-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1qoamzMINVcu_QWHWbWH3dYQC_wKp5k77fhU7mcKp1vWGP7ilzYmVZMg_ZnMb3smieW4TE5pvnYDEATeBWejYg~~&file_name=2021_1029+%2b+1030_02-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_1029 + 1030_02-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1qoamzMINVcu_QWHWbWH3U1KuFumqIElmFOhVp7LhkAljA0xpnqA2Ggn2ejXpQnvvaik6JyYtuLuLaPsu4IMzg~~&file_name=2021_1029+%2b+1030_02-2021-QH15.doc",
+      "path": "raw/congbao/34906/2021_1029---1030_02-2021-QH15.doc",
+      "sha256": "2eef00f1b81ce3716d3654d604dce27c178cb8aa8e30e67b1cf44f6bd2537b2c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

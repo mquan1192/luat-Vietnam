@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "6115",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-nq-cp-6115.htm",
+  "fetched_at": "2026-12-14T00:14:18.636022270Z",
+  "page_sha256": "73969bb95092fe1adb7189325e4e29b433e4d14cbee1b0a24b4e57ce63a294a0",
+  "attrs": {
+    "Công báo": "729 + 730 , 731+ 732",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/12/2010",
+    "Ngày hiệu lực": "09/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "48/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Lao động - Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-6112.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2010-12-24",
+  "files": [
+    {
+      "name": "2010_729 + 730-48_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRssru3zEY_7bQoQ4r_kXxIisQalVKOcttKNedpVcjcfAQ5v5lOmMkwSP03kcaedMU&file_name=2010_729+%2b+730-48_NQ-CP.pdf",
+      "path": "raw/congbao/6115/2010_729---730-48_NQ-CP.pdf",
+      "sha256": "0976759d97808cddb8cfab2eff0b6e537e139535cab893a1724b55976fcb7bed",
+      "bytes": 1987385,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_731+ 732-48_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT5sr4v1OcZWR4io1W09Q06tstml91egKdbMt06jkhUNCTyvyNrVN0Fw2WjtGHZWi&file_name=2010_731%2b+732-48_NQ-CP.pdf",
+      "path": "raw/congbao/6115/2010_731--732-48_NQ-CP.pdf",
+      "sha256": "c5e992b0386f3b9dda2a8fb42382517ad089597c6348152683cc8cd4fd8d82dd",
+      "bytes": 503716,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8096",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-389-qd-ttg-8096.htm",
+  "fetched_at": "2026-12-13T23:59:27.094266936Z",
+  "page_sha256": "f261c2ba2ec05b4670f5b75301404affb559aa8c45464bb8f012dc8f7f782d28",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/03/2014",
+    "Ngày hiệu lực": "19/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "389/QĐ-TTg",
+    "Trích yếu": "thành lập Ban Chỉ đạo quốc gia chống buôn lậu, gian lận thương mại và hàng giả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-8084.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2014-03-31",
+  "files": [
+    {
+      "name": "2014_405 + 406-389_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU2n5nFy_xsAYUkmjsSBB84Jqlk5-9toz4n5c_B-LXuvs0AqGnYmZXlhVAtTnGDGh&file_name=2014_405+%2b+406-389_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8096/2014_405---406-389_QĐ-TTg.pdf",
+      "sha256": "07dd5f760a9a33e001fd288f4b0183744a43cb7e6f2deaaa6e3ba63f63f4f95b",
+      "bytes": 298297,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

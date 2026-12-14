@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4753",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-59-nq-cp-4753.htm",
+  "fetched_at": "2026-12-14T00:04:39.116180383Z",
+  "page_sha256": "1aa887cca09d9351e72958c5856dfbc703b46880275bd58876782f2fa7fbff48",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/05/2013",
+    "Ngày hiệu lực": "04/05/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "59/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Bình Thuận."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-4738.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2013-05-18",
+  "files": [
+    {
+      "name": "2013_275 + 276-59_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR02SkK_v8Ya4LPcGGrv1OEe9hGELxSwfjWbRuX3gYqoZWQiKBRSXm_1Vlq9-R9HS9&file_name=2013_275+%2b+276-59_NQ-CP.pdf",
+      "path": "raw/congbao/4753/2013_275---276-59_NQ-CP.pdf",
+      "sha256": "680c72d565e6d5fc67ce4485a90b373d6cb24de900bc74ad695e0e47d1315d57",
+      "bytes": 391327,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

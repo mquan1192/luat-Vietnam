@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24823",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-93-nq-cp-24823.htm",
+  "fetched_at": "2026-12-13T23:50:38.187352659Z",
+  "page_sha256": "bd42da83cdf758f829cf7023beab7a6907ef0b862eb730a6bec01b6688e0ec33",
+  "attrs": {
+    "Công báo": "757 + 758",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/09/2017",
+    "Ngày hiệu lực": "26/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "93/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Lao động - Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-24818.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2017-10-06",
+  "files": [
+    {
+      "name": "2017_757 + 758_93-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKYl9s1QpZanuuK5ijnJG9xa3OixiHVT_VCYRWFgXsDzn5JNS6cNzVz5Qi83NENgi&file_name=2017_757+%2b+758_93-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_757 + 758_93-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKYl9s1QpZanuuK5ijnJG93jp84GSwVBJqomSOFRJZXPcuto7l91VthyC6vScP2HQ&file_name=2017_757+%2b+758_93-NQ-CP.doc",
+      "path": "raw/congbao/24823/2017_757---758_93-NQ-CP.doc",
+      "sha256": "9a9cf416c0e709e00aa2431cb0adcb5899f1723b22ebd548da28b1a592193448",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

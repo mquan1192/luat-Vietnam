@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19305",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-21-nq-cp-19305.htm",
+  "fetched_at": "2026-12-13T23:55:43.413251481Z",
+  "page_sha256": "e00f897e2406fb009df6eeb556c6cae1ea344d1f3d910239f20156e33720ec43",
+  "attrs": {
+    "Công báo": "259 + 260",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/03/2016",
+    "Ngày hiệu lực": "21/03/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "21/NQ-CP",
+    "Trích yếu": "về phân cấp quản lý nhà nước giữa Chính phủ và Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/259-260-19302.htm",
+  "cong_bao_title": "Công báo số 259 + 260 ngày 2016-03-30",
+  "files": [
+    {
+      "name": "21_NQ-CP(13850).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTVW9Q_HvViXhLHiaMujWBxc1HxqQC7gEdN2aqezSbTBJgP7Zjxs2Ul_LD8cSwYhQ&file_name=21_NQ-CP(13850).pdf",
+      "path": "raw/congbao/19305/21_NQ-CP-13850-.pdf",
+      "sha256": "069cce87936fd3a532f303f50172619c2ff54dbec7524a05298d71dc509e37d3",
+      "bytes": 641462,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

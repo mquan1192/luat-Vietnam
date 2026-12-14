@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37073",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-60-nq-cp-37073.htm",
+  "fetched_at": "2026-12-13T23:12:46.784023132Z",
+  "page_sha256": "8c526ee6df022d4c4369e9df4eec6b15342ac9e6052d747e269284655f867fac",
+  "attrs": {
+    "Công báo": "339 + 340",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/04/2022",
+    "Ngày hiệu lực": "27/04/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "60/NQ-CP",
+    "Trích yếu": "về việc bổ sung danh sách các cửa khẩu quốc tế cho phép người nước ngoài nhập cảnh, xuất cảnh bằng thị thực điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-340-37070.htm",
+  "cong_bao_title": "Công báo số 339 + 340 ngày 2022-05-09",
+  "files": [
+    {
+      "name": "2022_339 + 340_60-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfZek1m7Nd69joZ1jAX2Sz7uEwVwfdo58au6gyZnhyQZuOZhBA5FucyvsaJIkQMjf&file_name=2022_339+%2b+340_60-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_339 + 340_60-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfZek1m7Nd69joZ1jAX2Sz8JspRIXQPIkmS9dnxmeLbrdrSrO311cbWYybDlRNT0N&file_name=2022_339+%2b+340_60-NQ-CP.doc",
+      "path": "raw/congbao/37073/2022_339---340_60-NQ-CP.doc",
+      "sha256": "72eaa3dbcc04f7136e53b1dc7faed0e4b2cbeb6bd9f2006517f7355b4332a47d",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

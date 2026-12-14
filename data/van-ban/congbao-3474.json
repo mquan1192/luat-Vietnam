@@ -1,0 +1,67 @@
+{
+  "id": "congbao-3474",
+  "so_ky_hieu": "35/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2010-09-27",
+  "ngay_hieu_luc": "2010-09-27",
+  "trich_yeu": "về việc thành lập thành phố Hà Giang thuộc tỉnh Hà Giang.",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-nq-cp-3474.htm",
+    "fetched_at": "2026-12-14T00:15:23.420709754Z",
+    "page_sha256": "1f0732d166cbc2ec41e577acef6b006011661be840715cadc88d9f639136b651",
+    "cong_bao": "Công báo số 589 + 590 ngày 2010-10-14",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-3459.htm",
+    "files": [
+      {
+        "name": "2010_589 + 590-35_NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROQtyOeacWcGnflj4WlrtWw42qftqNcJOsE2m0XVnKgIwY3agkDJTGIUTDNiJ73IQ&file_name=2010_589+%2b+590-35_NQ-CP.pdf",
+        "path": "raw/congbao/3474/2010_589---590-35_NQ-CP.pdf",
+        "sha256": "57e802473f78f4a8bf44dbb11fa0370171078b4f58d2355bca794296d7e444eb",
+        "bytes": 264352,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/35-nq-cp-2010.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "PHẦN II. CÁC VĂN BẢN KHÁC CHÍNH PHỦ CHÍNH _____PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc ________________________ Số: 35/NQ-CP Hà Nội, ngày 27 tháng 9 năm 2010",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập thành phố Hà Giang thuộc tỉnh Hà Giang CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Hà Giang, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thành phố Hà Giang thuộc tỉnh Hà Giang trên cơ sở toàn bộ diện tích tự nhiên, dân số và các đơn vị hành chính trực thuộc của thị xã Hà Giang.",
+        "Thành phố Hà Giang có diện tích tự nhiên 13.531,93 ha và 71.689 nhân khẩu, 08 đơn vị hành chính cấp xã, gồm các phường: Trần Phú, Minh Khai, Nguyễn Trãi, Quang Trung, Ngọc Hà và các xã: Ngọc Đường, Phương Thiện, Phương Độ.",
+        "Địa giới hành chính thành phố Hà Giang: Đông giáp huyện Bắc Mê; Tây, Nam, Bắc giáp huyện Vị Xuyên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Hà Giang và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

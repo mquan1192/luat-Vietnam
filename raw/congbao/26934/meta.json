@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26934",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-90-nq-cp-26934.htm",
+  "fetched_at": "2026-12-13T23:45:22.336987899Z",
+  "page_sha256": "505bdbab9a0d70cb74f34e0557183fc9370229cff77ef37510fb10e3215b8d0d",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/07/2018",
+    "Ngày hiệu lực": "27/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "90/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ với các địa phương và phiên họp thường kỳ tháng 6 năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-26932.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2018-07-20",
+  "files": [
+    {
+      "name": "2018_791 + 792_90-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNRTosz53dwirrDZJpZFowLvhhVnqccoix16KZKgdoQd6QXMxQPwbzKDM7iGFG6f9&file_name=2018_791+%2b+792_90-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_791 + 792_90-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNRTosz53dwirrDZJpZFowNjXJLW1ndLQdqe_TN6J_qPgdpeu7eI8pIXOYlVx80vo&file_name=2018_791+%2b+792_90-NQ-CP.doc",
+      "path": "raw/congbao/26934/2018_791---792_90-NQ-CP.doc",
+      "sha256": "2f67e298479cb8ffc8eda9e64d7a8159b84d854d8eba61cd773327d6e9d04358",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31260",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-18-ct-ttg-31260.htm",
+  "fetched_at": "2026-12-14T00:19:30.938777774Z",
+  "page_sha256": "2bddf47ddff836c93285eaaaf2767ec6aafcb471e6d22e13ff0a16cc2a386794",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "13/04/2020",
+    "Ngày hiệu lực": "13/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "18/CT-TTg",
+    "Trích yếu": "về việc xây dựng Kế hoạch phát triển kinh tế - xã hội 5 năm 2021 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-31256.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2020-04-27",
+  "files": [
+    {
+      "name": "2020_563 + 564_18-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhHC3SDenj_ypd6yPEtyvIbrbMefJB9UZRZpSF6yi1Rm0E914xn-FN1Q5zwOX_doJ&file_name=2020_563+%2b+564_18-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_563 + 564_18-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhHC3SDenj_ypd6yPEtyvIcJ9KfeoBXPzyGS_2f5Os2sddDBuVBwm85r8C8WZN_S8&file_name=2020_563+%2b+564_18-CT-TTg.doc",
+      "path": "raw/congbao/31260/2020_563---564_18-CT-TTg.doc",
+      "sha256": "22fc9dc09125ec1e09c56d6d2bf67980be76ab0105f8072ea16208e741c232b1",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    }
+  ]
+}

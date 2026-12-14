@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34883",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-40-2021-qh15-34883.htm",
+  "fetched_at": "2026-12-13T23:14:59.967805962Z",
+  "page_sha256": "7c71cf887fdadf46db0157f779d8c1cce822b56419c9e9078d41dd49337abb18",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/11/2021",
+    "Ngày hiệu lực": "13/11/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "40/2021/QH15",
+    "Trích yếu": "về phân bổ ngân sách trung ương năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-34874.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2021-12-07",
+  "files": [
+    {
+      "name": "2021_1023 + 1024_40-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReh3z1RmkZO7z_0G-0rbeOvVwm_Mok0TwIcgc1wqLyS-ejAnomD7L_XybkMkyf7ElERQn75VUaMzrWlHwH7AxBA~~&file_name=2021_1023+%2b+1024_40-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_1023 + 1024_40-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReh3z1RmkZO7z_0G-0rbeOuitbPcPIilMvekMISknGJZ3CHxGmBpieDJCY5BFI_HKhxA9cf1tBHSOEoZ2TWDG_w~~&file_name=2021_1023+%2b+1024_40-2021-QH15.doc",
+      "path": "raw/congbao/34883/2021_1023---1024_40-2021-QH15.doc",
+      "sha256": "387bd5cf29c20dec7bf0ad832d1f4af5c2ad6d00658b45f936cec048cf9478a0",
+      "bytes": 2211840,
+      "content_type": "application/msword"
+    }
+  ]
+}

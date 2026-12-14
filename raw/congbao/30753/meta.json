@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30753",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-9-ct-ttg-30753.htm",
+  "fetched_at": "2026-12-14T00:19:41.710639759Z",
+  "page_sha256": "6c2d39008ec17c4fc3b3fe061e23e41d48880174b0a5d56b1542d49f2cd6b507",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "18/02/2020",
+    "Ngày hiệu lực": "18/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "9/CT-TTg",
+    "Trích yếu": "về tạo điều kiện cho doanh nghiệp khởi nghiệp sáng tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-30747.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2020-02-26",
+  "files": [
+    {
+      "name": "2020_241 + 242_9-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHosb1Dk6mcX9p8zyh2PUOJmz7rOjaLgi8k5-QNmZo_EHAhqis2c_1_90x-5Ielb7&file_name=2020_241+%2b+242_9-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_241 + 242_9-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHosb1Dk6mcX9p8zyh2PUOInfjlaLYFCshhM-JG6RKLHskYWlWHdrNsVI1rJVvYZQ&file_name=2020_241+%2b+242_9-CT-TTg.doc",
+      "path": "raw/congbao/30753/2020_241---242_9-CT-TTg.doc",
+      "sha256": "b4efd82b7c507556e6c40eb074ced95774d6c8e6647ee710918ce9599156a724",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

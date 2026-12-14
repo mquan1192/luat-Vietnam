@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43889",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-nq-cp-43889.htm",
+  "fetched_at": "2026-12-13T22:55:45.881653115Z",
+  "page_sha256": "6c9c0c56d9d3e8cb5b461828f99881c221bacfa2ad4b87709d9a698f1db2801d",
+  "attrs": {
+    "Công báo": "185 + 186",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/01/2025",
+    "Ngày hiệu lực": "08/01/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "02/NQ-CP",
+    "Trích yếu": "về những nhiệm vụ, giải pháp chủ yếu cải thiện môi trường kinh doanh, nâng cao năng lực cạnh tranh quốc gia năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/185-186-43885.htm",
+  "cong_bao_title": "Công báo số 185 + 186 ngày 2025-01-28",
+  "files": [
+    {
+      "name": "2025_185 + 186_02-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkZwPlE4dsRqYJi9bZ30uIfnJ09ODefdrP5P_FLkXaYcKjXLqH3DnO3b5fOftavYR&file_name=2025_185+%2b+186_02-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_185 + 186_02-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkZwPlE4dsRqYJi9bZ30uIZHtNKE_LvrH8GefMaPViefP2hCjml4BLjutVU5HjMGv&file_name=2025_185+%2b+186_02-NQ-CP.doc",
+      "path": "raw/congbao/43889/2025_185---186_02-NQ-CP.doc",
+      "sha256": "7186a3c467da9e77ea095fe08451390e6c58219eafef53592aa74632d10363e5",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

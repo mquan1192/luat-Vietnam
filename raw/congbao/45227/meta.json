@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45227",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-213-2025-qh15-45227.htm",
+  "fetched_at": "2026-12-13T22:45:45.546823536Z",
+  "page_sha256": "f1d159ded836b65d7327230e68fb80321324ba7b5717dfb05aa7a455d174787a",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "213/2025/QH15",
+    "Trích yếu": "bầu Ủy viên Ủy ban Thường vụ Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_213-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzEuIJKdoQUQkI9oqSUdXqiB6bSzGR6MxrV_YAvv2EmPNH0U8EONiIXnQgUbMstK7d6yEyB4TYee4v5hFCHtvsQ~~&file_name=2025_849+%2b+850_213-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_849 + 850_213-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzEuIJKdoQUQkI9oqSUdXqvwGJHDWPbbb5Lj4li2sYgR5XIsiZ-_-6NK00D-TCaavce3gqpslQEFthi47ObBpiw~~&file_name=2025_849+%2b+850_213-2025-QH15.doc",
+      "path": "raw/congbao/45227/2025_849---850_213-2025-QH15.doc",
+      "sha256": "d4dccd438b6eac7682c9f822762db4ee09207703a0574ada1a1451331a96caa0",
+      "bytes": 458752,
+      "content_type": "application/msword"
+    }
+  ]
+}

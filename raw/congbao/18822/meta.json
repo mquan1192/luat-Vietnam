@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18822",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1129-2016-ubtvqh13-18822.htm",
+  "fetched_at": "2026-12-13T23:56:49.774333035Z",
+  "page_sha256": "cc8dadf87253cbbdece019a6441024cccb507aa17566fdc982e8de40d0293a34",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/01/2016",
+    "Ngày hiệu lực": "14/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "1129/2016/UBTVQH13",
+    "Trích yếu": "công bố Ngày bầu cử đại biểu Quốc hội khóa XIV và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-18820.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2016-01-28",
+  "files": [
+    {
+      "name": "1129_2016_UBTVQH13(13414).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKC58mcZVVzgoVJB9CnFt6fMOZYbcLv70ikv7Pwfpjlolz6U8yMEB0ObwZzdbh1va&file_name=1129_2016_UBTVQH13(13414).pdf",
+      "path": "raw/congbao/18822/1129_2016_UBTVQH13-13414-.pdf",
+      "sha256": "a8422b1e08b66844f439b120ff85ff504dbf94b7f521a5003f53170e48cf7c2c",
+      "bytes": 530751,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

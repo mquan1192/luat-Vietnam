@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5141",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-79-2014-qh13-5141.htm",
+  "fetched_at": "2026-12-13T23:51:54.513728860Z",
+  "page_sha256": "2539cc3fb4d088a3802722c66e78fa4a1a0299a0d14c3cf0216b4b5af2c4ca4b",
+  "attrs": {
+    "Công báo": "1019+1020",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/11/2014",
+    "Ngày hiệu lực": "14/11/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "79/2014/QH13",
+    "Trích yếu": "về phân bổ ngân sách trung ương năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10191020-14827.htm",
+  "cong_bao_title": "Công báo số 1019+1020 ngày 2014-11-30",
+  "files": [
+    {
+      "name": "2014_1019+1020-79_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQCBnibJTSdP0LQdTmZi3sd6LZrYzSBuwj_1ypdjLr2zkrpBhFn4skJkO4f6P_CeW&file_name=2014_1019%2b1020-79_2014_QH13.pdf",
+      "path": "raw/congbao/5141/2014_1019-1020-79_2014_QH13.pdf",
+      "sha256": "661ec25a10cb03fad0a9d425b6f3cd90b978113d66c5200a68343ee1a758d3bd",
+      "bytes": 12500180,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

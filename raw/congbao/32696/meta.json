@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32696",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-178-nq-cp-32696.htm",
+  "fetched_at": "2026-12-13T23:22:44.491970999Z",
+  "page_sha256": "92b07aba7eb9cd252c1ce10c315e91926e6afdffd6b445f70a111427a89fa583",
+  "attrs": {
+    "Công báo": "1181 + 1182",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/12/2020",
+    "Ngày hiệu lực": "12/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "178/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1181-1182-32689.htm",
+  "cong_bao_title": "Công báo số 1181 + 1182 ngày 2020-12-23",
+  "files": [
+    {
+      "name": "2020_1181 + 1182_178-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrFifd8WDaYrLwBqpPk2JLOFaED3k73MWykRQaWsrmbvYq1248K_A1pFsx6mrBvuDj-hDdjOSM0MXOaqDrAw-bg~~&file_name=2020_1181+%2b+1182_178-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_1181 + 1182_178-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrFifd8WDaYrLwBqpPk2JLNCZfEdZ0dYLaB6sMNNsGqNB5AvYLoZk-HYHCvwlbb8gSaaAW2TtN0YxS7calqgG9w~~&file_name=2020_1181+%2b+1182_178-NQ-CP.doc",
+      "path": "raw/congbao/32696/2020_1181---1182_178-NQ-CP.doc",
+      "sha256": "9fa2a08b9d58a875212584ddf0be80fcc626e2cae579370c8469bb9c4489b2cd",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

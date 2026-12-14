@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34371",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-105-nq-cp-34371.htm",
+  "fetched_at": "2026-12-13T23:15:50.348774855Z",
+  "page_sha256": "50113e5ff2faa6f6cd01985104d44b50285ac4d187a51c8cc72470dd6e80793f",
+  "attrs": {
+    "Công báo": "813 + 814",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/09/2021",
+    "Ngày hiệu lực": "09/09/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "105/NQ-CP",
+    "Trích yếu": "về hỗ trợ doanh nghiệp, hợp tác xã, hộ kinh doanh trong bối cảnh dịch COVID-19"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/813-814-34365.htm",
+  "cong_bao_title": "Công báo số 813 + 814 ngày 2021-09-19",
+  "files": [
+    {
+      "name": "2021_813 + 814_105-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvasJVuNIGFeQ0LMWRYFNs9cncN7g-Kpq4U_oXwxDMEetcdzaWWNfhoTbAOOGm7Ai&file_name=2021_813+%2b+814_105-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_813 + 814_105-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvasJVuNIGFeQ0LMWRYFNsyeM6Xk_QcM0vDp4QLBq_xJSoKwRy2xdouErRCw0Hvdi&file_name=2021_813+%2b+814_105-NQ-CP.doc",
+      "path": "raw/congbao/34371/2021_813---814_105-NQ-CP.doc",
+      "sha256": "a201aeb3dc7b13e10c578d2e251ae6f2a7075140d800df9588b772ab75968719",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

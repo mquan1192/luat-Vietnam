@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8010",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-11-2011-qd-ttg-8010.htm",
+  "fetched_at": "2026-12-14T00:14:44.660757681Z",
+  "page_sha256": "59dbe51d054fa257230d28bca82e1ec543f26bfc434e09df0116eda2b5264c71",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/02/2011",
+    "Ngày hiệu lực": "05/04/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "11/2011/QĐ-TTg",
+    "Trích yếu": "về chính sách khuyến khích phát triển ngành mây tre."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-8006.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2011-03-01",
+  "files": [
+    {
+      "name": "2011_111 + 112-11_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg9DjeKN-SPU2qchtNBDv0Z-z0YZtN9XiY4yykTwy8InixfGjcHEBaJjUREQTHVQV&file_name=2011_111+%2b+112-11_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8010/2011_111---112-11_2011_QĐ-TTg.pdf",
+      "sha256": "ff4a832d319c82a098795ff403ab9540cce7f542c5fea86e78ec47492836da51",
+      "bytes": 302705,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

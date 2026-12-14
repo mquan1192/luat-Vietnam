@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13389",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-99-nq-cp-13389.htm",
+  "fetched_at": "2026-12-14T00:08:53.859195080Z",
+  "page_sha256": "44eac69d1d0d1f4f8542ec5ea4efefdc19b1295629ddf67b8b70a2408f1f5e3a",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/11/2011",
+    "Ngày hiệu lực": "15/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "99/NQ-CP",
+    "Trích yếu": "về việc thành lập thị xã Hương Trà và thành lập các phường thuộc thị xã Hương Trà, tỉnh Thừa Thiên Huế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-13375.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2011-11-30",
+  "files": [
+    {
+      "name": "2011_607 + 608-99_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN0EtRUTqgvbTEzFpS7aCHppQHObs6PRO3F0qg2yTKc029iBYg2NB-MhYQVB8mWLO&file_name=2011_607+%2b+608-99_NQ-CP.pdf",
+      "path": "raw/congbao/13389/2011_607---608-99_NQ-CP.pdf",
+      "sha256": "3ebd744734d3425d50ed4a3d2b276f9326b143aa6cfcabb568edf80f1fe3b0cd",
+      "bytes": 213709,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

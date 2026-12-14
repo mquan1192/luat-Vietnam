@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5481",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-07-ct-ttg-5481.htm",
+  "fetched_at": "2026-12-14T00:03:54.794395102Z",
+  "page_sha256": "8dc1a4ff9772087b05b4c2b69ca0764044b12e6d23e569316a38e139862f988e",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "22/05/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh thực hiện Chương trình tổng thể cải cách hành chính nhà nước giai đoạn 2011 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-5463.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2013-06-01",
+  "files": [
+    {
+      "name": "2013_293 + 294-07_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJsvGUMfqoNb75nYy6Lsynqaou9fXZzAjlNL1KXldIlYWpwARfC1vygA2EToZvb5w&file_name=2013_293+%2b+294-07_CT-TTg.pdf",
+      "path": "raw/congbao/5481/2013_293---294-07_CT-TTg.pdf",
+      "sha256": "cede803b56c1e6ccb5153e1badc2fcbea57953d4ce41d325e532b7cf05ceef7b",
+      "bytes": 215811,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

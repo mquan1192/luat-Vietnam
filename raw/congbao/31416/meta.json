@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31416",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-76-nq-cp-31416.htm",
+  "fetched_at": "2026-12-13T23:30:34.592633274Z",
+  "page_sha256": "599bcb16d0191e5b61d77bc724d31358e90d43df9a9293f310bbb779d6f33fa5",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/05/2020",
+    "Ngày hiệu lực": "22/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "76/NQ-CP",
+    "Trích yếu": "về việc xác định địa giới hành chính giữa tỉnh Hòa Bình và tỉnh Ninh Bình tại hai khu vực do lịch sử để lại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-31413.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2020-06-01",
+  "files": [
+    {
+      "name": "2020_605 + 606_76-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfRl2Rmtotf1SFmiKqhrU91syGXjIo75NynpOVJBsiJkfpH60kwH-BlLfUiREf1Q0&file_name=2020_605+%2b+606_76-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_605 + 606_76-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfRl2Rmtotf1SFmiKqhrU91gxlnzSflRFDy1WkLfQ0dvCVUixAV_SmXNWczJF83Fw&file_name=2020_605+%2b+606_76-NQ-CP.doc",
+      "path": "raw/congbao/31416/2020_605---606_76-NQ-CP.doc",
+      "sha256": "b7eaa3f69f9cb31132d993c399b9cfe5a42d392ed7ceb64dfee20e710b33fa0c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

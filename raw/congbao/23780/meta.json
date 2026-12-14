@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23780",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-40-nq-cp-23780.htm",
+  "fetched_at": "2026-12-13T23:52:20.960245231Z",
+  "page_sha256": "59eff57b2c88541ec9f50f89bd0ef08d279388b8bfc562acf6090c3f0194dd7b",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/05/2017",
+    "Ngày hiệu lực": "10/05/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "40/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-23777.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2017-05-21",
+  "files": [
+    {
+      "name": "2017_361 + 362_40-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5dg4bMGYinM_wP5Pt25mS4plpuxauFatE7tLulJofbJtQJn_-d-wTKGUbZjM_atX&file_name=2017_361+%2b+362_40-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_361 + 362_40-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5dg4bMGYinM_wP5Pt25mS0c7B6xZrHR8aazyguAAgV4r2fy-t1Apm9ecujBoZbnW&file_name=2017_361+%2b+362_40-NQ-CP.doc",
+      "path": "raw/congbao/23780/2017_361---362_40-NQ-CP.doc",
+      "sha256": "0971471d4999ae21f99bbb36433e5c1551afad173ac374bdba292f15bff8f487",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

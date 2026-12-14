@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17384",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-2012-qh13-17384.htm",
+  "fetched_at": "2026-12-14T00:07:09.917276628Z",
+  "page_sha256": "b0931d4ec1195f1dd83da5abffa5bf2fe22c65b5e3dd48a24320f1a24422313c",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/11/2012",
+    "Ngày hiệu lực": "08/11/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "31/2012/QH13",
+    "Trích yếu": "về Kế hoạch phát triển kinh tế - xã hội năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-17383.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2012-12-19",
+  "files": [
+    {
+      "name": "2012_753 + 754-31_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJqtQZDDzSmHFN1MUgkJzR1oV3KVkaqUXhvbcEw83QSiMB_jnSnKDNTfEHKKpvUZw&file_name=2012_753+%2b+754-31_2012_QH13.pdf",
+      "path": "raw/congbao/17384/2012_753---754-31_2012_QH13.pdf",
+      "sha256": "e6ef2e9dd37a2625b06be67f7b493650df5b496a4490f75e2bd7cb5cea01afc1",
+      "bytes": 259370,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

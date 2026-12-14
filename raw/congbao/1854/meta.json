@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1854",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-09-2013-qd-ttg-1854.htm",
+  "fetched_at": "2026-12-14T00:08:22.781455482Z",
+  "page_sha256": "e7bd3115939e1639c15041af76a56b013e4012e911daba4d90293f20a41c085a",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/01/2013",
+    "Ngày hiệu lực": "31/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "09/2013/QĐ-TTg",
+    "Trích yếu": "ban hành Quy định về chuẩn tiếp cận pháp luật của người dân tại cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-1851.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2013-02-07",
+  "files": [
+    {
+      "name": "2013_85 + 86-09_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0nv71LF2eY67LIaWHQz9HewVJpuBT2rMycH7wYUzwOaj1UXLhiIpGO9qDItCnCXJ&file_name=2013_85+%2b+86-09_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1854/2013_85---86-09_2013_QĐ-TTg.pdf",
+      "sha256": "85404736cea07257c6452a325ac030cabfe4b70a2b137b10f103dbbded2c7430",
+      "bytes": 493533,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

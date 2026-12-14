@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43899",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-11-nq-cp-43899.htm",
+  "fetched_at": "2026-12-13T22:55:28.457405426Z",
+  "page_sha256": "434047fac5e9de6ed56e1f7f8aff6fa1eb0a427a59fa7d9163d579486cf1903c",
+  "attrs": {
+    "Công báo": "187 + 188",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/01/2025",
+    "Ngày hiệu lực": "15/01/2025",
+    "Người ký": "BÙI THANH SƠN",
+    "Số, ký hiệu": "11/NQ-CP",
+    "Trích yếu": "về việc miễn thị thực theo Chương trình kích cầu phát triển du lịch trong năm 2025 cho công dân các nước: Cộng hòa Ba Lan, Cộng hòa Séc và Liên bang Thụy Sỹ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/187-188-43896.htm",
+  "cong_bao_title": "Công báo số 187 + 188 ngày 2025-01-28",
+  "files": [
+    {
+      "name": "2025_187 + 188_11-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtBxmEc3g6qocw6obzGvqMQHHUrlJZ5JYKSWp2R9gLBWato3IRGDsLteCbamkVlz_&file_name=2025_187+%2b+188_11-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_187 + 188_11-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtBxmEc3g6qocw6obzGvqMYV-hGeFdA_L2IUGWgl_TDnH_IgKrBBUWoOs1sVGlOR1&file_name=2025_187+%2b+188_11-NQ-CP.doc",
+      "path": "raw/congbao/43899/2025_187---188_11-NQ-CP.doc",
+      "sha256": "c2069c0af8c086bc73360467eb03345f0131df0510dd9b9584d9a52754261bea",
+      "bytes": 2572288,
+      "content_type": "application/msword"
+    }
+  ]
+}

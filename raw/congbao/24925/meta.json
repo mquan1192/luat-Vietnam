@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24925",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-106-nq-cp-24925.htm",
+  "fetched_at": "2026-12-13T23:50:21.174677504Z",
+  "page_sha256": "9a0bdd5f5332c28a1c8cfbe25d31910ccec23dc7c884caa5627057d4685cd75a",
+  "attrs": {
+    "Công báo": "797 + 798",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/10/2017",
+    "Ngày hiệu lực": "10/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "106/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 9 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-24920.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2017-10-26",
+  "files": [
+    {
+      "name": "2017_797 + 798_106-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiL-t4GvtS5e8YNbJl9RvNSEps9B0i2YUtRPRutXDl17eJyMsrpMF4g4RqEPx_tCK&file_name=2017_797+%2b+798_106-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_797 + 798_106-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiL-t4GvtS5e8YNbJl9RvNVNB-B-mr56Qw0dyE9bZRllSuQztk3ZwTChZWrqcg0Cn&file_name=2017_797+%2b+798_106-NQ-CP.doc",
+      "path": "raw/congbao/24925/2017_797---798_106-NQ-CP.doc",
+      "sha256": "9e5ae28ec2541b4e4261afe4d0b92805803b07b34854a61f8d4cb7008cbc919a",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

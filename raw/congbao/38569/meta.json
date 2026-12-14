@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38569",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-06-nq-cp-38569.htm",
+  "fetched_at": "2026-12-13T23:08:39.701275984Z",
+  "page_sha256": "8c0492f34d55256ead3574c7934b3478c5b96bfafe0111809025a33be0c989b3",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/01/2023",
+    "Ngày hiệu lực": "10/01/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "06/NQ-CP",
+    "Trích yếu": "về phát triển thị trường lao động linh hoạt, hiện đại, hiệu quả, bền vững và hội nhập nhằm phục hồi nhanh kinh tế - xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-38564.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2023-01-25",
+  "files": [
+    {
+      "name": "2023_95 + 96_06-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFK6-XPA35lSL7XEXKCqXWdyNyLYzPGgw-voDIcT4hO6vdMufoZZsbtzLFXEs4ZnQ&file_name=2023_95+%2b+96_06-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_95 + 96_06-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFK6-XPA35lSL7XEXKCqXWe1Qkv-scHtUeNwc3MI3C9u34S1vfYMl9_0paxazsXBS&file_name=2023_95+%2b+96_06-NQ-CP.doc",
+      "path": "raw/congbao/38569/2023_95---96_06-NQ-CP.doc",
+      "sha256": "c2e597c4c9714e1ade1d188386586c616ac1474660fe7c391e0a68aedf787183",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

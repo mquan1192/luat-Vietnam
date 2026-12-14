@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42550",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-122-nq-cp-42550.htm",
+  "fetched_at": "2026-12-13T23:02:30.892084022Z",
+  "page_sha256": "ad2c26f5e106b504098228b3699c3ad30dc3cf641d90c87893c5d74f313758a3",
+  "attrs": {
+    "Công báo": "975 + 976",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/08/2024",
+    "Ngày hiệu lực": "08/08/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "122/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 7 năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/975-976-42546.htm",
+  "cong_bao_title": "Công báo số 975 + 976 ngày 2024-08-23",
+  "files": [
+    {
+      "name": "2024_975 + 976_122-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6rudh_sRcvrk-93F87JFGb37D7YiMzCKNOuuhVYjE3tUCy1byaxxbchaj5-HK8aD&file_name=2024_975+%2b+976_122-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_975 + 976_122-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6rudh_sRcvrk-93F87JFGeND3a8qDZ07pvEzeX-psamKgOF9lsVNDuJgTrQPe-Ju&file_name=2024_975+%2b+976_122-NQ-CP.doc",
+      "path": "raw/congbao/42550/2024_975---976_122-NQ-CP.doc",
+      "sha256": "7a67858dcf539881fa306bf0882ffc72f737475e8c1e55077f2740810fe10532",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

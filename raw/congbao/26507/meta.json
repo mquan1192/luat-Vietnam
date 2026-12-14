@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26507",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-63-nq-cp-26507.htm",
+  "fetched_at": "2026-12-13T23:46:44.602628518Z",
+  "page_sha256": "5b944162ef9baa17bdb1ce9997c40749e0e7552dd280c1fbc70e03131517a4a2",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/05/2018",
+    "Ngày hiệu lực": "17/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "63/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Lào Cai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-26506.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2018-06-01",
+  "files": [
+    {
+      "name": "2018_659 + 660_63-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3NqooMg6DUr3SptxsSiRe5KbuFAyaA7s9OL28Is6AwifXZK_DjwSRNg53env52zS&file_name=2018_659+%2b+660_63-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_659 + 660_63-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3NqooMg6DUr3SptxsSiRezrA--YTyv_ol7g7znKNW3dzw1y4rg2huTlWv_mc39QW&file_name=2018_659+%2b+660_63-NQ-CP.doc",
+      "path": "raw/congbao/26507/2018_659---660_63-NQ-CP.doc",
+      "sha256": "5490681a4b9e7a0950a428a2ddff34e21c6f693f89f5a3418ac45734385bce4f",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

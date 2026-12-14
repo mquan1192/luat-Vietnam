@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26388",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-37-nq-cp-26388.htm",
+  "fetched_at": "2026-12-13T23:48:21.307851736Z",
+  "page_sha256": "2d5d5206af1ed24e0b21d1c34facf302993a2e435fe08bda8bcdada274e15d62",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/05/2018",
+    "Ngày hiệu lực": "09/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "37/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Hà Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-26384.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2018-05-20",
+  "files": [
+    {
+      "name": "2018_599 + 600_37-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb0CPPABt4DGSzthvyiKGGAcI0jZyx-9soGrVX42Qnl8joGGRj1GCZL5uVeBQU4iF&file_name=2018_599+%2b+600_37-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_599 + 600_37-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb0CPPABt4DGSzthvyiKGGL7g5whL8Q4E_8AQOnHNWkHhhkrvp2i02a0bfFNhVI76&file_name=2018_599+%2b+600_37-NQ-CP.doc",
+      "path": "raw/congbao/26388/2018_599---600_37-NQ-CP.doc",
+      "sha256": "40fdaa98fa75b9cfbc885016c38d23b21bfb944bb397f2fbb421b5df379e083d",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

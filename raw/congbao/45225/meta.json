@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45225",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-211-2025-qh15-45225.htm",
+  "fetched_at": "2026-12-13T22:45:50.015773108Z",
+  "page_sha256": "fc66bc633cccc76d6d0b19f0406b90e3fac65a7d22723696b90f9c650bc5d4f6",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "25/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "211/2025/QH15",
+    "Trích yếu": "về việc thành lập Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_211-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8kp9T9V2lU_3AL9zRPbVMJrKTTaMahc-gNmTBJHwaaZ11rDmYUmRbvGNtGVwMi_E0wjc6zto626dRY8er1MNpg~~&file_name=2025_849+%2b+850_211-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_849 + 850_211-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8kp9T9V2lU_3AL9zRPbVMAtgjmSdxq2d6fLuCxqjABC64mGfFGsobZpWqIO3CrrbR1S5Lsj4GVXECtdcvYeZng~~&file_name=2025_849+%2b+850_211-2025-QH15.doc",
+      "path": "raw/congbao/45225/2025_849---850_211-2025-QH15.doc",
+      "sha256": "36dabb6af90cfcd092fd35653ba89c0e1afe8b44bfb6aa2f4db9adc6883e6356",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

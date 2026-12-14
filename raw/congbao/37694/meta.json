@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37694",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-563-nq-ubtvqh15-37694.htm",
+  "fetched_at": "2026-12-13T23:11:24.626643510Z",
+  "page_sha256": "1a9e1a955b58565dd6b8f6bcfb99d094b42510cf5a80f0d85997291001d08de8",
+  "attrs": {
+    "Công báo": "695 + 696",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/08/2022",
+    "Ngày hiệu lực": "03/08/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "563/NQ-UBTVQH15",
+    "Trích yếu": "danh sách Ủy viên và đại biểu mời tham gia Đoàn giám sát chuyên đề của Quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/695-696-37690.htm",
+  "cong_bao_title": "Công báo số 695 + 696 ngày 2022-08-22",
+  "files": [
+    {
+      "name": "2022_695 + 696_563-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlDmclWZ8eME6OFT9Op9LVGf5eNjY0o8mdYmA6vh5Wfld-u1Of24YsaInAAVKbjwl9KS7PRxEFIAhR_pdQjn31g~~&file_name=2022_695+%2b+696_563-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_695 + 696_563-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlDmclWZ8eME6OFT9Op9LVEkut0MH5cd9KnVuefRJubmZcc2ha3XXoJwMtZeuwUhLh8Ak6K2H8opNnNy325JxhA~~&file_name=2022_695+%2b+696_563-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/37694/2022_695---696_563-NQ-UBTVQH15.doc",
+      "sha256": "fecc869f179eaf6853fdd6542d43f772c74e2fbf9fcd2f397664e0d1f7e5241f",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

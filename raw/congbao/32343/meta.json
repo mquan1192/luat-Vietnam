@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32343",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1034-nq-ubtvqh14-32343.htm",
+  "fetched_at": "2026-12-13T23:26:19.372980198Z",
+  "page_sha256": "95cc82ad456d648599c4f2645e633e2a623dd8a3505cb52acdd062f62df2fd32",
+  "attrs": {
+    "Công báo": "1041 + 1042",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/10/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1034/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Phú Yên khóa VII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1041-1042-32341.htm",
+  "cong_bao_title": "Công báo số 1041 + 1042 ngày 2020-11-09",
+  "files": [
+    {
+      "name": "2020_1041 + 1042_1034-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_HzB8UszJh5xWyV2DhFkzP7i4wQ2wac1OXUpliwf-mKuQBpSuH8oOPPxxX8B9TperPr_9EEa2TuJPVzZcZzbSw~~&file_name=2020_1041+%2b+1042_1034-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1041 + 1042_1034-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_HzB8UszJh5xWyV2DhFkzGQVkeyCKauqWJj1cH2mrUdifxG853tgiaQ9WdnXJXXiR7zJ9Xl_QvVXgK_ye22yww~~&file_name=2020_1041+%2b+1042_1034-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32343/2020_1041---1042_1034-NQ-UBTVQH14.doc",
+      "sha256": "d22d75384ae4c5839d57142585065ac8b7c33de2c9ce7ee9cdac29e201fb2f17",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39026",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-26-nq-cp-39026.htm",
+  "fetched_at": "2026-12-13T23:08:16.572332393Z",
+  "page_sha256": "eab56afab5ea7b349680469fd3bf411a13f712fb0eb4201a146d62ac225167d9",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/02/2023",
+    "Ngày hiệu lực": "27/02/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "26/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 19-NQ/TW ngày 16 tháng 6 năm 2022 của Ban Chấp hành Trung ương Đảng (khóa XIII) về nông nghiệp, nông dân, nông thôn đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-39025.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2023-03-09",
+  "files": [
+    {
+      "name": "2023_579 + 580_26-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7zCGe_X8xHcaiqcFhU9Qhu54EVeOy34FafckwnZQ_aMaCTKsNNXHKKcjwWCtjRMg&file_name=2023_579+%2b+580_26-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_579 + 580_26-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7zCGe_X8xHcaiqcFhU9QhgeF5y_Hd3fuw_5ySEPc51b4qfIQSmjJlywpYdqVvRIz&file_name=2023_579+%2b+580_26-NQ-CP.doc",
+      "path": "raw/congbao/39026/2023_579---580_26-NQ-CP.doc",
+      "sha256": "947c4cbfb0d19b10540360776a4a1f2d489a49fd38bcb92cf0ede45464f1fa85",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

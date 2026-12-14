@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45114",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1660-nq-ubtvqh15-45114.htm",
+  "fetched_at": "2026-12-13T22:49:33.703559167Z",
+  "page_sha256": "693e2ff6af208903a35a48651e99c3df9e368e8e89ab42fde71c8d6fe8fe95e9",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1660/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Đắk Lắk năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-45107.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_801 + 802_1660-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNq_hb8CIFfnTrM9tWRwT6_xPKUyu6zPEKTrkOfKD3W1cyCjLMCB1ZYTxOwa2_q2GYdfoLhUWiLjlrm4pCuf9uQ~~&file_name=2025_801+%2b+802_1660-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_801 + 802_1660-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNq_hb8CIFfnTrM9tWRwT67vI5VSrDI90tQ59DasxPkRBg65FpxJ-31ALows67onGq1uVEHkJNTIz5t5xw4y_Eg~~&file_name=2025_801+%2b+802_1660-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45114/2025_801---802_1660-NQ-UBTVQH15.doc",
+      "sha256": "dd9c592cbc4eea8d97bc4a29991a2de31d0a86ca423726cf81d5d6ec0089640e",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

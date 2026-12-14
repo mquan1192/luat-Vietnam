@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26616",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-69-nq-cp-26616.htm",
+  "fetched_at": "2026-12-13T23:46:26.379208942Z",
+  "page_sha256": "9385ea53a02fbb1568438c22aea11e9b7d867fdc8b0834b082979e62f6d4d9dc",
+  "attrs": {
+    "Công báo": "697 + 698",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/05/2018",
+    "Ngày hiệu lực": "30/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "69/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Bình Thuận."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-26611.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2018-06-12",
+  "files": [
+    {
+      "name": "2018_697 + 698_69-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtSkH4knIJuewtddiETNjqUqB0Q9POIiujeeVtkV1vWCJX2Z4XsEmtosbcMTAkSMb&file_name=2018_697+%2b+698_69-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_697 + 698_69-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtSkH4knIJuewtddiETNjqbw96B36TeDK328ng_W_1GB06ZdRIvJVCrS0JnFhn1zk&file_name=2018_697+%2b+698_69-NQ-CP.doc",
+      "path": "raw/congbao/26616/2018_697---698_69-NQ-CP.doc",
+      "sha256": "995e7a0c1cb1cf76f876550aabe90e2337fb5e092cb43c4cea60ca655636230c",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

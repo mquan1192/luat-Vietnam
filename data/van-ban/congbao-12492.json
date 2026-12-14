@@ -1,0 +1,75 @@
+{
+  "id": "congbao-12492",
+  "so_ky_hieu": "39/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2015-06-01",
+  "ngay_hieu_luc": "2015-06-01",
+  "trich_yeu": "về việc miễn thị thực có thời hạn đối với công dân nước Cộng hòa Bê-la-rút.",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-39-nq-cp-12492.htm",
+    "fetched_at": "2026-12-13T23:59:35.765010211Z",
+    "page_sha256": "907dafd9631da2e0c21eb6567b71dfa1ee34bd927669868b58ce6fbdc254f3d7",
+    "cong_bao": "Công báo số 589 + 590 ngày 2015-06-09",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-12487.htm",
+    "files": [
+      {
+        "name": "2015_589 + 590-39_NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoDz1rhZqWLNe39PXAvY-0fBgZg7NRTSIZgkeBZnVSd3FMEMD641ryocWIzTq90Oz&file_name=2015_589+%2b+590-39_NQ-CP.pdf",
+        "path": "raw/congbao/12492/2015_589---590-39_NQ-CP.pdf",
+        "sha256": "7f6a5ea4e0a79b6982bc4c4b487a19bbbd40e4cde9766f332f8cf532c23df00a",
+        "bytes": 272160,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/39-nq-cp-2015.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "PHẦN VĂN BẢN KHÁC CHÍNH PHỦ CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc Số: 39/NQ-CP Hà Nội, ngày 01 tháng 6 năm 2015",
+        "NGHỊ QUYẾT",
+        "Về việc miễn thị thực có thời hạn đối với công dân nước Cộng hòa Bê-la-rút CHÍNH PHỦ Căn cứ Luật tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam ngày 16 tháng 6 năm 2014;",
+        "Trên cơ sở kết quả thảo luận của các thành viên Chính phủ và kết luận của Thủ tướng Chính phủ tại Phiên họp Chính phủ thường kỳ tháng 5 năm 2015, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Miễn thị thực cho công dân nước Cộng hòa Bê-la-rút khi nhập cảnh",
+      "noi_dung": [
+        "Việt Nam với thời hạn tạm trú tại Việt Nam không quá 15 ngày kể từ ngày nhập cảnh, không phân biệt loại hộ chiếu, mục đích nhập cảnh, trên cơ sở đáp ứng đủ các điều kiện theo quy định của pháp luật Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Chính sách miễn thị thực khi nhập cảnh Việt Nam cho công dân nước",
+      "noi_dung": [
+        "Cộng hòa Bê-la-rút được thực hiện trong thời hạn 05 năm, kể từ ngày 01 tháng 7 năm 2015 đến hết ngày 30 tháng 6 năm 2020 và sẽ được xem xét, gia hạn theo quy định của pháp luật Việt Nam."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nghị quyết này có hiệu lực kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

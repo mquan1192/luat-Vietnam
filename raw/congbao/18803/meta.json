@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18803",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-01-ct-ttg-18803.htm",
+  "fetched_at": "2026-12-13T23:58:12.569900636Z",
+  "page_sha256": "fc65faa996e498adb7c516c0c3ac9e9b11aaf9a224a88211eea6aaada17593d2",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "13/01/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/CT-TTg",
+    "Trích yếu": "về tổ chức cuộc bầu cử đại biểu Quốc hội khóa XIV và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-18800.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2016-01-27",
+  "files": [
+    {
+      "name": "01_CT-TTg(13403).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4W-9NlpaQoiFlXycBmb8D_1pHo21dzpDV5R4xWPAih6kEK7QSgrfG62xkbbZcWNa&file_name=01_CT-TTg(13403).pdf",
+      "path": "raw/congbao/18803/01_CT-TTg-13403-.pdf",
+      "sha256": "27d6cbb1146efba54c24b81254d38c97144c84a6ec8461cf2c107d479b688450",
+      "bytes": 644926,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

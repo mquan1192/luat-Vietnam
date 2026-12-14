@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30924",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2020-nq-hdtp-30924.htm",
+  "fetched_at": "2026-12-13T23:32:19.139780091Z",
+  "page_sha256": "7bd33bcda956e2d077a9018860c96a3c5c18754c7afa2ca408ba7a1add94cf70",
+  "attrs": {
+    "Công báo": "313 + 314",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/03/2020",
+    "Ngày hiệu lực": "10/04/2020",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "01/2020/NQ-HĐTP",
+    "Trích yếu": "hướng dẫn áp dụng một số quy định của pháp luật trong giải quyết tranh chấp về tài sản chung của dòng họ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/313-314-30923.htm",
+  "cong_bao_title": "Công báo số 313 + 314 ngày 2020-03-28",
+  "files": [
+    {
+      "name": "2020_313 + 314_01-2020-NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAk1zOlu_Td7a9DwRMKwz6xpojRnSiQK-vLblwOqtpH_iGMtIVsQOQZbmsHicwJTfjg3VGvpVcDxM3PObjtgfA~~&file_name=2020_313+%2b+314_01-2020-NQ-H%c4%90TP.pdf"
+    },
+    {
+      "name": "2020_313 + 314_01-2020-NQ-HĐTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAk1zOlu_Td7a9DwRMKwz64LVYV9lkkWTMhpxGIfzJSy7C0ROtKBznWpFZ06rsYH811v7lhGCiMcEBS5TASGEA~~&file_name=2020_313+%2b+314_01-2020-NQ-H%c4%90TP.doc",
+      "path": "raw/congbao/30924/2020_313---314_01-2020-NQ-HĐTP.doc",
+      "sha256": "df3753a46e8590b11f749cec84f132a94fcefe8c9ae814968e675afe13e4ee94",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

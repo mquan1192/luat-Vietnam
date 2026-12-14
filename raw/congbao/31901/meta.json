@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31901",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-982-nq-ubtvqh14-31901.htm",
+  "fetched_at": "2026-12-13T23:28:15.133534872Z",
+  "page_sha256": "bd1da9effa5bac0ea0622de35882aa1e029aed42003cc924533009398ab6f52e",
+  "attrs": {
+    "Công báo": "835 + 836",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "982/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn Phó Chủ nhiệm Ủy ban Tài chính, Ngân sách của Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/835-836-31894.htm",
+  "cong_bao_title": "Công báo số 835 + 836 ngày 2020-08-22",
+  "files": [
+    {
+      "name": "2020_835 + 836_982-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgECWA0uFVTjABn6ISUbCexMoV74KI1OSamvxN1zkA6Mk7RCqrWl7R08whN10TSA5AXt-XSWZKgR9_nC4icsGqQ~~&file_name=2020_835+%2b+836_982-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_835 + 836_982-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgECWA0uFVTjABn6ISUbCe0jdMmsNXtpT017PUySAKh1akVlbgrtEhFJBtNek2PJlsdLu3snkluaHG1SqxxGojw~~&file_name=2020_835+%2b+836_982-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31901/2020_835---836_982-NQ-UBTVQH14.doc",
+      "sha256": "ea33b1beebec5d6dd2fe38a133ceae25761f29a7a4e72e185a6107c4d14cfd41",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

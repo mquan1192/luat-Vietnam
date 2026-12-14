@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32289",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1033-2020-ubtvqh14-32289.htm",
+  "fetched_at": "2026-12-13T23:26:26.319654698Z",
+  "page_sha256": "c860a94e7324bd8a235cf01adc3c499975136032f918253ead00da59cb7b46fc",
+  "attrs": {
+    "Công báo": "1011 + 1012",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/10/2020",
+    "Ngày hiệu lực": "16/10/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1033/2020/UBTVQH14",
+    "Trích yếu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1011-1012-32288.htm",
+  "cong_bao_title": "Công báo số 1011 + 1012 ngày 2020-11-01",
+  "files": [
+    {
+      "name": "2020_1011 + 1012_1033-2020-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8zNcpJemwbEpezUrRaK1VZfXOPd-LovDztkQ7TFp2HpiMHsL4saeTXqOvg3SRM5OPIAnxK60pS4mQk3Wf4LJ9g~~&file_name=2020_1011+%2b+1012_1033-2020-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1011 + 1012_1033-2020-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8zNcpJemwbEpezUrRaK1VZ79tsRelYOgMDsd6ncyWfUIbKYrECaTwrxVgrT28F6S5Mqjd1CS36RlFoxXI6tDAw~~&file_name=2020_1011+%2b+1012_1033-2020-UBTVQH14.doc",
+      "path": "raw/congbao/32289/2020_1011---1012_1033-2020-UBTVQH14.doc",
+      "sha256": "e684c992d68d91e12a853ea67af7c54bc9ca21b224fd061c925c7cddefd3d25c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

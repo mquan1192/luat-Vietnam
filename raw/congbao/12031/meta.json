@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12031",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2011-tt-nhnn-12031.htm",
+  "fetched_at": "2026-12-14T00:10:45.412646979Z",
+  "page_sha256": "d92643fd546c262b3834f685744bddd13774c21fec4b33b290e7edd860b4301a",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/08/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "15/2011/TT-NHNN",
+    "Trích yếu": "quy định việc mang ngoại tệ tiền mặt, đồng Việt Nam tiền mặt của cá nhân khi xuất cảnh, nhập cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-12015.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2011-08-26",
+  "files": [
+    {
+      "name": "2011_465 + 466-15_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoInq9-zIAZyp4MQ6Go1NXlYGTH44gqDLGscDhelbfhaBg2O6_ylMNr-Zqo8tc04PZLMlanU-5Pqa06S6QvrI4g~~&file_name=2011_465+%2b+466-15_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/12031/2011_465---466-15_2011_TT-NHNN.pdf",
+      "sha256": "76a5d1bf138b98cbdc6228625cabc21673d6b5080fcd4e4d56298e46b9627193",
+      "bytes": 342686,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

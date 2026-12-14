@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2869",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-01-2012-ttlt-byt-btc-2869.htm",
+  "fetched_at": "2026-12-14T00:12:33.404001646Z",
+  "page_sha256": "b7979db23d64e15b13d4984c23c2d0ff510fc49f1d5697c6d1287c6149fcbeeb",
+  "attrs": {
+    "Công báo": "355 + 356",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "19/01/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "NGUYỄN THỊ MINH - NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "01/2012/TTLT-BYT-BTC",
+    "Trích yếu": "hướng dẫn đấu thầu mua thuốc trong các cơ sở y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/355-356-15754.htm",
+  "cong_bao_title": "Công báo số 355 + 356 ngày 2012-04-30",
+  "files": [
+    {
+      "name": "2012_355 + 356-01_2012_TTLT-BYT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb1MYh5wvmT21yfl-tLcEFhlatlxh-BJQAo2T7dsMR80_7qbuTvUnxoZNQ5MqYECpzUwUc1ZHw_bMCgu_qzv0AA~~&file_name=2012_355+%2b+356-01_2012_TTLT-BYT-BTC.pdf",
+      "path": "raw/congbao/2869/2012_355---356-01_2012_TTLT-BYT-BTC.pdf",
+      "sha256": "88bcf67d2036002f54ccac544efd7e00c260f86d9e75dcab334b4902fc0d3b05",
+      "bytes": 402315,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

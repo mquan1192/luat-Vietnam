@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34882",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-39-2021-qh15-34882.htm",
+  "fetched_at": "2026-12-13T23:15:02.240213105Z",
+  "page_sha256": "b64081c8503f6c915b5be920b663ae989255cfeafa4b8893574aecf0054adbfd",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/11/2021",
+    "Ngày hiệu lực": "13/11/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "39/2021/QH15",
+    "Trích yếu": "về Quy hoạch sử dụng đất quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050, Kế hoạch sử dụng đất quốc gia 5 năm 2021 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-34874.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2021-12-07",
+  "files": [
+    {
+      "name": "2021_1023 + 1024_39-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6GjpU4krZS-uTdhO-eKqOCDKSjNZU_42_IUyr07AJXEViKVhjF9XcVdC2eeQhKfuHRz7WSJip3TCZZtsNLXJgQ~~&file_name=2021_1023+%2b+1024_39-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_1023 + 1024_39-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6GjpU4krZS-uTdhO-eKqOPwda5P05mV3k-xwjw2Df9uKMrzJUtkofM57neL6FjJcyEmwg2tgjUgASilIhqDKTg~~&file_name=2021_1023+%2b+1024_39-2021-QH15.doc",
+      "path": "raw/congbao/34882/2021_1023---1024_39-2021-QH15.doc",
+      "sha256": "4133b82befa1b5cba2b53f8aced457de56d71fb7663dfb7463556e543e517d7c",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

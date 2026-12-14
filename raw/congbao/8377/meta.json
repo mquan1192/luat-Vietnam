@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8377",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-nhnn-8377.htm",
+  "fetched_at": "2026-12-14T00:11:06.088351696Z",
+  "page_sha256": "27845ff0be4d0f8c1921c12195071e01f4628b722fc77f4c3f6eaf51f563c6e2",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/03/2011",
+    "Ngày hiệu lực": "03/03/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "02/2011/TT-NHNN",
+    "Trích yếu": "quy định mức lãi suất huy động vốn tối đa bằng đồng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-8370.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2011-03-19",
+  "files": [
+    {
+      "name": "2011_135 + 136-02_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNHArpfWvBk1nTaXjnOynpMfqn64MN7DNFyaYmC7Ko7IQGQkum9YpoG0bB18enIrl&file_name=2011_135+%2b+136-02_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/8377/2011_135---136-02_2011_TT-NHNN.pdf",
+      "sha256": "d86e3c1a99a5f8b8351342c7353d2ca2a4cb67210ed9e68f0fc6f6147d52c9a4",
+      "bytes": 272166,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33575",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-41-nq-cp-33575.htm",
+  "fetched_at": "2026-12-13T23:18:44.552214937Z",
+  "page_sha256": "f805ea5f4f71ecba077531d46dd47450d31ef53339ed258f9a6dbd466284cc9f",
+  "attrs": {
+    "Công báo": "533 + 534",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/04/2021",
+    "Ngày hiệu lực": "01/04/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/533-534-33574.htm",
+  "cong_bao_title": "Công báo số 533 + 534 ngày 2021-04-13",
+  "files": [
+    {
+      "name": "2021_533 + 534_41-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6AtQB0FopMggem4V2KyXQg4z3YYjnz9CJmnNxeKY8RCmEc2YB5gwfjMZaksJGVxN&file_name=2021_533+%2b+534_41-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_533 + 534_41-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6AtQB0FopMggem4V2KyXQko5V3bCzxSZmUf-JvrrBcursr_v7vuAwRBgenTOqAoC&file_name=2021_533+%2b+534_41-NQ-CP.doc",
+      "path": "raw/congbao/33575/2021_533---534_41-NQ-CP.doc",
+      "sha256": "e4a59acd7692f6a63f60f4c84188c0cb57dcc0db28d79ee1a1dacd6eab1343e9",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

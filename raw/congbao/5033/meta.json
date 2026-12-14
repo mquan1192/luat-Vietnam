@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5033",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-43-nq-cp-5033.htm",
+  "fetched_at": "2026-12-14T00:14:54.627686966Z",
+  "page_sha256": "7d56d679f7658460578d3854cb7248790c3e451cb3439ae2c859f07fd67849a9",
+  "attrs": {
+    "Công báo": "688 + 689",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/11/2010",
+    "Ngày hiệu lực": "09/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "43/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính xã, thành lập thị trấn Mường Khương - thị trấn huyện lỵ huyện Mường Khương, tỉnh Lào Cai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/688-689-5018.htm",
+  "cong_bao_title": "Công báo số 688 + 689 ngày 2010-11-23",
+  "files": [
+    {
+      "name": "2010_688 + 689-43_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkF2gM5JM6EeOAVFtDvCbW2BvaF3OMA75hrdqg8MCiizj8hKgzIkDc94SnLbMH41s&file_name=2010_688+%2b+689-43_NQ-CP.pdf",
+      "path": "raw/congbao/5033/2010_688---689-43_NQ-CP.pdf",
+      "sha256": "d9b95ed6e1c5dd38a1b3e1244de9c89783990ca411d3c9ad82bedb43fc1fc679",
+      "bytes": 278345,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

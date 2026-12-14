@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5867",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-nq-cp-5867.htm",
+  "fetched_at": "2026-12-14T00:08:13.976786923Z",
+  "page_sha256": "559d311ab2ad811a886b0b0499debc90598755c37111ec0342512d6b1ac11394",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/02/2012",
+    "Ngày hiệu lực": "08/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "03/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-14365.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2012-02-10",
+  "files": [
+    {
+      "name": "2012_155 + 156-03_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk6M9RskVJS1Lz4AadW0tNyVmcoWVdoEC0S6joYowYOF7uMNymPfKunBg0EvMt9uN&file_name=2012_155+%2b+156-03_NQ-CP.pdf",
+      "path": "raw/congbao/5867/2012_155---156-03_NQ-CP.pdf",
+      "sha256": "11f6250d86ab6700cdd399abe2d205699bb519abcbd39961799311807e5cf862",
+      "bytes": 244217,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

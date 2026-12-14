@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37913",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-15-ct-ttg-37913.htm",
+  "fetched_at": "2026-12-14T00:18:14.623868105Z",
+  "page_sha256": "ab9952111ce4ab4c290b01c7137d3fea5bc7df2b10ee0b01cb2415740ab5d588",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "16/09/2022",
+    "Ngày hiệu lực": "16/09/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "15/CT-TTg",
+    "Trích yếu": "về các nhiệm vụ, giải pháp trọng tâm giữ vững ổn định kinh tế vĩ mô, kiểm soát lạm phát, thúc đẩy tăng trưởng và bảo đảm các cân đối lớn của nền kinh tế trong tình hình mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-37909.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2022-09-28",
+  "files": [
+    {
+      "name": "2022_735 + 736_15-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4VGg4l9y4h9dEciCqE4hNvyxan0xXSpzYhKe66LhLOzPtITBuujPCKpz-wUB-YUv&file_name=2022_735+%2b+736_15-CT-TTg.pdf"
+    },
+    {
+      "name": "2022_735 + 736_15-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4VGg4l9y4h9dEciCqE4hNtXZQPp35CTfGF-KLUFuPygJMhVxAqFxAZAWjIF_1v9g&file_name=2022_735+%2b+736_15-CT-TTg.doc",
+      "path": "raw/congbao/37913/2022_735---736_15-CT-TTg.doc",
+      "sha256": "abf159ce58628fcae22c5a1721d22f067852020a89f38a2a199c1f3a4ecd1d7c",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

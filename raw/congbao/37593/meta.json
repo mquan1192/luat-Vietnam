@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37593",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-88-nq-cp-37593.htm",
+  "fetched_at": "2026-12-13T23:11:31.279337344Z",
+  "page_sha256": "6ec46d6c09784a679adf2e1d4b5ef1301ed3940f5463e6ff04c4047d54a723b7",
+  "attrs": {
+    "Công báo": "637 + 638",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/07/2022",
+    "Ngày hiệu lực": "22/07/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "88/NQ-CP",
+    "Trích yếu": "về việc ban hành chương trình hành động của Chính phủ thực hiện Nghị quyết số 10-NQ/TW ngày 10 tháng 02 năm 2022 của Bộ Chính trị về định hướng chiến lược địa chất, khoáng sản và công nghiệp khai khoáng đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/637-638-37591.htm",
+  "cong_bao_title": "Công báo số 637 + 638 ngày 2022-07-31",
+  "files": [
+    {
+      "name": "2022_637 + 638_88-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmTFZ-EZGY1l3Q881JJohejRIbD7r4VxBfeTcXyXsjOfJDv3CX9bbQZWvQ0oE9QzQ&file_name=2022_637+%2b+638_88-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_637 + 638_88-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmTFZ-EZGY1l3Q881JJohevc8INHeUsJKW5IYKShVYs24xF87NZqvl2yxXO0QKd48&file_name=2022_637+%2b+638_88-NQ-CP.doc",
+      "path": "raw/congbao/37593/2022_637---638_88-NQ-CP.doc",
+      "sha256": "2617ff8227ab5f6f02d76cb9bf65b331952bca5c9af73d58ccb19755a77cda58",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

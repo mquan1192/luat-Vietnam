@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24926",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-38-ct-ttg-24926.htm",
+  "fetched_at": "2026-12-14T00:20:57.349502885Z",
+  "page_sha256": "13ce07ed1c77e697a7161986b3480b8b35c8603c027adae79c95390589e4adf2",
+  "attrs": {
+    "Công báo": "797 + 798",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "19/10/2017",
+    "Ngày hiệu lực": "19/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "38/CT-TTg",
+    "Trích yếu": "về tăng cường thực hiện và khai thác hiệu quả các hiệp định thương mại tự do đã có hiệu lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-24920.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2017-10-26",
+  "files": [
+    {
+      "name": "2017_797 + 798_38-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaXAckK91PoNM4sq8GozehbfS2tQ60BRI8NzlThpufdSGDfc6ltVPSSHQQfvILE0I&file_name=2017_797+%2b+798_38-CT-TTg.pdf"
+    },
+    {
+      "name": "2017_797 + 798_38-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaXAckK91PoNM4sq8GozehbuOLfzP_LZFJuJvZgz6dJRniA6sXzJrLSM-bxEZspBY&file_name=2017_797+%2b+798_38-CT-TTg.doc",
+      "path": "raw/congbao/24926/2017_797---798_38-CT-TTg.doc",
+      "sha256": "38e82c6864b5d3d2be84f8c09848ada49232f7b015e117737d50dce34aafa6f1",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

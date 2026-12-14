@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24151",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-31-ct-ttg-24151.htm",
+  "fetched_at": "2026-12-14T00:21:04.009854277Z",
+  "page_sha256": "91294e6a6de3c70d71cd904e08a190214bfe1451e9a4382eba99f445d027b293",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "06/07/2017",
+    "Ngày hiệu lực": "06/07/2017",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "31/CT-TTg",
+    "Trích yếu": "về việc tăng cường các biện pháp cấp bách phòng, chống bệnh dại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-24145.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2017-07-17",
+  "files": [
+    {
+      "name": "2017_495 + 496_31-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJgncYshlefc7ptOTALMz6N-xPgPCSU4vVkKXr2cmhq7iP4spwmNaNfcM3DuyaUCF&file_name=2017_495+%2b+496_31-CT-TTg.pdf"
+    },
+    {
+      "name": "2017_495 + 496_31-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJgncYshlefc7ptOTALMz6PFFs5rZ0CqIiKjoPYKvlCxPDML5-hXipCc-qVvCx90R&file_name=2017_495+%2b+496_31-CT-TTg.doc",
+      "path": "raw/congbao/24151/2017_495---496_31-CT-TTg.doc",
+      "sha256": "2e3c6e6314b8832d9770839a5d0624c81e7302b236ee76bfff192bec460c5b8c",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

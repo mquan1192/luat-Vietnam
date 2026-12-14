@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33042",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1144-nq-ubtvqh14-33042.htm",
+  "fetched_at": "2026-12-13T23:21:26.927873537Z",
+  "page_sha256": "95ea0501bc63f286bf0203913fc4314eed4da4da71227cc7c039920eccf7ac50",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1144/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân thành phố Hồ Chí Minh khóa IX, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-33040.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_129 + 130_1144-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu-LuGc_j_OFptaqeyjBKAFPGbH9WiUoFaqx8moOuv2TsCs1ZA2UlkKBm9BLRawU9Gh7l4UCEjdweFAR_P9s8Ng~~&file_name=2021_129+%2b+130_1144-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_129 + 130_1144-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu-LuGc_j_OFptaqeyjBKANhS9AslMhD5BT6gr4jKp0EWgFo4VTSOD4Dh_LkTreHuEQ0xEQtWUMHaermnjeO0QA~~&file_name=2021_129+%2b+130_1144-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33042/2021_129---130_1144-NQ-UBTVQH14.doc",
+      "sha256": "bbb5bd85cb7c3a2bbc4a249022ba0bcb21e6c94386f119d499143cb65db950f8",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

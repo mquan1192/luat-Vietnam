@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470085",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-6622-2026-nq-cp-470085.htm",
+  "fetched_at": "2026-12-13T21:07:53.440232567Z",
+  "page_sha256": "30080431551f4a5674dafcb794a68b0113ecc3cafda9086a7448faf898d3e40b",
+  "attrs": {
+    "Công báo": "430",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/07/2026",
+    "Ngày hiệu lực": "15/08/2026",
+    "Người ký": "Hồ Quốc Dũng",
+    "Số, ký hiệu": "66.22/2026/NQ-CP",
+    "Trích yếu": "Về phát triển công dân số"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/430-47358.htm",
+  "cong_bao_title": "Công báo số 430 ngày 2026-07-23",
+  "files": [
+    {
+      "name": "2026_430_66.22/2026/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw1Dy3fLYhCEOYzjL3Pqj8-xwQROrOvBghbydNBEJQNvyHtHmtTVqVFTwYf9OP0xr9Rz2CCUZr7a7kymrGuocbww~~&file_name=2026_430_66.22%2f2026%2fNQ-CP.docx",
+      "path": "raw/congbao/470085/2026_430_66.22-2026-NQ-CP.docx",
+      "sha256": "10cb2d7beb5c4f38e9aab7d2766ed6ebae45f75181983465fc8d501103505fd7",
+      "bytes": 94364,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_430_66.22/2026/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw1Dy3fLYhCEOYzjL3Pqj8-wiXr2UVCrwa7BffLyCKbDrYTEOOQtA0oRqDKTOOP4nk4X91HrxueuRfx-5PfPnzMA~~&file_name=2026_430_66.22%2f2026%2fNQ-CP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5849",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-44-2013-qh13-5849.htm",
+  "fetched_at": "2026-12-14T00:04:18.009305626Z",
+  "page_sha256": "5bf408763ee880dbd1e0fdbc611b6725d287d7358a851f2588ced95f0add9ca8",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/06/2013",
+    "Ngày hiệu lực": "11/06/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "44/2013/QH13",
+    "Trích yếu": "xác nhận kết quả lấy phiếu tín nhiệm đối với người giữ chức vụ do Quốc hội bầu hoặc phê chuẩn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-5847.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2013-06-27",
+  "files": [
+    {
+      "name": "2013_363 + 364-44_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKgVbl26hjvPHSOc6EeQ7i1SAXXz9a7puJjbEuvrmh-QUM4RIEv-l8PdavZItosL5&file_name=2013_363+%2b+364-44_2013_QH13.pdf",
+      "path": "raw/congbao/5849/2013_363---364-44_2013_QH13.pdf",
+      "sha256": "61de2e3623d9f75d588ce68155e525dbc57e13ecc9bdb05bd6f4a43c8461b4f6",
+      "bytes": 348765,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

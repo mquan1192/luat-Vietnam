@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8518",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-23-nq-cp-8518.htm",
+  "fetched_at": "2026-12-14T00:01:58.144430477Z",
+  "page_sha256": "9dd7c8a0dbf52a539e02f07974245e34a2d96c178894cea9c7554081baff0cd1",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/04/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "23/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-8511.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2014-04-14",
+  "files": [
+    {
+      "name": "2014_437 + 438-23_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHvfiOCWdCObiuZQn6Fh0C4_tp4YpMSnYql5Nb8ytx1qYdnft3mX0uiw0YtLZJVXX&file_name=2014_437+%2b+438-23_NQ-CP.pdf",
+      "path": "raw/congbao/8518/2014_437---438-23_NQ-CP.pdf",
+      "sha256": "2da13bca3cfa0cf59f7094179403affd0eba78b1f6b39d717102227d7ebe1ebe",
+      "bytes": 307429,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

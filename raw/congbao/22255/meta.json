@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22255",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-23-nq-cp-22255.htm",
+  "fetched_at": "2026-12-13T23:52:32.045444380Z",
+  "page_sha256": "18ebb37aa1cc26e3a730de9338191a2b8ccd74a536a6a7df7a404d98ba079ff4",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/02/2017",
+    "Ngày hiệu lực": "07/02/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "23/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-22246.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2017-02-19",
+  "files": [
+    {
+      "name": "23_NQ-CP(16786).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm_TSmg1Gjq7HGz_F5Nm6mNV9JEJIEnE8FdEQE8S85CvbquxYR_gJHIgyX-0cVnmP&file_name=23_NQ-CP(16786).pdf",
+      "path": "raw/congbao/22255/23_NQ-CP-16786-.pdf",
+      "sha256": "304d25bf74a82146865ae3e0b9ecadcb652e4062a014b7e3a73eb2f6841a6eff",
+      "bytes": 319440,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

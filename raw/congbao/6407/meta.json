@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6407",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-58-2010-qh12-6407.htm",
+  "fetched_at": "2026-12-14T00:14:38.007350104Z",
+  "page_sha256": "839d909b134cb9922097bd9fe340af09ce320f5cfee4cf26793781f13edadc41",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/11/2010",
+    "Ngày hiệu lực": "26/11/2010",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "58/2010/QH12",
+    "Trích yếu": "về việc thực hiện Nghị quyết số 07/1997/QH10 và Nghị quyết số 44/2005/QH11 về dự án nhà máy lọc dầu số 1 Dung Quất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-6403.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2011-01-02",
+  "files": [
+    {
+      "name": "2011_03 + 04-58_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcFh3vYkgoFKiIa0Ihgv-oFY5blnmKvha7BkRDtXzmd04heeE2abRq06SV3MH6I-R&file_name=2011_03+%2b+04-58_2010_QH12.pdf",
+      "path": "raw/congbao/6407/2011_03---04-58_2010_QH12.pdf",
+      "sha256": "b5a4fb7283c7f6e823e4fdc8e65cdc930d83bbdc716342030c9e1d00f53a0b0c",
+      "bytes": 231711,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

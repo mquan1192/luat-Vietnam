@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27521",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-573-nq-ubtvqh14-27521.htm",
+  "fetched_at": "2026-12-13T23:43:33.613516318Z",
+  "page_sha256": "7e5dfd6849a9a3e1bb27cb5851e6b9f765acb9d22c261f74d7f80e5426dd6338",
+  "attrs": {
+    "Công báo": "1017 + 1018",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/09/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "573/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập phường Mỹ Đức thuộc thị xã Hà Tiên và thành phố Hà Tiên thuộc tỉnh Kiên Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1017-1018-27514.htm",
+  "cong_bao_title": "Công báo số 1017 + 1018 ngày 2018-11-02",
+  "files": [
+    {
+      "name": "2018_1017 + 1018_573-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVi83e_M_DAna4nf_zsHK9SiPo9r_DVw1r6LWTIJ8NZkkbKLifNKgsClWfdln0IEK-qtGKFM9WE-iJyHjbuqXKQ~~&file_name=2018_1017+%2b+1018_573-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2018_1017 + 1018_573-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVi83e_M_DAna4nf_zsHK9TIYdR-6SF4EfmsJaMsk3rl-rC69bnfxAU8DMQVU-tzfG2HOS4hcKWJTm_KQrKbVwg~~&file_name=2018_1017+%2b+1018_573-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/27521/2018_1017---1018_573-NQ-UBTVQH14.doc",
+      "sha256": "ebadc032bfe246d3356accac70aaeddf2cee703498c2efbfcf1d57adeed132ce",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37744",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-14-ct-ttg-37744.htm",
+  "fetched_at": "2026-12-14T00:18:16.842754584Z",
+  "page_sha256": "5ed9e7dc4a138f3ae0cf403f54ee55e3fd01315c3125a494d42134092eed53f8",
+  "attrs": {
+    "Công báo": "711 + 712",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "31/08/2022",
+    "Ngày hiệu lực": "31/08/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "14/CT-TTg",
+    "Trích yếu": "về việc tăng cường điều kiện bảo đảm thực hiện hiệu quả, chất lượng giáo dục mầm non, phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-37739.htm",
+  "cong_bao_title": "Công báo số 711 + 712 ngày 2022-09-08",
+  "files": [
+    {
+      "name": "2022_711 + 712_14-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7lj8dwUvEteCYAwwY4l_PYpXHkk8xSPAr_6qvk9e1d2vNfvgf8haHiw2Pkdg2_T-&file_name=2022_711+%2b+712_14-CT-TTg.pdf"
+    },
+    {
+      "name": "2022_711 + 712_14-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7lj8dwUvEteCYAwwY4l_PS3Tim8QsYlM59HBJ9pH98GD6WjmAGqHYJVVGGQjh7Vp&file_name=2022_711+%2b+712_14-CT-TTg.doc",
+      "path": "raw/congbao/37744/2022_711---712_14-CT-TTg.doc",
+      "sha256": "d79ca0fdfd4b5df5f365553942401414d9b67769403667b25645e5ebf8359866",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

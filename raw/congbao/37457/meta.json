@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37457",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-57-2022-qh15-37457.htm",
+  "fetched_at": "2026-12-13T23:12:10.446642314Z",
+  "page_sha256": "4932fc7db3d3fe8403202a5351634bb1132a6d0ea0b98e03c416145b51523a8b",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2022",
+    "Ngày hiệu lực": "16/06/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "57/2022/QH15",
+    "Trích yếu": "về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 3 Thành phố Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-37450.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2022-07-10",
+  "files": [
+    {
+      "name": "2022_559 + 560_57-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe-Oem0Gk9YFaPi8Md3tMjpaz1Zi13uD5wsg8CMZG_0lKP_nKQjAFfi3NScsmLaP4845N_s9rGEpcuZou53Srjg~~&file_name=2022_559+%2b+560_57-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_559 + 560_57-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe-Oem0Gk9YFaPi8Md3tMjlnFiKTq-TCITwJf7RjTzTJvDno55du74WTMOaqCZUY2GS2ehE1168wvrefWna7B9w~~&file_name=2022_559+%2b+560_57-2022-QH15.doc",
+      "path": "raw/congbao/37457/2022_559---560_57-2022-QH15.doc",
+      "sha256": "cbad40e1573a5c47aeee2c6c77391fafa3ec78b82e828b7cb23fcc05cd44c58f",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

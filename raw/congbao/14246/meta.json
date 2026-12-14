@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14246",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-04-2012-qd-ttg-14246.htm",
+  "fetched_at": "2026-12-14T00:07:49.968074171Z",
+  "page_sha256": "d931f2f094f72752b9bbae761c319b8e5ed2b89394e419e4de124a3658517612",
+  "attrs": {
+    "Công báo": "137 + 138",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/01/2012",
+    "Ngày hiệu lực": "10/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "04/2012/QĐ-TTg",
+    "Trích yếu": "về việc gia hạn nộp thuế thêm 03 tháng đối với số thuế thu nhập doanh nghiệp phải nộp quý I, quý II năm 2011 của doanh nghiệp nhỏ và vừa, doanh nghiệp sử dụng nhiều lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/137-138-14244.htm",
+  "cong_bao_title": "Công báo số 137 + 138 ngày 2012-01-29",
+  "files": [
+    {
+      "name": "2012_137 + 138-04_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkaaDNTELDenNEkCj04eIoIV4sdwo6kyRsb1enQaWCU6WVdS0_kZpu-QRHARLE3e6&file_name=2012_137+%2b+138-04_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/14246/2012_137---138-04_2012_QĐ-TTg.pdf",
+      "sha256": "9d1f0176802c6a302ba5db62e95afdc1609dd2b5f362d94b0a6296f61a5d4b28",
+      "bytes": 212352,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

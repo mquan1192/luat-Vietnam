@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44600",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1558-nq-ubtvqh15-44600.htm",
+  "fetched_at": "2026-12-13T22:51:49.745290602Z",
+  "page_sha256": "1cdb2d8a246ebde0cd07a49065ef87d9c6c37566fd685403cedb0562db26a8fd",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/03/2025",
+    "Ngày hiệu lực": "17/03/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1558/NQ-UBTVQH15",
+    "Trích yếu": "về việc phê chuẩn kết quả bầu Trưởng Đoàn đại biểu Quốc hội khóa XV tỉnh Đồng Nai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-44595.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2025-03-30",
+  "files": [
+    {
+      "name": "2025_607 + 608_1558-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9nKySR5_hXolCPWFJ5RskAeF_g_9ngVKcVFYQ_JQJ96SwChl2ohjNg5f6av8-dGRVm9ATls8CSDaJiLAcedlwQ~~&file_name=2025_607+%2b+608_1558-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_607 + 608_1558-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9nKySR5_hXolCPWFJ5RskKFzMpdf1C9hyvokZ59Jv2NCZ27yQsSISijTLpxH4-LhgCsXwajrDDUMcVbBfcJZ8Q~~&file_name=2025_607+%2b+608_1558-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/44600/2025_607---608_1558-NQ-UBTVQH15.doc",
+      "sha256": "5e7e5cdf684873a8d53147d0cd66da8380ede16cc7ec24c99e11aab3980ffdc2",
+      "bytes": 442368,
+      "content_type": "application/msword"
+    }
+  ]
+}

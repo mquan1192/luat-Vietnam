@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19338",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1156-2016-ubtvqh13-19338.htm",
+  "fetched_at": "2026-12-13T23:55:45.467184490Z",
+  "page_sha256": "e5ea0e73dfe2ea9b563ececb8f791f80dcc559a846c134d75c608c9b16b25dff",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/03/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "1156/2016/UBTVQH13",
+    "Trích yếu": "về chức năng, nhiệm vụ, quyền hạn và tổ chức của Ban dân nguyện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-19333.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2016-04-04",
+  "files": [
+    {
+      "name": "1156_2016_UBTVQH13(13882).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH8VXbobo-pOKRj7ZQm6C0S-w_p47lFgavvyFziNgG_FuagRhsYnOo7NSNx-tuaCq&file_name=1156_2016_UBTVQH13(13882).pdf",
+      "path": "raw/congbao/19338/1156_2016_UBTVQH13-13882-.pdf",
+      "sha256": "e50c91af59bc5ee4698e927e8a850230bb98ee5c55ded0b44982f949516e42da",
+      "bytes": 1890348,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

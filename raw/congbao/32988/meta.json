@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32988",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-04-nq-cp-32988.htm",
+  "fetched_at": "2026-12-13T23:19:44.170157357Z",
+  "page_sha256": "161f1fc2067f1453a7adabe0eedfdb1a49f0a558a359fecf5f97868ffb8fab8b",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/01/2021",
+    "Ngày hiệu lực": "12/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "04/NQ-CP",
+    "Trích yếu": "sửa đổi, bổ sung khoản 8 Mục III Kế hoạch thực hiện sắp xếp các đơn vị hành chính cấp huyện, cấp xã trong giai đoạn 2019 - 2021 ban hành kèm theo Nghị quyết số 32/NQ-CP ngày 14 tháng 5 năm 2019 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-32982.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2021-01-25",
+  "files": [
+    {
+      "name": "2021_115 + 116_04-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP2BKpF7MPWOVbsA6BOZ7GssLJ-G25tUgQMzkAMa-jl7BtNpm8gceaT0E_0TvpVf4&file_name=2021_115+%2b+116_04-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_115 + 116_04-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP2BKpF7MPWOVbsA6BOZ7GjHKTyt1HwBhqSEXPsMggZ58Sp2rUBuGBd_mccxm5Er-&file_name=2021_115+%2b+116_04-NQ-CP.doc",
+      "path": "raw/congbao/32988/2021_115---116_04-NQ-CP.doc",
+      "sha256": "685db73c2ea738ed870221f0ec41bce2565a2bcd33ee4e40c3143e2a942bab62",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

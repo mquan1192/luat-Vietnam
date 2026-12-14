@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1727",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-135-nq-cp-1727.htm",
+  "fetched_at": "2026-12-14T00:02:38.937680922Z",
+  "page_sha256": "bf2a5f0f257f0d6c90c158c43c954c82d574df45728b84b838430fe82f2b2258",
+  "attrs": {
+    "Công báo": "69 + 70",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/12/2013",
+    "Ngày hiệu lực": "29/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "135/NQ-CP",
+    "Trích yếu": "về việc thành lập các phường Ninh Sơn, Ninh Thạnh thuộc thị xã Tây Ninh và thành lập thành phố Tây Ninh thuộc tỉnh Tây Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-1719.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2014-01-10",
+  "files": [
+    {
+      "name": "2014_69 + 70-135_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBQecZfU9D3vNPipHZcyXfiWFqc7Xlq_mxRWN2RvUYe39fYWXAfzj_6q2kINKtWy0&file_name=2014_69+%2b+70-135_NQ-CP.pdf",
+      "path": "raw/congbao/1727/2014_69---70-135_NQ-CP.pdf",
+      "sha256": "6aaa9c19786d02c67d306d197110001158b6dbb3b054ff784cb3cb62505a02c2",
+      "bytes": 283316,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

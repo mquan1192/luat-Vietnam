@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29741",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-767-nq-ubtvqh14-29741.htm",
+  "fetched_at": "2026-12-13T23:38:35.143375136Z",
+  "page_sha256": "2df3e139e9d5a00cccfdb49f334e5387db9f41689698dc0e58b89ab6d3f59e9f",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/09/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "767/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập thị xã Sa Pa và các phường, xã thuộc thị xã Sa Pa, tỉnh Lào Cai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-29738.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2019-10-06",
+  "files": [
+    {
+      "name": "2019_807 + 808_767-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYQz9Fdj-bqh6YStmOxpy7U4NxxSePc3LBqivepwX9Y6_2bLO34bQ2zXYgcpepEQg8qkfK3bIZ4Vp9n4mETRLBQ~~&file_name=2019_807+%2b+808_767-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_807 + 808_767-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYQz9Fdj-bqh6YStmOxpy7bP71scKPgkmm2WjVTxo-rdjTRCS-hOx5MVe01ApTLVgdS5zc18Hv58ZYWOoZk40eQ~~&file_name=2019_807+%2b+808_767-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/29741/2019_807---808_767-NQ-UBTVQH14.doc",
+      "sha256": "3c3ed22d864f3df583d7a656932f9f2321bc5747e0f97d85cd75cca6e5c1a4e6",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

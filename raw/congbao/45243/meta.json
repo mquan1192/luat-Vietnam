@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45243",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1701-nq-ubtvqh15-45243.htm",
+  "fetched_at": "2026-12-13T22:47:45.270424958Z",
+  "page_sha256": "07b9287c8da6356ce09265be04d35a85ce0eb8a2adb069b7cf4d8f85d09e1120",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1701/NQ-UBTVQH15",
+    "Trích yếu": "về Đoàn đại biểu Quốc hội và chỉ định Trưởng Đoàn, Phó Trưởng Đoàn đại biểu Quốc hội khóa XV tỉnh Lâm Đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-45239.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_851 + 852_1701-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxBd3-wNG1BnGBAMgWmCz7kthFLZ20TjBMo2A7R044-_tgWD2Vn0MI4UwQ5rYiWyuqHm-21O1jwk7NeSaJH4mhw~~&file_name=2025_851+%2b+852_1701-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_851 + 852_1701-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxBd3-wNG1BnGBAMgWmCz7jQSlk2Atv2F1Hh3IFaBwV6c5EaXIM3799pGItA9YvKyQgtuOB31ZHTlJATHHN3TpA~~&file_name=2025_851+%2b+852_1701-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45243/2025_851---852_1701-NQ-UBTVQH15.doc",
+      "sha256": "52fa64b6d1373885355f854f8822c59b9746525e579bf47e0e4fd0352cee0703",
+      "bytes": 2048000,
+      "content_type": "application/msword"
+    }
+  ]
+}

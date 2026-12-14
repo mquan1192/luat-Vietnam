@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37097",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-63-nq-cp-37097.htm",
+  "fetched_at": "2026-12-13T23:12:44.584478260Z",
+  "page_sha256": "9ba0802957be720709199ba0bbb6d802b08e28f4e342277af40288ac451842f1",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/05/2022",
+    "Ngày hiệu lực": "03/05/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "63/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-37086.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2022-05-17",
+  "files": [
+    {
+      "name": "2022_343 + 344_63-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpQTMLM6nFv_IY2qCJE2KlmhXp8L4aEyCq3cfG6vuvl_ZyGXRZXIqPqkALcSKxxGO&file_name=2022_343+%2b+344_63-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_343 + 344_63-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpQTMLM6nFv_IY2qCJE2KlqNJJ9qUmZMpDYHe05IA3rCqlicXDIUxHh-C2Ydh81iz&file_name=2022_343+%2b+344_63-NQ-CP.doc",
+      "path": "raw/congbao/37097/2022_343---344_63-NQ-CP.doc",
+      "sha256": "3ee5e647d3ee837a5fca16474129c6faea9644f1172acba9aed944464e89e91c",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

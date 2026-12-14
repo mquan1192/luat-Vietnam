@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46043",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-261-nq-cp-46043.htm",
+  "fetched_at": "2026-12-13T22:42:46.850532241Z",
+  "page_sha256": "d1fa93af2277c5e484e5678caa589de764151e065921339783fc7ddd1c9b3d74",
+  "attrs": {
+    "Công báo": "1289 + 1290",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/08/2025",
+    "Ngày hiệu lực": "29/08/2025",
+    "Người ký": "Lê Đức - TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "261/NQ-CP",
+    "Trích yếu": "về việc chuyển nhượng lượng giảm phát thải khí nhà kính còn dư thuộc vùng Bắc Trung Bộ giai đoạn 2018 - 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1289-1290-46041.htm",
+  "cong_bao_title": "Công báo số 1289 + 1290 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1289 + 1290_261-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqXyRIQh65IOPdfqXxUDS-CcQxMyXecjE_lVlCywQrUVc_BdwSeoSJ1AjLhHBraFh&file_name=2025_1289+%2b+1290_261-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1289 + 1290_261-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqXyRIQh65IOPdfqXxUDS-Je8C_R5xbv6ek4oataag3FXfEMr9PFmEMugpXs_wPhD&file_name=2025_1289+%2b+1290_261-NQ-CP.doc",
+      "path": "raw/congbao/46043/2025_1289---1290_261-NQ-CP.doc",
+      "sha256": "ef64dbe3ae046f671fbad45f26074237995d93b81d15b794a1512f197e123017",
+      "bytes": 574464,
+      "content_type": "application/msword"
+    }
+  ]
+}

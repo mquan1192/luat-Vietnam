@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37715",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-102-nq-cp-37715.htm",
+  "fetched_at": "2026-12-13T23:11:18.058609678Z",
+  "page_sha256": "13887164263f0f616938370a53437894515cec5f046716ec9cdda99a9f58cf01",
+  "attrs": {
+    "Công báo": "703 + 704",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/08/2022",
+    "Ngày hiệu lực": "09/08/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "102/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 7 năm 2022 trực tuyến với địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/703-704-37713.htm",
+  "cong_bao_title": "Công báo số 703 + 704 ngày 2022-08-27",
+  "files": [
+    {
+      "name": "2022_703 + 704_102-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg8QkldCGgtmr2IpnokUO8zR2hRRJTIqNdqh1zCTnlZ5NIYMHjAMsLPwLQXisSdxF&file_name=2022_703+%2b+704_102-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_703 + 704_102-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg8QkldCGgtmr2IpnokUO89MXrHpBZ4I9cGu5LN_QZzyy7EJ77rHi5UmBx90oSz83&file_name=2022_703+%2b+704_102-NQ-CP.doc",
+      "path": "raw/congbao/37715/2022_703---704_102-NQ-CP.doc",
+      "sha256": "d7e8da16ab1a020c2af667161ed2cfae47aa195d1981eb97319e7844436431eb",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

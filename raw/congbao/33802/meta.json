@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33802",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1271-nq-ubtvqh14-33802.htm",
+  "fetched_at": "2026-12-13T23:17:10.927802715Z",
+  "page_sha256": "fb5b926b06db00a62355ba99e996d436613b9f13900f56905f69bd71fb4f094c",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/05/2021",
+    "Ngày hiệu lực": "18/05/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "1271/NQ-UBTVQH14",
+    "Trích yếu": "về việc sử dụng nguồn tiết kiệm chi và kinh phí còn lại của ngân sách trung ương năm 2020"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-33798.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2021-06-12",
+  "files": [
+    {
+      "name": "2021_635 + 636_1271-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2LPs_kaq6-fySEA9-Ir-PJrgqcJA--FA_0C3HJkNhzaAqLgvIqw-0H1U3j4w36lKm-iQh3yStFVNJbDj7ErSIQ~~&file_name=2021_635+%2b+636_1271-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_635 + 636_1271-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2LPs_kaq6-fySEA9-Ir-PJ35AMhI_o__yYt7HkoAuqDCpWeo2SVs4HiJ2pFag0QFebwossckg1rcJCtJWJ-AAw~~&file_name=2021_635+%2b+636_1271-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33802/2021_635---636_1271-NQ-UBTVQH14.doc",
+      "sha256": "7ace725b6558f8fca4c869ca54045e8d018083b6044a00264355331cdb236676",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

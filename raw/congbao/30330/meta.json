@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30330",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-837-nq-ubtvqh14-30330.htm",
+  "fetched_at": "2026-12-13T23:34:24.987912277Z",
+  "page_sha256": "12c157e57d37621b9b4e88a320944132af72e4d2de0d512af62b0547598ec5d3",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "837/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp huyện, cấp xã thuộc tỉnh Quảng Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-30323.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2020-01-05",
+  "files": [
+    {
+      "name": "2020_17 + 18_837-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkRQMSmY-4RlAjwo6H-dpnzN7MzhYIgZOMlzbGwg61vAM60dOwty9Rke5X_KlIh50KDmVkdTN_R-oWYcBoNNwng~~&file_name=2020_17+%2b+18_837-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_17 + 18_837-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkRQMSmY-4RlAjwo6H-dpn8rqrN4awh9C2Pe_x4QcWkNK0CEnMqGcpnwRKsm-EzHbMLvFxmKfYgPw_80AZWGomg~~&file_name=2020_17+%2b+18_837-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30330/2020_17---18_837-NQ-UBTVQH14.doc",
+      "sha256": "927609fc5e420ab1956124961b2c9aef399d85252968a9d2779efd29fd1d4511",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

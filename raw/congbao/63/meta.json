@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "63",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2011-tt-nhnn-63.htm",
+  "fetched_at": "2026-12-14T00:10:40.852424550Z",
+  "page_sha256": "1306288b00de592b3bb898f4a2b15f1ec8235f8ea07ec211d961d67a08529bc9",
+  "attrs": {
+    "Công báo": "525 + 526",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2011",
+    "Ngày hiệu lực": "01/10/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "30/2011/TT-NHNN",
+    "Trích yếu": "quy định lãi suất tối đa đối với tiền gửi bằng đồng Việt Nam của tổ chức, cá nhân tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/525-526-12684.htm",
+  "cong_bao_title": "Công báo số 525 + 526 ngày 2011-10-12",
+  "files": [
+    {
+      "name": "2011_525 + 526-30_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLi0xxkuKBzC94Bw6K1WnRwUEC6TxhgJ5h1-mrmWohfW3oR_8CHrx-oVz03mVbaCd&file_name=2011_525+%2b+526-30_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/63/2011_525---526-30_2011_TT-NHNN.pdf",
+      "sha256": "aef0a640e977ba31eff1e550a17d9dd07bba94a44382f1c69f536760b2c96bee",
+      "bytes": 212842,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2303",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-24-nq-cp-2303.htm",
+  "fetched_at": "2026-12-14T00:05:12.231171536Z",
+  "page_sha256": "f54b99b088259879de2d4a55b8589194a1932819d75765752c88076694520fd3",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/02/2013",
+    "Ngày hiệu lực": "07/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "24/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm (2011 - 2015) tỉnh Bến Tre."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-2281.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2013-02-21",
+  "files": [
+    {
+      "name": "2013_123 + 124-24_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcNSQ_cT3UONk6XO5kjhDCFNwuXUGbdbdZuKvaNYIj0i2QeSFjyBj1vbQlXPPrJFx&file_name=2013_123+%2b+124-24_NQ-CP.pdf",
+      "path": "raw/congbao/2303/2013_123---124-24_NQ-CP.pdf",
+      "sha256": "d3efa4314b85b2cbd722e9be3438ff26e26a2315eb36af3ca3bfeef6ffd0da42",
+      "bytes": 353263,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34275",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-24-ct-ttg-34275.htm",
+  "fetched_at": "2026-12-14T00:18:47.197458628Z",
+  "page_sha256": "9323ab059ed6522cae5838ea8f36b2dc32de15d81f41a939fd9e49b08e5e2b94",
+  "attrs": {
+    "Công báo": "757 + 758",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "03/09/2021",
+    "Ngày hiệu lực": "03/09/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "24/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh triển khai các nhiệm vụ, giải pháp tổ chức dạy học an toàn, bảo đảm chương trình và mục tiêu chất lượng giáo dục, đào tạo ứng phó với đại dịch COVID-19"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-34271.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2021-09-14",
+  "files": [
+    {
+      "name": "2021_757 + 758_24-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM8hKh0M4jWHUfjX1q2eFfMZu_qXPgxfuydHMu5rQmHMSqhUY_VI31R8oXVB9H7gH&file_name=2021_757+%2b+758_24-CT-TTg.pdf"
+    },
+    {
+      "name": "2021_757 + 758_24-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM8hKh0M4jWHUfjX1q2eFfCwRYk3QWMcbdKWydiuvnSQFa7kyOIbAAqJtmxAic-RM&file_name=2021_757+%2b+758_24-CT-TTg.doc",
+      "path": "raw/congbao/34275/2021_757---758_24-CT-TTg.doc",
+      "sha256": "19d721143bf0656f8b8c6cc271347d07d253c6a65f15e450be1eb49bad0f388c",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27813",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-2018-qh14-27813.htm",
+  "fetched_at": "2026-12-13T23:41:59.799857558Z",
+  "page_sha256": "1c71bc139f02cd79f4fd7beac137ac0cf676c03f1e10a8631b6726d6a2ea2aa3",
+  "attrs": {
+    "Công báo": "1139 + 1140",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "35/2018/QH14",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của 37 luật có liên quan đến quy hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1139-1140-27811.htm",
+  "cong_bao_title": "Công báo số 1139 + 1140 ngày 2018-12-24",
+  "files": [
+    {
+      "name": "2018_1139 + 1140_35-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR974D2L0x40--WA8vuluNeMCSPH_6VERNuupzMVw4jvxudI6gIM5mkGUBLpL7d1qkQYzmhk-6e72QCBCqN9tdWA~~&file_name=2018_1139+%2b+1140_35-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1139 + 1140_35-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR974D2L0x40--WA8vuluNePUlZt6_qWfxJZfwgroRwlY6bvl_ow9YbnVs_JGPWxHHxluO6xiOoRDDM8Mq6yYklg~~&file_name=2018_1139+%2b+1140_35-2018-QH14.doc",
+      "path": "raw/congbao/27813/2018_1139---1140_35-2018-QH14.doc",
+      "sha256": "5cf648c44d1f35b39bc71f0b9f6103a270252a2adfc9fb118dc0ca44cab010dd",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

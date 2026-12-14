@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26486",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-57-nq-cp-26486.htm",
+  "fetched_at": "2026-12-13T23:46:57.226227716Z",
+  "page_sha256": "ca02123aeaa01ddacae17656874cd600242b336d70a8181797415edfecfc5695",
+  "attrs": {
+    "Công báo": "641 + 642",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/05/2018",
+    "Ngày hiệu lực": "17/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "57/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Yên Bái."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/641-642-26484.htm",
+  "cong_bao_title": "Công báo số 641 + 642 ngày 2018-05-29",
+  "files": [
+    {
+      "name": "2018_641 + 642_57-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR80XS0m-S2niF3xY5XauCdXrxlzTvq0eYtl8e5bFvxbCUdHxwjD9pjCInX_MXQOeu&file_name=2018_641+%2b+642_57-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_641 + 642_57-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR80XS0m-S2niF3xY5XauCdaaiCGM0Migq-vINlPymZxfD74sdghxoLEyJUIqANNQS&file_name=2018_641+%2b+642_57-NQ-CP.doc",
+      "path": "raw/congbao/26486/2018_641---642_57-NQ-CP.doc",
+      "sha256": "9938613e78f0939c187e5e8f1b5bef2c24b4ed3527ee93ae15b85b3423f55584",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

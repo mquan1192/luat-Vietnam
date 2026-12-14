@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12152",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-09-2011-qh13-12152.htm",
+  "fetched_at": "2026-12-14T00:09:37.092717989Z",
+  "page_sha256": "b3ea37ab6cd8cd89da89683a51aed355db110ee8cdf23567872bfc4435d30764",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/08/2011",
+    "Ngày hiệu lực": "06/08/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "09/2011/QH13",
+    "Trích yếu": "phê chuẩn quyết toán ngân sách nhà nước năm 2009."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-12143.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2011-09-03",
+  "files": [
+    {
+      "name": "2011_485 + 486-09_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRquXj6eD4ZbI_ECFrA6m07DNUuhptK0MksTwRA0k3zx0x6AJDppFok3NJq0_lu_vb&file_name=2011_485+%2b+486-09_2011_QH13.pdf",
+      "path": "raw/congbao/12152/2011_485---486-09_2011_QH13.pdf",
+      "sha256": "7dea3d70ae49e59b30a2e9beed319ec7da9dbee396e1ca092bbf652c0241510e",
+      "bytes": 855203,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

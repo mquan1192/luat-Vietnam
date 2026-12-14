@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4032",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-11-nq-cp-4032.htm",
+  "fetched_at": "2026-12-14T00:09:11.576839410Z",
+  "page_sha256": "163a56ae2d6047ae25c3aa27d2472a0955fa7bffaa5564d2579909d9d36267b7",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/02/2011",
+    "Ngày hiệu lực": "24/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "11/NQ-CP",
+    "Trích yếu": "về những giải pháp chủ yếu tập trung kiềm chế lạm phát, ổn định kinh tế vĩ mô, bảo đảm an sinh xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-8122.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2011-03-06",
+  "files": [
+    {
+      "name": "2011_115 + 116-11_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSAjX6l8TqgCqB7u4zNy1C1ZskEYG4JSMb3LacpY55BpZ7Gl5HLMkgN5S3u8kYvgO&file_name=2011_115+%2b+116-11_NQ-CP.pdf",
+      "path": "raw/congbao/4032/2011_115---116-11_NQ-CP.pdf",
+      "sha256": "4b896edd92161e93f77b80b74717705e64487eb7b7fdc926dd062f510c02e7e9",
+      "bytes": 302364,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28338",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-03-ct-ttg-28338.htm",
+  "fetched_at": "2026-12-14T00:20:20.034448206Z",
+  "page_sha256": "96a565680a244850915fe68a13926d50b1469d5c2648edf2e70e17c1e97c7d87",
+  "attrs": {
+    "Công báo": "169 + 170",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "30/01/2019",
+    "Ngày hiệu lực": "30/01/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "03/CT-TTg",
+    "Trích yếu": "về việc triển khai thực hiện Nghị quyết số 582/NQ-UBTVQH14 ngày 05 tháng 10 năm 2018 về một số nhiệm vụ giải pháp tiếp tục đẩy mạnh thực hiện chính sách, pháp luật về quản lý và sử dụng nguồn vốn vay nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/169-170-28334.htm",
+  "cong_bao_title": "Công báo số 169 + 170 ngày 2019-02-11",
+  "files": [
+    {
+      "name": "2019_169 + 170_03-CT-TTg..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3X4DuSU3KXwyODBgjUQRku2EV-fVxS3DSNAelqvZ1JxPlhU9KkTprtJEALhaSc0v&file_name=2019_169+%2b+170_03-CT-TTg..pdf"
+    },
+    {
+      "name": "2019_169 + 170_03-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3X4DuSU3KXwyODBgjUQRkggEiqTFYquMvhorqbZN2ib4ixjGFn3cWElvwBX_Xliy&file_name=2019_169+%2b+170_03-CT-TTg.doc",
+      "path": "raw/congbao/28338/2019_169---170_03-CT-TTg.doc",
+      "sha256": "9a5d8df9c251aff26ab6c557ac7dec9bb8a44654bf146c2f55811a9c514b1185",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40280",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-26-ct-ttg-40280.htm",
+  "fetched_at": "2026-12-14T00:17:35.408206245Z",
+  "page_sha256": "863f28397273d1871eca5efaf35f8e7937a4595a4c0187d649a90b267dac11d9",
+  "attrs": {
+    "Công báo": "1089 + 1090",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "20/10/2023",
+    "Ngày hiệu lực": "20/10/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "26/CT-TTg",
+    "Trích yếu": "về việc chấn chỉnh, tăng cường công tác thanh tra, kiểm tra, giám sát hoạt động công vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1089-1090-40278.htm",
+  "cong_bao_title": "Công báo số 1089 + 1090 ngày 2023-11-01",
+  "files": [
+    {
+      "name": "2023_1089 + 1090_26-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2VMCw_7qzYCLidfdBI4WDIx_6CDReL120y7f6BT3ycz5INpNKkNrNfKs9TghBdqtbEINaz1Tpgkst6JAbJLLxw~~&file_name=2023_1089+%2b+1090_26-CT-TTg.pdf"
+    },
+    {
+      "name": "2023_1089 + 1090_26-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2VMCw_7qzYCLidfdBI4WDM4iu9cNHBF0-j2y1Zh5gvvIqSrIIl8e9eqpFKVY6wKOQ8TqWFcU80QLFZGC0gzDbg~~&file_name=2023_1089+%2b+1090_26-CT-TTg.doc",
+      "path": "raw/congbao/40280/2023_1089---1090_26-CT-TTg.doc",
+      "sha256": "69618834ed3842410baca678783f63de2e12c8e24b255e6a378cab1744076c2c",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

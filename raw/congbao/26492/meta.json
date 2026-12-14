@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26492",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-61-nq-cp-26492.htm",
+  "fetched_at": "2026-12-13T23:46:48.437211684Z",
+  "page_sha256": "adfebff6b6b9e3d6c9fcf9ae7c45b999ffbc4caa41618f2413868c3f78cb0f17",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/05/2018",
+    "Ngày hiệu lực": "17/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "61/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Kon Tum."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-26488.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2018-05-30",
+  "files": [
+    {
+      "name": "2018_643 + 644_61-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR42l1UlfsjQ1QJv5BnUB1uidbXE1kjvup-dr5Slwoag80RDHY3wzFpi2BqkHJSd6H&file_name=2018_643+%2b+644_61-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_643 + 644_61-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR42l1UlfsjQ1QJv5BnUB1uskQPW5OkAOXgS1taUuHIYHlT5WI_URI0jI0XTqMYHZb&file_name=2018_643+%2b+644_61-NQ-CP.doc",
+      "path": "raw/congbao/26492/2018_643---644_61-NQ-CP.doc",
+      "sha256": "20d838125b4f8857cc1500bf0b6a2025ee141f81b4b79fcfd8cd1da8f5f46b73",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46560",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1881-nq-ubtvqh15-46560.htm",
+  "fetched_at": "2026-12-13T22:40:27.721152551Z",
+  "page_sha256": "0cbb22dd0e39634a494e9999cab67820dc28c999b5fe7f84e4a8990062aecd33",
+  "attrs": {
+    "Công báo": "1589 + 1590",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/10/2025",
+    "Ngày hiệu lực": "31/10/2025",
+    "Người ký": "Trần Quang Phương",
+    "Số, ký hiệu": "1881/NQ-UBTVQH15",
+    "Trích yếu": "phê chuẩn Ủy viên là đại biểu Quốc hội hoạt động chuyên trách tại Ủy ban Quốc phòng, An ninh và Đối ngoại của Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1589-1590-46555.htm",
+  "cong_bao_title": "Công báo số 1589 + 1590 ngày 2025-11-18",
+  "files": [
+    {
+      "name": "2025_1589 + 1590_1881-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVcI_32PPCqWFGjPnVJiOwiIzx7567APOvbETtoSGG0Y_Pm4xwhsPW6mY0N-gZbKmZjboStIPjU7Jcw63FoYOxw~~&file_name=2025_1589+%2b+1590_1881-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_1589 + 1590_1881-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVcI_32PPCqWFGjPnVJiOwqq2es7v0b8e5kHv5oui0DqSt5qoMbmeD60edOtjxlVjxXSE0y64ID24VHSOe3gTLw~~&file_name=2025_1589+%2b+1590_1881-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/46560/2025_1589---1590_1881-NQ-UBTVQH15.doc",
+      "sha256": "429a1947f058128fd4ed3500c7cd7446c396932784d6ecef8b752657375be89f",
+      "bytes": 2999808,
+      "content_type": "application/msword"
+    }
+  ]
+}

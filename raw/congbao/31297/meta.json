@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31297",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-59-nq-cp-31297.htm",
+  "fetched_at": "2026-12-13T23:31:05.018213192Z",
+  "page_sha256": "4ff33ac92c7707e4f7676d2a00bd70074c8a90767bf61f90e00b959b003a3f9b",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/04/2020",
+    "Ngày hiệu lực": "28/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "59/NQ-CP",
+    "Trích yếu": "về việc xác định địa giới hành chính giữa tỉnh Hải Dương và thành phố Hải Phòng tại khu vực Nông trường Quý Cao do lịch sử để lại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-31295.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2020-05-05",
+  "files": [
+    {
+      "name": "2020_575 + 576_59-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcLfNTShyd-kHHrdTRTSIDPNUyx9TRXgWgrkaImYlKy8Q0snJsCaCTtXSNhoHzyf2&file_name=2020_575+%2b+576_59-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_575 + 576_59-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcLfNTShyd-kHHrdTRTSIDIHRFo2mmwdfYLKBRP82t09UFjydpxGea5yxc4MXcbng&file_name=2020_575+%2b+576_59-NQ-CP.doc",
+      "path": "raw/congbao/31297/2020_575---576_59-NQ-CP.doc",
+      "sha256": "d1c1ef0a0076de7c25debeb563c49e548fb85d46289ab452b70142a88a04e81a",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

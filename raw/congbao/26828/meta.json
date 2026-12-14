@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26828",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-79-nq-cp-26828.htm",
+  "fetched_at": "2026-12-13T23:45:31.003046364Z",
+  "page_sha256": "2b52e1a149b921552179e56d0f5d0954dc22e52ecc56bc45ec6a33557d763ad3",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2018",
+    "Ngày hiệu lực": "19/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "79/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Kiên Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-26824.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2018-06-30",
+  "files": [
+    {
+      "name": "2018_755 + 756_79-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwQ_d49yAAqRnrPwsJ-YbKeGxjusZBDPVRc-F7-FITaFb5muEJo6hGzFjvfsUyygK&file_name=2018_755+%2b+756_79-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_755 + 756_79-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwQ_d49yAAqRnrPwsJ-YbKds1u9aaAXkdwXbye61h9vx4li19xJh5uX93ynHFw7D7&file_name=2018_755+%2b+756_79-NQ-CP.doc",
+      "path": "raw/congbao/26828/2018_755---756_79-NQ-CP.doc",
+      "sha256": "03b2aeb824e55043747fb03b591521e2c936fe789a404dc88d7deef19964b577",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

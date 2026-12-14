@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4322",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-52-nq-cp-4322.htm",
+  "fetched_at": "2026-12-14T00:04:44.842331603Z",
+  "page_sha256": "87e76909a99b03d5d6e9a5344d0a3d85898fd7fcbc7a49a410b08d9981839e64",
+  "attrs": {
+    "Công báo": "207 + 208",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/04/2013",
+    "Ngày hiệu lực": "10/04/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "52/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Khánh Hòa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/207-208-4291.htm",
+  "cong_bao_title": "Công báo số 207 + 208 ngày 2013-04-22",
+  "files": [
+    {
+      "name": "2013_207 + 208-52_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKzoT-ft5bjWZUBfMKjWpjhaijuGFiWrV1ezcsDInTadKXviVUZukwgQ_g-TqWDyA&file_name=2013_207+%2b+208-52_NQ-CP.pdf",
+      "path": "raw/congbao/4322/2013_207---208-52_NQ-CP.pdf",
+      "sha256": "d896d2aa00a9a559e9d03d6fd63a9a71b5992b6114f759380b8ca842bc5fa0fa",
+      "bytes": 388516,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39602",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-21-ct-ttg-39602.htm",
+  "fetched_at": "2026-12-14T00:17:42.005963539Z",
+  "page_sha256": "a7fbe508dd126f976bba585864d4c6f8b6b54a03290a71553980152c77f0bd9a",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "10/06/2023",
+    "Ngày hiệu lực": "10/06/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "21/CT-TTg",
+    "Trích yếu": "về xây dựng kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-39597.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2023-06-26",
+  "files": [
+    {
+      "name": "2023_781 + 782_21-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRnYSsJkiT9QBbZSLj681t4eOWFq-fQd5gAL6o4pxeZMBi9pwi2aeU0np4e888kGq&file_name=2023_781+%2b+782_21-CT-TTg.pdf"
+    },
+    {
+      "name": "2023_781 + 782_21-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRnYSsJkiT9QBbZSLj681t8itLsQYdeCk2Iry1pVyGiy_UUhJx4IBn7yyvXBzRqbB&file_name=2023_781+%2b+782_21-CT-TTg.doc",
+      "path": "raw/congbao/39602/2023_781---782_21-CT-TTg.doc",
+      "sha256": "ce2fe39121315d9857d69d146f3c3bbf0fce7eb6991ca4cdd6f8b0db92dded83",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

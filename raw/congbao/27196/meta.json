@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27196",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-110-nq-cp-27196.htm",
+  "fetched_at": "2026-12-13T23:44:09.728229668Z",
+  "page_sha256": "57c2775f2192063ad1fd875fe0a943e8ccaf2149d657c6bcffc9c22b305b4205",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/08/2018",
+    "Ngày hiệu lực": "25/08/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "110/NQ-CP",
+    "Trích yếu": "về một số nhiệm vụ, giải pháp chủ yếu tháo gỡ khó khăn, vướng mắc về cơ chế, chính sách liên quan đến đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-27192.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2018-09-04",
+  "files": [
+    {
+      "name": "2018_899 + 900_110-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_3NR-7LMVBJXxpnR_maYauscMlRZ23PMpe6qgygCg79mRSU9lsBGrv_rXWXkkv3z&file_name=2018_899+%2b+900_110-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_899 + 900_110-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_3NR-7LMVBJXxpnR_maYag1m6jiS-LoAEfpHI529AqRWLnol_KZb486pwg4OxS0r&file_name=2018_899+%2b+900_110-NQ-CP.doc",
+      "path": "raw/congbao/27196/2018_899---900_110-NQ-CP.doc",
+      "sha256": "7163722eea55d62d24d386677caa0b2fdde50603c11d65533bf8911d6dd5df80",
+      "bytes": 599552,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24758",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-90-nq-cp-24758.htm",
+  "fetched_at": "2026-12-13T23:50:41.508228320Z",
+  "page_sha256": "09d476f96a60175cca6cdadd882959992666f014bb61db5bd4c5380d9cfe40f4",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/09/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "90/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-24754.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2017-09-30",
+  "files": [
+    {
+      "name": "2017_725 + 726_90-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQG_95kNdzmypMisdtLD-tMJv8qNMD0K1lb5NA5eg_PgWAt1amUhimS2lrKOfmzKw&file_name=2017_725+%2b+726_90-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_725 + 726_90-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQG_95kNdzmypMisdtLD-tMpkoTWAXk_zLr2ILrJP8u7FggJ2M0q52mhsrWznpjE5&file_name=2017_725+%2b+726_90-NQ-CP.doc",
+      "path": "raw/congbao/24758/2017_725---726_90-NQ-CP.doc",
+      "sha256": "82912e4dc68bacb1ca1e9f3c1351dc0eef91b6fa7374657b4e576f2b7b3af700",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

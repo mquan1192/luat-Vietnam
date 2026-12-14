@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38975",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-20-nq-cp-38975.htm",
+  "fetched_at": "2026-12-13T23:08:21.003782680Z",
+  "page_sha256": "dd7ed96aec00bcb44f25c8e88bb97c4c18ec917e9332561209f8aefe0fdca140",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/02/2023",
+    "Ngày hiệu lực": "17/02/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "20/NQ-CP",
+    "Trích yếu": "về một số nhiệm vụ, giải pháp triển khai sắp xếp tổ chức bộ máy của các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-38969.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2023-02-28",
+  "files": [
+    {
+      "name": "2023_561 + 562_20-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR33JBnHIOciafF8FuY0v10C0E4a2rPkXPouzXKtTqQyI4YLapSyEC3Qy-02NFdxtt&file_name=2023_561+%2b+562_20-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_561 + 562_20-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR33JBnHIOciafF8FuY0v10Aa3HxqRborhdGSNdRD4ruZFK_-rzUOiR7yJc-B89_1W&file_name=2023_561+%2b+562_20-NQ-CP.doc",
+      "path": "raw/congbao/38975/2023_561---562_20-NQ-CP.doc",
+      "sha256": "28cb83f3f351f564a6b84ab3c67648fb24ab902bb5f5fd0581bbab98331d8aad",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

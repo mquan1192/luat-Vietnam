@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34168",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-20-2021-qh15-34168.htm",
+  "fetched_at": "2026-12-13T23:16:28.695251462Z",
+  "page_sha256": "dbe57e66bb3f46fd8822a0cb5f3a5a761fac577bc656c77ccabedea376c56668",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2021",
+    "Ngày hiệu lực": "28/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "20/2021/QH15",
+    "Trích yếu": "về cơ cấu số lượng thành viên Chính phủ nhiệm kỳ Quốc hội khóa XV"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-34166.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2021-08-20",
+  "files": [
+    {
+      "name": "2021_721 + 722_20-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1tWcQ9eeeRJ1nGxDgI4rlxWSC_5cM6tnYk_2dpGRzrZe0QtKfOKudqxbFlyty04v_61wF8G_Utdr7xNUm6d5BQ~~&file_name=2021_721+%2b+722_20-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_721 + 722_20-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1tWcQ9eeeRJ1nGxDgI4rl4izxZPw8p5LFgjbVvhTMSbtmm6yHfxqDdjL5UbYw5dgsXq7yBUGRczsg5iDAgtpYg~~&file_name=2021_721+%2b+722_20-2021-QH15.doc",
+      "path": "raw/congbao/34168/2021_721---722_20-2021-QH15.doc",
+      "sha256": "faf1742ff3dcbae3e97b3b2ef5f1a74a80eccc7015277a1d9730293e24ecd8ae",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

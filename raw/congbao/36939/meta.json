@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36939",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-42-nq-cp-36939.htm",
+  "fetched_at": "2026-12-13T23:13:12.725884986Z",
+  "page_sha256": "a2c34d5d22fa4c98fe2c704893f85fe5f8d0d51ec0c94af730090afb05700022",
+  "attrs": {
+    "Công báo": "283 + 284",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/03/2022",
+    "Ngày hiệu lực": "21/03/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "42/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 09-NQ/TW ngày 28 tháng 01 năm 2022 của Bộ Chính trị về xây dựng, phát triển tỉnh Khánh Hòa đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-284-36935.htm",
+  "cong_bao_title": "Công báo số 283 + 284 ngày 2022-04-01",
+  "files": [
+    {
+      "name": "2022_283 + 284_42-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGJ2XsNrNI5qRnAZO-M2d0XqmcFKw4iQ3UC19Mour54p4G6S2TFZMPS_2QfxF3qmH&file_name=2022_283+%2b+284_42-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_283 + 284_42-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGJ2XsNrNI5qRnAZO-M2d0fy1g0mBVrO7_2k8SbwLKDKpfGnUBaFpDYNzbXdeI7W4&file_name=2022_283+%2b+284_42-NQ-CP.doc",
+      "path": "raw/congbao/36939/2022_283---284_42-NQ-CP.doc",
+      "sha256": "2dc7df7f4415f1fb7caf514c48e87691c1e7043343ff5ed23d6c6ed90ff5c966",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28996",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-32-nq-cp-28996.htm",
+  "fetched_at": "2026-12-13T23:40:09.829958885Z",
+  "page_sha256": "de91b59de97f2cf44a3ee89a06551da14a9ce9f3bb2cb6904ebc9745a16876ad",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/05/2019",
+    "Ngày hiệu lực": "14/05/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "32/NQ-CP",
+    "Trích yếu": "ban hành Kế hoạch thực hiện sắp xếp các đơn vị hành chính cấp huyện, cấp xã trong giai đoạn 2019 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-28992.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2019-05-27",
+  "files": [
+    {
+      "name": "2019_455 + 456_32-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6UQlln35zPeIyUeD6_QzmZNGdsRToEEbXwbAKiyb44hdDoR7pZzYBMHsG5ea51wH&file_name=2019_455+%2b+456_32-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_455 + 456_32-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6UQlln35zPeIyUeD6_QzmbZVEjhc-tOtqgwD6U6PqDsvVJBrTCPy9UCFdZB-nQud&file_name=2019_455+%2b+456_32-NQ-CP.doc",
+      "path": "raw/congbao/28996/2019_455---456_32-NQ-CP.doc",
+      "sha256": "4b58991baea72006a0310577cda4ba67b5f0dd35aa3a3f9fd2721445cf9da858",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

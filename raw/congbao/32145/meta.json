@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32145",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1005-nq-ubtvqh14-32145.htm",
+  "fetched_at": "2026-12-13T23:27:29.561425249Z",
+  "page_sha256": "e7844b7f5a5212ddc39ee1788bda9ca6aecbbea0d3d1b7ba24b2b008f2529d4e",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/09/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1005/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm Chủ tịch Hội đồng nhân dân tỉnh Quảng Trị khóa VII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-32140.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2020-10-06",
+  "files": [
+    {
+      "name": "2020_935 + 936_1005-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiE1T_Fjrm4hLfoQdUGuolDIbeyLMB28lPboS7xiiT0PiStR71BFMmvH5HABzcObjhpDcQO2kdiR1kBniRIcGQw~~&file_name=2020_935+%2b+936_1005-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_935 + 936_1005-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiE1T_Fjrm4hLfoQdUGuolA202P8ppsmKdmJRK_rjsnphMvsDX8P2Jg6CQfjJav3sAJyscqJK1xNkh1LscfyNZg~~&file_name=2020_935+%2b+936_1005-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32145/2020_935---936_1005-NQ-UBTVQH14.doc",
+      "sha256": "0daec52b745323a0cdaed45d564d18e870054b1865ceb71132ba149618cce724",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

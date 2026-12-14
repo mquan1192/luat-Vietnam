@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16057",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-14-nq-cp-16057.htm",
+  "fetched_at": "2026-12-14T00:07:45.507206382Z",
+  "page_sha256": "5d5bff103acf1d1993fb3ee61be260ea8e8dbb7b1f1dc1f681e66389aae4d3f1",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/05/2012",
+    "Ngày hiệu lực": "30/05/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-16045.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2012-06-12",
+  "files": [
+    {
+      "name": "2012_389 + 390-14_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsl28bGRp1aEq6CgURxRl3vhk6DwdpZzVU3eV-YPKcJ0StAt8Uu0kYBAp-V4g_TcC&file_name=2012_389+%2b+390-14_NQ-CP.pdf",
+      "path": "raw/congbao/16057/2012_389---390-14_NQ-CP.pdf",
+      "sha256": "7728fc30eccf55babfec488eeca547be573770605297de5400a43d27ea176616",
+      "bytes": 238247,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

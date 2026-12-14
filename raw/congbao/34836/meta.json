@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34836",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-141-nq-cp-34836.htm",
+  "fetched_at": "2026-12-13T23:14:53.366963343Z",
+  "page_sha256": "50776b54588a8501e32c8919c4228604587e39645a9b451fd6bc1d734a6cf016",
+  "attrs": {
+    "Công báo": "999 + 1000",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/11/2021",
+    "Ngày hiệu lực": "14/11/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "141/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ chuyên đề tháng 11 năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/999-1000-34822.htm",
+  "cong_bao_title": "Công báo số 999 + 1000 ngày 2021-11-28",
+  "files": [
+    {
+      "name": "2021_999 + 1000_141-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUnxdJUzNPviB9IASwcNM4ZeJb20gopooSZSUAwq1JtSDO2xbo1wzwHQHJ5jDuRr9&file_name=2021_999+%2b+1000_141-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_999 + 1000_141-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUnxdJUzNPviB9IASwcNM4T5EY8hBVreRed6GYqw6EmqFGoNPvJWz72qtzBKdhCMu&file_name=2021_999+%2b+1000_141-NQ-CP.doc",
+      "path": "raw/congbao/34836/2021_999---1000_141-NQ-CP.doc",
+      "sha256": "e827ca4826c053609c9fc72d7919046549b9c6c0e213769671b80ec2179a0367",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

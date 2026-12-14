@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40703",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-217-nq-cp-40703.htm",
+  "fetched_at": "2026-12-13T23:05:12.457015515Z",
+  "page_sha256": "6c383ed4b636343057151be784afbe102de68d26bf36808847b60ebd53ecd2b6",
+  "attrs": {
+    "Công báo": "1335 + 1336",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/12/2023",
+    "Ngày hiệu lực": "15/12/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "217/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1335-1336-40698.htm",
+  "cong_bao_title": "Công báo số 1335 + 1336 ngày 2023-12-23",
+  "files": [
+    {
+      "name": "2023_1335 + 1336_217-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7MA_37LZgbcK4KVlsGbomX2FOoiiSGZMOEx3OoWArgKbPhmetBym9vWHKlFVC2rzrGF2EE-e2xEM1Dq2NJyIgg~~&file_name=2023_1335+%2b+1336_217-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_1335 + 1336_217-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7MA_37LZgbcK4KVlsGbomV7_LpUF_lUnABZy5d7m9jNtuy9Ya0V3is2q4_TZRO0e0KKPcY54616grEOClKI6qA~~&file_name=2023_1335+%2b+1336_217-NQ-CP.doc",
+      "path": "raw/congbao/40703/2023_1335---1336_217-NQ-CP.doc",
+      "sha256": "af1e307eb5e9bcb248db2dfa952d00c8794a4d8e22f08ad6a58da55a95996a97",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

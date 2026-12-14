@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9389",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2011-tt-btc-9389.htm",
+  "fetched_at": "2026-12-14T00:11:55.440288141Z",
+  "page_sha256": "8c6091864098fa68d0da19532b44f2c0a59bd7c3140847af60fccc642fad242c",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/04/2011",
+    "Ngày hiệu lực": "19/05/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "45/2011/TT-BTC",
+    "Trích yếu": "quy định thủ tục hải quan đối với hàng hóa vận tải đa phương thức quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-9353.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2011-04-25",
+  "files": [
+    {
+      "name": "2011_223 + 224-45_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuVwZWqYCaqZrMLnahH5KF07o3rdsdLBMwS07dIEptuiDUYdp5SgGj42EJotK5Dlf&file_name=2011_223+%2b+224-45_2011_TT-BTC.pdf",
+      "path": "raw/congbao/9389/2011_223---224-45_2011_TT-BTC.pdf",
+      "sha256": "00a7c8f66144d14c90a787d17ab25977876d393a36949e29487a9a55b6c276d1",
+      "bytes": 296485,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

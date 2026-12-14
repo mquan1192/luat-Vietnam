@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6461",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2012-nq-hdtp-6461.htm",
+  "fetched_at": "2026-12-14T00:00:08.571936422Z",
+  "page_sha256": "8fa6c036967069f9decfda387b82c028d1a05718cdff066bc23db7bbe2a64c03",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/06/2012",
+    "Ngày hiệu lực": "28/07/2012",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "01/2012/NQ-HĐTP",
+    "Trích yếu": "hướng dẫn áp dụng một số quy định của pháp luật về án phí, lệ phí Tòa án."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-16177.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2012-06-30",
+  "files": [
+    {
+      "name": "2012_409 + 410-01_2012_NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiw8I3tR2F_qdzSS_Pak7nP5nuhpsxK7R6R--ykrQAjF82ZNJi85cZTiXyapY-uFhP7QqhVKVhLqtlu6X097zjw~~&file_name=2012_409+%2b+410-01_2012_NQ-H%c4%90TP.pdf",
+      "path": "raw/congbao/6461/2012_409---410-01_2012_NQ-HĐTP.pdf",
+      "sha256": "8665985fe9d4c2492deaaec4ad6e3848c880105e4b9e707896586f91d220d090",
+      "bytes": 307577,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

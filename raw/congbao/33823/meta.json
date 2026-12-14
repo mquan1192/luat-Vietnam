@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33823",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-58-nq-cp-33823.htm",
+  "fetched_at": "2026-12-13T23:17:08.879505551Z",
+  "page_sha256": "272226132e91fc6d29eebc88cdd65da963615771e62ebbdb720210c6cbdfaf25",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2021",
+    "Ngày hiệu lực": "08/06/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "58/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-33812.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2021-06-18",
+  "files": [
+    {
+      "name": "2021_639 + 640_58-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGbtTg9ih9PsiyAA2yWmklsJfjVjlVGLxADPMjrcWhS9wuREtiMtJVSMoQwtAeW4T&file_name=2021_639+%2b+640_58-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_639 + 640_58-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGbtTg9ih9PsiyAA2yWmklg21j6eNldf5tQ7NBuwnyWzefJIw9oQvpPPKdItjj_IN&file_name=2021_639+%2b+640_58-NQ-CP.doc",
+      "path": "raw/congbao/33823/2021_639---640_58-NQ-CP.doc",
+      "sha256": "334f922abb16835afa6e1d09e7dd574b1e1ca956bc9719f8ab0150a2af9898fb",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33031",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1136-nq-ubtvqh14-33031.htm",
+  "fetched_at": "2026-12-13T23:21:47.710564110Z",
+  "page_sha256": "4aab286359ee1b056ff7ba5e3cd0455ced6932cb705ad8501be90769d82cfa44",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1136/NQ-UBTVQH14",
+    "Trích yếu": "về việc bổ nhiệm Phó Tổng Kiểm toán Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-33027.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2021-01-29",
+  "files": [
+    {
+      "name": "2021_127 + 128_1136-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhuZ2Z7icZVLyMZEGRUN6QfrEWj-ByjUz-XXrD0A3v-_ao-98popGkTuBbcoWe5zvsROeOMDufU0EKsw19VEuqg~~&file_name=2021_127+%2b+128_1136-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_127 + 128_1136-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhuZ2Z7icZVLyMZEGRUN6QdNEmLb9ls6Qi7ctGsLTAtGTYD1jt2bje-07OBkCSjiRyanjKtv_S9ITz3K_nqyAJQ~~&file_name=2021_127+%2b+128_1136-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33031/2021_127---128_1136-NQ-UBTVQH14.doc",
+      "sha256": "3cdd94e0db2a56737add869d12f4fdd521152fefc8e2afa80e6e9c5b44467412",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

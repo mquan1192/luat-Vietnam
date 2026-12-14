@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31654",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-27-ct-ttg-31654.htm",
+  "fetched_at": "2026-12-14T00:19:20.843137436Z",
+  "page_sha256": "3144cb2db9a9163c3545fa7d48462556ab31346d896c3da1ed01e80fce1b7d77",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "10/07/2020",
+    "Ngày hiệu lực": "10/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "27/CT-TTg",
+    "Trích yếu": "về tăng cường công tác quản lý nhà nước về đầu tư và phòng ngừa việc phát sinh các vụ việc tranh chấp đầu tư quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-31643.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2020-07-22",
+  "files": [
+    {
+      "name": "2020_707 + 708_27-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL7-1rhdHEsB1FhryGC6oI9lSlm0ym-EqCipN2orkjHCoNjsuj06LZCI6EaybzOlF&file_name=2020_707+%2b+708_27-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_707 + 708_27-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL7-1rhdHEsB1FhryGC6oI4aFWgeh2t2SHib7dAYy28EMMwk5K0cwaayhPisoc8gg&file_name=2020_707+%2b+708_27-CT-TTg.doc",
+      "path": "raw/congbao/31654/2020_707---708_27-CT-TTg.doc",
+      "sha256": "93dacfa2f1ff00a42b256063daa179e08d75b0a5888712c4f868425934e031b5",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

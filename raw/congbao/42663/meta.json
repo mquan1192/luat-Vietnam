@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42663",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-150-2024-qh15-42663.htm",
+  "fetched_at": "2026-12-13T23:01:51.417316463Z",
+  "page_sha256": "416da68b3d106630c65a45f269940bcda98e4ca6d3d7b4a87387896c37767475",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/08/2024",
+    "Ngày hiệu lực": "26/08/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "150/2024/QH15",
+    "Trích yếu": "bãi nhiệm đại biểu Quốc hội khóa XV, nhiệm kỳ 2021 - 2026 đối với ông Lê Thanh Vân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-42655.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2024-09-05",
+  "files": [
+    {
+      "name": "2024_1033 + 1034_150-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPFcfry5YRC7oGa1MP_wWZK_lbwokHQ77MGz8S6KSCbhaXxBmpXMlhbYXj7wOKbkj0khRaej8X7yP-EJgbrz5-A~~&file_name=2024_1033+%2b+1034_150-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_1033 + 1034_150-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPFcfry5YRC7oGa1MP_wWZK5ydDWBCes8IzaMdQwcuTDONE2bkhpdVlzUXKps7goxnr4IIML8YR-PLK22HY5vBw~~&file_name=2024_1033+%2b+1034_150-2024-QH15.doc",
+      "path": "raw/congbao/42663/2024_1033---1034_150-2024-QH15.doc",
+      "sha256": "540d73bbdfaa47bcc72dee5a91901584e0c174c2dcf97ea30237ea96d4fcc260",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

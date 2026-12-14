@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29051",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-2019-nq-hdtp-29051.htm",
+  "fetched_at": "2026-12-13T23:40:01.277983837Z",
+  "page_sha256": "e4c6c0411bdcf256bc290610798f0c8f835a13b374e626af3a76c51206c46b20",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/05/2019",
+    "Ngày hiệu lực": "07/07/2019",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "03/2019/NQ-HĐTP",
+    "Trích yếu": "hướng dẫn áp dụng Điều 324 của Bộ luật Hình sự về tội rửa tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-29047.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2019-06-11",
+  "files": [
+    {
+      "name": "2019_475 + 476_03-2019-NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGVCpqtZ2rY8cLK0dFVwxchrVBARJzO0OiYgs2r9wIO-YTVTrs8msDIzeNXEJVp-5Uq_sXTCVUx203CTiRf7u5w~~&file_name=2019_475+%2b+476_03-2019-NQ-H%c4%90TP.pdf"
+    },
+    {
+      "name": "2019_475 + 476_03-2019-NQ-HĐTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGVCpqtZ2rY8cLK0dFVwxckCVmWamp30QhAkMds9i9M1iS8ZCt7b9EXdREa_TFdfuMulitfJWuUT-xNUYgFIXqw~~&file_name=2019_475+%2b+476_03-2019-NQ-H%c4%90TP.doc",
+      "path": "raw/congbao/29051/2019_475---476_03-2019-NQ-HĐTP.doc",
+      "sha256": "fb416ae66cfbc5a09e41f679cef67f120c24f716a671717e519d4882b73c5385",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37873",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-594-nq-ubtvqh15-37873.htm",
+  "fetched_at": "2026-12-13T23:10:48.891699945Z",
+  "page_sha256": "316a7b5194d44c624c1fe80695b72ae315fb07a4eb321716ebf4803c2a02826a",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/09/2022",
+    "Ngày hiệu lực": "12/09/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "594/NQ-UBTVQH15",
+    "Trích yếu": "hướng dẫn hoạt động giám sát của Hội đồng nhân dân, Thường trực Hội đồng nhân dân, Ban của Hội đồng nhân dân, Tổ đại biểu Hội đồng nhân dân và đại biểu Hội đồng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-37869.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2022-09-22",
+  "files": [
+    {
+      "name": "2022_731 + 732_594-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQXtgzucFXIEt4Bcissy7crkPv6V4DuGl8I2pvGDFoi3y-lDd9fiNDT2WWeN2g9EWdXySZklmH1jwyGOPFXcq8Q~~&file_name=2022_731+%2b+732_594-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_731 + 732_594-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQXtgzucFXIEt4Bcissy7cutgd0-RrSWE7gnf5qNqCl0rCGhNA72XVsbm_uVP1tNpOmQ12pGOq7OJUbupL8M0fw~~&file_name=2022_731+%2b+732_594-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/37873/2022_731---732_594-NQ-UBTVQH15.doc",
+      "sha256": "c04742347b876bc41ddba78f156a033479524628223c7cfa396f2e191706a080",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

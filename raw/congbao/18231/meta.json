@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18231",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-95-ct-bqp-18231.htm",
+  "fetched_at": "2026-12-14T00:23:24.189669518Z",
+  "page_sha256": "de584fbf254d74a8528b47ad266a53c3d34f6f2317df06f130950afc7983b48b",
+  "attrs": {
+    "Công báo": "1197+1198",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "24/11/2015",
+    "Ngày hiệu lực": "24/11/2015",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "95/CT-BQP",
+    "Trích yếu": "về việc thực hiện chế độ, chính sách đối với dân công hỏa tuyến tham gia kháng chiến chống Pháp, chống Mỹ, chiến tranh bảo vệ Tổ quốc và làm nhiệm vụ quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11971198-18227.htm",
+  "cong_bao_title": "Công báo số 1197+1198 ngày 2015-12-16",
+  "files": [
+    {
+      "name": "95_CT-BQP(12821).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqE4bm2uydpEXlfQFwUW5XfE1ynVA8OZtJWFeGM_9bT_DW039vOqRmGIxI4oT186i&file_name=95_CT-BQP(12821).pdf",
+      "path": "raw/congbao/18231/95_CT-BQP-12821-.pdf",
+      "sha256": "e4d1b8a049ccf024163e9db1513f2c8fa6c9f8e92be3a5e7f47fe2290aaa2542",
+      "bytes": 3213591,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

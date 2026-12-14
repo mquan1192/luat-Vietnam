@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24071",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-36-2017-qh14-24071.htm",
+  "fetched_at": "2026-12-13T23:52:02.944383594Z",
+  "page_sha256": "763a18cd1829d972b87151d39455b52e2e7c249de85a375e056c9774c582ca3d",
+  "attrs": {
+    "Công báo": "481 + 482",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2017",
+    "Ngày hiệu lực": "19/06/2017",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "36/2017/QH14",
+    "Trích yếu": "phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về việc bổ nhiệm Thẩm phán Tòa án nhân dân tối cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/481-482-24068.htm",
+  "cong_bao_title": "Công báo số 481 + 482 ngày 2017-07-06",
+  "files": [
+    {
+      "name": "2017_481 + 482_36-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNfwSdpKUs1H8Nf1yESxR0v6L4EY0KzgEqfQgiiEv3FfhxTAmiNs7hnmqHiyo9lBBniz6FA2jP7qevMwSebBBgQ~~&file_name=2017_481+%2b+482_36-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_481 + 482_36-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNfwSdpKUs1H8Nf1yESxR0rRgGZcXf9PY4ye_yw4GpbSm5QM38n5HvO3DnueQNS4dBn3QdK9idYiG7qXQAd-GTw~~&file_name=2017_481+%2b+482_36-2017-QH14.doc",
+      "path": "raw/congbao/24071/2017_481---482_36-2017-QH14.doc",
+      "sha256": "af6c6445f4ec7e7bb6c6f551c5d405c0013bfa94c06ceb8051ef854c25210b4c",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

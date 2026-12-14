@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11101",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-85-nq-cp-11101.htm",
+  "fetched_at": "2026-12-14T00:10:10.229625637Z",
+  "page_sha256": "1877ec2d709552c5537a1b44f4faa526317ebcd68da6297f75cbd1c6938cf262",
+  "attrs": {
+    "Công báo": "371 + 372",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2011",
+    "Ngày hiệu lực": "08/06/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "85/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính xã Long Khánh để thành lập thị trấn Long Thành thuộc huyện Duyên Hải, tỉnh Trà Vinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/371-372-11098.htm",
+  "cong_bao_title": "Công báo số 371 + 372 ngày 2011-06-19",
+  "files": [
+    {
+      "name": "2011_371 + 372-85_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu6DhaoGdYPEFO8Hy1e1UUjeZZLI8EwwcQcUjMA-H5_Th2Wygqztk-bZjdpwsnJ3q&file_name=2011_371+%2b+372-85_NQ-CP.pdf",
+      "path": "raw/congbao/11101/2011_371---372-85_NQ-CP.pdf",
+      "sha256": "d59b41ea3cd3e390cca562cc990346e7c43bfe962dac27adae359ff36ae3f1be",
+      "bytes": 282504,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

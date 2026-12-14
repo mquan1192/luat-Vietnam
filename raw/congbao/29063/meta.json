@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29063",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-nq-cp-29063.htm",
+  "fetched_at": "2026-12-13T23:39:55.900695356Z",
+  "page_sha256": "5a8ef18fd13d2829946a7f7875429ce74e80c1defd79ec41c9f407edd4517160",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/06/2019",
+    "Ngày hiệu lực": "04/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "35/NQ-CP",
+    "Trích yếu": "về tăng cường huy động các nguồn lực của xã hội đầu tư cho phát triển giáo dục và đào tạo giai đoạn 2019 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-29047.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2019-06-11",
+  "files": [
+    {
+      "name": "2019_475 + 476_35-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiBvBVbpvX9X5ZjCZ6WNNIniKzMxgc15jxlNO1CgO4LvL0xOIagL6ka5sxxySxdMy&file_name=2019_475+%2b+476_35-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_475 + 476_35-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiBvBVbpvX9X5ZjCZ6WNNIk72Z2zK2BQbxtx5S6tpXlpADk-hE72i6ujsC1ao9VVt&file_name=2019_475+%2b+476_35-NQ-CP.doc",
+      "path": "raw/congbao/29063/2019_475---476_35-NQ-CP.doc",
+      "sha256": "c7de0545b5bc5e2128dff790afc590517ff273e6b7badfdb29d11d541dcbeaff",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

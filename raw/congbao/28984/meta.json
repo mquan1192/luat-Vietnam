@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28984",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-30-nq-cp-28984.htm",
+  "fetched_at": "2026-12-13T23:40:19.744223750Z",
+  "page_sha256": "3180470cb37fbd0bf679138ab024314480309e2e84168de416826953965892f9",
+  "attrs": {
+    "Công báo": "453 + 454",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/05/2019",
+    "Ngày hiệu lực": "11/05/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/453-454-28979.htm",
+  "cong_bao_title": "Công báo số 453 + 454 ngày 2019-05-24",
+  "files": [
+    {
+      "name": "2019_453 + 454_30-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrtnnaSavI2guxX9h4vJ0dm_ISZAXOTyPCEGfw3tZ_ezkitgY7PuNEQZuFNlg_BJB&file_name=2019_453+%2b+454_30-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_453 + 454_30-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrtnnaSavI2guxX9h4vJ0dtdVHaW8NVuNQupwYe6Yk4BT5m8A7kNrih3_yy0_rEGY&file_name=2019_453+%2b+454_30-NQ-CP.doc",
+      "path": "raw/congbao/28984/2019_453---454_30-NQ-CP.doc",
+      "sha256": "41af837e99c649a32458b4e9c6095a03a6587d47cedf273f8af7f4b343f18717",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

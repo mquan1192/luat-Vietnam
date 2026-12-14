@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45221",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-207-2025-qh15-45221.htm",
+  "fetched_at": "2026-12-13T22:48:06.140850143Z",
+  "page_sha256": "c6f10056b603d5c589810834ad2af1b0b188a705bbda3a8c8910bfb347351f78",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "24/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "207/2025/QH15",
+    "Trích yếu": "về Chương trình giám sát của Quốc hội năm 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_207-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvSK8uRud3FXXu91LozFqKH_4uK9z3IzMxZNZth3InL14FdqC-Gji8igQkvDtm5qO45PQs-suJBSx9aZCUlyxgw~~&file_name=2025_849+%2b+850_207-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_849 + 850_207-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvSK8uRud3FXXu91LozFqKAJToJyh5mms_jVe3_9X431EtiS2WU7Qu-W2UcQUlIUhQnSd7kqCJ6fSxWi96TbHxQ~~&file_name=2025_849+%2b+850_207-2025-QH15.doc",
+      "path": "raw/congbao/45221/2025_849---850_207-2025-QH15.doc",
+      "sha256": "711e375b1e16a406ff4fd2c422eb32e9fc2567169244059e053c3d362b74b22e",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

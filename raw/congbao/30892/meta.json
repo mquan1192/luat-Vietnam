@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "30892",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-30-nq-cp-30892.htm",
+  "fetched_at": "2026-12-13T23:32:10.947471228Z",
+  "page_sha256": "96f4e3cbc119dd128cae7f0f776379035998aa632955f2fd2fbfdf6eae70ad79",
+  "attrs": {
+    "Công báo": "299 + 300 , 301 + 302",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/03/2020",
+    "Ngày hiệu lực": "12/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 39-NQ/TW ngày 15 tháng 01 năm 2019 của Bộ Chính trị về nâng cao hiệu quả quản lý, khai thác, sử dụng và phát huy các nguồn lực của nền kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-30886.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2020-03-24",
+  "files": [
+    {
+      "name": "2020_299 + 300_30-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhWRXg0r9mtj3XOsFsqb4PV09bUomt4Y0XIyVQF2XbfuptzGs9vTz--deJ_edncqF&file_name=2020_299+%2b+300_30-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_299 + 300_30-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhWRXg0r9mtj3XOsFsqb4PViVxzTHJUmWtCBIrxt5gtHqRkEs0LstAZl1GMhX-xMr&file_name=2020_299+%2b+300_30-NQ-CP.doc",
+      "path": "raw/congbao/30892/2020_299---300_30-NQ-CP.doc",
+      "sha256": "cec4be2505ba874176f601928b47cc8ce1c488c5bb1c2b00c7a64ca929aa7a86",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_301 + 302_30-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhWRXg0r9mtj3XOsFsqb4PX23-gvm_qveUpxpqoMMGg39ib3d1v_CYUNe7Tv-f30z&file_name=2020_301+%2b+302_30-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_301 + 302_30-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhWRXg0r9mtj3XOsFsqb4PTsk161FKRFfvsxOwK3BHUvOwXRQkRUnE35odN8Wt1vL&file_name=2020_301+%2b+302_30-NQ-CP.doc",
+      "path": "raw/congbao/30892/2020_301---302_30-NQ-CP.doc",
+      "sha256": "c02613a4d2957e288090f7aaf42a5435ea9c60924ef392a5c17bcce057a95f4f",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

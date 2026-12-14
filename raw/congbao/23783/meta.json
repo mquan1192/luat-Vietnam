@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23783",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-17-ct-ttg-23783.htm",
+  "fetched_at": "2026-12-14T00:22:04.207367937Z",
+  "page_sha256": "4d37ca075101e7bdabb0e2faba016db3fbfa61028cd99fe2304ae5712af68f23",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "09/05/2017",
+    "Ngày hiệu lực": "09/05/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "17/CT-TTg",
+    "Trích yếu": "về việc tăng cường hiệu lực, hiệu quả quản lý nhà nước, chấn chỉnh hoạt động quảng cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-23777.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2017-05-21",
+  "files": [
+    {
+      "name": "2017_361 + 362_17-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRj5-NYzCO54DPk9KTToPQhoGID97MM0RWWYkS02E-tgPQVbylmflHkZ6PLTbjK82&file_name=2017_361+%2b+362_17-CT-TTg.pdf"
+    },
+    {
+      "name": "2017_361 + 362_17-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRj5-NYzCO54DPk9KTToPQpa5i4kRDXF_7w2reIyNERgaRW_-c_GcdiSUmY8q_oFG&file_name=2017_361+%2b+362_17-CT-TTg.doc",
+      "path": "raw/congbao/23783/2017_361---362_17-CT-TTg.doc",
+      "sha256": "1656a268ee86e6f1cb7220056333afb18e40b850622f1a437592453957967bac",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

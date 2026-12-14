@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45229",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-215-2025-qh15-45229.htm",
+  "fetched_at": "2026-12-13T22:45:37.887572806Z",
+  "page_sha256": "f5b232a7889512b3a1025480bf53f1b7adb41738fa9e45b3f33a4cc83eab681e",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/06/2025",
+    "Ngày hiệu lực": "26/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "215/2025/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Chủ tịch Hội đồng bầu cử quốc gia về danh sách Phó Chủ tịch Hội đồng bầu cử quốc gia và Ủy viên Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_215-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDPUtEC1H1R8eT3OTPrv8op3czxkUJi1CWWpGYbStRStLz6wMe5jjFF8UYBN2wvDeVkKSonWzroDWcGxceSwEqQ~~&file_name=2025_849+%2b+850_215-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_849 + 850_215-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDPUtEC1H1R8eT3OTPrv8ojb_-8TZEgYVGiNjRUe8rEcYWvQEMVTuSRH-VSmmpcvuY66V7PEAz_9_uWAbMb_LgA~~&file_name=2025_849+%2b+850_215-2025-QH15.doc",
+      "path": "raw/congbao/45229/2025_849---850_215-2025-QH15.doc",
+      "sha256": "83db3f861313b75f06147e93e97cdcf8df7e82414cf54f20f8e1f45126a7b868",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

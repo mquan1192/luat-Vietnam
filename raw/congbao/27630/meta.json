@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27630",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-143-nq-cp-27630.htm",
+  "fetched_at": "2026-12-13T23:42:30.793465279Z",
+  "page_sha256": "efe36cbf6c5a79d8833ce20ca9a68ac93f7b64590b10487b011d356ce5e8d910",
+  "attrs": {
+    "Công báo": "1053 + 1054",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/11/2018",
+    "Ngày hiệu lực": "14/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "143/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Quảng Ngãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1053-1054-27626.htm",
+  "cong_bao_title": "Công báo số 1053 + 1054 ngày 2018-11-24",
+  "files": [
+    {
+      "name": "2018_1053 + 1054_143-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoVTX333ETp3LC2X1bSN2CWB6Xs7-Gb9ljDDcVex48us_gelVX_yU37mi0WjYzRcQm_wbTR3PlFPLLTlYhOVjyQ~~&file_name=2018_1053+%2b+1054_143-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_1053 + 1054_143-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoVTX333ETp3LC2X1bSN2CZjUNHKoNxFfLDL7R4Et02dDU8CuzAGkHUwue6qXCtC1R6t3S_J3K3AywYT9rR30KA~~&file_name=2018_1053+%2b+1054_143-NQ-CP.doc",
+      "path": "raw/congbao/27630/2018_1053---1054_143-NQ-CP.doc",
+      "sha256": "9a07f6641753e0a8326015584ed4c5bb3ea73627f4d06ea7f1618304ac905a60",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

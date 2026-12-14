@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39163",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-755-nq-ubtvqh15-39163.htm",
+  "fetched_at": "2026-12-13T23:07:58.396945933Z",
+  "page_sha256": "31e89a463c853dd8a1a52491f05894bf796e840595f50d6195b62560a0622c17",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/03/2023",
+    "Ngày hiệu lực": "27/03/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "755/NQ-UBTVQH15",
+    "Trích yếu": "về hoạt động chất vấn tại Phiên họp thứ 21 của Ủy ban Thường vụ Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-39158.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2023-04-10",
+  "files": [
+    {
+      "name": "2023_657 + 658_755-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGPq-BPnWb3G8I0TlXlYrTwgFsJ6x6gA7IMF0tdpvSmTxJNwWjMelwE2AFO7q1gg9dJFk_68gtxVY6-hOlTSVtg~~&file_name=2023_657+%2b+658_755-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2023_657 + 658_755-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGPq-BPnWb3G8I0TlXlYrT7FQ8-TIGUGHYl2B2GUMCjskhgwoA0Inc3QA4mE73zlrPq9Pvo9k1jWTMsT7d5HSaA~~&file_name=2023_657+%2b+658_755-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/39163/2023_657---658_755-NQ-UBTVQH15.doc",
+      "sha256": "e88abdf542f822fcbe04d698aabd293921c8fb2c50c4c60e34e6e965ca4633dd",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

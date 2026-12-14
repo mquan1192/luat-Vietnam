@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37778",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-115-nq-cp-37778.htm",
+  "fetched_at": "2026-12-13T23:10:53.372553085Z",
+  "page_sha256": "d6261b400f5ee363313f0cab6ec70d8134d6d828be822bea4acf0cff5cc5d432",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/09/2022",
+    "Ngày hiệu lực": "05/09/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "115/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 39/2021/QH15."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-37781.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2022-09-15",
+  "files": [
+    {
+      "name": "2022_723 + 724_115-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpdIYJ5PIImzH0hCIawyOvHQKriyXj_GZ3sXVRvyPVWqKGkJm5bEpYzRH75WFCSrC&file_name=2022_723+%2b+724_115-NQ-CP.doc",
+      "path": "raw/congbao/37778/2022_723---724_115-NQ-CP.doc",
+      "sha256": "23ab3a3e260ad862704ccaacc33b93a2115de2512f30dd7d0958b4bd9102a7ab",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_723 + 724_115-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpdIYJ5PIImzH0hCIawyOvANThdMQRl3qGZIubKeKRp5F_yZdNyHpFzuGzhlhYVVM&file_name=2022_723+%2b+724_115-NQ-CP.pdf"
+    }
+  ]
+}

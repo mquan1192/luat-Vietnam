@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38818",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-09-nq-cp-38818.htm",
+  "fetched_at": "2026-12-13T23:08:35.340467889Z",
+  "page_sha256": "1dd6c80c165097e56accafb6b042928d046ff3a6a87586cde41d794c684d60f9",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "02/02/2023",
+    "Ngày hiệu lực": "02/02/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "09/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 20-NQ/TW ngày 16 tháng 6 năm 2022, Hội nghị lần thứ năm, Ban chấp hành Trung ương Đảng khóa XIII về tiếp tục đổi mới, phát triển và nâng cao hiệu quả kinh tế tập thể trong giai đoạn mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-38816.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2023-02-15",
+  "files": [
+    {
+      "name": "2023_389 + 390_09-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAcvr0ytF2NJESc2teqUkehSUodT-FGx_4jVbDDahFORR_0weR1wSPke2oDh5nnsl&file_name=2023_389+%2b+390_09-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_389 + 390_09-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAcvr0ytF2NJESc2teqUkelVfWdNmztCq9QkWmaITHGz1TcR-5ADIBHZ2sc31IqYh&file_name=2023_389+%2b+390_09-NQ-CP.doc",
+      "path": "raw/congbao/38818/2023_389---390_09-NQ-CP.doc",
+      "sha256": "886bbad91bd45a2fe7d239fa5e3360b452b3570ca97a8293bf737e3bef923feb",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

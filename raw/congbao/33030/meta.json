@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33030",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1135-nq-ubtvqh14-33030.htm",
+  "fetched_at": "2026-12-13T23:21:49.872292525Z",
+  "page_sha256": "d68a0314410df4885a7e047c8a4c1323b7074cfbe3d99c4c609fe15c5e569995",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1135/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Thái Nguyên khóa XIII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-33027.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2021-01-29",
+  "files": [
+    {
+      "name": "2021_127 + 128_1135-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSuTh6f9vTU10hH3jZwD4sj3N4L6eH10zVMn7hwOsJr8iRPjfUO8-O_V_G9NQ4s2dV5Gz8zMRSVB67rB0z6GbVw~~&file_name=2021_127+%2b+128_1135-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_127 + 128_1135-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSuTh6f9vTU10hH3jZwD4smz9EHweOlQEXTWlJHDtl4zQ8sj7oG975ORCxAPoK9817N1tmzi2SxByxU7OSs4oSw~~&file_name=2021_127+%2b+128_1135-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33030/2021_127---128_1135-NQ-UBTVQH14.doc",
+      "sha256": "d74c035a44ee58662aebf4615bd240a4efdf77d015f0020e856260afeb96e268",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

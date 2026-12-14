@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32489",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-169-nq-cp-32489.htm",
+  "fetched_at": "2026-12-13T23:25:40.260118082Z",
+  "page_sha256": "85ee6cda5bdbeb831a04dd0876feaa64ce3d103add3995e07b2463282ea82bc6",
+  "attrs": {
+    "Công báo": "1107 + 1108",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/11/2020",
+    "Ngày hiệu lực": "11/11/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "169/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1107-1108-32480.htm",
+  "cong_bao_title": "Công báo số 1107 + 1108 ngày 2020-11-26",
+  "files": [
+    {
+      "name": "2020_1107 + 1108_169-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhO2xxXYS8FMaWd__Tw15Vdc7gJiXztYVaTlViJ0SumhIX11rAV4PQw0SN2WQsd7fiGjXE27j7LShMJpFyAdkWw~~&file_name=2020_1107+%2b+1108_169-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_1107 + 1108_169-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhO2xxXYS8FMaWd__Tw15VQYlAz20AlsBoJmk1ooLfcbvH7DTbRJTiXqJZ9KbGHvL7YyRYeDCD6iPMvGdDF7GIg~~&file_name=2020_1107+%2b+1108_169-NQ-CP.doc",
+      "path": "raw/congbao/32489/2020_1107---1108_169-NQ-CP.doc",
+      "sha256": "1fea5c35f4cf8baa1e88444f162349a13b40c0a83d20bcfb1a60481ceebedbd1",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

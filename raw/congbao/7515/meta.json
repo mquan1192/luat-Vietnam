@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7515",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-07-nq-cp-7515.htm",
+  "fetched_at": "2026-12-14T00:11:19.197965982Z",
+  "page_sha256": "97c0cbb3b23cc9e0555fc2d1a3f445d7c75893bcb61b38d1ed2ebbedb0bd77b1",
+  "attrs": {
+    "Công báo": "89 + 90",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/01/2011",
+    "Ngày hiệu lực": "28/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính huyện Na Hang và huyện Chiêm Hóa để thành lập huyện Lâm Bình thuộc tỉnh Tuyên Quang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/89-90-7505.htm",
+  "cong_bao_title": "Công báo số 89 + 90 ngày 2011-02-09",
+  "files": [
+    {
+      "name": "2011_89 + 90-07_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLAOubk9EaEbwwvcJvvv96TSqdqdEFW1r4I-OrPpIILptetza4dBTF1mXeKJIMPba&file_name=2011_89+%2b+90-07_NQ-CP.pdf",
+      "path": "raw/congbao/7515/2011_89---90-07_NQ-CP.pdf",
+      "sha256": "3976caf086e7f97a137aaf9a9f05e2ba1ab6b530ba40babae536a16db303fdae",
+      "bytes": 288396,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

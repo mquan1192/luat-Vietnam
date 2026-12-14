@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39335",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-82-nq-cp-39335.htm",
+  "fetched_at": "2026-12-13T23:07:40.798144800Z",
+  "page_sha256": "be05a4779a783b84b7d3856d2eca2f04df7c1d7a1200a09197f5be4d84df023e",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/05/2023",
+    "Ngày hiệu lực": "18/05/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "82/NQ-CP",
+    "Trích yếu": "về nhiệm vụ, giải pháp chủ yếu đẩy nhanh phục hồi, tăng tốc phát triển du lịch hiệu quả, bền vững."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-39330.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2023-05-29",
+  "files": [
+    {
+      "name": "2023_719 + 720_82-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIu76dCrZH8XQR-UMjBdf7AjiFX_FINPdTuNg2kBrm0fnId__uoObVnL0kZJySBXn&file_name=2023_719+%2b+720_82-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_719 + 720_82-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIu76dCrZH8XQR-UMjBdf7FxmWdxwETPp0otac1FHL6aVjGe706BGDOMZolwT3KmX&file_name=2023_719+%2b+720_82-NQ-CP.doc",
+      "path": "raw/congbao/39335/2023_719---720_82-NQ-CP.doc",
+      "sha256": "1aec50f456c98c0c6b740c2adfccd1fad3843c07f26a3edde5b3fd8b79f59475",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

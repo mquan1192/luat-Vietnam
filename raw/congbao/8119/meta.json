@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8119",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-103-nq-cp-8119.htm",
+  "fetched_at": "2026-12-14T00:03:40.889967252Z",
+  "page_sha256": "293c55bf518f883b5f964884c7eb76bd03c406030996ee9f0c84ca15679dc8e6",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/08/2013",
+    "Ngày hiệu lực": "29/08/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "103/NQ-CP",
+    "Trích yếu": "về định hướng nâng cao hiệu quả thu hút, sử dụng và quản lý đầu tư trực tiếp nước ngoài trong thời gian tới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-8110.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2013-09-18",
+  "files": [
+    {
+      "name": "2013_573 + 574-103_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR10yknAnSHRoNm4TP2LCUeAQSjj_aKwZS8XcgBfgVUov7o88nx1mIvSime7kYd9JX&file_name=2013_573+%2b+574-103_NQ-CP.pdf",
+      "path": "raw/congbao/8119/2013_573---574-103_NQ-CP.pdf",
+      "sha256": "806729b0ab6db7e69c5eda08b6408a0b3d47f1cffe90d460171fa07fa9f820cc",
+      "bytes": 578023,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

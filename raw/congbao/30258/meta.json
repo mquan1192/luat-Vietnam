@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "30258",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-2019-qh14-30258.htm",
+  "fetched_at": "2026-12-13T23:35:24.076541874Z",
+  "page_sha256": "fc16da4a434896731e90d80f25da22e5007fe1b5c93b4a0e9b67afa3ae0c8f0d",
+  "attrs": {
+    "Công báo": "999 + 1000 , 1001 + 1002",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/11/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "54/2019/QH14",
+    "Trích yếu": "luật Chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/999-1000-30254.htm",
+  "cong_bao_title": "Công báo số 999 + 1000 ngày 2019-12-28",
+  "files": [
+    {
+      "name": "2019_1001 + 1002_54-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4n1RdM7_oj5oLDX3pPZUS_oIjL1LonfbNYWFYuhqfJW6roRRcNNMEi_LIshyFP1T0p7nRqwWhVj6zjW2tjbK0g~~&file_name=2019_1001+%2b+1002_54-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_1001 + 1002_54-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4n1RdM7_oj5oLDX3pPZUS5q9WxAbo5wCCnumOlmQ1WpV5Pwj4YXNT6ysdYMHQ97KYkglGPJM977Vaj9MJ_5Fgw~~&file_name=2019_1001+%2b+1002_54-2019-QH14.doc",
+      "path": "raw/congbao/30258/2019_1001---1002_54-2019-QH14.doc",
+      "sha256": "dabbc2c2203e0cf19acb97e684e3ec1c15513d74e97f37f4c81b77ae9e658db7",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_999 + 1000_54-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4n1RdM7_oj5oLDX3pPZUS3YhKKYnaE-FP12U4rX7zurINPPE_t5K_zfN2OPSFBWtz49y7Gh60AqELHYTHzQ5zA~~&file_name=2019_999+%2b+1000_54-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_999 + 1000_54-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4n1RdM7_oj5oLDX3pPZUSwtom4L-RKrJLxLG2o272wDyn1LmOF0Ay9ipqzDrevScz5oIKTNSn72btPJIWbI_vw~~&file_name=2019_999+%2b+1000_54-2019-QH14.doc",
+      "path": "raw/congbao/30258/2019_999---1000_54-2019-QH14.doc",
+      "sha256": "2aac924c10ab1c5a6dfe766b65a1c914aa2cb869e9e39accaf92e3b2a20442f1",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8882",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-56-2010-qh12-8882.htm",
+  "fetched_at": "2026-12-14T00:09:54.088738973Z",
+  "page_sha256": "3fde81f985758b566162535c3b99141abeea4cb8b54b109fa7a6a02c2c28f2cb",
+  "attrs": {
+    "Công báo": "169 + 170",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/11/2010",
+    "Ngày hiệu lực": "24/11/2010",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "56/2010/QH12",
+    "Trích yếu": "về việc thi hành Luật Tố tụng hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/169-170-8878.htm",
+  "cong_bao_title": "Công báo số 169 + 170 ngày 2011-04-04",
+  "files": [
+    {
+      "name": "2011_169 + 170-56_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRow9W4DSYfdndhSzj-vWpu5Ip4qlWZ8s1yci9VH-1FfdjuuxYiralZGYFF7AChg_G&file_name=2011_169+%2b+170-56_2010_QH12.pdf",
+      "path": "raw/congbao/8882/2011_169---170-56_2010_QH12.pdf",
+      "sha256": "1a7a5577596580da6a297063c15137f0ee0642db3a29784be356330bce1c9745",
+      "bytes": 269507,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

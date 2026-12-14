@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26493",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-62-nq-cp-26493.htm",
+  "fetched_at": "2026-12-13T23:46:46.211202357Z",
+  "page_sha256": "f7d913d71114c2a5e3684913c36ca51e859bd81ba3a8adc07d2d69e5de836f93",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/05/2018",
+    "Ngày hiệu lực": "17/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "62/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Cao Bằng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-26488.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2018-05-30",
+  "files": [
+    {
+      "name": "2018_643 + 644_62-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbm1shSIHI9LW7O1LLAU5GEu5y7_BLGCwd1SLtZbilYEqqWnAKfpDSUBoGEqwGGt3&file_name=2018_643+%2b+644_62-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_643 + 644_62-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbm1shSIHI9LW7O1LLAU5GADR398JLY8OgBpivQA6N8LSCkhfp3Iupu9zUv8jGX7x&file_name=2018_643+%2b+644_62-NQ-CP.doc",
+      "path": "raw/congbao/26493/2018_643---644_62-NQ-CP.doc",
+      "sha256": "58bb91c6258d69f6c00cbe8c34954ccee9681cd9aad393baa58e37018801e805",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

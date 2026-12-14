@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32345",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1036-nq-ubtvqh14-32345.htm",
+  "fetched_at": "2026-12-13T23:26:13.929527967Z",
+  "page_sha256": "b017e3c1f984ea1badd967377dd81be5b66154c75902cbefaf6b847c5607bef7",
+  "attrs": {
+    "Công báo": "1041 + 1042",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/10/2020",
+    "Ngày hiệu lực": "21/10/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1036/NQ-UBTVQH14",
+    "Trích yếu": "về việc điều chuyển dự toán kinh phí đảm bảo hoạt động năm 2020 của Tổng cục Thuế, Tổng cục Hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1041-1042-32341.htm",
+  "cong_bao_title": "Công báo số 1041 + 1042 ngày 2020-11-09",
+  "files": [
+    {
+      "name": "2020_1041 + 1042_1036-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsiArzz1HzSHY6lTwkhDVeEFo5_HiIIe7j-Apbi9C46OLCC8guEuibqwBctePPcLl8On26ImQ2gcr4k8SfO7yrw~~&file_name=2020_1041+%2b+1042_1036-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1041 + 1042_1036-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsiArzz1HzSHY6lTwkhDVeAoJMhE8QAvA5P0WAPDAD6JS_DIb2ulQmPhy3TA1Bj9jDtOTzkAWePhtnZf-evxOcA~~&file_name=2020_1041+%2b+1042_1036-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32345/2020_1041---1042_1036-NQ-UBTVQH14.doc",
+      "sha256": "6d5fba1b20768d7ecfdbe0e6c866269bcbdfe1b3dc16ad3da1753dd08afa26fa",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

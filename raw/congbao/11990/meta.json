@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11990",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-05-2011-qh13-11990.htm",
+  "fetched_at": "2026-12-14T00:09:41.505872643Z",
+  "page_sha256": "aa0dd6a801b3702b78e17a6f8d979550bbb13504535cf9269541e618dff912a1",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/08/2011",
+    "Ngày hiệu lực": "03/08/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "05/2011/QH13",
+    "Trích yếu": "phê chuẩn đề nghị của Chủ tịch nước về danh sách Phó Chủ tịch và các Ủy viên Hội đồng Quốc phòng và An ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-11984.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2011-08-19",
+  "files": [
+    {
+      "name": "2011_459 + 460-05_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpOO32m8PkZfR8c_SDTYR1Xa3snN5qitnfsMQXipQBFepcNRGfDTYZK6EgDk8BF--&file_name=2011_459+%2b+460-05_2011_QH13.pdf",
+      "path": "raw/congbao/11990/2011_459---460-05_2011_QH13.pdf",
+      "sha256": "6b9a554839f574cef3c3a1c3e1a5a9487581547078cfb97f32126c4fc795f182",
+      "bytes": 289808,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

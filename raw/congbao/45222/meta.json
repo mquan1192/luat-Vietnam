@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45222",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-208-2025-qh15-45222.htm",
+  "fetched_at": "2026-12-13T22:45:56.623931150Z",
+  "page_sha256": "785f5adb20168c6efff9d7f2953c9f0d68aed4d519f02b991e145b82f67285a9",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "208/2025/QH15",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nội quy kỳ họp Quốc hội ban hành kèm theo Nghị quyết số 71/2022/QH15 ngày 15 tháng 11 năm 2022 của Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_208-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi7Rdot7FDY5-BU1cHx9j7veoXBK1QupfAZDJaHD5YT_DB_941LTpI0iJ7l2QFYNBmYAcR5eFwMs_ZH-RxQ8zyQ~~&file_name=2025_849+%2b+850_208-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_849 + 850_208-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi7Rdot7FDY5-BU1cHx9j7jtCV4GK6rZ4L2Ff-AEYbrw8wsJwnudG7JotGhv5R2Kg8CltD8HOILruAjilXGtKGg~~&file_name=2025_849+%2b+850_208-2025-QH15.doc",
+      "path": "raw/congbao/45222/2025_849---850_208-2025-QH15.doc",
+      "sha256": "6496111b6a47d6c8a1a72b7320a669573fb3002a527803f86a0f4f9d36cfd331",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

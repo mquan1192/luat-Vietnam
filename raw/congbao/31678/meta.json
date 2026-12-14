@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31678",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-28-ct-ttg-31678.htm",
+  "fetched_at": "2026-12-14T00:19:18.636653702Z",
+  "page_sha256": "35f75cd885c276f0b6315c9c5f7cb7c23083fbfbd5cf5d23d101289ad122057b",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "14/07/2020",
+    "Ngày hiệu lực": "14/07/2020",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "28/CT-TTg",
+    "Trích yếu": "về triển khai các giải pháp phát triển ngành mía đường Việt Nam trong tình hình mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-31675.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2020-07-24",
+  "files": [
+    {
+      "name": "2020_715 + 716_28-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAX_RW2KVmXzq5AGc3Z8HV0I5MnfzLabj7VuyhaSVf9vkeaZNmB1DEgAIKdgTobS7&file_name=2020_715+%2b+716_28-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_715 + 716_28-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAX_RW2KVmXzq5AGc3Z8HV83knbCOZP-3qnjrTMBSfTYudMW_I0hvjpCbP0t9NTv2&file_name=2020_715+%2b+716_28-CT-TTg.doc",
+      "path": "raw/congbao/31678/2020_715---716_28-CT-TTg.doc",
+      "sha256": "f98fba9223ad08dd5f034bf7747b147e6445cbadd7b2d4c6f8541780032162d4",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

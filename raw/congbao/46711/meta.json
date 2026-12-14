@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46711",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-394-nq-cp-46711.htm",
+  "fetched_at": "2026-12-13T22:38:51.690850135Z",
+  "page_sha256": "87f82396980c0ecc652d4fae9af64bfa35b1706e5d34511e422c77ab242579c8",
+  "attrs": {
+    "Công báo": "1661 + 1662",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/12/2025",
+    "Ngày hiệu lực": "03/12/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "394/NQ-CP",
+    "Trích yếu": "về phát động phong trào toàn dân tham gia bảo vệ môi trường; giảm thiểu phát sinh, phân loại, thu gom, xử lý rác thải vì một Việt Nam sáng -xanh - sạch - đẹp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1661-1662-46709.htm",
+  "cong_bao_title": "Công báo số 1661 + 1662 ngày 2025-12-09",
+  "files": [
+    {
+      "name": "2025_1661 + 1662_394-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2fMlGguXW7-ENK1507DYJu_vX-RlKsuF82M-o70chvKWB3HXciaCiRcUrmSduA9Pymv1beCaLI6Reb58kjWJvQ~~&file_name=2025_1661+%2b+1662_394-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1661 + 1662_394-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2fMlGguXW7-ENK1507DYJvOXTYdCdcMPyvYQ6F0-WjBrKT9SSISE8xEZ4gMnL2RwkD52TgnvHFClQFRzXDIIiQ~~&file_name=2025_1661+%2b+1662_394-NQ-CP.doc",
+      "path": "raw/congbao/46711/2025_1661---1662_394-NQ-CP.doc",
+      "sha256": "6bf0ec8c2e809e20a9b75f2bfc0484639520affe610cf66806ab10a531ee16f0",
+      "bytes": 556544,
+      "content_type": "application/msword"
+    }
+  ]
+}

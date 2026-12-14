@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44715",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-77-nq-cp-44715.htm",
+  "fetched_at": "2026-12-13T22:51:09.325989022Z",
+  "page_sha256": "b30b3106414ad1329d65020a53f1b5952a4ad8697d8dcb3fa8c02c294af0c6a0",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/04/2025",
+    "Ngày hiệu lực": "10/04/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "77/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2025 và Hội nghị trực tuyến Chính phủ với địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-44709.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2025-04-21",
+  "files": [
+    {
+      "name": "2025_655 + 656_77-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRywbZ6foRYXoy66Nj9UJVTKeai9Ra1x51YGPJAG-ZMTgPU16adcsXPbBnlyEgdKfM&file_name=2025_655+%2b+656_77-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_655 + 656_77-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRywbZ6foRYXoy66Nj9UJVTD7MNzDfxWmYfuB-FajCJlTHl4U9K-EyydVU9xiQao8x&file_name=2025_655+%2b+656_77-NQ-CP.doc",
+      "path": "raw/congbao/44715/2025_655---656_77-NQ-CP.doc",
+      "sha256": "ab4ed126211dfa9da67d5c7abc9fff8550ba25b742bea4afeb7a83c633863786",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

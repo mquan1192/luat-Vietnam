@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34074",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-15-2021-qh15-34074.htm",
+  "fetched_at": "2026-12-13T23:16:50.024563678Z",
+  "page_sha256": "7e402a5b96647d01f41cea8476ec25be4e23a97fc8c95a264926ade4e6c2be9f",
+  "attrs": {
+    "Công báo": "697 + 698",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/07/2021",
+    "Ngày hiệu lực": "26/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "15/2021/QH15",
+    "Trích yếu": "bầu Viện trưởng Viện Kiểm sát nhân dân tối cao nhiệm kỳ 2021 - 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-34069.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2021-08-07",
+  "files": [
+    {
+      "name": "2021_697 + 698_15-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa7H6ZA0A_FfmkNLSD2FSiLlaKsbWkxmTyOMLWHJ0cup1SFP9wVYWHOOElOP3ZahV3CB8VYCZeIMlPTw2f17gXg~~&file_name=2021_697+%2b+698_15-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_697 + 698_15-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa7H6ZA0A_FfmkNLSD2FSiOceBd_BWNFkshSXrR7cgVbKtGRX_ylnzrmgvio9AT0-vsUHMHejWRvc_KT_QSiLRw~~&file_name=2021_697+%2b+698_15-2021-QH15.doc",
+      "path": "raw/congbao/34074/2021_697---698_15-2021-QH15.doc",
+      "sha256": "9c4b0a1ebb6674a124865b9b1a48a6bb09319e0262e037d3dcc8db464549f3cc",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

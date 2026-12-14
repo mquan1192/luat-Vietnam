@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41041",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-11-nq-cp-41041.htm",
+  "fetched_at": "2026-12-13T23:04:46.520022694Z",
+  "page_sha256": "5faae1433a5e6c76b143ab036ee68553c91e616d236ca2e18d7b76f06413b119",
+  "attrs": {
+    "Công báo": "143 + 144",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/01/2024",
+    "Ngày hiệu lực": "09/01/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "11/NQ-CP",
+    "Trích yếu": "hội nghị Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 12 năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/143-144-41038.htm",
+  "cong_bao_title": "Công báo số 143 + 144 ngày 2024-01-23",
+  "files": [
+    {
+      "name": "2024_143 + 144_11-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq6C7V6u6k85KWI6lMMN-bxh-mSLTRoM9kyVXb6Gqkqp5iaoppLnbg26C15iRZmfp&file_name=2024_143+%2b+144_11-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_143 + 144_11-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq6C7V6u6k85KWI6lMMN-bwSA8a-zKLmgQ9-McAoB4pAr4_GZOTSEpyZ7Pg8skiTQ&file_name=2024_143+%2b+144_11-NQ-CP.doc",
+      "path": "raw/congbao/41041/2024_143---144_11-NQ-CP.doc",
+      "sha256": "79c26f08d0f896b0b88bcc45a8153e60cceb30516754ebdfacaae2716c47c9e0",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

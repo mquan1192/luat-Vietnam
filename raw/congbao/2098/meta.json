@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2098",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-17-nq-cp-2098.htm",
+  "fetched_at": "2026-12-14T00:05:25.448718606Z",
+  "page_sha256": "faa57ff5d7a5f160391b7d0519da28952710090cefd1584b2a9cce279a4d6738",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/02/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "17/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-2079.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2013-02-14",
+  "files": [
+    {
+      "name": "2013_105 + 106-17_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRShPwkVSh5K3bOjTJEi1Sg2Aqi4PM7h_595eFnf_50R67AkB8KSYFLpXWX4uSmYRk&file_name=2013_105+%2b+106-17_NQ-CP.pdf",
+      "path": "raw/congbao/2098/2013_105---106-17_NQ-CP.pdf",
+      "sha256": "56bb464c9db3d804a307697bd941af0e8828ba4cbd133998d8cded2ea4b7637c",
+      "bytes": 243359,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

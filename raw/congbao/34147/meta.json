@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34147",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-84-nq-cp-34147.htm",
+  "fetched_at": "2026-12-13T23:16:08.588244600Z",
+  "page_sha256": "da98b83f5b451c0be0cf8bf57306c0e93e38d899b63fe9fda1eaf009bb8d6863",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/08/2021",
+    "Ngày hiệu lực": "23/11/2017",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "84/NQ-CP",
+    "Trích yếu": "phê duyệt chủ trương đầu tư Chương trình phát triển lâm nghiệp bền vững giai đoạn 2021 - 2025"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-34144.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2021-08-17",
+  "files": [
+    {
+      "name": "2021_715 + 716_84-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6AwHTU6XKahlUHeaUu0i_UaPKlANLgx-7E5Ad8DfoFr-rHhlwkfD7Ht7quHPFOgk&file_name=2021_715+%2b+716_84-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_715 + 716_84-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6AwHTU6XKahlUHeaUu0i_ZwqnSiy_TdHlv2YbS1V8yL-GcO6rVt5uZDAfWhl6OgI&file_name=2021_715+%2b+716_84-NQ-CP.doc",
+      "path": "raw/congbao/34147/2021_715---716_84-NQ-CP.doc",
+      "sha256": "790333ed666c3f14822d109b9ee1524b1428783405a826585ef2d6779c2226c9",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

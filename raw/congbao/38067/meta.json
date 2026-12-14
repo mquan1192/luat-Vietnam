@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38067",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-65-2022-qh15-38067.htm",
+  "fetched_at": "2026-12-13T23:10:05.480343561Z",
+  "page_sha256": "b3970195aea9ce837833f9f64d8c2ee3885ac04755696caabd485e9ad1a3892b",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/10/2022",
+    "Ngày hiệu lực": "21/10/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "65/2022/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc miễn nhiệm Bộ trưởng Bộ Giao thông vận tải nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-38065.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2022-10-30",
+  "files": [
+    {
+      "name": "2022_799 + 800_65-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGt5TRW46zV2i_t_fGA13TD_3bVKvlEXkwNHUqPqxnNA2cgQuPfqLq9rHd77jhDmguj6PFyznKVe1_dzCtFX35Q~~&file_name=2022_799+%2b+800_65-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_799 + 800_65-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGt5TRW46zV2i_t_fGA13TN43omgjJD8VmvecvtLhJ9e6Z6CpX4bdqHAC8NzZXmO94R2-cYiwwrt33WYcDbBONw~~&file_name=2022_799+%2b+800_65-2022-QH15.doc",
+      "path": "raw/congbao/38067/2022_799---800_65-2022-QH15.doc",
+      "sha256": "322ac195b0c45e0ba6414fb4b681984b4de90df29176d14679eb2e9354e3488c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

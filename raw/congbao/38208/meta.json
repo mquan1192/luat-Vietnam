@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38208",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-150-nq-cp-38208.htm",
+  "fetched_at": "2026-12-13T23:09:43.111426264Z",
+  "page_sha256": "ca5a1df8fa3e3f936eba4d15ba1a00ffbcc8b311d65bdc03302a49b8402ab30e",
+  "attrs": {
+    "Công báo": "867 + 868",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/11/2022",
+    "Ngày hiệu lực": "14/11/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "150/NQ-CP",
+    "Trích yếu": "ban hành Kế hoạch hoàn thiện dự án Luật Đất đai (sửa đổi)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/867-868-38207.htm",
+  "cong_bao_title": "Công báo số 867 + 868 ngày 2022-11-25",
+  "files": [
+    {
+      "name": "2022_867 + 868_150-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRez3rRMAy-OJvSO1Q6uM42Ygrh5UFRtYrPpPEJiic3YSmqB3iORp7JCr4tGt7-cZ_&file_name=2022_867+%2b+868_150-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_867 + 868_150-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRez3rRMAy-OJvSO1Q6uM42TRUhHH3LgiGYybZ8xqJBM2Q3iEVdkojji2BU3O5v8o3&file_name=2022_867+%2b+868_150-NQ-CP.doc",
+      "path": "raw/congbao/38208/2022_867---868_150-NQ-CP.doc",
+      "sha256": "0017993d3f7391a4c7653eb4d2f9ef44e7408632510230b39af60a5d53802f07",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

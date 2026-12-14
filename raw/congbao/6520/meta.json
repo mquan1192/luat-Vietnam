@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6520",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-2010-qh12-6520.htm",
+  "fetched_at": "2026-12-14T00:14:46.925117777Z",
+  "page_sha256": "fc44f7da41b236cc156973b6f96f2ac3024a5dc154c69639558ad05b42a58d1b",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/11/2010",
+    "Ngày hiệu lực": "17/11/2010",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "54/2010/QH12",
+    "Trích yếu": "về chương trình hoạt động giám sát của Quốc hội năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-6519.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2011-01-04",
+  "files": [
+    {
+      "name": "2011_11 + 12-54_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxW0eoggnokTGGrq97KJZgVtXMfCEW4KpH07pY6MBd4M6nVwJoNNeaszG4MO4SsaE&file_name=2011_11+%2b+12-54_2010_QH12.pdf",
+      "path": "raw/congbao/6520/2011_11---12-54_2010_QH12.pdf",
+      "sha256": "b6542d09d184da79d578f21e8315b3e1285eb9ed4df8b9b681c07eb335db020f",
+      "bytes": 236511,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

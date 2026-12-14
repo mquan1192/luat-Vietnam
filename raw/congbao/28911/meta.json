@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28911",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-681-nq-ubtvqh14-28911.htm",
+  "fetched_at": "2026-12-13T23:40:41.184370428Z",
+  "page_sha256": "28db4a98662cda4da97426b75ef40f452c846e75115ea552785e51ff5f57d94c",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/04/2019",
+    "Ngày hiệu lực": "18/04/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "681/NQ-UBTVQH14",
+    "Trích yếu": "về việc chuyển sinh hoạt Đoàn đại biểu Quốc hội đối với ông Nguyễn Doãn Anh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-28906.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2019-05-05",
+  "files": [
+    {
+      "name": "2019_419 + 420_681-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9EmduWIgwsb9VSPIWrpiYnTUmfNwYfWA1wDVpBW4hWWHip3FvmhbuWX1I9_tIL9bAlD-CyoDZiakL8BBrhocMQ~~&file_name=2019_419+%2b+420_681-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_419 + 420_681-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9EmduWIgwsb9VSPIWrpiYm1wOD9DSnfUS6S1j04r9aeBCHGNwSSeMjEvNGZc-ApPi6aui0CYMnmNgf0TuWIqMw~~&file_name=2019_419+%2b+420_681-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/28911/2019_419---420_681-NQ-UBTVQH14.doc",
+      "sha256": "6e432033e93e7eec9a1571d6b01717bb298d1e0571180f5370d844095aa4acb1",
+      "bytes": 564736,
+      "content_type": "application/msword"
+    }
+  ]
+}

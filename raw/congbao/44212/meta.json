@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44212",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-182-2025-qh15-44212.htm",
+  "fetched_at": "2026-12-13T22:53:59.754581914Z",
+  "page_sha256": "163db2705cd44fdb3f56d6a83e2ec9db0e0f9c32d7c0f903425cb75d5300b747",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/02/2025",
+    "Ngày hiệu lực": "18/02/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "182/2025/QH15",
+    "Trích yếu": "bầu Phó Chủ tịch Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-44207.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2025-02-28",
+  "files": [
+    {
+      "name": "2025_363 + 364_182-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Sc3FeP710DegXSm40Bg7-SA9qLW6MEtqIByW-r2FXVNU__lGJg4zL4QNAH8HvjJC139R7NLr1jyps7dJxKTuw~~&file_name=2025_363+%2b+364_182-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_363 + 364_182-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Sc3FeP710DegXSm40Bg7wM83bFu1y9Q2vP7OLkPCydBOdJjqX5ZCsm63bPNFcGnh06MW1MBCklwF4mkMZgW3Q~~&file_name=2025_363+%2b+364_182-2025-QH15.doc",
+      "path": "raw/congbao/44212/2025_363---364_182-2025-QH15.doc",
+      "sha256": "035fe6a2b260c2515e16ebe5890fbd992f05d2da62bbc770d636dc8caa2a5b5f",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

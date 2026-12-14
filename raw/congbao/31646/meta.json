@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31646",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-116-2020-qh14-31646.htm",
+  "fetched_at": "2026-12-13T23:28:53.307769279Z",
+  "page_sha256": "3dbc98c20495d1f095aeee5b11ac17871906a8d992fba62b0fea26ef60c375d8",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "116/2020/QH14",
+    "Trích yếu": "về giảm thuế thu nhập doanh nghiệp phải nộp của năm 2020 đối với doanh nghiệp, hợp tác xã, đơn vị sự nghiệp và tổ chức khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-31643.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2020-07-22",
+  "files": [
+    {
+      "name": "2020_707 + 708_116-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR4k64WtnVrddGBU-Q8Qhug1CVJekftkYvAoFSyVZhddtoQsGpCKNEiGj1SByZp37zqvLUhWHBjTO_nnPfoQ86A~~&file_name=2020_707+%2b+708_116-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_707 + 708_116-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR4k64WtnVrddGBU-Q8QhuouCMVBun1ZMJFy6-nXHp2zRGjnPIWDt_84uVdg-THDc-R4xgirLhFKsJYeK8hCZ8Q~~&file_name=2020_707+%2b+708_116-2020-QH14.doc",
+      "path": "raw/congbao/31646/2020_707---708_116-2020-QH14.doc",
+      "sha256": "85bd014298971351ec22b5a8d79cf7c10eef9b8ed5b4562eaf3772ec2a0fa99a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

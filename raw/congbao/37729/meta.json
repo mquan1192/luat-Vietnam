@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37729",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-572-nq-ubtvqh15-37729.htm",
+  "fetched_at": "2026-12-13T23:10:59.972443065Z",
+  "page_sha256": "e4995f3d3f55f7d255cad6f790355cf90746077dff4e6c33abe210dedf8185d9",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/08/2022",
+    "Ngày hiệu lực": "18/08/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "572/NQ-UBTVQH15",
+    "Trích yếu": "về hoạt động chất vấn tại phiên họp thứ 14 của Ủy ban Thường vụ Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-37723.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2022-09-01",
+  "files": [
+    {
+      "name": "2022_707 + 708_572-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAtsU4M7tXxjuMI1gFV58H3UYcpMtt8DBV_Uw678TU8oicOiV0fpgxWD4fvDVsonncKhuM1SdDK3DgVe4R6fIRA~~&file_name=2022_707+%2b+708_572-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_707 + 708_572-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAtsU4M7tXxjuMI1gFV58H6NLma-xspis9KWfZtvBAyyIdnuwMvQEOlKhF_vqcORo09u46-YT8s7OLtNCOHkQCQ~~&file_name=2022_707+%2b+708_572-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/37729/2022_707---708_572-NQ-UBTVQH15.doc",
+      "sha256": "8860dc9580a4fb324caea5f913fed766fa84b1cc4166f3ba69512b3c416651cc",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

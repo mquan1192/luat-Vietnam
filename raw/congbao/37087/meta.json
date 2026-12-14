@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37087",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-19-2022-ubtvqh15-37087.htm",
+  "fetched_at": "2026-12-13T23:12:48.983810479Z",
+  "page_sha256": "17695b9b3ba67f6712ecdf2d5460f8f105dd233f9106df9f906ea0063074d67d",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/04/2022",
+    "Ngày hiệu lực": "21/04/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "19/2022/UBTVQH15",
+    "Trích yếu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-37086.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2022-05-17",
+  "files": [
+    {
+      "name": "2022_343 + 344_19-2022-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKgm2lhN4WHQLTEBDCiy7zjgodQTAgFv1aWyn2pmUcoYyl_det4mOonk59kDhImNabV7DcZY66qanCdbHMHoZtA~~&file_name=2022_343+%2b+344_19-2022-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_343 + 344_19-2022-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKgm2lhN4WHQLTEBDCiy7zliZG8bsgfIicClvg2vre6pRQIWOs8JGz513FuK2-Z4Sx1Aj0qcVLzCVeqYL0iaxCQ~~&file_name=2022_343+%2b+344_19-2022-UBTVQH15.doc",
+      "path": "raw/congbao/37087/2022_343---344_19-2022-UBTVQH15.doc",
+      "sha256": "da6cd6fbf793a38acb56530c337fbf7d4bd4127a796a6adfa9e83e64e49de92a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

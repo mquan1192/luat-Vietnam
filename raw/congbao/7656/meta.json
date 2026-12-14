@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7656",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-05-nq-cp-7656.htm",
+  "fetched_at": "2026-12-13T23:58:58.612201728Z",
+  "page_sha256": "26fcc1e75e2e38444934d8b149e7047c719c37561a66a0e82a22e91b14279cb6",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/03/2015",
+    "Ngày hiệu lực": "04/03/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-7648.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2015-03-14",
+  "files": [
+    {
+      "name": "2015_353 + 354-05_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsxG-tGldfdiHDPBl0zTsji80uLWYbaGYKctl4tZcz4gVvxuOfGw-3k2fpkh-YzGa&file_name=2015_353+%2b+354-05_NQ-CP.pdf",
+      "path": "raw/congbao/7656/2015_353---354-05_NQ-CP.pdf",
+      "sha256": "468ebeafec9892d7dbd15b3587ed13b408d4f96a0b6d67c0058f09fc00fba45f",
+      "bytes": 666328,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

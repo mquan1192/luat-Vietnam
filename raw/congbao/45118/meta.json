@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45118",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1664-nq-ubtvqh15-45118.htm",
+  "fetched_at": "2026-12-13T22:49:24.891077773Z",
+  "page_sha256": "390dae3903944116ba3859a6822695e1ed260db1fcc78755ecd5a8781b97883f",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1664/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Gia Lai năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-45107.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_801 + 802_1664-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsRdR-_57R9miTCvhbKBTCrK7wGmUcwYmU-m-w4tgnJk3RihEO_9rmWAXMNCrZkzNZMkI38r0v19JnyjsWxFasw~~&file_name=2025_801+%2b+802_1664-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_801 + 802_1664-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsRdR-_57R9miTCvhbKBTCg7s0q3E8mN9_1HbUVavnoAdRHQPgpeGJ6EX4cac_b5A7P0Fp3-22-a9Jg0yYa0zQA~~&file_name=2025_801+%2b+802_1664-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45118/2025_801---802_1664-NQ-UBTVQH15.doc",
+      "sha256": "f0a83181d468efef74a82049a59f0cbff3160b7c7e672213eee37c12428b9112",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

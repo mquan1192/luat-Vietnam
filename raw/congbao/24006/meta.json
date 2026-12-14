@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24006",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-nq-cp-24006.htm",
+  "fetched_at": "2026-12-13T23:52:09.753826112Z",
+  "page_sha256": "7a7f64336ed905c6c1c812023f76d75aa5ce663717cb3430d73362e2fa53adf5",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/06/2017",
+    "Ngày hiệu lực": "13/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "48/NQ-CP",
+    "Trích yếu": "phê duyệt kết quả pháp điển hệ thống quy phạm pháp luật đối với chủ đề Đất đai và 35 đề mục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-24001.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2017-06-21",
+  "files": [
+    {
+      "name": "2017_457 + 458_48-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO5YowR9Piw7bPqEamzMrr6eTp5WzjT6wB9MSF5VTJa7GWMrLaQIkNtW2V9uDwaS9&file_name=2017_457+%2b+458_48-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_457 + 458_48-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO5YowR9Piw7bPqEamzMrr8wBh8uiGl-3k6ygXVG4U8KpSabHfd3iwdFT7vLDgHe5&file_name=2017_457+%2b+458_48-NQ-CP.doc",
+      "path": "raw/congbao/24006/2017_457---458_48-NQ-CP.doc",
+      "sha256": "fb9c34aab4939550d7e6a2f5d8c3b58f3ab1684ef384b9f10bd0b74da8341a81",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

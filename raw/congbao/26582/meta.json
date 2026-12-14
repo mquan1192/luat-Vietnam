@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26582",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-13-ct-ttg-26582.htm",
+  "fetched_at": "2026-12-14T00:20:38.776148729Z",
+  "page_sha256": "072f18ec5d0bb3977fc250bf9e3b7b5c339f643f60a515a110b18679551457dc",
+  "attrs": {
+    "Công báo": "683 + 684",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "24/05/2018",
+    "Ngày hiệu lực": "24/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "13/CT-TTg",
+    "Trích yếu": "về xây dựng kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/683-684-26579.htm",
+  "cong_bao_title": "Công báo số 683 + 684 ngày 2018-06-07",
+  "files": [
+    {
+      "name": "2018_683 + 684_13-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRANcEdm9D91mdwJyzAKTtkLhKnUL9JRKYcaiq5VV2m98WwDQxOxwFniyDPws6c9KM&file_name=2018_683+%2b+684_13-CT-TTg.pdf"
+    },
+    {
+      "name": "2018_683 + 684_13-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRANcEdm9D91mdwJyzAKTtkP-O5lfiVTCUHvfPXU3L8DAmC-_wI4FrWnK90UwTx4wx&file_name=2018_683+%2b+684_13-CT-TTg.doc",
+      "path": "raw/congbao/26582/2018_683---684_13-CT-TTg.doc",
+      "sha256": "cae8f2237e31d1d25b6ec64621f6448aa8443cdc455c78b1bd0712df45aad5c4",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

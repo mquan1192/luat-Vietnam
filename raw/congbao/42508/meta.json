@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42508",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1123-nq-ubtvqh15-42508.htm",
+  "fetched_at": "2026-12-13T23:02:40.644474671Z",
+  "page_sha256": "1e9e073694f755db6973ca2742d03c38b8e6d7579f214e4388bb973782cf74b9",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/07/2024",
+    "Ngày hiệu lực": "31/07/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1123/NQ-UBTVQH15",
+    "Trích yếu": "về việc phê chuẩn kết quả bầu Trưởng Đoàn đại biểu Quốc hội khóa XV thành phố Hà Nội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-42503.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2024-08-17",
+  "files": [
+    {
+      "name": "2024_949 + 950_1123-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8qusYQdvXoMV5Xz86-U9uRH9w_z5u4W4T36JBeqR1zJYdKWth3dWPjccy53r40Ec0b4H64trPqQXtntMbyX4kw~~&file_name=2024_949+%2b+950_1123-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2024_949 + 950_1123-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8qusYQdvXoMV5Xz86-U9uZ-FL0j2nOv7A_8ntVzyqkjsci5hFtbUrJIRmqio7LXqhQcbQeNFKtDsrrbg_asOxQ~~&file_name=2024_949+%2b+950_1123-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/42508/2024_949---950_1123-NQ-UBTVQH15.doc",
+      "sha256": "7d268b5dc54097948b36f8dd13d3e027ce190ef6f27fc09f4e88c936f7735cc9",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

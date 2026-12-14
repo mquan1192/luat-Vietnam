@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33637",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-149-2021-qh14-33637.htm",
+  "fetched_at": "2026-12-13T23:18:15.093921533Z",
+  "page_sha256": "03b932a1985eddf00c51bfc99d4b59fcacf40e8387c6be38706cadd467b91a57",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/04/2021",
+    "Ngày hiệu lực": "06/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "149/2021/QH14",
+    "Trích yếu": "bầu Phó Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam nhiệm kỳ 2016 - 2021"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-33629.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2021-04-24",
+  "files": [
+    {
+      "name": "2021_559 + 560_149-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxClv9r13ZAYZwt4ANRbv4mxnfTg_6RZl2hqKBrURSFuZhW8HyHynZtJ9dTYG4ZPgyA6LYv1fSKg-u1jeuH08kQ~~&file_name=2021_559+%2b+560_149-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_559 + 560_149-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxClv9r13ZAYZwt4ANRbv4lv5wou-wxGwUp9rPiRLGcdyn5R_kAViLOPUPqwG7nE-d7V-K11m9Tlth4M6jYuOwQ~~&file_name=2021_559+%2b+560_149-2021-QH14.doc",
+      "path": "raw/congbao/33637/2021_559---560_149-2021-QH14.doc",
+      "sha256": "5e1456626c4f1b759695c8c4afb536e3c8673a43b9ce988fdb5af9ad2e31779f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5118",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-19-qd-ttg-5118.htm",
+  "fetched_at": "2026-12-14T00:09:13.690607727Z",
+  "page_sha256": "806b08251e13ca629cbd7fd4fdb86504fae65b206cd0209d569cd6098bb60377",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/01/2015",
+    "Ngày hiệu lực": "08/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "19/QĐ-TTg",
+    "Trích yếu": "phê duyệt \"Đề án thí điểm cấp Phiếu lý lịch tư pháp qua dịch vụ bưu chính, đăng ký cấp Phiếu lý lịch tư pháp trực tuyến\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-5098.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2015-01-24",
+  "files": [
+    {
+      "name": "2015_151 + 152-19_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7fJwrx5FXStYsOFSmpnFtralHKkjE3cx0zgjKo6HlDoZKy843UnPUjDDdrZ65k2f&file_name=2015_151+%2b+152-19_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5118/2015_151---152-19_QĐ-TTg.pdf",
+      "sha256": "effd7679938d9319c1ddb9cff307f7a28872a3ff25affee42b2b048e7bb8bd4b",
+      "bytes": 381793,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

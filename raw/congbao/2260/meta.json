@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2260",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-60-2010-qd-ttg-2260.htm",
+  "fetched_at": "2026-12-14T00:03:21.392553109Z",
+  "page_sha256": "6139adec72ec090af58e870c2de0fcc7d29de296d5e8facbf551551845ae845e",
+  "attrs": {
+    "Công báo": "593 + 594",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/09/2010",
+    "Ngày hiệu lực": "15/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "60/2010/QĐ-TTg",
+    "Trích yếu": "ban hành các nguyên tắc, tiêu chí và định mức phân bổ vốn đầu tư phát triển bằng nguồn ngân sách nhà nước giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/593-594-3536.htm",
+  "cong_bao_title": "Công báo số 593 + 594 ngày 2010-10-16",
+  "files": [
+    {
+      "name": "2010_593 + 594-60_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQvWablgi9m4Fx2yeZWejv2icBn--GLdTy5mwMherzC7DZ4diPmBQlpinzy_J-mDG&file_name=2010_593+%2b+594-60_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2260/2010_593---594-60_2010_QĐ-TTg.pdf",
+      "sha256": "8c075782eaddd25c10a7db0e67a6748121fdc6680288505f01406e6200d84243",
+      "bytes": 468620,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

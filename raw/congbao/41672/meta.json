@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41672",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-44-nq-cp-41672.htm",
+  "fetched_at": "2026-12-13T23:04:13.116731286Z",
+  "page_sha256": "b9975f600a1cdd4ff6b2657ae009d75ffe41b92d8212d51f160f8af2e90cb70b",
+  "attrs": {
+    "Công báo": "543 + 544",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/04/2024",
+    "Ngày hiệu lực": "05/04/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "44/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2024 và Hội nghị trực tuyến Chính phủ với địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/543-544-41669.htm",
+  "cong_bao_title": "Công báo số 543 + 544 ngày 2024-04-22",
+  "files": [
+    {
+      "name": "2024_543 + 544_44-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp85M6vbU4Jk89xk2m0AZJTqWVdtYkbrTmTd4o-L87rzLNjTMiytdEqtT4N01-9SC&file_name=2024_543+%2b+544_44-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_543 + 544_44-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp85M6vbU4Jk89xk2m0AZJaVI7v-nnymWLaUhpMw8UKvAlceDCI5kAIYEtzxp1AJ7&file_name=2024_543+%2b+544_44-NQ-CP.doc",
+      "path": "raw/congbao/41672/2024_543---544_44-NQ-CP.doc",
+      "sha256": "c6170c82235bd7b3bf880259ef9b23652cb93a83d3deb7ec85ee722ebbe62455",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

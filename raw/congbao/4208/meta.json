@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4208",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-08-nq-cp-4208.htm",
+  "fetched_at": "2026-12-14T00:02:15.125092526Z",
+  "page_sha256": "5ab1a532326c07ae715c18a880d133f374303ed19e8b80ff07216fef646de1df",
+  "attrs": {
+    "Công báo": "175 + 176",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/01/2014",
+    "Ngày hiệu lực": "23/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động thực hiện Nghị quyết số 24-NQ/TW của Ban Chấp hành Trung ương Đảng khóa XI về Chủ động ứng phó với biến đổi khí hậu, tăng cường quản lý tài nguyên và bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/175-176-4202.htm",
+  "cong_bao_title": "Công báo số 175 + 176 ngày 2014-02-07",
+  "files": [
+    {
+      "name": "2014_175 + 176-08_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcSEDq15VbC_QawUBlhjEbdUMWOVCA4MHU4T5cMH4MTrEdsa2-w7SQXLxZCsljmsI&file_name=2014_175+%2b+176-08_NQ-CP.pdf",
+      "path": "raw/congbao/4208/2014_175---176-08_NQ-CP.pdf",
+      "sha256": "2e7edcf8c31683709c709f645c01b3f322417b0109dfe8da7413cb4ee1c4a09a",
+      "bytes": 446582,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46820",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-408-nq-cp-46820.htm",
+  "fetched_at": "2026-12-13T22:38:24.878034172Z",
+  "page_sha256": "e0935d242969ca5e0d3a00fb33ffb553a8e3177469507b588ea259e264b23364",
+  "attrs": {
+    "Công báo": "1721 + 1722",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/12/2025",
+    "Ngày hiệu lực": "13/12/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "408/NQ-CP",
+    "Trích yếu": "ban hành Kế hoạch thực hiện công tác bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026 - 2031."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1721-1722-46812.htm",
+  "cong_bao_title": "Công báo số 1721 + 1722 ngày 2025-12-25",
+  "files": [
+    {
+      "name": "2025_1721 + 1722_408-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq89H_DbEKUH-1UFLWmMV7NAVKmZZ_zhiwxvzZosOiLhaMn3sUJIzzu1KmpQYbLTkLVNctad_xkkRhpwu9l5KsA~~&file_name=2025_1721+%2b+1722_408-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1721 + 1722_408-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq89H_DbEKUH-1UFLWmMV7OtXVGAarMuekzVrzGodLwNRD_vtWQxaa8k570-bpQbRL80uUMGlVBZREQSo3v_0lg~~&file_name=2025_1721+%2b+1722_408-NQ-CP.doc",
+      "path": "raw/congbao/46820/2025_1721---1722_408-NQ-CP.doc",
+      "sha256": "c71e8e76eedd1a94158fb95b39d5c5db22e8b6eb9374e5abfd8b22e527a1d85f",
+      "bytes": 654336,
+      "content_type": "application/msword"
+    }
+  ]
+}

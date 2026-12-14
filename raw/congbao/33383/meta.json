@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33383",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-28-nq-cp-33383.htm",
+  "fetched_at": "2026-12-13T23:19:12.061609088Z",
+  "page_sha256": "9a60069eed388bf6e8757e07cb664b78edec75efdf2c5c3e336b61f03a4780cc",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/03/2021",
+    "Ngày hiệu lực": "03/03/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "28/NQ-CP",
+    "Trích yếu": "ban hành Chiến lược quốc gia về bình đẳng giới giai đoạn 2021 - 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-33380.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2021-03-14",
+  "files": [
+    {
+      "name": "2021_447 + 448_28-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2pQUuOJWeboTTXjZvI8G27Eo2E19zzcz6OT7AczHlyjxFUL0VL79A0B1bN9gwcjt&file_name=2021_447+%2b+448_28-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_447 + 448_28-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2pQUuOJWeboTTXjZvI8G22yo_kNoWoYcuci27NyOI6iFDqPs97Ew7gxYMUNLKd97&file_name=2021_447+%2b+448_28-NQ-CP.doc",
+      "path": "raw/congbao/33383/2021_447---448_28-NQ-CP.doc",
+      "sha256": "a120930dd05da62cb703028e315dd87386550a719345c985fea1f8ba8bb75372",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

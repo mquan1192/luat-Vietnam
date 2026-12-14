@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34910",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2021-qh15-34910.htm",
+  "fetched_at": "2026-12-13T23:15:19.937579646Z",
+  "page_sha256": "243c650a4467972a61dc315fdac37a03d2966b538e24e18537350ad4a2aa9bc8",
+  "attrs": {
+    "Công báo": "1031 + 1032",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "01/2021/QH15",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều và Phụ lục Danh mục chỉ tiêu thống kê quốc gia của Luật Thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1031-1032-34908.htm",
+  "cong_bao_title": "Công báo số 1031 + 1032 ngày 2021-12-12",
+  "files": [
+    {
+      "name": "2021_1031 + 1032_01-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmavtczZeCIm-7MNDf4IMpuVzHsQdmJL-8BxFb6QHSRZp2_PgBAc2jxA7GFP5kLjpusQUy4FhjHrkrBOx7OCZ6g~~&file_name=2021_1031+%2b+1032_01-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_1031 + 1032_01-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmavtczZeCIm-7MNDf4IMplKs8cAvuntnawXqobT293oMazHJ4k-Rdz7dCwlIX-hswcn158fu1Fs1ULAiljcBIA~~&file_name=2021_1031+%2b+1032_01-2021-QH15.doc",
+      "path": "raw/congbao/34910/2021_1031---1032_01-2021-QH15.doc",
+      "sha256": "e10785a0719bca3730950d35e97cae85d59d6be473c51e80205d28244be3d521",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

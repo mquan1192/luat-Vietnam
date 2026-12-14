@@ -1,0 +1,69 @@
+{
+  "id": "congbao-16864",
+  "so_ky_hieu": "60/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2012-09-25",
+  "ngay_hieu_luc": "2012-09-25",
+  "trich_yeu": "về việc thành lập thành phố Cao Bằng thuộc tỉnh Cao Bằng.",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-60-nq-cp-16864.htm",
+    "fetched_at": "2026-12-14T00:07:21.937285129Z",
+    "page_sha256": "57479c62cb5055df7f6aa2e8ce07d18e7e53c4a9fed37cadef79d45b4cb4b4c8",
+    "cong_bao": "Công báo số 619 + 620 ngày 2012-10-04",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-16849.htm",
+    "files": [
+      {
+        "name": "2012_619 + 620-60_NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB69uZqgKYtM4wVkhD71pUx8u2TiHXtSmMi50-TnsShcqnAz1jahm0iEwjOyg8NwT&file_name=2012_619+%2b+620-60_NQ-CP.pdf",
+        "path": "raw/congbao/16864/2012_619---620-60_NQ-CP.pdf",
+        "sha256": "31787cfd7d6a07445a254542ef62f4426cad4833deb6b4750114c952a0feb2c7",
+        "bytes": 203410,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/60-nq-cp-2012.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc Số: 60/NQ-CP Hà Nội, ngày 25 tháng 9 năm 2012",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập thành phố Cao Bằng thuộc tỉnh Cao Bằng CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Cao Bằng, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thành phố Cao Bằng thuộc tỉnh Cao Bằng trên cơ sở toàn bộ diện tích tự nhiên, dân số và các đơn vị hành chính trực thuộc của thị xã Cao Bằng.",
+        "Thành phố Cao Bằng có 10.762,81 ha diện tích tự nhiên và 84.421 nhân khẩu, 11 đơn vị hành chính cấp xã, gồm 08 phường: Hợp Giang, Sông Bằng, Tân Giang, Sông Hiến, Đề Thám, Ngọc Xuân, Duyệt Trung, Hòa Chung và 03 xã: Chu Trinh, Hưng Đạo, Vĩnh Quang.",
+        "Địa giới hành chính thành phố Cao Bằng: Đông giáp xã Quang Trung, xã Hồng Nam huyện Hòa An; Tây giáp xã Bạch Đằng, xã Hoàng Tung huyện Hòa An;",
+        "Nam giáp xã Kim Đồng huyện Thạch An, xã Lê Chung huyện Hòa An; Bắc giáp xã Bế Triều, xã Ngũ Lão huyện Hòa An."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Cao Bằng và",
+      "noi_dung": [
+        "Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

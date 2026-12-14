@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33212",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-16-nq-cp-33212.htm",
+  "fetched_at": "2026-12-13T23:19:23.200932877Z",
+  "page_sha256": "5ca84d099d0a04e15c5f8b14f56d2eb81144052fca4b711cb60435bccda1cf0e",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/02/2021",
+    "Ngày hiệu lực": "08/02/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "16/NQ-CP",
+    "Trích yếu": "về chi phí cách ly y tế, khám, chữa bệnh và một số chế độ đặc thù trong phòng, chống dịch COVID-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-33202.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2021-02-20",
+  "files": [
+    {
+      "name": "2021_309 + 310_16-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRigqS8y6yf0OrihGufV0C8dyZ2OdwYIvGAhuqNjiUrMpSnfXUV0KtIz_f-C9ncysx&file_name=2021_309+%2b+310_16-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_309 + 310_16-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRigqS8y6yf0OrihGufV0C8S4Z-G-GyG1_dD1ZJvzxJpXBoNbx3xA42A6Z701FM6cR&file_name=2021_309+%2b+310_16-NQ-CP.doc",
+      "path": "raw/congbao/33212/2021_309---310_16-NQ-CP.doc",
+      "sha256": "87262a062ff1d2c3b390eb8d4246f82a018550401f96d8c9efa6afd0979ac609",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

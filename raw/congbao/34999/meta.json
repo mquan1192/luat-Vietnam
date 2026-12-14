@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34999",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-430-nq-ubtvqh15-34999.htm",
+  "fetched_at": "2026-12-13T23:14:29.521010030Z",
+  "page_sha256": "10f9ea105abe893a3e85fb58e2ca6b51b26eaee7ffaa873343b31974ce1688a1",
+  "attrs": {
+    "Công báo": "1067 + 1068",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/12/2021",
+    "Ngày hiệu lực": "09/12/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "430/NQ-UBTVQH15",
+    "Trích yếu": "phê chuẩn Ủy viên Thường trực Ủy ban Đối ngoại của Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1067-1068-34988.htm",
+  "cong_bao_title": "Công báo số 1067 + 1068 ngày 2021-12-27",
+  "files": [
+    {
+      "name": "2021_1067 + 1068_430-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtWstWhTaxlx4XjK6V6VGi2njKRqIykgQIxHE2Xgr25zGNSkDZmRvbVsryzSJIacb6FZfaCkeidS-boDe5oLShA~~&file_name=2021_1067+%2b+1068_430-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2021_1067 + 1068_430-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtWstWhTaxlx4XjK6V6VGi972CURZ7HhUzMMs3qMAWEQbBdlchSvzUpNZnOKHLEYuzVGBKhNvQWISkBqnBiNDrg~~&file_name=2021_1067+%2b+1068_430-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/34999/2021_1067---1068_430-NQ-UBTVQH15.doc",
+      "sha256": "c7949acfbc8a5736310cad62628893a95cbedbf429c87176c3ba5eb48cc7ed49",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

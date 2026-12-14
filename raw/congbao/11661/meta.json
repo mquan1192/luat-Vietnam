@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11661",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2011-tt-btc-11661.htm",
+  "fetched_at": "2026-12-14T00:10:50.188138967Z",
+  "page_sha256": "55b8e48aea44026756532eabca91dd360cc62ef1aa96fb0ebc616bb03214883c",
+  "attrs": {
+    "Công báo": "427 + 428",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2011",
+    "Ngày hiệu lực": "25/08/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "103/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Khoản 75 Mục II Phụ lục III ban hành kèm theo Thông tư số 184/ 2010/TT-BTC ngày 15/11/2010 của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/427-428-11658.htm",
+  "cong_bao_title": "Công báo số 427 + 428 ngày 2011-07-30",
+  "files": [
+    {
+      "name": "2011_427 + 428-103_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRf43MwbNPCyZkCIydZgwpRBiMCQcR-HLmDNCVxxLdrG6wvKVgInLUeL9AZNsUnF3wXY5PQO0L4JZOeKZtjxpbA~~&file_name=2011_427+%2b+428-103_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11661/2011_427---428-103_2011_TT-BTC.pdf",
+      "sha256": "0a037362f63585ff43dad12c0dba0b37ed18c50093c7c686bd0d9a1aeac8096a",
+      "bytes": 277898,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

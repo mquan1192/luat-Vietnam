@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33014",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1128-nq-ubtvqh14-33014.htm",
+  "fetched_at": "2026-12-13T23:22:07.018668709Z",
+  "page_sha256": "36676513ee50da0223b951a7c10d8ac7b3e61a01fe6ca110586e2d7425c6d297",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1128/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Chủ tịch Hội đồng nhân dân tỉnh Bắc Giang khóa XVIII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-33006.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2021-01-28",
+  "files": [
+    {
+      "name": "2021_123 + 124_1128-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKMBgQ9TlhufQapJjiNCtSAK7mLxKgwW4myWj9lZHWQaE6UdIxfON3VHDBae60qY7wYPcWMS19d1oayJjJ3ZeaQ~~&file_name=2021_123+%2b+124_1128-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_123 + 124_1128-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKMBgQ9TlhufQapJjiNCtSPlon78K08KeXXfA3JSXB0R_73EAPOtsgYoYY1wrnNUON3yY0rkv5ykKpU6pzXTygg~~&file_name=2021_123+%2b+124_1128-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33014/2021_123---124_1128-NQ-UBTVQH14.doc",
+      "sha256": "17d1e348fed3392a61e0f071ac52cba5b7b5be23df5e22c7fa93f82224695e6b",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

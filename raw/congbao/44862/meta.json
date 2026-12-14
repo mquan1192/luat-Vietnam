@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44862",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-124-nq-cp-44862.htm",
+  "fetched_at": "2026-12-13T22:50:50.073511059Z",
+  "page_sha256": "f37476ff6c71adc7b932cffd52a252d39a439242cbd01b6775234a42af453a83",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/05/2025",
+    "Ngày hiệu lực": "08/05/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "124/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-44857.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2025-05-22",
+  "files": [
+    {
+      "name": "2025_701 + 702_124-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNMHABW3hRBBTAXX5AaUynwoyr3uUUnWvO9VWYNhmU0VCsLR7Juw-FPv6tjktLyEl&file_name=2025_701+%2b+702_124-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_701 + 702_124-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNMHABW3hRBBTAXX5AaUyn4bt241Lk2RyrSUvIQ9-jL-w59cvlgXs0ZHkUeco9zOa&file_name=2025_701+%2b+702_124-NQ-CP.doc",
+      "path": "raw/congbao/44862/2025_701---702_124-NQ-CP.doc",
+      "sha256": "c904b840f69269f237380df1d574f1f9dcdcf5702f3198ff1b6e9fa3d0e7108b",
+      "bytes": 294912,
+      "content_type": "application/msword"
+    }
+  ]
+}

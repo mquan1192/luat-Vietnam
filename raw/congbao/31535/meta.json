@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31535",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-960-nq-ubtvqh14-31535.htm",
+  "fetched_at": "2026-12-13T23:29:31.672209555Z",
+  "page_sha256": "9c2265d0657290a958ec9fead6345110d393b4a6f33b165e6eba708f860b011b",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/06/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "960/NQ-UBTVQH14",
+    "Trích yếu": "về việc phê chuẩn kết quả bầu Trưởng Đoàn đại biểu Quốc hội khóa XIV tỉnh Thái Nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-31527.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2020-06-30",
+  "files": [
+    {
+      "name": "2020_657 + 658_960-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlIB3IfvJwOT5S_t33ytTrmlVu1U8RkD7nI62-WRQ68RXS09n2_RVmSwAPUuS6gitYN5uUQPIXyH-JSLIcE5gXQ~~&file_name=2020_657+%2b+658_960-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_657 + 658_960-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlIB3IfvJwOT5S_t33ytTrlSPXJJs373Fz9TqJ3ypj1NaZQ2wH4WW82Tlr448PC-1dUS0Ha1xEeKHJ2zISrKmqw~~&file_name=2020_657+%2b+658_960-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31535/2020_657---658_960-NQ-UBTVQH14.doc",
+      "sha256": "2746c0dc013e732f250cbd171c12d81b360087aa019b4f5056b81dfcf9795bf6",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

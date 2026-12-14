@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31810",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-31-ct-ttg-31810.htm",
+  "fetched_at": "2026-12-14T00:19:14.220905364Z",
+  "page_sha256": "0ca9b096543db9a48a5e4a16a350d309c9aa4334ac436e5c630ce79d0fd5ea1d",
+  "attrs": {
+    "Công báo": "821 + 822",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "29/07/2020",
+    "Ngày hiệu lực": "29/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "31/CT-TTg",
+    "Trích yếu": "về xây dựng Kế hoạch phát triển kinh tế - xã hội và Dự toán ngân sách nhà nước năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-31808.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2020-08-11",
+  "files": [
+    {
+      "name": "2020_821 + 822_31-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR4mzMxwPKsPcPc9gNjDuDiCNILmRba7deewhLT-Txnl3Pw5P-7jwninrnT_5cRNe&file_name=2020_821+%2b+822_31-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_821 + 822_31-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR4mzMxwPKsPcPc9gNjDuDhrSL_8iao2vI0ED_-1dm1q_DxklQlY5RIfec6RVKoKO&file_name=2020_821+%2b+822_31-CT-TTg.doc",
+      "path": "raw/congbao/31810/2020_821---822_31-CT-TTg.doc",
+      "sha256": "07b0612331e5012414b47241772435f78d7d4e0a889cd6b78b694fc04afb9a30",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

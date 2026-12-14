@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5353",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-51-2010-qh12-5353.htm",
+  "fetched_at": "2026-12-14T00:15:00.384523913Z",
+  "page_sha256": "9db40efa825ac747b0f5f39280cf8029862cca749c2fe847f1b5615fdd12ae17",
+  "attrs": {
+    "Công báo": "711+ 712",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/11/2010",
+    "Ngày hiệu lực": "08/11/2010",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "51/2010/QH12",
+    "Trích yếu": "về kế hoạch phát triển kinh tế - xã hội năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-5349.htm",
+  "cong_bao_title": "Công báo số 711+ 712 ngày 2010-12-03",
+  "files": [
+    {
+      "name": "2010_711+ 712-51_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoNsNQYQrsueT1SEVYL1uUyZUrMbc27UmTCOkVDcnxXF3zITam_wdkvgUsJvyGJnI&file_name=2010_711%2b+712-51_2010_QH12.pdf",
+      "path": "raw/congbao/5353/2010_711--712-51_2010_QH12.pdf",
+      "sha256": "871ffd99170e6eb00411601e913a1ddc04da63ac2eba1fe14cb0cb01f01fd44c",
+      "bytes": 306513,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

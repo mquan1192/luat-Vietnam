@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15022",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-07-ct-ttg-15022.htm",
+  "fetched_at": "2026-12-14T00:26:54.952259498Z",
+  "page_sha256": "d83a7c908ed0af771bc78246aa5b18a4599cfde3aa98d871c2fc72a6b66fef80",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "02/03/2012",
+    "Ngày hiệu lực": "02/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/CT-TTg",
+    "Trích yếu": "về việc chấn chỉnh công tác quản lý và nâng cao hiệu quả hoạt động của các khu kinh tế, khu công nghiệp, cụm công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-15013.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2012-03-12",
+  "files": [
+    {
+      "name": "2012_251 + 252-07_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREL4MNmhLMX-mCyzOXxc4DQsfyK_j6-7sKqSsENe-OXdhzvlbKJVjuSZ2qe8_6fO5&file_name=2012_251+%2b+252-07_CT-TTg.pdf",
+      "path": "raw/congbao/15022/2012_251---252-07_CT-TTg.pdf",
+      "sha256": "335087423c0ef4a845702525ad18b651b9aed559eb455f24f6864f515df6052b",
+      "bytes": 240201,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

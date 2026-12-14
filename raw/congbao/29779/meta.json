@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29779",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-85-nq-cp-29779.htm",
+  "fetched_at": "2026-12-13T23:38:00.711426358Z",
+  "page_sha256": "e079fcb0670d7ec9f7f6f833b03190107652ae8edd502960bfce3d6dce94ab75",
+  "attrs": {
+    "Công báo": "823 + 824",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/10/2019",
+    "Ngày hiệu lực": "07/10/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "85/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Bến Tre."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/823-824-29775.htm",
+  "cong_bao_title": "Công báo số 823 + 824 ngày 2019-10-14",
+  "files": [
+    {
+      "name": "2019_823 + 824_85-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNLHill2ZwMuB8yiZWgAa4tQJLizvlD_nKeouy5jF0u1sLb8JNbDO_ml1ZWcRRMQC&file_name=2019_823+%2b+824_85-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_823 + 824_85-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNLHill2ZwMuB8yiZWgAa4svXcUf8sTk7h6L67oUhD5ET2PbB2jd6EBuinXsnTI0i&file_name=2019_823+%2b+824_85-NQ-CP.doc",
+      "path": "raw/congbao/29779/2019_823---824_85-NQ-CP.doc",
+      "sha256": "4a0bf3932fe98381497106cda4b70306e581f44fc4a89998992c9b13c1592a27",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

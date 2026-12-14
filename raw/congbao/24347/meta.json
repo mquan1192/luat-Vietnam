@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24347",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-63-nq-cp-24347.htm",
+  "fetched_at": "2026-12-13T23:51:04.143310391Z",
+  "page_sha256": "462ae7c931cc58ae132e570ec8ae7489c4b781ee044fec0efae4638f71f0ab39",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/07/2017",
+    "Ngày hiệu lực": "25/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "63/NQ-CP",
+    "Trích yếu": "về việc thực hiện chính sách hỗ trợ nhà ở đối với người có công với cách mạng theo Quyết định số 22/2013/QĐ-TTg ngày 26 tháng 4 năm 2013 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-24344.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2017-08-03",
+  "files": [
+    {
+      "name": "2017_561 + 562_63-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC_0JeJhuVnHKTWX-NVDN6yAOzg7lc6-NHQDemMB-6wUKdVdct7vJJSSFB3CX5g-d&file_name=2017_561+%2b+562_63-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_561 + 562_63-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC_0JeJhuVnHKTWX-NVDN61-dAP5ewgBRmv6rrWHVRJOMfLsF-8jsfx2JqwfCQjKk&file_name=2017_561+%2b+562_63-NQ-CP.doc",
+      "path": "raw/congbao/24347/2017_561---562_63-NQ-CP.doc",
+      "sha256": "3407a6f416d484a399fce078ba2d22779151aa4edacc435fef76de46cd125865",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469055",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-36-nq-cp-469055.htm",
+  "fetched_at": "2026-12-13T22:37:32.947095713Z",
+  "page_sha256": "33372cc70d138957ffc7a303e1d014cf93b29fa0e774974a507faac78c9b300f",
+  "attrs": {
+    "Công báo": "153",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/03/2026",
+    "Ngày hiệu lực": "06/03/2026",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "36/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 02 năm 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-47066.htm",
+  "cong_bao_title": "Công báo số 153 ngày 2026-03-20",
+  "files": [
+    {
+      "name": "2026_153_36/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw_HE5kGQjO7qTVik8UzZG5Ru4uCMxv8pOATUqke255aYeqBBa4RLsuoyL5-Hp1n0G1gozA2PHVU-fzO5MiuV9RA~~&file_name=2026_153_36%2fNQ-CP.docx",
+      "path": "raw/congbao/469055/2026_153_36-NQ-CP.docx",
+      "sha256": "64726b01644c918fef236bcd73297e31e9d7692a4b968d6ec191cc603e645cdc",
+      "bytes": 94810,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_153_36/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw_HE5kGQjO7qTVik8UzZG5Q0KDsWoIIFybJnSiHzcCHu9Nl-h5gyCun0Oz8U1iEF-SKAKM7cSs4yRPPiCz3FFdQ~~&file_name=2026_153_36%2fNQ-CP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27258",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-119-nq-cp-27258.htm",
+  "fetched_at": "2026-12-13T23:43:40.215449886Z",
+  "page_sha256": "4cb205a6415d5c7d1d8dd8377da74f6ef7b30f620251e664c96748d113e48e46",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/09/2018",
+    "Ngày hiệu lực": "09/09/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "119/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-27244.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2018-09-17",
+  "files": [
+    {
+      "name": "2018_911 + 912_119-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9iUPTGoJhM9dnxFgkU0mfBJ04_fjuDsFz9AQOi2rTfy0UvfgIJXpN1OrQDoWb6-Y&file_name=2018_911+%2b+912_119-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_911 + 912_119-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9iUPTGoJhM9dnxFgkU0mfAGXaCdWwyKZFgoojMZXPLjZApNfuutUEVrMaYWZ7lTI&file_name=2018_911+%2b+912_119-NQ-CP.doc",
+      "path": "raw/congbao/27258/2018_911---912_119-NQ-CP.doc",
+      "sha256": "334550677484e6f04ef076883e30d99298eb082722ae183e05c039aaa0969d99",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

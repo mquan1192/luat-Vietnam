@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34870",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-30-ct-ttg-34870.htm",
+  "fetched_at": "2026-12-14T00:18:45.057307728Z",
+  "page_sha256": "bf9e0174e92c55d8a7f06f616e0b7c2cfc33761dac47453b944341a5c8ba3812",
+  "attrs": {
+    "Công báo": "1021 + 1022",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "23/11/2021",
+    "Ngày hiệu lực": "23/11/2021",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "30/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh triển khai thi hành văn bản quy phạm pháp luật về đầu tư theo phương thức đối tác công tư và đấu thầu lựa chọn nhà đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-34861.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2021-12-06",
+  "files": [
+    {
+      "name": "2021_1021 + 1022_30-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlfzNrOjLXbKRT-ZwV-DWmiGYmZxe0UmGC79DzesqTYLYH5sKMciHa-VAkNgfsEIK81ERq9jYT_jGUVwiJttt8g~~&file_name=2021_1021+%2b+1022_30-CT-TTg.pdf"
+    },
+    {
+      "name": "2021_1021 + 1022_30-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlfzNrOjLXbKRT-ZwV-DWmozdPVETJFA-J66Vw10p762CBOWU3S9bN59HyNoYLN-nBvtC9feaEkwFT44zEMOW2w~~&file_name=2021_1021+%2b+1022_30-CT-TTg.doc",
+      "path": "raw/congbao/34870/2021_1021---1022_30-CT-TTg.doc",
+      "sha256": "00cb176bb6a8e00ca637c8690e3b4db97f105f7a879a4c571b80e72580089b59",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

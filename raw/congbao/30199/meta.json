@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30199",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-116-nq-cp-30199.htm",
+  "fetched_at": "2026-12-13T23:34:55.853835229Z",
+  "page_sha256": "d4bb91786d9a0d163683ac801608098768d7437f45172d2e16ef127b3fa25d02",
+  "attrs": {
+    "Công báo": "979 + 980",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/12/2019",
+    "Ngày hiệu lực": "06/12/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "116/NQ-CP",
+    "Trích yếu": "ban hành Kế hoạch của Chính phủ thực hiện Nghị quyết số 82/2019/QH14 ngày 14 tháng 6 năm 2019 của Quốc hội về tiếp tục hoàn thiện, nâng cao hiệu lực, hiệu quả thực hiện chính sách, pháp luật về quy hoạch, quản lý, sử dụng đất đai tại đô thị"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-30188.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2019-12-21",
+  "files": [
+    {
+      "name": "2019_979 + 980_116-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgiVELIB1fsZ9N-y-wflsONfShX5acc8Z9nYEOdvNaHMNcXT0l82BE-fcp935Qdor&file_name=2019_979+%2b+980_116-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_979 + 980_116-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgiVELIB1fsZ9N-y-wflsOEdGNTovRdVdzb0cpoTBs7t9JWfv4A1l_6DORl4qQ948&file_name=2019_979+%2b+980_116-NQ-CP.doc",
+      "path": "raw/congbao/30199/2019_979---980_116-NQ-CP.doc",
+      "sha256": "0ec92ed9c935acef26313d65c36b84a1d6f369838e86f2d918edfd264e966c85",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

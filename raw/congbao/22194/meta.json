@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22194",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-04-ct-ttg-22194.htm",
+  "fetched_at": "2026-12-14T00:22:26.662610797Z",
+  "page_sha256": "f0f5732a500df224ef6848e7a5c788a6c26da093bdf27128dfeb8d34e274dcae",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "02/02/2017",
+    "Ngày hiệu lực": "02/02/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "04/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh công tác sắp xếp, đổi mới doanh nghiệp nhà nước giai đoạn 2016 - 2020"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-22192.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2017-02-08",
+  "files": [
+    {
+      "name": "04_CT-TTg(16732).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDyEMgOy-dQjvAhWCVVAOs2S6AsEYojOGz1xvbiQItk-9vaXolDL7neEYmVU10ugG&file_name=04_CT-TTg(16732).pdf",
+      "path": "raw/congbao/22194/04_CT-TTg-16732-.pdf",
+      "sha256": "fe5ec95ab3cb6fd03148d19ab046339053b19c75d73bc6b2bc33b82b8d782f32",
+      "bytes": 346353,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

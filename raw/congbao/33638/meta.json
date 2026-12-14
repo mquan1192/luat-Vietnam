@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33638",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-150-2021-qh14-33638.htm",
+  "fetched_at": "2026-12-13T23:18:12.878164247Z",
+  "page_sha256": "42ed37a08eea0555028d7cc751a0564cdfc1f4232e90ac37b9dc6db32f7f5cad",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/04/2021",
+    "Ngày hiệu lực": "06/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "150/2021/QH14",
+    "Trích yếu": "bầu một số Ủy viên Ủy ban Thường vụ Quốc hội khóa XIV"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-33629.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2021-04-24",
+  "files": [
+    {
+      "name": "2021_559 + 560_150-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy-k226E1TjRyaTMO0UhQ0NK7BebLJyPMnyFmm75nxrvivtviWC1EoyDLSSO93V0bo0s7Mwm5xyYSjiA2v-gK-g~~&file_name=2021_559+%2b+560_150-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_559 + 560_150-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy-k226E1TjRyaTMO0UhQ0HBIbyj8HQB7kXmpnMuHiTh1BFRk565767y8rd5bMWpnp2v4PwenRZpOcg-uY4nNjw~~&file_name=2021_559+%2b+560_150-2021-QH14.doc",
+      "path": "raw/congbao/33638/2021_559---560_150-2021-QH14.doc",
+      "sha256": "4c56a4b09594281177e10885c4eb48247a59529b7c53e2bf96f13b27630f2c67",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

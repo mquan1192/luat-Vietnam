@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44146",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-27-nq-cp-44146.htm",
+  "fetched_at": "2026-12-13T22:54:42.408093380Z",
+  "page_sha256": "c4c4d922db2100b0b9fa167d3998db7022a38337e26f567d655b38327778dd2c",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/02/2025",
+    "Ngày hiệu lực": "07/02/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "27/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-44142.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2025-02-21",
+  "files": [
+    {
+      "name": "2025_333 + 334_27-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpVzElXC1iKppKGGITjyuUcUb4csWPVqdg9Takf33pDREmgR0k8TDVDH_o-wMsHkd&file_name=2025_333+%2b+334_27-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_333 + 334_27-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpVzElXC1iKppKGGITjyuUeDIO_KCWqMczoTgdfIjYU9W1RgIKOBDccxXi0u0euWq&file_name=2025_333+%2b+334_27-NQ-CP.doc",
+      "path": "raw/congbao/44146/2025_333---334_27-NQ-CP.doc",
+      "sha256": "26a235a1d2c71a9ffb84ecc9234ae3a2e5d09aefbce5a2d543ad13416abb8d1f",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

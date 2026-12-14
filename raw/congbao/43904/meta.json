@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43904",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-09-nq-cp-43904.htm",
+  "fetched_at": "2026-12-13T22:55:36.296522521Z",
+  "page_sha256": "73a201d4a45d64f2a8765b997fad840d05b02b848d4bbc2f4551a2b5af05cf08",
+  "attrs": {
+    "Công báo": "189 + 190",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/01/2025",
+    "Ngày hiệu lực": "10/01/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "09/NQ-CP",
+    "Trích yếu": "hội nghị Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 12 năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/189-190-43900.htm",
+  "cong_bao_title": "Công báo số 189 + 190 ngày 2025-01-29",
+  "files": [
+    {
+      "name": "2025_189 + 190_09-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHzizvg0QQFhZ5usAWcq40z2rJX4D6ViXx0KjUtX7aZA67C0EuOFrC6DACSb2V8B7&file_name=2025_189+%2b+190_09-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_189 + 190_09-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHzizvg0QQFhZ5usAWcq4016UBCZsyCOZbijfAcTZgnJiT88EDKYTz_R2vZicsdHI&file_name=2025_189+%2b+190_09-NQ-CP.doc",
+      "path": "raw/congbao/43904/2025_189---190_09-NQ-CP.doc",
+      "sha256": "ed5c0a30772b78f0e85162afb720cbb6c58d6724cfd48798e9fcc94e7783f609",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

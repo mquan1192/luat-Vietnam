@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43806",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1345-nq-ubtvqh15-43806.htm",
+  "fetched_at": "2026-12-13T22:56:02.463168925Z",
+  "page_sha256": "49a4e6d25b7b2a27365f60d62ba55c95401af1bc157cfd29d195b8f8a67d385c",
+  "attrs": {
+    "Công báo": "133 + 134",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/01/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1345/NQ-UBTVQH15",
+    "Trích yếu": "về việc phân công đại biểu Quốc hội chuyên trách khóa XV tỉnh Lâm Đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/133-134-43801.htm",
+  "cong_bao_title": "Công báo số 133 + 134 ngày 2025-01-20",
+  "files": [
+    {
+      "name": "2025_133 + 134_1345-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCeMEhG1aUs8oMYSUixBWLOz77eDql2jJm-4ZdvWZh8-1tA_4-pJeVD3goFPlyDNWER4tXBO2VEZhfExhyBT0_A~~&file_name=2025_133+%2b+134_1345-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_133 + 134_1345-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCeMEhG1aUs8oMYSUixBWLPqC6XjoxTYrkIB3Uq-JfL0AcNTeWFyRA7ce2o61Bpt6lMIeeKz6wFIQ10y7SXjWSw~~&file_name=2025_133+%2b+134_1345-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/43806/2025_133---134_1345-NQ-UBTVQH15.doc",
+      "sha256": "9405a5c95ccec1864fda35d19d8a8003565e5b45cf8b5451373ccf34a210cb30",
+      "bytes": 496640,
+      "content_type": "application/msword"
+    }
+  ]
+}

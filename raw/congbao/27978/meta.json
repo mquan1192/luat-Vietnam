@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27978",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-613-2018-ubtvqh14-27978.htm",
+  "fetched_at": "2026-12-13T23:41:50.960150868Z",
+  "page_sha256": "575aaf24a2b99985f3d1e0390256ed69a3c8c9d1bee8ab021e4ed31f042a221e",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/12/2018",
+    "Ngày hiệu lực": "13/12/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "613/2018/UBTVQH14",
+    "Trích yếu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-27977.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2019-01-08",
+  "files": [
+    {
+      "name": "2019_29 + 30_613-2018-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREMwzzIREjibagV_eDUcCd5qPhERBP6pOn1VmkJ94LZH_lMdLMPzlyC2_leTjvFxGTbJMcJdSIubZ9Rf0TnciUg~~&file_name=2019_29+%2b+30_613-2018-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_29 + 30_613-2018-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREMwzzIREjibagV_eDUcCdwirccXulIljQ0qBMtiI1YiD0a2hlIpg2vYIswfJ-8H-xqNWsJQ46V3fDIQBGkrR1A~~&file_name=2019_29+%2b+30_613-2018-UBTVQH14.doc",
+      "path": "raw/congbao/27978/2019_29---30_613-2018-UBTVQH14.doc",
+      "sha256": "ea33a59ae083450d1fa101ce770119e3a50b594a20685fed4c3de1574fb075a8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

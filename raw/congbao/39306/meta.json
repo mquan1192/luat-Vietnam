@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39306",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-74-nq-cp-39306.htm",
+  "fetched_at": "2026-12-13T23:07:45.273137925Z",
+  "page_sha256": "d44b3be68fc25a7ac8bf86e9d3591165f3d51bf9f3ad10ad6c672f4826ede253",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/05/2023",
+    "Ngày hiệu lực": "07/05/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "74/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-39297.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2023-05-22",
+  "files": [
+    {
+      "name": "2023_709 + 710_74-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn-hckYpF5HxKhEknqvuiHkoNXCzQOc2i8hgRgE2qhkjY3D7n9iPCRmEdctZr-9Zw&file_name=2023_709+%2b+710_74-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_709 + 710_74-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn-hckYpF5HxKhEknqvuiHjgIzeEofefUxqex63w4T9AGGON25wXe4oTx744huLhe&file_name=2023_709+%2b+710_74-NQ-CP.doc",
+      "path": "raw/congbao/39306/2023_709---710_74-NQ-CP.doc",
+      "sha256": "c0c13a34af2d63921f0537cef9bf2e774585fe7b3c5ad773a8adda48254ec396",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

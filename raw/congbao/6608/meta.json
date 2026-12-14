@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6608",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-65-nq-cp-6608.htm",
+  "fetched_at": "2026-12-14T00:12:14.457007170Z",
+  "page_sha256": "ea6d208cf666373a96fdf8a606160565c2adce6f583a0b8ee55d460c8ab3641e",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/12/2010",
+    "Ngày hiệu lực": "23/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "65/NQ-CP",
+    "Trích yếu": "về việc thành lập thành phố Cam Ranh thuộc tỉnh Khánh Hòa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-6604.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2011-01-08",
+  "files": [
+    {
+      "name": "2011_27 + 28-65_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV-QyPuyCPsqRJjal5yZpgZywdyT-Rs3z6WQJtjKM7Wd8XJxfFgfznqDudlN3sY_R&file_name=2011_27+%2b+28-65_NQ-CP.pdf",
+      "path": "raw/congbao/6608/2011_27---28-65_NQ-CP.pdf",
+      "sha256": "42d86d856b9876773bed8dae49d0160adeb24624d3fb3b9d73747e93ea7f3111",
+      "bytes": 263693,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

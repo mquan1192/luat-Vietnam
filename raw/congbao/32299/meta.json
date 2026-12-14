@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32299",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1027-nq-ubtvqh14-32299.htm",
+  "fetched_at": "2026-12-13T23:26:34.338605916Z",
+  "page_sha256": "415defdd900d0b7b7d219c99ee4c8f865a224369c096cbb9f59994c8cd7f278c",
+  "attrs": {
+    "Công báo": "1013 + 1014",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/10/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1027/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân tỉnh Hà Nam khóa XVIII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1013-1014-32291.htm",
+  "cong_bao_title": "Công báo số 1013 + 1014 ngày 2020-11-01",
+  "files": [
+    {
+      "name": "2020_1013 + 1014_1027-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Vn3ajDR0_Ox03xaS9ttP09BVt-ADCjxcCh_KX1QEsDZba7u9PS4a4kC6dP-yNEDlnXgiiNX1aLKMljTuTVs4w~~&file_name=2020_1013+%2b+1014_1027-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1013 + 1014_1027-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Vn3ajDR0_Ox03xaS9ttP3BsmdfSfReD5wab9KKKxcL2siYfdnNyH_VTAhxt4lDauSC8UiCTBUqyWGpohyF8yg~~&file_name=2020_1013+%2b+1014_1027-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32299/2020_1013---1014_1027-NQ-UBTVQH14.doc",
+      "sha256": "ce8eb7abce0112dbd48986146ec557d2f0a1f03c3f28d2eec024cb574ce8ba82",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37344",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-77-nq-cp-37344.htm",
+  "fetched_at": "2026-12-13T23:12:28.081242994Z",
+  "page_sha256": "f16b1acb71d24db0dcee4a0bff5209ad7e03ec40abc461db309b6fb14e8ba4c4",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2022",
+    "Ngày hiệu lực": "08/06/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "77/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-37343.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2022-06-22",
+  "files": [
+    {
+      "name": "2022_443 + 444_77-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnzvykCjJFEDCMGpHv5rpzqXNeiFzk-kJOIH5KRfkmDrvInCk2830cQNcpKlifkDw&file_name=2022_443+%2b+444_77-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_443 + 444_77-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnzvykCjJFEDCMGpHv5rpzoXNzAZ7JZbjQ-qkb13RwTGEsrZm8DofIuZJZuoZQ3WP&file_name=2022_443+%2b+444_77-NQ-CP.doc",
+      "path": "raw/congbao/37344/2022_443---444_77-NQ-CP.doc",
+      "sha256": "08685489496b82f4500432fea585aadbdce81ac8b3e53f298fdcc54fa7eb5566",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5530",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-42-2013-qh13-5530.htm",
+  "fetched_at": "2026-12-14T00:04:31.530312281Z",
+  "page_sha256": "70d3efc9d73017fcfa0340d33fd7d3078bf9766975eba163b3ca919a0be04bcd",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/05/2013",
+    "Ngày hiệu lực": "24/05/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "42/2013/QH13",
+    "Trích yếu": "miễn nhiệm chức vụ Tổng Kiểm toán Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-5526.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2013-06-06",
+  "files": [
+    {
+      "name": "2013_299 + 300-42_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7Ekj_nphurMzCumlIX20N6F-TqHdeEd_E3mvYGX9XrxHy_5qPCxnNj7n2LBYy-t5&file_name=2013_299+%2b+300-42_2013_QH13.pdf",
+      "path": "raw/congbao/5530/2013_299---300-42_2013_QH13.pdf",
+      "sha256": "8fa882c33bac8aed857b7aed53b8f31ce65a1e737f41a544bf242f0d7b10e189",
+      "bytes": 204722,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

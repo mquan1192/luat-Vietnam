@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33731",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1262-nq-ubtvqh14-33731.htm",
+  "fetched_at": "2026-12-13T23:17:25.691324527Z",
+  "page_sha256": "b7f025980e4797db0ce60f7bfc7cf65e6e4e942669b113df03336d58fd9de109",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/04/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "1262/NQ-UBTVQH14",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính cấp huyện, cấp xã và thành lập các thị trấn thuộc tỉnh Tuyên Quang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-33722.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2021-05-24",
+  "files": [
+    {
+      "name": "2021_591 + 592_1262-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW-Ga5tANnqR1wgjvTsVGsINBMaiqGswWZMH_alQWsxU3R8gbHdV6bL8XwXZPHcZmH7Oq8FcvF0dpGxiV-CwPtg~~&file_name=2021_591+%2b+592_1262-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_591 + 592_1262-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW-Ga5tANnqR1wgjvTsVGsJXOuK_P9utYt77yuEAbbqKlRLgXQ9TnQ5ZxIMfWB_VmX62veeLLgKZzslllr7ANNQ~~&file_name=2021_591+%2b+592_1262-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33731/2021_591---592_1262-NQ-UBTVQH14.doc",
+      "sha256": "03da558ef68d535cba0942379876c5ea08d9d37b9b5d8bbd9926f274fb418ff7",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

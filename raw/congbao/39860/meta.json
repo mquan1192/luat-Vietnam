@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39860",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-105-nq-cp-39860.htm",
+  "fetched_at": "2026-12-13T23:06:33.171623670Z",
+  "page_sha256": "de20dccf0099168fbfc1e4bee11f3bc7eda169dd621abbfcfc58c7ba56f0bc62",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/07/2023",
+    "Ngày hiệu lực": "15/07/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "105/NQ-CP",
+    "Trích yếu": "về các nhiệm vụ, giải pháp tháo gỡ khó khăn cho sản xuất kinh doanh, tiếp tục đẩy mạnh cải cách thủ tục hành chính, siết chặt kỷ luật, kỷ cương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-39858.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2023-07-31",
+  "files": [
+    {
+      "name": "2023_871 + 872_105-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIFozzDg1b46nFnwWHG3MocGAtl3Pzm3d3B9FDjq96AjxT_SsfJRe52DcdkWx26DW&file_name=2023_871+%2b+872_105-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_871 + 872_105-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIFozzDg1b46nFnwWHG3MoWZdTR_YCA4u1v2XFQd8178nbTx9Hv9c6VYlwUDLoI-r&file_name=2023_871+%2b+872_105-NQ-CP.doc",
+      "path": "raw/congbao/39860/2023_871---872_105-NQ-CP.doc",
+      "sha256": "9c8b2ea214e5913af3fc5e084a246123948965ab83fab4e61079c1fafee5c781",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

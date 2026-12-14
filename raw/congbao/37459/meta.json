@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37459",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-59-2022-qh15-37459.htm",
+  "fetched_at": "2026-12-13T23:12:01.249431049Z",
+  "page_sha256": "d0aa48b151a8bfa6e260377361fd9df61c15514169658b29cb73538c4ca323a1",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2022",
+    "Ngày hiệu lực": "16/06/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "59/2022/QH15",
+    "Trích yếu": "về chủ trương đầu tư Dự án đầu tư xây dựng đường bộ cao tốc Biên Hòa - Vũng Tàu giai đoạn 1."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-37450.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2022-07-10",
+  "files": [
+    {
+      "name": "2022_559 + 560_59-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyggrbK_krSkACT2P-5K-evLcrJ454EJJgbnZj1FLfdrXYMwZ-xyOXqfwf6ofg98MqVCz1zqPCuFMLuopDcHUQg~~&file_name=2022_559+%2b+560_59-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_559 + 560_59-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyggrbK_krSkACT2P-5K-egLrMBN6XUjywyHzSjurKN4AYsLCFHxecclxHWv2Nww3mxXNnk9IqRDkqp7Ub4uMEw~~&file_name=2022_559+%2b+560_59-2022-QH15.doc",
+      "path": "raw/congbao/37459/2022_559---560_59-2022-QH15.doc",
+      "sha256": "e277679b1e27a8b3ae04bb7f7f7566e05ebb4885758a7b328aff9af6f0cdbd70",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

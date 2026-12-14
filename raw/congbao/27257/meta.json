@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27257",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-117-nq-cp-27257.htm",
+  "fetched_at": "2026-12-13T23:43:49.985263112Z",
+  "page_sha256": "70132f559d5ae6aa526b2d926170cc30cd66a36f6659fa6d6affc077667da373",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/09/2018",
+    "Ngày hiệu lực": "06/09/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "117/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Bà Rịa - Vũng Tàu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-27244.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2018-09-17",
+  "files": [
+    {
+      "name": "2018_911 + 912_117-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdhiYmtyAU3zmCjYGjdZBK6EyYpZTw8V6Fny8rvuvXZmlkQ-owFEGM5L7VCqkzABS&file_name=2018_911+%2b+912_117-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_911 + 912_117-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdhiYmtyAU3zmCjYGjdZBK0qh6FdcEdg9DxWU4jAUP6pddhsYNQPvUUpGtVs0E5X4&file_name=2018_911+%2b+912_117-NQ-CP.doc",
+      "path": "raw/congbao/27257/2018_911---912_117-NQ-CP.doc",
+      "sha256": "e662132fa9f1052c26a72ce56939d0f396e2bd65e0e4f79ce62b01b494ab4336",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

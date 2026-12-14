@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38066",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-64-2022-qh15-38066.htm",
+  "fetched_at": "2026-12-13T23:10:07.543484035Z",
+  "page_sha256": "b486666e3417814b8d165a8395a9f7d8febf13af9f032091b6bf7e54f11357e7",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/10/2022",
+    "Ngày hiệu lực": "21/10/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "64/2022/QH15",
+    "Trích yếu": "miễn nhiệm Tổng Kiểm toán nhà nước nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-38065.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2022-10-30",
+  "files": [
+    {
+      "name": "2022_799 + 800_64-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjYwt89Cb5JUeFWcmXvo8QZ52EoX2P-dh5K9tbEPw7Z0QV4ryIxID0FPiL_46zOayLyX4if5GPTbdwwLmfsrp3Q~~&file_name=2022_799+%2b+800_64-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_799 + 800_64-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjYwt89Cb5JUeFWcmXvo8QeHtTNtyVnhCI1cHh-zGFNkcSjs0Udol6elIcraoaosRqoAA8TrJLB2LMoEx02QCPQ~~&file_name=2022_799+%2b+800_64-2022-QH15.doc",
+      "path": "raw/congbao/38066/2022_799---800_64-2022-QH15.doc",
+      "sha256": "afc8528991859cc6b20dfdc2de80634bf0d3e6a73451247f513456110796a5f4",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

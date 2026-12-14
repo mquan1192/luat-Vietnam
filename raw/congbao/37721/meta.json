@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37721",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-104-nq-cp-37721.htm",
+  "fetched_at": "2026-12-13T23:11:04.367660657Z",
+  "page_sha256": "ba8fa8f5ea7469f669a9cdff350188ebe60c0e29ba6007f8e05ecd6434435af8",
+  "attrs": {
+    "Công báo": "705 + 706",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/08/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "104/NQ-CP",
+    "Trích yếu": "về Lộ trình tăng số lượng vắc xin trong Chương trình Tiêm chủng mở rộng giai đoạn 2021 - 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-37717.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2022-08-28",
+  "files": [
+    {
+      "name": "2022_705 + 706_104-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_-dvNV4vVqbe46ODRRvRQwyqScX_sRd-YnFbMQ-yJFfLffsEUGXfVDfWoMmq99xA&file_name=2022_705+%2b+706_104-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_705 + 706_104-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR9iRGbRtW8-LODGMWzH4IGtrNjUuSbODh-CroyUtBLqRmr_bQkBAx-4oTIn8yoz3&file_name=2022_705+%2b+706_104-NQ-CP.doc",
+      "path": "raw/congbao/37721/2022_705---706_104-NQ-CP.doc",
+      "sha256": "2a118750bdb456e420bf68c50602b6ed1600472b471f83c2abda136536471bcb",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8983",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2011-tt-nhnn-8983.htm",
+  "fetched_at": "2026-12-14T00:11:03.697472791Z",
+  "page_sha256": "9d96f641c914265cdef229cf65eaa02ed77f0acabb86aff6504cbc19148e82f4",
+  "attrs": {
+    "Công báo": "185 + 186",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/03/2011",
+    "Ngày hiệu lực": "09/05/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "07/2011/TT-NHNN",
+    "Trích yếu": "quy định cho vay bằng ngoại tệ của tổ chức tín dụng đối với khách hàng vay là người cư trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/185-186-8978.htm",
+  "cong_bao_title": "Công báo số 185 + 186 ngày 2011-04-09",
+  "files": [
+    {
+      "name": "2011_185 + 186-07_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvaOI293hq55x2jZN6ruVUG-8ytqon02iFiWx3DeCIj-NiaFeS6rOwdsZYNNUNEzS&file_name=2011_185+%2b+186-07_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/8983/2011_185---186-07_2011_TT-NHNN.pdf",
+      "sha256": "665a31cb8368535a724465873b3178d28a087a244abe4804b42cb143a5b8277f",
+      "bytes": 309969,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

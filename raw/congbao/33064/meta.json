@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33064",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1168-nq-ubtvqh14-33064.htm",
+  "fetched_at": "2026-12-13T23:20:34.659004709Z",
+  "page_sha256": "b72366ba725e001f046a0cf9455871c2768293e4a1fe150524691e7c88626bca",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/12/2020",
+    "Ngày hiệu lực": "25/12/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1168/NQ-UBTVQH14",
+    "Trích yếu": "về việc điều chỉnh vốn viện trợ nước ngoài năm 2020 của tỉnh Quảng Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-33040.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_129 + 130_1168-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnz0PR0cqvZmC4tF8268SdgtxgvL60VSO1gNGSC-O_8dY03yZBVwx8p39Xpz4wJPSXVyhKdhe4SpeXnOktTlNOg~~&file_name=2021_129+%2b+130_1168-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_129 + 130_1168-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnz0PR0cqvZmC4tF8268SdrqVNVJm1pEe6clFVYOzIJjx96mj8HLqTnW0UGobiCKK0baFd9n6Lpxu1_pCMvYuwA~~&file_name=2021_129+%2b+130_1168-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33064/2021_129---130_1168-NQ-UBTVQH14.doc",
+      "sha256": "9006cbb07f147abd85739c3d6e99b60448b84555ea459c31b9832600249e4fd7",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

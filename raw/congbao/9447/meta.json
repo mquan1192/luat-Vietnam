@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9447",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-nhnn-9447.htm",
+  "fetched_at": "2026-12-14T00:11:01.454409062Z",
+  "page_sha256": "b225bd86734c250e201e53359fac84518953155beb0885ff2d2114246ca28d67",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/04/2011",
+    "Ngày hiệu lực": "13/04/2011",
+    "Người ký": "NGUYỄN VĂN GIÀU",
+    "Số, ký hiệu": "09/2011/TT-NHNN",
+    "Trích yếu": "quy định mức lãi suất huy động vốn tối đa bằng đô la Mỹ của tổ chức, cá nhân tại tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-9421.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2011-04-26",
+  "files": [
+    {
+      "name": "2011_225 + 226-09_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJVjJNYK0vFLs9GrHA9pxgRXE4-8XYxaap08YBrr3Z-t-CAZZF7_45twD8Zg-_WBs&file_name=2011_225+%2b+226-09_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/9447/2011_225---226-09_2011_TT-NHNN.pdf",
+      "sha256": "c5f282c51a61cea69d1986e55b15eae4763703ac535cfa7d1431d4e068ce3863",
+      "bytes": 1520443,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

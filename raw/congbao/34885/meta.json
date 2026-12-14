@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34885",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-42-2021-qh15-34885.htm",
+  "fetched_at": "2026-12-13T23:14:55.567081680Z",
+  "page_sha256": "5ed8dd5dfe878d529c1f8f7711fa7c1100286cf965a809d00a4bc3012ba39357",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/11/2021",
+    "Ngày hiệu lực": "13/11/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "42/2021/QH15",
+    "Trích yếu": "kỳ họp thứ 2, Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-34874.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2021-12-07",
+  "files": [
+    {
+      "name": "2021_1023 + 1024_42-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5TMg45Uv3W5YhFh4A6lh3d2UMmNV1P4rW2Mmetzu1d1gavYI8C3H-7YqQJ7h-0oYgKPxCj6fG8-FgUaSlq7CeA~~&file_name=2021_1023+%2b+1024_42-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_1023 + 1024_42-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5TMg45Uv3W5YhFh4A6lh3UIeEzqeCs4ZOfun1g8GkiBw0QOOSxf3nDSeGTI35O1ArM_aJv7deL7W99USuWtSsg~~&file_name=2021_1023+%2b+1024_42-2021-QH15.doc",
+      "path": "raw/congbao/34885/2021_1023---1024_42-2021-QH15.doc",
+      "sha256": "24199fa2a51db13cfbaa261bc4cb2b004feb7faad4f932ac4ea888c70a693c88",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

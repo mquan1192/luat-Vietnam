@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43500",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-233-nq-cp-43500.htm",
+  "fetched_at": "2026-12-13T22:57:00.000403334Z",
+  "page_sha256": "fd8b704b55898cb332255d8567148d00d24668cdad0621e171dd195d277d959e",
+  "attrs": {
+    "Công báo": "1493 + 1494",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/12/2024",
+    "Ngày hiệu lực": "10/12/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "233/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1493-1494-43497.htm",
+  "cong_bao_title": "Công báo số 1493 + 1494 ngày 2024-12-26",
+  "files": [
+    {
+      "name": "2024_1493 + 1494_233-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRozlbTdRC4fcyZoi6jZy5v_lMu-wCmeylf1gRK5cpVTJ8JUOJvqcvjWWTh7Sl7uBbjXmEjjVMBUjPA0ceT3AtoA~~&file_name=2024_1493+%2b+1494_233-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_1493 + 1494_233-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRozlbTdRC4fcyZoi6jZy5v6NVyrDp5xD4khHFOBmOVRk6hhsnt_1Vx2akNZX56_hjzkWotk_gElAvylZnkK5i8w~~&file_name=2024_1493+%2b+1494_233-NQ-CP.doc",
+      "path": "raw/congbao/43500/2024_1493---1494_233-NQ-CP.doc",
+      "sha256": "3a77f6f0b9bc2fe737f76fa11516007a112937ef077f9a611175cc2a7649ff5b",
+      "bytes": 327680,
+      "content_type": "application/msword"
+    }
+  ]
+}

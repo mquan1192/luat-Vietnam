@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31182",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-925-nq-ubtvqh14-31182.htm",
+  "fetched_at": "2026-12-13T23:31:43.265763424Z",
+  "page_sha256": "b8975ef0ca2a16893c5f64a0101c27c4836e562a4e3a41a3e4b1f4a16c1ff268",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "925/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn Phó Chủ nhiệm Ủy ban Pháp luật của Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-31180.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2020-04-22",
+  "files": [
+    {
+      "name": "2020_443 + 444_925-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRcm9AwFM1shUtz9_OWMaGSF6eG4C2eazfsOYttaNnanzITLIinX1_7zc1S19Eb1YYiqpoIPakbLuqdn5zPljCA~~&file_name=2020_443+%2b+444_925-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_443 + 444_925-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRcm9AwFM1shUtz9_OWMaGQGXPI9cFIpDbAuYXsi0p3Sh9K2lYJPDuzgHbmajRoe-08VK3k3v5EUAj73dvh9xAQ~~&file_name=2020_443+%2b+444_925-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31182/2020_443---444_925-NQ-UBTVQH14.doc",
+      "sha256": "039f591893d7df7fde9f1d64a99ebc80788595f769c6ceefb60dba088b56a5f6",
+      "bytes": 442368,
+      "content_type": "application/msword"
+    }
+  ]
+}

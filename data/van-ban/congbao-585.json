@@ -1,0 +1,69 @@
+{
+  "id": "congbao-585",
+  "so_ky_hieu": "27/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2010-07-02",
+  "ngay_hieu_luc": "2010-07-02",
+  "trich_yeu": "về việc thành lập thành phố Tuyên Quang thuộc tỉnh Tuyên Quang.",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-27-nq-cp-585.htm",
+    "fetched_at": "2026-12-14T00:15:43.085804877Z",
+    "page_sha256": "fe04c400ef5d73498c36682eae6a4c1ebcf1e25bd2bd5aa2426906bcffbb6ea7",
+    "cong_bao": "Công báo số 400 + 401 ngày 2010-07-16",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/400-401-575.htm",
+    "files": [
+      {
+        "name": "2010_400 + 401-27_NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfgyXXEg8lQ7Y_VzpFmyRJ2PDe9xDmF-cTMVwTFExQUfR_AbCxbzz78MjTxbq47CJ&file_name=2010_400+%2b+401-27_NQ-CP.pdf",
+        "path": "raw/congbao/585/2010_400---401-27_NQ-CP.pdf",
+        "sha256": "496395a1b6be83be188196f0ecef7bc71e201df94334d0d3585da3d77119cb45",
+        "bytes": 266201,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/27-nq-cp-2010.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ CHÍNH PHỦ ______",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc _________________________ Số: 27/NQ-CP Hà Nội, ngày 02 tháng 7 năm 2010",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập thành phố Tuyên Quang thuộc tỉnh Tuyên Quang CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Tuyên Quang, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Thành lập thành phố Tuyên Quang thuộc tỉnh Tuyên Quang trên cơ sở toàn bộ diện tích tự nhiên, dân số và các đơn vị hành chính trực thuộc của thị xã",
+      "noi_dung": [
+        "Tuyên Quang.",
+        "Thành phố Tuyên Quang có diện tích tự nhiên 11.917,45 ha và 110.119 nhân khẩu, 13 đơn vị hành chính cấp xã, gồm các phường: Minh Xuân, Phan Thiết, Tân Quang, Tân Hà, Hưng Thành, Ỷ La, Nông Tiến và các xã: Tràng Đà, An Tường, Lưỡng Vượng, An Khang, Thái Long, Đội Cấn.",
+        "Địa giới hành chính thành phố Tuyên Quang: phía Bắc, phía Nam và phía Tây giáp huyện Yên Sơn; phía Đông giáp huyện Yên Sơn và huyện Sơn Dương."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Tuyên Quang và",
+      "noi_dung": [
+        "Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28510",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-04-ct-ttg-28510.htm",
+  "fetched_at": "2026-12-14T00:20:17.840117267Z",
+  "page_sha256": "809c67009f1efd51a5d02bcccd4b8b0efb1653b39e139d7a8069513961bd0af0",
+  "attrs": {
+    "Công báo": "255 + 256",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "20/02/2019",
+    "Ngày hiệu lực": "20/02/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "04/CT-TTg",
+    "Trích yếu": "về việc triển khai đồng bộ các giải pháp cấp bách khống chế bệnh Dịch tả lợn Châu Phi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-256-28507.htm",
+  "cong_bao_title": "Công báo số 255 + 256 ngày 2019-03-04",
+  "files": [
+    {
+      "name": "2019_255 + 256_04-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRik_iwObqxZ7Gt2fUqKI6t0at5kvGNpMCnWtty3QZeTqDSLs7KEtnNZYwCYGhQjs&file_name=2019_255+%2b+256_04-CT-TTg.pdf"
+    },
+    {
+      "name": "2019_255 + 256_04-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRik_iwObqxZ7Gt2fUqKI6oQsbfcIZQCQDvFxEuujpqXnb4K8wrY9JYksMwVRobwp&file_name=2019_255+%2b+256_04-CT-TTg.doc",
+      "path": "raw/congbao/28510/2019_255---256_04-CT-TTg.doc",
+      "sha256": "f85fc13bf51c9179541e8a6217051c6d03a88f29e63f21e1b4772062b084afc1",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

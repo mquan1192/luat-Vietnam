@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45122",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1667-nq-ubtvqh15-45122.htm",
+  "fetched_at": "2026-12-13T22:49:18.338588748Z",
+  "page_sha256": "3bdb71d08c9a18f8a0981d75c8b1443edea1bcc81c83c6fbb4cc3b8f0cd0d12c",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1667/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Khánh Hòa năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-45119.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_803 + 804_1667-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReUpmLUf-4UmPY7gNghBNqdNM1gWHo1oTeJRN_PT8rpqjqOo0VIgj6MPfzt-K0xfK_5WaGs5bjz58iKRePqZNIg~~&file_name=2025_803+%2b+804_1667-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_803 + 804_1667-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReUpmLUf-4UmPY7gNghBNqcGW6VSu6OmOE_PGO0W9P1oHZjC95jGqe_S6XBH2miPKP0aqf200LdYg2OYTs6tdIQ~~&file_name=2025_803+%2b+804_1667-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45122/2025_803---804_1667-NQ-UBTVQH15.doc",
+      "sha256": "33796f5066b942faec5d7b6e590d335a73db01d33a8293a879b49a7a9eba6337",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

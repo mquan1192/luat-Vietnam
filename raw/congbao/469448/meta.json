@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469448",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-113-nq-cp-469448.htm",
+  "fetched_at": "2026-12-13T21:09:29.411900607Z",
+  "page_sha256": "a44dafe8722930ef737322bb25145fb5942d92ad7003648566f82fe8129d436c",
+  "attrs": {
+    "Công báo": "271",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/04/2026",
+    "Ngày hiệu lực": "25/04/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "113/NQ-CP",
+    "Trích yếu": "Về thanh toán các chi phí khám bệnh, chữa bệnh bảo hiểm y tế vượt dự toán, vượt tổng mức thanh toán giai đoạn năm 2018 - 2022"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-47189.htm",
+  "cong_bao_title": "Công báo số 271 ngày 2026-05-12",
+  "files": [
+    {
+      "name": "2026_271_113/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWBhWmGcqSJSjiDmAkKwna2p1CE5DmSWLXBsz14s6FtdcRhkufmlISG0kQSbErTSLW0aGCq8iegXDTrnaLYsvCA~~&file_name=2026_271_113%2fNQ-CP.docx",
+      "path": "raw/congbao/469448/2026_271_113-NQ-CP.docx",
+      "sha256": "75cba62720a4b8a8f362d84fcf5b260b5fa96e1a31c7862c91a1bb0c4a1c7e9b",
+      "bytes": 53169,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_271_113/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWBhWmGcqSJSjiDmAkKwna2RFlbTnsHkPsFV0YHERjrU_SEJNnVCyNRonT9TA-kjGj914Go7BF7xnflHFAgIqDA~~&file_name=2026_271_113%2fNQ-CP.pdf"
+    }
+  ]
+}

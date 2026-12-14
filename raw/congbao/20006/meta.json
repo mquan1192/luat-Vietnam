@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20006",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-56-nq-cp-20006.htm",
+  "fetched_at": "2026-12-13T23:53:53.019761996Z",
+  "page_sha256": "c442e282018e1d2cff38c4e4f53eabb237a7db5b3e211cc9e2f0a6d18f2d0fa1",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "30/06/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "56/NQ-CP",
+    "Trích yếu": "về việc gia hạn việc miễn thị thực có thời hạn đối với công dân các nước: Vương quốc Anh, Cộng hòa Pháp, Cộng hòa Liên bang Đức, Vương quốc Tây Ban Nha, Cộng hòa I-ta-li-a."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-20000.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2016-07-11",
+  "files": [
+    {
+      "name": "56_NQ-CP(14481).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6t2e-DvblEUneT1vyS-_-pe3bB6UQ0CkPbZkGy9b7RjVsHjURVZVG9OIFNx5x5Mn&file_name=56_NQ-CP(14481).pdf",
+      "path": "raw/congbao/20006/56_NQ-CP-14481-.pdf",
+      "sha256": "f4e5b687a781fd671b86c56a15f2b7e7c96cf55df144bc79185efdc14f6f9832",
+      "bytes": 620419,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26295",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-27-nq-cp-26295.htm",
+  "fetched_at": "2026-12-13T23:48:38.775851188Z",
+  "page_sha256": "195e225561a2a57f851af7d73ff5e307232e0b08ea880dceaa566e3c06ca442e",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/04/2018",
+    "Ngày hiệu lực": "17/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "27/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Hưng Yên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-26290.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2018-04-29",
+  "files": [
+    {
+      "name": "2018_531 + 532_27-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwqBD7WeYexd21mxxdH2hmFVo3kTMgx0xgFPbtpHnXnW-6F8y1Zt_hwjnJISWI-Tv&file_name=2018_531+%2b+532_27-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_531 + 532_27-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwqBD7WeYexd21mxxdH2hmGqE4SG1tr1TJZi49WF5-9YOH54Afo5M2YndslLsfsOC&file_name=2018_531+%2b+532_27-NQ-CP.doc",
+      "path": "raw/congbao/26295/2018_531---532_27-NQ-CP.doc",
+      "sha256": "37025d4abe6d0589cd817e7d6dbe0b1c9b2220f8658fc5c59f6f87176e715c72",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

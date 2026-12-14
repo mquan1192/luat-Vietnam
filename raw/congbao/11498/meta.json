@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11498",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-bng-11498.htm",
+  "fetched_at": "2026-12-14T00:14:11.866454896Z",
+  "page_sha256": "7f723dcdc5f9e8c840ee35726c12b3daaa5be71cb99ef98e4c89e153bddee97e",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2011",
+    "Ngày hiệu lực": "11/08/2011",
+    "Người ký": "NGUYỄN THANH SƠN",
+    "Số, ký hiệu": "02/2011/TT-BNG",
+    "Trích yếu": "hướng dẫn thủ tục đăng ký công dân Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-11493.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2011-07-16",
+  "files": [
+    {
+      "name": "2011_405 + 406-02_2011_TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2dFywL1XuAzefvX7sXPY-EFajLXhHHiidOR0C1EDZCzFFNCHcLBrL707Mp3JZ97t&file_name=2011_405+%2b+406-02_2011_TT-BNG.pdf",
+      "path": "raw/congbao/11498/2011_405---406-02_2011_TT-BNG.pdf",
+      "sha256": "e0d42d06215297496d7ab07367a8a91a17515193e9c6642fd6c89a25d649a8b9",
+      "bytes": 313929,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

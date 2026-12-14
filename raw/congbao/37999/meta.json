@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37999",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-27-2022-ubtvqh15-37999.htm",
+  "fetched_at": "2026-12-13T23:10:29.899396098Z",
+  "page_sha256": "68b793a9d59bbb3ff83a64d38aaabe32c932f0ae7325f58296900c6488f9400d",
+  "attrs": {
+    "Công báo": "757 + 758",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/09/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "27/2022/UBTVQH15",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị quyết số 1211/2016/UBTVQH13 ngày 25 tháng 5 năm 2016 của Ủy ban Thường vụ Quốc hội về tiêu chuẩn của đơn vị hành chính và phân loại đơn vị hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-37997.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2022-10-15",
+  "files": [
+    {
+      "name": "2022_757 + 758_27-2022-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6oj87jD7LjaQ9ebXaeF93NcfU4wr6PONqOFiIyWR06-oEUGWuNChj9tKMy-UaUkwoCoy9SJ7eaKFH3NBhELbaQ~~&file_name=2022_757+%2b+758_27-2022-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_757 + 758_27-2022-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6oj87jD7LjaQ9ebXaeF93NOkZac0WQfyYyHbhNvq52qUANd1xC-7ZaqsmH-braEFTFh-0M4euNBMtR0sTp7Pvw~~&file_name=2022_757+%2b+758_27-2022-UBTVQH15.doc",
+      "path": "raw/congbao/37999/2022_757---758_27-2022-UBTVQH15.doc",
+      "sha256": "766f3f19d1a319815eefdbc54dc986d37379132741c3b688e40c356ded77c9e1",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23974",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-26-ct-ttg-23974.htm",
+  "fetched_at": "2026-12-14T00:21:11.650850110Z",
+  "page_sha256": "89fd8254cceb52bb2b7c4b86325442adb99e3db9d8fa329a2f2b9673e7e0ced1",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "06/06/2017",
+    "Ngày hiệu lực": "06/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "26/CT-TTg",
+    "Trích yếu": "về tiếp tục triển khai hiệu quả Nghị quyết số 35/NQ-CP ngày 16 tháng 5 năm 2016 theo tinh thần Chính phủ đồng hành cùng doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-23963.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2017-06-16",
+  "files": [
+    {
+      "name": "2017_445 + 446_26-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-9H8kX0Qzvxs8Nt25KuIk8vGn9L5hAvZzSRplDA_SZMYuWaQ_Tps3G3UFHNfgtlT&file_name=2017_445+%2b+446_26-CT-TTg.pdf"
+    },
+    {
+      "name": "2017_445 + 446_26-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-9H8kX0Qzvxs8Nt25KuIk1K2kL2VquyR6uk2wA-hgcECsocqvi2lTGZau49TRIp2&file_name=2017_445+%2b+446_26-CT-TTg.doc",
+      "path": "raw/congbao/23974/2017_445---446_26-CT-TTg.doc",
+      "sha256": "821c98be2e7c2a09770b5bb07dcfb0b17648d979e7322cd142c5a33352671e66",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

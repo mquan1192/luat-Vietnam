@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31536",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-961-nq-ubtvqh14-31536.htm",
+  "fetched_at": "2026-12-13T23:29:23.894295830Z",
+  "page_sha256": "e9623c89c951341f362fed85f5388794f031de3e4ccaa5a2f622d853ae559375",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/06/2020",
+    "Ngày hiệu lực": "15/06/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "961/NQ-UBTVQH14",
+    "Trích yếu": "về việc miễn nhiệm chức vụ Trưởng Ban Dân nguyện thuộc Ủy ban Thường vụ Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-31527.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2020-06-30",
+  "files": [
+    {
+      "name": "2020_657 + 658_961-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzuO7oZdVgAROe_g35UGqzaKmNpPFvk86FFEFZQ-ruoP7lLuLdrPIYjBwLJzwak3NyLdyo8FjrmuzaKJyaM3WkA~~&file_name=2020_657+%2b+658_961-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_657 + 658_961-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzuO7oZdVgAROe_g35UGqzfZ1WTUaPfhX1hCvpAUIX3cHT0Axkl_2GaD5lCV8qhh4zKC0MdUzvi3oRMSixJZChw~~&file_name=2020_657+%2b+658_961-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31536/2020_657---658_961-NQ-UBTVQH14.doc",
+      "sha256": "b0aa53f8494ba52e87dda6fd4b26270d075ffc2f14ae62c634233caaef9e5cd1",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

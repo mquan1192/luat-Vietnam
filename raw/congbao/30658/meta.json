@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30658",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-859-nq-ubtvqh14-30658.htm",
+  "fetched_at": "2026-12-13T23:33:35.380831960Z",
+  "page_sha256": "1a8995683cea10d2f33fe8ab91b57e25b11ba1a31e8e50c68ed9877697cf9250",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/01/2020",
+    "Ngày hiệu lực": "01/02/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "859/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Gia Lai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-30653.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2020-02-12",
+  "files": [
+    {
+      "name": "2020_205 + 206_859-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFb-uExpqCTHJGGd3Vb7WggWKBtdoHhfgM4pwEpcdHkMrh9214BlW2YKJDdQc6JvDE0zWc1z8DNta7b5hq5XTbw~~&file_name=2020_205+%2b+206_859-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_205 + 206_859-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFb-uExpqCTHJGGd3Vb7WgryvNPD_DF8FvLfSOfJPs4B0XCNHLlRSOx7JDINpAXIdNIKEIUYoWM01oQEyBDH1AQ~~&file_name=2020_205+%2b+206_859-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30658/2020_205---206_859-NQ-UBTVQH14.doc",
+      "sha256": "18e39dda8bdb358f24669ef03573834fb7beeeb3faf113038315c85cdce9a107",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

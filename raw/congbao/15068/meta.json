@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15068",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-85-2014-qh13-15068.htm",
+  "fetched_at": "2026-12-13T23:52:11.963123649Z",
+  "page_sha256": "364270fd628bb940668473ddc6b7bca1cc6feaa52e9263ef2e259668dcf3183d",
+  "attrs": {
+    "Công báo": "1065+1066",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/11/2014",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "85/2014/QH13",
+    "Trích yếu": "về việc lấy phiếu tín nhiệm, bỏ phiếu tín nhiệm đối với người giữ chức vụ do Quốc hội, Hội đồng nhân dân bầu hoặc phê chuẩn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10651066-15066.htm",
+  "cong_bao_title": "Công báo số 1065+1066 ngày 2014-12-18",
+  "files": [
+    {
+      "name": "2014_1065+1066-85_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwqvGWKmPyRad2S3EDwPEKgnH-IUT9AcECBvdKxgllrOUf2JfoKhYKhi3OAWilVn2CNPYcUG2_lTm7QfqcvMYnA~~&file_name=2014_1065%2b1066-85_2014_QH13.pdf",
+      "path": "raw/congbao/15068/2014_1065-1066-85_2014_QH13.pdf",
+      "sha256": "a5e3aa3bb2c16fd712e54577903b641d40bd40d655150ef19834bd89f2f9b79a",
+      "bytes": 541248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

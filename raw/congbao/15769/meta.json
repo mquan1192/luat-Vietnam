@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15769",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-11-ct-ttg-15769.htm",
+  "fetched_at": "2026-12-14T00:26:50.582549869Z",
+  "page_sha256": "e471b1f6404a416de9f22c2ab3a07b35981a9d2176a90c08251ee7e883ce4d83",
+  "attrs": {
+    "Công báo": "355 + 356",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "18/04/2012",
+    "Ngày hiệu lực": "18/04/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "11/CT-TTg",
+    "Trích yếu": "về việc tăng cường công tác quản lý, kiểm tra, giám sát thực hiện quy hoạch sân golf theo Quyết định số 1946/QĐ-TTg ngày 26 tháng 11 năm 2009 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/355-356-15754.htm",
+  "cong_bao_title": "Công báo số 355 + 356 ngày 2012-04-30",
+  "files": [
+    {
+      "name": "2012_355 + 356-11_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmeo66jvQ41Z4AyQniZ_LbZTHTedfvtmHh98e_ZXwpMO9cjSx3nGpYt65xFQJzgyH&file_name=2012_355+%2b+356-11_CT-TTg.pdf",
+      "path": "raw/congbao/15769/2012_355---356-11_CT-TTg.pdf",
+      "sha256": "a1cb41237590a9920852e3170bbc3f946a2351e857b7212b530ad15ca47ed33c",
+      "bytes": 268770,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

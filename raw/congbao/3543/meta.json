@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3543",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-05-nq-cp-3543.htm",
+  "fetched_at": "2026-12-14T00:00:26.215452019Z",
+  "page_sha256": "533f106828a6d6a4c5d79fc9d06ca4876d2d9ce07406ead171920d86b7cd1f06",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/01/2014",
+    "Ngày hiệu lực": "13/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/NQ-CP",
+    "Trích yếu": "về việc đẩy mạnh thực hiện các Mục tiêu phát triến Thiên niên kỷ của Liên hợp quốc trong lĩnh vực y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-3541.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2014-01-27",
+  "files": [
+    {
+      "name": "2014_151 + 152-05_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6LOjDwuuG6sjsuvPgNvTMeF38thfilZ9Ka6eWIVVaIKHUzJKCdWGhm-xsaYmpUaM&file_name=2014_151+%2b+152-05_NQ-CP.pdf",
+      "path": "raw/congbao/3543/2014_151---152-05_NQ-CP.pdf",
+      "sha256": "f6c0058e7b5e64ab9b20ac00ae968f712c872341d726fb6f8f5d61316ef4960c",
+      "bytes": 338266,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

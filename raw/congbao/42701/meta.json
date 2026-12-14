@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42701",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-32-ct-ttg-42701.htm",
+  "fetched_at": "2026-12-14T00:17:09.886226756Z",
+  "page_sha256": "bfe940c79b57b1461a063166afeffeedb00eeeacfe6b74f779016a1796f3343a",
+  "attrs": {
+    "Công báo": "1041 + 1042",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "04/09/2024",
+    "Ngày hiệu lực": "04/09/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "32/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh thực hiện Nghị quyết số 175/NQ-CP của Chính phủ phê duyệt Đề án Trung tâm dữ liệu quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1041-1042-42697.htm",
+  "cong_bao_title": "Công báo số 1041 + 1042 ngày 2024-09-14",
+  "files": [
+    {
+      "name": "2024_1041 + 1042_32-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6RDOBylG-PruRq8-l88rB_FFksgrleAqtjotzMa-wkkFO9avUZZxar5MEqkPUNAF&file_name=2024_1041+%2b+1042_32-CT-TTg.pdf"
+    },
+    {
+      "name": "2024_1041 + 1042_32-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6RDOBylG-PruRq8-l88rB-AfCMwySuNsZcEii6LX4_hbe_DGCG2st6YNrV4COz-x&file_name=2024_1041+%2b+1042_32-CT-TTg.doc",
+      "path": "raw/congbao/42701/2024_1041---1042_32-CT-TTg.doc",
+      "sha256": "c6a33ef242f6d27d7e6a5b33e1b790f9449ce11736ef7d8705d39c19da5fb159",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

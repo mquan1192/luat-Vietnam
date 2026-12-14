@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32804",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1120-nq-ubtvqh14-32804.htm",
+  "fetched_at": "2026-12-13T23:22:25.697761475Z",
+  "page_sha256": "4d20e85f32badc713bf3df308a43380aa5ea3018c1414c225c8689926d6e2dab",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1120/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Bình Phước khóa IX, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-32794.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2021-01-04",
+  "files": [
+    {
+      "name": "2021_15 + 16_1120-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRINbBgKC76yFX5V8Uvo0qa__VpFw1xLPzzhJaCv2Ur8lG-v1uLNBDRgyYcBQRXXcjf7xdUIi9rC8r8Kn5XaJPWg~~&file_name=2021_15+%2b+16_1120-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_15 + 16_1120-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRINbBgKC76yFX5V8Uvo0qaxjZkXVFfprBOIA1X3TxvpF5iQCcKhYeda0DIEPHSIYPbTWs6xAnk1kDe09WmqdHXQ~~&file_name=2021_15+%2b+16_1120-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32804/2021_15---16_1120-NQ-UBTVQH14.doc",
+      "sha256": "0bb49724b8b86149ab4c36033afe400311c6377bc352284aa6e1fc7d4e44550d",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

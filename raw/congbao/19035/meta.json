@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19035",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2016-tt-bnv-19035.htm",
+  "fetched_at": "2026-12-13T23:56:36.263708486Z",
+  "page_sha256": "556c679d367d75f38a2a90d4bb81840403ec973731fd9af77e197f329ea26585",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/02/2016",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "02/2016/TT-BNV",
+    "Trích yếu": "hướng dẫn nghiệp vụ công tác tổ chức bầu cử đại biểu Quốc hội khóa XIV và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-19034.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2016-02-16",
+  "files": [
+    {
+      "name": "02_2016_TT-BNV(13599).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyoeaAFevJCHkC7UtPVYCvoX9CfcW_2AG_GtsrYav4AUMJtIppAfqEc8nX5cu2oZO&file_name=02_2016_TT-BNV(13599).pdf",
+      "path": "raw/congbao/19035/02_2016_TT-BNV-13599-.pdf",
+      "sha256": "8cbf1a2d413fa3340102e9bc262a59e0bf9128885d270d58b13755c3d93e2ef8",
+      "bytes": 13954274,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

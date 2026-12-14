@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37985",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-609-nq-ubtvqh15-37985.htm",
+  "fetched_at": "2026-12-13T23:10:21.393872290Z",
+  "page_sha256": "d2b932367e2eb2201f05aa8972bdeaf80733743f5072d4271148434c42b1cb9b",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/09/2022",
+    "Ngày hiệu lực": "28/09/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "609/NQ-UBTVQH15",
+    "Trích yếu": "về biên chế của các Tòa án nhân dân giai đoạn 2022 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-37979.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2022-10-10",
+  "files": [
+    {
+      "name": "2022_751 + 752_609-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcHrCZVyiUHCTbTd-GVZtiKnsOEaS5Vuu_xi_Oq_UvbF3NZX8r3V1lgCQP4cSNfW6Ob9OSSqS93wsoaGPpez47g~~&file_name=2022_751+%2b+752_609-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_751 + 752_609-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcHrCZVyiUHCTbTd-GVZtiCtfrgKKa-50pz-ZRsJbuAsjmTSninpIDVtDJvLBYgHGMrxll_E42BvrMYIjIkgYdg~~&file_name=2022_751+%2b+752_609-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/37985/2022_751---752_609-NQ-UBTVQH15.doc",
+      "sha256": "28b8dc2027e3ff43eed03c1c57bc6b4312b5cc58556d5545649aee673700ab47",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

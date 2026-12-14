@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26490",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-59-nq-cp-26490.htm",
+  "fetched_at": "2026-12-13T23:46:52.810237070Z",
+  "page_sha256": "0de6d1cb9f40db98b59c92b58077a1011289b74c80b7bf3982aaf559aaaa838e",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/05/2018",
+    "Ngày hiệu lực": "17/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "59/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Bình Dương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-26488.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2018-05-30",
+  "files": [
+    {
+      "name": "2018_643 + 644_59-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbEXGUWp5msg6nA4urtEx2csmQFa2ZWAV3IXtYNeOkzmeigEiuNT7pUYQtREm2V9g&file_name=2018_643+%2b+644_59-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_643 + 644_59-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbEXGUWp5msg6nA4urtEx2dm9ew8wJxOxqtmGAjk8zc5iyIjfesCzG4NG5MOx6yyq&file_name=2018_643+%2b+644_59-NQ-CP.doc",
+      "path": "raw/congbao/26490/2018_643---644_59-NQ-CP.doc",
+      "sha256": "cfa01e9d160167114fea52cc5162594ed72c82226987e3091973e07579781b6d",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

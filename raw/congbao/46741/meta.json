@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46741",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-389-nq-cp-46741.htm",
+  "fetched_at": "2026-12-13T22:38:53.890213195Z",
+  "page_sha256": "8e2ee2eacd07c2d47d33d9072bb76083c2ef8a0e6a2b32fb42f94239aef40f83",
+  "attrs": {
+    "Công báo": "1681 + 1682",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "02/12/2025",
+    "Ngày hiệu lực": "02/12/2025",
+    "Người ký": "BÙI THANH SƠN",
+    "Số, ký hiệu": "389/NQ-CP",
+    "Trích yếu": "về việc bổ sung danh sách các cửa khẩu quốc tế cho phép người nước ngoài nhập cảnh, xuất cảnh bằng thị thực điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1681-1682-46739.htm",
+  "cong_bao_title": "Công báo số 1681 + 1682 ngày 2025-12-13",
+  "files": [
+    {
+      "name": "2025_1681 + 1682_389-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlVnvutqvgYBnUVcWC1Xl7r5F_aETf6Oxz91gwmDFYpfCzitwIHuGYm--7kypr0dT7culFeBOZm1bLuvCmtTSRA~~&file_name=2025_1681+%2b+1682_389-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1681 + 1682_389-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlVnvutqvgYBnUVcWC1Xl7qvwxeFpM0iYR7uspgMydIvpx-jVzj8edCAkIHnwSLZz881Nf1GQPUEfLh590c3Hvg~~&file_name=2025_1681+%2b+1682_389-NQ-CP.doc",
+      "path": "raw/congbao/46741/2025_1681---1682_389-NQ-CP.doc",
+      "sha256": "fb29c2c79fa742ccb9a09e83bf6b2095b5d5119c1c7af864e6f41125d7d79153",
+      "bytes": 505344,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27985",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-160-nq-cp-27985.htm",
+  "fetched_at": "2026-12-13T23:41:41.736866873Z",
+  "page_sha256": "5721c5d340f976348b05a4cd0acd58be9a48c85b741b8cdf1c5c13847e36c167",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "28/12/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "160/NQ-CP",
+    "Trích yếu": "về việc sử dụng tài sản công để thanh toán cho Nhà đầu tư thực hiện dự án đầu tư xây dựng công trình theo hình thức Hợp đồng Xây dựng - Chuyển giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-27977.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2019-01-08",
+  "files": [
+    {
+      "name": "2019_29 + 30_160-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXW9NBgLL5-6Az_duS16EgcD1AkrfTaEoHvy0jkTgeKumP1mPUbWLEBmPI-YkqCft&file_name=2019_29+%2b+30_160-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_29 + 30_160-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXW9NBgLL5-6Az_duS16Egf-Bbdzid8OuF4eqjMuZi2Rlvm8foTPq7e5R4jZNc4bz&file_name=2019_29+%2b+30_160-NQ-CP.doc",
+      "path": "raw/congbao/27985/2019_29---30_160-NQ-CP.doc",
+      "sha256": "85023ecb8ce8e313573b80e216ed6e5d0c1ff86da9ea1f4991e3d33fa77751f1",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

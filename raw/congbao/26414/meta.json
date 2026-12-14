@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26414",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-51-nq-cp-26414.htm",
+  "fetched_at": "2026-12-13T23:47:46.228710976Z",
+  "page_sha256": "9db02730969b26cb02fc759c5d7dc49e7d1a442be19771eea78d2037d6cd1b54",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/05/2018",
+    "Ngày hiệu lực": "10/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "51/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Thái Nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-26410.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2018-05-22",
+  "files": [
+    {
+      "name": "2018_607 + 608_51-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROsbHKQbtlx9dCqrNK2ErHRCVkeT10YaoJgUo6cWGCb4zZaVx9CtG8ub7EEu9T6JA&file_name=2018_607+%2b+608_51-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_607 + 608_51-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROsbHKQbtlx9dCqrNK2ErHedxm2YIpHV7Z2mbbHpofuB63xI16qt4nIPf5rHNujx1&file_name=2018_607+%2b+608_51-NQ-CP.doc",
+      "path": "raw/congbao/26414/2018_607---608_51-NQ-CP.doc",
+      "sha256": "171ecb0ee17954007f1267d2d1dcfe2ea59e2bc69da82c55770de5651e9fd6b7",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

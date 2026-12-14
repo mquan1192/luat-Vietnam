@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42778",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-146-nq-cp-42778.htm",
+  "fetched_at": "2026-12-13T23:01:25.275185827Z",
+  "page_sha256": "2fae84679f8f2b71b2ec6331b60ee03284c71c7c5af6cbf1ad4bfd1b9cad5e4e",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/09/2024",
+    "Ngày hiệu lực": "19/09/2024",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "146/NQ-CP",
+    "Trích yếu": "phê duyệt kết quả pháp điển hệ thống quy phạm pháp luật đối với các chủ đề: Chính sách xã hội; Công nghiệp; Doanh nghiệp, hợp tác xã; Lao động; Ngoại giao, điều ước quốc tế; Nông nghiệp, nông thôn; Thi hành án và 06 đề mục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-42777.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2024-10-03",
+  "files": [
+    {
+      "name": "2024_1073 + 1074_146-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-fap0-46Ddn029o5Wn1FDjw9M7Z7CyfZ_-MofXmd_lx3ZM04ubC4DCOmBmtY4mhl&file_name=2024_1073+%2b+1074_146-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_1073 + 1074_146-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-fap0-46Ddn029o5Wn1FDr4PrE9FZsj1RLCm1LW82hK5O3I80u8l1mN3w9DUI3gx&file_name=2024_1073+%2b+1074_146-NQ-CP.doc",
+      "path": "raw/congbao/42778/2024_1073---1074_146-NQ-CP.doc",
+      "sha256": "a1b90fe8a415db3e65b0ba0b88bc62d05d7d02b53cd2d021d73a20d4e510781b",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

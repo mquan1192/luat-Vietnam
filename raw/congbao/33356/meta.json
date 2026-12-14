@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33356",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-21-nq-cp-33356.htm",
+  "fetched_at": "2026-12-13T23:19:16.602452367Z",
+  "page_sha256": "b3b229da80fdfe3aa0c36e0cce624ccd2709ebbcbe0c2005805b12775ac1f018",
+  "attrs": {
+    "Công báo": "431 + 432",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/02/2021",
+    "Ngày hiệu lực": "26/02/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "21/NQ-CP",
+    "Trích yếu": "về mua và sử dụng vắc xin phòng COVID-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/431-432-33349.htm",
+  "cong_bao_title": "Công báo số 431 + 432 ngày 2021-03-07",
+  "files": [
+    {
+      "name": "2021_431 + 432_21-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjCx0NQAic13x27OqyuKaZs6ahctUMg4vQNXDiQkHF3oHrospsDiWo0OI4hINtxfC&file_name=2021_431+%2b+432_21-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_431 + 432_21-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjCx0NQAic13x27OqyuKaZhhUmVxynkiJPpP15lyun7VH3pEgt6nQ_la2T8XCteKj&file_name=2021_431+%2b+432_21-NQ-CP.doc",
+      "path": "raw/congbao/33356/2021_431---432_21-NQ-CP.doc",
+      "sha256": "96c8697e31f0a519984a44929ffc5cfce0e800958ffecd17d683a91cfd022de3",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

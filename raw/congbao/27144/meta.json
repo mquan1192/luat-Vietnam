@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27144",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-107-nq-cp-27144.htm",
+  "fetched_at": "2026-12-13T23:44:17.400494801Z",
+  "page_sha256": "978ec1e399b36096f4c4914ed37125681be818bc2a4a9e02845d3187bcbcfe2d",
+  "attrs": {
+    "Công báo": "887 + 888",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/08/2018",
+    "Ngày hiệu lực": "16/08/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "107/NQ-CP",
+    "Trích yếu": "về Chương trình hành động của Chính phủ thực hiện Nghị quyết số 27-NQ/TW ngày 21 tháng 5 năm 2018 của Hội nghị lần thứ bảy Ban Chấp hành Trung ương khóa XII về cải cách chính sách tiền lương đối với cán bộ, công chức, viên chức, lực lượng vũ trang và người lao động trong doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/887-888-27140.htm",
+  "cong_bao_title": "Công báo số 887 + 888 ngày 2018-08-29",
+  "files": [
+    {
+      "name": "2018_887 + 888_107-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFMfaT_RkTrXUrDslxDq7fUSmMgmNFkhnBO-fiMAv30yLh-pbrJZ8yoDJY4Rme0Co&file_name=2018_887+%2b+888_107-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_887 + 888_107-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFMfaT_RkTrXUrDslxDq7fc6I0mZm5eS5qk74xNlJk7_b0A7kItHtrhHZ2HMawXqh&file_name=2018_887+%2b+888_107-NQ-CP.doc",
+      "path": "raw/congbao/27144/2018_887---888_107-NQ-CP.doc",
+      "sha256": "06ba01ed6037f14169c527b88963ac2e87e0c3f3de9f91c439b310bdc91534b6",
+      "bytes": 775680,
+      "content_type": "application/msword"
+    }
+  ]
+}

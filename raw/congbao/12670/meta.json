@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12670",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-95-nq-cp-12670.htm",
+  "fetched_at": "2026-12-14T00:09:22.628809400Z",
+  "page_sha256": "a5e9cd5684bec1d5c8ff5be545517522ec3cbe8c6b2b2cd45cccb3932039e7c3",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/09/2011",
+    "Ngày hiệu lực": "27/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "95/NQ-CP",
+    "Trích yếu": "phiên họp chuyên đề thảo luận các dự án luật, bộ luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-12664.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2011-10-10",
+  "files": [
+    {
+      "name": "2011_523 + 524-95_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7FQ7iRAlRwSwv8vyH_-QnlzXHYOrH93fk7DGtR6EOie7FWShcw_sbY03Md-mYh3F&file_name=2011_523+%2b+524-95_NQ-CP.pdf",
+      "path": "raw/congbao/12670/2011_523---524-95_NQ-CP.pdf",
+      "sha256": "f639edde9c057cd2a2175e4ffe62f59413576896a94e874e6143d94150b9fed3",
+      "bytes": 210350,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

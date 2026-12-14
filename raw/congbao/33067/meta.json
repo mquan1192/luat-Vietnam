@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33067",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1163-nq-ubtvqh14-33067.htm",
+  "fetched_at": "2026-12-13T23:20:33.068333148Z",
+  "page_sha256": "e5612219d5bd48e88d70fb7eaebf6e02bae9eec1e7bae8d8e370883519b7be79",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1163/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Hà Tĩnh khóa XVII, nhiệm kỳ 2016 - 2021"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-33040.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_129 + 130_1163-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6mJVZbFu8gRnjAT9Gl-i25_NwncXluAOJa2TfQhhDh_k5Lb_c9JIaaFeRwrv9nvJySZHhe-n-xCMtpe_jkEr2A~~&file_name=2021_129+%2b+130_1163-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_129 + 130_1163-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6mJVZbFu8gRnjAT9Gl-i21jQb7uM_fDvI-43H-TJ8uaJVHfpOZtdopLVOQx6WE3agIaY_BJaAChamln5sKGlWg~~&file_name=2021_129+%2b+130_1163-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33067/2021_129---130_1163-NQ-UBTVQH14.doc",
+      "sha256": "a69d29023be8efaaf6b78b80d094096a8a413110caec6f7a9b70ab9a2ccc7a0a",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

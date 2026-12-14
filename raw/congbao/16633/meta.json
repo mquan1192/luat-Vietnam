@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16633",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-43-nq-cp-16633.htm",
+  "fetched_at": "2026-12-14T00:07:27.784200698Z",
+  "page_sha256": "3bcf342a8da8fcb91a893eedc39da8a28f7ef0363e3794fd181e6a2149d0ab5f",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/08/2012",
+    "Ngày hiệu lực": "22/08/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "43/NQ-CP",
+    "Trích yếu": "về việc thành lập thành phố Bà Rịa thuộc tỉnh Bà Rịa - Vũng Tàu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-16630.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2012-09-01",
+  "files": [
+    {
+      "name": "2012_579 + 580-43_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_4tC_zJ18MtlQTtpJYmI0lY76baOmJwH0ZJCBnkwOqGceB0w2u7xzvGMDVzOcNjW&file_name=2012_579+%2b+580-43_NQ-CP.pdf",
+      "path": "raw/congbao/16633/2012_579---580-43_NQ-CP.pdf",
+      "sha256": "16d3112f367a0217a8ce594463715645928f2c2a6b45fcd71c37f6aca7033c80",
+      "bytes": 246801,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

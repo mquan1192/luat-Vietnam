@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15023",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-08-ct-ttg-15023.htm",
+  "fetched_at": "2026-12-14T00:10:34.434683356Z",
+  "page_sha256": "40fb9dfcb9ceae24c75ca0047ba398147a337f2fab3343569adc8d32fc63bc5e",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "02/03/2012",
+    "Ngày hiệu lực": "02/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/CT-TTg",
+    "Trích yếu": "về việc thúc đẩy hoạt động và tăng cường quản lý thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-15013.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2012-03-12",
+  "files": [
+    {
+      "name": "2012_251 + 252-08_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfqPpttUWgVh_39o_LXAu3kCDCMGMYtiECJDIPC2ounYeR6CLSkc_goi8s1RfjlwD&file_name=2012_251+%2b+252-08_CT-TTg.pdf",
+      "path": "raw/congbao/15023/2012_251---252-08_CT-TTg.pdf",
+      "sha256": "829db3be6b42a578915dc2f7a9511e9d9e908d2844a5d7f6cb76d01f539d90b9",
+      "bytes": 267253,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

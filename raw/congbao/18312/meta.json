@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18312",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2218-qd-ttg-18312.htm",
+  "fetched_at": "2026-12-13T23:56:56.451742642Z",
+  "page_sha256": "18040c4c158ec7e768d1d5a33ebe6a5381c94ec4d6d673f2fc79c846362596a3",
+  "attrs": {
+    "Công báo": "1219+1220",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/12/2015",
+    "Ngày hiệu lực": "10/12/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "2218/QĐ-TTg",
+    "Trích yếu": "về Kế hoạch của Chính phủ thực hiện Nghị quyết số 39-NQ/TW ngày 17 tháng 4 năm 2015 của Bộ Chính trị về tinh giản biên chế và cơ cấu lại đội ngũ cán bộ, công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12191220-18306.htm",
+  "cong_bao_title": "Công báo số 1219+1220 ngày 2015-12-23",
+  "files": [
+    {
+      "name": "2218_QĐ-TTg(12894).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxzJFZbV63ourhHwCoC4kpJgkSDHz4eygQYSDS96_KC8oZcQhIW1NnL27b47DfqbB&file_name=2218_Q%c4%90-TTg(12894).pdf",
+      "path": "raw/congbao/18312/2218_QĐ-TTg-12894-.pdf",
+      "sha256": "61c21a5b11f46caa8fbfb847c25ed232fc434fe0c87e847408c15ede54bde483",
+      "bytes": 381793,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

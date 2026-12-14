@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42109",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-94-nq-cp-42109.htm",
+  "fetched_at": "2026-12-13T23:03:33.250685676Z",
+  "page_sha256": "1f98c733e5c84212c09f48cef012f7c64947ff25856dd9d7ad6e12df2644a672",
+  "attrs": {
+    "Công báo": "763 + 764",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2024",
+    "Ngày hiệu lực": "19/06/2024",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "94/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 43-NQ/TW ngày 24 tháng 11 năm 2023 của Ban Chấp hành Trung ương Đảng khóa XIII về tiếp tục phát huy truyền thống, sức mạnh đại đoàn kết toàn dân tộc, xây dựng đất nước ta ngày càng phồn vinh, hạnh phúc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/763-764-42106.htm",
+  "cong_bao_title": "Công báo số 763 + 764 ngày 2024-07-03",
+  "files": [
+    {
+      "name": "2024_763 + 764_94-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3fH1sNeFzliCNUl60_dyffmq33reXvBL-bSz8IDo3__ULKdwMyaaB-5oN8rItQEy&file_name=2024_763+%2b+764_94-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_763 + 764_94-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3fH1sNeFzliCNUl60_dyfWuuGipaXFeHJKdEBxVY87VDDxVjUJwA1ksgA6QpX9zt&file_name=2024_763+%2b+764_94-NQ-CP.doc",
+      "path": "raw/congbao/42109/2024_763---764_94-NQ-CP.doc",
+      "sha256": "27d9d10fec51607e7b29c4293cb11c2a866721844a08f779411538dafd0da687",
+      "bytes": 163840,
+      "content_type": "application/msword"
+    }
+  ]
+}

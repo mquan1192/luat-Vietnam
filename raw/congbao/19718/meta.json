@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19718",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-41-nq-cp-19718.htm",
+  "fetched_at": "2026-12-13T23:54:05.445144112Z",
+  "page_sha256": "1cf8fad025ef94bc30d205655558224fce30283b22d35d09c40c94228a2c2903",
+  "attrs": {
+    "Công báo": "371 + 372",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/05/2016",
+    "Ngày hiệu lực": "26/05/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/NQ-CP",
+    "Trích yếu": "về chính sách ưu đãi thuế thúc đẩy việc phát triển và ứng dụng công nghệ thông tin tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/371-372-19711.htm",
+  "cong_bao_title": "Công báo số 371 + 372 ngày 2016-06-01",
+  "files": [
+    {
+      "name": "41_NQ-CP(14213).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQe1cBKig3V43iiArvBLQsGV8wOkhhxC_eBv_VDe85W2BG9Uj0fJMBdoW6VSzHx9a&file_name=41_NQ-CP(14213).pdf",
+      "path": "raw/congbao/19718/41_NQ-CP-14213-.pdf",
+      "sha256": "c91cc1cc8df8d1e5468824a36606f24791df42a5d2350d2b67867d1ad0af668e",
+      "bytes": 297056,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

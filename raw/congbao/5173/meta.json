@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5173",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-102-nq-cp-5173.htm",
+  "fetched_at": "2026-12-13T23:54:10.689682040Z",
+  "page_sha256": "083f0d2d9bab7956f0eed6a8bca28a903eff1319b0953d5bbcbf6dd0e3d2fa33",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "31/12/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "102/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động thực hiện Nghị quyết số 33-NQ/TW ngày 09 tháng 6 năm 2014 của Hội nghị lần thứ chín Ban Chấp hành Trung ương Đảng khóa XI về xây dựng và phát triển văn hóa, con người Việt Nam đáp ứng yêu cầu phát triển bền vững đất nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-5159.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2015-01-27",
+  "files": [
+    {
+      "name": "2015_161 + 162-102_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNDR8gQrh2qwc0gD-h_HYJC47wd1dNlCmA6FBAAMfWXN1rGDxo2X0zI1Dw7JxncOw&file_name=2015_161+%2b+162-102_NQ-CP.pdf",
+      "path": "raw/congbao/5173/2015_161---162-102_NQ-CP.pdf",
+      "sha256": "e28b681796832ea2c9cb9a0c14a000deef7139ce5fe0504d597d829ff07fc106",
+      "bytes": 990933,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

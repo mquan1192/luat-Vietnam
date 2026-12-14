@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5531",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-43-2013-qh13-5531.htm",
+  "fetched_at": "2026-12-14T00:04:29.012137983Z",
+  "page_sha256": "18a9235f07d507c0b1fc01b5f09bf698dcf7e64823b0c091075de593fb3488f7",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/05/2013",
+    "Ngày hiệu lực": "24/05/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "43/2013/QH13",
+    "Trích yếu": "phê chuẩn đề nghi của Thủ tướng Chính phủ về việc bổ nhiệm Bộ trưởng Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-5526.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2013-06-06",
+  "files": [
+    {
+      "name": "2013_299 + 300-43_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR10dUhLK8PW9SKi5LVeIar_T8zP4qDuK1rTfl6_qwae8RqPlTuofJcqid7_JFPGl8&file_name=2013_299+%2b+300-43_2013_QH13.pdf",
+      "path": "raw/congbao/5531/2013_299---300-43_2013_QH13.pdf",
+      "sha256": "648461e5295b975a47e702bfe50d46b15987ec7de2da15b1c232aed37fb6dd0f",
+      "bytes": 204586,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

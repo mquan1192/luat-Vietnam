@@ -1,0 +1,68 @@
+{
+  "id": "congbao-14787",
+  "so_ky_hieu": "04/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2012-02-21",
+  "ngay_hieu_luc": "2012-02-21",
+  "trich_yeu": "về việc thành lập thành phố Cẩm Phả thuộc tỉnh Quảng Ninh.",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-04-nq-cp-14787.htm",
+    "fetched_at": "2026-12-14T00:08:11.777906321Z",
+    "page_sha256": "95a7a7db06fa0f2de1bdf3382557a6e6487d024e6a2d90593cd6ed8965feeb5b",
+    "cong_bao": "Công báo số 241 + 242 ngày 2012-03-05",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-14782.htm",
+    "files": [
+      {
+        "name": "2012_241 + 242-04_NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu3rOhP9TRLfom7QzQv1coccAIHf55pKhXZOgbxmIugmlBzvYK9TnRUHB2FMUpwga&file_name=2012_241+%2b+242-04_NQ-CP.pdf",
+        "path": "raw/congbao/14787/2012_241---242-04_NQ-CP.pdf",
+        "sha256": "626fff4970ab39884d1f1a62954da8bd47284f91413b7f4749d8221b225faf3d",
+        "bytes": 208446,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/04-nq-cp-2012.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc Số: 04/NQ-CP Hà Nội, ngày 21 tháng 02 năm 2012",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập thành phố Cẩm Phả thuộc tỉnh Quảng Ninh CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Quảng Ninh, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thành phố Cẩm Phả thuộc tỉnh Quảng Ninh trên cơ sở toàn bộ diện tích tự nhiên, dân số và các đơn vị hành chính trực thuộc của thị xã Cẩm Phả.",
+        "Thành phố Cẩm Phả có diện tích tự nhiên 48.645,0 ha và 195.800 nhân khẩu, 16 đơn vị hành chính cấp xã, gồm 13 phường: Quang Hanh, Cẩm Thạch, Cẩm Thủy, Cẩm Trung, Cẩm Thành, Cẩm Bình, Cẩm Tây, Cẩm Đông, Cẩm Sơn, Cẩm Phú, Cẩm Thịnh, Cửa Ông, Mông Dương và 03 xã: Dương Huy, Cộng Hòa, Cẩm Hải.",
+        "Địa giới hành chính thành phố Cẩm Phả: Đông giáp huyện Vân Đồn; Tây giáp huyện Hoành Bồ và thành phố Hạ Long; Nam giáp thành phố Hạ Long và huyện Vân Đồn; Bắc giáp huyện Ba Chẽ và huyện Tiên Yên."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Quảng Ninh và",
+      "noi_dung": [
+        "Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

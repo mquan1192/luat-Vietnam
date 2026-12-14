@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24005",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-46-nq-cp-24005.htm",
+  "fetched_at": "2026-12-13T23:52:14.253165413Z",
+  "page_sha256": "323e48d79d49222be8a44706b59ca16728c89eb88134fef429dcdab53c97de46",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/06/2017",
+    "Ngày hiệu lực": "09/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "46/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-24001.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2017-06-21",
+  "files": [
+    {
+      "name": "2017_457 + 458_46-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-WDlIsjaq2oWaonPK7yzVL56UwYxTr6sal8eAUpCcVUuzH4MCI-rmJQczknQMMxN&file_name=2017_457+%2b+458_46-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_457 + 458_46-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-WDlIsjaq2oWaonPK7yzVLYHuHrdhg0kW-KJLb-FQRYjo3_oMmn1Ez4tG0C9Cn6y&file_name=2017_457+%2b+458_46-NQ-CP.doc",
+      "path": "raw/congbao/24005/2017_457---458_46-NQ-CP.doc",
+      "sha256": "b7f1121f600645afa71dd8652ae47da0cab2d9768cb48efa3ee43e8b135d58c6",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

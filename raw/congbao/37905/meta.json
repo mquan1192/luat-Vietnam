@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37905",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-598-nq-ubtvqh15-37905.htm",
+  "fetched_at": "2026-12-13T23:10:36.540267436Z",
+  "page_sha256": "d2db1713ccee5017a8351d644ebf609ad140224ddc419db008defad1ff529763",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/09/2022",
+    "Ngày hiệu lực": "13/09/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "598/NQ-UBTVQH15",
+    "Trích yếu": "về việc bổ nhiệm nhân sự giữ chức vụ Trợ lý Phó Chủ tịch Quốc hội Nguyễn Đức Hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-37899.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2022-09-25",
+  "files": [
+    {
+      "name": "2022_733 + 734_598-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmHv94PIDY4-1k9EKWGP9wElmYV1pAqnRkeOAOAmVIvelATTBngRKhQSCWKEBx2ipI9zHE2-AzM9lBaQ6NdcH-A~~&file_name=2022_733+%2b+734_598-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_733 + 734_598-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmHv94PIDY4-1k9EKWGP9wLZGYxVzrJxMB3jREj-aJ5zqP2hLq7AeqFdbXGu9ytVJLT9AAwBRQdtzxRspl6d8Ow~~&file_name=2022_733+%2b+734_598-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/37905/2022_733---734_598-NQ-UBTVQH15.doc",
+      "sha256": "ca4a6461adfa6368e82f84ccecc3b4363d3a7e71a6d069e285b3c8115b610255",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

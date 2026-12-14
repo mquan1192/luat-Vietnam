@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40221",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-169-nq-cp-40221.htm",
+  "fetched_at": "2026-12-13T23:05:54.592111871Z",
+  "page_sha256": "022f44bd8bb66ca31dc72ceb23b777f9f400a7e9649ca7152906c5eca66267a8",
+  "attrs": {
+    "Công báo": "1067 + 1068",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/10/2023",
+    "Ngày hiệu lực": "14/10/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "169/NQ-CP",
+    "Trích yếu": "về kinh phí chi trả tiền thưởng Giải thưởng Hồ Chí Minh, Giải thưởng Nhà nước về văn học, nghệ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1067-1068-40218.htm",
+  "cong_bao_title": "Công báo số 1067 + 1068 ngày 2023-10-21",
+  "files": [
+    {
+      "name": "2023_1067 + 1068_169-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNXTg72oqMIr9jlUyzjTZZt1hrXsdEoyNh4377enQ9vEyu6BER9IycQtzaNtG7ZSMEqvC-JEQ9Hb4Os9dO5wIAA~~&file_name=2023_1067+%2b+1068_169-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_1067 + 1068_169-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNXTg72oqMIr9jlUyzjTZZj4R-nsZ0NeL4ranp_3fo5VzAzBFSZ6zYe9QL8gXKVzyddKxjiwCobVnBkyOdOvpKQ~~&file_name=2023_1067+%2b+1068_169-NQ-CP.doc",
+      "path": "raw/congbao/40221/2023_1067---1068_169-NQ-CP.doc",
+      "sha256": "200a1fb04526693e6bc89d660596b09e5445d9bf118864502ee6d4458e172fa3",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

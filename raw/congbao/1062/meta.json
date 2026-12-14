@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1062",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2453-qd-ttg-1062.htm",
+  "fetched_at": "2026-12-14T00:06:10.374656122Z",
+  "page_sha256": "3e6c4296e19dd9d2dc3cee16983f188bce1169f316370b87b5bb1b62c1c79b80",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/12/2011",
+    "Ngày hiệu lực": "27/12/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "2453/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án đẩy mạnh thanh toán không dùng tiền mặt tại Việt Nam giai đoạn 2011 -2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-13990.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2012-01-12",
+  "files": [
+    {
+      "name": "2012_85 + 86-2453_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzKA-WTZsfAR8r4PXDGpukeCdQeoWd6FhZhL11yZRmd5cBgvkLWQjIUV-NML32hcQ&file_name=2012_85+%2b+86-2453_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1062/2012_85---86-2453_QĐ-TTg.pdf",
+      "sha256": "f1eaa046daf1e1b42da9d3ffc8359cbd068565fac186858028e0bead8ec498df",
+      "bytes": 359131,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

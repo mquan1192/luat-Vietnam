@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41967",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-76-nq-cp-41967.htm",
+  "fetched_at": "2026-12-13T23:03:47.159073771Z",
+  "page_sha256": "866e6fda6393c89de9437dee613d4c056157ab7b9cf8b52bbf2f89475d7526de",
+  "attrs": {
+    "Công báo": "695 + 696",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/05/2024",
+    "Ngày hiệu lực": "24/05/2024",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "76/NQ-CP",
+    "Trích yếu": "về đối tượng được giảm tiền thuê đất, thuê mặt nước tại Nghị quyết số 07/NQ-CP ngày 30 tháng 01 năm 2023 của Chính phủ về giảm tiền thuê đất, thuê mặt nước của năm 2022 đối với các đối tượng bị ảnh hưởng bởi dịch Covid-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/695-696-41966.htm",
+  "cong_bao_title": "Công báo số 695 + 696 ngày 2024-06-07",
+  "files": [
+    {
+      "name": "2024_695 + 696_76-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRouIV1FQHH3T7QMZlAkTmjaiWGtQ5esxA1RgZJX4U5CK5_wdVb6hJC56KC95N8ej1&file_name=2024_695+%2b+696_76-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_695 + 696_76-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRouIV1FQHH3T7QMZlAkTmjfLyBwYyxoPdjHZIxKsq1wAfW_5lW6U_F8ppsyT9Dwa7&file_name=2024_695+%2b+696_76-NQ-CP.doc",
+      "path": "raw/congbao/41967/2024_695---696_76-NQ-CP.doc",
+      "sha256": "2a3eb4d5a99940f695b487a0a3416f0bc522b931ebf8c560d74fd0b4e3c10410",
+      "bytes": 65536,
+      "content_type": "application/msword"
+    }
+  ]
+}

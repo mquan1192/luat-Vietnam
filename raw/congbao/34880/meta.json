@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34880",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-37-2021-qh15-34880.htm",
+  "fetched_at": "2026-12-13T23:15:06.579590466Z",
+  "page_sha256": "0b734b2f21d96eb0e7dcc768c3d413b84a1285768fd7e162ab6a6995d41f342c",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "37/2021/QH15",
+    "Trích yếu": "về thí điểm một số cơ chế, chính sách đặc thù phát triển tỉnh Thanh Hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-34874.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2021-12-07",
+  "files": [
+    {
+      "name": "2021_1023 + 1024_37-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDwGmrT6AUMrpM7RGhbBHeryCs0Ff9L_k0Nx7BGuXezhqEjVmGqUHjquYZ-KLoWjqR9D9E51F08mnERIOSEUPQ~~&file_name=2021_1023+%2b+1024_37-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_1023 + 1024_37-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDwGmrT6AUMrpM7RGhbBHZzdDqsioKQkjqAgnH8A6x_L3pK72uTSz2ClX2r4pynWdXn7o8odH1FqdXCuGbMuTQ~~&file_name=2021_1023+%2b+1024_37-2021-QH15.doc",
+      "path": "raw/congbao/34880/2021_1023---1024_37-2021-QH15.doc",
+      "sha256": "b79d4f22227a0453c44c5e4d3dd4669f273ae1e59bd8d9f4b65c622e39760af0",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

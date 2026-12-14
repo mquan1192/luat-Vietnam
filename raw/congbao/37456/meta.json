@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37456",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-56-2022-qh15-37456.htm",
+  "fetched_at": "2026-12-13T23:12:11.978107343Z",
+  "page_sha256": "156fa12f71436cef6f68f36386cbfce57fb6f7aba1dc672b0a277e4020e761fd",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2022",
+    "Ngày hiệu lực": "16/06/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "56/2022/QH15",
+    "Trích yếu": "về chủ trương đầu tư Dự án đầu tư xây dựng đường Vành đai 4 - Vùng Thủ đô Hà Nội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-37450.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2022-07-10",
+  "files": [
+    {
+      "name": "2022_559 + 560_56-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxAm5TlYfBPf135wy8I7Vtb2iCavW0SVA_BLUr9jZaf7WdW4DlkhRU0Mn2jg713ZFINyt88pLF4HT0MKPR1NGJQ~~&file_name=2022_559+%2b+560_56-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_559 + 560_56-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxAm5TlYfBPf135wy8I7VtULrwWyG1fqI86qYjRjuTQKGZD9kj-PeQY0IjWb-WcXbjTtqENg76mdDBjN_P7jqAw~~&file_name=2022_559+%2b+560_56-2022-QH15.doc",
+      "path": "raw/congbao/37456/2022_559---560_56-2022-QH15.doc",
+      "sha256": "21e3bc924d959ba665c1945bd1ab4510cea73915842ff88914297f5efc1b1417",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45706",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-214-nq-cp-45706.htm",
+  "fetched_at": "2026-12-13T22:43:41.767072316Z",
+  "page_sha256": "0079d927166236a33de832aa13e961e20533ba18b3a48891d45d05b15bb39f6c",
+  "attrs": {
+    "Công báo": "1043 + 1044",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/07/2025",
+    "Ngày hiệu lực": "23/07/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "214/NQ-CP",
+    "Trích yếu": "ban hành Kế hoạch hành động của Chính phủ về thúc đẩy tạo lập dữ liệu phục vụ chuyển đổi số toàn diện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1043-1044-45703.htm",
+  "cong_bao_title": "Công báo số 1043 + 1044 ngày 2025-08-06",
+  "files": [
+    {
+      "name": "2025_1043 + 1044_214-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgDkdFBlm-JKkTtivnPocx8p-uCgCCkKuA-5FXhh0IBlxyti59bcaDC5e9M4Re9pD&file_name=2025_1043+%2b+1044_214-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1043 + 1044_214-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgDkdFBlm-JKkTtivnPocxwe1TeJ7qG2lhPlrrL1R_xsFbjuxrjyT0beMeuuRL7_S&file_name=2025_1043+%2b+1044_214-NQ-CP.doc",
+      "path": "raw/congbao/45706/2025_1043---1044_214-NQ-CP.doc",
+      "sha256": "82186a9bada5c40bde63ce3409dc118fc0820a7e1acbc3ecc87494a2b25bb87d",
+      "bytes": 330240,
+      "content_type": "application/msword"
+    }
+  ]
+}

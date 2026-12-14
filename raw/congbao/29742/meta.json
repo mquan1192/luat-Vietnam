@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29742",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-768-nq-ubtvqh14-29742.htm",
+  "fetched_at": "2026-12-13T23:38:31.711151320Z",
+  "page_sha256": "b8782a8fed78f8be97871a837cb58ef126c79775356c378df258062560a1c370",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/09/2019",
+    "Ngày hiệu lực": "01/11/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "768/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập thị xã Kinh Môn và các phường, xã thuộc thị xã Kinh Môn, tỉnh Hải Dương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-29738.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2019-10-06",
+  "files": [
+    {
+      "name": "2019_807 + 808_768-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw7-rqhP2BVQfeoHDMIcsJYg_mPQeCZKShyLR2fmFxkdsTHIFdJYxk5Gx-L8kBQ2sK2J4Zt7HcHU90hQM8pgy6g~~&file_name=2019_807+%2b+808_768-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_807 + 808_768-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw7-rqhP2BVQfeoHDMIcsJTjxfvklpxVvLM4c6taumVkr8GfxpmqVL2J8RfilhomwLatMkVoAml5fHy5CQKSAsA~~&file_name=2019_807+%2b+808_768-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/29742/2019_807---808_768-NQ-UBTVQH14.doc",
+      "sha256": "67cf7cd6c623f8eee6dd8facb7438473112d50709359316d07fcc844d7d86cd3",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

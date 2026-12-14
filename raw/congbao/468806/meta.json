@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468806",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-06-nq-cp-468806.htm",
+  "fetched_at": "2026-12-13T22:38:13.873723106Z",
+  "page_sha256": "5207e6d720bdf475c9bf3d0f5823a8af808aa3bae9158a1b2ab13b59a19c5bd2",
+  "attrs": {
+    "Công báo": "75",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/01/2026",
+    "Ngày hiệu lực": "09/01/2026",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "06/NQ-CP",
+    "Trích yếu": "Hội nghị Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 12 năm 2025"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-46973.htm",
+  "cong_bao_title": "Công báo số 75 ngày 2026-02-01",
+  "files": [
+    {
+      "name": "2026_75_06/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwYJN3JrvKhOcPYT4ubZwSnJqzlbYdRAcVIy_k-zh9yL_95xq_0r5N7cJUzjtP7WPY&file_name=2026_75_06%2fNQ-CP.docx",
+      "path": "raw/congbao/468806/2026_75_06-NQ-CP.docx",
+      "sha256": "3849e9220db9e8ae676ee079d90f04911ccf3cb3fbfe4a0f59ed551f9526817d",
+      "bytes": 69697,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_75_06/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwYJN3JrvKhOcPYT4ubZwSnB9fXd10dMzf4bIwtnfNxvF0DEZ8RnxyeNPHb1iHavRgk22uHfnjEbPTadDNuwc47Q~~&file_name=2026_75_06%2fNQ-CP.pdf"
+    }
+  ]
+}

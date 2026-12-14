@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "711",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-29-nq-cp-711.htm",
+  "fetched_at": "2026-12-14T00:15:38.741032527Z",
+  "page_sha256": "f1294343a3e51646da00e200cf3b1454d17231cc3e20736a58c3b5109bda7695",
+  "attrs": {
+    "Công báo": "408 + 409",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/07/2010",
+    "Ngày hiệu lực": "07/07/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "29/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2010."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/408-409-705.htm",
+  "cong_bao_title": "Công báo số 408 + 409 ngày 2010-07-21",
+  "files": [
+    {
+      "name": "2010_408 + 409-29_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhJ5xkFKbL4ZEqFVz4BmwSU-Om5aoMg2ihH_FeRZ4NpQnORTpxiHK9WJ6yrierkgc&file_name=2010_408+%2b+409-29_NQ-CP.pdf",
+      "path": "raw/congbao/711/2010_408---409-29_NQ-CP.pdf",
+      "sha256": "e0f885b5cff63091c1b02f01bb9869494cef219a26008297f0956adfa855577d",
+      "bytes": 1553826,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

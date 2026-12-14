@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26587",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-65-nq-cp-26587.htm",
+  "fetched_at": "2026-12-13T23:46:35.280073343Z",
+  "page_sha256": "f7be6706bb8931ed3adaf7218cdbd09c9f9f81e82488ad95c0846e887e1ce6a5",
+  "attrs": {
+    "Công báo": "685 + 686",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/05/2018",
+    "Ngày hiệu lực": "25/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "65/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) thành phố Hà Nội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/685-686-26584.htm",
+  "cong_bao_title": "Công báo số 685 + 686 ngày 2018-06-08",
+  "files": [
+    {
+      "name": "2018_685 + 686_65-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkkXTRquD9UpTcxvs8uwLDBsNk_Yzw3JnGjeX4mgyV_x6wy0j0m95VTQds2LyWZyQ&file_name=2018_685+%2b+686_65-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_685 + 686_65-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkkXTRquD9UpTcxvs8uwLDNzuAPu6DnDlJF-y0qmIx_yhK92eY3HMbUWvbvF2Rcfw&file_name=2018_685+%2b+686_65-NQ-CP.doc",
+      "path": "raw/congbao/26587/2018_685---686_65-NQ-CP.doc",
+      "sha256": "f0a70eb1e8ed8ab3fb548c6a60bf9a9f61819785f1e93d9be7ca8b8e4bc9ba3f",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

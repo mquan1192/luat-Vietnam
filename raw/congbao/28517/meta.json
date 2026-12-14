@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28517",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2019-nq-hdtp-28517.htm",
+  "fetched_at": "2026-12-13T23:41:20.845737011Z",
+  "page_sha256": "8d4eab62cf61e32786e31e32513b8bdf6e807d0f924d5f2d6755d0f77a728b43",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/01/2019",
+    "Ngày hiệu lực": "11/01/2019",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "01/2019/NQ-HĐTP",
+    "Trích yếu": "hướng dẫn áp dụng một số quy định của pháp luật về lãi, lãi suất, phạt vi phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-28516.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2019-03-03",
+  "files": [
+    {
+      "name": "2019_253 + 254_01-2019-NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAA0lt0_AiQI9JryyGvF2rlM2wNI2Pb6ZME3_vuMq3aUk6Ab3EH0uhhdKMp-yR8eyilheXBORaj64degoufGuEQ~~&file_name=2019_253+%2b+254_01-2019-NQ-H%c4%90TP.pdf"
+    },
+    {
+      "name": "2019_253 + 254_01-2019-NQ-HĐTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAA0lt0_AiQI9JryyGvF2rgvz3W4baFfvC78u0hi-UvGjjONgwbS9Mpvhkq96tW-kqNcJwzyaUK0ZeKdPwYZ-JQ~~&file_name=2019_253+%2b+254_01-2019-NQ-H%c4%90TP.doc",
+      "path": "raw/congbao/28517/2019_253---254_01-2019-NQ-HĐTP.doc",
+      "sha256": "39d0e737a9bb73be201245cabaf0a720f1786e429f8726c375ed75415258191d",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

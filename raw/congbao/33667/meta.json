@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33667",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-45-nq-cp-33667.htm",
+  "fetched_at": "2026-12-13T23:17:31.561408246Z",
+  "page_sha256": "9f0e7d5ef8552607b00b7030e99369c75d3df569f3e6603075b46ce5e73e5608",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/04/2021",
+    "Ngày hiệu lực": "16/04/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "45/NQ-CP",
+    "Trích yếu": "phiên họp triển khai công việc của Chính phủ sau khi được kiện toàn tại Kỳ họp thứ 11, Quốc hội khóa XIV"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-33657.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2021-04-30",
+  "files": [
+    {
+      "name": "2021_567 + 568_45-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMxI0I3HiSf_MnfC9-sMkkOWTP7TVqpwob5xklmjdoBY5xrjaMTXl_mfGmROcE8d8&file_name=2021_567+%2b+568_45-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_567 + 568_45-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMxI0I3HiSf_MnfC9-sMkkOWZd57OvH5g6LLn37cAblKdhAXu-KnVYjAZmYMIdjBB&file_name=2021_567+%2b+568_45-NQ-CP.doc",
+      "path": "raw/congbao/33667/2021_567---568_45-NQ-CP.doc",
+      "sha256": "dc92e3732fee6c3b0a2c7a08cd2fbd3f07e63414efe2d1d7553b302bfe23822c",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

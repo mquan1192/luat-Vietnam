@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30782",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-894-nq-ubtvqh14-30782.htm",
+  "fetched_at": "2026-12-13T23:32:51.329878334Z",
+  "page_sha256": "c8b9dbf0e436ae898c9988a1757501b1fce068cf7da0336329c5d6f856b625e8",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/02/2020",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "894/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Khánh Hòa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-30777.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2020-02-29",
+  "files": [
+    {
+      "name": "2020_251 + 252_894-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzzox5D-4uk3OxX5fzgwjZfU78KqAuDNZOxt8ltwMcF11TZdglAa5rHdwjoQVTYG2dueU1Mx0qUGP25YFbcNLPA~~&file_name=2020_251+%2b+252_894-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_251 + 252_894-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzzox5D-4uk3OxX5fzgwjZZb3ocMTh36t4LE-UBTxHTSI74CgYkkmiohIufqzCuEAF_y5GwJYszTzFzgP8kkn5w~~&file_name=2020_251+%2b+252_894-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30782/2020_251---252_894-NQ-UBTVQH14.doc",
+      "sha256": "483a9a8828def2072a89bdd94cd43211204b250697cb604aabaa16348f9fa7fc",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

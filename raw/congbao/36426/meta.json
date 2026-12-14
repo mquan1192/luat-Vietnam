@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36426",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-12-2021-ubtvqh15-36426.htm",
+  "fetched_at": "2026-12-13T23:14:07.012704060Z",
+  "page_sha256": "9a2191eb55ffd22f7288b92d2bde7c5b8ccb095bf3f78ff79bc22d5a4a0696da",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "30/12/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "12/2021/UBTVQH15",
+    "Trích yếu": "về việc cho phép thực hiện một số cơ chế, chính sách trong lĩnh vực y tế để phục vụ công tác phòng, chống dịch COVID-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-36425.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2022-01-14",
+  "files": [
+    {
+      "name": "2022_53 + 54_12-2021-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhN1jxrNoReoG5QJizSYC_PMX2nERaAzXf8OeMLR2hNEu56IoeHk84YsZSpNvGPSF1I6AfJYTtNhvYUnFFaQhKQ~~&file_name=2022_53+%2b+54_12-2021-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_53 + 54_12-2021-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhN1jxrNoReoG5QJizSYC_H2Up_UEY_0W7l4KsljSLMI8eQUuokKV64HBsuBI4FQn6K7_4r-BSbvzIFCLXfabBQ~~&file_name=2022_53+%2b+54_12-2021-UBTVQH15.doc",
+      "path": "raw/congbao/36426/2022_53---54_12-2021-UBTVQH15.doc",
+      "sha256": "3c7251121a577f5e75a9a94cd12d7b4933cbc65730a1c88aef2a25d249449d07",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

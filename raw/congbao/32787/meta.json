@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32787",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1105-nq-ubtvqh14-32787.htm",
+  "fetched_at": "2026-12-13T23:23:09.467967052Z",
+  "page_sha256": "0f5f08358ce7c2a1f594df88018978e228e824f70cf1ea38a4dd84591e93d6f0",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1105/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Hưng Yên khóa XVI, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-32782.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2021-01-03",
+  "files": [
+    {
+      "name": "2021_11 + 12_1105-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt-73GqD04Wi2NbIhFiS4LKIhKXeQ0oAskL-4xPh3_7w1kAPdDYhNMUom1q6wqB7IdQu8B-D2PySpRnqsJQRj2w~~&file_name=2021_11+%2b+12_1105-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_11 + 12_1105-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt-73GqD04Wi2NbIhFiS4LCspG8sku3qoZ_QD7fUxlBRpf4uVJxwcZDME3AevhSOi0RHtMVGQo5hx9gUyh982HQ~~&file_name=2021_11+%2b+12_1105-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32787/2021_11---12_1105-NQ-UBTVQH14.doc",
+      "sha256": "d0cd15b5efe5007a737d454c3112e3a9bcd254d93cbf7f577f3e8ecf48cbe4e2",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

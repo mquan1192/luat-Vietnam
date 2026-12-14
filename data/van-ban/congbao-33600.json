@@ -1,0 +1,77 @@
+{
+  "id": "congbao-33600",
+  "so_ky_hieu": "139/2021/QH14",
+  "loai": "Nghị quyết",
+  "co_quan": "QUỐC HỘI",
+  "ngay_ban_hanh": "2021-04-01",
+  "ngay_hieu_luc": "2021-04-01",
+  "trich_yeu": "bầu một số Phó Chủ tịch Quốc hội khóa XIV.",
+  "nguoi_ky": "VƯƠNG ĐÌNH HUỆ",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-139-2021-qh14-33600.htm",
+    "fetched_at": "2026-12-13T23:18:43.048660493Z",
+    "page_sha256": "6fe2ca8d17d4b6b7154af37c72db1be646bf449b62584cd2137b995881f56573",
+    "cong_bao": "Công báo số 545 + 546 ngày 2021-04-16",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/545-546-33598.htm",
+    "files": [
+      {
+        "name": "2021_545 + 546_139-2021-QH14.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRApmz6dUcfzwXwsRQvJTCGubZ1ta-b47rGPTLaGuxuiPSQCJtfuxNumj0Vh-wyiRiTA-uppUyKT_S17WSFMbl9Q~~&file_name=2021_545+%2b+546_139-2021-QH14.pdf"
+      },
+      {
+        "name": "2021_545 + 546_139-2021-QH14.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRApmz6dUcfzwXwsRQvJTCGhiaK8ffJebkr_w9u-G9BNL7dsDz-5Nf4faar3PTOYq8gKj68VDAt-HeBQP8d5gv5w~~&file_name=2021_545+%2b+546_139-2021-QH14.doc",
+        "path": "raw/congbao/33600/2021_545---546_139-2021-QH14.doc",
+        "sha256": "748407ff8121f0a48e65b4084acf43f56a88a0527e4a9585fb8e6452faf1b630",
+        "bytes": 589824,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/139-2021-qh14.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| QUỐC HỘI Nghị quyết số: 139/2021/QH14 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "NGHỊ QUYẾT",
+        "Bầu một số Phó Chủ tịch Quốc hội khóa XIV",
+        "QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 65/2020/QH14;",
+        "Căn cứ Nội quy kỳ họp Quốc hội ban hành kèm theo Nghị quyết số 102/2015/QH13 ngày 24 tháng 11 năm 2015 của Quốc hội;",
+        "Căn cứ Tờ trình số 847/TTr-UBTVQH14 ngày 31 tháng 3 năm 2021 của Ủy ban Thường vụ Quốc hội;",
+        "Căn cứ Biên bản kết quả kiểm phiếu bầu một số Phó Chủ tịch Quốc hội khóa XIV ngày 01 tháng 4 năm 2021,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Bầu các đại biểu Quốc hội khóa XIV có tên sau đây giữ chức vụ Phó Chủ tịch Quốc hội khóa XIV:",
+        "1. Ông Trần Thanh Mẫn.",
+        "2. Ông Nguyễn Đức Hải.",
+        "3. Ông Nguyễn Khắc Định."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành kể từ khi được Quốc hội biểu quyết thông qua."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 11 thông qua ngày 01 tháng 4 năm 2021.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "Vương Đình Huệ"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

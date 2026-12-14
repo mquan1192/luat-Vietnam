@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30170",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-814-nq-ubtvqh14-30170.htm",
+  "fetched_at": "2026-12-13T23:36:32.511184549Z",
+  "page_sha256": "7d3b4c336c79709800e0514c7741b065037a8ae99140404a03713021c9b1f403",
+  "attrs": {
+    "Công báo": "973 + 974",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "814/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Thái Nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/973-974-30167.htm",
+  "cong_bao_title": "Công báo số 973 + 974 ngày 2019-12-19",
+  "files": [
+    {
+      "name": "2019_973 + 974_814-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW3YZR7A1je4oOoJAZmFA02z75XxiUe8usnuCG_Lp31LrKH1bI-DGa8cdlP44HrXD_jmdHjpUIgHPtrclZZP24A~~&file_name=2019_973+%2b+974_814-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_973 + 974_814-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW3YZR7A1je4oOoJAZmFA0-4NR8NSKB5qSaMQ8d-q3elr9czdogsmqD9FE3CCKh4G4t8IVj2L3btcqnrjhcwC0g~~&file_name=2019_973+%2b+974_814-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30170/2019_973---974_814-NQ-UBTVQH14.doc",
+      "sha256": "0990b6e6933be61578f475cb10f4cfd4a21d2c00826d65ba0434d9754cb3fc4f",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

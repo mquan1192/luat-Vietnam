@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36924",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-25-nq-cp-36924.htm",
+  "fetched_at": "2026-12-13T23:13:19.329427216Z",
+  "page_sha256": "e9dfcbff737d02aa9650740b6086f2100b629b6a33a9c4fe358bc4edf60b277b",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/03/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "25/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-36922.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2022-03-24",
+  "files": [
+    {
+      "name": "2022_275 + 276_25-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPCKDCjKKtIxE48s6_7Pi3zWjucckPiHlUtO0S2_pkj5aibwvwKsktsc5ESUuvIxC&file_name=2022_275+%2b+276_25-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_275 + 276_25-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPCKDCjKKtIxE48s6_7Pi36A_8s3TcZ5dOs9pSHGBkzhtHDj3bp9y7j41NI3fPZ4r&file_name=2022_275+%2b+276_25-NQ-CP.doc",
+      "path": "raw/congbao/36924/2022_275---276_25-NQ-CP.doc",
+      "sha256": "c8fcedb742044208faf1cd9e6d7a9e751d801bee3e4e50657528cf826c16209e",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

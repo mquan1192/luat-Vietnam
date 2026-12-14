@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32801",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1117-nq-ubtvqh14-32801.htm",
+  "fetched_at": "2026-12-13T23:22:32.530709599Z",
+  "page_sha256": "0eea201d6ecca574a30ab82cb8bd98f7ad6d18bd780ebfde38262e47ea9e2c8b",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1117/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Vĩnh Phúc khóa XVI, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-32794.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2021-01-04",
+  "files": [
+    {
+      "name": "2021_15 + 16_1117-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjZDkh1o_GYaR0zeQI1gPdG6nVcNjrY0GUDtAk_mhpQ8xq7IE7qwZ0t72BT02DEYokZbnDCJ6y8BjMhyf_kX6qg~~&file_name=2021_15+%2b+16_1117-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_15 + 16_1117-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjZDkh1o_GYaR0zeQI1gPdJAwBAMguIcsY9O64zCPRl6G4c43B0P4EMrzVdzHb8NLAXXfSUuk9DUU8gscCH2i3w~~&file_name=2021_15+%2b+16_1117-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32801/2021_15---16_1117-NQ-UBTVQH14.doc",
+      "sha256": "7a2cef23e153e5c5f2c8aa2519ecb02eaec3a883bf98673d7a22c807fe648055",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

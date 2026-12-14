@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4001",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-44-nq-cp-4001.htm",
+  "fetched_at": "2026-12-14T00:04:55.577921668Z",
+  "page_sha256": "5c657997e1d38b7ca57de30a2be09293af6692a0b700188d743e683f00d4ac02",
+  "attrs": {
+    "Công báo": "187 + 188",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/03/2013",
+    "Ngày hiệu lực": "29/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "44/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) Thành phố Hải Phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/187-188-3995.htm",
+  "cong_bao_title": "Công báo số 187 + 188 ngày 2013-04-10",
+  "files": [
+    {
+      "name": "2013_187 + 188-44_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR57iBEKwxDoGDzA3vjgDDagw5SgodHHgfuA3ZvloDJs7pBtXgCmxxg5VdYD228Fo-&file_name=2013_187+%2b+188-44_NQ-CP.pdf",
+      "path": "raw/congbao/4001/2013_187---188-44_NQ-CP.pdf",
+      "sha256": "0f54bf98f1213994bbef4a639004fc982b0d1a695766d4d936a6fd22c48b690f",
+      "bytes": 397826,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18254",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-102-2015-qh13-18254.htm",
+  "fetched_at": "2026-12-13T23:54:24.874772856Z",
+  "page_sha256": "f5393cc9b02a10c715f57d32433176a3941aa19b84de7d367ad340d6f496ff51",
+  "attrs": {
+    "Công báo": "1211+1212",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "102/2015/QH13",
+    "Trích yếu": "ban hành nội quy kỳ họp Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12111212-18253.htm",
+  "cong_bao_title": "Công báo số 1211+1212 ngày 2015-12-20",
+  "files": [
+    {
+      "name": "102_2015_QH13(12847).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmLt1-OysO4Vn9bScAV3x5JFIJqLb13de1x4Lxf2VWIA8dXK0AkLJ92WTHsuu5fb3&file_name=102_2015_QH13(12847).pdf",
+      "path": "raw/congbao/18254/102_2015_QH13-12847-.pdf",
+      "sha256": "8f68fef168a580bd5fffe3e1eaccdc19ff9c7d62bc361b0279623c9705dbdc55",
+      "bytes": 21184943,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

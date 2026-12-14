@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31565",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-104-2020-qh14-31565.htm",
+  "fetched_at": "2026-12-13T23:29:57.584105606Z",
+  "page_sha256": "82afa928b0978b2cf0e184754b30552b12309f51f02804d74e51e64822f4745d",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "104/2020/QH14",
+    "Trích yếu": "gia nhập Công ước số 105 của Tổ chức Lao động quốc tế về Xóa bỏ lao động cưỡng bức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-31562.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2020-07-08",
+  "files": [
+    {
+      "name": "2020_665 + 666_104-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVEfqtoTYkS2K-8-B-ez1GTyc53BlQLc5cOQPZBu25v9_tcsIzps2NO0OmYmocB5jSXpnOF_LWYG7WTwiUocO8A~~&file_name=2020_665+%2b+666_104-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_665 + 666_104-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVEfqtoTYkS2K-8-B-ez1GRL7e1kfU0dvcHljZOB1xcx_zKK29BpyF4_bAaHUItRX9lgzN3sQKgt__YDLtwVIVw~~&file_name=2020_665+%2b+666_104-2020-QH14.doc",
+      "path": "raw/congbao/31565/2020_665---666_104-2020-QH14.doc",
+      "sha256": "7f0620200891ab3a6fd1774ba044035902a3b3f86a2c3d516f839a356324f3f8",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

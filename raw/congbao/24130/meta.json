@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24130",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-45-2017-qh14-24130.htm",
+  "fetched_at": "2026-12-13T23:51:23.023866858Z",
+  "page_sha256": "842ce59e8194b188385297ab58ee12785fb630f16da35247bbe4c83029d81c48",
+  "attrs": {
+    "Công báo": "491 + 492",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/06/2017",
+    "Ngày hiệu lực": "21/06/2017",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "45/2017/QH14",
+    "Trích yếu": "thành lập Đoàn giám sát “Việc thực hiện chính sách, pháp luật về quản lý, sử dụng vốn, tài sản nhà nước tại doanh nghiệp và cổ phần hóa doanh nghiệp nhà nước giai đoạn 2011 - 2016”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/491-492-24124.htm",
+  "cong_bao_title": "Công báo số 491 + 492 ngày 2017-07-15",
+  "files": [
+    {
+      "name": "2017_491 + 492_45-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDiRpleF2Hj5wVy4UnadB7zkbsUWPtzTsc058tUZta5b8TlOTZP9Dxm0E2Bq7JYokv_lN1tgoo0I039_7Q1QXag~~&file_name=2017_491+%2b+492_45-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_491 + 492_45-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDiRpleF2Hj5wVy4UnadB7x-35yB86mVflFpMZu7HYfdYurxOkfI-E1KwOiHHgbX388aw6VzrZuLrm2kf1WN4HQ~~&file_name=2017_491+%2b+492_45-2017-QH14.doc",
+      "path": "raw/congbao/24130/2017_491---492_45-2017-QH14.doc",
+      "sha256": "8902ee5cb16d6966471a8e5406849526352894f304fa2d68611cf0646bfb81da",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

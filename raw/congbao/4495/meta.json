@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4495",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-601-qd-ttg-4495.htm",
+  "fetched_at": "2026-12-14T00:24:52.100683106Z",
+  "page_sha256": "40a08dc631382d89acd705d3ac75fc890b916a0a5cfd47889af4c4a1c2ef9bc0",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/04/2013",
+    "Ngày hiệu lực": "17/04/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "601/QĐ-TTg",
+    "Trích yếu": "về việc thành lập Quỹ Phát triển doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-4481.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2013-04-30",
+  "files": [
+    {
+      "name": "2013_225 + 226-601_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRih4belc1HURmu_jPc4eEmadzRL2DUrK-eQf5dtj5XrZAFdaZ2-akAsfmcWw1Kf7L&file_name=2013_225+%2b+226-601_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4495/2013_225---226-601_QĐ-TTg.pdf",
+      "sha256": "3a6f2655b8e52144565d6306a1cdf63730c7aa1373e99e7c01cd98cc53678eae",
+      "bytes": 243881,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

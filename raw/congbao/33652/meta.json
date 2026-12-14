@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33652",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-157-2021-qh14-33652.htm",
+  "fetched_at": "2026-12-13T23:17:42.520394460Z",
+  "page_sha256": "837cc98a32886d8d0c337aef41307d2c3403321cf98474e8a93620a850601435",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2021",
+    "Ngày hiệu lực": "08/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "157/2021/QH14",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc bổ nhiệm một số Phó Thủ tướng, một số Bộ trưởng và một số thành viên Chính phủ nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-33649.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2021-04-28",
+  "files": [
+    {
+      "name": "2021_565 + 566_157-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0MZ6wE6_7hn7sFiw7QZmu_Y0zJPiZfachqun4R0SlFfmoWirUS-x_yi0d0pJ0dgVbNZtSddQg2kpn32auc6FQA~~&file_name=2021_565+%2b+566_157-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_565 + 566_157-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0MZ6wE6_7hn7sFiw7QZmu8bvrM9pt9U-jIRxZdRqFgv5ISk-Fl4fWh8BoMVDZJsM4SE6fWTiSlvpXWgGkJ9bBw~~&file_name=2021_565+%2b+566_157-2021-QH14.doc",
+      "path": "raw/congbao/33652/2021_565---566_157-2021-QH14.doc",
+      "sha256": "4e9d7ff85f1046ef29a32ea9c6db44539769231f19b3887b47f34375fa558ae7",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

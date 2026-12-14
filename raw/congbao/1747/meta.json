@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1747",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-138-nq-cp-1747.htm",
+  "fetched_at": "2026-12-14T00:02:32.337411661Z",
+  "page_sha256": "af2ef4c85d38655d1b9b077591f34abe6219be9acdfefab624d0c1ecffb27f55",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/12/2013",
+    "Ngày hiệu lực": "29/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "138/NQ-CP",
+    "Trích yếu": "về việc thành lập phường Ái Quốc và phường Thạch Khôi thuộc thành phố Hải Dương, tỉnh Hải Dương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1731.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2014-01-10",
+  "files": [
+    {
+      "name": "2014_71 + 72-138_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1SaJb2252xqZOtFA5Jgbngnq13ohAp2nZuKd8d4YK61VdXrGdWNDtFf7-XheozhP&file_name=2014_71+%2b+72-138_NQ-CP.pdf",
+      "path": "raw/congbao/1747/2014_71---72-138_NQ-CP.pdf",
+      "sha256": "6c158cdee83788d104a3d8372c642fef843c30f55f56c5200a4dfa257e3fd72d",
+      "bytes": 315594,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34524",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2021-ubtvqh15-34524.htm",
+  "fetched_at": "2026-12-13T23:15:45.950592866Z",
+  "page_sha256": "42fc03641f6b3df478cd3207e08ae87337c6989a3da6fa6f3952117b93983689",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/09/2021",
+    "Ngày hiệu lực": "22/09/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "02/2021/UBTVQH15",
+    "Trích yếu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2021"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-34523.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2021-10-05",
+  "files": [
+    {
+      "name": "2021_843 + 844_02-2021-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj8Yw1ykhBjaXpUag331chCaMDh6KyBWTsnKkJwDjxlb4K46oqQcSvf5qAqadOh_3A5jb7ILqxZz8_Po3IfRsAg~~&file_name=2021_843+%2b+844_02-2021-UBTVQH15.pdf"
+    },
+    {
+      "name": "2021_843 + 844_02-2021-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj8Yw1ykhBjaXpUag331chItlekr-RGmYl8fZ7_kSeq0SEYz-DsxWYtWDs5pNOmFKDMBdOYTmMaQ48EjmlVKkhA~~&file_name=2021_843+%2b+844_02-2021-UBTVQH15.doc",
+      "path": "raw/congbao/34524/2021_843---844_02-2021-UBTVQH15.doc",
+      "sha256": "e45881e52b7cf084e326d4b237b368c30b83165a4698f5feeac06cefc187e44f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39915",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-117-nq-cp-39915.htm",
+  "fetched_at": "2026-12-13T23:06:24.409453761Z",
+  "page_sha256": "5d4494718d80492f14bb380d7c5e9fafa4d8620193f671884a2377bde53170ca",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/07/2023",
+    "Ngày hiệu lực": "30/07/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "117/NQ-CP",
+    "Trích yếu": "ban hành Kế hoạch thực hiện sắp xếp đơn vị hành chính cấp huyện, cấp xã giai đoạn 2023 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-39913.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2023-08-07",
+  "files": [
+    {
+      "name": "2023_899 + 900_117-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM9J9TTKQKTb0vTZ363ZAPS52m8gaLYLodMhOGUb1stGFqmucyYux_w8a_JNIqnR_&file_name=2023_899+%2b+900_117-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_899 + 900_117-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM9J9TTKQKTb0vTZ363ZAPQ3MxqzV24at-QIhnYfAGVklCCcwPP7mddcNXbY9IEbf&file_name=2023_899+%2b+900_117-NQ-CP.doc",
+      "path": "raw/congbao/39915/2023_899---900_117-NQ-CP.doc",
+      "sha256": "02beffcbad143b35bdc118d4d9981ee4f69758e6289e5aa152b9e547b0cfe85c",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

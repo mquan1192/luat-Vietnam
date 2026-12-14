@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19522",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-134-2016-qh13-19522.htm",
+  "fetched_at": "2026-12-13T23:54:39.191568084Z",
+  "page_sha256": "113048f59c28952bb3fc27581ffc4eef59190cc1822f08e9b6b1337bb95f9709",
+  "attrs": {
+    "Công báo": "311 + 312",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/04/2016",
+    "Ngày hiệu lực": "09/04/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "134/2016/QH13",
+    "Trích yếu": "về điều chỉnh Quy hoạch sử dụng đất đến năm 2020 và Kế hoạch sử dụng đất kỳ cuối (2016 - 2020) cấp quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/311-312-19519.htm",
+  "cong_bao_title": "Công báo số 311 + 312 ngày 2016-05-01",
+  "files": [
+    {
+      "name": "134_2016_QH13(14035).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFDOnD7fz5kb1KDuQ_QrOczGv4N3_URmHVsFLhuHk32RwzvsDQbyk1W5kyP3Ql2GG&file_name=134_2016_QH13(14035).pdf",
+      "path": "raw/congbao/19522/134_2016_QH13-14035-.pdf",
+      "sha256": "583a5a261c1385ea2bfbd84f4cf95bfc68459cc43e46ad4cf6498e20ae89ba18",
+      "bytes": 3806435,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27678",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-69-2018-qh14-27678.htm",
+  "fetched_at": "2026-12-13T23:42:49.888797279Z",
+  "page_sha256": "9e6b16a3927c750049e51672a527a848fd0ab19e2a0564f3e609afaa5192a6f3",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/11/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "69/2018/QH14",
+    "Trích yếu": "về Kế hoạch phát triển kinh tế - xã hội năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-27677.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2018-12-03",
+  "files": [
+    {
+      "name": "2018_1073 + 1074_69-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWstKurTpjpRaiczfgP66mTZOWaGlNMvy91f8Bm6Q9062JrsX2UFo7Rv2TnhShg8vR6ZcgRbE-8XlNzUqKbOVFw~~&file_name=2018_1073+%2b+1074_69-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1073 + 1074_69-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWstKurTpjpRaiczfgP66mXoO94Uot7w78ZSby1GaZkVCn-XbnOioqAg7d4rfR84YIRQwUpgesSL9aAfOSGEP2Q~~&file_name=2018_1073+%2b+1074_69-2018-QH14.doc",
+      "path": "raw/congbao/27678/2018_1073---1074_69-2018-QH14.doc",
+      "sha256": "a39e3480ec09a475d353b02d1df56027d8b4b2b3d0166d9c5e14295367aefdc1",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

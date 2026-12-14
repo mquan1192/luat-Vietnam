@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2273",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-22-nq-cp-2273.htm",
+  "fetched_at": "2026-12-14T00:05:16.781161808Z",
+  "page_sha256": "c29919887481a91e0c6220ed50b104bb490e8c54d00964e03db7ce3a77e9319a",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/02/2013",
+    "Ngày hiệu lực": "07/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "22/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Quảng Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-2254.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2013-02-20",
+  "files": [
+    {
+      "name": "2013_121 + 122-22_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjHRhhxnrzC-WQRoeinA5T5o9mmYncPVyJ44NIGW_MyGytYogtu3P46Ox7agGObsf&file_name=2013_121+%2b+122-22_NQ-CP.pdf",
+      "path": "raw/congbao/2273/2013_121---122-22_NQ-CP.pdf",
+      "sha256": "5654d304b57e6d79f788842c659a7c53af9096720767df026731d69317a3142d",
+      "bytes": 432760,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

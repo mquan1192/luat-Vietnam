@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44876",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-138-nq-cp-44876.htm",
+  "fetched_at": "2026-12-13T22:50:43.474375609Z",
+  "page_sha256": "ffe4e0e01e7478ea3d82fba8380c3e57ad9eb0c2c329f423ae08d848a535cf7b",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/05/2025",
+    "Ngày hiệu lực": "16/05/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "138/NQ-CP",
+    "Trích yếu": "ban hành Kế hoạch hành động của Chính phủ thực hiện Nghị quyết số 68-NQ/TW ngày 04 tháng 5 năm 2025 của Bộ Chính trị về phát triển kinh tế tư nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-44872.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2025-05-26",
+  "files": [
+    {
+      "name": "2025_707 + 708_138-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxi-v3tXhltEDyZPJxwfTRpb_JELO_8akZLT44d8TsPHS1cb549YyCA3p5GzOBlcw&file_name=2025_707+%2b+708_138-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_707 + 708_138-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxi-v3tXhltEDyZPJxwfTRq8cC94z-8kzFzn1uFkIhFFcXbWf-suk9Moawz6yxEZh&file_name=2025_707+%2b+708_138-NQ-CP.doc",
+      "path": "raw/congbao/44876/2025_707---708_138-NQ-CP.doc",
+      "sha256": "ff73caf4b7b80058ed392252cf9df6165f84780736fe5cfb3ee1735d81cfcd52",
+      "bytes": 360448,
+      "content_type": "application/msword"
+    }
+  ]
+}

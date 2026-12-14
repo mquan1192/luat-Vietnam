@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26294",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-23-nq-cp-26294.htm",
+  "fetched_at": "2026-12-13T23:48:40.974699839Z",
+  "page_sha256": "0c0f0f6e65d35470eb91214e6e94ff5838a6a692a26fc106b71768aae4accc92",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2018",
+    "Ngày hiệu lực": "08/04/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "23/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-26290.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2018-04-29",
+  "files": [
+    {
+      "name": "2018_531 + 532_23-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs8aEsb9G8C276spf5RuR3p08zJZ2Y2Djc3cw30Eam-_omIGM8dhY75PhQbro7pl6&file_name=2018_531+%2b+532_23-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_531 + 532_23-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs8aEsb9G8C276spf5RuR3m2-Ur9dmQhlBXgj219nCqO7V3aNCVp4hr8xmLQhlTQk&file_name=2018_531+%2b+532_23-NQ-CP.doc",
+      "path": "raw/congbao/26294/2018_531---532_23-NQ-CP.doc",
+      "sha256": "1ca48279f002d60d272bffe21433d169cf5a514cb8bad9f9024635013eac79b4",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

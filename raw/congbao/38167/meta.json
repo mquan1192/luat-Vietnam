@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38167",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-143-nq-cp-38167.htm",
+  "fetched_at": "2026-12-13T23:09:58.895510338Z",
+  "page_sha256": "be7779879c460708ee76428c71d0769ac674582920d788b68e8c45d1251bc7db",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/11/2022",
+    "Ngày hiệu lực": "04/11/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "143/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-38159.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2022-11-17",
+  "files": [
+    {
+      "name": "2022_843 + 844_143-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrgjKrQ1K7mbe_HYiQNGejXIDu_HFd7ovPtjgWX_jXxa7mcumNjoaGpxaVMDlO6LH&file_name=2022_843+%2b+844_143-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_843 + 844_143-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrgjKrQ1K7mbe_HYiQNGejQGYnCdGFZ_MevLOBVggX20H3z44j61-3sWrn2bQGD04&file_name=2022_843+%2b+844_143-NQ-CP.doc",
+      "path": "raw/congbao/38167/2022_843---844_143-NQ-CP.doc",
+      "sha256": "3cd7d3cc51060f6d6ba899fd82dad8147863b99126658c1e0b4ffd14bb96f089",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

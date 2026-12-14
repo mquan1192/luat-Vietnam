@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6141",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-nq-cp-6141.htm",
+  "fetched_at": "2026-12-14T00:14:16.259494368Z",
+  "page_sha256": "1c7ea1ddfe1f449b292837065eec9694aea9e1387d8ac03e909393db24ae6758",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/12/2010",
+    "Ngày hiệu lực": "09/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "49/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa các thủ tục thuộc thẩm quyền giải quyết của Bảo hiểm xã hội Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-6139.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2010-12-25",
+  "files": [
+    {
+      "name": "2010_733 + 734-49_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ke6lIT-F0mj-IPGQHShWS3L0gEcaxoHJSIS6_kesPwsYvXmuiy-Hkw4rLpsWFnx&file_name=2010_733+%2b+734-49_NQ-CP.pdf",
+      "path": "raw/congbao/6141/2010_733---734-49_NQ-CP.pdf",
+      "sha256": "c51fe2b5ad70169d952cc0fa5f4c51eda55e20f38f27dcf35d6c5eccbf59b19a",
+      "bytes": 2012654,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

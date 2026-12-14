@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46213",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-273-nq-cp-46213.htm",
+  "fetched_at": "2026-12-13T22:42:40.274259565Z",
+  "page_sha256": "508b88aa56ce366e71f74883a9ba308d6ada0a0531641f754ff5f4d844a455bc",
+  "attrs": {
+    "Công báo": "1383 + 1384",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/09/2025",
+    "Ngày hiệu lực": "09/09/2025",
+    "Người ký": "NGUYỄN TẤN DŨNG - Phạm Minh Chính",
+    "Số, ký hiệu": "273/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1383-1384-46212.htm",
+  "cong_bao_title": "Công báo số 1383 + 1384 ngày 2025-09-24",
+  "files": [
+    {
+      "name": "2025_1383 + 1384_273-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYI0FVHUAXGTWN9UsZXGH2ltk7z2A8jw26Aj5NTrLp_4h0fnliDln6LXhwgIxGnDQ&file_name=2025_1383+%2b+1384_273-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1383 + 1384_273-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYI0FVHUAXGTWN9UsZXGH2mWeH-gM5Gcz2rpLMONm0My-MbHBZ-GLZArSRgbn8b32&file_name=2025_1383+%2b+1384_273-NQ-CP.doc",
+      "path": "raw/congbao/46213/2025_1383---1384_273-NQ-CP.doc",
+      "sha256": "789fc5e1f4e9f154a4362ca9fff14a8f3e4c63188a097340666f288a8e9a2a9f",
+      "bytes": 720384,
+      "content_type": "application/msword"
+    }
+  ]
+}

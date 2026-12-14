@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33010",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1124-nq-ubtvqh14-33010.htm",
+  "fetched_at": "2026-12-13T23:22:15.816157701Z",
+  "page_sha256": "df47f1dc8fb55ad2b1762a1a69cd4b66e3766a41f5c3a07477a7aedaf2d31df0",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1124/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Chủ tịch Hội đồng nhân dân tỉnh Bắc Giang khóa XVIII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-33006.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2021-01-28",
+  "files": [
+    {
+      "name": "2021_123 + 124_1124-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj1buQyXzjYkE3qgzaJjG1famiG4kiHNUwlxD_gu2nHGK8ZxpEowdNNMlSR5Su37W7dUslFS4di1HaO7KQL7nMQ~~&file_name=2021_123+%2b+124_1124-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_123 + 124_1124-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj1buQyXzjYkE3qgzaJjG1Wl3_rWOWeUWLDY-AB97OVn7FpmEJC-eBSzjG2Hn4p9eVNOfNC9fAW2NRRpxdRQD7w~~&file_name=2021_123+%2b+124_1124-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33010/2021_123---124_1124-NQ-UBTVQH14.doc",
+      "sha256": "4f0dbbb39b7849acd4e126633e2b0145dfc883b2a71bab1784e882abda1fc783",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

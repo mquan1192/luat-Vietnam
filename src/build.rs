@@ -192,8 +192,14 @@ const NOTE_THIN: &str =
     "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.";
 
 fn finish(nodes: Vec<Node>, note: Option<String>) -> (Vec<Node>, Option<String>) {
-    let lines: usize = nodes.iter().map(|n| n.noi_dung.len()).sum();
-    let thin = !nodes.iter().any(|n| n.kind == Kind::Dieu) && lines < 40;
+    // Trang bìa / lệnh công bố chỉ vài trăm chữ. Đếm chữ thay vì đếm đoạn: Chỉ thị, Nghị quyết
+    // cá biệt không chia điều, chỉ có ít đoạn dài nhưng vẫn là toàn văn.
+    let words: usize = nodes
+        .iter()
+        .flat_map(|n| n.noi_dung.iter())
+        .map(|l| l.split_whitespace().count())
+        .sum();
+    let thin = !nodes.iter().any(|n| n.kind == Kind::Dieu) && words < 600;
     if thin {
         (nodes, Some(NOTE_THIN.to_string()))
     } else {

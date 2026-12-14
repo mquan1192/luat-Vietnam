@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37115",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2022-nq-hdtp-37115.htm",
+  "fetched_at": "2026-12-13T23:12:58.368243884Z",
+  "page_sha256": "0b826bf1fad201b7fd44691c60af7fb1be7089d0bce7499452e2d58777574eab",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/04/2022",
+    "Ngày hiệu lực": "10/05/2022",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "01/2022/NQ-HĐTP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị quyết số 02/2018/NQ-HĐTP ngày 15 tháng 5 năm 2018 của Hội đồng Thẩm phán Tòa án nhân dân tối cao hướng dẫn áp dụng Điều 65 của Bộ luật Hình sự về án treo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-37112.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2022-05-23",
+  "files": [
+    {
+      "name": "2022_353 + 354_01-2022-NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_hnLv7gDB-5N00NmWy_Ly_Lf0_R6zi--I4C6Dm49zRNSSFW3EXlnFbU0GDiugTgB8WhsBjqFMQd9vrkxu4eUTQ~~&file_name=2022_353+%2b+354_01-2022-NQ-H%c4%90TP.pdf"
+    },
+    {
+      "name": "2022_353 + 354_01-2022-NQ-HĐTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_hnLv7gDB-5N00NmWy_Ly9y_YgYFKJ1tNjTVjJXxVI84o0ED5-wCjT4iYHB52gVGqM0pukLctKbFEokpLJzABQ~~&file_name=2022_353+%2b+354_01-2022-NQ-H%c4%90TP.doc",
+      "path": "raw/congbao/37115/2022_353---354_01-2022-NQ-HĐTP.doc",
+      "sha256": "4b9df1d8bfc9882762a8b4451596da9ea37a870cd9664c313c378f983528189c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

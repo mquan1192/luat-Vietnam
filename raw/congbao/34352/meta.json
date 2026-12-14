@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34352",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2021-ubtvqh15-34352.htm",
+  "fetched_at": "2026-12-13T23:15:54.742996914Z",
+  "page_sha256": "a6032afe30e811ae1a9a8b98053b3880f30c696a2212d81b62248eaba64f752c",
+  "attrs": {
+    "Công báo": "809 + 810",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/09/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "01/2021/UBTVQH15",
+    "Trích yếu": "quy định về các nguyên tắc, tiêu chí và định mức phân bổ dự toán chi thường xuyên ngân sách nhà nước năm 2022"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/809-810-34351.htm",
+  "cong_bao_title": "Công báo số 809 + 810 ngày 2021-09-19",
+  "files": [
+    {
+      "name": "2021_809 + 810_01-2021-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRamjTEmnPfaZlluqx0EqG6hkUuEj7rw-hp_NGs8yrgsTzupmnvihQIJvJsxk6V2nJOwZPw6Qtp3aCqj0sO116Dg~~&file_name=2021_809+%2b+810_01-2021-UBTVQH15.pdf"
+    },
+    {
+      "name": "2021_809 + 810_01-2021-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRamjTEmnPfaZlluqx0EqG6ur1FHwfxqdGQt1afFytuoevc9OAhIAXJc_xVubUN7--5i2Ea3uojspn4GVK2lpV8w~~&file_name=2021_809+%2b+810_01-2021-UBTVQH15.doc",
+      "path": "raw/congbao/34352/2021_809---810_01-2021-UBTVQH15.doc",
+      "sha256": "8d67ae5b216cb584f651f17b73e3d130a5cbc93be23910b4aec581dcbc8e0b66",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

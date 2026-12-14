@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34160",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-17-2021-qh15-34160.htm",
+  "fetched_at": "2026-12-13T23:16:45.625345622Z",
+  "page_sha256": "51e1853af0fa633e4b2bb06f4efe717102349a1b9a9bcaf8b0b691bb6f30aef7",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/07/2021",
+    "Ngày hiệu lực": "27/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "17/2021/QH15",
+    "Trích yếu": "chương trình xây dựng luật, pháp lệnh năm 2022, điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2021"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-34156.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2021-08-19",
+  "files": [
+    {
+      "name": "2021_719 + 720_17-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJfniI_vHp5wxa6y7_VZG3XG7RcYMYZI1MnlYNAL6OEQaZVDMdLnl7EctK5aB2TOQVP314fpyVbJyagts4qqoxA~~&file_name=2021_719+%2b+720_17-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_719 + 720_17-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJfniI_vHp5wxa6y7_VZG3Tz4e8T7SSuoMg5CsXsqiVDx_e6ItXCM_pBvcoRNLSRICU-H1vIJ7kfJCORCWRG1sg~~&file_name=2021_719+%2b+720_17-2021-QH15.doc",
+      "path": "raw/congbao/34160/2021_719---720_17-2021-QH15.doc",
+      "sha256": "397876725f4971496c91e6c157dfa303601b6c686df78b4ee235f85584f45d85",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

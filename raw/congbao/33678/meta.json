@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33678",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-161-2021-qh14-33678.htm",
+  "fetched_at": "2026-12-13T23:17:33.761707109Z",
+  "page_sha256": "a117662875eb2a3aec2591aa3a970c305c61120ed36b5b3b461989265e111928",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2021",
+    "Ngày hiệu lực": "08/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "161/2021/QH14",
+    "Trích yếu": "về công tác nhiệm kỳ 2016 - 2021 của Quốc hội, Chủ tịch nước, các cơ quan của Quốc hội, Chính phủ, Tòa án nhân dân tối cao, Viện kiểm sát nhân dân tối cao và Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-33677.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2021-05-08",
+  "files": [
+    {
+      "name": "2021_573 + 574_161-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiUgxEWizSs1WtaqK5y5pvlE1H-dP7e09d30j0izvOoylqW6MBPZ4kIpry5JO2w4Xfxtsaq5i4Pok2rfgQWd7Qw~~&file_name=2021_573+%2b+574_161-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_573 + 574_161-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiUgxEWizSs1WtaqK5y5pvo5nmwRmQm9ilJA4uCNX0gHZ3dIwVIU32nCsAY8jpqA1gNGihT0etkrk9HwMANGCeg~~&file_name=2021_573+%2b+574_161-2021-QH14.doc",
+      "path": "raw/congbao/33678/2021_573---574_161-2021-QH14.doc",
+      "sha256": "941cf32513e21948e265ec8304d914be143f75c4efa902ad5c131f84bdbd0305",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

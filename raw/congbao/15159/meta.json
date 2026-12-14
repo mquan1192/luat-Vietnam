@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15159",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-07-nq-cp-15159.htm",
+  "fetched_at": "2026-12-14T00:08:06.782501736Z",
+  "page_sha256": "a60e7e660cea340571cde00e51cb4b95c336fbc68053e9902fd06ac6203d5cfb",
+  "attrs": {
+    "Công báo": "271 + 272",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/03/2012",
+    "Ngày hiệu lực": "09/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 2 năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-272-15151.htm",
+  "cong_bao_title": "Công báo số 271 + 272 ngày 2012-03-22",
+  "files": [
+    {
+      "name": "2012_271 + 272-07_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_jLucIX35hkxd3hvaQNt7n3ffV6bietSWPWH_wZFd3ef4-9f8z9gOnTHzjfkKojN&file_name=2012_271+%2b+272-07_NQ-CP.pdf",
+      "path": "raw/congbao/15159/2012_271---272-07_NQ-CP.pdf",
+      "sha256": "c19cbbf6f5ca5d79d59b164246c20168e2a9cc7d5a75c09c66840203ba07633b",
+      "bytes": 241081,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26398",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-41-nq-cp-26398.htm",
+  "fetched_at": "2026-12-13T23:48:12.442669934Z",
+  "page_sha256": "69a3a2a77946be59a13f2cc024c34546a5123575b0ea97c0ba3b3fa44b8cf6b9",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/05/2018",
+    "Ngày hiệu lực": "09/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Phú Thọ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-26395.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2018-05-21",
+  "files": [
+    {
+      "name": "2018_603 + 604_41-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWslBPEjSCloVJemxVg-pMZpJT-MfZqzjRuChCf2lprA1KyjNDAyevVAebkqAwcTC&file_name=2018_603+%2b+604_41-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_603 + 604_41-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWslBPEjSCloVJemxVg-pMU4CNVn_iDzzGXFkomzqBoi09cZM6nH8UjCIQ9G0VNft&file_name=2018_603+%2b+604_41-NQ-CP.doc",
+      "path": "raw/congbao/26398/2018_603---604_41-NQ-CP.doc",
+      "sha256": "55e0433559adfd29908a71f0e77ce55271148bd99443705cb19c07d5faf4de49",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

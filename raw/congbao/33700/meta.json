@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33700",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-nq-cp-33700.htm",
+  "fetched_at": "2026-12-13T23:17:13.170095058Z",
+  "page_sha256": "6d7c1c0802b6fb9b7762b02b055259c3ef816068b1f32fc3993c0188a193dced",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/05/2021",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "48/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-33705.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2021-05-16",
+  "files": [
+    {
+      "name": "2021_579 + 580_48-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKthtC9g0TayOmk45Qwtg2FWlg9omSnk2G3S74KlihMjI0zCcTKVbIS5aeoOpAv3h&file_name=2021_579+%2b+580_48-NQ-CP.doc",
+      "path": "raw/congbao/33700/2021_579---580_48-NQ-CP.doc",
+      "sha256": "32a3fcfac97a405cb319135c0459883b078ef254698b4dea03b8e063fff6a972",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_579 + 580_48-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKthtC9g0TayOmk45Qwtg2IK81WTF0Ew44kwSvmxkUygsgAy1fhxep-rzNyPqBx8q&file_name=2021_579+%2b+580_48-NQ-CP.pdf"
+    }
+  ]
+}

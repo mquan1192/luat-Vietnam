@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20642",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-14-2016-qh14-20642.htm",
+  "fetched_at": "2026-12-13T23:51:36.401271773Z",
+  "page_sha256": "df067b7cc4aeb1ae86f260ca42d86f92ace46da50602d524e237bb18c2df83d6",
+  "attrs": {
+    "Công báo": "891 + 892",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/07/2016",
+    "Ngày hiệu lực": "27/07/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "14/2016/QH14",
+    "Trích yếu": "về chương trình giám sát của Quốc hội năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/891-892-20639.htm",
+  "cong_bao_title": "Công báo số 891 + 892 ngày 2016-08-29",
+  "files": [
+    {
+      "name": "14_2016_QH14(15168).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU9hfugoQJxopwfbJxhUTYdiOzX6z7RBY3tV6IP2omx31L0GupmTm9KxCPI0SdYvV&file_name=14_2016_QH14(15168).pdf",
+      "path": "raw/congbao/20642/14_2016_QH14-15168-.pdf",
+      "sha256": "b5a71aea4dc4f7c50df311f1ce46f9f00573711f7ef5bbec05b01e0f3fc64fcb",
+      "bytes": 1783870,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

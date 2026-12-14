@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33048",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1151-nq-ubtvqh14-33048.htm",
+  "fetched_at": "2026-12-13T23:21:13.570952052Z",
+  "page_sha256": "19ec22d39b62a6447cbaea0b91640ea6c29d6971014f2a4f2588fa84e0b2e31d",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1151/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Long An khóa IX, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-33040.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_129 + 130_1151-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRniNXkHr_uj35nmuIM8N1mzxrxAGmXOSAymDJQCDkGeLLiN7W1WhW1s4bWtJlY-woq_AvQLDmThhCQu_4Uht4nw~~&file_name=2021_129+%2b+130_1151-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_129 + 130_1151-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRniNXkHr_uj35nmuIM8N1m8Xp8fII9L_C9uiKTDP3JyGhMtmiNVO3jmx3StQilZ8cWBmrvLIU3HhigtNcVWpCAQ~~&file_name=2021_129+%2b+130_1151-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33048/2021_129---130_1151-NQ-UBTVQH14.doc",
+      "sha256": "31abd2384bbe25fc26c8729426fb841fa91da325df6919203b0d85525aef1fe3",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

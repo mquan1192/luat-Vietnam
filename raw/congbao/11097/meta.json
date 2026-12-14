@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11097",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-83-nq-cp-11097.htm",
+  "fetched_at": "2026-12-14T00:10:12.430784285Z",
+  "page_sha256": "2f985a9b67d5a95ed96556c0a3f14747ff0f2a3bde59cb709b676c4fcb45f908",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/06/2011",
+    "Ngày hiệu lực": "05/06/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "83/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-11087.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2011-06-18",
+  "files": [
+    {
+      "name": "2011_369 + 370-83_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhtP5iUSK_qrv7QzCvz7I3ITw09gWVFxLH8DUBb8dF0mnfsH3WN4Lg9NeD2J8T84C&file_name=2011_369+%2b+370-83_NQ-CP.pdf",
+      "path": "raw/congbao/11097/2011_369---370-83_NQ-CP.pdf",
+      "sha256": "0cb61d979a8cd37434884488ae271e297e75c2d5a95bec4cd73c20a15544cbe4",
+      "bytes": 503428,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

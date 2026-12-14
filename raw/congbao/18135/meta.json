@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18135",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-58-2015-qd-ttg-18135.htm",
+  "fetched_at": "2026-12-13T23:53:26.166352648Z",
+  "page_sha256": "fccfa8c9c32d8374e53510d99244b87bef00e84973417cebcda008e5b59e5d0a",
+  "attrs": {
+    "Công báo": "1165+1166",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "58/2015/QĐ-TTg",
+    "Trích yếu": "quy định tiêu chuẩn, định mức, chế độ quản lý, sử dụng máy móc, thiết bị của cơ quan nhà nước, tổ chức, đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11651166-18127.htm",
+  "cong_bao_title": "Công báo số 1165+1166 ngày 2015-12-04",
+  "files": [
+    {
+      "name": "58_2015_QĐ-TTg(12731).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_1OYsCkKB6CJWmLPyvosWHrDUA9LFz1SWYpZn4_fAuVwVY1fSOChiIIpTW0abizm&file_name=58_2015_Q%c4%90-TTg(12731).pdf",
+      "path": "raw/congbao/18135/58_2015_QĐ-TTg-12731-.pdf",
+      "sha256": "d3c3eb0fd04ad60acce6236794b79544c37307850af4db27510f4740066d8846",
+      "bytes": 590222,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

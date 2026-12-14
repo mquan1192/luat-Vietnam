@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16123",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-15-nq-cp-16123.htm",
+  "fetched_at": "2026-12-14T00:07:43.328551186Z",
+  "page_sha256": "24b9b9f40a6ab756b15962c17610410aa6e118059e9a7bd8d9781d52a2bce58d",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2012",
+    "Ngày hiệu lực": "08/06/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "15/NQ-CP",
+    "Trích yếu": "về Chương trình hành động của Chính phủ thực hiện Nghị quyết số 12-NQ/TW ngày 16 tháng 01 năm 2012 của Hội nghị lần thứ tư Ban Chấp hành Trung ương Đảng (khóa XI) \"Một số vấn đề cấp bách về xây dựng Đảng hiện nay\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-16113.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2012-06-21",
+  "files": [
+    {
+      "name": "2012_399 + 400-15_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6EKd-Icnbqan07KlSmTCsZ4Z2bjrXDfRjYu50-0scOvzp0TEnBZ1dN7SFPAZrYW4&file_name=2012_399+%2b+400-15_NQ-CP.pdf",
+      "path": "raw/congbao/16123/2012_399---400-15_NQ-CP.pdf",
+      "sha256": "4ab952520a620c8e8fe7d30d578558f2e63e52cdbd68af5965b4773f77fa4e2e",
+      "bytes": 260619,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1326",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-11-nq-cp-1326.htm",
+  "fetched_at": "2026-12-14T00:05:43.967039979Z",
+  "page_sha256": "c8c080a03fbc4ad035130fdfa889d4ffab9f3d99e43c7c4863e823ad5bd8be5f",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "09/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "11/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020, kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tinh Hậu Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-1308.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_51 + 52-11_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWpAkPvlrDILCPytsSlRgIB9PKJVEoiBjeooT3-EK-vt6x5WF3Bv3IdOxf3rcYhkL&file_name=2013_51+%2b+52-11_NQ-CP.pdf",
+      "path": "raw/congbao/1326/2013_51---52-11_NQ-CP.pdf",
+      "sha256": "e24e52198099d199c0e058b5a8ea1a8fd21a19632ed7bd9f6b9fa15f6ef46d74",
+      "bytes": 363349,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

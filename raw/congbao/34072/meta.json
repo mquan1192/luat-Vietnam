@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34072",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-12-2021-qh15-34072.htm",
+  "fetched_at": "2026-12-13T23:16:55.569739973Z",
+  "page_sha256": "1ad16730f710ea5a8c44bdb8e3bb2770200c264d89c8c9b27c97374ba42d9293",
+  "attrs": {
+    "Công báo": "697 + 698",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/07/2021",
+    "Ngày hiệu lực": "26/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "12/2021/QH15",
+    "Trích yếu": "bầu Chánh án Tòa án nhân dân tối cao nhiệm kỳ 2021 - 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-34069.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2021-08-07",
+  "files": [
+    {
+      "name": "2021_697 + 698_12-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5AFSZxI0sFQe10ZcH01tZJTXOY3PlJJJKhu-_MP-IQiQga7CS2ZIvN45WDzsfYQzoTEJCIkQFxaDpOhNOpSyTw~~&file_name=2021_697+%2b+698_12-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_697 + 698_12-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5AFSZxI0sFQe10ZcH01tZEzHsnuD-tel1CIZYGKjw3hLi1EYdWVowBDubT5N_BJ5Y4uGIOkhZvrUjw44tYIKKQ~~&file_name=2021_697+%2b+698_12-2021-QH15.doc",
+      "path": "raw/congbao/34072/2021_697---698_12-2021-QH15.doc",
+      "sha256": "e29f9f6c126d74f0c2a3805229823c90c3aca8f8d6bb212fe34b527ef63128cf",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

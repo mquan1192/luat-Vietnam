@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29854",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-782-nq-ubtvqh14-29854.htm",
+  "fetched_at": "2026-12-13T23:37:49.705314511Z",
+  "page_sha256": "e3d7087172af53d012e558062c066794e7cab6d8561b685042f1ba60b6d3d9a6",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/10/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "782/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân tỉnh Bà Rịa -Vũng Tàu khóa VI, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-29847.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2019-10-30",
+  "files": [
+    {
+      "name": "2019_851 + 852_782-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUNIpIrLSrlq2iIDW6YxZy0I8O7z7M8s2legk5GcT8HVsKgX8lB9MR8FxCrjml5G4UB3s_y2_hrJsPYoSGqnu6w~~&file_name=2019_851+%2b+852_782-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_851 + 852_782-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUNIpIrLSrlq2iIDW6YxZy6PBmZAGoNLB9hSucy3_4a3P--wVTH_b9mo3mG1ROy4Z5kfulHjjUgiiOkThnAOEkA~~&file_name=2019_851+%2b+852_782-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/29854/2019_851---852_782-NQ-UBTVQH14.doc",
+      "sha256": "e262ad5536a1b9446ffc58a392750648e492877957cf0ad4c6de89a12e4b0235",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

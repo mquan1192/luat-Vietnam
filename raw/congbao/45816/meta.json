@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45816",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-230-nq-cp-45816.htm",
+  "fetched_at": "2026-12-13T22:43:25.373505863Z",
+  "page_sha256": "e6ab724fa913801593be24b065d0092c014d682a2d7271c0e05ec33db1952ab1",
+  "attrs": {
+    "Công báo": "1081 +1082",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/08/2025",
+    "Ngày hiệu lực": "10/08/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "230/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 7 năm 2025 và Hội nghị trực tuyến Chính phủ với địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1081-1082-45813.htm",
+  "cong_bao_title": "Công báo số 1081 +1082 ngày 2025-08-22",
+  "files": [
+    {
+      "name": "2025_1081 +1082_230-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNlEcEBO9oKGt8Hn74fz-Z2pqiX8AxNhSEy8btfCb-cR4FO4ydkO5NJcjmHABtt1c&file_name=2025_1081+%2b1082_230-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1081 +1082_230-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNlEcEBO9oKGt8Hn74fz-ZwwCjbRKOW06h5Eoo8nbtn7eIHcWi-qkZ779fRZ2qWrE&file_name=2025_1081+%2b1082_230-NQ-CP.doc",
+      "path": "raw/congbao/45816/2025_1081--1082_230-NQ-CP.doc",
+      "sha256": "8156b402b420a9bc3a2345ae2d91e26363c48afa147a3c4cf9ac9f47ef62b066",
+      "bytes": 316928,
+      "content_type": "application/msword"
+    }
+  ]
+}

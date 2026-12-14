@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9206",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-59-2011-qh12-9206.htm",
+  "fetched_at": "2026-12-14T00:10:04.390976416Z",
+  "page_sha256": "e7e03a737419c275b840f046e87030e156c74540c0846d0b24bcb8a156465a7f",
+  "attrs": {
+    "Công báo": "213 + 214",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/03/2011",
+    "Ngày hiệu lực": "29/03/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "59/2011/QH12",
+    "Trích yếu": "kỳ họp thứ chín, Quốc hội khóa XII (Từ ngày 21 đến ngày 29 tháng 3 năm 2011)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/213-214-9204.htm",
+  "cong_bao_title": "Công báo số 213 + 214 ngày 2011-04-19",
+  "files": [
+    {
+      "name": "2011_213 + 214-59_2011_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIMf17WpJmPd5JQII7KfsXt6fxa7hmflNQEkjVaMFL5j3KAo7R3ynAtu8j2GU6noi&file_name=2011_213+%2b+214-59_2011_QH12.pdf",
+      "path": "raw/congbao/9206/2011_213---214-59_2011_QH12.pdf",
+      "sha256": "d48beabd7f656e061668104474ac12d336062c0a6df6fed463fb47a62dd9bd6c",
+      "bytes": 292833,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

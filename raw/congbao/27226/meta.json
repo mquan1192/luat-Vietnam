@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27226",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-113-nq-cp-27226.htm",
+  "fetched_at": "2026-12-13T23:44:07.528840355Z",
+  "page_sha256": "7206a33f2f9dbc0e008d5f7de77f3f0e007df25eae7cf4a62d1afa70375bea29",
+  "attrs": {
+    "Công báo": "905 + 906",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/08/2018",
+    "Ngày hiệu lực": "30/08/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "113/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Ninh Thuận."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/905-906-27221.htm",
+  "cong_bao_title": "Công báo số 905 + 906 ngày 2018-09-11",
+  "files": [
+    {
+      "name": "2018_905 + 906_113-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuNFyrinH9Ne3PX3enZUj19FHz4p4PpGkMbf1aAUs9Z8nkBajtULe1vP_5q0st8Ig&file_name=2018_905+%2b+906_113-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_905 + 906_113-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuNFyrinH9Ne3PX3enZUj1xbWOa7GYTRYi1WBlvuztbrAmwyTcRsoQbR55nJosKXB&file_name=2018_905+%2b+906_113-NQ-CP.doc",
+      "path": "raw/congbao/27226/2018_905---906_113-NQ-CP.doc",
+      "sha256": "6ab7a23bdbc5f922a6e619a82cfe01c4eb374d3c53a929fa8bee87cc17962ba5",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

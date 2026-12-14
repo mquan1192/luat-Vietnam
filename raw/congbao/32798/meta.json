@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32798",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1114-nq-ubtvqh14-32798.htm",
+  "fetched_at": "2026-12-13T23:22:39.041980141Z",
+  "page_sha256": "190f200176807d55b86ce8a25be5d97c60def0d636115a699d53d1de22b59033",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1114/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Chủ tịch Hội đồng nhân dân tỉnh Bình Thuận khóa X, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-32794.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2021-01-04",
+  "files": [
+    {
+      "name": "2021_15 + 16_1114-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhn6mK5-7SiXEYiqHNJPvfAIIFjY7S83_s3FM0R6-lDjXAV2NsLQzfUnqCIvTlOLrTsGZAKJhRdzVjtW_vbDnVw~~&file_name=2021_15+%2b+16_1114-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_15 + 16_1114-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhn6mK5-7SiXEYiqHNJPvfAhkQf1uvm38rkboP7mKawsG2Q3QU08XoJM3ZQ8H2mzP6tpwPCkE9Fh9otqbrtyuBw~~&file_name=2021_15+%2b+16_1114-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32798/2021_15---16_1114-NQ-UBTVQH14.doc",
+      "sha256": "b425eb18e1e28948ed2174efeca3a6063e9027613463aa9a640b7e2a302b861a",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

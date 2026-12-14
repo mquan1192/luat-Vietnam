@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27562",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-30-ct-ttg-27562.htm",
+  "fetched_at": "2026-12-14T00:20:22.099496748Z",
+  "page_sha256": "fdfb7a3045d73b804f5ed50f73c77bb065e31583665bc84ab159531a527a6547",
+  "attrs": {
+    "Công báo": "1025 + 1026",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "30/10/2018",
+    "Ngày hiệu lực": "30/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/CT-TTg",
+    "Trích yếu": "về nâng cao chất lượng giải quyết thủ tục hành chính tại các bộ, ngành, địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1025-1026-27552.htm",
+  "cong_bao_title": "Công báo số 1025 + 1026 ngày 2018-11-06",
+  "files": [
+    {
+      "name": "2018_1025 + 1026_30-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwbLF7dYg_WtMmxpjGAMGpO7gv_kKklopwa9ZMyxfto5ihA9IY9oO7OpKuJYWuy3uqzVFiu2pFg3kGGmzJaUoWw~~&file_name=2018_1025+%2b+1026_30-CT-TTg.pdf"
+    },
+    {
+      "name": "2018_1025 + 1026_30-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwbLF7dYg_WtMmxpjGAMGpFh-penccOsB0F5S0EYW1aqXcZLplPjhviqifbqb7eVyAjbyb2C8vG48rAewwDOyvA~~&file_name=2018_1025+%2b+1026_30-CT-TTg.doc",
+      "path": "raw/congbao/27562/2018_1025---1026_30-CT-TTg.doc",
+      "sha256": "c456d2c0b9f0039d78517d46347026162c5efc7d0acdc15e2533caf0f6f58a39",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26973",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-03-ct-ttg-26973.htm",
+  "fetched_at": "2026-12-14T00:20:48.698402Z",
+  "page_sha256": "b656766c805043bfcf7fdfe9fec8a7e1f4e14705d3277eed07f94825fd9f26fd",
+  "attrs": {
+    "Công báo": "813 + 814",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "19/01/2018",
+    "Ngày hiệu lực": "19/01/2018",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "03/CT-TTg",
+    "Trích yếu": "tăng cường công tác giải quyết việc nuôi con nuôi trong tình hình mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/813-814-26970.htm",
+  "cong_bao_title": "Công báo số 813 + 814 ngày 2018-07-30",
+  "files": [
+    {
+      "name": "2018_813 + 814_03-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuIQ7AwRms7Go67te5IVuCBl-jNTb8FJlj8NfAX4g7Bp7Xxz2dVkDfp4YKJOoBw27&file_name=2018_813+%2b+814_03-CT-TTg.pdf"
+    },
+    {
+      "name": "2018_813 + 814_03-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuIQ7AwRms7Go67te5IVuCMVjcgI99cO1rb-ki-PuOYTOcPcO-jVzaCucITKacZ3z&file_name=2018_813+%2b+814_03-CT-TTg.doc",
+      "path": "raw/congbao/26973/2018_813---814_03-CT-TTg.doc",
+      "sha256": "226dd20d6106872cd8fa8e2d68574a501458dea284a8793cfc796f12ebcd95ad",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

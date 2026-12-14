@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24242",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-61-nq-cp-24242.htm",
+  "fetched_at": "2026-12-13T23:51:14.997843291Z",
+  "page_sha256": "89804c898edd36bae11acc049c964c1770016e08c0bf555b668e823e3fa1898e",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/07/2017",
+    "Ngày hiệu lực": "11/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "61/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-24237.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2017-07-25",
+  "files": [
+    {
+      "name": "2017_515 + 516_61-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4InjNC29tCtLSUIFzJVJal7SjIYOnvIusFiELh52WjHFZaAV1J99a7tHuxHt-BYV&file_name=2017_515+%2b+516_61-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_515 + 516_61-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4InjNC29tCtLSUIFzJVJau92KNPeS2Jr3voQeTUhbu6ep3IcB7DeyJ3K8vENZ9yB&file_name=2017_515+%2b+516_61-NQ-CP.doc",
+      "path": "raw/congbao/24242/2017_515---516_61-NQ-CP.doc",
+      "sha256": "32c3a6f8647ac5782085672b0c80b4b884184752a85f1716f7cff103afec096d",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

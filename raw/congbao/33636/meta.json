@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33636",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-148-2021-qh14-33636.htm",
+  "fetched_at": "2026-12-13T23:18:17.424300742Z",
+  "page_sha256": "da50a35f7ae19c7c4e6d129ea4cd5054c6e97d54a24f77a6393a7a93daf36d14",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/04/2021",
+    "Ngày hiệu lực": "06/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "148/2021/QH14",
+    "Trích yếu": "miễn nhiệm chức vụ Tổng Kiểm toán Nhà nước nhiệm kỳ 2016 - 2021"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-33629.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2021-04-24",
+  "files": [
+    {
+      "name": "2021_559 + 560_148-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA2Yxi7tHvwUZK3AP2er1CCxXJT9fWUxfgndnqRUOmmAgr8WFotp61U83PgJ0vAWNCeFQurMcwWP7QSuM8n6QsA~~&file_name=2021_559+%2b+560_148-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_559 + 560_148-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA2Yxi7tHvwUZK3AP2er1CE1IsuWGznjjOebFLGMju1nWvXyDCFLJHUXiJ_iIAZ8hHyh5t8uhCmXE13trbYw7Mw~~&file_name=2021_559+%2b+560_148-2021-QH14.doc",
+      "path": "raw/congbao/33636/2021_559---560_148-2021-QH14.doc",
+      "sha256": "403f82c3062d42769418a156837bda5f2fcdc63ee3c008c4106233cf8c0151e7",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

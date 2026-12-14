@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30649",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-853-nq-ubtvqh14-30649.htm",
+  "fetched_at": "2026-12-13T23:33:53.111972707Z",
+  "page_sha256": "cbb8a731ddfe32ba476e7dae8e440ca31c35e85477481f3c4f7afee449c9791b",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/01/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "853/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân tỉnh Đắk Nông khóa III, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-30647.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2020-02-10",
+  "files": [
+    {
+      "name": "2020_203 + 204_853-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC_j4z0A9jRQHHC0wU3tyWss6Md2zx1xYEz_rLh1VtKCZlQGwPlrH5i1bbHuyi_pLhrQ1bji8Ak1CKTO-GcGdVQ~~&file_name=2020_203+%2b+204_853-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_203 + 204_853-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC_j4z0A9jRQHHC0wU3tyWg88mkvDD-mZ3QBqxFrtT6no7SAYhAqjO6qDlEdsuG6QYkYkJwXLprdFWcYP6zqE8A~~&file_name=2020_203+%2b+204_853-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30649/2020_203---204_853-NQ-UBTVQH14.doc",
+      "sha256": "0f174caf98e7ed0ccafa4f8c16e37716f2d1515fffb0d3ab596900afd782c9eb",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

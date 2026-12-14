@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30325",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-832-nq-ubtvqh14-30325.htm",
+  "fetched_at": "2026-12-13T23:34:41.163684385Z",
+  "page_sha256": "be27e49a6a32b988a4a2a27cfa7fe03ab97059006afe585f5bd7cf129911f9c5",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "832/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Quảng Trị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-30323.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2020-01-05",
+  "files": [
+    {
+      "name": "2020_17 + 18_832-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL4TT28C4uC6Ashahsf8BwgN24Rj9iJy_n86yxImRrC34lpVUCewdOF0qTY_Uko2XjSzgP5BvRKCpakM-jCee8g~~&file_name=2020_17+%2b+18_832-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_17 + 18_832-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL4TT28C4uC6Ashahsf8BwtcuSGvIsGEEEHHmuKWVXSgemnPmhQVqoNquiG27utJP2-oQXOiAsulwVZuIRkFCcw~~&file_name=2020_17+%2b+18_832-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30325/2020_17---18_832-NQ-UBTVQH14.doc",
+      "sha256": "3e05c04cd4a136749214b35b9b322141feae0d321d636147f032e47b71847988",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

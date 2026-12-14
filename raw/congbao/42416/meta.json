@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42416",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-111-nq-cp-42416.htm",
+  "fetched_at": "2026-12-13T23:02:57.830336463Z",
+  "page_sha256": "0e159d9aa61cb937087a755466b1e0920cfbfdd205421c3a44c9a92092f332ce",
+  "attrs": {
+    "Công báo": "901 + 902 , 903 + 904",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/07/2024",
+    "Ngày hiệu lực": "22/07/2024",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "111/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 29-NQ/TW ngày 17 tháng 11 năm 2022 của Ban chấp hành Trung ương Đảng khóa XIII về tiếp tục đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-42412.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2024-08-07",
+  "files": [
+    {
+      "name": "2024_901 + 902_111-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCBnkyvIVBF_G4DxYp3OKIilk-tmIeky0F3pRuBxQc6gUuN7mIxuV2ZNgOQ6vckJz&file_name=2024_901+%2b+902_111-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_901 + 902_111-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCBnkyvIVBF_G4DxYp3OKIhR-Tl77dEKagqVtlNRcRY4YnhMWAee-__4FB01zZDfi&file_name=2024_901+%2b+902_111-NQ-CP.doc",
+      "path": "raw/congbao/42416/2024_901---902_111-NQ-CP.doc",
+      "sha256": "e5f240b5962405ee00f5811ecfa1632a9c346b68543ffe78e6afdd59c57cdc17",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_903 + 904_111-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCBnkyvIVBF_G4DxYp3OKIl2UnthjyCuSCRrMzorM3v67TDF_WvnqhR5jK-LfJpz0&file_name=2024_903+%2b+904_111-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_903 + 904_111-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCBnkyvIVBF_G4DxYp3OKIlDDr6M7T9GtwXxamrPMVN-Y3kC3THh_JmIuQ996KU6_&file_name=2024_903+%2b+904_111-NQ-CP.doc",
+      "path": "raw/congbao/42416/2024_903---904_111-NQ-CP.doc",
+      "sha256": "5eae14aa92e020a431d3842e2e49b09a775c5fe81495954efaaca95871fc06a2",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

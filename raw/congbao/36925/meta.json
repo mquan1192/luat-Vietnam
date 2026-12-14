@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36925",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-30-nq-cp-36925.htm",
+  "fetched_at": "2026-12-13T23:13:17.151883042Z",
+  "page_sha256": "503e8e71f6b680275827bfc31b86a4010c6080898722e5ca7d65aed68ebe461b",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/03/2022",
+    "Ngày hiệu lực": "11/03/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "30/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Kết luận Hội nghị lần thứ tư Ban Chấp hành Trung ương Đảng khóa XIII về đẩy mạnh xây dựng, chỉnh đốn Đảng và hệ thống chính trị; kiên quyết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-36922.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2022-03-24",
+  "files": [
+    {
+      "name": "2022_275 + 276_30-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4iiDuI9ByIFUwVAwe1uZc2vWR06WXcdW_YXF40uIoyTB3UsQ5IXZuXp8VOAs33K8&file_name=2022_275+%2b+276_30-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_275 + 276_30-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4iiDuI9ByIFUwVAwe1uZc8XExSkAIqX2gnckHrhFh1XrVPG7PJl8VQAmmxvuhVKu&file_name=2022_275+%2b+276_30-NQ-CP.doc",
+      "path": "raw/congbao/36925/2022_275---276_30-NQ-CP.doc",
+      "sha256": "2c3b81b5936d54566f405f80bdf7dca582573b6032a04d016247334f0f50e97f",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

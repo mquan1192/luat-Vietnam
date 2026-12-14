@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34890",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-07-2021-ubtvqh15-34890.htm",
+  "fetched_at": "2026-12-13T23:14:51.167098205Z",
+  "page_sha256": "f57b97104a1bad9c6a35c67f882da5c08e610dd4626875b18d5e75291f92ba88",
+  "attrs": {
+    "Công báo": "1025 + 1026",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/11/2021",
+    "Ngày hiệu lực": "25/11/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "07/2021/UBTVQH15",
+    "Trích yếu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1025-1026-34889.htm",
+  "cong_bao_title": "Công báo số 1025 + 1026 ngày 2021-12-09",
+  "files": [
+    {
+      "name": "2021_1025 + 1026_07-2021-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvUY6xUWOaelqP3qFQjZje4pQl0-IZVXJk6xFBTC_wVGkJMOJDzdvUYsiDhoXhViScSIFXGe0TF7uKPadZ97R7A~~&file_name=2021_1025+%2b+1026_07-2021-UBTVQH15.pdf"
+    },
+    {
+      "name": "2021_1025 + 1026_07-2021-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvUY6xUWOaelqP3qFQjZjewXhVbccyTaQG3nJaoi_WRQMRqtdLD2G4uu0jfF3VoPpXZsUJ65EjQlZGAIJ4FeBbg~~&file_name=2021_1025+%2b+1026_07-2021-UBTVQH15.doc",
+      "path": "raw/congbao/34890/2021_1025---1026_07-2021-UBTVQH15.doc",
+      "sha256": "cd10547625b1963019f0f49e3a3941f692b716111ad599692b5b645dbc586514",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

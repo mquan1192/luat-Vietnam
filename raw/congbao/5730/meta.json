@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5730",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-2012-nq-hdtp-5730.htm",
+  "fetched_at": "2026-12-14T00:06:43.182295179Z",
+  "page_sha256": "0b22ad84b19c7b36e65b1483d2358b8be8f0d79d2f50d816ac4d829dfd5126d5",
+  "attrs": {
+    "Công báo": "335 + 336",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/12/2012",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "03/2012/NQ-HĐTP",
+    "Trích yếu": "hướng dẫn thi hành một số quy định trong Phần thứ nhất “Những quy định chung” của Bộ luật Tố tụng dân sự đã được sửa đổi, bổ sung theo Luật Sửa đổi, bổ sung một số điều của Bộ luật Tố tụng dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/335-336-5721.htm",
+  "cong_bao_title": "Công báo số 335 + 336 ngày 2013-06-18",
+  "files": [
+    {
+      "name": "2013_335 + 336-03_2012_NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRStQ0lws1EMkWRIIY55e3qgaxcyNDxhZyM1lE4qYcNvPVNXtrTJRheAJP4qDvZUtPfUHwc83sHq3Gbec6dq675w~~&file_name=2013_335+%2b+336-03_2012_NQ-H%c4%90TP.pdf",
+      "path": "raw/congbao/5730/2013_335---336-03_2012_NQ-HĐTP.pdf",
+      "sha256": "d4909e8c2bf59320042532c88c239607be9eb0506ae68b09868b5396c431fbe2",
+      "bytes": 565956,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

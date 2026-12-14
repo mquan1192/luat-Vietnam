@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17458",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-46-2015-qd-ttg-17458.htm",
+  "fetched_at": "2026-12-13T23:53:55.241266628Z",
+  "page_sha256": "b208f8457143c390dbfa353ccd9e8c70898f458918904a9f29b1d82b0a886ae5",
+  "attrs": {
+    "Công báo": "1025+1026",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/09/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "46/2015/QĐ-TTg",
+    "Trích yếu": "quy định chính sách hỗ trợ đào tạo trình độ sơ cấp, đào tạo dưới 03 tháng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10251026-17456.htm",
+  "cong_bao_title": "Công báo số 1025+1026 ngày 2015-10-03",
+  "files": [
+    {
+      "name": "2015_1025+1026-46_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReVtzl1AVCGirDC4UOquc52w1BfCcmbd6zzgfsD-85F1De1kWVhEDSOKTxJLttcX2ar-wvOTU64Je8EK6glmGlQ~~&file_name=2015_1025%2b1026-46_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/17458/2015_1025-1026-46_2015_QĐ-TTg.pdf",
+      "sha256": "b71a88aff68814a5068448d74b2e1f331c1b52a1151d018a3c64b660092b7b3b",
+      "bytes": 339050,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

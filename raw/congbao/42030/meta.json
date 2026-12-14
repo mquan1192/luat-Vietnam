@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42030",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-82-nq-cp-42030.htm",
+  "fetched_at": "2026-12-13T23:03:44.957422437Z",
+  "page_sha256": "e9a3dace5596acc11b52fe27483cb4b0f5de68f7be3c959c15fdb29b71b11e66",
+  "attrs": {
+    "Công báo": "725 +726",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/06/2024",
+    "Ngày hiệu lực": "05/06/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "82/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-42024.htm",
+  "cong_bao_title": "Công báo số 725 +726 ngày 2024-06-18",
+  "files": [
+    {
+      "name": "2024_725 +726_82-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaCiseJkE5Mw_ZdJwMySEy2q9rsqf6YhAlKhaKa5_JGR_09KtzBOLnqbkXCpuRxeI&file_name=2024_725+%2b726_82-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_725 +726_82-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaCiseJkE5Mw_ZdJwMySEy5ezHW8R5qtbTB54nTETdUuu5fMJb4N_v3MlxX1vUuVN&file_name=2024_725+%2b726_82-NQ-CP.doc",
+      "path": "raw/congbao/42030/2024_725--726_82-NQ-CP.doc",
+      "sha256": "6a787e7d783aefe46264c4c043cb54cbbc9df748819253ea0f7a380dc8a38a85",
+      "bytes": 294912,
+      "content_type": "application/msword"
+    }
+  ]
+}

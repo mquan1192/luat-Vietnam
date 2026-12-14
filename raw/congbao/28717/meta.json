@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28717",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-16-nq-cp-28717.htm",
+  "fetched_at": "2026-12-13T23:41:02.127843708Z",
+  "page_sha256": "d4fe821633584bd0a6ea9c37959dd266dbaccb9f0e4c7175c80da61f359292cc",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/03/2019",
+    "Ngày hiệu lực": "07/03/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "16/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-28714.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2019-03-22",
+  "files": [
+    {
+      "name": "2019_353 + 354_16-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRywOeWLMl67FTD0QUjGCqqsLt6LEXYmHnSStq9-ZXW3fNxi-zMEzTKefb3nQrLuGz&file_name=2019_353+%2b+354_16-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_353 + 354_16-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRywOeWLMl67FTD0QUjGCqqnMu87tByMfRFjamVAc5kgz_vzeyjOOVJ3Bw9cfnO9hI&file_name=2019_353+%2b+354_16-NQ-CP.doc",
+      "path": "raw/congbao/28717/2019_353---354_16-NQ-CP.doc",
+      "sha256": "566780ebfe7ae6954cc9bd334addbcf37b447ee587452cd85cbf3e0cb41fda16",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40394",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-185-nq-cp-40394.htm",
+  "fetched_at": "2026-12-13T23:05:43.259883243Z",
+  "page_sha256": "56eee2923f7329d301cfd7ebc4f6006a2baa8c7779b2861c4eda467ef37b8b6d",
+  "attrs": {
+    "Công báo": "1173 + 1174",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/11/2023",
+    "Ngày hiệu lực": "07/11/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "185/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1173-1174-40385.htm",
+  "cong_bao_title": "Công báo số 1173 + 1174 ngày 2023-11-21",
+  "files": [
+    {
+      "name": "2023_1173 + 1174_185-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROXDUylNZBzCNSOfJdd_xloxeavajRVBX-j4yqvy91Px1m4o3n0wXMc27KNWs7H7uhWGl6PJGCrmfhAdumMrC-Q~~&file_name=2023_1173+%2b+1174_185-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_1173 + 1174_185-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROXDUylNZBzCNSOfJdd_xlgYt-p3Gr91ic3K9j23au5oup4HYntRttgV0fnGXtaB9GddfSdnzvEN9_r0sbzj3rw~~&file_name=2023_1173+%2b+1174_185-NQ-CP.doc",
+      "path": "raw/congbao/40394/2023_1173---1174_185-NQ-CP.doc",
+      "sha256": "97a9c48fadf49e89aacf604bf2e89e90310222b385d20c84bb0dbc6732472c10",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

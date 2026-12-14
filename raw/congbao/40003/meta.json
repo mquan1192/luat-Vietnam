@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40003",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-126-nq-cp-40003.htm",
+  "fetched_at": "2026-12-13T23:06:11.035002421Z",
+  "page_sha256": "ea7939b96c2f9318bb45ba1fc2070c43903788a5e96c61fccbcc5b6bb1938055",
+  "attrs": {
+    "Công báo": "959 + 960",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/08/2023",
+    "Ngày hiệu lực": "14/08/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "126/NQ-CP",
+    "Trích yếu": "về một số giải pháp nâng cao chất lượng công tác xây dựng, hoàn thiện hệ thống pháp luật và tổ chức thi hành pháp luật nhằm ngăn ngừa tình trạng tham nhũng, lợi ích nhóm, lợi ích cục bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/959-960-39999.htm",
+  "cong_bao_title": "Công báo số 959 + 960 ngày 2023-08-27",
+  "files": [
+    {
+      "name": "2023_959 + 960_126-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwfKHjDHGdUzYNQJ5E7QRaZXHFK65FzrTS4vjQyTLrRiD-9cRdV2yvSxgtA2X7xJW&file_name=2023_959+%2b+960_126-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_959 + 960_126-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwfKHjDHGdUzYNQJ5E7QRadd69-TI0Y_5tocpLiWfVv-UoTDyroV4P0pDBKL3cUeR&file_name=2023_959+%2b+960_126-NQ-CP.doc",
+      "path": "raw/congbao/40003/2023_959---960_126-NQ-CP.doc",
+      "sha256": "68f5fd905c6523a65a48229104c71af9d2acd281a46a19e751042099e42145e9",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

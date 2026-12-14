@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29963",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-99-nq-cp-29963.htm",
+  "fetched_at": "2026-12-13T23:36:55.611147540Z",
+  "page_sha256": "0799cb3c642122495170c0fe8a8ff575586e3dfa75ec51fa48893ceb3d48f0f6",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/11/2019",
+    "Ngày hiệu lực": "13/11/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "99/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-29959.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2019-11-22",
+  "files": [
+    {
+      "name": "2019_907 + 908_99-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKizmLFH5LZTCVA439ZHhqyGcl_gZtnm-9fCiRzuC5ha-A__PxqyIXrPr1h_apKem&file_name=2019_907+%2b+908_99-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_907 + 908_99-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKizmLFH5LZTCVA439ZHhqxsWAhaqKFuxLwlra-l3gA80EEMbQblLeQkaoPF19gZn&file_name=2019_907+%2b+908_99-NQ-CP.doc",
+      "path": "raw/congbao/29963/2019_907---908_99-NQ-CP.doc",
+      "sha256": "fcdcb95c92adfd9bf94931dbc99dccdcba621b154ec0d068a46b0db52d396150",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

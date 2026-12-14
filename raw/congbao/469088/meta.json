@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469088",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-41-nq-cp-469088.htm",
+  "fetched_at": "2026-12-13T22:37:28.689069154Z",
+  "page_sha256": "d39a84566a29a52096c2d0d8f306c2e0aa81cdafdf18a6ee7a7ac430932d2885",
+  "attrs": {
+    "Công báo": "161",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/03/2026",
+    "Ngày hiệu lực": "11/03/2026",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "41/NQ-CP",
+    "Trích yếu": "Về Chương trình hành động của Chính phủ thực hiện Nghị quyết Đại hội đại biểu toàn quốc lần thứ XIV của Đảng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-47075.htm",
+  "cong_bao_title": "Công báo số 161 ngày 2026-03-27",
+  "files": [
+    {
+      "name": "2026_161_41/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwSE10tOAiptStMX7LLTOr-rFat8CQM9fHw1QddTz_o2wPhlblnFSz0vPHNfvd4uQYh8XaOueFTWEARqyAURn9kA~~&file_name=2026_161_41%2fNQ-CP.docx",
+      "path": "raw/congbao/469088/2026_161_41-NQ-CP.docx",
+      "sha256": "fb24bb2944a059ad8f3a7cf248dc4ca1199b79b8be66cf64530a8e32d417d415",
+      "bytes": 142705,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_161_41/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwSE10tOAiptStMX7LLTOr-mk2rZbr7RTr-F2K-YV_VD-guNDeImF_Gp88n_HXbHDDUlgS4E_z-2Ecswh4P9kqMA~~&file_name=2026_161_41%2fNQ-CP.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34875",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-32-2021-qh15-34875.htm",
+  "fetched_at": "2026-12-13T23:15:26.465152958Z",
+  "page_sha256": "a51a7925505a51a01a8a555c5014beb73c262d660db8d3c4c095242b1d21c2d6",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/11/2021",
+    "Ngày hiệu lực": "12/11/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "32/2021/QH15",
+    "Trích yếu": "về Kế hoạch phát triển kinh tế - xã hội năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-34874.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2021-12-07",
+  "files": [
+    {
+      "name": "2021_1023 + 1024_32-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjXDz01ZOQ9ENIZrcrnWFju9J2ZIG2FRLDy10K3pjI14E7SX2DzmJV0MwQlsDTVhvA4kbvCGs9gdEwVyul5rTZg~~&file_name=2021_1023+%2b+1024_32-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_1023 + 1024_32-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjXDz01ZOQ9ENIZrcrnWFjpmk8GaRbG4q23vg1IqZT8zvJ6fuFjqy1Mc7nYXsLTVBdsraSgPV6N_YGQ5Jed43Gg~~&file_name=2021_1023+%2b+1024_32-2021-QH15.doc",
+      "path": "raw/congbao/34875/2021_1023---1024_32-2021-QH15.doc",
+      "sha256": "d056b3f64d6e5bc945f81afdd4c12ca6e83a9a9d25cc43796908ff2ee4f5b55e",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

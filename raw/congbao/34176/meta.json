@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34176",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-30-2021-qh15-34176.htm",
+  "fetched_at": "2026-12-13T23:16:10.786706394Z",
+  "page_sha256": "74bd9d56a1a5e959c0df09631a1dc23eb2563fe9d4a8a247e4285cd095cd3caf",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2021",
+    "Ngày hiệu lực": "28/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "30/2021/QH15",
+    "Trích yếu": "kỳ họp thứ nhất, Quốc hội khóa XV"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-34173.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2021-08-23",
+  "files": [
+    {
+      "name": "2021_723 + 724_30-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqja2_dw1DOaPC-WS6BlE6tUCUDMpTysl3MGhoAe67mvNHeErI74g6yhTq6tfv9BJdcEQNGNCgqGICReB1luj2A~~&file_name=2021_723+%2b+724_30-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_723 + 724_30-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqja2_dw1DOaPC-WS6BlE6qZs9ydtulrdFoT3qb8yKPSLw7fr09-YJng_im_edpQt4isTmyQi5qBQ_uEMquIodQ~~&file_name=2021_723+%2b+724_30-2021-QH15.doc",
+      "path": "raw/congbao/34176/2021_723---724_30-2021-QH15.doc",
+      "sha256": "710341359fbb4c174887f6f6e151bb318efab3994bfed5918829afa326cd98c9",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

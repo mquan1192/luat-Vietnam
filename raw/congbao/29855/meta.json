@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29855",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-783-nq-ubtvqh14-29855.htm",
+  "fetched_at": "2026-12-13T23:37:48.183373711Z",
+  "page_sha256": "7864467a98e6e0051bcab28d656ac2204ff9e3d71732af87c9ba28c2bebfddbc",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/10/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "783/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Bà Rịa - Vũng Tàu khóa VI, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-29847.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2019-10-30",
+  "files": [
+    {
+      "name": "2019_851 + 852_783-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6e2XDDkWMB6T5kuPi76bcAW2Hsw1uO1PoW_XdQcqN2zE1QEPrVXZ3F44K-K56y0II210awbEtFMkmXAHlb3nNQ~~&file_name=2019_851+%2b+852_783-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_851 + 852_783-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6e2XDDkWMB6T5kuPi76bcLqwk31tKQhwPTOIfcJYt_03jTmFCnJzQPGZDqzqXiFKLvKjwPe-EcnLmLr20whcSw~~&file_name=2019_851+%2b+852_783-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/29855/2019_851---852_783-NQ-UBTVQH14.doc",
+      "sha256": "512fa0902e5f1676c0216e557c77fa4efaeafd22adb64db1f246535b1b7d409d",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

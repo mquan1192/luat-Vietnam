@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30751",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-11-nq-cp-30751.htm",
+  "fetched_at": "2026-12-13T23:32:35.396639121Z",
+  "page_sha256": "16675840bb601c7ce6f37b90998c27d536bcb284b02482f22d9a48a98153122a",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/02/2020",
+    "Ngày hiệu lực": "14/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "11/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-30747.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2020-02-26",
+  "files": [
+    {
+      "name": "2020_241 + 242_11-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2wkTdzmxozZTSa1zlLS5AKar364VYMYKOrkYODwf_pr9k5GwYdBmdz8PPktE7Xeo&file_name=2020_241+%2b+242_11-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_241 + 242_11-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2wkTdzmxozZTSa1zlLS5ABp5-z-5IuaF4G6rbI9RpGPzpwF3Vcj88zl0pvUD8ir6&file_name=2020_241+%2b+242_11-NQ-CP.doc",
+      "path": "raw/congbao/30751/2020_241---242_11-NQ-CP.doc",
+      "sha256": "a149dabb5634380707991a061e8a8b0d3e55713ff5b19d9a4d12f3b2874f30e9",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

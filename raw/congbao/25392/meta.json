@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25392",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-135-nq-cp-25392.htm",
+  "fetched_at": "2026-12-13T23:49:23.930861975Z",
+  "page_sha256": "c3306a622ac66ceec49f4fc28188524e50acaa6b81629be8527437462774581d",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/12/2017",
+    "Ngày hiệu lực": "26/12/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "135/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Nam Định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-25390.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2018-01-05",
+  "files": [
+    {
+      "name": "2018_11 + 12_135-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbLAWye0vTl3xKAT5GHsAmn6c8JipiDxhzgA-WjEkmUKuNbGSMkESD7oE3G0FEHqr&file_name=2018_11+%2b+12_135-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_11 + 12_135-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbLAWye0vTl3xKAT5GHsAmtePXOX6-jF6muvevIwf3_rRQb2FG6numqq1nCDNzMsL&file_name=2018_11+%2b+12_135-NQ-CP.doc",
+      "path": "raw/congbao/25392/2018_11---12_135-NQ-CP.doc",
+      "sha256": "591069d208ef10b9d4b19d1997a388b38c575459188763ae56082e925adc5bbe",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

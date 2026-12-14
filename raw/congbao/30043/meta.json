@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30043",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-89-2019-qh14-30043.htm",
+  "fetched_at": "2026-12-13T23:36:12.980650556Z",
+  "page_sha256": "2e1afd38486a239a5663017fc6591a404e7e87d011134132dd1c0a772ac16f4c",
+  "attrs": {
+    "Công báo": "933 + 934",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/11/2019",
+    "Ngày hiệu lực": "22/11/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "89/2019/QH14",
+    "Trích yếu": "miễn nhiệm chức vụ Ủy viên Ủy ban Thường vụ Quốc hội, Chủ nhiệm Ủy ban Pháp luật của Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/933-934-30039.htm",
+  "cong_bao_title": "Công báo số 933 + 934 ngày 2019-12-08",
+  "files": [
+    {
+      "name": "2019_933 + 934_89-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNvj4McBmPdx5L2fiLhnPrgJwWcfjRXURhpR7Ff_SOoij_u82EodRihmgahmDFmTAwZ5v3h7azCkUqdjR8HyAIw~~&file_name=2019_933+%2b+934_89-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_933 + 934_89-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNvj4McBmPdx5L2fiLhnPrr7-jHkjKwEwUjrSS6PprGPHOYeP8z1uyvBc565fG_52FaPdOzVAjRPry3rn1V1I-w~~&file_name=2019_933+%2b+934_89-2019-QH14.doc",
+      "path": "raw/congbao/30043/2019_933---934_89-2019-QH14.doc",
+      "sha256": "5eafbed4a1fe57eeb5fc5a664657324bccced34d864e9372d2d200763654ff07",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

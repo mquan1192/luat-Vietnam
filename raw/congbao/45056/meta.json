@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45056",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2025-nq-cp-45056.htm",
+  "fetched_at": "2026-12-13T22:49:58.038644866Z",
+  "page_sha256": "4ebb91c1314673b2b0fcf222d5c63f1316bc1829cc2ea2952c646b3d0f29bb21",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/06/2025",
+    "Ngày hiệu lực": "11/06/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "02/2025/NQ-CP",
+    "Trích yếu": "về áp dụng cơ chế đặc thù trong khai thác khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-45054.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_775 + 776_02-2025-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGgL9F6fQgMH7ZlWe9lqk_ob5LiaNWXN3C5Hc0UzKIJvnwEZqwIVwUgkIA9KQIvAfyas0jOEw_b5NnzDiPZ83zg~~&file_name=2025_775+%2b+776_02-2025-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_775 + 776_02-2025-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGgL9F6fQgMH7ZlWe9lqk_kKIcZI6iWp5umZaiC4deGzz4ENDCvl8mJu4AZtEYZqorVedyBMDidon1ZvD55X4Wg~~&file_name=2025_775+%2b+776_02-2025-NQ-CP.doc",
+      "path": "raw/congbao/45056/2025_775---776_02-2025-NQ-CP.doc",
+      "sha256": "e2113f42bc0fba6d8fb6037e28333456454f083a9692fe87126df01820fc6b37",
+      "bytes": 98304,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26406",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-nq-cp-26406.htm",
+  "fetched_at": "2026-12-13T23:47:55.030422834Z",
+  "page_sha256": "932218907b4d63dce8c38d1e3e6e8864219e97f0c8aecbe978b9b670aee0543f",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/05/2018",
+    "Ngày hiệu lực": "09/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "48/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Khánh Hòa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-26402.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2018-05-21",
+  "files": [
+    {
+      "name": "2018_605 + 606_48-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ3Zja6lcApC0VWKg9HNi-nzWMGzdESNE8PCgWkevRmCVEpBYc70lneFgfvg6Uiaq&file_name=2018_605+%2b+606_48-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_605 + 606_48-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ3Zja6lcApC0VWKg9HNi-u3lABO8Ycvr8-NDvLgKaBMi_5KeheVjx-V3P56t3u0R&file_name=2018_605+%2b+606_48-NQ-CP.doc",
+      "path": "raw/congbao/26406/2018_605---606_48-NQ-CP.doc",
+      "sha256": "49f52b92dba55be5be451b60080a4a09738e819b25a08c844d7249704c99c908",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

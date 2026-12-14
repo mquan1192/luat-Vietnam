@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12870",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-96-nq-cp-12870.htm",
+  "fetched_at": "2026-12-14T00:09:20.292384115Z",
+  "page_sha256": "cf77559494f92c9c9585ed0e3d8353e0a849a1eb64ebe2b7021ff95cea454986",
+  "attrs": {
+    "Công báo": "533 + 534",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/10/2011",
+    "Ngày hiệu lực": "11/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "96/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính xã để thành lập thị trấn Nghĩa Đàn thuộc huyện Nghĩa Đàn và mở rộng địa giới hành chính thị trấn Thanh Chương thuộc huyện Thanh Chương, tỉnh Nghệ An."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/533-534-12852.htm",
+  "cong_bao_title": "Công báo số 533 + 534 ngày 2011-10-23",
+  "files": [
+    {
+      "name": "2011_533 + 534-96_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvq1wVg0D4HT8Qq3O2YeV1O5pO3bQ6KTF7DlGKEQyA--d2PniorJ_6w7NzvWad9lt&file_name=2011_533+%2b+534-96_NQ-CP.pdf",
+      "path": "raw/congbao/12870/2011_533---534-96_NQ-CP.pdf",
+      "sha256": "27e00ee29b35a0d5dc185f9962fcfbce1560220263e24dad9c3a4b7c38991ce4",
+      "bytes": 211387,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

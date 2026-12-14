@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470003",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-180-nq-cp-470003.htm",
+  "fetched_at": "2026-12-13T21:07:55.639626375Z",
+  "page_sha256": "a33832d23e03c24c50d56de8e39ed04d6981ec0510647786ca0aa969f5bf986f",
+  "attrs": {
+    "Công báo": "420",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/07/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "180/NQ-CP",
+    "Trích yếu": "Phiên họp chính phủ thường kỳ tháng 6 năm 2026 và Hội nghị trực tuyến Chính phủ với địa phương"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/420-47345.htm",
+  "cong_bao_title": "Công báo số 420 ngày 2026-07-20",
+  "files": [
+    {
+      "name": "2026_420_180/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRtXqUylC2raG8h7fhEFKbQq38jU0inLEqEXqxfY6ewG2q6hHAWGFtujoWifEasCHhS4XtXVsYIWhR32a1RAyjg~~&file_name=2026_420_180%2fNQ-CP.docx",
+      "path": "raw/congbao/470003/2026_420_180-NQ-CP.docx",
+      "sha256": "aa5f806c0da46b4acba8864ed5bd1f600e756aaa2ec896b2db24ea06e7c5cd82",
+      "bytes": 189848,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_420_180/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRtXqUylC2raG8h7fhEFKbd23VWkm2QCazJ53pjGbfmzpwvVkE87AJlTsqGj3LX4LmNxxCnGdyIHttwxSHMjnkw~~&file_name=2026_420_180%2fNQ-CP.pdf"
+    }
+  ]
+}

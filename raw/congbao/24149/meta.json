@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24149",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-29-ct-ttg-24149.htm",
+  "fetched_at": "2026-12-14T00:21:08.470599435Z",
+  "page_sha256": "89b5c84093528804ea0f4512d5707b13e098d405fdc3906e3b39b1f4e63ed1ab",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "05/07/2017",
+    "Ngày hiệu lực": "05/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "29/CT-TTg",
+    "Trích yếu": "về xây dựng Kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-24145.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2017-07-17",
+  "files": [
+    {
+      "name": "2017_495 + 496_29-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR38HqDtY86JDEyTI-b_AlQxiDFiMSVBD1HpOKUl-QvUw1HuVs9-MztPZuz5XI2e1w&file_name=2017_495+%2b+496_29-CT-TTg.pdf"
+    },
+    {
+      "name": "2017_495 + 496_29-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR38HqDtY86JDEyTI-b_AlQ1MneXLA89a0ck_HpUXuYmFKQbIWaH_GlxWhqr16WCGv&file_name=2017_495+%2b+496_29-CT-TTg.doc",
+      "path": "raw/congbao/24149/2017_495---496_29-CT-TTg.doc",
+      "sha256": "8a9b5a9d7ff721ceb4597913147c69f01a0654f1bfd0b6161af4c5f9554e0df4",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

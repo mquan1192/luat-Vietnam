@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31181",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-923-nq-ubtvqh14-31181.htm",
+  "fetched_at": "2026-12-13T23:31:45.576828762Z",
+  "page_sha256": "4d686b256e42ace20b24d15e1386e50ea7c7601038c735217d5a9f00c8d78c15",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/04/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "923/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm Chủ tịch Hội đồng nhân dân tỉnh Cao Bằng khóa XVI, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-31180.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2020-04-22",
+  "files": [
+    {
+      "name": "2020_443 + 444_923-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXBsCA-roz2iuBuYaJS6zLBAhCXs4SS6tZ-VctSspg13ZXWQDhDbOwgZXxpBkI6ReFGxuVrbg06Jo164X9oJlEw~~&file_name=2020_443+%2b+444_923-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_443 + 444_923-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXBsCA-roz2iuBuYaJS6zLAUjdgcaAmClGWfxhOFVxqZCUgtG2WnjiwTshjM2EzyXygoQTKmZyU0PjdMvWN_rsA~~&file_name=2020_443+%2b+444_923-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31181/2020_443---444_923-NQ-UBTVQH14.doc",
+      "sha256": "f89f0bb8a3502057dc0fe8bfff991a93bd2c9a809ec9db800371e00a3988e917",
+      "bytes": 442368,
+      "content_type": "application/msword"
+    }
+  ]
+}

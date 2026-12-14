@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25012",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-117-nq-cp-25012.htm",
+  "fetched_at": "2026-12-13T23:50:06.640863626Z",
+  "page_sha256": "b30fb7e4130ffb28724c117325e34e00d0947cc1b74e075ed5c6e81e03f6bc51",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/11/2017",
+    "Ngày hiệu lực": "09/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "117/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-25005.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2017-11-16",
+  "files": [
+    {
+      "name": "2017_829 + 830_117-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ6C6EduqUjSzUMwavHXJPBjXFChH1lSAFQMPLyX4ppwqC1mEM6cyZfN7jpsLT7vL&file_name=2017_829+%2b+830_117-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_829 + 830_117-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ6C6EduqUjSzUMwavHXJPOEYQT5qU1GMqFvHsyldINrJv_x0BVxtizYCdfBJr7Ia&file_name=2017_829+%2b+830_117-NQ-CP.doc",
+      "path": "raw/congbao/25012/2017_829---830_117-NQ-CP.doc",
+      "sha256": "b15f992c6b9fbca711dd1497197a277e8ce129dd50a1a08d86db7a813af69cde",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10538",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-26-nq-cp-10538.htm",
+  "fetched_at": "2026-12-13T23:59:52.976495749Z",
+  "page_sha256": "c569a709fce5d8db88f1610d2707afdd53f3e906006ae19d350ad37a07ef846b",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/04/2015",
+    "Ngày hiệu lực": "15/04/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "26/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 36-NQ/TW ngày 01 tháng 7 năm 2014 của Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam về đẩy mạnh ứng dụng, phát triển công nghệ thông tin đáp ứng yêu cầu phát triển bền vững và hội nhập quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-10533.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2015-04-29",
+  "files": [
+    {
+      "name": "2015_529 + 530-26_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrNrfsXoH9Z9j1_NnrKkBOT9_tTJjYspTyttPthEptbPzsIewkd7fej-oFewB--dr&file_name=2015_529+%2b+530-26_NQ-CP.pdf",
+      "path": "raw/congbao/10538/2015_529---530-26_NQ-CP.pdf",
+      "sha256": "4e3d0fa6e2a2af144bcaecc4a65b4544183d9b26a5feb91ab712fa6c84139e06",
+      "bytes": 474741,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31563",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-102-2020-qh14-31563.htm",
+  "fetched_at": "2026-12-13T23:30:01.353815457Z",
+  "page_sha256": "28db47df7eef23a96a4d5fca0f872a3e3fa5899f6b89b216d854cfdebeddb9d7",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2020",
+    "Ngày hiệu lực": "08/06/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "102/2020/QH14",
+    "Trích yếu": "phê chuẩn Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Châu Âu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-31562.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2020-07-08",
+  "files": [
+    {
+      "name": "2020_665 + 666_102-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE0E0Qi96VNfKx4PG6HV-ESRp7qNyC5DD0wjfxvKYgqbwpKrpuZSIfcQE0h1YncaeqDAg69xVgVTuUFytdOWIcg~~&file_name=2020_665+%2b+666_102-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_665 + 666_102-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE0E0Qi96VNfKx4PG6HV-Ea17HXsmKMPnw0_RAiVgsK1cRkCGoJzcZSfJQGWmrlYdX6zhi-1D0zr3W_2XxuzT8A~~&file_name=2020_665+%2b+666_102-2020-QH14.doc",
+      "path": "raw/congbao/31563/2020_665---666_102-2020-QH14.doc",
+      "sha256": "4ce6b5165f3ea3c16e40e8a8e1031dc3f3f6bf472044c550a4e37fc9c276dd3a",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

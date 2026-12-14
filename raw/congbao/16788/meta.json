@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16788",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-55-nq-cp-16788.htm",
+  "fetched_at": "2026-12-14T00:06:27.093105059Z",
+  "page_sha256": "f92b792d93e88a556cbc980cda1dc8e142a59e3b8995d767b081b1f5a70bbcaf",
+  "attrs": {
+    "Công báo": "601 + 602",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/09/2012",
+    "Ngày hiệu lực": "13/09/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "55/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-16782.htm",
+  "cong_bao_title": "Công báo số 601 + 602 ngày 2012-09-24",
+  "files": [
+    {
+      "name": "2012_601 + 602-55_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnYp2mHuJ6RWaKdW9HUonG1o07AZfSVq01yZ6kYjMZ6Bsb88vy98ExKMvcaUUNogl&file_name=2012_601+%2b+602-55_NQ-CP.pdf",
+      "path": "raw/congbao/16788/2012_601---602-55_NQ-CP.pdf",
+      "sha256": "6b5fa114c37600adc2e12a36af9ed162a94b7ed8d4778ceb4cebc1a5cdc56f8f",
+      "bytes": 257197,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

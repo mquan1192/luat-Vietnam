@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33044",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1146-nq-ubtvqh14-33044.htm",
+  "fetched_at": "2026-12-13T23:21:22.373194687Z",
+  "page_sha256": "3a5b704dc691267d0544b426ee0d12d4d3c9d6557560fd40c4bd8637ddf45d86",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1146/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Chủ tịch Hội đồng nhân dân thành phố Đà Nẵng khóa IX, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-33040.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_129 + 130_1146-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpECCZXxb9ZsanlLF-m4kCA6Y8Bjgq1PoKG2dP93Nww3okNSnV1Cd5p4MXkXLhxdJKLhrrrfc8O0QJ_zqLXnjXQ~~&file_name=2021_129+%2b+130_1146-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_129 + 130_1146-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpECCZXxb9ZsanlLF-m4kCOz5zMP2LIY8JdZIuzHTLBlX-_GzzS3IZKqFRVNSmlYNPZwTK68DT-TpHQ2qYXeGkg~~&file_name=2021_129+%2b+130_1146-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33044/2021_129---130_1146-NQ-UBTVQH14.doc",
+      "sha256": "c5568f6e7b21bc259c3d0f8acf4348c55aaa0fe365e5c853a71d5b2d2d1074a9",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

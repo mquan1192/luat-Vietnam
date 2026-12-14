@@ -1,0 +1,68 @@
+{
+  "id": "congbao-1287",
+  "so_ky_hieu": "131/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2013-12-27",
+  "ngay_hieu_luc": "2013-12-27",
+  "trich_yeu": "về việc thành lập thành phố Lai Châu thuộc tỉnh Lai Châu.",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-131-nq-cp-1287.htm",
+    "fetched_at": "2026-12-14T00:02:52.938578119Z",
+    "page_sha256": "e76b345f1056f29442c1a2c7ddc199bc8e4a934652eec9c974ab6a00f13ad19b",
+    "cong_bao": "Công báo số 43 + 44 ngày 2014-01-08",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-1282.htm",
+    "files": [
+      {
+        "name": "2014_43 + 44-131_NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGA8_nrRd2ADrp6Z9GnUdUaFmwc_WbfSEybfURjILgspsjKTvjzS2Slbr2dnEsMyK&file_name=2014_43+%2b+44-131_NQ-CP.pdf",
+        "path": "raw/congbao/1287/2014_43---44-131_NQ-CP.pdf",
+        "sha256": "59d589d254ef8aed799feba600511f5621f1774d57ab276bd0212b58ea3d04b4",
+        "bytes": 274320,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/131-nq-cp-2013.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "PHẦN VĂN BẢN KHÁC CHÍNH PHỦ CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc Số: 131/NQ-CP Hà Nội, ngày 27 tháng 12 năm 2013",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập thành phố Lai Châu thuộc tỉnh Lai Châu CHÍNH PHỦ Căn cứ Luật tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Lai Châu, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thành phố Lai Châu thuộc tỉnh Lai Châu trên cơ sở toàn bộ 7.077,44 ha diện tích tự nhiên, 52.557 nhân khẩu và 7 đơn vị hành chính cấp xã của thị xã Lai Châu.",
+        "Thành phố Lai Châu có 7.077,44 ha diện tích tự nhiên, 52.557 nhân khẩu, 7 đơn vị hành chính cấp xã, gồm 5 phường (Quyết Thắng, Quyết Tiến, Đoàn Kết, Tân Phong, Đông Phong) và 2 xã (Nậm Loỏng, San Thàng).",
+        "Địa giới hành chính thành phố Lai Châu: Đông và Nam giáp huyện Tam Đường; Tây giáp huyện Sìn Hồ; Bắc giáp hai huyện Phong Thổ và Tam Đường.",
+        "Sau khi thành lập thành phố Lai Châu, tỉnh Lai Châu có 906.880 ha diện tích tự nhiên và 414.140 nhân khẩu, 8 đơn vị hành chính cấp huyện (gồm: Thành phố Lai Châu và các huyện: Tam Đường, Phong Thổ, Tân Uyên, Than Uyên, Sìn Hồ, Mường Tè, Nậm Nhùn) và 108 đơn vị hành chính cấp xã (5 phường, 7 thị trấn và 96 xã)"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Lai Châu và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

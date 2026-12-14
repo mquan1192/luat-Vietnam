@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "756",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2012-tt-nhnn-756.htm",
+  "fetched_at": "2026-12-14T00:10:29.850835872Z",
+  "page_sha256": "de1e8c05b5528a39e222748e61fe2d7e21d82ce471949acd01345cd731ba9c44",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/04/2012",
+    "Ngày hiệu lực": "30/04/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "12/2012/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 11/2011/TT-NHNN ngày 29/4/2011 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về chấm dứt huy động và cho vay vốn bằng vàng của tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-15825.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2012-05-11",
+  "files": [
+    {
+      "name": "2012_363 + 364-12_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkoANEaHREyuHR1HFy8D1AEFvvKLDdRwYcz0IDmbBku0Va5bwAYeFkIpfv5vbO7BG&file_name=2012_363+%2b+364-12_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/756/2012_363---364-12_2012_TT-NHNN.pdf",
+      "sha256": "293ea80735d2bc0a9c2c70ae1e9a7bbfc0bde70b68cb1b9a44583b6cc06362e8",
+      "bytes": 288733,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

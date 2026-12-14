@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41769",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-2634-ct-vpcp-41769.htm",
+  "fetched_at": "2026-12-14T00:17:21.849170871Z",
+  "page_sha256": "d9f683987aebdd886617a165c08c3b74899398288bc3578e6335eb3a6bd32979",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "20/04/2024",
+    "Ngày hiệu lực": "20/04/2024",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "2634/CT-VPCP",
+    "Trích yếu": "về việc tăng cường bảo đảm an toàn thông tin mạng, an ninh mạng cho các hệ thống thông tin của Văn phòng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-41759.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2024-05-03",
+  "files": [
+    {
+      "name": "2024_581 + 582_2634-CT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRacRlN5LuqwkD82vubr8aGSN9i8nljUDZmtwdQR0KImG-BAJH4NHS7s-OLrDNx_NteumLdXUXoEZmLVB2ElPZ5g~~&file_name=2024_581+%2b+582_2634-CT-VPCP.pdf"
+    },
+    {
+      "name": "2024_581 + 582_2634-CT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRacRlN5LuqwkD82vubr8aGU5kcq7K4tR1kJMpSZmyCAa6lMUaTrOL0e4SeV5-BY1uGLh2T38FDZC-9VlvYMNSig~~&file_name=2024_581+%2b+582_2634-CT-VPCP.doc",
+      "path": "raw/congbao/41769/2024_581---582_2634-CT-VPCP.doc",
+      "sha256": "cfc16d338f0c204640633f869c4c1ce692271f88ec06c00a7ae56e9c8bfc551d",
+      "bytes": 114688,
+      "content_type": "application/msword"
+    }
+  ]
+}

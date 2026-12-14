@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1351",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-01-ct-ttg-1351.htm",
+  "fetched_at": "2026-12-14T00:26:16.219460356Z",
+  "page_sha256": "ccb59ba1a713a6fc604a120a197206c091ab9f3123668d614aae16787d946777",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "10/01/2013",
+    "Ngày hiệu lực": "10/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/CT-TTg",
+    "Trích yếu": "về việc tổ chức kỷ niệm 65 năm Ngày Chủ tịch Hồ Chí Minh ra Lời kêu gọi thi đua ái quốc - Ngày truyền thống Thi đua yêu nước (ngày 11 tháng 6 năm 1948 - ngày 11 tháng 6 năm 2013)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-1331.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_53 + 54-01_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM9ySOpVslUrDcznRz7fZvygMXVrqufgrLJnC2b5LAwr4rg8c7YyJgHN8f1LYy7Ou&file_name=2013_53+%2b+54-01_CT-TTg.pdf",
+      "path": "raw/congbao/1351/2013_53---54-01_CT-TTg.pdf",
+      "sha256": "4d03b0e5971b0926a1084bd17075e3f13a959b9ecb107b9630002e3530ebb322",
+      "bytes": 257358,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

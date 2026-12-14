@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32195",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-142-nq-cp-32195.htm",
+  "fetched_at": "2026-12-13T23:26:58.824799312Z",
+  "page_sha256": "82b1dd71430ec0d15b5474d88cc878b6953090e8df214ae4d48112bd57763bfc",
+  "attrs": {
+    "Công báo": "955 + 956",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/10/2020",
+    "Ngày hiệu lực": "03/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "142/NQ-CP",
+    "Trích yếu": "về việc trình Quốc hội dự thảo Nghị quyết về tổ chức chính quyền đô thị tại Thành phố Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/955-956-32191.htm",
+  "cong_bao_title": "Công báo số 955 + 956 ngày 2020-10-15",
+  "files": [
+    {
+      "name": "2020_955 + 956_142-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrse_5KpPvKpZWF9Q2Eu3e8057JVXCUgTef5mWQa4y0IcVihrV9pDCPksZHQ0BqYE&file_name=2020_955+%2b+956_142-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_955 + 956_142-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrse_5KpPvKpZWF9Q2Eu3ezh2ECtYEAcMTtNsWwXYD1UE32b8arlf8j4UBPcYBMZL&file_name=2020_955+%2b+956_142-NQ-CP.doc",
+      "path": "raw/congbao/32195/2020_955---956_142-NQ-CP.doc",
+      "sha256": "d192029c16ff03e184d673c9c604d1c06c0940c771187952bb4a175c37d72751",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

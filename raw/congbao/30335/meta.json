@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30335",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-839-nq-ubtvqh14-30335.htm",
+  "fetched_at": "2026-12-13T23:34:20.526258294Z",
+  "page_sha256": "b657ccc015fb2d423f5fcea9b48adf36ae9b0abb2e4def597b24de9b4be552cd",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "839/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân tỉnh Hưng Yên khóa XVI, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-30332.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2020-01-06",
+  "files": [
+    {
+      "name": "2020_19 + 20_839-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjmHF-OmfvansGPsOxd0hbSQdeJv9OlQGHuKDoZOlMxfTxpHJmOwePACoStZqBZhP22yGphbBIYanEt8OEvpy2w~~&file_name=2020_19+%2b+20_839-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_19 + 20_839-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjmHF-OmfvansGPsOxd0hbQLSKTURboCgH84UhO557Gqk5PjgRxxfOO8E9T2Eg-zu5YM35RACtWSnj3gg-j8qjA~~&file_name=2020_19+%2b+20_839-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30335/2020_19---20_839-NQ-UBTVQH14.doc",
+      "sha256": "914902d3531e0b8b49316c3766d891fdd31e424f5736e7dfec12983785138bb8",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

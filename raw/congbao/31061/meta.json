@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31061",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-922-nq-ubtvqh14-31061.htm",
+  "fetched_at": "2026-12-13T23:31:47.655717928Z",
+  "page_sha256": "17ec3324573c97b2c16b6fad93cf014d827b91937955b713e5e5c7045679531f",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/03/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "922/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Chủ tịch Hội đồng nhân dân tỉnh Bình Phước khóa IX, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-31052.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2020-04-09",
+  "files": [
+    {
+      "name": "2020_353 + 354_922-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREV5hyCgBYpqff9es65rbTaH_G8qgCG7p5oeuRA6kn4F13NqZrw2Tane6rCkiQrO42U_7TWkhieVu6T7nhEbSFQ~~&file_name=2020_353+%2b+354_922-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_353 + 354_922-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREV5hyCgBYpqff9es65rbTR1pS12cq9j8lNaypK5qWZMW0j93gRtaGE91alxQVNjwzWyn7LY-e2cimQvObespcA~~&file_name=2020_353+%2b+354_922-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31061/2020_353---354_922-NQ-UBTVQH14.doc",
+      "sha256": "1d05c3852b045fbcc47b01bc753d1cd7558ea3655c4c31e5891f2971d43ed067",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

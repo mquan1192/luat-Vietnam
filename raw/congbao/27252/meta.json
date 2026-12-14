@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27252",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-557-nq-ubtvqh14-27252.htm",
+  "fetched_at": "2026-12-13T23:44:36.017150630Z",
+  "page_sha256": "f22fdf4119a8c630518defab5c0eb302ec7dcaf8065a62840101fe63be075bcb",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/08/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "557/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn Phó Chủ nhiệm Ủy ban Pháp luật của Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-27244.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2018-09-17",
+  "files": [
+    {
+      "name": "2018_911 + 912_557-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuRg7U0VBhMEL811zcib7mQdOFFw30cO4ihlLxmh0N8taTmEAXxUwjGIVqshdqVH5H5kSiB8IKyN12Azt2CH1cA~~&file_name=2018_911+%2b+912_557-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2018_911 + 912_557-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuRg7U0VBhMEL811zcib7mcFe4odRfZwufjQexSjAg95jsmEz_PJE5X1gUrJ8ZIHW97K_j5OsAu_8y4cg1UiDlw~~&file_name=2018_911+%2b+912_557-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/27252/2018_911---912_557-NQ-UBTVQH14.doc",
+      "sha256": "2ba5b1e3734e2e62ab862177b78189c2dcf7416208d3dd0a7a25a941eee27b29",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

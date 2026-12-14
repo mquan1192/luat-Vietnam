@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30056",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-793-nq-ubtvqh14-30056.htm",
+  "fetched_at": "2026-12-13T23:37:22.748329953Z",
+  "page_sha256": "e3618e32f702b651e485fe6b9dd3e6b72e9b7a7223d0c2440e5b7edcac21601b",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/10/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "793/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân tỉnh Bình Định khóa XII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-30052.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2019-12-09",
+  "files": [
+    {
+      "name": "2019_935 + 936_793-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5BVcGzkXP8ldJSELuZUHOE8ecxGRakuKvpEQO5n5U6jne0E0WOnO5dnUQMGUQyxOOMJqRQ-Nugm4DU2EhdpxuA~~&file_name=2019_935+%2b+936_793-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_935 + 936_793-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5BVcGzkXP8ldJSELuZUHOByy5R6_gPLneCja9qQ7-Z7wtMDZo8Fd_0gtRyhch1OXmZI2P_W_kFL6PlLYkYMdag~~&file_name=2019_935+%2b+936_793-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30056/2019_935---936_793-NQ-UBTVQH14.doc",
+      "sha256": "15d2d18dfcb7f99fee81474005e0988c62b02765b12b1795bd4529ba51f3ac43",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

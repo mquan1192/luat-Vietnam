@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12681",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-749-qd-ttg-12681.htm",
+  "fetched_at": "2026-12-14T00:10:14.648409070Z",
+  "page_sha256": "49fc82886a7a58faff2e133d825f73ba8f870befb1a146f20d7e1b7e8a5eeb60",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/06/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "749/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án đổi mới công tác trợ giúp pháp lý giai đoạn 2015 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-12675.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2015-06-11",
+  "files": [
+    {
+      "name": "2015_591 + 592-749_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM5BlxUZ5nBq3T-oyYBoD5qhlyZ0Q6hyM5ei14ORJQo0UbAEoXw5D0FWfEOEJ797T&file_name=2015_591+%2b+592-749_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12681/2015_591---592-749_QĐ-TTg.pdf",
+      "sha256": "c8ab25793c129653c87d9d90ef7962d4c639d1490b089c270c73be67237631e9",
+      "bytes": 379910,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

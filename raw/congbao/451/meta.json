@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "451",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-25-ct-ttg-451.htm",
+  "fetched_at": "2026-12-14T00:06:21.620884680Z",
+  "page_sha256": "64ffbc3d87672c01e238e422cdbd900665a5668f92a63d45c2875371571fa9e6",
+  "attrs": {
+    "Công báo": "619 + 620",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "26/09/2012",
+    "Ngày hiệu lực": "26/09/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "25/CT-TTg",
+    "Trích yếu": "về việc tăng cường công tác quản lý, điều hành và bình ổn giá những tháng cuối năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-16849.htm",
+  "cong_bao_title": "Công báo số 619 + 620 ngày 2012-10-04",
+  "files": [
+    {
+      "name": "2012_619 + 620-25_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwlnb1HSvNW0V6oEsRuuKCiaGrfWx67OhReGg9ExKxbx7KrN_q9AqapnKIkMVq9Bn&file_name=2012_619+%2b+620-25_CT-TTg.pdf",
+      "path": "raw/congbao/451/2012_619---620-25_CT-TTg.pdf",
+      "sha256": "2bcd1e95266f8e12d6886f3de0e0fce73cdaa3ea42a3ce8eda48b46b45a7a6a0",
+      "bytes": 273739,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

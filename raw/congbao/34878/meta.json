@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34878",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-2021-qh15-34878.htm",
+  "fetched_at": "2026-12-13T23:15:16.225013271Z",
+  "page_sha256": "6926a0a0c3f1c780fb85c47c13fe1a2a3ba87edb6c584178581dff069f1923ab",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "35/2021/QH15",
+    "Trích yếu": "về thí điểm một số cơ chế, chính sách đặc thù phát triển thành phố Hải Phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-34874.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2021-12-07",
+  "files": [
+    {
+      "name": "2021_1023 + 1024_35-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiEKicO7Jn4_3_DQNUAVFJqHQbWvvXBixNoe9WiTvIzVpSkWUE6TGMdfwxaq9xk_hXH-mzB8PKL38VaHNVSXISg~~&file_name=2021_1023+%2b+1024_35-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_1023 + 1024_35-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiEKicO7Jn4_3_DQNUAVFJhqYLWNi2YHcXhyybnU--N00RiQem43oucd6KSQhO4Rtz0v8L5HWzlgEdELnKogK1A~~&file_name=2021_1023+%2b+1024_35-2021-QH15.doc",
+      "path": "raw/congbao/34878/2021_1023---1024_35-2021-QH15.doc",
+      "sha256": "d1cbb338c9d8657913c937055b91bc1dc78e891a63098befc3177e9e9d7369b6",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

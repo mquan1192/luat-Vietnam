@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39364",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-85-nq-cp-39364.htm",
+  "fetched_at": "2026-12-13T23:07:37.786102180Z",
+  "page_sha256": "1984c082b13148776e461f4cf3635064979c450bdce7758827e0a20de5f46a96",
+  "attrs": {
+    "Công báo": "727 + 728",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/05/2023",
+    "Ngày hiệu lực": "25/05/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "85/NQ-CP",
+    "Trích yếu": "về việc kết thúc thí điểm thực hiện thanh tra chuyên ngành an toàn thực phẩm tại huyện, quận, thị xã, thành phố của 09 tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-39357.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2023-06-06",
+  "files": [
+    {
+      "name": "2023_727 + 728_85-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIuBsTVm25xGw_jfdBQYPUnYTtCUHE2XVK9uY6CPe7scDlJ8IX_cG8tQ7Fsmgt_Yk&file_name=2023_727+%2b+728_85-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_727 + 728_85-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIuBsTVm25xGw_jfdBQYPUomMka6pqJb8Vg8MK4kgh_tpy2ZrOoxtBdrvq7ClUq9i&file_name=2023_727+%2b+728_85-NQ-CP.doc",
+      "path": "raw/congbao/39364/2023_727---728_85-NQ-CP.doc",
+      "sha256": "9f80d9c91c48f7ee4441a928f863199a21b844832ab9e901d4e1ec9385497a63",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

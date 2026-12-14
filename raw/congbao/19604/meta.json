@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19604",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-14-ct-ttg-19604.htm",
+  "fetched_at": "2026-12-14T00:23:14.290592334Z",
+  "page_sha256": "e08a26373613c6089648e947996fc45089396f61bc278092a963d8c26857864b",
+  "attrs": {
+    "Công báo": "337 + 338",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "10/05/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "14/CT-TTg",
+    "Trích yếu": "về việc triển khai thi hành Luật phí và lệ phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/337-338-19601.htm",
+  "cong_bao_title": "Công báo số 337 + 338 ngày 2016-05-17",
+  "files": [
+    {
+      "name": "14_CT-TTg(14116).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtJZz6VY4nI6vL3gjByZND6iao0_kCcwwPm8vJhDufSP0hXCM67RvJIgDVDpfRMcu&file_name=14_CT-TTg(14116).pdf",
+      "path": "raw/congbao/19604/14_CT-TTg-14116-.pdf",
+      "sha256": "c19fecd4094250de9b0680e5a8b10c58ac6c85e46b141e798333391e88f3bdd6",
+      "bytes": 287629,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

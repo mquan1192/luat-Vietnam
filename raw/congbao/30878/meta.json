@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30878",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-28-nq-cp-30878.htm",
+  "fetched_at": "2026-12-13T23:32:15.503341244Z",
+  "page_sha256": "015891dcd35f6c6bbe724e90e6fa9c95d61f22ebe6e189b09892d0425262cd87",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/03/2020",
+    "Ngày hiệu lực": "10/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "28/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-30875.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2020-03-21",
+  "files": [
+    {
+      "name": "2020_293 + 294_28-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu_AW4To0vDq-79isT2CHVIrjxEpgN-8ueO2kE2AUuG5LdZkFF5YOr4bRXlQH72BQ&file_name=2020_293+%2b+294_28-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_293 + 294_28-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu_AW4To0vDq-79isT2CHVH_9SDrEoEEsbD6S5cs433SxTYjlC55i6A3clxiZOv9R&file_name=2020_293+%2b+294_28-NQ-CP.doc",
+      "path": "raw/congbao/30878/2020_293---294_28-NQ-CP.doc",
+      "sha256": "dec20baa56ed1355e76ca0c9f10bb26c14d2105b096a5f0ca9f8f473d3aa3bbe",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9499",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-bao-so-403-tb-vpcp-9499.htm",
+  "fetched_at": "2026-12-14T00:09:15.891330537Z",
+  "page_sha256": "8491750c2de5dc45fa3153a78eff4d25ff2f75f07f2e045acb7657e0ca7cfabf",
+  "attrs": {
+    "Công báo": "811 + 812",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông báo",
+    "Ngày ban hành": "07/11/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "KIỀU ĐÌNH THỤ",
+    "Số, ký hiệu": "403/TB-VPCP",
+    "Trích yếu": "kết luận của Phó Thủ tướng Chính phủ Nguyễn Xuân Phúc tại cuộc họp về công tác cải cách hành chính và tổ chức, hoạt động của Ban Chỉ đạo Cải cách hành chính của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/811-812-9492.htm",
+  "cong_bao_title": "Công báo số 811 + 812 ngày 2013-11-22",
+  "files": [
+    {
+      "name": "2013_811 + 812-403_TB-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpEsZ_wPVDw0THQGjLNr4W0TYk-giOCKvVbOky-iAIjqL8c3zvREC8ClTfrmha7aS&file_name=2013_811+%2b+812-403_TB-VPCP.pdf",
+      "path": "raw/congbao/9499/2013_811---812-403_TB-VPCP.pdf",
+      "sha256": "1a43325769ed13d9b694fcc8eab95702d02cc7a13faddc772668ae2134812b9d",
+      "bytes": 356609,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

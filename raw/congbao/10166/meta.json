@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10166",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-79-nq-cp-10166.htm",
+  "fetched_at": "2026-12-14T00:10:21.296043095Z",
+  "page_sha256": "cfec202f0ad57a91cc097b891cc6874f632d5d3367da126a5af0b5f6cf4d0095",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/05/2011",
+    "Ngày hiệu lực": "05/05/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "79/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-10156.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2011-05-15",
+  "files": [
+    {
+      "name": "2011_285 + 286-79_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKuRhMifCCs5G-i40mw44DSSB156WEgSnAZgf_5jXwwgyMrVq4T-6YvyL5zSOPch9&file_name=2011_285+%2b+286-79_NQ-CP.pdf",
+      "path": "raw/congbao/10166/2011_285---286-79_NQ-CP.pdf",
+      "sha256": "602cfe4f01a97366ddec123b41e0679629d377ce15b9defa1cc6d17ffb422899",
+      "bytes": 1435407,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

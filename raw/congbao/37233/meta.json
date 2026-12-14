@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37233",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-06-ct-ttg-37233.htm",
+  "fetched_at": "2026-12-14T00:18:23.478106853Z",
+  "page_sha256": "54725025d4322dc0f259f831d6ccde85dfe6faeba91206f12c1867aef127554c",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "27/05/2022",
+    "Ngày hiệu lực": "27/05/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "06/CT-TTg",
+    "Trích yếu": "về tăng cường chỉ đạo, phối hợp tổ chức Kỳ thi tốt nghiệp trung học phổ thông và tuyển sinh đại học, giáo dục nghề nghiệp năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-37228.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2022-06-09",
+  "files": [
+    {
+      "name": "2022_395 + 396_06-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKVagOetNAbyvQ2YlIq77Df9kx8eS3JNecAka7GfyaBtqiRRAl421YF15_wS29NGw&file_name=2022_395+%2b+396_06-CT-TTg.pdf"
+    },
+    {
+      "name": "2022_395 + 396_06-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKVagOetNAbyvQ2YlIq77DRtzL3mNGxRgn7_pb0G3EtlomHsD1qjikXUWWTedAtTz&file_name=2022_395+%2b+396_06-CT-TTg.doc",
+      "path": "raw/congbao/37233/2022_395---396_06-CT-TTg.doc",
+      "sha256": "018f9d4c21856b3d458ce52d412215dcfe4b0844f3e8db9e9fb314c02a50cba3",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

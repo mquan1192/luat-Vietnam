@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37637",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-96-nq-cp-37637.htm",
+  "fetched_at": "2026-12-13T23:11:26.959156260Z",
+  "page_sha256": "5ae82452087399788720e34656d85e583ce6fe1d3086164d6a4151893152c3fa",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/08/2022",
+    "Ngày hiệu lực": "01/08/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "96/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 11-NQ/TW ngày 10 tháng 02 năm 2022 của Bộ Chính trị về phương hướng phát triển kinh tế - xã hội và bảo đảm quốc phòng, an ninh vùng trung du và miền núi Bắc Bộ đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-37635.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2022-08-10",
+  "files": [
+    {
+      "name": "2022_659 + 660_96-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsZaFWYxKoJxbLYK11pSJua3Zo30fw5076TmPlxrUnAjdNkmm8LdPjRkhw9298BV6&file_name=2022_659+%2b+660_96-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_659 + 660_96-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsZaFWYxKoJxbLYK11pSJuSlbTwFUt3emDlCqXKj304CHf0TeZtzTvIgK5LDeO-l_&file_name=2022_659+%2b+660_96-NQ-CP.doc",
+      "path": "raw/congbao/37637/2022_659---660_96-NQ-CP.doc",
+      "sha256": "e7318b591fbc8506aa2c8cda39b4d390f7b1b4e53a05e50d033108ab125dce70",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

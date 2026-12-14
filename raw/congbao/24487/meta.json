@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24487",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-79-nq-cp-24487.htm",
+  "fetched_at": "2026-12-13T23:50:53.142991586Z",
+  "page_sha256": "0de8ea0965e43161683b85c2439f81f6e6c5a2035812f92cf5f15013e8c9b5b1",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/08/2017",
+    "Ngày hiệu lực": "18/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "79/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-24482.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2017-08-30",
+  "files": [
+    {
+      "name": "2017_643 + 644_79-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRANVCyaobDn1tMim8UGfGQyoOvNri4GWe9qvlZZSUSZGeXWT5PE7qCxQ3bkG-umww&file_name=2017_643+%2b+644_79-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_643 + 644_79-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRANVCyaobDn1tMim8UGfGQwrLYM9TpUIM_LWMytfyJYWgY-NnjUBHcORG0WfX4hi8&file_name=2017_643+%2b+644_79-NQ-CP.doc",
+      "path": "raw/congbao/24487/2017_643---644_79-NQ-CP.doc",
+      "sha256": "7d106dc4afbfaf87205b1377b413d678e60837f2c4aaf8bbd148c6b1484faea6",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

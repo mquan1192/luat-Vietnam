@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33635",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-147-2021-qh14-33635.htm",
+  "fetched_at": "2026-12-13T23:18:19.480363730Z",
+  "page_sha256": "682baf1df513a110839a1fafdca43095d3b221f8c822c9ee6c1d867c4b68cd7f",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/04/2021",
+    "Ngày hiệu lực": "06/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "147/2021/QH14",
+    "Trích yếu": "miễn nhiệm chức vụ Tổng Thư ký Quốc hội khóa XIV"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-33629.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2021-04-24",
+  "files": [
+    {
+      "name": "2021_559 + 560_147-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRju44y0qZUPbpYr6M4xJOajhIsoL3I5clpMOja7Ibe6kMf7xfgRFPxNOpBB1fPFhnGaoXpxHyr54pRrLNTfsLew~~&file_name=2021_559+%2b+560_147-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_559 + 560_147-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRju44y0qZUPbpYr6M4xJOanU5EaQ56NHMR6wuJppCYBOYHtzdoEYikf8l8a4pnjB2KNPRvdL6FKH_IHk6XsrBjA~~&file_name=2021_559+%2b+560_147-2021-QH14.doc",
+      "path": "raw/congbao/33635/2021_559---560_147-2021-QH14.doc",
+      "sha256": "518479319534f00d70a31756d96ae9eff27b9ab09fe6aaba2c5d708d39b2a4f7",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

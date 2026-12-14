@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30328",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-835-nq-ubtvqh14-30328.htm",
+  "fetched_at": "2026-12-13T23:34:29.293222175Z",
+  "page_sha256": "0718685137f86260831713013887a956b1b7062d3275b7a952348d78a6b1c800",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "835/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập phường Quảng Thành thuộc thị xã Gia Nghĩa và thành phố Gia Nghĩa thuộc tỉnh Đắk Nông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-30323.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2020-01-05",
+  "files": [
+    {
+      "name": "2020_17 + 18_835-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREFr-YZcvLudj_P9DTWIFEf33ydMSJNMvd3Bl6mE7V2B6d0qMoXIdx8zDuhrqy9LMOqoCgDtR6ItcrL2mQYj4gg~~&file_name=2020_17+%2b+18_835-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_17 + 18_835-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREFr-YZcvLudj_P9DTWIFEW5wOBIHrVz4O8PVN-wh9Uc-ugwW7BtdUQHF40dWsemcH7zwqfudlUXcqX2fcdbM9A~~&file_name=2020_17+%2b+18_835-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30328/2020_17---18_835-NQ-UBTVQH14.doc",
+      "sha256": "3575ac273d9ec7679bacc312c0d283d5d2280021ff57045c740bb4cf5b8a3db5",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

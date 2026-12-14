@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24148",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-59-nq-cp-24148.htm",
+  "fetched_at": "2026-12-13T23:51:18.749038763Z",
+  "page_sha256": "9abe5ebc6b931d4560fbaa57b7aaa8c1d9b2c4e18910cdc411f131fa6447c744",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/07/2017",
+    "Ngày hiệu lực": "04/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "59/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-24145.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2017-07-17",
+  "files": [
+    {
+      "name": "2017_495 + 496_59-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9Cj4mBOJcSoxcEffED5qQ_IQVAogay55z_QWlcpBxYmozaIqFW-FQ18kRGkBngkQ&file_name=2017_495+%2b+496_59-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_495 + 496_59-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9Cj4mBOJcSoxcEffED5qQ6RtfKAanTRpOOaFt4R9doLJV29yxl1UDmqEa7pqz7tZ&file_name=2017_495+%2b+496_59-NQ-CP.doc",
+      "path": "raw/congbao/24148/2017_495---496_59-NQ-CP.doc",
+      "sha256": "dc2dda7f3e49f511c1227318a7b172675118836c594c959bafef79db9319a873",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

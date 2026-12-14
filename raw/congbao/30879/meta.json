@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30879",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-12-ct-ttg-30879.htm",
+  "fetched_at": "2026-12-14T00:19:37.235057200Z",
+  "page_sha256": "cddf7ff712bf9b932cef5b1e472094cceef74c0ec5aeab611c5a06cdd7585185",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "09/03/2020",
+    "Ngày hiệu lực": "09/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "12/CT-TTg",
+    "Trích yếu": "về việc tập trung triển khai quyết liệt, đồng bộ các giải pháp phòng, chống dịch bệnh gia súc, gia cầm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-30875.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2020-03-21",
+  "files": [
+    {
+      "name": "2020_293 + 294_12-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdWE9xxPte3Nlyi8CFJuB7yG_hLIMW8cqTIrGGGmMirZHaUmqb9DNbhRG4OK7__5Q&file_name=2020_293+%2b+294_12-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_293 + 294_12-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdWE9xxPte3Nlyi8CFJuB706q29SzeqqY80LPtAH2cih8gMGiPq3fhZJVOCwg72vG&file_name=2020_293+%2b+294_12-CT-TTg.doc",
+      "path": "raw/congbao/30879/2020_293---294_12-CT-TTg.doc",
+      "sha256": "1b135f9f4d3b5d555193e1fcbe990cf878031769884aba682f15da311c958865",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

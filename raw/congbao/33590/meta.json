@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33590",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-136-2021-qh14-33590.htm",
+  "fetched_at": "2026-12-13T23:18:53.341726334Z",
+  "page_sha256": "bb885178b674893373b4341b91cba1bd3cf125c93acaa79d33adf724fe233174",
+  "attrs": {
+    "Công báo": "543 + 544",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/03/2021",
+    "Ngày hiệu lực": "30/03/2021",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "136/2021/QH14",
+    "Trích yếu": "miễn nhiệm chức vụ Chủ tịch Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV và chức vụ Chủ tịch Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/543-544-33589.htm",
+  "cong_bao_title": "Công báo số 543 + 544 ngày 2021-04-15",
+  "files": [
+    {
+      "name": "2021_543 + 544_136-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaz9_UqKwqaOVGuqqxb0nEZCIUpPtgQuY2rcwjlXAiBuuznbD3oIHWurJyVMmR19U8cQznPc_Zn_Dt_1K7nix-w~~&file_name=2021_543+%2b+544_136-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_543 + 544_136-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaz9_UqKwqaOVGuqqxb0nEeLvIG8gV4BLG-ZtcAc-E0br861tNmDqgTqz_6vT1eR1km1pUWQv4_ThRKcNbmw9qw~~&file_name=2021_543+%2b+544_136-2021-QH14.doc",
+      "path": "raw/congbao/33590/2021_543---544_136-2021-QH14.doc",
+      "sha256": "5b54633ede57b2126ebc7b1102e0c0d7a3ba8f0e2dd642ea98c6a6e7b85d4032",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9506",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2013-nq-hdtp-9506.htm",
+  "fetched_at": "2026-12-14T00:03:29.094612110Z",
+  "page_sha256": "ed8d181dc5057d09e7a27773423d287a608140f50e7eea6a4a4ad9628a169869",
+  "attrs": {
+    "Công báo": "813 + 814",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/11/2013",
+    "Ngày hiệu lực": "25/12/2013",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "01/2013/NQ-HĐTP",
+    "Trích yếu": "hướng dẫn áp dụng Điều 60 của Bộ luật hình sự về án treo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/813-814-9500.htm",
+  "cong_bao_title": "Công báo số 813 + 814 ngày 2013-11-23",
+  "files": [
+    {
+      "name": "2013_813 + 814-01_2013_NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1EAZWwFkseWwTGAkHPrl9iYEraitgmaCfludcL1dBHdo9WpjtmEkweY9ZfaY0z-yKhoINVmQLnv6pYdYwsLwSA~~&file_name=2013_813+%2b+814-01_2013_NQ-H%c4%90TP.pdf",
+      "path": "raw/congbao/9506/2013_813---814-01_2013_NQ-HĐTP.pdf",
+      "sha256": "445d991c2d7d2a7e56188f193b4913e9d126d302caef24693fb35d064b5503f6",
+      "bytes": 336139,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

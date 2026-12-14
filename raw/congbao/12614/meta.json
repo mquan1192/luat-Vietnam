@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12614",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-94-nq-cp-12614.htm",
+  "fetched_at": "2026-12-14T00:09:24.847944382Z",
+  "page_sha256": "cb9c7de6c68f12ee8927b002dc7ee6105896585a464233aff2ef877eaffe64c8",
+  "attrs": {
+    "Công báo": "517 + 518",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/09/2011",
+    "Ngày hiệu lực": "27/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "94/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 9 năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/517-518-12607.htm",
+  "cong_bao_title": "Công báo số 517 + 518 ngày 2011-10-03",
+  "files": [
+    {
+      "name": "2011_517 + 518-94_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4C6wNNQltVhp-55lhiZZltRbzJ9affMv9_ZmBO885BodNuiss-F4cB0p7dIbklEJ&file_name=2011_517+%2b+518-94_NQ-CP.pdf",
+      "path": "raw/congbao/12614/2011_517---518-94_NQ-CP.pdf",
+      "sha256": "71ebe6df67038e19135b7535f2da1e1479277e90b24b2aa76bf9f1dae46153cc",
+      "bytes": 248713,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

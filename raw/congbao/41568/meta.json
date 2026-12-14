@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41568",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-37-nq-cp-41568.htm",
+  "fetched_at": "2026-12-13T23:04:17.524032606Z",
+  "page_sha256": "a6e7f074c2c572293b24af0aee11fd1a34f4ed8917113cf934a27f3a98ba5df0",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/03/2024",
+    "Ngày hiệu lực": "30/03/2024",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "37/NQ-CP",
+    "Trích yếu": "về Đề nghị xây dựng Nghị quyết sửa đổi, bổ sung Nghị quyết số 119/2020/QH14 ngày 19 tháng 6 năm 2020 của Quốc hội về thí điểm tổ chức mô hình chính quyền đô thị và một số cơ chế, chính sách đặc thù phát triển thành phố Đà Nẵng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-41566.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2024-04-10",
+  "files": [
+    {
+      "name": "2024_495 + 496_37-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfcMrYBhg1KDpdxNdYioX70dYZkXI1WjC1FYcrCaIgILJsZWmZo1zU3XF8PBQ2dQJ&file_name=2024_495+%2b+496_37-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_495 + 496_37-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfcMrYBhg1KDpdxNdYioX7--1Z7SiCCikGP8Qa72EKj5xmD0aeXlpHeeHLIzCp2JL&file_name=2024_495+%2b+496_37-NQ-CP.doc",
+      "path": "raw/congbao/41568/2024_495---496_37-NQ-CP.doc",
+      "sha256": "623c15fd191ad517ad012a242d9494f71c1053a5147e51a33ab460b53260ee83",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

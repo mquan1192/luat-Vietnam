@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24876",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-104-nq-cp-24876.htm",
+  "fetched_at": "2026-12-13T23:50:22.623318057Z",
+  "page_sha256": "b43c82ae95ebc735a393c6977c896fe0c355813716da164ef929e29de171f9d7",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/10/2017",
+    "Ngày hiệu lực": "09/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "104/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-24872.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2017-10-18",
+  "files": [
+    {
+      "name": "2017_781 + 782_104-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXxIJILSEHC0-9TwwPiVf4GaZ2zylhE637OSR5fAo4K0TyHJgRM55bpr1I69o5MvD&file_name=2017_781+%2b+782_104-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_781 + 782_104-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXxIJILSEHC0-9TwwPiVf4KBuszNfKRgnPmLQ_E9apSNPZmpV6z-_th2QGWZRkCiQ&file_name=2017_781+%2b+782_104-NQ-CP.doc",
+      "path": "raw/congbao/24876/2017_781---782_104-NQ-CP.doc",
+      "sha256": "577b5883a70ec6b29fc20601342e7ac9a3884e23730b4b00a24169872070e01d",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

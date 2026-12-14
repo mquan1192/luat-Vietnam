@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28833",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-23-nq-cp-28833.htm",
+  "fetched_at": "2026-12-13T23:40:50.209121168Z",
+  "page_sha256": "7e3a25bdb15e70e7daafc3122a6587d1817784ce238671d07d8b2a1d140a5da0",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/04/2019",
+    "Ngày hiệu lực": "10/04/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "23/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-28830.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2019-04-21",
+  "files": [
+    {
+      "name": "2019_391 + 392_23-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1q6Civu5za28VCioTG1SLIUDDQ478q8pGo25W_V23KwVZ_KWbvmk3c5PGwNPQscj&file_name=2019_391+%2b+392_23-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_391 + 392_23-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1q6Civu5za28VCioTG1SLA9JXlthtJfnVDp2W2eEsHckamJjGyd5IOu1KaC-T2YI&file_name=2019_391+%2b+392_23-NQ-CP.doc",
+      "path": "raw/congbao/28833/2019_391---392_23-NQ-CP.doc",
+      "sha256": "cb2c758f36da6ba348dbdc7c84a069bebe6ee2e4f762b9abb7d40d59076f9270",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

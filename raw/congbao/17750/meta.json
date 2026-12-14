@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17750",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2015-tt-bnnptnt-17750.htm",
+  "fetched_at": "2026-12-14T00:13:13.229575060Z",
+  "page_sha256": "8e30ca3ccec9193008b8ba7d478dc31d516521ef1bf6423c30804a63ce3664fd",
+  "attrs": {
+    "Công báo": "1061+1062",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2015",
+    "Ngày hiệu lực": "10/12/2015",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "33/2015/TT-BNNPTNT",
+    "Trích yếu": "quy định về giám sát vệ sinh, an toàn thực phẩm trong thu hoạch nhuyễn thể hai mảnh vỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10611062-17744.htm",
+  "cong_bao_title": "Công báo số 1061+1062 ngày 2015-10-24",
+  "files": [
+    {
+      "name": "2015_1061+1062-33_2015_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVDgQeD5q9qeiaPotTzaZMLt-9n8jRC6VpmEgBk6jrWXJEYdZgZilL4GeNgpuAcNb134dfmxdBBVq6UJzjofDHA~~&file_name=2015_1061%2b1062-33_2015_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/17750/2015_1061-1062-33_2015_TT-BNNPTNT.pdf",
+      "sha256": "9583de53d26cc49531b2c0297d33be7fb8cea7a4ab11d58a0945f9835280b65f",
+      "bytes": 637134,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

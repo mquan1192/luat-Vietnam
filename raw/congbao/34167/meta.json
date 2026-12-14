@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34167",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-19-2021-qh15-34167.htm",
+  "fetched_at": "2026-12-13T23:16:41.246870654Z",
+  "page_sha256": "2b23bdb51ce934213721f6239321fc1a4b8c2adaa0cf31896a39a6fc0716b12f",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/07/2021",
+    "Ngày hiệu lực": "27/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "19/2021/QH15",
+    "Trích yếu": "thành lập Đoàn giám sát chuyên đề “Việc thực hiện chính sách, pháp luật về công tác quy hoạch kể từ khi Luật Quy hoạch có hiệu lực thi hành”"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-34166.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2021-08-20",
+  "files": [
+    {
+      "name": "2021_721 + 722_19-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr5V0ZKK6gCevidX-uEFZ2YrLzaBFSl84QXV3KgmRkdOO94icgDY9r2V9X75fdK82EDDKbnv9OW9MSDr4yMh6Ug~~&file_name=2021_721+%2b+722_19-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_721 + 722_19-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr5V0ZKK6gCevidX-uEFZ2Q-VU09Qbso4FRIYF99USHFWD_H5d1p8Dirn-7GqCEhGB7lLHjiX5Aw3BkB30lqjSA~~&file_name=2021_721+%2b+722_19-2021-QH15.doc",
+      "path": "raw/congbao/34167/2021_721---722_19-2021-QH15.doc",
+      "sha256": "13f23d7da9dc4128d3d6de8babc03457976290653330e9de16ded710ba6f7aad",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

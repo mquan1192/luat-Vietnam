@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10441",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-725-ct-ttg-10441.htm",
+  "fetched_at": "2026-12-14T00:10:59.172287999Z",
+  "page_sha256": "3a7197c86247c07776031574fc55310edcbd6f094eae895f8fc7ab822d93e9cd",
+  "attrs": {
+    "Công báo": "335 + 336",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "17/05/2011",
+    "Ngày hiệu lực": "17/05/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "725/CT-TTg",
+    "Trích yếu": "về việc phát động thi đua thực hiện thắng lợi nhiệm vụ phát triển kinh tế - xã hội năm 2011 và kế hoạch 05 năm (2011 - 2015) theo Nghị quyết Đại hội đại biểu toàn quốc lần thứ XI của Đảng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/335-336-10423.htm",
+  "cong_bao_title": "Công báo số 335 + 336 ngày 2011-05-23",
+  "files": [
+    {
+      "name": "2011_335 + 336-725_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjnCKznxOEwQEHlVEKajQkHEvp2uBYtO_Q0462_wR58EflNgTtVr9rle5hF2IrVow&file_name=2011_335+%2b+336-725_CT-TTg.pdf",
+      "path": "raw/congbao/10441/2011_335---336-725_CT-TTg.pdf",
+      "sha256": "45033f74fde5c288b80b477aef4bd368c3f36c530317c9c0f5ea3c5d798d1741",
+      "bytes": 1521664,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

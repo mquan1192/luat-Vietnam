@@ -1,0 +1,74 @@
+{
+  "id": "congbao-31645",
+  "so_ky_hieu": "112/2020/QH14",
+  "loai": "Nghị quyết",
+  "co_quan": "QUỐC HỘI",
+  "ngay_ban_hanh": "2020-06-12",
+  "ngay_hieu_luc": "1900-01-01",
+  "trich_yeu": "bầu giữ chức vụ Ủy viên Ủy ban Thường vụ Quốc hội khóa XIV.",
+  "nguoi_ky": "NGUYỄN THỊ KIM NGÂN",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-112-2020-qh14-31645.htm",
+    "fetched_at": "2026-12-13T23:29:27.279614469Z",
+    "page_sha256": "42787e6cb12b7a9e7047fe1b0766c917a51b3993a970175d41405bd97ff3c3fb",
+    "cong_bao": "Công báo số 707 + 708 ngày 2020-07-22",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-31643.htm",
+    "files": [
+      {
+        "name": "2020_707 + 708_112-2020-QH14.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVQmlbGiC67QUFRcNs1p0Tq9DmZsh_5Fm1YRGLQyfPI7CFAFZQpOdEFJW-D-jdIoWW28UCu-dC7EWmVnNmzHLNg~~&file_name=2020_707+%2b+708_112-2020-QH14.pdf"
+      },
+      {
+        "name": "2020_707 + 708_112-2020-QH14.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVQmlbGiC67QUFRcNs1p0ThSnmVbMbWpma8xsyGyrttNDX8gwJAORp4WwqXgE2nTEyvsqDhStpq9tYid6Xi33Jw~~&file_name=2020_707+%2b+708_112-2020-QH14.doc",
+        "path": "raw/congbao/31645/2020_707---708_112-2020-QH14.doc",
+        "sha256": "ba4f9fb5bb20f05dc215428f26390a2a6901dce2ebd811147ed4ec9f33e4d330",
+        "bytes": 589824,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/112-2020-qh14.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| QUỐC HỘI Nghị quyết số: 112/2020/QH14 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "NGHỊ QUYẾT",
+        "Bầu giữ chức vụ Ủy viên Ủy ban Thường vụ Quốc hội khóa XIV",
+        "QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13;",
+        "Căn cứ Nội quy kỳ họp Quốc hội ban hành kèm theo Nghị quyết số 102/2015/QH13 ngày 24 tháng 11 năm 2015 của Quốc hội;",
+        "Căn cứ Tờ trình số 553/TTr-UBTVQH14 ngày 11 tháng 6 năm 2020 của Ủy ban Thường vụ Quốc hội;",
+        "Căn cứ Biên bản kiểm phiếu bầu giữ chức vụ Ủy viên Ủy ban Thường vụ Quốc hội khóa XIV ngày 12 tháng 6 năm 2020;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Ông Dương Thanh Bình giữ chức vụ Ủy viên Ủy ban Thường vụ Quốc hội khóa XIV."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành kể từ khi được Quốc hội biểu quyết thông qua."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 9 thông qua ngày 12 tháng 6 năm 2020.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "Nguyễn Thị Kim Ngân"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

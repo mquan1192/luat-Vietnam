@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31033",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-911-nq-ubtvqh14-31033.htm",
+  "fetched_at": "2026-12-13T23:32:08.874614773Z",
+  "page_sha256": "38e49d99637e4acc9b7432067b44c700fdcc948813541cde860ccd827ca1383a",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/03/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "911/NQ-UBTVQH14",
+    "Trích yếu": "về việc phê chuẩn kết quả bầu Trưởng Đoàn đại biểu Quốc hội chuyên trách khóa XIV tỉnh Thái Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-31031.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2020-04-05",
+  "files": [
+    {
+      "name": "2020_349 + 350_911-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs58C05EyOEMBwCyhqLxymYtJRhrKphkLs9uuDugr8p6UQFIurn4uakUP2oGq5JuJOQTA0Rzn7LKWA4yVGM96bg~~&file_name=2020_349+%2b+350_911-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_349 + 350_911-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs58C05EyOEMBwCyhqLxymcEtpvxcpg8VU5uiDucAIZbZs1Bs60P4iA992u8yyFRZmRbW3gta29mzqfn4NLHSMQ~~&file_name=2020_349+%2b+350_911-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31033/2020_349---350_911-NQ-UBTVQH14.doc",
+      "sha256": "a90641be19ad80155d35224237a409cefef6731342d5daedb0bfc489e3cc728e",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

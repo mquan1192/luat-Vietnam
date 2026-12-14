@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3866",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-65-2010-qd-ttg-3866.htm",
+  "fetched_at": "2026-12-13T23:59:31.319992112Z",
+  "page_sha256": "dccbab1d102a175a594e602a327a587fa488ffa2bc4d05d49ccce8c08cc47cf3",
+  "attrs": {
+    "Công báo": "612 + 613",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/10/2010",
+    "Ngày hiệu lực": "15/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "65/2010/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế về trách nhiệm và quan hệ phối hợp hoạt động giữa các cơ quan quản lý nhà nước trong công tác đấu tranh phòng, chống buôn lậu, hàng giả và gian lận thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/612-613-3863.htm",
+  "cong_bao_title": "Công báo số 612 + 613 ngày 2010-11-01",
+  "files": [
+    {
+      "name": "2010_612 + 613-65_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgW18MbsNMR42RFX0BUUC4NvJKQBFdmFVkR5fyeLj_YEJwogJxVNNsQSkPMQ_sMez&file_name=2010_612+%2b+613-65_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3866/2010_612---613-65_2010_QĐ-TTg.pdf",
+      "sha256": "438541f239e3eaa34c13ff111323a71e7b3ccb955c88e253b5bd6905cfad3756",
+      "bytes": 348354,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26727",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-74-nq-cp-26727.htm",
+  "fetched_at": "2026-12-13T23:46:18.302103543Z",
+  "page_sha256": "2773479018ec3d816198ff2f40989fdfc7288d27933abf49406cf3dd3a91d7a6",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/06/2018",
+    "Ngày hiệu lực": "07/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "74/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-26724.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2018-06-20",
+  "files": [
+    {
+      "name": "2018_717 + 718_74-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6YI5zDKCRwDapX1mU-HFLZ6yLiYFHdrMXJVFKuVS5TXn1o0xrKBLaRWXqLP37dMk&file_name=2018_717+%2b+718_74-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_717 + 718_74-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6YI5zDKCRwDapX1mU-HFLQ6KphTfnQ0Pz50irqxvExl2hk-9l9CvV77n-SW--ed8&file_name=2018_717+%2b+718_74-NQ-CP.doc",
+      "path": "raw/congbao/26727/2018_717---718_74-NQ-CP.doc",
+      "sha256": "af98dff9855852cdbfba93d4627cc6a98d43626bc18bcda42943916c826faa86",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

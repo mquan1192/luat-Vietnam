@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30334",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-838-nq-ubtvqh14-30334.htm",
+  "fetched_at": "2026-12-13T23:34:22.691514748Z",
+  "page_sha256": "e20f10f3770ef92c9c410371dc0009c8a381636504d301a088493edfa005d4a6",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "838/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Đồng Tháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-30332.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2020-01-06",
+  "files": [
+    {
+      "name": "2020_19 + 20_838-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQM3XQ_QjgBKmVyy7c6Y5ZvoyJJt6OJ6CZRcyBTgyFLZCfnKpoceTMF9Cex_ZHt2Gf-4hHnEJDGTijCwc91F0Dg~~&file_name=2020_19+%2b+20_838-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_19 + 20_838-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQM3XQ_QjgBKmVyy7c6Y5ZtGwD0m6XqcvuMhf9XFZXf1FjQNB517ZJyovkw7nNzDRqH54qUu482eW47_vI0Vm_w~~&file_name=2020_19+%2b+20_838-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30334/2020_19---20_838-NQ-UBTVQH14.doc",
+      "sha256": "3dfac26c910751b282ec8cde4f57c675dac1df62c95b30f31aec06f3f779322c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30919",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-nq-cp-30919.htm",
+  "fetched_at": "2026-12-13T23:32:04.467514180Z",
+  "page_sha256": "4df918ecde5db46c6ab2cf2e2fcb6fc8a5bc84acdf03410217e54e7c53764651",
+  "attrs": {
+    "Công báo": "311 + 312",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/03/2020",
+    "Ngày hiệu lực": "17/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "31/NQ-CP",
+    "Trích yếu": "xây dựng Nghị định của Chính phủ quy định cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/311-312-30917.htm",
+  "cong_bao_title": "Công báo số 311 + 312 ngày 2020-03-27",
+  "files": [
+    {
+      "name": "2020_311 + 312_31-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGaNf82-mB-GG8v0PTxmkOfR9zBxvznve6VFa9RxH_RBGrq2yewk2Z9diP9Obit-2&file_name=2020_311+%2b+312_31-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_311 + 312_31-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGaNf82-mB-GG8v0PTxmkOR9j18Z0OisSMid1r6CcXn4XUEXRdBXyWhHoDLIqqEj8&file_name=2020_311+%2b+312_31-NQ-CP.doc",
+      "path": "raw/congbao/30919/2020_311---312_31-NQ-CP.doc",
+      "sha256": "d5196cf5d0c60af7b3e46929c16cee8fcee43804375d63e630e8b85f62a26919",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

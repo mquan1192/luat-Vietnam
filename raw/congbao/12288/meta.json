@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12288",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-91-nq-cp-12288.htm",
+  "fetched_at": "2026-12-14T00:09:29.165024748Z",
+  "page_sha256": "8cb7cec2cc6ecc9eff873a209a8b31d465ea8c547e6a36f762a05e6e2b9d0edb",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/09/2011",
+    "Ngày hiệu lực": "08/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "91/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-12272.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2011-09-09",
+  "files": [
+    {
+      "name": "2011_497 + 498-91_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjwlx5vlS0JyvCmfqwKbhmeKw10mFGmPnJdlYNhYbXiCpBDgqup8EwGzvAh77mM0Y&file_name=2011_497+%2b+498-91_NQ-CP.pdf",
+      "path": "raw/congbao/12288/2011_497---498-91_NQ-CP.pdf",
+      "sha256": "40b40e07a94ff0e5abbbc87d4067c69d65fd5b636f7fb827e105be058411dc9d",
+      "bytes": 257436,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

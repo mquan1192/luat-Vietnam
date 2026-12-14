@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8988",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-448-qd-ttg-8988.htm",
+  "fetched_at": "2026-12-14T00:11:59.852028141Z",
+  "page_sha256": "53fae8c78c2c7df5ee7c0cf246c3dd77ca8659b8e6562e678a6da7524a69ef73",
+  "attrs": {
+    "Công báo": "185 + 186",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/03/2011",
+    "Ngày hiệu lực": "25/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "448/QĐ-TTg",
+    "Trích yếu": "về việc phê duyệt Chiến lược phát triển Hải quan đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/185-186-8978.htm",
+  "cong_bao_title": "Công báo số 185 + 186 ngày 2011-04-09",
+  "files": [
+    {
+      "name": "2011_185 + 186-448_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmMUrCnVPeDpozILKsmwizO6vRlcZtpjC73MxTgjBz09b0VozkRgba2uonUDEGQk-&file_name=2011_185+%2b+186-448_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8988/2011_185---186-448_QĐ-TTg.pdf",
+      "sha256": "f773316b310a028bb354e110b7362a3551b18ae34cc337831ffee550d349e2bb",
+      "bytes": 322903,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

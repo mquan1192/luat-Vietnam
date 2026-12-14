@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1328",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-14-nq-cp-1328.htm",
+  "fetched_at": "2026-12-14T00:05:37.968530936Z",
+  "page_sha256": "d4bdd9be4fdd2df267526dc1cbd28006d935a963ba732b1d6a20c99d601355b0",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "09/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 -2015) tỉnh Tây Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-1308.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_51 + 52-14_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlpAUIcQuXqpG-8oqUFMqyuRRQqXR3m4Gu2CqevNQLUcAI-TyKink-QzHLVfHTBYG&file_name=2013_51+%2b+52-14_NQ-CP.pdf",
+      "path": "raw/congbao/1328/2013_51---52-14_NQ-CP.pdf",
+      "sha256": "64647e476200dbdd09578412b8e41b2bf93b11d883d95a1832c9cd68619a3ea3",
+      "bytes": 422264,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

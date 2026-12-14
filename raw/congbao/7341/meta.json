@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7341",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-04-nq-cp-7341.htm",
+  "fetched_at": "2026-12-14T00:11:23.499715585Z",
+  "page_sha256": "d5ef993523b9bbbfa31280459cf6888c3c268cf4397d40465070e86b4403397e",
+  "attrs": {
+    "Công báo": "73 + 74",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/01/2011",
+    "Ngày hiệu lực": "13/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "04/NQ-CP",
+    "Trích yếu": "về việc thành lập thị xã Dĩ An, thành lập các phường thuộc thị xã Dĩ An và thành lập thị xã Thuận An, thành lập các phường thuộc thị xã Thuận An, tỉnh Bình Dương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/73-74-7340.htm",
+  "cong_bao_title": "Công báo số 73 + 74 ngày 2011-01-28",
+  "files": [
+    {
+      "name": "2011_73 + 74-04_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZCWXix18OqH6AmRt5lDz8dgmQ8yYjsWeizUMRfbKOGpD-xXux7YDDLl4wiBDaClp&file_name=2011_73+%2b+74-04_NQ-CP.pdf",
+      "path": "raw/congbao/7341/2011_73---74-04_NQ-CP.pdf",
+      "sha256": "de012770f621cdffbdcceb6e3a7959db5cd034b3583a37f1d86fc1aa18eed6ec",
+      "bytes": 282884,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

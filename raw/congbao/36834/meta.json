@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36834",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-468-nq-ubtvqh15-36834.htm",
+  "fetched_at": "2026-12-13T23:13:26.994429794Z",
+  "page_sha256": "61e2e09757b6a0fec45fee64a180299eefd351ec309ae035389f0d07fc024f16",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/02/2022",
+    "Ngày hiệu lực": "10/02/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "468/NQ-UBTVQH15",
+    "Trích yếu": "kiện toàn Ban Chỉ đạo xây dựng và thực hiện Đề án Quốc hội điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-36830.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2022-03-02",
+  "files": [
+    {
+      "name": "2022_257 + 258_468-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJWa5kqG8blyb6UutG_ERODN6mk8kxCdoSySuDSLzdwFaXgxq87BOh2CEed7GC5sfAxI7R_fQm9vm_GsfuQZbEg~~&file_name=2022_257+%2b+258_468-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_257 + 258_468-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJWa5kqG8blyb6UutG_EROIrJPDZs-UFkUoswCmPiKJeTRZyzTI6-icK44me7VQibjze1chHFv-AJxsv6KMXJ1A~~&file_name=2022_257+%2b+258_468-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/36834/2022_257---258_468-NQ-UBTVQH15.doc",
+      "sha256": "8c6df1cd9013faa51b0b2046c41c149bbff7cc376543306936e1e007a0be476c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

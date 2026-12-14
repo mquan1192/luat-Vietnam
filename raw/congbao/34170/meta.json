@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34170",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-22-2021-qh15-34170.htm",
+  "fetched_at": "2026-12-13T23:16:22.562769276Z",
+  "page_sha256": "b09fa6b71d4bc7d89922729449c272d67c1336403ca4a9f17af499851d8b26a2",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2021",
+    "Ngày hiệu lực": "28/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "22/2021/QH15",
+    "Trích yếu": "điều chỉnh dự toán chi ngân sách nhà nước và phê chuẩn quyết toán ngân sách nhà nước năm 2019"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-34166.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2021-08-20",
+  "files": [
+    {
+      "name": "2021_721 + 722_22-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcSGtSvGHodEEWOyNztuYmJ6zGqdFvV_GUhj8LFpfNLD2cagROx44zqvKr8wtg7MZixeBOyUSwBmp5h7PFkpZRQ~~&file_name=2021_721+%2b+722_22-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_721 + 722_22-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcSGtSvGHodEEWOyNztuYmPdl3wiE9udkGFyblNWH2lSEfDAk5VPgthO0hKEmfgHyjl8QVRl6W2ryHWiBlpI7iw~~&file_name=2021_721+%2b+722_22-2021-QH15.doc",
+      "path": "raw/congbao/34170/2021_721---722_22-2021-QH15.doc",
+      "sha256": "46fb2ead31401295216348513fbc1c602bb63d1bb5963b771954ef772b3024f6",
+      "bytes": 1556480,
+      "content_type": "application/msword"
+    }
+  ]
+}

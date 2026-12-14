@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30237",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-47-2019-qh14-30237.htm",
+  "fetched_at": "2026-12-13T23:36:04.139253675Z",
+  "page_sha256": "c36ad5fab685a174b40165f18a44bc811af10d1ae339a365f5d3af1d2aed94f0",
+  "attrs": {
+    "Công báo": "995 + 996",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "47/2019/QH14",
+    "Trích yếu": "luật Sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/995-996-30233.htm",
+  "cong_bao_title": "Công báo số 995 + 996 ngày 2019-12-26",
+  "files": [
+    {
+      "name": "2019_995 + 996_47-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLzpGvAXTVajyzf_I6cliQ13RWuHw2bPyv0yYR3iOrUJODrD-OF98kC7d8JXc50viU_dJtxSwZ2z6xTOyHm_WSw~~&file_name=2019_995+%2b+996_47-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_995 + 996_47-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLzpGvAXTVajyzf_I6cliQ4e5WreDiREFkcZ425boTb9-4hUAPJhgy__4KzWLoB64q1FSzamZm8TrVAPBhXCTIA~~&file_name=2019_995+%2b+996_47-2019-QH14.doc",
+      "path": "raw/congbao/30237/2019_995---996_47-2019-QH14.doc",
+      "sha256": "89026c1e6fcd940df6f4f8c61af58a577e6c0de45e7aa5c01eb348c3995ec898",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

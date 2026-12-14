@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33618",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-140-2021-qh14-33618.htm",
+  "fetched_at": "2026-12-13T23:18:36.117207196Z",
+  "page_sha256": "83d54af2e5820f2973bfa06c89b4994c2de016e4c60e92eca04f3efb2fa88999",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "02/04/2021",
+    "Ngày hiệu lực": "02/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "140/2021/QH14",
+    "Trích yếu": "miễn nhiệm chức vụ Thủ tướng Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-33617.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2021-04-20",
+  "files": [
+    {
+      "name": "2021_551 + 552_140-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpTc75TV0fvChgIpA3ln4Bfu9Qxgp-b5Ut2dCXVmpVlj7fqBT8xqvIrHUqWGk37hzDY-crRTROIieodWt7RHMsQ~~&file_name=2021_551+%2b+552_140-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_551 + 552_140-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpTc75TV0fvChgIpA3ln4BbWFCcD8L53gBPNYRzmo7cIq7hUZKiE_6wqlAsbz9Z0bG01hg_EXpV2vCliUAUdmhA~~&file_name=2021_551+%2b+552_140-2021-QH14.doc",
+      "path": "raw/congbao/33618/2021_551---552_140-2021-QH14.doc",
+      "sha256": "4e38024c5486c1758f91692473574874a1b27d8cd8be0976488390b757c6d7b2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

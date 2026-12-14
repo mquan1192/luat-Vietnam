@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27779",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-2018-qh14-27779.htm",
+  "fetched_at": "2026-12-13T23:42:22.193533789Z",
+  "page_sha256": "f0b6d6825242471f290203f821cb164fe3f340347494966084fcaf0ca23e0d96",
+  "attrs": {
+    "Công báo": "1127 + 1128",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/11/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "73/2018/QH14",
+    "Trích yếu": "về phân bổ ngân sách trung ương năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1127-1128-27778.htm",
+  "cong_bao_title": "Công báo số 1127 + 1128 ngày 2018-12-20",
+  "files": [
+    {
+      "name": "2018_1127 + 1128_73-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQH6CxpE8f35d5tzR-F4_G54fAP4R6aKB9kgxq-RFVY4tCqmKxBrd7oK5PkAqktDW0Qw_goK5l9Du2tuZ6HNeIw~~&file_name=2018_1127+%2b+1128_73-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1127 + 1128_73-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQH6CxpE8f35d5tzR-F4_GzuCPM35YptzmiAIq_RYvJWzaur74zt_56G7HgHYrQ0XqclyvutQQlzufAuKBCla2w~~&file_name=2018_1127+%2b+1128_73-2018-QH14.doc",
+      "path": "raw/congbao/27779/2018_1127---1128_73-2018-QH14.doc",
+      "sha256": "8e857f8d37810264092c420e3a99766f51343a85cc0197e505e7bf51d4d30c47",
+      "bytes": 34783232,
+      "content_type": "application/msword"
+    }
+  ]
+}

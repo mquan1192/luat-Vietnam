@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37517",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-83-nq-cp-37517.htm",
+  "fetched_at": "2026-12-13T23:11:48.146890843Z",
+  "page_sha256": "2ee29e7cd2a06f120ac1ca8e96feaa4517a007cb2335421baa915557d02012bc",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/07/2022",
+    "Ngày hiệu lực": "08/07/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "83/NQ-CP",
+    "Trích yếu": "về việc ký quỹ và hỗ trợ cho vay để ký quỹ đối với người lao động đi làm việc tại Hàn Quốc theo Chương trình cấp phép việc làm cho lao động nước ngoài của Hàn Quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-37514.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2022-07-18",
+  "files": [
+    {
+      "name": "2022_579 + 580_83-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRALIfDjnBOVjIZpWucKfH0im8QdAqDie5ziw3urtYC17rEjQ5Dwq1KalLsjezYXYs&file_name=2022_579+%2b+580_83-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_579 + 580_83-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRALIfDjnBOVjIZpWucKfH0mEq8MDrsyVh_5vHMvp2Pnu3qEPz0IW75GN458XIhk6y&file_name=2022_579+%2b+580_83-NQ-CP.doc",
+      "path": "raw/congbao/37517/2022_579---580_83-NQ-CP.doc",
+      "sha256": "05aae6db7951a06c90ab5165d0f42181ec01793677936b737cdc4dfa33852bc6",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

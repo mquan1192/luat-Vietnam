@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34962",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-155-nq-cp-34962.htm",
+  "fetched_at": "2026-12-13T23:14:46.010258332Z",
+  "page_sha256": "e33dc86212639462d55ffa25b54bdd3bde095fe30b55de36bd6d760d48285dae",
+  "attrs": {
+    "Công báo": "1053 + 1054",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/12/2021",
+    "Ngày hiệu lực": "08/12/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "155/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1053-1054-34958.htm",
+  "cong_bao_title": "Công báo số 1053 + 1054 ngày 2021-12-23",
+  "files": [
+    {
+      "name": "2021_1053 + 1054_155-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYxG1nl11VRxhOblUm1RTKh0d6zwIAzL_f5SyzAshSIzcsOvn4v-b9BiKaEHj_HB_ZV585_SFBrSOb0DmAMvnyw~~&file_name=2021_1053+%2b+1054_155-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_1053 + 1054_155-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYxG1nl11VRxhOblUm1RTKr98Don5lFsO0qSvan32y0czMAk-HHUt3BzLOuLJTGQb1iPgWRe467jq7PnGEA0QwA~~&file_name=2021_1053+%2b+1054_155-NQ-CP.doc",
+      "path": "raw/congbao/34962/2021_1053---1054_155-NQ-CP.doc",
+      "sha256": "d141795f50e2728da6fd2c91e6accfd3aded03ec1600155cfd13ec8634254240",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27234",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-116-nq-cp-27234.htm",
+  "fetched_at": "2026-12-13T23:44:03.128384134Z",
+  "page_sha256": "175213a12f1c7db0f1dbb9a8d2a11de4e63e96a3418d7621db2a101744151ab3",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/09/2018",
+    "Ngày hiệu lực": "04/09/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "116/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-27229.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2018-09-14",
+  "files": [
+    {
+      "name": "2018_907 + 908_116-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC6WD3oy4g_iF0qPeaZFYm8APvC7gDTizuJsohQ54SfIFx8-reP5xkGTCJRSVYpbR&file_name=2018_907+%2b+908_116-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_907 + 908_116-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC6WD3oy4g_iF0qPeaZFYm91AQcg14Oj6irv_fbiiD2WSwFwrhmjEdKdtrJLnJaJ1&file_name=2018_907+%2b+908_116-NQ-CP.doc",
+      "path": "raw/congbao/27234/2018_907---908_116-NQ-CP.doc",
+      "sha256": "11d3bfb170b2b8a0a54fd3855493b9adb671091c1391420914732345aa6194a1",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3698",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-99-nq-cp-3698.htm",
+  "fetched_at": "2026-12-14T00:00:34.192909316Z",
+  "page_sha256": "585fd2070ef98594725dd54729da8df667497dbd2592238e746902769aed0f61",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/12/2014",
+    "Ngày hiệu lực": "29/12/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "99/NQ-CP",
+    "Trích yếu": "về việc miễn thị thực có thời hạn đối với công dân các nước: Liên bang Nga, Nhật Bản, Đại Hàn Dân Quốc, Vương quốc Đan Mạch, Vương quốc Na Uy, Vương quốc Thụy Điển và Cộng hòa Phần Lan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-3678.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2015-01-12",
+  "files": [
+    {
+      "name": "2015_47 + 48-99_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdIZYEXILJMszqNdrRGkZtmLnVoa892Hi3eXwNsjIu9cF2-QDkPxZ59EWKbeDNs86&file_name=2015_47+%2b+48-99_NQ-CP.pdf",
+      "path": "raw/congbao/3698/2015_47---48-99_NQ-CP.pdf",
+      "sha256": "3a9b8dd59a4fb18b5b09044ddc1cc0cf83e7dcb9a17253ac16fe692a21a5e62f",
+      "bytes": 279992,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

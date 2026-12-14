@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11008",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-40-2012-qh13-11008.htm",
+  "fetched_at": "2026-12-14T00:03:23.575760612Z",
+  "page_sha256": "9f267f1ee90cb553fc3c395911102f954315ec3c56295e9a8c8bc530bf0a609c",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/11/2012",
+    "Ngày hiệu lực": "23/11/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "40/2012/QH13",
+    "Trích yếu": "về chất vấn và trả lời chất vấn tại kỳ họp thứ 4, Quốc hội khóa XIII."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-17383.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2012-12-19",
+  "files": [
+    {
+      "name": "2012_753 + 754-40_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsgbeR2R9YfeEKS_X-0IpiT4oqqkJBW_B3Pke7ia-iON5ZKizJe51WrT5ms80wYnL&file_name=2012_753+%2b+754-40_2012_QH13.pdf",
+      "path": "raw/congbao/11008/2012_753---754-40_2012_QH13.pdf",
+      "sha256": "db258ca7eca7307bf9ea3e3cf94fffae6a825c8f17ccb182b901f2f3b133fd90",
+      "bytes": 229714,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44283",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-187-2025-qh15-44283.htm",
+  "fetched_at": "2026-12-13T22:52:56.298727086Z",
+  "page_sha256": "da1ee558a0911de35277e4298a9c19b90bb559617feac32a76f73dd17fd91cd4",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/02/2025",
+    "Ngày hiệu lực": "19/02/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "187/2025/QH15",
+    "Trích yếu": "về chủ trương đầu tư Dự án đầu tư xây dựng tuyến đường sắt Lào Cai - Hà Nội - Hải Phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-44282.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2025-03-09",
+  "files": [
+    {
+      "name": "2025_377 + 378_187-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2e7tSNSq8-BdMpMrO-Ku0DVX2HiGue9gCRqZom2TCOZ5-Iw0jnYJ3eUQ435NsXrjEpgIEAb8dSIXAo4KnbzV4g~~&file_name=2025_377+%2b+378_187-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_377 + 378_187-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2e7tSNSq8-BdMpMrO-Ku0FiO8RxtWMEgR31Bh835vos-FqMav9unL4SqAZ3p9sac117saac4cL_jRV_-1ApX0w~~&file_name=2025_377+%2b+378_187-2025-QH15.doc",
+      "path": "raw/congbao/44283/2025_377---378_187-2025-QH15.doc",
+      "sha256": "ddd895ff55b21cf34be2258345db824a3bc4df54356057627d7fa1010f41daba",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

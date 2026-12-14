@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31276",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-50-nq-cp-31276.htm",
+  "fetched_at": "2026-12-13T23:31:25.770157826Z",
+  "page_sha256": "9d4a6e352275ca6c955c092a8fac8ec3b839f2a383250aa9f9524dd86fcf7ede",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/04/2020",
+    "Ngày hiệu lực": "17/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "50/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 52-NQ/TW ngày 27 tháng 9 năm 2019 của Bộ Chính trị về một số chủ trương, chính sách chủ động tham gia cuộc Cách mạng công nghiệp lần thứ tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-31268.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2020-04-29",
+  "files": [
+    {
+      "name": "2020_567 + 568_50-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa_I29pXtgMboPsSRSMAKZFS4Wqn8TCthj8-ojc80NdJrNI0qrGTQnOE2fhk7g9vG&file_name=2020_567+%2b+568_50-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_567 + 568_50-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa_I29pXtgMboPsSRSMAKZPGKT2t_DQD335tG43tYbeuGLx56IejVmg4-r091OrAe&file_name=2020_567+%2b+568_50-NQ-CP.doc",
+      "path": "raw/congbao/31276/2020_567---568_50-NQ-CP.doc",
+      "sha256": "99f31e467315942b85753bfcfa97cdb09029a62888773b739f6eeb77af40796b",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

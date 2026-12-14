@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34872",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-32-ct-ttg-34872.htm",
+  "fetched_at": "2026-12-14T00:18:35.657345360Z",
+  "page_sha256": "a6a3e7916d8619a9d00c7944e4d442cd268c585e525b302bb27349cb2ce7b7f4",
+  "attrs": {
+    "Công báo": "1021 + 1022",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "25/11/2021",
+    "Ngày hiệu lực": "25/11/2021",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "32/CT-TTg",
+    "Trích yếu": "về việc tập trung triển khai quyết liệt, đồng bộ các giải pháp phòng, chống bệnh Dịch tả lợn Châu Phi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-34861.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2021-12-06",
+  "files": [
+    {
+      "name": "2021_1021 + 1022_32-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhZycr-RHYbcvW4lntokI-_57ElXioJPbYJrhGB50hTmovSVpx2AvlSSjeQ_XIiACT71qSbl1fRAuF8zq3q0sUA~~&file_name=2021_1021+%2b+1022_32-CT-TTg.pdf"
+    },
+    {
+      "name": "2021_1021 + 1022_32-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhZycr-RHYbcvW4lntokI--_C1vfQvTyXspbpA7DnXFjF_w9iLDf5bmGwQbNXIjAPKZfWJzMH_t9bE2GMt6PByA~~&file_name=2021_1021+%2b+1022_32-CT-TTg.doc",
+      "path": "raw/congbao/34872/2021_1021---1022_32-CT-TTg.doc",
+      "sha256": "3ee7d5e2a88f8c134697fb27b68a5d462fb6df2f255d149143a6ce8f479d709d",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11603",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-75-2014-qh13-11603.htm",
+  "fetched_at": "2026-12-13T23:57:57.014195924Z",
+  "page_sha256": "cd7aaefe96ba727d2ece4304b940fc238e3de134331be91d06bc3e99326c680a",
+  "attrs": {
+    "Công báo": "673 + 674",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2014",
+    "Ngày hiệu lực": "24/06/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "75/2014/QH13",
+    "Trích yếu": "về chất vấn và trả lời chất vấn tại kỳ họp thứ 7, Quốc hội khóa XIII."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/673-674-11601.htm",
+  "cong_bao_title": "Công báo số 673 + 674 ngày 2014-07-14",
+  "files": [
+    {
+      "name": "2014_673 + 674-75_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQps2D5zA4g1kgXlHo190jLru84BODFAwbNhvd0q1Vnv_XcCZqo_ZAlZoL3RBjtw1&file_name=2014_673+%2b+674-75_2014_QH13.pdf",
+      "path": "raw/congbao/11603/2014_673---674-75_2014_QH13.pdf",
+      "sha256": "c228726f2b879f75a0305ed7b4e9f725493786d32d855e375172797216c0d905",
+      "bytes": 309000,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

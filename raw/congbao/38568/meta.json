@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38568",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-05-nq-cp-38568.htm",
+  "fetched_at": "2026-12-13T23:08:48.644058329Z",
+  "page_sha256": "45fdaff30e458ecc5f6d1fdc8ced64db1594394473ecb7fc3c9faaa654a4aa78",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/01/2023",
+    "Ngày hiệu lực": "09/01/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "05/NQ-CP",
+    "Trích yếu": "hội nghị trực tuyến Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 12 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-38564.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2023-01-25",
+  "files": [
+    {
+      "name": "2023_95 + 96_05-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi1jizDkF5J_l6caJGtcERbKQpR4DSFiFyGG6l_WDlIHmoar-XfiUQq4z70_kE87z&file_name=2023_95+%2b+96_05-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_95 + 96_05-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi1jizDkF5J_l6caJGtcERcm28fxAiIKunWPH1szmYX5fLpimQSr4ZdE18bepwg-2&file_name=2023_95+%2b+96_05-NQ-CP.doc",
+      "path": "raw/congbao/38568/2023_95---96_05-NQ-CP.doc",
+      "sha256": "616b91e357223ea9f00da5da2321886fe29b772f9390ccdd15aff48f77d88665",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14907",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2014-tt-nhnn-14907.htm",
+  "fetched_at": "2026-12-13T23:54:15.349884306Z",
+  "page_sha256": "2d1dd0b027b80efb735ee52f54d26c3bf37880047734a11698a76b117cfb92a6",
+  "attrs": {
+    "Công báo": "1033+1034",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "36/2014/TT-NHNN",
+    "Trích yếu": "quy định các giới hạn, tỷ lệ bảo đảm an toàn trong hoạt động của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10331034-14896.htm",
+  "cong_bao_title": "Công báo số 1033+1034 ngày 2014-12-06",
+  "files": [
+    {
+      "name": "2014_1033+1034-36_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0h0ZoV_rl2MJqVC4rRxi3V43ugruQhNsaREBcT_TLeV_uTOlbED3kcI4ITzKcN0Mivpge6agnSNL75u6D3y0Og~~&file_name=2014_1033%2b1034-36_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/14907/2014_1033-1034-36_2014_TT-NHNN.pdf",
+      "sha256": "4b73999f4824bc83593bdd6fa2ea0fe4b2b4157d03bff9f92857b11f862267b1",
+      "bytes": 1139209,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

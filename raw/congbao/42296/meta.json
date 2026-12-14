@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42296",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-142-2024-qh15-42296.htm",
+  "fetched_at": "2026-12-13T23:03:09.398640138Z",
+  "page_sha256": "0ccd73320e6f4ec651f8f715969967f9cfae47fe0a4cd085474106b7fc0f7eb6",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/06/2024",
+    "Ngày hiệu lực": "29/06/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "142/2024/QH15",
+    "Trích yếu": "kỳ họp thứ 7, Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-42294.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2024-07-24",
+  "files": [
+    {
+      "name": "2024_853 + 854_142-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJi6wAJ3BBpviTyVl4030ImAKtNlemJin3JhDajakFOyEdocg1vWmuBc_LRswNoP4vLbbEEk-7BBTCeDFbQVgVg~~&file_name=2024_853+%2b+854_142-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_853 + 854_142-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJi6wAJ3BBpviTyVl4030IudA-xvu4yD2PPXwSFlc2OC3AxY4iUtSzDDfu7T5RcbzkpobgYtDt9_I5w7XFpUA_A~~&file_name=2024_853+%2b+854_142-2024-QH15.doc",
+      "path": "raw/congbao/42296/2024_853---854_142-2024-QH15.doc",
+      "sha256": "e3d1820320babce3b3c12e6142fb0b76f5c8906671d2f179b82a6c209b531d4c",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

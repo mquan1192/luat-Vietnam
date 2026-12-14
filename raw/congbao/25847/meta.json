@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25847",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-09-nq-cp-25847.htm",
+  "fetched_at": "2026-12-13T23:48:59.794236760Z",
+  "page_sha256": "bd21b5bff6d2df993857df019dd45223f22a465eeaa1daeb77d1b58f024e3eb6",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/02/2018",
+    "Ngày hiệu lực": "03/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "09/NQ-CP",
+    "Trích yếu": "về thành lập Ủy ban Quản lý vốn nhà nước tại doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-25843.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2018-02-11",
+  "files": [
+    {
+      "name": "2018_367 + 368_09-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdDJy7JrGYVx14HZSHqrIj0Yix4QQfxngj4SG0mUn4DGJahT8Sfw2kqZIj9AHFzli&file_name=2018_367+%2b+368_09-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_367 + 368_09-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdDJy7JrGYVx14HZSHqrIj5zm0PwFHplaUoYA___DdAwnYiBN8Qw0YRGFSaWe9gh4&file_name=2018_367+%2b+368_09-NQ-CP.doc",
+      "path": "raw/congbao/25847/2018_367---368_09-NQ-CP.doc",
+      "sha256": "3f876018fa34259af4ba0775116d3468ec782d79053b5e3698144e1bfe45c45d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

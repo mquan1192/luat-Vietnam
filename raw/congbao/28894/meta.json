@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28894",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-10-ct-ttg-28894.htm",
+  "fetched_at": "2026-12-14T00:20:07.477431372Z",
+  "page_sha256": "2dc9d019052cab0e2ecd8d2ca40ca307ff3ebd55c4cbca82cf672dcdd01aff2f",
+  "attrs": {
+    "Công báo": "411 + 412",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "22/04/2019",
+    "Ngày hiệu lực": "22/04/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "10/CT-TTg",
+    "Trích yếu": "về việc tăng cường xử lý, ngăn chặn có hiệu quả tình trạng nhũng nhiễu, gây phiền hà cho người dân, doanh nghiệp trong giải quyết công việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/411-412-28892.htm",
+  "cong_bao_title": "Công báo số 411 + 412 ngày 2019-05-01",
+  "files": [
+    {
+      "name": "2019_411 + 412_10-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ3x60RpJa4TkM8YUiCtP080PSvGPT_ZMLvAOYENJqWAQaxBIhGC6oVmBo2DmUevW&file_name=2019_411+%2b+412_10-CT-TTg.pdf"
+    },
+    {
+      "name": "2019_411 + 412_10-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ3x60RpJa4TkM8YUiCtP0zqIvCy76ET4KEntkYvr0pzfAYR3k20YsJVgGJ9aLn_6&file_name=2019_411+%2b+412_10-CT-TTg.doc",
+      "path": "raw/congbao/28894/2019_411---412_10-CT-TTg.doc",
+      "sha256": "9527a801212e6b24b2b60383a19797513fd68d065dd9ebdafface0cb64d1fe78",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

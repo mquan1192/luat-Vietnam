@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27021",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-96-nq-cp-27021.htm",
+  "fetched_at": "2026-12-13T23:45:00.615750114Z",
+  "page_sha256": "df1d125c2b42d903b2b3ed7fc693dffb18cf8074b107b5936ec7d13f9ea7e0d4",
+  "attrs": {
+    "Công báo": "835 + 836",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/07/2018",
+    "Ngày hiệu lực": "26/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "96/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Hòa Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/835-836-27015.htm",
+  "cong_bao_title": "Công báo số 835 + 836 ngày 2018-08-05",
+  "files": [
+    {
+      "name": "2018_835 + 836_96-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4U6FxxTsHZ4flk2sggtbBEifb71OA0zw-BWCVP-v8DQ0ryA06BR3rH-6IHFsd2zY&file_name=2018_835+%2b+836_96-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_835 + 836_96-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4U6FxxTsHZ4flk2sggtbBNE_WiUcMcNnXNomtNDetz5eEjZaIT9IJ3XucUw02ezo&file_name=2018_835+%2b+836_96-NQ-CP.doc",
+      "path": "raw/congbao/27021/2018_835---836_96-NQ-CP.doc",
+      "sha256": "f2ec9090458e6c14c1a46ccea2d484b62638ffda22fd4789d9e209392e2ebf3b",
+      "bytes": 830976,
+      "content_type": "application/msword"
+    }
+  ]
+}

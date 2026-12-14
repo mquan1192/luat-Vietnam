@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12238",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-90-nq-cp-12238.htm",
+  "fetched_at": "2026-12-14T00:09:31.354056939Z",
+  "page_sha256": "26e43f2bd87eacf616e14d02998de8c9569a3e2b65ea8150042714e7b2a93c2a",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/08/2011",
+    "Ngày hiệu lực": "25/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "90/NQ-CP",
+    "Trích yếu": "về việc thành lập thị xã Vĩnh Châu, thành lập các phường thuộc thị xã Vĩnh Châu và thành lập thị trấn Đại Ngãi thuộc huyện Long Phú, tỉnh Sóc Trăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-12233.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2011-09-05",
+  "files": [
+    {
+      "name": "2011_493 + 494-90_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfLzyhJt74tnhgnNax7kiIcJVKfjMl6XzH67lUkHDvHh6nXLY7lVSdJH0NcizTUg4&file_name=2011_493+%2b+494-90_NQ-CP.pdf",
+      "path": "raw/congbao/12238/2011_493---494-90_NQ-CP.pdf",
+      "sha256": "6a543e5c06e086d19d2c1884d81e465aba693b20f23ce262bf33702c128b1003",
+      "bytes": 214578,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

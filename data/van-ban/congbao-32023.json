@@ -1,0 +1,73 @@
+{
+  "id": "congbao-32023",
+  "so_ky_hieu": "126/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2020-09-04",
+  "ngay_hieu_luc": "2020-09-04",
+  "trich_yeu": "xây dựng Nghị định thay thế Nghị định số 36/2009/NĐ-CP ngày 15 tháng 4 năm 2009 của Chính phủ về quản lý, sử dụng pháo",
+  "nguoi_ky": "NGUYỄN XUÂN PHÚC",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-126-nq-cp-32023.htm",
+    "fetched_at": "2026-12-13T23:27:45.303105991Z",
+    "page_sha256": "4df9f1c067d7650edd2ff31808528b3801c6b352dfd8a206814f02b218cef86b",
+    "cong_bao": "Công báo số 877 + 878 ngày 2020-09-16",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-32018.htm",
+    "files": [
+      {
+        "name": "2020_877 + 878_126-NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx5y5XzCUd50jLdXgfgaH3X5RJmhQIDantHvSb1Nwe1AFJZAvjRmNGMD4_DD0UVE2&file_name=2020_877+%2b+878_126-NQ-CP.pdf"
+      },
+      {
+        "name": "2020_877 + 878_126-NQ-CP.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx5y5XzCUd50jLdXgfgaH3a7i5e4iCdkPlieHZDNEUr7MRoxXKO_FjeoXWAVYjF3S&file_name=2020_877+%2b+878_126-NQ-CP.doc",
+        "path": "raw/congbao/32023/2020_877---878_126-NQ-CP.doc",
+        "sha256": "20192d75c17e63e6a7401c5e30909d31a3e3770631f8c0460f92b915323170c5",
+        "bytes": 540672,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/126-nq-cp-2020.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "VĂN BẢN PHÁP LUẬT KHÁC",
+        "CHÍNH PHỦ",
+        "| CHÍNH PHỦ Số: 126/NQ-CP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 04 tháng 9 năm 2020 |",
+        "NGHỊ QUYẾT",
+        "Xây dựng Nghị định thay thế Nghị định số 36/2009/NĐ-CP",
+        "ngày 15 tháng 4 năm 2009 của Chính phủ về quản lý, sử dụng pháo",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015;",
+        "Căn cứ Luật Ban hành văn bản quy phạm pháp luật ngày 22 tháng 6 năm 2015;",
+        "Xét đề nghị của Bộ trưởng Bộ Công an,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Chính phủ thống nhất thông qua đề nghị xây dựng Nghị định thay thế Nghị định số 36/2009/NĐ-CP ngày 15 tháng 4 năm 2009 của Chính phủ về quản lý, sử dụng pháo. Giao Bộ Công an chủ trì, phối hợp với các bộ, cơ quan liên quan nghiên cứu, xây dựng Nghị định trình Chính phủ trong Quý IV năm 2020."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Công an, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "|  | TM. CHÍNH PHỦ THỦ TƯỚNG [daky] Nguyễn Xuân Phúc |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

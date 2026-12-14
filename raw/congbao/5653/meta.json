@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5653",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-65-nq-cp-5653.htm",
+  "fetched_at": "2026-12-14T00:04:24.610389361Z",
+  "page_sha256": "b3412ecb96a9794645117d7f760a163dca620153c3a7024c4e5ab6f77993e0c1",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/05/2013",
+    "Ngày hiệu lực": "30/05/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "65/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Lào Cai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-5650.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2013-06-10",
+  "files": [
+    {
+      "name": "2013_309 + 310-65_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtO4uHcPLhd5b5djf-dP9rROm-GJNLY-pmaAEL0YoViEBFA-kMseLZDDYpY2qGohz&file_name=2013_309+%2b+310-65_NQ-CP.pdf",
+      "path": "raw/congbao/5653/2013_309---310-65_NQ-CP.pdf",
+      "sha256": "8705c93bfd010b377dab9ad25b5fba246486899dee810789ca9ae16b3244d9a2",
+      "bytes": 385685,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

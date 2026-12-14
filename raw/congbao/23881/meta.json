@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23881",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-22-ct-ttg-23881.htm",
+  "fetched_at": "2026-12-14T00:21:21.633522411Z",
+  "page_sha256": "838642388247d21e48f473629d5927b8688fe36b7dabed4037f7037259a13e22",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "23/05/2017",
+    "Ngày hiệu lực": "23/05/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "22/CT-TTg",
+    "Trích yếu": "về tăng cường kiểm tra, đôn đốc việc thực hiện các cam kết, thỏa thuận quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-23870.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2017-06-03",
+  "files": [
+    {
+      "name": "2017_415 + 416_22-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROqERYhQZp06-GKZ5XE5AqdHe00VajkFXCvwGhZgu2cZX0GZypEia1DChiKQsaL7B&file_name=2017_415+%2b+416_22-CT-TTg.pdf"
+    },
+    {
+      "name": "2017_415 + 416_22-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROqERYhQZp06-GKZ5XE5AqXfjO_VYhF7DJl4sz1cORY8OlULZ1HGFVTusSCT7MCOo&file_name=2017_415+%2b+416_22-CT-TTg.doc",
+      "path": "raw/congbao/23881/2017_415---416_22-CT-TTg.doc",
+      "sha256": "c9a10cd8f1050524674f23e679f19e2680552eda658de83fb83c4c70bee8fb68",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

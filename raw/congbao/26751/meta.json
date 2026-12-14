@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26751",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-nq-cp-26751.htm",
+  "fetched_at": "2026-12-13T23:46:19.753118315Z",
+  "page_sha256": "c8e9fc3ca1785cf4acd952c5841ac48b8ca5e97001ed3aef4f3ad56d5bb1232a",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/06/2018",
+    "Ngày hiệu lực": "06/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "73/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Trà Vinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-26739.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2018-06-23",
+  "files": [
+    {
+      "name": "2018_733 + 734_73-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRurrT1q42scPAZ836EtT_BSwZdGu6Q3x7g_z1cY5wbeyt-zOBUrZN35PBQLy-qFla&file_name=2018_733+%2b+734_73-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_733 + 734_73-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRurrT1q42scPAZ836EtT_BSFz9HA0N-Xyjroqm4qzlcMft-BqHA-1F2RZfHVL3oJ4&file_name=2018_733+%2b+734_73-NQ-CP.doc",
+      "path": "raw/congbao/26751/2018_733---734_73-NQ-CP.doc",
+      "sha256": "c86bb184fdb86d185a1339b0925fe992b7c9b136f5f95a4d83a35858ad27b213",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3305",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-bao-so-79-tb-vpcp-3305.htm",
+  "fetched_at": "2026-12-14T00:05:27.639487910Z",
+  "page_sha256": "fbb32d4fd7524812c304d8b99d0b7188bc046590d0dce453c5c16968a4b3eecf",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông báo",
+    "Ngày ban hành": "22/02/2013",
+    "Ngày hiệu lực": "22/02/2013",
+    "Người ký": "NGUYỄN KHẮC ĐỊNH",
+    "Số, ký hiệu": "79/TB-VPCP",
+    "Trích yếu": "kết luận của Thủ tướng Chính phủ Nguyễn Tấn Dũng tại cuộc họp đánh giá tình hình Tết và triển khai công tác sau Tết Nguyên đán Quý Tỵ 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-3438.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2013-03-01",
+  "files": [
+    {
+      "name": "2013_131 + 132-79_TB-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_rT6cXGczZ-N8hWFOq23ckAnosL67G6EjGOuEAmSoBj2m7V7NHpwOaSiclN69XTb&file_name=2013_131+%2b+132-79_TB-VPCP.pdf",
+      "path": "raw/congbao/3305/2013_131---132-79_TB-VPCP.pdf",
+      "sha256": "ad94648c1eeeb2f71a90c7b912ad78aebdb53bb7effda0a2063fdb131b3f0a18",
+      "bytes": 233165,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

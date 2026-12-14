@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10304",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-11-ct-ttg-10304.htm",
+  "fetched_at": "2026-12-14T00:01:02.795567915Z",
+  "page_sha256": "850ea451337f3a9495670e2d2cb63cc985d9c83431bfd252d2a65ea9b3c9a7f5",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "21/05/2014",
+    "Ngày hiệu lực": "21/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "11/CT-TTg",
+    "Trích yếu": "về giải quyết khó khăn, vướng mắc, kiến nghị, thúc đẩy phát triển sản xuất kinh doanh của doanh nghiệp, góp phần thực hiện thắng lợi nhiệm vụ phát triển kinh tế xã hội của đất nước đến năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-10298.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2014-06-02",
+  "files": [
+    {
+      "name": "2014_557 + 558-11_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvuhlNs3j2bdddsEf6dh2vQdbrOHugIcRGEg1E7C5EJReac3WLB0rmerDJc58c9Om&file_name=2014_557+%2b+558-11_CT-TTg.pdf",
+      "path": "raw/congbao/10304/2014_557---558-11_CT-TTg.pdf",
+      "sha256": "b4ee10c4cc174096e7828143f2b043d2f7cb5d87a12ff4c854e90668533e6a08",
+      "bytes": 336001,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

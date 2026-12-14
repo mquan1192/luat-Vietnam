@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25226",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-2017-qh14-25226.htm",
+  "fetched_at": "2026-12-13T23:50:04.455753060Z",
+  "page_sha256": "bf0db0369c01d2a27098b96dffc5874a328b534586c2c9995b2881252f0ddeb6",
+  "attrs": {
+    "Công báo": "941 + 942",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/11/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "48/2017/QH14",
+    "Trích yếu": "về Kế hoạch phát triển kinh tế - xã hội năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/941-942-25225.htm",
+  "cong_bao_title": "Công báo số 941 + 942 ngày 2017-12-17",
+  "files": [
+    {
+      "name": "2017_941 + 942_48-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq6e-XdlLa4XaHWcByDrs_47p95FSFGpKC75LN4CpRQi2eY91xZLxT1OlMe9b8TX4y3zFmIChzkFdvtvJasnr4Q~~&file_name=2017_941+%2b+942_48-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_941 + 942_48-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq6e-XdlLa4XaHWcByDrs_xe6OjfJqw8f351pyKy76HtNQtcuAimaksVKndro-ynm_-VaEuso5FbpkqJIaBNzfA~~&file_name=2017_941+%2b+942_48-2017-QH14.doc",
+      "path": "raw/congbao/25226/2017_941---942_48-2017-QH14.doc",
+      "sha256": "58bcbb485193a8d4a40ab14a45100509480cf69cb54260aee0e923567d1ebec6",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

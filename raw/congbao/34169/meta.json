@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34169",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-21-2021-qh15-34169.htm",
+  "fetched_at": "2026-12-13T23:16:25.414264860Z",
+  "page_sha256": "a595aa72015d711f18ac8794e79beab44b419b56eb0ee026373d957e7094d566",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "21/2021/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về việc bổ nhiệm Thẩm phán Tòa án nhân dân tối cao"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-34166.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2021-08-20",
+  "files": [
+    {
+      "name": "2021_721 + 722_21-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRut-d0Sk2SkCb6uizUv6KumGdy5lK0o5iUdOMxR2O_X3qxDvS_UyINRppYjfz0FRzOEXftzCpImsZ1ZjdQCFrdA~~&file_name=2021_721+%2b+722_21-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_721 + 722_21-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRut-d0Sk2SkCb6uizUv6Kusd_tZpwCpgdtmIS_oNuuIJR1UfYuvEPYAejdcLcesKrvAsvsl6jaASMMeLBLWYAnw~~&file_name=2021_721+%2b+722_21-2021-QH15.doc",
+      "path": "raw/congbao/34169/2021_721---722_21-2021-QH15.doc",
+      "sha256": "403f18b1707fe9bc2e3822273ab2fa18a2cac5ef32b732f274ca1f031ba5dfbe",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

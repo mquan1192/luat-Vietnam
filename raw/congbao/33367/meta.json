@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33367",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-24-nq-cp-33367.htm",
+  "fetched_at": "2026-12-13T23:19:14.302568805Z",
+  "page_sha256": "efaa07841c68b7acbdfa5bfbbbf21af076693bed2e891a79352302230619060e",
+  "attrs": {
+    "Công báo": "435 + 436",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/02/2021",
+    "Ngày hiệu lực": "26/02/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "24/NQ-CP",
+    "Trích yếu": "về việc thông qua đề nghị xây dựng Nghị định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu được giao dịch qua thương mại điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/435-436-33363.htm",
+  "cong_bao_title": "Công báo số 435 + 436 ngày 2021-03-09",
+  "files": [
+    {
+      "name": "2021_435 + 436_24-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPk7DbMGsjvXYU-G5FmZ_81PD8MdOiXnOfcDDvQrMx4MSNjk8ArNdZvMnAeGK22m1&file_name=2021_435+%2b+436_24-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_435 + 436_24-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPk7DbMGsjvXYU-G5FmZ_80S1lna5lj1t1IPEccuKhI4a_5IaIMkZqK1mJjJwFvAF&file_name=2021_435+%2b+436_24-NQ-CP.doc",
+      "path": "raw/congbao/33367/2021_435---436_24-NQ-CP.doc",
+      "sha256": "9769da9ecdf2f02d0a7e6802d1f55f0a542bb0681bdcb78470326bd57170aa44",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

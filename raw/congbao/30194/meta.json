@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30194",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-32-ct-ttg-30194.htm",
+  "fetched_at": "2026-12-14T00:19:45.997190139Z",
+  "page_sha256": "79cd3661ccd7cf8c02477f04664c4ac60fcf0b61ca57d1cc5919213a9531673f",
+  "attrs": {
+    "Công báo": "979 + 980",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "10/12/2019",
+    "Ngày hiệu lực": "10/12/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "32/CT-TTg",
+    "Trích yếu": "về đẩy mạnh triển khai thi hành Luật Quản lý, sử dụng tài sản công và các văn bản quy định chi tiết thi hành Luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-30188.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2019-12-21",
+  "files": [
+    {
+      "name": "2019_979 + 980_32-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdYCSNv8biImmsNYC7vcaOitdCW14BfLHtfKNCK7irSMup9n5E1pSa1ZkwhHUULW3&file_name=2019_979+%2b+980_32-CT-TTg.pdf"
+    },
+    {
+      "name": "2019_979 + 980_32-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkZD0JCmsknbdoCwmZta41IEjIFQzrZzMmdd94bNSVzuV2YJIsAfC0ayVr4OPMzJ5&file_name=2019_979+%2b+980_32-CT-TTg.doc",
+      "path": "raw/congbao/30194/2019_979---980_32-CT-TTg.doc",
+      "sha256": "3b291b65576b7b114167b851c9a113a01b3918e100783a4c3005dcfcae0a5325",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

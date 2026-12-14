@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38484",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-77-2023-qh15-38484.htm",
+  "fetched_at": "2026-12-13T23:09:00.799643759Z",
+  "page_sha256": "a5a1c297df5df986a07240bf11231e838f195b3f8586c68cdafb8f6e97c6ec8d",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/01/2023",
+    "Ngày hiệu lực": "05/01/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "77/2023/QH15",
+    "Trích yếu": "về việc cho thôi làm nhiệm vụ đại biểu Quốc hội khóa XV đối với ông Phạm Bình Minh thuộc Đoàn đại biểu Quốc hội tỉnh Bà Rịa - Vũng Tàu và ông Lê Minh Chuẩn thuộc Đoàn đại biểu Quốc hội tỉnh Quảng Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-38483.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2023-01-18",
+  "files": [
+    {
+      "name": "2023_33 + 34_77-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG-tzGzAO2pwL4EBXsLzqBCYE0QckKrRDIN93keNs7rkfi8ogYDHb-prmofQU4xDO&file_name=2023_33+%2b+34_77-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_33 + 34_77-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG-tzGzAO2pwL4EBXsLzqBFF30kGD85gDgrkfJ9lCXD1RvYWsyxbsr4_hXmn5gFTH&file_name=2023_33+%2b+34_77-2023-QH15.doc",
+      "path": "raw/congbao/38484/2023_33---34_77-2023-QH15.doc",
+      "sha256": "991f73dc1d471436ab23553076ff5aa2705a08ed09c76525214ee0eadae0b6a5",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

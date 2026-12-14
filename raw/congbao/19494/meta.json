@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19494",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-130-2016-qh13-19494.htm",
+  "fetched_at": "2026-12-13T23:54:51.869133064Z",
+  "page_sha256": "ba67c068aaefe4f919249cc6bf76be27ea03db35bc0dc837612919f9a7b10a65",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2016",
+    "Ngày hiệu lực": "08/04/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "130/2016/QH13",
+    "Trích yếu": "bầu Chánh án Tòa án nhân dân tối cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-19483.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2016-04-25",
+  "files": [
+    {
+      "name": "130_2016_QH13(14004).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGQxSX7Izy0eoCQYcvZWDmPr9nRaDpS45q12B4ICSRAnVE80YRBJPWYcPtvA_ipz0&file_name=130_2016_QH13(14004).pdf",
+      "path": "raw/congbao/19494/130_2016_QH13-14004-.pdf",
+      "sha256": "0c73c9512559f7c522392ef984f6bead9dd85b287930221d1c84c62f05c192c4",
+      "bytes": 496664,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

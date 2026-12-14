@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6332",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2011-tt-nhnn-6332.htm",
+  "fetched_at": "2026-12-14T00:10:56.974114179Z",
+  "page_sha256": "77e149294bce68736d1b7026977ac48e176815610f0a8ed915f057422ec5b798",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/06/2011",
+    "Ngày hiệu lực": "02/06/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "14/2011/TT-NHNN",
+    "Trích yếu": "quy định mức lãi suất huy động vốn tối đa bằng đô la Mỹ của tổ chức, cá nhân tại tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-11087.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2011-06-18",
+  "files": [
+    {
+      "name": "2011_369 + 370-14_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoMgLcIQOCZpV25Rwe5Y1CnptkYrQDVAxWYTS3On6e1HitjpGhz8pBli95X0As3Rx&file_name=2011_369+%2b+370-14_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/6332/2011_369---370-14_2011_TT-NHNN.pdf",
+      "sha256": "becf6b884cc093db3ff48e1c196bf78e72359d507d0ae5b8aafc6ae893cd1212",
+      "bytes": 295086,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

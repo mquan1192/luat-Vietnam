@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45910",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1790-nq-ubtvqh15-45910.htm",
+  "fetched_at": "2026-12-13T22:43:09.978733896Z",
+  "page_sha256": "1af34667c407fe8ab34966a5b31ec429730ed22e46a81e29f8c659144605c68c",
+  "attrs": {
+    "Công báo": "1125 + 1126",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/08/2025",
+    "Ngày hiệu lực": "13/08/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1790/NQ-UBTVQH15",
+    "Trích yếu": "về số lượng các đơn vị Kiểm toán nhà nước khu vực trực thuộc Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1125-1126-45909.htm",
+  "cong_bao_title": "Công báo số 1125 + 1126 ngày 2025-09-03",
+  "files": [
+    {
+      "name": "2025_1125 + 1126_1790-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUk6GC6xuHu7_L9N9Nh01qlVvQuiZ_MLXIKVJQWQNk4wcBmb-AB6zb-tz-X-LbTAfEQQ8o3MylenOuvYa3nnXjA~~&file_name=2025_1125+%2b+1126_1790-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_1125 + 1126_1790-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUk6GC6xuHu7_L9N9Nh01qqftgEhUMkNR3znIRcayGfOmho2g4MKJehSVEYwtCiixCw_gOBvXjaJDgbjSHj9gQw~~&file_name=2025_1125+%2b+1126_1790-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45910/2025_1125---1126_1790-NQ-UBTVQH15.doc",
+      "sha256": "63041763b7f7593e0a937af68f62b4e3860dc193331273b9465d4d7de1cb6bd0",
+      "bytes": 108544,
+      "content_type": "application/msword"
+    }
+  ]
+}

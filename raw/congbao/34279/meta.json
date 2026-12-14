@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34279",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-99-nq-cp-34279.htm",
+  "fetched_at": "2026-12-13T23:15:56.883542016Z",
+  "page_sha256": "bd14493cef848818d803e01de9b91fad8209a6509f5995eeac6e6e4b41d36762",
+  "attrs": {
+    "Công báo": "759 + 760",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/08/2021",
+    "Ngày hiệu lực": "30/08/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "99/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ nhiệm kỳ 2021 - 2026 thực hiện Nghị quyết của Quốc hội về Kế hoạch phát triển kinh tế - xã hội 5 năm 2021 - 2025"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/759-760-34277.htm",
+  "cong_bao_title": "Công báo số 759 + 760 ngày 2021-09-15",
+  "files": [
+    {
+      "name": "2021_759 + 760_99-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYxKEPxTUfJvVd1SePZYQi_H0AlswgMZcDZmjYrxcxWn2rQVyBlbqYKkxxEbDdpiz&file_name=2021_759+%2b+760_99-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_759 + 760_99-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYxKEPxTUfJvVd1SePZYQiwtz7saXG2mVZBXLTF0Ue5FrNoHmRBBkAIeDLUKld4uL&file_name=2021_759+%2b+760_99-NQ-CP.doc",
+      "path": "raw/congbao/34279/2021_759---760_99-NQ-CP.doc",
+      "sha256": "5e4b62df3ec8e3d4ee488d9b2e59cf3de1ae1938b9d1e356e7ef404400c74301",
+      "bytes": 1622016,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3307",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-32-nq-cp-3307.htm",
+  "fetched_at": "2026-12-14T00:05:29.882085066Z",
+  "page_sha256": "0bced3d49edfe99d1461972d6ff250add48252af026249b7c86d6b3c593cef6a",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/03/2012",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "32/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-3295.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2013-03-14",
+  "files": [
+    {
+      "name": "2013_159 + 160-32_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRET2NXR2MSGp7JB2ZyQP-5YtHQbi7tyhp8s1a_NmDO7HMoiYKfGGCNbYgdc3ri8Rm&file_name=2013_159+%2b+160-32_NQ-CP.pdf",
+      "path": "raw/congbao/3307/2013_159---160-32_NQ-CP.pdf",
+      "sha256": "8a05b35fd61cd1fbefd3cb418430984eb474b7703163bdaf7afe18dd9dbb6aab",
+      "bytes": 239079,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

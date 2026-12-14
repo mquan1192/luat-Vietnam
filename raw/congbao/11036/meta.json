@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11036",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-14-ct-ttg-11036.htm",
+  "fetched_at": "2026-12-14T00:24:40.468848900Z",
+  "page_sha256": "57a9061673e887835580ffa46fd72704777809747783a2b56629f9c4e6f590eb",
+  "attrs": {
+    "Công báo": "621 + 622",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "14/06/2014",
+    "Ngày hiệu lực": "14/06/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/CT-TTg",
+    "Trích yếu": "về xây dựng Kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-11031.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2014-06-26",
+  "files": [
+    {
+      "name": "2014_621 + 622-14_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUZoPEUfupLcUZ88IuPLw5GhGpw4-spxYRLdMJizn4gdV82fQtf2GU9tbuwwMYk_S&file_name=2014_621+%2b+622-14_CT-TTg.pdf",
+      "path": "raw/congbao/11036/2014_621---622-14_CT-TTg.pdf",
+      "sha256": "9c7ac453b25d381e00cec1121e93daefe83600ac297d71e353c5d968d8f93ad6",
+      "bytes": 473349,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

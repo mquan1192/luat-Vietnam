@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39769",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-101-nq-cp-39769.htm",
+  "fetched_at": "2026-12-13T23:06:38.721572242Z",
+  "page_sha256": "ae5346dca7fcf5b7e08c8430d139d858352e2f0189c03ec5ab04c57648f7e845",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/07/2023",
+    "Ngày hiệu lực": "11/07/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "101/NQ-CP",
+    "Trích yếu": "về việc chấm dứt việc thí điểm thành lập Ban Quản lý Khu kinh tế Vân Đồn trực thuộc Ủy ban nhân dân tỉnh Quảng Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-39767.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2023-07-22",
+  "files": [
+    {
+      "name": "2023_841 + 842_101-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZFQPaoebkGtCygy4Wk8jlecUrOXEzOC7m6tmM5rlV7dBxtf7G0Qp6Xj5w-s0RBf8&file_name=2023_841+%2b+842_101-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_841 + 842_101-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZFQPaoebkGtCygy4Wk8jlWkjbMt3Alnb6HSElm_wg-jwlOCOevEdgiE-rznLfAbr&file_name=2023_841+%2b+842_101-NQ-CP.doc",
+      "path": "raw/congbao/39769/2023_841---842_101-NQ-CP.doc",
+      "sha256": "e0c3fe4c3c819bbe343ea334f814014579a14b3bdd38a4c09ea75608364ebbca",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

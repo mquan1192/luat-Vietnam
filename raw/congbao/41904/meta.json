@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41904",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-69-nq-cp-41904.htm",
+  "fetched_at": "2026-12-13T23:03:51.692111611Z",
+  "page_sha256": "a9bde90c75b87024969ca21bdbce6037c12b83454a23e334b0bf82d6cc020b69",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/05/2024",
+    "Ngày hiệu lực": "11/05/2024",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "69/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 46-NQ/TW ngày 20/12/2023 của Bộ Chính trị về đổi mới, nâng cao chất lượng hoạt động của Hội Nông dân Việt Nam đáp ứng yêu cầu nhiệm vụ cách mạng trong giai đoạn mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-41899.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2024-05-24",
+  "files": [
+    {
+      "name": "2024_667 + 668_69-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5M0KhSORx6cnzgCWzdvMz_mAaIu3QCiXOFuVXoDuEEah1b1sz8z13XDH83BMNFUJ&file_name=2024_667+%2b+668_69-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_667 + 668_69-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5M0KhSORx6cnzgCWzdvMz4k-w6rjJesTsMllx-HOoBE2X4MD21ZCInXP4MqhMzV0&file_name=2024_667+%2b+668_69-NQ-CP.doc",
+      "path": "raw/congbao/41904/2024_667---668_69-NQ-CP.doc",
+      "sha256": "2c356530db4d0c6bbdde1fca6bccd8c311774135d855b4b2b138409e4b4cf388",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7675",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-08-nq-cp-7675.htm",
+  "fetched_at": "2026-12-14T00:11:16.856012511Z",
+  "page_sha256": "831dab2b62dc63b85b7ea980fd948e1276ef142f366f233a821930d6cbb91e84",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/01/2011",
+    "Ngày hiệu lực": "30/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-7670.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2011-02-14",
+  "files": [
+    {
+      "name": "2011_97 + 98-08_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwQZcrZMLmn3Tf6lNE3kX6oclCxdn4q5ZtqBlpqKSfSf4_C9XNSF_W31wqq8F1Mnw&file_name=2011_97+%2b+98-08_NQ-CP.pdf",
+      "path": "raw/congbao/7675/2011_97---98-08_NQ-CP.pdf",
+      "sha256": "39244c72b20e1d719a9745d51f415a832a29b38cae1ea22c59f175213f1d9ba4",
+      "bytes": 283611,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

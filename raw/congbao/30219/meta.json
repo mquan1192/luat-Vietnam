@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30219",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-99-2019-qh14-30219.htm",
+  "fetched_at": "2026-12-13T23:35:10.878711492Z",
+  "page_sha256": "3ea63346632bd8cbbd0c67decd22c371dc8ae10f440a117196eb35c9ab3577cc",
+  "attrs": {
+    "Công báo": "989 + 990",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/11/2019",
+    "Ngày hiệu lực": "27/11/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "99/2019/QH14",
+    "Trích yếu": "về tiếp tục hoàn thiện, nâng cao hiệu lực, hiệu quả thực hiện chính sách, pháp luật về phòng cháy và chữa cháy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/989-990-30217.htm",
+  "cong_bao_title": "Công báo số 989 + 990 ngày 2019-12-24",
+  "files": [
+    {
+      "name": "2019_989 + 990_99-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLnvaUsqTzHEGpfHvw687WJ3A4MIvUuFNhuZpbd-8VdJyVzoRToHyVnWp5eOkScrFIVSUt0dpLdYSsHt4HhF0vQ~~&file_name=2019_989+%2b+990_99-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_989 + 990_99-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLnvaUsqTzHEGpfHvw687WP9_rN5O4Ae8SIfmqultdOXAQq_-VYgi-_mWKD2VIWUAq6s2RB3F5nXYdC9sRn3gVg~~&file_name=2019_989+%2b+990_99-2019-QH14.doc",
+      "path": "raw/congbao/30219/2019_989---990_99-2019-QH14.doc",
+      "sha256": "a5c69d812055fca537dae398edba5e23e324c121ee1e5f88df3974b118379274",
+      "bytes": 586752,
+      "content_type": "application/msword"
+    }
+  ]
+}

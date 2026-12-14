@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38371",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-68-2022-qh15-38371.htm",
+  "fetched_at": "2026-12-13T23:09:56.543558700Z",
+  "page_sha256": "066ca5c217e93788ff6c048f446b6359c34a6cf47e7cceba6c1ff3151be6fb06",
+  "attrs": {
+    "Công báo": "953 + 954",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/11/2022",
+    "Ngày hiệu lực": "10/11/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "68/2022/QH15",
+    "Trích yếu": "về Kế hoạch phát triển kinh tế - xã hội năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/953-954-38370.htm",
+  "cong_bao_title": "Công báo số 953 + 954 ngày 2022-12-27",
+  "files": [
+    {
+      "name": "2022_953 + 954_68-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSfcr0fRzSxXFBU1pLw4zli2ep49V_UQAYDS_OPP1EuBU0ne_PEER5o2XpFS7drkWrb35C0_fpTl6gH02Q3o-yQ~~&file_name=2022_953+%2b+954_68-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_953 + 954_68-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSfcr0fRzSxXFBU1pLw4zloB4VHcwET5iP5eR8uJOMJIEcXV0Cxp9gci5I_edEy_nFj_cOnVk76kQSS-kxeQtmg~~&file_name=2022_953+%2b+954_68-2022-QH15.doc",
+      "path": "raw/congbao/38371/2022_953---954_68-2022-QH15.doc",
+      "sha256": "577751345a570de102c3edcb088d49e0da13f27425d5c9b0595e292742f9fe45",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

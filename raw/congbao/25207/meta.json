@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25207",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-124-nq-cp-25207.htm",
+  "fetched_at": "2026-12-13T23:49:30.554024595Z",
+  "page_sha256": "5832e94fbe0c7d1557b65d74e634746a7ff832cfa102dd16eb282b89e845d384",
+  "attrs": {
+    "Công báo": "931 + 932",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/11/2017",
+    "Ngày hiệu lực": "29/11/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "124/NQ-CP",
+    "Trích yếu": "về việc bổ sung danh sách các nước có công dân được thí điểm cấp thị thực điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/931-932-25199.htm",
+  "cong_bao_title": "Công báo số 931 + 932 ngày 2017-12-12",
+  "files": [
+    {
+      "name": "2017_931 + 932_124-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhSHwKXJHd2G0wpV8cJ8MtxgRifRNHDtcz0xxsWj5j_AHab3-pfXlVt0v3YePrwA6&file_name=2017_931+%2b+932_124-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_931 + 932_124-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhSHwKXJHd2G0wpV8cJ8Mt5edXYBle9WIk4XXQZ71BG7OXKewwr2NOxylllCh9Stz&file_name=2017_931+%2b+932_124-NQ-CP.doc",
+      "path": "raw/congbao/25207/2017_931---932_124-NQ-CP.doc",
+      "sha256": "5a5ba8dd44613674ee4c3bbe07fb02d44f62504bbce465b1c7735a83f80f67c7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

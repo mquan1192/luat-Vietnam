@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37907",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-121-nq-cp-37907.htm",
+  "fetched_at": "2026-12-13T23:10:51.244203473Z",
+  "page_sha256": "d63f0b425d25550920a031d629234d1063b2bbd6251e2eab92ba193fefdb2b4d",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/09/2022",
+    "Ngày hiệu lực": "11/09/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "121/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-37899.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2022-09-25",
+  "files": [
+    {
+      "name": "2022_733 + 734_121-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAeRedDcMCUB2V3UM0IiS7uDmOUVDi_IpzaSEoSd2Hx3BiASmMI4qjFkH1n_Gac4L&file_name=2022_733+%2b+734_121-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_733 + 734_121-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAeRedDcMCUB2V3UM0IiS7p1beBpJbdgMED7uioRCWKQ8OE20dBYvNGBZrfyrrFZS&file_name=2022_733+%2b+734_121-NQ-CP.doc",
+      "path": "raw/congbao/37907/2022_733---734_121-NQ-CP.doc",
+      "sha256": "0fab0543600589d9a5b2d30924fe380c1b5c9f29b2bac02b1f60cae1757005c9",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

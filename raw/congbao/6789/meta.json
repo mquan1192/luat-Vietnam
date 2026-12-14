@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6789",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-63-2013-qh13-6789.htm",
+  "fetched_at": "2026-12-13T23:58:01.413205668Z",
+  "page_sha256": "6e1693404bfaaa16e36336966da3b6d09bda6be5b45267e7d42a4bd19036b39d",
+  "attrs": {
+    "Công báo": "1007+1008",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/11/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "63/2013/QH13",
+    "Trích yếu": "về tăng cường các biện pháp đấu tranh phòng, chống tội phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10071008-11005.htm",
+  "cong_bao_title": "Công báo số 1007+1008 ngày 2013-12-30",
+  "files": [
+    {
+      "name": "2013_1007 + 1008-63_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR99joHpYxDhbu6Kh4UcDs8G3DZKBj5rGO_AT1PzjxzvKdZZeHpevjr8kpOao_a8yh&file_name=2013_1007+%2b+1008-63_2013_QH13.pdf",
+      "path": "raw/congbao/6789/2013_1007---1008-63_2013_QH13.pdf",
+      "sha256": "a4c4561ec1fd5e931c33f084870428593a0e65e8e8b0e74e34950aff959495c3",
+      "bytes": 321454,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

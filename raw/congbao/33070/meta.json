@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33070",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1169-nq-ubtvqh14-33070.htm",
+  "fetched_at": "2026-12-13T23:20:27.122546626Z",
+  "page_sha256": "fed2af2ad5e556d3ca8b906ec11f158e575e0a890e2132ab6697adf3282e9e4d",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1169/NQ-UBTVQH14",
+    "Trích yếu": "về việc phân bổ kinh phí hoạt động của các Đoàn đại biểu Quốc hội năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-33068.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_131 + 132_1169-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-J0xAI_WSDmjl8VTuzdg1rTqZKV7_yJ7Shi7QRO_7ZD1UrEM4r0z09S7I4ckKy4FKR87LFqktFUvDjjKH0zTow~~&file_name=2021_131+%2b+132_1169-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_131 + 132_1169-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-J0xAI_WSDmjl8VTuzdg1vCwBnZvx7w3owbGvCT7afq8mA9ctgyEUyzbuq9OWl4gAF67XH6pLDqZ5hQeJkF7EA~~&file_name=2021_131+%2b+132_1169-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33070/2021_131---132_1169-NQ-UBTVQH14.doc",
+      "sha256": "e1d8f909137a9e2c2b6fa52ee570b0b814938fef8386999ed5f228597295f8c8",
+      "bytes": 14630912,
+      "content_type": "application/msword"
+    }
+  ]
+}

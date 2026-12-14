@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469724",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-148-nq-cp-469724.htm",
+  "fetched_at": "2026-12-13T21:08:36.687634575Z",
+  "page_sha256": "647b0ec3428091046ff33a4c5538e43a243c2c62179d5a0723fa8d16e5629e08",
+  "attrs": {
+    "Công báo": "339",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/06/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "148/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 5 năm 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-47259.htm",
+  "cong_bao_title": "Công báo số 339 ngày 2026-06-20",
+  "files": [
+    {
+      "name": "2026_339_148/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwz0zF2AylQSyabF9y6VDtnnNL7YqwXbvWr85NTb4poChhIjl4b5kX-6IzjrXHcuq9_GZPNHwi-8fr890qMVvyvw~~&file_name=2026_339_148%2fNQ-CP.docx",
+      "path": "raw/congbao/469724/2026_339_148-NQ-CP.docx",
+      "sha256": "56218a1e5285b79320c7ca42b4f30615d4979174caf4706abd901b27df054c03",
+      "bytes": 174255,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_339_148/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwz0zF2AylQSyabF9y6VDtngJ7OIlDP4-_EPh_LYa1oZCaWTTUR5elN3Wqy_hmGbi-glr62mcCn5kMUlYCyVOJzQ~~&file_name=2026_339_148%2fNQ-CP.pdf"
+    }
+  ]
+}

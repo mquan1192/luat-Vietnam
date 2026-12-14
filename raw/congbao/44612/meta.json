@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44612",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-66-nq-cp-44612.htm",
+  "fetched_at": "2026-12-13T22:51:30.325871895Z",
+  "page_sha256": "d3a4d5204dc700462ea122cc84b3ccc5a5dc693c06ebf81dc7532b4aa1f91078",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/03/2025",
+    "Ngày hiệu lực": "26/03/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "66/NQ-CP",
+    "Trích yếu": "về Chương trình cắt giảm, đơn giản hóa thủ tục hành chính liên quan đến hoạt động sản xuất, kinh doanh năm 2025 và 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-44608.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2025-03-31",
+  "files": [
+    {
+      "name": "2025_609 + 610_66-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFmn5EvKRLjw0G2xSF0ZHnBN0jgcQ1Ng-gnSF4uxnViJZesljft8WSOphc3290u6_&file_name=2025_609+%2b+610_66-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_609 + 610_66-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFmn5EvKRLjw0G2xSF0ZHnA22XRphiY5NCKUEAvJSV7Ut0OZTB0vSZds853oXjBdC&file_name=2025_609+%2b+610_66-NQ-CP.doc",
+      "path": "raw/congbao/44612/2025_609---610_66-NQ-CP.doc",
+      "sha256": "ef4727d9854f9c329f0b3c37064241ada873c8fbc4e36cc46f7bb2b03371f681",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

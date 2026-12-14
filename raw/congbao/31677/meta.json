@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31677",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-122-2020-qh14-31677.htm",
+  "fetched_at": "2026-12-13T23:28:46.726762581Z",
+  "page_sha256": "83782a2fd8bc6d1be4c006f09e5145bc393730eae8861bfb53104ab73fe394d6",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "122/2020/QH14",
+    "Trích yếu": "kỳ họp thứ 9, Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-31675.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2020-07-24",
+  "files": [
+    {
+      "name": "2020_715 + 716_122-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSm98yYycCHUwU1C1P0hG-9m5KVZOMu8A4fsRoXbLkw4yO62xXh0FZPyI44UJ3F5ZF4UFWwSTSXRPxWdFmHCrjQ~~&file_name=2020_715+%2b+716_122-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_715 + 716_122-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSm98yYycCHUwU1C1P0hG-1H0hefLT2nxmbypnbOkopTCFY0Uj4j9YhPEfxJsZFrz3-Mgt7z6dgiDIGZpeB-0EQ~~&file_name=2020_715+%2b+716_122-2020-QH14.doc",
+      "path": "raw/congbao/31677/2020_715---716_122-2020-QH14.doc",
+      "sha256": "a18c4793e2e79872effd4ca50d6a79b2d195245bf2a20814592966d706c5bc62",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

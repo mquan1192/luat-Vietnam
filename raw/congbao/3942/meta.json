@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3942",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2010-nq-hdtp-3942.htm",
+  "fetched_at": "2026-12-14T00:15:10.657167830Z",
+  "page_sha256": "937d42ee51c8b850f9f8aa35e5080e7eae66259988a1326b8f1c4d2114f643b1",
+  "attrs": {
+    "Công báo": "622 + 623",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/10/2010",
+    "Ngày hiệu lực": "22/10/2010",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "01/2010/NQ-HĐTP",
+    "Trích yếu": "hướng dẫn áp dụng một số quy định tại Điều 248 và Điều 249 của Bộ luật Hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/622-623-3926.htm",
+  "cong_bao_title": "Công báo số 622 + 623 ngày 2010-11-08",
+  "files": [
+    {
+      "name": "2010_622 + 623-01_2010_NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU_OOzyphiC0vcdcTXiT_UPq-cblMCQV6mlKsTURg423Dlyi1DXvAjrkWQlBwynu7oI5vDUGh61slxakuNFoUHA~~&file_name=2010_622+%2b+623-01_2010_NQ-H%c4%90TP.pdf",
+      "path": "raw/congbao/3942/2010_622---623-01_2010_NQ-HĐTP.pdf",
+      "sha256": "ca2a2797dd1cde94178f780b609fc200ca999bbeb480e993c14255dee2de8e78",
+      "bytes": 322432,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

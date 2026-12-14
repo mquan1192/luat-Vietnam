@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33730",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1261-nq-ubtvqh14-33730.htm",
+  "fetched_at": "2026-12-13T23:17:27.159703990Z",
+  "page_sha256": "e08236ee7494431ecb554f075e039367f2c5d3b5ebc52676059c4babd4bc3fa3",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/04/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "1261/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập thị trấn Long Giao thuộc huyện Cẩm Mỹ, tỉnh Đồng Nai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-33722.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2021-05-24",
+  "files": [
+    {
+      "name": "2021_591 + 592_1261-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2BeUWpxhioV3rON943hP9fcSf_2fheXUCnbnNxHz7NmJHV-5h20OXYi56XD81B4x6kI0e3UoXjP-8a9G3StgKw~~&file_name=2021_591+%2b+592_1261-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_591 + 592_1261-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2BeUWpxhioV3rON943hP9XRxKt1DelztIMyL3z9I-qN6nEhqtzuYLHiGJfoiOsfO_6QZ7M9E2UPRk_lprF9WBQ~~&file_name=2021_591+%2b+592_1261-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33730/2021_591---592_1261-NQ-UBTVQH14.doc",
+      "sha256": "c1f2002a86c4bf50e0accc9278b9256b8d38afb10bed76930756534ef9c34a9c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

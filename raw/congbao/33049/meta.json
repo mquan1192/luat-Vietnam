@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33049",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1152-nq-ubtvqh14-33049.htm",
+  "fetched_at": "2026-12-13T23:21:11.430792965Z",
+  "page_sha256": "60c94682e527ecfcdda51a033b50421d393094005fa64c3560b8cdc143d3e08b",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1152/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Phú Thọ khóa XVIII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-33040.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_129 + 130_1152-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2VsT3VZ3Bd84INeBmN84ElYtP96cp2cFOUKelIoWpkRThQ-PmS8o0BpY9SsKwcLfL9XwCuI_jrJKkkTOOq88og~~&file_name=2021_129+%2b+130_1152-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_129 + 130_1152-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2VsT3VZ3Bd84INeBmN84EhC9FvlUIEpZdbYX3H7q9d3y9Xxh5i3q0M9rIcJDIxE5HeB9uaYv3QJy_55MH7DsjQ~~&file_name=2021_129+%2b+130_1152-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33049/2021_129---130_1152-NQ-UBTVQH14.doc",
+      "sha256": "09361513cfccdfc7674e5a764f6c8e9626b676f16f13b5d4b1813ed0602aaa1b",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

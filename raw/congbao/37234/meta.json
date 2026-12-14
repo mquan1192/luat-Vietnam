@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37234",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-08-ct-ttg-37234.htm",
+  "fetched_at": "2026-12-14T00:18:21.243538801Z",
+  "page_sha256": "e7a16c535ffd79667df4fba5a5f7aaa82465d69b3b93fd2df4b1ed98411c2a78",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "01/06/2022",
+    "Ngày hiệu lực": "01/06/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "08/CT-TTg",
+    "Trích yếu": "về việc tăng cường triển khai công tác xây dựng văn hóa học đường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-37228.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2022-06-09",
+  "files": [
+    {
+      "name": "2022_395 + 396_08-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7LpKegEGRxJ8AWOSILh70QvmvWPrl6c9urLJ04jtHeUJ2h8rLKptaSW4Hw9GPUCy&file_name=2022_395+%2b+396_08-CT-TTg.pdf"
+    },
+    {
+      "name": "2022_395 + 396_08-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7LpKegEGRxJ8AWOSILh70b2QZ7B69ZHg8kBA7x0YVbnnDWzRpwf3fuHbcBgZKKK9&file_name=2022_395+%2b+396_08-CT-TTg.doc",
+      "path": "raw/congbao/37234/2022_395---396_08-CT-TTg.doc",
+      "sha256": "d2718103fea08af351e0fa5c348fa53f8562a5826c67aaed76cc3b35059c696f",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

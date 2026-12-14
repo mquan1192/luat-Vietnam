@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27775",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-71-2018-qh14-27775.htm",
+  "fetched_at": "2026-12-13T23:42:33.007393620Z",
+  "page_sha256": "f4b49c9ad5561431e120b6de464fc8c84d8a7772bc81bcae8b0761ed6a59731e",
+  "attrs": {
+    "Công báo": "1125 + 1126",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/11/2018",
+    "Ngày hiệu lực": "12/11/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "71/2018/QH14",
+    "Trích yếu": "về điều chỉnh Kế hoạch đầu tư công trung hạn giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1125-1126-27774.htm",
+  "cong_bao_title": "Công báo số 1125 + 1126 ngày 2018-12-19",
+  "files": [
+    {
+      "name": "2018_1125 + 1126_71-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe8Wwt7tt26RGOhBFCGFqHoEgv-fFgFo3-Jd8RXA4H9d_JUugV9H7yOlF3Fsz_KjoGiXvdmwKbDUWngc828wB7Q~~&file_name=2018_1125+%2b+1126_71-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1125 + 1126_71-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe8Wwt7tt26RGOhBFCGFqHsro8JlKkpP1VnS1TjCiq3JZqeJJBwWHp3GDsGGkshh4awPEheBbhq_j23q7pNqilA~~&file_name=2018_1125+%2b+1126_71-2018-QH14.doc",
+      "path": "raw/congbao/27775/2018_1125---1126_71-2018-QH14.doc",
+      "sha256": "b50e12e6d5ae990dc0f8fd3b25d091ece06aceaf2080624a93c496c3bf3c4c3c",
+      "bytes": 22708224,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31936",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-118-nq-cp-31936.htm",
+  "fetched_at": "2026-12-13T23:28:00.054069560Z",
+  "page_sha256": "969df4a01cf10438351861ae1e9c3aa5897df870e792775a87845f7c04d4cf3c",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/08/2020",
+    "Ngày hiệu lực": "10/08/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "118/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 7 năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-31934.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2020-08-31",
+  "files": [
+    {
+      "name": "2020_843 + 844_118-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5AU3f01OsCInM5dmOWiBKzfL2usyXDzm9kJgBA7Fjh0CtZzf44UOrvr0-tUNJ1t2&file_name=2020_843+%2b+844_118-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_843 + 844_118-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5AU3f01OsCInM5dmOWiBK_HvtbJhizEebhXeCFWZDWIEYYbxxWz6ol78hguIx_BY&file_name=2020_843+%2b+844_118-NQ-CP.doc",
+      "path": "raw/congbao/31936/2020_843---844_118-NQ-CP.doc",
+      "sha256": "99832659f47ef250b29ebf4715ff3b0b69a325bf2995236d33afd76adf48f740",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

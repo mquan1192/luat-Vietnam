@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7283",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1318-qd-ttg-7283.htm",
+  "fetched_at": "2026-12-14T00:27:05.759445401Z",
+  "page_sha256": "91cb360597eccc192511ae51f497db110c3438b745a0532eefa0cc6cdef35ab8",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/08/2013",
+    "Ngày hiệu lực": "06/08/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1318/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án phát triển kinh tế - xã hội vùng trung tâm ATK Định Hóa, tỉnh Thái Nguyên giai đoạn 2013 -2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-7261.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2013-08-18",
+  "files": [
+    {
+      "name": "2013_485 + 486-1318_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDh4znz6uQt3kfqoHmIruwXHNnhWbngysNAfC__eyCkakWoPnvX5fqyaeKq9yi73C&file_name=2013_485+%2b+486-1318_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7283/2013_485---486-1318_QĐ-TTg.pdf",
+      "sha256": "686ea124bd542611e617412fc762238bbb35c0a115860a5cc9c5e43779170c75",
+      "bytes": 376784,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

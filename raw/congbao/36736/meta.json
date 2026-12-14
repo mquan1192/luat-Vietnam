@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36736",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-53-qd-bgtvt-36736.htm",
+  "fetched_at": "2026-12-13T23:13:46.063814692Z",
+  "page_sha256": "3f4e92df62b296b57192ffed658b0b6c6b574fd2a7d4dcdc923c4ec2461cc3ab",
+  "attrs": {
+    "Công báo": "181 + 182",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/01/2022",
+    "Ngày hiệu lực": "13/01/2022",
+    "Người ký": "NGUYỄN VĂN THỂ",
+    "Số, ký hiệu": "53/QĐ- BGTVT",
+    "Trích yếu": "về việc công bố Danh mục văn bản quy phạm pháp luật về giao thông vận tải hết hiệu lực thi hành 06 tháng cuối năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/181-182-36733.htm",
+  "cong_bao_title": "Công báo số 181 + 182 ngày 2022-01-31",
+  "files": [
+    {
+      "name": "2022_181 + 182_53-QĐ- BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5Zk0sHZvWtdylt7QDCnkLvZg_HQTLB8cjXVodlkIm9ORoBByLV5KaD19lDTPsEy3&file_name=2022_181+%2b+182_53-Q%c4%90-+BGTVT.pdf"
+    },
+    {
+      "name": "2022_181 + 182_53-QĐ- BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5Zk0sHZvWtdylt7QDCnkLsJL-GbyjtdraPFFwXfk-B0OUYeyd4OhKzYgqHvkT1B7&file_name=2022_181+%2b+182_53-Q%c4%90-+BGTVT.doc",
+      "path": "raw/congbao/36736/2022_181---182_53-QĐ--BGTVT.doc",
+      "sha256": "b83ddc94e18b842a67344a1f571db81027e3477ae1329ddfcdbd7a8605eec1b4",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

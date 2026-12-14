@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6983",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-nq-cp-6983.htm",
+  "fetched_at": "2026-12-14T00:11:33.490020759Z",
+  "page_sha256": "14aba9a1266217b10b7e5aed5d699e022c8d8c2b93eedebd4b1763b303263895",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/01/2011",
+    "Ngày hiệu lực": "04/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 12 năm 2010."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-6977.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2011-01-15",
+  "files": [
+    {
+      "name": "2011_55 + 56-01_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXLGjLEgqUEtzNr4aljJXOt-fQMM2d2-kDEehaIeFmTBIy5PA9UTJK3OduE8xb1RP&file_name=2011_55+%2b+56-01_NQ-CP.pdf",
+      "path": "raw/congbao/6983/2011_55---56-01_NQ-CP.pdf",
+      "sha256": "df05e7cbb24d1721e62b44fdb00f200f4766dde28d04f397d7c3e7b2ff88b776",
+      "bytes": 296188,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

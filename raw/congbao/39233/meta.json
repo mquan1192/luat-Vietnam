@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39233",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-11-ct-ttg-39233.htm",
+  "fetched_at": "2026-12-14T00:17:54.143880035Z",
+  "page_sha256": "1b9473591a64b2200a62da3c6d7e531efa28a91e9b8d6309f28eb2c0702c5b64",
+  "attrs": {
+    "Công báo": "685 + 686",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "21/04/2023",
+    "Ngày hiệu lực": "21/04/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "11/CT-TTg",
+    "Trích yếu": "về việc tăng cường các biện pháp cấp bách phòng, chống bệnh Dại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/685-686-39227.htm",
+  "cong_bao_title": "Công báo số 685 + 686 ngày 2023-04-30",
+  "files": [
+    {
+      "name": "2023_685 + 686_11-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNE3cKLNIFJHQxOr1JtjyfRh4IevY6Z3L3nNMakkk1ZD0_0sOIB4WyC6sEaF18FKB&file_name=2023_685+%2b+686_11-CT-TTg.pdf"
+    },
+    {
+      "name": "2023_685 + 686_11-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNE3cKLNIFJHQxOr1JtjyfRuOw1XXaaVr1JMu53R5jBI6OPoivGOh-VO7cFl2LcvK&file_name=2023_685+%2b+686_11-CT-TTg.doc",
+      "path": "raw/congbao/39233/2023_685---686_11-CT-TTg.doc",
+      "sha256": "9b3bfd2d9f1b83fcdd1fee074f513ab78c7f26800f5e5c6a374e6619a0868068",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

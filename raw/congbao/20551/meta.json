@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20551",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-24-ct-ttg-20551.htm",
+  "fetched_at": "2026-12-14T00:23:01.220497512Z",
+  "page_sha256": "d91c619ef5075a572cef4fea0746fe3180236a2b7c6d2d5401631bdba615a98b",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "02/08/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "24/CT-TTg",
+    "Trích yếu": "về việc tăng cường phát triển hệ thống dịch vụ xã hội đô thị bảo đảm an sinh xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-20548.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2016-08-11",
+  "files": [
+    {
+      "name": "24_CT-TTg(15090).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnTx_a665E0F3KvvV4HQQmkLzeN0PgwqY6DiP3ey1IuWnFl38dwYyrxD-BJyjbGYO&file_name=24_CT-TTg(15090).pdf",
+      "path": "raw/congbao/20551/24_CT-TTg-15090-.pdf",
+      "sha256": "01da375bfc496f8e5e45e89810fda9ec78d5fbdfba19fde323598c0a30e054d7",
+      "bytes": 641250,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

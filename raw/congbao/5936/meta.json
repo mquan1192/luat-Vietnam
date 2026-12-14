@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5936",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-03-ct-ttg-5936.htm",
+  "fetched_at": "2026-12-14T00:22:54.665772714Z",
+  "page_sha256": "1deeaecf30cefd2d9d6b838fe9e3dc3de7cdf55c3118797d135fb26a2b8f1934",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "20/02/2014",
+    "Ngày hiệu lực": "20/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "03/CT-TTg",
+    "Trích yếu": "về việc tăng cường chỉ đạo và thực hiện các biện pháp kiểm soát, bảo tồn các loài động vật hoang dã nguy cấp, quý, hiếm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-5935.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2014-03-07",
+  "files": [
+    {
+      "name": "2014_273 + 274-03_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNUmCUyBjmpf7Aq7UfgEec0vGO0KPZeWB7APe-sOab-hZTCmxsV8c-uzDS2cfWI5Z&file_name=2014_273+%2b+274-03_CT-TTg.pdf",
+      "path": "raw/congbao/5936/2014_273---274-03_CT-TTg.pdf",
+      "sha256": "10a804ded77fd60e458319b77151d8bed0c8e18e2f109f0df1e84fffdfe24e2f",
+      "bytes": 283783,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

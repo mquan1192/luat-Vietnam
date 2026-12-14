@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34881",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-38-2021-qh15-34881.htm",
+  "fetched_at": "2026-12-13T23:15:04.369516686Z",
+  "page_sha256": "772f31a7607220e9b41d0a59561054f76836cceea18d26e0b1409c331aff5d06",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "38/2021/QH15",
+    "Trích yếu": "về thí điểm một số cơ chế, chính sách đặc thù phát triển tỉnh Thừa Thiên Huế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-34874.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2021-12-07",
+  "files": [
+    {
+      "name": "2021_1023 + 1024_38-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiBVjOuNq0Ihdy-VrfHAwJeT6w_AGtBQOnIRzs2IWVqqQhFkcSyLlfvZbwnCvPW5wStu4vei_S_X5_K_8vn4y4A~~&file_name=2021_1023+%2b+1024_38-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_1023 + 1024_38-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiBVjOuNq0Ihdy-VrfHAwJQOKttpd8nzIYzBgaKTTfpjYPPdVyMe_oA3WYY_3nsohbYN_FCDhswgxEjnHSAdCPQ~~&file_name=2021_1023+%2b+1024_38-2021-QH15.doc",
+      "path": "raw/congbao/34881/2021_1023---1024_38-2021-QH15.doc",
+      "sha256": "31007d5fb1e54cd75dd7e40b9fa4399af9bd71685b765349a2a1507d4e4194c7",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

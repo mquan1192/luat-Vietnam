@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45074",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-173-nq-cp-45074.htm",
+  "fetched_at": "2026-12-13T22:49:53.595357493Z",
+  "page_sha256": "51662d4b424db344092b3e7de92a1b16a8e30de091d3c5fdc101b199c3cd48f8",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/06/2025",
+    "Ngày hiệu lực": "13/06/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "173/NQ-CP",
+    "Trích yếu": "phạm vi, đối tượng tiết kiệm chi thường xuyên dự toán năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-45070.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_779 + 780_173-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9MIe-m04Tny3nGGBFhEznKS1_cpOJJyfj0iBcPXLyqPGwVfixRwwGjkEskjdzkbG&file_name=2025_779+%2b+780_173-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_779 + 780_173-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9MIe-m04Tny3nGGBFhEznKnFbkAcRamBJBtIhlVEkOhzvVmcFVWGMb1S-qWOBdDF&file_name=2025_779+%2b+780_173-NQ-CP.doc",
+      "path": "raw/congbao/45074/2025_779---780_173-NQ-CP.doc",
+      "sha256": "9ab04872180599898f637afd3c0385f2f3dca919323430839f0542320ff08f56",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

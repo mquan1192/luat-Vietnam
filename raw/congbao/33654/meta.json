@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33654",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-159-2021-qh14-33654.htm",
+  "fetched_at": "2026-12-13T23:17:38.266241522Z",
+  "page_sha256": "c0dcc1086d64df7d50328ca79c87b521733af1b30fe5ee80df52079c1374cd68",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2021",
+    "Ngày hiệu lực": "08/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "159/2021/QH14",
+    "Trích yếu": "phê chuẩn Phó Chủ tịch và một số Ủy viên Hội đồng quốc phòng và an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-33649.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2021-04-28",
+  "files": [
+    {
+      "name": "2021_565 + 566_159-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREtXnxtQ02-vS6zQWiIahl7YqBH0syuUnVirHJduc6vsYgVasnKIcd5if6iYxq6UIH0a9RMLqv3qJ6NP-8lgy0Q~~&file_name=2021_565+%2b+566_159-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_565 + 566_159-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREtXnxtQ02-vS6zQWiIahl00i98iZNbyvFgr6qKlR8DiwYhso0sHXMpUFD5GGJFQ61vB80vRFqW_Be1U2BedF2g~~&file_name=2021_565+%2b+566_159-2021-QH14.doc",
+      "path": "raw/congbao/33654/2021_565---566_159-2021-QH14.doc",
+      "sha256": "66f37b045d94b17039c0d533d5669c4e2fc27db5e604bd21c9aad00bddf32517",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

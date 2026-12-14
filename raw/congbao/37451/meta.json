@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37451",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-50-2022-qh15-37451.htm",
+  "fetched_at": "2026-12-13T23:12:25.863196439Z",
+  "page_sha256": "ef194e9fcfdda2305a524b1379027a85c268e5f6aee218b4e63aa3f1f3fc7c3f",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/06/2022",
+    "Ngày hiệu lực": "13/06/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "50/2022/QH15",
+    "Trích yếu": "Chương trình xây dựng luật, pháp lệnh năm 2023, điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-37450.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2022-07-10",
+  "files": [
+    {
+      "name": "2022_559 + 560_50-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkQ02ydR7huFC9wHJLjbTeu60H8fjT4QjkaCBO9uHEbErLKvKpNwxgjnfyjcOeZh68rJVU5qr4PIys1l2EG7Ckw~~&file_name=2022_559+%2b+560_50-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_559 + 560_50-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkQ02ydR7huFC9wHJLjbTeu_fpO73mICcxYVbC1H_4Cb7SZEO7eQx5jRI5-3KjTrMfk2G1cavHZiG4ko6Ma-OCw~~&file_name=2022_559+%2b+560_50-2022-QH15.doc",
+      "path": "raw/congbao/37451/2022_559---560_50-2022-QH15.doc",
+      "sha256": "2d1e0cca003256c0ce263dc272612863549e72b928df60a1da37b37ff4e73b67",
+      "bytes": 6094848,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24715",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-89-nq-cp-24715.htm",
+  "fetched_at": "2026-12-13T23:50:47.299167557Z",
+  "page_sha256": "2012994fbc28a6fc426d13ac99ec337e0451e9bf2a98d6358f4ed7c1f0c0c884",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/09/2017",
+    "Ngày hiệu lực": "13/09/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "89/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-24709.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2017-09-24",
+  "files": [
+    {
+      "name": "2017_701 + 702_89-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWBDhbkOBz-Fz59SzGPwZX4phN_X8Jx3F0jGfeyuhe-5ypcH0Ejqxvh5O1z5OIlNx&file_name=2017_701+%2b+702_89-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_701 + 702_89-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWBDhbkOBz-Fz59SzGPwZX3aRkutDNVuRtc3bJ1R1BbRPpB1zf2Wut9uRAUVAFwIA&file_name=2017_701+%2b+702_89-NQ-CP.doc",
+      "path": "raw/congbao/24715/2017_701---702_89-NQ-CP.doc",
+      "sha256": "f9e419b5d3ebf323f5f541f9d91e00f6b48eb61ca873382862d5cb18f7e9bf46",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25230",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-52-2017-qh14-25230.htm",
+  "fetched_at": "2026-12-13T23:49:49.160511759Z",
+  "page_sha256": "8d488fec1ab8e94918d0a6ecc2a48f2bdd010f94929c42e02a2c7236b5542d2c",
+  "attrs": {
+    "Công báo": "941 + 942",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/11/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "52/2017/QH14",
+    "Trích yếu": "về chủ trương đầu tư Dự án xây dựng một số đoạn đường bộ cao tốc trên tuyến Bắc -Nam phía Đông giai đoạn 2017 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/941-942-25225.htm",
+  "cong_bao_title": "Công báo số 941 + 942 ngày 2017-12-17",
+  "files": [
+    {
+      "name": "2017_941 + 942_52-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5FYUy-s4ECi-f1Xy2pCusOUsJK0x1-fN7vhNnmG-tfKuFA11m7TAAMQteTFFNAiRXr8W6kYdIoaFHHJKi4nFnA~~&file_name=2017_941+%2b+942_52-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_941 + 942_52-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5FYUy-s4ECi-f1Xy2pCusFPWx3bCFZjQy3gINwDjQIS3VWrWdqVdz0zHaHeYSQeYFut_XaJJRi8KIj0YSWzBPw~~&file_name=2017_941+%2b+942_52-2017-QH14.doc",
+      "path": "raw/congbao/25230/2017_941---942_52-2017-QH14.doc",
+      "sha256": "cdf209c4583db5e5943058ca68efa86b77dc98b9339fad5f8c8a89da2678382e",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

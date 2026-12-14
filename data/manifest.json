@@ -1,6 +1,12 @@
 {
   "sources": {
     "congbao": {
+      "chi-thi-l4": {
+        "ten": "Chỉ thị",
+        "checked_at": "2026-12-14T00:16:03.409946410Z",
+        "last_run": "2026-12-14T00:16:03.409946410Z",
+        "complete": true
+      },
       "luat-l13": {
         "ten": "Luật",
         "checked_at": "2026-12-13T05:23:51.971788530Z",
@@ -11,6 +17,18 @@
         "ten": "Nghị định",
         "checked_at": "2026-12-13T14:06:17.876874273Z",
         "last_run": "2026-12-13T14:06:17.876874273Z",
+        "complete": true
+      },
+      "nghi-quyet-l6": {
+        "ten": "Nghị quyết",
+        "checked_at": "2026-12-13T22:36:53.191611087Z",
+        "last_run": "2026-12-13T22:36:53.191611087Z",
+        "complete": true
+      },
+      "nghi-quyet-lien-tich-l28": {
+        "ten": "Nghị quyết liên tịch",
+        "checked_at": "2026-12-14T00:15:54.186080520Z",
+        "last_run": "2026-12-14T00:15:54.186080520Z",
         "complete": true
       },
       "van-ban-hop-nhat-l7#vbhn-vpqh": {

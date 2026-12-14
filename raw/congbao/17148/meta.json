@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17148",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-nq-cp-17148.htm",
+  "fetched_at": "2026-12-14T00:07:11.965737799Z",
+  "page_sha256": "8e221976cc13427ef324fc9f94d41f136f9d698c077ceb38eba1adcd73298f4e",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/11/2012",
+    "Ngày hiệu lực": "07/11/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "73/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-17133.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2012-11-16",
+  "files": [
+    {
+      "name": "2012_655 + 656-73_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRibmteonwvCNnDQ4CnB9L3RsNTANX05uA3TQa6O6HWJAZZ3w_HtO3x1wwt6rAem_Q&file_name=2012_655+%2b+656-73_NQ-CP.pdf",
+      "path": "raw/congbao/17148/2012_655---656-73_NQ-CP.pdf",
+      "sha256": "ab9ede307ccb2cacc50df3f4305f6cda04785ffb87faf473672ed868231cb2da",
+      "bytes": 232394,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

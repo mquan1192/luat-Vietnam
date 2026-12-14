@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26722",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-71-nq-cp-26722.htm",
+  "fetched_at": "2026-12-13T23:46:24.280715636Z",
+  "page_sha256": "484c10e2ae9ff855e15a11991705d7368ccc31c0711edea91ba6ce24672389f3",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/05/2018",
+    "Ngày hiệu lực": "31/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "71/NQ-CP",
+    "Trích yếu": "về một số chính sách đối với hộ nghèo thiếu hụt đa chiều."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-26718.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2018-06-18",
+  "files": [
+    {
+      "name": "2018_715 + 716_71-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp48dewHp3e_Uu0RzU5oCSfXjw0NcJpfazJrUb35xdVgl8hwDyFRcFz2rTa__CTke&file_name=2018_715+%2b+716_71-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_715 + 716_71-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp48dewHp3e_Uu0RzU5oCSVSbJk0GM2dHmd4bHMo5uES9Zn4DsMBjncqvRuwv_mwy&file_name=2018_715+%2b+716_71-NQ-CP.doc",
+      "path": "raw/congbao/26722/2018_715---716_71-NQ-CP.doc",
+      "sha256": "3a41508f4c93f6ab2ea40806ca8d497809f800053002880c551d6d756bb71039",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

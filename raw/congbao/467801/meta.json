@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "467801",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-35-ct-ttg-467801.htm",
+  "fetched_at": "2026-12-14T00:16:31.910143140Z",
+  "page_sha256": "ea527d6911ef695582a093d9ab69d1503558a6eb8e1667eb2d6e5c8cd686c42b",
+  "attrs": {
+    "Công báo": "01",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "23/12/2025",
+    "Ngày hiệu lực": "23/12/2025",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "35/CT-TTg",
+    "Trích yếu": "về tăng cường thực hiện công tác người cao tuổi thích ứng với già hóa dân số"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-46884.htm",
+  "cong_bao_title": "Công báo số 01 ngày 2026-01-06",
+  "files": [
+    {
+      "name": "2026_01_35/CT-TTg.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwIZnflAI_YKrA6Mj3y8iVDiGmiSSNeSckt4r5LvixBpxHGZY-gM9JphgHAefmOKLx&file_name=2026_01_35%2fCT-TTg.docx",
+      "path": "raw/congbao/467801/2026_01_35-CT-TTg.docx",
+      "sha256": "712e3d6fc1f501e9adadc6e9ed83b219b944fc05772d76f6967db0df893d9dc5",
+      "bytes": 36347,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_01_35/CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwS79Xsb3ltgEkSHVEjEPsxiMZBuTe4QXGZp6bRigc_pSZ2siBcilKooW-QHTjm_K9&file_name=2026_01_35%2fCT-TTg.pdf"
+    }
+  ]
+}

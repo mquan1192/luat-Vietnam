@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32618",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-131-2020-qh14-32618.htm",
+  "fetched_at": "2026-12-13T23:24:59.035405762Z",
+  "page_sha256": "4bedbd487b58405d7c46f206249c501b48cf2d8f432eb27f63d862e0a8dce6c7",
+  "attrs": {
+    "Công báo": "1169 + 1170",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "131/2020/QH14",
+    "Trích yếu": "tổ chức chính quyền đô thị tại Thành phố Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1169-1170-32616.htm",
+  "cong_bao_title": "Công báo số 1169 + 1170 ngày 2020-12-19",
+  "files": [
+    {
+      "name": "2020_1169 + 1170_131-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVhOc19P6anrdmkGTQ7fpCndMw4Qr1je2bDNE8lwfaLrSODsrMlje5B_ZrOdvOvIjGHOfnet94_pJGhtzSgk9VQ~~&file_name=2020_1169+%2b+1170_131-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_1169 + 1170_131-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVhOc19P6anrdmkGTQ7fpCnP40Fk0gLAddVGkDgZPHo627Qs6NXtcPMXsS_wGR4CxLOmmPnej6QWxYBSBLkbs5A~~&file_name=2020_1169+%2b+1170_131-2020-QH14.doc",
+      "path": "raw/congbao/32618/2020_1169---1170_131-2020-QH14.doc",
+      "sha256": "2e1241089d37af8a2908b29fa5783a29480bbb2b2797ffeacd2477ae600d22ac",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

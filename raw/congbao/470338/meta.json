@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470338",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-38-2026-nq-cp-470338.htm",
+  "fetched_at": "2026-12-13T21:06:43.657119115Z",
+  "page_sha256": "7d0882eb52bca4ef2c6ea804e80dba687475339116ab0918cea807f4dca7fea0",
+  "attrs": {
+    "Công báo": "499",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/08/2026",
+    "Ngày hiệu lực": "20/08/2026",
+    "Người ký": "Phạm Gia Túc",
+    "Số, ký hiệu": "38/2026/NQ-CP",
+    "Trích yếu": "Quy định chế độ, mức đài thọ của Chính phủ Việt Nam cho đại biểu tham dự các hội nghị trong Năm APEC 2027"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-47438.htm",
+  "cong_bao_title": "Công báo số 499 ngày 2026-09-04",
+  "files": [
+    {
+      "name": "2026_499_38/2026/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQAyWx_zpEWjsm1_2Ndh61KvUJmjPCf6xTcauJpDtrhuFep9GPLzxfzVe3JyTOX7VRl2qcnenDik7VTe85pmnUg~~&file_name=2026_499_38%2f2026%2fNQ-CP.docx",
+      "path": "raw/congbao/470338/2026_499_38-2026-NQ-CP.docx",
+      "sha256": "739f1c74afe8c0507166756356591e3ce910f36446cc35a03476626e20b7fd23",
+      "bytes": 70181,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_499_38/2026/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQAyWx_zpEWjsm1_2Ndh61NM_AFyZ3cVIMX2-3hhh4d1cP8nHjuuxDIspxDia66HeYUDGuAdIZBNZzs-RS5Dq9A~~&file_name=2026_499_38%2f2026%2fNQ-CP.pdf"
+    }
+  ]
+}

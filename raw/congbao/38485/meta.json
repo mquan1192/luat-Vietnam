@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38485",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-78-2023-qh15-38485.htm",
+  "fetched_at": "2026-12-13T23:08:59.313517028Z",
+  "page_sha256": "65afded9a94c44b65bf6a7491e50fa2cb06b4a455a9da6c0de55ad1c11f7baba",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/01/2023",
+    "Ngày hiệu lực": "05/01/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "78/2023/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc miễn nhiệm Phó Thủ tướng Chính phủ nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-38483.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2023-01-18",
+  "files": [
+    {
+      "name": "2023_33 + 34_78-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRanR7cauZukihIElEZlumS5W4sEGWVSETaxYUNeeYmFbWN1u-SzPKuHDRLKue-LYf&file_name=2023_33+%2b+34_78-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_33 + 34_78-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRanR7cauZukihIElEZlumS_hD-QfeLjOd8M1gnYQ8hRS4RHQNwsfx77sZ-NmmfDN8&file_name=2023_33+%2b+34_78-2023-QH15.doc",
+      "path": "raw/congbao/38485/2023_33---34_78-2023-QH15.doc",
+      "sha256": "83d612528a6fa55c50f4709754d642eb5763ec25db536ec2ac26087bcabce37b",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

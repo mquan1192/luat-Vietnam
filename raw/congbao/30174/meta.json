@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30174",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-112-nq-cp-30174.htm",
+  "fetched_at": "2026-12-13T23:35:07.125315062Z",
+  "page_sha256": "ba4d6247cc2f7c8fdd1bc09fb5e41d13366de62507eee96def087cac9c2a2002",
+  "attrs": {
+    "Công báo": "973 + 974",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/12/2019",
+    "Ngày hiệu lực": "05/12/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "112/NQ-CP",
+    "Trích yếu": "về việc sửa đổi nội dung mảnh bản đồ có phiên hiệu F-48-82-B-c-2 ban hành kèm theo Nghị quyết số 26/NQ-CP ngày 25 tháng 4 năm 2019 của Chính phủ về việc xác định địa giới hành chính giữa tỉnh Quảng Ninh và thành phố Hải Phòng tại hai khu vực do lịch sử để lại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/973-974-30167.htm",
+  "cong_bao_title": "Công báo số 973 + 974 ngày 2019-12-19",
+  "files": [
+    {
+      "name": "2019_973 + 974_112-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5jT3R6FJ4IbzfDlG0UBZqCDVWoQATnIE65L-SwJ3wK2umilCwioawzI1RbelAKUw&file_name=2019_973+%2b+974_112-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_973 + 974_112-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5jT3R6FJ4IbzfDlG0UBZqCm9GnWq5Ye3VZBMmM4PF1e_zb_Pg6nY9_bQ5K6O7onA&file_name=2019_973+%2b+974_112-NQ-CP.doc",
+      "path": "raw/congbao/30174/2019_973---974_112-NQ-CP.doc",
+      "sha256": "4dae502a05b1b8658e369f4374d3088c397abc519af44af3c4330a3e96650370",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

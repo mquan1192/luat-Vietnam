@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26796",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-78-nq-cp-26796.htm",
+  "fetched_at": "2026-12-13T23:45:35.408648745Z",
+  "page_sha256": "1fbb047abf5cfa79c794f956b381515eff3c9b6d64f4f441906d59d47c1950e9",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/06/2018",
+    "Ngày hiệu lực": "18/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "78/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Điện Biên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-26791.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2018-06-29",
+  "files": [
+    {
+      "name": "2018_751 + 752_78-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjWradwVoC0FCQ42fYeTsoDR14ZaHC1lmjKIESEOvMN19Cjww5ZG_JuJ8UZhCuGPh&file_name=2018_751+%2b+752_78-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_751 + 752_78-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjWradwVoC0FCQ42fYeTsoGPg_7AYF52vMrfb-FNI-neav5yRXjjqbpW1ALuHV3K1&file_name=2018_751+%2b+752_78-NQ-CP.doc",
+      "path": "raw/congbao/26796/2018_751---752_78-NQ-CP.doc",
+      "sha256": "d3a9ecb5e79bc82f12d7019f37e7c7d132912ee49c3ef6778e010482fc6443d4",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

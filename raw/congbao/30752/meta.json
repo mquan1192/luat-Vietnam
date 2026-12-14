@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30752",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-12-nq-cp-30752.htm",
+  "fetched_at": "2026-12-13T23:32:32.956052046Z",
+  "page_sha256": "459cd44f2b9e0d28bedff5db20ccc518d66f2635ce4a0159a97e9712f19c35a0",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/02/2020",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "12/NQ-CP",
+    "Trích yếu": "triển khai thực hiện Nghị quyết số 88/2019/QH14 ngày 18 tháng 11 năm 2019 của Quốc hội về phê duyệt Đề án tổng thể phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2021 - 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-30747.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2020-02-26",
+  "files": [
+    {
+      "name": "2020_241 + 242_12-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR25G8a4VYvgbr6fcXcRIcG7URteEIJYpySW9FinD1Pdn9zqWrX0w59tjkmfSOH5Fs&file_name=2020_241+%2b+242_12-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_241 + 242_12-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR25G8a4VYvgbr6fcXcRIcG7n6VBTSVwsZ4Zzvm7oK0OlZqzR5H4U4DJQmSYAkdOWO&file_name=2020_241+%2b+242_12-NQ-CP.doc",
+      "path": "raw/congbao/30752/2020_241---242_12-NQ-CP.doc",
+      "sha256": "53e3d3a19be3c257a21b604038b0e65157ad23668a496921779c18f570923d27",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

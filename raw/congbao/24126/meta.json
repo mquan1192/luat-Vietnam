@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24126",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-40-2017-qh14-24126.htm",
+  "fetched_at": "2026-12-13T23:51:59.190560655Z",
+  "page_sha256": "75d18a503222a68179a01919f6a4cc64b419a5c9a564ce98946db5ef8b351e12",
+  "attrs": {
+    "Công báo": "491 + 492",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2017",
+    "Ngày hiệu lực": "19/06/2017",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "40/2017/QH14",
+    "Trích yếu": "phê chuẩn Nghị định thư về đường biên giới và mốc quốc giới giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và nước Cộng hòa dân chủ nhân dân Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/491-492-24124.htm",
+  "cong_bao_title": "Công báo số 491 + 492 ngày 2017-07-15",
+  "files": [
+    {
+      "name": "2017_491 + 492_40-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5L9Imogef0V-o8MK0aqh5VjYZ4_1mboTd-KjKq5ZzdvIpF2M00nR4KJwuUtOCmwfIgRwerdxjMOky-sxYX6Eow~~&file_name=2017_491+%2b+492_40-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_491 + 492_40-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5L9Imogef0V-o8MK0aqh5bWHHyK-VA1sBPC46DIUxOylvxTTvf564NPNIa9b1v1teTI5v3HlXCi_vcmMZKe20w~~&file_name=2017_491+%2b+492_40-2017-QH14.doc",
+      "path": "raw/congbao/24126/2017_491---492_40-2017-QH14.doc",
+      "sha256": "33770952fc5fc4c7ec35d2137ebcce1ddef61e3c7124f73d1aa003af2ee1461b",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

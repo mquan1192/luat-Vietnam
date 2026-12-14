@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34087",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-28-2021-qh15-34087.htm",
+  "fetched_at": "2026-12-13T23:16:35.310905773Z",
+  "page_sha256": "9a22ce17ea74a4c8a1cc61c0c91159a50b3bc1a36e0b68f0eb33eb20e519b9e6",
+  "attrs": {
+    "Công báo": "699 + 700",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2021",
+    "Ngày hiệu lực": "28/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "28/2021/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Chủ tịch nước về Phó Chủ tịch và Ủy viên Hội đồng quốc phòng và an ninh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/699-700-34084.htm",
+  "cong_bao_title": "Công báo số 699 + 700 ngày 2021-08-09",
+  "files": [
+    {
+      "name": "2021_699 + 700_28-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe0YAca3dfUd1WHECH_k1gh6CZin2u25NKYuln-LwWuDKJn0MOO83Dk9TfTPq-XEfln4zL7n4uTPZf4ceGBdBbw~~&file_name=2021_699+%2b+700_28-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_699 + 700_28-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe0YAca3dfUd1WHECH_k1gkmXyJmm8_HAOB1Frv7arhPs6G3KWrDwjl4RGiuwAzuhsK_MhgkLKPLLbxVcXgAXgQ~~&file_name=2021_699+%2b+700_28-2021-QH15.doc",
+      "path": "raw/congbao/34087/2021_699---700_28-2021-QH15.doc",
+      "sha256": "a18e8444cfaa84de3eefb653b88e1517d787a4458fd6ba5e292fc9dc32a6c2b7",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

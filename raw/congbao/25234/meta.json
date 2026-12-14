@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "25234",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-56-2017-qh14-25234.htm",
+  "fetched_at": "2026-12-13T23:49:32.601156425Z",
+  "page_sha256": "f59378a729331e3309e5af6d3498b5f0a119fc38e668bfa5a3163e8b633c35da",
+  "attrs": {
+    "Công báo": "941 + 942",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/11/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "56/2017/QH14",
+    "Trích yếu": "về việc tiếp tục cải cách tổ chức bộ máy hành chính nhà nước tinh gọn, hoạt động hiệu lực, hiệu quả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/941-942-25225.htm",
+  "cong_bao_title": "Công báo số 941 + 942 ngày 2017-12-17",
+  "files": [
+    {
+      "name": "2017_941 + 942_56-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZny1GCgSLqN4Fun-hc6D7QIostfa8_NuGa9Vs1Hm4jDDekaCdUOgb__7RQn0smIt8Au7UKCwfij5723wPMJkJQ~~&file_name=2017_941+%2b+942_56-2017-QH14.pdf",
+      "path": "raw/congbao/25234/2017_941---942_56-2017-QH14.pdf",
+      "sha256": "1cdc165305544ffc8b5c23235ca71a89148999b73b50a39750416a0ab9c50866",
+      "bytes": 371208,
+      "content_type": "application/pdf"
+    }
+  ]
+}

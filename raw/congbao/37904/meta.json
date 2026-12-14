@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37904",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-597-nq-ubtvqh15-37904.htm",
+  "fetched_at": "2026-12-13T23:10:38.744354504Z",
+  "page_sha256": "28dc0f4a2b45d8f36981e1bb51716a63914383ef9bfd1be8ebdc72b35329edc8",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/09/2022",
+    "Ngày hiệu lực": "13/09/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "597/NQ-UBTVQH15",
+    "Trích yếu": "điều động, phê chuẩn Phó Chủ nhiệm Ủy ban Văn hóa, Giáo dục của Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-37899.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2022-09-25",
+  "files": [
+    {
+      "name": "2022_733 + 734_597-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTl4XcIPxZEbAzJ0Y3ugpyyrCIQyozgIKShezv_lD6nT6lIimvp8njqsqbhvmDzuiWElai7zdIAK4NHlwoohd4A~~&file_name=2022_733+%2b+734_597-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_733 + 734_597-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTl4XcIPxZEbAzJ0Y3ugpyzuqvH2haSOeFkpx3jBH6XiQi3yMpKTlGBgDD_FiEIR9a86erTY4LE23OdPIvSMyJQ~~&file_name=2022_733+%2b+734_597-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/37904/2022_733---734_597-NQ-UBTVQH15.doc",
+      "sha256": "b25ee7fb148e788e49e3a16f4a13b1534bede90b367c06fb5e40be31be1624c3",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

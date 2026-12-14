@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "35000",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-431-nq-ubtvqh15-35000.htm",
+  "fetched_at": "2026-12-13T23:14:27.335905906Z",
+  "page_sha256": "6a5052fa74835cd8d241c70483d78cd39ad1b1740f359aa54b5c0fa1393ba9d6",
+  "attrs": {
+    "Công báo": "1067 + 1068",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/12/2021",
+    "Ngày hiệu lực": "09/12/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "431/NQ-UBTVQH15",
+    "Trích yếu": "phê chuẩn Ủy viên chuyên trách Hội đồng Dân tộc của Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1067-1068-34988.htm",
+  "cong_bao_title": "Công báo số 1067 + 1068 ngày 2021-12-27",
+  "files": [
+    {
+      "name": "2021_1067 + 1068_431-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrBLwlTdC7QOfv8RieQJyXRi4dEJLdZUfeZe-1VekwISLdZX_IiaQWSzTPn0nCFNlfK0sieQZYW5FasrsBFz1lA~~&file_name=2021_1067+%2b+1068_431-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2021_1067 + 1068_431-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrBLwlTdC7QOfv8RieQJyXQxyYSN59olMEsexp5Esn3E8a6dtZA33qo2NWYMz0j92sNLHzH3HTVZI8jAKrb-i8w~~&file_name=2021_1067+%2b+1068_431-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/35000/2021_1067---1068_431-NQ-UBTVQH15.doc",
+      "sha256": "99843208908188e3846585b3e3b4ed32a2077d3d4dc4bac4f223d67defbf36e9",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

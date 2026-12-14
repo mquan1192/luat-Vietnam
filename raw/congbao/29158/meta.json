@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29158",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-17-ct-ttg-29158.htm",
+  "fetched_at": "2026-12-14T00:19:52.599842586Z",
+  "page_sha256": "4c6c0c58bc9fd4047e84b3ae2b8881dac1d08f34b3c526837e8509a2b112e079",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "27/06/2019",
+    "Ngày hiệu lực": "27/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "17/CT-TTg",
+    "Trích yếu": "về xây dựng kế hoạch tài chính 05 năm giai đoạn 2021 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-29154.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2019-07-05",
+  "files": [
+    {
+      "name": "2019_521 + 522_17-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX2UM0mIDWZbWFHlyYjKmtzphX-sLfhMUmjxXx8JH8oObBNc9t8IA5uEyPcn0zE8m&file_name=2019_521+%2b+522_17-CT-TTg.pdf"
+    },
+    {
+      "name": "2019_521 + 522_17-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX2UM0mIDWZbWFHlyYjKmtzzLwQ2wOFegjQqrdD4J0jXKfSIzEtmEvhTwN_SIepIy&file_name=2019_521+%2b+522_17-CT-TTg.doc",
+      "path": "raw/congbao/29158/2019_521---522_17-CT-TTg.doc",
+      "sha256": "ef57d87b93bd49816920da90a431fa45bd88bbbbf153b32a43ddcb48a4b3197f",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

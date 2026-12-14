@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22193",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-03-ct-ttg-22193.htm",
+  "fetched_at": "2026-12-14T00:22:28.873978316Z",
+  "page_sha256": "638f67e569310b09cf181ae5b3b6607bd7b6bb29bd0abea6c7ea1d8e90fa31a5",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "25/01/2017",
+    "Ngày hiệu lực": "25/01/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "03/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh phát triển nhà ở xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-22192.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2017-02-08",
+  "files": [
+    {
+      "name": "03_CT-TTg(16731).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROzwteb3ctjD_3Isbd_jm13nfAQzD6WGZsVPMdJqLV4Ajh_EfgoCrJg6zcU84REWW&file_name=03_CT-TTg(16731).pdf",
+      "path": "raw/congbao/22193/03_CT-TTg-16731-.pdf",
+      "sha256": "199d6dce9bc41de5745681a6d06a3b2236d47e04aa92d55af4c440a69851b408",
+      "bytes": 328962,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1332",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2441-qd-ttg-1332.htm",
+  "fetched_at": "2026-12-14T00:11:31.158240041Z",
+  "page_sha256": "a5eaa969b97c57cb4ad744f58c3aed7067cadb8f63af843ff35a707f2af67c9e",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "31/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "2441/QĐ-TTg",
+    "Trích yếu": "về việc phê duyệt Chương trình phát triển sản phẩm quốc gia đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-6987.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2011-01-16",
+  "files": [
+    {
+      "name": "2011_57 + 58-2441_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgQngvyZwQl6JBmV48m6nFmbTUZNx2HWc5ApcAVt8e38zxx76lKSo2V5lcu5BxIIk&file_name=2011_57+%2b+58-2441_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1332/2011_57---58-2441_QĐ-TTg.pdf",
+      "sha256": "fe57b3260d25e2f060bb30f059a82d23d70e25e72f41829bc938f151c67f6d06",
+      "bytes": 302931,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

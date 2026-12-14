@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40566",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-28-ct-ttg-40566.htm",
+  "fetched_at": "2026-12-14T00:17:33.204427320Z",
+  "page_sha256": "a77b189865817e6b16b2650035152457f126dcd9e82949f1b85a7749e7b89858",
+  "attrs": {
+    "Công báo": "1281 + 1282",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "27/11/2023",
+    "Ngày hiệu lực": "27/11/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "28/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh triển khai Đề án ứng dụng công nghệ thông tin - truyền thông trong Hệ thống thống kê nhà nước giai đoạn 2017 - 2025, tầm nhìn đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1281-1282-40563.htm",
+  "cong_bao_title": "Công báo số 1281 + 1282 ngày 2023-12-04",
+  "files": [
+    {
+      "name": "2023_1281 + 1282_28-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROBXddQuq7yU0LIv136_R8UntpAS3JbxRjzbPzAo7fChx0VITRGXkqaSexWDqbCTVU3rB4WLA13IEmEngk0mgDw~~&file_name=2023_1281+%2b+1282_28-CT-TTg.pdf"
+    },
+    {
+      "name": "2023_1281 + 1282_28-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROBXddQuq7yU0LIv136_R8ceTOYifakwq7bth7SPlc3ljwmHfrM-NWgTnYDdwp9jF_CLYexB3IbTSheo4TuEfAA~~&file_name=2023_1281+%2b+1282_28-CT-TTg.doc",
+      "path": "raw/congbao/40566/2023_1281---1282_28-CT-TTg.doc",
+      "sha256": "c9b1f2495492baf23d371d11fd5a31c90545fad7e904692530a428eb2a556f6e",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

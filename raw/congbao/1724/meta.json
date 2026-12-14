@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1724",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-130-nq-cp-1724.htm",
+  "fetched_at": "2026-12-14T00:02:55.188763321Z",
+  "page_sha256": "c7281697c820156f2c4d0c279844d441d0ad4cd8f635e6f896e13a6a5cf22b93",
+  "attrs": {
+    "Công báo": "69 + 70",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/12/2013",
+    "Ngày hiệu lực": "26/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "130/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính huyện Cai Lậy để thành lập thị xã Cai Lậy và huyện Cai Lậy còn lại; thành lập các phường thuộc thị xã Cai Lậy, tỉnh Tiền Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-1719.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2014-01-10",
+  "files": [
+    {
+      "name": "2014_69 + 70-130_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO5obeHjtIvEi7aCiO0KPLY44GlW1M-Pe-O2gBjQRDUneb8ao9WmQlLufTiWJcI-K&file_name=2014_69+%2b+70-130_NQ-CP.pdf",
+      "path": "raw/congbao/1724/2014_69---70-130_NQ-CP.pdf",
+      "sha256": "0ffcddcfa8dc422eae0449e787f2cbd287173e784a0a4c4cacf23e1a03400eb1",
+      "bytes": 291945,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

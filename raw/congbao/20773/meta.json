@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20773",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-44-vbhn-nhnn-20773.htm",
+  "fetched_at": "2026-12-14T00:05:52.925157945Z",
+  "page_sha256": "0680803a9e4902358ec61a93c756249a80fc08e9d19246f7eb311022a6272b4c",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "10/08/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "44/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Thông tư quy định về cho vay hỗ trợ nhà ở theo Nghị quyết số 02/NQ-CP ngày 07 tháng 01 năm 2013 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-20761.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2016-09-09",
+  "files": [
+    {
+      "name": "44_VBHN-NHNN(15270).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGH3SRuEW34D9T3_HxIHplm5MG91LhT3tojJfFlK3SaCBlwWX0Ksi-7b-kT8FR4l4&file_name=44_VBHN-NHNN(15270).pdf",
+      "path": "raw/congbao/20773/44_VBHN-NHNN-15270-.pdf",
+      "sha256": "d8e23fcaf470d24e3562ce5d3edeb7499bcef8ebcc861df5ec2a677bd61b2157",
+      "bytes": 944111,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32806",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1122-nq-ubtvqh14-32806.htm",
+  "fetched_at": "2026-12-13T23:22:21.427034782Z",
+  "page_sha256": "91e78e3bf4a84860bb6a8f8fbda7eb82f9005c4314c317aadcb29d458e059d15",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1122/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Điện Biên khóa XIV, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-32794.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2021-01-04",
+  "files": [
+    {
+      "name": "2021_15 + 16_1122-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs7Rji1_OnsxlHawB_V61cMpIvPaXEiqOlDlH-hKQNjV8pMyZxQP6E45-O2BkbgO4yULDgsd_BdrDO56cwTxo3w~~&file_name=2021_15+%2b+16_1122-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_15 + 16_1122-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs7Rji1_OnsxlHawB_V61cAFw2-uvd4gydi0k8Gf6gBeznul-J8MuumNltT1aZGDDhHDN-BLfvN_L94dGNZD5lw~~&file_name=2021_15+%2b+16_1122-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32806/2021_15---16_1122-NQ-UBTVQH14.doc",
+      "sha256": "90ea271088b743fbbaba4d0341d8aebe8034e4ea469e48e33632fdfe4aa0ae90",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

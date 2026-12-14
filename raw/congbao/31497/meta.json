@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31497",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-91-nq-cp-31497.htm",
+  "fetched_at": "2026-12-13T23:29:40.443358304Z",
+  "page_sha256": "a0fe5bb15f31a601b9d2e08ee62642da770589c8201b43445c99084890d0d388",
+  "attrs": {
+    "Công báo": "647 + 648",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/06/2020",
+    "Ngày hiệu lực": "11/06/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "91/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/647-648-31494.htm",
+  "cong_bao_title": "Công báo số 647 + 648 ngày 2020-06-20",
+  "files": [
+    {
+      "name": "2020_647 + 648_91-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVGWHRCwOSAwH9q4agDEHTZ6VMg8viEChDuMEqCwbLHu2YvHb8Wj7Qlb-ljoo0uA8&file_name=2020_647+%2b+648_91-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_647 + 648_91-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVGWHRCwOSAwH9q4agDEHTdxZ7riVqy_533U1pHbOLW3Q5jXnquG0vGwk8EmdTlkS&file_name=2020_647+%2b+648_91-NQ-CP.doc",
+      "path": "raw/congbao/31497/2020_647---648_91-NQ-CP.doc",
+      "sha256": "6954b530bf3add9d1617230d7b60e140bfb7ac3e163bf1c0e101104a184bbb1f",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

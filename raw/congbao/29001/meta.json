@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29001",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-694-nq-ubtvqh14-29001.htm",
+  "fetched_at": "2026-12-13T23:40:21.938283555Z",
+  "page_sha256": "9df1e9f76d1f9cc2e44791bc84038ac409a83a2945f01385d8fa19ec495a220e",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/05/2019",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "694/NQ-UBTVQH14",
+    "Trích yếu": "về việc điều chỉnh địa giới đơn vị hành chính và thành lập một số đơn vị hành chính đô thị cấp xã thuộc tỉnh Đồng Nai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-28998.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2019-05-29",
+  "files": [
+    {
+      "name": "2019_457 + 458_694-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO8oSyxxZ0J9lDQGJWsXHLjGixL1BOMZH9c9Muz6Bmg-VzZbRDIlvT9xcBVL6WuGmpBu12OK9PYeHtcJhCZCrKw~~&file_name=2019_457+%2b+458_694-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_457 + 458_694-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO8oSyxxZ0J9lDQGJWsXHLhan4J_zK3sfDHWna8Pxy0kzWHPjhQfDZhU0s73Bk_aGxnA2VZzh5kgOH0ExFxWdpQ~~&file_name=2019_457+%2b+458_694-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/29001/2019_457---458_694-NQ-UBTVQH14.doc",
+      "sha256": "e33ff750a29dee150e4d683567895b7182a52ceea3778b53905ad86d98be0c9d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

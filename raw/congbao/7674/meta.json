@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7674",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-nq-cp-7674.htm",
+  "fetched_at": "2026-12-14T00:10:05.840317028Z",
+  "page_sha256": "d284367b4eafc71e9ba82deb0116bec6a95d10bea5a5099c290958170e412382",
+  "attrs": {
+    "Công báo": "67 + 68",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/01/2011",
+    "Ngày hiệu lực": "09/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "02/NQ-CP",
+    "Trích yếu": "về những giải pháp chủ yếu chỉ đạo, điều hành thực hiện kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/67-68-7872.htm",
+  "cong_bao_title": "Công báo số 67 + 68 ngày 2011-01-24",
+  "files": [
+    {
+      "name": "2011_67 + 68-02_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX3UWkrqq8zPl-cyx9WYAciZnp8-aSE-1O5oe0hS01BuKQLZZCdeWGPcpSVnRrrmw&file_name=2011_67+%2b+68-02_NQ-CP.pdf",
+      "path": "raw/congbao/7674/2011_67---68-02_NQ-CP.pdf",
+      "sha256": "256608b88ff986171fe015bb536f9088c29a3e6daa51145aa1ae80c4e47ca7bd",
+      "bytes": 456478,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

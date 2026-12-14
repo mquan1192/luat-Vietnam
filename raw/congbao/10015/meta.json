@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10015",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-183-2012-tt-btc-10015.htm",
+  "fetched_at": "2026-12-14T00:11:42.250201710Z",
+  "page_sha256": "3ec1fb7624172dd8e99d08662722006ac499406b2ba206bc7d171b6888df4d06",
+  "attrs": {
+    "Công báo": "653 + 654",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "183/2012/TT-BTC",
+    "Trích yếu": "quy định mẫu tờ khai, phụ lục tờ khai hàng hóa nhập, xuất kho ngoại quan và việc sử dụng tờ khai, phụ lục tờ khai hàng hóa nhập, xuất kho ngoại quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/653-654-17125.htm",
+  "cong_bao_title": "Công báo số 653 + 654 ngày 2012-11-14",
+  "files": [
+    {
+      "name": "2012_653 + 654-183_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb8DIqQDGgILf9EexKopEFfFUyeoPmY2DCCs-9jcRzeHFh1vll4MSiCnckket2zqhEOOoC4Ik7fwhEhTk9wqWBQ~~&file_name=2012_653+%2b+654-183_2012_TT-BTC.pdf",
+      "path": "raw/congbao/10015/2012_653---654-183_2012_TT-BTC.pdf",
+      "sha256": "d5abf0371f3a0ba1dbaa17c023e5ecc95917b66b2f8ec6693c54ac06b6f273cf",
+      "bytes": 763745,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

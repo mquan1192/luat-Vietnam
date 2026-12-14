@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16092",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-89-2012-tt-btc-16092.htm",
+  "fetched_at": "2026-12-14T00:08:29.380433966Z",
+  "page_sha256": "12533f60264d1c9fc8ffa909d52dfd03fd83d45254b4f7bce719ccd2daf3941f",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/05/2012",
+    "Ngày hiệu lực": "14/07/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "89/2012/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với mặt hàng than cốc và than nửa cốc thuộc nhóm 2704 trong Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-16084.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2012-06-17",
+  "files": [
+    {
+      "name": "2012_395 + 396-89_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0CiTLMG8N62sQbcXNOOFrPT_O-9LMdG46sSEKwU2b9WUmKgpf24tJe2V67HaaVQihLg6sg3iNmID0Uvjg7L3VQ~~&file_name=2012_395+%2b+396-89_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16092/2012_395---396-89_2012_TT-BTC.pdf",
+      "sha256": "6344677b6cc4199b4f887f01daa710fa27c0c6224a8ec62b96ffddd779fcfcbf",
+      "bytes": 218258,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

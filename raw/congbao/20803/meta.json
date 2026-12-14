@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20803",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-25-ct-ttg-20803.htm",
+  "fetched_at": "2026-12-13T23:53:01.772096274Z",
+  "page_sha256": "caf9409b401b04185d8042f54bdbf40931a90e1e68febbef15ce86bf8c868bfa",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "31/08/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "25/CT-TTg",
+    "Trích yếu": "về một số nhiệm vụ, giải pháp cấp bách về bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-20793.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2016-09-16",
+  "files": [
+    {
+      "name": "25_CT-TTg(15298).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRNouiSC16D6LIZrw0fxDcnmblXVK_OQ7sqIo-C35ZxVkOMjrDiJWN-cZ0XzU08vq&file_name=25_CT-TTg(15298).pdf",
+      "path": "raw/congbao/20803/25_CT-TTg-15298-.pdf",
+      "sha256": "73ca81dea1a10f23385ff1b98d84785371658fd51815edcc4c5b9ed428dfe31d",
+      "bytes": 312917,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

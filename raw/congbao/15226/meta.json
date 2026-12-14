@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15226",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-18-ct-ttg-15226.htm",
+  "fetched_at": "2026-12-13T23:59:24.714023385Z",
+  "page_sha256": "02e09cc351fd0f0b0f679af237536eb84f153aa1c0ff61c4c1fc5d775ee16348",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "14/07/2015",
+    "Ngày hiệu lực": "14/07/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "18/CT-TTg",
+    "Trích yếu": "về tiếp tục tăng cường quản lý và cải cách thủ tục hành chính trong lĩnh vực hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-15218.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2015-07-22",
+  "files": [
+    {
+      "name": "2015_857 + 858-18_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiWH4AE2XRwAdjUxf_PC9smk2zS8KfW9LeEBikVWfFhdBhzPLqIBH3NPG8H0-W4fH&file_name=2015_857+%2b+858-18_CT-TTg.pdf",
+      "path": "raw/congbao/15226/2015_857---858-18_CT-TTg.pdf",
+      "sha256": "e9f3c534fccf82f865e94f0fc166d069f653eb1279a49b60391a3608c6e7bbcb",
+      "bytes": 309469,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

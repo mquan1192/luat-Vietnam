@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469317",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-89-nq-cp-469317.htm",
+  "fetched_at": "2026-12-13T21:09:57.966284787Z",
+  "page_sha256": "0e89434400b3e3e51c796789d0dae8d221df168bab9338c249bee3b80d7f7ef2",
+  "attrs": {
+    "Công báo": "229",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/04/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "89/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 03 năm 2026 và Hội nghị Chính phủ với địa phương"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/229-47147.htm",
+  "cong_bao_title": "Công báo số 229 ngày 2026-04-19",
+  "files": [
+    {
+      "name": "2026_229_89/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTAeVkXZw8b5L4a5qWOwvwCrGpwSoXnKYqbOOXLixoVdcoAcytU-8bP5Vj0gstnjFldQDWz4roW5WdNDhKNu3vg~~&file_name=2026_229_89%2fNQ-CP.docx",
+      "path": "raw/congbao/469317/2026_229_89-NQ-CP.docx",
+      "sha256": "982a6f306fe5ef365870a0f2aeec54989c9a6efca89dac49573b8e5245f6a9c2",
+      "bytes": 96857,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_229_89/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTAeVkXZw8b5L4a5qWOwvwAItFe8TylsvDmqjQ-cOjKXnXVQrXH69sO8yGo_Qrs92en7jKR51MtuH3z-MuQQeog~~&file_name=2026_229_89%2fNQ-CP.pdf"
+    }
+  ]
+}

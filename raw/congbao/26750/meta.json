@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26750",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-72-nq-cp-26750.htm",
+  "fetched_at": "2026-12-13T23:46:22.069668287Z",
+  "page_sha256": "d56f96da0e9afa95f36a62afeb514aff7a8cc631c227388ac323acbc140563b3",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/06/2018",
+    "Ngày hiệu lực": "06/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "72/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Thừa Thiên Huế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-26739.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2018-06-23",
+  "files": [
+    {
+      "name": "2018_733 + 734_72-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR392m0Qjnl0BetH5rs3eSy_fB8H2WTjLpZaXBYo3Ea68ARK3My8I7TyswRaAnXPIl&file_name=2018_733+%2b+734_72-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_733 + 734_72-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR392m0Qjnl0BetH5rs3eSyyZMOjpg67W7-2fEHAPIavUUYomTX_kkul54FWURxsEb&file_name=2018_733+%2b+734_72-NQ-CP.doc",
+      "path": "raw/congbao/26750/2018_733---734_72-NQ-CP.doc",
+      "sha256": "a6c3fc90ac64c4f4a917036af72b92238d6aa790071f73ce5c12be70c83618b2",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

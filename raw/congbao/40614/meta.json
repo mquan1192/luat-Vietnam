@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40614",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-110-2023-qh15-40614.htm",
+  "fetched_at": "2026-12-13T23:05:29.849325343Z",
+  "page_sha256": "93b3517ca9d264747869853f777be40be30a0a7dd1f7bd68e427482baf7ba872",
+  "attrs": {
+    "Công báo": "1303 + 1304",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/11/2023",
+    "Ngày hiệu lực": "29/11/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "110/2023/QH15",
+    "Trích yếu": "kỳ họp thứ 6, Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1303-1304-40612.htm",
+  "cong_bao_title": "Công báo số 1303 + 1304 ngày 2023-12-13",
+  "files": [
+    {
+      "name": "2023_1303 + 1304_110-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsV9VQL002uVdbovNQVgnILa5dDMuhRba13axFS2C_6KEq06q9t1JgbbREiXYjLMIPQ1O-FT7tyTHwqx3-GQAVQ~~&file_name=2023_1303+%2b+1304_110-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_1303 + 1304_110-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsV9VQL002uVdbovNQVgnIM91hOOP6TKqSpb8sLvcOERLiBv2suq8pkNSE28HWW9Uc6_ZgLOa2loH-PFcI77eIg~~&file_name=2023_1303+%2b+1304_110-2023-QH15.doc",
+      "path": "raw/congbao/40614/2023_1303---1304_110-2023-QH15.doc",
+      "sha256": "1a36ecc72453448d19fcb0992489764fadc50ffefde720c44c461c93bc703021",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

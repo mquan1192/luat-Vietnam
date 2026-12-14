@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38237",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-72-2022-qh15-38237.htm",
+  "fetched_at": "2026-12-13T23:09:38.705285897Z",
+  "page_sha256": "ef765175a64fdc55e2c02763333b1d630187673b6de96802cad7ba639f855d0b",
+  "attrs": {
+    "Công báo": "879 + 880",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/11/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "72/2022/QH15",
+    "Trích yếu": "về thí điểm một số cơ chế, chính sách đặc thù phát triển thành phố Buôn Ma Thuột, tỉnh Đắk Lắk."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/879-880-38236.htm",
+  "cong_bao_title": "Công báo số 879 + 880 ngày 2022-12-06",
+  "files": [
+    {
+      "name": "2022_879 + 880_72-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyptpHXPbPpfAqA2GVaouE-1tx-kD16JDjU9g8ymj0kb5GE45P3U5GJPAWJ6o5cNgI1XyoE9kV59-_xEirpi45Q~~&file_name=2022_879+%2b+880_72-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_879 + 880_72-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyptpHXPbPpfAqA2GVaouE8Fi-VEqj_06XQUJcmZ7NN1X3y0mGNDksoYb-CbtuqLmXVVV6znWZzsB7XWWjkt-ng~~&file_name=2022_879+%2b+880_72-2022-QH15.doc",
+      "path": "raw/congbao/38237/2022_879---880_72-2022-QH15.doc",
+      "sha256": "021f58b5093bd9ecd16d57d02c17aa1eb0af3aec2b1112a5a6727cc0855eff4c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33177",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-09-nq-cp-33177.htm",
+  "fetched_at": "2026-12-13T23:19:28.651135452Z",
+  "page_sha256": "676fa6dfdd7c13ce66056d233a095d885a20ef398fe3d5920cb0e3746a06e8f5",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/01/2021",
+    "Ngày hiệu lực": "29/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "09/NQ-CP",
+    "Trích yếu": "phê duyệt kết quả pháp điển hệ thống quy phạm pháp luật đối với các chủ đề: Bảo hiểm; Giao thông, vận tải; Thi đua, khen thưởng, các danh hiệu vinh dự nhà nước; Thông tin, báo chí, xuất bản và 27 đề mục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-33175.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2021-02-12",
+  "files": [
+    {
+      "name": "2021_297 + 298_09-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRht0P2TsqE8VQHDZORNlHQfIWxjZ93NRenAsvob2yW6CV-NHKsQCuEYWpHplCv9i4&file_name=2021_297+%2b+298_09-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_297 + 298_09-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRht0P2TsqE8VQHDZORNlHQSLAqbu3wbeIoNY1mWFLbNFKlkOfvR4JCO7BS0YBfIWc&file_name=2021_297+%2b+298_09-NQ-CP.doc",
+      "path": "raw/congbao/33177/2021_297---298_09-NQ-CP.doc",
+      "sha256": "0775c00812ac6e48d7cff577d68ea0cf7e418ee394b837a9e01d0293928942e5",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

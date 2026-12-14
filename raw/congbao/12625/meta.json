@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12625",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-1685-ct-ttg-12625.htm",
+  "fetched_at": "2026-12-14T00:27:14.744983448Z",
+  "page_sha256": "1343da3e10be0fe47a2b94666b6ede25a1ee40328ec9d0af9d7bb468d4e985d3",
+  "attrs": {
+    "Công báo": "517 + 518",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "27/09/2011",
+    "Ngày hiệu lực": "27/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1685/CT-TTg",
+    "Trích yếu": "tăng cường chỉ đạo thực hiện các biện pháp bảo vệ rừng, ngăn chặn tình trạng phá rừng và chống người thi hành công vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/517-518-12607.htm",
+  "cong_bao_title": "Công báo số 517 + 518 ngày 2011-10-03",
+  "files": [
+    {
+      "name": "2011_517 + 518-1685_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9l-RBdXFhRecujjMxY6Of3hvB9ukOFMJqKm6ENY0w8pETAvpTf77BWbA6M-9SPly&file_name=2011_517+%2b+518-1685_CT-TTg.pdf",
+      "path": "raw/congbao/12625/2011_517---518-1685_CT-TTg.pdf",
+      "sha256": "9de9aae27409ece54795d4cc2983a8d581b19c7fa05f87fb4ec58bf6bffa1b32",
+      "bytes": 268513,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

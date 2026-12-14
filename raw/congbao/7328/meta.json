@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7328",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-96-nq-cp-7328.htm",
+  "fetched_at": "2026-12-14T00:03:48.437623786Z",
+  "page_sha256": "267c13024ee53609c45d22d0650b359c7f81ba3da5119e8c0cd7262186245cc1",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/08/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "96/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 7 năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-7322.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2013-08-19",
+  "files": [
+    {
+      "name": "2013_487 + 488-96_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK41TVK90eLDO-aFRJfpjij36fDZ5b8Ks19_Ths69aXKpp5jWA9MHw5flrENScuTt&file_name=2013_487+%2b+488-96_NQ-CP.pdf",
+      "path": "raw/congbao/7328/2013_487---488-96_NQ-CP.pdf",
+      "sha256": "9c64f1d932a58a80784a2351a08e3f7b35bb5659506510850ff394f09cd67462",
+      "bytes": 380749,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

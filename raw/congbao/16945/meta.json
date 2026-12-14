@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16945",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2012-tt-bnnptnt-16945.htm",
+  "fetched_at": "2026-12-14T00:13:21.850047144Z",
+  "page_sha256": "2e5ba5ea90fa03c2e691e083540a13d0fbc211cc6f177eb06b7570216e53f46b",
+  "attrs": {
+    "Công báo": "633 + 634",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2012",
+    "Ngày hiệu lực": "22/11/2012",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "50/2012/TT-BNNPTNT",
+    "Trích yếu": "bãi bỏ Quyết định 85/2008/QĐ-BNN ngày 06/8/2008, bài bỏ một phần Thông tư 50/2010/TT-BNNPTNT ngày 30/8/2010, Thông tư 24/2011/TT-BNNPTNT ngày 06/4/2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/633-634-16941.htm",
+  "cong_bao_title": "Công báo số 633 + 634 ngày 2012-10-22",
+  "files": [
+    {
+      "name": "2012_633 + 634-50_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9iUmQHSApVYNhZ9dDBfqadO2i-s0hH68wZwBYLk9Pzqs02CHqKVQugftnpZ4twYUipHQUPM-EMcJUtLf9NlDtA~~&file_name=2012_633+%2b+634-50_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/16945/2012_633---634-50_2012_TT-BNNPTNT.pdf",
+      "sha256": "3eac33a50a24cda3fe3e044f1528561db46c5442c978c87973d1291d3044dac7",
+      "bytes": 208193,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

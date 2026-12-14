@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34404",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-107-nq-cp-34404.htm",
+  "fetched_at": "2026-12-13T23:15:48.015587987Z",
+  "page_sha256": "2f80ca18909a1b580c3028e9acedf1b53442a35e8c424fee9acc5b9610fddf64",
+  "attrs": {
+    "Công báo": "827 + 828",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/09/2021",
+    "Ngày hiệu lực": "22/08/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "107/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/827-828-34400.htm",
+  "cong_bao_title": "Công báo số 827 + 828 ngày 2021-09-25",
+  "files": [
+    {
+      "name": "2021_827 + 828_107-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD0GT0D0Cz1K0BnYvSRfLpaqZ6clgUSj0XcokVWSZsPkxsxxezqh05BlwmmXyx4fW&file_name=2021_827+%2b+828_107-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_827 + 828_107-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD0GT0D0Cz1K0BnYvSRfLpa9rFYegFD_eHEI7O9NOhNPi4qhfq8clsnAz7qScyw9A&file_name=2021_827+%2b+828_107-NQ-CP.doc",
+      "path": "raw/congbao/34404/2021_827---828_107-NQ-CP.doc",
+      "sha256": "4b2113f80af0481b00dea0ad15b3a9df0a8d27cbf0a7232e48d818998b399b3d",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

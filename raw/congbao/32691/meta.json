@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32691",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-67-2020-qh14-32691.htm",
+  "fetched_at": "2026-12-13T23:25:08.815796591Z",
+  "page_sha256": "6c4630394c75997e5e3d89a5e150c8f84e4d49d35401d42c55954eb1f8cf9e9e",
+  "attrs": {
+    "Công báo": "1181 + 1182",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/11/2020",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "67/2020/QH14",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1181-1182-32689.htm",
+  "cong_bao_title": "Công báo số 1181 + 1182 ngày 2020-12-23",
+  "files": [
+    {
+      "name": "2020_1181 + 1182_67-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUf22aIivwbywr7p9NJSNxVoNnwQFjUFNRW9NbK1ZtwxC-uV0uLndM2-qD3aZobt0MCAvZOBfOtTGXwjac771kg~~&file_name=2020_1181+%2b+1182_67-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_1181 + 1182_67-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUf22aIivwbywr7p9NJSNxc44gH-AG8cfMSflXXy_SAvAZXzpLhi90YolCrkhKodq2LI5Ed0gmgPa4WE1Qte9rw~~&file_name=2020_1181+%2b+1182_67-2020-QH14.doc",
+      "path": "raw/congbao/32691/2020_1181---1182_67-2020-QH14.doc",
+      "sha256": "2028354aca338c06f04a1484b7a2f1ab3896202f27c1c907e20e92a105bfb10d",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

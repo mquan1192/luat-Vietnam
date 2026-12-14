@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22190",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-325-2016-ubtvqh14-22190.htm",
+  "fetched_at": "2026-12-13T23:52:57.960994038Z",
+  "page_sha256": "578b5dde14d4f46cae386b83b4f6ec61892682ad35be975d6885711d79faa6a8",
+  "attrs": {
+    "Công báo": "125 + 126",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/12/2016",
+    "Ngày hiệu lực": "29/12/2016",
+    "Người ký": "PHÙNG QUỐC HIỂN",
+    "Số, ký hiệu": "325/2016/UBTVQH14",
+    "Trích yếu": "quy định chế độ đối với cán bộ, công chức của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/125-126-22183.htm",
+  "cong_bao_title": "Công báo số 125 + 126 ngày 2017-02-07",
+  "files": [
+    {
+      "name": "325_2016_UBTVQH14(16722).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPtGuUx6PxrFtfKTZA7MNQbOlR2J7gptsbfaDQBjgwuPxfTbtbLeBcoXAwNsZp_Rv&file_name=325_2016_UBTVQH14(16722).pdf",
+      "path": "raw/congbao/22190/325_2016_UBTVQH14-16722-.pdf",
+      "sha256": "302241863270b1a14a633f7149f16ecedae69e32aabf9fe2ef43804cb6bfbc74",
+      "bytes": 2619519,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

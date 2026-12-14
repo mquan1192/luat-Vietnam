@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38234",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-154-nq-cp-38234.htm",
+  "fetched_at": "2026-12-13T23:09:22.548634955Z",
+  "page_sha256": "5f448de61c053c31eeacd36b62d985cc45d467af10e812fcdb0add374e3dbaa8",
+  "attrs": {
+    "Công báo": "877 + 878",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/11/2022",
+    "Ngày hiệu lực": "23/11/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "154/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 24-NQ/TW ngày 07 tháng 10 năm 2022 của Bộ Chính trị về phát triển kinh tế - xã hội và bảo đảm quốc phòng, an ninh vùng Đông Nam Bộ đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-38232.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2022-12-03",
+  "files": [
+    {
+      "name": "2022_877 + 878_154-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV7Ou-IDM1oBAg3dHKx8cxxOlEFLnmKeG4o9hryebZlXwUm8WQ5dyBvM6_fYIBB9f&file_name=2022_877+%2b+878_154-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_877 + 878_154-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV7Ou-IDM1oBAg3dHKx8cx65mVkEZQqVluOoBNNDfjcff6zbj7LY6vzWszTzVhy2b&file_name=2022_877+%2b+878_154-NQ-CP.doc",
+      "path": "raw/congbao/38234/2022_877---878_154-NQ-CP.doc",
+      "sha256": "c77019cb30629134ddc42df6dcbd82af64206261c9f410bbad3e3aa78e223059",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

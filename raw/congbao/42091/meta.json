@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42091",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-91-nq-cp-42091.htm",
+  "fetched_at": "2026-12-13T23:03:38.356134069Z",
+  "page_sha256": "ba1ba1c5d2353d662f2342e276cb6a3ab0f9c558d83c5d35dbc8743aaa035936",
+  "attrs": {
+    "Công báo": "759 + 760",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/06/2024",
+    "Ngày hiệu lực": "18/06/2024",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "91/NQ-CP",
+    "Trích yếu": "về việc đẩy mạnh xã hội hóa các dịch vụ sự nghiệp công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/759-760-42088.htm",
+  "cong_bao_title": "Công báo số 759 + 760 ngày 2024-06-30",
+  "files": [
+    {
+      "name": "2024_759 + 760_91-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa_PiCo-SLzCXwRiD_pNnp1rPl12dCsQ3qjRnNEZNXSvZUzDUfj2UOsYLwzpkS913&file_name=2024_759+%2b+760_91-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_759 + 760_91-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa_PiCo-SLzCXwRiD_pNnp7b28In_tz6f4apEv8nXOk5gVCCpEpIiuleG5Q8jV3XL&file_name=2024_759+%2b+760_91-NQ-CP.doc",
+      "path": "raw/congbao/42091/2024_759---760_91-NQ-CP.doc",
+      "sha256": "77fb894ff514b154dacf8a136c1a849b6a5e5564f482813ccea35a124fc9d066",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5725",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-60-2011-qh12-5725.htm",
+  "fetched_at": "2026-12-14T00:06:54.329469365Z",
+  "page_sha256": "727fc467f445514322d270d983db45d3b7ddf89be07436823814d75d32a4ddd9",
+  "attrs": {
+    "Công báo": "423 + 424",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/03/2011",
+    "Ngày hiệu lực": "29/03/2011",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "60/2011/QH12",
+    "Trích yếu": "nghị quyết về việc thi hành Luật sửa đổi, bổ sung một số điều của Bộ luật tố tụng dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-11632.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2011-07-27",
+  "files": [
+    {
+      "name": "2011_423 + 424-60_2011_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaxOHAwPDmaNeA2smvtdiVz3hq5FxGahh5cOO6eerfn96SKqGm4p7rArzEuNAqaNr&file_name=2011_423+%2b+424-60_2011_QH12.pdf",
+      "path": "raw/congbao/5725/2011_423---424-60_2011_QH12.pdf",
+      "sha256": "59b956af11dea2a28c526b5a8a2959a80c1632f5b852e83967db847ba1d07030",
+      "bytes": 297984,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

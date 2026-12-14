@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9200",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2012-ttlt-btc-bxd-bnnptnt-9200.htm",
+  "fetched_at": "2026-12-14T00:25:22.178410238Z",
+  "page_sha256": "9ad8af36a146f5eeb981b93f227b1b1a6910666b45c3d4ae4a7c5939daa3e0ef",
+  "attrs": {
+    "Công báo": "427 + 428",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN - BỘ XÂY DỰNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2012",
+    "Ngày hiệu lực": "29/06/2012",
+    "Người ký": "CAO LẠI QUANG - HOÀNG VĂN THẮNG - TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "75/2012/TTLT-BTC-BXD-BNNPTNT",
+    "Trích yếu": "hướng dẫn nguyên tắc, phương pháp xác định và thẩm quyền quyết định giá tiêu thụ nước sạch tại các đô thị, khu công nghiệp và khu vực nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/427-428-16267.htm",
+  "cong_bao_title": "Công báo số 427 + 428 ngày 2012-07-12",
+  "files": [
+    {
+      "name": "2012_427 + 428-75_2012_TTLT-BTC-BXD-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVuH8_N_jZN2pK-wZyXjz_Uozp5QDt6UkAQqRRm2msb5YlkU2ARIrNFAwfKiEVS_sh2gosx_r-uHRmm6AXsLrdg~~&file_name=2012_427+%2b+428-75_2012_TTLT-BTC-BXD-BNNPTNT.pdf",
+      "path": "raw/congbao/9200/2012_427---428-75_2012_TTLT-BTC-BXD-BNNPTNT.pdf",
+      "sha256": "4a4fc5aa6dab00d458e4d4ffc4d063948b2a61357ba8f8be564a4c3901d0785c",
+      "bytes": 334532,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

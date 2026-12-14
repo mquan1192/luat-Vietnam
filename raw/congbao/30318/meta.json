@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30318",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-830-nq-ubtvqh14-30318.htm",
+  "fetched_at": "2026-12-13T23:34:44.806493267Z",
+  "page_sha256": "2f219451807d89fccdfd47c7bb11254b066745501b6576c24d2ac738afcb6a40",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "830/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp huyện, cấp xã thuộc tỉnh Hòa Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-30314.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2020-01-03",
+  "files": [
+    {
+      "name": "2020_13 + 14_830-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMdeEpNXJebHDxHz012TR4495T1GkRa9ENiPx-5QUEs1xODa2l8_fk9RwmZHt1KRGx3T2X2OOXzbd9ha_i29ywQ~~&file_name=2020_13+%2b+14_830-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_13 + 14_830-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMdeEpNXJebHDxHz012TR4wr6HskkBWwoeSGbegvjdmgrueaajHl1BgC84Ic6tA2BRGsXG--YJvT7BnuqFmq3Fg~~&file_name=2020_13+%2b+14_830-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30318/2020_13---14_830-NQ-UBTVQH14.doc",
+      "sha256": "5362f1dc5cf99a8a0d5698d2fc8ab8456443d6781672221dd6b56de6963fde1c",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

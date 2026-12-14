@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6045",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-47-nq-cp-6045.htm",
+  "fetched_at": "2026-12-14T00:14:27.308542856Z",
+  "page_sha256": "32ce62b26813e0c77cda6b26e05bd8b005cb3619d614212aa047c98e1980014c",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/12/2010",
+    "Ngày hiệu lực": "07/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "47/NQ-CP",
+    "Trích yếu": "về việc thành lập thị trấn Yên Bình - thị trấn huyện lỵ huyện Quang Bình, tỉnh Hà Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-6030.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2010-12-20",
+  "files": [
+    {
+      "name": "2010_723 + 724-47_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwpNJdin_FP_D7PT4KCe2B4375cZVxWSaVx6jBaDk__oQSdy1vcRNvIJFvhGD4LO3&file_name=2010_723+%2b+724-47_NQ-CP.pdf",
+      "path": "raw/congbao/6045/2010_723---724-47_NQ-CP.pdf",
+      "sha256": "84d285d5a3ccf87fb4c222a457c187efe24a832a2b2256db0cd5435ae02a509e",
+      "bytes": 274655,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

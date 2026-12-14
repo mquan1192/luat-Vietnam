@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30345",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-846-nq-ubtvqh14-30345.htm",
+  "fetched_at": "2026-12-13T23:34:06.248229740Z",
+  "page_sha256": "f61b85ef327c628f5b9b48a096ea26db29b87011cfe72da2eb012b3d19bfa269",
+  "attrs": {
+    "Công báo": "23 + 24",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "846/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Lai Châu khóa XIV, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/23-24-30342.htm",
+  "cong_bao_title": "Công báo số 23 + 24 ngày 2020-01-08",
+  "files": [
+    {
+      "name": "2020_23 + 24_846-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtjNZwteNN6lafkw5lUT5RuSZ7AYSMKof1294Kk4bLCSg5-0W1Wn2yaxQMiDOUWyYZE-8hr0KQGmGnQjOQgtrUg~~&file_name=2020_23+%2b+24_846-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_23 + 24_846-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtjNZwteNN6lafkw5lUT5Rv4bkivbzVWX16K3jo8LYKLwjQdqd7SWn1t6n9wPMhd8ioKWCI_C5_WXTDtLDzp-aQ~~&file_name=2020_23+%2b+24_846-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30345/2020_23---24_846-NQ-UBTVQH14.doc",
+      "sha256": "087405614f6816a8aab18263ea1bddaffe9a0a66368ff9effa04e2a91959b405",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

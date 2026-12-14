@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23880",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-21-ct-ttg-23880.htm",
+  "fetched_at": "2026-12-14T00:21:59.769721407Z",
+  "page_sha256": "38c5b2802938943fae8ca0d1846acdebff9d2d9400c1213cba64693bdfe0b6b6",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "22/05/2017",
+    "Ngày hiệu lực": "22/05/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "21/CT-TTg",
+    "Trích yếu": "về việc tiếp tục tăng cường công tác chăm sóc người có công với cách mạng, thiết thực kỷ niệm 70 năm ngày Thương binh - Liệt sĩ (27/7/1947 - 27/7/2017)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-23870.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2017-06-03",
+  "files": [
+    {
+      "name": "2017_415 + 416_21-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZCIszylvUd7-haBMeDMiaK77gIhHCrvn5rYlbtFHDyjmBVblUxFU-RrzRMPsKpmC&file_name=2017_415+%2b+416_21-CT-TTg.pdf"
+    },
+    {
+      "name": "2017_415 + 416_21-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZCIszylvUd7-haBMeDMiaCyeqceR6NCYTMFLx2MG1THVS25DWVqnrqGRBCxNJ1WN&file_name=2017_415+%2b+416_21-CT-TTg.doc",
+      "path": "raw/congbao/23880/2017_415---416_21-CT-TTg.doc",
+      "sha256": "4407814b396eb5097246def234781246d7ccc00306bbda1ad5372df31f9e015b",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

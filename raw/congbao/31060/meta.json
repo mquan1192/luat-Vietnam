@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31060",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-919-nq-ubtvqh14-31060.htm",
+  "fetched_at": "2026-12-13T23:31:52.108831485Z",
+  "page_sha256": "8049678618dd4b10f8c407f81fe6a8f7bfbc9e834d9971312b7a856baee5bdd5",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/03/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "919/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Quảng Bình khóa XVII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-31052.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2020-04-09",
+  "files": [
+    {
+      "name": "2020_353 + 354_919-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy5zpfoFtMPAiof8s7OAxiq_AOoEuQW1bvkYbH7U1Jd-UvGGd2BATsOLd2CNdAwWEef23_zTeOcA1gs6-8roDTw~~&file_name=2020_353+%2b+354_919-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_353 + 354_919-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy5zpfoFtMPAiof8s7OAxivJB0cfqaHHoQmPFQ8pMRSr7NGQAhlvdaC4djbbptK0bF2EsYk5x6wu9kSq6YonwPw~~&file_name=2020_353+%2b+354_919-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31060/2020_353---354_919-NQ-UBTVQH14.doc",
+      "sha256": "e2ac9df369cb6488f439f57830306550eb9e14a011488a0e7174514fbdb07efb",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

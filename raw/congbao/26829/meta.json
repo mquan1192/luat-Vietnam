@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26829",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-80-nq-cp-26829.htm",
+  "fetched_at": "2026-12-13T23:45:28.947194223Z",
+  "page_sha256": "9a7debeb8326e67499a6cd683f30d1c219f2aa1ac3eadd4dc9de31d082a880b4",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2018",
+    "Ngày hiệu lực": "19/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "80/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) thành phố Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-26824.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2018-06-30",
+  "files": [
+    {
+      "name": "2018_755 + 756_80-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxHR708Y8xyyek9D4P1L4ywfc30pcVijoc0drDkgirPpRnJLK6peqIlu2pHdzQWts&file_name=2018_755+%2b+756_80-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_755 + 756_80-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxHR708Y8xyyek9D4P1L4y9Y2QqwZCa3ajYRqr0Cx65FHxqVDSkuqOt7t-U8vHScf&file_name=2018_755+%2b+756_80-NQ-CP.doc",
+      "path": "raw/congbao/26829/2018_755---756_80-NQ-CP.doc",
+      "sha256": "05a0e7530b0bc4c3bec31cf5f602a6dbb0729e81de86c5cc6d06dcedad668627",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

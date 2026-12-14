@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30671",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-865-nq-ubtvqh14-30671.htm",
+  "fetched_at": "2026-12-13T23:33:22.292649340Z",
+  "page_sha256": "97f1f68b3c01953fc096b9361efa71a17f7603b03643707db7fd416e00559058",
+  "attrs": {
+    "Công báo": "215 + 216",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/01/2020",
+    "Ngày hiệu lực": "01/02/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "865/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập thị xã Hòa Thành, thị xã Trảng Bàng và thành lập các phường, xã thuộc thị xã Hòa Thành, thị xã Trảng Bàng, tỉnh Tây Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/215-216-30669.htm",
+  "cong_bao_title": "Công báo số 215 + 216 ngày 2020-02-14",
+  "files": [
+    {
+      "name": "2020_215 + 216_865-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR54A5EvwC59T2YsiQUewzCp6FpD2ExtWNxeP6yH8XsMT7NAqiXOtA2-Qtkx8-6f6WkD2yJdXaKYotOzBqbrI0MA~~&file_name=2020_215+%2b+216_865-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_215 + 216_865-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR54A5EvwC59T2YsiQUewzCr29zmSbFfsmMSrylQRIxL5m4Qp4ogKgjbx5VLdVJXXroaD6G0ZcmYngj2jemPaiXA~~&file_name=2020_215+%2b+216_865-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30671/2020_215---216_865-NQ-UBTVQH14.doc",
+      "sha256": "b69bf46c39e07f83c3b3b3856850f3891dacd951d1525fcec18a843b61d0ec18",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

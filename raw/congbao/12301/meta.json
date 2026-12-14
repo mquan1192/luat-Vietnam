@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12301",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-21-ct-ttg-12301.htm",
+  "fetched_at": "2026-12-14T00:24:28.719787518Z",
+  "page_sha256": "3a45e7bb3c3324542504f3e438d245446e13b96e5fba8f2da25213b421df9ea8",
+  "attrs": {
+    "Công báo": "765 + 766",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "01/08/2014",
+    "Ngày hiệu lực": "01/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "21/CT-TTg",
+    "Trích yếu": "về việc kiểm kê đất đai, lập bản đồ hiện trạng sử dụng đất năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/765-766-12297.htm",
+  "cong_bao_title": "Công báo số 765 + 766 ngày 2014-08-14",
+  "files": [
+    {
+      "name": "2014_765 + 766-21_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgFbVs9nU07CSOR3zYW6S3NdN01rGH7UXVXMKCab-ily3gdD81Jfk8bhvB-L23rhX&file_name=2014_765+%2b+766-21_CT-TTg.pdf",
+      "path": "raw/congbao/12301/2014_765---766-21_CT-TTg.pdf",
+      "sha256": "6c6833df6fd6d3c296454f256a44e313176a5663f4e7b4089b062edc20caade1",
+      "bytes": 315507,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}
