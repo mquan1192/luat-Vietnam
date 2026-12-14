@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7711",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-bao-so-12-tb-vpcp-7711.htm",
+  "fetched_at": "2026-12-14T00:27:54.136964212Z",
+  "page_sha256": "b3f227f07357c09d12c34b33838f5d89005612548406a106652b26a1ccc88e9b",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông báo",
+    "Ngày ban hành": "30/01/2011",
+    "Ngày hiệu lực": "30/01/2011",
+    "Người ký": "KIỀU ĐÌNH THỤ",
+    "Số, ký hiệu": "12/TB-VPCP",
+    "Trích yếu": "ý kiến kết luận của Thủ tướng Chính phủ Nguyễn Tấn Dũng tại buổi làm việc với Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-7695.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2011-02-20",
+  "files": [
+    {
+      "name": "2011_99 + 100-12_TB-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8tL_N_SDvJ5Uc2__9hBWu-f8M7m7Q7mGXk2RnKf0D2tvn2ATNdIlM1wWkqBTwPlb&file_name=2011_99+%2b+100-12_TB-VPCP.pdf",
+      "path": "raw/congbao/7711/2011_99---100-12_TB-VPCP.pdf",
+      "sha256": "5cb46f331a6366d209ef90288081d1fe9f2c11cdcc0d3d1d0b1c735e6566fbb9",
+      "bytes": 1533587,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

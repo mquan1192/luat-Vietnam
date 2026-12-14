@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3831",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-24-ct-ttg-3831.htm",
+  "fetched_at": "2026-12-14T00:00:17.453763290Z",
+  "page_sha256": "e44b1ab37b16da7cbb589d7c55d91c3ecaa53125cd0d6fdaf2300624267f1222",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "05/08/2014",
+    "Ngày hiệu lực": "05/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "24/CT-TTg",
+    "Trích yếu": "về tăng cường quản lý và cải cách thủ tục hành chính trong lĩnh vực thuế, hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-12403.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2014-08-20",
+  "files": [
+    {
+      "name": "2014_775 + 776-24_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMNTykm0QoBBEWKZgPojPSe0X3TCPL6ew4wXwzLIBMNEFs34xNOBMP1EGg-Boh4tA&file_name=2014_775+%2b+776-24_CT-TTg.pdf",
+      "path": "raw/congbao/3831/2014_775---776-24_CT-TTg.pdf",
+      "sha256": "adfbff3c692e5d58f94374e8f53a242e368ffd14d61f8e585df897c978bc42b5",
+      "bytes": 652350,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

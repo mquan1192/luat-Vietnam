@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39121",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-37-nq-cp-39121.htm",
+  "fetched_at": "2026-12-13T23:08:01.698309604Z",
+  "page_sha256": "71542a0ec43332ecd52da58dedb5211ef59bc6eb66727459c3782f89da55f8d0",
+  "attrs": {
+    "Công báo": "633 + 634",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/03/2023",
+    "Ngày hiệu lực": "17/03/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "37/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 18-NQ/TW ngày 16 tháng 6 năm 2022 của Hội nghị lần thứ năm Ban Chấp hành Trung ương Đảng khóa XIII về “Tiếp tục đổi mới, hoàn thiện thể chế, chính sách, nâng cao hiệu lực, hiệu quả quản lý và sử dụng đất, tạo động lực đưa nước ta trở thành nước phát triển có thu nhập cao”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/633-634-39115.htm",
+  "cong_bao_title": "Công báo số 633 + 634 ngày 2023-03-28",
+  "files": [
+    {
+      "name": "2023_633 + 634_37-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJPDUrMGUrxLmd9enKwODOoBHtdnD8peO3lJ-vNXV0zv5pkkHDFOkJWEvQo6VhdHp&file_name=2023_633+%2b+634_37-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_633 + 634_37-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJPDUrMGUrxLmd9enKwODOkwUbZLJlJxpf0VeM2lwt58uc1PUa6rh_27rqysthOlX&file_name=2023_633+%2b+634_37-NQ-CP.doc",
+      "path": "raw/congbao/39121/2023_633---634_37-NQ-CP.doc",
+      "sha256": "bf0e035dd1cb62ad71ea323848784c2caf5738e79ddf00307a17493194474ee2",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

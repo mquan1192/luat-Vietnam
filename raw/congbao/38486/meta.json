@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38486",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-79-2023-qh15-38486.htm",
+  "fetched_at": "2026-12-13T23:08:51.807163019Z",
+  "page_sha256": "31066a3e2b012e282bd581f1621fd9a78bbf696df6878972079e010aca342c94",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/01/2023",
+    "Ngày hiệu lực": "05/01/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "79/2023/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc bổ nhiệm Phó Thủ tướng Chính phủ nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-38483.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2023-01-18",
+  "files": [
+    {
+      "name": "2023_33 + 34_79-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkexbNTJ6oshdQXyUgXri2RbxerNz_1lXSvNdSBmu8i7nxe3UmyUGMRVzNcWn0IlA&file_name=2023_33+%2b+34_79-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_33 + 34_79-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkexbNTJ6oshdQXyUgXri2Z7wIzeG2TMiBjoO48BjECM5QCmi8EQW8IQOWZ5PRtdV&file_name=2023_33+%2b+34_79-2023-QH15.doc",
+      "path": "raw/congbao/38486/2023_33---34_79-2023-QH15.doc",
+      "sha256": "8a9400b5adfbc478abfedd485c4fa20098f31827da20d015139cd35b8ee93bdc",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

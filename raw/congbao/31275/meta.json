@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31275",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-930-nq-ubtvqh14-31275.htm",
+  "fetched_at": "2026-12-13T23:31:27.943226177Z",
+  "page_sha256": "bdcf145e76b7624852dc8f4b92b7d650838e37984cbf11ac390a39b6d76af018",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/04/2020",
+    "Ngày hiệu lực": "16/04/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "930/NQ-UBTVQH14",
+    "Trích yếu": "về việc điều chỉnh dự toán chi ngân sách nhà nước năm 2020 của Văn phòng Trung ương Đảng và Bộ Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-31268.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2020-04-29",
+  "files": [
+    {
+      "name": "2020_567 + 568_930-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRolWB-EPfxStKB0C6B0Jh9Q9FTfEeDyiibLMzPhxVztznlPaYk6VWZRBodj7mPnO-QiCaCXXb3enZLCYXTeHvDQ~~&file_name=2020_567+%2b+568_930-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_567 + 568_930-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRolWB-EPfxStKB0C6B0Jh9frGmHaU0G5KSQ0wxpZHAzrcpxJD-Un7it8cz4NNtq9W0kuA2EozizD79DAeoGlwng~~&file_name=2020_567+%2b+568_930-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31275/2020_567---568_930-NQ-UBTVQH14.doc",
+      "sha256": "939f510731411241491c5000099f5ceb65d978520b59d5e4fe04205fe527cc8d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

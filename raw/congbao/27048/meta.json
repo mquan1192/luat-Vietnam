@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27048",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-101-nq-cp-27048.htm",
+  "fetched_at": "2026-12-13T23:44:43.733601715Z",
+  "page_sha256": "700951dc2d0a74419b024c3937cda9e1666202f7370cf67bfe44d248443f4db1",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/08/2018",
+    "Ngày hiệu lực": "03/08/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "101/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Bạc Liêu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-27045.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2018-08-12",
+  "files": [
+    {
+      "name": "2018_853 + 854_101-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxiMez8tJv3B_v7jTcGTKFsn5xLv4zA_svOgSuLdxxeEqwjW1_Dw1GezTUPFSOagd&file_name=2018_853+%2b+854_101-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_853 + 854_101-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxiMez8tJv3B_v7jTcGTKFhO0mcndXiPPhWaxbeOagVdV2ydpSHOgkTLIgeRw5clY&file_name=2018_853+%2b+854_101-NQ-CP.doc",
+      "path": "raw/congbao/27048/2018_853---854_101-NQ-CP.doc",
+      "sha256": "a9b8587dab8c48f0fe5969e3dd1e1e59a48b6c82bd542519f774050094f8f72c",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

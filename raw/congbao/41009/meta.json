@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41009",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-nq-cp-41009.htm",
+  "fetched_at": "2026-12-13T23:04:49.812285413Z",
+  "page_sha256": "181afd4267b0dcb6c8d3a3d36b6c665a6bb55bba755d21b9eac76da7d4a49bd6",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/01/2024",
+    "Ngày hiệu lực": "05/01/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "02/NQ-CP",
+    "Trích yếu": "về những nhiệm vụ, giải pháp chủ yếu cải thiện môi trường kinh doanh, nâng cao năng lực cạnh tranh quốc gia năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-41006.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2024-01-21",
+  "files": [
+    {
+      "name": "2024_119 + 120_02-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY7JzsGWmYGE3O6KyXf3TOf3ejzkKNg_XNzaswVShw0063J0aq3BHE8pwH6u_-2l8&file_name=2024_119+%2b+120_02-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_119 + 120_02-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY7JzsGWmYGE3O6KyXf3TOSlreMvbnoKAtevf-shH8WRny9P2MpR2Fu5u9WP0Wx_f&file_name=2024_119+%2b+120_02-NQ-CP.doc",
+      "path": "raw/congbao/41009/2024_119---120_02-NQ-CP.doc",
+      "sha256": "e58965f17701211f53b9ba182911209a39600eedb2135514b15c5850dabbc902",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

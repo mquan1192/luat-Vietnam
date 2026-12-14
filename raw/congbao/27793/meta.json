@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27793",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-2018-qh14-27793.htm",
+  "fetched_at": "2026-12-13T23:42:14.541060566Z",
+  "page_sha256": "5ba4f32908bf1be85dfda5e6f786b2e27a9059e17dc6bc3440aa7772939fcb4a",
+  "attrs": {
+    "Công báo": "1133 + 1134",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/11/2018",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "31/2018/QH14",
+    "Trích yếu": "luật Trồng trọt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1133-1134-27787.htm",
+  "cong_bao_title": "Công báo số 1133 + 1134 ngày 2018-12-22",
+  "files": [
+    {
+      "name": "2018_1133 + 1134_31-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc_2UAqYI28DYpz_CNvzPIPDk1XwEma3YGNFeihx9lKGFnRRCWZ9yLws_jkQq3hIB7RMLaJ4FClpkpG5V6N3GXA~~&file_name=2018_1133+%2b+1134_31-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1133 + 1134_31-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc_2UAqYI28DYpz_CNvzPIEWF83KW8YrOMWF0FtvhoCjuirMCXtFZK9lyYc1vmneUywQrR6GM8kRsMNSNV65j5g~~&file_name=2018_1133+%2b+1134_31-2018-QH14.doc",
+      "path": "raw/congbao/27793/2018_1133---1134_31-2018-QH14.doc",
+      "sha256": "b842c23a232d04c4bef59423c05d2d6b1106fe883e699394264695b3cee62feb",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

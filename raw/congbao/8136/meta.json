@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8136",
+  "url": "https://congbao.chinhphu.vn/van-ban/dinh-chinh-so-260-dc-ttg-8136.htm",
+  "fetched_at": "2026-12-14T00:27:37.389154415Z",
+  "page_sha256": "5d0b9782818c1ec4d3eb50976973a3cbf96d9ac709277b81925f684167f8d597",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Đính chính",
+    "Ngày ban hành": "22/02/2011",
+    "Ngày hiệu lực": "22/02/2011",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "260/ĐC-TTg",
+    "Trích yếu": "đính chính Chỉ thị số 192/ CT-TTg ngày 30 tháng 01 năm 2011 của Thủ tướng Chính phủ về việc tổ chức cuộc bầu cử đại biểu Quốc hội khóa XIII và bầu cử đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2011 - 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-8122.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2011-03-06",
+  "files": [
+    {
+      "name": "2011_115 + 116-260_ĐC-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC3UuEx9QI5sFswk36cvPe2uyNfIwMgPJzH7a4uPoNOBCrrNtZGTTlSJACLuQEv74&file_name=2011_115+%2b+116-260_%c4%90C-TTg.pdf",
+      "path": "raw/congbao/8136/2011_115---116-260_ĐC-TTg.pdf",
+      "sha256": "924f1ce153f99b854264620c03ab21a3c7f8a70b916e294edbc0cdd2b7b1a84c",
+      "bytes": 262102,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

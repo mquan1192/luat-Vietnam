@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "184",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-33-2012-qh13-184.htm",
+  "fetched_at": "2026-12-13T23:59:19.926930726Z",
+  "page_sha256": "ad2ac0c7ad6b56be8c3c97ae8548b50320da80b9b2cf6539a6064b043eb35f80",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/11/2012",
+    "Ngày hiệu lực": "15/11/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "33/2012/QH13",
+    "Trích yếu": "về phân bổ ngân sách trung ương năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-17383.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2012-12-19",
+  "files": [
+    {
+      "name": "2012_753 + 754-33_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGWaw_UYJE42T3RS2Gt7KvuDch5x2LPZrQIFuCiN-Z8rgY2tLfmSpCbAdjdTIaB-D&file_name=2012_753+%2b+754-33_2012_QH13.pdf",
+      "path": "raw/congbao/184/2012_753---754-33_2012_QH13.pdf",
+      "sha256": "cc53fab97037292cbf01e78a33c35266e76950b4d6e5926d908f759252f7733a",
+      "bytes": 6508229,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

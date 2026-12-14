@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1205",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2011-tt-btc-1205.htm",
+  "fetched_at": "2026-12-14T00:25:34.817781703Z",
+  "page_sha256": "da29f0721e87e921013a2ee2c5858c847a6ea78706380ecc120dfb10c6510e1f",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2011",
+    "Ngày hiệu lực": "01/04/2011",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "19/2011/TT-BTC",
+    "Trích yếu": "quy định về quyết toán dự án hoàn thành thuộc nguồn vốn Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-8269.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2011-03-10",
+  "files": [
+    {
+      "name": "2011_119 + 120-19_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROOUAUJjK4YaHZWZlsG0lpVEfkuzl0VdEXSK1AGKUei_by7eZnYRPLQF6ChqSipyP&file_name=2011_119+%2b+120-19_2011_TT-BTC.pdf",
+      "path": "raw/congbao/1205/2011_119---120-19_2011_TT-BTC.pdf",
+      "sha256": "0f19d36c52c3596b8d66f09762c0781e6715221af029b0e9a3daff8d1f44268d",
+      "bytes": 481823,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

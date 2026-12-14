@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34884",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-41-2021-qh15-34884.htm",
+  "fetched_at": "2026-12-13T23:14:57.801424184Z",
+  "page_sha256": "3034fc35d0e3f35b1502839926b3c71a5719c34a3ae50450c856d6f7a14f18e3",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/11/2021",
+    "Ngày hiệu lực": "13/11/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "41/2021/QH15",
+    "Trích yếu": "về hoạt động chất vấn tại kỳ họp thứ 2, Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-34874.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2021-12-07",
+  "files": [
+    {
+      "name": "2021_1023 + 1024_41-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSfuYpjJ0zh6pWIwzZr1fwyujEAL5AFln9usA78f59vMcK73LDXJm3vwu3w3ZaV3sT1pDMxkU6nN6wzwJMn7uSw~~&file_name=2021_1023+%2b+1024_41-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_1023 + 1024_41-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSfuYpjJ0zh6pWIwzZr1fw26SqGjCZIgqDut1J4-XZsowuGLPqPnIAnTMT7DZ4RQ3q7G-Hj5EfM2YU2XlW-SjQA~~&file_name=2021_1023+%2b+1024_41-2021-QH15.doc",
+      "path": "raw/congbao/34884/2021_1023---1024_41-2021-QH15.doc",
+      "sha256": "2ce69bc935e3802c648f360688d354e852f9c4b41fd1f563091400b98c220775",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

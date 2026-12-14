@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34068",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-20-ct-ttg-34068.htm",
+  "fetched_at": "2026-12-14T00:18:51.597780871Z",
+  "page_sha256": "eeebe6c6ecdb7771c2bf31e8e932bf1d04e5cdf470f110ff1af9e8ceb3c2ae86",
+  "attrs": {
+    "Công báo": "695 + 696",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "23/07/2021",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "20/CT-TTg",
+    "Trích yếu": "về xây dựng Kế hoạch phát triển kinh tế - xã hội và Dự toán ngân sách nhà nước năm 2022"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/695-696-34064.htm",
+  "cong_bao_title": "Công báo số 695 + 696 ngày 2021-08-05",
+  "files": [
+    {
+      "name": "2021_695 + 696_20-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZai50JxPTF0qO7eRK0fSDjvoibm0mPYCpWBuidz37MWjBud_QMf8NROD4pEwY3J5&file_name=2021_695+%2b+696_20-CT-TTg.pdf"
+    },
+    {
+      "name": "2021_695 + 696_20-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZai50JxPTF0qO7eRK0fSDqowOEwpUM2vL2AYY6JNcrbYqUC_Fij6S0IoYKnHu7v7&file_name=2021_695+%2b+696_20-CT-TTg.doc",
+      "path": "raw/congbao/34068/2021_695---696_20-CT-TTg.doc",
+      "sha256": "06d937b12ac0955caa4c72be3ecb4ce94d0ccb54e9ac21024c0a6eb71cddc29c",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

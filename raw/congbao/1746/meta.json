@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1746",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-137-nq-cp-1746.htm",
+  "fetched_at": "2026-12-14T00:02:34.574111351Z",
+  "page_sha256": "e955f43e7558461ffe447fcf0fcc7d7eb21217cc484c99c9ed026d707cc1eb07",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/12/2013",
+    "Ngày hiệu lực": "29/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "137/NQ-CP",
+    "Trích yếu": "về việc thành lập các phường Khắc Niệm, Khúc Xuyên và Phong Khê thuộc thành phố Bắc Ninh, tỉnh Bắc Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1731.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2014-01-10",
+  "files": [
+    {
+      "name": "2014_71 + 72-137_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6jtEYDbekMVKjlRFGIOv4eBfJXj6L2wRvPotDIXSCwsvkR8SquL1uCCvDuRbE1j9&file_name=2014_71+%2b+72-137_NQ-CP.pdf",
+      "path": "raw/congbao/1746/2014_71---72-137_NQ-CP.pdf",
+      "sha256": "e8bb6cdf572556753f4585c9f42383f8581b8ee9d5a114ca507cf2827a48909e",
+      "bytes": 274409,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

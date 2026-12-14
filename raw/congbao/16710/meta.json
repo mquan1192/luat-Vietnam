@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16710",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-22-ct-ttg-16710.htm",
+  "fetched_at": "2026-12-14T00:07:23.551556044Z",
+  "page_sha256": "12a0a9881699c70492d49b8797f7273c37719c785e999b3a22761e4005ad9ae1",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "05/09/2012",
+    "Ngày hiệu lực": "05/09/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "22/CT-TTg",
+    "Trích yếu": "về việc điều hành thực hiện nhiệm vụ tài chính - ngân sách nhà nước những tháng cuối năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-16706.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2012-09-18",
+  "files": [
+    {
+      "name": "2012_595 + 596-22_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDkJ88zL428nkN-WY-OttmfwS8FlfDZ10YPkH3o3XCLCcaJ0rjgCdyGvjQpgGHwBF&file_name=2012_595+%2b+596-22_CT-TTg.pdf",
+      "path": "raw/congbao/16710/2012_595---596-22_CT-TTg.pdf",
+      "sha256": "8c01f9fb94b958aed3df8eab401d8b75761d6bb008082a52c980dd65c8dbbce1",
+      "bytes": 262548,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

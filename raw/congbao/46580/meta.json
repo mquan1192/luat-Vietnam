@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46580",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-243-2025-qh15-46580.htm",
+  "fetched_at": "2026-12-13T22:40:05.101046261Z",
+  "page_sha256": "c458bc438719211c474adc786a73dc31b54d21a3d36a9485189b8e2ddb0f5bd0",
+  "attrs": {
+    "Công báo": "1599 + 1600",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/11/2025",
+    "Ngày hiệu lực": "11/10/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "243/2025/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Chủ tịch Hội đồng bầu cử quốc gia về một số Phó Chủ tịch và Ủy viên Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1599-1600-46577.htm",
+  "cong_bao_title": "Công báo số 1599 + 1600 ngày 2025-11-21",
+  "files": [
+    {
+      "name": "2025_1599 + 1600_243-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8MqXDfDK_PFUNZnISMF0aooJKogv8qtKQgNm5UcPps15kZAcmaVAKZ62Wj3BHXzYeuBUWkgMQWRx5YwUUen4gg~~&file_name=2025_1599+%2b+1600_243-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_1599 + 1600_243-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8MqXDfDK_PFUNZnISMF0ah3EFZjGXuREoR3diyCfUHajHPgWeZBHlHHbaUQrLWIM8eQWSa3XGIyCvzMtqdeVig~~&file_name=2025_1599+%2b+1600_243-2025-QH15.doc",
+      "path": "raw/congbao/46580/2025_1599---1600_243-2025-QH15.doc",
+      "sha256": "629aa3b1246015e867df0de65743b9f5a88bcd382056b2b8f35f0c0033896884",
+      "bytes": 2910208,
+      "content_type": "application/msword"
+    }
+  ]
+}

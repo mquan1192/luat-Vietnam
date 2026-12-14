@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39201",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-50-nq-cp-39201.htm",
+  "fetched_at": "2026-12-13T23:07:51.754460851Z",
+  "page_sha256": "d4d0bd3f64cb1b596b6cd06c7a75377c7feffcd23c513f823c2e78f54a0949f7",
+  "attrs": {
+    "Công báo": "675 + 676",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2023",
+    "Ngày hiệu lực": "08/04/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "50/NQ-CP",
+    "Trích yếu": "hội nghị Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 3 năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/675-676-39200.htm",
+  "cong_bao_title": "Công báo số 675 + 676 ngày 2023-04-22",
+  "files": [
+    {
+      "name": "2023_675 + 676_50-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ3iNYhjWvYPAifhADKD7cg2JtU9fmNMNcAOlxrr2TTFoNb_zK05UfPSQfruXABBF&file_name=2023_675+%2b+676_50-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_675 + 676_50-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ3iNYhjWvYPAifhADKD7cmOxwX38YoldeGYmCEBkdEDXowE1_JRktieni8-D3c5m&file_name=2023_675+%2b+676_50-NQ-CP.doc",
+      "path": "raw/congbao/39201/2023_675---676_50-NQ-CP.doc",
+      "sha256": "cc32f9c2d70cb0271b903ad04e59bf9a22c4c1810f7f3a0eab571cbc63eb468f",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

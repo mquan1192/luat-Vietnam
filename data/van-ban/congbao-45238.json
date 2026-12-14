@@ -1,0 +1,78 @@
+{
+  "id": "congbao-45238",
+  "so_ky_hieu": "190/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2025-06-26",
+  "ngay_hieu_luc": "2025-06-26",
+  "trich_yeu": "về con dấu của cơ quan chuyên môn thuộc Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố trực thuộc Trung ương.",
+  "nguoi_ky": "NGUYỄN HÒA BÌNH",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-190-nq-cp-45238.htm",
+    "fetched_at": "2026-12-13T22:45:35.678572351Z",
+    "page_sha256": "3a606c77f27ac445c0f98e9061fc2ed216521c6307babb2200d72e74d1d04c8b",
+    "cong_bao": "Công báo số 849 + 850 ngày 2025-07-01",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+    "files": [
+      {
+        "name": "2025_849 + 850_190-NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnEs7xrFV6RO6lb5Dkr70cHgP_R-EjVxzSncOh87kTP9Ue9gngZBGL4sUFkKPaSTR&file_name=2025_849+%2b+850_190-NQ-CP.pdf"
+      },
+      {
+        "name": "2025_849 + 850_190-NQ-CP.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnEs7xrFV6RO6lb5Dkr70cD-AavKaeV90c_sN5Xf1ciQA98ayXPlFCwOyQ6ErLARd&file_name=2025_849+%2b+850_190-NQ-CP.doc",
+        "path": "raw/congbao/45238/2025_849---850_190-NQ-CP.doc",
+        "sha256": "216e8075b45bc750f80b5a079b93d9dc0de184d1093a5e5c78c8f44a6766164f",
+        "bytes": 458752,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/190-nq-cp-2025.md",
+  "so_dieu": 4,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "| CHÍNH PHỦ Số: 190/NQ-CP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 26 tháng 6 năm 2025 |",
+        "NGHỊ QUYẾT",
+        "Về con dấu của cơ quan chuyên môn thuộc Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố trực thuộc Trung ương",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025;",
+        "Căn cứ Luật Tổ chức chính quyền địa phương ngày 16 tháng 6 năm 2025;",
+        "Theo đề nghị của Bộ trưởng Bộ Nội vụ.",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Các cơ quan chuyên môn thuộc Ủy ban nhân dân xã, phường, đặc khu thuộc tỉnh, thành phố trực thuộc Trung ương (sau đây gọi tắt là cấp xã) có con dấu để thực hiện nhiệm vụ được giao."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Giao Bộ Công an hướng dẫn cụ thể về con dấu, bảo đảm các cơ quan chuyên môn thuộc Ủy ban nhân dân cấp xã hoạt động từ ngày 01 tháng 7 năm 2025."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Hòa Bình |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

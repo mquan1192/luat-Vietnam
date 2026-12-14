@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33619",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-143-2021-qh14-33619.htm",
+  "fetched_at": "2026-12-13T23:18:30.759172214Z",
+  "page_sha256": "a7d441a3d5ba1687a568a98ca9213d1df74a73a1083c65bbed524dc130d00db2",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/04/2021",
+    "Ngày hiệu lực": "05/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "143/2021/QH14",
+    "Trích yếu": "bầu Thủ tướng Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-33617.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2021-04-20",
+  "files": [
+    {
+      "name": "2021_551 + 552_143-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvaWmsgbEutF92W-JV09JGrPeDIGBqS9vH5mp9EM_xZhBWgH_P16ToHPTqVV7mHQtQMP-vSb2IfOD3NaXGKylyg~~&file_name=2021_551+%2b+552_143-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_551 + 552_143-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvaWmsgbEutF92W-JV09JGo5o314M562pbweAa8CQG_Z19OWktFCaAA8AtNQt2UGbSpdiGDGL3GvZkkFAh7kb6g~~&file_name=2021_551+%2b+552_143-2021-QH14.doc",
+      "path": "raw/congbao/33619/2021_551---552_143-2021-QH14.doc",
+      "sha256": "5b1d2b7a0c7cc29ad4f09acd5f5fa8c1e0270633c238198ac118475a8291bec9",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

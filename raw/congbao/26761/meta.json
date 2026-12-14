@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26761",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-75-nq-cp-26761.htm",
+  "fetched_at": "2026-12-13T23:45:54.436523696Z",
+  "page_sha256": "2dbb65cdbaf197a305abd27d76bf535e9134dc39c6257b0e50e82bb11a456a9a",
+  "attrs": {
+    "Công báo": "739 + 740",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/06/2018",
+    "Ngày hiệu lực": "13/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "75/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Hà Tĩnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/739-740-26759.htm",
+  "cong_bao_title": "Công báo số 739 + 740 ngày 2018-06-26",
+  "files": [
+    {
+      "name": "2018_739 + 740_75-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMbfzwWbf5sdsECN2_Cj3HMtnebQv0_OM-C3o1127o-7e5N-NeFYZ3-kBZmEqDvol&file_name=2018_739+%2b+740_75-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_739 + 740_75-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMbfzwWbf5sdsECN2_Cj3HAjZxWMaOiUmoKb7PGGLcwWXOVYp2qsdBZECPZUQ9xj8&file_name=2018_739+%2b+740_75-NQ-CP.doc",
+      "path": "raw/congbao/26761/2018_739---740_75-NQ-CP.doc",
+      "sha256": "76e32c4741f743cf549abd71b56cb9f3811d945b2fe09c5d5658a8823422b08a",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

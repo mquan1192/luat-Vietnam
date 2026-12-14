@@ -1,0 +1,62 @@
+{
+  "id": "congbao-7735",
+  "so_ky_hieu": "09/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2011-02-11",
+  "ngay_hieu_luc": "2011-02-11",
+  "trich_yeu": "về việc thành lập Đại sứ quán Viêt Nam tại Cô-lôm-bô (Xri Lan-ca), Tổng Lãnh sư quán Việt Nam tại Pớt (Ô-xtrây-li-a) và Tổng Lãnh sự quán Việt Nam tại Van-cu-vơ (Ca-na-đa).",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-09-nq-cp-7735.htm",
+    "fetched_at": "2026-12-14T00:11:14.658745430Z",
+    "page_sha256": "23bf0277769c5639bf354861de88942a8501d65b37c705ea66b048b5149e8e8e",
+    "cong_bao": "Công báo số 101 + 102 ngày 2011-02-22",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-7723.htm",
+    "files": [
+      {
+        "name": "2011_101 + 102-09_NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV1S1tGC5qI_tut6RL2C6cCbygU8KFgbJmAns_Y1xAWnJE3p8_Koa2kh1YsoK-R2P&file_name=2011_101+%2b+102-09_NQ-CP.pdf",
+        "path": "raw/congbao/7735/2011_101---102-09_NQ-CP.pdf",
+        "sha256": "b9c90dfb601f4a508f55eda6e3a3a4ede2d960c8d27f15cb530a3d6059e64226",
+        "bytes": 267218,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/09-nq-cp-2011.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "PHẦN II. CÁC VĂN BẢN KHÁC CHÍNH PHỦ CHÍNH PHỦ ______",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc _________________________ Số: 09/NQ-CP Hà Nội, ngày 11 tháng 02 năm 2011",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập Đại sứ quán Việt Nam tại Cô-lôm-bô (Xri Lan-ca), Tổng Lãnh sự quán Việt Nam tại Pớt (Ô-xtrây-li-a) và Tổng Lãnh sự quán Việt Nam tại Van-cu-vơ (Ca-na-da) CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Căn cứ Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài ngày 18 tháng 6 năm 2009;",
+        "Xét đề nghị của Bộ trưởng Bộ Ngoại giao tại Tờ trình số 1995/TTr-BNGCSĐN-m ngày 20 tháng 12 năm 2010, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Thành lập Đại sứ quán Việt Nam tại Cô-lôm-bô (Xri Lan-ca), Tổng",
+      "noi_dung": [
+        "Lãnh sự quán Việt Nam tại Pớt (Ô-xtrây-li-a) và Tổng Lãnh sự quán Việt Nam tại Van-cu-vơ (Ca-na-da)."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Bộ trưởng Bộ Ngoại giao, Bộ trưởng Bộ Nội vụ, các Bộ trưởng, Thủ trưởng các cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

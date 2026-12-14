@@ -1,0 +1,69 @@
+{
+  "id": "congbao-15834",
+  "so_ky_hieu": "11/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2012-05-02",
+  "ngay_hieu_luc": "2012-05-02",
+  "trich_yeu": "về việc thành lập thành phố Thủ Dầu Một thuộc tỉnh Bình Dương.",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-11-nq-cp-15834.htm",
+    "fetched_at": "2026-12-14T00:08:00.907515415Z",
+    "page_sha256": "a9de2a503800c63b4c2d69d837d7c545830ebbd89887f7416f5570fc4264149c",
+    "cong_bao": "Công báo số 363 + 364 ngày 2012-05-11",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-15825.htm",
+    "files": [
+      {
+        "name": "2012_363 + 364-11_NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDXF-gc1K3uUIusry209JiaCsIWKmssPCTv1Uru4vlDc4a9dky3FxrpWBtD_e09aZ&file_name=2012_363+%2b+364-11_NQ-CP.pdf",
+        "path": "raw/congbao/15834/2012_363---364-11_NQ-CP.pdf",
+        "sha256": "43c54c9764915818868f92e670cd0eab4e03b6b342fd2784ff5ff07559b748a1",
+        "bytes": 202703,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/11-nq-cp-2012.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "PHẦN VĂN BẢN KHÁC CHÍNH PHỦ CHÍNH PHỦ",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc Số: 11/NQ-CP Hà Nội, ngày 02 tháng 5 năm 2012",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập thành phố Thủ Dầu Một thuộc tỉnh Bình Dương CHÍNH PHỦ Căn cứ Luật tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Bình Dương, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Thành lập thành phố Thủ Dầu Một thuộc tỉnh Bình Dương trên cơ sở toàn bộ diện tích tự nhiên, dân số và các đơn vị hành chính trực thuộc của thị xã",
+      "noi_dung": [
+        "Thủ Dầu Một.",
+        "Thành phố Thủ Dầu Một có diện tích tự nhiên 11.866,61 ha và 244.277 nhân khẩu; 14 đơn vị hành chính cấp xã, gồm các phường: Phú Cường, Hiệp Thành, Chánh Nghĩa, Phú Thọ, Phú Hòa, Phú Lợi, Hiệp An, Định Hòa, Phú Mỹ, Hòa Phú, Phú Tân và các xã: Chánh Mỹ, Tương Bình Hiệp, Tân An.",
+        "Địa giới hành chính thành phố Thủ Dầu Một: Đông giáp huyện Tân Uyên; Tây giáp huyện Củ Chi, thành phố Hồ Chí Minh; Nam giáp thị xã Thuận An; Bắc giáp huyện Bến Cát."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Bình Dương và",
+      "noi_dung": [
+        "Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

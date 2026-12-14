@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37013",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-nq-cp-37013.htm",
+  "fetched_at": "2026-12-13T23:13:00.566977981Z",
+  "page_sha256": "ad0c733863aa99113126435ad84bc67d57093ed335584f5809c4bea7e9bc3183",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/04/2022",
+    "Ngày hiệu lực": "12/04/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "54/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết của Quốc hội về Kế hoạch cơ cấu lại nền kinh tế giai đoạn 2021 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-37008.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2022-04-19",
+  "files": [
+    {
+      "name": "2022_307 + 308_54-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPK5I0bH0gDYQRMe1oy2Vb2LBUIGuQo2f17IbAMYRm6KtdfIud7KD5xbJftmudJmS&file_name=2022_307+%2b+308_54-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_307 + 308_54-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPK5I0bH0gDYQRMe1oy2VbzozldOQbGEhLjHS-AQAWMH5gxnseIz_P2gIM5c00uug&file_name=2022_307+%2b+308_54-NQ-CP.doc",
+      "path": "raw/congbao/37013/2022_307---308_54-NQ-CP.doc",
+      "sha256": "5593ea29e420982b503eed9e1966b14584992088a6580fc33cc5f416b34e8654",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

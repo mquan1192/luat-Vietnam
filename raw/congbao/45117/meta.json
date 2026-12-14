@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45117",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1663-nq-ubtvqh15-45117.htm",
+  "fetched_at": "2026-12-13T22:49:27.091637347Z",
+  "page_sha256": "a12dadf15264db7d9044b7086653eabb86e2f98bf02a2e3cae4a9e6bf08101d4",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1663/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Đồng Tháp năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-45107.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_801 + 802_1663-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY0dJInH0H4nc8-FSy2TLXJdtwj5B6W94FZSF7Im4EsQewR8Bi3jxu_jum-fIQlLg8bWzLNZZ9eeDsEUp6jvbdg~~&file_name=2025_801+%2b+802_1663-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_801 + 802_1663-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY0dJInH0H4nc8-FSy2TLXLG3bxWNjfOk-klBBbkJbfiAkZfqmUeSac3Zuw6gf87KEktyfMnbPObtQASYhISQIg~~&file_name=2025_801+%2b+802_1663-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45117/2025_801---802_1663-NQ-UBTVQH15.doc",
+      "sha256": "c0f2db124797a2baf297856eed1ecbce712dc86fd0a814d76c8007658cdb093e",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

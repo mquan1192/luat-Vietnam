@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45810",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-229-nq-cp-45810.htm",
+  "fetched_at": "2026-12-13T22:43:26.801187823Z",
+  "page_sha256": "bef12c6d90cfc1d1ace539e8e02f6d66647eebd141a79b90ca84a511cd1c11b4",
+  "attrs": {
+    "Công báo": "1079 + 1080",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/08/2025",
+    "Ngày hiệu lực": "15/08/2025",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "229/NQ-CP",
+    "Trích yếu": "về việc miễn thị thực theo Chương trình kích cầu phát triển du lịch cho công dân các nước: Vương quốc Bỉ, Cộng hòa Bulgaria, Cộng hòa Croatia, Cộng hòa Séc, Hungary, Đại Công quốc Luxembourg, Vương quốc Hà Lan, Cộng hòa Ba Lan, Romania, Cộng hòa Slovakia, Cộng hòa Slovenia và Liên bang Thụy Sỹ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1079-1080-45808.htm",
+  "cong_bao_title": "Công báo số 1079 + 1080 ngày 2025-08-21",
+  "files": [
+    {
+      "name": "2025_1079 + 1080_229-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDwSkOb3ZZyPaIXQDWtA_3m-zRbkHCgsfqItwsoIdX-z-BHIw1tl9JjEphXuHzMIe&file_name=2025_1079+%2b+1080_229-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1079 + 1080_229-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDwSkOb3ZZyPaIXQDWtA_3g5XH7xBb0QkjPUV_ERMPHJdkqMcna1diza-seiitqWK&file_name=2025_1079+%2b+1080_229-NQ-CP.doc",
+      "path": "raw/congbao/45810/2025_1079---1080_229-NQ-CP.doc",
+      "sha256": "36801fe93e02b6c3b20a2a060dde8634f5c6b0d7dbe1d9fdd559bb96778328bb",
+      "bytes": 479232,
+      "content_type": "application/msword"
+    }
+  ]
+}

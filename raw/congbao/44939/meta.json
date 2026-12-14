@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44939",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-147-nq-cp-44939.htm",
+  "fetched_at": "2026-12-13T22:50:21.613287531Z",
+  "page_sha256": "5236c74f310545484f8b2e82894b1f467bcf4ae843bcaa1a8716f8167fd6d3c0",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/05/2025",
+    "Ngày hiệu lực": "22/05/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "147/NQ-CP",
+    "Trích yếu": "ban hành Chiến lược tổng thể quốc gia phòng ngừa, ứng phó với các đe dọa an ninh phi truyền thống đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-44936.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2025-06-05",
+  "files": [
+    {
+      "name": "2025_729 + 730_147-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwXlnUDZGnutsv_tXtzzHfxt-scZst-IfpoRyonJagO0Kvw5A3MQnEEDiSZ1ricWO&file_name=2025_729+%2b+730_147-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_729 + 730_147-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwXlnUDZGnutsv_tXtzzHf_UAwShTkddBat5ab6CNh7AFbgrsmhEI9hrrEqvFSxYx&file_name=2025_729+%2b+730_147-NQ-CP.doc",
+      "path": "raw/congbao/44939/2025_729---730_147-NQ-CP.doc",
+      "sha256": "2f190f8ee4d311fd286f4f4dbbb681093ae8f50a34c50f9b49067f28a0d6bc41",
+      "bytes": 262144,
+      "content_type": "application/msword"
+    }
+  ]
+}

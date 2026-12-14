@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46443",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-665-2025-nq-cp-46443.htm",
+  "fetched_at": "2026-12-13T22:41:12.776846270Z",
+  "page_sha256": "792fb23ac8d5e5ddcbfeffb00cdf5d6fdccefb4c0543951b864e336c7d38383b",
+  "attrs": {
+    "Công báo": "1531 + 1532",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/10/2025",
+    "Ngày hiệu lực": "18/10/2025",
+    "Người ký": "Phạm Quốc Hưng - HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "66.5/2025/NQ-CP",
+    "Trích yếu": "về tháo gỡ, xử lý vướng mắc trong việc sử dụng nguồn tăng thu ngân sách trung ương năm trước bổ sung dự phòng ngân sách trung ương năm sau."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1531-1532-46441.htm",
+  "cong_bao_title": "Công báo số 1531 + 1532 ngày 2025-10-31",
+  "files": [
+    {
+      "name": "2025_1531 + 1532_66.5-2025-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvaKfLxSeS9I-fFpXbDSbUe_SgBuaXiccTsl0DAwFd_oim44Evw-9O4lMz-W9MQAF9vdHh0oH5OmFru9qGGKX-g~~&file_name=2025_1531+%2b+1532_66.5-2025-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1531 + 1532_66.5-2025-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvaKfLxSeS9I-fFpXbDSbUYRuDfoCBNplvL2EZPN1Bx85-sjCgNNWlFODhE8av08X5F6zkb1ut9jr3jhIzaelRg~~&file_name=2025_1531+%2b+1532_66.5-2025-NQ-CP.doc",
+      "path": "raw/congbao/46443/2025_1531---1532_66.5-2025-NQ-CP.doc",
+      "sha256": "0bfaac7cf23fde20ac4152c40348ccdb6099530c6d1edf805454dbb9604a302d",
+      "bytes": 460800,
+      "content_type": "application/msword"
+    }
+  ]
+}

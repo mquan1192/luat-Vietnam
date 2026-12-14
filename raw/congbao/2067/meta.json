@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2067",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-nhnn-2067.htm",
+  "fetched_at": "2026-12-14T00:25:52.710542115Z",
+  "page_sha256": "f9fb8301690b44d151d700d6b7c49e6efc71f0cafe4c44fc519ee7880a2c0d85",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/01/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "02/2013/TT-NHNN",
+    "Trích yếu": "quy định về phân loại tài sản có, mức trích, phương pháp trích lập dự phòng rủi ro và việc sử dụng dự phòng để xử lý rủi ro trong hoạt động của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-2051.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2013-02-12",
+  "files": [
+    {
+      "name": "2013_103 + 104-02_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqRIg0u93k0aJ4p8OjayTLlENqicQvOEaRpB3AQ5wqzryFUOuE9P7tV0048FM1cGk&file_name=2013_103+%2b+104-02_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/2067/2013_103---104-02_2013_TT-NHNN.pdf",
+      "sha256": "912e51359ebe2048ff477354bb8055ac36ce1de09ffeb5c174b8ed5868bc279f",
+      "bytes": 388789,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

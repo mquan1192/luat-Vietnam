@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12428",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-92-nq-cp-12428.htm",
+  "fetched_at": "2026-12-14T00:09:26.918863606Z",
+  "page_sha256": "1591815a00a41495b2954b4028e987e367b5d1c57c857f9c1ac5c36b363b007f",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/09/2011",
+    "Ngày hiệu lực": "08/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "92/NQ-CP",
+    "Trích yếu": "về việc sửa đổi một số điều của Nghị định số 13-HĐBT ngày 23 tháng 01 năm 1985 của Hội đồng Bộ trưởng về việc thành lập Viện Vật lý kỹ thuật trực thuộc Bộ Đại học và Trung học chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-12419.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2011-09-23",
+  "files": [
+    {
+      "name": "2011_509 + 510-92_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd-X0dqU6QIbbVf0X6_rY4j7UYEJk9Wfb9DPtvsC3aZgZtIntp7rUoERouyPUUH64&file_name=2011_509+%2b+510-92_NQ-CP.pdf",
+      "path": "raw/congbao/12428/2011_509---510-92_NQ-CP.pdf",
+      "sha256": "533505f9cd23e5a28df794f8a0e624b4946105eb13acd181a390497bbb450a3b",
+      "bytes": 206316,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

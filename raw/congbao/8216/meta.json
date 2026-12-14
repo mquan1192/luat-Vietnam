@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8216",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-68-2013-qd-ttg-8216.htm",
+  "fetched_at": "2026-12-14T00:01:08.662383580Z",
+  "page_sha256": "93ee3cb54e6c8d3fea0f657625f44802e9dbd0de16aa49b5b7666ff30c135a4d",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "68/2013/QĐ-TTg",
+    "Trích yếu": "về chính sách hỗ trợ nhằm giảm tổn thất trong nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-9882.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2013-12-01",
+  "files": [
+    {
+      "name": "2013_841 + 842-68_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9qQgqGItUTsKQkzYEsey39Yt9QwExPaw_gGkYOCwhznYpdq-q7sPXErx7etD1pQR&file_name=2013_841+%2b+842-68_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8216/2013_841---842-68_2013_QĐ-TTg.pdf",
+      "sha256": "1fc60af49faecbfdca3a2fa91deece1c587452d7e3d2f00b886e92cf6bce1fba",
+      "bytes": 313993,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

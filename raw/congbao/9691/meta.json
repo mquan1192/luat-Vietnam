@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9691",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-29-nq-cp-9691.htm",
+  "fetched_at": "2026-12-14T00:01:54.665832694Z",
+  "page_sha256": "20f4b0283daf1602a43a1c8343b5148675ab6e60db9c43b0c98811ea88a86861",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "02/05/2014",
+    "Ngày hiệu lực": "02/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "29/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-9681.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2014-05-13",
+  "files": [
+    {
+      "name": "2014_495 + 496-29_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNI_dtK0-KuLhITUKYb4-1Yp4rV5_zKup16-pcBLx5EXr5AjPpjO7AQVaWBVKLKp2&file_name=2014_495+%2b+496-29_NQ-CP.pdf",
+      "path": "raw/congbao/9691/2014_495---496-29_NQ-CP.pdf",
+      "sha256": "8d6a1b2075e55741c2bd4527ca1aa6665f667aa82f13957db173ac14d446a213",
+      "bytes": 321004,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

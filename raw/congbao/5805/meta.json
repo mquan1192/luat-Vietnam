@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5805",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-11-nq-cp-5805.htm",
+  "fetched_at": "2026-12-14T00:02:10.802325597Z",
+  "page_sha256": "31ce6fee0d2dab33d4f4e5230ace221b52f21f8781f5d6ac8efe4df6cbbb5da7",
+  "attrs": {
+    "Công báo": "247 + 248",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/02/2014",
+    "Ngày hiệu lực": "18/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "11/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 62/2013/QH13 ngày 27 tháng 11 năm 2013 của Quốc hội về tăng cường công tác quản lý quy hoạch, đầu tư xây dựng, vận hành khai thác công trình thủy điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/247-248-5799.htm",
+  "cong_bao_title": "Công báo số 247 + 248 ngày 2014-03-03",
+  "files": [
+    {
+      "name": "2014_247 + 248-11_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRACEO4YBYwowQIFK4cEX0oSQmNct8QwxWP-gOgtmWATst6nDq1jOl3kWZxEbcl58w&file_name=2014_247+%2b+248-11_NQ-CP.pdf",
+      "path": "raw/congbao/5805/2014_247---248-11_NQ-CP.pdf",
+      "sha256": "f7dbf1d8d1c58a889ba6bdbf9e474487cd3734c6a870274dc8ce768aee28566b",
+      "bytes": 409624,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

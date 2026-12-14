@@ -1,0 +1,68 @@
+{
+  "id": "congbao-8266",
+  "so_ky_hieu": "12/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2011-02-25",
+  "ngay_hieu_luc": "2011-02-25",
+  "trich_yeu": "về việc thành lập thành phố Uổng Bí thuộc tỉnh Quảng Ninh.",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-12-nq-cp-8266.htm",
+    "fetched_at": "2026-12-14T00:10:27.252211882Z",
+    "page_sha256": "385843aca31c8fadbaaa6a4bd3bce1f7c95a3ee4b84fce67532d27cf8e7f41ac",
+    "cong_bao": "Công báo số 117 + 118 ngày 2011-03-08",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/117-118-8246.htm",
+    "files": [
+      {
+        "name": "2011_117 + 118-12_NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8RhwtC5Q0FsSJKB75HyRVUYyhe2nS2-GKZTJMfDp7Yqs9jyuUJO64F_wgqI-DwYP&file_name=2011_117+%2b+118-12_NQ-CP.pdf",
+        "path": "raw/congbao/8266/2011_117---118-12_NQ-CP.pdf",
+        "sha256": "b6870970c518e1e9c08f6090bed7be3311ff8d505b3172d7974d17996f3f61b4",
+        "bytes": 266115,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/12-nq-cp-2011.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "PHẦN II. CÁC VĂN BẢN KHÁC CHÍNH PHỦ CHÍNH PHỦ ______",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc ________________________ Số: 12/NQ-CP Hà Nội, ngày 25 tháng 02 năm 2011",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập thành phố Uông Bí thuộc tỉnh Quảng Ninh CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Quảng Ninh, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thành phố Uông Bí thuộc tỉnh Quảng Ninh trên cơ sở toàn bộ diện tích tự nhiên, dân số và các đơn vị hành chính trực thuộc của thị xã Uông Bí.",
+        "Thành phố Uông Bí có diện tích tự nhiên 25.630,77 ha và 157.779 nhân khẩu, 11 đơn vị hành chính cấp xã, gồm các phường: Nam Khê, Trưng Vương, Quang Trung, Bắc Sơn, Vàng Danh, Thanh Sơn, Yên Thanh và các xã: Phương Nam, Phương Đông, Điền Công, Thượng Yên Công.",
+        "Địa giới hành chính thành phố Uông Bí: Đông giáp huyện Hoành Bồ và huyện Yên Hưng; Tây giáp huyện Đông Triều; Nam giáp huyện Thủy Nguyên; Bắc giáp huyện Sơn Động."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "tieu_de": "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Quảng Ninh và",
+      "noi_dung": [
+        "Thủ trưởng các cơ quan liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

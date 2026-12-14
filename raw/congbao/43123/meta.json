@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43123",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1241-nq-ubtvqh15-43123.htm",
+  "fetched_at": "2026-12-13T23:00:01.423958558Z",
+  "page_sha256": "9cdb61e064b85c2d9993eac0b66b3b8f219626208e318ce4bf0098705d8d5385",
+  "attrs": {
+    "Công báo": "1249 + 1250",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/10/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1241/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp đơn vị hành chính cấp huyện, cấp xã của tỉnh Quảng Nam giai đoạn 2023 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1249-1250-43118.htm",
+  "cong_bao_title": "Công báo số 1249 + 1250 ngày 2024-11-15",
+  "files": [
+    {
+      "name": "2024_1249 + 1250_1241-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYDzo9Sf6Qrj2CDOBQLQHz0OOhMKH7MyILLvFzU_F11zifTfrkK2_1ZKIR3M952qGZbqhIcMURSgmYSx0dd6jbg~~&file_name=2024_1249+%2b+1250_1241-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2024_1249 + 1250_1241-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYDzo9Sf6Qrj2CDOBQLQHz4rRBIky1Q8bGz8bMGK7PIifXku-OUQJaSQmnsJoexU6B4E2dyVqcP1ZE_WiK8pifg~~&file_name=2024_1249+%2b+1250_1241-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/43123/2024_1249---1250_1241-NQ-UBTVQH15.doc",
+      "sha256": "30bb483f43dece610c18fe38c0088c569f0d8f903191c37dbfe66da38adf71cd",
+      "bytes": 114688,
+      "content_type": "application/msword"
+    }
+  ]
+}

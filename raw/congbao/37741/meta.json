@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37741",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2022-ubtvqh15-37741.htm",
+  "fetched_at": "2026-12-13T23:10:57.778732326Z",
+  "page_sha256": "eb3d744b4f33f15be4382bd78576dda1371628ff3597b72a13bffdda4e1e5391",
+  "attrs": {
+    "Công báo": "711 + 712",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/08/2022",
+    "Ngày hiệu lực": "01/09/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "02/2022/UBTVQH15",
+    "Trích yếu": "xử phạt vi phạm hành chính đối với hành vi cản trở hoạt động tố tụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-37739.htm",
+  "cong_bao_title": "Công báo số 711 + 712 ngày 2022-09-08",
+  "files": [
+    {
+      "name": "2022_711 + 712_02-2022-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxqVnJ9VsYWc4lUqvrJfGH_42M74nM66QFkZWjJy1fN3vm-xQb2x5xmLWbYjJnWBLcgmfVUp7L2oNbxuPDgFn7w~~&file_name=2022_711+%2b+712_02-2022-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_711 + 712_02-2022-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxqVnJ9VsYWc4lUqvrJfGH_GHznDZYv1rjS1drjeEnsBFktl0_gsJgSrdZneHNlGqa7lnYPuDAQDzp6T397LTbw~~&file_name=2022_711+%2b+712_02-2022-UBTVQH15.doc",
+      "path": "raw/congbao/37741/2022_711---712_02-2022-UBTVQH15.doc",
+      "sha256": "19b7b482c01ed216febfe75d6352be96915dd44e00f3fca55b4d136eafcd9dc7",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

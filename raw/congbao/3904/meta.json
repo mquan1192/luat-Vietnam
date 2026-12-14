@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3904",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-40-nq-cp-3904.htm",
+  "fetched_at": "2026-12-14T00:15:06.258541868Z",
+  "page_sha256": "9c05c2b31b3ff32ff68ae421cbb367ece6a501ddbc4d1ac0d76b9627c227797c",
+  "attrs": {
+    "Công báo": "618 + 619",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/10/2010",
+    "Ngày hiệu lực": "25/10/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "40/NQ-CP",
+    "Trích yếu": "về việc thành lập thị trấn Thanh Thủy thuộc huyện Thanh Thủy tỉnh Phú Thọ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/618-619-3901.htm",
+  "cong_bao_title": "Công báo số 618 + 619 ngày 2010-11-05",
+  "files": [
+    {
+      "name": "2010_618 + 619-40_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK9EyZ-InuUeTLnu-pPjOte2L2iLXz_XWyJ2vvOdB3UwV4Mz8pGFC_Ly6Slvz1PYU&file_name=2010_618+%2b+619-40_NQ-CP.pdf",
+      "path": "raw/congbao/3904/2010_618---619-40_NQ-CP.pdf",
+      "sha256": "8c78e9badfa73aeb1c8abdae9d96f128364ee2a2235f0169dc31cfb230520d82",
+      "bytes": 265755,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

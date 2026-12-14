@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34086",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-27-2021-qh15-34086.htm",
+  "fetched_at": "2026-12-13T23:16:36.751632659Z",
+  "page_sha256": "f036899f962bc50a300138c55bb08f79dc72fa69b8e45f7aaf429e23806da4f6",
+  "attrs": {
+    "Công báo": "699 + 700",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2021",
+    "Ngày hiệu lực": "28/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "27/2021/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc bổ nhiệm Bộ trưởng và thành viên khác của Chính phủ nhiệm kỳ 2021 - 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/699-700-34084.htm",
+  "cong_bao_title": "Công báo số 699 + 700 ngày 2021-08-09",
+  "files": [
+    {
+      "name": "2021_699 + 700_27-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2wK14ICxd7zuOowZE0cf3AeNFNuqpKgIdm_400KrxR53adi72tVL_QyRksXf09uCOSSn7EB63ngId6c7ju8iSA~~&file_name=2021_699+%2b+700_27-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_699 + 700_27-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2wK14ICxd7zuOowZE0cf3IDhJ41i8zBq5KQGA50YCyIMQqVV6Qf4MRD-kWpkhD6sWpaWyHO3XnHr_5RDUIrkDA~~&file_name=2021_699+%2b+700_27-2021-QH15.doc",
+      "path": "raw/congbao/34086/2021_699---700_27-2021-QH15.doc",
+      "sha256": "d7db599a193919652dbaddd5272d4d7bed1e0593ff46e2566dd1e188ac488f13",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

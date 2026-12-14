@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44210",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-180-2025-qh15-44210.htm",
+  "fetched_at": "2026-12-13T22:54:04.116043068Z",
+  "page_sha256": "5f4890427586d48707b26c597a62ef774e081c2d7b4969951f0d98f60107c51c",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/02/2025",
+    "Ngày hiệu lực": "18/02/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "180/2025/QH15",
+    "Trích yếu": "miễn nhiệm chức vụ Ủy viên Ủy ban Thường vụ Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-44207.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2025-02-28",
+  "files": [
+    {
+      "name": "2025_363 + 364_180-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIotErQ4S1GPJq3KyVDFrnl4xk89GpB4WE0GdgsRjDnhivpW-4TBiuDcrGTwFLHdsr7rgrsbQBw1CsdQGpEv_pQ~~&file_name=2025_363+%2b+364_180-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_363 + 364_180-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIotErQ4S1GPJq3KyVDFrnt1zRZnh8HTw7MQDgTJk6LPCNPz6qNi1HGF_FAX-QgtGYSX3IEoe2e8MIC6QvtkChQ~~&file_name=2025_363+%2b+364_180-2025-QH15.doc",
+      "path": "raw/congbao/44210/2025_363---364_180-2025-QH15.doc",
+      "sha256": "75abecabf2e6b325e9053427ce37a694935aedb6f106ecdad73a1e1d36034550",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

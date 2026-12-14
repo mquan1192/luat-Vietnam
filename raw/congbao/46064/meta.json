@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46064",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-662-2025-nq-cp-46064.htm",
+  "fetched_at": "2026-12-13T22:42:49.183171686Z",
+  "page_sha256": "df67a8e13887780f19e3fb12c4c48684a09cf4a723fc6e77c4b98906a4d7bd9e",
+  "attrs": {
+    "Công báo": "1301 + 1302",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/08/2025",
+    "Ngày hiệu lực": "28/08/2025",
+    "Người ký": "Vũ Mạnh Hà - NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "66.2/2025/NQ-CP",
+    "Trích yếu": "quy định xử lý khó khăn, vướng mắc về việc điều chỉnh quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh khi thực hiện sắp xếp đơn vị hành chính và tổ chức chính quyền địa phương 2 cấp trong thời gian chưa ban hành Luật Quy hoạch (sửa đổi)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1301-1302-46063.htm",
+  "cong_bao_title": "Công báo số 1301 + 1302 ngày 2025-09-11",
+  "files": [
+    {
+      "name": "2025_1301 + 1302_66.2-2025-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtDAyX-8FdHvj0CIrHBNm_bF3Vd7SqxS6FkOeWbm6U5aL8cbvS0tkhTrcagi3O7kyr-JUR-WIADKrAbv8rBG28g~~&file_name=2025_1301+%2b+1302_66.2-2025-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1301 + 1302_66.2-2025-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtDAyX-8FdHvj0CIrHBNm_ULCCUciBAEQg9kDTdsEuygVsBOnfcQCOGcVQXG5T3Fz3cFtr6MqgTfOV-6XhJccpQ~~&file_name=2025_1301+%2b+1302_66.2-2025-NQ-CP.doc",
+      "path": "raw/congbao/46064/2025_1301---1302_66.2-2025-NQ-CP.doc",
+      "sha256": "8ad915278193ae611d53da88aacbeac8d7cf769c8a93e0bc7375cefe94c116fb",
+      "bytes": 602112,
+      "content_type": "application/msword"
+    }
+  ]
+}

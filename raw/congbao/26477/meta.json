@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26477",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-55-nq-cp-26477.htm",
+  "fetched_at": "2026-12-13T23:47:37.473428967Z",
+  "page_sha256": "60ede2bdbb67e389408f6ab97c4897120563a1140bd25bac4306edf1b9ae6907",
+  "attrs": {
+    "Công báo": "633 + 634",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/05/2018",
+    "Ngày hiệu lực": "14/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "55/NQ-CP",
+    "Trích yếu": "xây dựng Nghị định về tổ hợp tác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/633-634-26474.htm",
+  "cong_bao_title": "Công báo số 633 + 634 ngày 2018-05-27",
+  "files": [
+    {
+      "name": "2018_633 + 634_55-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjuFYKAkQMCcVfQJivuh-BU4Sv0UjIHstJNzM5ERHuxSHKDMsR2VOz_8sxjYDfHfA&file_name=2018_633+%2b+634_55-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_633 + 634_55-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjuFYKAkQMCcVfQJivuh-BW6JcJPsY6ep_KACDag0uZcaHB2aFzmJdb4K_Yw6bYnm&file_name=2018_633+%2b+634_55-NQ-CP.doc",
+      "path": "raw/congbao/26477/2018_633---634_55-NQ-CP.doc",
+      "sha256": "574bb601d36073af52ee59926e8d68023332f82daf4b34a308ce7af284fb4845",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

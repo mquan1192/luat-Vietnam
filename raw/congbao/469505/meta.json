@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469505",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-126-nq-cp-469505.htm",
+  "fetched_at": "2026-12-13T21:08:52.171886945Z",
+  "page_sha256": "f305ca6528f6210493d921cfdd97a1432c49c8035f572c77106c004f0b086e80",
+  "attrs": {
+    "Công báo": "283",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/05/2026",
+    "Ngày hiệu lực": "11/05/2026",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "126/NQ-CP",
+    "Trích yếu": "Về việc chuyển giao Làng Văn hóa - Du lịch các dân tộc Việt Nam về Ủy ban nhân dân thành phố Hà Nội quản lý"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-47201.htm",
+  "cong_bao_title": "Công báo số 283 ngày 2026-05-25",
+  "files": [
+    {
+      "name": "2026_283_126/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWccqcGTBk95N859VNH9joirjyMR4YRny5GKbWdey7cNv7MuXm9_tQ9XklUyhm2X3W_oo70JKuGOocddWGllGkA~~&file_name=2026_283_126%2fNQ-CP.docx",
+      "path": "raw/congbao/469505/2026_283_126-NQ-CP.docx",
+      "sha256": "fa868c3e0292691ba73f4ad8a3a2ed1b1da3448d0144f8cc107fac240447dc0b",
+      "bytes": 51352,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_283_126/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWccqcGTBk95N859VNH9johY1HDs7h4NgQpU_noSSUsl0n5wmhMcv28wdgWDQcFkHKWXPH0iLd8PtnqKYm0Io7A~~&file_name=2026_283_126%2fNQ-CP.pdf"
+    }
+  ]
+}

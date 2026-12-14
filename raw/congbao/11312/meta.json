@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11312",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-91-2011-tt-btc-11312.htm",
+  "fetched_at": "2026-12-14T00:10:54.825958847Z",
+  "page_sha256": "75f37a5addf4ead0f7bd9cf88a5d2badce160976f8445482d88be5b95209a02f",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/06/2011",
+    "Ngày hiệu lực": "04/08/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "91/2011/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng trong Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-11303.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2011-07-06",
+  "files": [
+    {
+      "name": "2011_395 + 396-91_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4GwCcdbGdsGm6M_XLnV2063K-BHPKQaZJNIwSzrO7kfKl2gM1YEJSuCkXISD47pn&file_name=2011_395+%2b+396-91_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11312/2011_395---396-91_2011_TT-BTC.pdf",
+      "sha256": "bc3e75c1746cea6c83d290ff539629af5e68576259910c0c27d3144491b378b8",
+      "bytes": 360942,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45802",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-226-nq-cp-45802.htm",
+  "fetched_at": "2026-12-13T22:43:30.137276432Z",
+  "page_sha256": "22e2ce6f8f8c0ac1a2f79b0d6d28e2a2347bc9714d7d3eb54ea69ca343eadd68",
+  "attrs": {
+    "Công báo": "1075 + 1076",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/08/2025",
+    "Ngày hiệu lực": "15/08/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "226/NQ-CP",
+    "Trích yếu": "về mục tiêu tăng trưởng các ngành, lĩnh vực, địa phương và các nhiệm vụ, giải pháp trọng tâm để bảo đảm tăng trưởng cả nước năm 2025 đạt 8,3 - 8,5%."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1075-1076-45800.htm",
+  "cong_bao_title": "Công báo số 1075 + 1076 ngày 2025-08-20",
+  "files": [
+    {
+      "name": "2025_1075 + 1076_226-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2fZyqa36CpuAo6LPCNaUvFG7g8uXitmkMeT6ZVGcimQDQ4bTTzt2nN9sgWOJujm5&file_name=2025_1075+%2b+1076_226-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1075 + 1076_226-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2fZyqa36CpuAo6LPCNaUvFRn6tM9ffs0Y-B_sfjYEvCclvEycOw2Sy9IuChsCFtC&file_name=2025_1075+%2b+1076_226-NQ-CP.doc",
+      "path": "raw/congbao/45802/2025_1075---1076_226-NQ-CP.doc",
+      "sha256": "a362421214cd966bd8900d7c3a8a91a239b3fdcb456bb027007bc03bea074805",
+      "bytes": 246784,
+      "content_type": "application/msword"
+    }
+  ]
+}

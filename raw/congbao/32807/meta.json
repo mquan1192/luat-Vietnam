@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32807",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1123-nq-ubtvqh14-32807.htm",
+  "fetched_at": "2026-12-13T23:22:18.042315310Z",
+  "page_sha256": "411baca153fa175de8b07129b2d425bbb1ef1e273952f29b45dd1fbf6becc856",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1123/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Điện Biên khóa XIV, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-32794.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2021-01-04",
+  "files": [
+    {
+      "name": "2021_15 + 16_1123-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSr37womLZqPCEvdTU0msG_MOwLoi1XtKS9-3udDF7ETNm1YswtrwJHDhX8eEwR4z9LSIyr0Rmb7_AtJSbR_udw~~&file_name=2021_15+%2b+16_1123-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_15 + 16_1123-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSr37womLZqPCEvdTU0msG-g_K5esWJQcuVdh5lZb0Zsd2dVEJddaWjjugm2CCXahXQ8PBUZAUdFagneSOaYg1A~~&file_name=2021_15+%2b+16_1123-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32807/2021_15---16_1123-NQ-UBTVQH14.doc",
+      "sha256": "2d86234638f44e2f4512f610775065bf1cd9ba09e31a89fae8cd6ead79ffcfff",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

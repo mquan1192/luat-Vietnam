@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46788",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-403-nq-cp-46788.htm",
+  "fetched_at": "2026-12-13T22:38:29.315503626Z",
+  "page_sha256": "17f88b58306dd1cf83d5fad3951d4b897ac31b3679a2d5a0d26a81f77b16ba9e",
+  "attrs": {
+    "Công báo": "1705 + 1706",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/12/2025",
+    "Ngày hiệu lực": "10/12/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "403/NQ-CP",
+    "Trích yếu": "về việc giao chỉ tiêu phát triển đối tượng tham gia bảo hiểm xã hội đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1705-1706-46783.htm",
+  "cong_bao_title": "Công báo số 1705 + 1706 ngày 2025-12-22",
+  "files": [
+    {
+      "name": "2025_1705 + 1706_403-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYcjdI06L2v6VwEnA5-RDgD4uTc1GqL6aiaxkR8ztHzNrgXscTb2lm84N3JvGbADhRrZKQ8SBbNSCkU4yhYTrtA~~&file_name=2025_1705+%2b+1706_403-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1705 + 1706_403-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYcjdI06L2v6VwEnA5-RDgJwntmZQjrKSfxOGjxQAC7IprBvic-LZ8EHua1TqsHKZIOgCT-0po1sLsmqT-9PjxQ~~&file_name=2025_1705+%2b+1706_403-NQ-CP.doc",
+      "path": "raw/congbao/46788/2025_1705---1706_403-NQ-CP.doc",
+      "sha256": "3519737ee359543de75afad2f255cfbefcfbd1180a73668fdff6c786d38913c7",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

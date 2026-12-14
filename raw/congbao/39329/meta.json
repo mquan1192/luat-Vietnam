@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39329",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-12-ct-ttg-39329.htm",
+  "fetched_at": "2026-12-14T00:17:52.059627823Z",
+  "page_sha256": "cb66f5a7d7a69e6f64fa33d4086978fef6198734f2b5b79419552005f05939cc",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "06/05/2023",
+    "Ngày hiệu lực": "06/05/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "12/CT-TTg",
+    "Trích yếu": "về nhiệm vụ, giải pháp đổi mới hoạt động của Ủy ban Quản lý vốn nhà nước tại doanh nghiệp và nâng cao hiệu quả hoạt động, phát huy nguồn lực đầu tư của 19 tập đoàn kinh tế, tổng công ty nhà nước trực thuộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-39320.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2023-05-25",
+  "files": [
+    {
+      "name": "2023_717 + 718_12-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRStoYNVjRvZBqPEqD4p4j5qgxbOwRPiCVBBVGOLLJ0-bLRNNWLLZEPoMvLYNLlmg&file_name=2023_717+%2b+718_12-CT-TTg.pdf"
+    },
+    {
+      "name": "2023_717 + 718_12-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRStoYNVjRvZBqPEqD4p4j6PL77sCaZNUY8FRp3FIYrisblL0y9BeHxER3jWF4Ljz&file_name=2023_717+%2b+718_12-CT-TTg.doc",
+      "path": "raw/congbao/39329/2023_717---718_12-CT-TTg.doc",
+      "sha256": "8017303fc10ae77b1ae3e515b5e43c9ff8cdffdc98fd9077ca18f9955a019834",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

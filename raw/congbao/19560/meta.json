@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19560",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-12-ct-ttg-19560.htm",
+  "fetched_at": "2026-12-13T23:53:31.129234714Z",
+  "page_sha256": "e3435ecb8cccf2c120ac30571797470fa4837877a500fc70b45acf906f3adc7a",
+  "attrs": {
+    "Công báo": "329 + 330",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "28/04/2016",
+    "Ngày hiệu lực": "28/04/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "12/CT-TTg",
+    "Trích yếu": "về tăng cường công tác phát hiện, xử lý vụ việc, vụ án tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/329-330-19558.htm",
+  "cong_bao_title": "Công báo số 329 + 330 ngày 2016-05-12",
+  "files": [
+    {
+      "name": "12_CT-TTg(14082).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC1DGQWLebMLUouW4aEweqQjk9Gy2e_qdkVD53lFaUaO6izAHA97mc497qZPM5-E8&file_name=12_CT-TTg(14082).pdf",
+      "path": "raw/congbao/19560/12_CT-TTg-14082-.pdf",
+      "sha256": "6a20bf6bc6c4ffc54401dd7dc82c9699f6611d5e4029039b4554765d180358f3",
+      "bytes": 302651,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

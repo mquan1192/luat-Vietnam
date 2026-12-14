@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27789",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-29-2018-qh14-27789.htm",
+  "fetched_at": "2026-12-13T23:42:19.988244792Z",
+  "page_sha256": "21906f9ffaf0e7f8969fdc6210a55b6cd2b942d542e9d4dbc860dce129c96b8d",
+  "attrs": {
+    "Công báo": "1133 + 1134",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "29/2018/QH14",
+    "Trích yếu": "luật Bảo vệ bí mật nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1133-1134-27787.htm",
+  "cong_bao_title": "Công báo số 1133 + 1134 ngày 2018-12-22",
+  "files": [
+    {
+      "name": "2018_1133 + 1134_29-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkM9nLd-8ItfVPzzyk2SMsgVqCRvRQtnlnFy8fse0v84dx17i3iOawIvjzf86wISdNgsQ4b7z4uO5BIlYca1ZSQ~~&file_name=2018_1133+%2b+1134_29-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1133 + 1134_29-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkM9nLd-8ItfVPzzyk2SMsp0DQa-x22VkWNZrjWkKxmTd4Pi5EAx3hEw9PHd5AvM8E7ync3r2s7s-qf-Icej-Ag~~&file_name=2018_1133+%2b+1134_29-2018-QH14.doc",
+      "path": "raw/congbao/27789/2018_1133---1134_29-2018-QH14.doc",
+      "sha256": "45d07173b794c813c43aee26a913c5a4d94fee31a68c6f17b66688cc8186b162",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

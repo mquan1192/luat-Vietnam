@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7443",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-17-ct-ttg-7443.htm",
+  "fetched_at": "2026-12-14T00:25:57.101635815Z",
+  "page_sha256": "ae4cc5938241ed28bdd1f80f9b6f4c0058f68f5da41d7aeae437b95d040c29dd",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "09/08/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "17/CT-TTg",
+    "Trích yếu": "về việc tăng cường quản lý, kiểm soát việc nhập khẩu công nghệ, máy móc, thiết bị của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-7429.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2013-08-21",
+  "files": [
+    {
+      "name": "2013_489 + 490-17_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR39vYTLmxYW5DpC3nWo0uuGJtgPKUGc8fyatIbHvXzD_GCkN9S6PcxWjt_UiAFoPe&file_name=2013_489+%2b+490-17_CT-TTg.pdf",
+      "path": "raw/congbao/7443/2013_489---490-17_CT-TTg.pdf",
+      "sha256": "bdf026df4bc1296ac8090b32f56a19584f9af875c93588cfd2abfb9941f63b08",
+      "bytes": 376205,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

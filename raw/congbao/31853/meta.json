@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31853",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-115-nq-cp-31853.htm",
+  "fetched_at": "2026-12-13T23:28:02.257121118Z",
+  "page_sha256": "853e54edfd43082256e1d488fca1d921e3f5052441c4b0f4e07600ffbd36649d",
+  "attrs": {
+    "Công báo": "833 + 834",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/08/2020",
+    "Ngày hiệu lực": "06/08/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "115/NQ-CP",
+    "Trích yếu": "về các giải pháp thúc đẩy phát triển công nghiệp hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/833-834-31851.htm",
+  "cong_bao_title": "Công báo số 833 + 834 ngày 2020-08-20",
+  "files": [
+    {
+      "name": "2020_833 + 834_115-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReeVvY8evnmdBR-7UGhn227QDK8Pjt4gyLiDdPhpxyJ_28y8bwIc5W2a81Yq_dfm3&file_name=2020_833+%2b+834_115-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_833 + 834_115-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReeVvY8evnmdBR-7UGhn223IPjK1usIJNnWyasWCaAMdEeaNyhE_YPHOIzlA16aBq&file_name=2020_833+%2b+834_115-NQ-CP.doc",
+      "path": "raw/congbao/31853/2020_833---834_115-NQ-CP.doc",
+      "sha256": "9a77505c9520f2f75e4aa9c484954f47a7c68552fc7c549c5d194dedcce163c1",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26367",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-34-nq-cp-26367.htm",
+  "fetched_at": "2026-12-13T23:48:26.833978705Z",
+  "page_sha256": "6abe2411af86194ea5dfa2f0bc03766f80a0acbce209499e66eca0e0ab8afe03",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/05/2018",
+    "Ngày hiệu lực": "07/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "34/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Thái Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-26361.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2018-05-17",
+  "files": [
+    {
+      "name": "2018_583 + 584_34-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZdeumJuLcZFhi3moyKUjXtS3RlZwa6D6Lrm1bex0p5_YAzLbq354fLpm-LqRy9h6&file_name=2018_583+%2b+584_34-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_583 + 584_34-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZdeumJuLcZFhi3moyKUjXgAA3BHkrSZSjo2rkWkq-CtxcJi1W3mAFwUg0MyWfLKM&file_name=2018_583+%2b+584_34-NQ-CP.doc",
+      "path": "raw/congbao/26367/2018_583---584_34-NQ-CP.doc",
+      "sha256": "b9023d2371b25860db68628cf7e7fa56d094036b6e273b0fa3547346562ddde1",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

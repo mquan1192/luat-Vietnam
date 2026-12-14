@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26390",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-39-nq-cp-26390.htm",
+  "fetched_at": "2026-12-13T23:48:16.978883414Z",
+  "page_sha256": "d02b8c467be9ffad92c8963ae529054bf1cd8b149a129a2955fdab783e869bb4",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/05/2018",
+    "Ngày hiệu lực": "09/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "39/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Bắc Kạn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-26384.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2018-05-20",
+  "files": [
+    {
+      "name": "2018_599 + 600_39-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR20G0ZUVQVs9xsB3e7IXpRYq1f7Tq6ijyuf8r_6oMODKWMqJZMi2CRfnMePne4qy7&file_name=2018_599+%2b+600_39-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_599 + 600_39-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR20G0ZUVQVs9xsB3e7IXpRcMxr2zwfrproqDkLfafT3CsSI9Bn_otel6JCoEuawtF&file_name=2018_599+%2b+600_39-NQ-CP.doc",
+      "path": "raw/congbao/26390/2018_599---600_39-NQ-CP.doc",
+      "sha256": "f0733d21deec27aa86008c2289cfe4a4a279877dac11b734433770c65b343ee0",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

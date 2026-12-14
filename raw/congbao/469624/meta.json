@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469624",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-135-nq-cp-469624.htm",
+  "fetched_at": "2026-12-13T21:08:41.047765768Z",
+  "page_sha256": "b2affc0606622a4d94889ca8fdd7e178529c5e822df631657ce947b3e84228b8",
+  "attrs": {
+    "Công báo": "307",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/05/2026",
+    "Ngày hiệu lực": "22/05/2026",
+    "Người ký": "Nguyễn Văn Thắng",
+    "Số, ký hiệu": "135/NQ-CP",
+    "Trích yếu": "Phạm vi, đối tượng và nguyên tắc thực hiện tiết kiệm chi ngân sách nhà nước năm 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-47226.htm",
+  "cong_bao_title": "Công báo số 307 ngày 2026-06-04",
+  "files": [
+    {
+      "name": "2026_307_135/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izws_5I9mUZlDO8P8knPHn0AjiFyOEmaPJ5Ztaw7LZvwslHH3FmHEhLvFVCb_Dl1tlaY771RJikCEJBxzfLiPEUMQ~~&file_name=2026_307_135%2fNQ-CP.docx",
+      "path": "raw/congbao/469624/2026_307_135-NQ-CP.docx",
+      "sha256": "97dae08a54391400ece5dc66d410d5bf69b7bb4be21c59df3ad31cb77c7e67e5",
+      "bytes": 57191,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_307_135/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izws_5I9mUZlDO8P8knPHn0AlwazZyzTTtlfG_5r0KGPKzR3LFrs_CmceIotK74CSHCy3fFtfMXjDkJNFqyGlsnFw~~&file_name=2026_307_135%2fNQ-CP.pdf"
+    }
+  ]
+}

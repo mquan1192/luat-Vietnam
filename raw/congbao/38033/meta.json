@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38033",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-130-nq-cp-38033.htm",
+  "fetched_at": "2026-12-13T23:10:09.788787682Z",
+  "page_sha256": "4ac67f98208657406e0bcc70c96fa58c45fc6126fbec90b818096cc959076fb3",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/10/2022",
+    "Ngày hiệu lực": "06/10/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "130/NQ-CP",
+    "Trích yếu": "hội nghị trực tuyến Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 9 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-38030.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2022-10-20",
+  "files": [
+    {
+      "name": "2022_781 + 782_130-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkby8ODu7zvjs22Pr3PsV2ZoKrlrp0zCjQ0uF3SD62CF9RAxUqHIky2YAH5yZAlfG&file_name=2022_781+%2b+782_130-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_781 + 782_130-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkby8ODu7zvjs22Pr3PsV2ZSWPDgL132sEURz05pOXCn-knH3UxM7O6htwvziBKg4&file_name=2022_781+%2b+782_130-NQ-CP.doc",
+      "path": "raw/congbao/38033/2022_781---782_130-NQ-CP.doc",
+      "sha256": "fe175959306f7f5151a5ef72c6ae98ff9a89803f3abf421c957d758f7732e591",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38027",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-131-nq-cp-38027.htm",
+  "fetched_at": "2026-12-13T23:10:13.052231186Z",
+  "page_sha256": "db4431731e946ea7dd5a4f86cf927a71eb853ed1e1151687df4a90c607e1cc01",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/10/2022",
+    "Ngày hiệu lực": "06/10/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "131/NQ-CP",
+    "Trích yếu": "về đẩy mạnh cải cách thủ tục hành chính và hiện đại hóa phương thức chỉ đạo, điều hành phục vụ người dân, doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-38024.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2022-10-18",
+  "files": [
+    {
+      "name": "2022_779 + 780_131-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkepjdHSJ-4fkGEtzn8_iV08UeeIy-t5W6FO2eExarOpo1ZDul7h8s6n5BX0fsQk3&file_name=2022_779+%2b+780_131-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_779 + 780_131-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkepjdHSJ-4fkGEtzn8_iV_pO1HzzqASYMowriGWKX5_VFtnmYDVvUYKvZU7mHx85&file_name=2022_779+%2b+780_131-NQ-CP.doc",
+      "path": "raw/congbao/38027/2022_779---780_131-NQ-CP.doc",
+      "sha256": "9dd93e563ddd96c921821d8195da0ed4ee7f665aa15d1732c5444f96248d0f4e",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

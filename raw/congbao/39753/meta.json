@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39753",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-99-2023-qh15-39753.htm",
+  "fetched_at": "2026-12-13T23:07:02.645144640Z",
+  "page_sha256": "fe08ee57920ec2b7d720abf92a406d2e5fc63a6013e3e0e7944f584bba882ec7",
+  "attrs": {
+    "Công báo": "837 + 838",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2023",
+    "Ngày hiệu lực": "24/06/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "99/2023/QH15",
+    "Trích yếu": "giám sát chuyên đề về việc huy động, quản lý và sử dụng các nguồn lực phục vụ công tác phòng, chống dịch COVID-19; việc thực hiện chính sách, pháp luật về y tế cơ sở, y tế dự phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/837-838-39751.htm",
+  "cong_bao_title": "Công báo số 837 + 838 ngày 2023-07-20",
+  "files": [
+    {
+      "name": "2023_837 + 838_99-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2_LDHaMEOznTJJMF2j84A1iO3iDgA0ico0dWKp50UIoP8FeWJpIVOvKXnn7-t0JJQUDn7SEqmqvNSU8c7fK1Dg~~&file_name=2023_837+%2b+838_99-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_837 + 838_99-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2_LDHaMEOznTJJMF2j84A3Fx7vsEZHHqjUQMmc02ElyMSZnFRz9Ap3pxiC_70A1cDeix1L3AQRaP40vmMWAKRQ~~&file_name=2023_837+%2b+838_99-2023-QH15.doc",
+      "path": "raw/congbao/39753/2023_837---838_99-2023-QH15.doc",
+      "sha256": "6a4d7601ab58b8257df66add5154df5262ef353dba078a1e9b0d4bdb2b55468f",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

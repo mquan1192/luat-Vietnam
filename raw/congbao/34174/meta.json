@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34174",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-24-2021-qh15-34174.htm",
+  "fetched_at": "2026-12-13T23:16:16.057235249Z",
+  "page_sha256": "f29c0450874982abc9f119fa7e96f5bd2322c2a3991e6aec83cfea52aaa6de97",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2021",
+    "Ngày hiệu lực": "28/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "24/2021/QH15",
+    "Trích yếu": "phê duyệt chủ trương đầu tư Chương trình mục tiêu quốc gia giảm nghèo bền vững giai đoạn 2021 - 2025"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-34173.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2021-08-23",
+  "files": [
+    {
+      "name": "2021_723 + 724_24-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnL4HwMpNSQcj1jpKuE8EaS107qxCK2GsMBaHA6lQc7oXfd9V2XuhZkxZ56w9W3FUOkDsD85RvIBsXWpFXvnWiw~~&file_name=2021_723+%2b+724_24-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_723 + 724_24-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnL4HwMpNSQcj1jpKuE8EaaWysgPd1d1YRULIDSAQNfEqOL_TK5XSw_gxjpb8gl3vMKIfRzAa7kyKsmI_usu5Hg~~&file_name=2021_723+%2b+724_24-2021-QH15.doc",
+      "path": "raw/congbao/34174/2021_723---724_24-2021-QH15.doc",
+      "sha256": "b39fed218da07dda28e6090bd9b8b2d8cf4bfc8304e93ea0fb27a1e307856fed",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

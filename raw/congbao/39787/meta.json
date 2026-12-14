@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39787",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-97-nq-cp-39787.htm",
+  "fetched_at": "2026-12-13T23:06:49.485694678Z",
+  "page_sha256": "ad344ee274826b47f1548030fcd2e2a0847e5792b80bd7c9839ab1dc7d7a0813",
+  "attrs": {
+    "Công báo": "847 + 848",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/07/2023",
+    "Ngày hiệu lực": "08/07/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "97/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2023 và Hội nghị trực tuyến Chính phủ với địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-39784.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2023-07-25",
+  "files": [
+    {
+      "name": "2023_847 + 848_97-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdhHRUztZIJBOOyhPdn3WRT5cobTffHwTXcSxstbcQ5DhBBnr5Oys3_VDPPrd5iI8&file_name=2023_847+%2b+848_97-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_847 + 848_97-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdhHRUztZIJBOOyhPdn3WRTLQYmXleTksjNzIUEsziIU0W8sCh8Y_XTAzA6dfRJej&file_name=2023_847+%2b+848_97-NQ-CP.doc",
+      "path": "raw/congbao/39787/2023_847---848_97-NQ-CP.doc",
+      "sha256": "022984d9e2aa4afdcf9c8d8286a7a6f30b5af95a2118357be50752e2c04d7d48",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

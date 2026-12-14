@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3729",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-80-2014-qd-ttg-3729.htm",
+  "fetched_at": "2026-12-14T00:00:15.275568506Z",
+  "page_sha256": "e2f7a6020586170c9e8189897671a61a84249c0090ffd6300049b0765a4f4e20",
+  "attrs": {
+    "Công báo": "49 + 50",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "80/2014/QĐ-TTg",
+    "Trích yếu": "quy định thí điểm về thuê dịch vụ công nghệ thông tin trong cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-3727.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2015-01-13",
+  "files": [
+    {
+      "name": "2015_49 + 50-80_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAkrKv-_qzJjDeFX9unSq9306qFHN7-HJ48Zp7LkGPBGfeY2bYUmS7yxb2qBWd5_J&file_name=2015_49+%2b+50-80_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3729/2015_49---50-80_2014_QĐ-TTg.pdf",
+      "sha256": "f678d2abbbaaedd115aef8e471326c6b2823d649608a12e5e35d6d1cf9fc0174",
+      "bytes": 352645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

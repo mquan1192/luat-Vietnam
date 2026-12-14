@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28788",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-656-nq-ubtvqh14-28788.htm",
+  "fetched_at": "2026-12-13T23:40:54.490049028Z",
+  "page_sha256": "de5308063d9f6c117870e055eaf79818812ef9263bcb22569e4101490845c041",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/03/2019",
+    "Ngày hiệu lực": "01/05/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "656/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập thị xã Mỹ Hào thuộc tỉnh Hưng Yên và 07 phường thuộc thị xã Mỹ Hào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-28773.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2019-04-07",
+  "files": [
+    {
+      "name": "2019_377 + 378_656-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj7eLkCB7Ci4UivgPv6_JVkMMsFqe_1Hx635SPXNBfnv0eKN3iTAvoNFwkL98JOU8F_A2ZbLHT9C4RMRoWe8ldQ~~&file_name=2019_377+%2b+378_656-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_377 + 378_656-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj7eLkCB7Ci4UivgPv6_JVogrP7CTrhxqg8qob0qjCw67VeuTb_aE-mckpJC66zYdid-TonLpaFWDPTFQxrJ5ag~~&file_name=2019_377+%2b+378_656-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/28788/2019_377---378_656-NQ-UBTVQH14.doc",
+      "sha256": "154bdbb6fdd4ee980f5485cc7069cb65e2adfa580f97805f60afc62450e3c5b6",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

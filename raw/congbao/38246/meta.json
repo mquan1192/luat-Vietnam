@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38246",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-70-2022-qh15-38246.htm",
+  "fetched_at": "2026-12-13T23:09:46.305997694Z",
+  "page_sha256": "2f5bf45e4d8a28e67a0d097460befb3b91bd64ff6e6c32cd79a4530eb5901a22",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/11/2022",
+    "Ngày hiệu lực": "11/11/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "70/2022/QH15",
+    "Trích yếu": "về phân bổ ngân sách trung ương năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-38244.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2022-12-07",
+  "files": [
+    {
+      "name": "2022_881 + 882_70-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-HIOIKR4Wt0_zeI5ZiqLAxZl2KFz2ccdpvA9bIw0dGH51_BPLiFk4yoenpCYrOgtEv9kMU0B1hR_p0qvVbVZYw~~&file_name=2022_881+%2b+882_70-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_881 + 882_70-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-HIOIKR4Wt0_zeI5ZiqLA0gOBf9txu9BX-qAGJ5r05YNtce0NFivwGHqjX761SnJoiSJxjRvMjc1z6k3aRupgQ~~&file_name=2022_881+%2b+882_70-2022-QH15.doc",
+      "path": "raw/congbao/38246/2022_881---882_70-2022-QH15.doc",
+      "sha256": "958f8d1ca5376cbe3655d922ff84283145861de725a315de4a201a9dd8f98542",
+      "bytes": 2883584,
+      "content_type": "application/msword"
+    }
+  ]
+}

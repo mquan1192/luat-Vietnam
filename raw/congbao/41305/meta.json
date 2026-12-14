@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41305",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-20-nq-cp-41305.htm",
+  "fetched_at": "2026-12-13T23:04:33.439394448Z",
+  "page_sha256": "dd23f6bf2ffbf39e23539f105df1045461c6283af0fae08beb5aabb24a69fcf4",
+  "attrs": {
+    "Công báo": "345 + 346",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/02/2024",
+    "Ngày hiệu lực": "05/02/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "20/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-346-41304.htm",
+  "cong_bao_title": "Công báo số 345 + 346 ngày 2024-02-22",
+  "files": [
+    {
+      "name": "2024_345 + 346_20-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRABFowpe3EIB-q2ohETGYlZxen6OWNpIvrm5zHkNU5e6zX9vop9I1USumUM6MgWh9&file_name=2024_345+%2b+346_20-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_345 + 346_20-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRABFowpe3EIB-q2ohETGYlXYLOXycxR7Rnw4GfA6XlXKa7ZkjEUH84xv2Yv1S22PI&file_name=2024_345+%2b+346_20-NQ-CP.doc",
+      "path": "raw/congbao/41305/2024_345---346_20-NQ-CP.doc",
+      "sha256": "10f1dc1606d13606ad86133c8876a3713ce108a39f77ed86d579bc97c34d84ce",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

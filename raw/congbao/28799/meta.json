@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28799",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-09-ct-ttg-28799.htm",
+  "fetched_at": "2026-12-14T00:20:08.901176035Z",
+  "page_sha256": "69de585e0f865a5b38eba2f89e5737c02dc2d1f5d813a12503d31dd97c92a4ac",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "01/04/2019",
+    "Ngày hiệu lực": "01/04/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "09/CT-TTg",
+    "Trích yếu": "về các giải pháp tập trung tháo gỡ cho sản xuất kinh doanh, bảo đảm mục tiêu tăng trưởng 6 tháng và cả năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-28797.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2019-04-10",
+  "files": [
+    {
+      "name": "2019_381 + 382_09-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIfFE2U3b843EuaZfgcYFC58oyU6xnr81ZriB8mXehq3lWaOW0N_2Pv4vjpBUT-JS&file_name=2019_381+%2b+382_09-CT-TTg.pdf"
+    },
+    {
+      "name": "2019_381 + 382_09-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIfFE2U3b843EuaZfgcYFC1eqD5dYmgtqtI0xfvAId-7gQdKzf3h9DvQztESP7NOh&file_name=2019_381+%2b+382_09-CT-TTg.doc",
+      "path": "raw/congbao/28799/2019_381---382_09-CT-TTg.doc",
+      "sha256": "f6101231b2b0f97a9b771b10b52a19f4f3d7905122c8adb8312e1f3ba6fbdf66",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12197",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-118-2011-tt-btc-12197.htm",
+  "fetched_at": "2026-12-14T00:12:46.651832482Z",
+  "page_sha256": "e49d9a388357021f85a99467bfc12623d2add1a816b6acbd00d3e89ab5426e68",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/08/2011",
+    "Ngày hiệu lực": "30/09/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "118/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn về thuế nhập khẩu và thuế giá trị gia tăng đối với hàng hóa nhập khẩu của các dự án điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-12189.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2011-09-03",
+  "files": [
+    {
+      "name": "2011_487 + 488-118_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlE-FR_83p_qbEYme7bHV6b7Sl12dUSW14eBcP3lDcaMWi038mYqlkppFt4qkXQG9lemK0TMLVEm3QxrXNsqByw~~&file_name=2011_487+%2b+488-118_2011_TT-BTC.pdf",
+      "path": "raw/congbao/12197/2011_487---488-118_2011_TT-BTC.pdf",
+      "sha256": "1fb4cf12cf683647d95e9822fe6f70ceca46fb7584e230090871204d5427fa5e",
+      "bytes": 228054,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

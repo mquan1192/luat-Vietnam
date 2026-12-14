@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30205",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-117-nq-cp-30205.htm",
+  "fetched_at": "2026-12-13T23:34:53.604116939Z",
+  "page_sha256": "bbb29d7c94ac00a66bcc1f3fbab6f2ac5ce87e570f525d707a1cb2e512e23691",
+  "attrs": {
+    "Công báo": "981 + 982",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/12/2019",
+    "Ngày hiệu lực": "09/12/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "117/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/981-982-30201.htm",
+  "cong_bao_title": "Công báo số 981 + 982 ngày 2019-12-22",
+  "files": [
+    {
+      "name": "2019_981 + 982_117-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2srzrzo6cOgkbBfGrP2PaB3fJ5TZFDGR9XvG33NHADwAJuv0nCw_uWrJPBoiiCXb&file_name=2019_981+%2b+982_117-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_981 + 982_117-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2srzrzo6cOgkbBfGrP2PaPQzTvo98h8XjBttfx80U4FPxDGuxAH8eMYJUY-dIqGP&file_name=2019_981+%2b+982_117-NQ-CP.doc",
+      "path": "raw/congbao/30205/2019_981---982_117-NQ-CP.doc",
+      "sha256": "e4039664953ce0e3d1cff640632db4abc9e8f8df0aa00e6b26aa2693555d52e6",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

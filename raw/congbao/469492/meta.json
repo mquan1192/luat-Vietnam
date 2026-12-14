@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469492",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-122-nq-cp-469492.htm",
+  "fetched_at": "2026-12-13T21:08:55.346502182Z",
+  "page_sha256": "99b15d484e6165f8b03442491460f59a5fcabef7558bff09bd5ef83711873fd2",
+  "attrs": {
+    "Công báo": "281",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/05/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "122/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 4 năm 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/281-47199.htm",
+  "cong_bao_title": "Công báo số 281 ngày 2026-05-21",
+  "files": [
+    {
+      "name": "2026_281_122/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwzn-E2rXZVvmaThaOa6Te_q_SQKxAx0PFtI-0oeDqniSjtu4EBMy-LSvyc85Gft5glPy_iMuy7WZxc3QvQTGgfw~~&file_name=2026_281_122%2fNQ-CP.docx",
+      "path": "raw/congbao/469492/2026_281_122-NQ-CP.docx",
+      "sha256": "9d1038272f1948b0468cc879b2bf55bc18537fbad7900df839e690e30240c244",
+      "bytes": 83028,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_281_122/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwzn-E2rXZVvmaThaOa6Te_r6KLK4j6T6oL8-9wJNF91KvIkx3cFEXlD01ZgIvqz5ZfEfb1ZJTVSprRbZCPO7deQ~~&file_name=2026_281_122%2fNQ-CP.pdf"
+    }
+  ]
+}

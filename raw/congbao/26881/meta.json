@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26881",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-64-2018-qh14-26881.htm",
+  "fetched_at": "2026-12-13T23:45:38.803964419Z",
+  "page_sha256": "eb87cd6ad3ac1becc9587d5a0517ccd62ed43edc1c7c6d0cfa4c035b98ace852",
+  "attrs": {
+    "Công báo": "771 + 772",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/06/2018",
+    "Ngày hiệu lực": "15/06/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "64/2018/QH14",
+    "Trích yếu": "kỳ họp thứ 5, Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/771-772-26879.htm",
+  "cong_bao_title": "Công báo số 771 + 772 ngày 2018-07-11",
+  "files": [
+    {
+      "name": "2018_771 + 772_64-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJIVTpEfaKVMTnZVxDwF-H1ZlKlNhEjPk8E5hN_E_s3sG670AuA0YocXc7PiZFtRVsJ_fRu_5wUj8qwi0aGtk6Q~~&file_name=2018_771+%2b+772_64-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_771 + 772_64-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJIVTpEfaKVMTnZVxDwF-H8-bInJUj0-KUgwT7WUkSZjRk8JUgAshVuk4rTTMJPNy55B1qf_0f_zC9QHf2pjQdg~~&file_name=2018_771+%2b+772_64-2018-QH14.doc",
+      "path": "raw/congbao/26881/2018_771---772_64-2018-QH14.doc",
+      "sha256": "d89a5dbd7785eb8d013b4366d736c165fe6311a1283ff32cea9565980732f633",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

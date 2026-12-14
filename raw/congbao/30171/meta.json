@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30171",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-815-nq-ubtvqh14-30171.htm",
+  "fetched_at": "2026-12-13T23:36:30.438400153Z",
+  "page_sha256": "0ad6b8e7e8fe0fb94751f85e8093492663e6ddc79b2831fd4f3e42187419658b",
+  "attrs": {
+    "Công báo": "973 + 974",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "815/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp huyện, cấp xã thuộc tỉnh Điện Biên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/973-974-30167.htm",
+  "cong_bao_title": "Công báo số 973 + 974 ngày 2019-12-19",
+  "files": [
+    {
+      "name": "2019_973 + 974_815-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPvLQFSd7c5cYSEMe5_VuYYQ8No8QUEhSy4_hsfITKFnjO5gMESOw7iKf3pBH3ldbuYPFDbbDAFf5qbUJv-Fb5w~~&file_name=2019_973+%2b+974_815-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_973 + 974_815-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPvLQFSd7c5cYSEMe5_VuYQwXn5hMhU-m0JgHKJe0QYUPd0yX5A8yL1B2mBYJziEPdzhN2CxO-w9eU_-nxnS2TQ~~&file_name=2019_973+%2b+974_815-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30171/2019_973---974_815-NQ-UBTVQH14.doc",
+      "sha256": "26a455711a36111df2fa2b473950c5f4e5525a0df6df1764de1458f70126c0ca",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

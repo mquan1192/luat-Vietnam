@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2889",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2013-tt-bct-2889.htm",
+  "fetched_at": "2026-12-14T00:25:09.115415748Z",
+  "page_sha256": "3af7d767bc2659571b870241281a5217c7ebe714e454a376f32e28f0218fd808",
+  "attrs": {
+    "Công báo": "141 + 142",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2013",
+    "Ngày hiệu lực": "25/03/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "03/2013/TT-BCT",
+    "Trích yếu": "quy định vận hành thị trường phát điện cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/141-142-2886.htm",
+  "cong_bao_title": "Công báo số 141 + 142 ngày 2013-03-10",
+  "files": [
+    {
+      "name": "2013_141 + 142-03_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYqez4hib-Zot9rnZEuUblRDGNmfNn6HBvYnA071lNV0-iCnwNvIyi3HzzbhPNbqr&file_name=2013_141+%2b+142-03_2013_TT-BCT.pdf",
+      "path": "raw/congbao/2889/2013_141---142-03_2013_TT-BCT.pdf",
+      "sha256": "87c0c4284131367e3ac57c656fe996184aa8823f67f0aee5d17edae29d4c4a5a",
+      "bytes": 1177986,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

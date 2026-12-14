@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17237",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-41-2015-qd-ttg-17237.htm",
+  "fetched_at": "2026-12-13T23:59:33.516367612Z",
+  "page_sha256": "c25377552d4ca85fa017e1f1b6166d8565ad6cb3e4d8aed408a3eb7d45534d0a",
+  "attrs": {
+    "Công báo": "1007+1008",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/09/2015",
+    "Ngày hiệu lực": "15/09/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "41/2015/QĐ-TTg",
+    "Trích yếu": "về việc bán cổ phần theo lô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10071008-17235.htm",
+  "cong_bao_title": "Công báo số 1007+1008 ngày 2015-09-27",
+  "files": [
+    {
+      "name": "2015_1007+1008-41_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6COMP_khFKnU55cYMWj43khX1ewaRkQ5K_S3KfYwasyxioogdoRnweoKZdZut7rg2jWVaMq4o68gAem1M5FoEg~~&file_name=2015_1007%2b1008-41_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/17237/2015_1007-1008-41_2015_QĐ-TTg.pdf",
+      "sha256": "a5d5741c1e048c4f9257e7ffbffa6f29dc226a6be05084f9537ddab0d56996bf",
+      "bytes": 328578,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43616",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1325-nq-ubtvqh15-43616.htm",
+  "fetched_at": "2026-12-13T22:56:42.192329150Z",
+  "page_sha256": "e2c8869732aa3af40f16faffffe7002ab44d48e24887201648c8050d043a5f73",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/12/2024",
+    "Ngày hiệu lực": "20/12/2024",
+    "Người ký": "Nguyễn Thị Thanh",
+    "Số, ký hiệu": "1325/NQ-UBTVQH15",
+    "Trích yếu": "phê chuẩn cho thôi tham gia làm Ủy viên Ủy ban Khoa học, Công nghệ và Môi trường của Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-43613.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2025-01-05",
+  "files": [
+    {
+      "name": "2025_13 + 14_1325-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUhksNlpWs9_QeKsl_PU2ifHO84ogzV0Lgv8veAoHVldylE7yRry8hja0nO3PUQvoryJE75GCZ9lmHYvdLNkAUA~~&file_name=2025_13+%2b+14_1325-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_13 + 14_1325-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUhksNlpWs9_QeKsl_PU2icFqmmv89RJ496XMtW-urxOyTT567cXhlljgh06VOh3R3uTPKg7XbePj0d38UXVYWw~~&file_name=2025_13+%2b+14_1325-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/43616/2025_13---14_1325-NQ-UBTVQH15.doc",
+      "sha256": "89687c88ee670d9426ae8561c55fa434d7ac77c56998fe614ebaa48e9ca3d8bd",
+      "bytes": 65536,
+      "content_type": "application/msword"
+    }
+  ]
+}

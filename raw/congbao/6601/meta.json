@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "6601",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-63-nq-cp-6601.htm",
+  "fetched_at": "2026-12-14T00:12:21.090052126Z",
+  "page_sha256": "00f08d04fd7c45ebca444d7ee70ca4b35dee8aa03c665ce361ed20764fdace71",
+  "attrs": {
+    "Công báo": "23 + 24 , 25 + 26",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/12/2010",
+    "Ngày hiệu lực": "21/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "63/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục thuộc thẩm quyền giải quyết của Ngân hàng Phát triển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/23-24-6593.htm",
+  "cong_bao_title": "Công báo số 23 + 24 ngày 2011-01-07",
+  "files": [
+    {
+      "name": "2011_23 + 24-63_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPjJggjD_Yi1S1KX5m12o_S3NrOy7cm6o5yY9_8BOwynrycQRjo5chgyjDWg0ug0W&file_name=2011_23+%2b+24-63_NQ-CP.pdf",
+      "path": "raw/congbao/6601/2011_23---24-63_NQ-CP.pdf",
+      "sha256": "6b44c9d859e5e6f161a3e1ef27b66fb1da4dd3324b217a5fd401e680a20d14a8",
+      "bytes": 1716775,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_25 + 26-63_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPjJggjD_Yi1S1KX5m12o_W1TpN_G2QEz56pnIEBiM_MKSQ1GlaDprjXMk4DgAOTA&file_name=2011_25+%2b+26-63_NQ-CP.pdf",
+      "path": "raw/congbao/6601/2011_25---26-63_NQ-CP.pdf",
+      "sha256": "a5784e63546dbea44dcfc227647eadecc2292f71cc9cdb827f0be960dd4d4618",
+      "bytes": 631996,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

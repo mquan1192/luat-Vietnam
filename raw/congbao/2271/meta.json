@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2271",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-21-nq-cp-2271.htm",
+  "fetched_at": "2026-12-14T00:05:18.970699359Z",
+  "page_sha256": "53b727ad73033dff9839177a3aed626ad16fea4c2cdbbe1f2edff82bae7a0628",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/02/2013",
+    "Ngày hiệu lực": "07/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "21/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 -2015) tỉnh Bắc Kạn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-2254.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2013-02-20",
+  "files": [
+    {
+      "name": "2013_121 + 122-21_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxoLm71OV_9S8Jja4T7lBJimmqakovPOSw5JilNLj-GZDQ9__qA7K3LNNi1RVpM3p&file_name=2013_121+%2b+122-21_NQ-CP.pdf",
+      "path": "raw/congbao/2271/2013_121---122-21_NQ-CP.pdf",
+      "sha256": "6b13966941a5a031559c306e818573a3775e1092bd6df93a9dcbb51ed242b247",
+      "bytes": 369870,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

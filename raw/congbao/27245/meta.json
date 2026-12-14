@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27245",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-562a-2018-ubtvqh14-27245.htm",
+  "fetched_at": "2026-12-13T23:44:27.211279917Z",
+  "page_sha256": "f01b65d1e465d34eb041c3801004b190797c45e5a8879710730f6547ece6636f",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/08/2018",
+    "Ngày hiệu lực": "25/09/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "562a/2018/UBTVQH14",
+    "Trích yếu": "về cấp bậc quân hàm cao nhất đối với chức vụ, chức danh của sĩ quan là cấp tướng của đơn vị thành lập mới thuộc Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-27244.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2018-09-17",
+  "files": [
+    {
+      "name": "2018_911 + 912_562a-2018-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgRjIfHnwmJRMsYyD5eNliCEhnPs4MUz03t3pxfBSDF5sBzrgTsJw1_xDTy66Xof48D_Pc-thbE_NUKZ_upPGbA~~&file_name=2018_911+%2b+912_562a-2018-UBTVQH14.pdf"
+    },
+    {
+      "name": "2018_911 + 912_562a-2018-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgRjIfHnwmJRMsYyD5eNliEDY8iB2r0tc4tVNcA1D8cBp-_Ag8cmGyR_A831B5S00Ew_ZK1340dNQd9xH2R2H1w~~&file_name=2018_911+%2b+912_562a-2018-UBTVQH14.doc",
+      "path": "raw/congbao/27245/2018_911---912_562a-2018-UBTVQH14.doc",
+      "sha256": "fd17a6ddefb09cae50a9a8527c89d9a7f5c3130a2dbea5840490fc35a2cc61c6",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

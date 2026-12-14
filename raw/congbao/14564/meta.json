@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14564",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-78-nq-cp-14564.htm",
+  "fetched_at": "2026-12-14T00:01:04.208348499Z",
+  "page_sha256": "ba248eaf80376a6970d8c976ed1a8387f834de64d180e66c55ae8fc520d472bb",
+  "attrs": {
+    "Công báo": "981 + 982",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/11/2014",
+    "Ngày hiệu lực": "01/11/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "78/NQ-CP",
+    "Trích yếu": "về miễn thuế đối với trái phiếu của Chính phủ phát hành trên thị trường quốc tế năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/981-982-14554.htm",
+  "cong_bao_title": "Công báo số 981 + 982 ngày 2014-11-12",
+  "files": [
+    {
+      "name": "2014_981 + 982-78_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNBvh4vvK_4o4pcroL1TP8-NqWJxAST4dMMlp4gWA6Zx_nBJADBlv-z_Veg8w_GwR&file_name=2014_981+%2b+982-78_NQ-CP.pdf",
+      "path": "raw/congbao/14564/2014_981---982-78_NQ-CP.pdf",
+      "sha256": "0aba8b8fe9f9bf634c7fd4ea1e536ccd3b9a3532f041ee792ef5ed7780286fc1",
+      "bytes": 320181,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

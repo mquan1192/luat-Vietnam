@@ -1,0 +1,67 @@
+{
+  "id": "congbao-3286",
+  "so_ky_hieu": "34/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2010-09-23",
+  "ngay_hieu_luc": "2010-09-23",
+  "trich_yeu": "về việc thành lập thành phố Vị Thanh thuộc tỉnh Hậu Giang.",
+  "nguoi_ky": "NGUYỄN TẤN DŨNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-34-nq-cp-3286.htm",
+    "fetched_at": "2026-12-14T00:15:25.482652965Z",
+    "page_sha256": "258f3675737174289f8b44583878b3f2beed028bca6aea1b54adcf6579db73a4",
+    "cong_bao": "Công báo số 583 + 584 ngày 2010-10-08",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-3267.htm",
+    "files": [
+      {
+        "name": "2010_583 + 584-34_NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFr4Q9JVkCix086iOfsYlWu1rMeYy3ndBxYfdbmjr3_40V9NgFHjLEZqCuHQ1NdZF&file_name=2010_583+%2b+584-34_NQ-CP.pdf",
+        "path": "raw/congbao/3286/2010_583---584-34_NQ-CP.pdf",
+        "sha256": "634fa91105fecbd7186d1f7d8a113d27863c9ae04f0cdb24d0d2ac89f6440c27",
+        "bytes": 270133,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/34-nq-cp-2010.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "PHẦN II. CÁC VĂN BẢN KHÁC CHÍNH PHỦ CHÍNH PHỦ ________",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc ________________________ Số: 34/NQ-CP Hà Nội, ngày 23 tháng 9 năm 2010",
+        "NGHỊ QUYẾT",
+        "Về việc thành lập thành phố Vị Thanh thuộc tỉnh Hậu Giang CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001;",
+        "Xét đề nghị của Bộ trưởng Bộ Nội vụ và Chủ tịch Ủy ban nhân dân tỉnh Hậu Giang, QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thành lập thành phố Vị Thanh thuộc tỉnh Hậu Giang trên cơ sở toàn bộ diện tích tự nhiên, dân số và các đơn vị hành chính trực thuộc của thị xã Vị Thanh.",
+        "Thành phố Vị Thanh có diện tích tự nhiên 11.867,74 ha và 97.222 nhân khẩu, 09 đơn vị hành chính cấp xã, gồm các phường: I, III, IV, V, VII và các xã: Vị Tân, Hỏa Lựu, Tân Tiến, Hỏa Tiến.",
+        "Địa giới hành chính thành phố Vị Thanh: Đông giáp huyện Vị Thủy, tỉnh Hậu Giang; Tây giáp huyện Gò Quao, tỉnh Kiên Giang; Nam giáp huyện Long Mỹ, tỉnh Hậu Giang; Bắc giáp huyện Vị Thủy, tỉnh Hậu Giang và huyện Giồng Riềng, tỉnh Kiên Giang."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Bộ trưởng Bộ Nội vụ, Chủ tịch Ủy ban nhân dân tỉnh Hậu Giang và Thủ trưởng các cơ quan có liên quan chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ THỦ TƯỚNG",
+        "Nguyễn Tấn Dũng"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+}

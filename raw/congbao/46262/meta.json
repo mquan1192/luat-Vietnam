@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46262",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-282-nq-cp-46262.htm",
+  "fetched_at": "2026-12-13T22:42:34.555899123Z",
+  "page_sha256": "9215055fb8d2ed339a61a1b0130d712adda88c615835b430ce2ca0b6a913b84a",
+  "attrs": {
+    "Công báo": "1411 + 1412",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/09/2025",
+    "Ngày hiệu lực": "15/09/2025",
+    "Người ký": "NGUYỄN TẤN DŨNG - LÊ THÀNH LONG",
+    "Số, ký hiệu": "282/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 72-NQ/TW ngày 09 tháng 9 năm 2025 của Bộ Chính trị về một số giải pháp đột phá, tăng cường bảo vệ, chăm sóc và nâng cao sức khỏe Nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1411-1412-46259.htm",
+  "cong_bao_title": "Công báo số 1411 + 1412 ngày 2025-09-30",
+  "files": [
+    {
+      "name": "2025_1411 + 1412_282-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYaI_MLCfiVSq7pAcz8VbMRshVBVhY3B7DYxtnnp9erqUjWD66uWav1YEhYsT5Ete&file_name=2025_1411+%2b+1412_282-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1411 + 1412_282-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYaI_MLCfiVSq7pAcz8VbMduldBxw06tQxgkymYzuoeJ1rq3FLYHdBariWavkrT2s&file_name=2025_1411+%2b+1412_282-NQ-CP.doc",
+      "path": "raw/congbao/46262/2025_1411---1412_282-NQ-CP.doc",
+      "sha256": "1306730a7b3441d4b6fe7dbf7afdc81c969b5ab235fbe426bf6d58e62745f3ff",
+      "bytes": 735232,
+      "content_type": "application/msword"
+    }
+  ]
+}

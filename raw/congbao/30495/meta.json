@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30495",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-121-nq-cp-30495.htm",
+  "fetched_at": "2026-12-13T23:33:55.250429987Z",
+  "page_sha256": "d6f35d4d227cf2a68c345c7bb52170a05a125b735c06ba29a7df9a0bba1b4136",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "31/12/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "121/NQ-CP",
+    "Trích yếu": "hội nghị Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 12 năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-30492.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2020-01-24",
+  "files": [
+    {
+      "name": "2020_91 + 92_121-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnIlSeQ2TbKxkTPwrybim31eCRiDtMc3XhTBmzpJ1Azzi1ImFzYH-vyLN1mqrt0KR&file_name=2020_91+%2b+92_121-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_91 + 92_121-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnIlSeQ2TbKxkTPwrybim39EllebbIKVFAzYRLpXia-KvMyAjodmoYaB0nft5RtNC&file_name=2020_91+%2b+92_121-NQ-CP.doc",
+      "path": "raw/congbao/30495/2020_91---92_121-NQ-CP.doc",
+      "sha256": "615f6fb1a95c739a027f0b5206acc54a08b90a19c1455a7f7a416acc3b7c63a8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

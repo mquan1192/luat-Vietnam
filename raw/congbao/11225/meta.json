@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11225",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-71-2014-qh13-11225.htm",
+  "fetched_at": "2026-12-14T00:01:41.492121174Z",
+  "page_sha256": "45f9e55b170b5731f8ff8edd91234a8dbe0c08cc2a139011311400cf75035216",
+  "attrs": {
+    "Công báo": "629 + 630",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/06/2014",
+    "Ngày hiệu lực": "09/06/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "71/2014/QH13",
+    "Trích yếu": "phê chuẩn quyết toán ngân sách nhà nước năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/629-630-11222.htm",
+  "cong_bao_title": "Công báo số 629 + 630 ngày 2014-06-29",
+  "files": [
+    {
+      "name": "2014_629 + 630-71_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0HV6yQv2kAQieK0htPvlrM3i57C67raEt7RGZvqAj0zPNz6xIlRxfXRmtkf8CFuD&file_name=2014_629+%2b+630-71_2014_QH13.pdf",
+      "path": "raw/congbao/11225/2014_629---630-71_2014_QH13.pdf",
+      "sha256": "5ef03fd42681fc02a4b8dbf0929786df5d1d3f94b035fb3bbd8a159601ab7416",
+      "bytes": 11356560,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

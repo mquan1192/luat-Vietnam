@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2275",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-39-2012-qh13-2275.htm",
+  "fetched_at": "2026-12-13T23:57:05.186329367Z",
+  "page_sha256": "4eb44c00ed1a6137c59a30b034f1c3e1daef111c4d529f03013520e9d7885049",
+  "attrs": {
+    "Công báo": "769 + 770",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/11/2012",
+    "Ngày hiệu lực": "23/11/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "39/2012/QH13",
+    "Trích yếu": "về việc tiếp tục nâng cao hiệu lực, hiệu quả thực hiện chính sách, pháp luật trong giải quyết khiếu nại, tố cáo của công dân đối với các quyết định hành chính về đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/769-770-17509.htm",
+  "cong_bao_title": "Công báo số 769 + 770 ngày 2012-12-27",
+  "files": [
+    {
+      "name": "2012_769 + 770-39_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPHJ0gSkpfAcm78RDVITLnaKNtL0mO0wYa-dXWFCKpIIXXY5kMOrikuISlFSu5lL2&file_name=2012_769+%2b+770-39_2012_QH13.pdf",
+      "path": "raw/congbao/2275/2012_769---770-39_2012_QH13.pdf",
+      "sha256": "a3595e0ce044c7a93abceb170f3b93078f23d54eb528217e65b6e4e5dcabe891",
+      "bytes": 239213,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

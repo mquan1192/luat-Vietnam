@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26827",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-77-nq-cp-26827.htm",
+  "fetched_at": "2026-12-13T23:45:33.203648962Z",
+  "page_sha256": "03bd3711cf876e89675feba16c8d01117a4f21086b9fc428b8f6f0daf659ff25",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/06/2018",
+    "Ngày hiệu lực": "18/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "77/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Tiền Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-26824.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2018-06-30",
+  "files": [
+    {
+      "name": "2018_755 + 756_77-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpvQaVprQ2uj2MseSdm3pBZkKE42qptOycO4dVw6griRdg4U8unKG_d4-NoZL-AHP&file_name=2018_755+%2b+756_77-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_755 + 756_77-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpvQaVprQ2uj2MseSdm3pBYMSTb_g7RSDyjbRFxNMi89D4bArd7U9ewmaL0dogsZB&file_name=2018_755+%2b+756_77-NQ-CP.doc",
+      "path": "raw/congbao/26827/2018_755---756_77-NQ-CP.doc",
+      "sha256": "3341bcf1031cf1d09b99bec124777a1c67ade39d026ebfcb32d3dec3ec170b4d",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1327",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-13-nq-cp-1327.htm",
+  "fetched_at": "2026-12-14T00:05:42.529461828Z",
+  "page_sha256": "70d89f205f0912e7270306f7c3debd84362c75819117f0b642e6444324190210",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "09/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "13/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm (2011 - 2015) tỉnh Cao Bằng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-1308.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_51 + 52-13_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZg1Zfo-k_GcKzHG_w52r7GmAYD3XmzLlCZk4e0UWj3cPf0-kAcSnqHCr64Mc_gDh&file_name=2013_51+%2b+52-13_NQ-CP.pdf",
+      "path": "raw/congbao/1327/2013_51---52-13_NQ-CP.pdf",
+      "sha256": "fae4107ce88035ecc25d26f62bf81799459e9f6a0ac7bb942ffffa4e67e0d810",
+      "bytes": 403159,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

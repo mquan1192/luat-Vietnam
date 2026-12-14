@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26830",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-16-ct-ttg-26830.htm",
+  "fetched_at": "2026-12-14T00:20:34.286252509Z",
+  "page_sha256": "18e0a2b3250eae8b20f7a5551da5ff5881559f079edd07cd24d2fce79e468b79",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "18/06/2018",
+    "Ngày hiệu lực": "18/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "16/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh thực hiện đổi mới chương trình, sách giáo khoa giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-26824.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2018-06-30",
+  "files": [
+    {
+      "name": "2018_755 + 756_16-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj1G6Bosips6_HhSYFhwzhr9UUdlPHkhYmQtukCIV3endPRMWBWpvkXYgZNFTweWC&file_name=2018_755+%2b+756_16-CT-TTg.pdf"
+    },
+    {
+      "name": "2018_755 + 756_16-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj1G6Bosips6_HhSYFhwzhugdH9IS2qiXk7rrOsotU-wP3dmNI4MekmwvEAfxXvYp&file_name=2018_755+%2b+756_16-CT-TTg.doc",
+      "path": "raw/congbao/26830/2018_755---756_16-CT-TTg.doc",
+      "sha256": "f32d4f5688a08c33ecbe82138f366bf5db7ab493194a064b71935cce584da23b",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

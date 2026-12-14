@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43130",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1264-nq-ubtvqh15-43130.htm",
+  "fetched_at": "2026-12-13T22:59:12.231419236Z",
+  "page_sha256": "56212ff75d8942ad64ae71eabf847b3d676e391024e47d3dccd9e7a2bb0033ae",
+  "attrs": {
+    "Công báo": "1249 + 1250",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/10/2024",
+    "Ngày hiệu lực": "30/10/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1264/NQ-UBTVQH15",
+    "Trích yếu": "về phê chuẩn việc thôi làm nhiệm vụ Trưởng Đoàn đại biểu Quốc hội khóa XV tỉnh Khánh Hòa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1249-1250-43118.htm",
+  "cong_bao_title": "Công báo số 1249 + 1250 ngày 2024-11-15",
+  "files": [
+    {
+      "name": "2024_1249 + 1250_1264-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ABvFmQMNCaGtEQN03SwyGVIpKL1mDxFtU80rTPP-fnrvHzlzPM9POq1o6JTg4tRFebx9UzxrvXp_OKSwNmYVQ~~&file_name=2024_1249+%2b+1250_1264-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2024_1249 + 1250_1264-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ABvFmQMNCaGtEQN03SwyP14Wit18oO801_eBZzLXLgyd7EwQK_fSotA7n80weGBKoBs0b1OpZ9KVwOBps8WZg~~&file_name=2024_1249+%2b+1250_1264-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/43130/2024_1249---1250_1264-NQ-UBTVQH15.doc",
+      "sha256": "61fd3d55751df6073736833835b4f9cf6761fb0b095970dd65f3b5eb362d68ca",
+      "bytes": 65536,
+      "content_type": "application/msword"
+    }
+  ]
+}

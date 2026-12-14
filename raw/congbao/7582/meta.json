@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7582",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-99-2013-tt-btc-7582.htm",
+  "fetched_at": "2026-12-14T00:27:08.103511987Z",
+  "page_sha256": "549d144e05ce1ac19d9a36bd5958c7b349001fc0696551c2fd823e3347250c01",
+  "attrs": {
+    "Công báo": "519 + 520",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2013",
+    "Ngày hiệu lực": "01/11/2013",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "99/2013/TT-BTC",
+    "Trích yếu": "quy định về chế độ và biểu mẫu báo cáo tình hình thực hiện kế hoạch vốn đầu tư xây dựng cơ bản từ ngân sách nhà nước, vốn trái phiếu Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/519-520-7580.htm",
+  "cong_bao_title": "Công báo số 519 + 520 ngày 2013-09-03",
+  "files": [
+    {
+      "name": "2013_519 + 520-99_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmYiGXBjCwCyA2MUacxBzTrpz3IRrLPmBjdQzbOpXBPPS4TH-eMbNJ1FhSwMY3uoQ&file_name=2013_519+%2b+520-99_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7582/2013_519---520-99_2013_TT-BTC.pdf",
+      "sha256": "377bfe17c9c3a064561866e806d619ebe9541f9ba5335e50da4ab87a45912d8a",
+      "bytes": 1042243,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

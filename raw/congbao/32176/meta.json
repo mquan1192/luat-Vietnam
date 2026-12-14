@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32176",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-138-nq-cp-32176.htm",
+  "fetched_at": "2026-12-13T23:27:09.749448081Z",
+  "page_sha256": "a7a298965672d315fe22e771dce21e094bf8b8005be7ed3de5f33f9ea434b0c8",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/09/2020",
+    "Ngày hiệu lực": "29/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "138/NQ-CP",
+    "Trích yếu": "về việc thông qua đề nghị xây dựng Nghị định bảo vệ dữ liệu cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-32170.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2020-10-11",
+  "files": [
+    {
+      "name": "2020_943 + 944_138-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL-Mt8F-bWAdj9c7AZ2GLb7HpfpjNmjtI6n5TVnrFKymhdN_II2ORIY5XLNxV9dCI&file_name=2020_943+%2b+944_138-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_943 + 944_138-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL-Mt8F-bWAdj9c7AZ2GLb0936jk_L9QUbAm4xrN73shgMVD-GpzRXpibaMdyuhw9&file_name=2020_943+%2b+944_138-NQ-CP.doc",
+      "path": "raw/congbao/32176/2020_943---944_138-NQ-CP.doc",
+      "sha256": "5cc42681bd15f777b86d76821d39b073d9153d254f319d69585c15e58c66048c",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

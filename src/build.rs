@@ -192,8 +192,14 @@ const NOTE_THIN: &str =
     "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.";
 
 fn finish(nodes: Vec<Node>, note: Option<String>) -> (Vec<Node>, Option<String>) {
-    let lines: usize = nodes.iter().map(|n| n.noi_dung.len()).sum();
-    let thin = !nodes.iter().any(|n| n.kind == Kind::Dieu) && lines < 40;
+    // Trang bìa / lệnh công bố chỉ vài trăm chữ. Đếm chữ thay vì đếm đoạn: Chỉ thị, Nghị quyết
+    // cá biệt không chia điều, chỉ có ít đoạn dài nhưng vẫn là toàn văn.
+    let words: usize = nodes
+        .iter()
+        .flat_map(|n| n.noi_dung.iter())
+        .map(|l| l.split_whitespace().count())
+        .sum();
+    let thin = !nodes.iter().any(|n| n.kind == Kind::Dieu) && words < 600;
     if thin {
         (nodes, Some(NOTE_THIN.to_string()))
     } else {
@@ -501,10 +507,31 @@ pub fn join_pdf_lines(text: &str) -> Vec<String> {
     out
 }
 
+/// Công báo xếp một số Luật, Bộ luật của Quốc hội vào mục "Nghị quyết" (trích yếu dạng "luật Bảo vệ
+/// bí mật nhà nước."). Nhận lại đúng loại theo trích yếu để không đè bản Luật cùng số hiệu.
+fn sua_loai(loai: String, trich_yeu: String) -> (String, String) {
+    if loai != "Nghị quyết" {
+        return (loai, trich_yeu);
+    }
+    let t = trich_yeu.trim().trim_end_matches('.').trim();
+    let lower = t.to_lowercase();
+    // Kho xếp Bộ luật chung loại "Luật" như trang nguồn.
+    if !(lower.starts_with("bộ luật ") || lower.starts_with("luật ")) {
+        return (loai, trich_yeu);
+    }
+    let moi = "Luật";
+    let mut c = t.chars();
+    let hoa = c
+        .next()
+        .map(|f| f.to_uppercase().chain(c).collect::<String>())
+        .unwrap_or_default();
+    (moi.to_string(), hoa)
+}
+
 fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
     let a = |k: &str| m.attrs.get(k).map(|v| nfc(v)).unwrap_or_default();
-    let loai = a("Loại văn bản");
     let so = a("Số, ký hiệu");
+    let (loai, trich_yeu) = sua_loai(a("Loại văn bản"), a("Trích yếu"));
     let (cau_truc, ghi_chu) = extract(store, m)?;
     let loai_dir = slugify(if loai.is_empty() { "khac" } else { &loai });
     let ban_hanh = parse_date(&a("Ngày ban hành"));
@@ -524,7 +551,7 @@ fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
         co_quan: a("Cơ quan ban hành"),
         ngay_ban_hanh: parse_date(&a("Ngày ban hành")),
         ngay_hieu_luc: parse_date(&a("Ngày hiệu lực")),
-        trich_yeu: a("Trích yếu"),
+        trich_yeu,
         nguoi_ky: a("Người ký"),
         nguon: Nguon {
             ten: m
@@ -604,8 +631,44 @@ pub fn build(store: &Store) -> Result<BuildStats> {
         let e = best.entry(key(d)).or_insert(usize::MAX);
         *e = (*e).min(src_rank(d));
     }
+    // Công báo có lúc xếp Luật vào mục "Nghị quyết" với trích yếu sai; nguồn khác ghi là Luật thì
+    // lấy loại, trích yếu, đường dẫn của bản Luật (Quốc hội đánh số chung một dãy nên số hiệu đủ tin).
+    let luat: HashMap<String, (String, String, String)> = docs
+        .iter()
+        .filter(|d| d.loai == "Luật" && !d.so_ky_hieu.is_empty())
+        .map(|d| {
+            (
+                key(d),
+                (d.loai.clone(), d.trich_yeu.clone(), d.kb_path.clone()),
+            )
+        })
+        .collect();
     docs.retain(|d| {
         d.so_ky_hieu.is_empty() || best.get(&key(d)).is_some_and(|b| *b == src_rank(d))
+    });
+    for d in docs.iter_mut().filter(|d| d.loai == "Nghị quyết") {
+        if let Some((loai, trich_yeu, kb_path)) = luat.get(&key(d)) {
+            d.loai = loai.clone();
+            d.trich_yeu = trich_yeu.clone();
+            d.kb_path = kb_path.clone();
+        }
+    }
+    // Một Luật được Công báo liệt kê hai lần (mục Luật và mục Nghị quyết): giữ bản đầy đủ hơn.
+    let mut luat_tot: HashMap<String, (bool, usize, String)> = HashMap::new();
+    for d in docs
+        .iter()
+        .filter(|d| d.loai == "Luật" && !d.so_ky_hieu.is_empty())
+    {
+        let cand = (!lacks_text(d), d.so_dieu, d.id.clone());
+        let e = luat_tot.entry(key(d)).or_insert_with(|| cand.clone());
+        if cand > *e {
+            *e = cand;
+        }
+    }
+    docs.retain(|d| {
+        d.loai != "Luật"
+            || d.so_ky_hieu.is_empty()
+            || luat_tot.get(&key(d)).is_some_and(|b| b.2 == d.id)
     });
     // Trùng số ký hiệu trong cùng loại: văn bản sau thêm hậu tố mã nguồn.
     docs.sort_by(|a, b| a.id.cmp(&b.id));

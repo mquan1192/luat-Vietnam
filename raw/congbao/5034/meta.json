@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5034",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-44-nq-cp-5034.htm",
+  "fetched_at": "2026-12-14T00:14:51.203947865Z",
+  "page_sha256": "2936803de44f4ba5673a68b550a1fd9c3160f23edb887985496843cd48a19bf9",
+  "attrs": {
+    "Công báo": "688 + 689",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/11/2010",
+    "Ngày hiệu lực": "09/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "44/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2010."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/688-689-5018.htm",
+  "cong_bao_title": "Công báo số 688 + 689 ngày 2010-11-23",
+  "files": [
+    {
+      "name": "2010_688 + 689-44_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrdOq2-cRkXwhUyEMao-PlmBinKi_HmYj-4WSKBwhbRX52qF5REI4peIBqweCZIxt&file_name=2010_688+%2b+689-44_NQ-CP.pdf",
+      "path": "raw/congbao/5034/2010_688---689-44_NQ-CP.pdf",
+      "sha256": "fde910a5c07c06a03ffa1ffb7354f7fc6168184823ab21a30a39dd0825b113b4",
+      "bytes": 304846,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

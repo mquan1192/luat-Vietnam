@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30674",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-868-nq-ubtvqh14-30674.htm",
+  "fetched_at": "2026-12-13T23:33:14.332811877Z",
+  "page_sha256": "1e5ef405cbca6c7582cab14df52bc26e7d3f66625852ab1b023a5d5b7398287f",
+  "attrs": {
+    "Công báo": "215 + 216",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/01/2020",
+    "Ngày hiệu lực": "01/02/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "868/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Vĩnh Phúc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/215-216-30669.htm",
+  "cong_bao_title": "Công báo số 215 + 216 ngày 2020-02-14",
+  "files": [
+    {
+      "name": "2020_215 + 216_868-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ9oxZzCopNL_yniVWkNYgCPpAl4C-S45Mhbcr0Z4wvbemkf2dpRxgZfyuTj6aTjPPWKefC6cL-WdMunjC0IHeA~~&file_name=2020_215+%2b+216_868-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_215 + 216_868-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ9oxZzCopNL_yniVWkNYgFX7IYwCBgYbJDMA5WVXIutAqWTL5KEatqi0_gRiNi8wnJUA_ijDRxVEy8SE9DOPzQ~~&file_name=2020_215+%2b+216_868-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30674/2020_215---216_868-NQ-UBTVQH14.doc",
+      "sha256": "e93b7f2dce32afdf41c1536f8a743755bd931aac15bc81b7be70eba45d570d23",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

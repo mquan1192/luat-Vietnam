@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29122",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-15-ct-ttg-29122.htm",
+  "fetched_at": "2026-12-14T00:20:02.756773084Z",
+  "page_sha256": "0bc504dfabdec2c5d6523e32bf937b5e71be5723532847bb68aff8f69c90c4e7",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "17/06/2019",
+    "Ngày hiệu lực": "17/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "15/CT-TTg",
+    "Trích yếu": "về việc kiểm kê đất đai, lập bản đồ hiện trạng sử dụng đất năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-29117.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2019-06-27",
+  "files": [
+    {
+      "name": "2019_511 + 512_15-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkSTaxRpvhf2gG47IzbhkgiJviRfNwH5JBk8XTI5NiWnrvaOJB4v2UjKPTn9pv56_&file_name=2019_511+%2b+512_15-CT-TTg.pdf"
+    },
+    {
+      "name": "2019_511 + 512_15-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkSTaxRpvhf2gG47Izbhkghw6s4fu8eiGYtPBqC4Kc0CPyHnkUGGeyo0GuNrzNcZR&file_name=2019_511+%2b+512_15-CT-TTg.doc",
+      "path": "raw/congbao/29122/2019_511---512_15-CT-TTg.doc",
+      "sha256": "33266cc8494dccbe15e24f08d31759614d57fbca83f124db0d277c1048e2fac6",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

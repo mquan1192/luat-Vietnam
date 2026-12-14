@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34161",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-18-2021-qh15-34161.htm",
+  "fetched_at": "2026-12-13T23:16:43.465688648Z",
+  "page_sha256": "8a9a6d4c2beb3cd8578054035df4fdc0f1c5b2ea876da8469fe10584878f83e3",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/07/2021",
+    "Ngày hiệu lực": "27/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "18/2021/QH15",
+    "Trích yếu": "thành lập Đoàn giám sát chuyên đề “Việc thực hiện chính sách, pháp luật về thực hành tiết kiệm, chống lãng phí giai đoạn 2016 - 2021”"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-34156.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2021-08-19",
+  "files": [
+    {
+      "name": "2021_719 + 720_18-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvusxVyG40_6GjWpM4V2hY7fOBzV6b7aY0POzTsAarSssqRPkQ57gZ6fp9TgGu6YQSbzemJY-AIknpPEbNp3eUg~~&file_name=2021_719+%2b+720_18-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_719 + 720_18-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvusxVyG40_6GjWpM4V2hY0prF6Ez5-q1AI1AU8cPBFY_ExH2-P3WwlHvGl4EeNbMf0-mOmCfmcsTA3hj6sfwEw~~&file_name=2021_719+%2b+720_18-2021-QH15.doc",
+      "path": "raw/congbao/34161/2021_719---720_18-2021-QH15.doc",
+      "sha256": "d3a22b1d51af91ab98a69fbdbc411686b3be6092ec4475bf020085e664d64dfb",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

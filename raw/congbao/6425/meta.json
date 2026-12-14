@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6425",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-62-nq-cp-6425.htm",
+  "fetched_at": "2026-12-14T00:12:31.393302129Z",
+  "page_sha256": "9fae395f27401941ff6951fc1671dd2bca6e49f04e52adbb1a650a8083a2f668",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2010",
+    "Ngày hiệu lực": "17/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "62/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-6423.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2011-01-04",
+  "files": [
+    {
+      "name": "2011_09 + 10-62_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrKY0vqHPfsrwK68MMg51vqJWrRmddvCeNi06m07Q2PPC7mX3W4z_dpSeRcOacGVm&file_name=2011_09+%2b+10-62_NQ-CP.pdf",
+      "path": "raw/congbao/6425/2011_09---10-62_NQ-CP.pdf",
+      "sha256": "4d89f23e31d4765fe749409426c03a7cf0ae64a825e6e6d2cd9b6a4939dd74f7",
+      "bytes": 1830543,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

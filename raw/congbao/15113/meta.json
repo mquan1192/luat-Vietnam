@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15113",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2012-tt-btc-15113.htm",
+  "fetched_at": "2026-12-14T00:11:48.848434231Z",
+  "page_sha256": "190da2ecc942e127b32bcfda2cd1b5dbd941bfbc0bc4770795cae56065bcf04f",
+  "attrs": {
+    "Công báo": "247 + 248",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/02/2012",
+    "Ngày hiệu lực": "15/04/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "24/2012/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 77/2008/TT-BTC ngày 15/09/2008 hướng dẫn thi hành một số biện pháp xử lý nợ đọng thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/247-248-15108.htm",
+  "cong_bao_title": "Công báo số 247 + 248 ngày 2012-03-09",
+  "files": [
+    {
+      "name": "2012_247 + 248-24_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ2rsmeCNYO2lvJj17Uz434UgZs0orVKj2-5RUWdZKYhzzJDpOUzT7M-WE1ThLrCEZPkxQetT329br5o9EpgGuA~~&file_name=2012_247+%2b+248-24_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15113/2012_247---248-24_2012_TT-BTC.pdf",
+      "sha256": "e14754745890681854b1d05995bdf348eb9c7b15ffdf71b7d947c4396a44720d",
+      "bytes": 230635,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

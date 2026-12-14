@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8824",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-58-2013-qd-ttg-8824.htm",
+  "fetched_at": "2026-12-14T00:24:45.771656064Z",
+  "page_sha256": "33264ac7921ca0d6eedf57f69590810b8bdd8ea0a3ed20a85a162ba797702dff",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/10/2013",
+    "Ngày hiệu lực": "02/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "58/2013/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế thành lập, tố chức và hoạt động của Quỹ bảo lãnh tín dụng cho doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-8817.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2013-10-31",
+  "files": [
+    {
+      "name": "2013_713 + 714-58_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0-7DL5q--CgMTS7fxHpWk2izzs2zEBU1IbV-5u5EiD8uGFc_ijGxSJF2ZhvQ49Ae&file_name=2013_713+%2b+714-58_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8824/2013_713---714-58_2013_QĐ-TTg.pdf",
+      "sha256": "99914394e82abb460b584bcfb2579476251a9b8db78443bb75dc89d788195ba6",
+      "bytes": 426512,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

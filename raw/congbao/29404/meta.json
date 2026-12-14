@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29404",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-59-nq-cp-29404.htm",
+  "fetched_at": "2026-12-13T23:38:49.372780898Z",
+  "page_sha256": "14d4ef83d5dadf97863e5bf469e6ed1d829a3902b808030a4553aa8f4bccdbd5",
+  "attrs": {
+    "Công báo": "621 + 622",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/08/2019",
+    "Ngày hiệu lực": "13/08/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "59/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 7 năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-29392.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2019-08-16",
+  "files": [
+    {
+      "name": "2019_621 + 622_59-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR84vEPKOJucS4jF0oz4_rnJ103w8JrdLAlOiEKWjBGj6fscx8_as0r-MQ6U2t2RzJ&file_name=2019_621+%2b+622_59-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_621 + 622_59-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR84vEPKOJucS4jF0oz4_rnEa_AmH_zDNGIdL4NtgHb0ak_KuWQxSZcXTi8QBFdm2r&file_name=2019_621+%2b+622_59-NQ-CP.doc",
+      "path": "raw/congbao/29404/2019_621---622_59-NQ-CP.doc",
+      "sha256": "57d1a007f87647f404ffab6533bba0b7c30a0ad52367e60115ffb3cbff90bae0",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

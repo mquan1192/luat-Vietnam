@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20646",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-19-2016-qh14-20646.htm",
+  "fetched_at": "2026-12-13T23:51:34.200772900Z",
+  "page_sha256": "3a2e1ec24997565196e8206e2eced0e053780187d22806d89fb1baf2784e11f9",
+  "attrs": {
+    "Công báo": "891 + 892",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2016",
+    "Ngày hiệu lực": "28/07/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "19/2016/QH14",
+    "Trích yếu": "thành lập Đoàn giám sát “Việc thực hiện chính sách, pháp luật về an toàn thực phẩm giai đoạn 2011 - 2016\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/891-892-20639.htm",
+  "cong_bao_title": "Công báo số 891 + 892 ngày 2016-08-29",
+  "files": [
+    {
+      "name": "19_2016_QH14(15169).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZQv5bPUrWvXVFRZ5HP5DduQabPwwPG0NRl-eGifyHFFSvYDuJDKqLaYfjwIHOmlI&file_name=19_2016_QH14(15169).pdf",
+      "path": "raw/congbao/20646/19_2016_QH14-15169-.pdf",
+      "sha256": "2c8b58a2d21c9d0c7d956101ae13eb17ce8e83dc40b48bec38d953a85b8239be",
+      "bytes": 4162285,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

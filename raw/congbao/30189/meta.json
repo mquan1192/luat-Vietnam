@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30189",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-96-2019-qh14-30189.htm",
+  "fetched_at": "2026-12-13T23:35:15.312309246Z",
+  "page_sha256": "443e3feef34b2f6af37163e0881f97cbace3a4d2dddb253923ca1012ac9531f3",
+  "attrs": {
+    "Công báo": "979 + 980",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/11/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "96/2019/QH14",
+    "Trích yếu": "về công tác phòng, chống tội phạm và vi phạm pháp luật, công tác của Viện kiểm sát nhân dân, của Tòa án nhân dân và công tác thi hành án."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-30188.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2019-12-21",
+  "files": [
+    {
+      "name": "2019_979 + 980_96-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCPmrThjqaaTVWqIWKemL088TmfiwB_UWSrRhNP4DaHz1PiAWJJvMVXQUIXY1XxwE03qv8OGf63x_QtjKTjEjwQ~~&file_name=2019_979+%2b+980_96-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_979 + 980_96-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCPmrThjqaaTVWqIWKemL04W4bBVDErfGuLLATssWKhZvdlbIeTVrZ3XecO005CTSIjhwAloTFjQaoAr-BV9Pyg~~&file_name=2019_979+%2b+980_96-2019-QH14.doc",
+      "path": "raw/congbao/30189/2019_979---980_96-2019-QH14.doc",
+      "sha256": "3d45b2b399c6abb98883e33f19aab017abab250ee903576d9f3c8ce8e45eda68",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

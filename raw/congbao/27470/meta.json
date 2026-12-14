@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27470",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-129-nq-cp-27470.htm",
+  "fetched_at": "2026-12-13T23:43:04.573683164Z",
+  "page_sha256": "d064a9fe938c21d8e9c14a8d89873e03418f741d5823b973357b28f93087286a",
+  "attrs": {
+    "Công báo": "1007 + 1008",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/10/2018",
+    "Ngày hiệu lực": "16/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "129/NQ-CP",
+    "Trích yếu": "phê duyệt kết quả pháp điển hệ thống quy phạm pháp luật đối với các chủ đề: Dân tộc; Môi trường; Ngân hàng, tiền tệ và 23 đề mục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1007-1008-27459.htm",
+  "cong_bao_title": "Công báo số 1007 + 1008 ngày 2018-10-26",
+  "files": [
+    {
+      "name": "2018_1007 + 1008_129-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0XphjbQZdjuiT0eWCYXQ1ByLcUFBPUnr4j1v9gttsD7evc1YPu4xEIzbOziOUIoC2VWXmHtcUPKyP8vittSA3A~~&file_name=2018_1007+%2b+1008_129-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_1007 + 1008_129-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0XphjbQZdjuiT0eWCYXQ1O3a7VEklZjmrsz6m4e2-JLfiHZB0fZ0DtRfCtMVgfBizyxM1xQvc0nGe7x5yB1eJA~~&file_name=2018_1007+%2b+1008_129-NQ-CP.doc",
+      "path": "raw/congbao/27470/2018_1007---1008_129-NQ-CP.doc",
+      "sha256": "8c81187d2f8dcb12b9868237c94e44db929a8d192eb7a2cbf7c5fb88528a3dfb",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

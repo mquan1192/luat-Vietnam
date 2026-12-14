@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30166",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-813-nq-ubtvqh14-30166.htm",
+  "fetched_at": "2026-12-13T23:36:34.737969013Z",
+  "page_sha256": "40a07fb4cebecc0bebceb4cbf64340c0b438bce1f3ce3795047790730ef94840",
+  "attrs": {
+    "Công báo": "971 + 972",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "813/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Bắc Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/971-972-30157.htm",
+  "cong_bao_title": "Công báo số 971 + 972 ngày 2019-12-18",
+  "files": [
+    {
+      "name": "2019_971 + 972_813-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLkpBGnUow-idwWrngC2ummHVZzCavoDwxQ4wW4OypT_9oIZvFlEkeN7eK4yI1MgWU4mL7G-xO-TMaN025IRUig~~&file_name=2019_971+%2b+972_813-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_971 + 972_813-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLkpBGnUow-idwWrngC2umjYL3OyfZKgfXnQ6rQQPHhCsSZdWCmLDlJdQTlXzGJk6fHoVBGp6nR8PxlioeM7kUg~~&file_name=2019_971+%2b+972_813-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30166/2019_971---972_813-NQ-UBTVQH14.doc",
+      "sha256": "765f06d412fe6b1f54aa7b2568fb5e87b169862258f1f5d2a9581d822659183c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

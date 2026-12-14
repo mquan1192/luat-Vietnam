@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30802",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-18-nq-cp-30802.htm",
+  "fetched_at": "2026-12-13T23:32:27.638790612Z",
+  "page_sha256": "08a9b5b1f4ff3d2e80510126c0bbcc610c441bc1837e28d729354ae9f648fd1a",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/02/2020",
+    "Ngày hiệu lực": "26/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "18/NQ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Nghị quyết số 97/NQ-CP ngày 02 tháng 10 năm 2017 của Chính phủ ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 12-NQ/TW ngày 03 tháng 6 năm 2017 của Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 5 Khóa XII về tiếp tục cơ cấu lại, đổi mới và nâng cao hiệu quả doanh nghiệp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-30799.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2020-03-04",
+  "files": [
+    {
+      "name": "2020_257 + 258_18-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXOi4OWEzMCDCMFMe-Vp-QLHtg96XlDAhy7ipE9kFt0echaS3eeq3x3vZQNSYx-YG&file_name=2020_257+%2b+258_18-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_257 + 258_18-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXOi4OWEzMCDCMFMe-Vp-QJjz2SxPql4gnlhRA5RuGG5pPQPsARe7_eNzO-xVTG_6&file_name=2020_257+%2b+258_18-NQ-CP.doc",
+      "path": "raw/congbao/30802/2020_257---258_18-NQ-CP.doc",
+      "sha256": "741f8325d98602cb38af40a34626c607e5ec0f8169f5822a93e04c579d6408d2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

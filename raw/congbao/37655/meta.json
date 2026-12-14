@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37655",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-21-2022-ubtvqh15-37655.htm",
+  "fetched_at": "2026-12-13T23:11:36.789772242Z",
+  "page_sha256": "b12a52d0d726cc1274756dd8677795df01b5e65518e6775cf9532cba752cfa1c",
+  "attrs": {
+    "Công báo": "669 + 670",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/07/2022",
+    "Ngày hiệu lực": "01/09/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "21/2022/UBTVQH15",
+    "Trích yếu": "về vị trí, chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Công tác đại biểu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/669-670-37654.htm",
+  "cong_bao_title": "Công báo số 669 + 670 ngày 2022-08-16",
+  "files": [
+    {
+      "name": "2022_669 + 670_21-2022-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIb8b-Myv_-FhBwbe0DrTBpMV5boDmnhAFcXoEku9ghYz23EEOIkjlttmB44mMXS7M0zWb0f2BC5RvHh63lMNgQ~~&file_name=2022_669+%2b+670_21-2022-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_669 + 670_21-2022-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIb8b-Myv_-FhBwbe0DrTBkKGAYa1WiyL_JwTwE5ruR8_0Li_25Dp43BggwRxWdTmiF6BaDkMYrYe0vIefX8qxw~~&file_name=2022_669+%2b+670_21-2022-UBTVQH15.doc",
+      "path": "raw/congbao/37655/2022_669---670_21-2022-UBTVQH15.doc",
+      "sha256": "17a593cf7c972b7cd87245f177c594be2bbbf024e9f6a3b29da583ff10149bbc",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

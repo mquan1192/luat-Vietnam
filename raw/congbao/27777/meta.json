@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27777",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-70-2018-qh14-27777.htm",
+  "fetched_at": "2026-12-13T23:42:39.678027475Z",
+  "page_sha256": "61c3d7b6dd4ee43812a7ec1b563a3fc45b74382b2cdbcfa7194875b4a6fa51b0",
+  "attrs": {
+    "Công báo": "1125 + 1126",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/11/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "70/2018/QH14",
+    "Trích yếu": "về dự toán ngân sách nhà nước năm 2019"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1125-1126-27774.htm",
+  "cong_bao_title": "Công báo số 1125 + 1126 ngày 2018-12-19",
+  "files": [
+    {
+      "name": "2018_1125 + 1126_70-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZcJBHwb1FmqdtQIEH7b5qWbiIXn1ZGAHM8fGJ3DCP_QZQG1GvT8SJAEGJlP_-2OW20yDDsdvMVRtqJQILlCU3g~~&file_name=2018_1125+%2b+1126_70-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1125 + 1126_70-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZcJBHwb1FmqdtQIEH7b5qXcHd8WeZTF9iEHXGEucBeHbFpO8xv4CGKgVgjjkTMiROd89nx-5S_djW8HQr2SR7A~~&file_name=2018_1125+%2b+1126_70-2018-QH14.doc",
+      "path": "raw/congbao/27777/2018_1125---1126_70-2018-QH14.doc",
+      "sha256": "d7515e3668e656ee6fd1af3ace4aafa534bc487e97b8835f8b335337d17bba63",
+      "bytes": 6488064,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24973",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-112-nq-cp-24973.htm",
+  "fetched_at": "2026-12-13T23:50:08.906003950Z",
+  "page_sha256": "dd1a87c7539eabf7a9de2d6682ecea2b589f16928c27c3ecfc70ae96be0b7bc1",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/10/2017",
+    "Ngày hiệu lực": "30/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "112/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Công an."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-24968.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2017-11-09",
+  "files": [
+    {
+      "name": "2017_817 + 818_112-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROhwezfR28TVyKuSpYsnV8vlSag7aVoa0sCUzl5n_k8eqNBkG3HvNVbI6jd8CAR9i&file_name=2017_817+%2b+818_112-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_817 + 818_112-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROhwezfR28TVyKuSpYsnV8sCNWWGUxgJRyPYKdOA0zWbPlkrZLwm4KC8hEAyitXsi&file_name=2017_817+%2b+818_112-NQ-CP.doc",
+      "path": "raw/congbao/24973/2017_817---818_112-NQ-CP.doc",
+      "sha256": "c3719acab785747292e401e48296ed8f2ac880904120dcb984dcd817f43dae54",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

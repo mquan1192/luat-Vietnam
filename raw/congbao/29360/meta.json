@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29360",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-57-nq-cp-29360.htm",
+  "fetched_at": "2026-12-13T23:38:55.833675148Z",
+  "page_sha256": "0c437f32ee82b98c5a1935a5dd5bb0ad295b963502c1875bf47ae18468af98b7",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/07/2019",
+    "Ngày hiệu lực": "23/07/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "57/NQ-CP",
+    "Trích yếu": "phê duyệt kết quả pháp điển hệ thống quy phạm pháp luật đối với các chủ đề: Tôn giáo, tín ngưỡng; Xây dựng pháp luật và thi hành pháp luật và 24 đề mục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-29350.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2019-08-03",
+  "files": [
+    {
+      "name": "2019_611 + 612_57-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkbpiD7M9Me4sJ8squMlsM3bE6V4i_-NilKPyG5iRDBWagOMNTTceExKCZMXhe3j4&file_name=2019_611+%2b+612_57-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_611 + 612_57-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkbpiD7M9Me4sJ8squMlsM-7kKtNBS7nnWZyJqu0_wg9Mgrj2GfTcDF2qTtbICmZa&file_name=2019_611+%2b+612_57-NQ-CP.doc",
+      "path": "raw/congbao/29360/2019_611---612_57-NQ-CP.doc",
+      "sha256": "f74c96baa6b7f5a72ae2b7120b33e1984a0eef52f43344519e40bb7a28f9deae",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

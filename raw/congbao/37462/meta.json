@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37462",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-62-2022-qh15-37462.htm",
+  "fetched_at": "2026-12-13T23:11:54.603253903Z",
+  "page_sha256": "75e13b090bfc1c00fb43c6a36db83e28d19627eaf23d9d52def8b2f79e76f4cf",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2022",
+    "Ngày hiệu lực": "16/06/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "62/2022/QH15",
+    "Trích yếu": "về hoạt động chất vấn tại kỳ họp thứ 3, Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-37450.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2022-07-10",
+  "files": [
+    {
+      "name": "2022_559 + 560_62-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREnkMZZjlHjUMufp9PTAUHDKaocEwnXGEMMOyxIajDyNqj7Gf0l4LCtdzZOsYtbV8JxnLMEQ1TbGFImbg_hJFRg~~&file_name=2022_559+%2b+560_62-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_559 + 560_62-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREnkMZZjlHjUMufp9PTAUHBgjd_9FJtqeyHpSE6z90JBTiHxmZzW_T3F9XmRNPOJiD7WB9JA3yrJw0eTuFNJufw~~&file_name=2022_559+%2b+560_62-2022-QH15.doc",
+      "path": "raw/congbao/37462/2022_559---560_62-2022-QH15.doc",
+      "sha256": "950be006b9cdcddcaa3ed6dca45ff7f22d853f3c957104fc10c2a33def7dd264",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

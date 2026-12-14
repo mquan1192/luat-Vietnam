@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5858",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-10-ct-ttg-5858.htm",
+  "fetched_at": "2026-12-14T00:26:07.367335166Z",
+  "page_sha256": "e08e74390e48ac6aec5434268860abcd20eb1545e684f6e27532bb5e58d2e08e",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "12/06/2013",
+    "Ngày hiệu lực": "12/06/2013",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "10/CT-TTg",
+    "Trích yếu": "về việc đưa nội dung phòng, chống tham nhũng vào giảng dạy tại các cơ sở giáo dục, đào tạo từ năm học 2013 -2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-5847.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2013-06-27",
+  "files": [
+    {
+      "name": "2013_363 + 364-10_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR949c_AGRg8UJEIs7vDKkaOPsXke7igDQKC6XRmXn04Do1KqIMw6IY69eQxX55lXY&file_name=2013_363+%2b+364-10_CT-TTg.pdf",
+      "path": "raw/congbao/5858/2013_363---364-10_CT-TTg.pdf",
+      "sha256": "ab1328a1bb22fa49ad79ea0afaea5b4a5a15e23376e7c93d1f7ce16656c8f503",
+      "bytes": 337660,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

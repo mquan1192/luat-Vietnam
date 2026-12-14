@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30218",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-95-2019-qh14-30218.htm",
+  "fetched_at": "2026-12-13T23:35:37.531982869Z",
+  "page_sha256": "e319607d61375152f900794436e2bbaa74aaa09860ebd44d3b2abe6c25863424",
+  "attrs": {
+    "Công báo": "989 + 990",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/11/2019",
+    "Ngày hiệu lực": "26/11/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "95/2019/QH14",
+    "Trích yếu": "về Báo cáo nghiên cứu khả thi Dự án đầu tư xây dựng Cảng hàng không quốc tế Long Thành giai đoạn 1."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/989-990-30217.htm",
+  "cong_bao_title": "Công báo số 989 + 990 ngày 2019-12-24",
+  "files": [
+    {
+      "name": "2019_989 + 990_95-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ1PhvnRzpR7todmlTfb1-_tlFyTdobWwsoIe_M9W2n-weBiDgQ-SsWumbcJBPvbMpy7K5h_S_JLAYJ-O7FriBQ~~&file_name=2019_989+%2b+990_95-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_989 + 990_95-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ1PhvnRzpR7todmlTfb1-4Zs1hv6Svbo8W93JqQbdSOnu-Nll6Ha2Sj8UKGSUuW71Y_aUi0qG25PhTrQbK7itQ~~&file_name=2019_989+%2b+990_95-2019-QH14.doc",
+      "path": "raw/congbao/30218/2019_989---990_95-2019-QH14.doc",
+      "sha256": "69242c9dffd1f7c52327046e1064696a48d9584c2e1f1e8c450acb647f076a1d",
+      "bytes": 579584,
+      "content_type": "application/msword"
+    }
+  ]
+}

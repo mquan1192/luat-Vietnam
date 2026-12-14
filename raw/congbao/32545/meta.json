@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32545",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-124-2020-qh14-32545.htm",
+  "fetched_at": "2026-12-13T23:25:24.786307549Z",
+  "page_sha256": "d03a2e1845b887406ec8cace24fc190f193900d5a42a0d5428fa08da6fc87945",
+  "attrs": {
+    "Công báo": "1129 + 1130",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/11/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "124/2020/QH14",
+    "Trích yếu": "về Kế hoạch phát triển kinh tế - xã hội năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1129-1130-32544.htm",
+  "cong_bao_title": "Công báo số 1129 + 1130 ngày 2020-12-08",
+  "files": [
+    {
+      "name": "2020_1129 + 1130_124-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjqGfZcW0b0Kfa_AklzrzMXOVrxDaFPPNjbe3JdFdlth5mL7tmBy4-sToMnOGDJRh87KCBiyXdfw1SBz9maqEQg~~&file_name=2020_1129+%2b+1130_124-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_1129 + 1130_124-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjqGfZcW0b0Kfa_AklzrzMcyQkVlGSPVxYN6YpWJXnCBIMPja2QzWHGMXk89TiaQCNPt0zVo1cU_7KKNnQwfSYw~~&file_name=2020_1129+%2b+1130_124-2020-QH14.doc",
+      "path": "raw/congbao/32545/2020_1129---1130_124-2020-QH14.doc",
+      "sha256": "ecf61939b7e7cc70cffa643e1eb11a09f896bbcc445a2fa4e8ce3f0dc9f336b4",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

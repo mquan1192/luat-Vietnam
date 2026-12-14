@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37724",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-25-2022-ubtvqh15-37724.htm",
+  "fetched_at": "2026-12-13T23:11:02.306600681Z",
+  "page_sha256": "bd2817156691f40044706e0722ede0380cf8c24210ea85733a30d332f7e3a78b",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/08/2022",
+    "Ngày hiệu lực": "17/08/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "25/2022/UBTVQH15",
+    "Trích yếu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-37723.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2022-09-01",
+  "files": [
+    {
+      "name": "2022_707 + 708_25-2022-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzZn_WVQqSx36LczSZTAJoPgNHV2kCwz6_erNo-u7rRkN5sl61H8ngbaSUHSjbpRKAVKRi1D1S9nCmFdza6Mybg~~&file_name=2022_707+%2b+708_25-2022-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_707 + 708_25-2022-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzZn_WVQqSx36LczSZTAJoJfhPijMY-psF7-6hBGZx-dxvDZ0AVnUhMpcEGYcawKBzIZIcj_PLZTtSoCr_idPeA~~&file_name=2022_707+%2b+708_25-2022-UBTVQH15.doc",
+      "path": "raw/congbao/37724/2022_707---708_25-2022-UBTVQH15.doc",
+      "sha256": "df9b227ae0fe231a8307c7926a81bd9ec776d6f05fd0d632cd770f76555af62b",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

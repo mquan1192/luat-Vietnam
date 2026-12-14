@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5720",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-68-nq-cp-5720.htm",
+  "fetched_at": "2026-12-14T00:04:22.410409936Z",
+  "page_sha256": "0775d5e1b8804c7ffe1cc111308e78530b3bd19d71dacb1de1c99beeac1da35a",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/06/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "68/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-5701.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2013-06-16",
+  "files": [
+    {
+      "name": "2013_333 + 334-68_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQm2gmzagt-0VlVClcqlZcZHq8zmztI8U3_Ue5Q0H20msyAiuxmWd7L9aueJr-d6D&file_name=2013_333+%2b+334-68_NQ-CP.pdf",
+      "path": "raw/congbao/5720/2013_333---334-68_NQ-CP.pdf",
+      "sha256": "8f4029b4937a29a622c9b4b89d32437465782ac831793d3dfcb68efac50e5b97",
+      "bytes": 397647,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

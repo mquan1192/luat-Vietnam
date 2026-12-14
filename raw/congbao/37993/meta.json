@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37993",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-595-nq-ubtvqh15-37993.htm",
+  "fetched_at": "2026-12-13T23:10:42.129289746Z",
+  "page_sha256": "9b8b2f0efafd1445862840b99f7a409391d8d3fd9da331bc42c70b1334da573d",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/09/2022",
+    "Ngày hiệu lực": "12/09/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "595/NQ-UBTVQH15",
+    "Trích yếu": "về việc tiếp tục thực hiện chủ trương sắp xếp các đơn vị hành chính cấp huyện, cấp xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-37992.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2022-10-12",
+  "files": [
+    {
+      "name": "2022_753 + 754_595-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnebZt_IKTDCbDPzhC6R29DWZfA9RmW9h1JFGLBA73-Ad4MDZvG3XiZOtdmG-NZY-JYg4kAc43CnMrGZ0BVizug~~&file_name=2022_753+%2b+754_595-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_753 + 754_595-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnebZt_IKTDCbDPzhC6R29MaoiQYrT7iTsvWzi8eehu68kJph1ToxCi7SVUJboPZaoIIxkO7FphzHVQw5wpiHtw~~&file_name=2022_753+%2b+754_595-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/37993/2022_753---754_595-NQ-UBTVQH15.doc",
+      "sha256": "63375a47e68bead3c5233dd4c68321c09779b664d6af2464b9bbc7511d3f6013",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

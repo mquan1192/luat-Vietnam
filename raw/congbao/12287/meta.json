@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12287",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2011-tt-nhnn-12287.htm",
+  "fetched_at": "2026-12-14T00:10:43.089343891Z",
+  "page_sha256": "9a320d69984dfe72c30cae115cb62daf48396b080197e136a574395f723ed86b",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/08/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "20/2011/TT-NHNN",
+    "Trích yếu": "quy định việc mua, bán ngoại tệ tiền mặt của cá nhân với tổ chức tín dụng được phép."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-12272.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2011-09-09",
+  "files": [
+    {
+      "name": "2011_497 + 498-20_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaNsmjedSXIMx_wE0aojLcg97NmcJotdeUVFirN8B0NpyqEGf5vnq2Z8KmOE3A3xqzXwiFUSpukDznrmdboGSKQ~~&file_name=2011_497+%2b+498-20_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/12287/2011_497---498-20_2011_TT-NHNN.pdf",
+      "sha256": "0a617069d3d7eb07877cc7d4b3c7ce2955619415a43a95c4b401d0c3061240b2",
+      "bytes": 264337,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

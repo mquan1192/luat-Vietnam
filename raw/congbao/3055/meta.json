@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3055",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1008-qd-ttg-3055.htm",
+  "fetched_at": "2026-12-14T00:00:37.232176317Z",
+  "page_sha256": "89fea3cb76c04227b094f320e631fa7a3a1d33e86cb691fda951e036f4aec305",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/06/2014",
+    "Ngày hiệu lực": "20/06/2014",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "1008/QĐ-TTg",
+    "Trích yếu": "về việc giao chỉ tiêu bệnh nhân được điều trị thay thế nghiện các chất dạng thuốc phiện bằng thuốc Methadone năm 2014 và 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-11387.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2014-07-07",
+  "files": [
+    {
+      "name": "2014_649 + 650-1008_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDcjIS7kFlQMysWRTL1tOd0ibMLHX3l63chqGTkjiwLqQkYQiQN-HKjc8PwqnEJL1&file_name=2014_649+%2b+650-1008_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3055/2014_649---650-1008_QĐ-TTg.pdf",
+      "sha256": "601367ba575d4ec6e55c02717616f1e23131a2dd1b23b18fac97129b7c17e231",
+      "bytes": 327433,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

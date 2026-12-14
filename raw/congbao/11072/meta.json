@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11072",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-17-ct-ttg-11072.htm",
+  "fetched_at": "2026-12-14T00:24:33.635191472Z",
+  "page_sha256": "01859b818fa5b7b3873a09fbe37722298f3fda1e8d991d2be7e14ab7a3ec0255",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "20/06/2014",
+    "Ngày hiệu lực": "20/06/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "17/CT-TTg",
+    "Trích yếu": "về một số biện pháp chấn chỉnh tình trạng lạm dụng yêu cầu nộp bản sao có chứng thực đối với giấy tờ, văn bản khi thực hiện thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-11387.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2014-07-07",
+  "files": [
+    {
+      "name": "2014_649 + 650-17_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp5xQKaT5ptd6jbsSA9Rur79pcMbmAdbM6k50JGcrIGiZopktHV5dM8Hfnam6FF61&file_name=2014_649+%2b+650-17_CT-TTg.pdf",
+      "path": "raw/congbao/11072/2014_649---650-17_CT-TTg.pdf",
+      "sha256": "a803405e74edbe983d3ee17c31445f21a3689f57267dac5afb9c393e27cb4d45",
+      "bytes": 295280,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

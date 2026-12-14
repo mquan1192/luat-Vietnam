@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6603",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-64-nq-cp-6603.htm",
+  "fetched_at": "2026-12-14T00:12:18.577936967Z",
+  "page_sha256": "d8d96cb9b665a1767e7547bf423ec7a116d10e4697a48a6fcfa6b5666506aa2a",
+  "attrs": {
+    "Công báo": "25 + 26",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/12/2010",
+    "Ngày hiệu lực": "21/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "64/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục thuộc thẩm quyền giải quyết của Ngân hàng Chính sách xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/25-26-6602.htm",
+  "cong_bao_title": "Công báo số 25 + 26 ngày 2011-01-07",
+  "files": [
+    {
+      "name": "2011_25 + 26-64_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6073psh2VZWXd5a4_XtbWC30EsNHhoIUdOSw5_qWEPP1vUGia6Dq6pd6ruSWwScO&file_name=2011_25+%2b+26-64_NQ-CP.pdf",
+      "path": "raw/congbao/6603/2011_25---26-64_NQ-CP.pdf",
+      "sha256": "c7cbd5078eecd6f0268fc8e5794a00a099ed6e42adaa7f55936e03085f339a97",
+      "bytes": 1635766,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

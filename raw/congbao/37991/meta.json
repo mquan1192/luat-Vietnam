@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37991",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-17-ct-ttg-37991.htm",
+  "fetched_at": "2026-12-14T00:18:08.573160740Z",
+  "page_sha256": "977f2be0412716568a653baa047c660a18baf22583b6c6ad73cba42cf8ef248d",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "05/10/2022",
+    "Ngày hiệu lực": "05/10/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "17/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh phân bổ, hoàn thiện thủ tục đầu tư dự án dự kiến bố trí kế hoạch đầu tư công trung hạn giai đoạn 2021 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-37979.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2022-10-10",
+  "files": [
+    {
+      "name": "2022_751 + 752_17-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe99hG9xepFy1ifv3PguiVsbjVZ7uire9VgiUTrVO6P0NJfYwmttNfVxAPszFdwXM&file_name=2022_751+%2b+752_17-CT-TTg.pdf"
+    },
+    {
+      "name": "2022_751 + 752_17-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe99hG9xepFy1ifv3PguiVteROAoLotag60dMNPh9z_8IL7jCkAEQnKCG0kEm5vUB&file_name=2022_751+%2b+752_17-CT-TTg.doc",
+      "path": "raw/congbao/37991/2022_751---752_17-CT-TTg.doc",
+      "sha256": "124f3dbc71671c2211132eda4a544ebb22e4361634832a4710a388739a1c882b",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

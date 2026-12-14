@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13473",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-101-nq-cp-13473.htm",
+  "fetched_at": "2026-12-14T00:08:41.022921252Z",
+  "page_sha256": "c2933cf22cf04510afb334582103b37f17937c38cd068efe7850459ab8fb9fcb",
+  "attrs": {
+    "Công báo": "613 + 614",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/11/2011",
+    "Ngày hiệu lực": "28/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "101/NQ-CP",
+    "Trích yếu": "về việc thành lập thị xã An Nhơn và thành lập các phường thuộc thị xã An Nhơn, tỉnh Bình Định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/613-614-13447.htm",
+  "cong_bao_title": "Công báo số 613 + 614 ngày 2011-12-07",
+  "files": [
+    {
+      "name": "2011_613 + 614-101_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmIu38J_2z35ZAWQOXfBZs1u9_Nn0pzbQCkC68lYViXSUb4eS6AAVT1ISy8JQJYlY&file_name=2011_613+%2b+614-101_NQ-CP.pdf",
+      "path": "raw/congbao/13473/2011_613---614-101_NQ-CP.pdf",
+      "sha256": "381c5c8bb07c4bbd16d95c5ab5b7d44104faedb5dcbf290fda867f05f697b52f",
+      "bytes": 212138,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

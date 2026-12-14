@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36621",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-nq-cp-36621.htm",
+  "fetched_at": "2026-12-13T23:14:00.449446284Z",
+  "page_sha256": "b5d2c111f645bd09a59c150d8be9313d06676091fb938d2b6c49cbad3b59d1f0",
+  "attrs": {
+    "Công báo": "143 + 144",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/01/2022",
+    "Ngày hiệu lực": "10/01/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "03/NQ-CP",
+    "Trích yếu": "hội nghị trực tuyến Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 12 năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/143-144-36616.htm",
+  "cong_bao_title": "Công báo số 143 + 144 ngày 2022-01-25",
+  "files": [
+    {
+      "name": "2022_143 + 144_03-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_9jRk_Wdl0D2WbWEjcryVx-01kpFRpCPnbfTKL_OEqyCHgIdeaqArWK_nJNGsrVx&file_name=2022_143+%2b+144_03-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_143 + 144_03-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_9jRk_Wdl0D2WbWEjcryV2txp0IprrLFQW-r9GLFVlgH6q0O8AAtDbVoK_yhJrmr&file_name=2022_143+%2b+144_03-NQ-CP.doc",
+      "path": "raw/congbao/36621/2022_143---144_03-NQ-CP.doc",
+      "sha256": "2cf841975e26bfe8417df1740bb3f5ea0db8a26be89e98f37f4bf1e5586f23b9",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

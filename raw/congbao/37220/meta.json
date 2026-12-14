@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37220",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-510-nq-ubtvqh15-37220.htm",
+  "fetched_at": "2026-12-13T23:12:37.476901081Z",
+  "page_sha256": "e4b4a871a3f7a87ce4612ebb281be29eceda73aba08b57ef44240fa8e617aaf9",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/05/2022",
+    "Ngày hiệu lực": "01/07/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "510/NQ-UBTVQH15",
+    "Trích yếu": "thành lập thị trấn Phương Sơn thuộc huyện Lục Nam và thị trấn Bắc Lý thuộc huyện Hiệp Hòa, tỉnh Bắc Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-37214.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2022-06-05",
+  "files": [
+    {
+      "name": "2022_391 + 392_510-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Sc53p7cQp9V4ggtOkcMZDNUzRT1WL17HVxypBYa1zoJ7n8n7996pT0Xsdaq5YV51Ryy3Sn077JJTevNGsxrLg~~&file_name=2022_391+%2b+392_510-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_391 + 392_510-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Sc53p7cQp9V4ggtOkcMZE8DE9XcH6OxtHvaGtBtExr0s89zDfojMjtAjA9jBq8rgsJ2iXlXlwiSKQOx2YZANQ~~&file_name=2022_391+%2b+392_510-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/37220/2022_391---392_510-NQ-UBTVQH15.doc",
+      "sha256": "5f4bb53a7f9d1e3930fa7e7ce9220f4abfa305b9dcda26ea87ac5110f2d49b1d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

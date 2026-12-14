@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1065",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-1617-ct-ttg-1065.htm",
+  "fetched_at": "2026-12-14T00:06:14.964420098Z",
+  "page_sha256": "736f8ad55db4ad231e5694560ff6873298dc1ecc7508c30557560a2a8e471e30",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "19/09/2011",
+    "Ngày hiệu lực": "19/09/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1617/CT-TTg",
+    "Trích yếu": "về việc tăng cường thực hiện và chấn chỉnh công tác quản lý đầu tư trực tiếp nước ngoài trong thời gian tới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-12503.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2011-10-01",
+  "files": [
+    {
+      "name": "2011_515 + 516-1617_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7pT0idcTukxkTKGpE1_TtCg5diKKp974r_7k3wU7bpzmpHj6gFN-jHkVpi7PGYXI&file_name=2011_515+%2b+516-1617_CT-TTg.pdf",
+      "path": "raw/congbao/1065/2011_515---516-1617_CT-TTg.pdf",
+      "sha256": "1bf5f0cb462f36b6ea62cd6218bedcfef55cd29d1585eda97289bbd414a2069c",
+      "bytes": 248300,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

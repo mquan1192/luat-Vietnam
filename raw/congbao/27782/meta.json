@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27782",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-74-2018-qh14-27782.htm",
+  "fetched_at": "2026-12-13T23:42:05.736834388Z",
+  "page_sha256": "2177528d43c57338532e7314ba491305eccfe816ea3387e404559e4d7046a084",
+  "attrs": {
+    "Công báo": "1129 + 1130",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/11/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "74/2018/QH14",
+    "Trích yếu": "kỳ họp thứ 6, Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1129-1130-27781.htm",
+  "cong_bao_title": "Công báo số 1129 + 1130 ngày 2018-12-20",
+  "files": [
+    {
+      "name": "2018_1129 + 1130_74-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMlqhDU8zw07cuxpqwHs49mRokDtalgD3zik8CjziwLBpX7oxwTXuegQ8dUgOZoOjklpM8r28F2WNdDeoRTRpGw~~&file_name=2018_1129+%2b+1130_74-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1129 + 1130_74-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMlqhDU8zw07cuxpqwHs49larf4SM2ZuljWIEyHzV1DzAyVJ-BlzY4AErTTSyrycQXeJFt3r3u_iGQz-U_C6ciw~~&file_name=2018_1129+%2b+1130_74-2018-QH14.doc",
+      "path": "raw/congbao/27782/2018_1129---1130_74-2018-QH14.doc",
+      "sha256": "e48309027512a56fbae769de90889781d4412cfb588f37465b8f85a107400014",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

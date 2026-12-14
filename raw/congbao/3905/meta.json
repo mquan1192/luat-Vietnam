@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3905",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-41-nq-cp-3905.htm",
+  "fetched_at": "2026-12-14T00:15:04.195542952Z",
+  "page_sha256": "7372e9b5a98d9551657f25373760eb5798d96286245d7e202d878caa693412e1",
+  "attrs": {
+    "Công báo": "618 + 619",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/10/2010",
+    "Ngày hiệu lực": "25/10/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "41/NQ-CP",
+    "Trích yếu": "về việc thành lập thị xã Ninh Hòa và thành lập các phường thuộc thị xã Ninh Hòa, tỉnh Khánh Hòa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/618-619-3901.htm",
+  "cong_bao_title": "Công báo số 618 + 619 ngày 2010-11-05",
+  "files": [
+    {
+      "name": "2010_618 + 619-41_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXGSikcpc6KQDVGjoSBn4ciQel7N4qH2y5TObr-B4XNRFU4IZS1wUYNmmQVmSXMyB&file_name=2010_618+%2b+619-41_NQ-CP.pdf",
+      "path": "raw/congbao/3905/2010_618---619-41_NQ-CP.pdf",
+      "sha256": "38ce1bdf048a0eb3f8c474ebb1bf2014284dcb32087f3016cb22dd77779346ae",
+      "bytes": 268134,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

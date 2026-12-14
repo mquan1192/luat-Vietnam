@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19528",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-143-2016-qh13-19528.htm",
+  "fetched_at": "2026-12-13T23:54:17.594132246Z",
+  "page_sha256": "a43162411d0467df4576861fac566f53be84e0c0d011c74413568e891b50c0a5",
+  "attrs": {
+    "Công báo": "311 + 312",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/04/2016",
+    "Ngày hiệu lực": "12/04/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "143/2016/QH13",
+    "Trích yếu": "về công tác nhiệm kỳ 2011 - 2016 của Quốc hội, Chủ tịch nước, Chính phủ, Thủ tướng Chính phủ, Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao, Tổng Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/311-312-19519.htm",
+  "cong_bao_title": "Công báo số 311 + 312 ngày 2016-05-01",
+  "files": [
+    {
+      "name": "143_2016_QH13(14041).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP3sKethEq-A4LEeKYgzp7DvkeFqFrCWUWRWFkLrUtT5vhfyKXkcLO1MWdy75Bq7V&file_name=143_2016_QH13(14041).pdf",
+      "path": "raw/congbao/19528/143_2016_QH13-14041-.pdf",
+      "sha256": "877f26ca8b07e1464e55713ceba961ed219d3f291185fc7a156f357deac2c301",
+      "bytes": 3143179,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

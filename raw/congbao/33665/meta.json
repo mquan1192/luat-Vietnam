@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33665",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1250-nq-ubtvqh14-33665.htm",
+  "fetched_at": "2026-12-13T23:17:52.022508175Z",
+  "page_sha256": "9b3bde8972f905026c4ea2e4fdce7070f797d7bbb6123c0f24a9292f6d840522",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/04/2021",
+    "Ngày hiệu lực": "07/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "1250/NQ-UBTVQH14",
+    "Trích yếu": "về việc bổ nhiệm chức vụ Chủ nhiệm Văn phòng Quốc hội"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-33657.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2021-04-30",
+  "files": [
+    {
+      "name": "2021_567 + 568_1250-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkEv5x-OdTMxCdFHbAmt9kYtK8vMf2AwvZakSydVcGaPFxLy88w2I7Anx75XbNU-JNFrV-OzDfIgHmuBmQpfr6Q~~&file_name=2021_567+%2b+568_1250-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_567 + 568_1250-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkEv5x-OdTMxCdFHbAmt9kfKBNsIxFl11hOM2JwFVfh0BYWOICCDqnoCRmWmhnRPJcH85XIs04FQ-fvxzGGns3Q~~&file_name=2021_567+%2b+568_1250-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33665/2021_567---568_1250-NQ-UBTVQH14.doc",
+      "sha256": "1af9f795735f538a055e240cfdb78a20e59770dec668bef74eaf3fe1e00bdbb7",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

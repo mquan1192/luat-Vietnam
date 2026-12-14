@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42104",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-93-nq-cp-42104.htm",
+  "fetched_at": "2026-12-13T23:03:36.280190472Z",
+  "page_sha256": "660e7bc7919037f66118cfc0607c3c88578f311733a9a2399796e3b947afe73c",
+  "attrs": {
+    "Công báo": "761 + 762",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/06/2024",
+    "Ngày hiệu lực": "18/06/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "93/NQ-CP",
+    "Trích yếu": "về nhiệm vụ, giải pháp trọng tâm để thúc đẩy tăng trưởng, kiểm soát lạm phát và ổn định kinh tế vĩ mô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/761-762-42092.htm",
+  "cong_bao_title": "Công báo số 761 + 762 ngày 2024-07-01",
+  "files": [
+    {
+      "name": "2024_761 + 762_93-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmPQnrgzDmbnKSxWT3iI_paeVJ2DOyJv3_Ak0zL3YrIMlSPrzDYGk1gaS-T7ox0OF&file_name=2024_761+%2b+762_93-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_761 + 762_93-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmPQnrgzDmbnKSxWT3iI_pRS7jHFXwQJOi0qzZiee-2PUn1nYxX1piD9e2o4G9ux-&file_name=2024_761+%2b+762_93-NQ-CP.doc",
+      "path": "raw/congbao/42104/2024_761---762_93-NQ-CP.doc",
+      "sha256": "40d225822616b275a10c5e2f7e6ec0ee942ee2d46640389b3fc52e3811a6b316",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

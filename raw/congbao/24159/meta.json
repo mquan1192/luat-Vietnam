@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24159",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-60-nq-cp-24159.htm",
+  "fetched_at": "2026-12-13T23:51:16.419248062Z",
+  "page_sha256": "3c9a3c8caf5fb752ec0057e84116ba5ee0a59d5ee4010d85f583788979795293",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/07/2017",
+    "Ngày hiệu lực": "06/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "60/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-24157.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2017-07-19",
+  "files": [
+    {
+      "name": "2017_497 + 498_60-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN9vSIeZUQRT9NbrMg8vLQB6JLsrUBF-P6Oj3hsBHnpkmHhoB2XWNRlB_YHE4Fs6v&file_name=2017_497+%2b+498_60-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_497 + 498_60-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN9vSIeZUQRT9NbrMg8vLQJZMeKcX-LebKEp6MeWPt092PaAXoFdYG5VkCctuElTX&file_name=2017_497+%2b+498_60-NQ-CP.doc",
+      "path": "raw/congbao/24159/2017_497---498_60-NQ-CP.doc",
+      "sha256": "82e94067e9ac1ec50058917009b444f5462e2a675bff175ae1f78f48b11890ba",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

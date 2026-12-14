@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33072",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1171-nq-ubtvqh14-33072.htm",
+  "fetched_at": "2026-12-13T23:20:10.963103892Z",
+  "page_sha256": "3729ae104a918b16a98c6e2013006cc60da0f80ffeb9e8861ab46fbcf542edca",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1171/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Chủ tịch Hội đồng nhân dân tỉnh Lai Châu khóa XIV, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-33068.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_131 + 132_1171-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ5-4WxEiovxdQCskQWjXZLVYULnAkVvHM2T4RYtGYVcp_2KWgtPrg9H-LnsO3gK8LOkfJfPPkR-bvSpLn68Xdg~~&file_name=2021_131+%2b+132_1171-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_131 + 132_1171-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ5-4WxEiovxdQCskQWjXZE4VmQps1k_MXzru_ntTdXv46nQsscQgaxfGbp27grQMTjgSbvreyUywaZ6KGd-k2g~~&file_name=2021_131+%2b+132_1171-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33072/2021_131---132_1171-NQ-UBTVQH14.doc",
+      "sha256": "23dd3b37aa63116f3548043a91c8b7120d0360707bb032e736310e36240a0589",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

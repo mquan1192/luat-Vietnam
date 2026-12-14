@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11020",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-70-2014-qh13-11020.htm",
+  "fetched_at": "2026-12-14T00:01:50.263580880Z",
+  "page_sha256": "9ee0797d2ca48325df1decb8db25a3b98989dd7cc356e413b1ba59cec03da4fc",
+  "attrs": {
+    "Công báo": "619 + 620",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/05/2014",
+    "Ngày hiệu lực": "30/05/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "70/2014/QH13",
+    "Trích yếu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh nhiệm kỳ Quốc hội khóa XIII, năm 2014 và Chương trình xây dựng luật, pháp lệnh năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-11019.htm",
+  "cong_bao_title": "Công báo số 619 + 620 ngày 2014-06-25",
+  "files": [
+    {
+      "name": "2014_619 + 620-70_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQMBrjLGMfzJGAvknFLIUsALCr01pUi7xe7l02S-AJLiJZJT14XfW0soSAmzY8wU8&file_name=2014_619+%2b+620-70_2014_QH13.pdf",
+      "path": "raw/congbao/11020/2014_619---620-70_2014_QH13.pdf",
+      "sha256": "0190df4b6e709468eaea50fdc81a13fcfd75785db5353c6e6d417ba15e02af4c",
+      "bytes": 312335,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

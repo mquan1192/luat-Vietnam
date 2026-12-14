@@ -1,0 +1,75 @@
+{
+  "id": "congbao-31575",
+  "so_ky_hieu": "108/2020/QH14",
+  "loai": "Nghị quyết",
+  "co_quan": "QUỐC HỘI",
+  "ngay_ban_hanh": "2020-06-11",
+  "ngay_hieu_luc": "2020-06-11",
+  "trich_yeu": "bầu Chủ tịch Hội đồng bầu cử quốc gia.",
+  "nguoi_ky": "NGUYỄN THỊ KIM NGÂN",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-108-2020-qh14-31575.htm",
+    "fetched_at": "2026-12-13T23:29:38.244644038Z",
+    "page_sha256": "5b29630bb9d83be19d97eb21536124b2a8e9764c2abd3b6f5b0c00c019b76b68",
+    "cong_bao": "Công báo số 667 + 668 ngày 2020-07-10",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-31573.htm",
+    "files": [
+      {
+        "name": "2020_667 + 668_108-2020-QH14.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ2Dzqdw5OdSnvbWb9GQd_Tha12e2DLlTiu2UqHCdcYlp1J78NdlOvEOawmxlsriehzQSKvoVnJW4DPxaYOfkYg~~&file_name=2020_667+%2b+668_108-2020-QH14.pdf"
+      },
+      {
+        "name": "2020_667 + 668_108-2020-QH14.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ2Dzqdw5OdSnvbWb9GQd_Ycg7BEKEihKvsATdUPRLXDdLZ4szTQQdOslNXOQIE8BmZr6SXdwi8ApDTM4c8_OZQ~~&file_name=2020_667+%2b+668_108-2020-QH14.doc",
+        "path": "raw/congbao/31575/2020_667---668_108-2020-QH14.doc",
+        "sha256": "1a7ad3fe1334d902855c0e5da5c068d3fa2bdc116511ae67d5a064c0201025ba",
+        "bytes": 475136,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/108-2020-qh14.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| QUỐC HỘI Nghị quyết số: 108/2020/QH14 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc |",
+        "NGHỊ QUYẾT",
+        "Bầu Chủ tịch Hội đồng bầu cử quốc gia",
+        "QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13;",
+        "Căn cứ Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân số 85/2015/QH13;",
+        "Căn cứ Nội quy kỳ họp Quốc hội ban hành kèm theo Nghị quyết số 102/2015/QH13 ngày 24 tháng 11 năm 2015 của Quốc hội;",
+        "Căn cứ Tờ trình số 550/TTr-UBTVQH14 ngày 09 tháng 6 năm 2020 của Ủy ban Thường vụ Quốc hội;",
+        "Căn cứ Biên bản kiểm phiếu bầu Chủ tịch Hội đồng bầu cử quốc gia ngày 11 tháng 6 năm 2020;",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Bà Nguyễn Thị Kim Ngân, Chủ tịch Quốc hội giữ chức vụ Chủ tịch Hội đồng bầu cử quốc gia."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành kể từ khi được Quốc hội biểu quyết thông qua."
+      ]
+    },
+    {
+      "kind": "cuoi",
+      "noi_dung": [
+        "Nghị quyết này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 9 thông qua ngày 11 tháng 6 năm 2020.",
+        "CHỦ TỊCH QUỐC HỘI",
+        "Nguyễn Thị Kim Ngân"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

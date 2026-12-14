@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32300",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1028-nq-ubtvqh14-32300.htm",
+  "fetched_at": "2026-12-13T23:26:32.256356870Z",
+  "page_sha256": "c3aad59c554725c01943d9d09818def332e52ccf09b826001a618cfa84a57e5a",
+  "attrs": {
+    "Công báo": "1013 + 1014",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/10/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1028/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Hà Nam khóa XVIII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1013-1014-32291.htm",
+  "cong_bao_title": "Công báo số 1013 + 1014 ngày 2020-11-01",
+  "files": [
+    {
+      "name": "2020_1013 + 1014_1028-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS66jXVdgraoA7bH6WVHkrPzLcZC_Ien0QOdhnqtAtv6bwv7q3wnHsesDxwXxpLdmGVQfYdKYeeyIRGvbkdqASA~~&file_name=2020_1013+%2b+1014_1028-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1013 + 1014_1028-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS66jXVdgraoA7bH6WVHkrHhLNs_icMcSV2f2ggasm1Chy23-0C0D5x1BCc1CzADrjI9lCvZduk3hQeJD6TaL-w~~&file_name=2020_1013+%2b+1014_1028-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32300/2020_1013---1014_1028-NQ-UBTVQH14.doc",
+      "sha256": "03dc0b8700259a2738e018d921d4421ec5698d30c02440d7b2edf2b3dad2869f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

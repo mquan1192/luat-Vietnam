@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29570",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-77-2019-qh14-29570.htm",
+  "fetched_at": "2026-12-13T23:39:42.006597128Z",
+  "page_sha256": "9bb1d2a4d5459f4a58c122dd2a60fb309fed12c7dbe3434150e0a7b78456b719",
+  "attrs": {
+    "Công báo": "727 + 728",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/06/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "77/2019/QH14",
+    "Trích yếu": "phê chuẩn quyết toán ngân sách nhà nước năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-29569.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2019-09-05",
+  "files": [
+    {
+      "name": "2019_727 + 728_77-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaul9kWmDiyKVy6WDz8zK-1pcm6AXjm-Lb5OJ1gLB4OZrDF7JjYfIQOYf-7hVND35_CrcZh2U52q9eX-AF1nEBw~~&file_name=2019_727+%2b+728_77-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_727 + 728_77-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaul9kWmDiyKVy6WDz8zK-43shfFx6DEq9fITsI8FI60iYwgr0gp7M1dMQjJpQ0iP9LyDOO2TaefV6XMqPKs-XA~~&file_name=2019_727+%2b+728_77-2019-QH14.doc",
+      "path": "raw/congbao/29570/2019_727---728_77-2019-QH14.doc",
+      "sha256": "920ffbee3e17f042081f289e9a215a3f4355cc48bb354c1a12e968f07893877f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

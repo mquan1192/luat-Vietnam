@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39288",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-nq-cp-39288.htm",
+  "fetched_at": "2026-12-13T23:07:47.356654030Z",
+  "page_sha256": "5667f74a5ddd0afa0466cc4d3a270bc09018db67bab8aa147da3bebc44fbf5cd",
+  "attrs": {
+    "Công báo": "705 + 706",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/05/2023",
+    "Ngày hiệu lực": "06/05/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "73/NQ-CP",
+    "Trích yếu": "về việc ủy quyền quyết định giá đất cụ thể."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-39280.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2023-05-17",
+  "files": [
+    {
+      "name": "2023_705 + 706_73-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2WSKQ35XMHtmAMMHjcjnfqKu_pwPCl2LntqatHo1Klzp9ZUPVNQWb4N2Q0tr2Ste&file_name=2023_705+%2b+706_73-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_705 + 706_73-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2WSKQ35XMHtmAMMHjcjnftMtdDzuWfxkzrgdHWcK1j393_r78gOFc1I4Sezgc2N6&file_name=2023_705+%2b+706_73-NQ-CP.doc",
+      "path": "raw/congbao/39288/2023_705---706_73-NQ-CP.doc",
+      "sha256": "c230768dfefaf833071769407f030e214d63f742d37b95f604d3e6ebe3dea2ca",
+      "bytes": 3063808,
+      "content_type": "application/msword"
+    }
+  ]
+}

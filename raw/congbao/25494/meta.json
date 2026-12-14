@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25494",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-137-nq-cp-25494.htm",
+  "fetched_at": "2026-12-13T23:49:16.293372414Z",
+  "page_sha256": "b98b163e72d1c3a56f70fc88cca952fb777b174f86062b2df0081d9bd297d3cc",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2017",
+    "Ngày hiệu lực": "31/12/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "137/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 21-NQ/TW ngày 25 tháng 10 năm 2017 của Hội nghị lần thứ sáu Ban Chấp hành Trung ương Đảng khóa XII về công tác dân số trong tình hình mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-25489.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2018-01-20",
+  "files": [
+    {
+      "name": "2018_91 + 92_137-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmUs3SX-s4mfhdMSU-cbuk1g_h8QWlVKGoO01zMFLqIyjD8n-KdKjL77a_agFiXYI&file_name=2018_91+%2b+92_137-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_91 + 92_137-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmUs3SX-s4mfhdMSU-cbuk-frtG7kYRxX2-9rrOl0bSNqly0-gEvdUJN0U17QxFP4&file_name=2018_91+%2b+92_137-NQ-CP.doc",
+      "path": "raw/congbao/25494/2018_91---92_137-NQ-CP.doc",
+      "sha256": "d43a6d39ba8561437542c5bf462e33851e76ef3a23c7685dbcc5b4042263f629",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

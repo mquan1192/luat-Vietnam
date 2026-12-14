@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38779",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-07-nq-cp-38779.htm",
+  "fetched_at": "2026-12-13T23:08:37.499857821Z",
+  "page_sha256": "e9e337ce31a2f09135ed9e6877130e1dee4f9d0a3b815365cfb069b4af428609",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/01/2023",
+    "Ngày hiệu lực": "30/01/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "07/NQ-CP",
+    "Trích yếu": "về giảm tiền thuê đất, thuê mặt nước của năm 2022 đối với các đối tượng bị ảnh hưởng bởi dịch Covid-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-38777.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2023-02-13",
+  "files": [
+    {
+      "name": "2023_357 + 358_07-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjorLZHN-842k9OyDMbDgnVuCqKKDbdguxjFo-vX2-lwUGCdOp4IJoTX808lxaCeO&file_name=2023_357+%2b+358_07-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_357 + 358_07-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjorLZHN-842k9OyDMbDgnd4JFCNqyjc6kWBxj_-l4vjluhVxvRLedNcwa1ynJchu&file_name=2023_357+%2b+358_07-NQ-CP.doc",
+      "path": "raw/congbao/38779/2023_357---358_07-NQ-CP.doc",
+      "sha256": "969dc358561bd0a80ce940b6084f289cfe9168eebb803fa14c45cf6fd3949f80",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

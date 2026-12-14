@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31047",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-37-nq-cp-31047.htm",
+  "fetched_at": "2026-12-13T23:31:49.857404035Z",
+  "page_sha256": "a84c1bf52e93d93eb81d39cc89fdd61609e655d7d85b917d9bc81b6171a1fe9c",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/03/2020",
+    "Ngày hiệu lực": "29/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "37/NQ-CP",
+    "Trích yếu": "về một số chế độ đặc thù trong phòng, chống dịch COVID-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-31037.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2020-04-07",
+  "files": [
+    {
+      "name": "2020_351 + 352_37-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf-7JIvI3NJaoo3XqM6wXjkiMSoHm2eVYTjfSFqxndjXiJB08cb-ofouXxUUJll-A&file_name=2020_351+%2b+352_37-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_351 + 352_37-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf-7JIvI3NJaoo3XqM6wXjovVW7LIKHzbryxoOsl4_vXcrLupVR36q1HwJr83Cv3P&file_name=2020_351+%2b+352_37-NQ-CP.doc",
+      "path": "raw/congbao/31047/2020_351---352_37-NQ-CP.doc",
+      "sha256": "ea3fdac233984dccb537c67dd7cc9ad94cd36f5c81226b2a0dc49b6934634bd1",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

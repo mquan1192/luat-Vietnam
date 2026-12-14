@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28112",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-162-nq-cp-28112.htm",
+  "fetched_at": "2026-12-13T23:41:37.325402312Z",
+  "page_sha256": "002f54e92e52b08b548c9b6ce075cc51928a078d7b906c84ded1fbb935cd8a77",
+  "attrs": {
+    "Công báo": "77 + 78",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2018",
+    "Ngày hiệu lực": "31/12/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "162/NQ-CP",
+    "Trích yếu": "hội nghị Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 12 năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-78-28108.htm",
+  "cong_bao_title": "Công báo số 77 + 78 ngày 2019-01-22",
+  "files": [
+    {
+      "name": "2019_77 + 78_162-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFSKH7jTDx_7WxIMDWliF4EBD7d_zEIJz49UResJJjTBeGRm_WAAIaz3FEbcpvm3q&file_name=2019_77+%2b+78_162-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_77 + 78_162-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFSKH7jTDx_7WxIMDWliF4JNmeJ_Y2AfgG2MmA3CrSyCQ8vSbllfNczS6ZTX3jaRq&file_name=2019_77+%2b+78_162-NQ-CP.doc",
+      "path": "raw/congbao/28112/2019_77---78_162-NQ-CP.doc",
+      "sha256": "27452ba522673be8070ffee8f668290ba84bf1a77333d8fa6cf20d8be4d5d7ef",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15225",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-17-ct-ttg-15225.htm",
+  "fetched_at": "2026-12-14T00:23:42.878749862Z",
+  "page_sha256": "aa5e97166fa9e12d447d26fedb2580e070aa0a5ab63820dae9fd8221017dde73",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "10/07/2015",
+    "Ngày hiệu lực": "10/07/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "17/CT-TTg",
+    "Trích yếu": "về việc tăng cường bảo đảm an toàn bức xạ và an ninh nguồn phóng xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-15218.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2015-07-22",
+  "files": [
+    {
+      "name": "2015_857 + 858-17_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx6gsA346EcnKFBF4LNVFhrqHmqeytRyj5bB88qAMgj1Y1sqtB_XVfM5Te4D0PmVM&file_name=2015_857+%2b+858-17_CT-TTg.pdf",
+      "path": "raw/congbao/15225/2015_857---858-17_CT-TTg.pdf",
+      "sha256": "95d813d2de14e3c6f683d7b233050e4c9a1bde3801025bc4fffcfb719d823bd2",
+      "bytes": 298515,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42384",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-22-ct-ttg-42384.htm",
+  "fetched_at": "2026-12-14T00:17:14.279728989Z",
+  "page_sha256": "e8e209a819558a7f3b40bada9a3ce084aba5f09bd3a5069b75bb25bc1f858e6f",
+  "attrs": {
+    "Công báo": "891 + 892",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "23/07/2024",
+    "Ngày hiệu lực": "23/07/2024",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "22/CT-TTg",
+    "Trích yếu": "về việc kiểm kê đất đai năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/891-892-42380.htm",
+  "cong_bao_title": "Công báo số 891 + 892 ngày 2024-08-03",
+  "files": [
+    {
+      "name": "2024_891 + 892_22-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHBmLPPssKFZS6SKClPxN7R2pWTAK9w9vP1GOn-SGwXaMQ8zs_ZsVe_wcaWL3vE6R&file_name=2024_891+%2b+892_22-CT-TTg.pdf"
+    },
+    {
+      "name": "2024_891 + 892_22-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHBmLPPssKFZS6SKClPxN7VMHA25OxBZLsH7veAChmielUQn-o9kqmlIUtBp5WvZX&file_name=2024_891+%2b+892_22-CT-TTg.doc",
+      "path": "raw/congbao/42384/2024_891---892_22-CT-TTg.doc",
+      "sha256": "06c9616aa0e64d51bba17c85d17184c76cd69a95e65dadbcc507cf58148eb7b0",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

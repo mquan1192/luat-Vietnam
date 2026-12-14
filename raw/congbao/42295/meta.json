@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42295",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-132-2024-qh15-42295.htm",
+  "fetched_at": "2026-12-13T23:03:22.744689902Z",
+  "page_sha256": "bcffb2e84a7d01270407e1eef56c0193950f43daf6a4fba90b0dbea8c4e635bb",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2024",
+    "Ngày hiệu lực": "24/06/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "132/2024/QH15",
+    "Trích yếu": "bổ sung dự toán thu ngân sách nhà nước năm 2022 và phê chuẩn quyết toán ngân sách nhà nước năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-42294.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2024-07-24",
+  "files": [
+    {
+      "name": "2024_853 + 854_132-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjYX3s92dTTL6wTfsQVePi5by8xACOOT3Bp5ILKjI_CXIyv30zXwuNf9fSMH77LA9ICvTaPagvmfpZsObDDGZw~~&file_name=2024_853+%2b+854_132-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_853 + 854_132-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjYX3s92dTTL6wTfsQVePtmNpB9BdkCcYxHnMFd8oYh-cSIqylpZx-pXkTlbHRSszB3TfHn37CUmh0KAPb86VQ~~&file_name=2024_853+%2b+854_132-2024-QH15.doc",
+      "path": "raw/congbao/42295/2024_853---854_132-2024-QH15.doc",
+      "sha256": "8f08ae4b527c2d963a5ee654d4a63fcca176f4b9c5877621c987bc9551c7205e",
+      "bytes": 37945344,
+      "content_type": "application/msword"
+    }
+  ]
+}

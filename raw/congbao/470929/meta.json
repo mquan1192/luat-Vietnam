@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470929",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-353-nq-cp-470929.htm",
+  "fetched_at": "2026-12-13T21:05:50.479455546Z",
+  "page_sha256": "4e4f44c398cc42a291e0d3cfc4097a4e4e213f3933619100468867ff35b085d2",
+  "attrs": {
+    "Công báo": "580",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/11/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "353/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 10 năm 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/580-47603.htm",
+  "cong_bao_title": "Công báo số 580 ngày 2026-11-16",
+  "files": [
+    {
+      "name": "2026_580_353/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwefIf3V8ukr4MIv3hOBap6TfqIh_GyfZ1XVUoQEx9Bjo1m3CriRJrSPl3HVkNCqVG5e6x-TEyHKmvWHBsE-Rh_Q~~&file_name=2026_580_353%2fNQ-CP.docx",
+      "path": "raw/congbao/470929/2026_580_353-NQ-CP.docx",
+      "sha256": "efb95f21dd7c4c160234e739b4bfb801cbbd6219846c15750705761932ea45a3",
+      "bytes": 128524,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_580_353/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwefIf3V8ukr4MIv3hOBap6bBUV57vNnnHRWp9ErlOGwoCSMhKPrl3G93I0IFWtO6jPiYiexdXuQa56SheQk9WiA~~&file_name=2026_580_353%2fNQ-CP.pdf"
+    }
+  ]
+}

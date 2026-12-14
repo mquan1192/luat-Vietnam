@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42665",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-152-2024-qh15-42665.htm",
+  "fetched_at": "2026-12-13T23:01:43.793989150Z",
+  "page_sha256": "8ffa77efb78c8fc70bd067d16e2088f45c806b676af8c698ac7e48a6018c28c2",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/08/2024",
+    "Ngày hiệu lực": "26/08/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "152/2024/QH15",
+    "Trích yếu": "bầu Viện trưởng Viện kiểm sát nhân dân tối cao nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-42655.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2024-09-05",
+  "files": [
+    {
+      "name": "2024_1033 + 1034_152-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTWI3aOCuTFtAILzqOH0BN_Q6soZ81FaAJ3jBjaufve8RyOJiKmSL-qD8itAQN7HmHeMtUXpzkMXlk9AeAb4WFg~~&file_name=2024_1033+%2b+1034_152-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_1033 + 1034_152-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTWI3aOCuTFtAILzqOH0BN4G-QBRSX9s4nZBGVrZM9D7WgpLBQkeHqx3cEpzD_TcJYw9hpxEn3V0OhPSBDmS1TA~~&file_name=2024_1033+%2b+1034_152-2024-QH15.doc",
+      "path": "raw/congbao/42665/2024_1033---1034_152-2024-QH15.doc",
+      "sha256": "8de2f0f0805c7de84d84eff1308061b03d56ce391866f2728494b5f450422afc",
+      "bytes": 458752,
+      "content_type": "application/msword"
+    }
+  ]
+}

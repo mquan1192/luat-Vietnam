@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1394",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-98-2011-tt-btc-1394.htm",
+  "fetched_at": "2026-12-14T00:14:09.619284901Z",
+  "page_sha256": "2b752a9f11436736b56ee2abc8600f3a7835876e46570fa9b09d005e9273d554",
+  "attrs": {
+    "Công báo": "413 + 414",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "98/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 36/2004/TT-BTC ngày 26/4/2004 của Bộ Tài chính quy định chế độ thu, nộp và quản lý sử dụng lệ phí hợp pháp hóa, chứng nhận lãnh sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/413-414-11559.htm",
+  "cong_bao_title": "Công báo số 413 + 414 ngày 2011-07-22",
+  "files": [
+    {
+      "name": "2011_413 + 414-98_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnO0SX7ma415R0ymISi_EFXIViX_N119yV-sYqwkuNbcrN5SwUx655CcGS7hT5xDk&file_name=2011_413+%2b+414-98_2011_TT-BTC.pdf",
+      "path": "raw/congbao/1394/2011_413---414-98_2011_TT-BTC.pdf",
+      "sha256": "e83a41ea27d80f2df2b10a355c91f2509f394731e6384b8d45bfe49690be81d9",
+      "bytes": 293511,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

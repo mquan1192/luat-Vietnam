@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37396",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-78-nq-cp-37396.htm",
+  "fetched_at": "2026-12-13T23:11:50.203984991Z",
+  "page_sha256": "0bfa0a3bc31389690d20c7ae785c8efcb98967aff8e1b96e530cc854b44c3910",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/06/2022",
+    "Ngày hiệu lực": "18/06/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "78/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 13-NQ/TW ngày 02 tháng 4 năm 2022 của Bộ Chính trị về Phương hướng phát triển kinh tế - xã hội và bảo đảm quốc phòng, an ninh vùng đồng bằng sông Cửu Long đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-37394.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2022-06-30",
+  "files": [
+    {
+      "name": "2022_493 + 494_78-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpuhCatahTBvnDyImbYfzFObuF1V-NviFB-TZFKV_jCgVP8KpNjC1u2_nVFRLYS5r&file_name=2022_493+%2b+494_78-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_493 + 494_78-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpuhCatahTBvnDyImbYfzFF_TLdEFgrAdVA8jO8dGLZV23M6PanO5sg-7fx71kWIF&file_name=2022_493+%2b+494_78-NQ-CP.doc",
+      "path": "raw/congbao/37396/2022_493---494_78-NQ-CP.doc",
+      "sha256": "30c7c15ed86a38f970ae146221735f61356b198e1cd311101c27ebfa8923de82",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

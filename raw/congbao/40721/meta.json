@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40721",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-218-nq-cp-40721.htm",
+  "fetched_at": "2026-12-13T23:05:10.264290674Z",
+  "page_sha256": "c51fa4dbb1119a2e4c581f617b250fd45d69e5c22b43e8e8e8d3d494702ecdcc",
+  "attrs": {
+    "Công báo": "1343 + 1344",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/12/2023",
+    "Ngày hiệu lực": "18/12/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "218/NQ-CP",
+    "Trích yếu": "về việc ban hành Kế hoạch triển khai thi hành Nghị quyết số 99/2023/QH15 ngày 24 tháng 6 năm 2023 của Quốc hội Giám sát chuyên đề về việc huy động, quản lý và sử dụng các nguồn lực phục vụ công tác phòng, chống dịch COVID-19; việc thực hiện chính sách, pháp luật về y tế cơ sở, y tế dự phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1343-1344-40717.htm",
+  "cong_bao_title": "Công báo số 1343 + 1344 ngày 2023-12-28",
+  "files": [
+    {
+      "name": "2023_1343 + 1344_218-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROqGgA-MC_TEmjSB68KJ44D8-6HVO3uUICUdaEK2PZVGssbbxbvHxulJMClBVTK4jcTYh5pXjTkAXW5AZb8e4VA~~&file_name=2023_1343+%2b+1344_218-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_1343 + 1344_218-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROqGgA-MC_TEmjSB68KJ44ABAQwIf8bnnO5FT3_VJGWlG-0buLxX6bVaZrgD-OYXjuSYUqN6_nMdbVaFk4Qq9NQ~~&file_name=2023_1343+%2b+1344_218-NQ-CP.doc",
+      "path": "raw/congbao/40721/2023_1343---1344_218-NQ-CP.doc",
+      "sha256": "9abf9c7220bd9b939c903ceeb46ad034541f397a4d24ea86c53e5d62d6fa73e4",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

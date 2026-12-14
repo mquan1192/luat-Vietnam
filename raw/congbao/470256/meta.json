@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470256",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-216-nq-cp-470256.htm",
+  "fetched_at": "2026-12-13T21:07:04.511326420Z",
+  "page_sha256": "07d862137d7927a3de1ef7061d4e77c5a6c69831a374fe5258845c28bbf4e6d6",
+  "attrs": {
+    "Công báo": "473",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/08/2026",
+    "Ngày hiệu lực": "",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "216/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 7 năm 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-47410.htm",
+  "cong_bao_title": "Công báo số 473 ngày 2026-08-18",
+  "files": [
+    {
+      "name": "2026_473_216/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvmrZakMYxvttX1mzwTOg8pmPtSjk5fjFTuqM3KV4Xjru_XIS9p7HARlpptQOcS-Gs9eSiCvngqPGJaOAlZb7Zg~~&file_name=2026_473_216%2fNQ-CP.docx",
+      "path": "raw/congbao/470256/2026_473_216-NQ-CP.docx",
+      "sha256": "8143e9aa987f534a8a9b5f5c75e138a3c4d13e42ef12b0ecdf3f164c7a9760cb",
+      "bytes": 157214,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_473_216/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvmrZakMYxvttX1mzwTOg8jb2exlWCW0qXiGKO-Y1MNd-Xg8K57HnIytbtfGf2-w5qb-8jKD-KQPgqyJNXELBzg~~&file_name=2026_473_216%2fNQ-CP.pdf"
+    }
+  ]
+}

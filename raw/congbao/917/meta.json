@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "917",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-128-nq-cp-917.htm",
+  "fetched_at": "2026-12-14T00:02:57.385567294Z",
+  "page_sha256": "90cf00a4f2de845de321fee51dd434c7dbed03ec28aa06bd111a068f90f10092",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/12/2013",
+    "Ngày hiệu lực": "23/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "128/NQ-CP",
+    "Trích yếu": "về việc thành lập thị trấn la Ly thuộc huyện Chư Păh và thị trấn Đak Pơ thuộc huyện Đak Pơ, tỉnh Gia Lai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-909.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2014-01-04",
+  "files": [
+    {
+      "name": "2014_21 + 22-128_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9QMeMxLHOxF2VMXKav4EM_17tGBIaaLB0lmeT8Ey-CZHrPRR8guuY7_o7ChrRaue&file_name=2014_21+%2b+22-128_NQ-CP.pdf",
+      "path": "raw/congbao/917/2014_21---22-128_NQ-CP.pdf",
+      "sha256": "10da7b00a5ab67966e722cabffa9f1c3ad5d3d49988c1294035b5c1501b275de",
+      "bytes": 270292,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

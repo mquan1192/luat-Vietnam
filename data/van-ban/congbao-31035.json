@@ -1,0 +1,67 @@
+{
+  "id": "congbao-31035",
+  "so_ky_hieu": "915/NQ-UBTVQH14",
+  "loai": "Nghị quyết",
+  "co_quan": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+  "ngay_ban_hanh": "2020-03-20",
+  "ngay_hieu_luc": "1900-01-01",
+  "trich_yeu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Bạc Liêu khóa IX, nhiệm kỳ 2016 - 2021.",
+  "nguoi_ky": "TÒNG THỊ PHÓNG",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-915-nq-ubtvqh14-31035.htm",
+    "fetched_at": "2026-12-13T23:32:01.050080968Z",
+    "page_sha256": "7d2c5f339913a9f14a23b6191ffb8c752af33887f2799405148245be5ef8166b",
+    "cong_bao": "Công báo số 349 + 350 ngày 2020-04-05",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-31031.htm",
+    "files": [
+      {
+        "name": "2020_349 + 350_915-NQ-UBTVQH14.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0T6h2T74rUOPcJsSSnVDmGBsD8MlG3JWLajwEL6sDALRmRcGXgwLUgfFWzmsFaO3-w58EeRYHk0lF-_Bg1Mi5w~~&file_name=2020_349+%2b+350_915-NQ-UBTVQH14.pdf"
+      },
+      {
+        "name": "2020_349 + 350_915-NQ-UBTVQH14.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0T6h2T74rUOPcJsSSnVDmJDqMqUp_GwCgIYPk1Qi0YEOziH4TOdjRheC-rnV1BjuG4VLnWzxllQPu2cpV6DWGw~~&file_name=2020_349+%2b+350_915-NQ-UBTVQH14.doc",
+        "path": "raw/congbao/31035/2020_349---350_915-NQ-UBTVQH14.doc",
+        "sha256": "1ef3495a96e759138965505d63a87e8d97bdf5c446a356c07fb67d1b6b3e034c",
+        "bytes": 589824,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/915-nq-ubtvqh14-2020.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| ỦY BAN THƯỜNG VỤ QUỐC HỘI Số: 915/NQ-UBTVQH14 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 20 tháng 3 năm 2020 |",
+        "NGHỊ QUYẾT",
+        "Phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân",
+        "tỉnh Bạc Liêu khóa IX, nhiệm kỳ 2016 - 2021",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Tổ chức Quốc hội số 57/2014/QH13;",
+        "Căn cứ Luật Tổ chức chính quyền địa phương số 77/2015/QH13;",
+        "Xét đề nghị của Thường trực Hội đồng nhân dân tỉnh Bạc Liêu tại Tờ trình số 02/TTr-HĐND ngày 11 tháng 3 năm 2020 và đề nghị của Ban Công tác đại biểu tại Tờ trình số 149/TTr-BCTĐB ngày 16 tháng 3 năm 2020,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Bạc Liêu khóa IX, nhiệm kỳ 2016 - 2021 đối với bà Cao Xuân Thu Vân, kể từ ngày 06 tháng 3 năm 2020."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Hội đồng nhân dân, Thường trực Hội đồng nhân dân tỉnh Bạc Liêu và bà Cao Xuân Thu Vân theo trách nhiệm thi hành Nghị quyết này./.",
+        "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI KT. CHỦ TỊCH PHÓ CHỦ TỊCH Tòng Thị Phóng |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

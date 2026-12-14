@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "450",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-89-nq-cp-450.htm",
+  "fetched_at": "2026-12-14T00:06:23.570723725Z",
+  "page_sha256": "04d4c7f74b4bd9228a6afbca3262179ab870c7937c39780f626f461b017745e5",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "28/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "89/NQ-CP",
+    "Trích yếu": "về việc thành lập thị xã Bình Minh và điều chỉnh địa giới hành chính để thành lập các phường thuộc thị xã Bình Minh, tỉnh Vĩnh Long."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-431.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2013-01-10",
+  "files": [
+    {
+      "name": "2013_13 + 14-89_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB2gju7_IfqDoOJkLYv7Q3FlNGTZuwoiskFGDTMahGEwth2q6nAKSb3fSouO6IykU&file_name=2013_13+%2b+14-89_NQ-CP.pdf",
+      "path": "raw/congbao/450/2013_13---14-89_NQ-CP.pdf",
+      "sha256": "08feabace1d969b47fd5ffa8881cb359cb31b03c5154ebb29ce5b3a7cf770dd1",
+      "bytes": 211616,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

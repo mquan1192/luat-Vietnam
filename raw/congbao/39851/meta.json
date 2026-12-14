@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39851",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-106-nq-cp-39851.htm",
+  "fetched_at": "2026-12-13T23:06:28.810149937Z",
+  "page_sha256": "8b66ee4ec8e06cf9e861b63d3712c2261c73cd9e3934b842e557a8c267c0bdf6",
+  "attrs": {
+    "Công báo": "867 + 868",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/07/2023",
+    "Ngày hiệu lực": "18/07/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "106/NQ-CP",
+    "Trích yếu": "về phát triển hợp tác xã nông nghiệp trong tái cơ cấu ngành nông nghiệp và xây dựng nông thôn mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/867-868-39846.htm",
+  "cong_bao_title": "Công báo số 867 + 868 ngày 2023-07-30",
+  "files": [
+    {
+      "name": "2023_867 + 868_106-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmGUzwDL_aY3iXme2u4IY8Kso9vaxqJhFaonXRUzEsa99virC62Pmm4TDgdyeF50a&file_name=2023_867+%2b+868_106-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_867 + 868_106-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmGUzwDL_aY3iXme2u4IY8BduASub1MWWZ5mkShs2fQeDS_8hCnrDDZstknGmqNbl&file_name=2023_867+%2b+868_106-NQ-CP.doc",
+      "path": "raw/congbao/39851/2023_867---868_106-NQ-CP.doc",
+      "sha256": "1db28700d7fe5e33539f79af4aa869e7e336945264d7d25f3a5c6b99b07b8543",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

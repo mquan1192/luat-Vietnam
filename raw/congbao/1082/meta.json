@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1082",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-1973-ct-ttg-1082.htm",
+  "fetched_at": "2026-12-14T00:06:12.574157380Z",
+  "page_sha256": "3119f708c5309074b9c48e58620a6488f8dfc24f7cd113e273f0d9f88999267e",
+  "attrs": {
+    "Công báo": "591+ 592",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "07/11/2011",
+    "Ngày hiệu lực": "07/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1973/CT-TTg",
+    "Trích yếu": "về việc tiếp tục đẩy mạnh việc học tập và làm theo tấm gương đạo đức Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-13247.htm",
+  "cong_bao_title": "Công báo số 591+ 592 ngày 2011-11-19",
+  "files": [
+    {
+      "name": "2011_591+ 592-1973_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROxl1sOwuK8fIzJHboe4jhEl5WtzukikcSbd1TZlubpaeauvXyKE8TFAOazhsqQaL&file_name=2011_591%2b+592-1973_CT-TTg.pdf",
+      "path": "raw/congbao/1082/2011_591--592-1973_CT-TTg.pdf",
+      "sha256": "cedc0f1cc5a8d446b9b7480e83188a78fcf40ebf96528390133efc0fa55d8251",
+      "bytes": 265753,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

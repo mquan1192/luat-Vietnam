@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14056",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-nq-cp-14056.htm",
+  "fetched_at": "2026-12-14T00:08:16.178187971Z",
+  "page_sha256": "dd92a3dbb3e689e8e16752beddf89f52683671ce2e7f30faaa770ebe8d8e0eb3",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/01/2012",
+    "Ngày hiệu lực": "07/01/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "02/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 12 năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-14037.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2012-01-21",
+  "files": [
+    {
+      "name": "2012_107 + 108-02_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmiaZNIOqbVnGu57r3XUzCj_CdymlBMgk6L39djtPs-wtiCgPdrlPLWwbW3C1-x7-&file_name=2012_107+%2b+108-02_NQ-CP.pdf",
+      "path": "raw/congbao/14056/2012_107---108-02_NQ-CP.pdf",
+      "sha256": "ed4fc88147618cc419ca54f1d1533874b1bfb5b1e82ac995e5cac0cf22eaca1f",
+      "bytes": 235203,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33211",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1194-nq-ubtvqh14-33211.htm",
+  "fetched_at": "2026-12-13T23:19:30.855160937Z",
+  "page_sha256": "0391c59fa35e83d663aac625098145a498674fe0975e3da80d575b57ad9c3767",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/01/2021",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1194/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Quảng Nam khóa IX, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-33202.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2021-02-20",
+  "files": [
+    {
+      "name": "2021_309 + 310_1194-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi9zqSr7JmAS-U1xG5J_lLpJG9Eggz_mxtpB9_iJuUL6Ogari6UPP6xVttuqGFMjK-y4rtPda4AaLqIb_Aav6iQ~~&file_name=2021_309+%2b+310_1194-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_309 + 310_1194-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi9zqSr7JmAS-U1xG5J_lLvo7d484wOgCYRfixcgRdqoowG1cSQcuqiz0SD12Yx611XphWENeQtcUnsT3zj1doQ~~&file_name=2021_309+%2b+310_1194-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33211/2021_309---310_1194-NQ-UBTVQH14.doc",
+      "sha256": "09f4ec01d8a06c493af872ac22d4bdc29f77d4ef59b80583fd002c4dbd435210",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

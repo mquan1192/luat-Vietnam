@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45130",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1675-nq-ubtvqh15-45130.htm",
+  "fetched_at": "2026-12-13T22:48:56.260265711Z",
+  "page_sha256": "d9a5d1aa029aa1019b0aa549dbfe385e2222704f127353372a7c2ce0390e5fdb",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1675/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã của thành phố Huế năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-45119.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_803 + 804_1675-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFP01LwvyjLH8ybUbwfM55phIuNs-DveHcWXMHbrn_9RL0pSiRr1OC1FEDn7flryGCBPMIZmMLq12WRPUtB78ew~~&file_name=2025_803+%2b+804_1675-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_803 + 804_1675-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFP01LwvyjLH8ybUbwfM55mrdzT_GIasy6Bt-Nq1t_LmVJIi9R1BmYJYVzsmofsgXzusl1od5PpfzEggMhqvgrQ~~&file_name=2025_803+%2b+804_1675-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45130/2025_803---804_1675-NQ-UBTVQH15.doc",
+      "sha256": "439e6dfbbc4a1c5d489f9c8238b60bc3e5e5a7c56628486b6d16c72fc228cf9f",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

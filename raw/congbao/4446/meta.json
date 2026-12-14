@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4446",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-42-nq-cp-4446.htm",
+  "fetched_at": "2026-12-14T00:15:01.857144932Z",
+  "page_sha256": "69fd8f8499f7a1cbab6e34f169a165e5aa5afa2e0d8f7ea88b01f36f45d219c3",
+  "attrs": {
+    "Công báo": "628 + 629",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/11/2010",
+    "Ngày hiệu lực": "01/11/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "42/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh mở rộng địa giới hành chính thị xã Cao Bằng, thị trấn Quảng Uyên; thành lập các phường thuộc thị xã Cao Bằng, tỉnh Cao Bằng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/628-629-4438.htm",
+  "cong_bao_title": "Công báo số 628 + 629 ngày 2010-11-12",
+  "files": [
+    {
+      "name": "2010_628 + 629-42_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP5vZmyzCvPHyRBHTbKWWdY0dRRAvwJ7aVIxjHg0PitFfRgq3AgQZHy28gu-n-EeV&file_name=2010_628+%2b+629-42_NQ-CP.pdf",
+      "path": "raw/congbao/4446/2010_628---629-42_NQ-CP.pdf",
+      "sha256": "c229490f9e939494995c8dececf0f242280b6c3f37f5da5e8b09257c990dde14",
+      "bytes": 1518339,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

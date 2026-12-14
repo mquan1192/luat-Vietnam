@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34158",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-09-2021-qh15-34158.htm",
+  "fetched_at": "2026-12-13T23:17:02.164963900Z",
+  "page_sha256": "10e42979161c41c5b6c1c542237961e9b4bcbb4cd5c987de702beb6b7c713db4",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/07/2021",
+    "Ngày hiệu lực": "25/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "09/2021/QH15",
+    "Trích yếu": "về Chương trình giám sát của Quốc hội năm 2022"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-34156.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2021-08-19",
+  "files": [
+    {
+      "name": "2021_719 + 720_09-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjTVN9WDCMRvkWVK6yEhuGtUhOK_Bn9NDCyDuIkQ65y1LoSTDc_fjlVqQ_-qO8i57KGCdiozdg10RKqoxQVlDjQ~~&file_name=2021_719+%2b+720_09-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_719 + 720_09-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjTVN9WDCMRvkWVK6yEhuGprxgt8hdFMYK00cS_rbExJbNIZP-tE34Lr7dOolUHHrsytl1O08lOSHD0pl2252rQ~~&file_name=2021_719+%2b+720_09-2021-QH15.doc",
+      "path": "raw/congbao/34158/2021_719---720_09-2021-QH15.doc",
+      "sha256": "b24174526e9077559e87f8c0e06cfc5c6490d79bfa7eb518515d2999275e86eb",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

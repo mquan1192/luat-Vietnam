@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38245",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-69-2022-qh15-38245.htm",
+  "fetched_at": "2026-12-13T23:09:52.920182675Z",
+  "page_sha256": "419812d4b0c14771794069e55d00957f56783f15c6c9f97c9d45e5b2a5f3ae92",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/11/2022",
+    "Ngày hiệu lực": "11/11/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "69/2022/QH15",
+    "Trích yếu": "về dự toán ngân sách nhà nước năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-38244.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2022-12-07",
+  "files": [
+    {
+      "name": "2022_881 + 882_69-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxtHffJ8j1hN4hFRy_w4HNHoDKVO_c56PyhCfMQ6TXN6f4SOMcTp8dyRkP9dsQA94UH4FjO08YNqCOYxthYzHXQ~~&file_name=2022_881+%2b+882_69-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_881 + 882_69-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxtHffJ8j1hN4hFRy_w4HNPvLdGZOsXXYO_7-OiZPkXV5HyAeM5fCqZNBO_102ClCDOzHBr0pXOF_3u1W03_HHA~~&file_name=2022_881+%2b+882_69-2022-QH15.doc",
+      "path": "raw/congbao/38245/2022_881---882_69-2022-QH15.doc",
+      "sha256": "dd6bc39758212290979a375719c66747956002996333c58f963ce960a7945d75",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

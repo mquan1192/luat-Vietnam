@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11514",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-86-nq-cp-11514.htm",
+  "fetched_at": "2026-12-14T00:09:59.557753632Z",
+  "page_sha256": "7b72d083f59a13e1a354b43c3fabcbc7e7cb61f033992336d166966ac71bf309",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/07/2011",
+    "Ngày hiệu lực": "05/07/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "86/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-11507.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2011-07-18",
+  "files": [
+    {
+      "name": "2011_407 + 408-86_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqnKINj1FBC8c11fGDta0o-t01sGCRcvP33UBl0YLmgBuI-WrK6-DXzn5TloN0IwS&file_name=2011_407+%2b+408-86_NQ-CP.pdf",
+      "path": "raw/congbao/11514/2011_407---408-86_NQ-CP.pdf",
+      "sha256": "f1f5e47331372fe16e5ef0edacfb7ebf3ca89528ab8080a6e8bf9cf15e7c24a3",
+      "bytes": 330917,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

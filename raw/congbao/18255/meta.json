@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18255",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-107-2015-qh13-18255.htm",
+  "fetched_at": "2026-12-13T23:58:08.014353307Z",
+  "page_sha256": "ab2f549648c387e90643e76558b372212c613f08483fbbcf92c42b8573346a74",
+  "attrs": {
+    "Công báo": "1211+1212",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC - QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/11/2015",
+    "Ngày hiệu lực": "26/11/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "107/2015/QH13",
+    "Trích yếu": "về thực hiện chế định Thừa phát lại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12111212-18253.htm",
+  "cong_bao_title": "Công báo số 1211+1212 ngày 2015-12-20",
+  "files": [
+    {
+      "name": "107_2015_QH13(12849).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVWtK7lwXPG2fk6BTbCTk51yJ01fFKHf0Fojcj81MWhtFjnr2HWZZQdS6TUUo_X5o&file_name=107_2015_QH13(12849).pdf",
+      "path": "raw/congbao/18255/107_2015_QH13-12849-.pdf",
+      "sha256": "194fa888e83bce0954f2f55ad1d94bce80db911a11703fe71f924bccf574fe8d",
+      "bytes": 860086,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

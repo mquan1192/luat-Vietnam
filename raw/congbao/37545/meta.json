@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37545",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-86-nq-cp-37545.htm",
+  "fetched_at": "2026-12-13T23:11:43.326017430Z",
+  "page_sha256": "708bb04a765ea1fd08815b4ea3e3655ed6680b0c1a78369ff5aad508445d752c",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/07/2022",
+    "Ngày hiệu lực": "11/07/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "86/NQ-CP",
+    "Trích yếu": "về phát triển thị trường vốn an toàn, minh bạch, hiệu quả, bền vững nhằm ổn định kinh tế vĩ mô, huy động nguồn lực phát triển kinh tế - xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-37542.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2022-07-21",
+  "files": [
+    {
+      "name": "2022_609 + 610_86-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjCrAnWAMcQAOaUYnvK6RhyA1RzICUSssfHIPN0dm6eAnDcvwgIVC8SbcyANmyH7&file_name=2022_609+%2b+610_86-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_609 + 610_86-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjCrAnWAMcQAOaUYnvK6Rkb9nAj2fQsBzFG1EQUgGi48P0J79M30XdMLvx_UU8K7&file_name=2022_609+%2b+610_86-NQ-CP.doc",
+      "path": "raw/congbao/37545/2022_609---610_86-NQ-CP.doc",
+      "sha256": "1dda79b3b569c4d2eb05175a72a7c2ac384c6f9be274ccbc7554c2dbe2875e61",
+      "bytes": 631296,
+      "content_type": "application/msword"
+    }
+  ]
+}

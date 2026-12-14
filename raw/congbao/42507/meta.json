@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42507",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1112-nq-ubtvqh15-42507.htm",
+  "fetched_at": "2026-12-13T23:02:47.471402030Z",
+  "page_sha256": "6f6a65aee5bfd92e8d4d35455575c7e809903adf8c9b5ba8900e449bf62aa94b",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/07/2024",
+    "Ngày hiệu lực": "01/08/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1112/NQ-UBTVQH15",
+    "Trích yếu": "phê chuẩn Phó Chủ nhiệm Ủy ban Văn hóa, Giáo dục của Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-42503.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2024-08-17",
+  "files": [
+    {
+      "name": "2024_949 + 950_1112-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUTasrWOZZ7_bppSIcX8medvRNzjyUvWVSCn0xHYGdyuGNNSR-fbdx8x7nBwMVtpvHDUotrrRcBwqvkZV8IjNTQ~~&file_name=2024_949+%2b+950_1112-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2024_949 + 950_1112-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUTasrWOZZ7_bppSIcX8meR_58YzKMZDvhoDtQ-5wtb5bnnvDD3HZsDTC6bYnnhpyrYGqqeKw5HoP23dImGws_w~~&file_name=2024_949+%2b+950_1112-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/42507/2024_949---950_1112-NQ-UBTVQH15.doc",
+      "sha256": "baa86564ba4cd90ac14b940abea80c8cd56c022210764e26b52a10221402ba03",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

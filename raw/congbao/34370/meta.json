@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34370",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-102-nq-cp-34370.htm",
+  "fetched_at": "2026-12-13T23:15:52.558119952Z",
+  "page_sha256": "df61b7885b8bfb3658ca8946411b270283da7760f889f08bb4a8a18278b8ff04",
+  "attrs": {
+    "Công báo": "813 + 814",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/09/2021",
+    "Ngày hiệu lực": "07/09/2021",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "102/NQ-CP",
+    "Trích yếu": "về việc thí điểm thực hiện thanh tra chuyên ngành an toàn thực phẩm tại huyện, quận, thị xã, thành phố của 09 tỉnh, thành phố trực thuộc Trung ương"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/813-814-34365.htm",
+  "cong_bao_title": "Công báo số 813 + 814 ngày 2021-09-19",
+  "files": [
+    {
+      "name": "2021_813 + 814_102-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs2UaLeYF2_RkKf-OgXOA1XVViBWwEw3zOXsdKggT0ZS_WabKiKUvNAOeAMEAXZ_I&file_name=2021_813+%2b+814_102-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_813 + 814_102-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs2UaLeYF2_RkKf-OgXOA1RHPfD7Mh3dHRGW9ZFfGUpJM1xg_a_50CV6BiPZBAlHy&file_name=2021_813+%2b+814_102-NQ-CP.doc",
+      "path": "raw/congbao/34370/2021_813---814_102-NQ-CP.doc",
+      "sha256": "81ca6408aefcf548bd549f45df2ef9f907caa7e8d4338808de3e782eb6522cc9",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

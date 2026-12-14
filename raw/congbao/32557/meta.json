@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32557",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1075-nq-ubtvqh14-32557.htm",
+  "fetched_at": "2026-12-13T23:24:25.887942195Z",
+  "page_sha256": "3568913bab450e6f3830dc693ef8a9c22da2e64191ffe1edd79fe06d275dc210",
+  "attrs": {
+    "Công báo": "1129 + 1130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/11/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1075/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Lào Cai khóa XV, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1129-1130-32544.htm",
+  "cong_bao_title": "Công báo số 1129 + 1130 ngày 2020-12-08",
+  "files": [
+    {
+      "name": "2020_1129 + 1130_1075-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHeqFSRQAAfunXNemjIMymOTgXpyTLgMkh2ncZm_xuyZmBcreOJFMLLaKSGVj3zXUwukveEapygLtq0etHAWvDw~~&file_name=2020_1129+%2b+1130_1075-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1129 + 1130_1075-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHeqFSRQAAfunXNemjIMymD780ad6P3DUNFrArdl-7k0qXtqV-hbG9zY7Ji0jNoTHKcKKWsdPt2G22HLdXu_80g~~&file_name=2020_1129+%2b+1130_1075-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32557/2020_1129---1130_1075-NQ-UBTVQH14.doc",
+      "sha256": "91bf78d8b7b4c1e286a8e5ec8f9ad02044709a1e0e38dbea16b98297d2c9b83c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

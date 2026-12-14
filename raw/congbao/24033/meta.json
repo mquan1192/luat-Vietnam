@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24033",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-51-nq-cp-24033.htm",
+  "fetched_at": "2026-12-13T23:52:05.316303840Z",
+  "page_sha256": "0dea238bc0634583da7cc1310bf07159e4c4023459e563f4e5a253847ae73776",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2017",
+    "Ngày hiệu lực": "19/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "51/NQ-CP",
+    "Trích yếu": "ban hành chương trình hành động của Chính phủ thực hiện Nghị quyết số 07-NQ/TW ngày 18 tháng 11 năm 2016 của Bộ Chính trị về Chủ trương, giải pháp cơ cấu lại ngân sách nhà nước, quản lý nợ công để bảo đảm nền tài chính quốc gia an toàn, bền vững."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-24030.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2017-06-28",
+  "files": [
+    {
+      "name": "2017_469 + 470_51-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLzoIu3malsax2kuo0hsYitCKA-fE4Lq1fuLBnLAzKk3OwuHeac5uweKnM5RZ60Sn&file_name=2017_469+%2b+470_51-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_469 + 470_51-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLzoIu3malsax2kuo0hsYilotFuxGaQGwGgg5eaX285QNzjtgRTLV6QhWpNKyqqxk&file_name=2017_469+%2b+470_51-NQ-CP.doc",
+      "path": "raw/congbao/24033/2017_469---470_51-NQ-CP.doc",
+      "sha256": "61c9e9da2d1e4650ac692712ac035c0c747da9102794420275a170b6c661e4e3",
+      "bytes": 1114112,
+      "content_type": "application/msword"
+    }
+  ]
+}

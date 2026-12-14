@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30185",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-113-nq-cp-30185.htm",
+  "fetched_at": "2026-12-13T23:34:58.110112037Z",
+  "page_sha256": "8022c887906f26403f73e77f176c933ca92df55be684401311c0345f1cba2429",
+  "attrs": {
+    "Công báo": "977 + 978",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/12/2019",
+    "Ngày hiệu lực": "05/12/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "113/NQ-CP",
+    "Trích yếu": "về việc xác định địa giới hành chính giữa tỉnh Kon Tum và tỉnh Gia Lai tại ba khu vực do lịch sử để lại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/977-978-30182.htm",
+  "cong_bao_title": "Công báo số 977 + 978 ngày 2019-12-20",
+  "files": [
+    {
+      "name": "2019_977 + 978_113-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6BU7bqUSN6pJjt99gTVLXNL5i8aa8UZxvxFKx1po1HmKq8ngWoc0zbtoe362KKvf&file_name=2019_977+%2b+978_113-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_977 + 978_113-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6BU7bqUSN6pJjt99gTVLXPjuL1VKQvK9NbadeUgri-IGtD3_7BvjSWU3M4MSGyi7&file_name=2019_977+%2b+978_113-NQ-CP.doc",
+      "path": "raw/congbao/30185/2019_977---978_113-NQ-CP.doc",
+      "sha256": "e4fa3479cced0988213a3be34c131337ce193b18e71e826df9e1bb0c444d9fcb",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34555",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-387-nq-ubtvqh15-34555.htm",
+  "fetched_at": "2026-12-13T23:15:43.655965887Z",
+  "page_sha256": "b25328f14748d8730250ab277b3b1307ccf0053e1a105626ddd85a7efe6733c3",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/09/2021",
+    "Ngày hiệu lực": "01/11/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "387/NQ-UBTVQH15",
+    "Trích yếu": "về việc thành lập thành phố Từ Sơn thuộc tỉnh Bắc Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-34553.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2021-10-16",
+  "files": [
+    {
+      "name": "2021_853 + 854_387-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0DpccH2t7oRB0ZgSUq6hpj3tZ78sfi5TJDVZynISLEiW5sjRcRFfc_fPP7GiGYf1j1hJrjNZDMOXf3vf5aUvbw~~&file_name=2021_853+%2b+854_387-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2021_853 + 854_387-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0DpccH2t7oRB0ZgSUq6hpr2_P8iBv_x0UUopigTO96KOjaJm6ek_QIGnITFxD7LxRPDeBlkRwhqp_A6CybVwLw~~&file_name=2021_853+%2b+854_387-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/34555/2021_853---854_387-NQ-UBTVQH15.doc",
+      "sha256": "39d390bbfbe51dfa8ba0cf20839861239e5dd5803a2a44fbed936732d57b5794",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

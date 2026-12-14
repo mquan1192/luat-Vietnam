@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29344",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-721-nq-ubtvqh14-29344.htm",
+  "fetched_at": "2026-12-13T23:38:58.077203769Z",
+  "page_sha256": "d87d156d8d418923d44221c6bfe03b96bfb5ca0e0f30119391e6b4f015b1475f",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/07/2019",
+    "Ngày hiệu lực": "01/09/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "721/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập phường Lộc Hòa và phường Mỹ Xá thuộc thành phố Nam Định, tỉnh Nam Định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-29336.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2019-07-31",
+  "files": [
+    {
+      "name": "2019_607 + 608_721-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrUvHR_4NZLEydbyYoMkXkOjieiqoij_ozbuSjhBVpU2WNZHxEYpScTQxGorzqTsZUEdGNikhXyZ9RYeKDwxOVA~~&file_name=2019_607+%2b+608_721-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_607 + 608_721-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrUvHR_4NZLEydbyYoMkXkDfyeVPhXXLHh2XX1O8VxzM4D7OjAuQTqZA_f59OPXjSNoqOtZU8bkMX3R_HyQ6aMQ~~&file_name=2019_607+%2b+608_721-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/29344/2019_607---608_721-NQ-UBTVQH14.doc",
+      "sha256": "481ab03b2a1a18f4dbf4ba2e297cd488ac1907ecf3e8dbff425b1de106cc61ea",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

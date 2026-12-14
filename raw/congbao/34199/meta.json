@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34199",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-94-nq-cp-34199.htm",
+  "fetched_at": "2026-12-13T23:16:00.245477235Z",
+  "page_sha256": "a09d35b6b9d8333487e9a5725f59df4f3d68772913b07e88d7798cec1879b5a8",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/08/2021",
+    "Ngày hiệu lực": "20/08/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "94/NQ-CP",
+    "Trích yếu": "phiên họp chuyên đề về xây dựng pháp luật tháng 8 năm 2021"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-34198.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2021-08-28",
+  "files": [
+    {
+      "name": "2021_733 + 734_94-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRYLJrXpaMgyp-GuA1b1-nfK3c18E7N3KdX3u7x0rOWLlEDr-uO4Fb2-OLgptp_Ln&file_name=2021_733+%2b+734_94-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_733 + 734_94-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRYLJrXpaMgyp-GuA1b1-nen9e1hFhxIpxVyc0qmWfFbDjmRPoFcX7AKhVbaIyxBl&file_name=2021_733+%2b+734_94-NQ-CP.doc",
+      "path": "raw/congbao/34199/2021_733---734_94-NQ-CP.doc",
+      "sha256": "4be9d97850bb71ee0c8fc4d2e3d9f9909405a04e8c73e5424ef3ac91f9c25ea2",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

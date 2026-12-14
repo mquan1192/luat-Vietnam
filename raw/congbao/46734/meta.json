@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46734",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-668-2025-nq-cp-46734.htm",
+  "fetched_at": "2026-12-13T22:38:56.205833536Z",
+  "page_sha256": "48366ef0ddc4a57d138c83a0c6f558454bcae1efddfaeb586e6888038028c31f",
+  "attrs": {
+    "Công báo": "1653 + 1654",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/11/2025",
+    "Ngày hiệu lực": "26/11/2025",
+    "Người ký": "BÙI THANH SƠN",
+    "Số, ký hiệu": "66.8/2025/NQ-CP",
+    "Trích yếu": "về tách nội dung bồi thường, hỗ trợ, tái định cư thuộc dự án điện hạt nhân đã được Quốc hội quyết định chủ trương đầu tư thành dự án độc lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1653-1654-46731.htm",
+  "cong_bao_title": "Công báo số 1653 + 1654 ngày 2025-12-08",
+  "files": [
+    {
+      "name": "2025_1653 + 1654_66.8-2025-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq9yRUxpGP2pMAS-kV6U2QUyS2PDlqR73pwboVDyDfl74nbYtrxon4o4vDTWerfP8RMozt17gn9Wo4_SEXklS1g~~&file_name=2025_1653+%2b+1654_66.8-2025-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1653 + 1654_66.8-2025-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq9yRUxpGP2pMAS-kV6U2QTF9vhMGTs4mbtr3URU_76Zm4HxuzIjexzylpJP4f2QjaJ89hdgORHVx7LRPh6LiDA~~&file_name=2025_1653+%2b+1654_66.8-2025-NQ-CP.doc",
+      "path": "raw/congbao/46734/2025_1653---1654_66.8-2025-NQ-CP.doc",
+      "sha256": "2ff50b4591f273e5e9669723fd7e542f7d13800fe2c180f8a207807ff02efc17",
+      "bytes": 482304,
+      "content_type": "application/msword"
+    }
+  ]
+}

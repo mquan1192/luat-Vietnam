@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11003",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-65-2013-qh13-11003.htm",
+  "fetched_at": "2026-12-13T23:58:19.100058241Z",
+  "page_sha256": "c4c83076740ff57c3c7035d723277722749343bf3b7e81a5aa14208faa52686e",
+  "attrs": {
+    "Công báo": "1009+1010",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/11/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "65/2013/QH13",
+    "Trích yếu": "về phát hành bổ sung và phân bổ vốn trái phiếu chính phủ giai đoạn 2014 - 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10091010-11000.htm",
+  "cong_bao_title": "Công báo số 1009+1010 ngày 2013-12-30",
+  "files": [
+    {
+      "name": "2013_1009 + 1010-65_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUC6niQwoDP1dEKrA-q8MCfJ5MGuW6CwHf2teQ6kssGNAKpCsMQBZL41li658uchOOPhs6lkqENFb-WY0udXKgw~~&file_name=2013_1009+%2b+1010-65_2013_QH13.pdf",
+      "path": "raw/congbao/11003/2013_1009---1010-65_2013_QH13.pdf",
+      "sha256": "5b476139390858ee457c36ba7dba7826466a53d7e9d18606729365c38c2efe32",
+      "bytes": 2928330,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

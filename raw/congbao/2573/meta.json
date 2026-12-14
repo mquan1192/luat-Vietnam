@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2573",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-2010-qh12-2573.htm",
+  "fetched_at": "2026-12-14T00:15:46.390178089Z",
+  "page_sha256": "fc0e1c721655b8bcfaccc54db3612cc2671e236ba75c7716b43e0c943b15d072",
+  "attrs": {
+    "Công báo": "558 + 559",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2010",
+    "Ngày hiệu lực": "19/06/2010",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "48/2010/QH12",
+    "Trích yếu": "Chương trình xây dựng luật, pháp lệnh năm 2011, điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2010 và bổ sung Chương trình xây dựng luật, pháp lệnh của Quốc hội nhiệm kỳ khóa XII."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/558-559-2563.htm",
+  "cong_bao_title": "Công báo số 558 + 559 ngày 2010-09-19",
+  "files": [
+    {
+      "name": "2010_558 + 559-48_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDl-rCyJDqAMCyU6YWBH8FF3XDXKZiFZPZz0jNaUThv_rJA2si4KWVmMgWgQZsXih&file_name=2010_558+%2b+559-48_2010_QH12.pdf",
+      "path": "raw/congbao/2573/2010_558---559-48_2010_QH12.pdf",
+      "sha256": "f66d06b1399cda438792ed20828f97eb52e0ce12dc55107892d702ffe9043a7e",
+      "bytes": 240358,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

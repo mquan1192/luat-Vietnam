@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11423",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1037-qd-ttg-11423.htm",
+  "fetched_at": "2026-12-13T23:58:46.069020987Z",
+  "page_sha256": "5f3941f0491e1e866c7e67164d647ebb975144c3cab1d45286d59d0a755a5c74",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/06/2014",
+    "Ngày hiệu lực": "24/06/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1037/QĐ-TTg",
+    "Trích yếu": "phê duyệt điều chỉnh Quy hoạch phát triển hệ thống cảng biển Việt Nam đến năm 2020, định hướng đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-11415.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2014-07-08",
+  "files": [
+    {
+      "name": "2014_651 + 652-1037_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWLaxC8liHEAnZfZZ5fN-Rwbo9KXi0mqaZM0XUjHpnGyTwzPLxAB0IW9Y7ChMXuKa&file_name=2014_651+%2b+652-1037_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11423/2014_651---652-1037_QĐ-TTg.pdf",
+      "sha256": "88c29d8b75712cb63737889b3f4aa4e882a4937ab1c45c87d56ec680250806d2",
+      "bytes": 424531,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

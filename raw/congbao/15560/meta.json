@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15560",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-bao-so-128-tb-vpcp-15560.htm",
+  "fetched_at": "2026-12-14T00:10:32.213037472Z",
+  "page_sha256": "b69af81d8783b7296fbad03fc4477fc85c9c78074b511cbf09f4c3642d3f4fb5",
+  "attrs": {
+    "Công báo": "327 + 328",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông báo",
+    "Ngày ban hành": "05/04/2012",
+    "Ngày hiệu lực": "05/04/2012",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "128/TB-VPCP",
+    "Trích yếu": "kết luận của Thủ tướng Chính phủ Nguyễn Tấn Dũng tại buổi làm việc với Trung ương Hợi Cựu chiến binh Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/327-328-15544.htm",
+  "cong_bao_title": "Công báo số 327 + 328 ngày 2012-04-16",
+  "files": [
+    {
+      "name": "2012_327 + 328-128_TB-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2i5tRT1z47JcbaiPUxSSPDmfbZL6TJyEfzx0mMGtbpEkpobiHPT7bc-9lHbPji9e&file_name=2012_327+%2b+328-128_TB-VPCP.pdf",
+      "path": "raw/congbao/15560/2012_327---328-128_TB-VPCP.pdf",
+      "sha256": "ba14dcb0357ceba8368ee8c1bcef2ee5abe78cfa5c769449426f6ee655a94561",
+      "bytes": 235706,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31050",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-14-ct-ttg-31050.htm",
+  "fetched_at": "2026-12-14T00:19:35.736671964Z",
+  "page_sha256": "c7059e84c74bbdbfa5ddc788c2b7741e69bcd70375a47849a653cb8aee7b5fbf",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "24/03/2020",
+    "Ngày hiệu lực": "07/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "14/CT-TTg",
+    "Trích yếu": "về chính sách hỗ trợ xã ATK, vùng ATK cách mạng trong kháng chiến chống Pháp và chống Mỹ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-31037.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2020-04-07",
+  "files": [
+    {
+      "name": "2020_351 + 352_14-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfjXDL75H1km3iiXQbKskMG4mN6d4kBi-H5chqPQ8mPLlqztgRAKNVmb8k73n5Owh&file_name=2020_351+%2b+352_14-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_351 + 352_14-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfjXDL75H1km3iiXQbKskMOrmO_YiCCS2G4B1AxL3EwJWB5NdvwDcfuCgZt71Qa3B&file_name=2020_351+%2b+352_14-CT-TTg.doc",
+      "path": "raw/congbao/31050/2020_351---352_14-CT-TTg.doc",
+      "sha256": "9499349b8bf993fc58f172a76d4b4cc4d87eaead1cfa180a03a45ee62a651d57",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

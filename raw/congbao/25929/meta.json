@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25929",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-15-nq-cp-25929.htm",
+  "fetched_at": "2026-12-13T23:48:49.900647144Z",
+  "page_sha256": "59451e7431b2d441a4ed0f3cc2d2be7321a63201fac628d2b57d9e951f7a5fcc",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/02/2018",
+    "Ngày hiệu lực": "13/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "15/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Quảng Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-25916.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2018-02-26",
+  "files": [
+    {
+      "name": "2018_409 + 410_15-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNf28tbWyEhAka_OZJUJcqMO4MkztZWZPPYnWV4O4_LKZDT4UI_I0S9O_1sb-K_rp&file_name=2018_409+%2b+410_15-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_409 + 410_15-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNf28tbWyEhAka_OZJUJcqBlRluCDNr1zvNLn1Mv056sO7K_aasXZ8rL5lnHYQ1xd&file_name=2018_409+%2b+410_15-NQ-CP.doc",
+      "path": "raw/congbao/25929/2018_409---410_15-NQ-CP.doc",
+      "sha256": "bdd288cd7479eaa1d608ce6bc11f78b86fe9bde0208a29ed5368286538067c90",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

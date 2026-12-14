@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22431",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-30-nq-cp-22431.htm",
+  "fetched_at": "2026-12-13T23:52:29.842520577Z",
+  "page_sha256": "cbdb8777f210a0e2ee589fadb7797a958378bf3bf71735ff3009d5e26b77b829",
+  "attrs": {
+    "Công báo": "191 + 192",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/03/2017",
+    "Ngày hiệu lực": "07/03/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2017"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/191-192-22425.htm",
+  "cong_bao_title": "Công báo số 191 + 192 ngày 2017-03-18",
+  "files": [
+    {
+      "name": "30_NQ-CP(16953).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb7CqU9X_sqCKbPdEJ2YM8lY8AbUJhSdTtV9XUtR7HBISwq4wgv7UsUFzG6wNKZKN&file_name=30_NQ-CP(16953).pdf",
+      "path": "raw/congbao/22431/30_NQ-CP-16953-.pdf",
+      "sha256": "9a05ad16946951d53602fe14d9f85483e007c07a2818d031fd9269952cdb7e4a",
+      "bytes": 376577,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

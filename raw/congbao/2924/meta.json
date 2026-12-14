@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2924",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-35-ct-ttg-2924.htm",
+  "fetched_at": "2026-12-14T00:24:17.098216040Z",
+  "page_sha256": "8d22d155152cfea42d223bce302f753856e431de4279ac38c17bfd741363219a",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "19/12/2014",
+    "Ngày hiệu lực": "19/12/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "35/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh phong trào thi đua yêu nước chào mừng Đại hội Đảng các cấp tiến tới Đại hội Đảng toàn quốc lần thứ XII, Đại hội Thi đua yêu nước toàn quốc lần thứ IX và các ngày lễ lớn trong năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-2917.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2015-01-05",
+  "files": [
+    {
+      "name": "2015_19 + 20-35_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDpTvnGIv2benayADc7wSNkG-GGNakQwH1cqk3htBpxRacij-GPr9zxBnqa97k-A0&file_name=2015_19+%2b+20-35_CT-TTg.pdf",
+      "path": "raw/congbao/2924/2015_19---20-35_CT-TTg.pdf",
+      "sha256": "1ded81a7703f963427f9365ce726347b48b27fe7822a9417d2aaa24474fd7873",
+      "bytes": 635644,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45223",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-209-2025-qh15-45223.htm",
+  "fetched_at": "2026-12-13T22:45:54.460915839Z",
+  "page_sha256": "cd1d5d4c2245c94dbbd1148b43ebfe626cbdcd7b6977475232a0addeabe7cc2f",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "25/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "209/2025/QH15",
+    "Trích yếu": "miễn nhiệm chức vụ Ủy viên Ủy ban Thường vụ Quốc hội và chức vụ Chủ tịch Hội đồng Dân tộc của Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_209-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGefP5ijg2QYVh5kVvpuyAp5jhjcE2dYn2BtH3bbVBwV7i9bzrWQUruEjboIEETF6PTiGa-ybHgE8vsimo2YhMQ~~&file_name=2025_849+%2b+850_209-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_849 + 850_209-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGefP5ijg2QYVh5kVvpuyAg7D9gzyrOoyVe8qObzs06G927gYGc7MEjpOIB7CNZO70QVsevbbKYwHopEWuuN-8w~~&file_name=2025_849+%2b+850_209-2025-QH15.doc",
+      "path": "raw/congbao/45223/2025_849---850_209-2025-QH15.doc",
+      "sha256": "0ba447d181b3a8ba7d9e1191c67b8dd14ba834572188d8957e1a432035ae8f9e",
+      "bytes": 458752,
+      "content_type": "application/msword"
+    }
+  ]
+}

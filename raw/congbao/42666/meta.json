@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42666",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-153-2024-qh15-42666.htm",
+  "fetched_at": "2026-12-13T23:01:40.553127188Z",
+  "page_sha256": "63fa2077dd017de6d88b0e569b49a0d674fbaf223357d533a42f74e5b88acc6e",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/08/2024",
+    "Ngày hiệu lực": "26/08/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "153/2024/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc bổ nhiệm Phó Thủ tướng Chính phủ nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-42655.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2024-09-05",
+  "files": [
+    {
+      "name": "2024_1033 + 1034_153-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREAhg2UP_cKDkUyVZa80afJvrskhuypMjvTLTkRn8jxYyDrme-Tjyu0iuhyLI8OrA0stX_3OBxK6YuTAfnwYHPA~~&file_name=2024_1033+%2b+1034_153-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_1033 + 1034_153-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREAhg2UP_cKDkUyVZa80afNXuYtAd9rUfWcoH7BJpV-GAdhY6u8sSklMtqG16-A1y2hr0ssT8DFgNh6qsNc6hXA~~&file_name=2024_1033+%2b+1034_153-2024-QH15.doc",
+      "path": "raw/congbao/42666/2024_1033---1034_153-2024-QH15.doc",
+      "sha256": "dcd10c69dc2fb3e2e5c0c72cee8cb87a3a06a51225316ca10c2fca64e6d93b97",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

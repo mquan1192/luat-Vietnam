@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3655",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-81-2014-qh13-3655.htm",
+  "fetched_at": "2026-12-13T23:59:40.744376379Z",
+  "page_sha256": "c30a9f8d196f66be6a849fb8c7e369c18487cb25b233f73264e727f87592b587",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/11/2014",
+    "Ngày hiệu lực": "24/11/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "81/2014/QH13",
+    "Trích yếu": "về việc thi hành Luật tổ chức Tòa án nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-3651.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2015-01-11",
+  "files": [
+    {
+      "name": "2015_43 + 44-81_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVCrhMYL5rrDLl5j7TQStjgiUTQsWPtgYwAoT8YOebTgvzOwM_AkwxVWUNRAO1LFr&file_name=2015_43+%2b+44-81_2014_QH13.pdf",
+      "path": "raw/congbao/3655/2015_43---44-81_2014_QH13.pdf",
+      "sha256": "aef95a98ac8f8ea4b8fb0267fb410f6fd06e8deb167c99618d58a35842fba562",
+      "bytes": 301466,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

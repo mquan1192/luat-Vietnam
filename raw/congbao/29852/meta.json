@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29852",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-780-nq-ubtvqh14-29852.htm",
+  "fetched_at": "2026-12-13T23:37:54.105187512Z",
+  "page_sha256": "5cc6ae8e66f8a6d766575283ba8e85eb42cea88e15f909321f18e7f688016b0f",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/10/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "780/NQ-UBTVQH14",
+    "Trích yếu": "về việc phê chuẩn Trưởng Đoàn đại biểu Quốc hội khóa XIV tỉnh Hà Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-29847.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2019-10-30",
+  "files": [
+    {
+      "name": "2019_851 + 852_780-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGmjEJQfJIWQLU2MlRHI26RHE-1MIyfotn4HXCsfazwNd4Y1tEVr8ZVPZcZ5u3P-AHv5gOnubHIfR2geqdWsYxA~~&file_name=2019_851+%2b+852_780-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_851 + 852_780-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGmjEJQfJIWQLU2MlRHI26f9dB4GW9JNOiORkrlQ9YWfTD9cujnHa24JlVsjS-zrlyaQaGNdkGsm8JnFupIg8PQ~~&file_name=2019_851+%2b+852_780-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/29852/2019_851---852_780-NQ-UBTVQH14.doc",
+      "sha256": "3446f4e725a6adfa7bb004f950c66a9c179dd5949bdb6725a6c6a0e5c6c21cba",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

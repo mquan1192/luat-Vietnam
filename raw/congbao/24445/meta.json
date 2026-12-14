@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24445",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-71-nq-cp-24445.htm",
+  "fetched_at": "2026-12-13T23:51:01.948682981Z",
+  "page_sha256": "411c47e54e2ca54d1525d9a6f75b4bd40165a2f7ce163a8aa54ad0f1821a2047",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/08/2017",
+    "Ngày hiệu lực": "08/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "71/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Chỉ thị số 13-CT/TW ngày 12 tháng 01 năm 2017 của Ban Bí thư Trung ương Đảng về tăng cường sự lãnh đạo của Đảng đối với công tác quản lý, bảo vệ và phát triển rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-24441.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2017-08-22",
+  "files": [
+    {
+      "name": "2017_607 + 608_71-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREMEAJKeSlSFq6kr4LzGhWmLFxyqPQcvfcUB0revDOrhlFUgSvRbUWzj9gZWfvlgH&file_name=2017_607+%2b+608_71-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_607 + 608_71-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREMEAJKeSlSFq6kr4LzGhWn3TdwvTDiZnlW0_KG4p4kYp-yoELbz5ocT7Tg5NibFq&file_name=2017_607+%2b+608_71-NQ-CP.doc",
+      "path": "raw/congbao/24445/2017_607---608_71-NQ-CP.doc",
+      "sha256": "64420bf77824e32e1ef02fb1558279b67642bdd40db5e91bd3d14646e55c0c85",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

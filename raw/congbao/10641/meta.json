@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10641",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-nq-cp-10641.htm",
+  "fetched_at": "2026-12-14T00:01:48.075608828Z",
+  "page_sha256": "09129b4dfff32c8ab686a3bc9805f93cdfaa99b16b8f7482cfb4c7bc199127b5",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/06/2014",
+    "Ngày hiệu lực": "03/06/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "35/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-10633.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2014-06-15",
+  "files": [
+    {
+      "name": "2014_585 + 586-35_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLGGDw-wPRM1eGaOzOihfAmfsIVJIefIUgTyKZRfvyCJpPlX4omcxwqaNPg0wyW1p&file_name=2014_585+%2b+586-35_NQ-CP.pdf",
+      "path": "raw/congbao/10641/2014_585---586-35_NQ-CP.pdf",
+      "sha256": "f616b6396ed1134eeb9c94f0bfd7e2aefa72d2b027cd1223ab966faf4b8fb255",
+      "bytes": 702632,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

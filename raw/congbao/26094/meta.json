@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26094",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-18-nq-cp-26094.htm",
+  "fetched_at": "2026-12-13T23:48:45.421234410Z",
+  "page_sha256": "ca51e8d8d87f4bc7e40ac1d41b758121a75c3deb7e2a19e11fb58ebccf1e85c4",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/03/2018",
+    "Ngày hiệu lực": "08/03/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "18/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-26091.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2018-03-20",
+  "files": [
+    {
+      "name": "2018_457 + 458_18-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLW3zxeP_sGRjR7w8gYPZvAJ8jz9mVeiCUkpqGFnGVvFmJRhPEN5mFPF7YhuXoBol&file_name=2018_457+%2b+458_18-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_457 + 458_18-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLW3zxeP_sGRjR7w8gYPZvLu0H2EbB4Nv0Kh2pITmdz6dCVIYw4v5PAxNE3HoPJvc&file_name=2018_457+%2b+458_18-NQ-CP.doc",
+      "path": "raw/congbao/26094/2018_457---458_18-NQ-CP.doc",
+      "sha256": "8b1c450f8e60754da3313b04d836a3a002027d61a940c1758874f15036dce434",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

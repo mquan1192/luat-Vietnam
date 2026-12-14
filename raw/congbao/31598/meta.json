@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31598",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-118-2020-qh14-31598.htm",
+  "fetched_at": "2026-12-13T23:29:03.338265221Z",
+  "page_sha256": "b174536a91a608ef59f73dca5a3189470b5b9d07235a1441ea9d4185a98fa680",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/06/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "118/2020/QH14",
+    "Trích yếu": "về việc thành lập Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-31596.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2020-07-12",
+  "files": [
+    {
+      "name": "2020_671 + 672_118-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKmD9Fbs4oHXhrjhtqO5Aqt6agPuHcv7dSGmw0LKoo5BUG4SsHlr6W9Mz_aLBo5dw3s1qOjeyPeNaWmFvobTijA~~&file_name=2020_671+%2b+672_118-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_671 + 672_118-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKmD9Fbs4oHXhrjhtqO5AqtC0GJaJa2jc9vsrSyAhZLWX_GP_7hNnRiYA3ZX8yc6klGurc71otT5t4WvVWK4Q2Q~~&file_name=2020_671+%2b+672_118-2020-QH14.doc",
+      "path": "raw/congbao/31598/2020_671---672_118-2020-QH14.doc",
+      "sha256": "a0a861d20889cbace5709352c62a139a2637e2c6ba849223167268bab99faaac",
+      "bytes": 470016,
+      "content_type": "application/msword"
+    }
+  ]
+}

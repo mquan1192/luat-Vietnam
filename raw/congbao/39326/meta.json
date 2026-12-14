@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39326",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-77-nq-cp-39326.htm",
+  "fetched_at": "2026-12-13T23:07:43.097376306Z",
+  "page_sha256": "5cc07ab6d622f623d8803d3f295982df34f30c1681244c3b6795ed8618372f9a",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/05/2023",
+    "Ngày hiệu lực": "12/05/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "77/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 27-NQ/TW ngày 09 tháng 11 năm 2022 của Hội nghị lần thứ sáu Ban Chấp hành Trung ương Đảng khóa XIII về tiếp tục xây dựng và hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam trong giai đoạn mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-39320.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2023-05-25",
+  "files": [
+    {
+      "name": "2023_717 + 718_77-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9NKAvLd2IVP8AYoWLz6tf17i0rxbmvty7F_kCE-y5DPGijrn_EzYuoaSBtrW1Jv0&file_name=2023_717+%2b+718_77-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_717 + 718_77-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9NKAvLd2IVP8AYoWLz6tf9ComSkUIau6XeK_g6N68kgM9FCZX2LIPdx3pgnue-bE&file_name=2023_717+%2b+718_77-NQ-CP.doc",
+      "path": "raw/congbao/39326/2023_717---718_77-NQ-CP.doc",
+      "sha256": "4780b62e2e9188e90860170cfd86c53cbb848f22d3a1710b9778db31dc54e21d",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

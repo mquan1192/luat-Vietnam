@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44209",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-179-2025-qh15-44209.htm",
+  "fetched_at": "2026-12-13T22:54:06.314275903Z",
+  "page_sha256": "b93fd606056428cd3d228262dd64de10f829a2e81c2f8dc383c4d1a6f9885b87",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/02/2025",
+    "Ngày hiệu lực": "18/02/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "179/2025/QH15",
+    "Trích yếu": "về số thành viên Ủy ban Thường vụ Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-44207.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2025-02-28",
+  "files": [
+    {
+      "name": "2025_363 + 364_179-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPAeZqyIxLSuLJXRdjDPxr25tt-OXcdCWDB2K_aTfMjtCfK9p7_Gd7D_iguh4kzAqV9ZNQdAzqjgj_r98qE85zQ~~&file_name=2025_363+%2b+364_179-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_363 + 364_179-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPAeZqyIxLSuLJXRdjDPxrwCUS2rxMoYJHmuyyyfrYRENX0q_w1HcZz38PZFDSnIsOlraOuT463qfVP2zVpNgfA~~&file_name=2025_363+%2b+364_179-2025-QH15.doc",
+      "path": "raw/congbao/44209/2025_363---364_179-2025-QH15.doc",
+      "sha256": "730e1d616cfcb9022b3a12e2f7422ccfa75ab12bc40ff2d7e2853bc1a923320e",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

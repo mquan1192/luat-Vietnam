@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18268",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-105-2015-qh13-18268.htm",
+  "fetched_at": "2026-12-13T23:54:34.749334961Z",
+  "page_sha256": "6eab77e2bd9231c3ec22476f7e307382cb7913351a7acce86152d53cebb2e477",
+  "attrs": {
+    "Công báo": "1207+1208",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/11/2015",
+    "Ngày hiệu lực": "25/11/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "105/2015/QH13",
+    "Trích yếu": "về ngày bầu cử đại biểu Quốc hội khóa XIV và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2016 - 2021; thành lập Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12071208-18267.htm",
+  "cong_bao_title": "Công báo số 1207+1208 ngày 2015-12-18",
+  "files": [
+    {
+      "name": "105_2015_QH13(12831).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQkS4wMbfYX_jCcN8CkLhOqXLZh7u6As0atL9AsGecomShIB8lgddTsETeUK8VEFe&file_name=105_2015_QH13(12831).pdf",
+      "path": "raw/congbao/18268/105_2015_QH13-12831-.pdf",
+      "sha256": "a9bae8cdf5737596e72c218f5190fe2d271406e95de64fd292edb2d95a666c8d",
+      "bytes": 1228073,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

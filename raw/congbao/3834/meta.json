@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3834",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-93-nq-cp-3834.htm",
+  "fetched_at": "2026-12-13T23:59:57.383718201Z",
+  "page_sha256": "7d5ce2f1d95cd51b79fa358cb6decabfb1c01ee0f228983aa676710053f858ab",
+  "attrs": {
+    "Công báo": "1169+1170",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/12/2014",
+    "Ngày hiệu lực": "15/12/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "93/NQ-CP",
+    "Trích yếu": "về một số cơ chế, chính sách phát triển y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11691170-15592.htm",
+  "cong_bao_title": "Công báo số 1169+1170 ngày 2014-12-29",
+  "files": [
+    {
+      "name": "2014_1169+1170-93_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3DuWut8fzExELLtwus0StzGTCB1P3AuM0wAhXgWtNLixY9nErIhmmEA6EQtHNUPC&file_name=2014_1169%2b1170-93_NQ-CP.pdf",
+      "path": "raw/congbao/3834/2014_1169-1170-93_NQ-CP.pdf",
+      "sha256": "e29f5f693262c100115fe9a5dc6e9b0368a5aba2a4876eab4c87004d38213abc",
+      "bytes": 626401,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

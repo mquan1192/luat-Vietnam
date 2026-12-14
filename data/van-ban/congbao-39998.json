@@ -1,0 +1,137 @@
+{
+  "id": "congbao-39998",
+  "so_ky_hieu": "127/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2023-08-14",
+  "ngay_hieu_luc": "2023-08-15",
+  "trich_yeu": "về việc áp dụng cấp thị thực điện tử cho công dân các nước, vùng lãnh thổ; các cửa khẩu quốc tế cho phép người nước ngoài nhập cảnh, xuất cảnh bằng thị thực điện tử.",
+  "nguoi_ky": "Trần Lưu Quang",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-127-nq-cp-39998.htm",
+    "fetched_at": "2026-12-13T23:06:18.524747994Z",
+    "page_sha256": "b9134aef17ecda6e7358bbc33cb426c36711d0305243d3fa2c9a5cd4e7b650f0",
+    "cong_bao": "Công báo số 957 + 958 ngày 2023-08-25",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/957-958-39994.htm",
+    "files": [
+      {
+        "name": "2023_957 + 958_127-NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbResFNrZqgBzO_u1zK0SW8Mnq5THWn1B1T6X-4UbGjX_s781haCZgr2SDMy8yruiTM&file_name=2023_957+%2b+958_127-NQ-CP.pdf"
+      },
+      {
+        "name": "2023_957 + 958_127-NQ-CP.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbResFNrZqgBzO_u1zK0SW8MpyWD3A34xHMZWgAyTPkQP7IYBpCTg1Q0QTmZip_9PRp&file_name=2023_957+%2b+958_127-NQ-CP.doc",
+        "path": "raw/congbao/39998/2023_957---958_127-NQ-CP.doc",
+        "sha256": "ba90d0cd93d95db1220609f72ad7cc9532ad0c9a6ad1b7383ca6fe3f51d6527e",
+        "bytes": 606208,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/127-nq-cp-2023.md",
+  "so_dieu": 5,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "| CHÍNH PHỦ Số: 127/NQ-CP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 14 tháng 8 năm 2023 |",
+        "NGHỊ QUYẾT",
+        "Về việc áp dụng cấp thị thực điện tử cho công dân",
+        "các nước, vùng lãnh thổ; các cửa khẩu quốc tế cho phép",
+        "người nước ngoài nhập cảnh, xuất cảnh bằng thị thực điện tử",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015; Luật sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương ngày 22 tháng 11 năm 2019;",
+        "Căn cứ Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam ngày 16 tháng 6 năm 2014; Luật sửa đổi, bổ sung một số điều của Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam ngày 25 tháng 11 năm 2019;",
+        "Căn cứ Luật sửa đổi, bổ sung một số điều của Luật Xuất cảnh, nhập cảnh của công dân Việt Nam và Luật Nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam ngày 24 tháng 6 năm 2023;",
+        "Theo đề nghị của Bộ trưởng Bộ Công an tại các văn bản số 403/TTr-BCA ngày 12 tháng 7 năm 2023, số 2557/BCA-QLXNC ngày 31 tháng 7 năm 2023 và số 2767/BCA-QLXNC ngày 08 tháng 8 năm 2023;",
+        "Trên cơ sở biểu quyết của Thành viên Chính phủ.",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "tieu_de": "Thực hiện cấp thị thực điện tử cho công dân tất cả các nước, vùng lãnh thổ."
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Danh sách các cửa khẩu quốc tế cho phép người nước ngoài nhập cảnh, xuất cảnh bằng thị thực điện tử, bao gồm:",
+        "I. DANH SÁCH CỬA KHẨU ĐƯỜNG HÀNG KHÔNG",
+        "1. Cửa khẩu Cảng hàng không Nội Bài.",
+        "2. Cửa khẩu Cảng hàng không Tân Sơn Nhất.",
+        "3. Cửa khẩu Cảng hàng không Cam Ranh.",
+        "4. Cửa khẩu Cảng hàng không Đà Nẵng.",
+        "5. Cửa khẩu Cảng hàng không Cát Bi.",
+        "6. Cửa khẩu Cảng hàng không Cần Thơ.",
+        "7. Cửa khẩu Cảng hàng không Phú Quốc.",
+        "8. Cửa khẩu Cảng hàng không Phú Bài.",
+        "9. Cửa khẩu Cảng hàng không Vân Đồn.",
+        "10. Cửa khẩu Cảng hàng không Thọ Xuân.",
+        "11. Cửa khẩu Cảng hàng không Đồng Hới.",
+        "12. Cửa khẩu Cảng hàng không Phù Cát.",
+        "13. Cửa khẩu Cảng hàng không Liên Khương.",
+        "II. DANH SÁCH CỬA KHẨU ĐƯỜNG BỘ",
+        "1. Cửa khẩu quốc tế Tây Trang, tỉnh Điện Biên.",
+        "2. Cửa khẩu quốc tế Móng Cái, tỉnh Quảng Ninh.",
+        "3. Cửa khẩu quốc tế Hữu Nghị, tỉnh Lạng Sơn.",
+        "4. Cửa khẩu quốc tế Lào Cai, tỉnh Lào Cai.",
+        "5. Cửa khẩu quốc tế Na Mèo, tỉnh Thanh Hóa.",
+        "6. Cửa khẩu quốc tế Nậm Cắn, tỉnh Nghệ An.",
+        "7. Cửa khẩu quốc tế Cầu Treo, tỉnh Hà Tĩnh.",
+        "8. Cửa khẩu quốc tế Cha Lo, tỉnh Quảng Bình.",
+        "9. Cửa khẩu quốc tế La Lay, tỉnh Quảng Trị.",
+        "10. Cửa khẩu quốc tế Lao Bảo, tỉnh Quảng Trị.",
+        "11. Cửa khẩu quốc tế Bờ Y, tỉnh Kon Tum.",
+        "12. Cửa khẩu quốc tế Mộc Bài, tỉnh Tây Ninh.",
+        "13. Cửa khẩu quốc tế Xa Mát, tỉnh Tây Ninh.",
+        "14. Cửa khẩu quốc tế Tịnh Biên, tỉnh An Giang.",
+        "15. Cửa khẩu quốc tế đường bộ và đường sông Vĩnh Xương, tỉnh An Giang.",
+        "16. Cửa khẩu quốc tế Hà Tiên, tỉnh Kiên Giang.",
+        "III. DANH SÁCH CỬA KHẨU ĐƯỜNG BIỂN",
+        "1. Cửa khẩu Cảng Hòn Gai, tỉnh Quảng Ninh.",
+        "2. Cửa khẩu Cảng Cẩm Phả, tỉnh Quảng Ninh.",
+        "3. Cửa khẩu Cảng Hải Phòng, thành phố Hải Phòng.",
+        "4. Cửa khẩu Cảng Nghi Sơn, tỉnh Thanh Hóa.",
+        "5. Cửa khẩu Cảng Vũng Áng, tỉnh Hà Tĩnh.",
+        "6. Cửa khẩu Cảng Chân Mây, tỉnh Thừa Thiên Huế.",
+        "7. Cửa khẩu Cảng Đà Nẵng, thành phố Đà Nẵng.",
+        "8. Cửa khẩu Cảng Nha Trang, tỉnh Khánh Hòa.",
+        "9. Cửa khẩu Cảng Quy Nhơn, tỉnh Bình Định.",
+        "10. Cửa khẩu Cảng Dung Quất, tỉnh Quảng Ngãi.",
+        "11. Cửa khẩu Cảng Vũng Tàu, tỉnh Bà Rịa - Vũng Tàu.",
+        "12. Cửa khẩu Cảng Thành phố Hồ Chí Minh, Thành phố Hồ Chí Minh.",
+        "13. Cửa khẩu Cảng Dương Đông, tỉnh Kiên Giang."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Giao Thủ tướng Chính phủ chỉ đạo các cơ quan chức năng thực hiện các biện pháp cần thiết bảo đảm chủ quyền, an ninh quốc gia, trật tự an toàn xã hội trong quá trình triển khai Nghị quyết."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Nghị quyết này có hiệu lực thi hành từ ngày 15 tháng 8 năm 2023, thay thế Nghị quyết số 79/NQ-CP ngày 25 tháng 5 năm 2020 và Nghị quyết số 60/NQ-CP ngày 27 tháng 4 năm 2022."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "5",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ",
+        "KT. THỦ TƯỚNG",
+        "PHÓ THỦ TƯỚNG",
+        "Trần Lưu Quang"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37705",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-570-nq-ubtvqh15-37705.htm",
+  "fetched_at": "2026-12-13T23:11:06.568553450Z",
+  "page_sha256": "b15134a44e6926ed0cc11f1c608ead0e5c12cabf5b50eddd4a0ba75d2177533d",
+  "attrs": {
+    "Công báo": "699 + 700",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/08/2022",
+    "Ngày hiệu lực": "01/10/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "570/NQ-UBTVQH15",
+    "Trích yếu": "về việc thành lập thị xã Chơn Thành và các phường thuộc thị xã Chơn Thành, tỉnh Bình Phước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/699-700-37700.htm",
+  "cong_bao_title": "Công báo số 699 + 700 ngày 2022-08-24",
+  "files": [
+    {
+      "name": "2022_699 + 700_570-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3piNfzoKBHuV4C0ZwVP_11K8COgwB2RmWJHFctBLAlxBTFem-ly-XzGEV8LbB0KecpbVObHOf3XMYFuRT-rffQ~~&file_name=2022_699+%2b+700_570-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2022_699 + 700_570-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3piNfzoKBHuV4C0ZwVP_16x82SEbq3ra8Y_9LF9m1cNaZ5HfrOh7bMufpZCQRX2QzZ_BAXeLT0URa9_6F1Qf-A~~&file_name=2022_699+%2b+700_570-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/37705/2022_699---700_570-NQ-UBTVQH15.doc",
+      "sha256": "63f6998705799d30e80327fb221082f290f335a27b58873bea40d6e10d10b5b4",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

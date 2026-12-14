@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9487",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2012-tt-btttt-9487.htm",
+  "fetched_at": "2026-12-14T00:25:39.516066056Z",
+  "page_sha256": "254fb21bae249be99b8c85c5035f426eeda07517d04b51a0dc8323b12d1eeb15",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "16/2012/TT-BTTTT",
+    "Trích yếu": "quy định phương pháp xác định và chế độ báo cáo giá thành dịch vụ viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-17167.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2012-11-21",
+  "files": [
+    {
+      "name": "2012_659 + 660-16_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvfCnOZpdEe9KjVX35vfYNnEDT3grMSUOOY1xHQbtIDrqwhXPg5i2SDpz_HZ_gR7VrnOmeou2xmJkm_SkOmLSlA~~&file_name=2012_659+%2b+660-16_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/9487/2012_659---660-16_2012_TT-BTTTT.pdf",
+      "sha256": "2e72c76d278cde6e3946d3a05d74dd70fea4c9bb6fa8e1373392ed57b06c5115",
+      "bytes": 311224,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

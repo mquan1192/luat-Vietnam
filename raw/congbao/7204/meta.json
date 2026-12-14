@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7204",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-47-2013-qd-ttg-7204.htm",
+  "fetched_at": "2026-12-13T23:59:29.161412701Z",
+  "page_sha256": "08847be99cd5e45c4c59282c57ab82ff7ee85b5f3e517d63a5248cbb471e5611",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/07/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "47/2013/QĐ-TTg",
+    "Trích yếu": "về việc thành lập, phê duyệt Điều lệ tổ chức và hoạt động của Quỹ phòng, chống tác hại của thuốc lá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-7203.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2013-08-13",
+  "files": [
+    {
+      "name": "2013_475 + 476-47_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtqY-sRWB37pavikXcjcnsgGVbDorTshLlr6J2YqW_z1RAXWuTV04paIMeyZNorPJ&file_name=2013_475+%2b+476-47_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7204/2013_475---476-47_2013_QĐ-TTg.pdf",
+      "sha256": "42e547b6178e4afeca5cd7c48e60fb1c77ef6204c977c47cf9b2d92934b00ed0",
+      "bytes": 427132,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

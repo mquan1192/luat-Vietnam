@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27862",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-149-nq-cp-27862.htm",
+  "fetched_at": "2026-12-13T23:41:55.772842134Z",
+  "page_sha256": "bdac63e3a766af60bd5cc5fced2c9b70fc4a74aa8496598b0c8a827658b72218",
+  "attrs": {
+    "Công báo": "1153 + 1154",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "149/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Bình Phước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1153-1154-27859.htm",
+  "cong_bao_title": "Công báo số 1153 + 1154 ngày 2018-12-26",
+  "files": [
+    {
+      "name": "2018_1153 + 1154_149-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT4woeVLMnbAUl5aohl4nQggUCXZ9Sm6Lje99mk2-GoDLFNiuMHpe7_26JGij0R1kK10FugZKekyapg5ScvuSaw~~&file_name=2018_1153+%2b+1154_149-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_1153 + 1154_149-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT4woeVLMnbAUl5aohl4nQiPSKOiubduu99JH4D_l7tX3eW67Mte0HivLbUpdia1immdeH_g1jgpkGna-Di1Sbg~~&file_name=2018_1153+%2b+1154_149-NQ-CP.doc",
+      "path": "raw/congbao/27862/2018_1153---1154_149-NQ-CP.doc",
+      "sha256": "ce1503a1e8d403d970f8099b7a6ac1f09dc280489df5bbce1d125dfdb890c74a",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

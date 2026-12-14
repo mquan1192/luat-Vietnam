@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30321",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-831-nq-ubtvqh14-30321.htm",
+  "fetched_at": "2026-12-13T23:34:42.602084557Z",
+  "page_sha256": "9a41cc7c86bf773a73642f7b3e7beb90fad4dbee5a594b3d9c07dbeb4bba8335",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "831/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Nghệ An."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-30319.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2020-01-04",
+  "files": [
+    {
+      "name": "2020_15 + 16_831-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsBKo8FlpEL5t2xM4J0UFi_2DX-a6LNNbhY4UFWoUM2U5m_PvN2d63PUnkRBsrfCdoPW8TtQxjZlbjB_1qf39ag~~&file_name=2020_15+%2b+16_831-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_15 + 16_831-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsBKo8FlpEL5t2xM4J0UFi0UO2xa7dm3bdSy-QFxIWef9uNiHB4_gQUs0tZQAMRnsbxRUiAd8nIglQflEfsCHUw~~&file_name=2020_15+%2b+16_831-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30321/2020_15---16_831-NQ-UBTVQH14.doc",
+      "sha256": "f084492e1a6eabefa355b356b19ba6a42c8bb0e6109ade76cb57747e0141ed9c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

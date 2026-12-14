@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44611",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-58-nq-cp-44611.htm",
+  "fetched_at": "2026-12-13T22:51:32.384814233Z",
+  "page_sha256": "362bb48f7f47eb82b0774d95c8bbff6ae643efa169584c759f496d0d4169afbf",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/03/2025",
+    "Ngày hiệu lực": "21/03/2025",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "58/NQ-CP",
+    "Trích yếu": "về giải thể Ủy ban Quản lý vốn nhà nước tại doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-44608.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2025-03-31",
+  "files": [
+    {
+      "name": "2025_609 + 610_58-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA65dl7inrrndryZgJKWnBETU9_VPTOHBvGT1B-5F5PRgZc7V5JnxfMofPJt4s86K&file_name=2025_609+%2b+610_58-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_609 + 610_58-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA65dl7inrrndryZgJKWnBDEHiNyiVP6zsUcPl4fkEYomRGGLo5DianJLzbOixaJl&file_name=2025_609+%2b+610_58-NQ-CP.doc",
+      "path": "raw/congbao/44611/2025_609---610_58-NQ-CP.doc",
+      "sha256": "6a4823c15cab94be088383c0330746220e3799b2260be2ce365f7d35e00dbe65",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

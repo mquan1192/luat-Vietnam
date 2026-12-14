@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33599",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-138-2021-qh14-33599.htm",
+  "fetched_at": "2026-12-13T23:18:46.850795589Z",
+  "page_sha256": "ff10982b12bcaa3be6f858e514453c74a14403b7a54dc0932683cc9c59466f3a",
+  "attrs": {
+    "Công báo": "545 + 546",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/03/2021",
+    "Ngày hiệu lực": "31/03/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "138/2021/QH14",
+    "Trích yếu": "miễn nhiệm một số Phó Chủ tịch Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/545-546-33598.htm",
+  "cong_bao_title": "Công báo số 545 + 546 ngày 2021-04-16",
+  "files": [
+    {
+      "name": "2021_545 + 546_138-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR94euNJMKqQm08s46C_-O-Km7cr0wfeEgMtq3ch6IuZ4HiTfObVERQQZilis9MnMPtBFcoGaDxF4eQ2eamIx8Fw~~&file_name=2021_545+%2b+546_138-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_545 + 546_138-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR94euNJMKqQm08s46C_-O-PI_LStA7wcNDcAMY8jIHTnieJSrowOkm96GbWgt41CthAejtvj82BkySHbNMP8u4w~~&file_name=2021_545+%2b+546_138-2021-QH14.doc",
+      "path": "raw/congbao/33599/2021_545---546_138-2021-QH14.doc",
+      "sha256": "21d04f4644ab845006006a7ac55055e613db84b557b9b6426b8026bf92b3d43f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

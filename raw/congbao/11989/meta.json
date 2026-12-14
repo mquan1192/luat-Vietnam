@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11989",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-04-2011-qh13-11989.htm",
+  "fetched_at": "2026-12-14T00:09:42.957955386Z",
+  "page_sha256": "5f1fcad76bbf04a817effb5467d88dc7e8c2b735ae4707e6139f4b1301bc7bbf",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/08/2011",
+    "Ngày hiệu lực": "03/08/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "04/2011/QH13",
+    "Trích yếu": "phê chuẩn đề nghi của Thủ tướng Chính phủ về việc bổ nhiệm các Phó Thủ tướng Chính phủ, các Bộ trưởng và các thành viên khác của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-11984.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2011-08-19",
+  "files": [
+    {
+      "name": "2011_459 + 460-04_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzN1xJscwM21YrZmwSzNPCLOzi1W9HBXYUGBlNHCN3nOk4h4kK9ITGWIiXrG7XgaD&file_name=2011_459+%2b+460-04_2011_QH13.pdf",
+      "path": "raw/congbao/11989/2011_459---460-04_2011_QH13.pdf",
+      "sha256": "f7a83d5ce091d927505a14e43e2a55b8469875055bb7549d5895a748aa622a04",
+      "bytes": 292814,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

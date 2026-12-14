@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26854",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-84-nq-cp-26854.htm",
+  "fetched_at": "2026-12-13T23:45:26.600679885Z",
+  "page_sha256": "ab9729d84404caaccd33ac011d06a48f18f129fe2eb5061f8b5406073e9e506b",
+  "attrs": {
+    "Công báo": "763 + 764",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/06/2018",
+    "Ngày hiệu lực": "26/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "84/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Hậu Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/763-764-26846.htm",
+  "cong_bao_title": "Công báo số 763 + 764 ngày 2018-07-05",
+  "files": [
+    {
+      "name": "2018_763 + 764_84-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrJ_5lqmk3DO8OIFqKTXVv3U5a3EprCDKm0xSe-8yZbQeQWDcywFEBVBHzdn9TyEV&file_name=2018_763+%2b+764_84-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_763 + 764_84-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrJ_5lqmk3DO8OIFqKTXVv09RPboBD5wlC01_ZHjDckxkrCPDDsUC3YTVGS7OZ6KS&file_name=2018_763+%2b+764_84-NQ-CP.doc",
+      "path": "raw/congbao/26854/2018_763---764_84-NQ-CP.doc",
+      "sha256": "a78384afa3e604fc08bf3c4d3504558b14dfa1688a2738c2bf710ee2ad35a7c5",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

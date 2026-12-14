@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9101",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-28-2014-qd-ttg-9101.htm",
+  "fetched_at": "2026-12-14T00:24:57.974138018Z",
+  "page_sha256": "c097f0591227d430a4320cee3c5e239d3b608df1fbef8054599fbc1094531810",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/04/2014",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "28/2014/QĐ-TTg",
+    "Trích yếu": "quy định về cơ cấu biểu giá bán lẻ điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-9096.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2014-04-17",
+  "files": [
+    {
+      "name": "2014_449 + 450-28_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF7BaPWm_SG495nIFmbYniMzXKkXPYz3hGMCQFiZMLArvWcsV5a7hYlvofjqhirut&file_name=2014_449+%2b+450-28_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9101/2014_449---450-28_2014_QĐ-TTg.pdf",
+      "sha256": "9eb15f355c02461cf9c22fe5a9b100beedf12b0fb5bc2bad01d81183d185f21a",
+      "bytes": 310650,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

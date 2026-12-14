@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33056",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1159-nq-ubtvqh14-33056.htm",
+  "fetched_at": "2026-12-13T23:20:54.931186604Z",
+  "page_sha256": "cc9c440dc8a38f069a1fb4238f4ef4ce0dc0160bfb66e7357eff20dd9100406a",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1159/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Thái Bình khóa XVI, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-33040.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_129 + 130_1159-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-pGRV_0GV3ukQP4LBphTAfoC9j3ftw_Kh_NHTrzTTTNJvM88Wl0fYpVbLUaQpzec8ybCiJdKoD6AT5FeNi0XQQ~~&file_name=2021_129+%2b+130_1159-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_129 + 130_1159-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-pGRV_0GV3ukQP4LBphTAYnvDE6mEaOiEXhw3lC-Q_O9FtP9oTbLUzzLVJu5Mkc171tmuWFfjpEs7aoWBUPFPw~~&file_name=2021_129+%2b+130_1159-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33056/2021_129---130_1159-NQ-UBTVQH14.doc",
+      "sha256": "2df8e591a92e975a6d433a8e17c152a68a16c66f6eb245eff461d4fe613eb139",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

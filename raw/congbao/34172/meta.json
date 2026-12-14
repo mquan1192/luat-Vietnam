@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34172",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-29-2021-qh15-34172.htm",
+  "fetched_at": "2026-12-13T23:16:18.187152072Z",
+  "page_sha256": "f9aa9e3e98ec3a2c9a425b9e927a289e593c1d6b7927250679eb18f1aacb7b00",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2021",
+    "Ngày hiệu lực": "28/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "29/2021/QH15",
+    "Trích yếu": "về Kế hoạch đầu tư công trung hạn giai đoạn 2021 - 2025"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-34166.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2021-08-20",
+  "files": [
+    {
+      "name": "2021_721 + 722_29-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuErLM4_zL61h9E8XJ7qc4qgneVCMpvmn7mV6E99QJFarODIpu8r57dkobW8Gw4niapCmxmDVAue02mBcMFtrQw~~&file_name=2021_721+%2b+722_29-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_721 + 722_29-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuErLM4_zL61h9E8XJ7qc4tunWsHtyWdLGoWBvWcJ7-GcrO6Wnw5DSDAAArfAHr3QmKctq3E9fd9Fqn_tuTUP1g~~&file_name=2021_721+%2b+722_29-2021-QH15.doc",
+      "path": "raw/congbao/34172/2021_721---722_29-2021-QH15.doc",
+      "sha256": "adc60c33900374efe33b12de5eebe87f10d1a21cd792b498f6f7f713b9279d3e",
+      "bytes": 3211264,
+      "content_type": "application/msword"
+    }
+  ]
+}

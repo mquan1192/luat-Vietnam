@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38491",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-30-2022-ubtvqh15-38491.htm",
+  "fetched_at": "2026-12-13T23:09:05.163528960Z",
+  "page_sha256": "be4c6bd8096a3640a820839b0ed872da8f28b3fd7ee8ce5a18f84a419f645d90",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "30/2022/UBTVQH15",
+    "Trích yếu": "về mức thuế bảo vệ môi trường đối với xăng, dầu, mỡ nhờn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-38490.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2023-01-18",
+  "files": [
+    {
+      "name": "2023_35 + 36_30-2022-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt8jilzagCZhULqrdwm0G7dyOd3OGmPlkxKEa7OWSLgDVnhNQAExiyWgHAG_p4kzb_IRgpjVwaykHUHkMa-tI5A~~&file_name=2023_35+%2b+36_30-2022-UBTVQH15.pdf"
+    },
+    {
+      "name": "2023_35 + 36_30-2022-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt8jilzagCZhULqrdwm0G7eOyK-abYTGeQm5LZT4AQiNAYQnG2FjNQ7Wfhtvb13C9hC-J6aDm--4UI47ltlp9qg~~&file_name=2023_35+%2b+36_30-2022-UBTVQH15.doc",
+      "path": "raw/congbao/38491/2023_35---36_30-2022-UBTVQH15.doc",
+      "sha256": "2a874a36187132c4e1788e748e49c9fdf79ffd10329997eb6a76eff8abceec0a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

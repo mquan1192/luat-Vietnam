@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32854",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-nq-cp-32854.htm",
+  "fetched_at": "2026-12-13T23:19:57.890409064Z",
+  "page_sha256": "e83457d5a9f3468d076cf7b6e8d46f3cf1f8f3045556cb95d25d53790a3d5d99",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/01/2021",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "02/NQ-CP",
+    "Trích yếu": "về tiếp tục thực hiện những nhiệm vụ, giải pháp chủ yếu cải thiện môi trường kinh doanh, nâng cao năng lực cạnh tranh quốc gia năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-32846.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2021-01-10",
+  "files": [
+    {
+      "name": "2021_33 + 34_02-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZwdNJuOFHgEsXOtSQgRkJbjTwfh8kFU7Fl3TgII3uuFAaAjZT_TfvrQn5F6RbUu8&file_name=2021_33+%2b+34_02-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_33 + 34_02-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZwdNJuOFHgEsXOtSQgRkJQzsGawfBmqA2wluiBel__GolMYWGgOBF88XnGi5BkNP&file_name=2021_33+%2b+34_02-NQ-CP.doc",
+      "path": "raw/congbao/32854/2021_33---34_02-NQ-CP.doc",
+      "sha256": "0798fe2424cdae52717d0a649b2e9fae99e9fc2e9aac566a3cdcb9137e39f1b3",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

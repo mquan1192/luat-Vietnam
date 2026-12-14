@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44900",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-140-nq-cp-44900.htm",
+  "fetched_at": "2026-12-13T22:50:28.145302853Z",
+  "page_sha256": "5c67c715a9d056e9bcf688b34038346e0d84348e8f37731385541b638dc81894",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/05/2025",
+    "Ngày hiệu lực": "17/05/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "140/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 66-NQ/TW ngày 30 tháng 4 năm 2025 của Bộ Chính trị về đổi mới công tác xây dựng và thi hành pháp luật đáp ứng yêu cầu phát triển đất nước trong kỷ nguyên mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-44895.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2025-05-29",
+  "files": [
+    {
+      "name": "2025_713 + 714_140-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdo8WHz5sWndKFSaYEQzd6HKFmUWuOUJP47G0Z98fPvQQlVzgbOvUjrJmPWbf-X4i&file_name=2025_713+%2b+714_140-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_713 + 714_140-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdo8WHz5sWndKFSaYEQzd6MvlriKazpB9oZIBGrZh_LvfR13FhoihjM0SfR4w5okY&file_name=2025_713+%2b+714_140-NQ-CP.doc",
+      "path": "raw/congbao/44900/2025_713---714_140-NQ-CP.doc",
+      "sha256": "4e86e038628ba5f08044a12797f7bda65e3cf55983d3585e64e97ed262097409",
+      "bytes": 245760,
+      "content_type": "application/msword"
+    }
+  ]
+}

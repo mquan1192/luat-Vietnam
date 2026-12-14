@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37582",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-85-nq-cp-37582.htm",
+  "fetched_at": "2026-12-13T23:11:45.801455062Z",
+  "page_sha256": "fc94219c0a5eaefb7ed0119bf786add78f5afb08278298707e16466f5a004ef3",
+  "attrs": {
+    "Công báo": "633 + 634",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/07/2022",
+    "Ngày hiệu lực": "09/07/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "85/NQ-CP",
+    "Trích yếu": "hội nghị trực tuyến Chính phủ với địa phương và Phiên họp Chính phủ thường kỳ tháng 6 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/633-634-37581.htm",
+  "cong_bao_title": "Công báo số 633 + 634 ngày 2022-07-30",
+  "files": [
+    {
+      "name": "2022_633 + 634_85-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMKAEDaVrTeRqp3r34aMJR415nKSBwG7mTpuu8c_SLlB44RtC-xjJJ8dQw2Dv-9Id&file_name=2022_633+%2b+634_85-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_633 + 634_85-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMKAEDaVrTeRqp3r34aMJR7RLfIJPvYJVB7kg0dzh_2e3fCn5_FY0mYxKc1MSo3P9&file_name=2022_633+%2b+634_85-NQ-CP.doc",
+      "path": "raw/congbao/37582/2022_633---634_85-NQ-CP.doc",
+      "sha256": "cc586eb5a062d73e19a244fd9bb0a43894a6eab59b5a30dd2219a33e20ae4749",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

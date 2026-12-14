@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30659",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-860-nq-ubtvqh14-30659.htm",
+  "fetched_at": "2026-12-13T23:33:33.173448866Z",
+  "page_sha256": "9f6606448b5a982d0893de5e1f9e512a20e99a12bcc6b2887452edd0e9d4c61a",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/01/2020",
+    "Ngày hiệu lực": "01/02/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "860/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Vĩnh Long."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-30653.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2020-02-12",
+  "files": [
+    {
+      "name": "2020_205 + 206_860-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJlDFmf9hbzJ1mSNRKD53JmCysc4OczPcmGwqm-TL1Cn_KYFegA-hgfZYTvquyQnewiI8HxX33EH-k7DfSgOTig~~&file_name=2020_205+%2b+206_860-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_205 + 206_860-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJlDFmf9hbzJ1mSNRKD53JrpXaUmbfwmKD4gnsQLaXCpBS-41Af8P1Q3aQNQLNpDZwN1085WKT5xMR76FMgCjzg~~&file_name=2020_205+%2b+206_860-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30659/2020_205---206_860-NQ-UBTVQH14.doc",
+      "sha256": "326700af039238de6ad98f232dd458bca1ce1ab8504cb0eebb7d483b46320f58",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

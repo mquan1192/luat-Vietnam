@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20004",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1211-2016-ubtvqh13-20004.htm",
+  "fetched_at": "2026-12-13T23:30:19.387016639Z",
+  "page_sha256": "045440f88c10dd09ca7d8ce417f2a0ae28fb14becdd4235f884700251b7c4e05",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/05/2016",
+    "Ngày hiệu lực": "25/05/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1211/2016/UBTVQH13",
+    "Trích yếu": "về tiêu chuẩn của đơn vị hành chính và phân loại đơn vị hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-20000.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2016-07-11",
+  "files": [
+    {
+      "name": "1211_2016_UBTVQH13(14475).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnqB5hHbIBkRu5oKjpeTg1RxVcsOyn9GUbUTjR5zmiF6nQ3DJqjb43NWaNz0sr9a2&file_name=1211_2016_UBTVQH13(14475).pdf",
+      "path": "raw/congbao/20004/1211_2016_UBTVQH13-14475-.pdf",
+      "sha256": "f6223a0b8d8c6a2a26e4872759aeb4eb92e139d074ea0174823b4126cb724884",
+      "bytes": 9325381,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

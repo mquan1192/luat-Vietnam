@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32023",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-126-nq-cp-32023.htm",
+  "fetched_at": "2026-12-13T23:27:45.303105991Z",
+  "page_sha256": "4df9f1c067d7650edd2ff31808528b3801c6b352dfd8a206814f02b218cef86b",
+  "attrs": {
+    "Công báo": "877 + 878",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/09/2020",
+    "Ngày hiệu lực": "04/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "126/NQ-CP",
+    "Trích yếu": "xây dựng Nghị định thay thế Nghị định số 36/2009/NĐ-CP ngày 15 tháng 4 năm 2009 của Chính phủ về quản lý, sử dụng pháo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-32018.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2020-09-16",
+  "files": [
+    {
+      "name": "2020_877 + 878_126-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx5y5XzCUd50jLdXgfgaH3X5RJmhQIDantHvSb1Nwe1AFJZAvjRmNGMD4_DD0UVE2&file_name=2020_877+%2b+878_126-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_877 + 878_126-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx5y5XzCUd50jLdXgfgaH3a7i5e4iCdkPlieHZDNEUr7MRoxXKO_FjeoXWAVYjF3S&file_name=2020_877+%2b+878_126-NQ-CP.doc",
+      "path": "raw/congbao/32023/2020_877---878_126-NQ-CP.doc",
+      "sha256": "20192d75c17e63e6a7401c5e30909d31a3e3770631f8c0460f92b915323170c5",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24850",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-97-nq-cp-24850.htm",
+  "fetched_at": "2026-12-13T23:50:35.877636366Z",
+  "page_sha256": "c7c964585c7c4a2ff0b77f4dafa60f7ba74f285ed55f700b0f86b9b09d949842",
+  "attrs": {
+    "Công báo": "769 + 770",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "02/10/2017",
+    "Ngày hiệu lực": "02/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "97/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 12-NQ/TW ngày 03 tháng 6 năm 2017 của Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 5 khóa XII về tiếp tục cơ cấu lại, đổi mới và nâng cao hiệu quả doanh nghiệp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/769-770-24844.htm",
+  "cong_bao_title": "Công báo số 769 + 770 ngày 2017-10-14",
+  "files": [
+    {
+      "name": "2017_769 + 770_97-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKEr8sbaNdlVamtOQ4atRai4V3FmHRhYHFIhsNxD81yzVnd__VTKm7573s3xF0GHv&file_name=2017_769+%2b+770_97-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_769 + 770_97-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKEr8sbaNdlVamtOQ4atRal2Zw3aWLDoZNZaKsOByxTDavrBb4SJbrCq7sgVix6ED&file_name=2017_769+%2b+770_97-NQ-CP.doc",
+      "path": "raw/congbao/24850/2017_769---770_97-NQ-CP.doc",
+      "sha256": "228e61ec2ea5460f7c4ae3a2b4658d601c7f26a7f59cc84c21bc9186f1ae2f24",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

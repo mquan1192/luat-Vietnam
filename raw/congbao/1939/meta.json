@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1939",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-30-nq-cp-1939.htm",
+  "fetched_at": "2026-12-14T00:15:36.647247316Z",
+  "page_sha256": "5ad0b102d3ea71faadd9e422a649f5a2fa02bff26e036e5f95ff76c8b8f3f902",
+  "attrs": {
+    "Công báo": "499 + 500",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/08/2010",
+    "Ngày hiệu lực": "08/08/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "30/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 7 năm 2010."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-1921.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2010-08-21",
+  "files": [
+    {
+      "name": "2010_499 + 500-30_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7B-iMpY0Lw6SToHOyoaE_KBQN3YjBkuFc6mLzdhlQPH0ukFMs5_AatKxDf4Bh2B0&file_name=2010_499+%2b+500-30_NQ-CP.pdf",
+      "path": "raw/congbao/1939/2010_499---500-30_NQ-CP.pdf",
+      "sha256": "ec378adb730004e5be7fe7dc153db3128a043ea8892f2ee77ebdca86dfb74797",
+      "bytes": 322916,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

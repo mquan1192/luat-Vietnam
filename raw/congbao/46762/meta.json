@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46762",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-669-2025-nq-cp-46762.htm",
+  "fetched_at": "2026-12-13T22:38:42.889074667Z",
+  "page_sha256": "3727a82eb74e764abe3c03ec200684a988de14766e75e90d96003840fa0e9fe9",
+  "attrs": {
+    "Công báo": "1689 + 1690",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/12/2025",
+    "Ngày hiệu lực": "28/02/2027",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "66.9/2025/NQ-CP",
+    "Trích yếu": "xử lý khó khăn, vướng mắc trong quy định về trách nhiệm xây dựng, quản lý Cơ sở dữ liệu quốc gia về xử lý vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1689-1690-46761.htm",
+  "cong_bao_title": "Công báo số 1689 + 1690 ngày 2025-12-18",
+  "files": [
+    {
+      "name": "2025_1689 + 1690_66.9-2025-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXfaxpT8Jjj4vIvY-CSB8CYGfDxOWHxy7rFNpV6fvcYaqKvWrnd337lfYBTMuQASHCs0_630SqEA6UcUH3RywHw~~&file_name=2025_1689+%2b+1690_66.9-2025-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1689 + 1690_66.9-2025-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXfaxpT8Jjj4vIvY-CSB8CcDZL9SzNP4jPxNsQWwm-mldFTTN48tC82XHY93Z5s_A8ytDn6IpnmzuUNPhg44FeA~~&file_name=2025_1689+%2b+1690_66.9-2025-NQ-CP.doc",
+      "path": "raw/congbao/46762/2025_1689---1690_66.9-2025-NQ-CP.doc",
+      "sha256": "64ada3c1071d8bcedc55a55330ddfd4e54c78cb47dbf6f0d6db9bf96081cf1a9",
+      "bytes": 514560,
+      "content_type": "application/msword"
+    }
+  ]
+}

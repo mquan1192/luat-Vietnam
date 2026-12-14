@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4343",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2011-nq-hdtp-4343.htm",
+  "fetched_at": "2026-12-14T00:00:13.003663666Z",
+  "page_sha256": "0e842a122fa044e5deb134598ba5eab30ebd294ba84b2dc7b82dfefda72d90fd",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/07/2011",
+    "Ngày hiệu lực": "29/07/2011",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "02/2011/NQ-HĐTP",
+    "Trích yếu": "hướng dẫn thi hành một số quy định của Luật Tố tụng hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-11960.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2011-08-16",
+  "files": [
+    {
+      "name": "2011_455 + 456-02_2011_NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTMGrYRs3E4q09vBdoHq1DeTmbMM3qyueIGX-nPnHz9m7VZj7KSOC39fxlDQiXFCj&file_name=2011_455+%2b+456-02_2011_NQ-H%c4%90TP.pdf",
+      "path": "raw/congbao/4343/2011_455---456-02_2011_NQ-HĐTP.pdf",
+      "sha256": "6ed0201cf13989f9b741a5080f4c0846b66a1bb3bf70614321809196bcc86a0d",
+      "bytes": 596881,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

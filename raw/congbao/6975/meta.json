@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6975",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-86-nq-cp-6975.htm",
+  "fetched_at": "2026-12-14T00:04:05.022202647Z",
+  "page_sha256": "c34e09551e9fa1d54401b4689df9a139ea67888ce74e4223066f572866822bd2",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/07/2013",
+    "Ngày hiệu lực": "19/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "86/NQ-CP",
+    "Trích yếu": "về việc thành lập phường Vĩnh Nguơn thuộc thị xã Châu Đốc và thành lập thành phố Châu Đốc thuộc tỉnh An Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-6964.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2013-07-31",
+  "files": [
+    {
+      "name": "2013_443+ 444-86_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo6kftJHqt6gxa-4CpxeZy1AMmE_DuGgSlYdhtWlVsY0c-dyU1gSKcDDFRE1ZUg76&file_name=2013_443%2b+444-86_NQ-CP.pdf",
+      "path": "raw/congbao/6975/2013_443--444-86_NQ-CP.pdf",
+      "sha256": "6c46764a253e6d3f8b77e0f58d3a09cc9dcdd91c227079f5c3744801ae721e70",
+      "bytes": 355259,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39094",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-nq-cp-39094.htm",
+  "fetched_at": "2026-12-13T23:08:12.174007200Z",
+  "page_sha256": "563e397afeeafdc649544a4522fe8f241a2ce214adf341a0201ba2a9ee8df374",
+  "attrs": {
+    "Công báo": "625 + 626",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/03/2023",
+    "Ngày hiệu lực": "07/03/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "31/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/625-626-39093.htm",
+  "cong_bao_title": "Công báo số 625 + 626 ngày 2023-03-22",
+  "files": [
+    {
+      "name": "2023_625 + 626_31-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN6TyPbW5lzrx_Tc6JflLmpExI5hbYtijWWJUsPY1TKY6OcC0rxmFmwhqNb-ldA5i&file_name=2023_625+%2b+626_31-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_625 + 626_31-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN6TyPbW5lzrx_Tc6JflLmkxWONUfgiN7GW0OHG2IN6qm8yyXHdRwaPqaRKguSEDe&file_name=2023_625+%2b+626_31-NQ-CP.doc",
+      "path": "raw/congbao/39094/2023_625---626_31-NQ-CP.doc",
+      "sha256": "3bad634857862ff1a922bf55db04a7f17a4fd8573dd2cc92b36b030ed547237d",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

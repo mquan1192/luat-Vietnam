@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6952",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-2407-ct-ttg-6952.htm",
+  "fetched_at": "2026-12-14T00:27:39.569983626Z",
+  "page_sha256": "98c2fd06e7e5c47455560189fa7ac5b5c5bb4dbe7281225ea3bcd523ac11548c",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "30/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "2407/CT-TTg",
+    "Trích yếu": "về việc đẩy nhanh tiến độ sắp xếp lại, xử lý nhà, đất thuộc sở hữu Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-6927.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2011-01-13",
+  "files": [
+    {
+      "name": "2011_51 + 52-2407_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8UbofAzl95N_Q4ZTjwB-odkigu6wW4_WSMSm8vGx6IM8XDNJ5TczV0FPDUznVbdL&file_name=2011_51+%2b+52-2407_CT-TTg.pdf",
+      "path": "raw/congbao/6952/2011_51---52-2407_CT-TTg.pdf",
+      "sha256": "f766e69e75b71143561e741be720e8844cf04dc9f5544dc16f877313a422ec5d",
+      "bytes": 268035,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

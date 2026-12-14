@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46208",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-05-2025-nq-cp-46208.htm",
+  "fetched_at": "2026-12-13T22:42:42.461482995Z",
+  "page_sha256": "1d97d0b389cb23ef4f94d60ccb6a0292a4b3bdc92868efe05c8bad543d72bc53",
+  "attrs": {
+    "Công báo": "1381 + 1382",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/09/2025",
+    "Ngày hiệu lực": "09/09/2025",
+    "Người ký": "NGUYỄN TẤN DŨNG - HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "05/2025/NQ-CP",
+    "Trích yếu": "về việc triển khai thí điểm thị trường tài sản mã hóa tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1381-1382-46207.htm",
+  "cong_bao_title": "Công báo số 1381 + 1382 ngày 2025-09-24",
+  "files": [
+    {
+      "name": "2025_1381 + 1382_05-2025-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdwgqmXQCrlso_UEECUhP4OnPwAfHUsKhRNtQID-fNx4ESD_hVNb7IgZUMRu-yW0sU0G8fmdB-5wdzHPfQhaB3A~~&file_name=2025_1381+%2b+1382_05-2025-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1381 + 1382_05-2025-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdwgqmXQCrlso_UEECUhP4LlRzvRW12TTqca2QMD2kDSZw7dffJ_z7yX-HJuf1Zm9VOIIusEtcy4QrVeZI22lUg~~&file_name=2025_1381+%2b+1382_05-2025-NQ-CP.doc",
+      "path": "raw/congbao/46208/2025_1381---1382_05-2025-NQ-CP.doc",
+      "sha256": "d30a617e01003b62e7cbe43b79714209ccbb83eabc01d49c0b171dade8622207",
+      "bytes": 866816,
+      "content_type": "application/msword"
+    }
+  ]
+}

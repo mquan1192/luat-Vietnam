@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32297",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1025-nq-ubtvqh14-32297.htm",
+  "fetched_at": "2026-12-13T23:26:43.179717989Z",
+  "page_sha256": "b942c62e20e8f65a0ee942bc0855f699245361d8fcce5c5029f3894a947020b8",
+  "attrs": {
+    "Công báo": "1013 + 1014",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/10/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1025/NQ-UBTVQH14",
+    "Trích yếu": "về việc bổ sung kinh phí mua bù gạo dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1013-1014-32291.htm",
+  "cong_bao_title": "Công báo số 1013 + 1014 ngày 2020-11-01",
+  "files": [
+    {
+      "name": "2020_1013 + 1014_1025-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYrOlBemUnV2wJltjZDUwzxpHbEnhdW40PENeHzwUm9te14GT0wTKFPt4W64-KOxIW0y78B1T30ZkVBcagNMjCA~~&file_name=2020_1013+%2b+1014_1025-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1013 + 1014_1025-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYrOlBemUnV2wJltjZDUwz33-ItjYSJyUTIKU5MGy0hFKbZQf--sE5g5fuhjr8jhEQ4rP2SfHpvIO3sUjYktOKw~~&file_name=2020_1013+%2b+1014_1025-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32297/2020_1013---1014_1025-NQ-UBTVQH14.doc",
+      "sha256": "81f6d45f4335203d53b11b3982aef803756e3ae0f08ca58a3492135a2b541893",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

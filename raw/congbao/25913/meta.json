@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25913",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-139-nq-cp-25913.htm",
+  "fetched_at": "2026-12-13T23:49:10.834156179Z",
+  "page_sha256": "07015ad2230711e98c2c9db54996ba212a35be5fa63abd4b5ed3532057232da6",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2017",
+    "Ngày hiệu lực": "31/12/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "139/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 20-NQ/TW ngày 25 tháng 10 năm 2017 của Hội nghị lần thứ sáu Ban Chấp hành Trung ương Đảng khóa XII về tăng cường công tác bảo vệ, chăm sóc và nâng cao sức khỏe nhân dân trong tình hình mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-25909.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2018-02-25",
+  "files": [
+    {
+      "name": "2018_407 + 408_139-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2K02G7UzS6d0D5TH70L8mL1_UtLwCQ0Bf9pgFLrxA5aMwXfYVEzedle1czSm9Ob4&file_name=2018_407+%2b+408_139-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_407 + 408_139-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2K02G7UzS6d0D5TH70L8mCUdEyDGxnvX-87YBMKv7ty5UJ2gX2EUrYRI2FT-Mdzp&file_name=2018_407+%2b+408_139-NQ-CP.doc",
+      "path": "raw/congbao/25913/2018_407---408_139-NQ-CP.doc",
+      "sha256": "beccf112029ec0fef39ac96e64b56c33a1c8805d6ecd6ee49a1e907f8d7d6f2d",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

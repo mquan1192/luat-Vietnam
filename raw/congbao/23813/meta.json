@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23813",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-20-ct-ttg-23813.htm",
+  "fetched_at": "2026-12-14T00:22:02.023780805Z",
+  "page_sha256": "f91db1953cfe9c1fb9173537f5518d3226e35e6bd67cfd8825413d23b4a15ccf",
+  "attrs": {
+    "Công báo": "385 + 386",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "17/05/2017",
+    "Ngày hiệu lực": "17/05/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "20/CT-TTg",
+    "Trích yếu": "về việc chấn chỉnh hoạt động thanh tra, kiểm tra đối với doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/385-386-23811.htm",
+  "cong_bao_title": "Công báo số 385 + 386 ngày 2017-05-30",
+  "files": [
+    {
+      "name": "2017_385 + 386_20-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSQPSG34M7jGIeyHETFZvdfTlAQRL45V4alk2KVgZqbkaVGDjmLXrYZK9DCugqq7M&file_name=2017_385+%2b+386_20-CT-TTg.pdf"
+    },
+    {
+      "name": "2017_385 + 386_20-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSQPSG34M7jGIeyHETFZvdf-BbAOFOyilwGpjNHPtxRTZGLUKj2r4CdX8UIotUtqF&file_name=2017_385+%2b+386_20-CT-TTg.doc",
+      "path": "raw/congbao/23813/2017_385---386_20-CT-TTg.doc",
+      "sha256": "bffe9a6d3157ae9efbf658fdaca1ae5299d5815d7fd8059106280d2e66cde441",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32555",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1073-nq-ubtvqh14-32555.htm",
+  "fetched_at": "2026-12-13T23:24:31.405000185Z",
+  "page_sha256": "73d0a6b4454d64bb7649f003fc572330964b00ca5cf5871da3a703b32486fae3",
+  "attrs": {
+    "Công báo": "1129 + 1130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/11/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1073/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Gia Lai khóa XI, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1129-1130-32544.htm",
+  "cong_bao_title": "Công báo số 1129 + 1130 ngày 2020-12-08",
+  "files": [
+    {
+      "name": "2020_1129 + 1130_1073-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvaR4cjI7qSMm__iMgkAjYupodzrOWOzTut9NZ48bo4bqSlFMrJirGl0Yqn0xZWyBnM_IRtqyie10OneexTdOOA~~&file_name=2020_1129+%2b+1130_1073-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1129 + 1130_1073-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvaR4cjI7qSMm__iMgkAjYlmq_184gkb55WLZDS7bUoWvedKXrZ0Pa-pkRHLgdOZK4wEPRATMLOny1KiIAk9i9w~~&file_name=2020_1129+%2b+1130_1073-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32555/2020_1129---1130_1073-NQ-UBTVQH14.doc",
+      "sha256": "d6c03c571982b7c1e98b6ff8b403f31872a6b520688fda6582e43a67f718c8fb",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

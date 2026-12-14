@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4192",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2011-tt-btc-4192.htm",
+  "fetched_at": "2026-12-14T00:24:07.023876819Z",
+  "page_sha256": "32b7589840a54ab27f2e4184766d769c0a57ecf313fe6a1c90d2d56aaddaa371",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/04/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "53/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn mẫu biểu báo cáo và công khai thông tin về nợ công và nợ nước ngoài của quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-10156.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2011-05-15",
+  "files": [
+    {
+      "name": "2011_285 + 286-53_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkerZomwPw3_dnpVGY7CmqBtzJh_HYHsOKyulQ3aSlTfn2pQ6DrVwnv-AWAzLZJ4g&file_name=2011_285+%2b+286-53_2011_TT-BTC.pdf",
+      "path": "raw/congbao/4192/2011_285---286-53_2011_TT-BTC.pdf",
+      "sha256": "f36a849a7252c135bbdbca257e728ea68ebb062365627902d4112a8d32b775dc",
+      "bytes": 532824,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

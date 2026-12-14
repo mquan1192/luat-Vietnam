@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4030",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-nq-cp-4030.htm",
+  "fetched_at": "2026-12-14T00:04:50.898587670Z",
+  "page_sha256": "e871748d57a4fa49c18a90525139ec4196fbc721c9c55c20a4a96ef114391cff",
+  "attrs": {
+    "Công báo": "193 + 194",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/04/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "48/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/193-194-4017.htm",
+  "cong_bao_title": "Công báo số 193 + 194 ngày 2013-04-15",
+  "files": [
+    {
+      "name": "2013_193 + 194-48_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR83Z91tMwKdbd9EMVMv9aRe9X5B-6H4AV2gi_mAsg7SVXYe14tG2ZIkKVbSY0vVm1&file_name=2013_193+%2b+194-48_NQ-CP.pdf",
+      "path": "raw/congbao/4030/2013_193---194-48_NQ-CP.pdf",
+      "sha256": "0e03434fd2fb6719625f57cc14fd9eb8b856a00a8e2ba3a0356fce1477549216",
+      "bytes": 248371,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

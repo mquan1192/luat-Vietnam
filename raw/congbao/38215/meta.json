@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38215",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-148-nq-cp-38215.htm",
+  "fetched_at": "2026-12-13T23:09:54.343794640Z",
+  "page_sha256": "b308fd44b4f2f0ee344f336595cbbaf6e748fbe40ecfa3917c60f8e6d2c693c3",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/11/2022",
+    "Ngày hiệu lực": "11/11/2022",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "148/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 06-NQ/TW ngày 24 tháng 01 năm 2022 của Bộ Chính trị về Quy hoạch, xây dựng, quản lý và phát triển bền vững đô thị Việt Nam đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-38212.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2022-11-27",
+  "files": [
+    {
+      "name": "2022_869 + 870_148-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO5O99cIXi_Usv-6Ajn-MCdTO3Qrltw1Wwv8pcS2LYhPBZIObxzA5Z2acancRJpH0&file_name=2022_869+%2b+870_148-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_869 + 870_148-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO5O99cIXi_Usv-6Ajn-MCR8Ku5pJOqAWzWhS39mLW0zkDNldsO6751IfaPBdTDY9&file_name=2022_869+%2b+870_148-NQ-CP.doc",
+      "path": "raw/congbao/38215/2022_869---870_148-NQ-CP.doc",
+      "sha256": "18147ed33b1ac5258a100a8431a10fb5ce5b2a79746cf360404cdacaa5ef40aa",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

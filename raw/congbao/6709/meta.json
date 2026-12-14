@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6709",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2013-tt-bxd-6709.htm",
+  "fetched_at": "2026-12-13T23:51:06.511476447Z",
+  "page_sha256": "f8ecb4e6228b48a6d7d3f6e2cc5cfaa2829fb072e0a197c976e87c39bd27bb05",
+  "attrs": {
+    "Công báo": "427 + 428",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2013",
+    "Ngày hiệu lực": "15/07/2013",
+    "Người ký": "NGUYỄN TRẦN NAM",
+    "Số, ký hiệu": "09/2013/TT-BXD",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 22/2013/QĐ-TTg ngày 26 tháng 4 năm 2013 của Thủ tướng Chính phủ về hỗ trợ người có công với cách mạng về nhà ở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/427-428-6706.htm",
+  "cong_bao_title": "Công báo số 427 + 428 ngày 2013-07-19",
+  "files": [
+    {
+      "name": "2013_427 + 428-09_2013_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZYdcWcZ2lenReGuF_1BG8cYIHxWCSCcW5ugQDy9DeEk0XBkgeM6qbjuSpPyfZoMn&file_name=2013_427+%2b+428-09_2013_TT-BXD.pdf",
+      "path": "raw/congbao/6709/2013_427---428-09_2013_TT-BXD.pdf",
+      "sha256": "6acadd0402076491dd480004de5e08ca20963408f71c34c695c4bf066eae9919",
+      "bytes": 491087,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

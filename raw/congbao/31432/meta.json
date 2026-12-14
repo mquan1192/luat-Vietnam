@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31432",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-24-ct-ttg-31432.htm",
+  "fetched_at": "2026-12-14T00:19:27.426316558Z",
+  "page_sha256": "09928a07d0e4a24c8265800b403fd8cc117b97f4ee168e4b6b07cd049c468653",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "28/05/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "24/CT-TTg",
+    "Trích yếu": "về đẩy mạnh phát triển nhân lực có kỹ năng nghề, góp phần nâng cao năng suất lao động và tăng năng lực cạnh tranh quốc gia trong tình hình mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-31422.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2020-06-04",
+  "files": [
+    {
+      "name": "2020_607 + 608_24-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhNFqbXPfcl1XhDKSRiQXPo_zKw4xYFRqf6VGhX4HYxwyvT7mpzROpNwZ1kbedK-E&file_name=2020_607+%2b+608_24-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_607 + 608_24-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhNFqbXPfcl1XhDKSRiQXPggevDv6Dli8-GLgBMn1zWBxzZiVX5aWjtjuFUgCMrlq&file_name=2020_607+%2b+608_24-CT-TTg.doc",
+      "path": "raw/congbao/31432/2020_607---608_24-CT-TTg.doc",
+      "sha256": "ec2bd93072451b927338ea95c569cadff93c51f841bdcad8b1e20d9f3e80f0a2",
+      "bytes": 520704,
+      "content_type": "application/msword"
+    }
+  ]
+}

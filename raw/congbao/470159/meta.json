@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470159",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-2026-nq-cp-470159.htm",
+  "fetched_at": "2026-12-13T21:07:46.890910533Z",
+  "page_sha256": "72dbf98acefaf84d3d38356ee01ede5d3f1be469736999e6d8f61089c79b4e19",
+  "attrs": {
+    "Công báo": "456",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/07/2026",
+    "Ngày hiệu lực": "23/07/2026",
+    "Người ký": "Lê Tiến Châu",
+    "Số, ký hiệu": "35/2026/NQ-CP",
+    "Trích yếu": "Gia hạn thời hạn hoạt động Dự án Phân hiệu Trường Đại học RMIT Việt Nam tại Hà Nội"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/456-47386.htm",
+  "cong_bao_title": "Công báo số 456 ngày 2026-08-03",
+  "files": [
+    {
+      "name": "2026_456_35/2026/NQ-CP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwqwUsYC9V5NicLf4hIftGl5Jx3D1_kdOl7UG3_RcI5FPbsEj0XgcePtcLj9HQW3JYB9dcvcjeZh6Oqe1uco_J1A~~&file_name=2026_456_35%2f2026%2fNQ-CP.docx",
+      "path": "raw/congbao/470159/2026_456_35-2026-NQ-CP.docx",
+      "sha256": "6495dc0aabb8ca5658d7ecde72f3122c2e5bfc2c513f21a5a623ce613be49ab9",
+      "bytes": 50613,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_456_35/2026/NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwqwUsYC9V5NicLf4hIftGl8f-nhPNTTmbxMn4WPqox18iYVYaZXMZfAvzirZbaw4KaXYvGISVRsGL6bH0RLwKBA~~&file_name=2026_456_35%2f2026%2fNQ-CP.pdf"
+    }
+  ]
+}

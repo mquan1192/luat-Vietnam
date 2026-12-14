@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37505",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-53-2022-qh15-37505.htm",
+  "fetched_at": "2026-12-13T23:12:18.544016167Z",
+  "page_sha256": "0ab77002d9b321a32a6a5d558070b3272937827374cef0df6b1d3e3aefe50566",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/06/2022",
+    "Ngày hiệu lực": "15/06/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "53/2022/QH15",
+    "Trích yếu": "phê chuẩn quyết toán ngân sách nhà nước năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-37502.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2022-07-16",
+  "files": [
+    {
+      "name": "2022_573 + 574_53-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBCBtJ-XDd3XQ8AcsAIQPwYJLJhcI2QjldaAEVW2_fbBfhywfESvCd_wKtKI7kU69Zd0GeZTztciYf-QgjJSTlw~~&file_name=2022_573+%2b+574_53-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_573 + 574_53-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBCBtJ-XDd3XQ8AcsAIQPwe2Wd4IZnhGMhAhcB680Muh9hM8BfLPeSrL5QZDyeQlTvzaYiHYUAkjF8KutdGsZxA~~&file_name=2022_573+%2b+574_53-2022-QH15.doc",
+      "path": "raw/congbao/37505/2022_573---574_53-2022-QH15.doc",
+      "sha256": "3f9a48d6b27e4ab9a50110957bbcbfc774be4cc0c7e8da0d94b46a64cfc4cbb8",
+      "bytes": 12222464,
+      "content_type": "application/msword"
+    }
+  ]
+}

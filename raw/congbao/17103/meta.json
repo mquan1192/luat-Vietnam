@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17103",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-69-nq-cp-17103.htm",
+  "fetched_at": "2026-12-14T00:07:15.265601196Z",
+  "page_sha256": "709966e28e32bac75d26322773ea628c02faaba5519d481eb859e1727783f1a1",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/10/2012",
+    "Ngày hiệu lực": "30/10/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "69/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm (2011 - 2015) tỉnh Đồng Nai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-17080.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2012-11-09",
+  "files": [
+    {
+      "name": "2012_649 + 650-69_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR36wNa5ooZx9l6tV5cUdJJPbu4FDKxazPDcbm5ds_uui4tUeiOkwj7UJr7VbwfGMQ&file_name=2012_649+%2b+650-69_NQ-CP.pdf",
+      "path": "raw/congbao/17103/2012_649---650-69_NQ-CP.pdf",
+      "sha256": "4bea522c9dad0a75adaf31482a5dfdb71069370c04268582d32ad7d1190da201",
+      "bytes": 375102,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12255",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-06-2011-qh13-12255.htm",
+  "fetched_at": "2026-12-14T00:07:03.167941680Z",
+  "page_sha256": "2de363f000c58891926c162413b0f0d702d7f081922bd184bfd2b895d2b05f33",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/08/2011",
+    "Ngày hiệu lực": "06/08/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "06/2011/QH13",
+    "Trích yếu": "về việc sửa đổi, bổ sung Hiến pháp năm 1992 và thành lập Ủy ban dự thảo sửa đổi Hiến pháp năm 1992."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-12252.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2011-09-07",
+  "files": [
+    {
+      "name": "2011_495 + 496-06_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQkdQodht1fEGUvnXuFl9mLMWRBTMxwzNn6MavoV978_sS2vQ0UagNeqs2EcoCg1U&file_name=2011_495+%2b+496-06_2011_QH13.pdf",
+      "path": "raw/congbao/12255/2011_495---496-06_2011_QH13.pdf",
+      "sha256": "91a7f7cf6d6031f3c11a5e93cbb29c04812ac3798b71e4dcefa30b5d9c481a7c",
+      "bytes": 229724,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

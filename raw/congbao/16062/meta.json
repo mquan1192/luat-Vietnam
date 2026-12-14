@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16062",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-23-2012-qd-ttg-16062.htm",
+  "fetched_at": "2026-12-14T00:22:48.024921631Z",
+  "page_sha256": "5b5b32786baadcff2cbe64475e01f1377dd91e73500a02bca625c9a740808a49",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/05/2012",
+    "Ngày hiệu lực": "20/07/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "23/2012/QĐ-TTg",
+    "Trích yếu": "về việc quy định tiêu chuẩn, định mức sử dụng trụ sở làm việc của cơ quan nhà nước tại xã, phường, thị trấn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-16060.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2012-06-14",
+  "files": [
+    {
+      "name": "2012_391 + 392-23_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6TjNdYLA2laVj70EehTGDfk0Ku2mlFt8NEhd4oRHct2ezECx4N84ofSZ2KBLzVSEKAPjcHdS0L_pEPUPlW77qQ~~&file_name=2012_391+%2b+392-23_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/16062/2012_391---392-23_2012_QĐ-TTg.pdf",
+      "sha256": "619ee81e4bd09966bda3f396c583b6052ea1d084fb034b2feee7ebc56ce4d894",
+      "bytes": 240157,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

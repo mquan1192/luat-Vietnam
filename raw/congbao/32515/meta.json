@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32515",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1056-nq-ubtvqh14-32515.htm",
+  "fetched_at": "2026-12-13T23:25:46.978699171Z",
+  "page_sha256": "247eddb935442c8c44a7bc26462b2fa6437abf51ef4778ed9a0b349ecce47733",
+  "attrs": {
+    "Công báo": "1115 + 1116",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/11/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1056/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân tỉnh Kon Tum khóa XI, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1115-1116-32507.htm",
+  "cong_bao_title": "Công báo số 1115 + 1116 ngày 2020-12-02",
+  "files": [
+    {
+      "name": "2020_1115 + 1116_1056-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc4rtMgedotmsDW7IV-6G_3R7sZ1dPZm1EFZjl3qbiz5lmlDv-TT3tZSyJpuYnVhq-NaPIiVvCyoMc7x1rhSClg~~&file_name=2020_1115+%2b+1116_1056-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1115 + 1116_1056-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc4rtMgedotmsDW7IV-6G_zvwnw-lSjVB9Z_LogjFvtXo8hAHjH7hwLkKZmwhdsSX_oy4nP8dHQ5A_PzlHuB6vA~~&file_name=2020_1115+%2b+1116_1056-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32515/2020_1115---1116_1056-NQ-UBTVQH14.doc",
+      "sha256": "f895a539e354e4ad101988eda4a7438f43e0f3b6e169a87eed57c0448e97637f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29974",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-102-nq-cp-29974.htm",
+  "fetched_at": "2026-12-13T23:36:53.168733139Z",
+  "page_sha256": "6bcb9f62f0d910728745868b9b7c7af1176dafd6b885d3c9e4753954dc405c11",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/11/2019",
+    "Ngày hiệu lực": "14/11/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "102/NQ-CP",
+    "Trích yếu": "về việc thí điểm thành lập Ban Quản lý Khu kinh tế Vân Đồn trực thuộc Ủy ban nhân dân tỉnh Quảng Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-29969.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2019-11-26",
+  "files": [
+    {
+      "name": "2019_911 + 912_102-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhEFKO6B7c2R_TfCpIFk2Pm_jo5Y0vgWhd-AlhLmBptfT2XCbE0p-K4TA9iP5w1Nq&file_name=2019_911+%2b+912_102-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_911 + 912_102-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhEFKO6B7c2R_TfCpIFk2PokQm98VwkvTQoWULR-8cgnNpdjYOf03g0cOGUjc9zt2&file_name=2019_911+%2b+912_102-NQ-CP.doc",
+      "path": "raw/congbao/29974/2019_911---912_102-NQ-CP.doc",
+      "sha256": "105c34aa51ee9ed8f2bc343e3966a032f9c52b1d315676e517cfcdfae71ccfb7",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

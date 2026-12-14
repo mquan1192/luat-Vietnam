@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34903",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-33-ct-ttg-34903.htm",
+  "fetched_at": "2026-12-14T00:18:32.247316481Z",
+  "page_sha256": "9ea0e114b0dba906bb940f8413acb4cd4c34353ecc042cf00198adf9f106f9a2",
+  "attrs": {
+    "Công báo": "1027 + 1028",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "26/11/2021",
+    "Ngày hiệu lực": "26/11/2021",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "33/CT-TTg",
+    "Trích yếu": "về tiếp tục tăng cường và đổi mới công tác dân vận của cơ quan hành chính nhà nước, chính quyền các cấp trong tình hình mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1027-1028-34902.htm",
+  "cong_bao_title": "Công báo số 1027 + 1028 ngày 2021-12-09",
+  "files": [
+    {
+      "name": "2021_1027 + 1028_33-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTyIinJrjAp61t44ftMHUqrc2I7ZyOL1XaJini1cyD_8XLIWAnnk-cnObGNPhJGOcpsbekFUKKNR6p67yrl2Sag~~&file_name=2021_1027+%2b+1028_33-CT-TTg.pdf"
+    },
+    {
+      "name": "2021_1027 + 1028_33-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTyIinJrjAp61t44ftMHUqnwVNElzbasg2cPEsxAD3iGkoqpKg_NRI5HmHABKVju1PPqGyLaZheA-L-S0oou1DQ~~&file_name=2021_1027+%2b+1028_33-CT-TTg.doc",
+      "path": "raw/congbao/34903/2021_1027---1028_33-CT-TTg.doc",
+      "sha256": "bd2642c4aa72bbce34dcfa8a916efa1d2feb77b1effc0ad591611a586052c4e8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

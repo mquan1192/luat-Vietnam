@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11562",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-97-2011-tt-btc-11562.htm",
+  "fetched_at": "2026-12-14T00:12:27.009515378Z",
+  "page_sha256": "32c3f34606336054ea9e7eda315921cd21f0d49af82dbc3b973ed9730448e7e7",
+  "attrs": {
+    "Công báo": "413 + 414",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "97/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 66/2009/TT-BTC ngày 30/3/2009 của Bộ Tài chính quy định chế độ thu, nộp, quản lý và sử dụng lệ phí cấp hộ chiếu, thị thực, giấy tờ về nhập cảnh, xuất cảnh, quá cảnh và cư trú tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/413-414-11559.htm",
+  "cong_bao_title": "Công báo số 413 + 414 ngày 2011-07-22",
+  "files": [
+    {
+      "name": "2011_413 + 414-97_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUgnX9pLTUmCZr2Nw221bv_2g0IEo_kMd3hhdGtrP4JLLnHzFNNBPMgZRX4KpyHbp&file_name=2011_413+%2b+414-97_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11562/2011_413---414-97_2011_TT-BTC.pdf",
+      "sha256": "190e59824f7525112bc029f9a2d782a0d74b38116061a1bf8a80422bf2d50fb8",
+      "bytes": 301120,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

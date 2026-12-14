@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39165",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-40-nq-cp-39165.htm",
+  "fetched_at": "2026-12-13T23:07:56.195602082Z",
+  "page_sha256": "7327beef75f0a196089ac4f26cfbdc85092e62fea66910c0b2d39fc80025b896",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/03/2023",
+    "Ngày hiệu lực": "27/03/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "40/NQ-CP",
+    "Trích yếu": "phê duyệt Chiến lược phát triển ngành Đo đạc và Bản đồ Việt Nam và xây dựng hạ tầng dữ liệu không gian địa lý quốc gia đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-39158.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2023-04-10",
+  "files": [
+    {
+      "name": "2023_657 + 658_40-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzfoq_vbpRqQLK2XcI2bBvvDHYK06j8zBL2jv10IUwDgJ-pr0oVwWH9rdbFkBXKrQ&file_name=2023_657+%2b+658_40-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_657 + 658_40-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzfoq_vbpRqQLK2XcI2bBvu88Mzw3B36OAUxAK93bvyOYVkk2dkvbOlg1TM7zY4u9&file_name=2023_657+%2b+658_40-NQ-CP.doc",
+      "path": "raw/congbao/39165/2023_657---658_40-NQ-CP.doc",
+      "sha256": "7660b780db51ded09d41d6d32ac2957b21d195569ce362ba37aed8767f68ba41",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

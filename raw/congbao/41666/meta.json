@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41666",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1035-nq-ubtvqh15-41666.htm",
+  "fetched_at": "2026-12-13T23:04:08.592603420Z",
+  "page_sha256": "23ab59ce86d48c50d49a25e1835d29d2aeb6a69829e9f905eecf20d72cce7605",
+  "attrs": {
+    "Công báo": "541 + 542",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2024",
+    "Ngày hiệu lực": "08/04/2024",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "1035/NQ-UBTVQH15",
+    "Trích yếu": "về hoạt động chất vấn tại Phiên họp thứ 31 của Ủy ban Thường vụ Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/541-542-41661.htm",
+  "cong_bao_title": "Công báo số 541 + 542 ngày 2024-04-21",
+  "files": [
+    {
+      "name": "2024_541 + 542_1035-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNtiRDDytOyY3cFcbIvepdg3WzgeO7EitN6qxzmo44aDyF3g7hovU8o29JopRkiPLeTg1LX8yo3PljSUwduJfnA~~&file_name=2024_541+%2b+542_1035-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2024_541 + 542_1035-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNtiRDDytOyY3cFcbIvepdp65qOyDVywrP3GDSqb_Pmw_UlAb2BkJH8sGI48_4A5ShzviDb1oYgoAVr9if2X7iQ~~&file_name=2024_541+%2b+542_1035-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/41666/2024_541---542_1035-NQ-UBTVQH15.doc",
+      "sha256": "7c630013f1384f61226f264b732f115fdb731c603170cd94dcfcfdfd7faa24a7",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

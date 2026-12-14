@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31430",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-83-nq-cp-31430.htm",
+  "fetched_at": "2026-12-13T23:30:12.627128897Z",
+  "page_sha256": "063faf61f51b1a390377eb3eac7ac55b2371801b154986c5fa9fc933f2b8f8d7",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/05/2020",
+    "Ngày hiệu lực": "10/12/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "83/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 54-NQ/TW ngày 10 tháng 12 năm 2019 của Bộ Chính trị về xây dựng và phát triển tỉnh Thừa Thiên Huế đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-31422.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2020-06-04",
+  "files": [
+    {
+      "name": "2020_607 + 608_83-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRuz-rjB9-9M-nVTenr5iPSENGHNevJcu7t1c9e1Z6QeNSDNprz0lCIn65RzvF30v&file_name=2020_607+%2b+608_83-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_607 + 608_83-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRuz-rjB9-9M-nVTenr5iPVJbcIwz-kIxLEeBrhMyrbAdmR6Lg_Pp7jXErRnJmOqf&file_name=2020_607+%2b+608_83-NQ-CP.doc",
+      "path": "raw/congbao/31430/2020_607---608_83-NQ-CP.doc",
+      "sha256": "ba4580ca1bd3cd814da05f595ed302d449f27f42a7d27e72688a8d2863e9dd78",
+      "bytes": 694272,
+      "content_type": "application/msword"
+    }
+  ]
+}

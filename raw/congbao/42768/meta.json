@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42768",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-143-nq-cp-42768.htm",
+  "fetched_at": "2026-12-13T23:01:29.673299204Z",
+  "page_sha256": "024a3096b9216f92e19e33419d1726aac0f7399a0bfb6e2aa31b8df14a4aed06",
+  "attrs": {
+    "Công báo": "1069 + 1070",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/09/2024",
+    "Ngày hiệu lực": "17/09/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "143/NQ-CP",
+    "Trích yếu": "về các nhiệm vụ, giải pháp trọng tâm để khẩn trương khắc phục hậu quả bão số 3 (Yagi), nhanh chóng ổn định tình hình Nhân dân, đẩy mạnh khôi phục sản xuất kinh doanh, tích cực thúc đẩy tăng trưởng kinh tế, kiểm soát tốt lạm phát."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1069-1070-42764.htm",
+  "cong_bao_title": "Công báo số 1069 + 1070 ngày 2024-09-30",
+  "files": [
+    {
+      "name": "2024_1069 + 1070_143-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUfWNXfn_5utw5UtgDFhi29lEkizXhJ71xWCRF8G9jSGHmj1WsMH7WX-twdzJmZ4Z&file_name=2024_1069+%2b+1070_143-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_1069 + 1070_143-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUfWNXfn_5utw5UtgDFhi26O066kaFoiOTXGFF2mc47fZ4Bh7NuRsuJOHEc5qgq4g&file_name=2024_1069+%2b+1070_143-NQ-CP.doc",
+      "path": "raw/congbao/42768/2024_1069---1070_143-NQ-CP.doc",
+      "sha256": "9d3351b50f7fa8a665f43246b69e583726c728ee7d3eababfe1bea090b0fba9d",
+      "bytes": 147456,
+      "content_type": "application/msword"
+    }
+  ]
+}

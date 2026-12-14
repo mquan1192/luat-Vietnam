@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27644",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-144-nq-cp-27644.htm",
+  "fetched_at": "2026-12-13T23:42:29.331603463Z",
+  "page_sha256": "964138be82570a0b25b541d3f8a76028d0b3548bdb44d71637bf7f2c9e2a4e9b",
+  "attrs": {
+    "Công báo": "1063 + 1064",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/11/2018",
+    "Ngày hiệu lực": "14/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "144/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Quảng Trị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-27640.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2018-11-28",
+  "files": [
+    {
+      "name": "2018_1063 + 1064_144-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA3br0-PHBKBusehvMD5S_r3CjVep6PshhXhjen_9HQe-okw5Y08hIHZUff7ynekBk30ByQ7uuXiY_RAqPdOnZg~~&file_name=2018_1063+%2b+1064_144-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_1063 + 1064_144-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA3br0-PHBKBusehvMD5S_pDGCMxBPNfRHanVzrd4RjEbRuGjsp1_cq-yC-VQgxa7Y1LHZP2U0raHoRVRHBZqrQ~~&file_name=2018_1063+%2b+1064_144-NQ-CP.doc",
+      "path": "raw/congbao/27644/2018_1063---1064_144-NQ-CP.doc",
+      "sha256": "bb037a36188c2909c7a227c2a242d7bc18bd10e0c582085a366fb530b4b326f5",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

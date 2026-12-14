@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39940",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-119-nq-cp-39940.htm",
+  "fetched_at": "2026-12-13T23:06:22.212720865Z",
+  "page_sha256": "b425b4a3cb00ff4282085afa889b7b5dbf98336edd3ae5ae31afd9d57f42ef78",
+  "attrs": {
+    "Công báo": "921 + 922",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/08/2023",
+    "Ngày hiệu lực": "01/08/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "119/NQ-CP",
+    "Trích yếu": "về việc chuyển giao Khu Công nghệ cao Hòa Lạc thuộc quyền quản lý của Bộ Khoa học và Công nghệ về Ủy ban nhân dân thành phố Hà Nội quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/921-922-39937.htm",
+  "cong_bao_title": "Công báo số 921 + 922 ngày 2023-08-12",
+  "files": [
+    {
+      "name": "2023_921 + 922_119-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFyBu3LTLcvtDEAV01oFPjeFC_8St6mK6NswrG5ExMgNK_jUp5-IrhfNhUcmdmu3e&file_name=2023_921+%2b+922_119-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_921 + 922_119-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFyBu3LTLcvtDEAV01oFPjZR3IljlydwDMGM0tCnValCzYEac8yV5nD4dtiAIok8J&file_name=2023_921+%2b+922_119-NQ-CP.doc",
+      "path": "raw/congbao/39940/2023_921---922_119-NQ-CP.doc",
+      "sha256": "b1dc251c038ebd755dabde5856a5a36875b80d42d4077a13f5612f5c65571e24",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

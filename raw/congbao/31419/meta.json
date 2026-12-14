@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31419",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-82-nq-cp-31419.htm",
+  "fetched_at": "2026-12-13T23:30:23.229023047Z",
+  "page_sha256": "804c1c9ef7b05f354c2c8841688a1ccefa2c9a322728631cc14a2c10fdc5b296",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/05/2020",
+    "Ngày hiệu lực": "26/05/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "82/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Chỉ thị số 30-CT/TW về tăng cường sự lãnh đạo của Đảng và trách nhiệm quản lý của Nhà nước đối với công tác bảo vệ quyền lợi của người tiêu dùng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-31413.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2020-06-01",
+  "files": [
+    {
+      "name": "2020_605 + 606_82-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaY86dytkTXg2wwqWB2kDaaEnMb08dy7_ck0P8OUO-4xQ62_aaK7H8SP-_0levWLO&file_name=2020_605+%2b+606_82-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_605 + 606_82-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaY86dytkTXg2wwqWB2kDaW2FFNPUZOsQRvA8vBtdGtDvidKRSviqc353mE1N-mab&file_name=2020_605+%2b+606_82-NQ-CP.doc",
+      "path": "raw/congbao/31419/2020_605---606_82-NQ-CP.doc",
+      "sha256": "48383550e673ae9cd69d833b27991fb1b7e38db4bd66d873d23b9f898f4ec33a",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

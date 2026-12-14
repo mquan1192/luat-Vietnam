@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32861",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-45-ct-ttg-32861.htm",
+  "fetched_at": "2026-12-14T00:19:00.430527889Z",
+  "page_sha256": "dc209dbb8dbffa2ac01d30e88859be38b0acf1511d8f0c14a2c87ca276005824",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "31/12/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "45/CT-TTg",
+    "Trích yếu": "về tổ chức phong trào “Tết trồng cây” và tăng cường công tác bảo vệ, phát triển rừng ngay từ đầu năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-32856.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2021-01-11",
+  "files": [
+    {
+      "name": "2021_35 + 36_45-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXtKBX798LoBWCbVLaT3DhFq61iIDkFpPjyL88RUBOvhwPIRBvnFLjI04l98R-Pv4&file_name=2021_35+%2b+36_45-CT-TTg.pdf"
+    },
+    {
+      "name": "2021_35 + 36_45-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXtKBX798LoBWCbVLaT3DhIWwDAOM5BDwji67iijPZCgNH7X-XvBahXx_5Nyk2nSk&file_name=2021_35+%2b+36_45-CT-TTg.doc",
+      "path": "raw/congbao/32861/2021_35---36_45-CT-TTg.doc",
+      "sha256": "d3c7a3c364a1636cd395e416b0436a485b1c10e334e45a02a2559d7ae17caa98",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

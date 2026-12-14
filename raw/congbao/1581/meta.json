@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1581",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-57-nq-cp-1581.htm",
+  "fetched_at": "2026-12-14T00:12:53.210292502Z",
+  "page_sha256": "744aea562f98cbc0d652f074bbda0477fd855ede413631e5aa7c9e4f08a9c571",
+  "attrs": {
+    "Công báo": "741 + 742",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/12/2010",
+    "Ngày hiệu lực": "15/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "57/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/741-742-6251.htm",
+  "cong_bao_title": "Công báo số 741 + 742 ngày 2010-12-30",
+  "files": [
+    {
+      "name": "2010_741 + 742-57_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWEmvRF7ewbrqS1-e5eFp3mApHa5-ZzaoLPqeFyZIC8i0Ok9lqv82rjHR_UMpq03c&file_name=2010_741+%2b+742-57_NQ-CP.pdf",
+      "path": "raw/congbao/1581/2010_741---742-57_NQ-CP.pdf",
+      "sha256": "b61a476ebc7fc02caf0f5e06707604eecb7c7a408d4b8d78c8a58378497f99f4",
+      "bytes": 2118786,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

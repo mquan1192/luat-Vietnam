@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45057",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-162-nq-cp-45057.htm",
+  "fetched_at": "2026-12-13T22:50:00.241663723Z",
+  "page_sha256": "f06593650d718605f6e163c55913665dc37b4629d59b2b2e601e007c34994de3",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/06/2025",
+    "Ngày hiệu lực": "07/06/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "162/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 5 năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-45054.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_775 + 776_162-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGusAE5sG8qhp_D3fcbc8Qg_q_t2TVhFxWdf8yvQmPtX6VcGbWYeDYTbQLqiJxyPk&file_name=2025_775+%2b+776_162-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_775 + 776_162-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGusAE5sG8qhp_D3fcbc8QrvCiuzHxHNkB-HgqCli2lwYSdDGXFy6rdzEPZvYQaPz&file_name=2025_775+%2b+776_162-NQ-CP.doc",
+      "path": "raw/congbao/45057/2025_775---776_162-NQ-CP.doc",
+      "sha256": "5d0e7b1765665948ab974f5ee25bab97f120c2dec620d0c13afced575a62701b",
+      "bytes": 311296,
+      "content_type": "application/msword"
+    }
+  ]
+}

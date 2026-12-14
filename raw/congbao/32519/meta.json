@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32519",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1060-nq-ubtvqh14-32519.htm",
+  "fetched_at": "2026-12-13T23:25:33.678899954Z",
+  "page_sha256": "d5c6600f8abad677927ddca9fa5c2b872ef88f80b484c4a98e08ef4b54f62d2e",
+  "attrs": {
+    "Công báo": "1115 + 1116",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/11/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1060/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Sơn La khóa XIV, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1115-1116-32507.htm",
+  "cong_bao_title": "Công báo số 1115 + 1116 ngày 2020-12-02",
+  "files": [
+    {
+      "name": "2020_1115 + 1116_1060-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvDFNkxjeL6qvOdUrUpEVGZLHKQ3ZGuHwAnedGsHnDgryfYir_7aVpCnmqI4euhrOLYjCFGWctTF7YVMvDVW5DA~~&file_name=2020_1115+%2b+1116_1060-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1115 + 1116_1060-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvDFNkxjeL6qvOdUrUpEVGS2wEa1HPNMWcnMqddJeGl8EWTO_GcQ5WN7Go23i6DuRWMZGvbEyavTnhJr_AP7I5g~~&file_name=2020_1115+%2b+1116_1060-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32519/2020_1115---1116_1060-NQ-UBTVQH14.doc",
+      "sha256": "fb2a3f063a01a92a2a1194c54e2f7c2d02beb110f36dd838ff49fd517b55e12d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

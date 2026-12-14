@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24862",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-101-nq-cp-24862.htm",
+  "fetched_at": "2026-12-13T23:50:27.085104255Z",
+  "page_sha256": "48b4a95d0e0e7457fe3923719ef0ca9e3b9da03a0a02d89138a9561c62fe1aa8",
+  "attrs": {
+    "Công báo": "771 + 772",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/10/2017",
+    "Ngày hiệu lực": "06/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "101/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/771-772-24856.htm",
+  "cong_bao_title": "Công báo số 771 + 772 ngày 2017-10-15",
+  "files": [
+    {
+      "name": "2017_771 + 772_101-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoE4l_Tip8V_5K9NRPvI1AcsU_nle80AYX1dCOV6Cz-FlyiINMfKxagJGkHqTMgGu&file_name=2017_771+%2b+772_101-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_771 + 772_101-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoE4l_Tip8V_5K9NRPvI1AaLxQwgQisluWQf1yrWtU68GferbP5x6p30RNASFFcBp&file_name=2017_771+%2b+772_101-NQ-CP.doc",
+      "path": "raw/congbao/24862/2017_771---772_101-NQ-CP.doc",
+      "sha256": "7d53f419fdba491f5b077983170d00fb0ec5347a46f0da37aece3ed62aac1885",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

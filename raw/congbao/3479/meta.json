@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3479",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-64-2013-qh13-3479.htm",
+  "fetched_at": "2026-12-14T00:01:19.693903748Z",
+  "page_sha256": "7c2ef71943ed730e1ba01e825fe8423a9abdc1d26c9dc36c8169eef98cbcb67f",
+  "attrs": {
+    "Công báo": "1003+1004",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/11/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "64/2013/QH13",
+    "Trích yếu": "quy định một số điểm thi hành Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10031004-11010.htm",
+  "cong_bao_title": "Công báo số 1003+1004 ngày 2013-12-29",
+  "files": [
+    {
+      "name": "2013_1003+1004-64_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGpn9rj80HtDK4p7y1B4aNyQ7Hvq6e2EPhGdF7LH1QzoSxZsiqg-YpyHQO6xCM2GW&file_name=2013_1003%2b1004-64_2013_QH13.pdf",
+      "path": "raw/congbao/3479/2013_1003-1004-64_2013_QH13.pdf",
+      "sha256": "3759f41a349ccd828d1044fa6d9e7619d8c23e8145ccc6c1d0c08f781272a483",
+      "bytes": 288166,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

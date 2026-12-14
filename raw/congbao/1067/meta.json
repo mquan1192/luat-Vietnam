@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1067",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1231-qd-ttg-1067.htm",
+  "fetched_at": "2026-12-14T00:00:28.591248979Z",
+  "page_sha256": "9d784686b1be228c04d90785860319bf42d411f3b4a8f26a75b4485f20775bba",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/09/2012",
+    "Ngày hiệu lực": "07/09/2012",
+    "Người ký": "VŨ VĂN NINH",
+    "Số, ký hiệu": "1231/QĐ-TTg",
+    "Trích yếu": "phê duyệt Kế hoạch phát triển doanh nghiệp nhỏ và vừa giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-16759.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2012-09-22",
+  "files": [
+    {
+      "name": "2012_599 + 600-1231_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ8YWzh7g_sxl_vQpoGOHeWx1b2c_4puWgFGhGYtTAdDWpoeX3_9tj2UQYMs8Khyz&file_name=2012_599+%2b+600-1231_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1067/2012_599---600-1231_QĐ-TTg.pdf",
+      "sha256": "1700d5a692c703d168b12c2dd3ee21e064ef165722444525f8c5c11fe4b1b5fc",
+      "bytes": 530212,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

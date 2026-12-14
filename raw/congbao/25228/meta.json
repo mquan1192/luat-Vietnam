@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25228",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-50-2017-qh14-25228.htm",
+  "fetched_at": "2026-12-13T23:49:54.988468044Z",
+  "page_sha256": "a302a59defdfd07fd09b2da718409ae1bffe3541dc9af8af972c59208530c7cc",
+  "attrs": {
+    "Công báo": "941 + 942",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/11/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "50/2017/QH14",
+    "Trích yếu": "về phân bổ ngân sách trung ương năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/941-942-25225.htm",
+  "cong_bao_title": "Công báo số 941 + 942 ngày 2017-12-17",
+  "files": [
+    {
+      "name": "2017_941 + 942_50-2017-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwvjOvbzsKs61r05ovcfTRiaM9X0IF3y4fyMHWesiqvTiBxMFzb094gkKDUxUfBZb-AsVP0vkZV_Msz_LkxRezw~~&file_name=2017_941+%2b+942_50-2017-QH14.pdf"
+    },
+    {
+      "name": "2017_941 + 942_50-2017-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwvjOvbzsKs61r05ovcfTRj8eze92F-KI9YYWOYcv7dI3Mfd_E9l7ocgnTJcxQ8_biQw-ewHPgdDIhpMcEG2fRQ~~&file_name=2017_941+%2b+942_50-2017-QH14.doc",
+      "path": "raw/congbao/25228/2017_941---942_50-2017-QH14.doc",
+      "sha256": "faa114b14cd4fceaa07f652a14cc64183ee4b148a6b8e337a21d238d23c8a77a",
+      "bytes": 30851072,
+      "content_type": "application/msword"
+    }
+  ]
+}

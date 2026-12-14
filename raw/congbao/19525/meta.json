@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19525",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-140-2016-qh13-19525.htm",
+  "fetched_at": "2026-12-13T23:54:29.994298236Z",
+  "page_sha256": "f264e0b04225df7316548c001f5660df71daa0706710705118d819030e85a18a",
+  "attrs": {
+    "Công báo": "311 + 312",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/04/2016",
+    "Ngày hiệu lực": "11/04/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "140/2016/QH13",
+    "Trích yếu": "phê chuẩn đề nghị của Chủ tịch Hội đồng bầu cử quốc gia về một số Phó Chủ tịch và Ủy viên Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/311-312-19519.htm",
+  "cong_bao_title": "Công báo số 311 + 312 ngày 2016-05-01",
+  "files": [
+    {
+      "name": "140_2016_QH13(14038).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2gDWHKq6u84zLZfMPXB5_8jnqvzoHQhD7vAj09Sn9WivWB0l9L13LOgZk4rvRIq1&file_name=140_2016_QH13(14038).pdf",
+      "path": "raw/congbao/19525/140_2016_QH13-14038-.pdf",
+      "sha256": "43f7daa02ff5efa808c739313d52b68a0a25c333775a51cd94df0323f042360f",
+      "bytes": 667992,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

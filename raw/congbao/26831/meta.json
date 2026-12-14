@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26831",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-17-ct-ttg-26831.htm",
+  "fetched_at": "2026-12-14T00:20:32.176358062Z",
+  "page_sha256": "e03925f991057c8c29377fcd852c5053ca7b48f8f343f81c58ff9013196587cd",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "19/06/2018",
+    "Ngày hiệu lực": "19/06/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "17/CT-TTg",
+    "Trích yếu": "về tăng cường đấu tranh chống buôn lậu, gian lận thương mại, sản xuất, kinh doanh hàng giả, hàng kém chất lượng thuộc nhóm hàng dược phẩm, mỹ phẩm, thực phẩm chức năng, dược liệu và vị thuốc y học cổ truyền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-26824.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2018-06-30",
+  "files": [
+    {
+      "name": "2018_755 + 756_17-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbplDZlsDaNpFJRkvnxfvGwhGgR-VQvuFSRXC6gnzzOOD7LS4kipNwCDs13kGrVVU&file_name=2018_755+%2b+756_17-CT-TTg.pdf"
+    },
+    {
+      "name": "2018_755 + 756_17-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbplDZlsDaNpFJRkvnxfvG1aRjN9dotGY1BtJ3DLK5Cx4AHTLaNCyUaEOmyxlqaoi&file_name=2018_755+%2b+756_17-CT-TTg.doc",
+      "path": "raw/congbao/26831/2018_755---756_17-CT-TTg.doc",
+      "sha256": "bd8e123a541e35b62b35e96700a15ad6000a280c677225ffb3ea1e9a4afdcb23",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

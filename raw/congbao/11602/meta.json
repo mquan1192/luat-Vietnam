@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11602",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-74-2014-qh13-11602.htm",
+  "fetched_at": "2026-12-13T23:57:43.770511414Z",
+  "page_sha256": "466680ff545005fbfccae73537b77c52e0b3900aabc29cd744bce47a50369e04",
+  "attrs": {
+    "Công báo": "673 + 674",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2014",
+    "Ngày hiệu lực": "24/06/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "74/2014/QH13",
+    "Trích yếu": "về chương trình hoạt động giám sát của Quốc hội năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/673-674-11601.htm",
+  "cong_bao_title": "Công báo số 673 + 674 ngày 2014-07-14",
+  "files": [
+    {
+      "name": "2014_673 + 674-74_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp7CTxUBeas4q2zesYqSUJ6xGddUYtAh38ww5pon5DmyBLc1knAc_hqy2EtQCFvJd&file_name=2014_673+%2b+674-74_2014_QH13.pdf",
+      "path": "raw/congbao/11602/2014_673---674-74_2014_QH13.pdf",
+      "sha256": "d5f624ff63e44a3888e98e9fec2371be1996d0d225e17fbc2091c6da3aa362ba",
+      "bytes": 292787,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

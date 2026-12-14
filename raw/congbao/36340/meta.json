@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36340",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-34-ct-ttg-36340.htm",
+  "fetched_at": "2026-12-14T00:18:30.086946331Z",
+  "page_sha256": "9f048867f0a70b20f6e5cfcc6b19e3df658ccdc7d7c6f260418da5f8a90013f8",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "21/12/2021",
+    "Ngày hiệu lực": "21/12/2021",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "34/CT-TTg",
+    "Trích yếu": "về việc tăng cường thực hiện Đề án đưa nội dung quyền con người vào chương trình giáo dục trong hệ thống giáo dục quốc dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-36336.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2022-01-02",
+  "files": [
+    {
+      "name": "2022_05 + 06_34-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtp10dSnyY-bgTcSq4QduCPWSVSCMOfGG60XJWdxNSaQpptiecS9TR5LGyW19hgwE&file_name=2022_05+%2b+06_34-CT-TTg.pdf"
+    },
+    {
+      "name": "2022_05 + 06_34-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtp10dSnyY-bgTcSq4QduCGyW8stRyCV_y0tkTHjklI8F2tI5-eQGUsvhJGLLl_H3&file_name=2022_05+%2b+06_34-CT-TTg.doc",
+      "path": "raw/congbao/36340/2022_05---06_34-CT-TTg.doc",
+      "sha256": "de85b6f32f6d0e50ba0b7c932482a3a2dcbe0ff77653458ae6fe51e702d0f705",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

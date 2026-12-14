@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27804",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-37-2018-qh14-27804.htm",
+  "fetched_at": "2026-12-13T23:42:03.538589521Z",
+  "page_sha256": "158e348c0bbd427e196a0732703b3c8f20dfa9a006f679b626a1c689262bfd39",
+  "attrs": {
+    "Công báo": "1137 + 1138",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/11/2018",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "37/2018/QH14",
+    "Trích yếu": "luật Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1137-1138-27801.htm",
+  "cong_bao_title": "Công báo số 1137 + 1138 ngày 2018-12-23",
+  "files": [
+    {
+      "name": "2018_1137 + 1138_37-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSi9ErfSEaHVZjt-7QTW1dM9MYGWaB_k7Cq8lCMSuNKlg8LjNoYe13h5GNnxOnM1tlPbJh1cLjZ0nxNRP7zmm1Q~~&file_name=2018_1137+%2b+1138_37-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1137 + 1138_37-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSi9ErfSEaHVZjt-7QTW1dPScJnV02cFJ0LN9GjbLWfAp9A4-JH20vGdcuSb_QrziWnxnTPJa4cmIYI7ZCj04ww~~&file_name=2018_1137+%2b+1138_37-2018-QH14.doc",
+      "path": "raw/congbao/27804/2018_1137---1138_37-2018-QH14.doc",
+      "sha256": "958264c1d34f277cef5098d14a888cc14453dfddda6ba8615d8e9e2fd8758aea",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

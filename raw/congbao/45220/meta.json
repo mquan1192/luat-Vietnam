@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45220",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-206-2025-qh15-45220.htm",
+  "fetched_at": "2026-12-13T22:48:08.342267738Z",
+  "page_sha256": "7f88ea54687ae89bf6a68fa423796e242586217be43958a07672036c95f64884",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2025",
+    "Ngày hiệu lực": "24/06/2026",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "206/2025/QH15",
+    "Trích yếu": "về cơ chế đặc biệt xử lý khó khăn, vướng mắc do quy định của pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_206-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfInVHh2L8fI3sSEy6Va2u1p7XczMF9ThjsLzkBgd-ZPQFM3W9DqgOCl9Mw7RgPhJwW2GqiQtgF4xPO6POxDRSQ~~&file_name=2025_849+%2b+850_206-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_849 + 850_206-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfInVHh2L8fI3sSEy6Va2uzT8Wons0kqBURK3zEnjlVD1ubichLHv0kICF6oqRvjqQV-cQopxiEPm06cTHeLngQ~~&file_name=2025_849+%2b+850_206-2025-QH15.doc",
+      "path": "raw/congbao/45220/2025_849---850_206-2025-QH15.doc",
+      "sha256": "b180c9dca0401eb0b58e67e4462882b4e4b04f8387c89358e5b110448e30b1d0",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8989",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-450-qd-ttg-8989.htm",
+  "fetched_at": "2026-12-14T00:23:45.122551913Z",
+  "page_sha256": "7e603379e6c244a2a30343c6bf3d3761b3b196dbef3acaeb020bf08b10ac2ab8",
+  "attrs": {
+    "Công báo": "185 + 186",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/03/2011",
+    "Ngày hiệu lực": "25/03/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "450/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án \"Triển khai các biện pháp bảo đảm an ninh trong lĩnh vực năng lượng nguyên tử\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/185-186-8978.htm",
+  "cong_bao_title": "Công báo số 185 + 186 ngày 2011-04-09",
+  "files": [
+    {
+      "name": "2011_185 + 186-450_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFJ7fWf3P6Jkp8utR4-XESN45ZnDX3IM8p8zmuelJ42eXpdSCX9WTp50rz8pau8yB&file_name=2011_185+%2b+186-450_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8989/2011_185---186-450_QĐ-TTg.pdf",
+      "sha256": "9aa5a8cbbd32815900e1072713a8fa3350dff84b9ea3672ddae7e41227f72414",
+      "bytes": 333349,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

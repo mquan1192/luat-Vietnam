@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25868",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-12-nq-cp-25868.htm",
+  "fetched_at": "2026-12-13T23:48:55.434861511Z",
+  "page_sha256": "a77bb5ffd3ec0c4d2c2b10a11ace2bd7245d2ed5005c6f1011416eebd8d03a38",
+  "attrs": {
+    "Công báo": "379 + 380",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/02/2018",
+    "Ngày hiệu lực": "05/02/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "12/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Ninh Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/379-380-25865.htm",
+  "cong_bao_title": "Công báo số 379 + 380 ngày 2018-02-17",
+  "files": [
+    {
+      "name": "2018_379 + 380_12-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM-2bKf5BQI7Cs-bUKTjSQgw8Z9LYb8wekiGeQ3ffIJqLwE6434mVle1SdOYWSrxn&file_name=2018_379+%2b+380_12-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_379 + 380_12-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM-2bKf5BQI7Cs-bUKTjSQgnQGyL6HiwH1GUI7yGLKU-8JvNrRprZgCIbPg-ju8CD&file_name=2018_379+%2b+380_12-NQ-CP.doc",
+      "path": "raw/congbao/25868/2018_379---380_12-NQ-CP.doc",
+      "sha256": "a3324911f650ca768ef89a6ea2e7b2a979eb13bc65826fa6860cae7efa519e25",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

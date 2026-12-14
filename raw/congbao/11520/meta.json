@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11520",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-1073-ct-ttg-11520.htm",
+  "fetched_at": "2026-12-14T00:27:22.528088644Z",
+  "page_sha256": "05c71bc2456872336e6d49ebc38ce96d955f5a58a44f9521a20b97a0d5e6d02e",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "05/07/2011",
+    "Ngày hiệu lực": "05/07/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1073/CT-TTg",
+    "Trích yếu": "về việc tăng cường công tác quản lý và hiện đại hóa công sở của cơ quan hành chính ở địa phương theo hướng tập trung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-11507.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2011-07-18",
+  "files": [
+    {
+      "name": "2011_407 + 408-1073_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZZLr1vLc-k5e8viPph94fLE8yCBwYDcCsdRkcFSHbIaJdx6YuEJ2UzSsDFY_mrxG&file_name=2011_407+%2b+408-1073_CT-TTg.pdf",
+      "path": "raw/congbao/11520/2011_407---408-1073_CT-TTg.pdf",
+      "sha256": "e781e6df2d8157c7154636ed149d36f2978994e25225df360b26eaceb1614440",
+      "bytes": 307502,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

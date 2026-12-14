@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13213",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-145-2011-tt-btc-13213.htm",
+  "fetched_at": "2026-12-14T00:10:36.469937166Z",
+  "page_sha256": "cdb399d94d25a4518542f90f3dbd7afacd2f07994a874461a8df1542024fbf45",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2011",
+    "Ngày hiệu lực": "08/12/2011",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "145/2011/TT-BTC",
+    "Trích yếu": "quy định mức thuế suất thuế xuất khẩu một số mặt hàng bằng cao su thuộc nhóm 40.01, 40.02, 40.05 trong Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-13207.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2011-11-14",
+  "files": [
+    {
+      "name": "2011_585 + 586-145_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhCCAtA3p4PsNca3nrKHnM2vAzsPOtcuxVgiJN1SevUd-z208l1JhmPdgKnWvUCxClFrUPXCJypkPVtFGKLdTew~~&file_name=2011_585+%2b+586-145_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13213/2011_585---586-145_2011_TT-BTC.pdf",
+      "sha256": "df059dff8df262d39dd299eedbb2b09449c106f292cfe80c5b29bfcf86b398d3",
+      "bytes": 244589,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

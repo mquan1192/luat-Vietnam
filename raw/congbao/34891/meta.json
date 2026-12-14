@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34891",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-08-2021-nq-ubtvqh15-34891.htm",
+  "fetched_at": "2026-12-13T23:14:49.004374683Z",
+  "page_sha256": "679daefb1f5f6a12d5f2790b5e414f961d96e317fecf5c2da6ce1111d2d64066",
+  "attrs": {
+    "Công báo": "1025 + 1026",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/11/2021",
+    "Ngày hiệu lực": "14/01/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "08/2021/NQ-UBTVQH15",
+    "Trích yếu": "giải thích khoản 1 Điều 289 của Bộ luật Hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1025-1026-34889.htm",
+  "cong_bao_title": "Công báo số 1025 + 1026 ngày 2021-12-09",
+  "files": [
+    {
+      "name": "2021_1025 + 1026_08-2021-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_SaY_SsiuASg3hu_vGTUspTsg-HiyfjfG5uKr2Q7-frxQV0x8KkBt3V7XzGb9Lwb3e0Rofo4u3vI7_vu23OuBg~~&file_name=2021_1025+%2b+1026_08-2021-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2021_1025 + 1026_08-2021-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_SaY_SsiuASg3hu_vGTUslmaEA1Y7rdFwV4S2q2pMRdjsmPOMHe5Wp7HTrQmQTKTRszZmAFW_iH27ZxDukzGUA~~&file_name=2021_1025+%2b+1026_08-2021-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/34891/2021_1025---1026_08-2021-NQ-UBTVQH15.doc",
+      "sha256": "7abdd84711b77c6bd91ff2a78e11b5148d02f7b2a0ccb5de47e437e2d727d290",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

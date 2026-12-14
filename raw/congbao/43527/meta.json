@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43527",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1321-nq-ubtvqh15-43527.htm",
+  "fetched_at": "2026-12-13T22:56:46.613982159Z",
+  "page_sha256": "1f79956e6ecf7745f857ea528466a498195a7f4e43cb957b3ee156bb2ae12d26",
+  "attrs": {
+    "Công báo": "1509 + 1510",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/12/2024",
+    "Ngày hiệu lực": "16/12/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1321/NQ-UBTVQH15",
+    "Trích yếu": "về việc điều chỉnh kế hoạch đầu tư công của các Bộ, cơ quan trung ương và địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1509-1510-43521.htm",
+  "cong_bao_title": "Công báo số 1509 + 1510 ngày 2024-12-28",
+  "files": [
+    {
+      "name": "2024_1509 + 1510_1321-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1PWpZwIsnn2mKtub5OxtV1LP7Hhdpa6BL8d3swB4KzeEin54tIrVxcLD41pDQWOyvl2-3FqO4zJYLP0UQPwflw~~&file_name=2024_1509+%2b+1510_1321-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2024_1509 + 1510_1321-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1PWpZwIsnn2mKtub5OxtV7Arkzi3I8XtFUspLWRKg5_D57B4MAuuAfrIbGy-ccND5NwSdXJ4BPzZ1nKPe2UEBQ~~&file_name=2024_1509+%2b+1510_1321-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/43527/2024_1509---1510_1321-NQ-UBTVQH15.doc",
+      "sha256": "815dc1c169ad2f5f8c8105bf163afc7dd6cd90a3d39a51e46d0ee2189d5305d4",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

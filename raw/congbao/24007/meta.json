@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24007",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-nq-cp-24007.htm",
+  "fetched_at": "2026-12-13T23:52:07.568744694Z",
+  "page_sha256": "93b74ce7ac4c841ae84872ea60a078624bda9feb1338ea9afbe3d5a90f2dc895",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/06/2017",
+    "Ngày hiệu lực": "13/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "49/NQ-CP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều có liên quan đến kiểm soát thủ tục hành chính, cải cách thủ tục hành chính và cơ chế một cửa, một cửa liên thông tại một số Nghị quyết của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-24001.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2017-06-21",
+  "files": [
+    {
+      "name": "2017_457 + 458_49-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN5jULTyJQVadlZg7ZXMTVBbY5XrLRj_pEpbkT0wLdCHKSMtJf6-bGbcWWh8ArYt_&file_name=2017_457+%2b+458_49-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_457 + 458_49-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN5jULTyJQVadlZg7ZXMTVFfb-F9MdKWZKV8GkKldZ-_yQmZrYhYQqjYc4DF8FOBg&file_name=2017_457+%2b+458_49-NQ-CP.doc",
+      "path": "raw/congbao/24007/2017_457---458_49-NQ-CP.doc",
+      "sha256": "80358e511c15e0fde01cedad1130c39dd83f16ae193765b746a625145d1f4c92",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

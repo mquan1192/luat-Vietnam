@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34085",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-26-2021-qh15-34085.htm",
+  "fetched_at": "2026-12-13T23:16:39.033183468Z",
+  "page_sha256": "7797ee14835ffadec3e6bf2dbac2741a4119d11e892fbdf20944ac976b4d3aef",
+  "attrs": {
+    "Công báo": "699 + 700",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/07/2021",
+    "Ngày hiệu lực": "28/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "26/2021/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc bổ nhiệm Phó Thủ tướng Chính phủ nhiệm kỳ 2021 - 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/699-700-34084.htm",
+  "cong_bao_title": "Công báo số 699 + 700 ngày 2021-08-09",
+  "files": [
+    {
+      "name": "2021_699 + 700_26-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy13qh_lQNtuufDsL796sdLLOKUbO4TgMnElahnbuQsAaLJ9BXD1ezpkQ_aidaSVURCJ6UuifKOxgsWUSpnaE5g~~&file_name=2021_699+%2b+700_26-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_699 + 700_26-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy13qh_lQNtuufDsL796sdBzWBX-ziO4hI6h-RGnHTF_bGgMQHjD0pa8mDZ-DaQxYIqNtPhqDwi5M6-HLX_u2Og~~&file_name=2021_699+%2b+700_26-2021-QH15.doc",
+      "path": "raw/congbao/34085/2021_699---700_26-2021-QH15.doc",
+      "sha256": "edca3c0f1977bfc73d7b1b03d8e6e69a640bcae679445b7ce715690b40ae2f75",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

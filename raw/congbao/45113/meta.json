@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45113",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1659-nq-ubtvqh15-45113.htm",
+  "fetched_at": "2026-12-13T22:49:36.937041305Z",
+  "page_sha256": "5bbca98e7298fb81cb12ec0bc22f4887bbc2c3f24d6c9041990beffad7a5768f",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1659/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã của thành phố Đà Nẵng năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-45107.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_801 + 802_1659-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKwixeTT15vBPvkJEJjne7x5TY4gPhCRtC6yvdYNP5MtOHdTntjXCBruJPv7juxsznHc3u6M57jFdZFvZZg2Prw~~&file_name=2025_801+%2b+802_1659-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_801 + 802_1659-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKwixeTT15vBPvkJEJjne795YLEc0d5p6xO95ZjNlUnvyG0nUDvQ8BByOgIRzVizeAOAVw5gu4XL5p83oNdnjfA~~&file_name=2025_801+%2b+802_1659-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45113/2025_801---802_1659-NQ-UBTVQH15.doc",
+      "sha256": "502c281ff883584768b49972ad717b375df1c1345850726832170a4fd2dfe772",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

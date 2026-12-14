@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26408",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-nq-cp-26408.htm",
+  "fetched_at": "2026-12-13T23:47:48.426598061Z",
+  "page_sha256": "681fae95c940baad8b7324df5d92d7dbc5e3f5b89478166986e5a2a4c00ef5d5",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/05/2018",
+    "Ngày hiệu lực": "10/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "54/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-26402.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2018-05-21",
+  "files": [
+    {
+      "name": "2018_605 + 606_54-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMXMzKPyR2EO1bAugSkWwkXlENnB8hxieB1iSORwv15i3qxPMJOTzDgi56Hk0IcZH&file_name=2018_605+%2b+606_54-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_605 + 606_54-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMXMzKPyR2EO1bAugSkWwkYCLQaMc8cl2jfdk2bTfileCTEkc_b0e_8WvvqX3MOce&file_name=2018_605+%2b+606_54-NQ-CP.doc",
+      "path": "raw/congbao/26408/2018_605---606_54-NQ-CP.doc",
+      "sha256": "41399cdd54716401c0b83be4c55d223aff543e79922de5e1746c6bb031f72cac",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

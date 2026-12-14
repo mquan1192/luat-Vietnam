@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38069",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-67-2022-qh15-38069.htm",
+  "fetched_at": "2026-12-13T23:10:00.946257352Z",
+  "page_sha256": "96df543fbdad3f246bd216252effa1c5e581c18f920364a199d86d599b85e769",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/10/2022",
+    "Ngày hiệu lực": "21/10/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "67/2022/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc bổ nhiệm Bộ trưởng Bộ Y tế, Bộ trưởng Bộ Giao thông vận tải nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-38065.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2022-10-30",
+  "files": [
+    {
+      "name": "2022_799 + 800_67-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGqBQSJ0rGaARJcTzF0I0yPLPyCYaCwpTX6tj7uq7-7pk7H3niEkx2AbbMtFeD81gBDbsRdV0REYT9yfqWW5tuQ~~&file_name=2022_799+%2b+800_67-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_799 + 800_67-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGqBQSJ0rGaARJcTzF0I0yH4D5UEWkht_K0gplMmLGJ3SaTxmc1_0i7mc6qaru_PnJEQm53e5EBbfcTUscM9JnQ~~&file_name=2022_799+%2b+800_67-2022-QH15.doc",
+      "path": "raw/congbao/38069/2022_799---800_67-2022-QH15.doc",
+      "sha256": "29aa4c223f131884e88ac925285813ff4be3a1f8d6be4d897892cc86a6bdc89f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

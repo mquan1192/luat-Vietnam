@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1097",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-07-nq-cp-1097.htm",
+  "fetched_at": "2026-12-14T00:05:50.569262240Z",
+  "page_sha256": "8e2950e9971ad6f1abee31eecdea5ddd2ff79760082c1056bcad9742179a1cf8",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "09/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Bắc Ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-1055.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2013-01-23",
+  "files": [
+    {
+      "name": "2013_41 + 42-07_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8skebRwhCvs2p5dDoPGzzdeYqVCiI9402Nvvr6uqOntiWI3Hk7efmZ_NXFJapj1N&file_name=2013_41+%2b+42-07_NQ-CP.pdf",
+      "path": "raw/congbao/1097/2013_41---42-07_NQ-CP.pdf",
+      "sha256": "51a069046ff8fd565d64bf6303e95daff978e2bc7ac55b6fc9cbc1ebd02392d1",
+      "bytes": 337354,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

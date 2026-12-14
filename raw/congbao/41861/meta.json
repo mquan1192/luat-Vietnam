@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41861",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-65-nq-cp-41861.htm",
+  "fetched_at": "2026-12-13T23:03:57.054227059Z",
+  "page_sha256": "bbd87ba3dc11310a6f532faedde0dbaab83046ca5e63c71732a33b6f7843af7f",
+  "attrs": {
+    "Công báo": "617 + 618",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/05/2024",
+    "Ngày hiệu lực": "07/05/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "65/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/617-618-41854.htm",
+  "cong_bao_title": "Công báo số 617 + 618 ngày 2024-05-19",
+  "files": [
+    {
+      "name": "2024_617 + 618_65-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXpOwACLHs_m779v7ve9zxfoyxe1OqK1IQxq2uhPdDz5jyNqTDAIjza0FX2G9tWSp&file_name=2024_617+%2b+618_65-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_617 + 618_65-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXpOwACLHs_m779v7ve9zxZvFXLPztqyGWNZhWBcQyN3NpJq7cWn982yOr8PF1W0y&file_name=2024_617+%2b+618_65-NQ-CP.doc",
+      "path": "raw/congbao/41861/2024_617---618_65-NQ-CP.doc",
+      "sha256": "c803b238e2111d59b34f2a710bab9283deb107ee584c98b5eee043cbe87da9d3",
+      "bytes": 278528,
+      "content_type": "application/msword"
+    }
+  ]
+}

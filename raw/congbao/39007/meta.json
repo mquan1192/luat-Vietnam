@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39007",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-23-nq-cp-39007.htm",
+  "fetched_at": "2026-12-13T23:08:18.815309651Z",
+  "page_sha256": "c5946ce1bec7933c0ca43ea1b67c58976f56e3dffefbca6b24cad02cee487475",
+  "attrs": {
+    "Công báo": "571 + 572",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/02/2023",
+    "Ngày hiệu lực": "23/02/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "23/NQ-CP",
+    "Trích yếu": "về việc thí điểm cho phép tác động vào rừng tự nhiên để làm một số công trình tạm (đường công vụ, bãi tập kết vật liệu) phục vụ thi công Dự án đường dây 500kV Monsoon - Thạnh Mỹ trên địa bàn huyện Nam Giang, tỉnh Quảng Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-39006.htm",
+  "cong_bao_title": "Công báo số 571 + 572 ngày 2023-03-05",
+  "files": [
+    {
+      "name": "2023_571 + 572_23-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0NqEosjn8XUXxU5MVqMaKujNf71lU53vwr9AlKxX2O7iygV8b7mZT2xQGXmWin4i&file_name=2023_571+%2b+572_23-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_571 + 572_23-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0NqEosjn8XUXxU5MVqMaKolL7V9LIYPozcCP1uBvvbal8g8LOJMZV6E76T24M14R&file_name=2023_571+%2b+572_23-NQ-CP.doc",
+      "path": "raw/congbao/39007/2023_571---572_23-NQ-CP.doc",
+      "sha256": "7d582216de9dbbf92de164cad4a6a40a0cffbc5289774f72b83cd0d443e7572e",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

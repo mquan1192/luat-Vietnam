@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34018",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-75-nq-cp-34018.htm",
+  "fetched_at": "2026-12-13T23:17:06.692710455Z",
+  "page_sha256": "41e788cc9207cdbd8417b85c1572ded1f784ddf2bea92aa30c9749e5e368fa5e",
+  "attrs": {
+    "Công báo": "675 + 676",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/07/2021",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "75/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2021 và Hội nghị trực tuyến Chính phủ với địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/675-676-34016.htm",
+  "cong_bao_title": "Công báo số 675 + 676 ngày 2021-07-22",
+  "files": [
+    {
+      "name": "2021_675 + 676_75-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaD6CDSRACm83TvjaCxjZ_wGE5EICrIOaoIEWgNYOxNvnkSfbKXMUBr2qNjDZvaxP&file_name=2021_675+%2b+676_75-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_675 + 676_75-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaD6CDSRACm83TvjaCxjZ_1aT7V61vEzc5OjLwBGPvnQ-yDRwIckQ-oEtfv6YY9CK&file_name=2021_675+%2b+676_75-NQ-CP.doc",
+      "path": "raw/congbao/34018/2021_675---676_75-NQ-CP.doc",
+      "sha256": "f8c3cddce169acc67b24a2f533ea7bed1325270ecc5537326dd4b3f05198aa45",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

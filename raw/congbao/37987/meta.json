@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37987",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-126-nq-cp-37987.htm",
+  "fetched_at": "2026-12-13T23:10:23.719190425Z",
+  "page_sha256": "d150dafed834a1ad66c267a3cd833ca77e2a460a56bf243cf6d64426b25a0344",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/09/2022",
+    "Ngày hiệu lực": "27/09/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "126/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ chuyên đề tháng 9 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-37979.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2022-10-10",
+  "files": [
+    {
+      "name": "2022_751 + 752_126-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW3v8W_Loe8ds4F1qL_9doSTFAs9Er4j2REEEN1vY-r9rZgIKsP0lazMOyAKeGhUa&file_name=2022_751+%2b+752_126-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_751 + 752_126-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW3v8W_Loe8ds4F1qL_9doQQbzuk9Td987p-gKUB7OBJiancfr7ITYzhm46YvP-jD&file_name=2022_751+%2b+752_126-NQ-CP.doc",
+      "path": "raw/congbao/37987/2022_751---752_126-NQ-CP.doc",
+      "sha256": "f07b67512429de60251c90c470af18b2cc3b71e952b2af0ab4c7e6db06a1c604",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

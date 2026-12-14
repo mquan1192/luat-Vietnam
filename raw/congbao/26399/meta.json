@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26399",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-42-nq-cp-26399.htm",
+  "fetched_at": "2026-12-13T23:48:10.295241245Z",
+  "page_sha256": "b317445c50ffba50a57f561d0743eb555b492ed5facb420c9bc19f8221dca3f9",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/05/2018",
+    "Ngày hiệu lực": "09/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "42/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Lạng Sơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-26395.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2018-05-21",
+  "files": [
+    {
+      "name": "2018_603 + 604_42-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXx1wQdQhw85H5Aib4yUYEPFohKvFBioEsdd95mEgXrBqTWNyTCp5-okIS2iG3wEc&file_name=2018_603+%2b+604_42-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_603 + 604_42-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXx1wQdQhw85H5Aib4yUYEHf8LAR5eupXtOX79eCN6-VmvbCAlHVL6fsSoiZy2FlN&file_name=2018_603+%2b+604_42-NQ-CP.doc",
+      "path": "raw/congbao/26399/2018_603---604_42-NQ-CP.doc",
+      "sha256": "c68903f93d3c44487b0f76b9e047b48a9eea6aafc2385d3d56a022d339bead2c",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41903",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-66-nq-cp-41903.htm",
+  "fetched_at": "2026-12-13T23:03:53.761314038Z",
+  "page_sha256": "13ad314d807603c261c137ea3aba2d1ec00961ebd6927ceeca2638c844b7ffd4",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/05/2024",
+    "Ngày hiệu lực": "09/05/2024",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "66/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 41-NQ/TW ngày 10 tháng 10 năm 2023 của Bộ Chính trị về xây dựng và phát huy vai trò của đội ngũ doanh nhân Việt Nam trong thời kỳ mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-41899.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2024-05-24",
+  "files": [
+    {
+      "name": "2024_667 + 668_66-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR73HpD3F1swXM4M9NbxSpTB6_q7v0WLBME-LCNvkxloTWEIAtLsC1sdPA1eGq1x5_&file_name=2024_667+%2b+668_66-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_667 + 668_66-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR73HpD3F1swXM4M9NbxSpTMC435pgENM-O8ZpwZrlM4uXIhjfRaSTrb4jPPRL9nN8&file_name=2024_667+%2b+668_66-NQ-CP.doc",
+      "path": "raw/congbao/41903/2024_667---668_66-NQ-CP.doc",
+      "sha256": "2bb94616951362beac5ec4e2092914ef168263c26a851c155c2d15c50bffc102",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

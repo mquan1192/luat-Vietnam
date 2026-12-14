@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12572",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1469-qd-ttg-12572.htm",
+  "fetched_at": "2026-12-14T00:23:18.696068153Z",
+  "page_sha256": "a7fb1d070a51f468900f1bb0c16f63fa6748e64ce2f2113cb8eb09287c1afb3e",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/08/2014",
+    "Ngày hiệu lực": "22/08/2014",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "1469/QĐ-TTg",
+    "Trích yếu": "phê duyệt Quy hoạch tổng thể phát triển vật liệu xây dựng Việt Nam đến năm 2020 và định hướng đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-12557.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2014-09-03",
+  "files": [
+    {
+      "name": "2014_799 + 800-1469_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzLEM6tvFnelYUzikKiu6d3L1Z7DrusF_NHMiTEHHmMqliG6d998ZPxOtMeJTZe47&file_name=2014_799+%2b+800-1469_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12572/2014_799---800-1469_QĐ-TTg.pdf",
+      "sha256": "033e737af1f8dfc33cc6476fb5e7e26c2707e292946791c750cf7dad7e63e56e",
+      "bytes": 822633,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18257",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-111-2015-qh13-18257.htm",
+  "fetched_at": "2026-12-13T23:57:50.644610471Z",
+  "page_sha256": "9c47aa1dcfa14375bc23cd01ace78bc617051bf459c38c812f355de9611c84cb",
+  "attrs": {
+    "Công báo": "1211+1212",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/11/2015",
+    "Ngày hiệu lực": "27/11/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "111/2015/QH13",
+    "Trích yếu": "về công tác phòng, chống vi phạm pháp luật và tội phạm, công tác của Viện kiểm sát nhân dân, của Tòa án nhân dân và công tác thi hành án năm 2016 và các năm tiếp theo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12111212-18253.htm",
+  "cong_bao_title": "Công báo số 1211+1212 ngày 2015-12-20",
+  "files": [
+    {
+      "name": "111_2015_QH13(12852).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQbCDIGkViqr94qdYy5xAp5yZMoMAYLQNDxWk_T9UbAJIxVRpp2gE-diXlFxWp-u3&file_name=111_2015_QH13(12852).pdf",
+      "path": "raw/congbao/18257/111_2015_QH13-12852-.pdf",
+      "sha256": "344f9a1cb591454225b40f089dff61ed7a50334562cfd6622ee32d0ff48bc34b",
+      "bytes": 4455977,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29003",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-nq-cp-29003.htm",
+  "fetched_at": "2026-12-13T23:40:18.175583953Z",
+  "page_sha256": "a7d21536129de19ab5fb032ab35b9ab03866d2238ff2792e7ff19792897cc0f9",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/05/2019",
+    "Ngày hiệu lực": "13/05/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "31/NQ-CP",
+    "Trích yếu": "về việc xác định địa giới hành chính giữa tỉnh Thừa Thiên Huế và tỉnh Quảng Trị tại hai khu vực do lịch sử để lại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-28998.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2019-05-29",
+  "files": [
+    {
+      "name": "2019_457 + 458_31-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRao9Mbs-4C8I4jjyXHzUny1n5F_3DoJGOAZ9qXgOxDTOV0ldK1jHpdEK1kx7sUTDt&file_name=2019_457+%2b+458_31-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_457 + 458_31-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRao9Mbs-4C8I4jjyXHzUny0Zjym6dLnegwMLWEtzuflnO54ktMO_KUZqnHoYLMhOc&file_name=2019_457+%2b+458_31-NQ-CP.doc",
+      "path": "raw/congbao/29003/2019_457---458_31-NQ-CP.doc",
+      "sha256": "3cc53122ba84c41f8399891acb0cfa02bc77dfc14f900e91d812850e6e81f06a",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

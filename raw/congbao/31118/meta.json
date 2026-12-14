@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31118",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-41-nq-cp-31118.htm",
+  "fetched_at": "2026-12-13T23:31:37.814216267Z",
+  "page_sha256": "40344ad2c453cfb2c21bc510719a3c1ef875b44ab97ed0fef418e2e90ac03a8d",
+  "attrs": {
+    "Công báo": "387 + 388",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/04/2020",
+    "Ngày hiệu lực": "09/04/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/387-388-31110.htm",
+  "cong_bao_title": "Công báo số 387 + 388 ngày 2020-04-20",
+  "files": [
+    {
+      "name": "2020_387 + 388_41-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGXxRpwBgTwDtboU-ASV8QIF7LXgzwaLLcfnkapSYKQLPgTRCOhTTSWPl3OUsBZIP&file_name=2020_387+%2b+388_41-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_387 + 388_41-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGXxRpwBgTwDtboU-ASV8QDcuO7_47ZLmzrlib1fTv41ZwDa-b4FBlpk7pqOR-NcQ&file_name=2020_387+%2b+388_41-NQ-CP.doc",
+      "path": "raw/congbao/31118/2020_387---388_41-NQ-CP.doc",
+      "sha256": "eb229b37c0856bf7757eb3e3ccfe7a545aaecfe537f25fbab3f531b0a898c625",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

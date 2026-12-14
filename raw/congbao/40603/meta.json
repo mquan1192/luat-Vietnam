@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40603",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-29-ct-ttg-40603.htm",
+  "fetched_at": "2026-12-14T00:17:31.007304684Z",
+  "page_sha256": "0076229b96b0abc386fcab09dbe9aa2967ef96ca79b327befc02d3956d888a35",
+  "attrs": {
+    "Công báo": "1297 + 1298",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "06/12/2023",
+    "Ngày hiệu lực": "06/12/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "29/CT-TTg",
+    "Trích yếu": "về việc ngăn chặn nhập lậu, vận chuyển trái phép động vật, sản phẩm động vật; kiểm soát tốt dịch bệnh, phát triển chăn nuôi bền vững, bảo đảm nguồn cung thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1297-1298-40601.htm",
+  "cong_bao_title": "Công báo số 1297 + 1298 ngày 2023-12-10",
+  "files": [
+    {
+      "name": "2023_1297 + 1298_29-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaeM-rAQ4dv78A-cyTOlziIqqQW-R0K6GcP48Z__S4BIJPntSf1QoaaaKxfRxzh41u_o2IGdmCw_z9G2aMMhr5w~~&file_name=2023_1297+%2b+1298_29-CT-TTg.pdf"
+    },
+    {
+      "name": "2023_1297 + 1298_29-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaeM-rAQ4dv78A-cyTOlziOjPIBKUm-rirHpldQ2edTqvxlBDa-HhEvFmJE0IVLdYZYbCutNNbTMYGyegKkEqQg~~&file_name=2023_1297+%2b+1298_29-CT-TTg.doc",
+      "path": "raw/congbao/40603/2023_1297---1298_29-CT-TTg.doc",
+      "sha256": "aa6cf0c590f708a72a3b878d02667aaaf3c2575cf4eb26e65d0c133143e0d755",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

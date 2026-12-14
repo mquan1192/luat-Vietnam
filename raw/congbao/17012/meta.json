@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17012",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1573-qd-ttg-17012.htm",
+  "fetched_at": "2026-12-14T00:23:34.105964014Z",
+  "page_sha256": "c3d47040e9904eb979317593157f5746583299575a5a498d411f56e0455bb352",
+  "attrs": {
+    "Công báo": "1003+1004",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/09/2015",
+    "Ngày hiệu lực": "11/09/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1573/QĐ-TTg",
+    "Trích yếu": "ban hành Kế hoạch triển khai thi hành Luật Ban hành văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10031004-17006.htm",
+  "cong_bao_title": "Công báo số 1003+1004 ngày 2015-09-25",
+  "files": [
+    {
+      "name": "2015_1003 +1004-1573_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHLvLmxSh2_fWG-0sXHbJRFXmzSwIXj8FssiFtGF_HoK8iPaVfXQs_cHk8YWrIrEJ3uhberJVrWizyUEIy20yrA~~&file_name=2015_1003+%2b1004-1573_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/17012/2015_1003--1004-1573_QĐ-TTg.pdf",
+      "sha256": "6b76a9f30c8548752fee80d431baea23b34ca5317bb9826ca891b13fd45cd378",
+      "bytes": 311951,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

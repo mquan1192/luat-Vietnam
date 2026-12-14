@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42514",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-119-nq-cp-42514.htm",
+  "fetched_at": "2026-12-13T23:02:34.233924609Z",
+  "page_sha256": "900d8ab7e5fa1488a3ff075c62f3fcb4561b57637ec87c8ffd4a7acad9eb3dd2",
+  "attrs": {
+    "Công báo": "953 + 954",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/08/2024",
+    "Ngày hiệu lực": "07/08/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "119/NQ-CP",
+    "Trích yếu": "về phạm vi, đối tượng tiết kiệm 5% chi thường xuyên năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/953-954-42512.htm",
+  "cong_bao_title": "Công báo số 953 + 954 ngày 2024-08-18",
+  "files": [
+    {
+      "name": "2024_953 + 954_119-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb2xmjJVcop-V4qz73b27KBMAlqUMIpJT5oS80Q-BiQW2e2I0cFTgXpOcN6czOMx8&file_name=2024_953+%2b+954_119-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_953 + 954_119-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb2xmjJVcop-V4qz73b27KKYvao2AjWEkAP7XfuOulCmG2qzQLH8bDPVtn0UJ-B2m&file_name=2024_953+%2b+954_119-NQ-CP.doc",
+      "path": "raw/congbao/42514/2024_953---954_119-NQ-CP.doc",
+      "sha256": "ff12d322251d26d1ccb14ae7495470b6ff797f40f84d70d09b25c0e7a6080ac7",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

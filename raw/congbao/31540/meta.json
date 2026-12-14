@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31540",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-965-nq-ubtvqh14-31540.htm",
+  "fetched_at": "2026-12-13T23:29:15.222507289Z",
+  "page_sha256": "f18cc83de0a603a3fc4ac0a63cc84692ec1c2593ddad534495d58a1ce1c6e1c8",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "965/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn Phó Chủ tịch Hội đồng Dân tộc của Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-31527.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2020-06-30",
+  "files": [
+    {
+      "name": "2020_657 + 658_965-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkd9S3SRm9MVC7OwtCZ7FA7CZRr0UBZK0LpyCFHBdzhmOAuolUmOumDHxPCbllO-jtJFHgcw9jeoR8Zo7MP0NQg~~&file_name=2020_657+%2b+658_965-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_657 + 658_965-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkd9S3SRm9MVC7OwtCZ7FA8TGzOB9dBcuBy-vCA0u3uXpfPDag4qTEQ1oxFCz8pkh_DXz50vi9P_S0_n7YIX8xQ~~&file_name=2020_657+%2b+658_965-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31540/2020_657---658_965-NQ-UBTVQH14.doc",
+      "sha256": "2c2a3670a75bce245a2908cd9dd09144878f9899967a1c9ab6821f874ec992d8",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

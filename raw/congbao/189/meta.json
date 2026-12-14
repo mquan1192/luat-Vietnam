@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "189",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-27-ct-ttg-189.htm",
+  "fetched_at": "2026-12-14T00:06:06.240410295Z",
+  "page_sha256": "c1be7ba6c82849b5acfcb2846bcf7c0cfadfaa89a36b84626fa46e799f8dc421",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "10/10/2012",
+    "Ngày hiệu lực": "10/10/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "27/CT-TTg",
+    "Trích yếu": "về những giải pháp chủ yếu khắc phục tình trạng nợ đọng xây dựng cơ bản tại các địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-16946.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2012-10-25",
+  "files": [
+    {
+      "name": "2012_635 + 636-27_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxXP0cw51Mt9rNUEBzStqBaubDGcZVsrUiLngC6fSeZ2ZgZltVUsvPWajAz2WwMrv&file_name=2012_635+%2b+636-27_CT-TTg.pdf",
+      "path": "raw/congbao/189/2012_635---636-27_CT-TTg.pdf",
+      "sha256": "8b2d50e954d377ec9084952190c9e568c8032363cf69ffe9f2a06fa2883efc98",
+      "bytes": 214929,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

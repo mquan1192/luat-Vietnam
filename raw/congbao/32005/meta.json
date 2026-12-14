@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32005",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-124-nq-cp-32005.htm",
+  "fetched_at": "2026-12-13T23:27:49.059996057Z",
+  "page_sha256": "778f62e941e45033c1a950603dbb11fb646c66101f59f6d1c9e905e6add57562",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/09/2020",
+    "Ngày hiệu lực": "03/09/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "124/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 23-NQ/TW ngày 22 tháng 3 năm 2018 của Bộ Chính trị về định hướng xây dựng chính sách phát triển công nghiệp quốc gia đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-32002.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2020-09-14",
+  "files": [
+    {
+      "name": "2020_871 + 872_124-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCixgL6SPTi9vW4ULZi8FxVosPaXLNOe3y6jWfjR30_q5ou20VyzWs-EWnpSEP9tY&file_name=2020_871+%2b+872_124-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_871 + 872_124-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCixgL6SPTi9vW4ULZi8FxThlP2bL8SJDprcnye9KAmsS2VPEzS3OTQ3Nguqnb6r0&file_name=2020_871+%2b+872_124-NQ-CP.doc",
+      "path": "raw/congbao/32005/2020_871---872_124-NQ-CP.doc",
+      "sha256": "6bea71a585ee5b97b2a45b5de3e1b65276f9f3422bbb4a91836c57e76c11688d",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

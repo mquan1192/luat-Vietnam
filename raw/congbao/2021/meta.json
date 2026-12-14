@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2021",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-117-2010-tt-btc-2021.htm",
+  "fetched_at": "2026-12-14T00:15:29.886294861Z",
+  "page_sha256": "2a93abdf1fe78b919ba6684cb0729c1053334bbc10ec789dab495b88a849be82",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/08/2010",
+    "Ngày hiệu lực": "01/07/2010",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "117/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế tài chính của công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-2000.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2010-08-23",
+  "files": [
+    {
+      "name": "2010_501+ 502-117_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUPRfZtYoaIuYuXE0ytx146YZ5jz3ZzNoSIj-2_Wt_xsI7F8KYfQNP1UBKhP05EAq&file_name=2010_501%2b+502-117_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2021/2010_501--502-117_2010_TT-BTC.pdf",
+      "sha256": "a8cc5031e7a85bd5022d8bd7cda7cca17b73aebc7067a6630642960d62fcf0b6",
+      "bytes": 509582,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

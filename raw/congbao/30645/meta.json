@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30645",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-851-nq-ubtvqh14-30645.htm",
+  "fetched_at": "2026-12-13T23:33:57.494822093Z",
+  "page_sha256": "c8478af88d2a86803aca9c542616ca1eb341692e85d542cf44126a5684c18db2",
+  "attrs": {
+    "Công báo": "201 + 202",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/12/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "851/NQ-UBTVQH14",
+    "Trích yếu": "về việc điều chỉnh kế hoạch đầu tư vốn nước ngoài năm 2019 giữa các Bộ, ngành và địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/201-202-30643.htm",
+  "cong_bao_title": "Công báo số 201 + 202 ngày 2020-02-09",
+  "files": [
+    {
+      "name": "2020_201 + 202_851-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGuSXRC7OMXul655U3uyZOAEbPpme9A3_LbNJBajVejfFkk8kq1u8buo0mUV_2jsFe3cz_V-YXqUBlodD4Hm6Pw~~&file_name=2020_201+%2b+202_851-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_201 + 202_851-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGuSXRC7OMXul655U3uyZOJMiJkFR0chN7wDh6Wedx9sWHElU8mGntT4P2Nx_ieGGge43q5Yw0F8N-qW2l4nGLQ~~&file_name=2020_201+%2b+202_851-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30645/2020_201---202_851-NQ-UBTVQH14.doc",
+      "sha256": "f9802dd3354fc6ac41c7cb4927779bc340c7159080b87e02a88f658e1e4089f2",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

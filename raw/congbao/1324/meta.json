@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1324",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-08-nq-cp-1324.htm",
+  "fetched_at": "2026-12-14T00:05:48.411550712Z",
+  "page_sha256": "17f3427291ed4dd1ff6700755a8c219de165f8dd43d362d55ce5428674b3fd41",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "09/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Tuyên Quang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-1308.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_51 + 52-08_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk1bTbodH2rbp-uXeTsRtd-Q-VwDvrGscol4QH40vsiVKQa1C1aIOeo9PcLKNhAUB&file_name=2013_51+%2b+52-08_NQ-CP.pdf",
+      "path": "raw/congbao/1324/2013_51---52-08_NQ-CP.pdf",
+      "sha256": "6ff667098759920760a47dc1d58e20cb333fcb985c604b0077d046cb0d9ffce6",
+      "bytes": 357813,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

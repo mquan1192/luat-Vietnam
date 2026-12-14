@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2424",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2596-qd-ttg-2424.htm",
+  "fetched_at": "2026-12-14T00:00:39.388780997Z",
+  "page_sha256": "464602f8b00ccd8c85d899a771512358dde66a1881182ccec8a9980735171531",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "27/12/2013",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "2596/QĐ-TTg",
+    "Trích yếu": "về việc phê duyệt Đề án đổi mới công tác cai nghiện ma túy ở Việt Nam đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-2391.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2014-01-14",
+  "files": [
+    {
+      "name": "2014_105 + 106-2596_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgpZB8BKUdVZf6l6OR8As1oXe9Eoyf5AbJJVvNq23o028Ry1RnF1Yvvi6_BnkSect&file_name=2014_105+%2b+106-2596_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2424/2014_105---106-2596_QĐ-TTg.pdf",
+      "sha256": "ac5ff80ed303afda85fb61a6de0f204ff9299df72f5e0bd0610e58f259d9133a",
+      "bytes": 401970,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

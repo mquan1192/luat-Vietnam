@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32523",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1064-nq-ubtvqh14-32523.htm",
+  "fetched_at": "2026-12-13T23:25:05.134824179Z",
+  "page_sha256": "4c5d10fa76fcdcc65efde9860cac44d063eb966070b375712532fbe863c5d7f9",
+  "attrs": {
+    "Công báo": "1115 + 1116",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1064/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Quảng Nam khóa IX, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1115-1116-32507.htm",
+  "cong_bao_title": "Công báo số 1115 + 1116 ngày 2020-12-02",
+  "files": [
+    {
+      "name": "2020_1115 + 1116_1064-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkROabOr0vj6VRWAHOBVDtjWf8JKPm9dea7yU4rbIhwmVRfDQph-0WRxEybBJVE4bUEfIezkPz-oIJpty6fjziQ~~&file_name=2020_1115+%2b+1116_1064-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1115 + 1116_1064-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkROabOr0vj6VRWAHOBVDtkemcLjFXNX8Ycz32orBhnf2X7WEAMWfjKfwNHUq0dU6SNI8_tpYTiT1r_R0Dq0MYw~~&file_name=2020_1115+%2b+1116_1064-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32523/2020_1115---1116_1064-NQ-UBTVQH14.doc",
+      "sha256": "45b4ded1d9c02f1995ede4c47d84f005d4ee02db1377b2625de672260a005d9c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42656",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-143-2024-qh15-42656.htm",
+  "fetched_at": "2026-12-13T23:02:06.822301643Z",
+  "page_sha256": "61aae89c2a438318bc9cf8b46ed033244fd8388af9a4aac89ea94b7aa49bb4d1",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/08/2024",
+    "Ngày hiệu lực": "26/08/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "143/2024/QH15",
+    "Trích yếu": "về bổ sung số lượng Phó Thủ tướng Chính phủ nhiệm kỳ Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-42655.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2024-09-05",
+  "files": [
+    {
+      "name": "2024_1033 + 1034_143-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSybH_tj6z7U-RwZy4x9APM-qoQGHgbRIj25rq1yfGeHMLUz2xJhB5I5P-00iEAboMnHfLOEFnVbugGqa4nYX9g~~&file_name=2024_1033+%2b+1034_143-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_1033 + 1034_143-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSybH_tj6z7U-RwZy4x9APMCnbYT-SNYonwzifcd5KVfaVEU6G3cjcKkoUYWNh3nXqP3QlzvdLDe5UpmEsGInKA~~&file_name=2024_1033+%2b+1034_143-2024-QH15.doc",
+      "path": "raw/congbao/42656/2024_1033---1034_143-2024-QH15.doc",
+      "sha256": "7c61eb8fc930f2df5547b7f39de31dc36cb9e46b2b58a4e368239cb7d896b4df",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

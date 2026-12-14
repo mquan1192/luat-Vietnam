@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40292",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-176-nq-cp-40292.htm",
+  "fetched_at": "2026-12-13T23:05:46.493063446Z",
+  "page_sha256": "71058a85fea38322a4b3e14497b828ed406e966a2f73683b0e5ab51961c4e04d",
+  "attrs": {
+    "Công báo": "1097 + 1098",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/10/2023",
+    "Ngày hiệu lực": "30/10/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "176/NQ-CP",
+    "Trích yếu": "sửa đổi, bổ sung Nghị quyết số 103/NQ-CP ngày 09 tháng 7 năm 2020 ban hành chương trình hành động của Chính phủ thực hiện Kết luận số 67-KL/TW về xây dựng và phát triển Thành phố Buôn Ma Thuột đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1097-1098-40291.htm",
+  "cong_bao_title": "Công báo số 1097 + 1098 ngày 2023-11-05",
+  "files": [
+    {
+      "name": "2023_1097 + 1098_176-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGZLcLXfsvRc3oewDDoJ95pF6saQvkXYlXFO0sTVFiLU7oiDnEzXoDD3VWJjqNoJPDEpAJve64c8UauaBI0F6eA~~&file_name=2023_1097+%2b+1098_176-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_1097 + 1098_176-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGZLcLXfsvRc3oewDDoJ95vJzetFwhnipdO95dm7-51--yLoUDNqB8fLCdDscqD7ddIewVS15jysHx-QaZj3aHg~~&file_name=2023_1097+%2b+1098_176-NQ-CP.doc",
+      "path": "raw/congbao/40292/2023_1097---1098_176-NQ-CP.doc",
+      "sha256": "f1be11a9262058c35e0888cf7020da25e2f2977956da5e89b5911f5f9359b431",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

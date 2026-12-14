@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42070",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-129-2024-qh15-42070.htm",
+  "fetched_at": "2026-12-13T23:03:42.760416942Z",
+  "page_sha256": "8033126b48696ea254b34fef41e33a4cc7299e73a8ffe618aea5e24425d5a302",
+  "attrs": {
+    "Công báo": "745 + 746",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2024",
+    "Ngày hiệu lực": "08/06/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "129/2024/QH15",
+    "Trích yếu": "chương trình xây dựng luật, pháp lệnh năm 2025, điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/745-746-42069.htm",
+  "cong_bao_title": "Công báo số 745 + 746 ngày 2024-06-24",
+  "files": [
+    {
+      "name": "2024_745 + 746_129-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_lquWwFsNfR9rcgQkdTBzYilTZcC2f_WJOgomIcvI07Tb1TyCdKcKQrUJcE5ohD7TP3n0qEbTguU_7x7lq6Z_Q~~&file_name=2024_745+%2b+746_129-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_745 + 746_129-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_lquWwFsNfR9rcgQkdTBzVCxfY6C5wyJl6ka_kNsq29mwGwKj0p4zmVHHtlpugTFnZktjB_79_RwectRal-pJg~~&file_name=2024_745+%2b+746_129-2024-QH15.doc",
+      "path": "raw/congbao/42070/2024_745---746_129-2024-QH15.doc",
+      "sha256": "c5dd7540ffc05863f6fd9054af007d829eed4c837e7c19fc5f3192b69ec505b5",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

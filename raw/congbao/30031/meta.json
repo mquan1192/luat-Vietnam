@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30031",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-108-nq-cp-30031.htm",
+  "fetched_at": "2026-12-13T23:35:41.917810385Z",
+  "page_sha256": "902f87c0b50e75e8c466135f781306873a36036a8b8d57eff6d86cf7727af838",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/11/2019",
+    "Ngày hiệu lực": "26/11/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "108/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 45-NQ/TW ngày 24 tháng 01 năm 2019 của Bộ Chính trị về xây dựng và phát triển thành phố Hải Phòng đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-30025.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2019-12-06",
+  "files": [
+    {
+      "name": "2019_929 + 930_108-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFuXe7ToHb85Z8edV689BnQbe4qcNj4P8K_qBCBkkl6bzeULSMdxkpBWSj5sXBP-P&file_name=2019_929+%2b+930_108-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_929 + 930_108-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFuXe7ToHb85Z8edV689BnSZ8DLX0LfoQ65BiuZUVtrQ1Pg3dYYv6NHyA3yDJou57&file_name=2019_929+%2b+930_108-NQ-CP.doc",
+      "path": "raw/congbao/30031/2019_929---930_108-NQ-CP.doc",
+      "sha256": "fb4678c8db2fe3ac9f8aa5962f231a808076b75f3580cbf6463b8a84d4cb0389",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

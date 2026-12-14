@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30851",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-11-ct-ttg-30851.htm",
+  "fetched_at": "2026-12-14T00:19:39.371589729Z",
+  "page_sha256": "ec1ee0ae90980fc790589b253ad73e84b4cc1e10010b067f286efc5c12af896b",
+  "attrs": {
+    "Công báo": "279 + 280",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "04/03/2020",
+    "Ngày hiệu lực": "04/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "11/CT-TTg",
+    "Trích yếu": "về các nhiệm vụ, giải pháp cấp bách tháo gỡ khó khăn cho sản xuất kinh doanh, bảo đảm an sinh xã hội ứng phó với dịch Covid-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/279-280-30848.htm",
+  "cong_bao_title": "Công báo số 279 + 280 ngày 2020-03-14",
+  "files": [
+    {
+      "name": "2020_279 + 280_11-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRijl1ZxvBfXC_5ot68mJyWAv2phHnV_uv0Sl12bHW-IT5VnL9TefykHSur9SREiXi&file_name=2020_279+%2b+280_11-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_279 + 280_11-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRijl1ZxvBfXC_5ot68mJyWBNgo99ND5PJVrnixrSpniydbmTIVYKQN0qnihRmBwC8&file_name=2020_279+%2b+280_11-CT-TTg.doc",
+      "path": "raw/congbao/30851/2020_279---280_11-CT-TTg.doc",
+      "sha256": "650c4c78c11f49396c080908034f64f3e33bb5abddd6d5252264c381c0843db0",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

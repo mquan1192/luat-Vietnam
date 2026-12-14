@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1295",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2013-qd-ttg-1295.htm",
+  "fetched_at": "2026-12-14T00:23:20.896213031Z",
+  "page_sha256": "4d3931932bda79af802cd3e097807dff67433215eb5e23024466bb4273ab0b4d",
+  "attrs": {
+    "Công báo": "45 + 46",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/12/2013",
+    "Ngày hiệu lực": "10/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "78/2013/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Danh mục và lộ trình phương tiện, thiết bị sử dụng năng lượng phải loại bỏ và các tổ máy phát điện hiệu suất thấp không được xây dựng mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/45-46-1292.htm",
+  "cong_bao_title": "Công báo số 45 + 46 ngày 2014-01-08",
+  "files": [
+    {
+      "name": "2014_45 + 46-78_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgKmRJw2jjDtt_7YAs8Q9yHFJ6A8NV1ihpZNa1_ZjZJ95Ayiiu9JgdwKqZJTz2ztS&file_name=2014_45+%2b+46-78_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1295/2014_45---46-78_2013_QĐ-TTg.pdf",
+      "sha256": "6e30201c1a3693942e699afb23dd82e4948b9f2d61111884af090938ecdbcfd4",
+      "bytes": 292370,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

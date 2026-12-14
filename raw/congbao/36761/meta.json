@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36761",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-10-nq-cp-36761.htm",
+  "fetched_at": "2026-12-13T23:13:37.260721578Z",
+  "page_sha256": "9c3a9cc29174c61c439cae9368e174b78bfe1a6337b26dba434049a936f26042",
+  "attrs": {
+    "Công báo": "217 + 218",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/01/2022",
+    "Ngày hiệu lực": "28/01/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "10/NQ-CP",
+    "Trích yếu": "ban hành Chiến lược công tác dân tộc giai đoạn 2021 - 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/217-218-36759.htm",
+  "cong_bao_title": "Công báo số 217 + 218 ngày 2022-02-07",
+  "files": [
+    {
+      "name": "2022_217 + 218_10-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReSdM9XKjPJXtsZhX7u9gUJ6pw2R96qOidWvyHkMTimo3ZrpwTSroFahabL6tuoW5&file_name=2022_217+%2b+218_10-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_217 + 218_10-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReSdM9XKjPJXtsZhX7u9gUAvUyY2DBKObifa9U0_BxFSaDMNk4V5oD_Sek1jirko3&file_name=2022_217+%2b+218_10-NQ-CP.doc",
+      "path": "raw/congbao/36761/2022_217---218_10-NQ-CP.doc",
+      "sha256": "cec5941ded376ec7c238ed8ae554b9a9933a39053f12a0aac853ba605fd2ae7e",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6733",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-83-nq-cp-6733.htm",
+  "fetched_at": "2026-12-14T00:04:09.422277390Z",
+  "page_sha256": "7e1b65c68d8c29b93a7b9a18f7e84938d2a79a44318a937ef25bbfa922c5a850",
+  "attrs": {
+    "Công báo": "431 + 432",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/07/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "83/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/431-432-6720.htm",
+  "cong_bao_title": "Công báo số 431 + 432 ngày 2013-07-22",
+  "files": [
+    {
+      "name": "2013_431 + 432-83_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1W2dOcLw6FNMRblaummgLBvO_u0kmxVeK3lj971RUOF7FOhOZP1EsW0YErNGGDS9&file_name=2013_431+%2b+432-83_NQ-CP.pdf",
+      "path": "raw/congbao/6733/2013_431---432-83_NQ-CP.pdf",
+      "sha256": "c99917e4efc5fd00a19f8cfd9cc3c10e12f8ed77c61b516c8e758eba2143275b",
+      "bytes": 369051,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

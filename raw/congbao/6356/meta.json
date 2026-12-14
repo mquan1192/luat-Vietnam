@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6356",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-14-ct-ttg-6356.htm",
+  "fetched_at": "2026-12-14T00:23:56.022980995Z",
+  "page_sha256": "17a7dc52159a56a30363bffef18f78b8e0683255ef978db663fca5ed4db830c3",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "28/06/2013",
+    "Ngày hiệu lực": "28/06/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/CT-TTg",
+    "Trích yếu": "về tăng cường quản lý đầu tư và xử lý nợ đọng xây dựng cơ bản từ nguồn ngân sách nhà nước, trái phiếu Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-6352.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2013-07-12",
+  "files": [
+    {
+      "name": "2013_403 + 404-14_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4FvJ9XS3TMVxlazgYy64zJoqOfkiWDwr3-cLvO6rW4jedqQOCXAENDF-Yd_c9gri&file_name=2013_403+%2b+404-14_CT-TTg.pdf",
+      "path": "raw/congbao/6356/2013_403---404-14_CT-TTg.pdf",
+      "sha256": "e0889746c6ae147691065b83d329f9ecc956878d2e0a5b5edf85b2e38cf1a8d5",
+      "bytes": 353882,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

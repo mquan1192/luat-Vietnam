@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22656",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-34-nq-cp-22656.htm",
+  "fetched_at": "2026-12-13T23:52:25.334663878Z",
+  "page_sha256": "5bb482767e5dba3182d16fe842f6c612bc8e2d0095d8a0690652766fc0131834",
+  "attrs": {
+    "Công báo": "271 + 272",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/04/2017",
+    "Ngày hiệu lực": "01/06/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "34/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-272-22652.htm",
+  "cong_bao_title": "Công báo số 271 + 272 ngày 2017-04-17",
+  "files": [
+    {
+      "name": "34_NQ-CP(17247).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQJyDQ8oqg4hw3xVPyTgGDtVMAyqgGRGxAQdcsAL2mlERHFBdpujpeyr-vqsB1EUw&file_name=34_NQ-CP(17247).pdf",
+      "path": "raw/congbao/22656/34_NQ-CP-17247-.pdf",
+      "sha256": "0a75a8a693ff35f8f8602a020af7444b3d57c3a2872aba0d42ebf5786ff3435c",
+      "bytes": 704863,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

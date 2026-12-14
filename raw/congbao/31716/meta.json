@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31716",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-29-ct-ttg-31716.htm",
+  "fetched_at": "2026-12-14T00:19:16.434889676Z",
+  "page_sha256": "ef13cbcd10e46b20acf7a77ac0939d8b69a2d2b3f09a2daf208e3ee02caedae0",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "23/07/2020",
+    "Ngày hiệu lực": "23/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "29/CT-TTg",
+    "Trích yếu": "về một số giải pháp cấp bách quản lý động vật hoang dã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-31713.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2020-07-31",
+  "files": [
+    {
+      "name": "2020_731 + 732_29-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRimd1ovQS76t04UeCkBC6ustr9eF2o4aXU3_-G7j4tfE4CuKvfqTjyiO7ZunrBxlL&file_name=2020_731+%2b+732_29-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_731 + 732_29-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRimd1ovQS76t04UeCkBC6uqvQ6-myVDbOXw8qxtpewviPd5maaofYj99nqV7KKKvn&file_name=2020_731+%2b+732_29-CT-TTg.doc",
+      "path": "raw/congbao/31716/2020_731---732_29-CT-TTg.doc",
+      "sha256": "9f113802350203b411b5f53edd46d5d20d44c944331d4e98e52f91b32e4089db",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

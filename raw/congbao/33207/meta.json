@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33207",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1188-nq-ubtvqh14-33207.htm",
+  "fetched_at": "2026-12-13T23:19:41.814308493Z",
+  "page_sha256": "e5098f627822727dd5fc40cb4dc02e14ef78de560cf99c9e0822a86b852983db",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/01/2021",
+    "Ngày hiệu lực": "01/02/2021",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1188/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập thị trấn Cát Tiến thuộc huyện Phù Cát, tỉnh Bình Định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-33202.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2021-02-20",
+  "files": [
+    {
+      "name": "2021_309 + 310_1188-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ67Ddv7TE2vRkWg-OSMzF-hTDYZv8KLit2ekuG8y3V3iaIuQq3TQFvRQNzxdp1fn0lSu-APM2IItk9Qn2LviOQ~~&file_name=2021_309+%2b+310_1188-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_309 + 310_1188-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ67Ddv7TE2vRkWg-OSMzF4qsensXUM4yvXR0JUZevOl4x25qOF3SXU3eO7xXZPsM2tiJMEncCJwHdL6xRhXllw~~&file_name=2021_309+%2b+310_1188-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33207/2021_309---310_1188-NQ-UBTVQH14.doc",
+      "sha256": "e97c16aaf3adfbcec02ac902e7deb3777b04308b77d94b0645bf5b62940a1567",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

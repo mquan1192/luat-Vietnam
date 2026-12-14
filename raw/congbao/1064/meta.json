@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1064",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-40-nq-cp-1064.htm",
+  "fetched_at": "2026-12-14T00:01:06.415712011Z",
+  "page_sha256": "e8d173ea6b9c882fcb3817b59a9b29b57fa770f8a2e226115bc30d5c6f8daa85",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/08/2012",
+    "Ngày hiệu lực": "09/08/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "40/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Thông báo kết luận của Bộ Chính trị về Đề án \"Đổi mới cơ chế hoạt động của các đơn vị sự nghiệp công lập, đẩy mạnh xã hội hóa một số loại hình dịch vụ sự nghiệp công\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-16545.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2012-08-22",
+  "files": [
+    {
+      "name": "2012_509 + 510-40_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrj7zTjgTUmw3tLlxSGGP0AJGgvm6nnQ4pfxuiKO0XU4lAhCoiCYiBofRXEEjgphV&file_name=2012_509+%2b+510-40_NQ-CP.pdf",
+      "path": "raw/congbao/1064/2012_509---510-40_NQ-CP.pdf",
+      "sha256": "ae7815702d354097e37dc52d1d3e07e3519736e0d11d52181dea2aec057149ca",
+      "bytes": 356719,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

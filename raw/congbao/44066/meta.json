@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44066",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1372-nq-ubtvqh15-44066.htm",
+  "fetched_at": "2026-12-13T22:55:06.713895005Z",
+  "page_sha256": "e4941153608f89a603a64737cddfa3504eca8a9387ab375c3698d8648ec5583a",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/01/2025",
+    "Ngày hiệu lực": "24/01/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1372/NQ-UBTVQH15",
+    "Trích yếu": "về việc chuyển sinh hoạt Đoàn đại biểu Quốc hội đối với ông Quản Minh Cường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-44064.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2025-02-11",
+  "files": [
+    {
+      "name": "2025_305 + 306_1372-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxVHRy4T2K5ZaMkETcYI_WgS5OE55i99C0x8vX-S4D5Jc7fUK6ksYJrV2Af2BGELtF0wiKG2hyrpLhEdr35GCLA~~&file_name=2025_305+%2b+306_1372-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_305 + 306_1372-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxVHRy4T2K5ZaMkETcYI_WhFPMFtSleMiFrNWHfw-jJQm_Wma_Dn-f2h3ZdImq_VDbHdIfL9HMFJ5Q4qi-4Yvsw~~&file_name=2025_305+%2b+306_1372-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/44066/2025_305---306_1372-NQ-UBTVQH15.doc",
+      "sha256": "dcd76a3a68fc5d7ac4db7bf5476c35c9133a7384c6dbbb40fa7c4c5ae2777400",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

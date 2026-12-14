@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32521",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1062-nq-ubtvqh14-32521.htm",
+  "fetched_at": "2026-12-13T23:25:17.089418656Z",
+  "page_sha256": "b48c4a4683281912bce4be031fd2015e3e0291fc1c863a7ab4373e8ba7be1bdf",
+  "attrs": {
+    "Công báo": "1115 + 1116",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/11/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1062/NQ-UBTVQH14",
+    "Trích yếu": "về việc phê chuẩn kết quả bầu Phó Trưởng Đoàn đại biểu Quốc hội chuyên trách khóa XIV tỉnh Thái Nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1115-1116-32507.htm",
+  "cong_bao_title": "Công báo số 1115 + 1116 ngày 2020-12-02",
+  "files": [
+    {
+      "name": "2020_1115 + 1116_1062-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMN_xbUjPdSvwiRClfOgM7TEryFDAi2v1hrJRL4x4T1HQ7ybVXzv-dADiuQPYraNhuv-jQ4quVg_DUzVpeRTb1Q~~&file_name=2020_1115+%2b+1116_1062-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1115 + 1116_1062-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMN_xbUjPdSvwiRClfOgM7ebcJMJ7sZqy-XTz-dnihcWofO8CInW81HTui8387CuRg0xxvsrTU-7d32y9FiDPLQ~~&file_name=2020_1115+%2b+1116_1062-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32521/2020_1115---1116_1062-NQ-UBTVQH14.doc",
+      "sha256": "1581f07adcf578e947eff943d6272b985f089fbd4f2273f09af677dfa510b1bf",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33653",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-158-2021-qh14-33653.htm",
+  "fetched_at": "2026-12-13T23:17:40.319911349Z",
+  "page_sha256": "b99df4fc6700658e3bc77608982b24070a5a29d47e7c969a2e4e70cafd2e78b9",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2021",
+    "Ngày hiệu lực": "08/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "158/2021/QH14",
+    "Trích yếu": "phê chuẩn một số Phó Chủ tịch và Ủy viên Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-33649.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2021-04-28",
+  "files": [
+    {
+      "name": "2021_565 + 566_158-2021-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlQ1iELPsAxiMoT09kHwxfGmXTViA5MydTFZqt18ai39sXoKcijBsshZ-uS6qtJDuBq45X_yXkBRDV9DzX3P3ew~~&file_name=2021_565+%2b+566_158-2021-QH14.pdf"
+    },
+    {
+      "name": "2021_565 + 566_158-2021-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlQ1iELPsAxiMoT09kHwxfL_QCIy41zolHh2ErLKa25yE4gf8asbv5pEBWdL4-HvfBGjT-uXhwT7twU3q7_yA7w~~&file_name=2021_565+%2b+566_158-2021-QH14.doc",
+      "path": "raw/congbao/33653/2021_565---566_158-2021-QH14.doc",
+      "sha256": "a8d6790cce5ead71d1c0bafea7b13893d3c68fa51713cd5f6759ad9e229f2a69",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

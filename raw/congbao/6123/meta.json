@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6123",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-13-ct-ttg-6123.htm",
+  "fetched_at": "2026-12-14T00:26:00.556156184Z",
+  "page_sha256": "c781f00584601626c55c4f44d3bf3742f127b3fb16e7692152f532a29c9c7dd7",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "25/06/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "13/CT-TTg",
+    "Trích yếu": "về xây dựng Kế hoạch phát triển kinh tế - xã hội và Dự toán ngân sách nhà nước năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-6116.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2013-07-07",
+  "files": [
+    {
+      "name": "2013_395 + 396-13_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYSGh9gnYsvJ89Jq6pc1ykMsyL8eswCIsxM9tqd_6oBqVZmDEzjb8yfSM-rTzcrFA&file_name=2013_395+%2b+396-13_CT-TTg.pdf",
+      "path": "raw/congbao/6123/2013_395---396-13_CT-TTg.pdf",
+      "sha256": "cd1bc6fe237fbb5a2d9b6e6454cfe17d30e6ebd2ac66f16759232ce40edcd4d2",
+      "bytes": 442887,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

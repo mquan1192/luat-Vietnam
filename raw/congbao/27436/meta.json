@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27436",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-29-ct-ttg-27436.htm",
+  "fetched_at": "2026-12-14T00:20:25.616900799Z",
+  "page_sha256": "613f7a7c2696932666766de82c48131f1c42bbd5652d3899ddbf3c21c6e2658e",
+  "attrs": {
+    "Công báo": "991 + 992",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "09/10/2018",
+    "Ngày hiệu lực": "09/10/2018",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "29/CT-TTg",
+    "Trích yếu": "về việc tăng cường hiệu lực quản lý nhà nước đối với công tác quản lý, vận hành, sử dụng nhà chung cư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/991-992-27431.htm",
+  "cong_bao_title": "Công báo số 991 + 992 ngày 2018-10-20",
+  "files": [
+    {
+      "name": "2018_991 + 992_29-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWz2ijPg56GEHHPoGA5aDtx8JSgc7WAfJffvepy5DmqYqvSgfY51prwkHffUkDPNp&file_name=2018_991+%2b+992_29-CT-TTg.pdf"
+    },
+    {
+      "name": "2018_991 + 992_29-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWz2ijPg56GEHHPoGA5aDt6J_0XJP0cQUcsCX8xReV3LtmjzPdzguzYqf6DMuNiJS&file_name=2018_991+%2b+992_29-CT-TTg.doc",
+      "path": "raw/congbao/27436/2018_991---992_29-CT-TTg.doc",
+      "sha256": "3bfdbdde9db0b10b941955fa9ba79eaf8ca944e2a4d2a59e133fef66f78703fb",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

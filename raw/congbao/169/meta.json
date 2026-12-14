@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "169",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2011-tt-bct-169.htm",
+  "fetched_at": "2026-12-14T00:25:11.131631899Z",
+  "page_sha256": "b211381b7a2ba5b94a2af91c9f8a12c90e41101cba8b8dcac24f6c5076dd7e72",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/08/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "31/2011/TT-BCT",
+    "Trích yếu": "quy định điều chỉnh giá bán điện theo thông số đầu vào cơ bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-12143.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2011-09-03",
+  "files": [
+    {
+      "name": "2011_485 + 486-31_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK2RW0I4qb__hv8J-k1B6HEAqH1P1hdAkcRcSOrkBd7s2FJeM-vdF8FCpaWHtOkli&file_name=2011_485+%2b+486-31_2011_TT-BCT.pdf",
+      "path": "raw/congbao/169/2011_485---486-31_2011_TT-BCT.pdf",
+      "sha256": "313ab740e421c7f4d4379660615cc01525056fe3997d130c4e73fc13d18cf480",
+      "bytes": 329720,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

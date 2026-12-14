@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3599",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-33-nq-cp-3599.htm",
+  "fetched_at": "2026-12-14T00:05:00.074294433Z",
+  "page_sha256": "399061c10412d3245ccbd372e7134612543c201b5463177820d2467aa2c6fe09",
+  "attrs": {
+    "Công báo": "175 + 176",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/03/2013",
+    "Ngày hiệu lực": "18/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "33/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính huyện Mộc Hóa để thành lập thị xã Kiến Tường và huyện Mộc Hóa còn lại; thành lập các phường thuộc thị xã Kiến Tường, tỉnh Long An."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/175-176-3575.htm",
+  "cong_bao_title": "Công báo số 175 + 176 ngày 2013-03-28",
+  "files": [
+    {
+      "name": "2013_175 + 176-33_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC1WvfMJkCdUWsUPcWEyYt9IRv28lb30jweCWqaVrVtnBLm21Dn2uj5mjs-LGz_c-&file_name=2013_175+%2b+176-33_NQ-CP.pdf",
+      "path": "raw/congbao/3599/2013_175---176-33_NQ-CP.pdf",
+      "sha256": "e4e30d11e1741eddfd7af3f28c64256fd55d33e378d4937d2b6007995e5e4532",
+      "bytes": 212414,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

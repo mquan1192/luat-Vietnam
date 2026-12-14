@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32444",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1042-nq-ubtvqh14-32444.htm",
+  "fetched_at": "2026-12-13T23:26:02.926345300Z",
+  "page_sha256": "ad6b381f9b8aebb4ce4047c993a9b6f5ec19f7506a7cdc8710c1f6dc2e760c12",
+  "attrs": {
+    "Công báo": "1093 + 1094",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/10/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1042/NQ-UBTVQH14",
+    "Trích yếu": "về việc phê chuẩn Phó Trưởng Đoàn đại biểu Quốc hội khóa XIV tỉnh Sơn La."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1093-1094-32440.htm",
+  "cong_bao_title": "Công báo số 1093 + 1094 ngày 2020-11-21",
+  "files": [
+    {
+      "name": "2020_1093 + 1094_1042-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR20b_C2x0xWpMBrezqBFxDIGBBn-O6vdW04gKPYO0Rw-IZDHeXs5uH6H0S0XLqE3U1TX2LtnZezZSTcvZFvCsDw~~&file_name=2020_1093+%2b+1094_1042-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1093 + 1094_1042-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR20b_C2x0xWpMBrezqBFxDOJHsv7OMZZcfZA5ct0Yzd1XI_jip1ocPA2SD7w7fQLNZ6Y2vxr9yUrbXjHF7oE4HQ~~&file_name=2020_1093+%2b+1094_1042-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32444/2020_1093---1094_1042-NQ-UBTVQH14.doc",
+      "sha256": "bf563fb86f22adc0ba6acaf26e46b990fd4f53084f9ebde089c740d12aa1f32e",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

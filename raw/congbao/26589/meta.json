@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26589",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-67-nq-cp-26589.htm",
+  "fetched_at": "2026-12-13T23:46:30.814287874Z",
+  "page_sha256": "592c741bc3cb54f8cbc6d1fd547ef319d9fe835112a4e96c64f3bdb074e63474",
+  "attrs": {
+    "Công báo": "685 + 686",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/05/2018",
+    "Ngày hiệu lực": "25/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "67/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Lâm Đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/685-686-26584.htm",
+  "cong_bao_title": "Công báo số 685 + 686 ngày 2018-06-08",
+  "files": [
+    {
+      "name": "2018_685 + 686_67-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL4XfblVGK3tr-h0dC0Nae26Im21os6K2xxEYHd3Rgt9T-Y7o4Fo68pdJlZCf5tg8&file_name=2018_685+%2b+686_67-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_685 + 686_67-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL4XfblVGK3tr-h0dC0Nae_2JsXhd-xprB_Z8VvnekzrLh86-2k1jvrPeCwcQvMCh&file_name=2018_685+%2b+686_67-NQ-CP.doc",
+      "path": "raw/congbao/26589/2018_685---686_67-NQ-CP.doc",
+      "sha256": "3baa45d2f750e44e8118049e6573966f51af3dd4177d10a21ef7eb0ca666e186",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

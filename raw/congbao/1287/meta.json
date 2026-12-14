@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1287",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-131-nq-cp-1287.htm",
+  "fetched_at": "2026-12-14T00:02:52.938578119Z",
+  "page_sha256": "e76b345f1056f29442c1a2c7ddc199bc8e4a934652eec9c974ab6a00f13ad19b",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "27/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "131/NQ-CP",
+    "Trích yếu": "về việc thành lập thành phố Lai Châu thuộc tỉnh Lai Châu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-1282.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2014-01-08",
+  "files": [
+    {
+      "name": "2014_43 + 44-131_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGA8_nrRd2ADrp6Z9GnUdUaFmwc_WbfSEybfURjILgspsjKTvjzS2Slbr2dnEsMyK&file_name=2014_43+%2b+44-131_NQ-CP.pdf",
+      "path": "raw/congbao/1287/2014_43---44-131_NQ-CP.pdf",
+      "sha256": "59d589d254ef8aed799feba600511f5621f1774d57ab276bd0212b58ea3d04b4",
+      "bytes": 274320,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

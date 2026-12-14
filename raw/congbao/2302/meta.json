@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2302",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-23-nq-cp-2302.htm",
+  "fetched_at": "2026-12-14T00:05:14.474657041Z",
+  "page_sha256": "fb89b132087fe6f72883e594e3a7cddf0b24f58dbf5b4522de2553cd5627c09a",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/02/2013",
+    "Ngày hiệu lực": "07/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "23/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm (2011 - 2015) tỉnh Lai Châu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-2281.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2013-02-21",
+  "files": [
+    {
+      "name": "2013_123 + 124-23_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfKgkOkqOzvYyU6HtahZ6_neDBVJzk0oJUJNn7kAnsuNNnOg3skfadXArz8TyFypm&file_name=2013_123+%2b+124-23_NQ-CP.pdf",
+      "path": "raw/congbao/2302/2013_123---124-23_NQ-CP.pdf",
+      "sha256": "de4319c15f5a883c30c1ca7ee55c1811ee136b05319079fad84c267e11666b38",
+      "bytes": 374100,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

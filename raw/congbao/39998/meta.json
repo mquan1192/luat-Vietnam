@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39998",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-127-nq-cp-39998.htm",
+  "fetched_at": "2026-12-13T23:06:18.524747994Z",
+  "page_sha256": "b9134aef17ecda6e7358bbc33cb426c36711d0305243d3fa2c9a5cd4e7b650f0",
+  "attrs": {
+    "Công báo": "957 + 958",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/08/2023",
+    "Ngày hiệu lực": "15/08/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "127/NQ-CP",
+    "Trích yếu": "về việc áp dụng cấp thị thực điện tử cho công dân các nước, vùng lãnh thổ; các cửa khẩu quốc tế cho phép người nước ngoài nhập cảnh, xuất cảnh bằng thị thực điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/957-958-39994.htm",
+  "cong_bao_title": "Công báo số 957 + 958 ngày 2023-08-25",
+  "files": [
+    {
+      "name": "2023_957 + 958_127-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbResFNrZqgBzO_u1zK0SW8Mnq5THWn1B1T6X-4UbGjX_s781haCZgr2SDMy8yruiTM&file_name=2023_957+%2b+958_127-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_957 + 958_127-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbResFNrZqgBzO_u1zK0SW8MpyWD3A34xHMZWgAyTPkQP7IYBpCTg1Q0QTmZip_9PRp&file_name=2023_957+%2b+958_127-NQ-CP.doc",
+      "path": "raw/congbao/39998/2023_957---958_127-NQ-CP.doc",
+      "sha256": "ba90d0cd93d95db1220609f72ad7cc9532ad0c9a6ad1b7383ca6fe3f51d6527e",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

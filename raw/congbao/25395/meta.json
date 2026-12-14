@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25395",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-47-ct-ttg-25395.htm",
+  "fetched_at": "2026-12-14T00:20:52.988223990Z",
+  "page_sha256": "14536381a18edc360be6f9854adc3a340b40962601e548697ce332015d98e068",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "27/12/2017",
+    "Ngày hiệu lực": "27/12/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "47/CT-TTg",
+    "Trích yếu": "về việc chấn chỉnh công tác đấu thầu trong các dự án đầu tư phát triển và hoạt động mua sắm thường xuyên sử dụng vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-25390.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2018-01-05",
+  "files": [
+    {
+      "name": "2018_11 + 12_47-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjopB-7p9JYOARnoG027Vo2Xz9utv5UIvEBo_bxjJEik068PJUdzOsCdMulWkVezv&file_name=2018_11+%2b+12_47-CT-TTg.pdf"
+    },
+    {
+      "name": "2018_11 + 12_47-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjopB-7p9JYOARnoG027Vozg3kJgtu4GaDcyAwBaDDn1Fr4fjqrCxwDPE9lNtgmGP&file_name=2018_11+%2b+12_47-CT-TTg.doc",
+      "path": "raw/congbao/25395/2018_11---12_47-CT-TTg.doc",
+      "sha256": "75f2906c9fdaf57a0137319d8a8186aa1eea2ad252795118fa7b568dff553a06",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

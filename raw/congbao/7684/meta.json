@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7684",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-192-ct-ttg-7684.htm",
+  "fetched_at": "2026-12-14T00:27:35.173272132Z",
+  "page_sha256": "327ff0026331c07e0719b43e0eab2f11f55cd5fc8c880eecae20524980f3b84e",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "30/01/2011",
+    "Ngày hiệu lực": "30/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "192/CT-TTg",
+    "Trích yếu": "về tổ chức cuộc bầu cử đại biểu Quốc hội khóa XIII và bầu cử đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2011 - 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-7670.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2011-02-14",
+  "files": [
+    {
+      "name": "2011_97 + 98-192_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkLXtiXFqV9d-tiwsC_jDg8VhmXLtkh4zeuLnJg4BA5CkQrPMInIdyHDEzgvZ6vDh&file_name=2011_97+%2b+98-192_CT-TTg.pdf",
+      "path": "raw/congbao/7684/2011_97---98-192_CT-TTg.pdf",
+      "sha256": "8207e20653ebd04f03af75e11599a7e655d56e6079bdc52f8fd66ecf1be67b85",
+      "bytes": 279565,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

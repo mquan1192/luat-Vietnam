@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15937",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-56-nq-cp-15937.htm",
+  "fetched_at": "2026-12-13T23:58:47.722738516Z",
+  "page_sha256": "920ae73f946d88b7e608dc02e882cfc68f1747f21087c4e4e10cafb1fd674ab6",
+  "attrs": {
+    "Công báo": "931 + 932",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/08/2015",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "56/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ chuyên đề xây dựng pháp luật tháng 7 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/931-932-15928.htm",
+  "cong_bao_title": "Công báo số 931 + 932 ngày 2015-08-18",
+  "files": [
+    {
+      "name": "2015_931 + 932-56_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRHqn4nAx0041s0ve1JJ-AKzBbR18yny0-pHIW8hlhNmAUjbSKQAHlsBQcoJEyAma&file_name=2015_931+%2b+932-56_NQ-CP.pdf",
+      "path": "raw/congbao/15937/2015_931---932-56_NQ-CP.pdf",
+      "sha256": "bcb6ec1e14acfc68113bb24c516d7c0e97442f806cfd6fd10bdea2c5038b283c",
+      "bytes": 309750,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

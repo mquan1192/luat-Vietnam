@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25402",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-136-nq-cp-25402.htm",
+  "fetched_at": "2026-12-13T23:49:22.356949861Z",
+  "page_sha256": "bf53576a5413f56b209e1454c8aa6447cadc26253def304ebbf0d51a3e0e739a",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/12/2017",
+    "Ngày hiệu lực": "27/12/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "136/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Kế hoạch và Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-25400.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2018-01-07",
+  "files": [
+    {
+      "name": "2018_15 + 16_136-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQghuO4gifZ9xzOhwCZaRIDqwA8HNoyxTXvV-EjX5PxmCBMii_PGAkjN0x9yPHxwG&file_name=2018_15+%2b+16_136-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_15 + 16_136-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQghuO4gifZ9xzOhwCZaRIB51cpPptr7aFoNflNWvWpuZIzuqBi5sWLdC-R-TykFX&file_name=2018_15+%2b+16_136-NQ-CP.doc",
+      "path": "raw/congbao/25402/2018_15---16_136-NQ-CP.doc",
+      "sha256": "7b0b131507ac401d506a5e38dfb98b0e25a61d57287022c4f451580b9b662907",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

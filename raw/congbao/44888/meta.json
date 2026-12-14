@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44888",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-139-nq-cp-44888.htm",
+  "fetched_at": "2026-12-13T22:50:41.288986356Z",
+  "page_sha256": "9d9675a81c62efcc14996e954997cc8edd6c64291786d49b51e40372a0a69390",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/05/2025",
+    "Ngày hiệu lực": "17/05/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "139/NQ-CP",
+    "Trích yếu": "ban hành Kế hoạch của Chính phủ triển khai Nghị quyết số 198/2025/QH15 ngày 17 tháng 5 năm 2025 của Quốc hội về một số cơ chế, chính sách đặc biệt phát triển kinh tế tư nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-44883.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2025-05-26",
+  "files": [
+    {
+      "name": "2025_709 + 710_139-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV5G6m0XKVPsx_g4G5K_j6ht9d9Mrlujg3cQN8Y7lb7OVQw173TX-dpVMljL3NrZ9&file_name=2025_709+%2b+710_139-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_709 + 710_139-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV5G6m0XKVPsx_g4G5K_j6tRK-t88HzKsUDH246VleQeCoCwlm_cvWHwQuBo3BWPu&file_name=2025_709+%2b+710_139-NQ-CP.doc",
+      "path": "raw/congbao/44888/2025_709---710_139-NQ-CP.doc",
+      "sha256": "bab09bedfa69ff299faacb45745b68ea690b46a30ffce2559f31e120a663eb0e",
+      "bytes": 176128,
+      "content_type": "application/msword"
+    }
+  ]
+}

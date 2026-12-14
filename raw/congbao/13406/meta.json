@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13406",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-15-2011-qh13-13406.htm",
+  "fetched_at": "2026-12-14T00:08:55.946310935Z",
+  "page_sha256": "c71045d20dbca751980fa8d77cabe38aa8613190f9df3220e6416cda6ff9eb30",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/11/2011",
+    "Ngày hiệu lực": "11/11/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "15/2011/QH13",
+    "Trích yếu": "về chương trình hoạt động giám sát của Quốc hội năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-13398.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2011-12-01",
+  "files": [
+    {
+      "name": "2011_609 + 610-15_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnCOVtVcoMlv-SlXAg812ZEeH0Bpb3EUVbGcyXSzzooECo6Lnal7xhx4mv3E47LgW&file_name=2011_609+%2b+610-15_2011_QH13.pdf",
+      "path": "raw/congbao/13406/2011_609---610-15_2011_QH13.pdf",
+      "sha256": "cc3626852800e93b5571ebacbde14b6da29ef35e3a6642501769010b3b81a4db",
+      "bytes": 219499,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

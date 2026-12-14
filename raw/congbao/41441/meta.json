@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41441",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-28-nq-cp-41441.htm",
+  "fetched_at": "2026-12-13T23:04:31.106339015Z",
+  "page_sha256": "70165b7bacba6bc9bada09104020141e48661e45a7f369ab20e7da2b9457ebb2",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/03/2024",
+    "Ngày hiệu lực": "05/03/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "28/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-41440.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2024-03-19",
+  "files": [
+    {
+      "name": "2024_417 + 418_28-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmk-QVeIzWp78_a0UIr1gRK_UmEIfj06JtxeU3l2FX4_sC3xptn68ezy3jXF8F4Hs&file_name=2024_417+%2b+418_28-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_417 + 418_28-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmk-QVeIzWp78_a0UIr1gRI_ZiXe4KDdA00Gwu1XP2Y0l--O0a-nmF5pig_-Fancb&file_name=2024_417+%2b+418_28-NQ-CP.doc",
+      "path": "raw/congbao/41441/2024_417---418_28-NQ-CP.doc",
+      "sha256": "0ccc9e0d95fa197d33b44c6404c75b719c0b2c701a38f621eb076f4ebe0878dd",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

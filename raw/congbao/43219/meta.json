@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43219",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-218-nq-cp-43219.htm",
+  "fetched_at": "2026-12-13T22:59:04.590895611Z",
+  "page_sha256": "093893191bb95b55babc350dc5367125a51cfe4e9edc1afa92e3b8cfc097c11f",
+  "attrs": {
+    "Công báo": "1275 + 1276",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/11/2024",
+    "Ngày hiệu lực": "12/11/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "218/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1275-1276-43211.htm",
+  "cong_bao_title": "Công báo số 1275 + 1276 ngày 2024-11-29",
+  "files": [
+    {
+      "name": "2024_1275 + 1276_218-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQmbXcM6Oj3Oh4M8h4tkDTmE6qj7M6dFCpG_VqJ-n_ttNLOuXg1I29m1LebvO69FC8d-Xf7wPWPfBeo--Dd6mdg~~&file_name=2024_1275+%2b+1276_218-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_1275 + 1276_218-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQmbXcM6Oj3Oh4M8h4tkDTirWvFTwrCHXhLb02eBz9IfP-g_GVIidEUwK4iVsSLIIZQB4x-6bG3eiBvVKQ2LZKg~~&file_name=2024_1275+%2b+1276_218-NQ-CP.doc",
+      "path": "raw/congbao/43219/2024_1275---1276_218-NQ-CP.doc",
+      "sha256": "79af0f760ee130b86b68c6e2a502bf474763e951410c717a18610381b8aff0b4",
+      "bytes": 327680,
+      "content_type": "application/msword"
+    }
+  ]
+}

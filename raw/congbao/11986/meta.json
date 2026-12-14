@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11986",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2011-qh13-11986.htm",
+  "fetched_at": "2026-12-14T00:09:49.686591926Z",
+  "page_sha256": "cccce9d300477ff07567b59e208438e07a8802018a6b89f0d51793f0ab35cffd",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/07/2011",
+    "Ngày hiệu lực": "29/07/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "02/2011/QH13",
+    "Trích yếu": "miễn nhiệm Tổng Kiểm toán Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-11984.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2011-08-19",
+  "files": [
+    {
+      "name": "2011_459 + 460-02_2011_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6NBDddRqKFNh77Rc9UAVjWWnEh9dNXi98COJBMPmUyODPwkKtpYcE6qKQbTqSyEa&file_name=2011_459+%2b+460-02_2011_QH13.pdf",
+      "path": "raw/congbao/11986/2011_459---460-02_2011_QH13.pdf",
+      "sha256": "6dbbea0f01d84faf18e4f6dc8a757e3237869d6dfc9ffabcbf4f6fd40752f4fa",
+      "bytes": 289352,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

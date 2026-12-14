@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11762",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-87-nq-cp-11762.htm",
+  "fetched_at": "2026-12-14T00:09:56.291589577Z",
+  "page_sha256": "c1dc8790133a7cf01b8951e19eb05cbfaa80fafc7e58f8e9457de27c0b7f34c9",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/07/2011",
+    "Ngày hiệu lực": "26/07/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "87/NQ-CP",
+    "Trích yếu": "Phiên họp Chính phủ thường kỳ tháng 7 năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-11756.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2011-08-08",
+  "files": [
+    {
+      "name": "2011_443 + 444-87_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2aZfZ9yUWhzf_Ww3q-4NY8z4Wu98jfU2cNWo3EoZjriBqYd-MsCFXW39QBQdk5SG&file_name=2011_443+%2b+444-87_NQ-CP.pdf",
+      "path": "raw/congbao/11762/2011_443---444-87_NQ-CP.pdf",
+      "sha256": "1e14c7ee01b1add0b5b616263ed2703b6278de7ee68cc1174e590ba1c04bc371",
+      "bytes": 308316,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

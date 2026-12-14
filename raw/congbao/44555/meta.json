@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44555",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-46-nq-cp-44555.htm",
+  "fetched_at": "2026-12-13T22:51:56.384081740Z",
+  "page_sha256": "aeae50d824975531acf742171972aee15ca5aa0b2a0c4f1e27459ecab8a9b4d9",
+  "attrs": {
+    "Công báo": "593 + 594",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/03/2025",
+    "Ngày hiệu lực": "08/03/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "46/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/593-594-44549.htm",
+  "cong_bao_title": "Công báo số 593 + 594 ngày 2025-03-21",
+  "files": [
+    {
+      "name": "2025_593 + 594_46-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjHJUGpJqG7OCwNghC2HKLySflQsI3l8EqPum6ZNQsK6ptzjGdqH3T0UaU35tDa9E&file_name=2025_593+%2b+594_46-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_593 + 594_46-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjHJUGpJqG7OCwNghC2HKL3SsyxsDKc0UdTzQsFoM7rxoa-i0h1Oijj84vPycNwYB&file_name=2025_593+%2b+594_46-NQ-CP.doc",
+      "path": "raw/congbao/44555/2025_593---594_46-NQ-CP.doc",
+      "sha256": "1c67b86477c286978d268fee2a154de6f75036c6e0b6412c001865da324f721c",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

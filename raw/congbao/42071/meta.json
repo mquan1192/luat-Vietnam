@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42071",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-130-2024-qh15-42071.htm",
+  "fetched_at": "2026-12-13T23:03:40.555890962Z",
+  "page_sha256": "2b38596ded6b8f17f2150ba5466c935d3773d9f96fedbc3b505a061451cd9e9d",
+  "attrs": {
+    "Công báo": "745 + 746",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2024",
+    "Ngày hiệu lực": "08/06/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "130/2024/QH15",
+    "Trích yếu": "về Chương trình giám sát của Quốc hội năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/745-746-42069.htm",
+  "cong_bao_title": "Công báo số 745 + 746 ngày 2024-06-24",
+  "files": [
+    {
+      "name": "2024_745 + 746_130-2024-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHYoxSun-wwQod8ex1T86d6X4LRC0h3wYuKIiMxGNHeBNgnwtwOcdg9RTzDOUztU9rDr27QafZA4siZtGOgqrOw~~&file_name=2024_745+%2b+746_130-2024-QH15.pdf"
+    },
+    {
+      "name": "2024_745 + 746_130-2024-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHYoxSun-wwQod8ex1T86d1_rwsBsHQ-u-U6XsLqCKAkhefGShN_6s7CDedfx1nZ5j5bPO7Pka3kNUuKFV12dxQ~~&file_name=2024_745+%2b+746_130-2024-QH15.doc",
+      "path": "raw/congbao/42071/2024_745---746_130-2024-QH15.doc",
+      "sha256": "30e5b7a7874ed131ff7060e0d10511f42dea4e85368a32ba12c85a5ba031a8be",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

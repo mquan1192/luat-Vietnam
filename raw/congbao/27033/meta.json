@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27033",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-98-nq-cp-27033.htm",
+  "fetched_at": "2026-12-13T23:44:58.413077946Z",
+  "page_sha256": "95670f483dc0431a1ca91971044f25f5d8a660afaebabd87787fd08db6e68ece",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/07/2018",
+    "Ngày hiệu lực": "27/07/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "98/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Bình Định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-27031.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2018-08-06",
+  "files": [
+    {
+      "name": "2018_841 + 842_98-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgZbgp2y24RWTMHCdFOFPrldpIwogJO3yGLsjbxA2JoVGGDgOxClW3Y2vMNV5Yi3p&file_name=2018_841+%2b+842_98-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_841 + 842_98-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgZbgp2y24RWTMHCdFOFPrgC0Va0i6bjTl6f1JmDnqk-MjUxAQB3uIjgkHCJ5Hqzi&file_name=2018_841+%2b+842_98-NQ-CP.doc",
+      "path": "raw/congbao/27033/2018_841---842_98-NQ-CP.doc",
+      "sha256": "001e62da8228c52646700f3cf7507af262559f4f736570013817b4fbefedcb80",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

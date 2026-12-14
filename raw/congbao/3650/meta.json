@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3650",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-39-nq-cp-3650.htm",
+  "fetched_at": "2026-12-14T00:15:12.857781599Z",
+  "page_sha256": "b1e5b1c95e1793ca2c73d9e5cb604590f4e8b988f64db4bcf5098d5d8167be1d",
+  "attrs": {
+    "Công báo": "597 + 598",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/10/2010",
+    "Ngày hiệu lực": "04/10/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "39/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 9 năm 2010."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/597-598-3638.htm",
+  "cong_bao_title": "Công báo số 597 + 598 ngày 2010-10-18",
+  "files": [
+    {
+      "name": "2010_597 + 598-39_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtp0rWNnW5IYcFEwi152re0UAg-d_hOArf35TtTdhQJCRmo__pzZSJ9oCo4uanl7l&file_name=2010_597+%2b+598-39_NQ-CP.pdf",
+      "path": "raw/congbao/3650/2010_597---598-39_NQ-CP.pdf",
+      "sha256": "d7be3f3b4f1478b921c86bfc3134161214dc1217e2c511fb57c037fde0716049",
+      "bytes": 1554223,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

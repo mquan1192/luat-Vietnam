@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37032",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-50-nq-cp-37032.htm",
+  "fetched_at": "2026-12-13T23:13:03.932636743Z",
+  "page_sha256": "fb68eb19a7a84c938f9b739874d11123d5fe0c15081ee9b14307ff2cf8a351a0",
+  "attrs": {
+    "Công báo": "319 + 320",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/04/2022",
+    "Ngày hiệu lực": "08/04/2022",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "50/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 3 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/319-320-37030.htm",
+  "cong_bao_title": "Công báo số 319 + 320 ngày 2022-04-23",
+  "files": [
+    {
+      "name": "2022_319 + 320_50-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIoxUYHAVYoOkTzAuiUkd0TzFLgtn2ltbx_h6nK-olfUsLTYeGfJ_EZEYUOMpF43b&file_name=2022_319+%2b+320_50-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_319 + 320_50-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIoxUYHAVYoOkTzAuiUkd0Up_40mkjVX3-sDHrr05-E-fq4NqUmi4kRujmN2jhg4j&file_name=2022_319+%2b+320_50-NQ-CP.doc",
+      "path": "raw/congbao/37032/2022_319---320_50-NQ-CP.doc",
+      "sha256": "45d975c72a31a7331c5cd0cee3e9386fe6aa7a61678563f5163eea3eb40b7fb6",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

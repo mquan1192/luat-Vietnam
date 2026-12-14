@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8766",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-bao-so-93-tb-vpcp-8766.htm",
+  "fetched_at": "2026-12-14T00:01:32.895931332Z",
+  "page_sha256": "1fd3a7ade6430299cf2a8fa19c718b5fadfde99b3de11dcf4c24492a0871318c",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông báo",
+    "Ngày ban hành": "18/03/2015",
+    "Ngày hiệu lực": "18/03/2015",
+    "Người ký": "NGUYỄN SỸ HIỆP",
+    "Số, ký hiệu": "93/TB-VPCP",
+    "Trích yếu": "kết luận của Thủ tướng Chính phủ, Trưởng Ban Chỉ đạo quốc gia tại Phiên họp toàn thể Ban Chỉ đạo quốc gia về hội nhập quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-8750.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2015-04-01",
+  "files": [
+    {
+      "name": "2015_397 + 398-93_TB-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcb6v1V0YClat_dn8tl6Mm_QTM3X24hAtGOd8oo0qtsn876-HKwAUTcxQItVQS7LM&file_name=2015_397+%2b+398-93_TB-VPCP.pdf",
+      "path": "raw/congbao/8766/2015_397---398-93_TB-VPCP.pdf",
+      "sha256": "3823d5a0dfbf241851a8da82c33d59caf06703f540405e172f842befabda84b7",
+      "bytes": 639565,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30049",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-789-nq-ubtvqh14-30049.htm",
+  "fetched_at": "2026-12-13T23:37:27.112217455Z",
+  "page_sha256": "2b4f4a5bbbe1970a6621e7c6f7ffda5467e82ca9a8a50588b22dd2f1e882e908",
+  "attrs": {
+    "Công báo": "933 + 934",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/10/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "789/NQ-UBTVQH14",
+    "Trích yếu": "thành lập Đoàn giám sát “Việc thực hiện các Hiệp định thương mại tự do (FTA) mà Việt Nam là thành viên”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/933-934-30039.htm",
+  "cong_bao_title": "Công báo số 933 + 934 ngày 2019-12-08",
+  "files": [
+    {
+      "name": "2019_933 + 934_789-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-r2t-oEL6gRqWAsIaB6JneCLlpwg715feTDu_UaVmdX0s0ZOilXqRbofwmynAclTTlSU-HF5mL2XW1kNFCbc7w~~&file_name=2019_933+%2b+934_789-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_933 + 934_789-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-r2t-oEL6gRqWAsIaB6JnZKX_NfFtwSyWF09pTajJsjj3q1_1gkIQylw7qL_hzifLiyuCwfRYTg-kUyDbBDbGQ~~&file_name=2019_933+%2b+934_789-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30049/2019_933---934_789-NQ-UBTVQH14.doc",
+      "sha256": "27c32f60710d324de34f3be334df5f32d2ae3da2dcc5601061f35c3a3d7568a2",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

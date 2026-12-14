@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21151",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1980-qd-ttg-21151.htm",
+  "fetched_at": "2026-12-13T23:58:16.101073405Z",
+  "page_sha256": "0e2b560495886af01bae270ccb3bd5ad84f9df1aaa6bab23d833a780826ca7b0",
+  "attrs": {
+    "Công báo": "1141+1142",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/10/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "1980/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Bộ tiêu chí quốc gia về xã nông thôn mới giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11411142-21149.htm",
+  "cong_bao_title": "Công báo số 1141+1142 ngày 2016-10-27",
+  "files": [
+    {
+      "name": "1980_QĐ-TTg(15687).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzdyQBg5h5hgKaiKNU-5av_wgBCvtYzCsUGwWEAK5s3Dcvx058wPfS2o1plONXb8a&file_name=1980_Q%c4%90-TTg(15687).pdf",
+      "path": "raw/congbao/21151/1980_QĐ-TTg-15687-.pdf",
+      "sha256": "d373491316ee3372644b22b787c45d70324418daaec20091898e1245db4f47a1",
+      "bytes": 656990,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

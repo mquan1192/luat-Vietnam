@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25589",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-04-nq-cp-25589.htm",
+  "fetched_at": "2026-12-13T23:49:06.396456564Z",
+  "page_sha256": "9a23ca3e95b062140f16710b51bbf20cce6cebd6f3daeb50bfaa8fa235b726df",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/01/2018",
+    "Ngày hiệu lực": "12/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "04/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Vĩnh Long."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-25584.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_203 + 204_04-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRISqH3vg-Hq5ozHVIgT0DvmyI2_eFIPY3pAudUxZOZqiHn2CzrAQuSLiRU7_iwtR8&file_name=2018_203+%2b+204_04-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_203 + 204_04-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRISqH3vg-Hq5ozHVIgT0DvpRMxRoq6Km3N0d44QF7GF_1fVVmkMb1KO8LX9drVEXm&file_name=2018_203+%2b+204_04-NQ-CP.doc",
+      "path": "raw/congbao/25589/2018_203---204_04-NQ-CP.doc",
+      "sha256": "8548933dbe68c8785372034ca50a08afeeabeefc4e177458c3202b7d54765dea",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

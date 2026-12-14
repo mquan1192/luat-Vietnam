@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40679",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-107-2023-qh15-40679.htm",
+  "fetched_at": "2026-12-13T23:05:27.653529352Z",
+  "page_sha256": "94a9df57e530293634c165476a6a2a16be870a64b0a028adbbd00fc8097fcb9a",
+  "attrs": {
+    "Công báo": "1325 + 1326",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/11/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "107/2023/QH15",
+    "Trích yếu": "về việc áp dụng thuế thu nhập doanh nghiệp bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1325-1326-40678.htm",
+  "cong_bao_title": "Công báo số 1325 + 1326 ngày 2023-12-21",
+  "files": [
+    {
+      "name": "2023_1325 + 1326_107-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMYYmL0XnqKCbAMeEIZjKbSvbSLCh9WspaToG9ay3jcpR41FPMWhsvcJLKomCXzh-P9TwaGlQa_x9EqHW1X93Fw~~&file_name=2023_1325+%2b+1326_107-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_1325 + 1326_107-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMYYmL0XnqKCbAMeEIZjKbbsM0AZKxrzsHDoFy8e4jVJFxLPVIow1vfdYkRLHE9T9y7o53FVV6v2k1JcSISFVZQ~~&file_name=2023_1325+%2b+1326_107-2023-QH15.doc",
+      "path": "raw/congbao/40679/2023_1325---1326_107-2023-QH15.doc",
+      "sha256": "08b9b70add1a039d689983ff17692adce6a79947b15537ab8b17ccf7c83fec06",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

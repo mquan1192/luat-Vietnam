@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44969",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-200-2025-qh15-44969.htm",
+  "fetched_at": "2026-12-13T22:50:19.285452371Z",
+  "page_sha256": "996a219825e3f94ebaccd82cf138010bfe03d6cf5e9bce2ff24fe702bd5f5cab",
+  "attrs": {
+    "Công báo": "739 + 740",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/05/2025",
+    "Ngày hiệu lực": "23/05/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "200/2025/QH15",
+    "Trích yếu": "về việc bổ sung dự toán ngân sách nhà nước chi thường xuyên (nguồn vốn viện trợ không hoàn lại của nước ngoài) năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/739-740-44968.htm",
+  "cong_bao_title": "Công báo số 739 + 740 ngày 2025-06-10",
+  "files": [
+    {
+      "name": "2025_739 + 740_200-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZMUfn1Vw9KYJglkyaxjfWcqW4n5uCr9BY5iHNX7wBn5dd4LCkZApvwoAEsBeb1aWNVv9vtkOV6fVCBJZq1YxQw~~&file_name=2025_739+%2b+740_200-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_739 + 740_200-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZMUfn1Vw9KYJglkyaxjfWQgmtWk8-ae5M8QkPK_sjiedTqYKKP2GlH57KoQNyc0ZE2-x6TtFaMrOapVKh1CTOA~~&file_name=2025_739+%2b+740_200-2025-QH15.doc",
+      "path": "raw/congbao/44969/2025_739---740_200-2025-QH15.doc",
+      "sha256": "44a70cfbe13d6bd4c9001b622a070b26c23590a242dfba8cd448ec818e7a1282",
+      "bytes": 81920,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25500",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-138-nq-cp-25500.htm",
+  "fetched_at": "2026-12-13T23:49:12.996766189Z",
+  "page_sha256": "068de1328afba24f922dd62d88ae861bd5dd7fd7de95d705cc5e624627f6b1f0",
+  "attrs": {
+    "Công báo": "93 + 94",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2017",
+    "Ngày hiệu lực": "31/12/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "138/NQ-CP",
+    "Trích yếu": "hội nghị Chính phủ với địa phương và phiên họp Chính phủ thường kỳ tháng 12 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/93-94-25497.htm",
+  "cong_bao_title": "Công báo số 93 + 94 ngày 2018-01-20",
+  "files": [
+    {
+      "name": "2018_93 + 94_138-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz15hYXo3o9U0xmCU7nHqHZt-GSTdWydp6f1c0vwbhMgp13pSMJefItdn5niML9qr&file_name=2018_93+%2b+94_138-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_93 + 94_138-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz15hYXo3o9U0xmCU7nHqHYLnOtk5BRon2MxnTR1ky5wCgXVx7maEz-Wnh57NhlqG&file_name=2018_93+%2b+94_138-NQ-CP.doc",
+      "path": "raw/congbao/25500/2018_93---94_138-NQ-CP.doc",
+      "sha256": "ecf86c564a63f795e92610a2d940f3fb8126ed78f357b59ad8fefc340a43be54",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

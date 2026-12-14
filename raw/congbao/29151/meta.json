@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29151",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-46-nq-cp-29151.htm",
+  "fetched_at": "2026-12-13T23:39:18.441572879Z",
+  "page_sha256": "567398a3e33a7efab78bf6d8c3cab61fe50e3796cf9420faa713591be87012d9",
+  "attrs": {
+    "Công báo": "519 + 520",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/06/2019",
+    "Ngày hiệu lực": "27/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "46/NQ-CP",
+    "Trích yếu": "về việc thực hiện chính sách hỗ trợ nhà ở đối với người có công với cách mạng theo Quyết định số 22/2013/QĐ-TTg ngày 26 tháng 4 năm 2013 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/519-520-29148.htm",
+  "cong_bao_title": "Công báo số 519 + 520 ngày 2019-07-03",
+  "files": [
+    {
+      "name": "2019_519 + 520_46-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUmKu1hdnFk96NzDd6djnPFY1d9tjQFQXojvW9QfB9QLD53IP6VgbQHOwqkl3j4lg&file_name=2019_519+%2b+520_46-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_519 + 520_46-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUmKu1hdnFk96NzDd6djnPNrd2FUUqigDtJHWLbLQyEvNb9yXhvtvdbee-3MOc29e&file_name=2019_519+%2b+520_46-NQ-CP.doc",
+      "path": "raw/congbao/29151/2019_519---520_46-NQ-CP.doc",
+      "sha256": "9291eaa4a42d7a6245b70919aa2085df7de159e7f9fc7c18b456824f0729281a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

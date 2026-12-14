@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24447",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-75-nq-cp-24447.htm",
+  "fetched_at": "2026-12-13T23:50:57.542568458Z",
+  "page_sha256": "558f1a83b8146227c67076d165eb9f7ee082b8a6c5eca3888eba3ec0506a990c",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/08/2017",
+    "Ngày hiệu lực": "09/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "75/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 7 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-24441.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2017-08-22",
+  "files": [
+    {
+      "name": "2017_607 + 608_75-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8pLsqgcc-ssHWSpZtAbHhscV6iBrhqmJc8yeeD5w51zFvC3PfClYmoLC79jHjSUK&file_name=2017_607+%2b+608_75-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_607 + 608_75-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8pLsqgcc-ssHWSpZtAbHhv_xnaWHazX_CQHfryeZ18XGJbkFYq63Q7u3R-iBngW4&file_name=2017_607+%2b+608_75-NQ-CP.doc",
+      "path": "raw/congbao/24447/2017_607---608_75-NQ-CP.doc",
+      "sha256": "b75c17c42af3db64c874c2a188d4cf30b237be5847cefaac9d2e8963a5fb5e94",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

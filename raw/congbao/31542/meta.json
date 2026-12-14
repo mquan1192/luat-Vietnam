@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31542",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-26-ct-ttg-31542.htm",
+  "fetched_at": "2026-12-14T00:19:22.899076963Z",
+  "page_sha256": "1dbebf8b7c1f52b9fe31806db4bfddb4dcd7cdd370a93c1285f99a1a7e03e210",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "24/06/2020",
+    "Ngày hiệu lực": "24/06/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "26/CT-TTg",
+    "Trích yếu": "về tăng cường chỉ đạo Kỳ thi tốt nghiệp trung học phổ thông và tuyển sinh đại học, giáo dục nghề nghiệp năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-31527.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2020-06-30",
+  "files": [
+    {
+      "name": "2020_657 + 658_26-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXHJMusT0UPwZgQzg6PDHnZfrE2RNhLzMnCXzJmDCeZF_hDRDjMSNW4JUMWexn5Zw&file_name=2020_657+%2b+658_26-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_657 + 658_26-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXHJMusT0UPwZgQzg6PDHneALzWsfM4-0zZ7INhf_wFoIecaedXY7VduklksEVJz4&file_name=2020_657+%2b+658_26-CT-TTg.doc",
+      "path": "raw/congbao/31542/2020_657---658_26-CT-TTg.doc",
+      "sha256": "eb293e6305569d6325a25206a50c4188c379c993a651f49288a23ef41fd803ed",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11007",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-29-2012-qh13-11007.htm",
+  "fetched_at": "2026-12-14T00:03:25.777738039Z",
+  "page_sha256": "14f8b3a77245c77e281212ad15f0d0aa0550618077b6a9fe7dc262d7a2f88bb5",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/06/2012",
+    "Ngày hiệu lực": "21/06/2012",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "29/2012/QH13",
+    "Trích yếu": "về ban hành một số chính sách thuế nhằm tháo gỡ khó khăn cho tổ chức và cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-16448.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2012-08-05",
+  "files": [
+    {
+      "name": "2012_477 + 478-29_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsOjeNqrRTsYM1Gv5KxEa_nMO3V0jOr3n7J-9r5B3WKgSsV_DwdCoDMvalDZgd2ZL&file_name=2012_477+%2b+478-29_2012_QH13.pdf",
+      "path": "raw/congbao/11007/2012_477---478-29_2012_QH13.pdf",
+      "sha256": "d0e2b95594c211734d3664e98e4b6bf544ff0d980e1c257d4c1d1b4ab6ec66be",
+      "bytes": 201534,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

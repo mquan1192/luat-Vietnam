@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30870",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-27-nq-cp-30870.htm",
+  "fetched_at": "2026-12-13T23:32:16.934012587Z",
+  "page_sha256": "621bd27eac5461d255d7215810dfd1f575b31084ef6792bce1a42f02b855fb1a",
+  "attrs": {
+    "Công báo": "289 + 290",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/03/2020",
+    "Ngày hiệu lực": "09/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "27/NQ-CP",
+    "Trích yếu": "về việc cho phép áp dụng thí điểm cơ chế, quy trình đặc thù để rút ngắn thời gian thực hiện bồi thường, hỗ trợ, tái định cư và bàn giao mặt bằng dự án có thu hồi đất trên địa bàn Thành phố Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/289-290-30868.htm",
+  "cong_bao_title": "Công báo số 289 + 290 ngày 2020-03-20",
+  "files": [
+    {
+      "name": "2020_289 + 290_27-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ56tNtEzrgoJckgWVnI9_xd0R3Xo2cdTkWj66mDeba7Yf6zrct07bF_Ob0oVBbzM&file_name=2020_289+%2b+290_27-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_289 + 290_27-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ56tNtEzrgoJckgWVnI9_wR3GFNtUnVSt8R2hsre-_T0EiyDt9Jxjqn_-Io3uz_x&file_name=2020_289+%2b+290_27-NQ-CP.doc",
+      "path": "raw/congbao/30870/2020_289---290_27-NQ-CP.doc",
+      "sha256": "1b5afe1d95cb05fbefe7a90f50b157c1b39b60e2e0afd6fbe1b75199f0255f60",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

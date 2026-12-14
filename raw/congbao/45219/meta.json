@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45219",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-204-2025-qh15-45219.htm",
+  "fetched_at": "2026-12-13T22:48:14.940110605Z",
+  "page_sha256": "3bb61c3c1840c7c563daea30ddefe744cea281ccf8ca5988d10faead0b213710",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "204/2025/QH15",
+    "Trích yếu": "về giảm thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_204-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR7xJUyA7pzb_v8Ak_xtNrpSO2-4m4wA3MvD0CxqozQtrGsASOdWKiY_dffkVa2cu2Fu5XrH74L6hs_yGDm6UEA~~&file_name=2025_849+%2b+850_204-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_849 + 850_204-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR7xJUyA7pzb_v8Ak_xtNrmdV6pZ2GanPOSj11cgthg6fxWYqzXhPhTY4drIVUqoZzM4uDmH_7VKhDpcZvpSzOg~~&file_name=2025_849+%2b+850_204-2025-QH15.doc",
+      "path": "raw/congbao/45219/2025_849---850_204-2025-QH15.doc",
+      "sha256": "6e059ddbc46aba55674a69ed26dd27803089d8a1f127170c77fbc5915d8a3271",
+      "bytes": 2342912,
+      "content_type": "application/msword"
+    }
+  ]
+}

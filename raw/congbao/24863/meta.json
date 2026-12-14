@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24863",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-103-nq-cp-24863.htm",
+  "fetched_at": "2026-12-13T23:50:24.981377764Z",
+  "page_sha256": "59ab021fd09907bbcd920ef8e194f564bae522348006107f9b6832426328cbf7",
+  "attrs": {
+    "Công báo": "771 + 772",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/10/2017",
+    "Ngày hiệu lực": "06/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "103/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 08-NQ/TW ngày 16 tháng 01 năm 2017 của Bộ Chính trị khóa XII về phát triển du lịch trở thành ngành kinh tế mũi nhọn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/771-772-24856.htm",
+  "cong_bao_title": "Công báo số 771 + 772 ngày 2017-10-15",
+  "files": [
+    {
+      "name": "2017_771 + 772_103-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW-cUXqdbFGmMdSb9522UKs1_ctzKthHCmh2KP5Q_OoW2D3XJnbbVo_uQDsGB-_Tk&file_name=2017_771+%2b+772_103-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_771 + 772_103-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW-cUXqdbFGmMdSb9522UKnUnAFpURwGQspK2W6OKja-RzSsA0q_oxSp9-Ivlgb9I&file_name=2017_771+%2b+772_103-NQ-CP.doc",
+      "path": "raw/congbao/24863/2017_771---772_103-NQ-CP.doc",
+      "sha256": "680f90afbf0ef203db51066c0bda678968f89ba1f5dfdbfba10be03fa1fa8687",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

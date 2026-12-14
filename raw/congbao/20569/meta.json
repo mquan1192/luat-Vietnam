@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20569",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2016-tt-nhnn-20569.htm",
+  "fetched_at": "2026-12-14T00:01:26.296874606Z",
+  "page_sha256": "82cd02472db94da7da69ab664f1bd4f6c7350cb352b62e2f7951c3df190991b1",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2016",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "25/2016/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều tại Thông tư số 11/2013/TT-NHNN ngày 15 tháng 5 năm 2013 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về cho vay hỗ trợ nhà ở theo Nghị quyết số 02/NQ-CP ngày 07 tháng 01 năm 2013 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-20563.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2016-08-14",
+  "files": [
+    {
+      "name": "25_2016_TT-NHNN(15118).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR54Bz-QfevlltE6g9OmvQ460duc4uB6N8u5ZKbwWwmg19Lhk78gg6GwvJaohD6NDR&file_name=25_2016_TT-NHNN(15118).pdf",
+      "path": "raw/congbao/20569/25_2016_TT-NHNN-15118-.pdf",
+      "sha256": "010c11b80ff74fd8aa08ad7227f60f50c69acc0e362e9797ed8cf876c9cea314",
+      "bytes": 833730,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

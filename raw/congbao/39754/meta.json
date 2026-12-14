@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39754",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-100-2023-qh15-39754.htm",
+  "fetched_at": "2026-12-13T23:07:00.584448415Z",
+  "page_sha256": "17971884e9a60574f38ee149d3a86304ff708a913d896cc25def3a892df93dda",
+  "attrs": {
+    "Công báo": "837 + 838",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2023",
+    "Ngày hiệu lực": "24/06/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "100/2023/QH15",
+    "Trích yếu": "về hoạt động chất vấn tại Kỳ họp thứ 5, Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/837-838-39751.htm",
+  "cong_bao_title": "Công báo số 837 + 838 ngày 2023-07-20",
+  "files": [
+    {
+      "name": "2023_837 + 838_100-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIFDdBrcm9EqQSTz64AfOaELKNZLKyTDuTnG8YosFiG67QPpNrN9X0EGHXGulehGKdUQ2gViGI66xtuTuoq-mkQ~~&file_name=2023_837+%2b+838_100-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_837 + 838_100-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIFDdBrcm9EqQSTz64AfOaMLzFRGAegEaio9Fax9aq_m4BfiGuiBZXmtweeStGuzQ1IwRV06PdOk0nBNoN110VA~~&file_name=2023_837+%2b+838_100-2023-QH15.doc",
+      "path": "raw/congbao/39754/2023_837---838_100-2023-QH15.doc",
+      "sha256": "99dcb090736e58bee1dcc2c555dbe8072e7ea6c7f1ac5e0312d518de24ec4f7c",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6422",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-58-nq-cp-6422.htm",
+  "fetched_at": "2026-12-14T00:12:37.837718064Z",
+  "page_sha256": "5417c31b5b6673d580f0ab94f24fde3fc30cbeb1b5483114dcf119557873a886",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2010",
+    "Ngày hiệu lực": "17/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "58/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Thanh tra Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-6403.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2011-01-02",
+  "files": [
+    {
+      "name": "2011_03 + 04-58_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwfR_Nix7hF-9Jgv9qO2sDwb-fGoGvhnnnXszBjwTFAEi1uJ0CUSb2ibMzd1wdQU8&file_name=2011_03+%2b+04-58_NQ-CP.pdf",
+      "path": "raw/congbao/6422/2011_03---04-58_NQ-CP.pdf",
+      "sha256": "0dc7318cc3792a5ced2e9db1ecca178d5f9947af3b53715b3d31b519c00550f1",
+      "bytes": 315502,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

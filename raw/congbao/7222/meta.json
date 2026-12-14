@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7222",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2013-tt-bct-7222.htm",
+  "fetched_at": "2026-12-14T00:25:06.730545045Z",
+  "page_sha256": "cff76dcd08263e1240d03bd693da50001fdec94600532efa29b7ce609243a8dc",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2013",
+    "Ngày hiệu lực": "01/08/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "19/2013/TT-BCT",
+    "Trích yếu": "quy định về giá bán điện và hướng dẫn thực hiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-7221.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2013-08-14",
+  "files": [
+    {
+      "name": "2013_477 + 478-19_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp7IXFYfR31yVPv7wOjcN_lspKR7Ij7Uckee6qORCkAHUa3BoA2f34KLch1Vjlxh4&file_name=2013_477+%2b+478-19_2013_TT-BCT.pdf",
+      "path": "raw/congbao/7222/2013_477---478-19_2013_TT-BCT.pdf",
+      "sha256": "79204732b9be42043f88beab150fcc032fc59b87fad3f7256c9d19835225953f",
+      "bytes": 637399,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

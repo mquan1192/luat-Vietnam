@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36778",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-11-nq-cp-36778.htm",
+  "fetched_at": "2026-12-13T23:13:35.059277426Z",
+  "page_sha256": "36fdfa8216c9230960e492378f8a01e0f1e37c2f24455568c6069652b9a84e26",
+  "attrs": {
+    "Công báo": "227 + 228",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/01/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "11/NQ-CP",
+    "Trích yếu": "về Chương trình phục hồi và phát triển kinh tế - xã hội và triển khai Nghị quyết số 43/2022/QH15 của Quốc hội về chính sách tài khóa, tiền tệ hỗ trợ Chương trình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/227-228-36776.htm",
+  "cong_bao_title": "Công báo số 227 + 228 ngày 2022-02-10",
+  "files": [
+    {
+      "name": "2022_227 + 228_11-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu8bjeXaZktObC6mx97NlVQ3BVVUoqVqSP5Nkc-6cylDpFsX7dGLEWxyqsvKG7r8t&file_name=2022_227+%2b+228_11-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_227 + 228_11-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu8bjeXaZktObC6mx97NlVfbDTC8LAhbUQhRaZZ52_QexxIfWZq_SoEVm8zu7jUAj&file_name=2022_227+%2b+228_11-NQ-CP.doc",
+      "path": "raw/congbao/36778/2022_227---228_11-NQ-CP.doc",
+      "sha256": "56f704658db2edc4549eb3ae7b876a34b716a713c83b1fd6b7a2b00a3be69029",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

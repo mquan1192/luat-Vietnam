@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30190",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-100-2019-qh14-30190.htm",
+  "fetched_at": "2026-12-13T23:35:13.117904196Z",
+  "page_sha256": "4ce274ca355f8201da9c8a1a10621f357be23faac3c3c12d2d3a429596281188",
+  "attrs": {
+    "Công báo": "979 + 980",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/11/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "100/2019/QH14",
+    "Trích yếu": "về hoạt động chất vấn tại kỳ họp thứ 8, Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-30188.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2019-12-21",
+  "files": [
+    {
+      "name": "2019_979 + 980_100-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREaGjJcISEJjiyqpKKrxWrffpuCCrwsG8aKdGm5PnSK3SPBkdy_V6h0P2exza0w14WD18Jucf7oVznMMxQHuJew~~&file_name=2019_979+%2b+980_100-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_979 + 980_100-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREaGjJcISEJjiyqpKKrxWrVAKCXLWyY25ikCbAbCroRJlP4CJloT1MGOi6efQclY3T4GP26RAvASUh2YsOaoQoA~~&file_name=2019_979+%2b+980_100-2019-QH14.doc",
+      "path": "raw/congbao/30190/2019_979---980_100-2019-QH14.doc",
+      "sha256": "ffb93ba86f75e98e30fda77185c2b3eddbc846ce0a552ccb593570b5de735c0c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

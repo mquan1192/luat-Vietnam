@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32546",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-128-2020-qh14-32546.htm",
+  "fetched_at": "2026-12-13T23:25:15.653915977Z",
+  "page_sha256": "7973aaa315458d6dfb4996b48d14c0b1f352d1f24c1304e7fe1e2a22d27f86f5",
+  "attrs": {
+    "Công báo": "1129 + 1130",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/11/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "128/2020/QH14",
+    "Trích yếu": "về dự toán ngân sách nhà nước năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1129-1130-32544.htm",
+  "cong_bao_title": "Công báo số 1129 + 1130 ngày 2020-12-08",
+  "files": [
+    {
+      "name": "2020_1129 + 1130_128-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsFJjY-E_Wga1dUxy5BKx4o0nBTFHeIPVKlo9jl2Qjj9WzSf_Vbm_xre1NB1uG1UvOorESn6Qi8qeJt2PhTGnuA~~&file_name=2020_1129+%2b+1130_128-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_1129 + 1130_128-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsFJjY-E_Wga1dUxy5BKx4t7ZTB81x2mOKJWruhACRRC_53A5mcFbZTQ8QZ3IFyrwO7_9mc--NGjR9s0wa9vVbw~~&file_name=2020_1129+%2b+1130_128-2020-QH14.doc",
+      "path": "raw/congbao/32546/2020_1129---1130_128-2020-QH14.doc",
+      "sha256": "1f6b54cd076eccde7ba6003463b608f9e61cbb4ccf9560325958a22b452358e8",
+      "bytes": 2736128,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40284",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-38-2023-ubtvqh15-40284.htm",
+  "fetched_at": "2026-12-13T23:05:52.392124347Z",
+  "page_sha256": "ea4416827801f4fd937b18e2b5c6b582ec6641dfb499ceb508ab8a9bd35a259c",
+  "attrs": {
+    "Công báo": "1091 + 1092",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/10/2023",
+    "Ngày hiệu lực": "16/10/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "38/2023/UBTVQH15",
+    "Trích yếu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1091-1092-40283.htm",
+  "cong_bao_title": "Công báo số 1091 + 1092 ngày 2023-11-03",
+  "files": [
+    {
+      "name": "2023_1091 + 1092_38-2023-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQJh0sjd7NzbQt-8n1xDwVbovwhGedkr1juiY-agSlMcHjFybWNYKJqOpkoQyv79OmgdtMkDUXRg0kFhZaqaOtQ~~&file_name=2023_1091+%2b+1092_38-2023-UBTVQH15.pdf"
+    },
+    {
+      "name": "2023_1091 + 1092_38-2023-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQJh0sjd7NzbQt-8n1xDwVQi_YXn2gl_JsHN4pnNqFMgoOeoOvNcsDwKjYmOvYmCL4sVhJ2b3cJKK0D22sqWYIQ~~&file_name=2023_1091+%2b+1092_38-2023-UBTVQH15.doc",
+      "path": "raw/congbao/40284/2023_1091---1092_38-2023-UBTVQH15.doc",
+      "sha256": "8346d8021c21d1408581a06de54dcce97efdac179a3607be3acd2423c0f0bc46",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

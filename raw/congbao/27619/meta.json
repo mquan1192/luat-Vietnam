@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27619",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-139-nq-cp-27619.htm",
+  "fetched_at": "2026-12-13T23:42:46.688281290Z",
+  "page_sha256": "2896785573bd258e1eafb31f07fb8cad52b76f58ab9964be75b007b92cc7e678",
+  "attrs": {
+    "Công báo": "1049 + 1050",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/11/2018",
+    "Ngày hiệu lực": "09/11/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "139/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động cắt giảm chi phí cho doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1049-1050-27611.htm",
+  "cong_bao_title": "Công báo số 1049 + 1050 ngày 2018-11-20",
+  "files": [
+    {
+      "name": "2018_1049 + 1050_139-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9JYVw14BynRfYhO3FUm1UWvyntT2BlbP8ZJwZps3h-wNIM-NMjxcv_PON2cGTR0TSZP3_SY9gjQbBadc0vGUnA~~&file_name=2018_1049+%2b+1050_139-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_1049 + 1050_139-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9JYVw14BynRfYhO3FUm1Uc8ajA5IV4XbhNir71_99Hn_CtReYMi5We0bw1HczmJ7acHgc1Kn-pJSI7lsUzIsTA~~&file_name=2018_1049+%2b+1050_139-NQ-CP.doc",
+      "path": "raw/congbao/27619/2018_1049---1050_139-NQ-CP.doc",
+      "sha256": "c6df94ad21cbbecf1315e8debce310baeb3c7c9959d78224142725d0cb0633af",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

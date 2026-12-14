@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45109",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1655-nq-ubtvqh15-45109.htm",
+  "fetched_at": "2026-12-13T22:49:49.325137816Z",
+  "page_sha256": "037c8e69fa7db5e36dbe57bff14e698a18dc58f355657ded38c7d4206643ee53",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1655/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Cà Mau năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-45107.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_801 + 802_1655-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAWypxVPyrtGEOaCOKTl_vq2ST0ZjPN4grPBHlQOymgocW77rR5aZHmFX3-2aHyUuSPPHai1BVdvGEictXRu1QQ~~&file_name=2025_801+%2b+802_1655-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_801 + 802_1655-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAWypxVPyrtGEOaCOKTl_vv5NxybvcP-pWC57DNcg08_lgbIHz4qBtlT7dn-SYpQaID_L5DzSsMZSeNLCm7E-5g~~&file_name=2025_801+%2b+802_1655-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45109/2025_801---802_1655-NQ-UBTVQH15.doc",
+      "sha256": "e4064befd7100e1fe4f8b0adc8fe5b08ba2bdc726e5432e24259722b6ea3abd5",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

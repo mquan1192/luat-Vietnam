@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30675",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-869-nq-ubtvqh14-30675.htm",
+  "fetched_at": "2026-12-13T23:33:12.168090656Z",
+  "page_sha256": "3d22dd3a94b5b8509cfd0c9944cf9605252f5b29330592fa53fef32671aa5966",
+  "attrs": {
+    "Công báo": "215 + 216",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/01/2020",
+    "Ngày hiệu lực": "01/02/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "869/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp huyện, cấp xã thuộc tỉnh Hậu Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/215-216-30669.htm",
+  "cong_bao_title": "Công báo số 215 + 216 ngày 2020-02-14",
+  "files": [
+    {
+      "name": "2020_215 + 216_869-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcWBqZRlRYs_iwtnByzBOr-vfQk3A094J3l9rxPTKDvdd_N6OLpq4FOZ0D95An2A4A4dWJK64v13q274trb6jkA~~&file_name=2020_215+%2b+216_869-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_215 + 216_869-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcWBqZRlRYs_iwtnByzBOr7fgidOlUcUWtIk2I5ZvoAR6dBMUrvJZ7qBXhwf_KtfImItEBgHFq9KeRovH2CUm0A~~&file_name=2020_215+%2b+216_869-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30675/2020_215---216_869-NQ-UBTVQH14.doc",
+      "sha256": "9cbc03ac3817230e863252b7a5f3300da0055a7db3f0e05cd4512e584c1eb406",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2528",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-140-nq-cp-2528.htm",
+  "fetched_at": "2026-12-14T00:02:30.131215978Z",
+  "page_sha256": "89bb57bb6e45a4320ba6b0b3d6e1d23577f9ec758212b7a3a8527df789c016c6",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2013",
+    "Ngày hiệu lực": "31/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "140/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính các phường Hoàng Văn Thụ, Ngô Quyền, Thọ Xương, các xã Xương Giang, Dĩnh Kế và thành lập 3 phường Xương Giang, Dĩnh Kế, Đa Mai thuộc thành phố Bắc Giang, tỉnh Bắc Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-2514.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2014-01-15",
+  "files": [
+    {
+      "name": "2014_107 + 108-140_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIyj3Z2grvWeBVUWaFYk_QYFND0gK4caMCV8MzHTPBd_jYUWNgZ0GKoxWlaVRLk3z&file_name=2014_107+%2b+108-140_NQ-CP.pdf",
+      "path": "raw/congbao/2528/2014_107---108-140_NQ-CP.pdf",
+      "sha256": "307f2692410f5766d0c6cb854ac3f9f3c8df55093c5d666e99be609714f7c313",
+      "bytes": 283230,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

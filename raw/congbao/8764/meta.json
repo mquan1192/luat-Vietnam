@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8764",
+  "url": "https://congbao.chinhphu.vn/van-ban/so-31-nq-cp-8764.htm",
+  "fetched_at": "2026-12-14T00:23:49.527990698Z",
+  "page_sha256": "32775b4a68d8f0d62cd82c7dd3a242f64488bef85c11a1bc657c0357877717f7",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "",
+    "Ngày ban hành": "13/05/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "",
+    "Số, ký hiệu": "31/NQ-CP",
+    "Trích yếu": ""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-10198.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2014-05-27",
+  "files": [
+    {
+      "name": "2014_531 + 532-31_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRfK5VGVSj-KmhQY_L3B-Ei2y34csm2r_KbKcKNyiIqbkJ3XUBfBJ5WGuTBJYlduD&file_name=2014_531+%2b+532-31_NQ-CP.pdf",
+      "path": "raw/congbao/8764/2014_531---532-31_NQ-CP.pdf",
+      "sha256": "e5188ae5804c1f3c37dad2066d6a7ef7368f0434191fd143e07e789f67409199",
+      "bytes": 783749,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

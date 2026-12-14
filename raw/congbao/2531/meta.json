@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2531",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-143-nq-cp-2531.htm",
+  "fetched_at": "2026-12-14T00:02:27.932824504Z",
+  "page_sha256": "96bdb7767f5bcd702b11d89b4c532065f000a9eee0697a7c4131bbc6e4dc3646",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2013",
+    "Ngày hiệu lực": "31/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "143/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ chuyên đề xây dựng pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-2514.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2014-01-15",
+  "files": [
+    {
+      "name": "2014_107 + 108-143_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8T0gO92iSGPX6ToDsBK7EK_-YewyDyiDOnJTxDS881mJe_lxKwxoO_OCDNHWpWm9&file_name=2014_107+%2b+108-143_NQ-CP.pdf",
+      "path": "raw/congbao/2531/2014_107---108-143_NQ-CP.pdf",
+      "sha256": "09887098c5b2cf19f50741400a155a8add95e26065f9180593bc4a3481c2b3a6",
+      "bytes": 302152,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

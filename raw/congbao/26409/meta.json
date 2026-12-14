@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26409",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-47-nq-cp-26409.htm",
+  "fetched_at": "2026-12-13T23:47:52.980599302Z",
+  "page_sha256": "0a74d7b22f014e3b302c4621dc98d81df4eb0a1b155b902ae7926feb4e7519b0",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/05/2018",
+    "Ngày hiệu lực": "09/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "47/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Gia Lai"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-26402.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2018-05-21",
+  "files": [
+    {
+      "name": "2018_605 + 606_47-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlmtfTZ1HDE5XbeNTDikFC7FqGnAL82AhzH9XsmCdcl7xOoiuc-JT_SHqjDA87lon&file_name=2018_605+%2b+606_47-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_605 + 606_47-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlmtfTZ1HDE5XbeNTDikFCw_X2iP-CVIZXpQgZZrblY5KN9R8li9RmXIf76ZF6sTF&file_name=2018_605+%2b+606_47-NQ-CP.doc",
+      "path": "raw/congbao/26409/2018_605---606_47-NQ-CP.doc",
+      "sha256": "a63006387ff4944474891ab2f4b127d649bb5c62340b8e6abe90b16fa68c238b",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

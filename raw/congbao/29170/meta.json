@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29170",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-80-2019-qh14-29170.htm",
+  "fetched_at": "2026-12-13T23:39:33.214534604Z",
+  "page_sha256": "ec872c318c4788a5579321330781ffa227f6be22206861c863922cf1018ed904",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/06/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "80/2019/QH14",
+    "Trích yếu": "gia nhập Công ước số 98 của Tổ chức Lao động Quốc tế về Áp dụng những nguyên tắc của quyền tổ chức và thương lượng tập thể."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-29165.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2019-07-06",
+  "files": [
+    {
+      "name": "2019_523 + 524_80-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJN0W-on33BEfCiisCihMSc_T1pTL4fbDv8wDdSuCAGk15wm7AjXmx0IGI5Nh5WH3hNzsY9T-UKxjoSM7a3gieA~~&file_name=2019_523+%2b+524_80-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_523 + 524_80-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJN0W-on33BEfCiisCihMSYH8EX-u27-QchEm5mLRiphD2iiKNuHFKxPGAUfkqpNDtnBYbuUQ98ZNpEVOzqhEEw~~&file_name=2019_523+%2b+524_80-2019-QH14.doc",
+      "path": "raw/congbao/29170/2019_523---524_80-2019-QH14.doc",
+      "sha256": "88df1ee39fc9c1875f0458a50d5153703cf2d4760128d09c8173230f72ba4596",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

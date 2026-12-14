@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1325",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-09-nq-cp-1325.htm",
+  "fetched_at": "2026-12-14T00:05:46.167152775Z",
+  "page_sha256": "6ed5c40309007557ab713c43bdd977401206dafa1162293136f189cfb7fd6e19",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "09/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "09/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 -2015) tỉnh Lạng Sơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-1308.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_51 + 52-09_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlApXUAHZvmgoDJRBN3sUAMYHMPKvzMwl7d1Su9KQaS4W5N_3tfvlBFSFPuO4x4Aq&file_name=2013_51+%2b+52-09_NQ-CP.pdf",
+      "path": "raw/congbao/1325/2013_51---52-09_NQ-CP.pdf",
+      "sha256": "d6a43b82cd60321b85f232cabf46381314c7bdcf8a0c403b3004d458206c0bcc",
+      "bytes": 383046,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

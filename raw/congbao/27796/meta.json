@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27796",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-32-2018-qh14-27796.htm",
+  "fetched_at": "2026-12-13T23:42:12.337192991Z",
+  "page_sha256": "96213a61e7db6743856a16f2d466605b59ebf4a38e17ec66cf43f686364aa201",
+  "attrs": {
+    "Công báo": "1135 + 1136",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/11/2018",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "32/2018/QH14",
+    "Trích yếu": "luật Chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1135-1136-27794.htm",
+  "cong_bao_title": "Công báo số 1135 + 1136 ngày 2018-12-22",
+  "files": [
+    {
+      "name": "2018_1135 + 1136_32-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjRjr2HVLbs2pgMHP5CkMeHAJiKyTXduMuXYM87sY0gY5YZjEbAbdsYTh4N2i-mBlmWlgaOy0MznN49P58678IQ~~&file_name=2018_1135+%2b+1136_32-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1135 + 1136_32-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjRjr2HVLbs2pgMHP5CkMeCGVM_w7TQp4avuqQJp-cD_KxGC4bXciWddsW24dmnd17u6f20QGGiWiTfVBufwAYg~~&file_name=2018_1135+%2b+1136_32-2018-QH14.doc",
+      "path": "raw/congbao/27796/2018_1135---1136_32-2018-QH14.doc",
+      "sha256": "6d1f2f58bbb8b216703964cfd01832814db24f2bd706ed5e8c51ac4afb10faaf",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

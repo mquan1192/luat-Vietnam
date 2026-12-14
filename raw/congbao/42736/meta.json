@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42736",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-128-nq-cp-42736.htm",
+  "fetched_at": "2026-12-13T23:01:31.883366865Z",
+  "page_sha256": "02e5dd5f0e1b6b57bdb85ac8b833517f432e3b03b43fb3ba718af4658b98b735",
+  "attrs": {
+    "Công báo": "1057 + 1058",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/09/2024",
+    "Ngày hiệu lực": "08/09/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "128/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1057-1058-42731.htm",
+  "cong_bao_title": "Công báo số 1057 + 1058 ngày 2024-09-23",
+  "files": [
+    {
+      "name": "2024_1057 + 1058_128-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_EO_ugyduDx_N9qkJreLeN_aExLR5JgxKqJxneiTuvz80iwM0uJ-THsGwsJYpIYt&file_name=2024_1057+%2b+1058_128-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_1057 + 1058_128-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_EO_ugyduDx_N9qkJreLeJCanrQCRxx_8hPlEf98i0o4c4nBUoJ9n8bfbcQkxQFB&file_name=2024_1057+%2b+1058_128-NQ-CP.doc",
+      "path": "raw/congbao/42736/2024_1057---1058_128-NQ-CP.doc",
+      "sha256": "ff30c7e281ad3e30e061980a12ecd6dfe631455c356b5e495d761810ca7459cc",
+      "bytes": 311296,
+      "content_type": "application/msword"
+    }
+  ]
+}

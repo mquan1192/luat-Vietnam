@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8230",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-22-nq-cp-8230.htm",
+  "fetched_at": "2026-12-14T00:02:04.110158367Z",
+  "page_sha256": "7638867af88fcfda24824a23fd45d48ca8eacc3f8c5588ea05ff8216b05b0b32",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/03/2014",
+    "Ngày hiệu lực": "22/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "22/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ chuyên đề xây dựng pháp luật tháng 3 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-8219.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2014-04-04",
+  "files": [
+    {
+      "name": "2014_415 + 416-22_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg6FWQFRQzoNPxeFVMUv32zc529GCKtJxKU1p3Hu3clNZ8OLQ8rvX8BjXkTcZy7V6&file_name=2014_415+%2b+416-22_NQ-CP.pdf",
+      "path": "raw/congbao/8230/2014_415---416-22_NQ-CP.pdf",
+      "sha256": "33114e9f45f434c0c8402ef997b16323112d44081caef66cc4906fb33471cf7b",
+      "bytes": 323395,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

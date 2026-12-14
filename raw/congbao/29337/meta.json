@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29337",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-82-2019-qh14-29337.htm",
+  "fetched_at": "2026-12-13T23:39:23.121208002Z",
+  "page_sha256": "9157a85a008814b6b3ff4c16a199997f9630af3875e96dce16520fc8e5897b73",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/06/2019",
+    "Ngày hiệu lực": "14/06/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "82/2019/QH14",
+    "Trích yếu": "về tiếp tục hoàn thiện, nâng cao hiệu lực, hiệu quả thực hiện chính sách, pháp luật về quy hoạch, quản lý, sử dụng đất đai tại đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-29336.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2019-07-31",
+  "files": [
+    {
+      "name": "2019_607 + 608_82-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9VKG0bQkulirNPBvAtmeeMPLcnzDVRMaxzZNCXHGBMNImSP8QVSDeQ5Kl2lVRIVCPql6BXlKORUegwHRYmQ9eA~~&file_name=2019_607+%2b+608_82-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_607 + 608_82-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9VKG0bQkulirNPBvAtmeeIeHzaKZYMeY2yERuCOZ3K6Kbl-IwVzyEFB9k_VSxICToMjFNEHXLZYtFaX99d46SQ~~&file_name=2019_607+%2b+608_82-2019-QH14.doc",
+      "path": "raw/congbao/29337/2019_607---608_82-2019-QH14.doc",
+      "sha256": "8a0341f022607615d85e6fdb35aecf380ee694701bed9769b7b31ae86bda0241",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

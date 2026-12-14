@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11183",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-922-ct-ttg-11183.htm",
+  "fetched_at": "2026-12-14T00:10:19.136078760Z",
+  "page_sha256": "22144e2cd2a23b27f39781aec8e3512b93b036f1227569581d630ed524a01b7b",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "15/06/2011",
+    "Ngày hiệu lực": "15/06/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "922/CT-TTg",
+    "Trích yếu": "về việc xây dựng kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-11173.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2011-06-27",
+  "files": [
+    {
+      "name": "2011_381 + 382-922_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3RHvlMbL2O7xA1Li2ZBUw8XJTr4yOKvHGcBQUG0FhwFd70wGTa4k2_GPl5b_JpBM&file_name=2011_381+%2b+382-922_CT-TTg.pdf",
+      "path": "raw/congbao/11183/2011_381---382-922_CT-TTg.pdf",
+      "sha256": "5ea76045a03f7e7e31f66c02e6af6f7e7dca8ee4fb1335a044d013c9f43c3528",
+      "bytes": 557493,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

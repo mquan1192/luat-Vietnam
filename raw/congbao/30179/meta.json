@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30179",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-94-2019-qh14-30179.htm",
+  "fetched_at": "2026-12-13T23:35:39.724547320Z",
+  "page_sha256": "5bc38a50bf9a6ddef2e2f16dac5097cd189b21b7ea73426404e41a54c6ef7dd8",
+  "attrs": {
+    "Công báo": "975 + 976",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "94/2019/QH14",
+    "Trích yếu": "về khoanh nợ tiền thuế, xóa nợ tiền phạt chậm nộp, tiền chậm nộp đối với người nộp thuế không còn khả năng nộp ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/975-976-30178.htm",
+  "cong_bao_title": "Công báo số 975 + 976 ngày 2019-12-19",
+  "files": [
+    {
+      "name": "2019_975 + 976_94-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE1KfEJpZQ8wVwPsQA4CViBmX0gOj7Nscubx7fHVHVQBzJ0b6PlbgFXHCMtrcIuJKrC1fpfbw-G2Oo5bimhfx6Q~~&file_name=2019_975+%2b+976_94-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_975 + 976_94-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE1KfEJpZQ8wVwPsQA4CViM8jQwJEzb9vJh0X2nf-mmlowVsLEw7TICSLgBnaVVYkWeWWgQCwX2CoDO3fFpXIMA~~&file_name=2019_975+%2b+976_94-2019-QH14.doc",
+      "path": "raw/congbao/30179/2019_975---976_94-2019-QH14.doc",
+      "sha256": "e689d791b79fab9181236dcfc7a522dbc8caf0bead5500946d3c521be023aa5e",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

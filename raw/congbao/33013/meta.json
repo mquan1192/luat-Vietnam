@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33013",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1127-nq-ubtvqh14-33013.htm",
+  "fetched_at": "2026-12-13T23:22:09.194910196Z",
+  "page_sha256": "7e06893d1378dd7b95d347d7be1ae9f024936ee6495d6ceadbc77bb36a58d51c",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1127/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Chủ tịch Hội đồng nhân dân tỉnh Nam Định khóa XVIII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-33006.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2021-01-28",
+  "files": [
+    {
+      "name": "2021_123 + 124_1127-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM67XUeX372oLn5GiPiDAarAobaCDqdrwi8K97UNn3NjLvQoSpuMuzROZ-6hpe6mWIIIHqtJsA6zT-g66qYwBBA~~&file_name=2021_123+%2b+124_1127-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_123 + 124_1127-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM67XUeX372oLn5GiPiDAavXAoXMt3rE5blKKRk6E_CwT4Y1T1XocFEwi5nZfUaC9jpr_SaWeP7znscXwJT7_lw~~&file_name=2021_123+%2b+124_1127-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33013/2021_123---124_1127-NQ-UBTVQH14.doc",
+      "sha256": "3c40ec5ff203e2366b630cbb902df3f2b64222420b664f71367f6ce257b5d547",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

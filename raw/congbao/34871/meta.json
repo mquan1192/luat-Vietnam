@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34871",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-31-ct-ttg-34871.htm",
+  "fetched_at": "2026-12-14T00:18:42.689478294Z",
+  "page_sha256": "d8cef1adba0044873806dc466e600190de720f1cc57dbe8689d0b3aa6735e563",
+  "attrs": {
+    "Công báo": "1021 + 1022",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "24/11/2021",
+    "Ngày hiệu lực": "24/11/2021",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "31/CT-TTg",
+    "Trích yếu": "về đổi mới và tăng cường tổ chức thực hiện Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-34861.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2021-12-06",
+  "files": [
+    {
+      "name": "2021_1021 + 1022_31-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVPXunt5IbDVQW6F8bs0MDl_KuMzflAL73p-gtDr2j_iPjgArE1NHB23y0Sc-GdUTvf61gEGIrfUliqSM01FWAA~~&file_name=2021_1021+%2b+1022_31-CT-TTg.pdf"
+    },
+    {
+      "name": "2021_1021 + 1022_31-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVPXunt5IbDVQW6F8bs0MDqkMZeaes4mpd61U7_n9MsyASHBmJWFiOuRwkhtSlazE9odnZ2nxQjLv69GE3zT3ww~~&file_name=2021_1021+%2b+1022_31-CT-TTg.doc",
+      "path": "raw/congbao/34871/2021_1021---1022_31-CT-TTg.doc",
+      "sha256": "d29d4e865f1335360a5bef4c16d92e9bc94d05e2c63345515a44f291e5b9762f",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

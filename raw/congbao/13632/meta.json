@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13632",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-90-2015-qh13-13632.htm",
+  "fetched_at": "2026-12-13T23:59:14.346264672Z",
+  "page_sha256": "da48c862c650678bef1009a081afba848a8522ff9520b5b36bc578bb09e0f547",
+  "attrs": {
+    "Công báo": "637 + 638",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/06/2015",
+    "Ngày hiệu lực": "10/06/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "90/2015/QH13",
+    "Trích yếu": "phê chuẩn quyết toán ngân sách nhà nước năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/637-638-13631.htm",
+  "cong_bao_title": "Công báo số 637 + 638 ngày 2015-06-29",
+  "files": [
+    {
+      "name": "2015_637 + 638-90_2015_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRriBaMLs66qk0qHaxU0zQOTg5MTZwnmQbQ2qkr8Wq3spgBt5oE_4qxkx4qoKscFad&file_name=2015_637+%2b+638-90_2015_QH13.pdf",
+      "path": "raw/congbao/13632/2015_637---638-90_2015_QH13.pdf",
+      "sha256": "06ae1e65dd4351ee8c89319282a91d23cd92ef62c946bd7b82c0592f45c0b16b",
+      "bytes": 6876491,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

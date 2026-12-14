@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29670",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-69-nq-cp-29670.htm",
+  "fetched_at": "2026-12-13T23:38:23.032356518Z",
+  "page_sha256": "fc2976af8ec046c97eb34fe49c10fb9d5da729ee9ad15d5a7efeb924931729e6",
+  "attrs": {
+    "Công báo": "771 + 772",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/09/2019",
+    "Ngày hiệu lực": "13/09/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "69/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 8 năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/771-772-29666.htm",
+  "cong_bao_title": "Công báo số 771 + 772 ngày 2019-09-24",
+  "files": [
+    {
+      "name": "2019_771 + 772_69-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Pgm5YQVCo9OLPzXfhZcuB3Ck3qL9uM4ERPzA4uuRYoLlHy-AmbRHX316lVjl2kh&file_name=2019_771+%2b+772_69-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_771 + 772_69-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Pgm5YQVCo9OLPzXfhZcuHo0nh6l32QLo7cJoiuBKVs-PeLHXwCj5U_NjXStaiNe&file_name=2019_771+%2b+772_69-NQ-CP.doc",
+      "path": "raw/congbao/29670/2019_771---772_69-NQ-CP.doc",
+      "sha256": "60f84c04f455053f1c36c0ac6e4ec975eaaefcc8e305d0311e6f658fa37b8326",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

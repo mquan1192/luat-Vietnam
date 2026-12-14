@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30184",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-819-nq-ubtvqh14-30184.htm",
+  "fetched_at": "2026-12-13T23:36:17.345339853Z",
+  "page_sha256": "54d1ec1d320668bcfdc780e273f237c90995b1cef0b5ac18062ce0001a55f740",
+  "attrs": {
+    "Công báo": "977 + 978",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "819/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Hà Tĩnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/977-978-30182.htm",
+  "cong_bao_title": "Công báo số 977 + 978 ngày 2019-12-20",
+  "files": [
+    {
+      "name": "2019_977 + 978_819-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiShGVZEw5eyqjGFDXPELPsQ7MaA9wD2fFDzji4aH5f9sV-NmjZuuBrtj4GgRSFwXVfgeoFUw-Z8ZAGehZsDboA~~&file_name=2019_977+%2b+978_819-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_977 + 978_819-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiShGVZEw5eyqjGFDXPELPiZCTetsqfM8OcmOYwRBXL5f06fqddvzL_pit5dn5FjYcCJvVHvqN9a25jZppWeH8Q~~&file_name=2019_977+%2b+978_819-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30184/2019_977---978_819-NQ-UBTVQH14.doc",
+      "sha256": "c7935cfabf096f2f91cc478f2f350cd33aadc69ff7a9bf1043db49c0745ff36f",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

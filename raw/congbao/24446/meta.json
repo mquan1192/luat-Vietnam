@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24446",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-74-nq-cp-24446.htm",
+  "fetched_at": "2026-12-13T23:50:59.742297584Z",
+  "page_sha256": "ce753bab360f9bc0eb7c52399df5cf186cc77e1a2f11694cc8eede17190c7f4e",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/08/2017",
+    "Ngày hiệu lực": "09/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "74/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Đồng Nai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-24441.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2017-08-22",
+  "files": [
+    {
+      "name": "2017_607 + 608_74-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu0T5IwQ2On_wfj_35biBM9YoFQWhGYQe7S_HzsA5KBXFHgOSyRSfbFk856M863Fr&file_name=2017_607+%2b+608_74-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_607 + 608_74-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu0T5IwQ2On_wfj_35biBMz2EeG4yI1CAms41eJFOCDBbCqALB6VIlswKmxeBsvcM&file_name=2017_607+%2b+608_74-NQ-CP.doc",
+      "path": "raw/congbao/24446/2017_607---608_74-NQ-CP.doc",
+      "sha256": "f07f8539a3ec427caff750a3356e6260fbfac617c2b25ea266b53231500362cc",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

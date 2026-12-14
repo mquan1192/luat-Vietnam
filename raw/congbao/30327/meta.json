@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30327",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-834-nq-ubtvqh14-30327.htm",
+  "fetched_at": "2026-12-13T23:34:31.612755612Z",
+  "page_sha256": "16d25c42b9949ea7b77499050500fd087f699abc08fe3562ee5744bcc356199c",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "834/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Thừa Thiên Huế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-30323.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2020-01-05",
+  "files": [
+    {
+      "name": "2020_17 + 18_834-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL84LRxHyjByQ3QLKKHmyYiNjj0HL1qtZHEoOyZjX9ctRGu5kAaDHLUBQT89jj5L7ouzyAwYtSOerQN2s9Cyh7g~~&file_name=2020_17+%2b+18_834-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_17 + 18_834-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL84LRxHyjByQ3QLKKHmyYrWPbYo4Tbx-7d_2Y1rUfMuovBRf0brw44P-jpe82cWxrc25nBOWMmO8fQJjhdLYNw~~&file_name=2020_17+%2b+18_834-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30327/2020_17---18_834-NQ-UBTVQH14.doc",
+      "sha256": "4ba614e08db162a878f3f6795514ac2b2799d7b94b4e93ad48e3f063abe1b90f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

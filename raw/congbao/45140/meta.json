@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45140",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1684-nq-ubtvqh15-45140.htm",
+  "fetched_at": "2026-12-13T22:48:35.422557764Z",
+  "page_sha256": "ed7ca0788198572224514748dc25d810a4cdac5ed8d91958af33ea04cf708069",
+  "attrs": {
+    "Công báo": "805 + 806",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1684/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Tuyên Quang năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/805-806-45132.htm",
+  "cong_bao_title": "Công báo số 805 + 806 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_805 + 806_1684-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR08YNBS1XFQTULbMUrH-FAlAgDrgJSsKfZbv4kMVwMtGeOH1JpYc6G6ZmfBpmcGDv9sF1poFvullHIJTZ33mVog~~&file_name=2025_805+%2b+806_1684-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_805 + 806_1684-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR08YNBS1XFQTULbMUrH-FAtdpae8evXixkZC-T1ye6iHd5YL_QVZzdwgvhqj_q7q26u5YEcjw2vcXgWqrhhW0Dg~~&file_name=2025_805+%2b+806_1684-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45140/2025_805---806_1684-NQ-UBTVQH15.doc",
+      "sha256": "04daf329b27754ecd21bb742dfb72aaddb6987a47bebc790fb40502312d470c9",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32556",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1074-nq-ubtvqh14-32556.htm",
+  "fetched_at": "2026-12-13T23:24:28.059851536Z",
+  "page_sha256": "b575ef7fd06d805d310cf86be5dab4176c1d9415bf69b43a3e979c61987c6e56",
+  "attrs": {
+    "Công báo": "1129 + 1130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/11/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1074/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Lào Cai khóa XV, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1129-1130-32544.htm",
+  "cong_bao_title": "Công báo số 1129 + 1130 ngày 2020-12-08",
+  "files": [
+    {
+      "name": "2020_1129 + 1130_1074-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgzB9LYQRSwsfMh5875MTXeJ2TzQL3tsmTvKzlVKHXDcEYTytynuLOFq7vG83tkK0mbAt1kdo7FQRtZ8VMRNGBQ~~&file_name=2020_1129+%2b+1130_1074-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_1129 + 1130_1074-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgzB9LYQRSwsfMh5875MTXfc_9ttMbZ7lHf7bGA0DzTvMCWvl3Xf525vdVzFI0UbW1G9v7Z1SPO-UFaNApHzTSg~~&file_name=2020_1129+%2b+1130_1074-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32556/2020_1129---1130_1074-NQ-UBTVQH14.doc",
+      "sha256": "0e472f2444d150f8f4dca8d7b576d6c3982ed7a52a7ff958872faded7c83dace",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

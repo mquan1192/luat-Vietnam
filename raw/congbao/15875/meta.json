@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15875",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-12-nq-cp-15875.htm",
+  "fetched_at": "2026-12-14T00:07:58.707215290Z",
+  "page_sha256": "a0d1a2ff66bd9393ddcb1dbac7135db9cd5fcacf6ff48c1fa0fb490081b20241",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/05/2012",
+    "Ngày hiệu lực": "09/05/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "12/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-15862.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2012-05-19",
+  "files": [
+    {
+      "name": "2012_369 + 370-12_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbGXIgyAuaqbMc4i7M7AF9bdCEA7HsxOYjSbje4ef4A3R-QlcaFcKOUfD9fUU8pxS&file_name=2012_369+%2b+370-12_NQ-CP.pdf",
+      "path": "raw/congbao/15875/2012_369---370-12_NQ-CP.pdf",
+      "sha256": "28a985f841858777bd3e1340151388b62c8caac741814a40ccbe6b9d44d98ca6",
+      "bytes": 238572,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

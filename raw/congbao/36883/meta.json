@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36883",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-88-nq-cp-36883.htm",
+  "fetched_at": "2026-12-13T23:16:07.035220761Z",
+  "page_sha256": "67dc2e24a687d528fd0bc36ecb66accf9f2ee5972220fea055949dd403b7e269",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/08/2021",
+    "Ngày hiệu lực": "12/08/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "88/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ trực tuyến toàn quốc với các địa phương về tình hình kinh tế - xã hội tháng 7 và 7 tháng năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-36879.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2021-08-26",
+  "files": [
+    {
+      "name": "2021_725 + 726_88-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVgBkufWN1NvKBJfioDZHz9CEs47tezsC1EQgXj7XEWbepkRtdojZOi8vL4nH9I7o&file_name=2021_725+%2b+726_88-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_725 + 726_88-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVgBkufWN1NvKBJfioDZHzyrXEnr6bAq45QH_SQePhHDMe0dY6lo8Z-ZJTsgiTtjF&file_name=2021_725+%2b+726_88-NQ-CP.doc",
+      "path": "raw/congbao/36883/2021_725---726_88-NQ-CP.doc",
+      "sha256": "ef0e92555f8e2efd0d95acf2f5d36c0672773ab84044df918565af2c1c878532",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

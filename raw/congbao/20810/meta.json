@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20810",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-26-ct-ttg-20810.htm",
+  "fetched_at": "2026-12-14T00:22:59.021850973Z",
+  "page_sha256": "5c1f107a6d5ad815fe45f944d9e370c940c726123eb904f973ec5501366d995e",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "05/09/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "26/CT-TTg",
+    "Trích yếu": "về tăng cường kỷ luật, kỷ cương trong các cơ quan hành chính nhà nước các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-20793.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2016-09-16",
+  "files": [
+    {
+      "name": "26_CT-TTg(15299).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_NzobxUnPJgRTNMgEnNT8xgqjmoN13VqfCHU23HL5Mi3oRTLzG75ens7nY1vg1eg&file_name=26_CT-TTg(15299).pdf",
+      "path": "raw/congbao/20810/26_CT-TTg-15299-.pdf",
+      "sha256": "c1ba9d3ddc09035afcad52041dc5c62214fa32dee48c0713c048d738bf15f68c",
+      "bytes": 301859,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

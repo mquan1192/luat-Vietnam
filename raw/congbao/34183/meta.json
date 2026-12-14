@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34183",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-22-ct-ttg-34183.htm",
+  "fetched_at": "2026-12-14T00:18:49.397522615Z",
+  "page_sha256": "0d6bc431d3178ae4caecf83ab9e54c47c142f7cabfb6991daeb49522ae188db6",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "11/08/2021",
+    "Ngày hiệu lực": "11/08/2021",
+    "Người ký": "Lê Văn Thành",
+    "Số, ký hiệu": "22/CT-TTg",
+    "Trích yếu": "về đẩy mạnh công tác quy hoạch, kế hoạch sử dụng đất các cấp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-34173.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2021-08-23",
+  "files": [
+    {
+      "name": "2021_723 + 724_22-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJIMJ_1KgLsfJ7meQcrZ9-s6H_M1-a29AoGO2XXE19CQMyKJj19BEKOhi3s5OCb5H&file_name=2021_723+%2b+724_22-CT-TTg.pdf"
+    },
+    {
+      "name": "2021_723 + 724_22-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJIMJ_1KgLsfJ7meQcrZ9-ivTwDRyusKDP1TEE0JuwoezpdP4gPkxJ0BbSvP_c0L_&file_name=2021_723+%2b+724_22-CT-TTg.doc",
+      "path": "raw/congbao/34183/2021_723---724_22-CT-TTg.doc",
+      "sha256": "de92b65d854f6504e280c6ce0164af8876c6338c96893180994d3def138834b2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

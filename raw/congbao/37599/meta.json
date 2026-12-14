@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37599",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-12-ct-ttg-37599.htm",
+  "fetched_at": "2026-12-14T00:18:19.078840918Z",
+  "page_sha256": "cea585dc9868e047aff223004bd99e8f3c4c72a57a33bdc0681185bdeb2804e1",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "22/07/2022",
+    "Ngày hiệu lực": "22/07/2022",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "12/CT-TTg",
+    "Trích yếu": "về xây dựng kế hoạch phát triển kinh tế - xã hội và Dự toán ngân sách nhà nước năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-37595.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2022-08-01",
+  "files": [
+    {
+      "name": "2022_639 + 640_12-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROi7FcfCMxJ5zhdjfaRwfupRPtpxZIZF8DzT2NEFO6fUnBJH3fuYGqRIGGkD2YqJI&file_name=2022_639+%2b+640_12-CT-TTg.pdf"
+    },
+    {
+      "name": "2022_639 + 640_12-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROi7FcfCMxJ5zhdjfaRwfulx0os8tA8UvMvHsT7IxWqNvt-d-HxgCJTFslAwpqRPA&file_name=2022_639+%2b+640_12-CT-TTg.doc",
+      "path": "raw/congbao/37599/2022_639---640_12-CT-TTg.doc",
+      "sha256": "7d416518254951ffbf81b7679275c22d3db33316c19424aef5ebaab58ebb5800",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

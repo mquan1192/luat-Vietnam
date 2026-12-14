@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3659",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-84-2014-qh13-3659.htm",
+  "fetched_at": "2026-12-14T00:00:48.187238552Z",
+  "page_sha256": "590b2a3339a9f5d811427d42bf8f746d50299677f3799ff6d6e791c8fca3cdd3",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "QUỐC HỘI - CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/11/2014",
+    "Ngày hiệu lực": "28/11/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "84/2014/QH13",
+    "Trích yếu": "về việc phê chuẩn Công ước của Liên hợp quốc về quyền của người khuyết tật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-3651.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2015-01-11",
+  "files": [
+    {
+      "name": "2015_43 + 44-84_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR03P1CYbjUVQToItaQTKW2phhFh-X_41WUfsewpdIyKr6xZfioauUdr0uwTXWXI8H&file_name=2015_43+%2b+44-84_2014_QH13.pdf",
+      "path": "raw/congbao/3659/2015_43---44-84_2014_QH13.pdf",
+      "sha256": "92c9b475b3bd7daf408dbb6db9babfb884c4e9afcaed06078037faca7d6c309c",
+      "bytes": 300119,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

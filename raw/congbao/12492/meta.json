@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12492",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-39-nq-cp-12492.htm",
+  "fetched_at": "2026-12-13T23:59:35.765010211Z",
+  "page_sha256": "907dafd9631da2e0c21eb6567b71dfa1ee34bd927669868b58ce6fbdc254f3d7",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/06/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "39/NQ-CP",
+    "Trích yếu": "về việc miễn thị thực có thời hạn đối với công dân nước Cộng hòa Bê-la-rút."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-12487.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2015-06-09",
+  "files": [
+    {
+      "name": "2015_589 + 590-39_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoDz1rhZqWLNe39PXAvY-0fBgZg7NRTSIZgkeBZnVSd3FMEMD641ryocWIzTq90Oz&file_name=2015_589+%2b+590-39_NQ-CP.pdf",
+      "path": "raw/congbao/12492/2015_589---590-39_NQ-CP.pdf",
+      "sha256": "7f6a5ea4e0a79b6982bc4c4b487a19bbbd40e4cde9766f332f8cf532c23df00a",
+      "bytes": 272160,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

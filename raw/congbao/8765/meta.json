@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8765",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-nq-cp-8765.htm",
+  "fetched_at": "2026-12-14T00:01:28.498358975Z",
+  "page_sha256": "21e489c3509b4070f839a82bf1e5dad1d335e9f51e39fd4958172f81ae675900",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/07/2014",
+    "Ngày hiệu lực": "10/07/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "49/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ tiếp tục thực hiện Nghị quyết Hội nghị lần thứ 4 Ban Chấp hành Trung ương Đảng Khóa X về một số chủ trương, chính sách lớn để nền kinh tế phát triển nhanh và bền vững khi Việt Nam là thành viên của Tổ chức Thương mại thế giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-11811.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2014-07-24",
+  "files": [
+    {
+      "name": "2014_707 + 708-49_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvCT5U7xg92oJIk5K_rR13YXgarWM6uvb_NGBD7ic3TNWofW3YU99-rTY8DdBHGPn&file_name=2014_707+%2b+708-49_NQ-CP.pdf",
+      "path": "raw/congbao/8765/2014_707---708-49_NQ-CP.pdf",
+      "sha256": "e485aefdd75c7cbfffd87607520ee98231261225b31f9ff01307fc28a0de775d",
+      "bytes": 841515,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

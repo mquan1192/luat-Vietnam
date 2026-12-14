@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43905",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-10-nq-cp-43905.htm",
+  "fetched_at": "2026-12-13T22:55:32.845061657Z",
+  "page_sha256": "6ebf2e59a9e7a08dc8b8e4efa25f9964eb900d20b146cfd5db4e5fc13449bda3",
+  "attrs": {
+    "Công báo": "189 + 190",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/01/2025",
+    "Ngày hiệu lực": "13/01/2025",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "10/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Quy định số 178-QĐ/TW ngày 27 tháng 6 năm 2024 của Bộ Chính trị về kiểm soát quyền lực, phòng, chống tham nhũng, tiêu cực trong công tác xây dựng pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/189-190-43900.htm",
+  "cong_bao_title": "Công báo số 189 + 190 ngày 2025-01-29",
+  "files": [
+    {
+      "name": "2025_189 + 190_10-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcCKHjDHVbV3vYurxpbDDtP-luVe2Zcnx9m7s89TfkXPj3c5QaAebHphBEJqdNFli&file_name=2025_189+%2b+190_10-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_189 + 190_10-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcCKHjDHVbV3vYurxpbDDtOalBq0uVy19aViNS5Xqg6xL7OkoKS5zJBmV3kjihH8G&file_name=2025_189+%2b+190_10-NQ-CP.doc",
+      "path": "raw/congbao/43905/2025_189---190_10-NQ-CP.doc",
+      "sha256": "3d4a7183e078e2c4c3a3adbca4d21f47cccdc231a3ee023477b7cff88b328e54",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

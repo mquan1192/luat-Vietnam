@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24488",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-80-nq-cp-24488.htm",
+  "fetched_at": "2026-12-13T23:50:50.941324337Z",
+  "page_sha256": "fa10da8414b01fc95e49146be9b0d402be1dff8b20ccb2c53c92d86c4f4b11ff",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/08/2017",
+    "Ngày hiệu lực": "18/08/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "80/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-24482.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2017-08-30",
+  "files": [
+    {
+      "name": "2017_643 + 644_80-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlRbBruQPJPH5e9Q2eruevYMpTMYn9JAk9_GjyVP4fQy_4ow94tTpzREjAxIJGIY6&file_name=2017_643+%2b+644_80-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_643 + 644_80-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_osJuFncfC5lQH13EoLH5KBm793QZSsf0VB4aTRwNsLQZNfSTsBfwYyKqbwLWmDS&file_name=2017_643+%2b+644_80-NQ-CP.doc",
+      "path": "raw/congbao/24488/2017_643---644_80-NQ-CP.doc",
+      "sha256": "80f7e1ecf77d4e0c264e5693f27dd91a3faaeb4781c3d08494a463836338d698",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

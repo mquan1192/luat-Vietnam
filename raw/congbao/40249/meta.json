@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40249",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-97-2023-qh15-40249.htm",
+  "fetched_at": "2026-12-13T23:06:53.844425120Z",
+  "page_sha256": "72ddcc99f112561ec499d9fc53dd0a44b9a26e8f43281567ed4d1a36ca7a466a",
+  "attrs": {
+    "Công báo": "835 + 836",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/06/2023",
+    "Ngày hiệu lực": "24/06/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "97/2023/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về việc bổ nhiệm Thẩm phán Tòa án nhân dân tối cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/835-836-40248.htm",
+  "cong_bao_title": "Công báo số 835 + 836 ngày 2023-07-19",
+  "files": [
+    {
+      "name": "2023_835 + 836_97-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe7Do9-JTYCDkYZ0Wv17_FfTrlq6mujWlEe_Kt669hIsFEAZtMBQFWUeKTVkJsbumeYYPxRMa4JG8FBfT49riMQ~~&file_name=2023_835+%2b+836_97-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_835 + 836_97-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe7Do9-JTYCDkYZ0Wv17_FRqIF1fNnOPMlLzZfBnPN0FYneGKoHsAqKwlEyJk2q2VJ-taLNyDQq7ssTQ3SaMpAQ~~&file_name=2023_835+%2b+836_97-2023-QH15.doc",
+      "path": "raw/congbao/40249/2023_835---836_97-2023-QH15.doc",
+      "sha256": "fc36b6267624a76dc3c27e793ef6aec5a76748055ebdcdc70850d41ee2d31219",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45832",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-2025-nq-cp-45832.htm",
+  "fetched_at": "2026-12-13T22:43:07.919102861Z",
+  "page_sha256": "5f5c1f5d8b5c659b71920a5ded4c8b1ee4b21b45d49b8172193d01e72737099c",
+  "attrs": {
+    "Công báo": "1087 + 1088",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/08/2025",
+    "Ngày hiệu lực": "14/08/2025",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "03/2025/NQ-CP",
+    "Trích yếu": "về cơ chế, chính sách đặc thù đầu tư xây dựng Cảng hàng không quốc tế Gia Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1087-1088-45829.htm",
+  "cong_bao_title": "Công báo số 1087 + 1088 ngày 2025-08-28",
+  "files": [
+    {
+      "name": "2025_1087 + 1088_03-2025-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK3osT-6YnyIsjnQsrYo9eEv1-xFnKITEjgrBw8SmddKxppuIFF9DfiJLalgqMUy9Spg0bjxriHQCBlC0hTf2LQ~~&file_name=2025_1087+%2b+1088_03-2025-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1087 + 1088_03-2025-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK3osT-6YnyIsjnQsrYo9eEYy-gGXuFPKGw9SxtdjwLnqO_tGNJxOjW6Di4QV0bF_U63cKOqkdU9PcJB2xDjE_w~~&file_name=2025_1087+%2b+1088_03-2025-NQ-CP.doc",
+      "path": "raw/congbao/45832/2025_1087---1088_03-2025-NQ-CP.doc",
+      "sha256": "0534bb292f3a47a7550dbeabc8201260229a0ef7d974377abfa94c81e58ef9bb",
+      "bytes": 580096,
+      "content_type": "application/msword"
+    }
+  ]
+}

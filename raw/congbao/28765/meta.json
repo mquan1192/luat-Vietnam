@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28765",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-653-2019-ubtvqh14-28765.htm",
+  "fetched_at": "2026-12-13T23:40:58.889770921Z",
+  "page_sha256": "7d162ef9a8bb538b2bcc74d042be4bec58edb2e12d6e2059b419235923c24f19",
+  "attrs": {
+    "Công báo": "375 + 376",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/03/2019",
+    "Ngày hiệu lực": "12/03/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "653/2019/UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp huyện, cấp xã trong giai đoạn 2019 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/375-376-28764.htm",
+  "cong_bao_title": "Công báo số 375 + 376 ngày 2019-04-05",
+  "files": [
+    {
+      "name": "2019_375 + 376_653-2019-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRysSdROqwykaYBLMj0auhWRCRD6zkZyCZ8zGV-HlZQE6qFFREg3pEx_UOseOFSyoHi62gnbxDCy5jdeHK4THliQ~~&file_name=2019_375+%2b+376_653-2019-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_375 + 376_653-2019-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRysSdROqwykaYBLMj0auhWZastJBSJ6x0gVmJoItli4o58_aFqEujrAB0YT5mghLhdEiFSceC52RNixJeZmHTEA~~&file_name=2019_375+%2b+376_653-2019-UBTVQH14.doc",
+      "path": "raw/congbao/28765/2019_375---376_653-2019-UBTVQH14.doc",
+      "sha256": "89895173551a510cf852e6805fb19a257499c6910866efefb39c98f954f50571",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

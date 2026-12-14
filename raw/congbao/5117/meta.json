@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5117",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-30c-nq-cp-5117.htm",
+  "fetched_at": "2026-12-13T23:53:49.293996917Z",
+  "page_sha256": "a6360a5a058a5dc6c8fd438032f4b9bdd9a6a313b06ec1be1d22cfe8149f6792",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/11/2011",
+    "Ngày hiệu lực": "08/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "30C/NQ-CP",
+    "Trích yếu": "ban hành Chương trình tổng thể cải cách hành chính nhà nước giai đoạn 2011 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-13292.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2011-11-22",
+  "files": [
+    {
+      "name": "2011_595 + 596-30c_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXoG5J9d_7ZdyK8K_AZAB1jqy7tYQidXhKdhONO-CNI3bmMx7e7-pHNW4541RTskg&file_name=2011_595+%2b+596-30c_NQ-CP.pdf",
+      "path": "raw/congbao/5117/2011_595---596-30c_NQ-CP.pdf",
+      "sha256": "f439093cf81466a59d8c6e4d571a7c6c5582ebb88aee1c0680c13205ed32d5f9",
+      "bytes": 318684,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

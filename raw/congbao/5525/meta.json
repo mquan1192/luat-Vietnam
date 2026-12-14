@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5525",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-09-ct-ttg-5525.htm",
+  "fetched_at": "2026-12-14T00:03:38.539010994Z",
+  "page_sha256": "ee4cce867c04a69d05aecdd1214fd13191ea44960192559fdf1f361c1cd1696d",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "24/05/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "09/CT-TTg",
+    "Trích yếu": "về việc tăng cường chỉ đạo điều hành thực hiện nhiệm vụ tài chính - ngân sách nhà nước năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-5519.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2013-06-04",
+  "files": [
+    {
+      "name": "2013_297 + 298-09_CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuQyT8qSEtkn6r3EWR_4qLooC_s5BCkC9XpMSqEm74aJdRJRK56bvXBPWtoi66CBK&file_name=2013_297+%2b+298-09_CT-TTg.pdf",
+      "path": "raw/congbao/5525/2013_297---298-09_CT-TTg.pdf",
+      "sha256": "c910938534cd517d322e795133331037ef4db678d9a43f046d32f45ff5b1f4a0",
+      "bytes": 280299,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27800",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-34-2018-qh14-27800.htm",
+  "fetched_at": "2026-12-13T23:42:07.932002985Z",
+  "page_sha256": "0ae505db7c9a0386c6be45c8589dab9bf1af2fb65d8aedafb0fa48cea43c32bc",
+  "attrs": {
+    "Công báo": "1135 + 1136",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/11/2018",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "34/2018/QH14",
+    "Trích yếu": "luật sửa đổi, bổ sung một số điều của luật giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1135-1136-27794.htm",
+  "cong_bao_title": "Công báo số 1135 + 1136 ngày 2018-12-22",
+  "files": [
+    {
+      "name": "2018_1135 + 1136_34-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb_iHmntU6XGrD4WU33EInSpy8I32y6WZJGJIrEiDxira3NjrvGYt2xs2pKJX8tbS2_yic6GbsgfQRSlgN1FjKA~~&file_name=2018_1135+%2b+1136_34-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1135 + 1136_34-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb_iHmntU6XGrD4WU33EInXsiRbrNLOsPwkhmRw2JDXaw8X1qJgKoDB84JmtiTzkfBCd6Lssp0SPX17F-Y4t1Zw~~&file_name=2018_1135+%2b+1136_34-2018-QH14.doc",
+      "path": "raw/congbao/27800/2018_1135---1136_34-2018-QH14.doc",
+      "sha256": "f770f6d278eee2a1762d10fdee50f0147860ad0b309b42643ee3be02a84b31cb",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

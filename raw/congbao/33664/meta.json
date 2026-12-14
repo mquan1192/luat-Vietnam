@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33664",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1249-nq-ubtvqh14-33664.htm",
+  "fetched_at": "2026-12-13T23:17:53.512655817Z",
+  "page_sha256": "54d3eccd89f69171d6f7400fd3dc06db24aded02715d44dd7d7a9b372f91d498",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/04/2021",
+    "Ngày hiệu lực": "07/04/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "1249/NQ-UBTVQH14",
+    "Trích yếu": "về việc miễn nhiệm chức vụ Trưởng Ban Công tác đại biểu thuộc Ủy ban Thường vụ Quốc hội"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-33657.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2021-04-30",
+  "files": [
+    {
+      "name": "2021_567 + 568_1249-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrahrJjAlAwmxOh4fvXh0qn_INabTv3B_qlrFFbxRGN4SCYkp_NCOJCCeA9y2EXjTZlf4fncTAwRcWZN9-IoLCQ~~&file_name=2021_567+%2b+568_1249-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_567 + 568_1249-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrahrJjAlAwmxOh4fvXh0qh7HBQcT3S9TTlPpAjCS2Aswz5EIqlyhis9iCbS02V-TRW0Hdy1RnpfCS9cCXOSnMA~~&file_name=2021_567+%2b+568_1249-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33664/2021_567---568_1249-NQ-UBTVQH14.doc",
+      "sha256": "ad099467412c8ba2dda83abb26ee80f71c743824f65795a17caadec6566dcf83",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

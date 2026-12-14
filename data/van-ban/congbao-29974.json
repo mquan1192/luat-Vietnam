@@ -1,0 +1,75 @@
+{
+  "id": "congbao-29974",
+  "so_ky_hieu": "102/NQ-CP",
+  "loai": "Nghị quyết",
+  "co_quan": "CHÍNH PHỦ",
+  "ngay_ban_hanh": "2019-11-14",
+  "ngay_hieu_luc": "2019-11-14",
+  "trich_yeu": "về việc thí điểm thành lập Ban Quản lý Khu kinh tế Vân Đồn trực thuộc Ủy ban nhân dân tỉnh Quảng Ninh.",
+  "nguoi_ky": "NGUYỄN XUÂN PHÚC",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-102-nq-cp-29974.htm",
+    "fetched_at": "2026-12-13T23:36:53.168733139Z",
+    "page_sha256": "6bcb9f62f0d910728745868b9b7c7af1176dafd6b885d3c9e4753954dc405c11",
+    "cong_bao": "Công báo số 911 + 912 ngày 2019-11-26",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-29969.htm",
+    "files": [
+      {
+        "name": "2019_911 + 912_102-NQ-CP.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhEFKO6B7c2R_TfCpIFk2Pm_jo5Y0vgWhd-AlhLmBptfT2XCbE0p-K4TA9iP5w1Nq&file_name=2019_911+%2b+912_102-NQ-CP.pdf"
+      },
+      {
+        "name": "2019_911 + 912_102-NQ-CP.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhEFKO6B7c2R_TfCpIFk2PokQm98VwkvTQoWULR-8cgnNpdjYOf03g0cOGUjc9zt2&file_name=2019_911+%2b+912_102-NQ-CP.doc",
+        "path": "raw/congbao/29974/2019_911---912_102-NQ-CP.doc",
+        "sha256": "105c34aa51ee9ed8f2bc343e3966a032f9c52b1d315676e517cfcdfae71ccfb7",
+        "bytes": 589824,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/102-nq-cp-2019.md",
+  "so_dieu": 3,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "CHÍNH PHỦ",
+        "| CHÍNH PHỦ Số: 102/NQ-CP | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 14 tháng 11 năm 2019 |",
+        "NGHỊ QUYẾT",
+        "Về việc thí điểm thành lập Ban Quản lý Khu kinh tế Vân Đồn",
+        "trực thuộc Ủy ban nhân dân tỉnh Quảng Ninh",
+        "CHÍNH PHỦ",
+        "Căn cứ Luật Tổ chức Chính phủ ngày 19 tháng 6 năm 2015;",
+        "Căn cứ Nghị định số 138/2016/NĐ-CP ngày 01 tháng 10 năm 2016 của Chính phủ ban hành Quy chế làm việc của Chính phủ;",
+        "Xét đề nghị của Ủy ban nhân dân tỉnh Quảng Ninh,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Thí điểm thành lập Ban Quản lý Khu kinh tế Vân Đồn là cơ quan trực thuộc Ủy ban nhân dân tỉnh Quảng Ninh.",
+        "Ủy ban nhân dân tỉnh Quảng Ninh trình Thủ tướng Chính phủ quyết định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ban Quản lý Khu kinh tế Vân Đồn."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "tieu_de": "Nghị quyết này có hiệu lực thi hành kể từ ngày ký ban hành."
+    },
+    {
+      "kind": "dieu",
+      "so": "3",
+      "noi_dung": [
+        "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh Quảng Ninh chịu trách nhiệm thi hành Nghị quyết này./.",
+        "TM. CHÍNH PHỦ",
+        "THỦ TƯỚNG",
+        "Nguyễn Xuân Phúc"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

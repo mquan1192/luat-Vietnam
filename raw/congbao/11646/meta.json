@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11646",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-102-2011-tt-btc-11646.htm",
+  "fetched_at": "2026-12-14T00:10:52.433217237Z",
+  "page_sha256": "a0a594a884c56a94df5189fd0e945ac83149a8c2b5c10ea543397e18e9af352c",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2011",
+    "Ngày hiệu lực": "25/08/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "102/2011/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi mặt hàng hạt đào lộn hột (hạt điều) thuộc mã 0801.31.00.00 trong Biểu thuế nhập khấu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-11641.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2011-07-28",
+  "files": [
+    {
+      "name": "2011_425 + 426-102_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLNwRGyL4lxoMGQqefpVeElaR0aZV-SLeJ0as_U0Hc4fMDWyTKbaSUEgPGOKJJ0jgPhYu8JegEIMnMQ955ssTSQ~~&file_name=2011_425+%2b+426-102_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11646/2011_425---426-102_2011_TT-BTC.pdf",
+      "sha256": "79c16d8ea03805a293d41f741bf02f88f9a636874cd77db0256fc508604ec34f",
+      "bytes": 296071,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

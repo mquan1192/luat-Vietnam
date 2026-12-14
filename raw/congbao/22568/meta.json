@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22568",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-10-ct-ttg-22568.htm",
+  "fetched_at": "2026-12-14T00:22:14.020242435Z",
+  "page_sha256": "ffc2139ef7328f0b35e0710aef44393a6c68ae67213742e24d80fbbdaf959c25",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "27/03/2017",
+    "Ngày hiệu lực": "27/03/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "10/CT-TTg",
+    "Trích yếu": "về tăng cường chỉ đạo Kỳ thi trung học phổ thông quốc gia và tuyển sinh đại học, cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-22566.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2017-04-03",
+  "files": [
+    {
+      "name": "10_CT-TTg(17086).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI3F9xWjArLeIEjru6SbT4aDQWQttA5OMF0AtuXdQxp6NJfhQd9NPGcPNWki5D-pN&file_name=10_CT-TTg(17086).pdf",
+      "path": "raw/congbao/22568/10_CT-TTg-17086-.pdf",
+      "sha256": "f9e63ccfa43587a9dde752c3f844224eb749a49e1b145c4cf4b28b9139854c36",
+      "bytes": 304963,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

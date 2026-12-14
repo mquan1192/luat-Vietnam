@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32254",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-151-nq-cp-32254.htm",
+  "fetched_at": "2026-12-13T23:26:38.843741223Z",
+  "page_sha256": "96ebef98063a2bc00dbaa5b2a18259917f82d2d96b20402000d6b2f60b4323de",
+  "attrs": {
+    "Công báo": "983 + 984",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "13/10/2020",
+    "Ngày hiệu lực": "13/10/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "151/NQ-CP",
+    "Trích yếu": "xây dựng Nghị định của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 32/2017/NĐ-CP ngày 31 tháng 3 năm 2017 của Chính phủ về tín dụng đầu tư của Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/983-984-32253.htm",
+  "cong_bao_title": "Công báo số 983 + 984 ngày 2020-10-24",
+  "files": [
+    {
+      "name": "2020_983 + 984_151-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3EeFnRDNikLud2mRqO-Qs98uCsfi5nIbN-n_ct9blGzNLZRphrET91gsKpKtXnwo&file_name=2020_983+%2b+984_151-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_983 + 984_151-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3EeFnRDNikLud2mRqO-Qs-egHocBTWxxS-23h5gzFF6ba1S6dCsCrGQlZ6MCkY5o&file_name=2020_983+%2b+984_151-NQ-CP.doc",
+      "path": "raw/congbao/32254/2020_983---984_151-NQ-CP.doc",
+      "sha256": "43d4b8e9d60767cf72239d04d050957e699eb7c8052731f35b27a3c1b5ac48b2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

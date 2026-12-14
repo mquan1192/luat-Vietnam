@@ -1,0 +1,66 @@
+{
+  "id": "congbao-32297",
+  "so_ky_hieu": "1025/NQ-UBTVQH14",
+  "loai": "Nghị quyết",
+  "co_quan": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+  "ngay_ban_hanh": "2020-10-09",
+  "ngay_hieu_luc": "1900-01-01",
+  "trich_yeu": "về việc bổ sung kinh phí mua bù gạo dự trữ quốc gia.",
+  "nguoi_ky": "NGUYỄN THỊ KIM NGÂN",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1025-nq-ubtvqh14-32297.htm",
+    "fetched_at": "2026-12-13T23:26:43.179717989Z",
+    "page_sha256": "b942c62e20e8f65a0ee942bc0855f699245361d8fcce5c5029f3894a947020b8",
+    "cong_bao": "Công báo số 1013 + 1014 ngày 2020-11-01",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1013-1014-32291.htm",
+    "files": [
+      {
+        "name": "2020_1013 + 1014_1025-NQ-UBTVQH14.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYrOlBemUnV2wJltjZDUwzxpHbEnhdW40PENeHzwUm9te14GT0wTKFPt4W64-KOxIW0y78B1T30ZkVBcagNMjCA~~&file_name=2020_1013+%2b+1014_1025-NQ-UBTVQH14.pdf"
+      },
+      {
+        "name": "2020_1013 + 1014_1025-NQ-UBTVQH14.doc",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYrOlBemUnV2wJltjZDUwz33-ItjYSJyUTIKU5MGy0hFKbZQf--sE5g5fuhjr8jhEQ4rP2SfHpvIO3sUjYktOKw~~&file_name=2020_1013+%2b+1014_1025-NQ-UBTVQH14.doc",
+        "path": "raw/congbao/32297/2020_1013---1014_1025-NQ-UBTVQH14.doc",
+        "sha256": "81f6d45f4335203d53b11b3982aef803756e3ae0f08ca58a3492135a2b541893",
+        "bytes": 589824,
+        "content_type": "application/msword"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/1025-nq-ubtvqh14-2020.md",
+  "so_dieu": 2,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "| ỦY BAN THƯỜNG VỤ QUỐC HỘI Số: 1025/NQ-UBTVQH14 | CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Hà Nội, ngày 09 tháng 10 năm 2020 |",
+        "NGHỊ QUYẾT",
+        "Về việc bổ sung kinh phí mua bù gạo dự trữ quốc gia",
+        "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+        "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+        "Căn cứ Luật Ngân sách nhà nước số 83/2015/QH13;",
+        "Căn cứ Luật Dự trữ quốc gia số 22/2012/QH13;",
+        "Sau khi xem xét Tờ trình số 366/TTr-CP ngày 12 tháng 8 năm 2020 của Chính phủ và Báo cáo thẩm tra số 2147/BC-UBTCNS14 ngày 08 tháng 9 năm 2020 của Ủy ban Tài chính, Ngân sách về việc bổ sung kinh phí mua bù gạo dự trữ quốc gia,",
+        "QUYẾT NGHỊ:"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "1",
+      "noi_dung": [
+        "Bổ sung 274 tỷ đồng từ nguồn dự phòng ngân sách trung ương năm 2020 để mua bù 23.000 tấn gạo đã xuất cấp với mục đích cứu trợ, viện trợ từ ngày 01/6/2019 đến ngày 31/5/2020."
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "2",
+      "noi_dung": [
+        "Giao Chính phủ chỉ đạo các Bộ, ngành có liên quan tổ chức thực hiện việc quản lý, sử dụng hàng dự trữ quốc gia đúng mục đích và có hiệu quả cao./.",
+        "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Nguyễn Thị Kim Ngân |"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+}

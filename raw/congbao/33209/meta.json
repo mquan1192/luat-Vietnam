@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33209",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1190-nq-ubtvqh14-33209.htm",
+  "fetched_at": "2026-12-13T23:19:37.420035424Z",
+  "page_sha256": "b4c3d2c9949d1ae213b04899b95e947f2177bc1eeb30e6bbc8c061fd490f719a",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/01/2021",
+    "Ngày hiệu lực": "01/02/2021",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1190/NQ-UBTVQH14",
+    "Trích yếu": "về việc điều chỉnh địa giới đơn vị hành chính cấp huyện, cấp xã thuộc tỉnh Đắk Nông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-33202.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2021-02-20",
+  "files": [
+    {
+      "name": "2021_309 + 310_1190-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSqf90FeqYd5FJ8gZO5kinOEs6zmsoI3vXG-1cPU6PMynFxHjDvRb4kZdjdzn9jlZoDIrrY17U8EYpPALTIR2eg~~&file_name=2021_309+%2b+310_1190-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_309 + 310_1190-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSqf90FeqYd5FJ8gZO5kinEoOs8TN3BhilOGot7i4OxiLr9S30vCjZfkp1BYEBpXd5RNG_KoV3wh5zALbN3B-lA~~&file_name=2021_309+%2b+310_1190-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33209/2021_309---310_1190-NQ-UBTVQH14.doc",
+      "sha256": "a67b1242aa9bf5b9983d67cdd0b306224ec69972d55adbc6b3840fc6e8b8e42c",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

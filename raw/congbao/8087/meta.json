@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8087",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2014-tt-btc-8087.htm",
+  "fetched_at": "2026-12-14T00:02:20.821135614Z",
+  "page_sha256": "66edfe11296b9e680b97f65013dd03f444ab068dec4d85fb910e632a4ebfe2a9",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/03/2014",
+    "Ngày hiệu lực": "21/04/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "30/2014/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung mức thuế suất thuế xuất khẩu và mã hàng đối với mặt hàng bột cacbonat canxi tại Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-8084.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2014-03-31",
+  "files": [
+    {
+      "name": "2014_405 + 406-30_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP7TM4fsWF5aBCJuf9DzZygwCE3aeR9G7NMSi8PWQqGRZwRxqLRd0Qktj9ly1Vu9I&file_name=2014_405+%2b+406-30_2014_TT-BTC.pdf",
+      "path": "raw/congbao/8087/2014_405---406-30_2014_TT-BTC.pdf",
+      "sha256": "bd6cb7ee632b8826b0b5f82534c79ac14cf883b00c1f7109dc59ee8c38358160",
+      "bytes": 360428,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

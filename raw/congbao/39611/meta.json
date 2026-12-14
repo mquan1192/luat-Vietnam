@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39611",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-90-2023-qh15-39611.htm",
+  "fetched_at": "2026-12-13T23:07:28.520534367Z",
+  "page_sha256": "2f3c5640f24dd08827d13cdf463425a1edc63d1d0ac560f965c431dbfebbf061",
+  "attrs": {
+    "Công báo": "787 + 788",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2023",
+    "Ngày hiệu lực": "08/06/2023",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "90/2023/QH15",
+    "Trích yếu": "về Chương trình giám sát của Quốc hội năm 2024."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/787-788-39609.htm",
+  "cong_bao_title": "Công báo số 787 + 788 ngày 2023-06-29",
+  "files": [
+    {
+      "name": "2023_787 + 788_90-2023-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRauzybW_IK8eO_mpWVXSdCOyyVlLJQFJ2H5_YWBonUFZTXI41jMzTA632xfPEOI6Da2V7WM21GyK2QjPnjm_mqQ~~&file_name=2023_787+%2b+788_90-2023-QH15.pdf"
+    },
+    {
+      "name": "2023_787 + 788_90-2023-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRauzybW_IK8eO_mpWVXSdCOrgEHEuRW3oFifDE4coYnQKeQBky2-X-qKPG-_g5D1XM_5NfCnjS0UgsFPPwVXSyw~~&file_name=2023_787+%2b+788_90-2023-QH15.doc",
+      "path": "raw/congbao/39611/2023_787---788_90-2023-QH15.doc",
+      "sha256": "6b140e54de8b0e5e38f7b4129cda29e4c6e735557e329a265228599e732e28a5",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32790",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1109-nq-ubtvqh14-32790.htm",
+  "fetched_at": "2026-12-13T23:23:00.126516733Z",
+  "page_sha256": "e236cb431ed33fe50ea8f426adf9d96fe33c1eba05ed433764ed76657e98e493",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/12/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1109/NQ-UBTVQH14",
+    "Trích yếu": "thành lập thành phố Phú Quốc và các phường thuộc thành phố Phú Quốc, tỉnh Kiên Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-32782.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2021-01-03",
+  "files": [
+    {
+      "name": "2021_11 + 12_1109-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoGdFM6tP9jiaeHP-eBULaBOwoRe9FzbpF9IkJGTUtW1mfiJNvxJ9ZBMtAwzFmWgDwMh6s3bVk7OH9RyeEEqCuw~~&file_name=2021_11+%2b+12_1109-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_11 + 12_1109-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoGdFM6tP9jiaeHP-eBULaKn87JbEd1e-nPxjLPQHobpgxjnL-PKxUVXN0ImcMP3gRAkJsA-zeZy60R5Zvnvh3A~~&file_name=2021_11+%2b+12_1109-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32790/2021_11---12_1109-NQ-UBTVQH14.doc",
+      "sha256": "333667b4c4685ebf8a10a3667de38cbaab78b3f20605a730b6480a29eb0b278b",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

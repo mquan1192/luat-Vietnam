@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31593",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-111-2020-qh14-31593.htm",
+  "fetched_at": "2026-12-13T23:29:29.455449176Z",
+  "page_sha256": "f4bcbba443b0c96aa3008ec0e6f75c3e87ed393b066937b7928f0d498d204284",
+  "attrs": {
+    "Công báo": "669 + 670",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/06/2020",
+    "Ngày hiệu lực": "12/06/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "111/2020/QH14",
+    "Trích yếu": "phê chuẩn đề nghị của Chủ tịch Hội đồng bầu cử quốc gia về danh sách các Phó Chủ tịch và các Ủy viên Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/669-670-31592.htm",
+  "cong_bao_title": "Công báo số 669 + 670 ngày 2020-07-11",
+  "files": [
+    {
+      "name": "2020_669 + 670_111-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwIbgdB0NPfg889OG2jqVmAGghY13CTXjkmfmyLZNRPPmUFZRG_Uf0ksGjzTtd2vytOePCHA0x1sZ8c3yhiLrwA~~&file_name=2020_669+%2b+670_111-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_669 + 670_111-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwIbgdB0NPfg889OG2jqVmK-J5t1vyUiGo_Qmn2UboZR1FUOgG_FoRG-rl_zx-zeXXK1FvUmyArgTtR8uhdakjQ~~&file_name=2020_669+%2b+670_111-2020-QH14.doc",
+      "path": "raw/congbao/31593/2020_669---670_111-2020-QH14.doc",
+      "sha256": "2e22a9cbc8523c26a362e1978a4b44b47efcc9f0d824f56a7738b032145a6d4b",
+      "bytes": 464384,
+      "content_type": "application/msword"
+    }
+  ]
+}

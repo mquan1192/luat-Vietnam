@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42828",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-169-nq-cp-42828.htm",
+  "fetched_at": "2026-12-13T23:00:41.452058126Z",
+  "page_sha256": "abf180aeb945dbccc5d7b0a9fa601c14d3cca82191479413f4e9a50707ab1a8c",
+  "attrs": {
+    "Công báo": "1107 + 1108",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/09/2024",
+    "Ngày hiệu lực": "30/09/2024",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "169/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Kết luận số 79-KL/TW ngày 13 tháng 5 năm 2024 của Bộ Chính trị về tiếp tục thực hiện Nghị quyết số 43-KL/TW của Bộ Chính trị khóa XII về xây dựng và phát triển thành phố Đà Nẵng đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1107-1108-42823.htm",
+  "cong_bao_title": "Công báo số 1107 + 1108 ngày 2024-10-11",
+  "files": [
+    {
+      "name": "2024_1107 + 1108_169-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRybyxFoMTJrGouxLPmpwgKlQZQQgBurMZi7fYwNlPZUB2OMrKTGCklF-YbxGSZuSb&file_name=2024_1107+%2b+1108_169-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_1107 + 1108_169-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRybyxFoMTJrGouxLPmpwgKmES-rqqAN9-etuPb0DkQb3zXPmzjMD8BYNp4tzW0NnO&file_name=2024_1107+%2b+1108_169-NQ-CP.doc",
+      "path": "raw/congbao/42828/2024_1107---1108_169-NQ-CP.doc",
+      "sha256": "67b99e51cc1d3964be7d3225cfcc2566e39809269b31f7bb153e0a235f8b2323",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

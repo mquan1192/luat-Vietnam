@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36410",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-163-nq-cp-36410.htm",
+  "fetched_at": "2026-12-13T23:14:09.210010401Z",
+  "page_sha256": "3c8a863dd3a7e8a2a824fea9e8a1eb237ea2b2dc8a853605d7e15dbb3d16145c",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/12/2021",
+    "Ngày hiệu lực": "29/12/2021",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "163/NQ-CP",
+    "Trích yếu": "phê duyệt kết quả pháp điển hệ thống quy phạm pháp luật đối với các chủ đề: Bưu chính, viễn thông; Dân sự; Giáo dục, đào tạo; Tài chính; Tài nguyên; Văn hóa, thể thao, du lịch; Y tế, dược và 20 đề mục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-36409.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2022-01-09",
+  "files": [
+    {
+      "name": "2022_43 + 44_163-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpGs8YfwSed_VwLqD12xV3BAgmnLCMztzRFmUfNg62nUV2BbTrAzakJ3dgmrkgbOZ&file_name=2022_43+%2b+44_163-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_43 + 44_163-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpGs8YfwSed_VwLqD12xV3NOVtbq3_Hctkt1pyrUivKTchPSUdVATOtNOik5bAvp1&file_name=2022_43+%2b+44_163-NQ-CP.doc",
+      "path": "raw/congbao/36410/2022_43---44_163-NQ-CP.doc",
+      "sha256": "261f07c3d34a9aa8afe95fa6ac8db229a965d86a8ee119a397c813266509c504",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

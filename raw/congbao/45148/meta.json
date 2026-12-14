@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45148",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-72-2025-qh15-45148.htm",
+  "fetched_at": "2026-12-13T22:48:20.385805328Z",
+  "page_sha256": "2e0bf1f51cae8712b01bd0648a45223cbad82cee16e9ec62da0ba46ac30115d8",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "72/2025/QH15",
+    "Trích yếu": "luật Tổ chức chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-45144.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_807 + 808_72-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRENmFfbkQc0hfTJ5l4QTUIZRSZPDoXtrntqc0-w19rCBxRFBBhm8u3RE_wxJM0633TiTrnxOWZpxerUdEoYgqGA~~&file_name=2025_807+%2b+808_72-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_807 + 808_72-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRENmFfbkQc0hfTJ5l4QTUIfYrir8uaAnqO76_WnAEVoR-Gd8KB7PYVqGdgVliajJljVhFkiGY771_tMAFbymt0A~~&file_name=2025_807+%2b+808_72-2025-QH15.doc",
+      "path": "raw/congbao/45148/2025_807---808_72-2025-QH15.doc",
+      "sha256": "33038a7a38701301b54a0e5f95b8f7644cf8d0418a08eeaf36397df2a5af6c32",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

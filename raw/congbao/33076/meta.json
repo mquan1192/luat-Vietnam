@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33076",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1175-nq-ubtvqh14-33076.htm",
+  "fetched_at": "2026-12-13T23:20:02.137903653Z",
+  "page_sha256": "e95782a7946b9ca60b4cfab9d3de10e450c5558bc8dad9d0ca17f44a65e3f20d",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1175/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Bình Dương khóa IX, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-33068.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_131 + 132_1175-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-AVvcdu810m4lFaJyQF9yu8NryfzHGXXgdnHx2xSZh-mIxQ-paHfEVoRgfx8EUqXQV5kYfEU86ygvOn0qDanrg~~&file_name=2021_131+%2b+132_1175-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_131 + 132_1175-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-AVvcdu810m4lFaJyQF9yr6k61L0SoBDWNXRq16U2j1LWOCaTYNvJCL62xIjnEJ7nSe50A6Uvd_gE5ilnLduDQ~~&file_name=2021_131+%2b+132_1175-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33076/2021_131---132_1175-NQ-UBTVQH14.doc",
+      "sha256": "aadbc6b54c78140b0ae1df2fdde007ad3f40824cbe4fe0d334a53724e4ff3084",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

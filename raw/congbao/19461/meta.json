@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19461",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-125-2016-qh13-19461.htm",
+  "fetched_at": "2026-12-13T23:55:10.615969792Z",
+  "page_sha256": "359971608843090d2f912cf6598adef290b06f027a63a0ebcbd1a94b2dc38d12",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/04/2016",
+    "Ngày hiệu lực": "07/04/2016",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "125/2016/QH13",
+    "Trích yếu": "bầu Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-19447.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2016-04-20",
+  "files": [
+    {
+      "name": "125_2016_QH13(13979).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAXHK6G6odeB6T1WjNJgL-8ji6N-gcc27HpwXGL6vDL9SWSTn6lAWzPNkW_1CKu_j&file_name=125_2016_QH13(13979).pdf",
+      "path": "raw/congbao/19461/125_2016_QH13-13979-.pdf",
+      "sha256": "5f44bdab8d118949d87c5ba01c30fcee9d411a50694bd15c6b638ad8831e887b",
+      "bytes": 522322,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

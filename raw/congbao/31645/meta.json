@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31645",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-112-2020-qh14-31645.htm",
+  "fetched_at": "2026-12-13T23:29:27.279614469Z",
+  "page_sha256": "42787e6cb12b7a9e7047fe1b0766c917a51b3993a970175d41405bd97ff3c3fb",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/06/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "112/2020/QH14",
+    "Trích yếu": "bầu giữ chức vụ Ủy viên Ủy ban Thường vụ Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-31643.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2020-07-22",
+  "files": [
+    {
+      "name": "2020_707 + 708_112-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVQmlbGiC67QUFRcNs1p0Tq9DmZsh_5Fm1YRGLQyfPI7CFAFZQpOdEFJW-D-jdIoWW28UCu-dC7EWmVnNmzHLNg~~&file_name=2020_707+%2b+708_112-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_707 + 708_112-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVQmlbGiC67QUFRcNs1p0ThSnmVbMbWpma8xsyGyrttNDX8gwJAORp4WwqXgE2nTEyvsqDhStpq9tYid6Xi33Jw~~&file_name=2020_707+%2b+708_112-2020-QH14.doc",
+      "path": "raw/congbao/31645/2020_707---708_112-2020-QH14.doc",
+      "sha256": "ba4f9fb5bb20f05dc215428f26390a2a6901dce2ebd811147ed4ec9f33e4d330",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

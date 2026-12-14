@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29169",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-79-2019-qh14-29169.htm",
+  "fetched_at": "2026-12-13T23:39:39.251056043Z",
+  "page_sha256": "2df3fc29f63128015b1717f7d11d5986769a23b87dc01fef54d720bffe1a09fa",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/06/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "79/2019/QH14",
+    "Trích yếu": "phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về việc bổ nhiệm Thẩm phán Tòa án nhân dân tối cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-29165.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2019-07-06",
+  "files": [
+    {
+      "name": "2019_523 + 524_79-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhIsv0QwQnGPfScqaG7SWio37YqtCAl8MjG7UlcGgKmVJqnxD_i4sKjNya_IAat7azaMHXHeCz6y8CFnGTngKSA~~&file_name=2019_523+%2b+524_79-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_523 + 524_79-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhIsv0QwQnGPfScqaG7SWiur5vW8ttoe1XNNScFC4yYvqdcHpW3TpBWEw9aUAuPw3Hlxjmz5Z3HVBGB1SISDybw~~&file_name=2019_523+%2b+524_79-2019-QH14.doc",
+      "path": "raw/congbao/29169/2019_523---524_79-2019-QH14.doc",
+      "sha256": "ee05844a166dd636c185af1aca50ee5e989747514b149c6ad593511f6b136d57",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

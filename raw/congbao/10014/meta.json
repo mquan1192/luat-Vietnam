@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10014",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-186-2012-tt-btc-10014.htm",
+  "fetched_at": "2026-12-14T00:11:40.815904202Z",
+  "page_sha256": "eae122180d82244a9581f05f31e527fa203f1d840d9a2e684c43d91dc6e78c71",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/11/2012",
+    "Ngày hiệu lực": "01/12/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "186/2012/TT-BTC",
+    "Trích yếu": "quy định mẫu tờ khai, phụ lục tờ khai hàng hóa quá cảnh và chế độ in, phát hành, quản lý, sử dụng tờ khai, phụ lục tờ khai hàng hóa quá cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-17156.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2012-11-19",
+  "files": [
+    {
+      "name": "2012_657 + 658-186_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5TkzjD4xX52V6qlWT6YnJqzoBiF0CxcjJA56czSUjr-Hxk5zb5w0sSuSF6xmIrjDV7U2WfVLJ37ig1NgZZFfCA~~&file_name=2012_657+%2b+658-186_2012_TT-BTC.pdf",
+      "path": "raw/congbao/10014/2012_657---658-186_2012_TT-BTC.pdf",
+      "sha256": "67d89cc192f56b525b1aa3dc49f9dadd9b5e54d53b99964b2a4c19979e0b4dda",
+      "bytes": 266230,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

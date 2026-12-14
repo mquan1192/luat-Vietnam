@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32441",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-123-2020-qh14-32441.htm",
+  "fetched_at": "2026-12-13T23:26:00.722553359Z",
+  "page_sha256": "bc1ba379d3c3d9d8121776862bb46e43157a2bc218ae1c77287e1fc556c66a54",
+  "attrs": {
+    "Công báo": "1093 + 1094",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/11/2020",
+    "Ngày hiệu lực": "03/11/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "123/2020/QH14",
+    "Trích yếu": "về việc bãi nhiệm đại biểu Quốc hội Phạm Phú Quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1093-1094-32440.htm",
+  "cong_bao_title": "Công báo số 1093 + 1094 ngày 2020-11-21",
+  "files": [
+    {
+      "name": "2020_1093 + 1094_123-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlrOhEaPb33EGJyIpUwSRszMBA01_pwZn84xOOjVc4qWu9xN_Pa3hvAcqUrvTAP5DqMHX9tdyB4bugggq1RqZGw~~&file_name=2020_1093+%2b+1094_123-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_1093 + 1094_123-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlrOhEaPb33EGJyIpUwSRs-u96gr0bE6rSKI4wsdM6n26H9MH2yAjKcxdTwhID3QINkUfC4IttPjxlhonXH1Pyg~~&file_name=2020_1093+%2b+1094_123-2020-QH14.doc",
+      "path": "raw/congbao/32441/2020_1093---1094_123-2020-QH14.doc",
+      "sha256": "f0ad835c261968532b1f9c08e8de106c11f9346c32eb8d0920463d6692f6119d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

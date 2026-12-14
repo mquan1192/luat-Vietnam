@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45127",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1672-nq-ubtvqh15-45127.htm",
+  "fetched_at": "2026-12-13T22:49:02.863272349Z",
+  "page_sha256": "c7d9cf8fec063bbaffb96c546a23d83ae1dde5c959a411f0f7c23698dbd3bbcc",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2025",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1672/NQ-UBTVQH15",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Lạng Sơn năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-45119.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2025-06-24",
+  "files": [
+    {
+      "name": "2025_803 + 804_1672-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-I3M5tlOVv_nc_md8-aU7gCFCF4H2Muq89M30M_he0672fwS8h8-Xxc3D39JhRnYSsWgHeCjD3CGetgQ7N1qNg~~&file_name=2025_803+%2b+804_1672-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_803 + 804_1672-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-I3M5tlOVv_nc_md8-aU7gK-e7ReX52215fUZuLRNnsIQE2cFZeMQA5ZfMIzi0L32vIflNix1mXM_Uy70TEE8g~~&file_name=2025_803+%2b+804_1672-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45127/2025_803---804_1672-NQ-UBTVQH15.doc",
+      "sha256": "529e0550551dbbf9366cfaa1da369be1f7dafee9a8d04f81da6297afb4e1c092",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2270",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-20-nq-cp-2270.htm",
+  "fetched_at": "2026-12-14T00:05:21.027875978Z",
+  "page_sha256": "9306890d6781b30925bc0fa081378795e37d985c984168ed705420d9026768f3",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/02/2013",
+    "Ngày hiệu lực": "07/02/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "20/NQ-CP",
+    "Trích yếu": "về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 -2015) tỉnh Hà Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-2254.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2013-02-20",
+  "files": [
+    {
+      "name": "2013_121 + 122-20_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvrinTjulxfpS9b4IdiV0dzMx6mNxtq5wjJSyKYsRG-DjmzoSTNVQiOma9WlGjljT&file_name=2013_121+%2b+122-20_NQ-CP.pdf",
+      "path": "raw/congbao/2270/2013_121---122-20_NQ-CP.pdf",
+      "sha256": "25e19b7fd154ccef17d10e61b76e73b90ed5f0031766bf65fc9294f3f445f049",
+      "bytes": 381273,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

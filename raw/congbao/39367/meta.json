@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39367",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-17-ct-ttg-39367.htm",
+  "fetched_at": "2026-12-14T00:17:47.542321216Z",
+  "page_sha256": "3add80beb67fe328894c0a4582d4440a49fa73c383dc867115e7dc55466ff4f4",
+  "attrs": {
+    "Công báo": "727 + 728",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "29/05/2023",
+    "Ngày hiệu lực": "29/05/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "17/CT-TTg",
+    "Trích yếu": "về tăng cường chỉ đạo, phối hợp tổ chức Kỳ thi tốt nghiệp trung học phổ thông và tuyển sinh đại học, giáo dục nghề nghiệp năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-39357.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2023-06-06",
+  "files": [
+    {
+      "name": "2023_727 + 728_17-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTsRsXQy15XQC5Og7N0YgLVAxLXPtIE1Xugf0F5L5MgjGBRF7Qr28vXoeHYc-mewz&file_name=2023_727+%2b+728_17-CT-TTg.pdf"
+    },
+    {
+      "name": "2023_727 + 728_17-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTsRsXQy15XQC5Og7N0YgLWCklPvYScCNh6RyJ8ywxH4TtXQUhYo-f1N2mEsRT8Lm&file_name=2023_727+%2b+728_17-CT-TTg.doc",
+      "path": "raw/congbao/39367/2023_727---728_17-CT-TTg.doc",
+      "sha256": "e599a95f496381e084d868af709d0631c1614c9346bbc5579716b12dcf87419c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

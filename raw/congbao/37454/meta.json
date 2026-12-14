@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37454",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-2022-qh15-37454.htm",
+  "fetched_at": "2026-12-13T23:12:16.310596220Z",
+  "page_sha256": "08d43cf51fac34fb4132b54fdce7fe5fb5540b5e52479959b7f5930b790bfc8c",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/06/2022",
+    "Ngày hiệu lực": "01/09/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "54/2022/QH15",
+    "Trích yếu": "thí điểm mô hình tổ chức hoạt động lao động, hướng nghiệp, dạy nghề cho phạm nhân ngoài trại giam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-37450.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2022-07-10",
+  "files": [
+    {
+      "name": "2022_559 + 560_54-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhcoq1DSkgnWDQjUgzxTqKUhLbmv4kC1TnZ_i-hLeMDwwPpHJsDh9Ad-C8SrcUJRkj3wzunFamrnOoKyESPJZCQ~~&file_name=2022_559+%2b+560_54-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_559 + 560_54-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhcoq1DSkgnWDQjUgzxTqKUq0L6S2PZmgfOhZwfoy9VD-P1GqyjLUzP49KpPCZTgbh_viLb2LxdqINdfFPlaPwA~~&file_name=2022_559+%2b+560_54-2022-QH15.doc",
+      "path": "raw/congbao/37454/2022_559---560_54-2022-QH15.doc",
+      "sha256": "f4a07a2dd2fc7747c0d1d436b8b272e9ba67c1ccebc15892da19c54dc5e16627",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

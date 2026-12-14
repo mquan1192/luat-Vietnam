@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20457",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2016-tt-bxd-20457.htm",
+  "fetched_at": "2026-12-14T00:13:49.841260885Z",
+  "page_sha256": "6a8fc47a7a9e97ade734cc4de1b314f8802f8670c86d5eff18ccf03d4e7790f6",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "ĐỖ ĐỨC DUY",
+    "Số, ký hiệu": "22/2016/TT-BXD",
+    "Trích yếu": "bãi bỏ toàn bộ hoặc một phần văn bản quy phạm pháp luật có quy định về điều kiện đầu tư kinh doanh do Bộ Xây dựng ban hành hoặc liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-20449.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2016-08-03",
+  "files": [
+    {
+      "name": "22_2016_TT-BXD(15005).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5fwtDkeKISwHHTRd_5AOjDua8kjyby3CMRwUPMwlSE0JkmzLQDhIYqm0Ubjz3_1L&file_name=22_2016_TT-BXD(15005).pdf",
+      "path": "raw/congbao/20457/22_2016_TT-BXD-15005-.pdf",
+      "sha256": "6dee16097fbe8178d513aec08c81547f73828cbdaec8d5909325b37987002975",
+      "bytes": 646384,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40286",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-175-nq-cp-40286.htm",
+  "fetched_at": "2026-12-13T23:05:50.968046129Z",
+  "page_sha256": "6b231d650d2d77b9987f4d460bf6b79985afa9af609e1cbbdaefa08f8a7645b1",
+  "attrs": {
+    "Công báo": "1091 + 1092",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/10/2023",
+    "Ngày hiệu lực": "30/10/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "175/NQ-CP",
+    "Trích yếu": "phê duyệt Đề án Trung tâm dữ liệu quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1091-1092-40283.htm",
+  "cong_bao_title": "Công báo số 1091 + 1092 ngày 2023-11-03",
+  "files": [
+    {
+      "name": "2023_1091 + 1092_175-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRashbxsZlDCiFvnySKZ7Jn79wMDIQsvORw-Ba9pL_uxzroXgtzBnirAvFAAoUqpXkGY113lFgA5N2USeq0HRVTw~~&file_name=2023_1091+%2b+1092_175-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_1091 + 1092_175-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRashbxsZlDCiFvnySKZ7Jn1GU1XrwaRQkceJyCLFoyGOKMGOMbygZSKa6dlHpy7SNEW74FEEyfwbjcIPWEvnUaA~~&file_name=2023_1091+%2b+1092_175-NQ-CP.doc",
+      "path": "raw/congbao/40286/2023_1091---1092_175-NQ-CP.doc",
+      "sha256": "42c5e8265c601db9e9bb7767c8da5e541130399d7bb13b9234061593437f0049",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45226",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-212-2025-qh15-45226.htm",
+  "fetched_at": "2026-12-13T22:45:47.747385867Z",
+  "page_sha256": "fa0e26b81cf4d686f5b0758299c383a0035416dfa839e8cbc6e8c8fbaa4201cf",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "25/06/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "212/2025/QH15",
+    "Trích yếu": "bầu Chủ tịch Hội đồng bầu cử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_212-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDAZrJ5odHpLPAphJvmcqFdclZ_It3CkOd-rX0OUGBAEXnMJTvSkEBCOboiQ3_JJwU5bDI-lBR8qzxrhOV-S2GA~~&file_name=2025_849+%2b+850_212-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_849 + 850_212-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDAZrJ5odHpLPAphJvmcqFbteFZ0g0jHBclNJp1cteiaIeMv78p8u904mxdwVkEEL3QqJi7tlEfApH45LbV71mw~~&file_name=2025_849+%2b+850_212-2025-QH15.doc",
+      "path": "raw/congbao/45226/2025_849---850_212-2025-QH15.doc",
+      "sha256": "1b8af21ef4ced62ac657d50514bfd10fc5eefcc2c2bd98f7b3f945802766675d",
+      "bytes": 458752,
+      "content_type": "application/msword"
+    }
+  ]
+}

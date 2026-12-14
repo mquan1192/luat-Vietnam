@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30846",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-26-nq-cp-30846.htm",
+  "fetched_at": "2026-12-13T23:32:21.335478931Z",
+  "page_sha256": "af53a542190891fcffda3f9fe87ece66d941f4d5a3a2e492ffa2fca41e7e563e",
+  "attrs": {
+    "Công báo": "277 + 278",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/03/2020",
+    "Ngày hiệu lực": "05/03/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "26/NQ-CP",
+    "Trích yếu": "ban hành Kế hoạch tổng thể và kế hoạch 5 năm của Chính phủ thực hiện Nghị quyết số 36-NQ/TW ngày 22 tháng 10 năm 2018 của Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng khóa XII về Chiến lược phát triển bền vững kinh tế biển Việt Nam đến năm 2030, tầm nhìn đến năm 2045."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/277-278-30841.htm",
+  "cong_bao_title": "Công báo số 277 + 278 ngày 2020-03-12",
+  "files": [
+    {
+      "name": "2020_277 + 278_26-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF_ltPmeu0yzlXhTV54382fjgjB9lD2ZgP9nmInJdTFZx0lc41EHe0Nyykt48cKlq&file_name=2020_277+%2b+278_26-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_277 + 278_26-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF_ltPmeu0yzlXhTV54382WQOdxZKeOxX3AeH9Hxueq8_Cibtk1MoQ2HLHf22JybM&file_name=2020_277+%2b+278_26-NQ-CP.doc",
+      "path": "raw/congbao/30846/2020_277---278_26-NQ-CP.doc",
+      "sha256": "00c9600d9021853e13552f89d4f5bcc68c039ed723456722cfcc78e179600382",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

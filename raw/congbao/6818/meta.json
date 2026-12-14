@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6818",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-14-nq-cp-6818.htm",
+  "fetched_at": "2026-12-14T00:02:08.429177436Z",
+  "page_sha256": "8b686838602e4c15c3a6fca5839082fccce69ea5a030342d62568083563cd5d0",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "05/03/2014",
+    "Ngày hiệu lực": "05/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 02 năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-6811.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2014-03-18",
+  "files": [
+    {
+      "name": "2014_333 + 334-14_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRreHDHk5tpEoevtDXNodQetsRXtq5WJ_YJeCxW2H9uQ6PRg7YQK6b_Z6ymx8bLZCP&file_name=2014_333+%2b+334-14_NQ-CP.pdf",
+      "path": "raw/congbao/6818/2014_333---334-14_NQ-CP.pdf",
+      "sha256": "ad891476d7b1ddeda211bfe3f7f3a07fd66c9af8725f77b035e64acbf8ff4faa",
+      "bytes": 654200,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46579",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-242-2025-qh15-46579.htm",
+  "fetched_at": "2026-12-13T22:40:08.594995580Z",
+  "page_sha256": "31323391b44a08f1788d69817bed110df0537fc307b1befd3fb22a3d23dfc51f",
+  "attrs": {
+    "Công báo": "1599 + 1600",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/11/2025",
+    "Ngày hiệu lực": "11/10/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "242/2025/QH15",
+    "Trích yếu": "bầu Chánh án Tòa án nhân dân tối cao nước Cộng hòa xã hội chủ nghĩa Việt Nam nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1599-1600-46577.htm",
+  "cong_bao_title": "Công báo số 1599 + 1600 ngày 2025-11-21",
+  "files": [
+    {
+      "name": "2025_1599 + 1600_242-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX5-pOTSbsQabDG2TEhNy4kdDe4FmWZ1_5XuZN3W524GPD9utQ0n3gu88tWmN42AD6WxUFDw-VjL4OPQ48S-vsQ~~&file_name=2025_1599+%2b+1600_242-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_1599 + 1600_242-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX5-pOTSbsQabDG2TEhNy4hg6VqQTLIKjtWgy2P-Wu_X6ClFgqt4Rp42ijKkZYT9jHarDuUJcE18ELtlvKsZDMw~~&file_name=2025_1599+%2b+1600_242-2025-QH15.doc",
+      "path": "raw/congbao/46579/2025_1599---1600_242-2025-QH15.doc",
+      "sha256": "d414af9eb56d40ca5c5f9d1cf3a2b500841ce639815bbf59c4e7e6924c202347",
+      "bytes": 1786368,
+      "content_type": "application/msword"
+    }
+  ]
+}

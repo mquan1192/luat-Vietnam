@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42700",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-31-ct-ttg-42700.htm",
+  "fetched_at": "2026-12-14T00:17:12.088635102Z",
+  "page_sha256": "5ececddd738b9734a362627b355ab2d8a10166e41da6b63f678f2eb6c42b9d98",
+  "attrs": {
+    "Công báo": "1041 + 1042",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "04/09/2024",
+    "Ngày hiệu lực": "04/09/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "31/CT-TTg",
+    "Trích yếu": "về việc tăng cường các điều kiện bảo đảm thực hiện hiệu quả nhiệm vụ năm học 2024 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1041-1042-42697.htm",
+  "cong_bao_title": "Công báo số 1041 + 1042 ngày 2024-09-14",
+  "files": [
+    {
+      "name": "2024_1041 + 1042_31-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRglt_WHTnzv8T13aylhPDSPKqNOfeQuMvdA4NY-67O4Wz0sEBff_GY0PPlshqGPnd&file_name=2024_1041+%2b+1042_31-CT-TTg.pdf"
+    },
+    {
+      "name": "2024_1041 + 1042_31-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRglt_WHTnzv8T13aylhPDSNOoWszS3GVOq6LOCWQV8wsjRjJ3VhNznNFTwcrCYYq9&file_name=2024_1041+%2b+1042_31-CT-TTg.doc",
+      "path": "raw/congbao/42700/2024_1041---1042_31-CT-TTg.doc",
+      "sha256": "ff80030817145ee94ef1212a2cc8d0a496b4dc3b8bbe10283b787bf968328167",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

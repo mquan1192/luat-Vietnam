@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8786",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-113-nq-cp-8786.htm",
+  "fetched_at": "2026-12-14T00:03:36.336067989Z",
+  "page_sha256": "9988de05a864c177a20c3eff460dabaf63efa530d3f5d05cb6ab36f83c926845",
+  "attrs": {
+    "Công báo": "703 + 704",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/10/2013",
+    "Ngày hiệu lực": "14/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "113/NQ-CP",
+    "Trích yếu": "về việc thành lập thành phố Sa Đéc thuộc tỉnh Đồng Tháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/703-704-8776.htm",
+  "cong_bao_title": "Công báo số 703 + 704 ngày 2013-10-27",
+  "files": [
+    {
+      "name": "2013_703 + 704-113_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGkeD8xkhzcxLong5XePUm-9IGdKvpogFPe14N_qCGLVvDla-R6W2X0sn7jNtAvoe&file_name=2013_703+%2b+704-113_NQ-CP.pdf",
+      "path": "raw/congbao/8786/2013_703---704-113_NQ-CP.pdf",
+      "sha256": "b43800c1488902f1af48bd7877c35d2e11617b0377c020ee7a37145cc8b02675",
+      "bytes": 317066,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

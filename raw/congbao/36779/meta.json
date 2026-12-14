@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36779",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-12-nq-cp-36779.htm",
+  "fetched_at": "2026-12-13T23:13:33.618372191Z",
+  "page_sha256": "ef0999f414bcb56fbd405cd62d5ff64cf51ad7ba795eeb97e6aae697b6b9bcbf",
+  "attrs": {
+    "Công báo": "227 + 228",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "30/01/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "12/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 01 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/227-228-36776.htm",
+  "cong_bao_title": "Công báo số 227 + 228 ngày 2022-02-10",
+  "files": [
+    {
+      "name": "2022_227 + 228_12-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQTYPtTCTBhDrXZTBY0e8mt-jUgLtvm3WIHPuSqz857tO07Ti3jadVmWJckAYaoxQ&file_name=2022_227+%2b+228_12-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_227 + 228_12-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQTYPtTCTBhDrXZTBY0e8mpx6cnTX2WyS1R24zwFsIgRTM72XciXVZwPUD3o6ReDD&file_name=2022_227+%2b+228_12-NQ-CP.doc",
+      "path": "raw/congbao/36779/2022_227---228_12-NQ-CP.doc",
+      "sha256": "9e8f33b3597d7f6c5f392d43fa50dbb860405e3e26156bf82209576d69cc2ca0",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42308",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-108-nq-cp-42308.htm",
+  "fetched_at": "2026-12-13T23:03:03.856069801Z",
+  "page_sha256": "2817c885033ace412aaf5888cb207fcc0d9b36d3646f83019a84e3397017f2cb",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/07/2024",
+    "Ngày hiệu lực": "10/07/2024",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "108/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 6 năm 2024 và Hội nghị trực tuyến Chính phủ với địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-42305.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2024-07-25",
+  "files": [
+    {
+      "name": "2024_855 + 856_108-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB2nanD9jJUTkhwkMHW5ymAGQT2qSLd_u9WB_19MU9mmPixUEGMgQ9peHXfqLle4w&file_name=2024_855+%2b+856_108-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_855 + 856_108-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB2nanD9jJUTkhwkMHW5ymDJkDiNpK5RdOjN-ie86jPsUuh9yqE5kn2UfJwtF053v&file_name=2024_855+%2b+856_108-NQ-CP.doc",
+      "path": "raw/congbao/42308/2024_855---856_108-NQ-CP.doc",
+      "sha256": "2a092610462983c945e0d52a78193002d6e663e530f943993a40eb97b0a82ccd",
+      "bytes": 294912,
+      "content_type": "application/msword"
+    }
+  ]
+}

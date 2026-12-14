@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18149",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-101-2015-qh13-18149.htm",
+  "fetched_at": "2026-12-13T23:57:07.389964340Z",
+  "page_sha256": "6067808bc9d15483dcede57ac1ab0391b256293141ac20c086714412e8811954",
+  "attrs": {
+    "Công báo": "1171+1172",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/11/2015",
+    "Ngày hiệu lực": "14/11/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "101/2015/QH13",
+    "Trích yếu": "về phân bổ ngân sách trung ương năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11711172-18147.htm",
+  "cong_bao_title": "Công báo số 1171+1172 ngày 2015-12-06",
+  "files": [
+    {
+      "name": "101_2015_QH13(12749).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV4v97kcYQgEL769rG4PQDPDzYm34UfKK00gdsuqrhVH5gV8B-NW_1bcdFV-MjAKQ&file_name=101_2015_QH13(12749).pdf",
+      "path": "raw/congbao/18149/101_2015_QH13-12749-.pdf",
+      "sha256": "18b8c5453b10c606f055c30629a83a6bcb92d7e99bcb336d05ced05fc89a0112",
+      "bytes": 20947547,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

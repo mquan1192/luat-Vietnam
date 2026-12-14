@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "660",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-125-nq-cp-660.htm",
+  "fetched_at": "2026-12-14T00:02:59.541630178Z",
+  "page_sha256": "b66043a3ba77ee834c3c4cd5b25d1cc8ca8ba7d3ed2079102da973e90ebbb4b0",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/12/2013",
+    "Ngày hiệu lực": "20/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "125/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính huyện Quảng Trạch để thành lập mới thị xã Ba Đồn và 6 phường thuộc thị xã Ba Đồn, tỉnh Quảng Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-633.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2014-01-02",
+  "files": [
+    {
+      "name": "2014_05 + 06-125_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsIdvo3tMOItmyf-FtcXki4qNUUzqY_LmXaDHbX72Kram5izacbJ1RNi0Y-_szWJK&file_name=2014_05+%2b+06-125_NQ-CP.pdf",
+      "path": "raw/congbao/660/2014_05---06-125_NQ-CP.pdf",
+      "sha256": "967f0423ca84c463ae9a4fdf66953e50a1496293534911b9d9466e5645551b13",
+      "bytes": 286739,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

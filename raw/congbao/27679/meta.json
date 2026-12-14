@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27679",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-72-2018-qh14-27679.htm",
+  "fetched_at": "2026-12-13T23:42:38.094555312Z",
+  "page_sha256": "47897f4edd06ea3efddc2e0ab88158f51826637d60bfc08cb64197da2c45a187",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "12/11/2018",
+    "Ngày hiệu lực": "12/11/2018",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "72/2018/QH14",
+    "Trích yếu": "phê chuẩn Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương cùng các văn kiện liên quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-27677.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2018-12-03",
+  "files": [
+    {
+      "name": "2018_1073 + 1074_72-2018-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpQVO0C7BVJVvBau9EcY3wXZlIAf6SXFBCfU_VLMNTcoPjQ6J73ASHvFh8khAca6B84RJmbOQ8x20X2NM7pFplQ~~&file_name=2018_1073+%2b+1074_72-2018-QH14.pdf"
+    },
+    {
+      "name": "2018_1073 + 1074_72-2018-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpQVO0C7BVJVvBau9EcY3wflIRpFf_LTTRaZgyMwRapB_NlHvlGPeVUxbtG8cKHz0GF51PD03eaRERoseM-O-IQ~~&file_name=2018_1073+%2b+1074_72-2018-QH14.doc",
+      "path": "raw/congbao/27679/2018_1073---1074_72-2018-QH14.doc",
+      "sha256": "54b411c096d2ac954c6df0c24c5aa3454760cf5f2fbea90e8db5b97bc8bd846e",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

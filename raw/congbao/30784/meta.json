@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30784",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-897-nq-ubtvqh14-30784.htm",
+  "fetched_at": "2026-12-13T23:32:46.504747533Z",
+  "page_sha256": "a59e70ba26970306851fa156cf968e69a7e6ecdc695cd18d328d58aa62e9a539",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/02/2020",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "897/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp huyện và đổi tên đơn vị hành chính cấp xã thuộc tỉnh Cao Bằng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-30777.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2020-02-29",
+  "files": [
+    {
+      "name": "2020_251 + 252_897-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvi5nLtzXUhKvw8J3XQzAZy_crTP9QPILT2GweXlHdZaiROXomHoZtbb1bc-WctIudFLcbWjgh7L-GrGQA0TsdA~~&file_name=2020_251+%2b+252_897-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_251 + 252_897-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvi5nLtzXUhKvw8J3XQzAZzU-IQG5JHq3Na3_oIv8FCS0dHSHma0FqkPvcfQMTdjZGAnHMQXq7bC1dP3iMo2INQ~~&file_name=2020_251+%2b+252_897-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30784/2020_251---252_897-NQ-UBTVQH14.doc",
+      "sha256": "0566dc7ead34c1fac2df9f3b4184fd5e7ce98879be0653674e9365d46f453c30",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

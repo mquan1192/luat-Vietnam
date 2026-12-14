@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30169",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-98-2019-qh14-30169.htm",
+  "fetched_at": "2026-12-13T23:35:17.593716118Z",
+  "page_sha256": "efb0ee61dad3dc2d0822f6151c683987b48dfb5ae3d32523f95cdfd5729720e3",
+  "attrs": {
+    "Công báo": "973 + 974",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/11/2019",
+    "Ngày hiệu lực": "27/11/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "98/2019/QH14",
+    "Trích yếu": "phê chuẩn Hiệp ước bổ sung Hiệp ước Hoạch định biên giới quốc gia năm 1985 và Hiệp ước bổ sung năm 2005 và Nghị định thư phân giới cắm mốc biên giới trên đất liền giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/973-974-30167.htm",
+  "cong_bao_title": "Công báo số 973 + 974 ngày 2019-12-19",
+  "files": [
+    {
+      "name": "2019_973 + 974_98-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0xxknQaowEmGgRO7XMl2Is-9Vg1nxuJ_x5F7lf3MCbdC5vTvYRmbvRn1VuS_DxKOM2-G1dHj8KDC8rpVUDSkkQ~~&file_name=2019_973+%2b+974_98-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_973 + 974_98-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0xxknQaowEmGgRO7XMl2IjYxOcVqQJ6z_iTwqhafX0XMp4wECHw-zA11uh0Zv7htcmdETQXcx2XegpIcC5tdQw~~&file_name=2019_973+%2b+974_98-2019-QH14.doc",
+      "path": "raw/congbao/30169/2019_973---974_98-2019-QH14.doc",
+      "sha256": "97e9a7c3238358b8af199d1c992519707b55dea9f96a2a6655f5487b4459bfd2",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

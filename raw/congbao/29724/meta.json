@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29724",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-nq-cp-29724.htm",
+  "fetched_at": "2026-12-13T23:38:14.866324292Z",
+  "page_sha256": "66b7a33a4d4e08ce7f4d10ee218e4a0155b9f63db585ecdb14c753bed26311d8",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/09/2019",
+    "Ngày hiệu lực": "23/09/2019",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "73/NQ-CP",
+    "Trích yếu": "ban hành chương trình hành động của Chính phủ triển khai Nghị quyết số 60/2018/QH14 ngày 15 tháng 6 năm 2018 của Quốc hội về tiếp tục hoàn thiện và đẩy mạnh việc thực hiện chính sách, pháp luật về quản lý, sử dụng vốn, tài sản nhà nước tại doanh nghiệp và cổ phần hóa doanh nghiệp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-29722.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2019-10-02",
+  "files": [
+    {
+      "name": "2019_791 + 792_73-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVgUqZdfGFXITTmkeqhuE6_EZqkJUljeTRtfQqkScbFinTiX15_wOM-_Gy2jhj8Wp&file_name=2019_791+%2b+792_73-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_791 + 792_73-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVgUqZdfGFXITTmkeqhuE62YGaXYTw47XEXI4nuLn12c2mifsuly6LzlPghqELQZP&file_name=2019_791+%2b+792_73-NQ-CP.doc",
+      "path": "raw/congbao/29724/2019_791---792_73-NQ-CP.doc",
+      "sha256": "b84c41ea0be2ec35d79f764426feaf0039eca1f08373be426f456c7d825b4e6c",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16503",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-37-nq-cp-16503.htm",
+  "fetched_at": "2026-12-14T00:07:30.134042862Z",
+  "page_sha256": "295d0537a41264033126ba2a937aa0a2d4138056be66124f22ef0f1733067886",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/08/2012",
+    "Ngày hiệu lực": "03/08/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "37/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 7 năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-16500.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2012-08-15",
+  "files": [
+    {
+      "name": "2012_493 + 494-37_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1MArrxfT_PUUKTXAmvEBY5f_ASgkfXPOmtn1gWPC3ijp2OLoPVtpZJQv6edFQPs0&file_name=2012_493+%2b+494-37_NQ-CP.pdf",
+      "path": "raw/congbao/16503/2012_493---494-37_NQ-CP.pdf",
+      "sha256": "92b40cae584882308d5d064979e5e06c7eec61fa5f8981d607aff37c469332e3",
+      "bytes": 242069,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

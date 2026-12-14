@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38248",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-76-2022-qh15-38248.htm",
+  "fetched_at": "2026-12-13T23:09:34.266158307Z",
+  "page_sha256": "d26c953b10b8e971c4f9f0becfc12d9f645df1f357a0f28b7fe618ddce28016e",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/11/2022",
+    "Ngày hiệu lực": "15/11/2022",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "76/2022/QH15",
+    "Trích yếu": "kỳ họp thứ 4, Quốc hội khóa XV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-38244.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2022-12-07",
+  "files": [
+    {
+      "name": "2022_881 + 882_76-2022-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREzsIDHqAX4YmXCmDd89Q9jK_63lVT6AM22soEi3iKuRmPVI5CFhRiumqo9EZOrLmvR_P4vZin0KWBFYS_B9PPQ~~&file_name=2022_881+%2b+882_76-2022-QH15.pdf"
+    },
+    {
+      "name": "2022_881 + 882_76-2022-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREzsIDHqAX4YmXCmDd89Q9thx7VufH8GpZugBv2ucrlJGo1-Dm5R8NyuFp6HtsS5-6yReN1bQngrWXh67dQiEwg~~&file_name=2022_881+%2b+882_76-2022-QH15.doc",
+      "path": "raw/congbao/38248/2022_881---882_76-2022-QH15.doc",
+      "sha256": "7321afb748012d97a6f4cf4e5c33f08ed6ab326cbe6e8021dc935016e21d014d",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

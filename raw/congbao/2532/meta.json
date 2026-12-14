@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2532",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-53-2013-qh13-2532.htm",
+  "fetched_at": "2026-12-14T00:02:26.450368867Z",
+  "page_sha256": "bac56f17a1f25f482cb72a7263540957df16ab9f95f7275753ba0a826abd6727",
+  "attrs": {
+    "Công báo": "1005+1006",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/11/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "53/2013/QH13",
+    "Trích yếu": "về kế hoạch phát triển kinh tế - xã hội năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10051006-11025.htm",
+  "cong_bao_title": "Công báo số 1005+1006 ngày 2013-12-30",
+  "files": [
+    {
+      "name": "2013_1005+1006-53_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6t-mRV2iN5G5jn6IgrkfA0kiPc5_7kgzfJyUdW-oFi3RGCeZlojCkR11YBJmHac2&file_name=2013_1005%2b1006-53_2013_QH13.pdf",
+      "path": "raw/congbao/2532/2013_1005-1006-53_2013_QH13.pdf",
+      "sha256": "abc3d3f39c79f457d904db52967fe1144b9ce3bbe312efd415f164614a9bbbaf",
+      "bytes": 313837,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

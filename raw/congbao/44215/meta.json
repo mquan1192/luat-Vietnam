@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44215",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-185-2025-qh15-44215.htm",
+  "fetched_at": "2026-12-13T22:53:49.260665019Z",
+  "page_sha256": "57a6027bde7065370617da94e4e27b3de42624e78424c9a52f446221c98b4a53",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/02/2025",
+    "Ngày hiệu lực": "18/02/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "185/2025/QH15",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc bổ nhiệm Phó Thủ tướng Chính phủ nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-44207.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2025-02-28",
+  "files": [
+    {
+      "name": "2025_363 + 364_185-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpRoA1TByI8jmEotdhdmNbzWzsET7_ZcC0IKaodlu7TIu0baMqMiywZsa6Ky3urt91sFONc6nCAY9p8IC3oS50w~~&file_name=2025_363+%2b+364_185-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_363 + 364_185-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpRoA1TByI8jmEotdhdmNb71bvPbCXVwGSzQTU5NYFrFkd_Bx3HZxkRsi8DXb3lW1YHIws41GitReA6Ejcjr0aA~~&file_name=2025_363+%2b+364_185-2025-QH15.doc",
+      "path": "raw/congbao/44215/2025_363---364_185-2025-QH15.doc",
+      "sha256": "941d80cbf98995a38d5e92cb329a0259b3118e698860f7a9872fa6b7f397d9a5",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

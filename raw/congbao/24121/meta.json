@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24121",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-58-nq-cp-24121.htm",
+  "fetched_at": "2026-12-13T23:51:20.974273511Z",
+  "page_sha256": "ab356ab70689ae9865f0217b0be5420d2dacd9fcb2c8947184ed7114573b416f",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/07/2017",
+    "Ngày hiệu lực": "04/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "58/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính, giấy tờ công dân liên quan đến quản lý dân cư thuộc phạm vi chức năng quản lý nhà nước của Bộ Tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-24113.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2017-07-15",
+  "files": [
+    {
+      "name": "2017_493 + 494_58-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuC0UKRpIup0OaJDFua02ygNqbZhxKEvLV-bcjN-hW9F1ezBx2A3sbyEqIx2_UpVE&file_name=2017_493+%2b+494_58-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_493 + 494_58-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuC0UKRpIup0OaJDFua02ymqMmFoihx2DmNK3mTrUIFVGaygSw30O6KrWk-ESFXRE&file_name=2017_493+%2b+494_58-NQ-CP.doc",
+      "path": "raw/congbao/24121/2017_493---494_58-NQ-CP.doc",
+      "sha256": "e29c607cef09152756d7c584d4cd7f2fa895b7552bc6c611665394d7018ad398",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24150",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-30-ct-ttg-24150.htm",
+  "fetched_at": "2026-12-14T00:21:06.360688851Z",
+  "page_sha256": "47f54bdf919314789e4d02ce3a1538c925ba90498d991b3e9ba37d24cb3e7c63",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "05/07/2017",
+    "Ngày hiệu lực": "05/07/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "30/CT-TTg",
+    "Trích yếu": "về việc tăng cường công tác quản lý vật liệu nổ công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-24145.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2017-07-17",
+  "files": [
+    {
+      "name": "2017_495 + 496_30-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKvLW3ZurOOZ9Sl3P6jekN2JWkR3F4_LYDL18aR8R9PH5txuzLqinDS-fEkcTRQMQ&file_name=2017_495+%2b+496_30-CT-TTg.pdf"
+    },
+    {
+      "name": "2017_495 + 496_30-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKvLW3ZurOOZ9Sl3P6jekN0NNMJrct4qfSKcCbwzHx96fDWGeQQNcVvL9f2YgBRxJ&file_name=2017_495+%2b+496_30-CT-TTg.doc",
+      "path": "raw/congbao/24150/2017_495---496_30-CT-TTg.doc",
+      "sha256": "8d78f145fa56389bdd5403cf9ed0e4109f7a517c2cb4d756127abcb0c3e3a09b",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

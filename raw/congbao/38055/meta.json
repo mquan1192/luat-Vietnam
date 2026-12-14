@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38055",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-18-ct-ttg-38055.htm",
+  "fetched_at": "2026-12-14T00:18:05.145019294Z",
+  "page_sha256": "6363967e03d6dad252a2d2c0bceb717ad593fd3d7aad82899095170262f55e2a",
+  "attrs": {
+    "Công báo": "795 + 796",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "13/10/2022",
+    "Ngày hiệu lực": "13/10/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "18/CT-TTg",
+    "Trích yếu": "về đẩy mạnh triển khai các hoạt động ứng cứu sự cố an toàn thông tin mạng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/795-796-38050.htm",
+  "cong_bao_title": "Công báo số 795 + 796 ngày 2022-10-25",
+  "files": [
+    {
+      "name": "2022_795 + 796_18-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5rA8sSTM2xGir8FvohBvQDBz7NJpVLESuUvlj2xuqBqxjh1sn9j7Dwzjppgh_XC&file_name=2022_795+%2b+796_18-CT-TTg.pdf"
+    },
+    {
+      "name": "2022_795 + 796_18-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5rA8sSTM2xGir8FvohBvYEIM5RdK3eGGbamxxZdblKUUSuEl-2qSO61Ptzj-Zak&file_name=2022_795+%2b+796_18-CT-TTg.doc",
+      "path": "raw/congbao/38055/2022_795---796_18-CT-TTg.doc",
+      "sha256": "eb8785dd3bd96039aa591601a6658b2ac765367884a35da94978685d870c19c3",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

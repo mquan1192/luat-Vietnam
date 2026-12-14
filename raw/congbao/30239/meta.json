@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30239",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-2019-qh14-30239.htm",
+  "fetched_at": "2026-12-13T23:36:02.613681331Z",
+  "page_sha256": "9908343cd7135371db06d06718ae20139db71546c18bb434c6f2fcfe9f940bef",
+  "attrs": {
+    "Công báo": "995 + 996",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "22/11/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "49/2019/QH14",
+    "Trích yếu": "luật Xuất cảnh, nhập cảnh của công dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/995-996-30233.htm",
+  "cong_bao_title": "Công báo số 995 + 996 ngày 2019-12-26",
+  "files": [
+    {
+      "name": "2019_995 + 996_49-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD3aKXT-i3dewwOCw3qbpR1Uf5QxEkW7hAHNIhTWZ6ODb7R8j9unkf2P452BAsJY-e9T9lZzx2UQ4HQkpNgUKGg~~&file_name=2019_995+%2b+996_49-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_995 + 996_49-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD3aKXT-i3dewwOCw3qbpR1D-qtMAsZY8-FFJQBFRJOQy5zZzhOnxTGzZkYe_FBGkuvrDzqqWR6Go63rqlT1gvA~~&file_name=2019_995+%2b+996_49-2019-QH14.doc",
+      "path": "raw/congbao/30239/2019_995---996_49-2019-QH14.doc",
+      "sha256": "ebdbeaced09ce7632789c97d64cba99704c08e67f7c7ecdcbeb4ca0d4941d3cc",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

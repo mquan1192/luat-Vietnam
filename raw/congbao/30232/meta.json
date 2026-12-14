@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30232",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-45-2019-qh14-30232.htm",
+  "fetched_at": "2026-12-13T23:36:36.902736655Z",
+  "page_sha256": "23fa2b29654ee31444040f21b33895c7ddc6daf2033808e1a97f1d07cca727eb",
+  "attrs": {
+    "Công báo": "993 + 994",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/11/2019",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "45/2019/QH14",
+    "Trích yếu": "bộ luật Lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/993-994-30230.htm",
+  "cong_bao_title": "Công báo số 993 + 994 ngày 2019-12-26",
+  "files": [
+    {
+      "name": "2019_993 + 994_45-2019-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FbDgxmjr7YP7l2i5iv9MsJqGQFD-xZbGNBK3JkpnvSGayQMVOIcKs55w61x8-tj_k9m4S7wnpbBrmQmSPUUoQ~~&file_name=2019_993+%2b+994_45-2019-QH14.pdf"
+    },
+    {
+      "name": "2019_993 + 994_45-2019-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FbDgxmjr7YP7l2i5iv9MnLRwm3GhWcruUE8ZueRvm4B3a05wBupRykP8kp8aMA5_g3QGqMcpuG-BZkOxM1B6g~~&file_name=2019_993+%2b+994_45-2019-QH14.doc",
+      "path": "raw/congbao/30232/2019_993---994_45-2019-QH14.doc",
+      "sha256": "9336ab1bc5810376c9f0d1793b775074ef9b5c7aaccdbd067d41668caeb0aa8d",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39914",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-112-nq-cp-39914.htm",
+  "fetched_at": "2026-12-13T23:06:26.608652635Z",
+  "page_sha256": "da6d97acf38758b07bd7c00321c01b27954a2a8c86451c269320e2a2a88265cb",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/07/2023",
+    "Ngày hiệu lực": "26/07/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "112/NQ-CP",
+    "Trích yếu": "về việc kéo dài thời gian thực hiện thí điểm Đội Quản lý trật tự xây dựng đô thị trực thuộc Ủy ban nhân dân quận, huyện, thị xã tại thành phố Hà Nội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-39913.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2023-08-07",
+  "files": [
+    {
+      "name": "2023_899 + 900_112-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZAhY6hX9-uoICdf0nLZBFqn_3YfJERLRAofgA_M_liKcfqulAEfHW670mAZtCv-G&file_name=2023_899+%2b+900_112-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_899 + 900_112-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZAhY6hX9-uoICdf0nLZBFnyRQX7IMeOFMyFRwzs5US3JHzZ1Xmvf15i_wsjkbAvf&file_name=2023_899+%2b+900_112-NQ-CP.doc",
+      "path": "raw/congbao/39914/2023_899---900_112-NQ-CP.doc",
+      "sha256": "eb25b73efa22a6f3e859b9beea63ceeefa83608d363d4cfd429766304ef14d96",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

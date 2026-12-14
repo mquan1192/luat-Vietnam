@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30693",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-07-ct-ttg-30693.htm",
+  "fetched_at": "2026-12-14T00:19:43.765776863Z",
+  "page_sha256": "acef26eb9c2863e3092e31d92ddece92e481f0cb4dd545f253ae85c5df08fced",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "04/02/2020",
+    "Ngày hiệu lực": "04/02/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "07/CT-TTg",
+    "Trích yếu": "về giải pháp thúc đẩy tăng năng suất lao động quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-30691.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2020-02-18",
+  "files": [
+    {
+      "name": "2020_223 + 224_07-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQx-IaYx5yI1zLRgvkSdSjLYrX6fS0Z3O8Tqyt8rrh3UXnOJfdT25kXNMlWdnRvCH&file_name=2020_223+%2b+224_07-CT-TTg.pdf"
+    },
+    {
+      "name": "2020_223 + 224_07-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQx-IaYx5yI1zLRgvkSdSjBcdyQd_LmgA3jFxjnYI2mQ5WDwLvWKqy9EgIsnJv78_&file_name=2020_223+%2b+224_07-CT-TTg.doc",
+      "path": "raw/congbao/30693/2020_223---224_07-CT-TTg.doc",
+      "sha256": "9456657dac0bd4b0ea8ba6998bad22a966a4f2e755fc8411ce88a25d0c6d26d8",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

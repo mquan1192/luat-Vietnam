@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32201",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1003-nq-ubtvqh14-32201.htm",
+  "fetched_at": "2026-12-13T23:27:22.905039328Z",
+  "page_sha256": "11e020bf86e721a726223335db21537c9ed4b8435930e0dc4a37cf75017b6b21",
+  "attrs": {
+    "Công báo": "957 + 958",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/09/2020",
+    "Ngày hiệu lực": "01/11/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "1003/NQ-UBTVQH14",
+    "Trích yếu": "về việc thành lập phường An Bình A, phường An Bình B thuộc thị xã Hồng Ngự và thành phố Hồng Ngự thuộc tỉnh Đồng Tháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/957-958-32198.htm",
+  "cong_bao_title": "Công báo số 957 + 958 ngày 2020-10-16",
+  "files": [
+    {
+      "name": "2020_957 + 958_1003-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhrybU4hPC0IZhJr7mNuk6vHnwjt1v7pqwPinctKFc2k7l4aE0ps22pQIlpLqVGr0bGWY1UuoXyI2KIYdxoNCgw~~&file_name=2020_957+%2b+958_1003-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_957 + 958_1003-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhrybU4hPC0IZhJr7mNuk6s1EmaZwKoXaYyysC6IaAVYSViHAD0XRytdF3-p1W_uE501jcAba8d78u4ou0MWqAg~~&file_name=2020_957+%2b+958_1003-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/32201/2020_957---958_1003-NQ-UBTVQH14.doc",
+      "sha256": "f92bf7828334ac5756ddb8b6737688097241a8bb09e6155bea084e1144efe586",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

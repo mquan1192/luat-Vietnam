@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15010",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-05-nq-cp-15010.htm",
+  "fetched_at": "2026-12-14T00:08:09.609902685Z",
+  "page_sha256": "e70515e85a1bc8da957290cfada3c1b701cb8a7f87d2f3d03d50aef5ff90285c",
+  "attrs": {
+    "Công báo": "249 + 250",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "29/02/2012",
+    "Ngày hiệu lực": "29/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính các huyện Hoang Hóa, Thiệu Hóa, Đông Sơn và Quảng Xương để mở rộng địa giới hành chính thành phố Thanh Hóa và thành lập các phường thuộc thành phố Thanh Hóa, tỉnh Thanh Hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-250-14998.htm",
+  "cong_bao_title": "Công báo số 249 + 250 ngày 2012-03-11",
+  "files": [
+    {
+      "name": "2012_249 + 250-05_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_q6b3a_S1FKEr3YFFgyNxrxq3soTFi0KMjEJ4Pl2xzzN1I8kfZG7kuFXDu1-LNmr&file_name=2012_249+%2b+250-05_NQ-CP.pdf",
+      "path": "raw/congbao/15010/2012_249---250-05_NQ-CP.pdf",
+      "sha256": "262611d2dd5b83283e8a8cc96f6ee1d893064fa02cf86b83d9fe440243d7cd48",
+      "bytes": 219735,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

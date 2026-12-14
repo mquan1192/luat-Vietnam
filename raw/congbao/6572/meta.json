@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6572",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-86-2010-qd-ttg-6572.htm",
+  "fetched_at": "2026-12-14T00:22:50.235809160Z",
+  "page_sha256": "fd4d50f9c325be109ccfd3c944714cc4b2787d41373c24f15af8a389132a790d",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "86/2010/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế tài chính phục vụ di dời các cơ sở gây ô nhiễm môi trường và các cơ sở phải di dời theo quy hoạch xây dựng đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-6571.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2011-01-06",
+  "files": [
+    {
+      "name": "2011_19 + 20-86_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlQ-WS64z7OJXEI_bUl7VaX45hEz3Sr_MwhjvanNOGshQ7o5Or82KQkg3rjxsipTB&file_name=2011_19+%2b+20-86_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6572/2011_19---20-86_2010_QĐ-TTg.pdf",
+      "sha256": "9f56873cb8f324ebf6585079553fdc1eb6188c12d96e9287b9c14d9837523b46",
+      "bytes": 391994,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

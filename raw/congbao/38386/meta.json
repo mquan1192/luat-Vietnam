@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38386",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-165-nq-cp-38386.htm",
+  "fetched_at": "2026-12-13T23:09:13.981957837Z",
+  "page_sha256": "0799918f2d56509f3e6065b12689a1f15e4c835aea5122bbe1a81e7343517724",
+  "attrs": {
+    "Công báo": "961 + 962",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/12/2022",
+    "Ngày hiệu lực": "20/12/2022",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "165/NQ-CP",
+    "Trích yếu": "về học phí đối với cơ sở giáo dục và đào tạo công lập năm học 2022 - 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/961-962-38382.htm",
+  "cong_bao_title": "Công báo số 961 + 962 ngày 2022-12-30",
+  "files": [
+    {
+      "name": "2022_961 + 962_165-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPbnXr9hiooopbjRzffB-hp1JNs86wGgV79oVU6Z6njXoDY2o_GKBNPOfs1L-t8Yu&file_name=2022_961+%2b+962_165-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_961 + 962_165-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPbnXr9hiooopbjRzffB-hvq6bcAHzi1ibZywgJNvrM35n3V1aJEetdfaeyICAe-G&file_name=2022_961+%2b+962_165-NQ-CP.doc",
+      "path": "raw/congbao/38386/2022_961---962_165-NQ-CP.doc",
+      "sha256": "d6edc0159fde4546a018d2197021cc5a5a62c8316f3e5bd75a5f3b5fe2c3a84b",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

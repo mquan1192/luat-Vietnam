@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28555",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-05-ct-ttg-28555.htm",
+  "fetched_at": "2026-12-14T00:20:15.500032406Z",
+  "page_sha256": "d0c371c9c6fb09c060e860bcf5cf9030f91343328a662145d40ffa4c1f975160",
+  "attrs": {
+    "Công báo": "277 + 278",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "01/03/2019",
+    "Ngày hiệu lực": "01/03/2019",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "05/CT-TTg",
+    "Trích yếu": "về việc tăng cường chấn chỉnh công tác quy hoạch xây dựng, quản lý phát triển đô thị theo quy hoạch được duyệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/277-278-28552.htm",
+  "cong_bao_title": "Công báo số 277 + 278 ngày 2019-03-09",
+  "files": [
+    {
+      "name": "2019_277 + 278_05-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdgoH5yVlSKRN1f6UjVjVsppm8AnkRH36k2bniM4zaI_CJknAytqZ-2mwLz2aSl1Y&file_name=2019_277+%2b+278_05-CT-TTg.pdf"
+    },
+    {
+      "name": "2019_277 + 278_05-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdgoH5yVlSKRN1f6UjVjVsv24q4McKkAsQzWHb4IRsamLisv8h9WJF-fft9D_623R&file_name=2019_277+%2b+278_05-CT-TTg.doc",
+      "path": "raw/congbao/28555/2019_277---278_05-CT-TTg.doc",
+      "sha256": "6da1eb8f4251ebfd69f818905cbdf02343aff4c16c7aa62d6c687abca0007963",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

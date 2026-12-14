@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17973",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-2015-nq-hdtp-17973.htm",
+  "fetched_at": "2026-12-13T23:58:25.693395459Z",
+  "page_sha256": "d1affa31b6e4ada7eb6b51d02554cf1c52c0f3e2c2b858a7bb3a58bf52c8a06c",
+  "attrs": {
+    "Công báo": "1131+1132",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/10/2015",
+    "Ngày hiệu lực": "16/12/2015",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "03/2015/NQ-HĐTP",
+    "Trích yếu": "về quy trình lựa chọn, công bố và áp dụng án lệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11311132-17972.htm",
+  "cong_bao_title": "Công báo số 1131+1132 ngày 2015-11-20",
+  "files": [
+    {
+      "name": "03_2015_NQ-HĐTP(12615).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmVr2mwPbxcrTf89eeacbiZiImKAZRI25vxVQvleu6d2cvQP1aHnSiqR3_edzlTNU&file_name=03_2015_NQ-H%c4%90TP(12615).pdf",
+      "path": "raw/congbao/17973/03_2015_NQ-HĐTP-12615-.pdf",
+      "sha256": "6eb90ddcafb37eb19edc70cb0f8f9d03a33f123cfb71f50ad3e9589070fcb1c1",
+      "bytes": 380328,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

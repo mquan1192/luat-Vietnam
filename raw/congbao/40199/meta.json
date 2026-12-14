@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40199",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-164-nq-cp-40199.htm",
+  "fetched_at": "2026-12-13T23:06:01.197865435Z",
+  "page_sha256": "7064d94f2c7a01be05a4eb7327d82cfdacd0107a247ef752123c1dd30ee106fc",
+  "attrs": {
+    "Công báo": "1061 + 1062",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "04/10/2023",
+    "Ngày hiệu lực": "04/10/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "164/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 9 năm 2023 và Hội nghị trực tuyến Chính phủ với địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1061-1062-40193.htm",
+  "cong_bao_title": "Công báo số 1061 + 1062 ngày 2023-10-15",
+  "files": [
+    {
+      "name": "2023_1061 + 1062_164-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-dHwuleP5Imvb3jPaIgw3e920-h3nnFkpsAgp0c6RVCVm6aDdd9AAkWGenNQS9WhzgmN6dWP0vdVjDtoEIP3WQ~~&file_name=2023_1061+%2b+1062_164-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_1061 + 1062_164-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-dHwuleP5Imvb3jPaIgw3V5-aA-PlH6QI6d-cqWVAaKtZ_Ig4DrtMROD6FNbDtmDgeh8ICbwbG3Am-PP2dA_jg~~&file_name=2023_1061+%2b+1062_164-NQ-CP.doc",
+      "path": "raw/congbao/40199/2023_1061---1062_164-NQ-CP.doc",
+      "sha256": "e6ec669190fb4e3878e0e3dee338171cca319e7b7ff007c271b61057091febe6",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

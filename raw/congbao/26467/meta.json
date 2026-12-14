@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26467",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-53-nq-cp-26467.htm",
+  "fetched_at": "2026-12-13T23:47:41.828755801Z",
+  "page_sha256": "881d603c54bb0d61326c33fbb30babf0ff1c5681b672c1b477d3683a4c371e64",
+  "attrs": {
+    "Công báo": "631 + 632",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/05/2018",
+    "Ngày hiệu lực": "10/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "53/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Tây Ninh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/631-632-26464.htm",
+  "cong_bao_title": "Công báo số 631 + 632 ngày 2018-05-25",
+  "files": [
+    {
+      "name": "2018_631 + 632_53-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQhHEr9TfHqlgG3VlRPetSoWDN-Wykn8R44eDGFddD9TDxJXiHYsUarpZHRc16jUi&file_name=2018_631+%2b+632_53-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_631 + 632_53-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQhHEr9TfHqlgG3VlRPetSrjQX9tSrExKQc2mJDUY7YssZqJ06SI3oKjRXQNw_VFq&file_name=2018_631+%2b+632_53-NQ-CP.doc",
+      "path": "raw/congbao/26467/2018_631---632_53-NQ-CP.doc",
+      "sha256": "b1296aa46f6ec64b0362012a84ae28868db7c5d2314ff9f3c65da8debd024cd4",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26487",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-58-nq-cp-26487.htm",
+  "fetched_at": "2026-12-13T23:46:55.017953174Z",
+  "page_sha256": "a3846627d264b752babd59aca4a2baa7a2a2d60fac6d050db4023bad155d36fa",
+  "attrs": {
+    "Công báo": "641 + 642",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/05/2018",
+    "Ngày hiệu lực": "17/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "58/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh An Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/641-642-26484.htm",
+  "cong_bao_title": "Công báo số 641 + 642 ngày 2018-05-29",
+  "files": [
+    {
+      "name": "2018_641 + 642_58-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR3r2qmLJKlY-6WPBHZTYblLRHJPngXvREoAv4QEinvE0qRvwWJ4_941FbTjINA23&file_name=2018_641+%2b+642_58-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_641 + 642_58-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR3r2qmLJKlY-6WPBHZTYbhfW4uMeY70MXv_WEMlaYOy1N4Fi4LnvSQ4qkB18-pmn&file_name=2018_641+%2b+642_58-NQ-CP.doc",
+      "path": "raw/congbao/26487/2018_641---642_58-NQ-CP.doc",
+      "sha256": "946ef9ec03006433a9c1c26f2ef712f62df617f06e7b4976ed4f21cb8ce9d708",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

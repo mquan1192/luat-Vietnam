@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29808",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-89-nq-cp-29808.htm",
+  "fetched_at": "2026-12-13T23:37:41.402556109Z",
+  "page_sha256": "6f4be108e68a7689b439b9f7a37367d95ccf5b6143e5e3c7ad983c33cc618064",
+  "attrs": {
+    "Công báo": "833 + 834",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/10/2019",
+    "Ngày hiệu lực": "11/10/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "89/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 9 năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/833-834-29806.htm",
+  "cong_bao_title": "Công báo số 833 + 834 ngày 2019-10-22",
+  "files": [
+    {
+      "name": "2019_833 + 834_89-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRNU-Ol7Xg_3Z-aMFRm_uXXz81WAxL48FBFpT8jk-ewS3_l4goFz0pQjaRAWD5vdt&file_name=2019_833+%2b+834_89-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_833 + 834_89-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRNU-Ol7Xg_3Z-aMFRm_uXaCEChPczVQkCj0LTJEXkDQZVmh4O_Kf7IP70TS-6-IP&file_name=2019_833+%2b+834_89-NQ-CP.doc",
+      "path": "raw/congbao/29808/2019_833---834_89-NQ-CP.doc",
+      "sha256": "3ed9b9d3466c5a7aa82e4f6b41aa5f172c78161cbca1ab6e466f6b6033bfe285",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

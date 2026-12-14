@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29789",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-87-nq-cp-29789.htm",
+  "fetched_at": "2026-12-13T23:37:56.310963438Z",
+  "page_sha256": "584b9332383abc493caf32b1b1afbba2cb08e5adcd5e0041657ac231a3524351",
+  "attrs": {
+    "Công báo": "825 + 826",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/10/2019",
+    "Ngày hiệu lực": "07/10/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "87/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Hải Dương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/825-826-29782.htm",
+  "cong_bao_title": "Công báo số 825 + 826 ngày 2019-10-16",
+  "files": [
+    {
+      "name": "2019_825 + 826_87-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRok18n4ckqdAk3_LnGuegXD5F6mG3Xau_7kj0ctwWS54FspMgW8hQkUlinXJyxQVl&file_name=2019_825+%2b+826_87-NQ-CP.pdf"
+    },
+    {
+      "name": "2019_825 + 826_87-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRok18n4ckqdAk3_LnGuegXJ02iyHUmGYoHtetEUi0TMObUiq4DX1Z-92EePUSvpoq&file_name=2019_825+%2b+826_87-NQ-CP.doc",
+      "path": "raw/congbao/29789/2019_825---826_87-NQ-CP.doc",
+      "sha256": "65026e4f6cf01dd58d18440d02ed4f8ba46a2613e79f06202bf47ca54cce542b",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

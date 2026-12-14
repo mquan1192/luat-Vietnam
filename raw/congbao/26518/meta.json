@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26518",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-64-nq-cp-26518.htm",
+  "fetched_at": "2026-12-13T23:46:38.411002088Z",
+  "page_sha256": "1d2030055d216b78514beff43be6a2fd92b4c5c08014af400e4083364c63b09b",
+  "attrs": {
+    "Công báo": "661 + 662",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/05/2018",
+    "Ngày hiệu lực": "17/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "64/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Sơn La."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/661-662-26508.htm",
+  "cong_bao_title": "Công báo số 661 + 662 ngày 2018-06-01",
+  "files": [
+    {
+      "name": "2018_661 + 662_64-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDoBAwxl_eRgf_SBSIq2xSocx5p2axRbfxdrYGVdGhynhVAzixvJbrMP6ZsIxNk3&file_name=2018_661+%2b+662_64-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_661 + 662_64-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDoBAwxl_eRgf_SBSIq2xeDT_hRGRvLd6fOlrrXVPv7Lgy-b2C473lecvtGcFYdw&file_name=2018_661+%2b+662_64-NQ-CP.doc",
+      "path": "raw/congbao/26518/2018_661---662_64-NQ-CP.doc",
+      "sha256": "cae0d518b647670a2948803dac09209467f00bf9df8abb997fdc98b7e3bc8774",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

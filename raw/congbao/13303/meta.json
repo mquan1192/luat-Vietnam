@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13303",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-98-nq-cp-13303.htm",
+  "fetched_at": "2026-12-14T00:09:10.055240894Z",
+  "page_sha256": "eff507095816e721d00c9579b2052fdc9b02d550717f56b56d56b0cf1ddf3170",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/11/2011",
+    "Ngày hiệu lực": "09/11/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "98/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-13292.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2011-11-22",
+  "files": [
+    {
+      "name": "2011_595 + 596-98_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn8X1MIaOZ6j2ScWB92NBh3CnWWe71xtyFBiB4AP4gfZZDeb-q3hJDFAwx3pyIAm3&file_name=2011_595+%2b+596-98_NQ-CP.pdf",
+      "path": "raw/congbao/13303/2011_595---596-98_NQ-CP.pdf",
+      "sha256": "7c1ca1b74b5aff48f79bc05603886e350e6a18c1946e2bd541771e6afe702df0",
+      "bytes": 302180,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

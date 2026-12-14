@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9248",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-117-nq-cp-9248.htm",
+  "fetched_at": "2026-12-14T00:03:31.937226838Z",
+  "page_sha256": "5780a179fc41ee50e583d106b630a7440a9777d5b470defbae94ec6a3cb0dbf7",
+  "attrs": {
+    "Công báo": "785 + 786",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/11/2013",
+    "Ngày hiệu lực": "01/11/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "117/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/785-786-9236.htm",
+  "cong_bao_title": "Công báo số 785 + 786 ngày 2013-11-14",
+  "files": [
+    {
+      "name": "2013_785 + 786-117_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIFhwJOaMGiUcXqct5KXkBqIu62N42L9DRWYH6Is2c0YpQJBrf6sP4AC-fA6pwGn9&file_name=2013_785+%2b+786-117_NQ-CP.pdf",
+      "path": "raw/congbao/9248/2013_785---786-117_NQ-CP.pdf",
+      "sha256": "a5db0e1d4796a0e74d0048c665c8c70039a0f606f31f0079135aa4080b2beaf7",
+      "bytes": 350113,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

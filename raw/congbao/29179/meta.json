@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29179",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-18-ct-ttg-29179.htm",
+  "fetched_at": "2026-12-14T00:19:50.400121207Z",
+  "page_sha256": "f35eea23338dd4c7ce09b046134a42e93b67d9a9c2602d929b3ec98f4f927f7d",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "29/06/2019",
+    "Ngày hiệu lực": "29/06/2019",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "18/CT-TTg",
+    "Trích yếu": "về việc tăng cường quản lý, nâng cao hiệu quả sử dụng vốn vay ODA, vay ưu đãi nước ngoài trong tình hình mới cho chi đầu tư phát triển, không vay cho chi thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-29165.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2019-07-06",
+  "files": [
+    {
+      "name": "2019_523 + 524_18-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRRew-Jb1A1gHAokhtQcrQBWHdwntgQjhE3445yVZVfISRANwG9U6LKUMndGTmF5S&file_name=2019_523+%2b+524_18-CT-TTg.pdf"
+    },
+    {
+      "name": "2019_523 + 524_18-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRRew-Jb1A1gHAokhtQcrQKbAG7CF-n7I01sbsIsrFYPTLwr4pPwgVUasrX5rLApq&file_name=2019_523+%2b+524_18-CT-TTg.doc",
+      "path": "raw/congbao/29179/2019_523---524_18-CT-TTg.doc",
+      "sha256": "46b2216b40fc2635783e40d5bbf88abcab8b2d79e0ddd3088f730a30b2ab47eb",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42590",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1134-nq-ubtvqh15-42590.htm",
+  "fetched_at": "2026-12-13T23:02:28.716425129Z",
+  "page_sha256": "ede8b71f205193f745885960714178c4d8ce7e2175df372688fee727d978272f",
+  "attrs": {
+    "Công báo": "989 + 990",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/08/2024",
+    "Ngày hiệu lực": "09/08/2024",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1134/NQ-UBTVQH15",
+    "Trích yếu": "về việc phê chuẩn Phó Trưởng Đoàn đại biểu Quốc hội chuyên trách phụ trách Đoàn ĐBQH khóa XV tỉnh Thái Nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/989-990-42585.htm",
+  "cong_bao_title": "Công báo số 989 + 990 ngày 2024-08-26",
+  "files": [
+    {
+      "name": "2024_989 + 990_1134-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3wQwmWigjcLCjOQnuGvRVfXMcRSe2JQTWUE_-cAp8wK2i0dht00m7XoekU24-RZgnKxm1UI-wSgFOFmqYK4KIg~~&file_name=2024_989+%2b+990_1134-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2024_989 + 990_1134-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3wQwmWigjcLCjOQnuGvRVb-AsJzeFAd2JrLn2-biLZ8cP4W8SnooUSDLYyZQ2lRkdR08sdrrE8X168DUoafydA~~&file_name=2024_989+%2b+990_1134-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/42590/2024_989---990_1134-NQ-UBTVQH15.doc",
+      "sha256": "bfdac77e5442d83bb676a15bed3d7fa6182e7b54d848aa78ce88671732433f71",
+      "bytes": 65536,
+      "content_type": "application/msword"
+    }
+  ]
+}

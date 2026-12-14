@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15609",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-94-nq-cp-15609.htm",
+  "fetched_at": "2026-12-14T00:00:43.933744917Z",
+  "page_sha256": "50cfcc847ff31540b74c6a2472207b75859ecd8ac4e0f71ea37fd4c44a362990",
+  "attrs": {
+    "Công báo": "1171+1172",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/12/2014",
+    "Ngày hiệu lực": "16/12/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "94/NQ-CP",
+    "Trích yếu": "về việc đổi tên phường 6 thành phường Thắng Nhì thuộc thành phố Vũng Tàu, tỉnh Bà Rịa - Vũng Tàu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11711172-15602.htm",
+  "cong_bao_title": "Công báo số 1171+1172 ngày 2014-12-30",
+  "files": [
+    {
+      "name": "2014_1171+1172-94_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSlFW6gxLh3-ZlqLu6wrUn-CUx2-ngm8H-bavhLSiLOJR6F0quCQF8nXQZt_mHLQX&file_name=2014_1171%2b1172-94_NQ-CP.pdf",
+      "path": "raw/congbao/15609/2014_1171-1172-94_NQ-CP.pdf",
+      "sha256": "b22827673ab4e4aec9bcac6c5066292ceaeb53d31d5998cc0cfcca0191a02542",
+      "bytes": 616565,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

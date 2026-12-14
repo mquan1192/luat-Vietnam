@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25846",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-08-nq-cp-25846.htm",
+  "fetched_at": "2026-12-13T23:49:01.994362251Z",
+  "page_sha256": "a29fcb4085c458a77ca95db6361e933d81e9a973cd345037dc02d0862b00d906",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/01/2018",
+    "Ngày hiệu lực": "24/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "08/NQ-CP",
+    "Trích yếu": "về Chương trình hành động của Chính phủ thực hiện Nghị quyết số 19-NQ/TW ngày 25 tháng 10 năm 2017 của Hội nghị lần thứ sáu Ban Chấp hành Trung ương khóa XII về tiếp tục đổi mới hệ thống tổ chức và quản lý, nâng cao chất lượng và hiệu quả hoạt động của các đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-25843.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2018-02-11",
+  "files": [
+    {
+      "name": "2018_367 + 368_08-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ENF6sFrQ0ESIoSepvydQvA1oMUpZeauM4KWwbTJ65IBjGnDc8l76ZIO50X8fByp&file_name=2018_367+%2b+368_08-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_367 + 368_08-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ENF6sFrQ0ESIoSepvydQgO2llE-BFzUlTZwNTJZnO5n9EN4q9n6QGef3apcb-5g&file_name=2018_367+%2b+368_08-NQ-CP.doc",
+      "path": "raw/congbao/25846/2018_367---368_08-NQ-CP.doc",
+      "sha256": "e18c236474b0a42726d7d3a2a65a874e1809e76d9976b8167eef67a3c6eb95f8",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

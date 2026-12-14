@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20301",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1402-qd-ttg-20301.htm",
+  "fetched_at": "2026-12-13T23:59:55.178619308Z",
+  "page_sha256": "18f731fad146796cd510f4188c4f09a84074507af037feec10e35aeccc3a9264",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/07/2016",
+    "Ngày hiệu lực": "13/07/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "1402/QĐ-TTg",
+    "Trích yếu": "phê duyệt Kế hoạch tổng thể và lộ trình áp dụng đấu thầu qua mạng giai đoạn 2016 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-20300.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2016-07-27",
+  "files": [
+    {
+      "name": "1402_QĐ-TTg(14894).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWu63MKYfAuJ-ijLqul0DK62OOIrUAMq7fIKaR2miJVUsvV-ENMRtpit3P1BY4d7i&file_name=1402_Q%c4%90-TTg(14894).pdf",
+      "path": "raw/congbao/20301/1402_QĐ-TTg-14894-.pdf",
+      "sha256": "4fc5e61d71c134c7e188d47f6ba0cc77c18154fce611a8a3d8b7776c5f0d74f3",
+      "bytes": 322601,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24851",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-98-nq-cp-24851.htm",
+  "fetched_at": "2026-12-13T23:50:33.757698769Z",
+  "page_sha256": "34bc6788dd9986365bbbfb548c2640720c6473844bb01456b9b77d3c1ecaca80",
+  "attrs": {
+    "Công báo": "769 + 770",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/10/2017",
+    "Ngày hiệu lực": "03/10/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "98/NQ-CP",
+    "Trích yếu": "ban hành chương trình hành động của Chính phủ thực hiện Nghị quyết số 10-NQ/TW ngày 03 tháng 6 năm 2017 của Hội nghị Ban Chấp hành Trung ương Đảng lần thứ 5 khóa XII về phát triển kinh tế tư nhân trở thành một động lực quan trọng của nền kinh tế thị trường định hướng xã hội chủ nghĩa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/769-770-24844.htm",
+  "cong_bao_title": "Công báo số 769 + 770 ngày 2017-10-14",
+  "files": [
+    {
+      "name": "2017_769 + 770_98-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYGahJ71rNe6QRRcu3ApuRZ9yB_Zjd1sdLLaAXmFic3HysKL2uOH737tHuaFUq5sH&file_name=2017_769+%2b+770_98-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_769 + 770_98-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYGahJ71rNe6QRRcu3ApuRb8N7OKRarOy2aF9EuvtwyX-uxHpRg0zOxNE6LbGS_Qa&file_name=2017_769+%2b+770_98-NQ-CP.doc",
+      "path": "raw/congbao/24851/2017_769---770_98-NQ-CP.doc",
+      "sha256": "a1b549474d4224c2246bff16038d48b4c7167aef45d1c8043f3eaabd649af2dd",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

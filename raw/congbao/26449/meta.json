@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26449",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2018-nq-hdtp-26449.htm",
+  "fetched_at": "2026-12-13T23:48:34.373453182Z",
+  "page_sha256": "b1e609f6c018b763af2463d86bd6cd8da2c82508269f4105c22c66bf348a36c5",
+  "attrs": {
+    "Công báo": "613 + 614",
+    "Cơ quan ban hành": "HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/04/2018",
+    "Ngày hiệu lực": "09/06/2018",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "01/2018/NQ-HĐTP",
+    "Trích yếu": "hướng dẫn áp dụng Điều 66 và Điều 106 của Bộ luật Hình sự về tha tù trước thời hạn có điều kiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/613-614-26448.htm",
+  "cong_bao_title": "Công báo số 613 + 614 ngày 2018-05-23",
+  "files": [
+    {
+      "name": "2018_613 + 614_01-2018-NQ-HĐTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKWpHojeTA6Evlu6Jw44vU7QuUerMz267EXxPPhAyFebkCOZVB4yLf0JOT8msNcLMhLo6u5r3JIh66O62ba6lHw~~&file_name=2018_613+%2b+614_01-2018-NQ-H%c4%90TP.pdf"
+    },
+    {
+      "name": "2018_613 + 614_01-2018-NQ-HĐTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKWpHojeTA6Evlu6Jw44vU4qiViwX0lyxuKPq_JN7DTl-EAuTyMhiSx7Zap3AqqDzyqlE1ch3HjVY77s9oRj_CQ~~&file_name=2018_613+%2b+614_01-2018-NQ-H%c4%90TP.doc",
+      "path": "raw/congbao/26449/2018_613---614_01-2018-NQ-HĐTP.doc",
+      "sha256": "39a47c1a144dc16334d38b0adbfa4cb558d2fb35c54a3c63adb6591181b9aa05",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

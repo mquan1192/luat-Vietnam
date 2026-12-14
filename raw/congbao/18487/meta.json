@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18487",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1075-2015-ubtvqh13-18487.htm",
+  "fetched_at": "2026-12-13T23:57:28.324995871Z",
+  "page_sha256": "9724770f450af2f096c9b9e9bfa15ea3c1c3708e82f9c6a5729a4299d045edd3",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/12/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "1075/2015/UBTVQH13",
+    "Trích yếu": "ban hành quy chế làm việc của Ủy ban thường vụ Quốc hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-18485.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2016-01-02",
+  "files": [
+    {
+      "name": "1075_2015_UBTVQH13(13118).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmzzXJr-J9rTiBhutF3c03xHwNsRkrDYzfLgCxfD0oauHnb-YuBg4b_Tol8xVdgv_&file_name=1075_2015_UBTVQH13(13118).pdf",
+      "path": "raw/congbao/18487/1075_2015_UBTVQH13-13118-.pdf",
+      "sha256": "9d1e09c23800fb66a7ebcb380516ddc536847c484fe628cdf5d8bc9b4f4f1078",
+      "bytes": 18327627,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

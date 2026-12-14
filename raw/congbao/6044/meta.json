@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6044",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-46-nq-cp-6044.htm",
+  "fetched_at": "2026-12-14T00:14:29.516476595Z",
+  "page_sha256": "84fe499797e98a8327a214c2d39ed84af1eb2aebe175f82a4541263d59496fe7",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/12/2010",
+    "Ngày hiệu lực": "07/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "46/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2010."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-6030.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2010-12-20",
+  "files": [
+    {
+      "name": "2010_723 + 724-46_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl8RehahGPNtmTa4JG7MySc5rdulVja4aoAoHtkL_IjBnmNnvhxz9t7RJxQJyei2L&file_name=2010_723+%2b+724-46_NQ-CP.pdf",
+      "path": "raw/congbao/6044/2010_723---724-46_NQ-CP.pdf",
+      "sha256": "fcfa18bcf956f5e453c4878bb53c2d61f663b34f91196bc3a1820442ad390afa",
+      "bytes": 288538,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

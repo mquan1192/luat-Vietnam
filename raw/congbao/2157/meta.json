@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2157",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-86-2014-qh13-2157.htm",
+  "fetched_at": "2026-12-14T00:00:52.599854707Z",
+  "page_sha256": "661c9e399a88d72618e0c1ac82f57192646dd41a03e8916c9d8d85e89f8ec9a1",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "28/11/2014",
+    "Ngày hiệu lực": "28/11/2014",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "86/2014/QH13",
+    "Trích yếu": "tiếp tục nâng cao hiệu quả thực hiện tái cơ cấu nền kinh tế trong lĩnh vực đầu tư công, doanh nghiệp nhà nước và hệ thống ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-2149.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2015-01-01",
+  "files": [
+    {
+      "name": "2015_01 + 02-86_2014_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwH70PmogRyDyaVhHmbTrYpE6FgZOI95rwsqjXYw7htgCQPnpvnC-qHv8U7VFArSX&file_name=2015_01+%2b+02-86_2014_QH13.pdf",
+      "path": "raw/congbao/2157/2015_01---02-86_2014_QH13.pdf",
+      "sha256": "03b4ceb63a280a53454a86298f3f2aaba5cb829fa2d2410816ad61020246e86d",
+      "bytes": 323338,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

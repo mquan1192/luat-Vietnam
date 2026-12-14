@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12871",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1785-qd-ttg-12871.htm",
+  "fetched_at": "2026-12-14T00:26:58.582192643Z",
+  "page_sha256": "97996e50603d820500af7b75c0e906ecfbe7ca2c92c3c06b290d19bfe5bead49",
+  "attrs": {
+    "Công báo": "533 + 534",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/10/2011",
+    "Ngày hiệu lực": "14/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1785/QĐ-TTg",
+    "Trích yếu": "phê duyệt Kế hoạch triển khai thi hành Pháp lệnh Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/533-534-12852.htm",
+  "cong_bao_title": "Công báo số 533 + 534 ngày 2011-10-23",
+  "files": [
+    {
+      "name": "2011_533 + 534-1785_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMJUT4VzHxVAAo58l-CJaIIHTacRMdKRgDzi4cCqtD7blPkSaZRSqdGd0b-6PZSfi&file_name=2011_533+%2b+534-1785_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12871/2011_533---534-1785_QĐ-TTg.pdf",
+      "sha256": "163bfc296f30ab00ecc67ce5425820bbdcad5926cf9c169d50b5505e34f69d0d",
+      "bytes": 235560,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

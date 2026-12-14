@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32638",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-135-2020-qh14-32638.htm",
+  "fetched_at": "2026-12-13T23:24:49.319967398Z",
+  "page_sha256": "fccff2ac9c38efd8aca448d5b8d1312cd7bdb11af6b7962042794e5914bc74c9",
+  "attrs": {
+    "Công báo": "1175 + 1176",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/11/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "135/2020/QH14",
+    "Trích yếu": "kỳ họp thứ 10, Quốc hội khóa XIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1175-1176-32637.htm",
+  "cong_bao_title": "Công báo số 1175 + 1176 ngày 2020-12-22",
+  "files": [
+    {
+      "name": "2020_1175 + 1176_135-2020-QH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCFQymkgSJyk8wMQgbTy4xX7enxaDa00RkLgjVaU2TOV9vR7cycqupS52SrIv9Fv_O1QwbHJdxAmCnokTCIFJUg~~&file_name=2020_1175+%2b+1176_135-2020-QH14.pdf"
+    },
+    {
+      "name": "2020_1175 + 1176_135-2020-QH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCFQymkgSJyk8wMQgbTy4xT0kmUAfsqcXmdo5Hy4yROLftMmAJa67H3hACl2zBhjjSjexfPDd_UtDsBFG8YRRAA~~&file_name=2020_1175+%2b+1176_135-2020-QH14.doc",
+      "path": "raw/congbao/32638/2020_1175---1176_135-2020-QH14.doc",
+      "sha256": "8bc76f6679c5b686193f86c6e30df0d13787788d2bb792490491ab200b034e19",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

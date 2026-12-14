@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46816",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1923-nq-ubtvqh15-46816.htm",
+  "fetched_at": "2026-12-13T22:38:49.609805036Z",
+  "page_sha256": "45d8dfe8379ffb4530715511c225797582130440b2263b5ffdb9b5edf54be394",
+  "attrs": {
+    "Công báo": "1721 + 1722",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/12/2025",
+    "Ngày hiệu lực": "03/12/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "1923/NQ-UBTVQH15",
+    "Trích yếu": "về việc chuyển sinh hoạt Đoàn đại biểu Quốc hội đối với ông Vũ Đại Thắng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1721-1722-46812.htm",
+  "cong_bao_title": "Công báo số 1721 + 1722 ngày 2025-12-25",
+  "files": [
+    {
+      "name": "2025_1721 + 1722_1923-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVJ0K6YHzrGav1TSAoIw4u9fErcm2IVn-9GiYGAp8abSz0zEbXjKFegBy8ZVU1K4ZmZ72Ust9DCxP-RQpkH_Gqw~~&file_name=2025_1721+%2b+1722_1923-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_1721 + 1722_1923-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVJ0K6YHzrGav1TSAoIw4u9BPVoGzbsxKpSMK_U4A7JocKN9EWBJQMPoxIX8HW_mhLKLltKr2bPnyS5OldlgWYg~~&file_name=2025_1721+%2b+1722_1923-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/46816/2025_1721---1722_1923-NQ-UBTVQH15.doc",
+      "sha256": "59e07e0eaab8d3fc945d2a3babddcf0b3aab87e4f069a3e235b768db3a30d54b",
+      "bytes": 1875456,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5980",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-57-2010-qh12-5980.htm",
+  "fetched_at": "2026-12-14T00:14:40.202214342Z",
+  "page_sha256": "822a68af8d172c3ced89ccb8d1c5f363db1c90a5fc953301ac66b7972b62ae97",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/11/2010",
+    "Ngày hiệu lực": "26/11/2010",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "57/2010/QH12",
+    "Trích yếu": "về kết quả giám sát việc thực hiện cải cách thủ tục hành chính trong một số lĩnh vưc liên quan trực tiếp đến công dân và doanh nghiêp theo chương trình tổng thể cải cách hành chính nhà nước giai đoạn 2001 -2010."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-5976.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2010-12-14",
+  "files": [
+    {
+      "name": "2010_719 + 720-57_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRE_MZU5w0_QOrMhhWBWCYmM_kHxuOkLlF1TZL1k8ei_5QwTRMDFXIMiLHyp4mH7r&file_name=2010_719+%2b+720-57_2010_QH12.pdf",
+      "path": "raw/congbao/5980/2010_719---720-57_2010_QH12.pdf",
+      "sha256": "c93e2df36be1cfb553ed5a508c1995d05320595b6fa677ca79cad4fa21f13939",
+      "bytes": 290150,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45883",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-04-2025-nq-cp-45883.htm",
+  "fetched_at": "2026-12-13T22:43:03.512890186Z",
+  "page_sha256": "4715f793ca832e4cd067dba81e92c76a63c75aee0e948ec2f075cd3cd9c2bd0d",
+  "attrs": {
+    "Công báo": "1115 + 1116",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "20/08/2025",
+    "Ngày hiệu lực": "20/08/2025",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "04/2025/NQ-CP",
+    "Trích yếu": "về tháo gỡ khó khăn, vướng mắc trong triển khai các dự án, nhiệm vụ ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1115-1116-45882.htm",
+  "cong_bao_title": "Công báo số 1115 + 1116 ngày 2025-09-01",
+  "files": [
+    {
+      "name": "2025_1115 + 1116_04-2025-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV6__D_JcEH501YqLY6wPmtaoXXAWwFIFNnp1271UnRi_5SSsRRh_MA_UwGTRYd22q2S5AW1XkCb8_8RgaEj2Bw~~&file_name=2025_1115+%2b+1116_04-2025-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1115 + 1116_04-2025-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV6__D_JcEH501YqLY6wPmsLsJwftdeg8V68RGmsP10nXTdwsdERKMGV2PRVIg8V6ClxNeo_P25lFUqLEYK50LQ~~&file_name=2025_1115+%2b+1116_04-2025-NQ-CP.doc",
+      "path": "raw/congbao/45883/2025_1115---1116_04-2025-NQ-CP.doc",
+      "sha256": "850fc25cf2f9f7534c20281361573f622e3123ec482486f15a40479870c9cbec",
+      "bytes": 141312,
+      "content_type": "application/msword"
+    }
+  ]
+}

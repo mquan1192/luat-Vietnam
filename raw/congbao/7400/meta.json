@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7400",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1379-qd-ttg-7400.htm",
+  "fetched_at": "2026-12-13T23:53:59.627690195Z",
+  "page_sha256": "1b08622d31b4f8f8bb86968b3b3cbe3a41f76839c2c46558a197ea87f7ddb7da",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/08/2013",
+    "Ngày hiệu lực": "12/08/2013",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "1379/QĐ-TTg",
+    "Trích yếu": "về phát triển giáo dục, đào tạo và dạy nghề các tỉnh vùng trung du, miền núi phía Bắc và các huyện phía Tây tỉnh Thanh Hóa, tỉnh Nghệ An giai đoạn 2013 -2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-7396.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2013-08-24",
+  "files": [
+    {
+      "name": "2013_495 + 496-1379_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJmwSYUS0Fj3VSivHCPj9HTWwS4P2pOqbXKZWRYvypCK_KigZp0FABpk-TXycyBfM&file_name=2013_495+%2b+496-1379_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7400/2013_495---496-1379_QĐ-TTg.pdf",
+      "sha256": "5aea670b6211b26545bfcf1505ca892ceb1b4960d6109d99bf1b8bdae9bd845d",
+      "bytes": 392216,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39844",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-107-nq-cp-39844.htm",
+  "fetched_at": "2026-12-13T23:06:31.013965183Z",
+  "page_sha256": "c08403aa896c04ad8f5a4b239a85b34044360bd0802fe2777c5b70808419033d",
+  "attrs": {
+    "Công báo": "865 + 866",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/07/2023",
+    "Ngày hiệu lực": "18/07/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "107/NQ-CP",
+    "Trích yếu": "phê duyệt kết quả pháp điển hệ thống quy phạm pháp luật đối với các chủ đề: An ninh quốc gia; Dân số, trẻ em, gia đình, bình đẳng giới; Thuế, phí, lệ phí và các khoản thu khác; Tổ chức bộ máy nhà nước; Trật tự, an toàn xã hội và 08 đề mục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/865-866-39839.htm",
+  "cong_bao_title": "Công báo số 865 + 866 ngày 2023-07-30",
+  "files": [
+    {
+      "name": "2023_865 + 866_107-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgUeuwGVeqEbjs9cArcP61BwlPQ_pMGWtQi93GWt3XvYtiDE4IsWf_EvYjYoLU95F&file_name=2023_865+%2b+866_107-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_865 + 866_107-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgUeuwGVeqEbjs9cArcP61CQ3hjDop7Zou7Jt4cjlT1Z0Hz0OiPISRxGbs2qTMFqV&file_name=2023_865+%2b+866_107-NQ-CP.doc",
+      "path": "raw/congbao/39844/2023_865---866_107-NQ-CP.doc",
+      "sha256": "fa0fa8ada4d2049c19ae28415bf044d3e0dac4d987970871927d6aba949a35c6",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

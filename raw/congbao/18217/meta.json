@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18217",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-81-nq-cp-18217.htm",
+  "fetched_at": "2026-12-13T23:57:40.225491638Z",
+  "page_sha256": "d78cf862b6351bd2d17e3e3dc45574926382d151a6820afc1763d0e819ad0315",
+  "attrs": {
+    "Công báo": "1189+1190",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "02/12/2015",
+    "Ngày hiệu lực": "02/12/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "81/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11891190-18213.htm",
+  "cong_bao_title": "Công báo số 1189+1190 ngày 2015-12-14",
+  "files": [
+    {
+      "name": "81_NQ-CP(12805).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5Bmpy1q7TYREhUfNpoL27VQjD-E7tl2DABTHYNDeC83yUAjatWtLhXI_urLxEGSP&file_name=81_NQ-CP(12805).pdf",
+      "path": "raw/congbao/18217/81_NQ-CP-12805-.pdf",
+      "sha256": "009e18330a837835777b52788bf061d5e15d4534aae266dfe3f0cc7b1902d0d0",
+      "bytes": 310110,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46809",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-406-nq-cp-46809.htm",
+  "fetched_at": "2026-12-13T22:38:27.078462948Z",
+  "page_sha256": "e2b76ff05f6bb0c3e5e8d1e1c0e658bdea1a0ffc42ca2e6ccb72ae062e8c5d61",
+  "attrs": {
+    "Công báo": "1719 + 1720",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/12/2025",
+    "Ngày hiệu lực": "10/12/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "406/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1719-1720-46808.htm",
+  "cong_bao_title": "Công báo số 1719 + 1720 ngày 2025-12-25",
+  "files": [
+    {
+      "name": "2025_1719 + 1720_406-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMHftANtZaNX1TiSEs9xm3eKJOml5YdcdlrPnEnjgrtciJLwmJBP_NwV3WGm4h4trSrR2jN80kAdHg2KVinDhtA~~&file_name=2025_1719+%2b+1720_406-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_1719 + 1720_406-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMHftANtZaNX1TiSEs9xm3ZHCeYqqCxAnT3R9mC-iKSrda7r84vCOJHHoeUqqCA-3-CgCKhD0lLCWjLFpamt36g~~&file_name=2025_1719+%2b+1720_406-NQ-CP.doc",
+      "path": "raw/congbao/46809/2025_1719---1720_406-NQ-CP.doc",
+      "sha256": "6278f292d60e0285994927bdb214b2184d4bee6208feedf585ffa14da51a0004",
+      "bytes": 649216,
+      "content_type": "application/msword"
+    }
+  ]
+}

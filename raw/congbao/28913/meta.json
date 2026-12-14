@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28913",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-683-nq-ubtvqh14-28913.htm",
+  "fetched_at": "2026-12-13T23:40:30.621569362Z",
+  "page_sha256": "afa71634c61792eac228ea5c232238ce0c92b35cea481e9b0563868cc4e56622",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "18/04/2019",
+    "Ngày hiệu lực": "18/04/2019",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "683/NQ-UBTVQH14",
+    "Trích yếu": "về việc chuyển sinh hoạt Đoàn đại biểu Quốc hội đối với ông Trần Lưu Quang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-28906.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2019-05-05",
+  "files": [
+    {
+      "name": "2019_419 + 420_683-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcYRW5W6brV1J2sklSTGVjtEjY_KSvn3RuNzNmcIZmODgznsBdHyn_op74IZR8vYkODku56DhCbCKCAPVAbVJjg~~&file_name=2019_419+%2b+420_683-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2019_419 + 420_683-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcYRW5W6brV1J2sklSTGVjniQJoV9l3YxLkpykCn1ib1b2DFGwQ3NVW8r6LKdlzpBN4Ksr0TZluVRhw3QPx1mVg~~&file_name=2019_419+%2b+420_683-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/28913/2019_419---420_683-NQ-UBTVQH14.doc",
+      "sha256": "0a784a2e9b5016a119736324f41dcab462569e0e0bd50944c9c2eb9507a99384",
+      "bytes": 565760,
+      "content_type": "application/msword"
+    }
+  ]
+}

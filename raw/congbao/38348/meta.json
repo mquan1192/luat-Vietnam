@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38348",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-156-nq-cp-38348.htm",
+  "fetched_at": "2026-12-13T23:09:19.434322301Z",
+  "page_sha256": "42657d1f50bc3d0390d99b98bb4eea264819d8603738b4393fdb4f085212520d",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/12/2022",
+    "Ngày hiệu lực": "06/12/2022",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "156/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-38346.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2022-12-23",
+  "files": [
+    {
+      "name": "2022_943 + 944_156-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHDIC9wiLKlkYaOJEfWMy6XAUHXP2weKbakz6RUtwF8P-3vg8iwNmAhzX-nitIW5Y&file_name=2022_943+%2b+944_156-NQ-CP.pdf"
+    },
+    {
+      "name": "2022_943 + 944_156-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHDIC9wiLKlkYaOJEfWMy6YeEE6QeCHc2v5h5aDQCXfId9fvKG-1KCa25klB_2JSJ&file_name=2022_943+%2b+944_156-NQ-CP.doc",
+      "path": "raw/congbao/38348/2022_943---944_156-NQ-CP.doc",
+      "sha256": "62a5d4695ec8cbe1b99b032692109f0e638a8df2eac2bcfc85fe0a1700c91145",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

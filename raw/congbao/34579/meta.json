@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34579",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-127-nq-cp-34579.htm",
+  "fetched_at": "2026-12-13T23:15:38.569338102Z",
+  "page_sha256": "5844f589052a441a57304584fbe7b4c453d59178bebd106e449e3142e1d9b284",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/10/2021",
+    "Ngày hiệu lực": "08/10/2021",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "127/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 9 năm 2021 trực tuyến toàn quốc với địa phương về tình hình kinh tế - xã hội tháng 9 và 9 tháng năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-34577.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2021-10-23",
+  "files": [
+    {
+      "name": "2021_863 + 864_127-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtSU5E1-cn-AtQXEZychFhr1tXHkhpK6mqeSRWf_NJTNli5J10LmU7BppyVJronAP&file_name=2021_863+%2b+864_127-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_863 + 864_127-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtSU5E1-cn-AtQXEZychFhuVNDG1S7c8ILUfPQTyx8rwPAzV6vsnZiCkRsOsugZFT&file_name=2021_863+%2b+864_127-NQ-CP.doc",
+      "path": "raw/congbao/34579/2021_863---864_127-NQ-CP.doc",
+      "sha256": "c218bf83ceca63e35594cbd711ee813ea731fc4ef50673bd0257419b8a18dd3d",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

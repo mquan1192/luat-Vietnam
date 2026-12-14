@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13777",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-176-2011-tt-btc-13777.htm",
+  "fetched_at": "2026-12-14T00:13:52.277825049Z",
+  "page_sha256": "1a5651c1ee09f7048a0090548635c6ff94cafb165ed2a11c4782b7a3016c5633",
+  "attrs": {
+    "Công báo": "653 + 654",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "176/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp và quản lý sử dụng phí thẩm định dự án đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/653-654-13768.htm",
+  "cong_bao_title": "Công báo số 653 + 654 ngày 2011-12-29",
+  "files": [
+    {
+      "name": "2011_653 + 654-176_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9KHMwbliqxYom4NjvbpjAhJQRRUnUDOkIMRDEYar7bvl1Z2phs7THnOaITlJtk75Jw0B_bSipTHWLzT9Je3GRQ~~&file_name=2011_653+%2b+654-176_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13777/2011_653---654-176_2011_TT-BTC.pdf",
+      "sha256": "0497c30b36907bc7fb66e40a01d31c406cad9726a64039df052b6891214704d3",
+      "bytes": 288929,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

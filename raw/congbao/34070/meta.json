@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34070",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-10-2021-qh15-34070.htm",
+  "fetched_at": "2026-12-13T23:17:00.063793357Z",
+  "page_sha256": "e5d3b8e389a5b908b70c3fd33d4966c8b0ef0f3bd14edb0fc06e22d1a0db6bc1",
+  "attrs": {
+    "Công báo": "697 + 698",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "26/07/2021",
+    "Ngày hiệu lực": "26/07/2021",
+    "Người ký": "VƯƠNG ĐÌNH HUỆ",
+    "Số, ký hiệu": "10/2021/QH15",
+    "Trích yếu": "bầu Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam nhiệm kỳ 2021 - 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-34069.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2021-08-07",
+  "files": [
+    {
+      "name": "2021_697 + 698_10-2021-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUN2kvGmGB0QB6ttsHpevw2EOhBOqYEGKePCB5nxyFs1OsTqcXlVFK-eQDsawUQPeekJvglZoKleOoGSptoBCgw~~&file_name=2021_697+%2b+698_10-2021-QH15.pdf"
+    },
+    {
+      "name": "2021_697 + 698_10-2021-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUN2kvGmGB0QB6ttsHpevwzHtnFuHYfFiJi2aQ8wlU7Ts425-mzUXiZwWaXIgcNQzEY9bf7alkOUEgZNlV3-QLQ~~&file_name=2021_697+%2b+698_10-2021-QH15.doc",
+      "path": "raw/congbao/34070/2021_697---698_10-2021-QH15.doc",
+      "sha256": "e24a72bf1fb2bf2d87b122df3b2254dba077f0dd44dfeb47af3be42d51664f5a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

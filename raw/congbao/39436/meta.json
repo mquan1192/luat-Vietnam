@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39436",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-19-ct-ttg-39436.htm",
+  "fetched_at": "2026-12-14T00:17:45.377375818Z",
+  "page_sha256": "b25f35513132d23d41d8bc61335e8546f6bf6e4437a4cd5ba43243a13d019c51",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "03/06/2023",
+    "Ngày hiệu lực": "03/06/2023",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "19/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh chuyển đổi số trong khu vực kinh tế hợp tác, hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-39428.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2023-06-14",
+  "files": [
+    {
+      "name": "2023_735 + 736_19-CT-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKD3Bgip3ZQYaisoTQpx9z_h_DL6_Cw_g1z7kXTN3TGn12whaJSDudTgPaZ4BmDI_&file_name=2023_735+%2b+736_19-CT-TTg.pdf"
+    },
+    {
+      "name": "2023_735 + 736_19-CT-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKD3Bgip3ZQYaisoTQpx9z_VmJHFDVwAc88qEkZDNjr7AZE_PXSc_C_dyn3j_Jkud&file_name=2023_735+%2b+736_19-CT-TTg.doc",
+      "path": "raw/congbao/39436/2023_735---736_19-CT-TTg.doc",
+      "sha256": "31a341b11abbf42e764116c1914b40afc50f3a19065a213664fce5c62ed54cef",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

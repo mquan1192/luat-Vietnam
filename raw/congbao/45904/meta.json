@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45904",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-94-2025-ubtvqh15-45904.htm",
+  "fetched_at": "2026-12-13T22:43:05.577749010Z",
+  "page_sha256": "7fd0d20c7dd0112870e8a8d0cb51b37be3bc8b22c66dda073c9aba18ece5eae4",
+  "attrs": {
+    "Công báo": "1123 + 1124",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/08/2025",
+    "Ngày hiệu lực": "14/08/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "94/2025/UBTVQH15",
+    "Trích yếu": "điều chỉnh Chương trình lập pháp năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1123-1124-45903.htm",
+  "cong_bao_title": "Công báo số 1123 + 1124 ngày 2025-09-03",
+  "files": [
+    {
+      "name": "2025_1123 + 1124_94-2025-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUqOFmIqq4oOrBorycO6bGGOVlTJaK6gC8kXhXLefivF7nX8QXz-ZGLADHbOlb-ukNThsQGJkleHrROOpgCvOBw~~&file_name=2025_1123+%2b+1124_94-2025-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_1123 + 1124_94-2025-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUqOFmIqq4oOrBorycO6bGAmrdhmVd6fpj-anzdKq9lFyBWa0E0ZobGKdJXKFPBobmwTs8byrtlhcz7nIaaf1vw~~&file_name=2025_1123+%2b+1124_94-2025-UBTVQH15.doc",
+      "path": "raw/congbao/45904/2025_1123---1124_94-2025-UBTVQH15.doc",
+      "sha256": "089b81d3d4afdc69d55fe494af4dac8a01fadc4326714fb0d12778a6ae623c2b",
+      "bytes": 86016,
+      "content_type": "application/msword"
+    }
+  ]
+}

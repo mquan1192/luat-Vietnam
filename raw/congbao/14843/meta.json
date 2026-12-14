@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14843",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-89-2015-qh13-14843.htm",
+  "fetched_at": "2026-12-13T23:59:22.566763794Z",
+  "page_sha256": "9682971ed7dd14f86c92430d7c544d2f9498c973d88fc91e291e465f93cf9609",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/06/2015",
+    "Ngày hiệu lực": "09/06/2015",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "89/2015/QH13",
+    "Trích yếu": "điều chỉnh Chương trình xây dựng luật, pháp lệnh nhiệm kỳ Quốc hội khóa XIII, năm 2015 và Chương trình xây dựng luật, pháp lệnh năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-14842.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2015-07-15",
+  "files": [
+    {
+      "name": "2015_829 + 830-89_2015_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4HlgOKi4288Ts-DQHr7e6h9MKDSWk1-74NWIGD9gGymZbQQ41tIkIEEZiNC10_h3&file_name=2015_829+%2b+830-89_2015_QH13.pdf",
+      "path": "raw/congbao/14843/2015_829---830-89_2015_QH13.pdf",
+      "sha256": "b8f8421c3911166015fbbafe4b09e454e187ef062952341a47db0a96c78fafc2",
+      "bytes": 2344248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

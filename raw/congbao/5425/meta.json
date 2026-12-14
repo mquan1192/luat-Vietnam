@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5425",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-53-2010-qh12-5425.htm",
+  "fetched_at": "2026-12-14T00:14:49.043519847Z",
+  "page_sha256": "7a63e2466afc646ea1d5129b32d9279c19e40ad345215d3444ea71f5b1a712ce",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/11/2010",
+    "Ngày hiệu lực": "15/11/2010",
+    "Người ký": "NGUYỄN PHÚ TRỌNG",
+    "Số, ký hiệu": "53/2010/QH12",
+    "Trích yếu": "về phân bổ ngân sách trung ương năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-5422.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2010-12-04",
+  "files": [
+    {
+      "name": "2010_713 + 714-53_2010_QH12.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR99ief9_9UUt8ac0Rhr1-IhP_nlYOySEi0xyywQ5xW24yI80FBMl2MRL-B33ZzzWk&file_name=2010_713+%2b+714-53_2010_QH12.pdf",
+      "path": "raw/congbao/5425/2010_713---714-53_2010_QH12.pdf",
+      "sha256": "4f455962f46e63b237b674b7c9b9facc7e0d0bb614787a56974c0a793ebbbd3e",
+      "bytes": 2036638,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

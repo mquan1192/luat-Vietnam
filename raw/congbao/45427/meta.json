@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45427",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1752-nq-ubtvqh15-45427.htm",
+  "fetched_at": "2026-12-13T22:44:15.402744181Z",
+  "page_sha256": "8d3320752841fa67094897d4570f06861238b377554655684f24ce13b63fa205",
+  "attrs": {
+    "Công báo": "917 + 918",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Thị Thanh",
+    "Số, ký hiệu": "1752/NQ-UBTVQH15",
+    "Trích yếu": "về việc chỉ định đại biểu Quốc hội hoạt động chuyên trách khóa XV tỉnh Vĩnh Long."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/917-918-45418.htm",
+  "cong_bao_title": "Công báo số 917 + 918 ngày 2025-07-17",
+  "files": [
+    {
+      "name": "2025_917 + 918_1752-NQ-UBTVQH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDSYW8NiRzFCxeIYmvNXQEHbGbPkTmlBg1HIKJ1T_3gjpc69164rwM-BHYZIk4X211HwCMShZ9AcyGC-1nolMbA~~&file_name=2025_917+%2b+918_1752-NQ-UBTVQH15.pdf"
+    },
+    {
+      "name": "2025_917 + 918_1752-NQ-UBTVQH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDSYW8NiRzFCxeIYmvNXQENC4gNEI8S7PllpEK__G_UWdKer2UpAq5TPkRKVlR1i1rIO1e_wwp3PVNzeGnLn39w~~&file_name=2025_917+%2b+918_1752-NQ-UBTVQH15.doc",
+      "path": "raw/congbao/45427/2025_917---918_1752-NQ-UBTVQH15.doc",
+      "sha256": "777ffd7c4d4b2c610abb76dd98b3bf7f6a4ec03c7c118ad53ad5917fb2f5ea5f",
+      "bytes": 2984448,
+      "content_type": "application/msword"
+    }
+  ]
+}

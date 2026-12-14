@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "7321",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-68-nq-cp-7321.htm",
+  "fetched_at": "2026-12-14T00:11:35.606915795Z",
+  "page_sha256": "ca96ba23ae1841e83e77fdc96f0bdb44a2e8a8b2e36ec3496926f6da175b6b08",
+  "attrs": {
+    "Công báo": "71 + 72 , 73 + 74",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/12/2010",
+    "Ngày hiệu lực": "27/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "68/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-7312.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2011-01-28",
+  "files": [
+    {
+      "name": "2011_71 + 72-68_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_dcvXvB31jkxieXmqlIqpjpHzlzdWLWDU53lHIYaWwZPRcQW9W3icn2i7JOCGCDd&file_name=2011_71+%2b+72-68_NQ-CP.pdf",
+      "path": "raw/congbao/7321/2011_71---72-68_NQ-CP.pdf",
+      "sha256": "03dd8a57276330de8466ee4f0a3138ac3aad32c642bcbb4cb67866731bff216e",
+      "bytes": 1834005,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_73 + 74-68_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgPe7zAoRGjw-FisRaxvgyNHyOJ0_GoOfjZNuiq6BSc3CCpGZQ9DHUvZyEjNoVMAx&file_name=2011_73+%2b+74-68_NQ-CP.pdf",
+      "path": "raw/congbao/7321/2011_73---74-68_NQ-CP.pdf",
+      "sha256": "97c2d5374fa564b80b30384441a47bf06d64c995f04119e9aba44a4bb0ff80dd",
+      "bytes": 692868,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

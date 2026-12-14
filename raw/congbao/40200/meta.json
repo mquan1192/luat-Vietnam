@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40200",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-167-nq-cp-40200.htm",
+  "fetched_at": "2026-12-13T23:05:59.035908284Z",
+  "page_sha256": "9a664c732d4c148f29aa77d1dc52f2be371925a43444b6579dc84bd2ed6095ab",
+  "attrs": {
+    "Công báo": "1061 + 1062",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "09/10/2023",
+    "Ngày hiệu lực": "09/10/2023",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "167/NQ-CP",
+    "Trích yếu": "sửa đổi điểm b khoản 1 Điều 4 Nghị quyết số 119/NQ-CP ngày 01 tháng 8 năm 2023 của Chính phủ về việc chuyển giao Khu Công nghệ cao Hòa Lạc thuộc quyền quản lý của Bộ Khoa học và Công nghệ về Ủy ban nhân dân thành phố Hà Nội quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1061-1062-40193.htm",
+  "cong_bao_title": "Công báo số 1061 + 1062 ngày 2023-10-15",
+  "files": [
+    {
+      "name": "2023_1061 + 1062_167-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIcWwThhtNIWlVENm5XdBpPkJpPma964ptu5FauM6MLBUL1NgmocQOJKAKwP9nmVVyG0FvVbax4QfLJHWJhfMoA~~&file_name=2023_1061+%2b+1062_167-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_1061 + 1062_167-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIcWwThhtNIWlVENm5XdBpE5efUYlPOhJI0pv8-SZgnHLUWDDnEI-6gQgZASTlSXqmARPJIzC1rWqZBVNohv8TA~~&file_name=2023_1061+%2b+1062_167-NQ-CP.doc",
+      "path": "raw/congbao/40200/2023_1061---1062_167-NQ-CP.doc",
+      "sha256": "11d54395b7cb693b602f064c1c4ba7cd772cbcb351856c360df36d53747276d5",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

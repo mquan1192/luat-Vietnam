@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34835",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-138-nq-cp-34835.htm",
+  "fetched_at": "2026-12-13T23:15:30.911203225Z",
+  "page_sha256": "4f3a8b605bd2dc68e2275ee0283d609f781f062d1e661df216d69a8eca779784",
+  "attrs": {
+    "Công báo": "999 + 1000",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/11/2021",
+    "Ngày hiệu lực": "10/11/2021",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "138/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 10 năm 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/999-1000-34822.htm",
+  "cong_bao_title": "Công báo số 999 + 1000 ngày 2021-11-28",
+  "files": [
+    {
+      "name": "2021_999 + 1000_138-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSAZQud1R179HuNNL8xg3QoGGnUKQIl9Y6bn4zA9YFtE31LZwD7LnRJ9P9xZiwlME&file_name=2021_999+%2b+1000_138-NQ-CP.pdf"
+    },
+    {
+      "name": "2021_999 + 1000_138-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSAZQud1R179HuNNL8xg3Qm04Yb3QB7JOw1d6s6YeF_EYZPPJAU6krh-HcxqdZ6og&file_name=2021_999+%2b+1000_138-NQ-CP.doc",
+      "path": "raw/congbao/34835/2021_999---1000_138-NQ-CP.doc",
+      "sha256": "a123d899a00c1119a0aa79e074dbe43cffbfeb9d5531cb6d8522e72f278fcd6d",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

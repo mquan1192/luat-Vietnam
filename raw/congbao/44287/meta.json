@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44287",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-192-2025-qh15-44287.htm",
+  "fetched_at": "2026-12-13T22:52:48.239990456Z",
+  "page_sha256": "9d491312ea5435d8d573851cf3cc840c31f9ac6b6bacc8355525d1b6c71bc554",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "19/02/2025",
+    "Ngày hiệu lực": "19/02/2025",
+    "Người ký": "Trần Thanh Mẫn",
+    "Số, ký hiệu": "192/2025/QH15",
+    "Trích yếu": "về bổ sung Kế hoạch phát triển kinh tế - xã hội năm 2025 với mục tiêu tăng trưởng đạt 8% trở lên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-44282.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2025-03-09",
+  "files": [
+    {
+      "name": "2025_377 + 378_192-2025-QH15.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9-U7RvCrtcZSA6UVgi3BXLY2BXkeoPkTLH4ISA976VWx-CtPhNmfpG4reTXyIVCM0LwNZ3XMLFqX0gKhyZ196w~~&file_name=2025_377+%2b+378_192-2025-QH15.pdf"
+    },
+    {
+      "name": "2025_377 + 378_192-2025-QH15.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9-U7RvCrtcZSA6UVgi3BXH5PIvOeWfKDVrLhQAjHX2yM62yHpkbwAB0Ve5Wzq4DGk0T5f9EkcVHR1ZwpQUWJ1A~~&file_name=2025_377+%2b+378_192-2025-QH15.doc",
+      "path": "raw/congbao/44287/2025_377---378_192-2025-QH15.doc",
+      "sha256": "d99c0323260b9066fac1610176e5e747e6df00c175f7885c2b308e8a8b47175b",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

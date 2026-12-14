@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31534",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-959-nq-ubtvqh14-31534.htm",
+  "fetched_at": "2026-12-13T23:29:47.076686041Z",
+  "page_sha256": "66c56e24e0791b33d56f972506039bc0a16bead4a36ba5a84bd4ee6e36059053",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/06/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "959/NQ-UBTVQH14",
+    "Trích yếu": "về việc bổ nhiệm lại Phó Trưởng Ban Công tác đại biểu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-31527.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2020-06-30",
+  "files": [
+    {
+      "name": "2020_657 + 658_959-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7gJ6x23eP9j_XMk9wLeuqqJdMj8Fcrcuzb6AEieZI_zxYD_x2om8xsPtzS5CvJtu-yooPjJ_bbt5ovWIVEmcpA~~&file_name=2020_657+%2b+658_959-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_657 + 658_959-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7gJ6x23eP9j_XMk9wLeuqnzCLO1GWhOYrrfLgVh9Ok5t59MWhNsT8EozY89lMbF3Xe7QbASl2XAncl9hJUg9NQ~~&file_name=2020_657+%2b+658_959-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/31534/2020_657---658_959-NQ-UBTVQH14.doc",
+      "sha256": "7b5abf745d1d02087793692967e30a19715ad5ca7dc80467d6eb0d62df87c95f",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

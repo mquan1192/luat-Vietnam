@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5848",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-2012-qh13-5848.htm",
+  "fetched_at": "2026-12-14T00:00:55.884872140Z",
+  "page_sha256": "43c352106f52c35cfa4311f4b671b3b74b77f09a60c896137da9636912d38208",
+  "attrs": {
+    "Công báo": "767 + 768",
+    "Cơ quan ban hành": "CHỦ TỊCH NƯỚC",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/11/2012",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "35/2012/QH13",
+    "Trích yếu": "về việc lấy phiếu tín nhiệm, bỏ phiếu tín nhiệm đối với người giữ chức vụ do Quốc hội, Hội đồng nhân dân bầu hoặc phê chuẩn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/767-768-17491.htm",
+  "cong_bao_title": "Công báo số 767 + 768 ngày 2012-12-25",
+  "files": [
+    {
+      "name": "2012_767 + 768-35_2012_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtpaerdKUhhisRwYWMPUw6HHO8c4ANKLkP56SglnyPXBqlwoxofHlSBX-bFJPFD6g&file_name=2012_767+%2b+768-35_2012_QH13.pdf",
+      "path": "raw/congbao/5848/2012_767---768-35_2012_QH13.pdf",
+      "sha256": "ace31030213927f3fd49bab851d8e738d4a91960fcef8668f86466f655f0ba8e",
+      "bytes": 257663,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

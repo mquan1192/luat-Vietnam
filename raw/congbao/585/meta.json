@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "585",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-27-nq-cp-585.htm",
+  "fetched_at": "2026-12-14T00:15:43.085804877Z",
+  "page_sha256": "fe04c400ef5d73498c36682eae6a4c1ebcf1e25bd2bd5aa2426906bcffbb6ea7",
+  "attrs": {
+    "Công báo": "400 + 401",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "02/07/2010",
+    "Ngày hiệu lực": "02/07/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "27/NQ-CP",
+    "Trích yếu": "về việc thành lập thành phố Tuyên Quang thuộc tỉnh Tuyên Quang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/400-401-575.htm",
+  "cong_bao_title": "Công báo số 400 + 401 ngày 2010-07-16",
+  "files": [
+    {
+      "name": "2010_400 + 401-27_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfgyXXEg8lQ7Y_VzpFmyRJ2PDe9xDmF-cTMVwTFExQUfR_AbCxbzz78MjTxbq47CJ&file_name=2010_400+%2b+401-27_NQ-CP.pdf",
+      "path": "raw/congbao/585/2010_400---401-27_NQ-CP.pdf",
+      "sha256": "496395a1b6be83be188196f0ecef7bc71e201df94334d0d3585da3d77119cb45",
+      "bytes": 266201,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

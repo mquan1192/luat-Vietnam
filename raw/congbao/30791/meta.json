@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30791",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-896-nq-ubtvqh14-30791.htm",
+  "fetched_at": "2026-12-13T23:32:39.670279507Z",
+  "page_sha256": "3f4a561ed825900751825084c1ef1233d0f9f13531ef92db0a0cfb6a16f741ed",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "11/02/2020",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "NGUYỄN THỊ KIM NGÂN",
+    "Số, ký hiệu": "896/NQ-UBTVQH14",
+    "Trích yếu": "về việc sắp xếp các đơn vị hành chính cấp huyện, cấp xã thuộc tỉnh Lào Cai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-30786.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2020-03-01",
+  "files": [
+    {
+      "name": "2020_253 + 254_896-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR59EVvpMTDxGjXmh1Ez7UvOglFWO1FRJ-6TzkkHv4Krhw5RPHi2hXUqTis42JLe7q99rZK6E_BTEqJkhCtfs3yw~~&file_name=2020_253+%2b+254_896-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2020_253 + 254_896-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR59EVvpMTDxGjXmh1Ez7UvLD_FM4MnfsiOpN2JBokob4ocTwlV-8sMaMWsvqzAnI7QZ_0UA1KrT7lnkgw7Dur_Q~~&file_name=2020_253+%2b+254_896-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/30791/2020_253---254_896-NQ-UBTVQH14.doc",
+      "sha256": "0f4a785cd63934a5be52d67564421baf1c7d9d07a51577110077f6f60251bbf6",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1288",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-132-nq-cp-1288.htm",
+  "fetched_at": "2026-12-14T00:02:51.509666475Z",
+  "page_sha256": "b24cea86b3a4ab05a2b20c2283af31f11b3d7cd4e26f6e8db800f3c571843e36",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "27/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "132/NQ-CP",
+    "Trích yếu": "về việc điều chỉnh địa giới hành chính huyện Từ Liêm để thành lập 02 quận và 23 phường thuộc thành phố Hà Nội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-1282.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2014-01-08",
+  "files": [
+    {
+      "name": "2014_43 + 44-132_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTMwoewLyzoAChBTcW8DoQKYbdd7s4HSdyFGWk0DuKHkVlpg_E35U0dWoaBJhEth4&file_name=2014_43+%2b+44-132_NQ-CP.pdf",
+      "path": "raw/congbao/1288/2014_43---44-132_NQ-CP.pdf",
+      "sha256": "a80d20f47edc3e5cc02a4ba6a682d3805bcd14ed99c9dc3cde9d17ad3c2b9515",
+      "bytes": 305342,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

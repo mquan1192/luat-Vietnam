@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31691",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-105-nq-cp-31691.htm",
+  "fetched_at": "2026-12-13T23:28:23.787693210Z",
+  "page_sha256": "986e8d3a32204f62f57fa8fb38de400c3f422823ce6d87eb6d50ecad4f5d7230",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "14/07/2020",
+    "Ngày hiệu lực": "14/07/2020",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "105/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ trực tuyến với các địa phương và phiên họp Chính phủ thường kỳ tháng 6 năm 2020"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-31687.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2020-07-27",
+  "files": [
+    {
+      "name": "2020_721 + 722_105-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQg3oMALm8uk09eblPOKVvEgi8llFB436dozqVAahsVEXxyHQuGn2fic9V_s19R6H&file_name=2020_721+%2b+722_105-NQ-CP.pdf"
+    },
+    {
+      "name": "2020_721 + 722_105-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQg3oMALm8uk09eblPOKVvAO4e4mAWRZToTyaCKl4jAZ9llTxVGZSRxr7J7gNLdmE&file_name=2020_721+%2b+722_105-NQ-CP.doc",
+      "path": "raw/congbao/31691/2020_721---722_105-NQ-CP.doc",
+      "sha256": "af193003437677c962423b449091ca573913971e5f85fa24f3875b3378c8256b",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

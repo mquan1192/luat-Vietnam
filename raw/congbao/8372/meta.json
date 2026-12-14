@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8372",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2011-qd-ttg-8372.htm",
+  "fetched_at": "2026-12-14T00:26:52.597400638Z",
+  "page_sha256": "d36109f1a4c5a220bc67e7d46604d6f478baea4917b3ab2e638b2fbfd2dd8eb7",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/03/2011",
+    "Ngày hiệu lực": "20/04/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/2011/QĐ-TTg",
+    "Trích yếu": "về ban hành tiêu chí, danh mục phân loại doanh nghiệp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-8370.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2011-03-19",
+  "files": [
+    {
+      "name": "2011_135 + 136-14_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7FG7I4A--bxesSRkkhF2D0klBJ4iCe2eHYCP85qiu6UTljwPafyXRcDPowvW45p8&file_name=2011_135+%2b+136-14_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8372/2011_135---136-14_2011_QĐ-TTg.pdf",
+      "sha256": "2e689a2ecc8a93b7d3ebc8b281d9f7eec3fab65b3e015a86b396a56105a9da5b",
+      "bytes": 281595,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -61,4 +61,24 @@ DEST="$HOME_DIR/releases/$VER"
 mkdir -p "$DEST"
 install -m 0755 "$TMP/$ASSET/luat" "$TMP/$ASSET/luat-web" "$DEST/"
 install -m 0644 "$TMP/$ASSET/VERSION" "$DEST/"
+
+# Dữ liệu (data/, kb/) không nằm trong gói mà ở repo $LUAT_DATA: kéo bản main mới nhất để web có
+# đủ văn bản của bản phát hành. Bỏ qua khi repo có thay đổi chưa commit; LUAT_KHONG_KEO_DU_LIEU=1 để tắt.
+DATA_REPO="${LUAT_DATA:-$HOME_DIR/repo}"
+if [ -z "${LUAT_KHONG_KEO_DU_LIEU:-}" ] && [ -d "$DATA_REPO/.git" ]; then
+  # Chạy git bằng chủ của repo để file mới không thuộc root (dịch vụ cập nhật chạy bằng user đó).
+  OWNER="$(stat -c %U "$DATA_REPO")"
+  g() {
+    if [ "$(id -un)" = "$OWNER" ]; then git -C "$DATA_REPO" "$@"; else runuser -u "$OWNER" -- git -C "$DATA_REPO" "$@"; fi
+  }
+  if [ -n "$(g status --porcelain -- data kb raw)" ]; then
+    echo "Bỏ qua cập nhật dữ liệu: $DATA_REPO có thay đổi chưa commit" >&2
+  else
+    if g fetch -q origin main && g checkout -q -B main origin/main; then
+      echo "Dữ liệu: $(g log -1 --format='%h %cd' --date=short)"
+    else
+      echo "Không kéo được dữ liệu mới; web vẫn chạy với dữ liệu cũ" >&2
+    fi
+  fi
+fi
 doi_ban "$VER"

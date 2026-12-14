@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38888",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-13-nq-cp-38888.htm",
+  "fetched_at": "2026-12-13T23:08:30.939000148Z",
+  "page_sha256": "121b65dafc08b6f7027ddd07ad92e45eee8a55fa440d928b4929c7ca4fbf8214",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "07/02/2023",
+    "Ngày hiệu lực": "07/02/2023",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "13/NQ-CP",
+    "Trích yếu": "thông qua hồ sơ xây dựng Nghị định bảo vệ dữ liệu cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-38886.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2023-02-19",
+  "files": [
+    {
+      "name": "2023_485 + 486_13-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRenKXHvEntMu4gAqUQDNZcrbdwhKtG7ceceTxdCoMp3GeRAN0HkLLENfZU6cbz-DV&file_name=2023_485+%2b+486_13-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_485 + 486_13-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRenKXHvEntMu4gAqUQDNZcph7jEoS67q0rUZeInGx8gpeByCw0eALhRDgSb49QpxY&file_name=2023_485+%2b+486_13-NQ-CP.doc",
+      "path": "raw/congbao/38888/2023_485---486_13-NQ-CP.doc",
+      "sha256": "2e2aa44382f7ec64e6b9788a13911889c9393f9f7e38338ec6725d80ac968865",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

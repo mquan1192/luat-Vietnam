@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33060",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1164-nq-ubtvqh14-33060.htm",
+  "fetched_at": "2026-12-13T23:20:43.638991702Z",
+  "page_sha256": "2356fa903ab79381ae004c76de84ef92010cf4f5bb7ce98c2bab49d011686cda",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "25/12/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TÒNG THỊ PHÓNG",
+    "Số, ký hiệu": "1164/NQ-UBTVQH14",
+    "Trích yếu": "phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Bình Định khóa XII, nhiệm kỳ 2016 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-33040.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2021-01-30",
+  "files": [
+    {
+      "name": "2021_129 + 130_1164-NQ-UBTVQH14.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCnE5P0N7G3R_9WPKg2HQApACVnpl0IFWkxHLnhrPtkSmA_RXhrFbKROOyffYjKWW5_pUD7I4EBq95-DV-DpP3Q~~&file_name=2021_129+%2b+130_1164-NQ-UBTVQH14.pdf"
+    },
+    {
+      "name": "2021_129 + 130_1164-NQ-UBTVQH14.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCnE5P0N7G3R_9WPKg2HQAh5D2uOvEiaKGAjESDmG4xEV_COGdKVqnHYEC7CnCc3EyjZ4j_YPJ2hX63lSiHvosQ~~&file_name=2021_129+%2b+130_1164-NQ-UBTVQH14.doc",
+      "path": "raw/congbao/33060/2021_129---130_1164-NQ-UBTVQH14.doc",
+      "sha256": "d5d9ae772241f28adc0ef8e555c57b9b395411a09cf06dfbd78e5331d7a43644",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

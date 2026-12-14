@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25625",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-07-nq-cp-25625.htm",
+  "fetched_at": "2026-12-13T23:49:04.348057522Z",
+  "page_sha256": "18d9d9ce96c3f687afccd8c698ce55b14c593c3cf5690258452c6c95393cee18",
+  "attrs": {
+    "Công báo": "221 + 222",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "16/01/2018",
+    "Ngày hiệu lực": "16/01/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "07/NQ-CP",
+    "Trích yếu": "phê duyệt kết quả pháp điển hệ thống quy phạm pháp luật đối với các chủ đề Tương trợ tư pháp; Văn thư, lưu trữ và 28 đề mục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-222-25622.htm",
+  "cong_bao_title": "Công báo số 221 + 222 ngày 2018-01-29",
+  "files": [
+    {
+      "name": "2018_221 + 222_07-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl6yCKh0gBuGqzsIg___PVQUXnfzGRJ9KTHoCWO7NNtkMjZNF7qPUPes6xUaFCMyE&file_name=2018_221+%2b+222_07-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_221 + 222_07-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl6yCKh0gBuGqzsIg___PVdZh1pQPZbSWtwg0WamVf5w7Ezo220ZvTzMa6qTdfZJn&file_name=2018_221+%2b+222_07-NQ-CP.doc",
+      "path": "raw/congbao/25625/2018_221---222_07-NQ-CP.doc",
+      "sha256": "7d9246b62b6dc497fd82d9b9971b16f10be8459c8d7d378caafc0473ded9102e",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

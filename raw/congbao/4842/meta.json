@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4842",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-60-nq-cp-4842.htm",
+  "fetched_at": "2026-12-14T00:04:35.971101352Z",
+  "page_sha256": "9a8fa65d51a9377e4e8a50907c75122adef4c60cbd538f5799fe2c1db8de4ac8",
+  "attrs": {
+    "Công báo": "281 + 282",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "10/05/2013",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "60/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 4 năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/281-282-4820.htm",
+  "cong_bao_title": "Công báo số 281 + 282 ngày 2013-05-22",
+  "files": [
+    {
+      "name": "2013_281 + 282-60_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6_6e_-hNInKtdKWD05ti6jxeIQiVptAFARBfO9bvDrbGKYpLAPXia8WueDFff8l-&file_name=2013_281+%2b+282-60_NQ-CP.pdf",
+      "path": "raw/congbao/4842/2013_281---282-60_NQ-CP.pdf",
+      "sha256": "09cc2b963f07c7fa9adb9ef34123efd090a00caf6ad60b9bec6dd76d6a20c15d",
+      "bytes": 286241,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

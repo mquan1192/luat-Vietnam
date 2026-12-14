@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44701",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-71-nq-cp-44701.htm",
+  "fetched_at": "2026-12-13T22:51:21.531164250Z",
+  "page_sha256": "41d13a36d8223e129c6305955bc4a7df004c3158c7282484d208366a6898434c",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/04/2025",
+    "Ngày hiệu lực": "01/04/2025",
+    "Người ký": "Phạm Minh Chính",
+    "Số, ký hiệu": "71/NQ-CP",
+    "Trích yếu": "sửa đổi, bổ sung cập nhật Chương trình hành động của Chính phủ thực hiện Nghị quyết số 57-NQ/TW ngày 22 tháng 12 năm 2024 của Bộ Chính trị về đột phá phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-44698.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2025-04-18",
+  "files": [
+    {
+      "name": "2025_643 + 644_71-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUFV39CtFAhHLwKMNOeWsnu86HFxifezCgF7xDuL9ts3_AQ8XJMT-FF9BS8c1FLZM&file_name=2025_643+%2b+644_71-NQ-CP.pdf"
+    },
+    {
+      "name": "2025_643 + 644_71-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUFV39CtFAhHLwKMNOeWsnhgNPy_bXKrnEOhpoJxlmxeOn1d79PHsXhdqJKyt1cyN&file_name=2025_643+%2b+644_71-NQ-CP.doc",
+      "path": "raw/congbao/44701/2025_643---644_71-NQ-CP.doc",
+      "sha256": "ffdc2d41e0c393883c88e83ade59a047dec48d5657eaf6737cadb9a75eae33df",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

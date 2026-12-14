@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6446",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-60-nq-cp-6446.htm",
+  "fetched_at": "2026-12-14T00:12:29.042109686Z",
+  "page_sha256": "84422fa45579361983d932210ec1342357d69e2b39a65991da0232046dade0d2",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "17/12/2010",
+    "Ngày hiệu lực": "17/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "60/NQ-CP",
+    "Trích yếu": "về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-6444.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2011-01-03",
+  "files": [
+    {
+      "name": "2011_05 + 06-60_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh9U2WdxudUrJJOCbP3vHVNNvLQffg16-vL8x2GepiQ0oY_9nKwzUHryS5b51R3m7&file_name=2011_05+%2b+06-60_NQ-CP.pdf",
+      "path": "raw/congbao/6446/2011_05---06-60_NQ-CP.pdf",
+      "sha256": "4d3d35bf3ef801fb024957944539f010131821a34ba7d4e4139e7197da894cd6",
+      "bytes": 1733712,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27402",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-122-nq-cp-27402.htm",
+  "fetched_at": "2026-12-13T23:43:23.369543887Z",
+  "page_sha256": "5d8151c314e87ef25a7a9b2769d979a84e339f92d5aa3d2825181001dfe58dd6",
+  "attrs": {
+    "Công báo": "973 + 974",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "01/10/2018",
+    "Ngày hiệu lực": "01/10/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "122/NQ-CP",
+    "Trích yếu": "về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Đồng Tháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/973-974-27399.htm",
+  "cong_bao_title": "Công báo số 973 + 974 ngày 2018-10-14",
+  "files": [
+    {
+      "name": "2018_973 + 974_122-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREOdpeH2qDa-RyVjJ_VE5T-a5BJKK1WxDxVVlUe23q0XmPDT5eke1DEHkCSQGOZXl&file_name=2018_973+%2b+974_122-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_973 + 974_122-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREOdpeH2qDa-RyVjJ_VE5T4XgH5rCWGb7JgayP5p8fQocKT1BXDN7jYJ-UFoeGdmI&file_name=2018_973+%2b+974_122-NQ-CP.doc",
+      "path": "raw/congbao/27402/2018_973---974_122-NQ-CP.doc",
+      "sha256": "e67e34dca75a18f6e609cd6dd232d6ce04d1bd9a0405a65d2f52a7bf24dd3674",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

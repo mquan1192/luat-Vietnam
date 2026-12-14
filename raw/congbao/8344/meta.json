@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8344",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-16-nq-cp-8344.htm",
+  "fetched_at": "2026-12-14T00:07:41.887465913Z",
+  "page_sha256": "dec9e1b685ff30a40f6ba83e625b93e917a5c1e63f3673d36ccadf4641b042e9",
+  "attrs": {
+    "Công báo": "401 + 402",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "08/06/2012",
+    "Ngày hiệu lực": "08/06/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "16/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động thực hiện Nghị quyết số 13-NQ/T.Ư ngày 16 tháng 01 năm 2012 của Ban Chấp hành Trung ương về xây dựng kết cấu hạ tầng đồng bộ nhằm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại vào năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-16127.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2012-06-24",
+  "files": [
+    {
+      "name": "2012_401 + 402-16_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0mSpVT_vSox8AWuUkjLPupoaw60HPHt_wynt2UGUS5QFKspIjivay59bIP02Yw4T&file_name=2012_401+%2b+402-16_NQ-CP.pdf",
+      "path": "raw/congbao/8344/2012_401---402-16_NQ-CP.pdf",
+      "sha256": "ae0d1a43a6b0bcf390c4b4ee611f91a5d377c030a0394b19b01b3aaa0f92b61c",
+      "bytes": 586929,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

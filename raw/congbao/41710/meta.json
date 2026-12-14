@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41710",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-47-nq-cp-41710.htm",
+  "fetched_at": "2026-12-13T23:04:06.395274421Z",
+  "page_sha256": "bb22e453924c8a92c9f85cabc889e98a5b2af6c6bbb379994f9c65c8a192944c",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "15/04/2024",
+    "Ngày hiệu lực": "15/04/2024",
+    "Người ký": "Trần Lưu Quang",
+    "Số, ký hiệu": "47/NQ-CP",
+    "Trích yếu": "về Chương trình hành động của Chính phủ đến năm 2030 thực hiện Kết luận số 57-KL/TW ngày 15 tháng 6 năm 2023 của Bộ Chính trị về tiếp tục nâng cao chất lượng, hiệu quả công tác thông tin đối ngoại trong tình hình mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-41709.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2024-04-29",
+  "files": [
+    {
+      "name": "2024_567 + 568_47-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaxoKfjf0SindlGhe9l5_gZPhQu6_Ko2TmmhuQ0nq1QMm0yE78CWPTEwk_thqTNM2&file_name=2024_567+%2b+568_47-NQ-CP.pdf"
+    },
+    {
+      "name": "2024_567 + 568_47-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaxoKfjf0SindlGhe9l5_gY_WzovvGBxmyY8POuN-a2Ql-I7Uv_KgAKnt_4UDLrnM&file_name=2024_567+%2b+568_47-NQ-CP.doc",
+      "path": "raw/congbao/41710/2024_567---568_47-NQ-CP.doc",
+      "sha256": "0c9991fc9ca54bae02eacc8056d8a4db62b9cbe6da676e6451cc356da8eb414a",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

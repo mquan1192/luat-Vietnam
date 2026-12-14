@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27551",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-132-nq-cp-27551.htm",
+  "fetched_at": "2026-12-13T23:43:00.217771690Z",
+  "page_sha256": "d161802284fbca4879104cdfafa6ba1dc6b0b6f2dbc5e552ed843f709833dafa",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "24/10/2018",
+    "Ngày hiệu lực": "19/05/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "132/NQ-CP",
+    "Trích yếu": "ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 26-NQ/TW ngày 19 tháng 5 năm 2018 của Hội nghị lần thứ bảy Ban Chấp hành Trung ương Đảng khóa XII về tập trung xây dựng đội ngũ cán bộ các cấp, nhất là cấp chiến lược, đủ phẩm chất, năng lực và uy tín, ngang tầm nhiệm vụ; Kế hoạch số 10-KH/TW ngày 06 tháng 6 năm 2018 của Bộ Chính trị thực hiện Nghị quyết số 26-NQ/TW."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-27542.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2018-11-04",
+  "files": [
+    {
+      "name": "2018_1023 + 1024_132-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnEEZYYee8wo5jD2o8aZJXcQB-4rnOFxIRY_-WFWU5ZLRsvbrfPDMXJy6qROs625DS7xMp7anCLYeZRJcL3FmYw~~&file_name=2018_1023+%2b+1024_132-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_1023 + 1024_132-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnEEZYYee8wo5jD2o8aZJXRdktXJ1vu4cTFMh89179w9JjZgdaTeaqP5XL9K_BvV-8p4QQ4X8dGeARbtbdxw01A~~&file_name=2018_1023+%2b+1024_132-NQ-CP.doc",
+      "path": "raw/congbao/27551/2018_1023---1024_132-NQ-CP.doc",
+      "sha256": "cd415cc06d73823d2eac1241e1a26fa3c93a3a462493e7f080d663e6d4f069d1",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

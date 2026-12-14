@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1852",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-nq-cp-1852.htm",
+  "fetched_at": "2026-12-14T00:07:52.122212827Z",
+  "page_sha256": "6a4164f8aad005ef0a4a7a5897229e20f24e622a7fb90143673707bd33372d06",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/01/2012",
+    "Ngày hiệu lực": "03/01/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/NQ-CP",
+    "Trích yếu": "về những giải pháp chủ yếu chỉ đạo điều hành thực hiện kế hoạch phát triển kinh tế - xã hội và dự toán ngân sách nhà nước năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-14028.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2012-01-20",
+  "files": [
+    {
+      "name": "2012_105 + 106-01_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmogHzEBW9aJP-5YnZ-jG5P15EPPUpMa7hsSkODDlX_Uc2ebepsfVV982-FwTRtJ2&file_name=2012_105+%2b+106-01_NQ-CP.pdf",
+      "path": "raw/congbao/1852/2012_105---106-01_NQ-CP.pdf",
+      "sha256": "3f7ae7de5277ab8ff12d880689bcee393438f48d65950b928050a29575627197",
+      "bytes": 518732,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

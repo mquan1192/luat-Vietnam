@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25220",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-131-nq-cp-25220.htm",
+  "fetched_at": "2026-12-13T23:49:26.036661208Z",
+  "page_sha256": "d157e34fe8e131be5fe9eed3f8bcb70a255832da3e9042122ef91f4f8f393067",
+  "attrs": {
+    "Công báo": "937 + 938",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/12/2017",
+    "Ngày hiệu lực": "06/12/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "131/NQ-CP",
+    "Trích yếu": "phiên họp Chính phủ thường kỳ tháng 11 năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/937-938-25214.htm",
+  "cong_bao_title": "Công báo số 937 + 938 ngày 2017-12-15",
+  "files": [
+    {
+      "name": "2017_937 + 938_131-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROO49YAxIIuqlZN_twdTi25xF8_1NyN7Q2vNKTfmnJrQbndM-lp3eEZGhRf6bf8V3&file_name=2017_937+%2b+938_131-NQ-CP.pdf"
+    },
+    {
+      "name": "2017_937 + 938_131-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROO49YAxIIuqlZN_twdTi2yJ74QlMM_GoGA-Q6_FeYYLD1tY6YdOpnC3pzV3U9scI&file_name=2017_937+%2b+938_131-NQ-CP.doc",
+      "path": "raw/congbao/25220/2017_937---938_131-NQ-CP.doc",
+      "sha256": "7e2b8b0d20fcf569d7c7785653e745d31e84b19d5d306ba658e2e08f198de8dc",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

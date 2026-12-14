@@ -1,0 +1,32 @@
+{
+  "id": "congbao-22234",
+  "so_ky_hieu": "334/2017/UBTVQH14",
+  "loai": "Nghị quyết",
+  "co_quan": "ỦY BAN THƯỜNG VỤ QUỐC HỘI",
+  "ngay_ban_hanh": "2017-01-11",
+  "ngay_hieu_luc": "2017-03-01",
+  "trich_yeu": "ban hành Quy chế Tổ chức thực hiện một số hoạt động giám sát của Quốc hội, Ủy ban thường vụ Quốc hội, Hội đồng dân tộc, Ủy ban của Quốc hội, Đoàn đại biểu Quốc hội và đại biểu Quốc hội.",
+  "nguoi_ky": "NGUYỄN THỊ KIM NGÂN",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-334-2017-ubtvqh14-22234.htm",
+    "fetched_at": "2026-12-13T23:51:27.470915419Z",
+    "page_sha256": "332f20da47c62950d3819fe53d16ecd8dc510cbd34a523f3c645bab5879be039",
+    "cong_bao": "Công báo số 139 + 140 ngày 2017-02-15",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/139-140-22233.htm",
+    "files": [
+      {
+        "name": "334_2017_UBTVQH14(16766).pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU4f-vUExjasIQlEjRL2qWWEHyHrKN2gqks0KIGqYskyqyW3OmA_f0iM5GowX-eL0&file_name=334_2017_UBTVQH14(16766).pdf",
+        "path": "raw/congbao/22234/334_2017_UBTVQH14-16766-.pdf",
+        "sha256": "e69ccffdefc7f582a358827a859b73b32f172f0af7c7e625a10a7d1e57bc34dd",
+        "bytes": 7863072,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/nghi-quyet/334-2017-ubtvqh14.md",
+  "so_dieu": 0,
+  "cau_truc": [],
+  "ghi_chu": "Nguồn chỉ có bản PDF scan, chưa nhận dạng chữ; chạy `luat ocr` (cần tesseract-ocr-vie)."
+}

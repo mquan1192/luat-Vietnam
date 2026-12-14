@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27049",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-102-nq-cp-27049.htm",
+  "fetched_at": "2026-12-13T23:44:40.478048973Z",
+  "page_sha256": "fdfe155cbcf787660b3ae7633cb830c7f65dbf599691e88767979adee037f727",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "03/08/2018",
+    "Ngày hiệu lực": "03/08/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "102/NQ-CP",
+    "Trích yếu": "về việc giao chỉ tiêu phát triển đối tượng tham gia bảo hiểm xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-27045.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2018-08-12",
+  "files": [
+    {
+      "name": "2018_853 + 854_102-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa-APWqp-k9gBtMbgd2QwE1YUUvnozjF4djLoB4w3AnRKBHMle1CRIIyl7YFTYiq1&file_name=2018_853+%2b+854_102-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_853 + 854_102-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa-APWqp-k9gBtMbgd2QwE7BSpefRyLlfbcKJyQeACNhbxRl1d1il1mHTWzIYaN0g&file_name=2018_853+%2b+854_102-NQ-CP.doc",
+      "path": "raw/congbao/27049/2018_853---854_102-NQ-CP.doc",
+      "sha256": "fab4dfd2b5ae8e22c95d315b658a04add2585a6465b4f73581f58a5086dc1411",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

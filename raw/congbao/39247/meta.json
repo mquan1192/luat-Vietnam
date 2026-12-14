@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39247",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-58-nq-cp-39247.htm",
+  "fetched_at": "2026-12-13T23:07:49.590957789Z",
+  "page_sha256": "5d123ad61a6e498b020769a0d1b34f9c2534aa41dceb58a8a211c2d5bf75ed59",
+  "attrs": {
+    "Công báo": "687 + 688",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "21/04/2023",
+    "Ngày hiệu lực": "21/04/2023",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "58/NQ-CP",
+    "Trích yếu": "về một số chính sách, giải pháp trọng tâm hỗ trợ doanh nghiệp chủ động thích ứng, phục hồi nhanh và phát triển bền vững đến năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/687-688-39237.htm",
+  "cong_bao_title": "Công báo số 687 + 688 ngày 2023-05-04",
+  "files": [
+    {
+      "name": "2023_687 + 688_58-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwIIq3ahPto_6vmcibUD81hcAWUi6Z7FCHWUxb8rV2JkvxthUEAE3Fy-SI3SubtPJ&file_name=2023_687+%2b+688_58-NQ-CP.pdf"
+    },
+    {
+      "name": "2023_687 + 688_58-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwIIq3ahPto_6vmcibUD81mYnI-5YHUPB55XHzBl_eAG-EdLB69PptRaYklGMN0pK&file_name=2023_687+%2b+688_58-NQ-CP.doc",
+      "path": "raw/congbao/39247/2023_687---688_58-NQ-CP.doc",
+      "sha256": "93ae89f5e73d42ec62646b597fb39efb8eb027ee9c582a945d6c7f958ff18c32",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6386",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-48-2011-qd-ttg-6386.htm",
+  "fetched_at": "2026-12-14T00:23:03.432071294Z",
+  "page_sha256": "f1a0e9cdff2197eaa2ac071e4859444995a5f1c2fd21a6b59c6c1bc053fddc80",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/08/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "48/2011/QĐ-TTg",
+    "Trích yếu": "về việc thí điểm thực hiện Cơ chế hải quan một cửa quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-12252.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2011-09-07",
+  "files": [
+    {
+      "name": "2011_495 + 496-48_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJPqZVwLcl73hCEQnBq1pTCCmoWWdXyw37dgoZbgKeokQTR6Vo5prUmhAOfKYn6XJ&file_name=2011_495+%2b+496-48_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6386/2011_495---496-48_2011_QĐ-TTg.pdf",
+      "sha256": "77daaf9eea95c7acb888a9a589f4e318362ca891fc8011d65c4500c3e1424e90",
+      "bytes": 256718,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

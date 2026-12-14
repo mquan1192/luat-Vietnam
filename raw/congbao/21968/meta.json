@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21968",
+  "url": "https://congbao.chinhphu.vn/van-ban/chi-thi-so-02-ct-ttg-21968.htm",
+  "fetched_at": "2026-12-14T00:22:31.171413885Z",
+  "page_sha256": "960b47fff8952fdd19f8f7ed0b54f0fca4f94f3f60230a2630ccac839e6e4b8d",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Chỉ thị",
+    "Ngày ban hành": "06/01/2017",
+    "Ngày hiệu lực": "06/01/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "02/CT-TTg",
+    "Trích yếu": "về việc đẩy mạnh thực hiện chủ trương tinh giản biên chế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-21964.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2017-01-20",
+  "files": [
+    {
+      "name": "02_CT-TTg(16508).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREAeu8i4pApLe6DT_v6zsF_LxmGeQfne8TJSYyyYf0NYVkeqVjkmzI9GmTQPMTa9i&file_name=02_CT-TTg(16508).pdf",
+      "path": "raw/congbao/21968/02_CT-TTg-16508-.pdf",
+      "sha256": "21ae91e41e0760ae342676b8d09002d8b91d29ceaf5ce8be60ec914ec0ed4259",
+      "bytes": 289357,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

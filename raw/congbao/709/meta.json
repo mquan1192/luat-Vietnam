@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "709",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-28-nq-cp-709.htm",
+  "fetched_at": "2026-12-14T00:15:40.917078342Z",
+  "page_sha256": "a046a6695e1f23141f02d74060a2780f9f8c6e60c70290814419c1ae97009edf",
+  "attrs": {
+    "Công báo": "408 + 409",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "06/07/2010",
+    "Ngày hiệu lực": "06/07/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "28/NQ-CP",
+    "Trích yếu": "về việc giải thể xã Đắk Plao, điều chỉnh địa giới hành chính xã, tái lập xã Đắk Plao thuộc huyện Đắk Glong, tỉnh Đắk Nông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/408-409-705.htm",
+  "cong_bao_title": "Công báo số 408 + 409 ngày 2010-07-21",
+  "files": [
+    {
+      "name": "2010_408 + 409-28_NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQaNrr_345G-uDiDCrIn7yvxpDnPAdMgaY3h3KQn0qBEeeaKGlQZ9pWu8Xhl-x48L&file_name=2010_408+%2b+409-28_NQ-CP.pdf",
+      "path": "raw/congbao/709/2010_408---409-28_NQ-CP.pdf",
+      "sha256": "5034c5e142fa50edf8561504da128dc256d3f1b752c8430b081283d2a7b15294",
+      "bytes": 269711,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

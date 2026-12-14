@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27227",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-115-nq-cp-27227.htm",
+  "fetched_at": "2026-12-13T23:44:05.327932027Z",
+  "page_sha256": "f0eb24ff56271fb2e27c6ace3d1d61ee2a9d2e5da7719e2c3ff10778475691e5",
+  "attrs": {
+    "Công báo": "905 + 906",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "31/08/2018",
+    "Ngày hiệu lực": "31/08/2018",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "115/NQ-CP",
+    "Trích yếu": "về việc thực hiện một số cơ chế, chính sách đặc thù hỗ trợ tỉnh Ninh Thuận phát triển kinh tế - xã hội, ổn định sản xuất, đời sống nhân dân giai đoạn 2018 - 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/905-906-27221.htm",
+  "cong_bao_title": "Công báo số 905 + 906 ngày 2018-09-11",
+  "files": [
+    {
+      "name": "2018_905 + 906_115-NQ-CP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm8ji1aYtNT21lM0E-csrOJvZYKPQ7nTdh7HPYh5SdChEqQdxz4gjfsTpJWqhi40n&file_name=2018_905+%2b+906_115-NQ-CP.pdf"
+    },
+    {
+      "name": "2018_905 + 906_115-NQ-CP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm8ji1aYtNT21lM0E-csrOBpmzIpzHjin5WceEmryTU4DuiKNyyLc2VcX1IlqTIrw&file_name=2018_905+%2b+906_115-NQ-CP.doc",
+      "path": "raw/congbao/27227/2018_905---906_115-NQ-CP.doc",
+      "sha256": "9f507455865cace5773618ac92607e26993b77df06c48f728d4351bc50f6ff2d",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5527",
+  "url": "https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-41-2013-qh13-5527.htm",
+  "fetched_at": "2026-12-14T00:04:33.602399912Z",
+  "page_sha256": "b7a4d166721130bd696a4e3d3dd1d59da032146375af18a00d22ef8816b6ef2d",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "QUỐC HỘI",
+    "Loại văn bản": "Nghị quyết",
+    "Ngày ban hành": "23/05/2013",
+    "Ngày hiệu lực": "23/05/2013",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "41/2013/QH13",
+    "Trích yếu": "phê chuẩn đề nghị của Thủ tướng Chính phủ về việc miễn nhiệm chức vụ Bộ trưởng Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-5526.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2013-06-06",
+  "files": [
+    {
+      "name": "2013_299 + 300-41_2013_QH13.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXlJYd1an7_NRx8K7k_rNIVq8G4QzLLrPbuc7hBOwu5C1HKL2u99Ue0yJnT4xkwMA&file_name=2013_299+%2b+300-41_2013_QH13.pdf",
+      "path": "raw/congbao/5527/2013_299---300-41_2013_QH13.pdf",
+      "sha256": "b65d3de6b110edce89b006c8315638cf0a1d1e365864c84da59d40e4e17cbf60",
+      "bytes": 204879,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}
