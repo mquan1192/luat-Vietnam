@@ -75,9 +75,6 @@ h2.sec{margin:44px 0 0;padding-bottom:12px;border-bottom:2px solid var(--ink);fo
 /* ---------- 4. Mảng sơn mài ở trang chủ: ô tìm là nhân vật chính ---------- */
 .hero{position:relative;overflow:hidden;isolation:isolate;color:var(--onslab);background:linear-gradient(160deg,var(--slab),var(--slab2));border-bottom:1px solid var(--star)}
 .hero::before{content:"";position:absolute;inset:auto 0 4px;height:1px;background:var(--star);opacity:.55}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity var(--t3);
- background:radial-gradient(420px circle at var(--mx,70%) var(--my,30%),color-mix(in srgb,var(--onslab) 13%,transparent),transparent 70%)}
-.hero:hover::after{opacity:1}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(360px,36vw,760px));gap:clamp(24px,4vw,96px);align-items:center}
 .vis{display:grid;place-items:center;pointer-events:none}
 .map{width:100%;height:auto;max-height:min(72vh,720px);overflow:visible}
@@ -570,7 +567,7 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
  html{scroll-behavior:auto}
  *,*::before,*::after{animation-duration:1ms!important;animation-delay:0s!important;transition-duration:1ms!important}
 }
-@media(hover:none){.hero::after{display:none}.art h4 .p{opacity:1}}
+@media(hover:none){.art h4 .p{opacity:1}}
 @media(max-width:1080px){
  .hero .wrap{grid-template-columns:minmax(0,1fr)}
  .vis{order:-1}.map{max-height:300px}

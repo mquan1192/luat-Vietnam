@@ -40,14 +40,6 @@
     new ResizeObserver(() => d.style.setProperty('--topH', top.offsetHeight + 'px')).observe(top);
   }
 
-  /* Ánh bóng sơn mài chạy theo con trỏ */
-  const hero = $('.hero');
-  if (hero) hero.addEventListener('pointermove', e => {
-    const r = hero.getBoundingClientRect();
-    hero.style.setProperty('--mx', e.clientX - r.left + 'px');
-    hero.style.setProperty('--my', e.clientY - r.top + 'px');
-  });
-
   /* Ánh sáng trên tấm kính đi theo con trỏ (gộp theo khung hình để nhẹ máy) */
   const GLASS = '.hit,.box,.toc,.filters,.empty,.facts>div,.chip,.pager a';
   let glEl = null, glX = 0, glY = 0, glRaf = 0;
