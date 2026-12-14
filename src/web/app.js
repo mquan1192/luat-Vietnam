@@ -150,6 +150,26 @@
     io.observe(box);
   }
 
+  /* Sơ đồ văn bản: bấm một chương thì hiện mục và điều ở khung bên cạnh thay vì nhảy trang */
+  for (const dg of $$('.sodo')) {
+    const nodes = $$('.sn', dg), panels = $$('.sodo-c', dg), hint = $('.sodo-h', dg);
+    const show = k => {
+      nodes.forEach(n => n.toggleAttribute('aria-current', n.dataset.c === k));
+      panels.forEach(p => { p.hidden = p.dataset.c !== k; });
+      if (hint) hint.hidden = true;
+    };
+    for (const n of nodes) n.addEventListener('click', e => { e.preventDefault(); show(n.dataset.c); });
+  }
+
+  /* Hướng dẫn nhanh: nút ? mở hộp thoại; không có JavaScript thì là liên kết tới trang /huong-dan */
+  const hb = $('#helpBtn'), hd = $('#helpDlg');
+  if (hb && hd && hd.showModal) {
+    hb.addEventListener('click', e => { e.preventDefault(); hd.showModal(); });
+    $('#helpClose').addEventListener('click', () => hd.close());
+    hd.addEventListener('click', e => { if (e.target === hd) hd.close(); });
+    hd.addEventListener('close', () => hb.focus());
+  }
+
   /* Sổ ghi: lưu các điều đã chọn trên máy này (localStorage), xuất Markdown hoặc câu lệnh cho AI */
   const KEY = 'luat-so-ghi';
   const load = () => {

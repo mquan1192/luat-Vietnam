@@ -151,11 +151,19 @@ pub fn layout(app: &App, p: Page) -> String {
 <nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a></nav>
 {search}
 <button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
+<a class="helpbtn" id="helpBtn" href="{b}/huong-dan" aria-label="Hướng dẫn sử dụng" title="Hướng dẫn sử dụng">?</a>
 <button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Theo giờ</span></button>
 </div></header>
 <main>{hero}<div class="wrap page">{body}</div></main>
-<footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc.</p></div></div></footer>
+<footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc. <a href="{b}/huong-dan">Hướng dẫn sử dụng</a></p></div></div></footer>
 <button class="totop" type="button" aria-label="Lên đầu trang" hidden>{ICON_LEN}</button>
+<dialog id="helpDlg" aria-labelledby="helpT"><header><h2 id="helpT">Hướng dẫn nhanh</h2><button class="tbtn" type="button" id="helpClose">Đóng</button></header>
+<ol class="steps"><li><div><strong>Tìm</strong><span>Gõ từ khóa, số hiệu (ví dụ 31/2024/QH15) hoặc tên văn bản, có dấu hay không dấu. Gõ đúng số hiệu sẽ mở thẳng văn bản.</span></div></li>
+<li><div><strong>Thu hẹp</strong><span>Kết quả nhiều thì chọn loại văn bản, năm ở cột bên trái, hoặc đổi cách xem: gom theo văn bản, từng điều.</span></div></li>
+<li><div><strong>Đọc và kiểm nguồn</strong><span>Dùng mục lục và sơ đồ để tới đúng điều. Phiếu nguồn cho biết văn bản lấy từ đâu, ngày tải và mã SHA-256 của bản gốc.</span></div></li>
+<li><div><strong>Ghi vào sổ</strong><span>Bấm "Thêm vào sổ" ở điều cần giữ. Sổ nằm trong trình duyệt này, đổi máy sẽ không thấy.</span></div></li>
+<li><div><strong>Xuất ra</strong><span>Trong Sổ ghi, chọn Markdown hoặc Prompt cho AI rồi chép.</span></div></li></ol>
+<p class="more"><a href="{b}/huong-dan">Xem hướng dẫn đầy đủ</a></p></dialog>
 <aside class="drawer" id="soDrawer" role="dialog" aria-label="Sổ ghi" aria-hidden="true" hidden><header><h2>Sổ ghi</h2><span class="num" id="soCount"></span><button class="tbtn" type="button" id="soClose" aria-label="Đóng sổ ghi">Đóng</button></header>
 <div class="list" id="soList"></div>
 <footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
@@ -1384,6 +1392,154 @@ fn render_line(s: &mut String, line: &str, in_table: &mut bool) {
     let _ = write!(s, "<p>{}</p>", esc(line));
 }
 
+/// Một chương cho sơ đồ: vị trí neo, nhãn, số điều, danh sách mục và điều bên trong.
+struct SoChuong {
+    anchor: String,
+    so: String,
+    ten: String,
+    dieu: usize,
+    /// (neo, nhãn, là mục)
+    muc: Vec<(String, String, bool)>,
+}
+
+fn so_chuong(d: &VanBan) -> Vec<SoChuong> {
+    let mut out: Vec<SoChuong> = Vec::new();
+    let mut open = false;
+    for (i, n) in d.cau_truc.iter().enumerate() {
+        match n.kind {
+            Kind::Chuong => {
+                out.push(SoChuong {
+                    anchor: format!("m{i}"),
+                    so: n.so.clone(),
+                    ten: n.heading(),
+                    dieu: 0,
+                    muc: vec![],
+                });
+                open = true;
+            }
+            Kind::Phan | Kind::PhuLuc | Kind::Cuoi => open = false,
+            Kind::Muc if open => {
+                if let Some(c) = out.last_mut() {
+                    c.muc.push((format!("m{i}"), n.heading(), true));
+                }
+            }
+            Kind::Dieu if open => {
+                if let Some(c) = out.last_mut() {
+                    c.dieu += 1;
+                    c.muc
+                        .push((super::search::anchor_of(&n.so), n.heading(), false));
+                }
+            }
+            _ => {}
+        }
+    }
+    out
+}
+
+/// Sơ đồ cấu trúc một văn bản: vòng tròn các chương quanh văn bản (dựng sẵn ở máy chủ, mỗi chương là một
+/// liên kết tới đúng chỗ trong trang). Có JavaScript thì bấm chương sẽ hiện mục và điều ở khung bên cạnh.
+/// Trên 24 chương thì dùng lưới thẻ chương cho gọn. Dưới 3 chương thì không vẽ.
+fn sodo(d: &VanBan, title: &str) -> String {
+    let ch = so_chuong(d);
+    if ch.len() < 3 {
+        return String::new();
+    }
+    let mut s = String::from(
+        r#"<details class="sodo"><summary>Sơ đồ văn bản</summary><div class="sodo-in">"#,
+    );
+    if ch.len() > 24 {
+        s.push_str(r#"<ul class="cchips">"#);
+        for c in &ch {
+            let _ = write!(
+                s,
+                r##"<li><a href="#{}" title="{}">{}<small class="num">{} điều</small></a></li>"##,
+                esc(&c.anchor),
+                esc(&format!("{}, {} điều", c.ten, c.dieu)),
+                esc(&c.so),
+                c.dieu
+            );
+        }
+        s.push_str("</ul></div></details>");
+        return s;
+    }
+    let n = ch.len() as f64;
+    let (cx, cy, big) = (300.0_f64, 300.0_f64, 215.0_f64);
+    let rmax = (big * (std::f64::consts::PI / n).sin() * 0.92).clamp(12.0, 40.0);
+    let rmin = rmax * 0.55;
+    let most = ch.iter().map(|c| c.dieu).max().unwrap_or(1).max(1) as f64;
+    let _ = write!(
+        s,
+        r#"<svg class="sodo-svg" viewBox="0 0 600 600" role="group" aria-label="Sơ đồ các chương của {}">"#,
+        esc(title)
+    );
+    let pos: Vec<(f64, f64, f64)> = ch
+        .iter()
+        .enumerate()
+        .map(|(k, c)| {
+            let a = -std::f64::consts::FRAC_PI_2 + 2.0 * std::f64::consts::PI * k as f64 / n;
+            let r = rmin + (rmax - rmin) * (c.dieu as f64 / most).sqrt();
+            (cx + big * a.cos(), cy + big * a.sin(), r)
+        })
+        .collect();
+    for (x, y, _) in &pos {
+        let _ = write!(
+            s,
+            r#"<line class="sl" x1="{cx}" y1="{cy}" x2="{x:.1}" y2="{y:.1}"/>"#
+        );
+    }
+    let _ = write!(
+        s,
+        r#"<g class="sc"><circle cx="{cx}" cy="{cy}" r="76"/><text x="{cx}" y="{}" class="a">{}</text><text x="{cx}" y="{}" class="b">{}</text><text x="{cx}" y="{}" class="c">{} điều</text></g>"#,
+        cy - 14.0,
+        esc(&d.loai),
+        cy + 6.0,
+        esc(&d.so_ky_hieu),
+        cy + 28.0,
+        d.so_dieu
+    );
+    for (k, (c, (x, y, r))) in ch.iter().zip(&pos).enumerate() {
+        let fs = match c.so.chars().count() {
+            0..=2 => r.max(14.0) * 0.8,
+            3 => r.max(14.0) * 0.62,
+            _ => r.max(14.0) * 0.5,
+        }
+        .min(24.0);
+        let _ = write!(
+            s,
+            r##"<a class="sn" href="#{a}" data-c="{k}"><title>{t}</title><circle cx="{x:.1}" cy="{y:.1}" r="{r:.1}"/><text x="{x:.1}" y="{ty:.1}" style="font-size:{fs:.1}px">{so}</text></a>"##,
+            a = esc(&c.anchor),
+            t = esc(&format!("{}, {} điều", c.ten, c.dieu)),
+            ty = y + fs * 0.35,
+            so = esc(&c.so),
+        );
+    }
+    s.push_str("</svg>");
+    s.push_str(
+        r#"<div class="sodo-p" aria-live="polite"><p class="sodo-h">Bấm một chương để xem mục và điều của chương đó. Kích thước vòng tròn theo số điều.</p>"#,
+    );
+    for (k, c) in ch.iter().enumerate() {
+        let _ = write!(
+            s,
+            r##"<div class="sodo-c" data-c="{k}" hidden><h3>{}</h3><p class="num">{} điều</p><a class="go" href="#{}">Đi tới chương này</a><ul>"##,
+            esc(&c.ten),
+            c.dieu,
+            esc(&c.anchor)
+        );
+        for (a, l, is_muc) in &c.muc {
+            let _ = write!(
+                s,
+                r##"<li{}><a href="#{}">{}</a></li>"##,
+                if *is_muc { r#" class="m""# } else { "" },
+                esc(a),
+                esc(l)
+            );
+        }
+        s.push_str("</ul></div>");
+    }
+    s.push_str("</div></div></details>");
+    s
+}
+
 pub fn van_ban(app: &App, d: &VanBan) -> String {
     let title = if d.so_ky_hieu.is_empty() {
         d.loai.clone()
@@ -1590,6 +1746,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         },
         ngay_tai.split(' ').next().unwrap_or(""),
     );
+    let sodo = sodo(d, &title);
     let (toc_html, cls) = if d.so_dieu > 0 {
         (
             format!(
@@ -1601,7 +1758,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         (String::new(), "doc notoc")
     };
     let s = format!(
-        r#"<div class="{cls}">{toc_html}<article data-cite="{cite}"><p class="kind">{loai}, {cq}</p><h1 class="title">{t}</h1><p class="sub">{ty}</p>{facts}{note}<div class="body">{body}</div></article><aside class="side" aria-label="Nguồn của văn bản"><div class="box">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div><p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"#,
+        r#"<div class="{cls}">{toc_html}<article data-cite="{cite}"><p class="kind">{loai}, {cq}</p><h1 class="title">{t}</h1><p class="sub">{ty}</p>{facts}{note}{sodo}<div class="body">{body}</div></article><aside class="side" aria-label="Nguồn của văn bản"><div class="box">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div><p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"#,
         cite = esc(&cite),
         loai = esc(&d.loai),
         cq = esc(&or_none(&d.co_quan)),
@@ -1614,6 +1771,75 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             title: &title,
             q: "",
             cur: "",
+            hero: None,
+            body: s,
+        },
+    )
+}
+
+/// Trang hướng dẫn đầy đủ: chỉ mô tả những gì trang tra cứu đang có.
+pub fn huong_dan(app: &App) -> String {
+    let b = &app.base;
+    let mut s = String::from(
+        r#"<h1>Hướng dẫn sử dụng</h1><p class="lede">Trang này giới thiệu sáu việc chính khi tra cứu: tìm, thu hẹp, đọc, kiểm nguồn, ghi lại và xem tổng quan kho.</p><div class="hd">"#,
+    );
+    let sec = |s: &mut String, n: u8, h: &str, p: &str, demo: &str| {
+        let _ = write!(
+            s,
+            r#"<section class="hd-s"><h2><b class="num">{n}</b>{h}</h2><div><p>{p}</p>{demo}</div></section>"#
+        );
+    };
+    sec(
+        &mut s,
+        1,
+        "Tìm điều luật",
+        "Gõ từ khóa, số hiệu hoặc tên văn bản vào ô tìm, có dấu hay không dấu đều được. Gõ đúng số hiệu (ví dụ 31/2024/QH15) sẽ mở thẳng văn bản. Mỗi điều luật là một kết quả; từ khóa khớp được tô sáng trong đoạn trích. Đặt cụm từ trong ngoặc kép để tìm đúng cụm.",
+        r#"<div class="hd-demo"><span class="hd-q">thoi han su dung dat</span><span>tìm ra cả <mark>thời hạn sử dụng đất</mark></span></div>"#,
+    );
+    sec(
+        &mut s,
+        2,
+        "Thu hẹp kết quả",
+        "Cột bên trái liệt kê loại văn bản và năm ban hành kèm số kết quả của chính truy vấn đang xem. Bấm một dòng để lọc, bấm lại để bỏ lọc. Phía trên danh sách có ba cách xem: gom theo văn bản, từng điều, và ưu tiên luật trước (Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất được đẩy lên đầu khi mức khớp ngang nhau).",
+        r#"<div class="hd-demo"><span class="pill" aria-current="true">Gom theo văn bản</span><span class="pill">Từng điều</span><span class="pill">Ưu tiên luật trước</span></div>"#,
+    );
+    sec(
+        &mut s,
+        3,
+        "Đọc văn bản",
+        "Trang văn bản có mục lục để nhảy tới từng chương, mục, điều. Với văn bản có từ ba chương trở lên, khối \"Sơ đồ văn bản\" vẽ các chương quanh văn bản, vòng tròn lớn hơn là chương có nhiều điều hơn; bấm một chương để xem mục và điều của chương đó. Nút \"Chép trích dẫn\" ở mỗi điều chép nội dung điều kèm dòng nguồn.",
+        r#"<div class="hd-demo"><span class="so-add hd-fake"><span>Chép trích dẫn</span></span><span>và sơ đồ nằm trên phần nội dung, đóng sẵn</span></div>"#,
+    );
+    sec(
+        &mut s,
+        4,
+        "Kiểm nguồn",
+        "Mỗi văn bản có Phiếu nguồn ở cột bên phải: lấy từ đâu, ngày tải, liên kết về trang nguồn và về các bản gốc đã lưu, kèm mã SHA-256 của từng bản gốc để đối chiếu. Ấn \"Đã đối chiếu nguồn\" xuất hiện khi nội dung được trích thẳng từ bản gốc có mã SHA-256. Văn bản chuyển đổi từ bản quét hoặc nhập tay có cảnh báo riêng, hãy đối chiếu kỹ hơn với bản gốc.",
+        "",
+    );
+    sec(
+        &mut s,
+        5,
+        "Sổ ghi",
+        "Bấm \"Thêm vào sổ\" ở kết quả tìm hoặc ở từng điều trong trang văn bản. Nút \"Sổ ghi\" trên đầu trang mở ngăn bên phải: bạn viết ghi chú cho từng mục, bỏ mục không cần, rồi chọn Markdown hoặc Prompt cho AI và chép vào bộ nhớ tạm. Sổ chỉ lưu trong trình duyệt này, không cần tài khoản; đổi máy hoặc xóa dữ liệu trình duyệt thì sẽ không còn.",
+        r#"<div class="hd-demo"><span class="so-add hd-fake"><span>Thêm vào sổ</span></span><span class="so-add hd-fake" aria-hidden="true"><span>Đã trong sổ</span></span></div>"#,
+    );
+    sec(
+        &mut s,
+        6,
+        "Danh mục và Tổng hợp",
+        &format!(
+            "<a href=\"{b}/danh-muc\">Danh mục</a> liệt kê toàn bộ văn bản trong kho, lọc theo loại và năm, tìm theo tên hoặc số hiệu, xem dạng thẻ hoặc bảng. <a href=\"{b}/tong-hop\">Tổng hợp</a> cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào."
+        ),
+        "",
+    );
+    s.push_str(r#"</div><p class="legal">Đây là trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung được trích tự động; khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trong Phiếu nguồn.</p>"#);
+    layout(
+        app,
+        Page {
+            title: "Hướng dẫn sử dụng",
+            q: "",
+            cur: "huong-dan",
             hero: None,
             body: s,
         },

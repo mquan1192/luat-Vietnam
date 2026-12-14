@@ -330,6 +330,10 @@ async fn healthz() -> &'static str {
     "ok"
 }
 
+async fn huong_dan(State(app): St) -> Response {
+    Html(html::huong_dan(&app)).into_response()
+}
+
 async fn not_found(State(app): St) -> Response {
     (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response()
 }
@@ -340,6 +344,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/tim", get(tim))
         .route("/danh-muc", get(danh_muc))
         .route("/tong-hop", get(tong_hop))
+        .route("/huong-dan", get(huong_dan))
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))

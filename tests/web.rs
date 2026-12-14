@@ -242,7 +242,8 @@ fn rebuild_keeps_index_dir() {
 
 /// Chạy router thật trên cổng ngẫu nhiên rồi gọi bằng HTTP (không cần thêm thư viện kiểm thử).
 fn get(base: &str, path: &str) -> reqwest::blocking::Response {
-    let root = fixture(if base.is_empty() { "logo" } else { "logo-base" });
+    let ten = format!("http{}{}", base.len(), path.replace('/', "-"));
+    let root = fixture(&ten);
     let app = std::sync::Arc::new(
         App::load(Config {
             data_root: root.clone(),
@@ -286,4 +287,63 @@ fn logo_route() {
         assert!(body.starts_with("<svg"), "{path}");
         assert!(!body.contains("<script"), "logo không được có script");
     }
+}
+
+#[test]
+fn huong_dan_route() {
+    for (base, path) in [("", "/huong-dan"), ("/luat", "/luat/huong-dan")] {
+        let res = get(base, path);
+        assert_eq!(res.status(), 200, "{path}");
+        let body = res.text().unwrap();
+        assert!(body.contains("<h1>Hướng dẫn sử dụng</h1>"), "{path}");
+        assert!(
+            body.contains("không phải cổng thông tin nhà nước"),
+            "{path}"
+        );
+        // Nút ? ở đầu trang là liên kết thường tới trang này, và có hộp thoại hướng dẫn nhanh.
+        let want =
+            format!(r#"id="helpBtn" href="{base}/huong-dan" aria-label="Hướng dẫn sử dụng""#);
+        assert!(body.contains(&want), "{path}: thiếu nút ?");
+        assert!(body.contains(r#"<dialog id="helpDlg""#));
+    }
+}
+
+#[test]
+fn so_do_van_ban() {
+    let root = fixture("sodo");
+    let app = App::load(Config {
+        data_root: root.clone(),
+        index_dir: root.join(".index"),
+        base: "/luat".into(),
+        goc_base: None,
+    })
+    .unwrap();
+    let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    let nodes = |n: usize| -> Vec<luat::structure::Node> {
+        let mut v = vec![];
+        for i in 1..=n {
+            v.push(
+                serde_json::json!({"kind": "chuong", "so": format!("{i}"), "tieu_de": "QUY ĐỊNH"}),
+            );
+            v.push(serde_json::json!({"kind": "dieu", "so": format!("{i}"), "tieu_de": "Điều mẫu", "noi_dung": ["Nội dung."]}));
+        }
+        v.into_iter()
+            .map(|x| serde_json::from_value(x).unwrap())
+            .collect()
+    };
+    // Hai chương: không vẽ sơ đồ.
+    d.cau_truc = nodes(2);
+    assert!(!html::van_ban(&app, &d).contains(r#"class="sodo""#));
+    // Ba chương: sơ đồ SVG dựng sẵn, mỗi chương là một liên kết tới đúng chỗ.
+    d.cau_truc = nodes(3);
+    let page = html::van_ban(&app, &d);
+    assert!(page.contains(r#"<details class="sodo"><summary>Sơ đồ văn bản</summary>"#));
+    assert!(!page.contains(r#"<details class="sodo" open"#));
+    assert_eq!(page.matches(r##"<a class="sn" href="#m"##).count(), 3);
+    assert!(page.contains("<title>Chương 2. QUY ĐỊNH, 1 điều</title>"));
+    // Trên 24 chương: lưới thẻ thay cho vòng tròn.
+    d.cau_truc = nodes(25);
+    let page = html::van_ban(&app, &d);
+    assert!(page.contains(r#"class="cchips""#) && !page.contains("<svg class=\"sodo-svg\""));
+    let _ = fs::remove_dir_all(&root);
 }
