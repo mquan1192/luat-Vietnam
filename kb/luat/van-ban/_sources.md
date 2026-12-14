@@ -150,7 +150,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 29/2012/QH13](nghi-quyet/29-2012-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-29-2012-qh13-11007.htm> | 2026-12-14 00:03:25 | `14f8b3a77245c77e` |
 | [Nghị quyết 40/2012/QH13](nghi-quyet/40-2012-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-40-2012-qh13-11008.htm> | 2026-12-14 00:03:23 | `9f267f1ee90cb553` |
 | [Nghị quyết 20/2011/QH13](nghi-quyet/20-2011-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-20-2011-qh13-11009.htm> | 2026-12-14 00:03:07 | `1325135e226d0224` |
-| [Nghị quyết 70/2014/QH13](nghi-quyet/70-2014-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-70-2014-qh13-11020.htm> | 2026-12-14 00:01:50 | `9ee0797d2ca48325` |
 | [Chỉ thị 14/CT-TTg](chi-thi/14-ct-ttg-2014.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-14-ct-ttg-11036.htm> | 2026-12-14 00:24:40 | `57a9061673e88783` |
 | [Nghị định 07/2013/NĐ-CP](nghi-dinh/07-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-07-2013-nd-cp-1105.htm> | 2026-12-13 15:19:04 | `9a7e1570601685a7` |
 | [Nghị quyết 66/2013/QH13](nghi-quyet/66-2013-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-66-2013-qh13-11055.htm> | 2026-12-14 00:03:12 | `2324a5c47f98872b` |
@@ -188,8 +187,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 81/2010/NĐ-CP](nghi-dinh/81-2010-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-81-2010-nd-cp-1121.htm> | 2026-12-13 14:36:16 | `56a318edb36ac2d5` |
 | [Nghị quyết 14/2011/QH13](nghi-quyet/14-2011-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-14-2011-qh13-11223.htm> | 2026-12-13 15:23:52 | `609c8be427ea4555` |
 | [Nghị quyết 16/2011/QH13](nghi-quyet/16-2011-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-16-2011-qh13-11224.htm> | 2026-12-14 00:01:46 | `94d47aec7a1b634a` |
-| [Nghị quyết 71/2014/QH13](nghi-quyet/71-2014-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-71-2014-qh13-11225.htm> | 2026-12-14 00:01:41 | `45f9e55b170b5731` |
-| [Nghị quyết 72/2014/QH13](nghi-quyet/72-2014-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-72-2014-qh13-11226.htm> | 2026-12-13 23:59:18 | `5bb62b1e94567a68` |
 | [Nghị định 57/2014/NĐ-CP](nghi-dinh/57-2014-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-57-2014-nd-cp-11227.htm> | 2026-12-13 14:50:48 | `c5d8bffbe30a3aa9` |
 | [Thông tư 56/2014/TT-BTC](thong-tu/56-2014-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2014-tt-btc-11248.htm> | 2026-12-13 15:00:42 | `93d55cc1491baf8b` |
 | [Nghị định 59/2014/NĐ-CP](nghi-dinh/59-2014-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-59-2014-nd-cp-11277.htm> | 2026-12-13 14:50:46 | `23e01c2aba997aad` |
@@ -223,7 +220,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Thông tư 19/2015/TT-BNNPTNT](thong-tu/19-2015-tt-bnnptnt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2015-tt-bnnptnt-11558.htm> | 2026-12-14 00:13:15 | `20071563f24bd6b2` |
 | [Thông tư 97/2011/TT-BTC](thong-tu/97-2011-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-97-2011-tt-btc-11562.htm> | 2026-12-14 00:12:27 | `32c3f34606336054` |
 | [Nghị định 47/2015/NĐ-CP](nghi-dinh/47-2015-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-47-2015-nd-cp-11578.htm> | 2026-12-13 14:40:46 | `cd503fdc1ea44bd3` |
-| [Nghị quyết 74/2014/QH13](nghi-quyet/74-2014-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-74-2014-qh13-11602.htm> | 2026-12-13 23:57:43 | `466680ff545005fb` |
 | [Nghị quyết 75/2014/QH13](nghi-quyet/75-2014-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-75-2014-qh13-11603.htm> | 2026-12-13 23:57:57 | `cd7aaefe96ba727d` |
 | [Thông tư 76/2014/TT-BTC](thong-tu/76-2014-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-76-2014-tt-btc-11620.htm> | 2026-12-13 14:51:45 | `8e3158e029f4072f` |
 | [Luật 56/2014/QH13](luat/56-2014-qh13.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-56-2014-qh13-11629.htm> | 2026-12-13 05:35:59 | `8f9e5e8300b69923` |
@@ -445,7 +441,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Thông tư 158/2011/TT-BTC](thong-tu/158-2011-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-158-2011-tt-btc-13614.htm> | 2026-12-13 15:27:44 | `b1d4dbd980b1d8a2` |
 | [Thông tư 22/2015/TT-BGTVT](thong-tu/22-2015-tt-bgtvt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2015-tt-bgtvt-13627.htm> | 2026-12-13 15:03:10 | `f37105577f9031b3` |
 | [Thông tư 13/2015/TT-BTTTT](thong-tu/13-2015-tt-btttt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2015-tt-btttt-13629.htm> | 2026-12-13 15:03:12 | `c3784b234e41903f` |
-| [Nghị quyết 90/2015/QH13](nghi-quyet/90-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-90-2015-qh13-13632.htm> | 2026-12-13 23:59:14 | `da48c862c650678b` |
 | [Thông tư 27/2015/TT-BTNMT](thong-tu/27-2015-tt-btnmt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2015-tt-btnmt-13638.htm> | 2026-12-13 15:30:54 | `8163327c0b8dced2` |
 | [Quyết định 03/2012/QĐ-TTg](quyet-dinh/03-2012-qd-ttg.md) | <https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2012-qd-ttg-13645.htm> | 2026-12-13 14:39:43 | `e721f56215eaadf0` |
 | [Nghị định 59/2015/NĐ-CP](nghi-dinh/59-2015-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-59-2015-nd-cp-13646.htm> | 2026-12-13 13:57:38 | `911b7ee52d321f1a` |
@@ -544,9 +539,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 111/2014/NĐ-CP](nghi-dinh/111-2014-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2014-nd-cp-14824.htm> | 2026-12-13 14:46:43 | `ea6c3184064430ad` |
 | [Thông tư 41/2014/TT-BNNPTNT](thong-tu/41-2014-tt-bnnptnt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2014-tt-bnnptnt-14825.htm> | 2026-12-13 13:51:49 | `0e9d920bee1463b8` |
 | [Thông tư 43/2014/TT-BNNPTNT](thong-tu/43-2014-tt-bnnptnt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2014-tt-bnnptnt-14826.htm> | 2026-12-13 14:57:51 | `c4e44ebd57469b5b` |
-| [Nghị quyết 89/2015/QH13](nghi-quyet/89-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-89-2015-qh13-14843.htm> | 2026-12-13 23:59:22 | `9682971ed7dd14f8` |
 | [Thông tư liên tịch 05/2012/TTLT-VKSNDTC-TANDTC-BCA-BTP-BQP-BTC-BNNPTNT](thong-tu-lien-tich/05-2012-ttlt-vksndtc-tandtc-bca-btp-bqp-btc-bnnptnt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-05-2012-ttlt-vksndtc-tandtc-bca-btp-bqp-btc-bnnptnt-14847.htm> | 2026-12-13 23:59:02 | `e65ee53f0bf960b1` |
-| [Nghị quyết 96/2015/QH13](nghi-quyet/96-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-96-2015-qh13-14848.htm> | 2026-12-13 23:57:55 | `ea47907638082581` |
 | [Thông tư 96/2015/TT-BTC](thong-tu/96-2015-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-96-2015-tt-btc-14852.htm> | 2026-12-13 05:35:26 | `b0be5bbec461aac3` |
 | [Nghị quyết 51/NQ-CP](nghi-quyet/51-nq-cp-2015.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-51-nq-cp-14854.htm> | 2026-12-13 14:40:04 | `df55797abcfbd2cd` |
 | [Chỉ thị 14/CT-TTg](chi-thi/14-ct-ttg-2015.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-14-ct-ttg-14855.htm> | 2026-12-13 23:55:41 | `25e6d07963d62645` |
@@ -567,8 +560,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Thông tư 88/2015/TT-BTC](thong-tu/88-2015-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-88-2015-tt-btc-14942.htm> | 2026-12-13 15:12:40 | `5c5c90f024db8fe7` |
 | [Thông tư 93/2015/TT-BTC](thong-tu/93-2015-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-93-2015-tt-btc-14943.htm> | 2026-12-13 14:56:11 | `8e98fb2320e5a911` |
 | [Luật 18/2012/QH13](luat/18-2012-qh13.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-18-2012-qh13-1495.htm> | 2026-12-13 05:37:05 | `e58033f9cb285c6f` |
-| [Nghị quyết 94/2015/QH13](nghi-quyet/94-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-94-2015-qh13-14953.htm> | 2026-12-13 23:51:46 | `0e76ad7e8efe11a2` |
-| [Nghị quyết 97/2015/QH13](nghi-quyet/97-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-97-2015-qh13-14954.htm> | 2026-12-13 23:59:00 | `96c29f59c19d0ea8` |
 | [Thông tư 102/2015/TT-BTC](thong-tu/102-2015-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-102-2015-tt-btc-14969.htm> | 2026-12-13 05:36:30 | `8e801007095c7e90` |
 | [Chỉ thị 15/CT-TTg](chi-thi/15-ct-ttg-2015.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-15-ct-ttg-14970.htm> | 2026-12-14 00:01:30 | `a8cee27f6b8628d8` |
 | [Nghị định 99/2010/NĐ-CP](nghi-dinh/99-2010-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-99-2010-nd-cp-1498.htm> | 2026-12-13 14:03:52 | `46d4b691d2499039` |
@@ -597,7 +588,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 61/2015/NĐ-CP](nghi-dinh/61-2015-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-61-2015-nd-cp-15220.htm> | 2026-12-13 14:29:57 | `d41ef0b1eeebbe08` |
 | [Chỉ thị 17/CT-TTg](chi-thi/17-ct-ttg-2015.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-17-ct-ttg-15225.htm> | 2026-12-14 00:23:42 | `aa5e97166fa9e12d` |
 | [Chỉ thị 18/CT-TTg](chi-thi/18-ct-ttg-2015.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-18-ct-ttg-15226.htm> | 2026-12-13 23:59:24 | `02e09cc351fd0f0b` |
-| [Nghị quyết 93/2015/QH13](nghi-quyet/93-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-93-2015-qh13-15230.htm> | 2026-12-13 14:32:29 | `54e71635e4066964` |
 | [Thông tư 11/2015/TT-BKHCN](thong-tu/11-2015-tt-bkhcn.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2015-tt-bkhcn-15233.htm> | 2026-12-13 15:06:46 | `095d7b87f60a4474` |
 | [Thông tư 35/2015/TT-BTNMT](thong-tu/35-2015-tt-btnmt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2015-tt-btnmt-15234.htm> | 2026-12-13 14:42:59 | `d2f93e275894acce` |
 | [Luật 75/2015/QH13](luat/75-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-75-2015-qh13-15259.htm> | 2026-12-13 05:35:18 | `8ae59860dd2d8acf` |
@@ -917,8 +907,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Thông tư 167/2015/TT-BTC](thong-tu/167-2015-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-167-2015-tt-btc-18079.htm> | 2026-12-13 14:55:36 | `78bdef938e12bdab` |
 | [Thông tư 168/2015/TT-BTC](thong-tu/168-2015-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-168-2015-tt-btc-18081.htm> | 2026-12-13 14:55:34 | `ffb1b39c15f15934` |
 | [Thông tư 173/2015/TT-BTC](thong-tu/173-2015-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-173-2015-tt-btc-18087.htm> | 2026-12-13 14:55:32 | `911df749091df620` |
-| [Nghị quyết 98/2015/QH13](nghi-quyet/98-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-98-2015-qh13-18093.htm> | 2026-12-13 14:36:36 | `d7fcdd114c4bb758` |
-| [Nghị quyết 100/2015/QH13](nghi-quyet/100-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-100-2015-qh13-18096.htm> | 2026-12-13 14:02:21 | `4b2a11e7d4fecde1` |
 | [Nghị định 115/2015/NĐ-CP](nghi-dinh/115-2015-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-115-2015-nd-cp-18101.htm> | 2026-12-13 14:29:18 | `861bbd14bdef3d83` |
 | [Nghị định 122/2015/NĐ-CP](nghi-dinh/122-2015-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-122-2015-nd-cp-18102.htm> | 2026-12-13 14:03:07 | `bad670fd4e373cd2` |
 | [Chỉ thị 28/CT-TTg](chi-thi/28-ct-ttg-2015.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-28-ct-ttg-18105.htm> | 2026-12-13 05:35:10 | `abd5365d7205ec49` |
@@ -929,8 +917,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 118/2015/NĐ-CP](nghi-dinh/118-2015-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-118-2015-nd-cp-18123.htm> | 2026-12-13 14:05:16 | `901d9775a6882718` |
 | [Quyết định 58/2015/QĐ-TTg](quyet-dinh/58-2015-qd-ttg.md) | <https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-58-2015-qd-ttg-18135.htm> | 2026-12-13 23:53:26 | `fccfa8c9c32d8374` |
 | [Quyết định 59/2015/QĐ-TTg](quyet-dinh/59-2015-qd-ttg.md) | <https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-59-2015-qd-ttg-18136.htm> | 2026-12-13 23:58:21 | `da3600499d9676b3` |
-| [Nghị quyết 99/2015/QH13](nghi-quyet/99-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-99-2015-qh13-18148.htm> | 2026-12-13 14:27:22 | `2ab3743688aec007` |
-| [Nghị quyết 101/2015/QH13](nghi-quyet/101-2015-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-101-2015-qh13-18149.htm> | 2026-12-13 23:57:07 | `6067808bc9d15483` |
 | [Quyết định 2053/QĐ-TTg](quyet-dinh/2053-qd-ttg.md) | <https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2053-qd-ttg-18151.htm> | 2026-12-13 15:18:49 | `04620f05508d2ff3` |
 | [Chỉ thị 30/CT-TTg](chi-thi/30-ct-ttg-2015.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-30-ct-ttg-18163.htm> | 2026-12-13 15:05:15 | `4e53ee2638a2f70a` |
 | [Thông tư liên tịch 158/2015/TTLT-BTC-BTP](thong-tu-lien-tich/158-2015-ttlt-btc-btp.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-158-2015-ttlt-btc-btp-18205.htm> | 2026-12-13 15:12:33 | `b7f6dc36f426262d` |
@@ -2114,7 +2100,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 155/2017/NĐ-CP](nghi-dinh/155-2017-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-155-2017-nd-cp-25656.htm> | 2026-12-13 13:47:34 | `a179b419c95a0125` |
 | [Nghị định 156/2017/NĐ-CP](nghi-dinh/156-2017-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-156-2017-nd-cp-25689.htm> | 2026-12-13 13:47:22 | `b04ec5a062ff3c48` |
 | [Nghị quyết 44/2010/QH12](nghi-quyet/44-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-44-2010-qh12-2570.htm> | 2026-12-14 00:15:53 | `67d7e8c9a3c7057c` |
-| [Nghị quyết 48/2010/QH12](nghi-quyet/48-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-2010-qh12-2573.htm> | 2026-12-14 00:15:46 | `fc0e1c721655b8bc` |
 | [Nghị định 94/2010/NĐ-CP](nghi-dinh/94-2010-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-94-2010-nd-cp-2575.htm> | 2026-12-13 14:25:02 | `9993e84a045bf72e` |
 | [Nghị định 159/2017/NĐ-CP](nghi-dinh/159-2017-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-159-2017-nd-cp-25760.htm> | 2026-12-13 13:47:07 | `aeb8b49bd8e6089a` |
 | [Nghị định 10/2018/NĐ-CP](nghi-dinh/10-2018-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-10-2018-nd-cp-25762.htm> | 2026-12-13 13:46:06 | `952141b855ecfde1` |
@@ -2468,16 +2453,16 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 73/2018/QH14](nghi-quyet/73-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-2018-qh14-27779.htm> | 2026-12-13 23:42:22 | `f0b6d6825242471f` |
 | [Thông tư 41/2013/TT-BGDĐT](thong-tu/41-2013-tt-bgddt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2013-tt-bgddt-2778.htm> | 2026-12-13 15:19:12 | `7f2d795a5d757c89` |
 | [Nghị quyết 74/2018/QH14](nghi-quyet/74-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-74-2018-qh14-27782.htm> | 2026-12-13 23:42:05 | `2177528d43c57338` |
-| [Nghị quyết 29/2018/QH14](nghi-quyet/29-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-29-2018-qh14-27789.htm> | 2026-12-13 23:42:19 | `21906f9ffaf0e7f8` |
-| [Nghị quyết 30/2018/QH14](nghi-quyet/30-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-30-2018-qh14-27791.htm> | 2026-12-13 23:42:16 | `7486694f8c3e79a4` |
-| [Nghị quyết 31/2018/QH14](nghi-quyet/31-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-2018-qh14-27793.htm> | 2026-12-13 23:42:14 | `5ba4f32908bf1be8` |
-| [Nghị quyết 32/2018/QH14](nghi-quyet/32-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-32-2018-qh14-27796.htm> | 2026-12-13 23:42:12 | `96213a61e7db6743` |
-| [Nghị quyết 33/2018/QH14](nghi-quyet/33-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-33-2018-qh14-27798.htm> | 2026-12-13 23:42:10 | `c853b68941e70c1f` |
-| [Nghị quyết 34/2018/QH14](nghi-quyet/34-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-34-2018-qh14-27800.htm> | 2026-12-13 23:42:07 | `0ae505db7c9a0386` |
-| [Nghị quyết 37/2018/QH14](nghi-quyet/37-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-37-2018-qh14-27804.htm> | 2026-12-13 23:42:03 | `158e348c0bbd427e` |
-| [Nghị quyết 36/2018/QH14](nghi-quyet/36-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-36-2018-qh14-27808.htm> | 2026-12-13 23:42:01 | `5d9f62f854903730` |
+| [Luật 29/2018/QH14](luat/29-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-29-2018-qh14-27789.htm> | 2026-12-13 23:42:19 | `21906f9ffaf0e7f8` |
+| [Luật 30/2018/QH14](luat/30-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-30-2018-qh14-27791.htm> | 2026-12-13 23:42:16 | `7486694f8c3e79a4` |
+| [Luật 31/2018/QH14](luat/31-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-2018-qh14-27793.htm> | 2026-12-13 23:42:14 | `5ba4f32908bf1be8` |
+| [Luật 32/2018/QH14](luat/32-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-32-2018-qh14-27796.htm> | 2026-12-13 23:42:12 | `96213a61e7db6743` |
+| [Luật 33/2018/QH14](luat/33-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-33-2018-qh14-27798.htm> | 2026-12-13 23:42:10 | `c853b68941e70c1f` |
+| [Luật 34/2018/QH14](luat/34-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-34-2018-qh14-27800.htm> | 2026-12-13 23:42:07 | `0ae505db7c9a0386` |
+| [Luật 37/2018/QH14](luat/37-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-37-2018-qh14-27804.htm> | 2026-12-13 23:42:03 | `158e348c0bbd427e` |
+| [Luật 36/2018/QH14](luat/36-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-36-2018-qh14-27808.htm> | 2026-12-13 23:42:01 | `5d9f62f854903730` |
 | [Nghị định 157/2018/NĐ-CP](nghi-dinh/157-2018-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-157-2018-nd-cp-27809.htm> | 2026-12-13 13:38:26 | `bdbb11b5e39e69c5` |
-| [Nghị quyết 35/2018/QH14](nghi-quyet/35-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-2018-qh14-27813.htm> | 2026-12-13 23:41:59 | `1c71bc139f02cd79` |
+| [Luật 35/2018/QH14](luat/35-2018-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-2018-qh14-27813.htm> | 2026-12-13 23:41:59 | `1c71bc139f02cd79` |
 | [Nghị quyết 149/NQ-CP](nghi-quyet/149-nq-cp-2018.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-149-nq-cp-27862.htm> | 2026-12-13 23:41:55 | `bdac63e3a766af60` |
 | [Nghị quyết 150/NQ-CP](nghi-quyet/150-nq-cp-2018.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-150-nq-cp-27886.htm> | 2026-12-13 23:41:52 | `66d0845eafc999a6` |
 | [Nghị định 165/2018/NĐ-CP](nghi-dinh/165-2018-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-165-2018-nd-cp-27911.htm> | 2026-12-13 13:38:09 | `d7835a50b7bc4dcc` |
@@ -2843,18 +2828,18 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 101/2019/QH14](nghi-quyet/101-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-101-2019-qh14-30220.htm> | 2026-12-13 23:35:08 | `723c87d47935868b` |
 | [Nghị định 95/2019/NĐ-CP](nghi-dinh/95-2019-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-95-2019-nd-cp-30221.htm> | 2026-12-13 13:30:56 | `22c665a88097cee4` |
 | [Nghị định 94/2019/NĐ-CP](nghi-dinh/94-2019-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-94-2019-nd-cp-30228.htm> | 2026-12-13 13:30:58 | `703f47c2beaa2a47` |
-| [Nghị quyết 45/2019/QH14](nghi-quyet/45-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-45-2019-qh14-30232.htm> | 2026-12-13 23:36:36 | `23fa2b29654ee314` |
-| [Nghị quyết 46/2019/QH14](nghi-quyet/46-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-46-2019-qh14-30235.htm> | 2026-12-13 23:36:15 | `352ccead957bc0c4` |
-| [Nghị quyết 47/2019/QH14](nghi-quyet/47-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-47-2019-qh14-30237.htm> | 2026-12-13 23:36:04 | `c36ad5fab685a174` |
-| [Nghị quyết 49/2019/QH14](nghi-quyet/49-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-2019-qh14-30239.htm> | 2026-12-13 23:36:02 | `9908343cd7135371` |
+| [Luật 45/2019/QH14](luat/45-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-45-2019-qh14-30232.htm> | 2026-12-13 23:36:36 | `23fa2b29654ee314` |
+| [Luật 46/2019/QH14](luat/46-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-46-2019-qh14-30235.htm> | 2026-12-13 23:36:15 | `352ccead957bc0c4` |
+| [Luật 47/2019/QH14](luat/47-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-47-2019-qh14-30237.htm> | 2026-12-13 23:36:04 | `c36ad5fab685a174` |
+| [Luật 49/2019/QH14](luat/49-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-2019-qh14-30239.htm> | 2026-12-13 23:36:02 | `9908343cd7135371` |
 | [Nghị định 111/2013/NĐ-CP](nghi-dinh/111-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2013-nd-cp-3024.htm> | 2026-12-13 13:52:24 | `931090371856017c` |
-| [Nghị quyết 48/2019/QH14](nghi-quyet/48-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-2019-qh14-30243.htm> | 2026-12-13 23:35:56 | `ecbae142cb350174` |
-| [Nghị quyết 52/2019/QH14](nghi-quyet/52-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-52-2019-qh14-30245.htm> | 2026-12-13 23:35:48 | `4e8838cf708202c1` |
-| [Nghị quyết 55/2019/QH14](nghi-quyet/55-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-55-2019-qh14-30249.htm> | 2026-12-13 23:35:35 | `d6ee2eb848783032` |
-| [Nghị quyết 51/2019/QH14](nghi-quyet/51-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-51-2019-qh14-30252.htm> | 2026-12-13 23:35:46 | `aa3f58ecf1c36c02` |
-| [Nghị quyết 50/2019/QH14](nghi-quyet/50-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-50-2019-qh14-30253.htm> | 2026-12-13 23:35:44 | `9b52e7d7705991d5` |
-| [Nghị quyết 53/2019/QH14](nghi-quyet/53-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-53-2019-qh14-30256.htm> | 2026-12-13 23:35:29 | `df9b018f75b6a3fc` |
-| [Nghị quyết 54/2019/QH14](nghi-quyet/54-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-2019-qh14-30258.htm> | 2026-12-13 23:35:24 | `fc16da4a43489673` |
+| [Luật 48/2019/QH14](luat/48-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-48-2019-qh14-30243.htm> | 2026-12-13 23:35:56 | `ecbae142cb350174` |
+| [Luật 52/2019/QH14](luat/52-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-52-2019-qh14-30245.htm> | 2026-12-13 23:35:48 | `4e8838cf708202c1` |
+| [Luật 55/2019/QH14](luat/55-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-55-2019-qh14-30249.htm> | 2026-12-13 23:35:35 | `d6ee2eb848783032` |
+| [Luật 51/2019/QH14](luat/51-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-51-2019-qh14-30252.htm> | 2026-12-13 23:35:46 | `aa3f58ecf1c36c02` |
+| [Luật 50/2019/QH14](luat/50-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-50-2019-qh14-30253.htm> | 2026-12-13 23:35:44 | `9b52e7d7705991d5` |
+| [Luật 53/2019/QH14](luat/53-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-53-2019-qh14-30256.htm> | 2026-12-13 23:35:29 | `df9b018f75b6a3fc` |
+| [Luật 54/2019/QH14](luat/54-2019-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-2019-qh14-30258.htm> | 2026-12-13 23:35:24 | `fc16da4a43489673` |
 | [Nghị quyết 76/2014/QH13](nghi-quyet/76-2014-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-76-2014-qh13-3026.htm> | 2026-12-14 00:00:22 | `0d0dd502cbc7e1b6` |
 | [Quyết định 2324/QĐ-TTg](quyet-dinh/2324-qd-ttg-2014.md) | <https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2324-qd-ttg-3027.htm> | 2026-12-14 00:01:35 | `4efdf189482b0d5c` |
 | [Nghị định 96/2019/NĐ-CP](nghi-dinh/96-2019-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-96-2019-nd-cp-30272.htm> | 2026-12-13 13:30:53 | `d7cf7fb54327dac6` |
@@ -3365,8 +3350,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 66/2020/QH14](luat/66-2020-qh14.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-66-2020-qh14-32682.htm> | 2026-12-13 05:31:20 | `cd9191b4ce7cfe2a` |
 | [Luật 68/2020/QH14](luat/68-2020-qh14.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-68-2020-qh14-32684.htm> | 2026-12-13 05:31:18 | `4773bbaf8eb5e19c` |
 | [Luật 70/2020/QH14](luat/70-2020-qh14.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-70-2020-qh14-32686.htm> | 2026-12-13 05:31:14 | `10adca86e3d8c991` |
-| [Nghị quyết 67/2020/QH14](nghi-quyet/67-2020-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-67-2020-qh14-32691.htm> | 2026-12-13 23:25:08 | `6c4630394c75997e` |
-| [Nghị quyết 71/2020/QH14](nghi-quyet/71-2020-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-71-2020-qh14-32693.htm> | 2026-12-13 23:24:55 | `83a7eb82bbb63a65` |
+| [Luật 67/2020/QH14](luat/67-2020-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-67-2020-qh14-32691.htm> | 2026-12-13 23:25:08 | `6c4630394c75997e` |
+| [Luật 71/2020/QH14](luat/71-2020-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-71-2020-qh14-32693.htm> | 2026-12-13 23:24:55 | `83a7eb82bbb63a65` |
 | [Nghị định 143/2020/NĐ-CP](nghi-dinh/143-2020-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-143-2020-nd-cp-32694.htm> | 2026-12-13 13:22:28 | `30ee5f11d1033697` |
 | [Nghị quyết 178/NQ-CP](nghi-quyet/178-nq-cp-2020.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-178-nq-cp-32696.htm> | 2026-12-13 23:22:44 | `92b07aba7eb9cd25` |
 | [Luật 69/2020/QH14](luat/69-2020-qh14.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-69-2020-qh14-32699.htm> | 2026-12-13 05:31:06 | `a1bab9938a283525` |
@@ -3588,7 +3573,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 158/2021/QH14](nghi-quyet/158-2021-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-158-2021-qh14-33653.htm> | 2026-12-13 23:17:40 | `b99df4fc6700658e` |
 | [Nghị quyết 159/2021/QH14](nghi-quyet/159-2021-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-159-2021-qh14-33654.htm> | 2026-12-13 23:17:38 | `c0dcc1086d64df7d` |
 | [Nghị quyết 160/2021/QH14](nghi-quyet/160-2021-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-160-2021-qh14-33655.htm> | 2026-12-13 23:17:35 | `d8fe3221846e857c` |
-| [Nghị quyết 73/2021/QH14](nghi-quyet/73-2021-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-2021-qh14-33659.htm> | 2026-12-13 23:18:51 | `1a81f3d26f45efc1` |
+| [Luật 73/2021/QH14](luat/73-2021-qh14.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-73-2021-qh14-33659.htm> | 2026-12-13 23:18:51 | `1a81f3d26f45efc1` |
 | [Nghị định 52/2021/NĐ-CP](nghi-dinh/52-2021-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-52-2021-nd-cp-33660.htm> | 2026-12-13 13:18:01 | `bc5d96f6b5433d98` |
 | [Nghị quyết 1248/NQ-UBTVQH14](nghi-quyet/1248-nq-ubtvqh14-2021.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1248-nq-ubtvqh14-33663.htm> | 2026-12-13 23:17:55 | `de8547b3cad6859a` |
 | [Nghị quyết 1249/NQ-UBTVQH14](nghi-quyet/1249-nq-ubtvqh14-2021.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1249-nq-ubtvqh14-33664.htm> | 2026-12-13 23:17:53 | `54d3eccd89f69171` |
@@ -3727,8 +3712,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 07/2021/UBTVQH15](nghi-quyet/07-2021-ubtvqh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-07-2021-ubtvqh15-34890.htm> | 2026-12-13 23:14:51 | `f57b97104a1bad9c` |
 | [Nghị quyết 08/2021/NQ-UBTVQH15](nghi-quyet/08-2021-nq-ubtvqh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-08-2021-nq-ubtvqh15-34891.htm> | 2026-12-13 23:14:49 | `679daefb1f5f6a12` |
 | [Chỉ thị 33/CT-TTg](chi-thi/33-ct-ttg-2021.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-33-ct-ttg-34903.htm> | 2026-12-14 00:18:32 | `9ea0e114b0dba906` |
-| [Nghị quyết 02/2021/QH15](nghi-quyet/02-2021-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2021-qh15-34906.htm> | 2026-12-13 23:15:22 | `4d226acef11f43e4` |
-| [Nghị quyết 01/2021/QH15](nghi-quyet/01-2021-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2021-qh15-34910.htm> | 2026-12-13 23:15:19 | `243c650a4467972a` |
+| [Luật 02/2021/QH15](luat/02-2021-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-02-2021-qh15-34906.htm> | 2026-12-13 23:15:22 | `4d226acef11f43e4` |
+| [Luật 01/2021/QH15](luat/01-2021-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-01-2021-qh15-34910.htm> | 2026-12-13 23:15:19 | `243c650a4467972a` |
 | [Nghị định 106/2021/NĐ-CP](nghi-dinh/106-2021-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2021-nd-cp-34911.htm> | 2026-12-13 13:15:35 | `c6c41207f1654520` |
 | [Nghị định 104/2021/NĐ-CP](nghi-dinh/104-2021-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-104-2021-nd-cp-34921.htm> | 2026-12-13 13:15:39 | `d63af869cefbc3c4` |
 | [Nghị định 108/2021/NĐ-CP](nghi-dinh/108-2021-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-108-2021-nd-cp-34934.htm> | 2026-12-13 13:15:30 | `976276190be47f01` |
@@ -3840,7 +3825,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 12/NQ-CP](nghi-quyet/12-nq-cp-2022.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-12-nq-cp-36779.htm> | 2026-12-13 23:13:33 | `ef0999f414bcb56f` |
 | [Nghị định 17/2022/NĐ-CP](nghi-dinh/17-2022-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2022-nd-cp-36786.htm> | 2026-12-13 13:10:54 | `67dbb67eefb4c14e` |
 | [Nghị định 120/2011/NĐ-CP](nghi-dinh/120-2011-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-120-2011-nd-cp-3679.htm> | 2026-12-13 14:31:52 | `104c4fba60476b99` |
-| [Nghị quyết 03/2022/QH15](nghi-quyet/03-2022-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-2022-qh15-36795.htm> | 2026-12-13 23:13:48 | `73b1bcf391bc7437` |
+| [Luật 03/2022/QH15](luat/03-2022-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-2022-qh15-36795.htm> | 2026-12-13 23:13:48 | `73b1bcf391bc7437` |
 | [Nghị định 16/2022/NĐ-CP](nghi-dinh/16-2022-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-16-2022-nd-cp-36796.htm> | 2026-12-13 13:11:00 | `194d8ed695b9a66e` |
 | [Nghị định 125/2014/NĐ-CP](nghi-dinh/125-2014-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2014-nd-cp-3681.htm> | 2026-12-13 14:45:30 | `7c19b11e1443a6cc` |
 | [Nghị quyết 15/2022/UBTVQH15](nghi-quyet/15-2022-ubtvqh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-15-2022-ubtvqh15-36831.htm> | 2026-12-13 23:13:23 | `7e7e97b06077e93b` |
@@ -4480,7 +4465,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 03/CT-TTg](chi-thi/03-ct-ttg-2024.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-03-ct-ttg-41308.htm> | 2026-12-14 00:17:26 | `ec45e3d4b27a2d46` |
 | [Văn bản hợp nhất 46/VBHN-VPQH](van-ban-hop-nhat/46-vbhn-vpqh-2023.md) | <https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-46-vbhn-vpqh-41319.htm> | 2026-12-13 05:53:09 | `32b95c397e61d355` |
 | [Nghị định 14/2024/NĐ-CP](nghi-dinh/14-2024-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-14-2024-nd-cp-41321.htm> | 2026-12-13 12:55:58 | `27bc3baf2988958d` |
-| [Nghị quyết 31/2024/QH15](nghi-quyet/31-2024-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-2024-qh15-41329.htm> | 2026-12-13 23:02:42 | `26c5ecef5ef69bda` |
+| [Luật 31/2024/QH15](luat/31-2024-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-31-2024-qh15-41329.htm> | 2026-12-13 23:02:42 | `26c5ecef5ef69bda` |
 | [Luật 32/2024/QH15](luat/32-2024-qh15.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-32-2024-qh15-41339.htm> | 2026-12-13 05:29:15 | `9861eddb1928abeb` |
 | [Quyết định 124/QĐ-TTg](quyet-dinh/124-qd-ttg-2014.md) | <https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-124-qd-ttg-4135.htm> | 2026-12-13 15:32:44 | `c185ea7f20ec3ab8` |
 | [Nghị định 15/2024/NĐ-CP](nghi-dinh/15-2024-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-15-2024-nd-cp-41350.htm> | 2026-12-13 12:55:57 | `595fac4bc5d16ca2` |
@@ -5372,7 +5357,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị quyết 1686/NQ-UBTVQH15](nghi-quyet/1686-nq-ubtvqh15-2025.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1686-nq-ubtvqh15-45142.htm> | 2026-12-13 22:48:31 | `32e5b4fc568829b3` |
 | [Nghị quyết 1687/NQ-UBTVQH15](nghi-quyet/1687-nq-ubtvqh15-2025.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1687-nq-ubtvqh15-45143.htm> | 2026-12-13 22:48:28 | `4ff909900b48be47` |
 | [Nghị quyết 203/2025/QH15](nghi-quyet/203-2025-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-203-2025-qh15-45146.htm> | 2026-12-13 22:48:25 | `ed68b5fbd1098a8e` |
-| [Nghị quyết 72/2025/QH15](nghi-quyet/72-2025-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-72-2025-qh15-45148.htm> | 2026-12-13 22:48:20 | `2e0bf1f51cae8712` |
+| [Luật 72/2025/QH15](luat/72-2025-qh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-72-2025-qh15-45148.htm> | 2026-12-13 22:48:20 | `2e0bf1f51cae8712` |
 | [Nghị quyết 07/2025/UBTVQH15](nghi-quyet/07-2025-ubtvqh15.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-07-2025-ubtvqh15-45153.htm> | 2026-12-13 22:50:09 | `6311c40fd3490207` |
 | [Nghị định 142/2025/NĐ-CP](nghi-dinh/142-2025-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-142-2025-nd-cp-45154.htm> | 2026-12-13 12:38:17 | `19e0c1e42d9b535f` |
 | [Nghị định 148/2025/NĐ-CP](nghi-dinh/148-2025-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-148-2025-nd-cp-45158.htm> | 2026-12-13 12:38:15 | `9949416b4ca79639` |
@@ -6811,8 +6796,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 68/2014/NĐ-CP](nghi-dinh/68-2014-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-68-2014-nd-cp-5327.htm> | 2026-12-13 14:25:50 | `1534c14bb798b4b1` |
 | [Nghị quyết 45/NQ-CP](nghi-quyet/45-nq-cp-2010.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-45-nq-cp-5347.htm> | 2026-12-13 15:22:04 | `f29c9ff7cc6c1878` |
 | [Thông tư 01/2011/TT-BNV](thong-tu/01-2011-tt-bnv.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2011-tt-bnv-535.htm> | 2026-12-14 00:06:40 | `f8508287d3298413` |
-| [Nghị quyết 51/2010/QH12](nghi-quyet/51-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-51-2010-qh12-5353.htm> | 2026-12-14 00:15:00 | `9db40efa825ac747` |
-| [Nghị quyết 52/2010/QH12](nghi-quyet/52-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-52-2010-qh12-5357.htm> | 2026-12-13 15:31:19 | `e3109b90f03bfa41` |
 | [Nghị định 152/2013/NĐ-CP](nghi-dinh/152-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-152-2013-nd-cp-5385.htm> | 2026-12-13 14:39:55 | `380759ebbacae449` |
 | [ 19/2011/QĐ-TTg](khac/19-2011-qd-ttg.md) | <https://congbao.chinhphu.vn/van-ban/so-19-2011-qd-ttg-5389.htm> | 2026-12-13 14:44:31 | `6659c7b0bf1224f8` |
 | [Nghị định 08/2015/NĐ-CP](nghi-dinh/08-2015-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-08-2015-nd-cp-5390.htm> | 2026-12-13 14:01:24 | `0c048253afc0522f` |
@@ -6826,7 +6809,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 09/2015/NĐ-CP](nghi-dinh/09-2015-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-09-2015-nd-cp-5405.htm> | 2026-12-13 14:27:18 | `02197cf4f3592ed1` |
 | [Nghị định 110/2014/NĐ-CP](nghi-dinh/110-2014-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-110-2014-nd-cp-5411.htm> | 2026-12-13 14:46:41 | `9495bd772c8a3d86` |
 | [Luật 48/2014/QH13](luat/48-2014-qh13.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-48-2014-qh13-5414.htm> | 2026-12-13 05:34:34 | `e571ec6bbf8834be` |
-| [Nghị quyết 53/2010/QH12](nghi-quyet/53-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-53-2010-qh12-5425.htm> | 2026-12-14 00:14:49 | `7a63e2466afc646e` |
 | [Nghị định 114/2010/NĐ-CP](nghi-dinh/114-2010-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-114-2010-nd-cp-544.htm> | 2026-12-13 14:40:54 | `45b052e651a38e71` |
 | [Nghị định 54/2013/NĐ-CP](nghi-dinh/54-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-54-2013-nd-cp-5464.htm> | 2026-12-13 13:58:18 | `68ecc916db28d90a` |
 | [Nghị định 55/2013/NĐ-CP](nghi-dinh/55-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-55-2013-nd-cp-5465.htm> | 2026-12-13 13:58:57 | `3d5f89e3a5bb004a` |
@@ -6901,7 +6883,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Thông tư 15/2014/TT-BKHCN](thong-tu/15-2014-tt-bkhcn.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2014-tt-bkhcn-5840.htm> | 2026-12-13 14:52:04 | `2c5f4b9b03eb15a9` |
 | [Thông tư 50/2014/TT-BCT](thong-tu/50-2014-tt-bct.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2014-tt-bct-5841.htm> | 2026-12-13 14:53:59 | `597e43f8fdbffe8c` |
 | [Nghị quyết 35/2012/QH13](nghi-quyet/35-2012-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-35-2012-qh13-5848.htm> | 2026-12-14 00:00:55 | `43c352106f52c35c` |
-| [Nghị quyết 44/2013/QH13](nghi-quyet/44-2013-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-44-2013-qh13-5849.htm> | 2026-12-14 00:04:18 | `5bf408763ee880db` |
 | [Nghị quyết 27/NQ-CP](nghi-quyet/27-nq-cp-2010.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-27-nq-cp-585.htm> | 2026-12-14 00:15:43 | `fe04c400ef5d7349` |
 | [Thông tư liên tịch 05/2013/TTLT-BCA-BQP-B YT-TANDTC- VKSNDTC](thong-tu-lien-tich/05-2013-ttlt-bca-bqp-b-yt-tandtc-vksndtc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-05-2013-ttlt-bca-bqp-b-yt-tandtc-vksndtc-5851.htm> | 2026-12-13 15:16:08 | `4c53a43f0da89c1d` |
 | [Thông tư 08/2013/TT-BLĐTBXH](thong-tu/08-2013-tt-bldtbxh.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2013-tt-bldtbxh-5853.htm> | 2026-12-13 15:16:23 | `b90af4cc38e338e3` |
@@ -6919,9 +6900,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Chỉ thị 03/CT-TTg](chi-thi/03-ct-ttg-2014.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-03-ct-ttg-5936.htm> | 2026-12-14 00:22:54 | `1deeaecf30cefd2d` |
 | [Nghị định 62/2012/NĐ-CP](nghi-dinh/62-2012-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-62-2012-nd-cp-5942.htm> | 2026-12-13 15:22:14 | `ba592a5cc1023eb9` |
 | [Nghị định 208/2013/NĐ-CP](nghi-dinh/208-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-208-2013-nd-cp-597.htm> | 2026-12-13 14:58:02 | `1aa6b4583b601055` |
-| [Nghị quyết 55/2010/QH12](nghi-quyet/55-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-55-2010-qh12-5978.htm> | 2026-12-13 13:59:51 | `5a28157c5e24367d` |
 | [Nghị định 121/2011/NĐ-CP](nghi-dinh/121-2011-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-121-2011-nd-cp-598.htm> | 2026-12-13 14:57:58 | `b7c3a706d8920d99` |
-| [Nghị quyết 57/2010/QH12](nghi-quyet/57-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-57-2010-qh12-5980.htm> | 2026-12-14 00:14:40 | `822a68af8d172c3c` |
 | [Nghị định 92/2013/NĐ-CP](nghi-dinh/92-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-92-2013-nd-cp-599.htm> | 2026-12-13 14:57:20 | `40d5ae7b0e827307` |
 | [Quyết định 79/2010/QĐ-TTg](quyet-dinh/79-2010-qd-ttg.md) | <https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-79-2010-qd-ttg-5993.htm> | 2026-12-13 14:38:17 | `9d35c51416a67ded` |
 | [Luật 46/2010/QH12](luat/46-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-46-2010-qh12-60.htm> | 2026-12-13 05:37:49 | `67347ad04b24eedc` |
@@ -6981,7 +6960,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Luật 32/2013/QH13](luat/32-2013-qh13.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-32-2013-qh13-6394.htm> | 2026-12-13 05:35:28 | `ede0be1327ea3fbe` |
 | [Luật 33/2013/QH13](luat/33-2013-qh13.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-33-2013-qh13-6396.htm> | 2026-12-13 05:36:32 | `3530a90022220ff2` |
 | [Luật 35/2013/QH13](luat/35-2013-qh13.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-35-2013-qh13-6398.htm> | 2026-12-13 05:36:29 | `99ed67dd620236a3` |
-| [Nghị quyết 58/2010/QH12](nghi-quyet/58-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-58-2010-qh12-6407.htm> | 2026-12-14 00:14:38 | `839d909b134cb992` |
 | [Nghị định 211/2013/NĐ-CP](nghi-dinh/211-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-211-2013-nd-cp-641.htm> | 2026-12-13 14:57:38 | `c884e36826c3e76d` |
 | [Thông tư 202/2010/TT-BTC](thong-tu/202-2010-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-202-2010-tt-btc-6421.htm> | 2026-12-13 15:36:06 | `368de3d848743a93` |
 | [Nghị quyết 58/NQ-CP](nghi-quyet/58-nq-cp-2010.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-58-nq-cp-6422.htm> | 2026-12-14 00:12:37 | `5417c31b5b6673d5` |
@@ -7009,7 +6987,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Thông tư 90/2013/TT-BTC](thong-tu/90-2013-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-90-2013-tt-btc-6501.htm> | 2026-12-13 15:18:04 | `9f6fa8f5bcd43c19` |
 | [Chỉ thị 15/CT-TTg](chi-thi/15-ct-ttg-2013.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-15-ct-ttg-6504.htm> | 2026-12-13 15:15:42 | `284761c8f94642eb` |
 | [Nghị định 18/2012/NĐ-CP](nghi-dinh/18-2012-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-18-2012-nd-cp-651.htm> | 2026-12-13 14:29:50 | `3c69d650c3eaa842` |
-| [Nghị quyết 54/2010/QH12](nghi-quyet/54-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-54-2010-qh12-6520.htm> | 2026-12-14 00:14:46 | `fc44f7da41b236cc` |
 | [Nghị định 24/2011/NĐ-CP](nghi-dinh/24-2011-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-24-2011-nd-cp-653.htm> | 2026-12-13 14:42:03 | `8026be552c2fb65b` |
 | [Nghị định 124/2013/NĐ-CP](nghi-dinh/124-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-124-2013-nd-cp-6548.htm> | 2026-12-13 15:04:50 | `27df81513e749ceb` |
 | [Thông tư liên tịch 208/2014/TTLT-BTC-BGDĐT](thong-tu-lien-tich/208-2014-ttlt-btc-bgddt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-208-2014-ttlt-btc-bgddt-6550.htm> | 2026-12-13 15:04:52 | `b47ac2dc00dc5ae2` |
@@ -7196,7 +7173,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Nghị định 14/2011/NĐ-CP](nghi-dinh/14-2011-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-14-2011-nd-cp-7838.htm> | 2026-12-13 15:31:43 | `54e2cf85c1c16895` |
 | [Luật 63/2010/QH12](luat/63-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-63-2010-qh12-7846.htm> | 2026-12-13 05:35:05 | `ffda7ded3b081e57` |
 | [Nghị quyết 1004/2010/UBTVQH12](nghi-quyet/1004-2010-ubtvqh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1004-2010-ubtvqh12-7876.htm> | 2026-12-14 00:14:35 | `84ab8acb45ed50f9` |
-| [Nghị quyết 49/2010/QH12](nghi-quyet/49-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-49-2010-qh12-789.htm> | 2026-12-13 05:35:34 | `f8abf96ccaa5c358` |
 | [Nghị quyết 03/NQ-CP](nghi-quyet/03-nq-cp-2011.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-03-nq-cp-7892.htm> | 2026-12-14 00:11:29 | `56ad7d14d5cee30a` |
 | [Nghị định 03/2013/NĐ-CP](nghi-dinh/03-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-03-2013-nd-cp-790.htm> | 2026-12-13 14:32:45 | `5c347b138fa21362` |
 | [Thông tư 121/2013/TT-BTC](thong-tu/121-2013-tt-btc.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2013-tt-btc-7901.htm> | 2026-12-13 15:34:10 | `6cb32913323b5cb8` |
@@ -7329,7 +7305,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Thông tư 24/2013/TT-BCT](thong-tu/24-2013-tt-bct.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2013-tt-bct-8851.htm> | 2026-12-13 05:37:21 | `8eb1f7f9914250ea` |
 | [Nghị định 40/2011/NĐ-CP](nghi-dinh/40-2011-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-40-2011-nd-cp-8863.htm> | 2026-12-13 15:03:45 | `d424c6bcac2f5dc2` |
 | [Nghị định 41/2012/NĐ-CP](nghi-dinh/41-2012-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-41-2012-nd-cp-887.htm> | 2026-12-13 15:23:18 | `53ad772cc75f201e` |
-| [Nghị quyết 56/2010/QH12](nghi-quyet/56-2010-qh12.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-56-2010-qh12-8882.htm> | 2026-12-14 00:09:54 | `3fde81f985758b56` |
 | [Thông tư 14/2012/TT-BNV](thong-tu/14-2012-tt-bnv.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2012-tt-bnv-889.htm> | 2026-12-13 15:23:22 | `c058f485b3484dbb` |
 | [Thông tư 42/2011/TT-BLĐTBXH](thong-tu/42-2011-tt-bldtbxh.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2011-tt-bldtbxh-8894.htm> | 2026-12-14 00:14:24 | `46c69f9c9e9297b3` |
 | [Thông tư 29/2011/TT-BLĐTBXH](thong-tu/29-2011-tt-bldtbxh.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2011-tt-bldtbxh-8897.htm> | 2026-12-13 14:04:16 | `b829cf9d7e69440b` |
@@ -7429,7 +7404,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Thông tư 45/2013/TT-BNNPTNT](thong-tu/45-2013-tt-bnnptnt.md) | <https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2013-tt-bnnptnt-9515.htm> | 2026-12-13 15:18:31 | `8693416971bfc4ff` |
 | [Luật 21/2012/QH13](luat/21-2012-qh13.md) | <https://congbao.chinhphu.vn/van-ban/luat-so-21-2012-qh13-952.htm> | 2026-12-13 05:35:31 | `8d7024758ae37ecd` |
 | [Công văn 2103/BNN-VP](cong-van/2103-bnn-vp-2011.md) | <https://congbao.chinhphu.vn/van-ban/cong-van-so-2103-bnn-vp-9529.htm> | 2026-12-14 00:13:33 | `1d117717ee116981` |
-| [Nghị quyết 24/2012/QH13](nghi-quyet/24-2012-qh13.md) | <https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-24-2012-qh13-953.htm> | 2026-12-13 15:06:52 | `414d676509d1c8ac` |
 | [Quyết định 66/2013/QĐ-TTg](quyet-dinh/66-2013-qd-ttg.md) | <https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-66-2013-qd-ttg-9531.htm> | 2026-12-13 13:56:23 | `566507644911e62d` |
 | [Nghị định 200/2013/NĐ-CP](nghi-dinh/200-2013-nd-cp.md) | <https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-200-2013-nd-cp-9541.htm> | 2026-12-13 14:58:29 | `d38e7f836d7a8cad` |
 | [Chỉ thị 09/CT-TTg](chi-thi/09-ct-ttg-2014.md) | <https://congbao.chinhphu.vn/van-ban/chi-thi-so-09-ct-ttg-9547.htm> | 2026-12-13 14:57:49 | `d6a7643531b58083` |

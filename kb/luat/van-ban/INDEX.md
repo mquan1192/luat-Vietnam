@@ -10,9 +10,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
-| [Luật](#luat) | 546 |
+| [Luật](#luat) | 574 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2207 |
+| [Nghị quyết](#nghi-quyet) | 2153 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 5 |
 | [Nghị định](#nghi-dinh) | 3642 |
 | [Pháp lệnh](#phap-lenh) | 10 |
@@ -447,6 +447,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [77/2025/QH15](luat/77-2025-qh15.md) | 18/06/2025 | 01/01/2026 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Sử dụng năng lượng tiết kiệm và hiệu quả. |
 | [78/2025/QH15](luat/78-2025-qh15.md) | 18/06/2025 | 01/01/2026 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa. |
 | [76/2025/QH15](luat/76-2025-qh15.md) | 17/06/2025 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Doanh nghiệp. |
+| [72/2025/QH15](luat/72-2025-qh15.md) | 16/06/2025 | 01/01/1900 | QUỐC HỘI | Luật Tổ chức chính quyền địa phương |
 | [73/2025/QH15](luat/73-2025-qh15.md) | 16/06/2025 | 01/01/2026 | QUỐC HỘI | luật Nhà giáo. |
 | [74/2025/QH15](luat/74-2025-qh15.md) | 16/06/2025 | 01/01/2026 | QUỐC HỘI | luật Việc làm. |
 | [75/2025/QH15](luat/75-2025-qh15.md) | 16/06/2025 | 01/01/2026 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Quảng cáo. |
@@ -478,6 +479,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [48/2024/QH15](luat/48-2024-qh15.md) | 26/11/2024 | 01/07/2025 | QUỐC HỘI | luật Thuế giá trị gia tăng. |
 | [45/2024/QH15](luat/45-2024-qh15.md) | 23/11/2024 | 01/07/2025 | QUỐC HỘI | luật Di sản văn hóa. |
 | [44/2024/QH15](luat/44-2024-qh15.md) | 21/11/2024 | 01/07/2025 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Dược. |
+| [31/2024/QH15](luat/31-2024-qh15.md) | 31/07/2024 | 01/08/2024 | QUỐC HỘI | Luật Đất đai |
 | [32/2024/QH15](luat/32-2024-qh15.md) | 01/07/2024 | 01/07/2024 | QUỐC HỘI | luật Các tổ chức tín dụng. |
 | [41/2024/QH15](luat/41-2024-qh15.md) | 29/06/2024 | 29/06/2024 | QUỐC HỘI | luật Bảo hiểm xã hội. |
 | [42/2024/QH15](luat/42-2024-qh15.md) | 29/06/2024 | 01/01/2025 | QUỐC HỘI | luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ. |
@@ -517,7 +519,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [05/2022/QH15](luat/05-2022-qh15.md) | 15/06/2022 | 01/01/2023 | QUỐC HỘI | luật Điện ảnh. |
 | [06/2022/QH15](luat/06-2022-qh15.md) | 15/06/2022 | 01/01/2024 | QUỐC HỘI | luật Thi đua, khen thưởng. |
 | [04/2022/QH15](luat/04-2022-qh15.md) | 14/06/2022 | 01/01/2023 | QUỐC HỘI | luật Cảnh sát cơ động. |
+| [03/2022/QH15](luat/03-2022-qh15.md) | 11/01/2022 | 01/03/2022 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật Nhà ở, Luật Đấu thầu, Luật Điện lực, Luật Doanh nghiệp, Luật Thuế tiêu thụ đặc biệt và Luật Thi hành án dân sự |
+| [01/2021/QH15](luat/01-2021-qh15.md) | 12/11/2021 | 01/01/2022 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều và Phụ lục Danh mục chỉ tiêu thống kê quốc gia của Luật Thống kê |
+| [02/2021/QH15](luat/02-2021-qh15.md) | 12/11/2021 | 01/12/2021 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng hình sự |
+| [73/2021/QH14](luat/73-2021-qh14.md) | 30/03/2021 | 01/01/2022 | QUỐC HỘI | Luật Phòng, chống ma túy |
 | [72/2020/QH14](luat/72-2020-qh14.md) | 17/11/2020 | 01/01/2022 | QUỐC HỘI | luật Bảo vệ môi trường. |
+| [71/2020/QH14](luat/71-2020-qh14.md) | 16/11/2020 | 01/07/2021 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS) |
+| [67/2020/QH14](luat/67-2020-qh14.md) | 13/11/2020 | 01/01/2022 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính |
 | [68/2020/QH14](luat/68-2020-qh14.md) | 13/11/2020 | 01/07/2021 | QUỐC HỘI | luật Cư trú. |
 | [69/2020/QH14](luat/69-2020-qh14.md) | 13/11/2020 | 01/01/2022 | QUỐC HỘI | luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng. |
 | [70/2020/QH14](luat/70-2020-qh14.md) | 13/11/2020 | 01/07/2021 | QUỐC HỘI | luật Thỏa thuận quốc tế. |
@@ -532,6 +540,17 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [57/2020/QH14](luat/57-2020-qh14.md) | 16/06/2020 | 01/01/2021 | QUỐC HỘI | luật Thanh niên. |
 | [58/2020/QH14](luat/58-2020-qh14.md) | 16/06/2020 | 01/01/2021 | QUỐC HỘI | luật Hòa giải, đối thoại tại Tòa án. |
 | [56/2020/QH14](luat/56-2020-qh14.md) | 10/06/2020 | 01/01/2021 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Giám định tư pháp. |
+| [53/2019/QH14](luat/53-2019-qh14.md) | 26/11/2019 | 01/07/2020 | QUỐC HỘI | Luật Lực lượng dự bị động viên |
+| [54/2019/QH14](luat/54-2019-qh14.md) | 26/11/2019 | 01/01/1900 | QUỐC HỘI | Luật Chứng khoán |
+| [55/2019/QH14](luat/55-2019-qh14.md) | 26/11/2019 | 01/07/2020 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Kiểm toán nhà nước |
+| [50/2019/QH14](luat/50-2019-qh14.md) | 25/11/2019 | 10/01/2020 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của luật quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ |
+| [51/2019/QH14](luat/51-2019-qh14.md) | 25/11/2019 | 01/07/2020 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của luật nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam |
+| [52/2019/QH14](luat/52-2019-qh14.md) | 25/11/2019 | 01/07/2020 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Cán bộ, công chức và Luật Viên chức |
+| [47/2019/QH14](luat/47-2019-qh14.md) | 22/11/2019 | 01/07/2020 | QUỐC HỘI | Luật Sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương |
+| [48/2019/QH14](luat/48-2019-qh14.md) | 22/11/2019 | 01/07/2020 | QUỐC HỘI | Luật Dân quân tự vệ |
+| [49/2019/QH14](luat/49-2019-qh14.md) | 22/11/2019 | 01/07/2020 | QUỐC HỘI | Luật Xuất cảnh, nhập cảnh của công dân Việt Nam |
+| [46/2019/QH14](luat/46-2019-qh14.md) | 21/11/2019 | 01/07/2020 | QUỐC HỘI | Luật Thư viện |
+| [45/2019/QH14](luat/45-2019-qh14.md) | 20/11/2019 | 01/01/2021 | QUỐC HỘI | Bộ luật Lao động |
 | [41/2019/QH14](luat/41-2019-qh14.md) | 14/06/2019 | 01/01/1900 | QUỐC HỘI | luật Thi hành án hình sự. |
 | [42/2019/QH14](luat/42-2019-qh14.md) | 14/06/2019 | 01/11/2019 | QUỐC HỘI | luật Sửa đổi, bổ sung một số điều của Luật Kinh doanh bảo hiểm, Luật Sở hữu trí tuệ. |
 | [43/2019/QH14](luat/43-2019-qh14.md) | 14/06/2019 | 01/07/2020 | QUỐC HỘI | luật Giáo dục. |
@@ -539,6 +558,15 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [38/2019/QH14](luat/38-2019-qh14.md) | 13/06/2019 | 01/07/2020 | QUỐC HỘI | luật Quản lý thuế. |
 | [39/2019/QH14](luat/39-2019-qh14.md) | 13/06/2019 | 01/01/2020 | QUỐC HỘI | luật Đầu tư công. |
 | [40/2019/QH14](luat/40-2019-qh14.md) | 13/06/2019 | 01/07/2020 | QUỐC HỘI | luật Kiến trúc. |
+| [35/2018/QH14](luat/35-2018-qh14.md) | 20/11/2018 | 01/01/2019 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của 37 luật có liên quan đến quy hoạch |
+| [36/2018/QH14](luat/36-2018-qh14.md) | 20/11/2018 | 01/07/2019 | QUỐC HỘI | Luật Phòng, chống tham nhũng |
+| [37/2018/QH14](luat/37-2018-qh14.md) | 20/11/2018 | 01/07/2019 | QUỐC HỘI | Luật Công an nhân dân |
+| [30/2018/QH14](luat/30-2018-qh14.md) | 19/11/2018 | 01/07/2019 | QUỐC HỘI | Luật Đặc xá |
+| [31/2018/QH14](luat/31-2018-qh14.md) | 19/11/2018 | 01/01/2020 | QUỐC HỘI | Luật Trồng trọt |
+| [32/2018/QH14](luat/32-2018-qh14.md) | 19/11/2018 | 01/01/2020 | QUỐC HỘI | Luật Chăn nuôi |
+| [33/2018/QH14](luat/33-2018-qh14.md) | 19/11/2018 | 01/07/2019 | QUỐC HỘI | Luật Cảnh sát biển Việt Nam |
+| [34/2018/QH14](luat/34-2018-qh14.md) | 19/11/2018 | 01/07/2019 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của luật giáo dục đại học |
+| [29/2018/QH14](luat/29-2018-qh14.md) | 15/11/2018 | 01/07/2020 | QUỐC HỘI | Luật Bảo vệ bí mật nhà nước |
 | [28/2018/QH14](luat/28-2018-qh14.md) | 15/06/2018 | 01/01/2019 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của 11 luật có liên quan đến quy hoạch. |
 | [26/2018/QH14](luat/26-2018-qh14.md) | 14/06/2018 | 01/01/2019 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Thể dục, thể thao. |
 | [27/2018/QH14](luat/27-2018-qh14.md) | 14/06/2018 | 01/01/2019 | QUỐC HỘI | luật Đo đạc và bản đồ. |
@@ -1270,7 +1298,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [1686/NQ-UBTVQH15](nghi-quyet/1686-nq-ubtvqh15-2025.md) | 16/06/2025 | 01/01/1900 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Thanh Hóa năm 2025. |
 | [1687/NQ-UBTVQH15](nghi-quyet/1687-nq-ubtvqh15-2025.md) | 16/06/2025 | 01/01/1900 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp các đơn vị hành chính cấp xã của tỉnh Vĩnh Long năm 2025. |
 | [203/2025/QH15](nghi-quyet/203-2025-qh15.md) | 16/06/2025 | 01/01/1900 | QUỐC HỘI | sửa đổi, bổ sung một số điều của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam. |
-| [72/2025/QH15](nghi-quyet/72-2025-qh15.md) | 16/06/2025 | 01/01/1900 | QUỐC HỘI | luật Tổ chức chính quyền địa phương. |
 | [173/NQ-CP](nghi-quyet/173-nq-cp-2025.md) | 13/06/2025 | 13/06/2025 | CHÍNH PHỦ | phạm vi, đối tượng tiết kiệm chi thường xuyên dự toán năm 2025. |
 | [202/2025/QH15](nghi-quyet/202-2025-qh15.md) | 12/06/2025 | 12/06/2025 | QUỐC HỘI | về việc sắp xếp đơn vị hành chính cấp tỉnh. |
 | [02/2025/NQ-CP](nghi-quyet/02-2025-nq-cp.md) | 11/06/2025 | 11/06/2025 | CHÍNH PHỦ | về áp dụng cơ chế đặc thù trong khai thác khoáng sản. |
@@ -1567,7 +1594,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [122/NQ-CP](nghi-quyet/122-nq-cp-2024.md) | 08/08/2024 | 08/08/2024 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 7 năm 2024. |
 | [119/NQ-CP](nghi-quyet/119-nq-cp-2024.md) | 07/08/2024 | 07/08/2024 | CHÍNH PHỦ | về phạm vi, đối tượng tiết kiệm 5% chi thường xuyên năm 2024. |
 | [1123/NQ-UBTVQH15](nghi-quyet/1123-nq-ubtvqh15-2024.md) | 31/07/2024 | 31/07/2024 |  | về việc phê chuẩn kết quả bầu Trưởng Đoàn đại biểu Quốc hội khóa XV thành phố Hà Nội. |
-| [31/2024/QH15](nghi-quyet/31-2024-qh15.md) | 31/07/2024 | 01/08/2024 | QUỐC HỘI | quy định kỹ thuật điều tra, đánh giá đất đai; kỹ thuật bảo vệ, cải tạo, phục hồi đất. |
 | [1112/NQ-UBTVQH15](nghi-quyet/1112-nq-ubtvqh15-2024.md) | 24/07/2024 | 01/08/2024 |  | phê chuẩn Phó Chủ nhiệm Ủy ban Văn hóa, Giáo dục của Quốc hội khóa XV. |
 | [1104/NQ-UBTVQH15](nghi-quyet/1104-nq-ubtvqh15-2024.md) | 23/07/2024 | 01/09/2024 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp đơn vị hành chính cấp huyện, cấp xã giai đoạn 2023 - 2025 của tỉnh Nam Định. |
 | [1105/NQ-UBTVQH15](nghi-quyet/1105-nq-ubtvqh15-2024.md) | 23/07/2024 | 01/09/2024 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp đơn vị hành chính cấp xã giai đoạn 2023 - 2025 của tỉnh Sóc Trăng. |
@@ -1812,7 +1838,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [14/2022/UBTVQH15](nghi-quyet/14-2022-ubtvqh15.md) | 18/01/2022 | 18/01/2022 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2022. |
 | [465/NQ-UBTVQH15](nghi-quyet/465-nq-ubtvqh15-2022.md) | 18/01/2022 | 18/01/2022 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc phê chuẩn Ban Thư ký, Quốc hội khóa XV. |
 | [53/QĐ- BGTVT](nghi-quyet/53-qd-bgtvt-2022.md) | 13/01/2022 | 13/01/2022 | BỘ GIAO THÔNG VẬN TẢI | về việc công bố Danh mục văn bản quy phạm pháp luật về giao thông vận tải hết hiệu lực thi hành 06 tháng cuối năm 2021. |
-| [03/2022/QH15](nghi-quyet/03-2022-qh15.md) | 11/01/2022 | 01/03/2022 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật Nhà ở, Luật Đấu thầu, Luật Điện lực, Luật Doanh nghiệp, Luật Thuế tiêu thụ đặc biệt và Luật Thi hành án dân sự. |
 | [43/2022/QH15](nghi-quyet/43-2022-qh15.md) | 11/01/2022 | 11/01/2022 | QUỐC HỘI | về chính sách tài khóa, tiền tệ hỗ trợ Chương trình phục hồi và phát triển kinh tế - xã hội. |
 | [44/2022/QH15](nghi-quyet/44-2022-qh15.md) | 11/01/2022 | 11/01/2022 | QUỐC HỘI | về chủ trương đầu tư Dự án xây dựng công trình đường bộ cao tốc Bắc - Nam phía Đông giai đoạn 2021 - 2025. |
 | [45/2022/QH15](nghi-quyet/45-2022-qh15.md) | 11/01/2022 | 01/03/2022 | QUỐC HỘI | về thí điểm một số cơ chế, chính sách đặc thù phát triển thành phố Cần Thơ. |
@@ -1848,8 +1873,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [40/2021/QH15](nghi-quyet/40-2021-qh15.md) | 13/11/2021 | 13/11/2021 | QUỐC HỘI | về phân bổ ngân sách trung ương năm 2022. |
 | [41/2021/QH15](nghi-quyet/41-2021-qh15.md) | 13/11/2021 | 13/11/2021 | QUỐC HỘI | về hoạt động chất vấn tại kỳ họp thứ 2, Quốc hội khóa XV. |
 | [42/2021/QH15](nghi-quyet/42-2021-qh15.md) | 13/11/2021 | 13/11/2021 | QUỐC HỘI | kỳ họp thứ 2, Quốc hội khóa XV. |
-| [01/2021/QH15](nghi-quyet/01-2021-qh15.md) | 12/11/2021 | 01/01/2022 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều và Phụ lục Danh mục chỉ tiêu thống kê quốc gia của Luật Thống kê. |
-| [02/2021/QH15](nghi-quyet/02-2021-qh15.md) | 12/11/2021 | 01/12/2021 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Bộ luật Tố tụng hình sự. |
 | [31/2021/QH15](nghi-quyet/31-2021-qh15.md) | 12/11/2021 | 12/11/2021 | QUỐC HỘI | về Kế hoạch cơ cấu lại nền kinh tế giai đoạn 2021 - 2025. |
 | [32/2021/QH15](nghi-quyet/32-2021-qh15.md) | 12/11/2021 | 12/11/2021 | QUỐC HỘI | về Kế hoạch phát triển kinh tế - xã hội năm 2022. |
 | [33/2021/QH15](nghi-quyet/33-2021-qh15.md) | 12/11/2021 | 01/01/2022 | QUỐC HỘI | về tổ chức phiên tòa trực tuyến. |
@@ -1931,7 +1954,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [137/2021/QH14](nghi-quyet/137-2021-qh14.md) | 31/03/2021 | 31/03/2021 | QUỐC HỘI | bầu Chủ tịch Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, Chủ tịch Hội đồng bầu cử quốc gia. |
 | [138/2021/QH14](nghi-quyet/138-2021-qh14.md) | 31/03/2021 | 31/03/2021 | QUỐC HỘI | miễn nhiệm một số Phó Chủ tịch Quốc hội khóa XIV. |
 | [136/2021/QH14](nghi-quyet/136-2021-qh14.md) | 30/03/2021 | 30/03/2021 | QUỐC HỘI | miễn nhiệm chức vụ Chủ tịch Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV và chức vụ Chủ tịch Hội đồng bầu cử quốc gia. |
-| [73/2021/QH14](nghi-quyet/73-2021-qh14.md) | 30/03/2021 | 01/01/2022 | QUỐC HỘI | luật Phòng, chống ma túy |
 | [1245/NQ-UBTVQH14](nghi-quyet/1245-nq-ubtvqh14-2021.md) | 29/03/2021 | 29/03/2021 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Tuyên Quang khóa XVIII, nhiệm kỳ 2016 - 2021. |
 | [1246/NQ-UBTVQH14](nghi-quyet/1246-nq-ubtvqh14-2021.md) | 29/03/2021 | 29/03/2021 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Tuyên Quang khóa XVIII, nhiệm kỳ 2016 - 2021. |
 | [1241/NQ-UBTVQH14](nghi-quyet/1241-nq-ubtvqh14-2021.md) | 26/03/2021 | 26/03/2021 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Hải Dương khóa XVI, nhiệm kỳ 2016 - 2021. |
@@ -2077,10 +2099,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [1063/NQ-UBTVQH14](nghi-quyet/1063-nq-ubtvqh14-2020.md) | 16/11/2020 | 01/01/1900 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Quảng Nam khóa IX, nhiệm kỳ 2016 - 2021. |
 | [1064/NQ-UBTVQH14](nghi-quyet/1064-nq-ubtvqh14-2020.md) | 16/11/2020 | 01/01/1900 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả miễn nhiệm chức vụ Phó Chủ tịch Hội đồng nhân dân tỉnh Quảng Nam khóa IX, nhiệm kỳ 2016 - 2021. |
 | [131/2020/QH14](nghi-quyet/131-2020-qh14.md) | 16/11/2020 | 01/01/2021 | QUỐC HỘI | tổ chức chính quyền đô thị tại Thành phố Hồ Chí Minh. |
-| [71/2020/QH14](nghi-quyet/71-2020-qh14.md) | 16/11/2020 | 01/07/2021 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Phòng, chống nhiễm vi rút gây ra hội chứng suy giảm miễn dịch mắc phải ở người (HIV/AIDS). |
 | [129/2020/QH14](nghi-quyet/129-2020-qh14.md) | 13/11/2020 | 01/01/1900 | QUỐC HỘI | về phân bổ ngân sách trung ương năm 2021. |
 | [130/2020/QH14](nghi-quyet/130-2020-qh14.md) | 13/11/2020 | 01/07/2021 | QUỐC HỘI | về tham gia lực lượng gìn giữ hòa bình của Liên hợp quốc. |
-| [67/2020/QH14](nghi-quyet/67-2020-qh14.md) | 13/11/2020 | 01/01/2022 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Xử lý vi phạm hành chính. |
 | [1062/NQ-UBTVQH14](nghi-quyet/1062-nq-ubtvqh14-2020.md) | 12/11/2020 | 01/01/1900 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc phê chuẩn kết quả bầu Phó Trưởng Đoàn đại biểu Quốc hội chuyên trách khóa XIV tỉnh Thái Nguyên. |
 | [126/2020/QH14](nghi-quyet/126-2020-qh14.md) | 12/11/2020 | 12/11/2020 | QUỐC HỘI | phê chuẩn đề nghị của Thủ tướng Chính phủ về việc bổ nhiệm Bộ trưởng Bộ Khoa học và Công nghệ, Bộ trưởng Bộ Y tế, Thống đốc Ngân hàng Nhà nước Việt Nam nhiệm kỳ 2016 - 2021. |
 | [127/2020/QH14](nghi-quyet/127-2020-qh14.md) | 12/11/2020 | 01/01/1900 | QUỐC HỘI | phê chuẩn đề nghị của Chánh án Tòa án nhân dân tối cao về việc bổ nhiệm Thẩm phán Tòa án nhân dân tối cao. |
@@ -2314,25 +2334,15 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [98/2019/QH14](nghi-quyet/98-2019-qh14.md) | 27/11/2019 | 27/11/2019 | QUỐC HỘI | phê chuẩn Hiệp ước bổ sung Hiệp ước Hoạch định biên giới quốc gia năm 1985 và Hiệp ước bổ sung năm 2005 và Nghị định thư phân giới cắm mốc biên giới trên đất liền giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và Vương quốc Campuchia. |
 | [99/2019/QH14](nghi-quyet/99-2019-qh14.md) | 27/11/2019 | 27/11/2019 | QUỐC HỘI | về tiếp tục hoàn thiện, nâng cao hiệu lực, hiệu quả thực hiện chính sách, pháp luật về phòng cháy và chữa cháy. |
 | [108/NQ-CP](nghi-quyet/108-nq-cp-2019.md) | 26/11/2019 | 26/11/2019 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 45-NQ/TW ngày 24 tháng 01 năm 2019 của Bộ Chính trị về xây dựng và phát triển thành phố Hải Phòng đến năm 2030, tầm nhìn đến năm 2045. |
-| [53/2019/QH14](nghi-quyet/53-2019-qh14.md) | 26/11/2019 | 01/07/2020 | QUỐC HỘI | luật Lực lượng dự bị động viên. |
-| [54/2019/QH14](nghi-quyet/54-2019-qh14.md) | 26/11/2019 | 01/01/1900 | QUỐC HỘI | luật Chứng khoán. |
-| [55/2019/QH14](nghi-quyet/55-2019-qh14.md) | 26/11/2019 | 01/07/2020 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Kiểm toán nhà nước. |
 | [93/2019/QH14](nghi-quyet/93-2019-qh14.md) | 26/11/2019 | 26/11/2019 | QUỐC HỘI | về chủ trương đầu tư Dự án Hồ chứa nước Ka Pét, huyện Hàm Thuận Nam, tỉnh Bình Thuận. |
 | [94/2019/QH14](nghi-quyet/94-2019-qh14.md) | 26/11/2019 | 01/07/2020 | QUỐC HỘI | về khoanh nợ tiền thuế, xóa nợ tiền phạt chậm nộp, tiền chậm nộp đối với người nộp thuế không còn khả năng nộp ngân sách nhà nước. |
 | [95/2019/QH14](nghi-quyet/95-2019-qh14.md) | 26/11/2019 | 26/11/2019 | QUỐC HỘI | về Báo cáo nghiên cứu khả thi Dự án đầu tư xây dựng Cảng hàng không quốc tế Long Thành giai đoạn 1. |
-| [50/2019/QH14](nghi-quyet/50-2019-qh14.md) | 25/11/2019 | 10/01/2020 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của luật quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ |
-| [51/2019/QH14](nghi-quyet/51-2019-qh14.md) | 25/11/2019 | 01/07/2020 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của luật nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam. |
-| [52/2019/QH14](nghi-quyet/52-2019-qh14.md) | 25/11/2019 | 01/07/2020 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của Luật Cán bộ, công chức và Luật Viên chức. |
 | [91/2019/QH14](nghi-quyet/91-2019-qh14.md) | 25/11/2019 | 25/11/2019 | QUỐC HỘI | bầu giữ chức vụ Ủy viên Ủy ban Thường vụ Quốc hội khóa XIV. |
 | [92/2019/QH14](nghi-quyet/92-2019-qh14.md) | 25/11/2019 | 25/11/2019 | QUỐC HỘI | bầu giữ chức vụ Chủ nhiệm Ủy ban Pháp luật của Quốc hội khóa XIV. |
-| [47/2019/QH14](nghi-quyet/47-2019-qh14.md) | 22/11/2019 | 01/07/2020 | QUỐC HỘI | luật Sửa đổi, bổ sung một số điều của Luật Tổ chức Chính phủ và Luật Tổ chức chính quyền địa phương. |
-| [48/2019/QH14](nghi-quyet/48-2019-qh14.md) | 22/11/2019 | 01/07/2020 | QUỐC HỘI | luật Dân quân tự vệ. |
-| [49/2019/QH14](nghi-quyet/49-2019-qh14.md) | 22/11/2019 | 01/07/2020 | QUỐC HỘI | luật Xuất cảnh, nhập cảnh của công dân Việt Nam. |
 | [811/NQ-UBTVQH14](nghi-quyet/811-nq-ubtvqh14-2019.md) | 22/11/2019 | 22/11/2019 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả miễn nhiệm Chủ tịch Hội đồng nhân dân tỉnh Bắc Ninh khóa XVIII, nhiệm kỳ 2016 - 2021. |
 | [812/NQ-UBTVQH14](nghi-quyet/812-nq-ubtvqh14-2019.md) | 22/11/2019 | 22/11/2019 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả bầu Chủ tịch Hội đồng nhân dân tỉnh Bắc Ninh khóa XVIII, nhiệm kỳ 2016 - 2021. |
 | [89/2019/QH14](nghi-quyet/89-2019-qh14.md) | 22/11/2019 | 22/11/2019 | QUỐC HỘI | miễn nhiệm chức vụ Ủy viên Ủy ban Thường vụ Quốc hội, Chủ nhiệm Ủy ban Pháp luật của Quốc hội khóa XIV. |
 | [90/2019/QH14](nghi-quyet/90-2019-qh14.md) | 22/11/2019 | 22/11/2019 | QUỐC HỘI | phê chuẩn đề nghị của Thủ tướng Chính phủ về việc miễn nhiệm chức vụ Bộ trưởng Bộ Y tế. |
-| [46/2019/QH14](nghi-quyet/46-2019-qh14.md) | 21/11/2019 | 01/07/2020 | QUỐC HỘI | luật Thư viện. |
 | [813/NQ-UBTVQH14](nghi-quyet/813-nq-ubtvqh14-2019.md) | 21/11/2019 | 01/01/2020 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Bắc Giang. |
 | [814/NQ-UBTVQH14](nghi-quyet/814-nq-ubtvqh14-2019.md) | 21/11/2019 | 01/01/2020 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Thái Nguyên. |
 | [815/NQ-UBTVQH14](nghi-quyet/815-nq-ubtvqh14-2019.md) | 21/11/2019 | 01/01/2020 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp các đơn vị hành chính cấp huyện, cấp xã thuộc tỉnh Điện Biên. |
@@ -2340,7 +2350,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [817/NQ-UBTVQH14](nghi-quyet/817-nq-ubtvqh14-2019.md) | 21/11/2019 | 01/01/2020 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp đơn vị hành chính cấp xã thuộc tỉnh Phú Yên. |
 | [818/NQ-UBTVQH14](nghi-quyet/818-nq-ubtvqh14-2019.md) | 21/11/2019 | 01/01/2020 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Lạng Sơn. |
 | [819/NQ-UBTVQH14](nghi-quyet/819-nq-ubtvqh14-2019.md) | 21/11/2019 | 01/01/2020 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về việc sắp xếp các đơn vị hành chính cấp xã thuộc tỉnh Hà Tĩnh. |
-| [45/2019/QH14](nghi-quyet/45-2019-qh14.md) | 20/11/2019 | 01/01/2021 | QUỐC HỘI | bộ luật Lao động. |
 | [810/NQ-UBTVQH14](nghi-quyet/810-nq-ubtvqh14-2019.md) | 19/11/2019 | 19/11/2019 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Quảng Ngãi khóa XII, nhiệm kỳ 2016 - 2021. |
 | [88/2019/QH14](nghi-quyet/88-2019-qh14.md) | 18/11/2019 | 18/11/2019 | QUỐC HỘI | phê duyệt Đề án tổng thể phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2021 - 2030. |
 | [102/NQ-CP](nghi-quyet/102-nq-cp-2019.md) | 14/11/2019 | 14/11/2019 | CHÍNH PHỦ | về việc thí điểm thành lập Ban Quản lý Khu kinh tế Vân Đồn trực thuộc Ủy ban nhân dân tỉnh Quảng Ninh. |
@@ -2456,16 +2465,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [149/NQ-CP](nghi-quyet/149-nq-cp-2018.md) | 13/12/2018 | 01/01/1900 | CHÍNH PHỦ | về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Bình Phước. |
 | [150/NQ-CP](nghi-quyet/150-nq-cp-2018.md) | 13/12/2018 | 13/12/2018 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 11 năm 2018. |
 | [613/2018/UBTVQH14](nghi-quyet/613-2018-ubtvqh14.md) | 13/12/2018 | 13/12/2018 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2019. |
-| [35/2018/QH14](nghi-quyet/35-2018-qh14.md) | 20/11/2018 | 01/01/2019 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của 37 luật có liên quan đến quy hoạch. |
-| [36/2018/QH14](nghi-quyet/36-2018-qh14.md) | 20/11/2018 | 01/07/2019 | QUỐC HỘI | luật Phòng, chống tham nhũng |
-| [37/2018/QH14](nghi-quyet/37-2018-qh14.md) | 20/11/2018 | 01/07/2019 | QUỐC HỘI | luật Công an nhân dân. |
 | [74/2018/QH14](nghi-quyet/74-2018-qh14.md) | 20/11/2018 | 01/01/1900 | QUỐC HỘI | kỳ họp thứ 6, Quốc hội khóa XIV. |
-| [30/2018/QH14](nghi-quyet/30-2018-qh14.md) | 19/11/2018 | 01/07/2019 | QUỐC HỘI | luật Đặc xá. |
-| [31/2018/QH14](nghi-quyet/31-2018-qh14.md) | 19/11/2018 | 01/01/2020 | QUỐC HỘI | luật Trồng trọt. |
-| [32/2018/QH14](nghi-quyet/32-2018-qh14.md) | 19/11/2018 | 01/01/2020 | QUỐC HỘI | luật Chăn nuôi. |
-| [33/2018/QH14](nghi-quyet/33-2018-qh14.md) | 19/11/2018 | 01/07/2019 | QUỐC HỘI | luật Cảnh sát biển Việt Nam. |
-| [34/2018/QH14](nghi-quyet/34-2018-qh14.md) | 19/11/2018 | 01/07/2019 | QUỐC HỘI | luật sửa đổi, bổ sung một số điều của luật giáo dục đại học. |
-| [29/2018/QH14](nghi-quyet/29-2018-qh14.md) | 15/11/2018 | 01/07/2020 | QUỐC HỘI | luật Bảo vệ bí mật nhà nước. |
 | [143/NQ-CP](nghi-quyet/143-nq-cp-2018.md) | 14/11/2018 | 14/11/2018 | CHÍNH PHỦ | về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Quảng Ngãi. |
 | [144/NQ-CP](nghi-quyet/144-nq-cp-2018.md) | 14/11/2018 | 14/11/2018 | CHÍNH PHỦ | về điều chỉnh quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất kỳ cuối (2016 - 2020) tỉnh Quảng Trị. |
 | [73/2018/QH14](nghi-quyet/73-2018-qh14.md) | 14/11/2018 | 01/01/1900 | QUỐC HỘI | về phân bổ ngân sách trung ương năm 2019. |
@@ -2780,10 +2780,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [105/2015/QH13](nghi-quyet/105-2015-qh13.md) | 25/11/2015 | 25/11/2015 | QUỐC HỘI | về ngày bầu cử đại biểu Quốc hội khóa XIV và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2016 - 2021; thành lập Hội đồng bầu cử quốc gia. |
 | [106/2015/QH13](nghi-quyet/106-2015-qh13.md) | 25/11/2015 | 01/01/2016 | QUỐC HỘI | về việc bầu Tổng thư ký Quốc hội, nhiệm kỳ Quốc hội khóa XIII. |
 | [102/2015/QH13](nghi-quyet/102-2015-qh13.md) | 24/11/2015 | 01/01/2016 | CHỦ TỊCH NƯỚC - QUỐC HỘI | ban hành nội quy kỳ họp Quốc hội. |
-| [101/2015/QH13](nghi-quyet/101-2015-qh13.md) | 14/11/2015 | 14/11/2015 | QUỐC HỘI | về phân bổ ngân sách trung ương năm 2016. |
-| [100/2015/QH13](nghi-quyet/100-2015-qh13.md) | 12/11/2015 | 12/11/2015 | QUỐC HỘI | phê duyệt chủ trương đầu tư các Chương trình mục tiêu quốc gia giai đoạn 2016 - 2020. |
-| [99/2015/QH13](nghi-quyet/99-2015-qh13.md) | 11/11/2015 | 11/11/2015 | QUỐC HỘI | về dự toán ngân sách nhà nước năm 2016. |
-| [98/2015/QH13](nghi-quyet/98-2015-qh13.md) | 10/11/2015 | 10/11/2015 | QUỐC HỘI | về Kế hoạch phát triển kinh tế - xã hội năm 2016. |
 | [79/NQ-CP](nghi-quyet/79-nq-cp-2015.md) | 04/11/2015 | 04/11/2015 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 10 năm 2015. |
 | [03/2015/NQ-HĐTP](nghi-quyet/03-2015-nq-hdtp.md) | 28/10/2015 | 16/12/2015 | HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO | về quy trình lựa chọn, công bố và áp dụng án lệ. |
 | [1050/2015/UBTVQH13](nghi-quyet/1050-2015-ubtvqh13.md) | 09/10/2015 | 01/01/2016 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Viện nghiên cứu lập pháp. |
@@ -2795,14 +2791,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [54/NQ-CP](nghi-quyet/54-nq-cp-2015.md) | 30/07/2015 | 30/07/2015 | CHÍNH PHỦ | về việc phân công Phó Thủ tướng Chính phủ Nguyễn Xuân Phúc thay mặt Chính phủ chủ trì xét duyệt hồ sơ đề nghị đặc xá trong trường hợp đặc biệt năm 2015. |
 | [973/2015/UBTVQH13](nghi-quyet/973-2015-ubtvqh13.md) | 14/07/2015 | 14/07/2015 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | về sửa đổi, bổ sung bảng phụ cấp chức vụ đối với cán bộ lãnh đạo của Nhà nước và đại biểu Quốc hội hoạt động chuyên trách, bảng lương chuyên môn, nghiệp vụ ngành Tòa án, ngành Kiểm sát ban hành kèm theo Nghị quyết số 730/2004/NQ-UBTVQH11 ngày 30 tháng 9 năm 2004 của Ủy ban thường vụ Quốc hội; sửa đổi, bổ sung Nghị quyết số 522b/NQ-UBTVQH13 ngày 16 tháng 8 năm 2012 của Ủy ban thường vụ Quốc hội về trang phục đối với cán bộ, công chức, viên chức ngành kiểm sát và giấy chứng minh kiểm sát viên. |
 | [51/NQ-CP](nghi-quyet/51-nq-cp-2015.md) | 02/07/2015 |  | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 6 năm 2015. |
-| [96/2015/QH13](nghi-quyet/96-2015-qh13.md) | 26/06/2015 | 26/06/2015 | QUỐC HỘI | về tăng cường các biện pháp phòng, chống oan, sai và bảo đảm bồi thường cho người bị thiệt hại trong hoạt động tố tụng hình sự. |
-| [97/2015/QH13](nghi-quyet/97-2015-qh13.md) | 26/06/2015 | 26/06/2015 | QUỐC HỘI | về chất vấn và trả lời chất vấn tại kỳ họp thứ 9, Quốc hội khóa XIII. |
-| [94/2015/QH13](nghi-quyet/94-2015-qh13.md) | 25/06/2015 | 25/06/2015 | QUỐC HỘI | về chủ trương đầu tư Dự án Cảng hàng không quốc tế Long Thành. |
-| [93/2015/QH13](nghi-quyet/93-2015-qh13.md) | 22/06/2015 | 01/01/2016 | QUỐC HỘI - CHỦ TỊCH NƯỚC | về việc thực hiện chính sách hưởng bảo hiểm xã hội một lần đối với người lao động. |
 | [46/NQ-CP](nghi-quyet/46-nq-cp-2015.md) | 18/06/2015 | 18/06/2015 | CHÍNH PHỦ | về việc miễn thị thực có thời hạn đối với công dân các nước: Vương quốc Anh, Cộng hòa Pháp, Cộng hòa Liên bang Đức, Vương quốc Tây Ban Nha, Cộng hòa I-ta-li-a. |
-| [90/2015/QH13](nghi-quyet/90-2015-qh13.md) | 10/06/2015 | 10/06/2015 | QUỐC HỘI | phê chuẩn quyết toán ngân sách nhà nước năm 2013. |
 | [41/NQ-CP](nghi-quyet/41-nq-cp-2015.md) | 09/06/2015 |  | CHÍNH PHỦ | về việc đẩy mạnh công tác đấu tranh chống buôn lậu, gian lận thương mại và hàng giả trong tình hình mới. |
-| [89/2015/QH13](nghi-quyet/89-2015-qh13.md) | 09/06/2015 | 09/06/2015 | QUỐC HỘI | điều chỉnh Chương trình xây dựng luật, pháp lệnh nhiệm kỳ Quốc hội khóa XIII, năm 2015 và Chương trình xây dựng luật, pháp lệnh năm 2016. |
 | [39/NQ-CP](nghi-quyet/39-nq-cp-2015.md) | 01/06/2015 | 01/06/2015 | CHÍNH PHỦ | về việc miễn thị thực có thời hạn đối với công dân nước Cộng hòa Bê-la-rút. |
 | [40/NQ-CP](nghi-quyet/40-nq-cp-2015.md) | 01/06/2015 | 01/06/2015 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 5 năm 2015. |
 | [929/2015/UBTVQH13](nghi-quyet/929-2015-ubtvqh13.md) | 14/05/2015 | 14/05/2015 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | ban hành quy chế hoạt động của hội đồng tuyển chọn, giám sát thẩm phán quốc gia. |
@@ -2845,15 +2835,11 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [53/NQ-CP](nghi-quyet/53-nq-cp-2014.md) | 29/07/2014 | 29/07/2014 | CHÍNH PHỦ | phiên họp Chính phủ chuyên đề xây dựng pháp luật tháng 7 năm 2014. |
 | [49/NQ-CP](nghi-quyet/49-nq-cp-2014.md) | 10/07/2014 | 10/07/2014 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ tiếp tục thực hiện Nghị quyết Hội nghị lần thứ 4 Ban Chấp hành Trung ương Đảng Khóa X về một số chủ trương, chính sách lớn để nền kinh tế phát triển nhanh và bền vững khi Việt Nam là thành viên của Tổ chức Thương mại thế giới. |
 | [47/NQ-CP](nghi-quyet/47-nq-cp-2014.md) | 08/07/2014 | 08/07/2014 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 6 năm 2014. |
-| [74/2014/QH13](nghi-quyet/74-2014-qh13.md) | 24/06/2014 | 24/06/2014 | QUỐC HỘI | về chương trình hoạt động giám sát của Quốc hội năm 2015. |
 | [75/2014/QH13](nghi-quyet/75-2014-qh13.md) | 24/06/2014 | 24/06/2014 | QUỐC HỘI | về chất vấn và trả lời chất vấn tại kỳ họp thứ 7, Quốc hội khóa XIII. |
 | [76/2014/QH13](nghi-quyet/76-2014-qh13.md) | 24/06/2014 | 24/06/2014 | QUỐC HỘI | đẩy mạnh thực hiện mục tiêu giảm nghèo bền vững đến năm 2020. |
 | [44/NQ-CP](nghi-quyet/44-nq-cp-2014.md) | 09/06/2014 | 09/06/2014 | CHÍNH PHỦ | ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 29-NQ/TW ngày 04 tháng 11 năm 2013 Hội nghị lần thứ tám Ban Chấp hành Trung ương khóa XI về đổi mới căn bản, toàn diện giáo dục và đào tạo, đáp ứng yêu cầu công nghiệp hóa, hiện đại hóa trong điều kiện kinh tế thị trường định hướng xã hội chủ nghĩa và hội nhập quốc tế. |
-| [71/2014/QH13](nghi-quyet/71-2014-qh13.md) | 09/06/2014 | 09/06/2014 | QUỐC HỘI | phê chuẩn quyết toán ngân sách nhà nước năm 2012. |
-| [72/2014/QH13](nghi-quyet/72-2014-qh13.md) | 09/06/2014 | 09/06/2014 | QUỐC HỘI | về phân bổ, sử dụng nguồn tăng bội chi ngân sách nhà nước và giảm chi ngân sách trung ương năm 2013. |
 | [43/NQ-CP](nghi-quyet/43-nq-cp-2014.md) | 06/06/2014 | 06/06/2014 | CHÍNH PHỦ | về một số nhiệm vụ trọng tâm cải cách thủ tục hành chính trong hình thành và thực hiện dự án đầu tư có sử dụng đất để cải thiện môi trường kinh doanh.q |
 | [35/NQ-CP](nghi-quyet/35-nq-cp-2014.md) | 03/06/2014 | 03/06/2014 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 5 năm 2014. |
-| [70/2014/QH13](nghi-quyet/70-2014-qh13.md) | 30/05/2014 | 30/05/2014 | QUỐC HỘI | điều chỉnh Chương trình xây dựng luật, pháp lệnh nhiệm kỳ Quốc hội khóa XIII, năm 2014 và Chương trình xây dựng luật, pháp lệnh năm 2015. |
 | [759/2014/UBTVQH13](nghi-quyet/759-2014-ubtvqh13.md) | 15/05/2014 | 01/07/2014 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quy định chi tiết về hoạt động tiếp công dân của các cơ quan của Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân và đại biểu Hội đồng nhân dân các cấp. |
 | [29/NQ-CP](nghi-quyet/29-nq-cp-2014.md) | 02/05/2014 | 02/05/2014 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 4 năm 2014. |
 | [23/NQ-CP](nghi-quyet/23-nq-cp-2014.md) | 04/04/2014 |  | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 3 năm 2014. |
@@ -2917,7 +2903,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [49/2013/QH13](nghi-quyet/49-2013-qh13.md) | 21/06/2013 | 01/10/2013 | CHỦ TỊCH NƯỚC - QUỐC HỘI | Nghị quyết kéo dài thời hạn sử dụng đất trồng cây hàng năm, đất nuôi trồng thủy sản đất làm muối của hộ gia đình, cá nhân. |
 | [79/NQ-CP](nghi-quyet/79-nq-cp-2013.md) | 20/06/2013 | 20/06/2013 | CHÍNH PHỦ | về thực hiện thí điểm biện pháp bình ổn giá dịch vụ xếp dỡ container khu vực cảng biển nước sâu Cái Mép - Thị Vải, tỉnh Bà Rịa - Vũng Tàu. |
 | [76/NQ-CP](nghi-quyet/76-nq-cp-2013.md) | 13/06/2013 | 13/06/2013 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị quyết số 30c/NQ-CP ngày 08 tháng 11 năm 2011 của Chính phủ ban hành Chương trình tổng thể cải cách hành chính nhà nước giai đoạn 2011 - 2020. |
-| [44/2013/QH13](nghi-quyet/44-2013-qh13.md) | 11/06/2013 | 11/06/2013 | QUỐC HỘI | xác nhận kết quả lấy phiếu tín nhiệm đối với người giữ chức vụ do Quốc hội bầu hoặc phê chuẩn. |
 | [72/NQ-CP](nghi-quyet/72-nq-cp-2013.md) | 10/06/2013 | 10/06/2013 | CHÍNH PHỦ | về việc điều chỉnh địa giới hành chính huyện Mộc Châu để thành lập huyện Vân Hồ thuộc tỉnh Sơn La. |
 | [68/NQ-CP](nghi-quyet/68-nq-cp-2013.md) | 04/06/2013 |  | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 5 năm 2013. |
 | [65/NQ-CP](nghi-quyet/65-nq-cp-2013.md) | 30/05/2013 | 30/05/2013 | CHÍNH PHỦ | về quy hoạch sử dụng đất đến năm 2020 và kế hoạch sử dụng đất 5 năm kỳ đầu (2011 - 2015) tỉnh Lào Cai. |
@@ -2983,7 +2968,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [26/NQ-CP](nghi-quyet/26-nq-cp-2012.md) | 09/07/2012 | 09/07/2012 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 6 năm 2012. |
 | [27/NQ-CP](nghi-quyet/27-nq-cp-2012.md) | 09/07/2012 | 09/07/2012 | CHÍNH PHỦ | về việc thành lập các phường: Hòa Chung, Duyệt Trung thuộc thị xã Cao Bằng, tỉnh Cao Bằng. |
 | [29/2012/QH13](nghi-quyet/29-2012-qh13.md) | 21/06/2012 | 21/06/2012 | CHỦ TỊCH NƯỚC | về ban hành một số chính sách thuế nhằm tháo gỡ khó khăn cho tổ chức và cá nhân. |
-| [24/2012/QH13](nghi-quyet/24-2012-qh13.md) | 20/06/2012 | 20/06/2012 | QUỐC HỘI | về việc thi hành Luật Xử lý vi phạm hành chính. |
 | [01/2012/NQ-HĐTP](nghi-quyet/01-2012-nq-hdtp.md) | 13/06/2012 | 28/07/2012 | HỘI ĐỒNG THẨM PHÁN TÒA ÁN NHÂN DÂN TỐI CAO | hướng dẫn áp dụng một số quy định của pháp luật về án phí, lệ phí Tòa án. |
 | [15/NQ-CP](nghi-quyet/15-nq-cp-2012.md) | 08/06/2012 | 08/06/2012 | CHÍNH PHỦ | về Chương trình hành động của Chính phủ thực hiện Nghị quyết số 12-NQ/TW ngày 16 tháng 01 năm 2012 của Hội nghị lần thứ tư Ban Chấp hành Trung ương Đảng (khóa XI) "Một số vấn đề cấp bách về xây dựng Đảng hiện nay". |
 | [16/NQ-CP](nghi-quyet/16-nq-cp-2012.md) | 08/06/2012 | 08/06/2012 | CHÍNH PHỦ | ban hành Chương trình hành động thực hiện Nghị quyết số 13-NQ/T.Ư ngày 16 tháng 01 năm 2012 của Ban Chấp hành Trung ương về xây dựng kết cấu hạ tầng đồng bộ nhằm đưa nước ta cơ bản trở thành nước công nghiệp theo hướng hiện đại vào năm 2020. |
@@ -3080,17 +3064,9 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [46/NQ-CP](nghi-quyet/46-nq-cp-2010.md) | 07/12/2010 | 07/12/2010 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 11 năm 2010. |
 | [47/NQ-CP](nghi-quyet/47-nq-cp-2010.md) | 07/12/2010 | 07/12/2010 | CHÍNH PHỦ | về việc thành lập thị trấn Yên Bình - thị trấn huyện lỵ huyện Quang Bình, tỉnh Hà Giang. |
 | [1004/2010/UBTVQH12](nghi-quyet/1004-2010-ubtvqh12.md) | 03/12/2010 | 01/01/2011 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | sửa đổi, bổ sung một số điều Nghị quyết của Ủy ban thường vụ Quốc hội về việc thành lập cơ quan Điều tra hình sự, cơ quan An ninh điều tra quân khu và tương đương, cơ quan điều tra hình sự khu vực. |
-| [57/2010/QH12](nghi-quyet/57-2010-qh12.md) | 26/11/2010 | 26/11/2010 | QUỐC HỘI | về kết quả giám sát việc thực hiện cải cách thủ tục hành chính trong một số lĩnh vưc liên quan trực tiếp đến công dân và doanh nghiêp theo chương trình tổng thể cải cách hành chính nhà nước giai đoạn 2001 -2010. |
-| [58/2010/QH12](nghi-quyet/58-2010-qh12.md) | 26/11/2010 | 26/11/2010 | QUỐC HỘI | về việc thực hiện Nghị quyết số 07/1997/QH10 và Nghị quyết số 44/2005/QH11 về dự án nhà máy lọc dầu số 1 Dung Quất. |
-| [55/2010/QH12](nghi-quyet/55-2010-qh12.md) | 24/11/2010 | 01/01/2011 | QUỐC HỘI | về miễn, giảm thuế sử dụng đất nông nghiệp. |
-| [56/2010/QH12](nghi-quyet/56-2010-qh12.md) | 24/11/2010 | 24/11/2010 | QUỐC HỘI | về việc thi hành Luật Tố tụng hành chính. |
-| [54/2010/QH12](nghi-quyet/54-2010-qh12.md) | 17/11/2010 | 17/11/2010 | QUỐC HỘI | về chương trình hoạt động giám sát của Quốc hội năm 2011. |
 | [45/NQ-CP](nghi-quyet/45-nq-cp-2010.md) | 16/11/2010 | 16/11/2010 | CHÍNH PHỦ | về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Giao thông vận tải. |
-| [53/2010/QH12](nghi-quyet/53-2010-qh12.md) | 15/11/2010 | 15/11/2010 | QUỐC HỘI | về phân bổ ngân sách trung ương năm 2011. |
-| [52/2010/QH12](nghi-quyet/52-2010-qh12.md) | 10/11/2010 | 10/11/2010 | QUỐC HỘI | về dự toán ngân sách nhà nước năm 2011. |
 | [43/NQ-CP](nghi-quyet/43-nq-cp-2010.md) | 09/11/2010 | 09/11/2010 | CHÍNH PHỦ | về việc điều chỉnh địa giới hành chính xã, thành lập thị trấn Mường Khương - thị trấn huyện lỵ huyện Mường Khương, tỉnh Lào Cai. |
 | [44/NQ-CP](nghi-quyet/44-nq-cp-2010.md) | 09/11/2010 | 09/11/2010 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 10 năm 2010. |
-| [51/2010/QH12](nghi-quyet/51-2010-qh12.md) | 08/11/2010 | 08/11/2010 | QUỐC HỘI | về kế hoạch phát triển kinh tế - xã hội năm 2011. |
 | [42/NQ-CP](nghi-quyet/42-nq-cp-2010.md) | 01/11/2010 | 01/11/2010 | CHÍNH PHỦ | về việc điều chỉnh mở rộng địa giới hành chính thị xã Cao Bằng, thị trấn Quảng Uyên; thành lập các phường thuộc thị xã Cao Bằng, tỉnh Cao Bằng. |
 | [40/NQ-CP](nghi-quyet/40-nq-cp-2010.md) | 25/10/2010 | 25/10/2010 | CHÍNH PHỦ | về việc thành lập thị trấn Thanh Thủy thuộc huyện Thanh Thủy tỉnh Phú Thọ. |
 | [41/NQ-CP](nghi-quyet/41-nq-cp-2010.md) | 25/10/2010 | 25/10/2010 | CHÍNH PHỦ | về việc thành lập thị xã Ninh Hòa và thành lập các phường thuộc thị xã Ninh Hòa, tỉnh Khánh Hòa. |
@@ -3109,8 +3085,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [29/NQ-CP](nghi-quyet/29-nq-cp-2010.md) | 07/07/2010 | 07/07/2010 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 6 năm 2010. |
 | [28/NQ-CP](nghi-quyet/28-nq-cp-2010.md) | 06/07/2010 | 06/07/2010 | CHÍNH PHỦ | về việc giải thể xã Đắk Plao, điều chỉnh địa giới hành chính xã, tái lập xã Đắk Plao thuộc huyện Đắk Glong, tỉnh Đắk Nông. |
 | [27/NQ-CP](nghi-quyet/27-nq-cp-2010.md) | 02/07/2010 | 02/07/2010 | CHÍNH PHỦ | về việc thành lập thành phố Tuyên Quang thuộc tỉnh Tuyên Quang. |
-| [48/2010/QH12](nghi-quyet/48-2010-qh12.md) | 19/06/2010 | 19/06/2010 | QUỐC HỘI | Chương trình xây dựng luật, pháp lệnh năm 2011, điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2010 và bổ sung Chương trình xây dựng luật, pháp lệnh của Quốc hội nhiệm kỳ khóa XII. |
-| [49/2010/QH12](nghi-quyet/49-2010-qh12.md) | 19/06/2010 | 01/08/2010 | CHỦ TỊCH NƯỚC | về dự án, công trình quan trọng quốc gia trình Quốc hội quyết định chủ trương đầu tư. |
 | [44/2010/QH12](nghi-quyet/44-2010-qh12.md) | 16/06/2010 | 16/06/2010 | QUỐC HỘI | phê chuẩn quyết toán ngân sách nhà nước năm 2008. |
 
 ## Nghị quyết liên tịch

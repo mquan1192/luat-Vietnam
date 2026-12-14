@@ -2,7 +2,7 @@
 
 Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 
-Đã kiểm 8.590 văn bản: **0 lỗi**, 315 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
+Đã kiểm 8.564 văn bản: **0 lỗi**, 315 cảnh báo. CI chạy `luat kiem-tra` và báo đỏ khi có lỗi.
 
 | Mục | Mức | Số văn bản |
 |---|---|---|
@@ -100,7 +100,7 @@ Sinh tự động bởi `luat build` (module `src/kiem.rs`). Không sửa tay.
 - [32/2016/QH14](../kb/luat/van-ban/nghi-quyet/32-2016-qh14.md) (congbao-21830): điều đầu tiên là Điều 2
 - [333/2017/UBTVQH14](../kb/luat/van-ban/nghi-quyet/333-2017-ubtvqh14.md) (congbao-22219): điều đầu tiên là Điều 2
 - [26/2019/NĐ-CP](../kb/luat/van-ban/nghi-dinh/26-2019-nd-cp.md) (congbao-28727): điều đầu tiên là Điều 6
-- [54/2019/QH14](../kb/luat/van-ban/nghi-quyet/54-2019-qh14.md) (congbao-30258): điều đầu tiên là Điều 85
+- [54/2019/QH14](../kb/luat/van-ban/luat/54-2019-qh14.md) (congbao-30258): điều đầu tiên là Điều 85
 - [02/2024/NĐ-CP](../kb/luat/van-ban/nghi-dinh/02-2024-nd-cp.md) (congbao-41039): điều đầu tiên là Điều 4
 - [132/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/132-2025-nd-cp.md) (congbao-45068): điều đầu tiên là Điều 3
 - [186/2025/NĐ-CP](../kb/luat/van-ban/nghi-dinh/186-2025-nd-cp.md) (congbao-45548): điều đầu tiên là Điều 18
