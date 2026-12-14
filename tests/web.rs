@@ -66,6 +66,11 @@ fn search_and_render() {
     assert!(page.contains(r#"id="dieu-2""#));
     assert!(page.contains("https://goc.example.com/raw/congbao/1/a.docx"));
     assert!(page.contains("&lt;b&gt;"), "nội dung phải được thoát HTML");
+    // Mỗi Điều có nút thêm vào sổ, không kèm bảng trong đoạn trích.
+    assert!(page.contains(r#"data-url="/luat/van-ban/congbao-1#dieu-2""#));
+    assert!(page.contains(r#"data-vb="Luật 31/2024/QH15: Luật Đất đai""#));
+    assert!(page.contains(r#"data-snip="Đất nông nghiệp có thời hạn 50 năm.""#));
+    assert!(page.contains(r#"id="soDrawer""#) && page.contains(r#"id="soBtn""#));
     assert!(page.contains(r#"href="/luat/static/style.css?v="#));
     // Phiếu nguồn ghi tên nguồn theo dữ liệu, không ghi cứng "Công báo".
     assert!(page.contains(r#"target="_blank">Công báo</a>"#));
@@ -91,7 +96,7 @@ fn search_and_render() {
         .search
         .search("thời hạn sử dụng đất", None, None, 0, 10)
         .unwrap();
-    assert!(html::home(&app).contains(r#"<img class="logo" src="/luat/static/logo.svg?v="#));
+    assert!(html::home(&app).contains(r#"<svg class="logo" viewBox="0 0 128 128""#));
     // Trang chủ: sáu mục tổng quan dựng từ danh mục.
     let today = chrono::NaiveDate::from_ymd_opt(2026, 12, 13).unwrap();
     let page = html::home_at(&app, today);
@@ -132,9 +137,35 @@ fn search_and_render() {
     assert!(dm("khong co", "").contains("Không có văn bản nào khớp"));
     assert_eq!(html::fold("Đất ĐAI"), "dat dai");
 
-    let page = html::results(&app, "thời hạn sử dụng đất", "", "", 0, &r, 10);
+    let page = html::results(&app, "thời hạn sử dụng đất", "", "", "", 0, &r, 10);
     assert!(page.contains("<b>Nguồn</b> congbao.chinhphu.vn"));
     assert!(page.contains(r#"Điều<b class="num">2</b>"#));
+
+    // Gom theo văn bản (mặc định): mỗi văn bản một nhóm, mở sẵn ba nhóm đầu.
+    assert!(page.contains(r#"<details class="grp" open>"#));
+    assert!(page.contains("1 điều khớp trong trang này"));
+    assert!(page.contains(r#"<nav class="views""#));
+    assert!(page.contains(r#"<a class="pill" href="/luat/tim?q=th%E1%BB%9Di+h%E1%BA%A1n+s%E1%BB%AD+d%E1%BB%A5ng+%C4%91%E1%BA%A5t&amp;xem=dieu">Từng điều</a>"#));
+    // Nút thêm vào sổ: ẩn khi chưa có JavaScript, mang đủ dữ liệu.
+    for must in [
+        r#"class="so-add " type="button" hidden aria-pressed="false""#,
+        r#"data-dieu="2""#,
+        r#"data-title="Thời hạn sử dụng đất""#,
+        r#"data-url="/luat/van-ban/congbao-1#dieu-2""#,
+        r#"data-q="thời hạn sử dụng đất""#,
+        r#"data-snip="Đất nông nghiệp có thời hạn 50 năm."#,
+    ] {
+        assert!(page.contains(must), "nút sổ ghi thiếu: {must}");
+    }
+    // Cột lọc: liên kết thường, giữ tham số khác, bấm lại để bỏ; có số đếm theo truy vấn.
+    assert_eq!(r.loai, vec![("Luật".to_string(), 1)]);
+    assert_eq!(r.nam, vec![("2024".to_string(), 1)]);
+    let page = html::results(&app, "đất", "Luật", "2024", "dieu", 0, &r, 10);
+    assert!(page.contains(r#"<ol class="res">"#) && !page.contains(r#"class="grp""#));
+    assert!(page.contains(r#"href="/luat/tim?q=%C4%91%E1%BA%A5t&amp;nam=2024&amp;xem=dieu" style="--w:100%" aria-current="true""#));
+    assert!(page.contains(r#"href="/luat/tim?q=%C4%91%E1%BA%A5t&amp;loai=Lu%E1%BA%ADt&amp;xem=dieu" style="--w:100%" aria-current="true""#));
+    assert!(page.contains("Bỏ mọi bộ lọc"));
+    assert!(!page.contains(r#"<select"#));
 
     // Mở lại: dùng chỉ mục cũ (không dựng lại) vẫn tìm được.
     drop(app);
@@ -211,7 +242,8 @@ fn rebuild_keeps_index_dir() {
 
 /// Chạy router thật trên cổng ngẫu nhiên rồi gọi bằng HTTP (không cần thêm thư viện kiểm thử).
 fn get(base: &str, path: &str) -> reqwest::blocking::Response {
-    let root = fixture(if base.is_empty() { "logo" } else { "logo-base" });
+    let ten = format!("http{}{}", base.len(), path.replace('/', "-"));
+    let root = fixture(&ten);
     let app = std::sync::Arc::new(
         App::load(Config {
             data_root: root.clone(),
@@ -255,4 +287,63 @@ fn logo_route() {
         assert!(body.starts_with("<svg"), "{path}");
         assert!(!body.contains("<script"), "logo không được có script");
     }
+}
+
+#[test]
+fn huong_dan_route() {
+    for (base, path) in [("", "/huong-dan"), ("/luat", "/luat/huong-dan")] {
+        let res = get(base, path);
+        assert_eq!(res.status(), 200, "{path}");
+        let body = res.text().unwrap();
+        assert!(body.contains("<h1>Hướng dẫn sử dụng</h1>"), "{path}");
+        assert!(
+            body.contains("không phải cổng thông tin nhà nước"),
+            "{path}"
+        );
+        // Nút ? ở đầu trang là liên kết thường tới trang này, và có hộp thoại hướng dẫn nhanh.
+        let want =
+            format!(r#"id="helpBtn" href="{base}/huong-dan" aria-label="Hướng dẫn sử dụng""#);
+        assert!(body.contains(&want), "{path}: thiếu nút ?");
+        assert!(body.contains(r#"<dialog id="helpDlg""#));
+    }
+}
+
+#[test]
+fn so_do_van_ban() {
+    let root = fixture("sodo");
+    let app = App::load(Config {
+        data_root: root.clone(),
+        index_dir: root.join(".index"),
+        base: "/luat".into(),
+        goc_base: None,
+    })
+    .unwrap();
+    let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    let nodes = |n: usize| -> Vec<luat::structure::Node> {
+        let mut v = vec![];
+        for i in 1..=n {
+            v.push(
+                serde_json::json!({"kind": "chuong", "so": format!("{i}"), "tieu_de": "QUY ĐỊNH"}),
+            );
+            v.push(serde_json::json!({"kind": "dieu", "so": format!("{i}"), "tieu_de": "Điều mẫu", "noi_dung": ["Nội dung."]}));
+        }
+        v.into_iter()
+            .map(|x| serde_json::from_value(x).unwrap())
+            .collect()
+    };
+    // Hai chương: không vẽ sơ đồ.
+    d.cau_truc = nodes(2);
+    assert!(!html::van_ban(&app, &d).contains(r#"class="sodo""#));
+    // Ba chương: sơ đồ SVG dựng sẵn, mỗi chương là một liên kết tới đúng chỗ.
+    d.cau_truc = nodes(3);
+    let page = html::van_ban(&app, &d);
+    assert!(page.contains(r#"<details class="sodo"><summary>Sơ đồ văn bản</summary>"#));
+    assert!(!page.contains(r#"<details class="sodo" open"#));
+    assert_eq!(page.matches(r##"<a class="sn" href="#m"##).count(), 3);
+    assert!(page.contains("<title>Chương 2. QUY ĐỊNH, 1 điều</title>"));
+    // Trên 24 chương: lưới thẻ thay cho vòng tròn.
+    d.cau_truc = nodes(25);
+    let page = html::van_ban(&app, &d);
+    assert!(page.contains(r#"class="cchips""#) && !page.contains("<svg class=\"sodo-svg\""));
+    let _ = fs::remove_dir_all(&root);
 }

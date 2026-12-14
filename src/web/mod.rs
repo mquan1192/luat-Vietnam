@@ -139,6 +139,9 @@ struct ListQ {
     /// Thứ tự trong danh mục: "" mới trước, "cu", "ten".
     #[serde(default)]
     sx: String,
+    /// Cách xem kết quả tìm: "" gom theo văn bản, "dieu" từng điều, "luat" ưu tiên luật trước.
+    #[serde(default)]
+    xem: String,
     /// Kiểu hiển thị danh mục: "" thẻ, "bang".
     #[serde(default)]
     kieu: String,
@@ -205,15 +208,26 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     let app2 = app.clone();
     let (loai, nam) = (q.loai.clone(), q.nam.clone());
     let qq = query.clone();
+    let xem = match q.xem.as_str() {
+        x @ ("dieu" | "luat") => x,
+        _ => "",
+    };
+    let luat = xem == "luat";
     // Tìm kiếm là việc tính toán: chạy ngoài luồng async.
     let r = tokio::task::spawn_blocking(move || {
-        app2.search
-            .search(&qq, Some(&loai), Some(&nam), page * PER_PAGE, PER_PAGE)
+        app2.search.search_ex(
+            &qq,
+            Some(&loai),
+            Some(&nam),
+            page * PER_PAGE,
+            PER_PAGE,
+            luat,
+        )
     })
     .await;
     match r {
         Ok(Ok(res)) => Html(html::results(
-            &app, &query, &q.loai, &q.nam, page, &res, PER_PAGE,
+            &app, &query, &q.loai, &q.nam, xem, page, &res, PER_PAGE,
         ))
         .into_response(),
         Ok(Err(e)) => (
@@ -316,6 +330,10 @@ async fn healthz() -> &'static str {
     "ok"
 }
 
+async fn huong_dan(State(app): St) -> Response {
+    Html(html::huong_dan(&app)).into_response()
+}
+
 async fn not_found(State(app): St) -> Response {
     (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response()
 }
@@ -326,6 +344,7 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/tim", get(tim))
         .route("/danh-muc", get(danh_muc))
         .route("/tong-hop", get(tong_hop))
+        .route("/huong-dan", get(huong_dan))
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
