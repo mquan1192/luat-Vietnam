@@ -75,8 +75,11 @@ const ICON_KHIEN: &str = ic!(
 );
 const ICON_LEN: &str = ic!("", r#"<path d="M12 19V5M6 11l6-6 6 6"/>"#);
 
-/// Ngôi sao viền vàng, giữa là cán cân đung đưa rồi đứng cân bằng khi mở trang.
-const STAR: &str = r#"<svg class="star" viewBox="0 0 200 190" aria-hidden="true"><path pathLength="1" d="M100 10 120.2 72.2H185.6L132.7 110.6 152.9 172.8 100 134.4 47.1 172.8 67.3 110.6 14.4 72.2H79.8Z"/><path pathLength="1" d="M100 30.5 115.6 78.5H166L125.2 108.2 140.8 156.2 100 126.5 59.2 156.2 74.8 108.2 34 78.5H84.4Z"/><g class="can" transform="rotate(8 100 100)"><path d="M100 82v32M91 114h18"/><circle cx="100" cy="80.5" r="1.6"/><g class="beam"><path d="M82 86h36"/><g class="pan l"><path d="M82 86l-6 13h12zM76 99a6 6 0 0 0 12 0"/></g><g class="pan r"><path d="M118 86l-6 13h12zM112 99a6 6 0 0 0 12 0"/></g></g></g></svg>"#;
+/// Phác họa bản đồ Việt Nam (có Hoàng Sa, Trường Sa) với cán cân nằm trong khúc cong chữ S.
+/// Đường bờ: Natural Earth 1:50m (phạm vi công cộng); các chấm đảo là vị trí gần đúng.
+const BAN_DO: &str = include_str!("ban-do.svg");
+/// Ấn son đầu trang: đứng yên, rê vào mới lắc một nhịp. Kèm ba dải màu dùng chung cho cán cân.
+const DAU_TRANG: &str = include_str!("dau-trang.svg");
 /// Ấn vuông "Đã đối chiếu nguồn". Cố ý không dùng dấu tròn để không giống con dấu cơ quan nhà nước.
 const STAMP: &str = r#"<svg class="stamp" viewBox="0 0 100 100" role="img" aria-label="Đã đối chiếu nguồn: nội dung trích thẳng từ bản gốc có mã SHA-256"><defs><filter id="muc" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="1.6"/></filter></defs><g filter="url(#muc)" fill="currentColor" font-family="Source Serif 4,Georgia,serif" font-weight="800" text-anchor="middle"><rect x="4" y="4" width="92" height="92" rx="7" fill="none" stroke="currentColor" stroke-width="5"/><rect x="12" y="12" width="76" height="76" rx="3" fill="none" stroke="currentColor" stroke-width="1.2"/><text x="50" y="36" font-size="16">ĐÃ</text><text x="50" y="57" font-size="16">ĐỐI CHIẾU</text><text x="50" y="78" font-size="16">NGUỒN</text></g></svg>"#;
 
@@ -140,7 +143,7 @@ pub fn layout(app: &App, p: Page) -> String {
 </head><body>
 <div class="bar" aria-hidden="true"></div>
 <header class="top"><div class="wrap">
-<a class="brand" href="{b}/"><img class="logo" src="{b}/static/logo.svg?v={v}" alt="" width="40" height="40">Tra cứu luật</a>
+<a class="brand" href="{b}/">{DAU_TRANG}Tra cứu luật</a>
 <nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a></nav>
 {search}
 <button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Theo giờ</span></button>
@@ -648,7 +651,7 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
         let _ = write!(tries, r#"<a href="{b}/tim?q={}">{}</a>"#, qs(q), esc(q));
     }
     let hero = format!(
-        r#"<section class="hero">{STAR}<div class="wrap">
+        r#"<section class="hero"><div class="wrap"><div class="ht">
 <h1><span>Tra đúng điều luật.</span><span>Thấy rõ nguồn gốc.</span></h1>
 <p class="lede">Tìm tới từng điều. Mỗi văn bản ghi rõ lấy từ đâu, tải ngày nào và mã đối chiếu với bản gốc.</p>
 <form class="q" action="{b}/tim" method="get" role="search">
@@ -657,7 +660,7 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
 </form>
 <p class="try">Thử nhanh {tries}</p>
 <ul class="asof num"><li>{ICON_LICH}<b>{asof}</b>dữ liệu tổng hợp đến ngày</li><li>{ICON_VB}<b>{nvb}</b>văn bản</li><li>{ICON_CAN}<b>{nd}</b>điều đã tách</li><li>{ICON_COT}<b>{nl}</b>loại văn bản</li></ul>
-</div></section>"#,
+</div><div class="vis">{BAN_DO}</div></div></section>"#,
         nvb = fmt_num(app.catalog.len()),
         nd = fmt_num(total_dieu),
         nl = app.loai_counts.len(),

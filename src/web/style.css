@@ -15,9 +15,9 @@
 
 /* ---------- 1. Màu: token ngữ nghĩa, bản sáng là mặc định (kể cả khi không có JavaScript) ---------- */
 :root{color-scheme:light;
---bg:#F7F4F0;--paper:#FFFFFF;--ink:#1D1213;--mute:#5F5152;--pri:#A80F18;--onpri:#FFFFFF;--gold:#7D5C05;--goldf:#D9A520;
+--bg:#F7F4F0;--paper:#FFFFFF;--ink:#1D1213;--mute:#5F5152;--pri:#930D15;--onpri:#FFFFFF;--gold:#7D5C05;--goldf:#D9A520;
 --line:#E4DCD7;--edge:#8B7D7C;--mark:#FBE59A;--wash:#F3E6E2;
---slab:#8E0E16;--slab2:#5A060B;--onslab:#FFF7EE;--slabmute:#F3CFCB;--star:#F5D272;
+--slab:#7C0B13;--slab2:#4B060C;--onslab:#FFF7EE;--slabmute:#F3CFCB;--star:#F5D272;
 --snap:cubic-bezier(.2,.9,.1,1);--strike:cubic-bezier(.7,0,.9,.4);--t1:120ms;--t2:180ms;--t3:280ms;--t4:420ms;
 --sans:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Source Serif 4",Georgia,"Times New Roman",serif;
 --topH:65px;
@@ -37,7 +37,7 @@ a{color:var(--pri)}
 button,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--pri);outline-offset:2px}
 .hero :focus-visible{outline-color:var(--star)}
-.wrap{max-width:1200px;margin:0 auto;padding-inline:24px}
+.wrap{max-width:2400px;margin:0 auto;padding-inline:clamp(24px,3.4vw,88px)}
 .page{padding-block:40px 64px}
 .num{font-variant-numeric:tabular-nums}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -78,10 +78,20 @@ h2.sec{margin:44px 0 0;padding-bottom:12px;border-bottom:2px solid var(--ink);fo
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity var(--t3);
  background:radial-gradient(420px circle at var(--mx,70%) var(--my,30%),color-mix(in srgb,var(--onslab) 13%,transparent),transparent 70%)}
 .hero:hover::after{opacity:1}
-.star{position:absolute;z-index:-1;right:-40px;top:50%;width:min(680px,66vw);translate:0 -50%;rotate:-8deg;color:var(--star);pointer-events:none}
-.star>path{fill:none;stroke:currentColor;stroke-width:.7;stroke-linejoin:miter;stroke-dasharray:1;stroke-dashoffset:0}
-.star>path+path{stroke-width:.25;opacity:.7}
-.hero .wrap{padding-block:64px 56px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,clamp(360px,36vw,760px));gap:clamp(24px,4vw,96px);align-items:center}
+.vis{display:grid;place-items:center;pointer-events:none}
+.map{width:100%;height:auto;max-height:min(72vh,720px);overflow:visible}
+.map .land{fill:color-mix(in srgb,var(--star) 8%,transparent);stroke:var(--star);stroke-width:1.5;stroke-linejoin:round}
+.map .land2{fill:none;stroke:var(--star);stroke-opacity:.28;stroke-width:1}
+.map .isle{fill:var(--star);stroke:var(--star);stroke-width:.8}
+.map .dot,.map .cap{fill:var(--star)}
+.map .ring{fill:none;stroke:var(--star);stroke-opacity:.45;stroke-width:.9;stroke-dasharray:3 4}
+.map text{fill:var(--star);font:600 12px var(--sans);letter-spacing:.06em}
+.map .sea{fill-opacity:.5;font:italic 400 13px var(--serif);letter-spacing:.2em}
+.map .cm{overflow:visible;filter:drop-shadow(0 10px 14px rgb(0 0 0/.35))}
+.cm .cmb,.cm .cml,.cm .cmr{transform-box:view-box}
+.cm .cmb{transform-origin:100px 52px}.cm .cml{transform-origin:38px 52px}.cm .cmr{transform-origin:162px 52px}
+.hero .wrap{padding-block:clamp(40px,5vw,88px)}
 .hero h1{margin:0 0 14px;max-width:16ch;font-size:clamp(34px,5.6vw,62px);line-height:1.08;letter-spacing:-.022em}
 .hero h1 span{display:block}
 .hero .lede{margin:0 0 30px;max-width:54ch;font-size:17px;color:var(--slabmute)}
@@ -260,9 +270,6 @@ body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;ba
 .modebtn{border-radius:8px;border-color:var(--gline);background:var(--glass2);box-shadow:inset 0 1px 0 var(--rim)}
 
 /* Mảng sơn mài: cán cân giữa ngôi sao, ô số liệu bằng kính */
-.star .can{fill:none;stroke:currentColor;stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
-.star .beam{transform-origin:100px 86px}
-.star .pan.l{transform-origin:82px 86px}.star .pan.r{transform-origin:118px 86px}
 .q{border-radius:14px}
 .scope,.scope label{border-radius:8px}.scope label{border-radius:6px}
 .field input,.btn{border-radius:8px}
@@ -511,8 +518,17 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
  .hero h1 span{animation:wipe var(--t4) var(--snap) both}
  .hero h1 span+span{animation-delay:90ms}
  @keyframes wipe{from{clip-path:inset(0 100% 0 0);transform:translateX(-14px)}to{clip-path:inset(0 0 -10% 0);transform:none}}
- .star>path{animation:trace .9s .15s cubic-bezier(.6,0,.2,1) both}
- .star>path+path{animation-delay:.45s}
+ .map .land{stroke-dasharray:1;animation:ve 2.4s var(--snap) .2s both}
+ .map .land2{animation:mo 1s 1.8s both}
+ .map .dot,.map .isle,.map text,.map .ring{animation:mo .6s both;animation-delay:calc(1.6s + var(--i,0)*60ms)}
+ .map .cap{transform-box:fill-box;transform-origin:center;animation:mo .6s 1.6s both,nhip 3.2s ease-in-out 2.4s 3}
+ @keyframes ve{from{stroke-dashoffset:1;fill-opacity:0}}
+ @keyframes mo{from{opacity:0}}
+ @keyframes nhip{50%{transform:scale(1.25)}}
+ .cm.play .cmb{animation:can 2.6s .7s cubic-bezier(.35,0,.25,1) both}
+ .cm.play .cml,.cm.play .cmr{animation:can-r 2.6s .7s cubic-bezier(.35,0,.25,1) both}
+ .brand:hover .cmb{animation:can 1.4s cubic-bezier(.35,0,.25,1)}
+ .brand:hover .cml,.brand:hover .cmr{animation:can-r 1.4s cubic-bezier(.35,0,.25,1)}
  @keyframes trace{from{stroke-dashoffset:1}}
  .q,.try,.asof{animation:rise var(--t3) .2s var(--snap) both}
  .try{animation-delay:.26s}.asof{animation-delay:.32s}
@@ -525,8 +541,6 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
  /* Cán cân: nghiêng rồi tự đứng cân bằng. Đĩa cân xoay ngược lại để luôn treo thẳng. */
  @keyframes can{0%{transform:rotate(-10deg)}28%{transform:rotate(7deg)}52%{transform:rotate(-4deg)}74%{transform:rotate(1.6deg)}100%{transform:none}}
  @keyframes can-r{0%{transform:rotate(10deg)}28%{transform:rotate(-7deg)}52%{transform:rotate(4deg)}74%{transform:rotate(-1.6deg)}100%{transform:none}}
- .star .beam{animation:can 2.6s .7s cubic-bezier(.35,0,.25,1) both}
- .star .pan{animation:can-r 2.6s .7s cubic-bezier(.35,0,.25,1) both}
  .brand:hover .ic .beam,.fmark:hover .ic .beam,.asof li:hover .can .beam,.empty:hover .can .beam{animation:can 1.4s cubic-bezier(.35,0,.25,1)}
  .brand:hover .ic .pan,.fmark:hover .ic .pan,.asof li:hover .can .pan,.empty:hover .can .pan{animation:can-r 1.4s cubic-bezier(.35,0,.25,1)}
  /* Búa gõ một nhát khi rê vào nút tìm và khi gửi */
@@ -558,6 +572,8 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
 }
 @media(hover:none){.hero::after{display:none}.art h4 .p{opacity:1}}
 @media(max-width:1080px){
+ .hero .wrap{grid-template-columns:minmax(0,1fr)}
+ .vis{order:-1}.map{max-height:300px}
  .doc,.doc.notoc{grid-template-columns:minmax(0,1fr)}
  .toc,.side{position:static}
  .side{order:-1}
@@ -565,6 +581,7 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
  .stamp{right:8px;top:-22px}
 }
 @media(max-width:760px){
+ .map{max-height:220px}
  .wrap{padding-inline:16px}
  .page{padding-block:28px 48px}
  .top .wrap{padding-block:8px}
@@ -572,7 +589,6 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
  .hq{order:4;flex-basis:100%;max-width:none;margin:0}
  .modebtn{margin-left:auto}
  .hero .wrap{padding-block:40px}
- .star{right:-120px;top:30%;width:380px;opacity:.6}
  .q{padding:12px}
  .row{flex-direction:column}.btn{width:100%}
  .hit{grid-template-columns:minmax(0,1fr)}
@@ -583,3 +599,12 @@ h2.sec .tag{margin-left:6px;padding:3px 8px;border:1.5px solid var(--pri);border
  .totop{right:12px;bottom:12px}
 }
 @media print{.top,.toc,.bar,.toast,.copy,.acts,footer,.totop,body::before{display:none}.doc{display:block}body{background:#fff;color:#000}}
+
+/* ---------- 10. Màn rộng (2K trở lên): trải nội dung, không gom ở giữa ---------- */
+.hero h1{font-size:clamp(34px,5.6vw,max(62px,3.5vw))}
+.q{max-width:max(800px,36vw)}
+@media(min-width:1700px){
+ .res{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .doc{grid-template-columns:clamp(240px,16vw,360px) minmax(0,1fr) clamp(300px,18vw,420px);gap:clamp(40px,3vw,72px)}
+ .body p,.snip{max-width:86ch}
+}
