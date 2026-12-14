@@ -73,6 +73,10 @@ const ICON_KHIEN: &str = ic!(
     "khien",
     r#"<path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path class="tick" pathLength="1" d="m9 12 2.2 2.2L15.5 10"/>"#
 );
+const ICON_SOGHI: &str = ic!(
+    "",
+    r#"<path d="M6 3h12v18l-6-4-6 4z"/><path d="M9.5 8h5"/>"#
+);
 const ICON_LEN: &str = ic!("", r#"<path d="M12 19V5M6 11l6-6 6 6"/>"#);
 
 /// Phác họa bản đồ Việt Nam (có Hoàng Sa, Trường Sa) với cán cân nằm trong khúc cong chữ S.
@@ -146,11 +150,15 @@ pub fn layout(app: &App, p: Page) -> String {
 <a class="brand" href="{b}/">{DAU_TRANG}Tra cứu luật</a>
 <nav aria-label="Chính"><a href="{b}/"{c0}>{ICON_TIM}Tìm kiếm</a><a href="{b}/danh-muc"{c1}>{ICON_COT}Danh mục</a><a href="{b}/tong-hop"{c2}>{ICON_SO}Tổng hợp</a></nav>
 {search}
+<button class="sobtn" id="soBtn" type="button" hidden aria-haspopup="dialog" aria-controls="soDrawer">{ICON_SOGHI}<span>Sổ ghi</span><b class="num" id="soN">0</b></button>
 <button class="modebtn" id="modeBtn" type="button" hidden>{ICON_MODE}<span id="modeTxt">Theo giờ</span></button>
 </div></header>
 <main>{hero}<div class="wrap page">{body}</div></main>
 <footer><div class="wrap"><span class="fmark">{ICON_CAN}</span><div><p>Dữ liệu tổng hợp đến ngày {asof}. Nguồn và bản gốc của từng văn bản ghi ở Phiếu nguồn trên trang văn bản đó.</p><p>Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Nội dung trích tự động; khi cần căn cứ pháp lý, hãy đối chiếu bản gốc.</p></div></div></footer>
 <button class="totop" type="button" aria-label="Lên đầu trang" hidden>{ICON_LEN}</button>
+<aside class="drawer" id="soDrawer" role="dialog" aria-label="Sổ ghi" aria-hidden="true" hidden><header><h2>Sổ ghi</h2><span class="num" id="soCount"></span><button class="tbtn" type="button" id="soClose" aria-label="Đóng sổ ghi">Đóng</button></header>
+<div class="list" id="soList"></div>
+<footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
 </body></html>"#,
         title = esc(p.title),
         v = asset_v(),
@@ -987,35 +995,6 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
     )
 }
 
-fn filter_form(app: &App, path: &str, q: &str, loai: &str, nam: &str) -> String {
-    let mut s = format!(
-        r#"<form class="filters" action="{}/{path}" method="get">"#,
-        app.base
-    );
-    if !q.is_empty() {
-        let _ = write!(s, r#"<input type="hidden" name="q" value="{}">"#, esc(q));
-    }
-    s.push_str(
-        r#"<select name="loai" aria-label="Loại văn bản"><option value="">Mọi loại</option>"#,
-    );
-    for (l, n) in &app.loai_counts {
-        let sel = if l == loai { " selected" } else { "" };
-        let _ = write!(
-            s,
-            r#"<option value="{v}"{sel}>{v} ({n})</option>"#,
-            v = esc(l),
-            n = fmt_num(*n)
-        );
-    }
-    s.push_str(r#"</select><select name="nam" aria-label="Năm ban hành"><option value="">Mọi năm</option>"#);
-    for y in &app.years {
-        let sel = if y == nam { " selected" } else { "" };
-        let _ = write!(s, r#"<option{sel}>{y}</option>"#);
-    }
-    s.push_str(r#"</select><button>Lọc</button></form>"#);
-    s
-}
-
 /// Phân trang đánh số: trang đầu, trang cuối, hai trang kề mỗi bên, và ô nhảy tới trang khi có nhiều trang.
 fn pager(
     app: &App,
@@ -1093,15 +1072,217 @@ fn pager(
     s
 }
 
+/// Địa chỉ trang tìm với các tham số không rỗng; `page` 0 thì bỏ `trang`.
+fn tim_url(app: &App, q: &str, loai: &str, nam: &str, xem: &str, page: usize) -> String {
+    let mut u = format!("{}/tim?q={}", app.base, qs(q));
+    for (k, v) in [("loai", loai), ("nam", nam), ("xem", xem)] {
+        if !v.is_empty() {
+            let _ = write!(u, "&amp;{k}={}", qs(v));
+        }
+    }
+    if page > 0 {
+        let _ = write!(u, "&amp;trang={}", page + 1);
+    }
+    u
+}
+
+/// Cột lọc bên trái: mỗi dòng là một liên kết thường (không cần JavaScript), bấm lần nữa để bỏ lọc.
+fn facets(
+    app: &App,
+    q: &str,
+    loai: &str,
+    nam: &str,
+    xem: &str,
+    r: &super::search::Results,
+) -> String {
+    let mut s = String::from(r#"<aside class="fac" aria-label="Lọc kết quả">"#);
+    let block = |s: &mut String, h: &str, rows: &[(String, usize)], cur: &str, is_loai: bool| {
+        let rows: Vec<&(String, usize)> =
+            rows.iter().filter(|(l, _)| !l.trim().is_empty()).collect();
+        if rows.is_empty() {
+            return;
+        }
+        let max = rows.iter().map(|r| r.1).max().unwrap_or(1).max(1);
+        let _ = write!(s, r#"<div><h2>{h}</h2><ul>"#);
+        for (l, n) in rows {
+            let on = l == cur;
+            let (a, b) = if is_loai {
+                (if on { "" } else { l.as_str() }, nam)
+            } else {
+                (loai, if on { "" } else { l.as_str() })
+            };
+            let _ = write!(
+                s,
+                r#"<li><a href="{}" style="--w:{}%"{}><span>{}</span><small class="num">{}</small></a></li>"#,
+                tim_url(app, q, a, b, xem, 0),
+                (n * 100 / max).max(2),
+                if on { r#" aria-current="true""# } else { "" },
+                esc(l),
+                fmt_num(*n)
+            );
+        }
+        s.push_str("</ul></div>");
+    };
+    block(&mut s, "Loại văn bản", &r.loai, loai, true);
+    block(&mut s, "Năm ban hành", &r.nam, nam, false);
+    if !loai.is_empty() || !nam.is_empty() {
+        let _ = write!(
+            s,
+            r#"<a class="fclr" href="{}">Bỏ mọi bộ lọc</a>"#,
+            tim_url(app, q, "", "", xem, 0)
+        );
+    }
+    s.push_str("</aside>");
+    s
+}
+
+/// Chữ thường từ đoạn trích có <b>: bỏ thẻ, trả ký tự đã thoát.
+fn plain(snip_html: &str) -> String {
+    snip_html
+        .replace("<b>", "")
+        .replace("</b>", "")
+        .replace("&lt;", "<")
+        .replace("&gt;", ">")
+        .replace("&quot;", "\"")
+        .replace("&#39;", "'")
+        .replace("&amp;", "&")
+}
+
+/// Nút "Thêm vào sổ": ẩn cho tới khi JavaScript chạy; mọi dữ liệu nằm trong thuộc tính data-*.
+fn so_btn(cls: &str, dieu: &str, title: &str, vb: &str, url: &str, snip: &str, q: &str) -> String {
+    let mut s = format!(
+        r#"<button class="so-add {cls}" type="button" hidden aria-pressed="false" data-dieu="{}" data-title="{}" data-vb="{}" data-url="{}" data-snip="{}""#,
+        esc(dieu),
+        esc(title),
+        esc(vb),
+        esc(url),
+        esc(snip)
+    );
+    if !q.is_empty() {
+        let _ = write!(s, r#" data-q="{}""#, esc(q));
+    }
+    s.push_str(r#"><span>Thêm vào sổ</span></button>"#);
+    s
+}
+
+fn hit_li(app: &App, h: &super::search::Hit, q: &str, in_group: bool) -> String {
+    let href = if h.anchor.is_empty() {
+        format!("{}/van-ban/{}", app.base, h.id)
+    } else {
+        format!("{}/van-ban/{}#{}", app.base, h.id, h.anchor)
+    };
+    let cat = app.by_id.get(&h.id).map(|&i| &app.catalog[i]);
+    let src = if in_group {
+        String::new()
+    } else {
+        cat.map(src_line).unwrap_or_default()
+    };
+    let ty = cat.map(|c| c.trich_yeu.as_str()).unwrap_or("");
+    // Cột trái: số Điều thật lớn. Kết quả là cả văn bản thì ghi "Văn bản".
+    let dieu = h.heading.strip_prefix("Điều ").filter(|_| h.kind == "dieu");
+    let (left, t, so) = match dieu {
+        Some(rest) => {
+            let (so, ten) = rest.split_once(". ").unwrap_or((rest, ""));
+            let cls = if so.chars().count() > 3 {
+                "num s"
+            } else {
+                "num"
+            };
+            let t = if ten.is_empty() {
+                format!("Điều {so}")
+            } else {
+                ten.to_string()
+            };
+            (
+                format!(r#"Điều<b class="{cls}">{}</b>"#, esc(so)),
+                t,
+                so.to_string(),
+            )
+        }
+        None => {
+            let t = if ty.is_empty() { h.title.as_str() } else { ty };
+            ("Văn bản".to_string(), t.to_string(), String::new())
+        }
+    };
+    let vb_line = if in_group {
+        String::new()
+    } else {
+        format!(r#"<p class="vb num">{}</p>"#, esc(&h.title))
+    };
+    let btn = so_btn("", &so, &t, &h.title, &href, &plain(&h.snippet_html), q);
+    format!(
+        r#"<li class="hit"><div class="dieu">{left}</div><div><h3><a href="{href}">{t}</a></h3>{vb_line}<p class="snip">{snip}</p>{src}<div class="hact">{btn}</div></div></li>"#,
+        href = esc(&href),
+        t = esc(&t),
+        snip = h.snippet_html,
+    )
+}
+
+/// Gom các điều của trang hiện tại theo văn bản, theo thứ tự xuất hiện đầu tiên.
+fn grouped(app: &App, q: &str, hits: &[super::search::Hit]) -> String {
+    let mut order: Vec<&str> = Vec::new();
+    for h in hits {
+        if !order.contains(&h.id.as_str()) {
+            order.push(&h.id);
+        }
+    }
+    let mut s = String::from(r#"<div class="grps">"#);
+    for (n, id) in order.iter().enumerate() {
+        let hs: Vec<&super::search::Hit> = hits.iter().filter(|h| h.id == *id).collect();
+        let cat = app.by_id.get(*id).map(|&i| &app.catalog[i]);
+        let (name, sub) = match cat {
+            Some(c) => (
+                ten_gon(c),
+                [c.loai.as_str(), c.so_ky_hieu.as_str()]
+                    .iter()
+                    .filter(|x| !x.is_empty())
+                    .copied()
+                    .collect::<Vec<_>>()
+                    .join(" "),
+            ),
+            None => (hs[0].title.clone(), String::new()),
+        };
+        let sub = if sub.is_empty() {
+            String::new()
+        } else {
+            format!("{sub} · ")
+        };
+        let _ = write!(
+            s,
+            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong>{name}</strong><small class="num">{sub}{k} điều khớp trong trang này</small></span></summary><ol class="gli">"#,
+            open = if n < 3 { " open" } else { "" },
+            k = hs.len(),
+            name = esc(&name),
+            sub = esc(&sub),
+        );
+        for h in hs {
+            s.push_str(&hit_li(app, h, q, true));
+        }
+        s.push_str("</ol>");
+        if let Some(c) = cat {
+            let _ = write!(s, r#"<div class="gsrc">{}</div>"#, src_line(c));
+        }
+        s.push_str("</details>");
+    }
+    s.push_str("</div>");
+    s
+}
+
+#[allow(clippy::too_many_arguments)]
 pub fn results(
     app: &App,
     q: &str,
     loai: &str,
     nam: &str,
+    xem: &str,
     page: usize,
     r: &super::search::Results,
     per: usize,
 ) -> String {
+    let xem = match xem {
+        x @ ("dieu" | "luat") => x,
+        _ => "",
+    };
     let mut s = String::new();
     let _ = write!(
         s,
@@ -1109,7 +1290,42 @@ pub fn results(
         esc(q),
         fmt_num(r.total)
     );
-    s.push_str(&filter_form(app, "tim", q, loai, nam));
+    s.push_str(r#"<div class="srch">"#);
+    s.push_str(&facets(app, q, loai, nam, xem, r));
+    s.push_str(r#"<div class="srr">"#);
+    if r.total > 200 {
+        let gom = if xem == "dieu" {
+            format!(
+                r#"<a href="{}">xem gom theo văn bản</a>"#,
+                tim_url(app, q, loai, nam, "", 0)
+            )
+        } else {
+            "xem gom theo văn bản".to_string()
+        };
+        let _ = write!(
+            s,
+            r#"<p class="many"><b class="num">{}</b><span>kết quả, khá nhiều. Thu hẹp nhanh bằng cột bên trái, hoặc {gom}.</span></p>"#,
+            fmt_num(r.total)
+        );
+    }
+    let pill = |v: &str, label: &str| {
+        format!(
+            r#"<a class="pill" href="{}"{}>{label}</a>"#,
+            tim_url(app, q, loai, nam, v, 0),
+            if v == xem {
+                r#" aria-current="true""#
+            } else {
+                ""
+            }
+        )
+    };
+    let _ = write!(
+        s,
+        r#"<nav class="views" aria-label="Cách xem kết quả">{}{}{}</nav>"#,
+        pill("", "Gom theo văn bản"),
+        pill("dieu", "Từng điều"),
+        pill("luat", "Ưu tiên luật trước")
+    );
     if r.hits.is_empty() {
         s.push_str(concat!(
             r#"<p class="empty">"#,
@@ -1120,54 +1336,22 @@ pub fn results(
             "<span>Không tìm thấy điều nào khớp. Hãy thử từ khóa ngắn hơn, bỏ bộ lọc, hoặc đặt cụm từ trong ngoặc kép để tìm đúng cụm.</span></p>"
         ));
     } else {
-        s.push_str(r#"<ol class="res">"#);
-        for h in &r.hits {
-            let href = if h.anchor.is_empty() {
-                format!("{}/van-ban/{}", app.base, esc(&h.id))
-            } else {
-                format!("{}/van-ban/{}#{}", app.base, esc(&h.id), esc(&h.anchor))
-            };
-            let cat = app.by_id.get(&h.id).map(|&i| &app.catalog[i]);
-            let src = cat.map(src_line).unwrap_or_default();
-            let ty = cat.map(|c| c.trich_yeu.as_str()).unwrap_or("");
-            // Cột trái: số Điều thật lớn. Kết quả là cả văn bản thì ghi "Văn bản".
-            let dieu = h.heading.strip_prefix("Điều ").filter(|_| h.kind == "dieu");
-            let (left, t, m) = match dieu {
-                Some(rest) => {
-                    let (so, ten) = rest.split_once(". ").unwrap_or((rest, ""));
-                    let cls = if so.chars().count() > 3 {
-                        "num s"
-                    } else {
-                        "num"
-                    };
-                    let t = if ten.is_empty() {
-                        format!("Điều {so}")
-                    } else {
-                        ten.to_string()
-                    };
-                    (
-                        format!(r#"Điều<b class="{cls}">{}</b>"#, esc(so)),
-                        t,
-                        h.title.clone(),
-                    )
-                }
-                None => {
-                    let t = if ty.is_empty() { h.title.as_str() } else { ty };
-                    ("Văn bản".to_string(), t.to_string(), h.title.clone())
-                }
-            };
-            let _ = write!(
-                s,
-                r#"<li class="hit"><div class="dieu">{left}</div><div><h3><a href="{href}">{t}</a></h3><p class="vb num">{m}</p><p class="snip">{snip}</p>{src}</div></li>"#,
-                t = esc(&t),
-                m = esc(&m),
-                snip = h.snippet_html,
-            );
+        if xem == "dieu" {
+            s.push_str(r#"<ol class="res">"#);
+            for h in &r.hits {
+                s.push_str(&hit_li(app, h, q, false));
+            }
+            s.push_str("</ol>");
+        } else {
+            s.push_str(&grouped(app, q, &r.hits));
         }
-        s.push_str("</ol>");
-        let pp = [("q", q), ("loai", loai), ("nam", nam)];
+        let pp: Vec<(&str, &str)> = [("q", q), ("loai", loai), ("nam", nam), ("xem", xem)]
+            .into_iter()
+            .filter(|(k, v)| *k == "q" || !v.is_empty())
+            .collect();
         s.push_str(&pager(app, "tim", &pp, page, r.total.min(1000), per));
     }
+    s.push_str("</div></div>");
     layout(
         app,
         Page {
@@ -1227,9 +1411,28 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         }
         if n.kind == Kind::Dieu {
             let a = super::search::anchor_of(&n.so);
+            let snip: String = n
+                .noi_dung
+                .iter()
+                .filter(|l| !l.trim_start().starts_with('|'))
+                .map(|l| l.trim())
+                .collect::<Vec<_>>()
+                .join(" ")
+                .chars()
+                .take(300)
+                .collect();
+            let sobtn = so_btn(
+                "",
+                &n.so,
+                &n.tieu_de,
+                &format!("{title}: {}", d.trich_yeu),
+                &format!("{}/van-ban/{}#{a}", app.base, d.id),
+                &snip,
+                "",
+            );
             let _ = write!(
                 body,
-                r##"<section class="art" id="{a}"><h4><span>Điều {so}.</span> <span class="t">{ten}</span> <a class="p" href="#{a}" title="Liên kết tới điều này" aria-label="Liên kết tới Điều {so}">§</a><button class="copy" type="button" hidden>{ICON_COPY}<span>Chép trích dẫn</span></button></h4>"##,
+                r##"<section class="art" id="{a}"><h4><span>Điều {so}.</span> <span class="t">{ten}</span> <a class="p" href="#{a}" title="Liên kết tới điều này" aria-label="Liên kết tới Điều {so}">§</a>{sobtn}<button class="copy" type="button" hidden>{ICON_COPY}<span>Chép trích dẫn</span></button></h4>"##,
                 a = esc(&a),
                 so = esc(&n.so),
                 ten = esc(&n.tieu_de),

@@ -66,6 +66,11 @@ fn search_and_render() {
     assert!(page.contains(r#"id="dieu-2""#));
     assert!(page.contains("https://goc.example.com/raw/congbao/1/a.docx"));
     assert!(page.contains("&lt;b&gt;"), "nội dung phải được thoát HTML");
+    // Mỗi Điều có nút thêm vào sổ, không kèm bảng trong đoạn trích.
+    assert!(page.contains(r#"data-url="/luat/van-ban/congbao-1#dieu-2""#));
+    assert!(page.contains(r#"data-vb="Luật 31/2024/QH15: Luật Đất đai""#));
+    assert!(page.contains(r#"data-snip="Đất nông nghiệp có thời hạn 50 năm.""#));
+    assert!(page.contains(r#"id="soDrawer""#) && page.contains(r#"id="soBtn""#));
     assert!(page.contains(r#"href="/luat/static/style.css?v="#));
     // Phiếu nguồn ghi tên nguồn theo dữ liệu, không ghi cứng "Công báo".
     assert!(page.contains(r#"target="_blank">Công báo</a>"#));
@@ -132,9 +137,35 @@ fn search_and_render() {
     assert!(dm("khong co", "").contains("Không có văn bản nào khớp"));
     assert_eq!(html::fold("Đất ĐAI"), "dat dai");
 
-    let page = html::results(&app, "thời hạn sử dụng đất", "", "", 0, &r, 10);
+    let page = html::results(&app, "thời hạn sử dụng đất", "", "", "", 0, &r, 10);
     assert!(page.contains("<b>Nguồn</b> congbao.chinhphu.vn"));
     assert!(page.contains(r#"Điều<b class="num">2</b>"#));
+
+    // Gom theo văn bản (mặc định): mỗi văn bản một nhóm, mở sẵn ba nhóm đầu.
+    assert!(page.contains(r#"<details class="grp" open>"#));
+    assert!(page.contains("1 điều khớp trong trang này"));
+    assert!(page.contains(r#"<nav class="views""#));
+    assert!(page.contains(r#"<a class="pill" href="/luat/tim?q=th%E1%BB%9Di+h%E1%BA%A1n+s%E1%BB%AD+d%E1%BB%A5ng+%C4%91%E1%BA%A5t&amp;xem=dieu">Từng điều</a>"#));
+    // Nút thêm vào sổ: ẩn khi chưa có JavaScript, mang đủ dữ liệu.
+    for must in [
+        r#"class="so-add " type="button" hidden aria-pressed="false""#,
+        r#"data-dieu="2""#,
+        r#"data-title="Thời hạn sử dụng đất""#,
+        r#"data-url="/luat/van-ban/congbao-1#dieu-2""#,
+        r#"data-q="thời hạn sử dụng đất""#,
+        r#"data-snip="Đất nông nghiệp có thời hạn 50 năm."#,
+    ] {
+        assert!(page.contains(must), "nút sổ ghi thiếu: {must}");
+    }
+    // Cột lọc: liên kết thường, giữ tham số khác, bấm lại để bỏ; có số đếm theo truy vấn.
+    assert_eq!(r.loai, vec![("Luật".to_string(), 1)]);
+    assert_eq!(r.nam, vec![("2024".to_string(), 1)]);
+    let page = html::results(&app, "đất", "Luật", "2024", "dieu", 0, &r, 10);
+    assert!(page.contains(r#"<ol class="res">"#) && !page.contains(r#"class="grp""#));
+    assert!(page.contains(r#"href="/luat/tim?q=%C4%91%E1%BA%A5t&amp;nam=2024&amp;xem=dieu" style="--w:100%" aria-current="true""#));
+    assert!(page.contains(r#"href="/luat/tim?q=%C4%91%E1%BA%A5t&amp;loai=Lu%E1%BA%ADt&amp;xem=dieu" style="--w:100%" aria-current="true""#));
+    assert!(page.contains("Bỏ mọi bộ lọc"));
+    assert!(!page.contains(r#"<select"#));
 
     // Mở lại: dùng chỉ mục cũ (không dựng lại) vẫn tìm được.
     drop(app);
