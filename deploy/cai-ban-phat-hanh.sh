@@ -81,4 +81,26 @@ if [ -z "${LUAT_KHONG_KEO_DU_LIEU:-}" ] && [ -d "$DATA_REPO/.git" ]; then
     fi
   fi
 fi
+
+# Gói Thông tư, Quyết định (không nằm trong git): tải từ cùng bản phát hành nếu có, giải nén vào
+# $DATA_REPO/goi. Bản phát hành không có gói thì giữ gói cũ. LUAT_KHONG_TAI_GOI=1 để tắt.
+GOI_ASSET="luat-du-lieu-goi"
+if [ -z "${LUAT_KHONG_TAI_GOI:-}" ] && [ -d "$DATA_REPO" ]; then
+  if curl -fsSL --retry 3 -o "$TMP/$GOI_ASSET.tar.gz.sha256" "$BASE/$GOI_ASSET.tar.gz.sha256" 2>/dev/null; then
+    echo "Tải $BASE/$GOI_ASSET.tar.gz"
+    curl -fsSL --retry 3 -o "$TMP/$GOI_ASSET.tar.gz" "$BASE/$GOI_ASSET.tar.gz"
+    (cd "$TMP" && sha256sum -c "$GOI_ASSET.tar.gz.sha256")
+    rm -rf "$DATA_REPO/goi.moi"
+    mkdir -p "$DATA_REPO/goi.moi"
+    tar -C "$DATA_REPO/goi.moi" -xzf "$TMP/$GOI_ASSET.tar.gz"
+    chown -R --reference="$DATA_REPO" "$DATA_REPO/goi.moi"
+    rm -rf "$DATA_REPO/goi.cu"
+    [ -d "$DATA_REPO/goi" ] && mv -T "$DATA_REPO/goi" "$DATA_REPO/goi.cu"
+    mv -T "$DATA_REPO/goi.moi" "$DATA_REPO/goi"
+    rm -rf "$DATA_REPO/goi.cu"
+    echo "Gói dữ liệu: $(cut -c1-12 "$DATA_REPO/goi/NGUON")"
+  else
+    echo "Bản phát hành không có $GOI_ASSET.tar.gz; giữ gói dữ liệu hiện có (nếu có)."
+  fi
+fi
 doi_ban "$VER"

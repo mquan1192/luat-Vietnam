@@ -335,21 +335,29 @@ fn fetch_doc(f: &mut Fetcher, store: &Store, row: &Row, co_quan: &str) -> Result
 
 /// Số hiệu đã có trong data/catalog.json (thường từ Công báo, bản Word tốt hơn PDF scan).
 fn so_da_co(store: &Store) -> Result<HashSet<String>> {
-    let p = store.root.join("data/catalog.json");
-    if !p.exists() {
-        return Ok(HashSet::new());
+    let mut out = HashSet::new();
+    // Cả danh mục trong git lẫn gói goi/ (Thông tư, Quyết định).
+    for p in [
+        store.root.join("data/catalog.json"),
+        store
+            .root
+            .join(crate::build::GOI_DIR)
+            .join("data/catalog.json"),
+    ] {
+        if !p.exists() {
+            continue;
+        }
+        let v: serde_json::Value = serde_json::from_slice(&std::fs::read(&p)?)?;
+        if let Some(a) = v["van_ban"].as_array() {
+            out.extend(
+                a.iter()
+                    // Văn bản chưa có điều nào (file nguồn chỉ có trang bìa) vẫn lấy thêm từ đây.
+                    .filter(|d| d["so_dieu"].as_u64().unwrap_or(0) > 0)
+                    .filter_map(|d| d["so_ky_hieu"].as_str().map(crate::thieu::norm)),
+            );
+        }
     }
-    let v: serde_json::Value = serde_json::from_slice(&std::fs::read(&p)?)?;
-    Ok(v["van_ban"]
-        .as_array()
-        .map(|a| {
-            a.iter()
-                // Văn bản chưa có điều nào (file nguồn chỉ có trang bìa) vẫn lấy thêm từ đây.
-                .filter(|d| d["so_dieu"].as_u64().unwrap_or(0) > 0)
-                .filter_map(|d| d["so_ky_hieu"].as_str().map(crate::thieu::norm))
-                .collect()
-        })
-        .unwrap_or_default())
+    Ok(out)
 }
 
 pub fn crawl(

@@ -582,6 +582,8 @@ pub fn as_of(manifest: &Manifest) -> Option<DateTime<Utc>> {
 }
 
 pub struct BuildStats {
+    /// Kết quả dựng gói `goi/` (None khi máy không có dữ liệu gói).
+    pub goi: Option<Box<BuildStats>>,
     pub loi: usize,
     pub canh_bao: usize,
     pub docs: usize,
@@ -589,12 +591,55 @@ pub struct BuildStats {
     pub no_text: usize,
 }
 
+/// Loại văn bản đóng gói riêng (thư mục `goi/`, không vào git, phát hành qua GitHub Releases):
+/// nhiều văn bản, để trong git làm repo phình to.
+pub const LOAI_GOI: &[&str] = &["Thông tư", "Thông tư liên tịch", "Quyết định"];
+/// Thư mục gói dữ liệu, cùng cấu trúc data/, kb/ như gốc repo.
+pub const GOI_DIR: &str = "goi";
+
+pub fn la_goi(loai: &str) -> bool {
+    LOAI_GOI.contains(&loai)
+}
+
+/// Dựng phần trong git (gốc repo) và gói `goi/` (chỉ khi máy có bản gốc hoặc bộ đệm của gói).
 pub fn build(store: &Store) -> Result<BuildStats> {
+    let (goi, chinh): (Vec<RawMeta>, Vec<RawMeta>) = store.all_raw()?.into_iter().partition(|m| {
+        la_goi(&nfc(m
+            .attrs
+            .get("Loại văn bản")
+            .map(|s| s.as_str())
+            .unwrap_or("")))
+    });
+    let mut stats = build_set(store, store, chinh)?;
+    let out_goi = Store {
+        root: store.root.join(GOI_DIR),
+    };
+    let co_goi = goi.iter().any(|m| {
+        has_local_original(store, m)
+            || out_goi
+                .root
+                .join("data/van-ban")
+                .join(format!("{}-{}.json", m.source, m.id))
+                .exists()
+    });
+    if co_goi {
+        let g = build_set(store, &out_goi, goi)?;
+        stats.goi = Some(Box::new(g));
+    }
+    Ok(stats)
+}
+
+/// Dựng một tập văn bản: bản gốc đọc ở `store`, kết quả (data/, kb/, docs/) ghi vào `out`.
+fn build_set(store: &Store, out: &Store, metas: Vec<RawMeta>) -> Result<BuildStats> {
     let manifest = store.load_manifest()?;
+    let meta_ids: std::collections::HashSet<String> = metas
+        .iter()
+        .map(|m| format!("{}-{}.json", m.source, m.id))
+        .collect();
     let mut docs: Vec<VanBan> = Vec::new();
-    for m in store.all_raw()? {
+    for m in metas {
         // Máy không có file gốc (vd. clone mới): dùng lại data/van-ban/<id>.json đã trích trước đó.
-        let cached = store
+        let cached = out
             .root
             .join("data/van-ban")
             .join(format!("{}-{}.json", m.source, m.id));
@@ -691,30 +736,45 @@ pub fn build(store: &Store) -> Result<BuildStats> {
     let mut expected = std::collections::HashSet::new();
     for d in &docs {
         write_json(
-            &store
-                .root
-                .join("data/van-ban")
-                .join(format!("{}.json", d.id)),
+            &out.root.join("data/van-ban").join(format!("{}.json", d.id)),
             d,
         )?;
-        let p = store.root.join(&d.kb_path);
+        let p = out.root.join(&d.kb_path);
         write_if_changed(&p, render_doc(d).as_bytes())?;
         expected.insert(p);
     }
-    remove_stale(store, &expected)?;
-    write_index(store, &docs)?;
-    write_tong_hop(store, &docs, &manifest, as_of)?;
-    write_sources(store, &docs)?;
-    write_catalog(store, &docs, as_of)?;
-    write_version(store, as_of)?;
-    let van_de = crate::kiem::ghi(&store.root, &docs)?;
+    remove_stale(out, &expected)?;
+    remove_stale_json(out, &meta_ids)?;
+    write_index(out, &docs)?;
+    write_tong_hop(out, &docs, &manifest, as_of)?;
+    write_sources(out, &docs)?;
+    write_catalog(out, &docs, as_of)?;
+    write_version(out, as_of)?;
+    let van_de = crate::kiem::ghi(&out.root, &docs)?;
     Ok(BuildStats {
+        goi: None,
         loi: van_de.iter().filter(|v| v.loi).count(),
         canh_bao: van_de.iter().filter(|v| !v.loi).count(),
         docs: docs.len(),
         dieu: docs.iter().map(|d| d.so_dieu).sum(),
         no_text: docs.iter().filter(|d| lacks_text(d)).count(),
     })
+}
+
+/// Xóa bộ đệm data/van-ban/<id>.json không thuộc tập này (vd. văn bản đã chuyển sang gói). Giữ
+/// bộ đệm của văn bản bị loại khi trùng số hiệu: CI cần chúng để chọn lại đúng bản.
+fn remove_stale_json(out: &Store, ids: &std::collections::HashSet<String>) -> Result<()> {
+    let dir = out.root.join("data/van-ban");
+    if !dir.exists() {
+        return Ok(());
+    }
+    for e in fs::read_dir(&dir)?.filter_map(|e| e.ok()) {
+        let n = e.file_name().to_string_lossy().to_string();
+        if n.ends_with(".json") && !ids.contains(&n) {
+            fs::remove_file(e.path())?;
+        }
+    }
+    Ok(())
 }
 
 /// Xóa trang văn bản cũ không còn tương ứng (vd. đổi cách đặt tên).

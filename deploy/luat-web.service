@@ -20,7 +20,7 @@ Environment=LUAT_THREADS=2
 ExecStart=/opt/luat/current/luat-web
 Restart=on-failure
 RestartSec=3
-MemoryMax=256M
+MemoryMax=768M
 NoNewPrivileges=true
 ProtectSystem=strict
 ProtectHome=true
