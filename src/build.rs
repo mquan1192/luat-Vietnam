@@ -646,13 +646,6 @@ pub fn build(store: &Store) -> Result<BuildStats> {
     docs.retain(|d| {
         d.so_ky_hieu.is_empty() || best.get(&key(d)).is_some_and(|b| *b == src_rank(d))
     });
-    // Bản Luật cùng số hiệu vẫn còn (cùng nguồn): bản "Nghị quyết" chỉ là mục lặp, bỏ đi.
-    let con_luat: std::collections::HashSet<String> = docs
-        .iter()
-        .filter(|d| d.loai == "Luật" && !d.so_ky_hieu.is_empty())
-        .map(key)
-        .collect();
-    docs.retain(|d| !(d.loai == "Nghị quyết" && con_luat.contains(&key(d))));
     for d in docs.iter_mut().filter(|d| d.loai == "Nghị quyết") {
         if let Some((loai, trich_yeu, kb_path)) = luat.get(&key(d)) {
             d.loai = loai.clone();
@@ -660,6 +653,23 @@ pub fn build(store: &Store) -> Result<BuildStats> {
             d.kb_path = kb_path.clone();
         }
     }
+    // Một Luật được Công báo liệt kê hai lần (mục Luật và mục Nghị quyết): giữ bản đầy đủ hơn.
+    let mut luat_tot: HashMap<String, (bool, usize, String)> = HashMap::new();
+    for d in docs
+        .iter()
+        .filter(|d| d.loai == "Luật" && !d.so_ky_hieu.is_empty())
+    {
+        let cand = (!lacks_text(d), d.so_dieu, d.id.clone());
+        let e = luat_tot.entry(key(d)).or_insert_with(|| cand.clone());
+        if cand > *e {
+            *e = cand;
+        }
+    }
+    docs.retain(|d| {
+        d.loai != "Luật"
+            || d.so_ky_hieu.is_empty()
+            || luat_tot.get(&key(d)).is_some_and(|b| b.2 == d.id)
+    });
     // Trùng số ký hiệu trong cùng loại: văn bản sau thêm hậu tố mã nguồn.
     docs.sort_by(|a, b| a.id.cmp(&b.id));
     let mut used: HashMap<String, usize> = HashMap::new();

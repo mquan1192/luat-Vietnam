@@ -635,8 +635,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [67/2014/QH13](luat/67-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật đầu tư |
 | [68/2014/QH13](luat/68-2014-qh13.md) | 26/11/2014 | 26/11/2014 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật doanh nghiệp |
 | [69/2014/QH13](luat/69-2014-qh13.md) | 26/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp. |
-| [70/2014/QH13](luat/70-2014-qh13.md) | 26/11/2014 | 01/01/2016 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt. |
-| [71/2014/QH13](luat/71-2014-qh13.md) | 26/11/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của các Luật về thuế. |
 | [64/2014/QH13](luat/64-2014-qh13.md) | 25/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của Luật thi hành án dân sự. |
 | [65/2014/QH13](luat/65-2014-qh13.md) | 25/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật nhà ở. |
 | [66/2014/QH13](luat/66-2014-qh13.md) | 25/11/2014 | 01/07/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật kinh doanh bất động sản. |
@@ -658,6 +656,8 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [48/2014/QH13](luat/48-2014-qh13.md) | 17/06/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | sửa đổi, bổ sung một số điều của Luật giao thông đường thủy nội địa. |
 | [47/2014/QH13](luat/47-2014-qh13.md) | 16/06/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | nhập cảnh, xuất cảnh, quá cảnh, cư trú của người nước ngoài tại Việt Nam. |
 | [46/2014/QH13](luat/46-2014-qh13.md) | 13/06/2014 | 01/01/2015 | QUỐC HỘI - CHỦ TỊCH NƯỚC | sửa đổi, bổ sung một số điều của Luật bảo hiểm y tế. |
+| [71/2014/QH13](luat/71-2014-qh13.md) | 09/06/2014 | 09/06/2014 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của các Luật về thuế. |
+| [70/2014/QH13](luat/70-2014-qh13.md) | 30/05/2014 | 30/05/2014 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt. |
 | [45/2013/QH13](luat/45-2013-qh13.md) | 29/11/2013 | 01/07/2014 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật Đất đai. |
 | [43/2013/QH13](luat/43-2013-qh13.md) | 26/11/2013 | 01/07/2014 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật đấu thầu. |
 | [44/2013/QH13](luat/44-2013-qh13.md) | 26/11/2013 | 01/07/2014 | QUỐC HỘI - CHỦ TỊCH NƯỚC | Luật thực hành tiết kiệm, chống lãng phí. |
@@ -683,7 +683,6 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [21/2012/QH13](luat/21-2012-qh13.md) | 20/11/2012 | 01/07/2013 | CHỦ TỊCH NƯỚC | Luật Sửa đổi, bổ sung một số điều của Luật quản lý thuế. |
 | [22/2012/QH13](luat/22-2012-qh13.md) | 20/11/2012 | 01/07/2013 | CHỦ TỊCH NƯỚC | Luật Dự trữ quốc gia. |
 | [23/2012/QH13](luat/23-2012-qh13.md) | 20/11/2012 | 01/07/2013 | CHỦ TỊCH NƯỚC | Luật Hợp tác xã. |
-| [24/2012/QH13](luat/24-2012-qh13.md) | 20/11/2012 | 01/07/2013 | CHỦ TỊCH NƯỚC | Luật sửa đổi, bổ sung một số điều của Luật Điện lực. |
 | [16/2012/QH13](luat/16-2012-qh13.md) | 21/06/2012 | 01/01/2013 | QUỐC HỘI | luật Quảng cáo. |
 | [17/2012/QH13](luat/17-2012-qh13.md) | 21/06/2012 | 01/01/2013 | QUỐC HỘI | Luật tài nguyên nước. |
 | [18/2012/QH13](luat/18-2012-qh13.md) | 21/06/2012 | 01/01/2013 | QUỐC HỘI | luật Biển Việt Nam. |
@@ -692,6 +691,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [13/2012/QH13](luat/13-2012-qh13.md) | 20/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | Giám định tư pháp. |
 | [14/2012/QH13](luat/14-2012-qh13.md) | 20/06/2012 | 01/01/2013 | QUỐC HỘI | luật phổ biến, giáo dục pháp luật. |
 | [15/2012/QH13](luat/15-2012-qh13.md) | 20/06/2012 | 20/06/2012 | QUỐC HỘI | luật xử lý vi phạm hành chính. |
+| [24/2012/QH13](luat/24-2012-qh13.md) | 20/06/2012 | 20/06/2012 | QUỐC HỘI | Luật sửa đổi, bổ sung một số điều của Luật Điện lực. |
 | [06/2012/QH13](luat/06-2012-qh13.md) | 18/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | bảo hiểm tiền gửi. |
 | [07/2012/QH13](luat/07-2012-qh13.md) | 18/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | phòng, chống rửa tiền. |
 | [08/2012/QH13](luat/08-2012-qh13.md) | 18/06/2012 | 01/01/2013 | CHỦ TỊCH NƯỚC | giáo dục đại học. |
