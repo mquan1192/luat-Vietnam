@@ -40,14 +40,6 @@
     new ResizeObserver(() => d.style.setProperty('--topH', top.offsetHeight + 'px')).observe(top);
   }
 
-  /* Ánh bóng sơn mài chạy theo con trỏ */
-  const hero = $('.hero');
-  if (hero) hero.addEventListener('pointermove', e => {
-    const r = hero.getBoundingClientRect();
-    hero.style.setProperty('--mx', e.clientX - r.left + 'px');
-    hero.style.setProperty('--my', e.clientY - r.top + 'px');
-  });
-
   /* Ánh sáng trên tấm kính đi theo con trỏ (gộp theo khung hình để nhẹ máy) */
   const GLASS = '.hit,.box,.toc,.filters,.empty,.facts>div,.chip,.pager a';
   let glEl = null, glX = 0, glY = 0, glRaf = 0;
@@ -192,7 +184,7 @@
   };
   const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
   function paintBtns() {
-    for (const b of $$('.so-add')) {
+    for (const b of $$('button.so-add')) {
       const on = memo.some(m => m.url === b.dataset.url);
       b.setAttribute('aria-pressed', on);
       $('span', b).textContent = on ? 'Đã trong sổ' : 'Thêm vào sổ';
@@ -238,7 +230,7 @@
         toast('Đã bôi đen, bấm Ctrl+C để chép');
       }
     });
-    for (const b of $$('.so-add')) {
+    for (const b of $$('button.so-add')) {
       b.hidden = false;
       b.addEventListener('click', () => {
         const i = memo.findIndex(m => m.url === b.dataset.url);
@@ -310,6 +302,8 @@
   /* Dòng thời gian: rê hoặc đưa tiêu điểm vào cột nào thì đọc số của năm đó */
   const ny = document.getElementById('nam-y'), nn = document.getElementById('nam-n'), nam = ov.querySelector('.nam');
   if (ny && nn && nam) {
+    // Cột rộng tối thiểu 24px nên dòng thời gian có thể cuộn ngang: mở sẵn ở các năm gần nhất.
+    nam.scrollLeft = nam.scrollWidth;
     const y0 = ny.textContent, n0 = nn.textContent;
     const off = () => { $$('a.on', nam).forEach(x => x.classList.remove('on')); ny.textContent = y0; nn.textContent = n0; };
     for (const a of $$('a', nam)) {

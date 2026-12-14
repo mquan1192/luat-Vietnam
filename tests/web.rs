@@ -38,6 +38,7 @@ fn search_and_render() {
         index_dir: root.join(".index"),
         base: "/luat".into(),
         goc_base: Some("https://goc.example.com".into()),
+        site_url: None,
     })
     .unwrap();
 
@@ -174,6 +175,7 @@ fn search_and_render() {
         index_dir: root.join(".index"),
         base: String::new(),
         goc_base: None,
+        site_url: None,
     })
     .unwrap();
     assert_eq!(
@@ -210,6 +212,7 @@ fn rebuild_keeps_index_dir() {
         index_dir: index_dir.clone(),
         base: String::new(),
         goc_base: None,
+        site_url: None,
     })
     .unwrap();
     let r = app
@@ -242,7 +245,16 @@ fn rebuild_keeps_index_dir() {
 
 /// Chạy router thật trên cổng ngẫu nhiên rồi gọi bằng HTTP (không cần thêm thư viện kiểm thử).
 fn get(base: &str, path: &str) -> reqwest::blocking::Response {
-    let ten = format!("http{}{}", base.len(), path.replace('/', "-"));
+    get_site(base, path, None)
+}
+
+fn get_site(base: &str, path: &str, site_url: Option<&str>) -> reqwest::blocking::Response {
+    let ten = format!(
+        "http{}{}{}",
+        base.len(),
+        site_url.is_some() as u8,
+        path.replace(['/', '?', '=', '.'], "-")
+    );
     let root = fixture(&ten);
     let app = std::sync::Arc::new(
         App::load(Config {
@@ -250,6 +262,7 @@ fn get(base: &str, path: &str) -> reqwest::blocking::Response {
             index_dir: root.join(".index"),
             base: base.into(),
             goc_base: None,
+            site_url: site_url.map(Into::into),
         })
         .unwrap(),
     );
@@ -316,6 +329,7 @@ fn so_do_van_ban() {
         index_dir: root.join(".index"),
         base: "/luat".into(),
         goc_base: None,
+        site_url: None,
     })
     .unwrap();
     let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
@@ -345,5 +359,80 @@ fn so_do_van_ban() {
     d.cau_truc = nodes(25);
     let page = html::van_ban(&app, &d);
     assert!(page.contains(r#"class="cchips""#) && !page.contains("<svg class=\"sodo-svg\""));
+    let _ = fs::remove_dir_all(&root);
+}
+
+#[test]
+fn header_bao_mat() {
+    let res = get("/luat", "/luat/");
+    let h = res.headers();
+    let csp = h["content-security-policy"].to_str().unwrap();
+    assert!(csp.contains("default-src 'self'"));
+    assert!(
+        csp.contains("script-src 'self' 'sha256-"),
+        "script đầu trang phải được phép theo mã băm"
+    );
+    assert!(!csp.contains("script-src 'self' 'unsafe-inline'"));
+    assert_eq!(h["x-content-type-options"], "nosniff");
+    assert_eq!(h["referrer-policy"], "strict-origin-when-cross-origin");
+    assert_eq!(h["x-frame-options"], "SAMEORIGIN");
+}
+
+#[test]
+fn seo_cong_khai() {
+    let site = Some("https://example.org/luat/");
+    // Trang chính: có mô tả, canonical tuyệt đối theo site_url, không noindex.
+    let body = get_site("/luat", "/luat/", site).text().unwrap();
+    assert!(body.contains(r#"<meta name="description" content="Tra cứu 1 văn bản pháp luật"#));
+    assert!(body.contains(r#"<link rel="canonical" href="https://example.org/luat/">"#));
+    assert!(!body.contains("noindex"));
+    let body = get_site("/luat", "/luat/van-ban/congbao-1", site)
+        .text()
+        .unwrap();
+    assert!(body.contains(r#"href="https://example.org/luat/van-ban/congbao-1""#));
+    // Trang kết quả tìm và danh mục có lọc: không lập chỉ mục nhưng vẫn đi theo liên kết.
+    for path in ["/luat/tim?q=dat", "/luat/danh-muc?loai=Lu%E1%BA%ADt"] {
+        let body = get_site("/luat", path, site).text().unwrap();
+        assert!(
+            body.contains(r#"<meta name="robots" content="noindex, follow">"#),
+            "{path}"
+        );
+        assert!(!body.contains(r#"rel="canonical""#), "{path}");
+    }
+    let robots = get_site("/luat", "/luat/robots.txt", site).text().unwrap();
+    assert!(robots.contains("Disallow: /luat/tim"));
+    assert!(robots.contains("Sitemap: https://example.org/luat/sitemap.xml"));
+    let res = get_site("/luat", "/luat/sitemap.xml", site);
+    assert_eq!(res.status(), 200);
+    let xml = res.text().unwrap();
+    assert!(xml.contains("<loc>https://example.org/luat/van-ban/congbao-1</loc>"));
+    // Không đặt site_url thì không có sitemap (sitemap cần URL tuyệt đối).
+    assert_eq!(get("/luat", "/luat/sitemap.xml").status(), 404);
+}
+
+#[test]
+fn ngay_khong_ro_va_cap_tieu_de() {
+    let root = fixture("ngay1900");
+    let app = App::load(Config {
+        data_root: root.clone(),
+        index_dir: root.join(".index"),
+        base: String::new(),
+        goc_base: None,
+        site_url: None,
+    })
+    .unwrap();
+    let mut d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    d.ngay_hieu_luc = chrono::NaiveDate::from_ymd_opt(1900, 1, 1);
+    d.nguon.cong_bao = Some("Công báo số 1337 ngày 2025-09-17".into());
+    d.nguon.cong_bao_url = Some("https://congbao.chinhphu.vn/x".into());
+    let page = html::van_ban(&app, &d);
+    assert!(
+        !page.contains("01/01/1900"),
+        "ngày giữ chỗ 1900 phải hiện là không nêu"
+    );
+    assert!(page.contains("Công báo số 1337 ngày 17/09/2025"));
+    // Điều nằm ngay dưới Chương (không có Mục) là cấp 3, không nhảy từ h2 xuống h4.
+    assert!(page.contains(r#"<h4 aria-level="3"><span>Điều 1.</span>"#));
+    drop(app);
     let _ = fs::remove_dir_all(&root);
 }
