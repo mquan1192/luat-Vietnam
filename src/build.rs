@@ -131,6 +131,18 @@ pub struct VanBan {
     /// Ghi chú khi không tách được nội dung (vd. chỉ có PDF scan).
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub ghi_chu: Option<String>,
+    /// Lĩnh vực (phân loại tự động theo trích yếu, khung 12 nhóm từ Bộ pháp điển).
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub linh_vuc: Vec<String>,
+    /// Văn bản này sửa đổi / hướng dẫn / làm hết hiệu lực văn bản nào (tự nhận từ trích yếu và điều hiệu lực).
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub quan_he: Vec<crate::quan_he::QuanHe>,
+    /// Chiều ngược của quan_he, trong cùng tập dữ liệu.
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pub bi_tac_dong: Vec<crate::quan_he::QuanHe>,
+    /// het_hieu_luc | chua_co_hieu_luc | con_hieu_luc | "" (chưa rõ); tính theo dữ liệu trong kho.
+    #[serde(default, skip_serializing_if = "String::is_empty")]
+    pub tinh_trang: String,
 }
 
 fn nfc(s: &str) -> String {
@@ -568,6 +580,10 @@ fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
         },
         cau_truc,
         ghi_chu,
+        linh_vuc: vec![],
+        quan_he: vec![],
+        bi_tac_dong: vec![],
+        tinh_trang: String::new(),
     })
 }
 
@@ -610,7 +626,7 @@ pub fn build(store: &Store) -> Result<BuildStats> {
             .map(|s| s.as_str())
             .unwrap_or("")))
     });
-    let mut stats = build_set(store, store, chinh)?;
+    let (mut stats, docs_chinh) = build_set(store, store, chinh, &[])?;
     let out_goi = Store {
         root: store.root.join(GOI_DIR),
     };
@@ -623,14 +639,19 @@ pub fn build(store: &Store) -> Result<BuildStats> {
                 .exists()
     });
     if co_goi {
-        let g = build_set(store, &out_goi, goi)?;
+        let (g, _) = build_set(store, &out_goi, goi, &docs_chinh)?;
         stats.goi = Some(Box::new(g));
     }
     Ok(stats)
 }
 
 /// Dựng một tập văn bản: bản gốc đọc ở `store`, kết quả (data/, kb/, docs/) ghi vào `out`.
-fn build_set(store: &Store, out: &Store, metas: Vec<RawMeta>) -> Result<BuildStats> {
+fn build_set(
+    store: &Store,
+    out: &Store,
+    metas: Vec<RawMeta>,
+    ngoai: &[VanBan],
+) -> Result<(BuildStats, Vec<VanBan>)> {
     let manifest = store.load_manifest()?;
     let meta_ids: std::collections::HashSet<String> = metas
         .iter()
@@ -733,6 +754,11 @@ fn build_set(store: &Store, out: &Store, metas: Vec<RawMeta>) -> Result<BuildSta
     });
 
     let as_of = as_of(&manifest);
+    crate::quan_he::dien(
+        &mut docs,
+        ngoai,
+        as_of.map(|t| t.with_timezone(&vn_tz()).date_naive()),
+    );
     let mut expected = std::collections::HashSet::new();
     for d in &docs {
         write_json(
@@ -751,14 +777,15 @@ fn build_set(store: &Store, out: &Store, metas: Vec<RawMeta>) -> Result<BuildSta
     write_catalog(out, &docs, as_of)?;
     write_version(out, as_of)?;
     let van_de = crate::kiem::ghi(&out.root, &docs)?;
-    Ok(BuildStats {
+    let stats = BuildStats {
         goi: None,
         loi: van_de.iter().filter(|v| v.loi).count(),
         canh_bao: van_de.iter().filter(|v| !v.loi).count(),
         docs: docs.len(),
         dieu: docs.iter().map(|d| d.so_dieu).sum(),
         no_text: docs.iter().filter(|d| lacks_text(d)).count(),
-    })
+    };
+    Ok((stats, docs))
 }
 
 /// Xóa bộ đệm data/van-ban/<id>.json không thuộc tập này (vd. văn bản đã chuyển sang gói). Giữ
@@ -844,6 +871,20 @@ pub fn render_doc(d: &VanBan) -> String {
     }
     let _ = writeln!(s, "nguon: {}", d.nguon.url);
     let _ = writeln!(s, "fetched_at: {}", d.nguon.fetched_at.to_rfc3339());
+    if !d.linh_vuc.is_empty() {
+        let _ = writeln!(
+            s,
+            "linh_vuc: [{}]",
+            d.linh_vuc
+                .iter()
+                .map(|x| yaml_str(x))
+                .collect::<Vec<_>>()
+                .join(", ")
+        );
+    }
+    if !d.tinh_trang.is_empty() {
+        let _ = writeln!(s, "tinh_trang: {}", d.tinh_trang);
+    }
     s.push_str("---\n\n");
     let _ = writeln!(s, "# {}\n", title_of(d));
     s.push_str("| Thuộc tính | Giá trị |\n|---|---|\n");
@@ -862,11 +903,47 @@ pub fn render_doc(d: &VanBan) -> String {
             },
         ),
         ("Trích yếu", d.trich_yeu.clone()),
+        (
+            "Lĩnh vực (tự phân loại)",
+            if d.linh_vuc.is_empty() {
+                "chưa phân loại".into()
+            } else {
+                d.linh_vuc.join("; ")
+            },
+        ),
+        (
+            "Tình trạng (theo dữ liệu trong kho)",
+            crate::quan_he::nhan_tinh_trang(&d.tinh_trang).to_string(),
+        ),
     ];
     for (k, v) in rows {
         let _ = writeln!(s, "| {k} | {} |", md_escape_cell(&v));
     }
     s.push('\n');
+    if !d.quan_he.is_empty() || !d.bi_tac_dong.is_empty() {
+        s.push_str("## Văn bản liên quan\n\n");
+        s.push_str("Tự nhận từ trích yếu và điều hiệu lực thi hành; đối chiếu văn bản gốc trước khi dùng.\n\n");
+        let dong = |s: &mut String, nhan: &str, q: &crate::quan_he::QuanHe| {
+            let ten = if q.so_ky_hieu.is_empty() {
+                q.id.clone().unwrap_or_default()
+            } else {
+                q.so_ky_hieu.clone()
+            };
+            let ghi = if q.id.is_none() {
+                " (kho chưa có)"
+            } else {
+                ""
+            };
+            let _ = writeln!(s, "- {nhan}: {ten}{ghi}");
+        };
+        for q in &d.quan_he {
+            dong(&mut s, crate::quan_he::nhan(&q.loai).0, q);
+        }
+        for q in &d.bi_tac_dong {
+            dong(&mut s, crate::quan_he::nhan(&q.loai).1, q);
+        }
+        s.push('\n');
+    }
     s.push_str("## Nguồn\n\n");
     if !d.id.starts_with("congbao-") {
         let _ = writeln!(s, "- Nguồn: {}", d.nguon.ten);
@@ -1122,6 +1199,10 @@ fn write_catalog(store: &Store, docs: &[VanBan], as_of: Option<DateTime<Utc>>) -
         kb_path: &'a str,
         nguon: &'a str,
         nguon_ten: &'a str,
+        #[serde(skip_serializing_if = "<[String]>::is_empty")]
+        linh_vuc: &'a [String],
+        #[serde(skip_serializing_if = "str::is_empty")]
+        tinh_trang: &'a str,
     }
     #[derive(Serialize)]
     struct Catalog<'a> {
@@ -1146,6 +1227,8 @@ fn write_catalog(store: &Store, docs: &[VanBan], as_of: Option<DateTime<Utc>>) -
                 kb_path: &d.kb_path,
                 nguon: &d.nguon.url,
                 nguon_ten: &d.nguon.ten,
+                linh_vuc: &d.linh_vuc,
+                tinh_trang: &d.tinh_trang,
             })
             .collect(),
     };
