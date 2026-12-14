@@ -20,13 +20,21 @@ pub fn esc(s: &str) -> String {
     o
 }
 
+/// Đổi ngày dạng 2025-09-17 trong chuỗi của nguồn sang 17/09/2025 cho thống nhất cách ghi ngày.
+fn vn_dates_in(s: &str) -> String {
+    static RE: std::sync::OnceLock<regex::Regex> = std::sync::OnceLock::new();
+    RE.get_or_init(|| regex::Regex::new(r"\b(\d{4})-(\d{2})-(\d{2})\b").unwrap())
+        .replace_all(s, "$3/$2/$1")
+        .into_owned()
+}
+
 /// Mã hóa tham số URL.
 pub fn qs(s: &str) -> String {
     url::form_urlencoded::byte_serialize(s.as_bytes()).collect()
 }
 
 /// Đặt chế độ sáng / tối trước khi vẽ để không nháy sai màu. Không có JavaScript thì trang dùng bản sáng.
-const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var h=new Date().getHours();d.dataset.pref=m;d.dataset.mode=m==='auto'?(h>=6&&h<18?'light':'dark'):m})()"#;
+pub(crate) const HEAD_JS: &str = r#"(function(){var d=document.documentElement,m='auto';try{m=localStorage.getItem('luat-mode')||'auto'}catch(e){}if(!/^(auto|light|dark)$/.test(m))m='auto';var h=new Date().getHours();d.dataset.pref=m;d.dataset.mode=m==='auto'?(h>=6&&h<18?'light':'dark'):m})()"#;
 
 const ICON_MODE: &str = r#"<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg>"#;
 const ICON_WARN: &str = r#"<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 2 16.5 15.5h-15z" stroke-linejoin="round"/><path d="M9 7.2v4M9 13.2v.4" stroke-linecap="round"/></svg>"#;
@@ -110,6 +118,63 @@ pub struct Page<'a> {
     pub cur: &'a str,
     pub hero: Option<String>,
     pub body: String,
+    /// Mô tả ngắn cho máy tìm kiếm và thẻ chia sẻ (thẻ meta description, og:description).
+    pub desc: String,
+    /// Đường dẫn chuẩn (sau `base`) của trang được lập chỉ mục. `None` = trang phụ
+    /// (kết quả tìm, danh mục có lọc, 404): `noindex, follow` để máy tìm kiếm vẫn đi theo liên kết.
+    pub canon: Option<String>,
+}
+
+/// Cắt mô tả về khoảng 160 ký tự, không cắt giữa từ.
+fn short_desc(s: &str) -> String {
+    let s = s.split_whitespace().collect::<Vec<_>>().join(" ");
+    if s.chars().count() <= 160 {
+        return s;
+    }
+    let mut out = String::new();
+    for w in s.split(' ') {
+        if out.chars().count() + w.chars().count() + 1 > 157 {
+            break;
+        }
+        if !out.is_empty() {
+            out.push(' ');
+        }
+        out.push_str(w);
+    }
+    out.push('…');
+    out
+}
+
+/// Thẻ meta cho máy tìm kiếm: description, canonical hoặc noindex, Open Graph.
+fn seo_head(app: &App, p: &Page) -> String {
+    let desc = esc(&short_desc(&p.desc));
+    let mut h = format!(r#"<meta name="description" content="{desc}">"#);
+    match &p.canon {
+        Some(path) => {
+            let url = format!("{}{}", app.site_origin(), path);
+            let _ = write!(
+                h,
+                r#"
+<link rel="canonical" href="{u}">
+<meta property="og:url" content="{u}">"#,
+                u = esc(&url)
+            );
+        }
+        None => h.push_str("\n<meta name=\"robots\" content=\"noindex, follow\">"),
+    }
+    let _ = write!(
+        h,
+        r#"
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tra cứu luật">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="{t}">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="{img}">"#,
+        t = esc(p.title),
+        img = esc(&format!("{}/static/logo.svg", app.site_origin()))
+    );
+    h
 }
 
 pub fn layout(app: &App, p: Page) -> String {
@@ -130,7 +195,7 @@ pub fn layout(app: &App, p: Page) -> String {
         r#"<span class="gap"></span>"#.to_string()
     } else {
         format!(
-            r#"<form class="hq" action="{b}/tim" method="get" role="search"><input type="search" name="q" value="{qv}" placeholder="Từ khóa, số hiệu (gõ có dấu hoặc không dấu)" aria-label="Từ khóa, số hiệu hoặc tên văn bản"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
+            r#"<form class="hq" action="{b}/tim" method="get" role="search"><input type="search" name="q" value="{qv}" placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản"><button aria-label="Tìm">{ICON_BUA}</button></form>"#,
             qv = esc(p.q)
         )
     };
@@ -139,6 +204,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} | Tra cứu luật</title>
+{seo}
 <script>{HEAD_JS}</script>
 <link rel="preload" href="{b}/static/fonts/be-vietnam-pro-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/svg+xml" href="{b}/static/logo.svg?v={v}">
@@ -169,6 +235,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
 </body></html>"#,
         title = esc(p.title),
+        seo = seo_head(app, &p),
         v = asset_v(),
         c0 = cur("tim"),
         c1 = cur("danh-muc"),
@@ -224,9 +291,9 @@ fn item_link(app: &App, it: &CatItem) -> String {
         .unwrap_or_else(|| "không nêu".into());
     let nam = it.nam();
     let ty = if it.trich_yeu.is_empty() {
-        &it.so_ky_hieu
+        it.so_ky_hieu.as_str()
     } else {
-        &it.trich_yeu
+        it.trich_yeu.trim().trim_end_matches('.')
     };
     format!(
         r#"<li class="hit"><div class="dieu">{loai}<b class="num y">{nam}</b></div><div><h3><a href="{b}/van-ban/{id}">{ty}</a></h3><p class="vb num">{cq}, ban hành {date}, {n} điều</p>{src}</div></li>"#,
@@ -453,7 +520,7 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
         (
             "hl",
             "Sắp có hiệu lực",
-            "Luật nào sắp áp dụng, còn bao nhiêu ngày",
+            "Văn bản sắp có hiệu lực, còn bao nhiêu ngày",
             T_HL,
             "#sap".to_string(),
             format!("{} văn bản", fmt_num(sap.len())),
@@ -520,7 +587,7 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
     if hn > 0 {
         let _ = write!(
             s,
-            r#"<p class="note sm">Ngoài ra kho có <a href="{b}/danh-muc?loai={}"><b class="num">{}</b> văn bản hợp nhất</a>: bản gộp luật gốc với các lần sửa đổi để tra cho tiện, không phải một bậc riêng.</p>"#,
+            r#"<p class="note sm">Ngoài ra kho có <a href="{b}/danh-muc?loai={}"><b class="num">{}</b> văn bản hợp nhất</a>: bản gộp luật gốc với các lần sửa đổi để tiện tra cứu, không phải một bậc riêng.</p>"#,
             qs("Văn bản hợp nhất"),
             fmt_num(hn)
         );
@@ -545,11 +612,8 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
         );
         for (k, y) in (y0..=y1).enumerate() {
             let n = by_year.get(&y).copied().unwrap_or(0);
-            let label = if y % 5 == 0 {
-                y.to_string()
-            } else {
-                format!("{:02}", y % 100)
-            };
+            // Hai số cuối cho mọi năm để nhãn không bị cắt trong cột hẹp; năm đủ nằm ở aria-label.
+            let label = format!("{:02}", y % 100);
             let _ = write!(
                 s,
                 r#"<a href="{b}/danh-muc?nam={y}" style="--h:{h:.1}%;--i:{k}" data-y="{y}" data-n="{n}" aria-label="Năm {y}: {n} văn bản"><i></i><span class="num">{label}</span></a>"#,
@@ -672,7 +736,7 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
 <p class="lede">Tìm tới từng điều. Mỗi văn bản ghi rõ lấy từ đâu, tải ngày nào và mã đối chiếu với bản gốc.</p>
 <form class="q" action="{b}/tim" method="get" role="search">
 <div class="scope" role="radiogroup" aria-label="Phạm vi tìm">{scope}</div>
-<div class="row"><div class="field"><input id="tim" type="search" name="q" required placeholder="Từ khóa, số hiệu hoặc tên văn bản" aria-label="Từ khóa, số hiệu hoặc tên văn bản"></div><button class="btn">{ICON_BUA}<span>Tìm điều luật</span></button></div>
+<div class="row"><div class="field"><input id="tim" type="search" name="q" required placeholder="Từ khóa hoặc số hiệu" aria-label="Từ khóa, số hiệu hoặc tên văn bản"></div><button class="btn">{ICON_BUA}<span>Tìm điều luật</span></button></div>
 </form>
 <p class="try">Thử nhanh {tries}</p>
 <ul class="asof num"><li>{ICON_LICH}<b>{asof}</b>dữ liệu tổng hợp đến ngày</li><li>{ICON_VB}<b>{nvb}</b>văn bản</li><li>{ICON_CAN}<b>{nd}</b>điều đã tách</li><li>{ICON_COT}<b>{nl}</b>loại văn bản</li></ul>
@@ -690,6 +754,11 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
             cur: "tim",
             hero: Some(hero),
             body: s,
+            desc: format!(
+                "Tra cứu {} văn bản pháp luật Việt Nam tới từng điều, gõ có dấu hoặc không dấu. Mỗi văn bản ghi nguồn, ngày tải và mã đối chiếu với bản gốc.",
+                fmt_num(app.catalog.len())
+            ),
+            canon: Some("/".into()),
         },
     )
 }
@@ -773,9 +842,9 @@ fn table_row(app: &App, it: &CatItem) -> String {
             .unwrap_or_else(|| "không nêu".into())
     };
     let ty = if it.trich_yeu.is_empty() {
-        &it.so_ky_hieu
+        it.so_ky_hieu.as_str()
     } else {
-        &it.trich_yeu
+        it.trich_yeu.trim().trim_end_matches('.')
     };
     format!(
         r#"<tr><td class="num"><b>{so}</b></td><td><a href="{b}/van-ban/{id}">{ty}</a></td><td>{loai}</td><td class="num">{bh}</td><td class="num">{n}</td><td>{ng}</td></tr>"#,
@@ -858,7 +927,7 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
     // Ô tìm trong danh mục + năm + thứ tự.
     let _ = write!(
         s,
-        r#"<form class="filters dm" action="{}/danh-muc" method="get">{}<label class="fq"><span class="vh">Tìm theo tên hoặc số hiệu</span>{ICON_TIM}<input type="search" name="q" value="{}" placeholder="Tìm theo tên hoặc số hiệu, vd. đất đai, 45/2013"></label>"#,
+        r#"<form class="filters dm" action="{}/danh-muc" method="get">{}<label class="fq"><span class="vh">Tìm theo tên hoặc số hiệu</span>{ICON_TIM}<input type="search" name="q" value="{}" placeholder="Tên hoặc số hiệu, ví dụ: đất đai, 45/2013"></label>"#,
         app.base,
         hidden(&pairs, &["q", "nam", "sx"]),
         esc(p.q)
@@ -974,6 +1043,8 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
             );
         }
         s.push_str("</div></div>");
+        // Tiêu đề ẩn để thẻ h3 của từng văn bản không nhảy cấp ngay dưới h1.
+        s.push_str(r#"<h2 class="vh">Danh sách văn bản</h2>"#);
         let shown = items.iter().skip(page * per).take(per);
         if p.kieu == "bang" {
             s.push_str(r#"<div class="tblw"><table class="tbl"><thead><tr><th>Số hiệu</th><th>Tên văn bản</th><th>Loại</th><th>Ban hành</th><th>Số điều</th><th>Nguồn</th></tr></thead><tbody>"#);
@@ -999,6 +1070,18 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
             cur: "danh-muc",
             hero: None,
             body: s,
+            desc: format!(
+                "Danh mục {} văn bản pháp luật Việt Nam: lọc theo loại và năm ban hành, tìm theo tên hoặc số hiệu.",
+                fmt_num(app.catalog.len())
+            ),
+            // Chỉ trang danh mục gốc được lập chỉ mục; trang có lọc hoặc phân trang là bản phụ.
+            canon: (p.loai.is_empty()
+                && p.nam.is_empty()
+                && p.q.trim().is_empty()
+                && p.sx.is_empty()
+                && p.kieu.is_empty()
+                && p.page == 0)
+                .then(|| "/danh-muc".into()),
         },
     )
 }
@@ -1185,7 +1268,9 @@ fn hit_li(app: &App, h: &super::search::Hit, q: &str, in_group: bool) -> String 
     } else {
         cat.map(src_line).unwrap_or_default()
     };
-    let ty = cat.map(|c| c.trich_yeu.as_str()).unwrap_or("");
+    let ty = cat
+        .map(|c| c.trich_yeu.trim().trim_end_matches('.'))
+        .unwrap_or("");
     // Cột trái: số Điều thật lớn. Kết quả là cả văn bản thì ghi "Văn bản".
     let dieu = h.heading.strip_prefix("Điều ").filter(|_| h.kind == "dieu");
     let (left, t, so) = match dieu {
@@ -1294,9 +1379,16 @@ pub fn results(
     let mut s = String::new();
     let _ = write!(
         s,
-        "<h1>Kết quả cho “{}”</h1><p class=\"lede num\">{} kết quả, mỗi điều là một kết quả.</p>",
+        "<h1>Kết quả cho “{}”</h1>{}",
         esc(q),
-        fmt_num(r.total)
+        if r.total == 0 {
+            String::new()
+        } else {
+            format!(
+                r#"<p class="lede num">{} kết quả, mỗi điều là một kết quả.</p>"#,
+                fmt_num(r.total)
+            )
+        }
     );
     s.push_str(r#"<div class="srch">"#);
     s.push_str(&facets(app, q, loai, nam, xem, r));
@@ -1312,7 +1404,7 @@ pub fn results(
         };
         let _ = write!(
             s,
-            r#"<p class="many"><b class="num">{}</b><span>kết quả, khá nhiều. Thu hẹp nhanh bằng cột bên trái, hoặc {gom}.</span></p>"#,
+            r#"<p class="many"><b class="num">{}</b><span>kết quả. Thu hẹp bằng cột bên trái, hoặc {gom}.</span></p>"#,
             fmt_num(r.total)
         );
     }
@@ -1368,6 +1460,8 @@ pub fn results(
             cur: "tim",
             hero: None,
             body: s,
+            desc: format!("Kết quả tìm “{q}” trong kho văn bản pháp luật Việt Nam."),
+            canon: None,
         },
     )
 }
@@ -1550,6 +1644,9 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     let mut body = String::new();
     let mut in_table = false;
     let mut in_art = false;
+    // Cấp tiêu đề cho trình đọc màn hình: h1 là tên văn bản; Phần / Chương cấp 2, Mục cấp 3,
+    // Điều nằm ngay dưới cấp đang mở (không nhảy cấp khi chương không có mục).
+    let (mut sec_open, mut muc_open) = (false, false);
     for (i, n) in d.cau_truc.iter().enumerate() {
         let (tag, lv) = match n.kind {
             Kind::MoDau | Kind::Cuoi => ("h3", 0),
@@ -1565,6 +1662,23 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             body.push_str("</section>");
             in_art = false;
         }
+        match n.kind {
+            Kind::Phan | Kind::Chuong | Kind::PhuLuc => (sec_open, muc_open) = (true, false),
+            Kind::Muc => muc_open = true,
+            Kind::MoDau | Kind::Cuoi => (sec_open, muc_open) = (false, false),
+            Kind::Dieu => {}
+        }
+        let level = match n.kind {
+            Kind::Dieu => 2 + sec_open as u8 + muc_open as u8,
+            Kind::Muc => 2 + sec_open as u8,
+            _ => 2,
+        };
+        // Thẻ giữ nguyên để không đổi giao diện; aria-level chỉ khi cấp khác thẻ.
+        let lvl = if tag.as_bytes()[1] - b'0' == level {
+            String::new()
+        } else {
+            format!(r#" aria-level="{level}""#)
+        };
         if n.kind == Kind::Dieu {
             let a = super::search::anchor_of(&n.so);
             let snip: String = n
@@ -1588,7 +1702,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             );
             let _ = write!(
                 body,
-                r##"<section class="art" id="{a}"><h4><span>Điều {so}.</span> <span class="t">{ten}</span> <a class="p" href="#{a}" title="Liên kết tới điều này" aria-label="Liên kết tới Điều {so}">§</a>{sobtn}<button class="copy" type="button" hidden>{ICON_COPY}<span>Chép trích dẫn</span></button></h4>"##,
+                r##"<section class="art" id="{a}"><h4{lvl}><span>Điều {so}.</span> <span class="t">{ten}</span> <a class="p" href="#{a}" title="Liên kết tới điều này" aria-label="Liên kết tới Điều {so}">§</a>{sobtn}<button class="copy" type="button" hidden>{ICON_COPY}<span>Chép trích dẫn</span></button></h4>"##,
                 a = esc(&a),
                 so = esc(&n.so),
                 ten = esc(&n.tieu_de),
@@ -1602,14 +1716,18 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             );
         } else if lv > 0 {
             let id = format!("m{i}");
-            let _ = write!(body, r#"<{tag} id="{id}">{}</{tag}>"#, esc(&n.heading()));
+            let _ = write!(
+                body,
+                r#"<{tag} id="{id}"{lvl}>{}</{tag}>"#,
+                esc(&n.heading())
+            );
             let _ = write!(
                 toc,
                 r##"<a class="lv{lv}" href="#{id}">{}</a>"##,
                 esc(&n.heading())
             );
         } else {
-            let _ = write!(body, "<{tag}>{}</{tag}>", esc(&n.heading()));
+            let _ = write!(body, "<{tag}{lvl}>{}</{tag}>", esc(&n.heading()));
         }
         for line in &n.noi_dung {
             render_line(&mut body, line, &mut in_table);
@@ -1621,8 +1739,10 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
     if in_art {
         body.push_str("</section>");
     }
+    // Nguồn ghi 01/01/1900 khi không có ngày: coi như không nêu.
     let opt = |x: &Option<chrono::NaiveDate>| {
         x.as_ref()
+            .filter(|d| chrono::Datelike::year(*d) > 1900)
             .map(vn_date)
             .unwrap_or_else(|| "không nêu".into())
     };
@@ -1667,7 +1787,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             src,
             r#"<div><dt>Đăng trên</dt><dd><a href="{}" rel="noopener" target="_blank">{}</a></dd></div>"#,
             esc(u),
-            esc(t)
+            esc(&vn_dates_in(t))
         );
     }
     let mut co_ma = false;
@@ -1763,7 +1883,7 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         loai = esc(&d.loai),
         cq = esc(&or_none(&d.co_quan)),
         t = esc(&title),
-        ty = esc(&d.trich_yeu),
+        ty = esc(d.trich_yeu.trim().trim_end_matches('.')),
     );
     layout(
         app,
@@ -1773,6 +1893,8 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
             cur: "",
             hero: None,
             body: s,
+            desc: format!("{title}: {}", d.trich_yeu.trim().trim_end_matches('.')),
+            canon: Some(format!("/van-ban/{}", d.id)),
         },
     )
 }
@@ -1801,7 +1923,7 @@ pub fn huong_dan(app: &App) -> String {
         2,
         "Thu hẹp kết quả",
         "Cột bên trái liệt kê loại văn bản và năm ban hành kèm số kết quả của chính truy vấn đang xem. Bấm một dòng để lọc, bấm lại để bỏ lọc. Phía trên danh sách có ba cách xem: gom theo văn bản, từng điều, và ưu tiên luật trước (Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất được đẩy lên đầu khi mức khớp ngang nhau).",
-        r#"<div class="hd-demo"><span class="pill" aria-current="true">Gom theo văn bản</span><span class="pill">Từng điều</span><span class="pill">Ưu tiên luật trước</span></div>"#,
+        r#"<div class="hd-demo"><span class="pill on">Gom theo văn bản</span><span class="pill">Từng điều</span><span class="pill">Ưu tiên luật trước</span></div>"#,
     );
     sec(
         &mut s,
@@ -1842,6 +1964,8 @@ pub fn huong_dan(app: &App) -> String {
             cur: "huong-dan",
             hero: None,
             body: s,
+            desc: "Cách tìm điều luật, thu hẹp kết quả, đọc văn bản, kiểm nguồn và ghi điều cần giữ vào Sổ ghi.".into(),
+            canon: Some("/huong-dan".into()),
         },
     )
 }
@@ -1893,6 +2017,10 @@ pub fn tong_hop(app: &App) -> String {
             cur: "tong-hop",
             hero: None,
             body: s,
+            desc:
+                "Số văn bản trong kho theo loại và năm ban hành, kèm mốc dữ liệu tổng hợp đến ngày."
+                    .into(),
+            canon: Some("/tong-hop".into()),
         },
     )
 }
@@ -1910,6 +2038,28 @@ pub fn not_found(app: &App) -> String {
             cur: "",
             hero: None,
             body,
+            desc: "Đường dẫn không khớp trang nào.".into(),
+            canon: None,
+        },
+    )
+}
+
+/// Trang lỗi máy chủ: không lộ chi tiết nội bộ (chi tiết ghi ra log).
+pub fn server_error(app: &App) -> String {
+    let b = &app.base;
+    let body = format!(
+        r#"<h1>Chưa mở được trang này</h1><p class="empty">{ICON_CAN}<span>Máy chủ gặp lỗi khi xử lý yêu cầu. Hãy thử lại sau ít phút, hoặc về <a href="{b}/">trang tìm kiếm</a>.</span></p>"#
+    );
+    layout(
+        app,
+        Page {
+            title: "Lỗi máy chủ",
+            q: "",
+            cur: "",
+            hero: None,
+            body,
+            desc: "Máy chủ gặp lỗi khi xử lý yêu cầu.".into(),
+            canon: None,
         },
     )
 }
