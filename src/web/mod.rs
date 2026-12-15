@@ -34,6 +34,12 @@ pub struct CatItem {
     /// Tên nguồn (vd. "Công báo", "vanban.chinhphu.vn"). Danh mục cũ chưa có trường này.
     #[serde(default)]
     pub nguon_ten: Option<String>,
+    /// Lĩnh vực (0 đến 2 nhóm, tự phân loại). Danh mục cũ chưa có trường này.
+    #[serde(default)]
+    pub linh_vuc: Vec<String>,
+    /// het_hieu_luc | chua_co_hieu_luc | con_hieu_luc | "" (chưa rõ).
+    #[serde(default)]
+    pub tinh_trang: String,
 }
 
 impl CatItem {
@@ -168,6 +174,12 @@ struct ListQ {
     loai: String,
     #[serde(default)]
     nam: String,
+    /// Lĩnh vực (tên nhóm; "-" = chưa xếp loại).
+    #[serde(default)]
+    lv: String,
+    /// Tình trạng hiệu lực: het_hieu_luc | chua_co_hieu_luc | con_hieu_luc.
+    #[serde(default)]
+    tt: String,
     /// Thứ tự trong danh mục: "" mới trước, "cu", "ten".
     #[serde(default)]
     sx: String,
@@ -197,6 +209,8 @@ async fn danh_muc(State(app): St, Query(q): Query<ListQ>) -> Html<String> {
         &html::ListParams {
             loai: &q.loai,
             nam: &q.nam,
+            lv: &q.lv,
+            tt: &q.tt,
             q: &q.q,
             sx: &q.sx,
             kieu: &q.kieu,
@@ -238,7 +252,7 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     }
     let page = q.trang.unwrap_or(1).clamp(1, 50) - 1;
     let app2 = app.clone();
-    let (loai, nam) = (q.loai.clone(), q.nam.clone());
+    let (loai, nam, lv, tt) = (q.loai.clone(), q.nam.clone(), q.lv.clone(), q.tt.clone());
     let qq = query.clone();
     let xem = match q.xem.as_str() {
         x @ ("dieu" | "luat") => x,
@@ -247,19 +261,30 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     let luat = xem == "luat";
     // Tìm kiếm là việc tính toán: chạy ngoài luồng async.
     let r = tokio::task::spawn_blocking(move || {
-        app2.search.search_ex(
-            &qq,
-            Some(&loai),
-            Some(&nam),
-            page * PER_PAGE,
-            PER_PAGE,
-            luat,
-        )
+        let fl = search::Filt {
+            loai: &loai,
+            nam: &nam,
+            lv: &lv,
+            tt: &tt,
+        };
+        app2.search
+            .search_ex(&qq, fl, page * PER_PAGE, PER_PAGE, luat)
     })
     .await;
     match r {
-        Ok(Ok(res)) => Html(html::results(
-            &app, &query, &q.loai, &q.nam, xem, page, &res, PER_PAGE,
+        Ok(Ok(res)) => Html(html::results_ex(
+            &app,
+            &query,
+            search::Filt {
+                loai: &q.loai,
+                nam: &q.nam,
+                lv: &q.lv,
+                tt: &q.tt,
+            },
+            xem,
+            page,
+            &res,
+            PER_PAGE,
         ))
         .into_response(),
         Ok(Err(e)) => {

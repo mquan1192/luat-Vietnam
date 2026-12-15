@@ -20,7 +20,7 @@ use tantivy::{doc, Index, IndexReader, ReloadPolicy, Searcher, TantivyDocument, 
 use unicode_normalization::UnicodeNormalization;
 
 /// Đổi số này khi đổi schema để chỉ mục tự dựng lại.
-const SCHEMA_VERSION: &str = "1";
+const SCHEMA_VERSION: &str = "2";
 
 #[derive(Clone, Copy)]
 pub struct Fields {
@@ -36,6 +36,10 @@ pub struct Fields {
     vb_kd: Field,
     loai: Field,
     nam: Field,
+    /// Lĩnh vực (mỗi nhóm một giá trị; "-" = chưa xếp loại).
+    lv: Field,
+    /// Tình trạng hiệu lực ("-" = chưa rõ).
+    tt: Field,
 }
 
 pub struct Search {
@@ -45,6 +49,7 @@ pub struct Search {
     /// Mọi giá trị loại và năm có trong chỉ mục, để đếm theo từng giá trị khi lọc.
     loai_vals: Vec<String>,
     nam_vals: Vec<String>,
+    lv_vals: Vec<String>,
 }
 
 /// Loại văn bản được đẩy lên khi chọn "Ưu tiên luật trước".
@@ -67,7 +72,22 @@ pub struct Results {
     pub loai: Vec<(String, usize)>,
     /// Số kết quả theo từng năm (đã áp bộ lọc loại), năm mới trước.
     pub nam: Vec<(String, usize)>,
+    /// Số kết quả theo lĩnh vực (đã áp các bộ lọc khác); "-" = chưa xếp loại.
+    pub lv: Vec<(String, usize)>,
+    /// Số kết quả theo tình trạng hiệu lực (đã áp các bộ lọc khác).
+    pub tt: Vec<(String, usize)>,
 }
+
+/// Bộ lọc của trang tìm; chuỗi rỗng = không lọc.
+#[derive(Clone, Copy, Default)]
+pub struct Filt<'a> {
+    pub loai: &'a str,
+    pub nam: &'a str,
+    pub lv: &'a str,
+    pub tt: &'a str,
+}
+
+pub const TINH_TRANG: [&str; 3] = ["con_hieu_luc", "het_hieu_luc", "chua_co_hieu_luc"];
 
 fn term_values(searcher: &Searcher, field: Field) -> Result<Vec<String>> {
     let mut set = BTreeSet::new();
@@ -117,6 +137,8 @@ fn schema() -> (Schema, Fields) {
         vb_kd: b.add_text_field("vb_kd", text("vi_kd", false)),
         loai: b.add_text_field("loai", STRING),
         nam: b.add_text_field("nam", STRING),
+        lv: b.add_text_field("lv", STRING),
+        tt: b.add_text_field("tt", STRING),
     };
     (b.build(), f)
 }
@@ -215,12 +237,14 @@ impl Search {
         let loai_vals = term_values(&searcher, f.loai)?;
         let mut nam_vals = term_values(&searcher, f.nam)?;
         nam_vals.reverse();
+        let lv_vals = term_values(&searcher, f.lv)?;
         Ok(Search {
             index,
             reader,
             f,
             loai_vals,
             nam_vals,
+            lv_vals,
         })
     }
 
@@ -253,23 +277,43 @@ impl Search {
                         .join(" ")
                 })
                 .unwrap_or_default();
-            w.add_document(doc!(
+            let extra = |x: &mut TantivyDocument| {
+                if d.linh_vuc.is_empty() {
+                    x.add_text(f.lv, "-");
+                }
+                for l in &d.linh_vuc {
+                    x.add_text(f.lv, l);
+                }
+                x.add_text(
+                    f.tt,
+                    if d.tinh_trang.is_empty() {
+                        "-"
+                    } else {
+                        d.tinh_trang.as_str()
+                    },
+                );
+            };
+            let mut vdoc = doc!(
                 f.id => d.id.clone(), f.kind => "vb", f.anchor => "", f.title => title.clone(),
                 f.heading => title.clone(), f.heading_kd => title.clone(),
                 f.body => intro.clone(), f.body_kd => intro,
                 f.vb => vb.clone(), f.vb_kd => vb.clone(),
                 f.loai => d.loai.clone(), f.nam => nam.clone(),
-            ))?;
+            );
+            extra(&mut vdoc);
+            w.add_document(vdoc)?;
             for n in d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu) {
                 let body = n.noi_dung.join("\n");
                 let heading = n.heading();
-                w.add_document(doc!(
+                let mut ddoc = doc!(
                     f.id => d.id.clone(), f.kind => "dieu", f.anchor => anchor_of(&n.so), f.title => title.clone(),
                     f.heading => heading.clone(), f.heading_kd => heading,
                     f.body => body.clone(), f.body_kd => body,
                     f.vb => vb.clone(), f.vb_kd => vb.clone(),
                     f.loai => d.loai.clone(), f.nam => nam.clone(),
-                ))?;
+                );
+                extra(&mut ddoc);
+                w.add_document(ddoc)?;
             }
         }
         w.commit()?;
@@ -285,7 +329,12 @@ impl Search {
         offset: usize,
         limit: usize,
     ) -> Result<Results> {
-        self.search_ex(q, loai, nam, offset, limit, false)
+        let fl = Filt {
+            loai: loai.unwrap_or(""),
+            nam: nam.unwrap_or(""),
+            ..Filt::default()
+        };
+        self.search_ex(q, fl, offset, limit, false)
     }
 
     /// `luat_truoc`: cộng điểm cho Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất để chúng lên đầu
@@ -293,8 +342,7 @@ impl Search {
     pub fn search_ex(
         &self,
         q: &str,
-        loai: Option<&str>,
-        nam: Option<&str>,
+        fl: Filt,
         offset: usize,
         limit: usize,
         luat_truoc: bool,
@@ -313,23 +361,15 @@ impl Search {
         qp.set_field_boost(f.vb_kd, 0.7);
         let (main, _errors) = qp.parse_query_lenient(&q);
         let mut clauses: Vec<(Occur, Box<dyn Query>)> = vec![(Occur::Must, main.box_clone())];
-        if let Some(l) = loai.filter(|s| !s.is_empty()) {
-            clauses.push((
-                Occur::Must,
-                Box::new(TermQuery::new(
-                    Term::from_field_text(f.loai, l),
-                    IndexRecordOption::Basic,
-                )),
-            ));
-        }
-        if let Some(y) = nam.filter(|s| !s.is_empty()) {
-            clauses.push((
-                Occur::Must,
-                Box::new(TermQuery::new(
-                    Term::from_field_text(f.nam, y),
-                    IndexRecordOption::Basic,
-                )),
-            ));
+        for (field, v) in [
+            (f.loai, fl.loai),
+            (f.nam, fl.nam),
+            (f.lv, fl.lv),
+            (f.tt, fl.tt),
+        ] {
+            if !v.is_empty() {
+                clauses.push((Occur::Must, term_q(field, v)));
+            }
         }
         if luat_truoc {
             for l in LOAI_LUAT {
@@ -380,39 +420,47 @@ impl Search {
                 snippet_html,
             });
         }
-        // Cột lọc: đếm theo từng loại với bộ lọc năm, và theo từng năm với bộ lọc loại.
-        let loai = loai.filter(|s| !s.is_empty());
-        let nam = nam.filter(|s| !s.is_empty());
-        let count = |field: Field, v: &str, other: Option<(Field, &str)>| -> Result<usize> {
+        // Cột lọc: mỗi nhóm đếm theo từng giá trị với các bộ lọc của nhóm khác.
+        let all = [
+            (f.loai, fl.loai),
+            (f.nam, fl.nam),
+            (f.lv, fl.lv),
+            (f.tt, fl.tt),
+        ];
+        let count = |field: Field, v: &str| -> Result<usize> {
             let mut c: Vec<(Occur, Box<dyn Query>)> = vec![
                 (Occur::Must, main.box_clone()),
                 (Occur::Must, term_q(field, v)),
             ];
-            if let Some((of, ov)) = other {
-                c.push((Occur::Must, term_q(of, ov)));
+            for (of, ov) in all.iter().filter(|(of, ov)| *of != field && !ov.is_empty()) {
+                c.push((Occur::Must, term_q(*of, ov)));
             }
             Ok(searcher.search(&BooleanQuery::new(c), &Count)?)
         };
-        let mut loai_n = Vec::new();
-        for v in &self.loai_vals {
-            let n = count(f.loai, v, nam.map(|y| (f.nam, y)))?;
-            if n > 0 {
-                loai_n.push((v.clone(), n));
+        let tally = |field: Field, vals: &[String]| -> Result<Vec<(String, usize)>> {
+            let mut out = Vec::new();
+            for v in vals {
+                let n = count(field, v)?;
+                if n > 0 {
+                    out.push((v.clone(), n));
+                }
             }
-        }
+            Ok(out)
+        };
+        let mut loai_n = tally(f.loai, &self.loai_vals)?;
         loai_n.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(&b.0)));
-        let mut nam_n = Vec::new();
-        for v in &self.nam_vals {
-            let n = count(f.nam, v, loai.map(|l| (f.loai, l)))?;
-            if n > 0 {
-                nam_n.push((v.clone(), n));
-            }
-        }
+        let nam_n = tally(f.nam, &self.nam_vals)?;
+        let mut lv_n = tally(f.lv, &self.lv_vals)?;
+        lv_n.sort_by(|a, b| (a.0 == "-").cmp(&(b.0 == "-")).then(b.1.cmp(&a.1)));
+        let tt_vals: Vec<String> = TINH_TRANG.iter().map(|x| x.to_string()).collect();
+        let tt_n = tally(f.tt, &tt_vals)?;
         Ok(Results {
             total,
             hits,
             loai: loai_n,
             nam: nam_n,
+            lv: lv_n,
+            tt: tt_n,
         })
     }
 }
