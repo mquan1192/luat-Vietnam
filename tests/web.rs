@@ -121,6 +121,8 @@ fn search_and_render() {
             &html::ListParams {
                 loai: "",
                 nam: "",
+                lv: "",
+                tt: "",
                 q,
                 sx: "",
                 kieu,
@@ -303,6 +305,42 @@ fn logo_route() {
 }
 
 #[test]
+fn icon_routes() {
+    for base in ["", "/luat"] {
+        for (path, mime) in [
+            ("/static/icons/favicon.ico", "image/x-icon"),
+            ("/static/icons/favicon.svg", "image/svg+xml"),
+            ("/static/icons/apple-touch-icon.png", "image/png"),
+            ("/static/icons/icon-192.png", "image/png"),
+            ("/static/icons/icon-512.png", "image/png"),
+            ("/static/icons/icon-maskable-512.png", "image/png"),
+            ("/favicon.ico", "image/x-icon"),
+        ] {
+            let path = format!("{base}{path}");
+            let res = get(base, &path);
+            assert_eq!(res.status(), 200, "{path}");
+            assert_eq!(res.headers()["content-type"], mime, "{path}");
+        }
+        assert_eq!(
+            get(base, &format!("{base}/static/icons/khong-co.png")).status(),
+            404
+        );
+        let res = get(base, &format!("{base}/manifest.webmanifest"));
+        assert_eq!(res.status(), 200);
+        let m: serde_json::Value = serde_json::from_str(&res.text().unwrap()).unwrap();
+        assert_eq!(m["start_url"], format!("{base}/"));
+        assert_eq!(m["icons"].as_array().unwrap().len(), 3);
+        let home = get(base, &format!("{base}/")).text().unwrap();
+        assert!(home.contains(&format!(
+            r#"<link rel="apple-touch-icon" href="{base}/static/icons/apple-touch-icon.png"#
+        )));
+        assert!(home.contains(&format!(
+            r#"<link rel="manifest" href="{base}/manifest.webmanifest">"#
+        )));
+    }
+}
+
+#[test]
 fn huong_dan_route() {
     for (base, path) in [("", "/huong-dan"), ("/luat", "/luat/huong-dan")] {
         let res = get(base, path);
@@ -434,5 +472,253 @@ fn ngay_khong_ro_va_cap_tieu_de() {
     // Điều nằm ngay dưới Chương (không có Mục) là cấp 3, không nhảy từ h2 xuống h4.
     assert!(page.contains(r#"<h4 aria-level="3"><span>Điều 1.</span>"#));
     drop(app);
+    let _ = fs::remove_dir_all(&root);
+}
+
+const LV_DAT: &str = "Đất đai, xây dựng, giao thông";
+const LV_TC: &str = "Tài chính, thuế, ngân hàng";
+
+/// Ba văn bản có lĩnh vực, tình trạng và quan hệ: congbao-1 còn hiệu lực, congbao-2 hết hiệu lực
+/// (chưa xếp lĩnh vực, có 16 văn bản tác động tới nó), congbao-3 chưa có hiệu lực (hai lĩnh vực).
+fn fixture_lv(ten: &str) -> std::path::PathBuf {
+    let root = fixture(ten);
+    let base: serde_json::Value =
+        serde_json::from_slice(&fs::read(root.join("data/van-ban/congbao-1.json")).unwrap())
+            .unwrap();
+    let mut cat_items = vec![];
+    let specs = [
+        (
+            "congbao-1",
+            "31/2024/QH15",
+            "Luật",
+            "2024-01-18",
+            vec![LV_DAT],
+            "con_hieu_luc",
+        ),
+        (
+            "congbao-2",
+            "10/2020/NĐ-CP",
+            "Nghị định",
+            "2020-03-02",
+            vec![],
+            "het_hieu_luc",
+        ),
+        (
+            "congbao-3",
+            "05/2022/TT-BTC",
+            "Thông tư",
+            "2022-05-09",
+            vec![LV_DAT, LV_TC],
+            "chua_co_hieu_luc",
+        ),
+    ];
+    for (id, so, loai, ngay, lv, tt) in specs {
+        let mut d = base.clone();
+        d["id"] = id.into();
+        d["so_ky_hieu"] = so.into();
+        d["loai"] = loai.into();
+        d["ngay_ban_hanh"] = ngay.into();
+        d["linh_vuc"] = serde_json::json!(lv);
+        d["tinh_trang"] = tt.into();
+        if id == "congbao-2" {
+            d["quan_he"] = serde_json::json!([{"loai": "sua_doi", "so_ky_hieu": "31/2024/QH15", "id": "congbao-1"}]);
+            let mut bi = vec![
+                serde_json::json!({"loai": "thay_the", "so_ky_hieu": "99/2025/NĐ-CP"}),
+                serde_json::json!({"loai": "thay_the", "so_ky_hieu": "05/2022/TT-BTC", "id": "congbao-3"}),
+            ];
+            for i in 0..14 {
+                bi.push(serde_json::json!({"loai": "huong_dan", "so_ky_hieu": format!("{i}/2021/TT-BX")}));
+            }
+            d["bi_tac_dong"] = serde_json::json!(bi);
+        }
+        fs::write(root.join(format!("data/van-ban/{id}.json")), d.to_string()).unwrap();
+        cat_items.push(serde_json::json!({
+            "id": id, "so_ky_hieu": so, "loai": loai, "co_quan": "QUỐC HỘI", "ngay_ban_hanh": ngay,
+            "ngay_hieu_luc": null, "trich_yeu": format!("Văn bản mẫu {so}"), "so_dieu": 2, "kb_path": "kb/x.md",
+            "nguon": "https://congbao.chinhphu.vn/van-ban/x.htm", "linh_vuc": lv, "tinh_trang": tt}));
+    }
+    let cat = serde_json::json!({"tong_hop_den": null, "so_van_ban": 3, "van_ban": cat_items});
+    fs::write(root.join("data/catalog.json"), cat.to_string()).unwrap();
+    root
+}
+
+fn load_app(root: &std::path::Path) -> App {
+    App::load(Config {
+        data_root: root.to_path_buf(),
+        index_dir: root.join(".index"),
+        base: "/luat".into(),
+        goc_base: None,
+        site_url: None,
+    })
+    .unwrap()
+}
+
+fn lp<'a>(lv: &'a str, tt: &'a str, loai: &'a str) -> html::ListParams<'a> {
+    html::ListParams {
+        loai,
+        nam: "",
+        lv,
+        tt,
+        q: "",
+        sx: "",
+        kieu: "",
+        per: html::PER_DEFAULT,
+        page: 0,
+    }
+}
+
+#[test]
+fn danh_muc_loc_linh_vuc_va_tinh_trang() {
+    let root = fixture_lv("lv-dm");
+    let app = load_app(&root);
+    // Không lọc: chip lĩnh vực kèm số, văn bản có hai nhóm được tính ở cả hai.
+    let all = html::danh_muc(&app, &lp("", "", ""));
+    assert!(all.contains("Tự phân loại, nên đối chiếu văn bản gốc."));
+    assert!(all.contains(&format!("danh-muc?lv={}", html::qs(LV_DAT))));
+    assert!(all.contains(&format!("{LV_DAT}<small>2</small>")));
+    assert!(all.contains(&format!("{LV_TC}<small>1</small>")));
+    assert!(all.contains("Chưa xếp loại<small>1</small>"));
+    assert!(all.contains("Còn hiệu lực<small>1</small>"));
+    // Lọc theo nhóm: hai văn bản; mục đang lọc có liên kết gỡ.
+    let f = html::danh_muc(&app, &lp(LV_DAT, "", ""));
+    assert!(f.contains("<b>2</b><span>văn bản khớp bộ lọc"));
+    assert!(f.contains(r#"title="Bỏ điều kiện này">"#));
+    assert!(!f.contains("10/2020/NĐ-CP</b>"));
+    // Chưa xếp loại.
+    let none = html::danh_muc(&app, &lp("-", "", ""));
+    assert!(none.contains("<b>1</b><span>văn bản khớp bộ lọc"));
+    assert!(none.contains("10/2020/NĐ-CP"));
+    // Tình trạng, ghép với loại: giữ cả hai tham số trong liên kết chip.
+    let both = html::danh_muc(&app, &lp(LV_DAT, "chua_co_hieu_luc", "Thông tư"));
+    assert!(both.contains("<b>1</b><span>văn bản khớp bộ lọc"));
+    assert!(both.contains("tt=chua_co_hieu_luc"));
+    let chip = format!("lv={}&amp;tt=chua_co_hieu_luc", html::qs(LV_DAT));
+    assert!(both.contains("loai=Th") && both.contains(&chip), "{both}");
+    // Gỡ lĩnh vực thì còn loại và tình trạng.
+    assert!(both.contains("Đang lọc"));
+    // Số của chip loại tính theo bộ lọc lĩnh vực.
+    let het = html::danh_muc(&app, &lp("", "het_hieu_luc", ""));
+    assert!(het.contains("Nghị định<small>1</small>") && !het.contains("Luật<small>0</small>"));
+    let _ = fs::remove_dir_all(&root);
+}
+
+#[test]
+fn huy_hieu_tinh_trang() {
+    let root = fixture_lv("lv-badge");
+    let app = load_app(&root);
+    let list = html::danh_muc(&app, &lp("", "", ""));
+    assert!(list.contains(r#"<span class="stt stt-con">Còn hiệu lực</span>"#));
+    assert!(list.contains(r#"<span class="stt stt-het">Hết hiệu lực</span>"#));
+    assert!(list.contains(r#"<span class="stt stt-chua">Chưa có hiệu lực</span>"#));
+    assert!(list.contains(r#"<li class="hit het">"#));
+    let mut p = lp("", "", "");
+    p.kieu = "bang";
+    assert!(html::danh_muc(&app, &p).contains(r#"<tr class="het">"#));
+    let d = luat::web::search::load_doc(&root, "congbao-3").unwrap();
+    let page = html::van_ban(&app, &d);
+    assert!(page.contains(r#"<h1 class="title">"#) && page.contains("stt-chua"));
+    assert!(page.contains(&format!(r#"href="/luat/danh-muc?lv={}""#, html::qs(LV_TC))));
+    assert!(!page.contains("warn het"));
+    // Tìm: huy hiệu ở kết quả, cột lọc có Lĩnh vực và Tình trạng kèm số.
+    let r = app
+        .search
+        .search_ex("đất", luat::web::search::Filt::default(), 0, 10, false)
+        .unwrap();
+    fn f<'a>(lv: &'a str, tt: &'a str) -> luat::web::search::Filt<'a> {
+        luat::web::search::Filt {
+            lv,
+            tt,
+            ..Default::default()
+        }
+    }
+    let page = html::results_ex(&app, "đất", f("", ""), "dieu", 0, &r, 10);
+    assert!(page.contains("stt-het") && page.contains("Chỉ văn bản còn hiệu lực"));
+    assert!(page.contains("<h2>Lĩnh vực</h2>") && page.contains("<h2>Tình trạng</h2>"));
+    // Số đếm theo mục (mỗi điều một mục): nhóm có hai văn bản gấp đôi nhóm có một.
+    let n = |v: &[(String, usize)], k: &str| v.iter().find(|x| x.0 == k).map_or(0, |x| x.1);
+    assert!(n(&r.lv, "-") > 0 && n(&r.lv, LV_DAT) == 2 * n(&r.lv, "-"));
+    assert_eq!(n(&r.tt, "con_hieu_luc"), n(&r.tt, "het_hieu_luc"));
+    // Lọc lĩnh vực trên /tim: tổng và đếm của nhóm khác đổi theo; liên kết giữ tham số.
+    let r2 = app
+        .search
+        .search_ex("đất", f(LV_DAT, "chua_co_hieu_luc"), 0, 10, false)
+        .unwrap();
+    assert!(r2.hits.iter().all(|h| h.id == "congbao-3"));
+    let page2 = html::results_ex(&app, "đất", f(LV_DAT, "chua_co_hieu_luc"), "", 0, &r2, 10);
+    assert!(page2.contains("tt=chua_co_hieu_luc") && page2.contains("Bỏ mọi bộ lọc"));
+    let _ = fs::remove_dir_all(&root);
+}
+
+#[test]
+fn van_ban_lien_quan_va_het_hieu_luc() {
+    let root = fixture_lv("lv-rel");
+    let app = load_app(&root);
+    let mut d = luat::web::search::load_doc(&root, "congbao-2").unwrap();
+    let page = html::van_ban(&app, &d);
+    // Cảnh báo hết hiệu lực, có nhắc mục liên quan vì văn bản có quan hệ.
+    assert!(page.contains("Văn bản này được ghi nhận đã hết hiệu lực (tự phân loại)."));
+    assert!(page.contains(r##"<a href="#lien-quan">Văn bản liên quan</a>"##));
+    // Khối liên quan: có liên kết khi id có trong danh mục, văn bản thường khi không.
+    assert!(page.contains(r#"id="lien-quan""#));
+    assert!(page.contains("Văn bản này tác động tới") && page.contains("Bị tác động bởi"));
+    assert!(page.contains(r#"<a class="num" href="/luat/van-ban/congbao-1">31/2024/QH15</a>"#));
+    assert!(page.contains(r#"<span class="num">99/2025/NĐ-CP</span>"#));
+    assert!(page.contains("Sửa đổi, bổ sung") && page.contains("Bị làm hết hiệu lực bởi"));
+    // Cắt ở 12 mục, phần còn lại trong "Xem thêm".
+    assert!(page.contains("Xem thêm 4 văn bản"));
+    // Chưa đủ ba chương: không có sơ đồ.
+    assert!(!page.contains(r#"class="sodo""#));
+    // Đủ ba chương: vòng ngoài một nút cho mỗi loại quan hệ, nối tới khối liên quan.
+    d.cau_truc = (1..=3)
+        .flat_map(|i| {
+            vec![
+                serde_json::json!({"kind": "chuong", "so": format!("{i}"), "tieu_de": "QUY ĐỊNH"}),
+                serde_json::json!({"kind": "dieu", "so": format!("{i}"), "tieu_de": "Điều mẫu", "noi_dung": ["Nội dung."]}),
+            ]
+        })
+        .map(|x| serde_json::from_value(x).unwrap())
+        .collect();
+    let page = html::van_ban(&app, &d);
+    assert_eq!(
+        page.matches(r##"<a class="sr" href="#lien-quan">"##)
+            .count(),
+        3
+    );
+    assert!(
+        page.contains("Thay thế 2") && page.contains("Sửa đổi 1") && page.contains("Hướng dẫn 14")
+    );
+    // Văn bản không quan hệ, còn hiệu lực: không có khối, không có cảnh báo, không có nút ngoài.
+    let d1 = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    let p1 = html::van_ban(&app, &d1);
+    assert!(!p1.contains("id=\"lien-quan\"") && !p1.contains("warn het"));
+    // Hết hiệu lực nhưng không có quan hệ: cảnh báo không nhắc mục liên quan.
+    d.quan_he.clear();
+    d.bi_tac_dong.clear();
+    let p = html::van_ban(&app, &d);
+    assert!(p.contains("warn het") && !p.contains("href=\"#lien-quan\""));
+    assert!(!p.contains("class=\"sr\""));
+    let _ = fs::remove_dir_all(&root);
+}
+
+#[test]
+fn trang_chu_theo_linh_vuc_va_du_lieu_cu() {
+    let root = fixture_lv("lv-home");
+    let app = load_app(&root);
+    let home = html::home(&app);
+    assert!(home.contains("Theo lĩnh vực"));
+    assert!(home.find("Bắt đầu từ đâu") < home.find("Theo lĩnh vực"));
+    assert_eq!(home.matches(r#"class="g lvc"#).count(), 13);
+    assert!(home.contains(r#"href="/luat/danh-muc?lv=-""#));
+    let _ = fs::remove_dir_all(&root);
+    // Dữ liệu cũ, không có ba trường mới: mọi trang vẫn dựng được và không có huy hiệu.
+    let root = fixture("lv-cu");
+    let app = load_app(&root);
+    let list = html::danh_muc(&app, &lp("", "", ""));
+    assert!(list.contains("Luật Đất đai") && !list.contains("stt"));
+    let d = luat::web::search::load_doc(&root, "congbao-1").unwrap();
+    let page = html::van_ban(&app, &d);
+    assert!(!page.contains("stt") && !page.contains("lien-quan") && !page.contains("warn het"));
+    let r = app.search.search("đất", None, None, 0, 10).unwrap();
+    assert!(r.total > 0);
     let _ = fs::remove_dir_all(&root);
 }

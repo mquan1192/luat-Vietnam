@@ -756,3 +756,53 @@ dialog#helpDlg::backdrop{background:rgb(20 6 8/.55)}
 @media(max-width:620px){.vis{order:1}.map{max-height:180px}.hero .wrap{gap:16px}}
 /* Màn cảm ứng: bỏ dịch chuyển khi hover để hiệu ứng không "dính" sau khi chạm. */
 @media(hover:none){.top nav a:hover .ic,.asof li:hover,.chip:hover,.hit:hover,.facts>div:hover,.totop:hover .ic,.active a:hover i,.moc li a:hover,.thang a:hover,.js .chips.seen .chip:hover,.tile:hover,.nam a:hover i{transform:none}}
+
+/* ---------- 12. Lĩnh vực, tình trạng hiệu lực, văn bản liên quan ---------- */
+.stt{display:inline-block;margin-left:8px;padding:1px 8px;border:1px solid var(--edge);border-radius:4px;background:transparent;color:var(--ink);font:600 12px/1.6 var(--sans);vertical-align:3px;white-space:nowrap}
+.stt-het{border-color:var(--line);background:var(--wash);color:var(--mute)}
+.stt-chua{border-color:var(--gold);color:var(--gold)}
+.title .stt{font-size:13px;vertical-align:.35em}
+.hit.het h3 a,tr.het td a{color:var(--mute)}
+.hit.het h3 a:hover,.hit.het h3 a:focus-visible,tr.het td a:hover{color:var(--pri)}
+.grp summary .stt{margin:0 0 0 8px;vertical-align:2px}
+.fnote{margin:0 0 8px;color:var(--mute);font-size:12.5px;line-height:1.4}
+.chips.facet .fh{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;flex-basis:100%;font:700 12px/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.chips.facet .fh small,.lvs small{font:400 12.5px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--mute)}
+.chips.lvs{margin:-8px 0 20px;align-items:center;gap:6px 8px}
+.lvs .fh{font:600 13px/1 var(--sans);color:var(--mute)}
+.lvs .chip{min-height:30px;padding:0 10px;font-size:13.5px}
+.warn.het{border:1.5px solid var(--gold);border-left-width:6px;font-size:15px}
+.warn.het a{color:var(--pri);font-weight:600}
+.fac .fonly{border:1.5px solid var(--pri);font-weight:600;padding:10px 12px}
+.fac .fonly::before{display:none}
+.fac .fonly:hover{color:var(--pri)}
+.fac .fonly[aria-current]{color:var(--onpri)}
+.fac .fnote{margin-bottom:6px}
+.side.hasrel{position:static}
+.rel{margin-top:16px}
+.rel h3{margin:14px 0 4px;font:700 14px/1.35 var(--sans)}
+.rel h4{margin:10px 0 2px;font:600 12.5px/1.4 var(--sans);color:var(--mute)}
+.rel ul{list-style:none;margin:0;padding:0;display:grid;gap:1px}
+.rel li{overflow-wrap:anywhere;font-size:14px}
+.rel li a{display:inline-block;padding:2px 0;color:var(--pri)}
+.rel .more{margin-top:8px}
+.rel .more summary{cursor:pointer;color:var(--pri);font-size:13.5px;font-weight:600}
+.lvt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+@media(min-width:1000px){.lvt{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:1700px){.lvt{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.lvc{position:relative;display:grid;gap:8px;align-content:space-between;min-height:96px;padding:14px 16px 18px;color:var(--ink);text-decoration:none;overflow:hidden;border-color:var(--gline)}
+.lvc strong{font:600 14.5px/1.35 var(--sans);overflow-wrap:anywhere}
+.lvc b{font:800 26px/1 var(--serif);color:var(--pri)}
+.lvc i{position:absolute;left:0;bottom:0;height:4px;width:var(--w);background:linear-gradient(90deg,var(--pri),var(--goldf));border-radius:0 2px 2px 0}
+.lvc.none i{background:var(--edge)}
+.lvc.none b{color:var(--mute)}
+.lvc:hover,.lvc:focus-visible{border-color:color-mix(in srgb,var(--pri) 55%,var(--rim))}
+.lvc:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+@media(prefers-reduced-motion:no-preference){.lvc{transition:transform var(--t2) var(--snap),border-color var(--t2)}.lvc:hover{transform:translateY(-2px)}}
+.sodo-svg .sr-l{stroke:var(--gold);stroke-dasharray:5 5;opacity:.7}
+.sodo-svg .sr{cursor:pointer;outline:0}
+.sodo-svg .sr rect{fill:var(--paper);stroke:var(--gold);stroke-width:2}
+.sodo-svg .sr text{fill:var(--gold);text-anchor:middle;font:600 20px var(--sans);pointer-events:none}
+.sodo-svg .sr:hover rect{fill:var(--wash)}
+.sodo-svg .sr:focus-visible rect{stroke:var(--ink);stroke-width:4}
+@media(min-width:1700px){.sodo-svg{max-width:720px}}
