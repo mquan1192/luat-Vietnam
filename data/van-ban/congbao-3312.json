@@ -1,10 +1,10 @@
 {
   "id": "congbao-3312",
   "so_ky_hieu": "181/2012/TT-BTC",
-  "loai": "",
+  "loai": "Thông tư",
   "co_quan": "",
   "ngay_ban_hanh": "2012-10-24",
-  "trich_yeu": "",
+  "trich_yeu": "Sửa đổi, bổ sung một số điều của Thông tư số 143/2007/TT-BTC ngày 03/12/2007 hướng dẫn thực hiện Nghị định số 196/2004/NĐ-CP ngày 02/12/2004 của Chính phủ quy định chi tiết thi hành Pháp lệnh Dự trữ quốc gia",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
     "url": "https://congbao.chinhphu.vn/van-ban/so-181-2012-tt-btc-3312.htm",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/khac/181-2012-tt-btc.md",
+  "kb_path": "kb/luat/van-ban/thong-tu/181-2012-tt-btc.md",
   "so_dieu": 2,
   "cau_truc": [
     {
@@ -119,5 +119,20 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "143/2007/TT-BTC"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "196/2004/NĐ-CP",
+      "id": "vanban-13572"
+    }
+  ]
 }

@@ -1,10 +1,10 @@
 {
   "id": "congbao-9888",
   "so_ky_hieu": "52/2012/NĐ-CP",
-  "loai": "",
+  "loai": "Nghị định",
   "co_quan": "",
   "ngay_ban_hanh": "2012-06-14",
-  "trich_yeu": "",
+  "trich_yeu": "Quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
     "url": "https://congbao.chinhphu.vn/van-ban/so-52-2012-nd-cp-9888.htm",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/khac/52-2012-nd-cp.md",
+  "kb_path": "kb/luat/van-ban/nghi-dinh/52-2012-nd-cp.md",
   "so_dieu": 41,
   "cau_truc": [
     {
@@ -754,6 +754,9 @@
     }
   ],
   "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
   "bi_tac_dong": [
     {
       "loai": "thay_the",

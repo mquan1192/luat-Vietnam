@@ -1,25 +1,26 @@
 ---
 id: congbao-1579
 so_ky_hieu: "55/2012/TT-BNNPTNT"
-loai: ""
+loai: "Thông tư"
 co_quan: ""
 ngay_ban_hanh: 2012-10-31
 nguon: https://congbao.chinhphu.vn/van-ban/so-55-2012-tt-bnnptnt-1579.htm
 fetched_at: 2026-12-14T11:44:22.920791364+00:00
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 ---
 
-#  số 55/2012/TT-BNNPTNT: 
+# Thông tư số 55/2012/TT-BNNPTNT: Hướng dẫn thủ tục chỉ định tổ chức chứng nhận hợp quy và công bố hợp quy thuộc phạm vi quản lý của Bộ Nông nghiệp và Phát triển nông thôn
 
 | Thuộc tính | Giá trị |
 |---|---|
-| Loại văn bản |  |
+| Loại văn bản | Thông tư |
 | Số, ký hiệu | 55/2012/TT-BNNPTNT |
 | Cơ quan ban hành |  |
 | Ngày ban hành | 31/10/2012 |
 | Ngày hiệu lực | không nêu |
 | Người ký | không nêu |
-| Trích yếu |  |
-| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Trích yếu | Hướng dẫn thủ tục chỉ định tổ chức chứng nhận hợp quy và công bố hợp quy thuộc phạm vi quản lý của Bộ Nông nghiệp và Phát triển nông thôn |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
 | Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn

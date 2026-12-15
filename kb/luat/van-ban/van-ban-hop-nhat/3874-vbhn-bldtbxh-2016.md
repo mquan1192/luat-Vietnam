@@ -1,7 +1,7 @@
 ---
 id: congbao-21168
 so_ky_hieu: "3874/VBHN-BLĐTBXH"
-loai: ""
+loai: "Văn bản hợp nhất"
 co_quan: "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI"
 ngay_ban_hanh: 2016-10-06
 nguon: https://congbao.chinhphu.vn/van-ban/so-3874-vbhn-bldtbxh-21168.htm
@@ -9,11 +9,11 @@ fetched_at: 2026-12-14T11:18:30.705050779+00:00
 linh_vuc: ["Tài nguyên, môi trường, nông nghiệp", "Đất đai, xây dựng, giao thông"]
 ---
 
-#  số 3874/VBHN-BLĐTBXH: hợp nhất Thông tư ban hành Danh mục thiết bị dạy nghề trọng điểm cấp độ quốc gia trình độ trung cấp nghề, trình độ cao đẳng nghề cho các nghề: Gia công và thiết kế sản phẩm mộc; Công nghệ thông tin (ứng dụng phần mềm); Xây dựng cầu đường bộ; Nguội sửa chữa máy công cụ; Kỹ thuật máy nông nghiệp; Sửa chữa máy thi công xây dựng; Vận hành máy thi công nền; Vận hành máy thi công mặt đường; Cơ điện nông thôn; Xử lý nước thải công nghiệp; Chế biến thực phẩm; Chế biến và bảo quản thủy sản; Trồng cây công nghiệp; Chăn nuôi gia súc, gia cầm; Lâm sinh; Khai thác, đánh bắt hải sản; Thú y; Hướng dẫn du lịch; Điều khiển phương tiện thủy nội địa; Khai thác máy tàu thủy.
+# Văn bản hợp nhất số 3874/VBHN-BLĐTBXH: hợp nhất Thông tư ban hành Danh mục thiết bị dạy nghề trọng điểm cấp độ quốc gia trình độ trung cấp nghề, trình độ cao đẳng nghề cho các nghề: Gia công và thiết kế sản phẩm mộc; Công nghệ thông tin (ứng dụng phần mềm); Xây dựng cầu đường bộ; Nguội sửa chữa máy công cụ; Kỹ thuật máy nông nghiệp; Sửa chữa máy thi công xây dựng; Vận hành máy thi công nền; Vận hành máy thi công mặt đường; Cơ điện nông thôn; Xử lý nước thải công nghiệp; Chế biến thực phẩm; Chế biến và bảo quản thủy sản; Trồng cây công nghiệp; Chăn nuôi gia súc, gia cầm; Lâm sinh; Khai thác, đánh bắt hải sản; Thú y; Hướng dẫn du lịch; Điều khiển phương tiện thủy nội địa; Khai thác máy tàu thủy.
 
 | Thuộc tính | Giá trị |
 |---|---|
-| Loại văn bản |  |
+| Loại văn bản | Văn bản hợp nhất |
 | Số, ký hiệu | 3874/VBHN-BLĐTBXH |
 | Cơ quan ban hành | BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI |
 | Ngày ban hành | 06/10/2016 |

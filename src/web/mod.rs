@@ -109,6 +109,12 @@ impl App {
             .and_then(|b| serde_json::from_slice(&b).ok())
             .unwrap_or_default();
         let as_of = crate::build::as_of(&manifest);
+        // Danh mục cũ còn văn bản trống loại (nguồn để trống): bù theo số ký hiệu.
+        for c in cat.van_ban.iter_mut().filter(|c| c.loai.trim().is_empty()) {
+            if let Some(l) = crate::build::loai_theo_so(&c.so_ky_hieu) {
+                c.loai = l.to_string();
+            }
+        }
         let mut counts: BTreeMap<String, usize> = BTreeMap::new();
         for c in &cat.van_ban {
             *counts.entry(c.loai.clone()).or_default() += 1;
@@ -126,7 +132,21 @@ impl App {
         years.reverse();
         let id_list: Vec<String> = cat.van_ban.iter().map(|c| c.id.clone()).collect();
         let t = std::time::Instant::now();
-        let search = search::Search::open_or_build(&cfg.data_root, &cfg.index_dir, &id_list)?;
+        let meta = cat
+            .van_ban
+            .iter()
+            .map(|c| search::DocMeta {
+                id: c.id.clone(),
+                loai: c.loai.clone(),
+                so_ky_hieu: c.so_ky_hieu.clone(),
+                co_quan: c.co_quan.clone(),
+                trich_yeu: c.trich_yeu.clone(),
+                ngay_ban_hanh: c.ngay_ban_hanh,
+                linh_vuc: c.linh_vuc.clone(),
+                tinh_trang: c.tinh_trang.clone(),
+            })
+            .collect();
+        let search = search::Search::open_or_build(&cfg.data_root, &cfg.index_dir, meta)?;
         eprintln!(
             "Chỉ mục sẵn sàng sau {:.1}s ({} văn bản).",
             t.elapsed().as_secs_f32(),
@@ -259,6 +279,11 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
         _ => "",
     };
     let luat = xem == "luat";
+    let che_do = if xem == "dieu" {
+        search::Xem::Dieu
+    } else {
+        search::Xem::VanBan
+    };
     // Tìm kiếm là việc tính toán: chạy ngoài luồng async.
     let r = tokio::task::spawn_blocking(move || {
         let fl = search::Filt {
@@ -268,7 +293,7 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
             tt: &tt,
         };
         app2.search
-            .search_ex(&qq, fl, page * PER_PAGE, PER_PAGE, luat)
+            .search_ex(&qq, fl, page * PER_PAGE, PER_PAGE, luat, che_do)
     })
     .await;
     match r {

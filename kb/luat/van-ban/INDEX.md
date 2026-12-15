@@ -4,42 +4,22 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Loại | Số văn bản |
 |---|---|
-| [](#) | 16 |
 | [Chỉ thị](#chi-thi) | 274 |
-| [Công văn](#cong-van) | 14 |
+| [Công văn](#cong-van) | 15 |
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
 | [Luật](#luat) | 574 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2153 |
+| [Nghị quyết](#nghi-quyet) | 2154 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 5 |
-| [Nghị định](#nghi-dinh) | 3642 |
+| [Nghị định](#nghi-dinh) | 3644 |
 | [Pháp lệnh](#phap-lenh) | 12 |
+| [Quyết định](#quyet-dinh) | 2 |
 | [Thông báo](#thong-bao) | 7 |
-| [Văn bản hợp nhất](#van-ban-hop-nhat) | 676 |
+| [Thông tư](#thong-tu) | 8 |
+| [Văn bản hợp nhất](#van-ban-hop-nhat) | 678 |
 | [Đính chính](#dinh-chinh) | 5 |
-
-## 
-
-| Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
-|---|---|---|---|---|
-| [3874/VBHN-BLĐTBXH](khac/3874-vbhn-bldtbxh-2016.md) | 06/10/2016 |  | BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI | hợp nhất Thông tư ban hành Danh mục thiết bị dạy nghề trọng điểm cấp độ quốc gia trình độ trung cấp nghề, trình độ cao đẳng nghề cho các nghề: Gia công và thiết kế sản phẩm mộc; Công nghệ thông tin (ứng dụng phần mềm); Xây dựng cầu đường bộ; Nguội sửa chữa máy công cụ; Kỹ thuật máy nông nghiệp; Sửa chữa máy thi công xây dựng; Vận hành máy thi công nền; Vận hành máy thi công mặt đường; Cơ điện nông thôn; Xử lý nước thải công nghiệp; Chế biến thực phẩm; Chế biến và bảo quản thủy sản; Trồng cây công nghiệp; Chăn nuôi gia súc, gia cầm; Lâm sinh; Khai thác, đánh bắt hải sản; Thú y; Hướng dẫn du lịch; Điều khiển phương tiện thủy nội địa; Khai thác máy tàu thủy. |
-| [12/VBHN-BCT](khac/12-vbhn-bct-2016.md) | 21/06/2016 |  | BỘ CÔNG THƯƠNG | hợp nhất Thông tư hướng dẫn đăng ký hoạt động nhượng quyền thương mại. |
-| [31/NQ-CP](khac/31-nq-cp-2014.md) | 13/05/2014 |  |  |  |
-| [127/2013/NĐ-CP](khac/127-2013-nd-cp.md) | 15/10/2013 |  |  |  |
-| [1605/TTg-KGVX](khac/1605-ttg-kgvx-2013.md) | 09/10/2013 |  | THỦ TƯỚNG CHÍNH PHỦ | về việc đính chính văn bản. |
-| [55/2012/TT-BNNPTNT](khac/55-2012-tt-bnnptnt.md) | 31/10/2012 |  |  |  |
-| [181/2012/TT-BTC](khac/181-2012-tt-btc.md) | 24/10/2012 |  |  |  |
-| [49/2012/TT-BNNPTNT](khac/49-2012-tt-bnnptnt.md) | 26/09/2012 |  |  |  |
-| [52/2012/NĐ-CP](khac/52-2012-nd-cp.md) | 14/06/2012 |  |  |  |
-| [26/2012/QĐ-TTg](khac/26-2012-qd-ttg.md) | 08/06/2012 |  |  |  |
-| [68/2012/TT-BTC](khac/68-2012-tt-btc.md) | 26/04/2012 |  |  |  |
-| [141/2011/TT-BTC](khac/141-2011-tt-btc.md) | 20/10/2011 |  |  |  |
-| [85/2011/TT-BTC](khac/85-2011-tt-btc.md) | 17/06/2011 |  |  |  |
-| [19/2011/QĐ-TTg](khac/19-2011-qd-ttg.md) | 23/03/2011 |  |  |  |
-| [48/2010/TT-BYT](khac/48-2010-tt-byt.md) | 31/12/2010 |  |  |  |
-| [52/2010/TT-BCA](khac/52-2010-tt-bca.md) | 30/11/2010 |  |  |  |
 
 ## Chỉ thị
 
@@ -330,6 +310,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [722/BTTTT-VP](cong-van/722-btttt-vp-2015.md) | 18/03/2015 |  | BỘ THÔNG TIN VÀ TRUYỀN THÔNG | về việc đính chính thời điểm hiệu lực thi hành Thông tư số 04/2015/TT-BTTTT. |
 | [4126/BTC-CST](cong-van/4126-btc-cst-2014.md) | 02/04/2014 |  | BỘ TÀI CHÍNH | về việc gia hạn thực hiện Thông tư số 207/2012/TT-BTC. |
 | [739/BCT-CNN](cong-van/739-bct-cnn-2014.md) | 24/01/2014 | 24/01/2014 | BỘ CÔNG THƯƠNG | về việc đính chính Thông tư số 21/2013/TT-BCT ngày 25 tháng 9 năm 2013 của Bộ Công Thương. |
+| [1605/TTg-KGVX](cong-van/1605-ttg-kgvx-2013.md) | 09/10/2013 |  | THỦ TƯỚNG CHÍNH PHỦ | về việc đính chính văn bản. |
 | [701/TTg-KTN](cong-van/701-ttg-ktn-2013.md) | 23/05/2013 |  | THỦ TƯỚNG CHÍNH PHỦ | về việc đính chính văn bản. |
 | [3171/BTC-TCDN](cong-van/3171-btc-tcdn-2013.md) | 12/03/2013 | 12/03/2013 | BỘ TÀI CHÍNH | về việc phân phối lợi nhuận theo Thông tư số 138/2010/TT-BTC ngày 17/09/2010 của Bộ Tài chính. |
 | [461/BYT-ATTP](cong-van/461-byt-attp-2013.md) | 21/01/2013 |  | BỘ Y TẾ | về việc thông báo đính chính khoản 4 Điều 4, Thông tư số 15/2012/TT-BYT ngày 12/9/2012. |
@@ -2857,6 +2838,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [43/NQ-CP](nghi-quyet/43-nq-cp-2014.md) | 06/06/2014 | 06/06/2014 | CHÍNH PHỦ | về một số nhiệm vụ trọng tâm cải cách thủ tục hành chính trong hình thành và thực hiện dự án đầu tư có sử dụng đất để cải thiện môi trường kinh doanh.q |
 | [35/NQ-CP](nghi-quyet/35-nq-cp-2014.md) | 03/06/2014 | 03/06/2014 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 5 năm 2014. |
 | [759/2014/UBTVQH13](nghi-quyet/759-2014-ubtvqh13.md) | 15/05/2014 | 01/07/2014 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quy định chi tiết về hoạt động tiếp công dân của các cơ quan của Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân và đại biểu Hội đồng nhân dân các cấp. |
+| [31/NQ-CP](nghi-quyet/31-nq-cp-2014.md) | 13/05/2014 |  |  | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 22-NQ/TW ngày 10 tháng 4 năm 2013 của Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam về hội nhập quốc tế |
 | [29/NQ-CP](nghi-quyet/29-nq-cp-2014.md) | 02/05/2014 | 02/05/2014 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 4 năm 2014. |
 | [23/NQ-CP](nghi-quyet/23-nq-cp-2014.md) | 04/04/2014 |  | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 3 năm 2014. |
 | [22/NQ-CP](nghi-quyet/22-nq-cp-2014.md) | 22/03/2014 | 22/03/2014 | CHÍNH PHỦ | phiên họp Chính phủ chuyên đề xây dựng pháp luật tháng 3 năm 2014. |
@@ -5478,6 +5460,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [131/2013/NĐ-CP](nghi-dinh/131-2013-nd-cp.md) | 16/10/2013 | 15/12/2013 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính về quyền tác giả, quyền liên quan. |
 | [132/2013/NĐ-CP](nghi-dinh/132-2013-nd-cp.md) | 16/10/2013 | 02/12/2013 | CHÍNH PHỦ | quy đinh chức năng, nhiêm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông. |
 | [126/2013/NĐ-CP](nghi-dinh/126-2013-nd-cp.md) | 15/10/2013 | 15/10/2013 | CHÍNH PHỦ | hướng dẫn thi hành Nghị quyết số 49/2013/QH13 ngày 21 tháng 6 năm 2013 của Quốc hội về kéo dài thời hạn sử dụng đất trồng cây hàng năm, đất nuôi trồng thủy sản, đất làm muối của hộ gia đình, cá nhân. |
+| [127/2013/NĐ-CP](nghi-dinh/127-2013-nd-cp.md) | 15/10/2013 |  |  | Quy định xử phạt vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan |
 | [128/2013/NĐ-CP](nghi-dinh/128-2013-nd-cp.md) | 15/10/2013 | 12/12/2013 | CHÍNH PHỦ | về xử lý tài sản chìm đắm trên tuyến đường thủy nội địa, vùng nước cảng biển và vùng biển Việt Nam. |
 | [123/2013/NĐ-CP](nghi-dinh/123-2013-nd-cp.md) | 14/10/2013 | 28/11/2013 | CHÍNH PHỦ | quy định chi tiết một số điều và biện pháp thi hành Luật luật sư. |
 | [124/2013/NĐ-CP](nghi-dinh/124-2013-nd-cp.md) | 14/10/2013 | 01/12/2013 | CHÍNH PHỦ | quy định chính sách ưu đãi, hỗ trợ người đi đào tạo trong lĩnh vực năng lượng nguyên tử. |
@@ -5651,6 +5634,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [55/2012/NĐ-CP](nghi-dinh/55-2012-nd-cp.md) | 28/06/2012 | 15/08/2012 | CHÍNH PHỦ | quy định về thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập. |
 | [54/2012/NĐ-CP](nghi-dinh/54-2012-nd-cp.md) | 22/06/2012 | 10/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp. |
 | [53/2012/NĐ-CP](nghi-dinh/53-2012-nd-cp.md) | 20/06/2012 | 10/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của các Nghị định về lĩnh vực thủy sản. |
+| [52/2012/NĐ-CP](nghi-dinh/52-2012-nd-cp.md) | 14/06/2012 |  |  | Quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy |
 | [50/2012/NĐ-CP](nghi-dinh/50-2012-nd-cp.md) | 11/06/2012 | 15/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 70/2007/NĐ-CP ngày 20 tháng 4 năm 2007 của Chính phủ về đăng ký quốc tịch và đăng ký các quyền đối với tàu bay dân dụng. |
 | [51/2012/NĐ-CP](nghi-dinh/51-2012-nd-cp.md) | 11/06/2012 | 01/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 81/2010/NĐ-CP ngày 14 tháng 7 năm 2010 của Chính phủ về an ninh hàng không dân dụng. |
 | [48/2012/NĐ-CP](nghi-dinh/48-2012-nd-cp.md) | 04/06/2012 | 01/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 157/2005/NĐ-CP ngày 23 tháng 12 năm 2005 của Chính phủ quy định một số chế độ đối với cán bộ, công chức công tác nhiệm kỳ tại cơ quan Việt Nam ở nước ngoài. |
@@ -6777,6 +6761,13 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [16/2011/UBTVQH12](phap-lenh/16-2011-ubtvqh12.md) | 30/06/2011 | 01/01/2012 | CHỦ TỊCH NƯỚC | Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ. |
 | [14/2011/UBTVQH12](phap-lenh/14-2011-ubtvqh12.md) | 19/02/2011 | 01/07/2011 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Thẩm phán và Hội thẩm Tòa án nhân dân. |
 
+## Quyết định
+
+| Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
+|---|---|---|---|---|
+| [26/2012/QĐ-TTg](quyet-dinh/26-2012-qd-ttg.md) | 08/06/2012 |  |  |  |
+| [19/2011/QĐ-TTg](quyet-dinh/19-2011-qd-ttg.md) | 23/03/2011 |  |  | Về việc thí điểm thực hiện tiếp nhận bản khai hàng hóa, các chứng từ có liên quan và thông quan điện tử đối với tàu biển nhập cảnh, xuất cảnh |
+
 ## Thông báo
 
 | Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
@@ -6788,6 +6779,19 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [79/TB-VPCP](thong-bao/79-tb-vpcp-2013.md) | 22/02/2013 | 22/02/2013 | VĂN PHÒNG CHÍNH PHỦ | kết luận của Thủ tướng Chính phủ Nguyễn Tấn Dũng tại cuộc họp đánh giá tình hình Tết và triển khai công tác sau Tết Nguyên đán Quý Tỵ 2013. |
 | [128/TB-VPCP](thong-bao/128-tb-vpcp-2012.md) | 05/04/2012 | 05/04/2012 | VĂN PHÒNG CHÍNH PHỦ | kết luận của Thủ tướng Chính phủ Nguyễn Tấn Dũng tại buổi làm việc với Trung ương Hợi Cựu chiến binh Việt Nam. |
 | [12/TB-VPCP](thong-bao/12-tb-vpcp-2011.md) | 30/01/2011 | 30/01/2011 | VĂN PHÒNG CHÍNH PHỦ | ý kiến kết luận của Thủ tướng Chính phủ Nguyễn Tấn Dũng tại buổi làm việc với Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam. |
+
+## Thông tư
+
+| Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
+|---|---|---|---|---|
+| [55/2012/TT-BNNPTNT](thong-tu/55-2012-tt-bnnptnt.md) | 31/10/2012 |  |  | Hướng dẫn thủ tục chỉ định tổ chức chứng nhận hợp quy và công bố hợp quy thuộc phạm vi quản lý của Bộ Nông nghiệp và Phát triển nông thôn |
+| [181/2012/TT-BTC](thong-tu/181-2012-tt-btc.md) | 24/10/2012 |  |  | Sửa đổi, bổ sung một số điều của Thông tư số 143/2007/TT-BTC ngày 03/12/2007 hướng dẫn thực hiện Nghị định số 196/2004/NĐ-CP ngày 02/12/2004 của Chính phủ quy định chi tiết thi hành Pháp lệnh Dự trữ quốc gia |
+| [49/2012/TT-BNNPTNT](thong-tu/49-2012-tt-bnnptnt.md) | 26/09/2012 |  |  | Ban hành “Danh mục bổ sung giống vật nuôi được phép sản xuất, kinh doanh” |
+| [68/2012/TT-BTC](thong-tu/68-2012-tt-btc.md) | 26/04/2012 |  |  | Quy định việc đấu thầu để mua sắm tài sản nhằm duy trì hoạt động thường xuyên của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội nghề nghiệp, đơn vị vũ trang nhân dân |
+| [141/2011/TT-BTC](thong-tu/141-2011-tt-btc.md) | 20/10/2011 |  |  | Quy định về chế độ thanh toán tiền nghỉ phép hàng năm đối với cán bộ, công chức, viên chức, lao động hợp đồng làm việc trong các cơ quan nhà nước và đơn vị sự nghiệp công lập |
+| [85/2011/TT-BTC](thong-tu/85-2011-tt-btc.md) | 17/06/2011 |  |  | Hướng dẫn quy trình tổ chức phối hợp thu ngân sách nhà nước giữa Kho bạc Nhà nước - Tổng cục Thuế - Tổng cục Hải quan và các ngân hàng thương mại |
+| [48/2010/TT-BYT](thong-tu/48-2010-tt-byt.md) | 31/12/2010 |  |  | Hướng dẫn chế độ khai báo, thông tin, báo cáo bệnh truyền nhiễm |
+| [52/2010/TT-BCA](thong-tu/52-2010-tt-bca.md) | 30/11/2010 |  |  | Quy định chi tiết thi hành một số điều của Luật Cư trú, Nghị định số 107/2007/NĐ-CP ngày 25/6/2007 và Nghị định số 56/2010/NĐ-CP ngày 24/5/2010 về cư trú |
 
 ## Văn bản hợp nhất
 
@@ -7344,6 +7348,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [01/VBHN-BNV](van-ban-hop-nhat/01-vbhn-bnv-2016.md) | 17/10/2016 |  | BỘ NỘI VỤ | hợp nhất Nghị định về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang. |
 | [45/VBHN-NHNN](van-ban-hop-nhat/45-vbhn-nhnn-2016.md) | 17/10/2016 |  | NGÂN HÀNG NHÀ NƯỚC VIỆT NAM | hợp nhất Thông tư hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài. |
 | [04/VBHN-BGDĐT](van-ban-hop-nhat/04-vbhn-bgddt-2016.md) | 07/10/2016 |  | BỘ GIÁO DỤC VÀ ĐÀO TẠO | hợp nhất Thông tư quy định danh mục các vị trí công tác phải thực hiện định kỳ chuyển đổi đối với công chức, viên chức không giữ chức vụ lãnh đạo, quản lý trong ngành giáo dục. |
+| [3874/VBHN-BLĐTBXH](van-ban-hop-nhat/3874-vbhn-bldtbxh-2016.md) | 06/10/2016 |  | BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI | hợp nhất Thông tư ban hành Danh mục thiết bị dạy nghề trọng điểm cấp độ quốc gia trình độ trung cấp nghề, trình độ cao đẳng nghề cho các nghề: Gia công và thiết kế sản phẩm mộc; Công nghệ thông tin (ứng dụng phần mềm); Xây dựng cầu đường bộ; Nguội sửa chữa máy công cụ; Kỹ thuật máy nông nghiệp; Sửa chữa máy thi công xây dựng; Vận hành máy thi công nền; Vận hành máy thi công mặt đường; Cơ điện nông thôn; Xử lý nước thải công nghiệp; Chế biến thực phẩm; Chế biến và bảo quản thủy sản; Trồng cây công nghiệp; Chăn nuôi gia súc, gia cầm; Lâm sinh; Khai thác, đánh bắt hải sản; Thú y; Hướng dẫn du lịch; Điều khiển phương tiện thủy nội địa; Khai thác máy tàu thủy. |
 | [3875/VBHN-BLĐTBXH](van-ban-hop-nhat/3875-vbhn-bldtbxh-2016.md) | 06/10/2016 |  | BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI | hợp nhất Thông tư ban hành Danh mục thiết bị dạy nghề tối thiểu trình độ trung cấp nghề, trình độ cao đẳng nghề cho các nghề: Chạm khắc đá; Kỹ thuật khai thác mỏ hầm lò; Kỹ thuật cơ điện mỏ hầm lò; Lái tàu đường sắt; Thông tin tín hiệu đường sắt; Điều hành chạy tàu hỏa; Gò; Luyện gang; Luyện thép; Công nghệ cán, kéo kim loại; Công nghệ sơn tàu thủy. |
 | [03/VBHN-BGDĐT](van-ban-hop-nhat/03-vbhn-bgddt-2016.md) | 28/09/2016 | 28/09/2016 | BỘ GIÁO DỤC VÀ ĐÀO TẠO | hợp nhất Thông tư ban hành Quy định đánh giá học sinh tiểu học. |
 | [14/VBHN-BCT](van-ban-hop-nhat/14-vbhn-bct-2016.md) | 12/09/2016 |  | BỘ CÔNG THƯƠNG | hợp nhất Thông tư liên tịch hướng dẫn xử lý cụm công nghiệp hình thành trước khi Quy chế quản lý cụm công nghiệp ban hành kèm theo Quyết định số 105/2009/QĐ-TTg ngày 19 tháng 8 năm 2009 của Thủ tướng Chính phủ có hiệu lực. |
@@ -7390,6 +7395,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [09/VBHN-BCT](van-ban-hop-nhat/09-vbhn-bct-2016.md) | 21/06/2016 |  | BỘ CÔNG THƯƠNG | hợp nhất Thông tư quy định dán nhãn năng lượng cho các phương tiện và thiết bị sử dụng năng lượng. |
 | [10/VBHN-BCT](van-ban-hop-nhat/10-vbhn-bct-2016.md) | 21/06/2016 |  | BỘ CÔNG THƯƠNG | hợp nhất Thông tư hướng dẫn hồ sơ, trình tự, thủ tục cấp giấy phép thành lập và quy định chế độ báo cáo của Sở giao dịch hàng hóa theo quy định tại Nghị định số 158/2006/NĐ-CP ngày 28 tháng 12 năm 2006 của Chính phủ quy định chi tiết Luật Thương mại về hoạt động mua bán hàng hóa qua sở giao dịch hàng hóa. |
 | [11/VBHN-BCT](van-ban-hop-nhat/11-vbhn-bct-2016.md) | 21/06/2016 |  | BỘ CÔNG THƯƠNG | hợp nhất Thông tư quy định cấp Giấy xác nhận nội dung quảng cáo thực phẩm thuộc trách nhiệm quản lý của Bộ Công Thương. |
+| [12/VBHN-BCT](van-ban-hop-nhat/12-vbhn-bct-2016.md) | 21/06/2016 |  | BỘ CÔNG THƯƠNG | hợp nhất Thông tư hướng dẫn đăng ký hoạt động nhượng quyền thương mại. |
 | [03/VBHN-BGTVT](van-ban-hop-nhat/03-vbhn-bgtvt-2016.md) | 17/06/2016 |  | BỘ GIAO THÔNG VẬN TẢI | hợp nhất Nghị định Quỹ bảo trì đường bộ. |
 | [2290/VBHN-BVHTTDL](van-ban-hop-nhat/2290-vbhn-bvhttdl-2016.md) | 17/06/2016 |  | BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH | hợp nhất Nghị định quy định về biểu diễn nghệ thuật, trình diễn thời trang; thi người đẹp và người mẫu; lưu hành, kinh doanh bản ghi âm, ghi hình ca múa nhạc, sân khấu. |
 | [10/VBHN-BNNPTNT](van-ban-hop-nhat/10-vbhn-bnnptnt-2016.md) | 27/05/2016 |  | BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN | hợp nhất Nghị định về một số chính sách phát triển thủy sản. |

@@ -1,10 +1,10 @@
 {
   "id": "congbao-4577",
   "so_ky_hieu": "48/2010/TT-BYT",
-  "loai": "",
+  "loai": "Thông tư",
   "co_quan": "",
   "ngay_ban_hanh": "2010-12-31",
-  "trich_yeu": "",
+  "trich_yeu": "Hướng dẫn chế độ khai báo, thông tin, báo cáo bệnh truyền nhiễm",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
     "url": "https://congbao.chinhphu.vn/van-ban/so-48-2010-tt-byt-4577.htm",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/khac/48-2010-tt-byt.md",
+  "kb_path": "kb/luat/van-ban/thong-tu/48-2010-tt-byt.md",
   "so_dieu": 11,
   "cau_truc": [
     {
@@ -702,5 +702,9 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Y tế, dược, thực phẩm"
+  ]
 }

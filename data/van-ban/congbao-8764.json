@@ -1,10 +1,10 @@
 {
   "id": "congbao-8764",
   "so_ky_hieu": "31/NQ-CP",
-  "loai": "",
+  "loai": "Nghị quyết",
   "co_quan": "",
   "ngay_ban_hanh": "2014-05-13",
-  "trich_yeu": "",
+  "trich_yeu": "Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 22-NQ/TW ngày 10 tháng 4 năm 2013 của Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam về hội nhập quốc tế",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
     "url": "https://congbao.chinhphu.vn/van-ban/so-31-nq-cp-8764.htm",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/khac/31-nq-cp-2014.md",
+  "kb_path": "kb/luat/van-ban/nghi-quyet/31-nq-cp-2014.md",
   "so_dieu": 3,
   "cau_truc": [
     {
@@ -176,5 +176,9 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đối ngoại, hội nhập"
+  ]
 }

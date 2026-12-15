@@ -540,11 +540,81 @@ fn sua_loai(loai: String, trich_yeu: String) -> (String, String) {
     (moi.to_string(), hoa)
 }
 
+/// Mã loại trong số ký hiệu (phần sau dấu "/" cuối, trước dấu "-"), vd. "127/2013/NĐ-CP" → "Nghị định".
+/// Dạng "1605/TTg-KGVX" (không có mã loại, chỉ có mã cơ quan) là công văn.
+pub fn loai_theo_so(so: &str) -> Option<&'static str> {
+    let tail = so.trim().rsplit('/').next()?;
+    let (ma, sau) = tail.split_once('-')?;
+    let loai = match ma.to_uppercase().as_str() {
+        "NĐ" => "Nghị định",
+        "NQ" => "Nghị quyết",
+        "NQLT" => "Nghị quyết liên tịch",
+        "TT" => "Thông tư",
+        "TTLT" => "Thông tư liên tịch",
+        "QĐ" => "Quyết định",
+        "CT" => "Chỉ thị",
+        "VBHN" => "Văn bản hợp nhất",
+        "CĐ" => "Công điện",
+        "TB" => "Thông báo",
+        "HD" => "Hướng dẫn",
+        _ => {
+            // Số hiệu công văn: chỉ có số và mã cơ quan, không có năm, vd. 1605/TTg-KGVX.
+            let parts: Vec<&str> = so.split('/').collect();
+            let la_cv = parts.len() == 2
+                && parts[0].chars().all(|c| c.is_ascii_digit())
+                && !sau.is_empty()
+                && ma.chars().all(char::is_alphabetic);
+            return la_cv.then_some("Công văn");
+        }
+    };
+    Some(loai)
+}
+
+/// Trang nguồn đôi khi để trống loại và trích yếu (thường là văn bản chỉ có PDF). Bù loại theo số
+/// ký hiệu, trích yếu theo dòng ngay sau tên loại in hoa ở phần mở đầu ("NGHỊ ĐỊNH" → dòng sau).
+fn bu_thuoc_tinh(loai: String, trich_yeu: String, so: &str, cau_truc: &[Node]) -> (String, String) {
+    let loai = if loai.trim().is_empty() {
+        loai_theo_so(so).map(str::to_string).unwrap_or(loai)
+    } else {
+        loai
+    };
+    if !trich_yeu.trim().is_empty() || loai.is_empty() {
+        return (loai, trich_yeu);
+    }
+    let hoa = loai.to_uppercase();
+    let mo_dau = cau_truc
+        .iter()
+        .find(|n| n.kind != Kind::Dieu)
+        .map(|n| n.noi_dung.as_slice())
+        .unwrap_or(&[]);
+    let ty = mo_dau
+        .iter()
+        .position(|l| l.trim() == hoa)
+        .and_then(|i| mo_dau.get(i + 1))
+        .map(|l| {
+            let l = l.split(" Căn cứ").next().unwrap_or(l).trim();
+            // Bỏ tên cơ quan in hoa dính ở cuối (vd. "... quốc tế CHÍNH PHỦ").
+            let mut w: Vec<&str> = l.split_whitespace().collect();
+            while w.len() > 1
+                && w.last().is_some_and(|x| {
+                    x.chars().any(char::is_alphabetic) && x.chars().all(|c| !c.is_lowercase())
+                })
+            {
+                w.pop();
+            }
+            w.join(" ")
+        })
+        .filter(|t| t.chars().count() >= 10)
+        .unwrap_or(trich_yeu);
+    (loai, ty)
+}
+
 fn to_van_ban(store: &Store, m: &RawMeta) -> Result<VanBan> {
     let a = |k: &str| m.attrs.get(k).map(|v| nfc(v)).unwrap_or_default();
     let so = a("Số, ký hiệu");
     let (loai, trich_yeu) = sua_loai(a("Loại văn bản"), a("Trích yếu"));
     let (cau_truc, ghi_chu) = extract(store, m)?;
+    let (loai, trich_yeu) = bu_thuoc_tinh(loai, trich_yeu, &so, &cau_truc);
     let loai_dir = slugify(if loai.is_empty() { "khac" } else { &loai });
     let ban_hanh = parse_date(&a("Ngày ban hành"));
     // Số hiệu không có năm (vd. 44/VBHN-VPQH lặp lại mỗi năm): thêm năm ban hành cho khỏi trùng.
@@ -665,7 +735,23 @@ fn build_set(
             .join("data/van-ban")
             .join(format!("{}-{}.json", m.source, m.id));
         if !has_local_original(store, &m) && cached.exists() {
-            let d: VanBan = serde_json::from_slice(&fs::read(&cached)?)?;
+            let mut d: VanBan = serde_json::from_slice(&fs::read(&cached)?)?;
+            if d.loai.trim().is_empty() || d.trich_yeu.trim().is_empty() {
+                // Bản trích trước khi có bù thuộc tính: bù ngay, chuyển file KB khỏi thư mục "khac".
+                let truoc = d.loai.clone();
+                let (loai, ty) = bu_thuoc_tinh(
+                    std::mem::take(&mut d.loai),
+                    std::mem::take(&mut d.trich_yeu),
+                    &d.so_ky_hieu,
+                    &d.cau_truc,
+                );
+                (d.loai, d.trich_yeu) = (loai, ty);
+                if truoc.trim().is_empty() && !d.loai.is_empty() {
+                    d.kb_path = d
+                        .kb_path
+                        .replacen("/khac/", &format!("/{}/", slugify(&d.loai)), 1);
+                }
+            }
             docs.push(d);
             continue;
         }
@@ -1270,6 +1356,16 @@ pub fn fmt_num(n: usize) -> String {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn loai_tu_so_ky_hieu() {
+        assert_eq!(super::loai_theo_so("127/2013/NĐ-CP"), Some("Nghị định"));
+        assert_eq!(super::loai_theo_so("141/2011/TT-BTC"), Some("Thông tư"));
+        assert_eq!(super::loai_theo_so("31/NQ-CP"), Some("Nghị quyết"));
+        assert_eq!(super::loai_theo_so("19/2011/QĐ-TTg"), Some("Quyết định"));
+        assert_eq!(super::loai_theo_so("1605/TTg-KGVX"), Some("Công văn"));
+        assert_eq!(super::loai_theo_so("45/2013/QH13"), None);
+    }
+
     use super::*;
 
     #[test]

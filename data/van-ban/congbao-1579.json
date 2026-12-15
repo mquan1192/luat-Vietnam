@@ -1,10 +1,10 @@
 {
   "id": "congbao-1579",
   "so_ky_hieu": "55/2012/TT-BNNPTNT",
-  "loai": "",
+  "loai": "Thông tư",
   "co_quan": "",
   "ngay_ban_hanh": "2012-10-31",
-  "trich_yeu": "",
+  "trich_yeu": "Hướng dẫn thủ tục chỉ định tổ chức chứng nhận hợp quy và công bố hợp quy thuộc phạm vi quản lý của Bộ Nông nghiệp và Phát triển nông thôn",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
     "url": "https://congbao.chinhphu.vn/van-ban/so-55-2012-tt-bnnptnt-1579.htm",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/khac/55-2012-tt-bnnptnt.md",
+  "kb_path": "kb/luat/van-ban/thong-tu/55-2012-tt-bnnptnt.md",
   "so_dieu": 28,
   "cau_truc": [
     {
@@ -804,5 +804,8 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ]
 }

@@ -1,7 +1,7 @@
 ---
 id: congbao-19989
 so_ky_hieu: "12/VBHN-BCT"
-loai: ""
+loai: "Văn bản hợp nhất"
 co_quan: "BỘ CÔNG THƯƠNG"
 ngay_ban_hanh: 2016-06-21
 nguon: https://congbao.chinhphu.vn/van-ban/so-12-vbhn-bct-19989.htm
@@ -9,11 +9,11 @@ fetched_at: 2026-12-14T11:20:16.614828301+00:00
 linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 ---
 
-#  số 12/VBHN-BCT: hợp nhất Thông tư hướng dẫn đăng ký hoạt động nhượng quyền thương mại.
+# Văn bản hợp nhất số 12/VBHN-BCT: hợp nhất Thông tư hướng dẫn đăng ký hoạt động nhượng quyền thương mại.
 
 | Thuộc tính | Giá trị |
 |---|---|
-| Loại văn bản |  |
+| Loại văn bản | Văn bản hợp nhất |
 | Số, ký hiệu | 12/VBHN-BCT |
 | Cơ quan ban hành | BỘ CÔNG THƯƠNG |
 | Ngày ban hành | 21/06/2016 |

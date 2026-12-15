@@ -1,10 +1,10 @@
 {
   "id": "congbao-5389",
   "so_ky_hieu": "19/2011/QĐ-TTg",
-  "loai": "",
+  "loai": "Quyết định",
   "co_quan": "",
   "ngay_ban_hanh": "2011-03-23",
-  "trich_yeu": "",
+  "trich_yeu": "Về việc thí điểm thực hiện tiếp nhận bản khai hàng hóa, các chứng từ có liên quan và thông quan điện tử đối với tàu biển nhập cảnh, xuất cảnh",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
     "url": "https://congbao.chinhphu.vn/van-ban/so-19-2011-qd-ttg-5389.htm",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/khac/19-2011-qd-ttg.md",
+  "kb_path": "kb/luat/van-ban/quyet-dinh/19-2011-qd-ttg.md",
   "so_dieu": 8,
   "cau_truc": [
     {
@@ -155,5 +155,9 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ]
 }

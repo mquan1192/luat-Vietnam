@@ -1,10 +1,10 @@
 {
   "id": "congbao-2458",
   "so_ky_hieu": "52/2010/TT-BCA",
-  "loai": "",
+  "loai": "Thông tư",
   "co_quan": "",
   "ngay_ban_hanh": "2010-11-30",
-  "trich_yeu": "",
+  "trich_yeu": "Quy định chi tiết thi hành một số điều của Luật Cư trú, Nghị định số 107/2007/NĐ-CP ngày 25/6/2007 và Nghị định số 56/2010/NĐ-CP ngày 24/5/2010 về cư trú",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
     "url": "https://congbao.chinhphu.vn/van-ban/so-52-2010-tt-bca-2458.htm",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/khac/52-2010-tt-bca.md",
+  "kb_path": "kb/luat/van-ban/thong-tu/52-2010-tt-bca.md",
   "so_dieu": 28,
   "cau_truc": [
     {
@@ -510,5 +510,23 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "107/2007/NĐ-CP"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "56/2010/NĐ-CP"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "81/2006/QH11",
+      "id": "vanban-29515"
+    }
+  ]
 }

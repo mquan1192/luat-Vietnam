@@ -92,11 +92,6 @@ fn search_and_render() {
     assert!(!page.contains(r#"class="stamp""#));
     assert!(!page.contains("Mở trang nguồn"));
 
-    // Mỗi kết quả tìm mang theo dòng nguồn.
-    let r = app
-        .search
-        .search("thời hạn sử dụng đất", None, None, 0, 10)
-        .unwrap();
     assert!(html::home(&app).contains(r#"<svg class="logo" viewBox="0 0 128 128""#));
     // Trang chủ: sáu mục tổng quan dựng từ danh mục.
     let today = chrono::NaiveDate::from_ymd_opt(2026, 12, 13).unwrap();
@@ -140,13 +135,28 @@ fn search_and_render() {
     assert!(dm("khong co", "").contains("Không có văn bản nào khớp"));
     assert_eq!(html::fold("Đất ĐAI"), "dat dai");
 
+    // Gom theo văn bản (mặc định): mỗi văn bản một kết quả, đếm văn bản và điều.
+    let r = app
+        .search
+        .search_ex(
+            "thời hạn sử dụng đất",
+            luat::web::search::Filt::default(),
+            0,
+            10,
+            false,
+            luat::web::search::Xem::VanBan,
+        )
+        .unwrap();
+    assert_eq!((r.total, r.so_muc, r.nhom.len()), (1, 1, 1));
+    assert_eq!(r.nhom[0].dau.hits[0].anchor, "dieu-2");
     let page = html::results(&app, "thời hạn sử dụng đất", "", "", "", 0, &r, 10);
+    assert!(page.contains("1 văn bản, 1 điều khớp."));
     assert!(page.contains("<b>Nguồn</b> congbao.chinhphu.vn"));
     assert!(page.contains(r#"Điều<b class="num">2</b>"#));
 
     // Gom theo văn bản (mặc định): mỗi văn bản một nhóm, mở sẵn ba nhóm đầu.
     assert!(page.contains(r#"<details class="grp" open>"#));
-    assert!(page.contains("1 điều khớp trong trang này"));
+    assert!(page.contains("Luật 31/2024/QH15 · 1 điều khớp"));
     assert!(page.contains(r#"<nav class="views""#));
     assert!(page.contains(r#"<a class="pill" href="/luat/tim?q=th%E1%BB%9Di+h%E1%BA%A1n+s%E1%BB%AD+d%E1%BB%A5ng+%C4%91%E1%BA%A5t&amp;xem=dieu">Từng điều</a>"#));
     // Nút thêm vào sổ: ẩn khi chưa có JavaScript, mang đủ dữ liệu.
@@ -163,6 +173,10 @@ fn search_and_render() {
     // Cột lọc: liên kết thường, giữ tham số khác, bấm lại để bỏ; có số đếm theo truy vấn.
     assert_eq!(r.loai, vec![("Luật".to_string(), 1)]);
     assert_eq!(r.nam, vec![("2024".to_string(), 1)]);
+    let r = app
+        .search
+        .search("đất", Some("Luật"), Some("2024"), 0, 10)
+        .unwrap();
     let page = html::results(&app, "đất", "Luật", "2024", "dieu", 0, &r, 10);
     assert!(page.contains(r#"<ol class="res">"#) && !page.contains(r#"class="grp""#));
     assert!(page.contains(r#"href="/luat/tim?q=%C4%91%E1%BA%A5t&amp;nam=2024&amp;xem=dieu" style="--w:100%" aria-current="true""#));
@@ -475,6 +489,31 @@ fn ngay_khong_ro_va_cap_tieu_de() {
     let _ = fs::remove_dir_all(&root);
 }
 
+/// Lỗi "(7)" ở bộ lọc loại: văn bản nguồn để trống loại. Danh mục cũ được bù loại theo số ký hiệu.
+#[test]
+fn bu_loai_trong() {
+    let root = fixture("loai-trong");
+    let p = root.join("data/catalog.json");
+    let cat = fs::read_to_string(&p)
+        .unwrap()
+        .replace(r#""loai":"Luật""#, r#""loai":"""#)
+        .replace("31/2024/QH15", "127/2013/NĐ-CP");
+    fs::write(&p, cat).unwrap();
+    let app = App::load(Config {
+        data_root: root.clone(),
+        index_dir: root.join(".index"),
+        base: String::new(),
+        goc_base: None,
+        site_url: None,
+    })
+    .unwrap();
+    assert_eq!(app.loai_counts, vec![("Nghị định".to_string(), 1)]);
+    let r = app.search.search("đất", None, None, 0, 10).unwrap();
+    assert_eq!(r.loai, vec![("Nghị định".to_string(), 1)]);
+    drop(app);
+    let _ = fs::remove_dir_all(&root);
+}
+
 const LV_DAT: &str = "Đất đai, xây dựng, giao thông";
 const LV_TC: &str = "Tài chính, thuế, ngân hàng";
 
@@ -622,7 +661,14 @@ fn huy_hieu_tinh_trang() {
     // Tìm: huy hiệu ở kết quả, cột lọc có Lĩnh vực và Tình trạng kèm số.
     let r = app
         .search
-        .search_ex("đất", luat::web::search::Filt::default(), 0, 10, false)
+        .search_ex(
+            "đất",
+            luat::web::search::Filt::default(),
+            0,
+            10,
+            false,
+            luat::web::search::Xem::Dieu,
+        )
         .unwrap();
     fn f<'a>(lv: &'a str, tt: &'a str) -> luat::web::search::Filt<'a> {
         luat::web::search::Filt {
@@ -634,14 +680,21 @@ fn huy_hieu_tinh_trang() {
     let page = html::results_ex(&app, "đất", f("", ""), "dieu", 0, &r, 10);
     assert!(page.contains("stt-het") && page.contains("Chỉ văn bản còn hiệu lực"));
     assert!(page.contains("<h2>Lĩnh vực</h2>") && page.contains("<h2>Tình trạng</h2>"));
-    // Số đếm theo mục (mỗi điều một mục): nhóm có hai văn bản gấp đôi nhóm có một.
+    // Số đếm theo văn bản: nhóm có hai văn bản gấp đôi nhóm có một.
     let n = |v: &[(String, usize)], k: &str| v.iter().find(|x| x.0 == k).map_or(0, |x| x.1);
     assert!(n(&r.lv, "-") > 0 && n(&r.lv, LV_DAT) == 2 * n(&r.lv, "-"));
     assert_eq!(n(&r.tt, "con_hieu_luc"), n(&r.tt, "het_hieu_luc"));
     // Lọc lĩnh vực trên /tim: tổng và đếm của nhóm khác đổi theo; liên kết giữ tham số.
     let r2 = app
         .search
-        .search_ex("đất", f(LV_DAT, "chua_co_hieu_luc"), 0, 10, false)
+        .search_ex(
+            "đất",
+            f(LV_DAT, "chua_co_hieu_luc"),
+            0,
+            10,
+            false,
+            luat::web::search::Xem::Dieu,
+        )
         .unwrap();
     assert!(r2.hits.iter().all(|h| h.id == "congbao-3"));
     let page2 = html::results_ex(&app, "đất", f(LV_DAT, "chua_co_hieu_luc"), "", 0, &r2, 10);

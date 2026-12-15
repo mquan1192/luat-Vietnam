@@ -1,10 +1,10 @@
 {
   "id": "congbao-4186",
   "so_ky_hieu": "68/2012/TT-BTC",
-  "loai": "",
+  "loai": "Thông tư",
   "co_quan": "",
   "ngay_ban_hanh": "2012-04-26",
-  "trich_yeu": "",
+  "trich_yeu": "Quy định việc đấu thầu để mua sắm tài sản nhằm duy trì hoạt động thường xuyên của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, tổ chức xã hội nghề nghiệp, đơn vị vũ trang nhân dân",
   "nguon": {
     "ten": "Công báo (congbao.chinhphu.vn)",
     "url": "https://congbao.chinhphu.vn/van-ban/so-68-2012-tt-btc-4186.htm",
@@ -23,7 +23,7 @@
       }
     ]
   },
-  "kb_path": "kb/luat/van-ban/khac/68-2012-tt-btc.md",
+  "kb_path": "kb/luat/van-ban/thong-tu/68-2012-tt-btc.md",
   "so_dieu": 41,
   "cau_truc": [
     {
@@ -930,5 +930,8 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ]
 }
