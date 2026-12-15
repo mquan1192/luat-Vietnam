@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31009",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2020-tt-bgddt-31009.htm",
+  "fetched_at": "2026-12-14T07:09:32.191269763Z",
+  "page_sha256": "b595cb782aa33d713a31dbbb8327db579b2c43b16380187d862285fddabb4ee4",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/03/2020",
+    "Ngày hiệu lực": "05/05/2020",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "04/2020/TT-BGDĐT",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 86/2018/NĐ-CP ngày 06 tháng 6 năm 2018 của Chính phủ quy định về hợp tác, đầu tư của nước ngoài trong lĩnh vực giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-31008.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2020-04-02",
+  "files": [
+    {
+      "name": "2020_333 + 334_04-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVpOvy9sstTS8-032kfPOqCm9Oy7Swq6clKkTrX7fAv1ONhdL4oVbrQIVuH-G5x05vJgxNqe58-Xgi_PDPIdOYg~~&file_name=2020_333+%2b+334_04-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_333 + 334_04-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVpOvy9sstTS8-032kfPOqBmiQFiyH0tqhywgHcjFTOeWcXXezt7mBl0NjXydT_IFErWFHGmfYahEdBMO4zNIvQ~~&file_name=2020_333+%2b+334_04-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31009/2020_333---334_04-2020-TT-BGDĐT.doc",
+      "sha256": "1488be743effc30abdd55a1766c16c7fe5fb65f917f149ee10345d4b4bef9eb7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

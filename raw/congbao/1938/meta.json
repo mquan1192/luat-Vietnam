@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1938",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-105-2010-tt-btc-1938.htm",
+  "fetched_at": "2026-12-14T11:35:37.491676137Z",
+  "page_sha256": "31596d3a89b6bb99583d89f851da7591a324ac6e35175c2034e15e0ee7bf4a9a",
+  "attrs": {
+    "Công báo": "499 + 500",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/07/2010",
+    "Ngày hiệu lực": "01/07/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "105/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành một số điều của Luật Thuế tài nguyên và hướng dẫn thi hành Nghị định số 50/2010/NĐ-CP ngày 14 tháng 5 năm 2010 của Chính phủ quy định chi tiết và hướng dẫn một số điều của Luật Thuế tài nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-1921.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2010-08-21",
+  "files": [
+    {
+      "name": "2010_499 + 500-105_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZXO51aBLenuGDFSiFZMDT8xq3YUZNblj8feDa0b7sPjUA_UPganyMSXYW4vvpeH0&file_name=2010_499+%2b+500-105_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1938/2010_499---500-105_2010_TT-BTC.pdf",
+      "sha256": "1a897804be803978a62120682fe7e96e27cae7349c90a94560982d0740366feb",
+      "bytes": 411771,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

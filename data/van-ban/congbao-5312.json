@@ -619,5 +619,17 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2020/NĐ-CP",
+      "id": "congbao-30576"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

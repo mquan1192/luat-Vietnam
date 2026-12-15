@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1914",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2013-tt-bnnptnt-1914.htm",
+  "fetched_at": "2026-12-14T13:33:33.305152654Z",
+  "page_sha256": "57a15225463ef833498239bb90d16dbaacbc7664e3ee9b749f335bc2deca99fd",
+  "attrs": {
+    "Công báo": "93 + 94",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2013",
+    "Ngày hiệu lực": "08/03/2013",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "06/2013/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung giống cây trồng được phép sản xuất, kinh doanh ở Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/93-94-1913.htm",
+  "cong_bao_title": "Công báo số 93 + 94 ngày 2013-02-09",
+  "files": [
+    {
+      "name": "2013_93 + 94-06_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4naefep4M14e8aJKK8eL33xTZpd8rOmTJDJV7QWiE9Wa_vXmWtiDzRwzynnm1Tw1&file_name=2013_93+%2b+94-06_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1914/2013_93---94-06_2013_TT-BNNPTNT.pdf",
+      "sha256": "dfb38b2d3ca34b81cb7c57c0e99abbe78d44d72d2fe17b77f9e32ded87e4941f",
+      "bytes": 299374,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

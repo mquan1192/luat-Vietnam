@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26079",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-bgtvt-26079.htm",
+  "fetched_at": "2026-12-14T08:08:51.898585114Z",
+  "page_sha256": "adda5ad226c4c3e73549fe00d35b1b94709afcd07add94d43bbde9ca4ec8b869",
+  "attrs": {
+    "Công báo": "453 + 454",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/03/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "09/2018/TT-BGTVT",
+    "Trích yếu": "quy định về vận tải hành khách, hành lý trên đường sắt quốc gia và đường sắt chuyên dùng có nối ray với đường sắt quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/453-454-26076.htm",
+  "cong_bao_title": "Công báo số 453 + 454 ngày 2018-03-19",
+  "files": [
+    {
+      "name": "2018_453 + 454_09-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2bseeX4yq8OPv_hPVV3mAPU_G6NlPuqDwvUpuBPBIO489mENck3AItC0MvQOsdBJK4jEpOXWMraosQsd5UWoiA~~&file_name=2018_453+%2b+454_09-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_453 + 454_09-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2bseeX4yq8OPv_hPVV3mANroB-6yGziVEeJ4xtRprhgzVgS2JiOjnDilV5ix9Oil6LXF80GgDg19v-JbeZ2beg~~&file_name=2018_453+%2b+454_09-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26079/2018_453---454_09-2018-TT-BGTVT.doc",
+      "sha256": "161cd67d20f4aac4ea5ba4a98d8df6306566a4b941a40f05d4f3492e6373eef1",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

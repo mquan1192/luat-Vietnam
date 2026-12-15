@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37569",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2022-tt-nhnn-37569.htm",
+  "fetched_at": "2026-12-14T06:13:41.959020247Z",
+  "page_sha256": "6c655d45225e5f910d9b8336d8149a2fb23b4d2297c6233ae6b4d03508ddb3a6",
+  "attrs": {
+    "Công báo": "623 + 624",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/07/2022",
+    "Ngày hiệu lực": "01/09/2022",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "09/2022/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với hoạt động kinh doanh trò chơi điện tử có thưởng dành cho người nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/623-624-37567.htm",
+  "cong_bao_title": "Công báo số 623 + 624 ngày 2022-07-25",
+  "files": [
+    {
+      "name": "2022_623 + 624_09-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZJFl1mugcEmmhLxGBs0poD69DyuocIb-Pf_cf9yGF2rVTcmCb0-UPp87nrqNZtDZr7JoEnp54OqyKf13Ysy86g~~&file_name=2022_623+%2b+624_09-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_623 + 624_09-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZJFl1mugcEmmhLxGBs0poPcJ73x_fCFiWilFFbiXgQb_uCAZRz4a60k5-YPRoKJEsFaRGenL77NMfYbJhtm6wg~~&file_name=2022_623+%2b+624_09-2022-TT-NHNN.doc",
+      "path": "raw/congbao/37569/2022_623---624_09-2022-TT-NHNN.doc",
+      "sha256": "37aee57dcf02629778a3cccaef7a6a3c33b26b3e9578207f44f1ff1e144a8023",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

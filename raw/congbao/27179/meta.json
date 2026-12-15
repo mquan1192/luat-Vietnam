@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27179",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2018-tt-bgtvt-27179.htm",
+  "fetched_at": "2026-12-14T07:56:30.835181368Z",
+  "page_sha256": "50d421b878703940c427a318cb2faa87f868250a9306f36d7d713914ddd59544",
+  "attrs": {
+    "Công báo": "895 + 896",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2018",
+    "Ngày hiệu lực": "15/10/2018",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "46/2018/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Nam Định và khu vực quản lý của Cảng vụ hàng hải Nam Định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/895-896-27178.htm",
+  "cong_bao_title": "Công báo số 895 + 896 ngày 2018-09-02",
+  "files": [
+    {
+      "name": "2018_895 + 896_46-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6VVE32zjgaeOClOpMY7OH3BuwEzhzDYNUqtnrwXJ6MbT2f4nmaM1AXHOJ0KacNzVsF_ipVGyAatauFxddwzX7w~~&file_name=2018_895+%2b+896_46-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_895 + 896_46-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6VVE32zjgaeOClOpMY7OH-0309mCguZuKtv7OoaGo_Y2PFUIBGB6wrvD00dQUI4i3lDbzjOlpplynWmOsqhWAg~~&file_name=2018_895+%2b+896_46-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/27179/2018_895---896_46-2018-TT-BGTVT.doc",
+      "sha256": "b1eee388b3db3ed11928ac23bebef83c93beece37e5a9371ab9372bea05f3918",
+      "bytes": 585728,
+      "content_type": "application/msword"
+    }
+  ]
+}

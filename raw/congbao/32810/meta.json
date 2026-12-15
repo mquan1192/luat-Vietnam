@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32810",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2020-tt-bkhcn-32810.htm",
+  "fetched_at": "2026-12-14T06:53:40.167175238Z",
+  "page_sha256": "d5702e0069d58b36e13940b7a19a1394cb7af09823dfae656fb9a3e91ed952ca",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/12/2020",
+    "Ngày hiệu lực": "12/02/2021",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "07/2020/TT-BKHCN",
+    "Trích yếu": "hướng dẫn việc thành lập cơ sở ươm tạo doanh nghiệp nhỏ và vừa, cơ sở kỹ thuật hỗ trợ doanh nghiệp nhỏ và vừa, khu làm việc chung hỗ trợ doanh nghiệp nhỏ và vừa khởi nghiệp sáng tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-32809.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2021-01-05",
+  "files": [
+    {
+      "name": "2021_17 + 18_07-2020-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBxVRP45d0lT78Gpdzp1ou7Un7sC1kkgeFevNKJF19DcOV6NaH8enT6_gE3B84fw3mgT9HtTZ-N2lqx5FWu_86g~~&file_name=2021_17+%2b+18_07-2020-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2021_17 + 18_07-2020-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBxVRP45d0lT78Gpdzp1ou391VYz0mhyr8hN1mQBQN7c-Zs6569aXHYYdD-kecEOyktQO-XfbiEZuNShj1eIO0g~~&file_name=2021_17+%2b+18_07-2020-TT-BKHCN.doc",
+      "path": "raw/congbao/32810/2021_17---18_07-2020-TT-BKHCN.doc",
+      "sha256": "616ab9051cd57edd72210cb0051404f3b63ccc1a17e17a21c85d7ad3da4c9799",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

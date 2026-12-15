@@ -328,5 +328,24 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "107/2011/NĐ-CP",
+      "id": "congbao-13448"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "129/2026/NĐ-CP",
+      "id": "congbao-469329"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

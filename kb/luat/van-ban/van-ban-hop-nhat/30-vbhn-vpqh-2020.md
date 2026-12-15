@@ -7,6 +7,8 @@ ngay_ban_hanh: 2020-12-07
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-30-vbhn-vpqh-33451.htm
 fetched_at: 2026-12-13T05:57:41.091718536+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 30/VBHN-VPQH: hợp nhất Luật Lý lịch tư pháp.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:57:41.091718536+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Lý lịch tư pháp. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

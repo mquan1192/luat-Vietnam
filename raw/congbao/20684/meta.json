@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20684",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2016-tt-byt-20684.htm",
+  "fetched_at": "2026-12-14T09:43:59.859141584Z",
+  "page_sha256": "8f3fe007cb2d36fd7846c55ad88e7af90745d8c57e987ac7a73f6fc37852c487",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "22/2016/TT-BYT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về chiếu sáng - Mức cho phép chiếu sáng nơi làm việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-20682.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2016-09-02",
+  "files": [
+    {
+      "name": "22_2016_TT-BYT(15207).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDXOCGFCX1LDmEfHvrjp8zlC_lkwJqzCSjNSwIkLz_LWkqpCTkLYfRUuRfjV6FsKB&file_name=22_2016_TT-BYT(15207).pdf",
+      "path": "raw/congbao/20684/22_2016_TT-BYT-15207-.pdf",
+      "sha256": "de659dbeb80b327e391fc11eb351009f4ccdc3ebacd1c579319700aa45c2396f",
+      "bytes": 645650,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

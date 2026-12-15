@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19575",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2016-tt-bgddt-19575.htm",
+  "fetched_at": "2026-12-14T11:30:29.082442410Z",
+  "page_sha256": "ea681a276b9275c448672b4dbae08e330522e43e2a09824d1078d7eb73a69294",
+  "attrs": {
+    "Công báo": "331 + 332",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/04/2016",
+    "Ngày hiệu lực": "09/06/2016",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "12/2016/TT-BGDĐT",
+    "Trích yếu": "quy định Ứng dụng công nghệ thông tin trong quản lý, tổ chức đào tạo qua mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/331-332-19572.htm",
+  "cong_bao_title": "Công báo số 331 + 332 ngày 2016-05-14",
+  "files": [
+    {
+      "name": "12_2016_TT-BGDĐT(14090).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYUc5ExIv5jI68gFDy3uP_QXxFzbU_41D8zKrYbGJTgTHpn-eADRkhq9-esJ3PjWD&file_name=12_2016_TT-BGD%c4%90T(14090).pdf",
+      "path": "raw/congbao/19575/12_2016_TT-BGDĐT-14090-.pdf",
+      "sha256": "ef28a1187eb9d82ba1b25559e6295244bede6622f457d6fc678adb12f0316d8e",
+      "bytes": 329321,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

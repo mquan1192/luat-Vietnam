@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4261",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2011-tt-btttt-4261.htm",
+  "fetched_at": "2026-12-14T12:34:17.480427147Z",
+  "page_sha256": "756472839084bf8c9ff45e4dbf425860598cf4acf81fe0109b270b99bab1ea2c",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "ĐỖ QUÝ DOÃN",
+    "Số, ký hiệu": "13/2011/TT-BTTTT",
+    "Trích yếu": "quy định về Văn phòng đại diện tại Việt Nam của nhà xuất bản nước ngoài, tổ chức phát hành xuất bản phẩm nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-11202.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2011-06-28",
+  "files": [
+    {
+      "name": "2011_383 + 384-13_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZHGnU80mTelpKOvtTlt5zJlBlnR5Y9f4Cb8CkfmgVmUGkNpdLcoSF_O37vsdpcIKWJUSRyfVxiVWlnrcMUEg9Q~~&file_name=2011_383+%2b+384-13_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/4261/2011_383---384-13_2011_TT-BTTTT.pdf",
+      "sha256": "d718d178a2f0e2f5cdc99ccecad5712d44e23801c243d4dae7d26e5c00ebd533",
+      "bytes": 382510,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

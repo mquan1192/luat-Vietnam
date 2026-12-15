@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11546",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2011-tt-btttt-11546.htm",
+  "fetched_at": "2026-12-14T14:06:53.955007521Z",
+  "page_sha256": "3fcb33540f756fc2eb5700cbbe7f697a0afcc29aa9c72baff932a86a72322447",
+  "attrs": {
+    "Công báo": "411+ 412",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "16/2011/TT-BTTTT",
+    "Trích yếu": "quy định về kiểm định thiết bị viễn thông và đài vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/411-412-11537.htm",
+  "cong_bao_title": "Công báo số 411+ 412 ngày 2011-07-21",
+  "files": [
+    {
+      "name": "2011_411+ 412-16_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd3y1N5lNzelVBUnE8nIRDpev9pcl6eU3v24JUS2Uquc02M_9pECIta9caeBjzuH3uPNeBrfNqyP8rrqb3EDTxQ~~&file_name=2011_411%2b+412-16_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/11546/2011_411--412-16_2011_TT-BTTTT.pdf",
+      "sha256": "7708ba31fba50950d7fcd77318e0eafe0211144e402cf1f7883566ed53515375",
+      "bytes": 363352,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

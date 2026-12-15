@@ -1355,5 +1355,39 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "76/2006/QH11",
+      "id": "vanban-29575"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "10/2026/NQ-CP",
+      "id": "congbao-469082"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "15/2019/NĐ-CP",
+      "id": "congbao-28480"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "48/2015/NĐ-CP",
+      "id": "congbao-12080"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "124/2025/QH15",
+      "id": "congbao-468685"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

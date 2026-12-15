@@ -536,5 +536,16 @@
         "| Nơi nhận: - Như trên; …….. - Lưu:….. | XÁC NHẬN CỦA NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA DOANH NGHIỆP/TỔ CHỨC (Ký, ghi rõ họ tên, chức danh và đóng dấu/ký số) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "16/2012/QH13",
+      "id": "congbao-3433"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -7,6 +7,8 @@ ngay_ban_hanh: 2024-09-16
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-31-vbhn-vpqh-42973.htm
 fetched_at: 2026-12-13T05:50:43.897952705+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 31/VBHN-VPQH: hợp nhất Nghị quyết về trang phục đối với cán bộ, công chức, viên chức ngành Kiểm sát và giấy chứng minh Kiểm sát viên.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:50:43.897952705+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Nghị quyết về trang phục đối với cán bộ, công chức, viên chức ngành Kiểm sát và giấy chứng minh Kiểm sát viên. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

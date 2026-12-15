@@ -1121,5 +1121,17 @@
         "(3) Thành phần tham gia là thành viên đoàn kiểm tra tại quyết định kiểm tra. Trường hợp Trưởng đoàn kiểm tra ký trên biên bản ghi rõ chức danh Trưởng đoàn."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2020/NĐ-CP",
+      "id": "congbao-31988"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

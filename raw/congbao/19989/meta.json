@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19989",
+  "url": "https://congbao.chinhphu.vn/van-ban/so-12-vbhn-bct-19989.htm",
+  "fetched_at": "2026-12-14T11:20:16.614828301Z",
+  "page_sha256": "94fea810653429f43f9abbf93f0d7f593211d97a2a61a33471bdb54a81d4b761",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "",
+    "Ngày ban hành": "21/06/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "12/VBHN-BCT",
+    "Trích yếu": "hợp nhất Thông tư hướng dẫn đăng ký hoạt động nhượng quyền thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-19981.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2016-07-09",
+  "files": [
+    {
+      "name": "12_VBHN-BCT(14461).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmqI7o7uT9hGc_u1QlQImQCLPw45UgRLPGX-Bjyia0TnHOpT39agQA3p5D4pzjwhY&file_name=12_VBHN-BCT(14461).pdf",
+      "path": "raw/congbao/19989/12_VBHN-BCT-14461-.pdf",
+      "sha256": "8cdfea52852074562693ae902b82c2e1ed0a91c8087cb9c420578e28233a30e8",
+      "bytes": 705726,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

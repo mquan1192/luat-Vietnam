@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24472",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2017-tt-btc-24472.htm",
+  "fetched_at": "2026-12-14T08:40:29.665620607Z",
+  "page_sha256": "129cce3ca5086115ba9596d0b41385381a9f66db0f4685b1527789beceaa1200",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "79/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung tiết b1 Điểm b Khoản 4 Điều 48 Thông tư số 156/2013/TT-BTC ngày 06/11/2013 của Bộ Tài chính hướng dẫn thi hành một số điều của Luật Quản lý thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-24471.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2017-08-28",
+  "files": [
+    {
+      "name": "2017_639 + 640_79-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRLUc89LQwAsPWgywjxbkqWMPM8h1DaMZaYT1osLYiwA1HYbUBn0vg_h1mVRPRpTgxqyUfqkyDvsurTXOEBmiKA~~&file_name=2017_639+%2b+640_79-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_639 + 640_79-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRLUc89LQwAsPWgywjxbkqYXynrZyZGHyxhWixko08igYd_PmziQhOAzA0L9HgYni2Vz1pm4H6g0ePC0kWGS7pg~~&file_name=2017_639+%2b+640_79-2017-TT-BTC.doc",
+      "path": "raw/congbao/24472/2017_639---640_79-2017-TT-BTC.doc",
+      "sha256": "f5f85faa9f794eb2520609447a7d953bbfe4adb761bbec52c31bb616560d6d05",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

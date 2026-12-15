@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "260",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2010-tt-bct-260.htm",
+  "fetched_at": "2026-12-14T14:45:46.127210781Z",
+  "page_sha256": "d8988ec45cf02b6e6be90b8215ab45552cb9ee0448c97527f042dc9bded35d12",
+  "attrs": {
+    "Công báo": "374 + 375",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2010",
+    "Ngày hiệu lực": "01/08/2010",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "27/2010/TT-BCT",
+    "Trích yếu": "điều chỉnh, sửa đổi Thông tư số 34/2009/TT-BCT ngày 17 tháng 11 năm 2009 của Bộ trưởng Bộ Công thương về việc nhập khẩu theo hạn ngạch thuế quan năm 2010 với thuế suất thuế nhập khẩu 0% đối với hàng hóa có xuất xứ từ Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/374-375-250.htm",
+  "cong_bao_title": "Công báo số 374 + 375 ngày 2010-07-01",
+  "files": [
+    {
+      "name": "2010_374 + 375-27_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdeVJsYCemyPZ701iwfDGhsHEHVJMV4jV3ZCcjmMBBFJYf4AFaEyPuvQEln6iZwuC&file_name=2010_374+%2b+375-27_2010_TT-BCT.pdf",
+      "path": "raw/congbao/260/2010_374---375-27_2010_TT-BCT.pdf",
+      "sha256": "131286f1a91efb1148a13a9df22379cd88becadeed2af47987705788a5c299e4",
+      "bytes": 274943,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -783,5 +783,17 @@
         "|  | ....., ngày...... tháng...... năm ...... NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT (Ký tên và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "116/2025/QH15",
+      "id": "congbao-468678"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

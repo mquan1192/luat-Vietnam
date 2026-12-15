@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2920",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2014-tt-btnmt-2920.htm",
+  "fetched_at": "2026-12-14T12:28:32.547617231Z",
+  "page_sha256": "9ad5852decd7e908c88f976d1ed95cb0d4007e0366a77aff8be5bb3bdc2ab591",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "49/2014/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật xác định đường địa giới hành chính, cắm mốc địa giới và lập hồ sơ địa giới hành chính các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-2917.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2015-01-05",
+  "files": [
+    {
+      "name": "2015_19 + 20-49_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaglNc_NYn0jevuiR6Ezh4IFbKBuj7RiKYmTjebiddPn-OqjZGFBG3kYPF1rOwCER&file_name=2015_19+%2b+20-49_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/2920/2015_19---20-49_2014_TT-BTNMT.pdf",
+      "sha256": "9dc86d000bd8234b2a2b45a8d626f0565446c4bc2eb01801c852c6d9f42d10a4",
+      "bytes": 785140,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

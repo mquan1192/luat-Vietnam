@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31584",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-74-2020-tt-bca-31584.htm",
+  "fetched_at": "2026-12-14T07:03:50.778635958Z",
+  "page_sha256": "ffcd3f008637aaa6f6e61f1a3e3ae151054b18dee595e8cc82e445959557f46f",
+  "attrs": {
+    "Công báo": "675 + 676",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2020",
+    "Ngày hiệu lực": "15/08/2020",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "74/2020/TT-BCA",
+    "Trích yếu": "quy định việc kiểm soát xuất nhập cảnh đối với công dân Việt Nam tại cửa khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/675-676-31582.htm",
+  "cong_bao_title": "Công báo số 675 + 676 ngày 2020-07-14",
+  "files": [
+    {
+      "name": "2020_675 + 676_74-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3RaRa9w8jeXXP0ofZxg-ecQX0Q4EB6V_p0fV8wn9DoMjYWU-4kqxoqm6DAl5jQzsPM9f0CnsK5HhieJlLBg78Q~~&file_name=2020_675+%2b+676_74-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2020_675 + 676_74-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3RaRa9w8jeXXP0ofZxg-eXUY7M3173r-gORH0PdT7Oba-C6_4WLxmBD8Uw5L6QIdc50cJhyhwl2uNDJwH_CUhw~~&file_name=2020_675+%2b+676_74-2020-TT-BCA.doc",
+      "path": "raw/congbao/31584/2020_675---676_74-2020-TT-BCA.doc",
+      "sha256": "ffa06946c016e36bfba3a5a7c21bcbfd83ec8d6828b17e205153c33c200c0c69",
+      "bytes": 586752,
+      "content_type": "application/msword"
+    }
+  ]
+}

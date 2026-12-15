@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31307",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2020-tt-bct-31307.htm",
+  "fetched_at": "2026-12-14T07:09:35.410574571Z",
+  "page_sha256": "274e82dab45993172acad0e83f5650aed973a08543be05b8e1e9942d97883584",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2020",
+    "Ngày hiệu lực": "01/05/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "05/2020/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư liên tịch số 47/2011/TTLT-BCT-BTNMT ngày 30 tháng 12 năm 2011 của Bộ trưởng Bộ Công Thương và Bộ trưởng Bộ Tài nguyên và Môi trường quy định việc quản lý nhập khẩu, xuất khẩu và tạm nhập - tái xuất các chất làm suy giảm tầng ô-dôn theo quy định của Nghị định thư Montreal về các chất làm suy giảm tầng ô-dôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-31305.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2020-05-09",
+  "files": [
+    {
+      "name": "2020_581 + 582_05-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHExwj2PWsYS9765x38qnycc9X2_MzopKE45kgaQNcWbHYDLmIC2zL82ZSQ6muga8vmik_Cg4Ovnii2ngzVSSdw~~&file_name=2020_581+%2b+582_05-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_581 + 582_05-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHExwj2PWsYS9765x38qnyfdpm392nRAt6dRd4LLy_6-RjKUE4vjwd4Y1_bcFlzQU2iat46TMEU5NGnSreoBZOQ~~&file_name=2020_581+%2b+582_05-2020-TT-BCT.doc",
+      "path": "raw/congbao/31307/2020_581---582_05-2020-TT-BCT.doc",
+      "sha256": "580c9e1d8c989c679db58e9ce5e77219c1352248fac37953c8d2b9177cfe5653",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

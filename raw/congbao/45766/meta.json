@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45766",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2025-tt-nhnn-45766.htm",
+  "fetched_at": "2026-12-14T04:53:54.458189899Z",
+  "page_sha256": "64ccb54670c9fd6b27896c2f372310d8c806cb068e7055a30cbbf82eae0cd8f2",
+  "attrs": {
+    "Công báo": "1059 + 1060",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2025",
+    "Ngày hiệu lực": "10/08/2025",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "20/2025/TT-NHNN",
+    "Trích yếu": "hướng dẫn về hồ sơ, thủ tục chấp thuận danh sách dự kiến nhân sự của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài và tổ chức tín dụng phi ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1059-1060-45765.htm",
+  "cong_bao_title": "Công báo số 1059 + 1060 ngày 2025-08-15",
+  "files": [
+    {
+      "name": "2025_1059 + 1060_20-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbHtZaNcbImlza12JW7wv4WH5lJFDbJZnv-owIy9sig9WLxGCq8q5D3b8E76Zi7u-9CkSNpk66oqYNfG-y4geGg~~&file_name=2025_1059+%2b+1060_20-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1059 + 1060_20-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbHtZaNcbImlza12JW7wv4XOJKQdQaidC3y55QJdlz5cd-KlGRc0P-FNKY7qA9KvHGOV7jNUJg9gCrGzj_s41IA~~&file_name=2025_1059+%2b+1060_20-2025-TT-NHNN.doc",
+      "path": "raw/congbao/45766/2025_1059---1060_20-2025-TT-NHNN.doc",
+      "sha256": "7d08619ac2e0e649051f871cfafac7b146c874ac19338a5dc62991028b76dd98",
+      "bytes": 602624,
+      "content_type": "application/msword"
+    }
+  ]
+}

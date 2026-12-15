@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21062",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2016-tt-bkhcn-21062.htm",
+  "fetched_at": "2026-12-14T09:38:24.855992272Z",
+  "page_sha256": "568f7d7998023a65545c86676d48d90156ef54e43d51d0b88f3f488092517cfa",
+  "attrs": {
+    "Công báo": "1111+1112",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/09/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "17/2016/TT-BKHCN",
+    "Trích yếu": "quy định quản lý thực hiện Chương trình bảo tồn và sử dụng bền vững nguồn gen đến năm 2025, định hướng đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11111112-21059.htm",
+  "cong_bao_title": "Công báo số 1111+1112 ngày 2016-10-14",
+  "files": [
+    {
+      "name": "17_2016_TT-BKHCN(15597).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNHNnb0loj6Hwt78vGMXM35GZtH6EVp_5fzjW05pYzfZ2jB5Dol2TX0-SrTlYF_Bo&file_name=17_2016_TT-BKHCN(15597).pdf",
+      "path": "raw/congbao/21062/17_2016_TT-BKHCN-15597-.pdf",
+      "sha256": "a8c9f50f961384c975b325a26ff74b2427b1fafc63d98a50aa231f8a2fcfe56a",
+      "bytes": 393092,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26933",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2018-tt-bct-26933.htm",
+  "fetched_at": "2026-12-14T08:01:12.686849140Z",
+  "page_sha256": "9ee65a6cdd27b052b60111a2e36db78194891cab6174b3e857ec363fe577305d",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "13/2018/TT-BCT",
+    "Trích yếu": "quy định về quản lý, sử dụng vật liệu nổ công nghiệp, tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-26932.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2018-07-20",
+  "files": [
+    {
+      "name": "2018_791 + 792_13-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBXELZLFX0vQXE_utKDHnxJ14oHwJDqpjo5b6Cfma6gUY6qVKd7Nx9FhnGyVLYWSB8i_YCDL8FXABcM05JGtDKw~~&file_name=2018_791+%2b+792_13-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_791 + 792_13-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBXELZLFX0vQXE_utKDHnxFo5eE9-gQVhFV6Abd3ygWKLD7XcbFAaPpHeWQx9G3Y8RmfB1NxnsQiJo52Zfsg83g~~&file_name=2018_791+%2b+792_13-2018-TT-BCT.doc",
+      "path": "raw/congbao/26933/2018_791---792_13-2018-TT-BCT.doc",
+      "sha256": "00a18e6a3286f532d5d4e7f3c961d4e7eb9d99cbd3dd2b6e10f210e788aa7cfa",
+      "bytes": 1622016,
+      "content_type": "application/msword"
+    }
+  ]
+}

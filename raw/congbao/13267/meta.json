@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13267",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-38-2011-ttlt-byt-bnv-13267.htm",
+  "fetched_at": "2026-12-14T14:32:04.023432049Z",
+  "page_sha256": "f4a920077a35f0b57d494a2015d05ac2c3a285e9c28a458db1be0c54143cb690",
+  "attrs": {
+    "Công báo": "593 + 594",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "02/11/2011",
+    "Ngày hiệu lực": "31/12/2011",
+    "Người ký": "TRẦN ANH TUẤN - NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "38/2011/TTLT-BYT-BNV",
+    "Trích yếu": "hướng dẫn việc chuyển ngạch và xếp lương đối với viên chức hộ sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/593-594-13266.htm",
+  "cong_bao_title": "Công báo số 593 + 594 ngày 2011-11-20",
+  "files": [
+    {
+      "name": "2011_593 + 594-38_2011_TTLT-BYT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzJhZpehMJObUErAY9nIvrhj2onSFIgNR08zFdaLDPBur5q0HoCgEvw8KxWA8wzrXKaYgt_5VSXPjDTco3UPJVg~~&file_name=2011_593+%2b+594-38_2011_TTLT-BYT-BNV.pdf",
+      "path": "raw/congbao/13267/2011_593---594-38_2011_TTLT-BYT-BNV.pdf",
+      "sha256": "f460ad187fc4bfa51edc89e06ba6808c319a3e704fe0bb9e982b0d4e6c5740b7",
+      "bytes": 219687,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

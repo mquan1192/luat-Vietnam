@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24420",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-tandtc-24420.htm",
+  "fetched_at": "2026-12-14T08:41:11.193052094Z",
+  "page_sha256": "357a2c849da6dfcb6666c0aaa4869d816d5907390bf9f69ce9fa0661d2511214",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "01/2017/TT-TANDTC",
+    "Trích yếu": "quy định về phòng xử án."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-24416.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2017-08-17",
+  "files": [
+    {
+      "name": "2017_591 + 592_01-2017-TT-TANDTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRShVNEvmue-lBmsWHSDPC29goFmaGvEonrQty3qfJPrk8S02IAqwoBbEdP6Wdbzkig0TciJp-fwwf7pZIrjVYRg~~&file_name=2017_591+%2b+592_01-2017-TT-TANDTC.pdf"
+    },
+    {
+      "name": "2017_591 + 592_01-2017-TT-TANDTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRShVNEvmue-lBmsWHSDPC26v7fSQmrGgoGHiAgQw5nlUVXABGbbhdQh-tLrywNvpYvCPjzKe_vZGaTthsiLvhkQ~~&file_name=2017_591+%2b+592_01-2017-TT-TANDTC.doc",
+      "path": "raw/congbao/24420/2017_591---592_01-2017-TT-TANDTC.doc",
+      "sha256": "c9d0425aa63a9738100c7a84e9a0d4189aaf996c9efe90fccd7867e5770bc1c4",
+      "bytes": 4096000,
+      "content_type": "application/msword"
+    }
+  ]
+}

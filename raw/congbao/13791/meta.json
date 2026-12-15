@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13791",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2011-tt-bgddt-13791.htm",
+  "fetched_at": "2026-12-14T13:58:10.550809148Z",
+  "page_sha256": "ba717c87fc184bc7ea420467e39f59db221bf228a8542a0bda5f516c958cdcc5",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2011",
+    "Ngày hiệu lực": "26/01/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "58/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế đánh giá, xếp loại học sinh trung học cơ sở và học sinh trung học phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-13785.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2011-12-29",
+  "files": [
+    {
+      "name": "2011_655 + 656-58_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8bk-YVO8XA-kR9amujbLChHVIigtnL2WrrH9KhX4xyVRnNkbJDzDTX8l-zROrrmbjwoOEwiNx2a9gVKpANqMQw~~&file_name=2011_655+%2b+656-58_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/13791/2011_655---656-58_2011_TT-BGDĐT.pdf",
+      "sha256": "d3b0fd1dbe1fa95687567f2b29479134de65c42d903a2ef1633fdf92418f8955",
+      "bytes": 296111,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

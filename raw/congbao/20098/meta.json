@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20098",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2016-tt-bct-20098.htm",
+  "fetched_at": "2026-12-14T09:42:55.796352675Z",
+  "page_sha256": "f6b4b48e2f861870e6ab2ebae03a562c2ac04a94f86be237373c0b5d43f762a9",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "09/2016/TT-BCT",
+    "Trích yếu": "quy định việc bổ sung hạn ngạch thuế quan nhập khẩu mặt hàng đường năm 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-20097.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2016-07-16",
+  "files": [
+    {
+      "name": "09_2016_TT-BCT(14598).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ87jAFjj5TOHt6fTOjKrxX5YmEslT_SVLROWPp4L5Z1TZWwJSDXDtfYZHMoVXHvp&file_name=09_2016_TT-BCT(14598).pdf",
+      "path": "raw/congbao/20098/09_2016_TT-BCT-14598-.pdf",
+      "sha256": "ecc2ca9babf2bf2510501e614c506060a16b3f6463cd98902349b3739c05ca25",
+      "bytes": 284323,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3520",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-bxd-3520.htm",
+  "fetched_at": "2026-12-14T12:39:51.137348715Z",
+  "page_sha256": "35b794fff84d7c697963ef53be9c9a5f0a4ff5490c5b534c7e235af4a687d765",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2013",
+    "Ngày hiệu lực": "22/04/2013",
+    "Người ký": "NGUYỄN TRẦN NAM",
+    "Số, ký hiệu": "02/2013/TT-BXD",
+    "Trích yếu": "hướng dẫn việc điều chỉnh cơ cấu căn hộ các dự án nhà ở thương mại, dự án đầu tư xây dựng khu đô thị và chuyển đổi nhà ở thương mại sang làm nhà ở xã hội hoặc công trình dịch vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-3504.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2013-03-26",
+  "files": [
+    {
+      "name": "2013_171 + 172-02_2013_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbCe9WgSKWjEA71lGW5cwD0ZPylZVE-6hDkqdiGkx2v2Oc-qYX6x2ntsKaWtCfkQt&file_name=2013_171+%2b+172-02_2013_TT-BXD.pdf",
+      "path": "raw/congbao/3520/2013_171---172-02_2013_TT-BXD.pdf",
+      "sha256": "5c377fc5147e8e5e0f0cf36cdbb9902614cdd8669e26c17b3bd7d157f71f4d77",
+      "bytes": 270097,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

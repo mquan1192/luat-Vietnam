@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9504",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2013-tt-byt-9504.htm",
+  "fetched_at": "2026-12-14T12:54:47.782039164Z",
+  "page_sha256": "bd427291174e603c0a6c07c4864693960651da55b7a27fcffead4ef98e2558dd",
+  "attrs": {
+    "Công báo": "813 + 814",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "34/2013/TT-BYT",
+    "Trích yếu": "ban hành danh mục bệnh cần chữa trị dài ngày."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/813-814-9500.htm",
+  "cong_bao_title": "Công báo số 813 + 814 ngày 2013-11-23",
+  "files": [
+    {
+      "name": "2013_813 + 814-34_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQmyJPHkbbfayeDgYg2xBy7yfsy9XswX00lXyvB_ANjwJLJQcX_HHCaqK46IdiElZ&file_name=2013_813+%2b+814-34_2013_TT-BYT.pdf",
+      "path": "raw/congbao/9504/2013_813---814-34_2013_TT-BYT.pdf",
+      "sha256": "dd19d436e840c54b27b630828a9befb75ca5e1d07c960abdbde5386844189670",
+      "bytes": 408996,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

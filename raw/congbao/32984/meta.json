@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32984",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2020-tt-bkhdt-32984.htm",
+  "fetched_at": "2026-12-14T06:45:12.520805521Z",
+  "page_sha256": "8247b555f9a53484ec4b5332fa56cf0e030c0cc5935f5a8a86c644e82725f8d2",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "25/02/2021",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "14/2020/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn việc xử lý rủi ro trong hoạt động cho vay trực tiếp của Quỹ Phát triển doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-32982.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2021-01-25",
+  "files": [
+    {
+      "name": "2021_115 + 116_14-2020-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv5FiG5MKAX3awXaO8aezCBboDv-k7UOY4wQk0Uq4-6Hv3ub0ibaRWsLrVN-SkQU3SK9NWqp9IvpW9TQGEmQF6w~~&file_name=2021_115+%2b+116_14-2020-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2021_115 + 116_14-2020-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv5FiG5MKAX3awXaO8aezCAXwpfzYVnrwb4vt3PHmYplVl6uFJj_22aBLRU1_GwDpbUtbjx9wMUt3wMv6gKBvPg~~&file_name=2021_115+%2b+116_14-2020-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/32984/2021_115---116_14-2020-TT-BKHĐT.doc",
+      "sha256": "29965a6770f90b79b87192f30c3193fe9728ecd4c50a533a281fa2a2f4d814f2",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

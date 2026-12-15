@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34704",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2021-tt-btttt-34704.htm",
+  "fetched_at": "2026-12-14T06:31:24.958197098Z",
+  "page_sha256": "0a3107d59120eeba88c65c12e3185918fa8c43b602f07407bf81647bc4bf8f57",
+  "attrs": {
+    "Công báo": "927 + 928",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2021",
+    "Ngày hiệu lực": "01/07/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "09/2021/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị ra đa hoạt động trong dải tần 76 GHz đến 77 GHz dùng cho phương tiện vận tải mặt đất”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/927-928-34702.htm",
+  "cong_bao_title": "Công báo số 927 + 928 ngày 2021-11-02",
+  "files": [
+    {
+      "name": "2021_927 + 928_09-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZKsCccD68jSrSAhAfGv7y9rgTQgV9SkY-xCdD86i_M12rAjpyS_jOU7wf5jXKsYrp_4oXbsVTfA0xbxNDSphTg~~&file_name=2021_927+%2b+928_09-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_927 + 928_09-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZKsCccD68jSrSAhAfGv7y-iZ263pi_MP5AXmkZ6ldR5KtGxpFdSX5ynJ4PZlZ1wIBAMUXneuvvnostCk33zhDA~~&file_name=2021_927+%2b+928_09-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/34704/2021_927---928_09-2021-TT-BTTTT.doc",
+      "sha256": "2e0811847f7a3aff300e31b02edbd9f3fa45414c195ae261dd6ee661cbdae05b",
+      "bytes": 6045696,
+      "content_type": "application/msword"
+    }
+  ]
+}

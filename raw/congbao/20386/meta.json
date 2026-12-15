@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20386",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-118-2016-tt-btc-20386.htm",
+  "fetched_at": "2026-12-14T09:42:14.304290262Z",
+  "page_sha256": "c05627ec5b0fc3bf3401d07304d94c0ac7f292e3bc4dc7b4e1dd53ff041b3d9a",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2016",
+    "Ngày hiệu lực": "15/07/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "118/2016/TT-BTC",
+    "Trích yếu": "sửa đổi Thông tư số 45/2016/ TT-BTC ngày 03/4/2016 và Thông tư số 137/2015/TT-BTC ngày 01/9/2015 của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-20382.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2016-08-01",
+  "files": [
+    {
+      "name": "118_2016_TT-BTC(14937).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYQBBiT1C3uGkBpb4dOVX2lOsc87hCrGiKw4iL6X_CzsT8QJLnKjlE1evqPGjF07U&file_name=118_2016_TT-BTC(14937).pdf",
+      "path": "raw/congbao/20386/118_2016_TT-BTC-14937-.pdf",
+      "sha256": "f9ac6975e19679d64d6d7ef941507816adac5e42d9ff4827b63d5d24448e1e30",
+      "bytes": 289076,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

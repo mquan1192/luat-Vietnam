@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30069",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2019-tt-bct-30069.htm",
+  "fetched_at": "2026-12-14T07:22:00.299230161Z",
+  "page_sha256": "13517ca2648bd18d9d09ac3a65deb5ef8147a91669cc525bd3b244b7933b6a18",
+  "attrs": {
+    "Công báo": "939 + 940",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "24/2019/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 45/2018/TT-BCT ngày 15 tháng 11 năm 2018 của Bộ trưởng Bộ Công Thương quy định vận hành thị trường bán buôn điện cạnh tranh và sửa đổi, bổ sung một số điều của Thông tư số 56/2014/TT-BCT ngày 19 tháng 12 năm 2014 của Bộ trưởng Bộ Công Thương quy định phương pháp xác định giá phát điện, trình tự kiểm tra hợp đồng mua bán điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/939-940-30068.htm",
+  "cong_bao_title": "Công báo số 939 + 940 ngày 2019-12-10",
+  "files": [
+    {
+      "name": "2019_939 + 940_24-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlNptoD699fM7IXOmqL8E55Fyix99QClU7iTqg4uZEIfzmlz8FVaOEcxoow2WrGgiaJvkg2qZiHLeeGWAmFFXBw~~&file_name=2019_939+%2b+940_24-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_939 + 940_24-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlNptoD699fM7IXOmqL8E58uNVGO6O2cEUBfFIq0s9l2i122I4GQeiBWMTntb8Ad6xljF2qXHjHhASUQsRp0Jfw~~&file_name=2019_939+%2b+940_24-2019-TT-BCT.doc",
+      "path": "raw/congbao/30069/2019_939---940_24-2019-TT-BCT.doc",
+      "sha256": "03d49b8ce1a9a087fb2c93f5eb63096bbd902e3754f68964f268d7fd5bd90646",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

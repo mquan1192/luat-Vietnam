@@ -525,5 +525,16 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "35/2017/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "75/2013/QĐ-TT"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

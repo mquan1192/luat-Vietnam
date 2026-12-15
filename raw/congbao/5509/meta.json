@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5509",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2013-tt-bnnptnt-5509.htm",
+  "fetched_at": "2026-12-14T08:55:55.193576179Z",
+  "page_sha256": "6bf21bdb610c41351b0e665dbcfd0246882b0ade95c072448fd891aee2136c79",
+  "attrs": {
+    "Công báo": "295 + 296",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2013",
+    "Ngày hiệu lực": "05/07/2013",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "26/2013/TT-BNNPTNT",
+    "Trích yếu": "về quản lý giống thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-296-5496.htm",
+  "cong_bao_title": "Công báo số 295 + 296 ngày 2013-06-03",
+  "files": [
+    {
+      "name": "2013_295 + 296-26_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuLuoAgKupMbgAGQkrXQXUUzbMN70pv1JvmIWk12IEZkc-KrIVyrhvy8v9d5QDC1SeRT6Jxa4SbSJSpQei6SOIQ~~&file_name=2013_295+%2b+296-26_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5509/2013_295---296-26_2013_TT-BNNPTNT.pdf",
+      "sha256": "49971f37a124864f3b58831e675da0e2e22968fb8c44e86bf5996ac1922a291f",
+      "bytes": 419966,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

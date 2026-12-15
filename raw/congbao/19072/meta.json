@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19072",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2016-tt-btttt-19072.htm",
+  "fetched_at": "2026-12-14T11:37:02.672615358Z",
+  "page_sha256": "f06343a67b25b7f071aa26d5f703e4a2d525f2126276092fc991dbc5b3fae006",
+  "attrs": {
+    "Công báo": "195 + 196",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/02/2016",
+    "Ngày hiệu lực": "25/03/2016",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "02/2016/TT-BTTTT",
+    "Trích yếu": "quy định kiểm tra tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-196-19071.htm",
+  "cong_bao_title": "Công báo số 195 + 196 ngày 2016-02-23",
+  "files": [
+    {
+      "name": "02_2016_TT-BTTTT(13636).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ5HGP9r-BGvzTsrJDu5mscwmPbFsbbyP9yFpdZgzU5rVvg92s02x07WfoTjRUrgV&file_name=02_2016_TT-BTTTT(13636).pdf",
+      "path": "raw/congbao/19072/02_2016_TT-BTTTT-13636-.pdf",
+      "sha256": "94f4e6c319c1253e0b3972d3eea4336a13e955672f6c1f402a6c99d72f26b8b4",
+      "bytes": 416190,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9666",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-03-2011-ttlt-bnv-ttcp-9666.htm",
+  "fetched_at": "2026-12-14T14:55:00.136693344Z",
+  "page_sha256": "f3e21fedf4328f3ae7119ba2c7541a561a9c7e4cf2ecb281bdf91b8073fedc17",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ - BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "06/05/2011",
+    "Ngày hiệu lực": "20/06/2011",
+    "Người ký": "TRẦN VĂN TRUYỀN - TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "03/2011/TTLT-BNV-TTCP",
+    "Trích yếu": "quy định khen thưởng cá nhân có thành tích xuất sắc trong tố cáo, phát hiện hành vi tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-10266.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2011-05-20",
+  "files": [
+    {
+      "name": "2011_291 + 292-03_2011_TTLT-BNV-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9wAp6o6t7TykBboFOgAs5fJun-77sV5FgxgB_KZcbIdC0z-gRNPANcXxAfh8xq4GT1CtyBS1pSdeFmJERwIISA~~&file_name=2011_291+%2b+292-03_2011_TTLT-BNV-TTCP.pdf",
+      "path": "raw/congbao/9666/2011_291---292-03_2011_TTLT-BNV-TTCP.pdf",
+      "sha256": "0e0b502a9c050eabe17238139f46b42a45c43e9bfeb5b9fa73d21e8aa5e33d54",
+      "bytes": 289200,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

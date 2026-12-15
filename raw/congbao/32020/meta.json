@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32020",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2020-tt-bca-32020.htm",
+  "fetched_at": "2026-12-14T07:05:11.501792271Z",
+  "page_sha256": "a08a81d463db317dbc75512e521688bd0d032e76584a99960795f46e62a493ba",
+  "attrs": {
+    "Công báo": "877 + 878",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/06/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "63/2020/TT-BCA",
+    "Trích yếu": "quy định quy trình điều tra, giải quyết tai nạn giao thông đường bộ của lực lượng Cảnh sát giao thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-32018.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2020-09-16",
+  "files": [
+    {
+      "name": "2020_877 + 878_63-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxQ5flg3XmZ1SgOI5lD8HLfj3C-T4aN3js12VRqLerDFg0o-ni_1K8WLCpaboUQDlMgvEeTNv01dX4lwV2zGqnw~~&file_name=2020_877+%2b+878_63-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2020_877 + 878_63-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxQ5flg3XmZ1SgOI5lD8HLQkGCdRxaPwSArsPh0klXn0o7kMJvfb3gaqadP_NEyIbFZxNWixsQLYoSpIak0k82g~~&file_name=2020_877+%2b+878_63-2020-TT-BCA.doc",
+      "path": "raw/congbao/32020/2020_877---878_63-2020-TT-BCA.doc",
+      "sha256": "8b778c7b4fd0196027b775ae79c53f64f19ae2011cc6360f6154a4d3cabaad0f",
+      "bytes": 2588672,
+      "content_type": "application/msword"
+    }
+  ]
+}

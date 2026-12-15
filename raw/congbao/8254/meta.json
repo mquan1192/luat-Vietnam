@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8254",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2011-tt-bgddt-8254.htm",
+  "fetched_at": "2026-12-14T12:52:43.782769101Z",
+  "page_sha256": "51bb2ed52f76961c5a975d6ef1c774b3ce1972b460f1b46f3b5923258e3a0100",
+  "attrs": {
+    "Công báo": "117 + 118",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/02/2011",
+    "Ngày hiệu lực": "03/04/2011",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "07/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về Tiêu chuẩn đánh giá chất lượng giáo dục trường mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/117-118-8246.htm",
+  "cong_bao_title": "Công báo số 117 + 118 ngày 2011-03-08",
+  "files": [
+    {
+      "name": "2011_117 + 118-07_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlnj80J_fHJeBJOTl9HMtaGldS__GBCvoWgnn5khmTuBtMBb4EzZHgK3gej9TIiCQ9l4rgqfWCr7GPKSAt1APIg~~&file_name=2011_117+%2b+118-07_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/8254/2011_117---118-07_2011_TT-BGDĐT.pdf",
+      "sha256": "fe4d54309a2a7a7cc79e6a7d7f83f188bd5df7afc54b73bce199eb7d191e7e55",
+      "bytes": 308803,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

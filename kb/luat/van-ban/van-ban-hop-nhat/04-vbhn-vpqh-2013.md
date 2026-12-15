@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2013-07-11
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-vpqh-6962.htm
 fetched_at: 2026-12-13T06:06:57.552823797+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài chính, thuế, ngân hàng"]
 ---
 
 # Văn bản hợp nhất số 04/VBHN-VPQH: hợp nhất Luật thuế thu nhập doanh nghiệp.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:06:57.552823797+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật thuế thu nhập doanh nghiệp. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

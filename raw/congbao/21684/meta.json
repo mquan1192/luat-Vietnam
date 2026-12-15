@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21684",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2016-tt-btnmt-21684.htm",
+  "fetched_at": "2026-12-14T09:24:36.564034500Z",
+  "page_sha256": "9a0b117a88228623419002dbc91c74d157fde3444674978276dcea71965be1d2",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2016",
+    "Ngày hiệu lực": "09/02/2017",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "37/2016/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật đánh giá chất lượng tài liệu khí tượng bề mặt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-21681.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2017-01-01",
+  "files": [
+    {
+      "name": "37_2016_TT-BTNMT(16187).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQwRn-K2FxJpk8IckobS9lVParYXkWONusF-0F2Z2ArVlLTD-0NZMKVNVUQiT5deu&file_name=37_2016_TT-BTNMT(16187).pdf",
+      "path": "raw/congbao/21684/37_2016_TT-BTNMT-16187-.pdf",
+      "sha256": "ac679a465d00bd8d89cb7a0c911d64f755c6d2bbf5adfd301eb731ca3c9b6901",
+      "bytes": 418244,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

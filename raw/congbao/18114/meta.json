@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18114",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-169-2015-tt-btc-18114.htm",
+  "fetched_at": "2026-12-14T11:50:24.549799085Z",
+  "page_sha256": "481739bc1d95554662cd83699d8a39be21429fcb6a00a716fac3b35a6c8ccc64",
+  "attrs": {
+    "Công báo": "1161+1162",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/11/2015",
+    "Ngày hiệu lực": "21/12/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "169/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn miễn thuế nhập khẩu phụ tùng, linh kiện để sản xuất, lắp ráp phương tiện vận tải hành khách công cộng bằng xe buýt thuộc loại trong nước chưa sản xuất được theo Quyết định số 13/2015/QĐ-TTg ngày 05/5/2015 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11611162-18112.htm",
+  "cong_bao_title": "Công báo số 1161+1162 ngày 2015-12-01",
+  "files": [
+    {
+      "name": "169_2015_TT-BTC(12723).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU7Gn5pXyBOKWvb6xQ1SZATQHkT1mwIczAHFWXo_W9l_aQ7wlztxAGMoVHowGwVl6&file_name=169_2015_TT-BTC(12723).pdf",
+      "path": "raw/congbao/18114/169_2015_TT-BTC-12723-.pdf",
+      "sha256": "30a32bd35c6b34bb8f3c67e60a9fc045d0f4ee67c5b499532d0c7b52b2c8b2aa",
+      "bytes": 634252,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

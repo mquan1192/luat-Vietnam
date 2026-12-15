@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34162",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2021-tt-bct-34162.htm",
+  "fetched_at": "2026-12-14T06:35:50.744741372Z",
+  "page_sha256": "64cb13f884d5e7ea5e014d5bea4c8b21a499ca32e2de43535079b0ccf967113f",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/08/2021",
+    "Ngày hiệu lực": "25/09/2021",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "06/2021/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-34156.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2021-08-19",
+  "files": [
+    {
+      "name": "2021_719 + 720_06-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJQ6kQmsjqrPOqxysPfQ889Fls4tfw5lPfSJfE4yMIz8faF52gVmq760nLJwY8kERvXrLXgyN1q9SCHeD8ckNrA~~&file_name=2021_719+%2b+720_06-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_719 + 720_06-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJQ6kQmsjqrPOqxysPfQ889Xq7gDMB503rxCFMt65JaZpmZCxI3cvsa9K8Zh3M0W3UGqRAfc3m2kxlboSFrhmyQ~~&file_name=2021_719+%2b+720_06-2021-TT-BCT.doc",
+      "path": "raw/congbao/34162/2021_719---720_06-2021-TT-BCT.doc",
+      "sha256": "c5ddebb8263a2481950b7ebdf6552ae080d0da92eba622034cbdbee91be9ac6f",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

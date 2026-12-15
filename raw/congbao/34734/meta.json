@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34734",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2021-tt-bct-34734.htm",
+  "fetched_at": "2026-12-14T06:31:01.663520336Z",
+  "page_sha256": "d2b1f80a88aef2f414de1ce5f9f84d1d1a507c5f71e933fdd978d0cd90821e43",
+  "attrs": {
+    "Công báo": "939 + 940",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2021",
+    "Ngày hiệu lực": "01/07/2022",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "12/2021/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp -thuốc nổ bột không có TNT dùng cho lộ thiên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/939-940-34733.htm",
+  "cong_bao_title": "Công báo số 939 + 940 ngày 2021-11-11",
+  "files": [
+    {
+      "name": "2021_939 + 940_12-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROrLJGf0oKnwCpCQOSaQbK7SoY2IHsGJ6UFxlpQ2lIr5ShEOCEYvg8hmpuuwPzfONrVJbnGIDSGPC87HYkrmznw~~&file_name=2021_939+%2b+940_12-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_939 + 940_12-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROrLJGf0oKnwCpCQOSaQbK-hlvuPHZsRhAtjI7Lqe5ZvthSusvI--PGoWhPnZqsMerdePAtQtUST1ajQw0Jodng~~&file_name=2021_939+%2b+940_12-2021-TT-BCT.doc",
+      "path": "raw/congbao/34734/2021_939---940_12-2021-TT-BCT.doc",
+      "sha256": "f55ea9a50bf02a38877ebbf59b1ee5760a752d96814163b8d5a27a4d6567e065",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

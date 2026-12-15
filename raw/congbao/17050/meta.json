@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17050",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2012-tt-bkhdt-17050.htm",
+  "fetched_at": "2026-12-14T11:55:39.164127560Z",
+  "page_sha256": "aae1d681f4b5f0fc99607c760fa23eea71f139b53c936b97d487891a26d59453",
+  "attrs": {
+    "Công báo": "645 + 646",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/10/2012",
+    "Ngày hiệu lực": "05/12/2012",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "06/2012/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng ngành Kế hoạch và Đầu tư Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/645-646-17046.htm",
+  "cong_bao_title": "Công báo số 645 + 646 ngày 2012-11-04",
+  "files": [
+    {
+      "name": "2012_645 + 646-06_2012_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFHvDKCXJxccUOv6qwfAJJ9SXtrnDjwmIN9s2Qes3XTkVSJtCCOy93kAMUKKI2CZD8StLEhwz24kfBepgCwKmAQ~~&file_name=2012_645+%2b+646-06_2012_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/17050/2012_645---646-06_2012_TT-BKHĐT.pdf",
+      "sha256": "876b84a335333d76ae7748fe6311a889c6f899bc7f2a673bb35882c582c89802",
+      "bytes": 697035,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

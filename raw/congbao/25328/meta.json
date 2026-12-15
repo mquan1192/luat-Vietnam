@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25328",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2017-tt-byt-25328.htm",
+  "fetched_at": "2026-12-14T08:29:18.456328483Z",
+  "page_sha256": "8b4dabca5bc535bdaa060cf903637da5a9ba82bb473ad718cd359750e1df8f18",
+  "attrs": {
+    "Công báo": "1061 + 1062",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2017",
+    "Ngày hiệu lực": "31/12/2017",
+    "Người ký": "",
+    "Số, ký hiệu": "41/2017/TT-BYT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1061-1062-25323.htm",
+  "cong_bao_title": "Công báo số 1061 + 1062 ngày 2017-12-29",
+  "files": [
+    {
+      "name": "2017_1061 + 1062_41-2017-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRamfHEYtu_-E9fzG9wxJVHtFQtxxUt5CMK3aQynXPVdm_H10m6OyLzW39rIqJpB4JuOFfHcObmgofzeHDAh7YMw~~&file_name=2017_1061+%2b+1062_41-2017-TT-BYT.pdf"
+    },
+    {
+      "name": "2017_1061 + 1062_41-2017-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRamfHEYtu_-E9fzG9wxJVHhdKAEyBaOeZZ-tjjB1S_bbF2c7aW8KbQfQtHw76Vl4b3OMXBihrH4Otn79eRAMKrQ~~&file_name=2017_1061+%2b+1062_41-2017-TT-BYT.doc",
+      "path": "raw/congbao/25328/2017_1061---1062_41-2017-TT-BYT.doc",
+      "sha256": "73dd1aff8a86e4035a5a652565c586446abb3bb61f90da042dbac5a96b64dcb5",
+      "bytes": 4325376,
+      "content_type": "application/msword"
+    }
+  ]
+}

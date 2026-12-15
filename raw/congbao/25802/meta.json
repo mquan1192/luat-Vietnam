@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25802",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2017-tt-bgddt-25802.htm",
+  "fetched_at": "2026-12-14T08:23:14.186361775Z",
+  "page_sha256": "74692b7b77a37371d9f4c88966c58e23accc31476a5eae7f4c0f5af30b8000db",
+  "attrs": {
+    "Công báo": "347 + 348",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2017",
+    "Ngày hiệu lực": "13/02/2018",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "36/2017/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế thực hiện công khai đối với cơ sở giáo dục và đào tạo thuộc hệ thống giáo dục quốc dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/347-348-25801.htm",
+  "cong_bao_title": "Công báo số 347 + 348 ngày 2018-02-06",
+  "files": [
+    {
+      "name": "2018_347 + 348_36-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5WRDycyKAw4-wYWN7bSV5lBaLCoW3Zk7-8DVjCgs_qSM8IqlJ5m5jLJuQsq-rBWzKM312DvQUDRFWI9PDjm_nQ~~&file_name=2018_347+%2b+348_36-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_347 + 348_36-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5WRDycyKAw4-wYWN7bSV5ocJyilShA42B1lNCShyF__-evwQeMW6PEQLBG9tkjOFgr597f3_-Z1YNU0PmsKDzA~~&file_name=2018_347+%2b+348_36-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/25802/2018_347---348_36-2017-TT-BGDĐT.doc",
+      "sha256": "1e3cb49bbf6c79d6cc99d774b1d7d7eafa70f6fd7206e1745de91a280f45cf30",
+      "bytes": 1884160,
+      "content_type": "application/msword"
+    }
+  ]
+}

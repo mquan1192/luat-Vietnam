@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30789",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2020-tt-bng-30789.htm",
+  "fetched_at": "2026-12-14T07:10:38.590372850Z",
+  "page_sha256": "3e283aeb318900d71585c9cd1dcbe92fa7d0ed336768c5d92124b1fc3e54496b",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2020",
+    "Ngày hiệu lực": "01/04/2020",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "02/2020/TT-BNG",
+    "Trích yếu": "về việc tổ chức giải quyết công tác lãnh sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-30786.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2020-03-01",
+  "files": [
+    {
+      "name": "2020_253 + 254_02-2020-TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRreW7jQTa5oWQUYDN0NhbW-n5KganwKK_aa-U0j6dpMtlK9MyO0J0IaOl71M06rmQFwI0JKrIA786zKGky3FCwQ~~&file_name=2020_253+%2b+254_02-2020-TT-BNG.pdf"
+    },
+    {
+      "name": "2020_253 + 254_02-2020-TT-BNG.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRreW7jQTa5oWQUYDN0NhbW46LU0sj9ukS-ArF62TWuV8by9Hz5ZO1rgEYk5vh-sFwN8XJnuPH7Q5QPkFSh1UkHQ~~&file_name=2020_253+%2b+254_02-2020-TT-BNG.doc",
+      "path": "raw/congbao/30789/2020_253---254_02-2020-TT-BNG.doc",
+      "sha256": "002d5299c18dc0bb6d68f447f8641afcb1bd7feb1859103c0dfa23d167353652",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

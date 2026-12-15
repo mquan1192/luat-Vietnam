@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2031",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2010-tt-ttcp-2031.htm",
+  "fetched_at": "2026-12-14T12:25:43.068837722Z",
+  "page_sha256": "3da32003bd8daa7066b6b3e87d44b5ea409df534f9ca0591d550dedbc3aacf15",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/07/2010",
+    "Ngày hiệu lực": "30/08/2010",
+    "Người ký": "TRẦN VĂN TRUYỀN",
+    "Số, ký hiệu": "03/2010/TT-TTCP",
+    "Trích yếu": "hướng dẫn về màu sắc, chất liệu, quy cách và quản lý, sử dụng trang phục của thanh tra viên, cán bộ thuộc các cơ quan Thanh tra Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-2000.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2010-08-23",
+  "files": [
+    {
+      "name": "2010_501+ 502-03_2010_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQPAjhZwIDHKmh_lbxx4asoVk0AV65_LHgRUb-vk7C0mpgplYRfp9lI2Gm4e5Ivhk&file_name=2010_501%2b+502-03_2010_TT-TTCP.pdf",
+      "path": "raw/congbao/2031/2010_501--502-03_2010_TT-TTCP.pdf",
+      "sha256": "09550a7aea8530b1f5e965fae8ebebba128992554d915e1c1c0b679a44a24734",
+      "bytes": 1927028,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

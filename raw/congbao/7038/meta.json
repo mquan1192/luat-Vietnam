@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7038",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-92-2013-tt-btc-7038.htm",
+  "fetched_at": "2026-12-14T09:02:41.472437325Z",
+  "page_sha256": "e51be79c13e1b13da27bef03b4ece1ec097463a53dea5229463ccadbedbc3503",
+  "attrs": {
+    "Công báo": "453 + 454",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "92/2013/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý tài chính Quỹ Bảo hộ công dân và pháp nhân Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/453-454-7033.htm",
+  "cong_bao_title": "Công báo số 453 + 454 ngày 2013-08-03",
+  "files": [
+    {
+      "name": "2013_453 + 454-92_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6NoOZMyAmwOzDw-brK1pkp17zcXFjmUc1rZzwRkyqX7v6nLP6Npl33Q7N03mSbhZ&file_name=2013_453+%2b+454-92_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7038/2013_453---454-92_2013_TT-BTC.pdf",
+      "sha256": "087050ec69526f6b1f3a1b58627f9f724b84289170255ecbc494c9faeed00daa",
+      "bytes": 360409,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

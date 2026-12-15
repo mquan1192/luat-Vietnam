@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36440",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2021-tt-bnnptnt-36440.htm",
+  "fetched_at": "2026-12-14T06:24:29.587179785Z",
+  "page_sha256": "f458cb1d3a5a03f7d9e398c35b8123b8b9db674f0b0b33274c496930c49bcd83",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2021",
+    "Ngày hiệu lực": "10/02/2022",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "18/2021/TT-BNNPTNT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-36437.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2022-01-15",
+  "files": [
+    {
+      "name": "2022_59 + 60_18-2021-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHEhuzvQo7Whc31a_PgW8KdVer2Q6BP62ZVbZzrwE4HwQ7oiXjZpCIoU85LD8PvY0ga2YOOvaSWSEn0Lq2V-crQ~~&file_name=2022_59+%2b+60_18-2021-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2022_59 + 60_18-2021-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHEhuzvQo7Whc31a_PgW8KTjhInOBLwMswIrNBhQcJUk1O3-kTjQ5QHwd133FW6yAYJcWJtQ4CQIStwmV4sQEhA~~&file_name=2022_59+%2b+60_18-2021-TT-BNNPTNT.doc",
+      "path": "raw/congbao/36440/2022_59---60_18-2021-TT-BNNPTNT.doc",
+      "sha256": "976d9714f8590e875eaae86d8d451b9a5fa3b3ead5027ffed6abddff4c91232c",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29474",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2019-tt-btnmt-29474.htm",
+  "fetched_at": "2026-12-14T07:29:39.477872587Z",
+  "page_sha256": "46c4c8c885ca41df4d942f72b2025759668483113a38e4661af451900c0feab0",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "20/08/2019",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "08/2019/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật thành lập bản đồ chuyên đề bằng ảnh viễn thám tỷ lệ 1:5.000, 1:10.000, 1:500.000, 1:1.000.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-29473.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2019-08-30",
+  "files": [
+    {
+      "name": "2019_667 + 668_08-2019-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR89D9MRx3RNK6MWaK-YvxsP51SHNsyTq7mIdpIBGMqccqymxPuHKkPc_P8hSDe-oYbYBUrfsYNZvJ-m7Gc2VbSQ~~&file_name=2019_667+%2b+668_08-2019-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_667 + 668_08-2019-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR89D9MRx3RNK6MWaK-YvxsCfD4aTZlD7dWhOZ9e7oazZMQM9vfqDW8SWbIDG9BwgMYQhPRxEK0-o9xgzb7wM3-A~~&file_name=2019_667+%2b+668_08-2019-TT-BTNMT.doc",
+      "path": "raw/congbao/29474/2019_667---668_08-2019-TT-BTNMT.doc",
+      "sha256": "985b4a6ad894b6b1c14dc8f5ba7494b42ce8cc30c05d17f38d19aed95a415746",
+      "bytes": 1654784,
+      "content_type": "application/msword"
+    }
+  ]
+}

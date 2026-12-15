@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29604",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-54-2019-tt-btc-29604.htm",
+  "fetched_at": "2026-12-14T07:27:02.840296743Z",
+  "page_sha256": "2ba585e9ef3789f8cb2a3abd05aac97af79800f4329850dcdafd7b002eee1984",
+  "attrs": {
+    "Công báo": "743 + 744",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/08/2019",
+    "Ngày hiệu lực": "10/10/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "54/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, sử dụng kinh phí ngân sách nhà nước hỗ trợ doanh nghiệp nhỏ và vừa sử dụng dịch vụ tư vấn thuộc mạng lưới tư vấn viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/743-744-29601.htm",
+  "cong_bao_title": "Công báo số 743 + 744 ngày 2019-09-08",
+  "files": [
+    {
+      "name": "2019_743 + 744_54-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxvlZkKK8txdhnAOioOx8RHdnkMQ8srpJ3TbD2v_YcT6TqNgrw_oGUKtFsNgLqTpX-_ZHL27_9N2Mit0wsMQwmw~~&file_name=2019_743+%2b+744_54-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_743 + 744_54-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxvlZkKK8txdhnAOioOx8RK9U1i082Wkp6YBnutG-5wF0j1_iXklTvLjFchY5Qg1pIIBmQ6QieWQBXbWKfLXD3w~~&file_name=2019_743+%2b+744_54-2019-TT-BTC.doc",
+      "path": "raw/congbao/29604/2019_743---744_54-2019-TT-BTC.doc",
+      "sha256": "4d4170f5b06237df3f8b99ef09ed77234ae9651cf074fe3f9cc7407f17acf1c7",
+      "bytes": 6701056,
+      "content_type": "application/msword"
+    }
+  ]
+}

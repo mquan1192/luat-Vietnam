@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24813",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2017-tt-bct-24813.htm",
+  "fetched_at": "2026-12-14T08:34:01.192491315Z",
+  "page_sha256": "b3ad2ddf816e55edcb7c33882dceb3a6991d88bbcd67e4eacb74f352a0ef2529",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/09/2017",
+    "Ngày hiệu lực": "01/12/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "17/2017/TT-BCT",
+    "Trích yếu": "hướng dẫn thực hiện quy định về khu (điểm) chợ biên giới tại Hiệp định Thương mại biên giới giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa nhân dân Trung Hoa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-24812.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2017-10-04",
+  "files": [
+    {
+      "name": "2017_753 + 754_17-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwKi_L4Xwsu32_R6x2lWGzJ0B4q6e77ME-iMVGsZ4zu1uWjvJc7BbY8amFTXQWMg6rZhTuzb2rVknhaMHjoCDiA~~&file_name=2017_753+%2b+754_17-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_753 + 754_17-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwKi_L4Xwsu32_R6x2lWGzA6QQsdQ1mj_5hyAPzodJzKzif2_v9GMD6RaQNARwuI4TghWovpdasuG7mqLSiMIig~~&file_name=2017_753+%2b+754_17-2017-TT-BCT.doc",
+      "path": "raw/congbao/24813/2017_753---754_17-2017-TT-BCT.doc",
+      "sha256": "286637df46041cd82aae2b5a3d1ea1dda88e570f1adc63e213148e5ec4bbb2f5",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

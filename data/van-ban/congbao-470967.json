@@ -500,5 +500,22 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Tiến Châu |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "104/2025/NĐ-CP",
+      "id": "congbao-44892"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "46/2024/QH15",
+      "id": "congbao-43574"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

@@ -1642,5 +1642,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "97/2015/QH13",
+      "id": "congbao-18431"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "14/2015/NĐ-CP",
+      "id": "congbao-6858"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "03/2012/NĐ-CP",
+      "id": "congbao-848"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2017/QH14",
+      "id": "congbao-24236"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

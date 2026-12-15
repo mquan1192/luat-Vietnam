@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31754",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2020-tt-bnnptnt-31754.htm",
+  "fetched_at": "2026-12-14T07:03:03.890499550Z",
+  "page_sha256": "7750b4a0f5b7fb2ed0e141d2e5fd3d6d542dff06e93ce696374243a3d1a8c8f3",
+  "attrs": {
+    "Công báo": "769 + 770",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/07/2020",
+    "Ngày hiệu lực": "28/09/2020",
+    "Người ký": "TRẦN THANH NAM",
+    "Số, ký hiệu": "09/2020/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn xác nhận thiên tai, dịch bệnh trong thực hiện chính sách hỗ trợ bảo hiểm nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/769-770-31753.htm",
+  "cong_bao_title": "Công báo số 769 + 770 ngày 2020-08-07",
+  "files": [
+    {
+      "name": "2020_769 + 770_09-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROMytI9ESe1OQVAsP-4a7ohEH0CBvMawcGPNd_cUByosLOh9rseoMwvdI-wiHArONOQEK9QGGLrUeibwDH-nUww~~&file_name=2020_769+%2b+770_09-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2020_769 + 770_09-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROMytI9ESe1OQVAsP-4a7ouYulDKUok-_0abJT2rW3uOD7E0xh98N3eotHYfzvy5lk_waiqsHjcu4TjWOQhCf2w~~&file_name=2020_769+%2b+770_09-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/31754/2020_769---770_09-2020-TT-BNNPTNT.doc",
+      "sha256": "a138870eaa6e00de7730adf2fa6338b28dc90fae5e9de21937b88152b5b9fdfa",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

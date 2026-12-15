@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28049",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2018-tt-nhnn-28049.htm",
+  "fetched_at": "2026-12-14T07:42:08.538309898Z",
+  "page_sha256": "57b82b37b8f28e8c5eca624842678f5dedd8ef835efd131c76d4e28dbad284d6",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2018",
+    "Ngày hiệu lực": "01/11/2019",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "33/2018/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 26/2013/TT-NHNN ngày 05 tháng 12 năm 2013 của Ngân hàng Nhà nước Việt Nam ban hành Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-28047.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2019-01-18",
+  "files": [
+    {
+      "name": "2019_63 + 64_33-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwg5FsH1971n6uoZ1FKV0VHBhupLYskfXSlZ-ErQWDDyNmjdTaVUWVn34jbnjBcZ7qU0bjzsBg1qFaQ_DGLfXBg~~&file_name=2019_63+%2b+64_33-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_63 + 64_33-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwg5FsH1971n6uoZ1FKV0VAcFjBOtv1L_TKjYLVKfNbtLSl3f5gMGXFxLsHv9gw908u0i89a_TS5fM2lcwvyH4w~~&file_name=2019_63+%2b+64_33-2018-TT-NHNN.doc",
+      "path": "raw/congbao/28049/2019_63---64_33-2018-TT-NHNN.doc",
+      "sha256": "d26dc43d13f15bd3dc1c634ce2ed685345761492f949d2c567f56ee4ab546393",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

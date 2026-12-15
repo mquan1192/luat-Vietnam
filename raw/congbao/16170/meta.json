@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16170",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2012-tt-bca-16170.htm",
+  "fetched_at": "2026-12-14T13:50:18.827625895Z",
+  "page_sha256": "a1e6e0ae26c0f0ed429e5404e83331ae56c0bc6005fb279980713d0e8658b641",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2012",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "27/2012/TT-BCA",
+    "Trích yếu": "quy định về mẫu Chứng minh nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-16169.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2012-06-29",
+  "files": [
+    {
+      "name": "2012_407 + 408-27_2012_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7OEjepf0d1040F-4cX43d895Sgo8yD-YuIoqtgbTHvab1U23xs40ufKoBIvOpD8ZLfLMw1gpvn2JIicrqI6_lw~~&file_name=2012_407+%2b+408-27_2012_TT-BCA.pdf",
+      "path": "raw/congbao/16170/2012_407---408-27_2012_TT-BCA.pdf",
+      "sha256": "ba7cb077b11d47e4543f279e396c84d43446af0d8f8420e91465ce7b607c56bf",
+      "bytes": 389588,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -250,5 +250,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "19/2013/NĐ-CP",
+      "id": "congbao-2737"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "61/2006/NĐ-CP",
+      "id": "vanban-15321"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "64/2009/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "116/2010/NĐ-CP",
+      "id": "congbao-77"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

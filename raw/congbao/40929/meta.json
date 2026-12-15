@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40929",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2023-tt-bnnptnt-40929.htm",
+  "fetched_at": "2026-12-14T05:42:31.429635001Z",
+  "page_sha256": "1c116d261496f60bfef7d48fe2a842912906234ccbf5a5bee036bffe05a9e7a5",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2023",
+    "Ngày hiệu lực": "30/12/2022",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "22/2023/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-40927.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2024-01-16",
+  "files": [
+    {
+      "name": "2024_75 + 76_22-2023-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZKERIRbNwb9B7y3_Mk29FbVWw9u3PobeLAbHDHqstYTFpXff5Ezu9ts_uC_MTbAuxfRahK2BaLwXFhBgGarybA~~&file_name=2024_75+%2b+76_22-2023-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2024_75 + 76_22-2023-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZKERIRbNwb9B7y3_Mk29FfiCMFe6k85CjshgImedAZ5mwqJdk-DTvsK3CY1R70OmwmksN1otBU-SD1nKG9XF1w~~&file_name=2024_75+%2b+76_22-2023-TT-BNNPTNT.doc",
+      "path": "raw/congbao/40929/2024_75---76_22-2023-TT-BNNPTNT.doc",
+      "sha256": "56213e1f2f44598e2c240278db9aacdc564467bd4ae2e103df64ec85d41a8122",
+      "bytes": 1228800,
+      "content_type": "application/msword"
+    }
+  ]
+}

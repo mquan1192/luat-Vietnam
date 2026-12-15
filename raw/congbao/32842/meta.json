@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32842",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2020-tt-bgtvt-32842.htm",
+  "fetched_at": "2026-12-14T06:53:09.849756019Z",
+  "page_sha256": "9314aca0dc0436c59e21f2413c1914edd4fdb5d8c7016ab0d40f510ca3e3d3e7",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "36/2020/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư quy định về chế độ báo cáo định kỳ trong lĩnh vực đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-32838.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2021-01-09",
+  "files": [
+    {
+      "name": "2021_31 + 32_36-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL0p2Kg4cmSXdqT7R4DAXVCr90y8FiRRexB4XR8-62X3O9OCwr9xEMNngTRz1kHz5dVTjCrwAws6rOeNc6GtMiw~~&file_name=2021_31+%2b+32_36-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_31 + 32_36-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL0p2Kg4cmSXdqT7R4DAXVPpiZJBKm0KxWzvNHn5pj4y2P8HfKJnFOyoLWb68TcLwXRfVJS29vVs2S0hMWZUiWw~~&file_name=2021_31+%2b+32_36-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/32842/2021_31---32_36-2020-TT-BGTVT.doc",
+      "sha256": "a94e3942f6c6a629e90f96f025e17e24edad0f8d6a38aa531d163903cf94360f",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

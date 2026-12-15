@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24203",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2017-tt-btc-24203.htm",
+  "fetched_at": "2026-12-14T08:54:28.219591299Z",
+  "page_sha256": "401a660e769fc08313933269403f4a3868acaed88fba656546b114bf94622cdd",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/06/2017",
+    "Ngày hiệu lực": "05/08/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "62/2017/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí xác nhận đủ điều kiện về bảo vệ môi trường trong nhập khẩu phế liệu làm nguyên liệu sản xuất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-24202.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2017-07-23",
+  "files": [
+    {
+      "name": "2017_509 + 510_62-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCXd5BxuXAdJ7gXp1jkL7ZDIk5sMSGHjzYz4XS88WlvzBR6ctRqf80z9OFxzMuNWcPW3LT9VAFtNvXQ1n4QZrRA~~&file_name=2017_509+%2b+510_62-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_509 + 510_62-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCXd5BxuXAdJ7gXp1jkL7ZKN_AhfkvYF0ib9nADbDbeRxxPNKWOiHcKkIjlsaeuxbCCG2EL74renTBSDmsxOzSA~~&file_name=2017_509+%2b+510_62-2017-TT-BTC.doc",
+      "path": "raw/congbao/24203/2017_509---510_62-2017-TT-BTC.doc",
+      "sha256": "247d8c8ae3e89b7965ba3bb11748c0b53e27b341893ffd87e5a37320dffe7ae4",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

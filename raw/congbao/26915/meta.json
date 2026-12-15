@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26915",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-78-2017-tt-btnmt-26915.htm",
+  "fetched_at": "2026-12-14T08:21:08.594984209Z",
+  "page_sha256": "f461e7e46cf212d596d7afa0ad22c429427fff32563210e878d7b8e0f7ce2c84",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "78/2017/TT-BTNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-26912.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2018-07-16",
+  "files": [
+    {
+      "name": "2018_781 + 782_78-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRZSR3PYSlboxz3tszEGmgB_OpgSLcLs40c1ihnsrVEjNvf6k-P2wi-74g7j9juRQC9ZYX7zgRaASnb0Z5UF8Lw~~&file_name=2018_781+%2b+782_78-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_781 + 782_78-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRZSR3PYSlboxz3tszEGmgAFkCJGilX1zJHPjcm_keapzHpp3LpXFjUNKa9E3vh9tVs7do_K6aRbTo_PdBUAMWA~~&file_name=2018_781+%2b+782_78-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/26915/2018_781---782_78-2017-TT-BTNMT.doc",
+      "sha256": "5910dcb472376e0fd3a2e1a6963582065273b348edfbc14d78fc57534ab081b1",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    }
+  ]
+}

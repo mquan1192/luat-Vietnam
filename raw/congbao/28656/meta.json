@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "28656",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2019-tt-bct-28656.htm",
+  "fetched_at": "2026-12-14T07:36:14.941467798Z",
+  "page_sha256": "a1509c69bf4d6fe69eb83fd6a2bd9949d0e0ea8e9b906fe7f635df5b23238991",
+  "attrs": {
+    "Công báo": "343 + 344 , 345 + 346",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2019",
+    "Ngày hiệu lực": "08/03/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "03/2019/TT-BCT",
+    "Trích yếu": "quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-28655.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2019-03-20",
+  "files": [
+    {
+      "name": "2019_343 + 344_03-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREOMofMUWq6RZKFETWJJmhmU8LOTqGwAH7R_-5K5xN_68jY7XEnx6mYqaY45N_dN0qFu-Ifx8VsjpWwjI4GIYzw~~&file_name=2019_343+%2b+344_03-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_343 + 344_03-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREOMofMUWq6RZKFETWJJmhi-5ru_dY1bfdDrLVj80xAhe7zr0HpJ756uu34_LbsiZjoE5zNbysh9qtJBdFSOZ4w~~&file_name=2019_343+%2b+344_03-2019-TT-BCT.doc",
+      "path": "raw/congbao/28656/2019_343---344_03-2019-TT-BCT.doc",
+      "sha256": "8656e8e62512c33d4b57e2d578b64640065d91b3bcaeee2e88373237b5154804",
+      "bytes": 1982464,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_345 + 346_03-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREOMofMUWq6RZKFETWJJmhitjLgTh7CDQ9u_lE0X7mmtOQm5Xp3CR83a9sMOUNds0UXqdN68UO8dRvBiEUlgtDw~~&file_name=2019_345+%2b+346_03-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_345 + 346_03-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREOMofMUWq6RZKFETWJJmhldQsF-XZHngRpn5DqJ665GkcQdhZJuTketJ7O0EaYdEsyZJfQsTkxPH01QPUG9J1w~~&file_name=2019_345+%2b+346_03-2019-TT-BCT.doc",
+      "path": "raw/congbao/28656/2019_345---346_03-2019-TT-BCT.doc",
+      "sha256": "31f65f8d0430a612d6d920bdf78477853b5597eb516801f92d77a261b65a67fc",
+      "bytes": 1556480,
+      "content_type": "application/msword"
+    }
+  ]
+}

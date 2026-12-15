@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7516",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-170-qd-ttg-7516.htm",
+  "fetched_at": "2026-12-14T13:58:59.097564353Z",
+  "page_sha256": "015df1d6a027dcca97de781cfadb7d6f1ac92e889cbc63b6f89a8aa0cd1cf0c1",
+  "attrs": {
+    "Công báo": "89 + 90",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/01/2011",
+    "Ngày hiệu lực": "26/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "170/QĐ-TTg",
+    "Trích yếu": "phê duyệt Dự án thí điểm tuyển chọn 600 trí thức trẻ ưu tú, có trình độ đại học tăng cường về làm Phó Chủ tịch ủy ban nhân dân xã thuộc 62 huyện nghèo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/89-90-7505.htm",
+  "cong_bao_title": "Công báo số 89 + 90 ngày 2011-02-09",
+  "files": [
+    {
+      "name": "2011_89 + 90-170_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyXTmbF1kSLsw7dJiZpI5UAej1rWwH7-Yi05takgPQgzcOm01hhoWYFkog7H9zOus&file_name=2011_89+%2b+90-170_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7516/2011_89---90-170_QĐ-TTg.pdf",
+      "sha256": "f9b0fc9ada70730977d62bacf62d12f50daf98f795468ab92cab9abe8731c425",
+      "bytes": 374881,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

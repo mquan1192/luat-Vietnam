@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8057",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2014-tt-nhnn-8057.htm",
+  "fetched_at": "2026-12-14T13:02:46.660575653Z",
+  "page_sha256": "71d4abf9e04283fddb16d99171bd2bc3f23235339284aa3c27710d07b7894bc4",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/03/2014",
+    "Ngày hiệu lực": "18/03/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "06/2014/TT-NHNN",
+    "Trích yếu": "quy định lãi suất tối đa đối với tiền gửi bằng đô la Mỹ của tổ chức, cá nhân tại tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-8046.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2014-03-28",
+  "files": [
+    {
+      "name": "2014_403 + 404-06_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpWLUaAbfKH1XTJOMNAnfnsT3b5DcASZgMLNQS2pzhHJrj20UEwzEJIrF7ysJVNBp&file_name=2014_403+%2b+404-06_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/8057/2014_403---404-06_2014_TT-NHNN.pdf",
+      "sha256": "ce37c7dbaa177ce8812441ac9e7836b1313e09dd0cbff72de77b0ccfc893a373",
+      "bytes": 288826,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "46807",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2025-tt-bkhcn-46807.htm",
+  "fetched_at": "2026-12-14T04:44:28.996109990Z",
+  "page_sha256": "58f9aa795326a2dd970fb58f67299f0478cb2bfefbf6ba9474c79b42e1796472",
+  "attrs": {
+    "Công báo": "1717 + 1718 , 1719 + 1720",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2025",
+    "Ngày hiệu lực": "12/12/2025",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "44/2025/TT-BKHCN",
+    "Trích yếu": "quy định quản lý nhiệm vụ khoa học và công nghệ do Bộ Khoa học và Công nghệ tài trợ, đặt hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1717-1718-46803.htm",
+  "cong_bao_title": "Công báo số 1717 + 1718 ngày 2025-12-25",
+  "files": [
+    {
+      "name": "2025_1717 + 1718_44-2025-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-3-xeJWACwrcEaXivY3gFkHcN4FqNlfagAJ8nQxyScZxdeoFyI877G784SV9gbszxWE3x8vkx_QeFJuIKgXBEA~~&file_name=2025_1717+%2b+1718_44-2025-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2025_1717 + 1718_44-2025-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-3-xeJWACwrcEaXivY3gFuqO6VqRo8ZFfZkoBNgAtcLKDClZOcTJdF8uW8NeKX-aqoW81JCt34T1IYPxrcn1vA~~&file_name=2025_1717+%2b+1718_44-2025-TT-BKHCN.doc",
+      "path": "raw/congbao/46807/2025_1717---1718_44-2025-TT-BKHCN.doc",
+      "sha256": "98a595bc3d9326373a1f6d97868db59fcffde885e98fe35647d03dc689d43481",
+      "bytes": 611328,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1719 + 1720_44-2025-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-3-xeJWACwrcEaXivY3gFqTczDRFCfmS-Rdis-1AE_RA_CS0Wkw_SI5vZkJpNBX2EE0UCzVCP1vPguw4V-0Oyw~~&file_name=2025_1719+%2b+1720_44-2025-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2025_1719 + 1720_44-2025-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-3-xeJWACwrcEaXivY3gFiJWG6hYYQvaJtNbpVAD5lCSFoW_FjicEYkSyzxRwNYWpeGl98-n9VeEwjmLUf6oDg~~&file_name=2025_1719+%2b+1720_44-2025-TT-BKHCN.doc",
+      "path": "raw/congbao/46807/2025_1719---1720_44-2025-TT-BKHCN.doc",
+      "sha256": "2c5f79a44b58399dec7a64c43123df53757cd5231aa4e24dfa721b2f77abeb29",
+      "bytes": 931328,
+      "content_type": "application/msword"
+    }
+  ]
+}

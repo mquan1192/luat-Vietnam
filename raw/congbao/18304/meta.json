@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18304",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2015-tt-byt-18304.htm",
+  "fetched_at": "2026-12-14T11:46:29.270815762Z",
+  "page_sha256": "c97c5d710e756acd40ff71e7b111d25c31ab4d3ec66ae2c8d45e495b7f229d74",
+  "attrs": {
+    "Công báo": "1217+1218",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/12/2015",
+    "Ngày hiệu lực": "01/09/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "46/2015/TT-BYT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về hương liệu thực phẩm - Các chất tạo hương vani."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12171218-18297.htm",
+  "cong_bao_title": "Công báo số 1217+1218 ngày 2015-12-23",
+  "files": [
+    {
+      "name": "46_2015_TT-BYT(12880).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnRStEagPlSt26So6YbyCpkuzK1yOt1JIQYOIKVY0LFH8GtELP8J_KfilihK2QuZ3&file_name=46_2015_TT-BYT(12880).pdf",
+      "path": "raw/congbao/18304/46_2015_TT-BYT-12880-.pdf",
+      "sha256": "37fcd50fb44111814677c6d9565fb6c5a5df7cbdcae15b199f003a766ac1b956",
+      "bytes": 471975,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

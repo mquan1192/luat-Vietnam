@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25414",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2017-tt-bgtvt-25414.htm",
+  "fetched_at": "2026-12-14T08:25:32.610364559Z",
+  "page_sha256": "68e5577352d99a028c4110b124c006c54cf5f5ea17df9605070224f96e50bd7f",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2017",
+    "Ngày hiệu lực": "15/02/2018",
+    "Người ký": "NGUYỄN NHẬT",
+    "Số, ký hiệu": "49/2017/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật khảo sát đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-25413.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2018-01-11",
+  "files": [
+    {
+      "name": "2018_33 + 34_49-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsLOK3SrOjiJqQ2i6Rax_ouw2DTdhNNEMQ0yku-mtjX_qGcrcDppoPGYDcVvEo40QW38ispL-pF32OYMoyjdnmA~~&file_name=2018_33+%2b+34_49-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_33 + 34_49-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsLOK3SrOjiJqQ2i6Rax_ovQciYBYQH7QTeMA9ANw_K6vY5aGzpVGaTjLS-wGkzwySVNCx5hC11Ub7Mdt0z93aA~~&file_name=2018_33+%2b+34_49-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25414/2018_33---34_49-2017-TT-BGTVT.doc",
+      "sha256": "38af5f47255b367d823ec6c3ba68c418ba5a0046d5fff8eae265bacedf37dac5",
+      "bytes": 2146304,
+      "content_type": "application/msword"
+    }
+  ]
+}

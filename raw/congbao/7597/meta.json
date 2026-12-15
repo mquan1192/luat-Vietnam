@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7597",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1490-qd-ttg-7597.htm",
+  "fetched_at": "2026-12-14T14:44:24.415775760Z",
+  "page_sha256": "215bc3531beb294773ebd7ceffbd5112e836ecfe2f3f6298aca69bb1d583c33e",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/08/2013",
+    "Ngày hiệu lực": "26/08/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1490/QĐ-TTg",
+    "Trích yếu": "phê duyêt Quy hoạch phát triển hệ thống cửa khẩu biên giới đất liền Việt Nam - Cam-pu-chia đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-7591.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2013-09-04",
+  "files": [
+    {
+      "name": "2013_521 + 522-1490_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh8nyPAHkaENEBCX3fFReHCU63Em1uHgjc3bgEX3GjMAEsiQm2Svr8T5bHemJRGF4&file_name=2013_521+%2b+522-1490_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7597/2013_521---522-1490_QĐ-TTg.pdf",
+      "sha256": "3ded0a38dc91c43e3703c1d4aa9b13a1595d77d7e7f22f26a25c94ad83095e9a",
+      "bytes": 448576,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

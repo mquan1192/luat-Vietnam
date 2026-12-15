@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45231",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2025-tt-vpcp-45231.htm",
+  "fetched_at": "2026-12-14T04:58:19.283454939Z",
+  "page_sha256": "4cbe775ebbe77fd393498cc93306727f233114f2eb0794296992d564135aa80d",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "01/2025/TT-VPCP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 01/2022/TT-VPCP ngày 02 tháng 5 năm 2022 của Bộ trưởng, Chủ nhiệm Văn phòng Chính phủ hướng dẫn chức năng, nhiệm vụ, quyền hạn của Văn phòng Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-45218.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_849 + 850_01-2025-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFOuYhtOSFX87Rsy1QKOk_EAio8Tx4G6Xa7_EJvRtSObAMQ07mAewr3lCQaWKPDqiOYaykn_MrHuIMadfnHmcsg~~&file_name=2025_849+%2b+850_01-2025-TT-VPCP.pdf"
+    },
+    {
+      "name": "2025_849 + 850_01-2025-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFOuYhtOSFX87Rsy1QKOk_M-CCMyic5iKJSqdJ1EGHGR3HZVBEZkotsQI08W_H78I374LFrlhzT552GN1W3hB6A~~&file_name=2025_849+%2b+850_01-2025-TT-VPCP.doc",
+      "path": "raw/congbao/45231/2025_849---850_01-2025-TT-VPCP.doc",
+      "sha256": "b98c6f7e6bcb847b64e3c2a55f417c0486476e00c3aa0913264447a860ca406e",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

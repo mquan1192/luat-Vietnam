@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24904",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2017-tt-nhnn-24904.htm",
+  "fetched_at": "2026-12-14T08:32:09.311659019Z",
+  "page_sha256": "a77aa11309a19ee51b7d9d88d3bdfa670dcde4fbde1069b84195973db4d10a65",
+  "attrs": {
+    "Công báo": "793 + 794",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2017",
+    "Ngày hiệu lực": "20/11/2017",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "15/2017/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 18/2014/TT-NHNN ngày 01 tháng 8 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn hoạt động nhập khẩu hàng hóa thuộc diện quản lý chuyên ngành của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/793-794-24900.htm",
+  "cong_bao_title": "Công báo số 793 + 794 ngày 2017-10-23",
+  "files": [
+    {
+      "name": "2017_793 + 794_15-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmp9Q3rjtd5YNzHkBumomVEvSu3F9rxO7hviUU7Qw86XS01saGNL5xgP_3vGOyEJTke_g_9msOcVIxM1ofokXzg~~&file_name=2017_793+%2b+794_15-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2017_793 + 794_15-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmp9Q3rjtd5YNzHkBumomVM5qMjolRw5epysWw47ltc6QSNltpCLFlsnHwCSWG056ebAlrWxDJA1Zt0z8OslTHA~~&file_name=2017_793+%2b+794_15-2017-TT-NHNN.doc",
+      "path": "raw/congbao/24904/2017_793---794_15-2017-TT-NHNN.doc",
+      "sha256": "0af2fb883abb8d5426f2ef41a32e9acaba7008377e1130242fa5566be090a88a",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

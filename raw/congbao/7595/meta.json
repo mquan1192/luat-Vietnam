@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7595",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2013-tt-btc-7595.htm",
+  "fetched_at": "2026-12-14T13:21:08.244479361Z",
+  "page_sha256": "690412ea28a2f3d12067746ac28182043d1b8e3b67a8fe3a2ba67c1c7ef1714a",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "108/2013/TT-BTC",
+    "Trích yếu": "quy định về quản lý định mức kinh tế-kỹ thuật hàng dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-7591.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2013-09-04",
+  "files": [
+    {
+      "name": "2013_521 + 522-108_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRin5MSJcyXtDmCo2edFtSYTF84bdTKzwx6B7FGueYvr-AJ5Y3wFT4KGlRxwRJOmkG&file_name=2013_521+%2b+522-108_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7595/2013_521---522-108_2013_TT-BTC.pdf",
+      "sha256": "3c77d8132d6f4d2de275aa9a419c56ef42a0aa224f3899d8d401c66f031b8e53",
+      "bytes": 440359,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

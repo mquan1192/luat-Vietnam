@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34105",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2021-tt-bvhttdl-34105.htm",
+  "fetched_at": "2026-12-14T06:36:48.754397917Z",
+  "page_sha256": "82bdcbf40579cb254f23add1c7bf1cac39c93e028e2334066bad9749ddf52e91",
+  "attrs": {
+    "Công báo": "705 + 706 , 707 + 708",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/07/2021",
+    "Ngày hiệu lực": "15/09/2021",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "06/2021/TT-BVHTTDL",
+    "Trích yếu": "quy định tiêu chuẩn phong đẳng cấp vận động viên thể thao thành tích cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-34104.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2021-08-12",
+  "files": [
+    {
+      "name": "2021_705 + 706_06-2021-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzWlKazHLq7XpGEsSCGWZpcO9puwfIUclGeGQmIuK0SD_Jm9P12xSGMHkrTxujaQRpmafM12nK1wYWllQDZ_gfA~~&file_name=2021_705+%2b+706_06-2021-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2021_705 + 706_06-2021-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzWlKazHLq7XpGEsSCGWZpeV8D8GaNn9FB0Shr9huBoslb6RzT1jJf_zMM3Ge-FCeKd75V7w6tZOJbzyaf1ti6A~~&file_name=2021_705+%2b+706_06-2021-TT-BVHTTDL.doc",
+      "path": "raw/congbao/34105/2021_705---706_06-2021-TT-BVHTTDL.doc",
+      "sha256": "7276fd6561f489405d61f1d7a2f1962db4ce53553da53da36f28f08b626e708d",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_707 + 708_06-2021-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzWlKazHLq7XpGEsSCGWZpUd7n6t610xQ3ApTHgvtxmhAXh0w6BR6Qfge4uolmce5CJ1KRUtCn0-djVVemcNnjg~~&file_name=2021_707+%2b+708_06-2021-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2021_707 + 708_06-2021-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzWlKazHLq7XpGEsSCGWZpXErJ0j2XM93MD37poxTXLa3ZQcxw_zUqk_8mhabvyMLx7OxLc3moRqPnSiFDaK80w~~&file_name=2021_707+%2b+708_06-2021-TT-BVHTTDL.doc",
+      "path": "raw/congbao/34105/2021_707---708_06-2021-TT-BVHTTDL.doc",
+      "sha256": "9806b3fe7d68cb2f987d61ff5a4b95b30cf416f1fd2c7daefaa3be918678747c",
+      "bytes": 1114112,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-11-21
 ngay_hieu_luc: 2025-11-17
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1906-nq-ubtvqh15-46680.htm
 fetched_at: 2026-12-13T22:39:25.815706034+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Nghị quyết số 1906/NQ-UBTVQH15: phê chuẩn kết quả bầu Chủ tịch Hội đồng nhân dân tỉnh Lâm Đồng khóa X, nhiệm kỳ 2021 - 2026.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T22:39:25.815706034+00:00
 | Ngày hiệu lực | 17/11/2025 |
 | Người ký | Trần Thanh Mẫn |
 | Trích yếu | phê chuẩn kết quả bầu Chủ tịch Hội đồng nhân dân tỉnh Lâm Đồng khóa X, nhiệm kỳ 2021 - 2026. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

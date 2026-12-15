@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9407",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2011-tt-bca-9407.htm",
+  "fetched_at": "2026-12-14T13:01:49.008324913Z",
+  "page_sha256": "6ea2825419e1cc612ea7d04885a0e505a6497dc82215ea3d0314b46929a3e6bd",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/11/2011",
+    "Ngày hiệu lực": "10/01/2012",
+    "Người ký": "TRUNG TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "75/2011/TT-BCA",
+    "Trích yếu": "sửa đổi, bổ sung Điểm 3.1.7 Khoản 3 Điều 7 Thông tư số 36/2010/TT-BCA ngày 12/10/2010 quy định về đăng ký xe."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-13802.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2011-12-30",
+  "files": [
+    {
+      "name": "2011_657 + 658-75_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXBt70yV2uqf6y6ltPy9zVMHVYr5PUJ-zU9zV_SxqUnSmd6oEupN1QBLkxjSUTRpV&file_name=2011_657+%2b+658-75_2011_TT-BCA.pdf",
+      "path": "raw/congbao/9407/2011_657---658-75_2011_TT-BCA.pdf",
+      "sha256": "99602c166467dcb6788919dfc0a3f2ecb36c4e88e8992831af8c782a05cc2393",
+      "bytes": 210397,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "5108",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2013-tt-btttt-5108.htm",
+  "fetched_at": "2026-12-14T08:57:28.545621619Z",
+  "page_sha256": "0fa042c0f191231d353a48ff2b7f4935b30daaa148d49aa8bab079bd2fd68c4d",
+  "attrs": {
+    "Công báo": "445 + 446 , 447 + 448 , 449 + 450",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/07/2013",
+    "Ngày hiệu lực": "15/01/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "16/2013/TT-BTTTT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-6976.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2013-08-01",
+  "files": [
+    {
+      "name": "2013_445 + 446-16_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRamVGT5_tkJKtUxJJgZ64uAXDMZhZ1DeFPxzXY_7u6pS12hEJxdVVOAwjXKPyNgkv3bAA92q0bKRtnJyjgLGaFA~~&file_name=2013_445+%2b+446-16_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/5108/2013_445---446-16_2013_TT-BTTTT.pdf",
+      "sha256": "4245d8e6da92af8f75f68138199bba3ecbec6ed8bd7ed33b107599f859a67874",
+      "bytes": 1938252,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_447 + 448-16_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8xjodGqCXJKNz6gobL9ZjRLnTxKNtta7pYDIXGyN7tOjYTxOhNXqQVngEmkNEjXhhjY7BI8H3Prbhj32iRkeCA~~&file_name=2013_447+%2b+448-16_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/5108/2013_447---448-16_2013_TT-BTTTT.pdf",
+      "sha256": "cfc392e235ecaf0605bfc3c61477c9538584e99dccca64b4ed732df6f968ebc2",
+      "bytes": 1728139,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_449 + 450-16_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsIoPdKS8FwKy4YQKAxJhSR_3PBRPUAbhR1NSytuSR1CWpmlw6Og_TgvNYCdvR5-6idapkkVBYF8qenHcvV1zcQ~~&file_name=2013_449+%2b+450-16_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/5108/2013_449---450-16_2013_TT-BTTTT.pdf",
+      "sha256": "9e32314b44c3ac89c89f8dfed63ad4793acdffd116b39d7515affba2abdad469",
+      "bytes": 1266576,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

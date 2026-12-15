@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31532",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2020-tt-btc-31532.htm",
+  "fetched_at": "2026-12-14T07:05:55.744999571Z",
+  "page_sha256": "68f5f7f39fd97deffd174c524c8392322dda0554e30fd7d37e8dfe2ba6b74f25",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/06/2020",
+    "Ngày hiệu lực": "12/06/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "57/2020/TT-BTC",
+    "Trích yếu": "quy định mức thu, nộp lệ phí cấp hộ chiếu, giấy thông hành, giấy phép xuất cảnh, tem AB, lệ phí cấp giấy phép quản lý pháo, lệ phí cấp giấy phép quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-31527.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2020-06-30",
+  "files": [
+    {
+      "name": "2020_657 + 658_57-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRURygUygdqxntQxk2jPfSm_T4pEP93TIL8_nnAB4CnjPvFGQEsXFzywR8BjguQOqU21c5xXR8L5xmr1jrmk1N7g~~&file_name=2020_657+%2b+658_57-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_657 + 658_57-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRURygUygdqxntQxk2jPfSm2Wmn-1Y6oNN0lt7U-eBjV0gJTBU7YNe5KmTqHnzDkNg8ll5Kiszec5v67SA2snSeQ~~&file_name=2020_657+%2b+658_57-2020-TT-BTC.doc",
+      "path": "raw/congbao/31532/2020_657---658_57-2020-TT-BTC.doc",
+      "sha256": "10af08960f9a5b69377e27b22a40729c527656bc4e202857fef9570ec4c8c602",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

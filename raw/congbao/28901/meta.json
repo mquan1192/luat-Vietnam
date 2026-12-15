@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28901",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2019-tt-bkhdt-28901.htm",
+  "fetched_at": "2026-12-14T07:33:49.328032013Z",
+  "page_sha256": "9312527f75dfc5eea34228693192910bd8fd21b99203aaabcd61a39c801880cd",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/03/2019",
+    "Ngày hiệu lực": "12/05/2019",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "06/2019/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn quy chế tổ chức và hoạt động của mạng lưới tư vấn viên, hỗ trợ tư vấn cho doanh nghiệp nhỏ và vừa thông qua mạng lưới tư vấn viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-28898.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2019-05-03",
+  "files": [
+    {
+      "name": "2019_417 + 418_06-2019-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNeawD-x4kxDFDd4ajjflz64TuNbq0aEduv32b9r2Dt_gPvrMaPbscv4d1ZdCnPiEzlqWtceMWR3k6kJn9Vws2A~~&file_name=2019_417+%2b+418_06-2019-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2019_417 + 418_06-2019-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNeawD-x4kxDFDd4ajjflzy5VisjVFThKtLbaUKgZNSLNPShRQwRFF3EKg_N4nYLWczuyKaMdOsLHZQbn9eZsCA~~&file_name=2019_417+%2b+418_06-2019-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/28901/2019_417---418_06-2019-TT-BKHĐT.doc",
+      "sha256": "96a044d854153edda6f706856d7703eeded8430c596ad8a153035fe1123e643e",
+      "bytes": 624640,
+      "content_type": "application/msword"
+    }
+  ]
+}

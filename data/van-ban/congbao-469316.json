@@ -362,5 +362,17 @@
         "(3): Nếu có con dấu."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "116/2017/NĐ-CP",
+      "id": "congbao-24922"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

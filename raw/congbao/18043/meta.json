@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18043",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-124-2015-tt-bqp-18043.htm",
+  "fetched_at": "2026-12-14T11:50:13.321672133Z",
+  "page_sha256": "c8419c033ceb4e18b3a7c6a31994d16958e87792d3a296f67423265c35341b37",
+  "attrs": {
+    "Công báo": "1143+1144",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2015",
+    "Ngày hiệu lực": "25/12/2015",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN THÀNH CUNG",
+    "Số, ký hiệu": "124/2015/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện chế độ bồi thường, trợ cấp và chi phí y tế đối với các đối tượng làm việc trong Quân đội bị tai nạn lao động, bệnh nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11431144-18039.htm",
+  "cong_bao_title": "Công báo số 1143+1144 ngày 2015-11-24",
+  "files": [
+    {
+      "name": "124_2015_TT-BQP(12665).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyK7RWD818Zd0T-NtZpd87EB5MbPEXr2UZigYd4KVBvu4q_xPNahosgJ6fxQZC0C4&file_name=124_2015_TT-BQP(12665).pdf",
+      "path": "raw/congbao/18043/124_2015_TT-BQP-12665-.pdf",
+      "sha256": "f9ea008de5901db7a47b4248cd9417d6fb72c4f182b4a904182ca255b25db092",
+      "bytes": 405716,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

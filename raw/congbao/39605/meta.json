@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39605",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2023-tt-nhnn-39605.htm",
+  "fetched_at": "2026-12-14T05:52:42.487195552Z",
+  "page_sha256": "f8a7d5bed4953813766a40214cf6e5e8813e21b08d2a73db819b1ed2c59b1aa2",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2023",
+    "Ngày hiệu lực": "01/08/2023",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "04/2023/TT-NHNN",
+    "Trích yếu": "quy định về hoạt động đại lý đổi tiền của nước có chung biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-39603.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2023-06-28",
+  "files": [
+    {
+      "name": "2023_783 + 784_04-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnFjt9lr5xOI4vVo-FMhhru9V4-rZTigu8kdLOC3oGXc3uIttdbBL8u5tawtSTcmb4QRNTeD0EgP85vLbw4hd1Q~~&file_name=2023_783+%2b+784_04-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_783 + 784_04-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnFjt9lr5xOI4vVo-FMhhrutediGNdwAxYatwN2kM48SB24St34CFLttMW8e16tdV8y3XZFFnTGonAHV5aFN-IA~~&file_name=2023_783+%2b+784_04-2023-TT-NHNN.doc",
+      "path": "raw/congbao/39605/2023_783---784_04-2023-TT-NHNN.doc",
+      "sha256": "4d613811a8fef76eda259e3e8ad1695e0a7cc20e13f9eba2525fb4b5c0bf10ab",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

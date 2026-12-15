@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37060",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2022-tt-btc-37060.htm",
+  "fetched_at": "2026-12-14T06:18:22.749592222Z",
+  "page_sha256": "df86afd3429126612e348a45e99c7b8c8a3c7e52676237f67aa336ad7ab019d6",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/04/2022",
+    "Ngày hiệu lực": "25/05/2022",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "24/2022/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 48/2019/TT-BTC ngày 08 tháng 8."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-37058.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2022-05-04",
+  "files": [
+    {
+      "name": "2022_333 + 334_24-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk1zexn-9yWTrDaEZ02NwmDLKTyqFm7q2JCej6vUIwOy5DBEBUbysneyU1zo-ocdH3kvMX7H2X_Vd9V1l5s9yMw~~&file_name=2022_333+%2b+334_24-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_333 + 334_24-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk1zexn-9yWTrDaEZ02NwmC3MpimCQ7wRYusPynIqo9mBXxJZQRR5R7vnIfImkwhV1jfCzngBRJBj0F5cz0Oi_w~~&file_name=2022_333+%2b+334_24-2022-TT-BTC.doc",
+      "path": "raw/congbao/37060/2022_333---334_24-2022-TT-BTC.doc",
+      "sha256": "4597cd8bb868f6dcdae5413981c8bc91c80ca66eae18274b438c48739f2c8cdf",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

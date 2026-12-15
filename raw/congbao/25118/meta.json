@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25118",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-bnnptnt-25118.htm",
+  "fetched_at": "2026-12-14T08:29:12.990969165Z",
+  "page_sha256": "6b1f89c924fd497a9d545a4df4e14748ee1d317b8f9fd8afd930cc35f6bf3ab9",
+  "attrs": {
+    "Công báo": "879 + 880",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2017",
+    "Ngày hiệu lực": "25/12/2017",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "20/2017/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn thực hiện Nghị định số 39/2017/NĐ-CP ngày 04 tháng 4 năm 2017 của Chính phủ về quản lý thức ăn chăn nuôi, thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/879-880-25115.htm",
+  "cong_bao_title": "Công báo số 879 + 880 ngày 2017-12-07",
+  "files": [
+    {
+      "name": "2017_879 + 880_20-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE0y7ESl80SSRIoYRcM6JmdXz94L1j_I9MLvOyA5GbTzqRUJMX71U6NFh3FdnZySuoqnc2G7vf8la62F-ID6eEA~~&file_name=2017_879+%2b+880_20-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2017_879 + 880_20-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE0y7ESl80SSRIoYRcM6JmUimGyD_0CNIaPSo7gBP_Q9uqg0OeTcbn6G3c1kEtXb7ZkeE2AICpAbq4hPcc9qHEw~~&file_name=2017_879+%2b+880_20-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/25118/2017_879---880_20-2017-TT-BNNPTNT.doc",
+      "sha256": "b24d76ff5780ca2aaf9a11dbe88793ee81f35b7d7769eee85eb1134a7ca5d2a0",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

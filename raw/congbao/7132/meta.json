@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7132",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-216-2010-tt-btc-7132.htm",
+  "fetched_at": "2026-12-14T14:35:49.728098970Z",
+  "page_sha256": "fa0c70bd7baf5c3ca38d32f6dec00992060b16c5ff87b883c640ec8279772a84",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "216/2010/TT-BTC",
+    "Trích yếu": "về việc ban hành Danh mục các mặt hàng nguyên liệu sản xuất thức ăn chăn nuôi, thức ăn chăn nuôi, phân bón và thuốc trừ sâu được tạm thời điều chỉnh thời hạn nộp thuế giá trị gia tăng khâu nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-7128.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2011-01-20",
+  "files": [
+    {
+      "name": "2011_63 + 64-216_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRELqfe3bGzNz65BG9o-a3vnZKUgdhCbqwMGJYClU68zsSYXG-WGKeza54jA0ObeAc&file_name=2011_63+%2b+64-216_2010_TT-BTC.pdf",
+      "path": "raw/congbao/7132/2011_63---64-216_2010_TT-BTC.pdf",
+      "sha256": "27c5aeb3ee163fddae5e6f9de10e38a5f27a8f25b70aede627b89e5e6db3a1ef",
+      "bytes": 335173,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29690",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2019-tt-bgddt-29690.htm",
+  "fetched_at": "2026-12-14T07:26:43.362140866Z",
+  "page_sha256": "d592bbec81248e288b19ccd50d99a8c051b1b5c8dc5cbfc909e871ff2779eb03",
+  "attrs": {
+    "Công báo": "777 + 778",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2019",
+    "Ngày hiệu lực": "12/10/2019",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "12/2019/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng thường xuyên giáo viên mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/777-778-29689.htm",
+  "cong_bao_title": "Công báo số 777 + 778 ngày 2019-09-27",
+  "files": [
+    {
+      "name": "2019_777 + 778_12-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgUagIF7SRySyzOw7EK3o6R8ciqV6QiyC0PmpbapbrwSUVD4ztqhsCT8e3gtvb_QJjLGHRsXdQ3G1RJOerlx1vw~~&file_name=2019_777+%2b+778_12-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_777 + 778_12-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgUagIF7SRySyzOw7EK3o6SVq8fi8-T66f3h1HSuiOFMqbwzBEwkJrYoOHDjR9ayiRiUS2x0XxDMxnUxz0c_d_Q~~&file_name=2019_777+%2b+778_12-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/29690/2019_777---778_12-2019-TT-BGDĐT.doc",
+      "sha256": "a3463a85276b07424165eaa7f856464f534f816443807483078acefebc6ecc8e",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7728",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2010-tt-bct-7728.htm",
+  "fetched_at": "2026-12-14T12:50:24.317604195Z",
+  "page_sha256": "76e28acf8f95dadbc2158c3d06d22832af3e4315034c4652b3e77febb47d4be3",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2010",
+    "Ngày hiệu lực": "30/12/2010",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "35/2010/TT-BCT",
+    "Trích yếu": "quy định về việc tổ chức bình chọn sản phẩm công nghiệp nông thôn tiêu biểu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-7723.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2011-02-22",
+  "files": [
+    {
+      "name": "2011_101 + 102-35_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc35hW7ZtPQZKEQOKlTLMOIXksBt5hL5gtxstcwt1TWLWy69I8g8u039AT3W8tA71&file_name=2011_101+%2b+102-35_2010_TT-BCT.pdf",
+      "path": "raw/congbao/7728/2011_101---102-35_2010_TT-BCT.pdf",
+      "sha256": "a21ffca6e1bc7e7bf5b39a2a05c0fb62e989d462cb101a2820f5d508a5a16098",
+      "bytes": 1244135,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

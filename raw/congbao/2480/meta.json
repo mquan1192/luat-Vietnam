@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2480",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-128-2010-tt-btc-2480.htm",
+  "fetched_at": "2026-12-14T13:19:11.568867672Z",
+  "page_sha256": "5b7c9988a28d7d5968dbdc2e61bf8842e596af9a742eeef8a2b599dece3008fb",
+  "attrs": {
+    "Công báo": "554 + 555",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2010",
+    "Ngày hiệu lực": "10/10/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "128/2010/TT-BTC",
+    "Trích yếu": "về việc tạm thời điều chỉnh thời hạn nộp thuế giá trị gia tăng đối với nguyên liệu sản xuất thức ăn chăn nuôi, thức ăn chăn nuôi, phân bón và thuốc trừ sâu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/554-555-2475.htm",
+  "cong_bao_title": "Công báo số 554 + 555 ngày 2010-09-15",
+  "files": [
+    {
+      "name": "2010_554 + 555-128_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqYqJY8njLy9FZuTjJPKk7CijXeLO8OCEdpwXCgHBcFn9MvJgrFyIkUdTWQpqt2X4&file_name=2010_554+%2b+555-128_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2480/2010_554---555-128_2010_TT-BTC.pdf",
+      "sha256": "de9d3b1585ce28d105ef4aa55c6f50a9a7f054eb8731272145caf3ac3b21e23b",
+      "bytes": 264914,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

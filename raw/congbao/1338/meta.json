@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1338",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-210-2010-tt-btc-1338.htm",
+  "fetched_at": "2026-12-14T08:37:56.325620386Z",
+  "page_sha256": "4a46bd37763e968b69b59b60db013b97c715efcf75721f0d117dea9f96777f97",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2010",
+    "Ngày hiệu lực": "03/02/2011",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "210/2010/TT-BTC",
+    "Trích yếu": "quy định việc quyết toán vốn đầu tư xây dựng cơ bản thuộc nguồn vốn ngân sách nhà nước theo niên độ ngân sách hàng năm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-6927.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2011-01-13",
+  "files": [
+    {
+      "name": "2011_51 + 52-210_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWE3r1YmkCudUPJePBT06elowzXquqD30-Gd2eh-CzKW6ogq0-PkgICn084i4Xc2x&file_name=2011_51+%2b+52-210_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1338/2011_51---52-210_2010_TT-BTC.pdf",
+      "sha256": "b7245164dae7eb6ea5ed882116a0c844cd9fbfad49c7bf979f2403fbeee3e4c3",
+      "bytes": 690813,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

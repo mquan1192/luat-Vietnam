@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12249",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2014-tt-bca-a81-12249.htm",
+  "fetched_at": "2026-12-14T12:53:51.890980100Z",
+  "page_sha256": "40107de8064fc745926d7f4a453fc67811b97bee7b3fb990bd4e6e971d1d995e",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/07/2014",
+    "Ngày hiệu lực": "09/09/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "32/2014/TT-BCA-A81",
+    "Trích yếu": "quy định danh mục bí mật nhà nước độ Mật của Hội Nông dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-12247.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2014-08-12",
+  "files": [
+    {
+      "name": "2014_751 + 752-32_2014_TT-BCA-A81.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7c0_TmCuowB7cysSn7B5gpZuamyv-QPvyQrl8mJ9FO0Dw-9cWqWwREF2g8_u26nC5tcfq2HmpqHO_rAROuS4Tw~~&file_name=2014_751+%2b+752-32_2014_TT-BCA-A81.pdf",
+      "path": "raw/congbao/12249/2014_751---752-32_2014_TT-BCA-A81.pdf",
+      "sha256": "792869dcd3135623ebd869eefdf67543e1d29557f9fa4f1f9522e9e0b87db197",
+      "bytes": 325482,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

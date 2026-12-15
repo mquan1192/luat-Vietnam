@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11138",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2011-tt-bgddt-11138.htm",
+  "fetched_at": "2026-12-14T14:08:20.741691822Z",
+  "page_sha256": "ef9a66d2cbaea6e8ca02a78e0e5c80eb336b83bb7d3a99780fd97b18c3cd83f0",
+  "attrs": {
+    "Công báo": "379 + 380",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2011",
+    "Ngày hiệu lực": "25/07/2011",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "23/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về tiêu chuẩn đánh giá chất lượng chương trình giáo dục sư phạm kỹ thuật công nghiệp trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/379-380-11137.htm",
+  "cong_bao_title": "Công báo số 379 + 380 ngày 2011-06-26",
+  "files": [
+    {
+      "name": "2011_379 + 380-23_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2rPpkoaiEcJHfc8t9uBjURe2C-zIPBflm756RJa6Z_owWN8wBUBHoQkCsK6uMIRN1z9bvkORM2VcnBoLnxPwIg~~&file_name=2011_379+%2b+380-23_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/11138/2011_379---380-23_2011_TT-BGDĐT.pdf",
+      "sha256": "c78b4d826abb1f6fb5530e52b767d54926b3d3f9fb9d32452a4eb53b4b646012",
+      "bytes": 334027,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

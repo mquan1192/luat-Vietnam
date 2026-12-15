@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5263",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2015-tt-btc-5263.htm",
+  "fetched_at": "2026-12-14T11:49:01.302618672Z",
+  "page_sha256": "c0857165685eb36526e8e3e4862bf19366d365906a51d9f113079fc940711b0e",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2015",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "01/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn đăng ký giao dịch chứng khoán của các công ty đại chúng chưa niêm yết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-5255.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2015-02-01",
+  "files": [
+    {
+      "name": "2015_177 + 178-01_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW8f82AdnUl4wiNSBvVGnq10nKNdlyj2iDSnKRdfpKcgHIuYe3C9hp9u3BMllMep8&file_name=2015_177+%2b+178-01_2015_TT-BTC.pdf",
+      "path": "raw/congbao/5263/2015_177---178-01_2015_TT-BTC.pdf",
+      "sha256": "68a007dd0953c47e48a6194f1284dce32b0a021980aeaa541f6a11909168ef6a",
+      "bytes": 341696,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

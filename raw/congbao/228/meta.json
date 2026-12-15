@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "228",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2011-tt-btttt-228.htm",
+  "fetched_at": "2026-12-14T12:33:35.164328464Z",
+  "page_sha256": "5bbf0920460be9a978e9f2014587a9de9b094654e5c817b94b66033133daeb0c",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "25/2011/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn các hoạt động về tổ chức lễ phát hành đặc biệt tem bưu chính Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-12775.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2011-10-16",
+  "files": [
+    {
+      "name": "2011_527 + 528-25_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7Tbj8m-K47q41gaVF-slzsRLQQfAAqW4vDExzPZliZN8UFhzscbr9jx2A-LTscLn&file_name=2011_527+%2b+528-25_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/228/2011_527---528-25_2011_TT-BTTTT.pdf",
+      "sha256": "dc22b2e03b16bdb4eb3cfa9bf3b5034b7d23134016dfd1135696718eb5199570",
+      "bytes": 257935,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

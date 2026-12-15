@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-btttt-15193.htm",
+  "fetched_at": "2026-12-14T13:52:46.330103757Z",
+  "page_sha256": "a60f8c85e3879d08c2399109d68f0f9525de2d62d029dd96c75eba5d0cfc3808",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/03/2012",
+    "Ngày hiệu lực": "01/05/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "02/2012/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết về cung ứng và sử dụng dịch vụ bưu chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-15188.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2012-03-31",
+  "files": [
+    {
+      "name": "2012_275 + 276-02_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0UJK3StkHFaFADbdkupeBwknGolElqnp7MZ0HdSqIRfVtrPCRoeWXbNek_Tg-Nyvx1ugYno5J6s8r5cQg5D-uA~~&file_name=2012_275+%2b+276-02_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/15193/2012_275---276-02_2012_TT-BTTTT.pdf",
+      "sha256": "d90f83e106b4485490a18619f7746c1209c06a434282f32ec7c945a4ff727e50",
+      "bytes": 247676,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

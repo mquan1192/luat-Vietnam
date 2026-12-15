@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470571",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2026-tt-bct-470571.htm",
+  "fetched_at": "2026-12-14T04:15:09.686917946Z",
+  "page_sha256": "db8cb2572040d2e8d473d5553a256f47f9bd20beb692bac1cc835f2de28b2d70",
+  "attrs": {
+    "Công báo": "536",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2026",
+    "Ngày hiệu lực": "15/09/2026",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "60/2026/TT-BCT",
+    "Trích yếu": "Quy định về giao nộp, thu nhận, cung cấp, khai thác, sử dụng thông tin, dữ liệu địa chất, khoáng sản"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/536-47506.htm",
+  "cong_bao_title": "Công báo số 536 ngày 2026-10-06",
+  "files": [
+    {
+      "name": "2026_536_60/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4s-FkDYlPA5vQ2hSTouNWtcxRi7M4Re8kgYwBqTtQotGgyBWTRorgucljJQSC9X7Utbt7HOY-DOA9P0t8iPWsA~~&file_name=2026_536_60%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/470571/2026_536_60-2026-TT-BCT.docx",
+      "sha256": "648da1925e707bd9e11cbc9306b8aa7a9217053cd62fc82fb730d3b777b0bd21",
+      "bytes": 146243,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_536_60/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw4s-FkDYlPA5vQ2hSTouNWrGpke9N94wc2-VQ8Di7QKkUc9Kuj6kFVv6z9LOabsJusk7kXk8tRIMfInZTwr82tQ~~&file_name=2026_536_60%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

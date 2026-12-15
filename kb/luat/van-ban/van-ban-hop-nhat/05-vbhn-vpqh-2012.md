@@ -7,6 +7,8 @@ ngay_ban_hanh: 2012-09-13
 ngay_hieu_luc: 2012-09-13
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-16808.htm
 fetched_at: 2026-12-13T06:07:10.451204085+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 05/VBHN-VPQH: hợp nhất Luật Thi đua, khen thưởng.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:07:10.451204085+00:00
 | Ngày hiệu lực | 13/09/2012 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Thi đua, khen thưởng. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

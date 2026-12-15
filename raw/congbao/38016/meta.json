@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38016",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2022-tt-nhnn-38016.htm",
+  "fetched_at": "2026-12-14T06:06:18.971250116Z",
+  "page_sha256": "9a708880c0f3b44ce4adcf784edcd71e04bb4d377732225a824c1f897c39d655",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2022",
+    "Ngày hiệu lực": "01/04/2023",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "11/2022/TT-NHNN",
+    "Trích yếu": "quy định về bảo lãnh ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-38011.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2022-10-16",
+  "files": [
+    {
+      "name": "2022_775 + 776_11-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2gEGEG8a19lyEiTdhdATrVhPhaFCOnbmXMgS1zl4-PmA8b4ARKuiOe8qNfyzj6l8Jhl7yF0El_G8OD3n_SWS7w~~&file_name=2022_775+%2b+776_11-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_775 + 776_11-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2gEGEG8a19lyEiTdhdATrQNXyi_HWCxobqeGlI7dM5cWBj-vZcgazLO-DEZrUo4ytuiQgOjvWHwmJkTflY6BwA~~&file_name=2022_775+%2b+776_11-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38016/2022_775---776_11-2022-TT-NHNN.doc",
+      "sha256": "d755e0c9c92e40e5eb30ddcc70b8be369b91881836fd49aaf7372e7e1ccf50aa",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

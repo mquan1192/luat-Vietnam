@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19503",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-05-2016-ttlt-bkhcn-bkhdt-19503.htm",
+  "fetched_at": "2026-12-14T14:51:01.932787281Z",
+  "page_sha256": "e779442d5b7157496e185bc03aa603a8e811825240aa4b8e0b5e47f2b85bd6e2",
+  "attrs": {
+    "Công báo": "301 + 302",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ - BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "05/04/2016",
+    "Ngày hiệu lực": "20/05/2016",
+    "Người ký": "NGUYỄN QUÂN - BÙI QUANG VINH",
+    "Số, ký hiệu": "05/2016/TTLT-BKHCN-BKHĐT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn xử lý đối với trường hợp tên doanh nghiệp xâm phạm quyền sở hữu công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-19502.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2016-04-27",
+  "files": [
+    {
+      "name": "05_2016_TTLT-BKHCN-BKHĐT(14017).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhbYraM2UnJ7fBkyQCu6DYIMRWMtHPdp6yQ3E53X3VleDZ8Ot0Rpz_z4okbM7VyTfkGBGYO04FrKw7zIg5at_8g~~&file_name=05_2016_TTLT-BKHCN-BKH%c4%90T(14017).pdf",
+      "path": "raw/congbao/19503/05_2016_TTLT-BKHCN-BKHĐT-14017-.pdf",
+      "sha256": "2edc10905475c905123577560a8e991eacb990516d9dad928fe29b77d20aa7ca",
+      "bytes": 315802,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

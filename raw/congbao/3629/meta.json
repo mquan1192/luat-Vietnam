@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3629",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2013-tt-btttt-3629.htm",
+  "fetched_at": "2026-12-14T13:31:21.422374989Z",
+  "page_sha256": "4d17abc9df98c466330c7c111489bd0a8b2c6d28160d2017b5fd78d27477584b",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/03/2013",
+    "Ngày hiệu lực": "01/05/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "06/2013/TT-BTTTT",
+    "Trích yếu": "quy định chế độ báo cáo định kỳ về tình hình ứng dụng công nghệ thông tin của cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-3622.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2013-03-29",
+  "files": [
+    {
+      "name": "2013_177 + 178-06_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRMQD-nVYkQ0VrRjh0kf_eAXCFI7VbiEfV0JQEae6kVmYHc-us9Hw6mMrVFTnDIePbETdnHObM7scyKnpCytcwA~~&file_name=2013_177+%2b+178-06_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/3629/2013_177---178-06_2013_TT-BTTTT.pdf",
+      "sha256": "26920bd66d657acd8f57a3e0526129d5ab1c4611bed88459322dd1b642d84e7f",
+      "bytes": 928387,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

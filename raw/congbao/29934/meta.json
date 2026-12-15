@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29934",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2019-tt-bnnptnt-29934.htm",
+  "fetched_at": "2026-12-14T07:23:35.095437210Z",
+  "page_sha256": "0e8ef0b7a82fb1f26f4190120858fdd74c7b87d46ac20da4c81daec40588632c",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "13/2019/TT-BNNPTNT",
+    "Trích yếu": "quy định về trồng rừng thay thế khi chuyển mục đích sử dụng rừng sang mục đích khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-29931.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2019-11-18",
+  "files": [
+    {
+      "name": "2019_901 + 902_13-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrUASmvcXgu2YP810jArh1SrZcyoxOUWU57MTNSf00Yaac80JS6SURhaMsrBPgbVOi_nw1Ln0v9q31Hy032kpaQ~~&file_name=2019_901+%2b+902_13-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_901 + 902_13-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrUASmvcXgu2YP810jArh1doUNZb6RXuEZtaKOiLbNGnjRU9gjxaTXdG6ZJ_UhhHuvEK6hBTqV7MGVj005lmOmA~~&file_name=2019_901+%2b+902_13-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/29934/2019_901---902_13-2019-TT-BNNPTNT.doc",
+      "sha256": "147e2e455effd4489f9960ed4d51b91a03ac93c2552c139825703651e873a15f",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

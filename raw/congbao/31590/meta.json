@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "31590",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2020-tt-btp-31590.htm",
+  "fetched_at": "2026-12-14T07:06:28.066952904Z",
+  "page_sha256": "8e182a230ee7305a09a461c50c2ad010371dd4c1d52b7551fa37deb291715a48",
+  "attrs": {
+    "Công báo": "679 + 680 , 681 + 682",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/05/2020",
+    "Ngày hiệu lực": "16/07/2020",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "04/2020/TT-BTP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật hộ tịch và Nghị định số 123/2015/NĐ-CP ngày 15 tháng 11 năm 2015 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật hộ tịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/679-680-31589.htm",
+  "cong_bao_title": "Công báo số 679 + 680 ngày 2020-07-15",
+  "files": [
+    {
+      "name": "2020_679 + 680_04-2020-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLyR3CMct_W-NSg6F-zipK-YLU3Om4BmUjUc3MDOCtZNXX_f2wh7a7HgWzOe9HUtSgZfd5ZBIL_xlNsyXaJPzkQ~~&file_name=2020_679+%2b+680_04-2020-TT-BTP.pdf"
+    },
+    {
+      "name": "2020_679 + 680_04-2020-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLyR3CMct_W-NSg6F-zipK4O6wlPiYyU2eVMf6Nm4vIICeD4XB36-LwFiA4MMBRd3HMra3hqx3CR8og9fsYckTw~~&file_name=2020_679+%2b+680_04-2020-TT-BTP.doc",
+      "path": "raw/congbao/31590/2020_679---680_04-2020-TT-BTP.doc",
+      "sha256": "f4fb4aaaf7cd39f3632353134bd3d60d80f61b126fb19a7d60356158c0a07285",
+      "bytes": 18035712,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_681 + 682_04-2020-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLyR3CMct_W-NSg6F-zipK_5T0OdYXeFUurYaLpIyfRHMwWJo4BHZwZplWc_eAjUFxIG2UiOIwWJGDemXeqXftg~~&file_name=2020_681+%2b+682_04-2020-TT-BTP.pdf"
+    },
+    {
+      "name": "2020_681 + 682_04-2020-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLyR3CMct_W-NSg6F-zipK2iSDu4rnS664nN90YHX_4xjyIVXR2J0NUn4ISa7wgzHH3fqh7yjMrRsYQUOPAvZYg~~&file_name=2020_681+%2b+682_04-2020-TT-BTP.doc",
+      "path": "raw/congbao/31590/2020_681---682_04-2020-TT-BTP.doc",
+      "sha256": "2a6da9fc155ec3572dfea33985c5cfc84843fdef7788c5c1d793583fdaff617f",
+      "bytes": 1496064,
+      "content_type": "application/msword"
+    }
+  ]
+}

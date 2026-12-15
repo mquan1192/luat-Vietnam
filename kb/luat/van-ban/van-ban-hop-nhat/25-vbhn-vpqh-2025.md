@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-02-26
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-25-vbhn-vpqh-44457.htm
 fetched_at: 2026-12-13T05:49:15.592592542+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 25/VBHN-VPQH: hợp nhất Luật Kế toán.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:49:15.592592542+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Kế toán. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28371",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-132-2018-tt-btc-28371.htm",
+  "fetched_at": "2026-12-14T07:38:49.434868346Z",
+  "page_sha256": "009f86204c6a79a39f39198b6527c2dba7a399bfe3f2a134c3f0ba74236b6990",
+  "attrs": {
+    "Công báo": "191 + 192",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "132/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn Chế độ kế toán cho doanh nghiệp siêu nhỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/191-192-28370.htm",
+  "cong_bao_title": "Công báo số 191 + 192 ngày 2019-02-15",
+  "files": [
+    {
+      "name": "2019_191 + 192_132-2018-TT-BTC..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC-7i95wPOB5vWaEr6JpShoRtBCFrCYIYgly1dr9fR9EIAnh8-YWNXOw4_8J0LKEJM3izPH7zQbQ2pmfptTQQBQ~~&file_name=2019_191+%2b+192_132-2018-TT-BTC..pdf"
+    },
+    {
+      "name": "2019_191 + 192_132-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC-7i95wPOB5vWaEr6JpShtTI1kxlvIcZnF3-TpNm82ser0YLr6mbBUheBwrocedJqvskPMvcPB8OpdTolYWlVw~~&file_name=2019_191+%2b+192_132-2018-TT-BTC.doc",
+      "path": "raw/congbao/28371/2019_191---192_132-2018-TT-BTC.doc",
+      "sha256": "b42c6e425ff8b9a882d84f17a6741b81e7c0e679a6a1233fb80450c91ddb6ada",
+      "bytes": 1605632,
+      "content_type": "application/msword"
+    }
+  ]
+}

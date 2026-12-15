@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469920",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-102-2026-tt-bca-469920.htm",
+  "fetched_at": "2026-12-14T04:24:41.087411422Z",
+  "page_sha256": "e6053aadd2582f57f2e2b166b2a30c695c1342c603c851f368f7d538fff1ae5e",
+  "attrs": {
+    "Công báo": "392",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "102/2026/TT-BCA",
+    "Trích yếu": "Quy định về đầu tư, mua sắm trong Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/392-47312.htm",
+  "cong_bao_title": "Công báo số 392 ngày 2026-07-13",
+  "files": [
+    {
+      "name": "2026_392_102/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFbNEe4ULDc5xjFZue7f3YstW9qZKBv44_eVpLEMgHor-V3eS3zksueC2CWOz9_zLvqn_G3qM6i5YQRodwhUBPA~~&file_name=2026_392_102%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/469920/2026_392_102-2026-TT-BCA.docx",
+      "sha256": "0b6be682ff0f16c6fbdb4b106125e8a0cb197a7a8d477ddecfb677bcbe7c895e",
+      "bytes": 89338,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_392_102/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFbNEe4ULDc5xjFZue7f3Ynbqt8pkUk887ZFKVUZWv8haoX1hP4ylPTk8M5Nn3BKjN4_xObOSY0tYkvQdHxbDIQ~~&file_name=2026_392_102%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

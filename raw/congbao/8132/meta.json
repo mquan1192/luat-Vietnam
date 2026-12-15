@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8132",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2011-tt-byt-8132.htm",
+  "fetched_at": "2026-12-14T14:33:57.495822648Z",
+  "page_sha256": "e256e22377bd0871842b4862e8275bd8d10d0b94d5021524db7ae4a2ff814a52",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/01/2011",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "07/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn công tác điều dưỡng về chăm sóc người bệnh trong bệnh viện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-8122.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2011-03-06",
+  "files": [
+    {
+      "name": "2011_115 + 116-07_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7GU6E8atqhZKHimS4xiAHNO7KQ9TkuLKuRK1aqx5Pmx66BvMFX9MhcEMIdid-8MC&file_name=2011_115+%2b+116-07_2011_TT-BYT.pdf",
+      "path": "raw/congbao/8132/2011_115---116-07_2011_TT-BYT.pdf",
+      "sha256": "045c3092c54e1bdf9d0e10765884809ab55d30350d8bc155d5ca6bb93b8e56d4",
+      "bytes": 334912,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

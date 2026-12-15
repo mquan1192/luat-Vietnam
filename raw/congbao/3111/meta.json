@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2013-tt-bqp-3111.htm",
+  "fetched_at": "2026-12-14T13:32:16.421302919Z",
+  "page_sha256": "06ba8e76a1c57e10c8dadbabc69954d7ae25010a9a98580424b3b4cb4ea23dcf",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/02/2013",
+    "Ngày hiệu lực": "08/04/2013",
+    "Người ký": "THƯỢNG TƯỚNG ĐỖ BÁ TỴ",
+    "Số, ký hiệu": "19/2013/TT-BQP",
+    "Trích yếu": "quy định mẫu biểu đăng ký, quản lý, thống kê, báo cáo kết quả đăng ký, quản lý phương tiện kỹ thuật thuộc diện huy động bổ sung cho lực lượng thường trực của Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-3107.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2013-03-12",
+  "files": [
+    {
+      "name": "2013_147 + 148-19_2013_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREBJTdJ5n5LdsbbMe6sdfb1-hbBdVvflj2F31-wibFPptqepRFbZ8vala1xyJLwoQ&file_name=2013_147+%2b+148-19_2013_TT-BQP.pdf",
+      "path": "raw/congbao/3111/2013_147---148-19_2013_TT-BQP.pdf",
+      "sha256": "a51283ac5fc8d98a42b6592269bea33c7c5045f20044cf6c1be72b54be62c9c0",
+      "bytes": 810303,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29765",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2019-tt-bnv-29765.htm",
+  "fetched_at": "2026-12-14T07:24:56.156161363Z",
+  "page_sha256": "2561ff4174a228a9153315c5324ac2385f712b3773ef6c5974cff0d9c25a0def",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2019",
+    "Ngày hiệu lực": "15/11/2019",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "11/2019/TT-BNV",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nội vụ ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-29763.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2019-10-12",
+  "files": [
+    {
+      "name": "2019_819 + 820_11-2019-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU6KWVhTRRd5Fr-gEFBkqatQYigB4vy-4bpmqoRXdKc7rba7eWiZRY63y0vMdzf03g38AuzsPVLheD6pPjnCPGA~~&file_name=2019_819+%2b+820_11-2019-TT-BNV.pdf"
+    },
+    {
+      "name": "2019_819 + 820_11-2019-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU6KWVhTRRd5Fr-gEFBkqaqyFDLg8aHETDuQU2gmzCzDi4n1wfWdzqs3yBolBfF0ENY9qXqZ79-uYIXUzQvNvEw~~&file_name=2019_819+%2b+820_11-2019-TT-BNV.doc",
+      "path": "raw/congbao/29765/2019_819---820_11-2019-TT-BNV.doc",
+      "sha256": "d98f7f9dff39ce36ca8aeff0d2e882bea0a5a0e0c684295bff39f8c763bdc3de",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

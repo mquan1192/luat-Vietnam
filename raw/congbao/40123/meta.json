@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40123",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2023-tt-bxd-40123.htm",
+  "fetched_at": "2026-12-14T05:48:09.555129628Z",
+  "page_sha256": "38d90bafa4e04639a9fdd266352a9a25d716d02537bfdf394cfb5ae727c41fc1",
+  "attrs": {
+    "Công báo": "1029 + 1030",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/09/2023",
+    "Ngày hiệu lực": "10/11/2023",
+    "Người ký": "Nguyễn Tường Văn",
+    "Số, ký hiệu": "06/2023/TT-BXD",
+    "Trích yếu": "hướng dẫn một số nội dung về chương trình phát triển đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1029-1030-40121.htm",
+  "cong_bao_title": "Công báo số 1029 + 1030 ngày 2023-09-28",
+  "files": [
+    {
+      "name": "2023_1029 + 1030_06-2023-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR06NKVXPF7kEb09Akt0eYPwaev24tGCkjubqfdDucwrevLi3KWOkD4gr6t4nDFfl1xkV6jNH1L6nYyPv6rqPYnQ~~&file_name=2023_1029+%2b+1030_06-2023-TT-BXD.pdf"
+    },
+    {
+      "name": "2023_1029 + 1030_06-2023-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR06NKVXPF7kEb09Akt0eYP5eqkljHgDWle6GZokrK3KxmgB1q21XAJPjSi88MFQ3CR08i6xr5Gz4PvRqZfEQFUg~~&file_name=2023_1029+%2b+1030_06-2023-TT-BXD.doc",
+      "path": "raw/congbao/40123/2023_1029---1030_06-2023-TT-BXD.doc",
+      "sha256": "6f3b8dcb077225a422d474f24a7db448a19eb43a6c73992e704eb614e981a4a6",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

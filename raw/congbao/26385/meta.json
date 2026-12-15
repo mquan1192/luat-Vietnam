@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26385",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2018-tt-bct-26385.htm",
+  "fetched_at": "2026-12-14T08:05:29.745229667Z",
+  "page_sha256": "86f559e9969194174cc2f4c879987e148a1f99de144b53911faa014c1e66996b",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/04/2018",
+    "Ngày hiệu lực": "15/06/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "06/2018/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số nội dung về các biện pháp phòng vệ thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-26384.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2018-05-20",
+  "files": [
+    {
+      "name": "2018_599 + 600_06-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-QsM0GsZEuSrEziS-QooMUkHmhzl5X-0j9KXGNe6Xwluv-hFc6rsqPrR5q9-Iwyg-We3gvVNgyzzsJoSwxwJKw~~&file_name=2018_599+%2b+600_06-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_599 + 600_06-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-QsM0GsZEuSrEziS-QooMQLdK-6uNGuLXuJxknjEwWfS9XSifMX1IiXe5V1aUBn7b-VQLkryIu_GFV8qubDvdA~~&file_name=2018_599+%2b+600_06-2018-TT-BCT.doc",
+      "path": "raw/congbao/26385/2018_599---600_06-2018-TT-BCT.doc",
+      "sha256": "9c34a4d392dea9b2cf5c95629e9a4661d5499f25c213c76da31f282affaa20e1",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

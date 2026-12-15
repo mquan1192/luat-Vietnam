@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44059",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2025-tt-btc-44059.htm",
+  "fetched_at": "2026-12-14T05:08:14.125765290Z",
+  "page_sha256": "28d21a3e1b31f11a37a1adf6e0cd9f1c32bb5e1fb6684b9fdaee5806d8d178d2",
+  "attrs": {
+    "Công báo": "303 + 304",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2025",
+    "Ngày hiệu lực": "10/03/2025",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "06/2025/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư của Bộ trưởng Bộ Tài chính quy định về phí, lệ phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/303-304-44058.htm",
+  "cong_bao_title": "Công báo số 303 + 304 ngày 2025-02-10",
+  "files": [
+    {
+      "name": "2025_303 + 304_06-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnZHQjbK6_u5AeTMBrA7FqNmp8R9OUr9jycpFvpVhj2i5KPKiPCcXHbTRxHf3Dn0vcXGFYo4SVv-MHwh_1jMSAQ~~&file_name=2025_303+%2b+304_06-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_303 + 304_06-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnZHQjbK6_u5AeTMBrA7FqFn9foYzOLGPH55ssZBEQok91KhFmRlLVHeYkcrHZ08Uk73BHGvitva4_RKNbDifrg~~&file_name=2025_303+%2b+304_06-2025-TT-BTC.doc",
+      "path": "raw/congbao/44059/2025_303---304_06-2025-TT-BTC.doc",
+      "sha256": "61072fc7767ae109a25df676c3c03671c234e381e300a8b936872e755bc25580",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

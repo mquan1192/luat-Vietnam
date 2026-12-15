@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29667",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2019-tt-byt-29667.htm",
+  "fetched_at": "2026-12-14T07:26:20.038663671Z",
+  "page_sha256": "96bf9b4d67111f9e525d2861cf70efccc278bdbf6391e41c5c11bb0a49e3501e",
+  "attrs": {
+    "Công báo": "771 + 772",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2019",
+    "Ngày hiệu lực": "16/10/2019",
+    "Người ký": "TRƯƠNG QUỐC CƯỜNG",
+    "Số, ký hiệu": "25/2019/TT-BYT",
+    "Trích yếu": "quy định truy xuất nguồn gốc sản phẩm thực phẩm thuộc lĩnh vực quản lý của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/771-772-29666.htm",
+  "cong_bao_title": "Công báo số 771 + 772 ngày 2019-09-24",
+  "files": [
+    {
+      "name": "2019_771 + 772_25-2019-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRZfEt6IfktjtNiARUsQMJEPWHPY50neNJM3q2eL95WHXh1jGou7YXpC9err4xfGK7LARd97mhhlOmddyKqy54w~~&file_name=2019_771+%2b+772_25-2019-TT-BYT.pdf"
+    },
+    {
+      "name": "2019_771 + 772_25-2019-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRZfEt6IfktjtNiARUsQMJD1na-uRa-_Lj6M_VOxWBBhoDJPVZuNjnd0PsTfIX4jNQtvsZ6a9hPRNu7edKnLIbQ~~&file_name=2019_771+%2b+772_25-2019-TT-BYT.doc",
+      "path": "raw/congbao/29667/2019_771---772_25-2019-TT-BYT.doc",
+      "sha256": "780404d4c927f04ec62ea707b21c05a00dfff21fac51d95eef7c2f0e1a100e37",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

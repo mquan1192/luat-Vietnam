@@ -432,5 +432,26 @@
         "2. Phòng, chống tham nhũng, lãng phí, tiêu cực."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "134/2021/NĐ-CP",
+      "id": "congbao-36435"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "36/2018/QH14",
+      "id": "congbao-27808"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "59/2019/NĐ-CP",
+      "id": "congbao-29202"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

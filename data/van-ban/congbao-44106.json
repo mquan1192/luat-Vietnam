@@ -152,5 +152,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "48/2019/QH14",
+      "id": "congbao-30243"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "72/2020/NĐ-CP",
+      "id": "congbao-31579"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

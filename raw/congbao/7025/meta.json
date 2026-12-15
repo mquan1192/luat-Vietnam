@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7025",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2013-tt-bgddt-7025.htm",
+  "fetched_at": "2026-12-14T13:03:58.758130395Z",
+  "page_sha256": "7d262a1c16d17f61052af25ff62bf9bb1c2cd2f5d9c6987ee25eb1999a7d7438",
+  "attrs": {
+    "Công báo": "451 + 452",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2013",
+    "Ngày hiệu lực": "30/08/2013",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "25/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của Hội đồng Chức danh giáo sư nhà nước, các Hội đồng Chức danh giáo sư ngành, liên ngành và Hội đồng Chức danh giáo sư cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-7020.htm",
+  "cong_bao_title": "Công báo số 451 + 452 ngày 2013-08-02",
+  "files": [
+    {
+      "name": "2013_451 + 452-25_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzNvbddaHa2WV0H43xG_I4C8KXdlfbknWbGAUrXsbmneTPyMsMK8jEIwECj68F4gFZUMUuSHFY2R_kSFbBlvphg~~&file_name=2013_451+%2b+452-25_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/7025/2013_451---452-25_2013_TT-BGDĐT.pdf",
+      "sha256": "d97a404ee096d39ffcc9afb545677ad1e71506b883ac492a43ce252f8c33dec5",
+      "bytes": 378696,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

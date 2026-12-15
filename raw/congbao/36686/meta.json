@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36686",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-bgddt-36686.htm",
+  "fetched_at": "2026-12-14T06:20:21.968057171Z",
+  "page_sha256": "cb13f9aaabdd018ac7a14332fe9945358fda7b0b09b2b14d0b61ddef5067b71e",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/01/2022",
+    "Ngày hiệu lực": "01/03/2022",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "01/2022/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình đào tạo nghiệp vụ tư vấn du học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-36684.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2022-02-01",
+  "files": [
+    {
+      "name": "2022_183 + 184_01-2022-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUD8iMXem2FlVN_AlkF68GISkNgJU5VV_UrLSb161hrO3UITKNDzC6K9yWYtk-LXflnLlKXaQ0w3UcnbcwDYFNA~~&file_name=2022_183+%2b+184_01-2022-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_183 + 184_01-2022-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUD8iMXem2FlVN_AlkF68GFA_KsaDGhpJUZw6JpAlwN94XSy9F4t1MOy0JnZsEy5xRxlL7Ri2by-uC7SiC5QPSQ~~&file_name=2022_183+%2b+184_01-2022-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/36686/2022_183---184_01-2022-TT-BGDĐT.doc",
+      "sha256": "b89ee6c4ac3340f06b7aa81f455e42cd67eecaa66f87d92a7f1fb34b54d07aae",
+      "bytes": 1785856,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "853",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2012-tt-bct-853.htm",
+  "fetched_at": "2026-12-14T11:20:00.345127256Z",
+  "page_sha256": "f983925ee0cb4a400a1ace437cae4a42b55ca2bed868584dcfda67b24594a50a",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "20/02/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "44/2012/TT-BCT",
+    "Trích yếu": "quy định Danh mục hàng công nghiệp nguy hiểm phải đóng gói trong quá trình vận chuyển và vận chuyển hàng công nghiệp nguy hiểm bằng phương tiện giao thông cơ giới đường bộ, đường sắt và đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-837.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2013-01-20",
+  "files": [
+    {
+      "name": "2013_33 + 34-44_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsXz0ZduViFkBDqvH9X9cQlRJlgyyEziDLfqt5494rd6Z_ReYW_PXy1ePBIoTQ-AR&file_name=2013_33+%2b+34-44_2012_TT-BCT.pdf",
+      "path": "raw/congbao/853/2013_33---34-44_2012_TT-BCT.pdf",
+      "sha256": "1e3e908b2e4d9fee773e2f1e8baae6e83b4c843b95380312d65de5ff7098fa4c",
+      "bytes": 741552,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

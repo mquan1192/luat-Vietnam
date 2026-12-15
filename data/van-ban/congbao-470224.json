@@ -209,5 +209,17 @@
         "3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "124/2025/QH15",
+      "id": "congbao-468685"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

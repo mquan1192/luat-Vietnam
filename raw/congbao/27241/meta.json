@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27241",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2018-tt-btc-27241.htm",
+  "fetched_at": "2026-12-14T07:59:11.540213260Z",
+  "page_sha256": "35a02316cfcd8e4e112ca9edcb9b68e42435620c55dfbf6572ee85beac9ffd66",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2018",
+    "Ngày hiệu lực": "15/09/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "64/2018/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 09/2016/TT-BTC ngày 18 tháng 01 năm 2016 của Bộ Tài chính quy định về quyết toán dự án hoàn thành thuộc nguồn vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-27236.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2018-09-16",
+  "files": [
+    {
+      "name": "2018_909 + 910_64-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjzflX7Ejc8wRYvkYghTP2ajE-N8VPQP-dQ4TG2LOnnAabXzSjkkCb_JL3CLT1_w2eGhF0DoI4H1J8vU5W2VMQA~~&file_name=2018_909+%2b+910_64-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_909 + 910_64-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHFaAjgzuP8kvQUrynpSiT2Mk_HE5iRwQ3VF2gBx_PGBhmD6I8OXtde4prQq9hu32XuX8EAeARH4oZqhrk27JMA~~&file_name=2018_909+%2b+910_64-2018-TT-BTC.doc",
+      "path": "raw/congbao/27241/2018_909---910_64-2018-TT-BTC.doc",
+      "sha256": "4acfc985c6bfe584dab92e3407dd1836889ce4146065e6dd9bc716a0d1572746",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33003",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-148-2020-tt-bca-33003.htm",
+  "fetched_at": "2026-12-14T06:45:01.355134850Z",
+  "page_sha256": "78b1528924b44882e62fe376bd38eda1a3434a1135e971b5b430d5dafea8381f",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "20/02/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "148/2020/TT-BCA",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 57/2015/TT-BCA ngày 26/10/2015 của Bộ trưởng Bộ Công an hướng dẫn về trang bị phương tiện phòng cháy và chữa cháy đối với phương tiện giao thông cơ giới đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-32999.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2021-01-27",
+  "files": [
+    {
+      "name": "2021_121 + 122_148-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB9H3PGcyN14vioFyWmP_TI6UGoBLAtKd7bewCY0ji96ObAJZMqIGBZ6uEn2w2iW_4S4q6AEWFBTGMkqkf2xlXQ~~&file_name=2021_121+%2b+122_148-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_121 + 122_148-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB9H3PGcyN14vioFyWmP_TJ3b2giNaWcbUlqM-b4mBw3mFrnFVbKsrOF-aISqN5T4oswHcPj15Rc7KpZblqq7UA~~&file_name=2021_121+%2b+122_148-2020-TT-BCA.doc",
+      "path": "raw/congbao/33003/2021_121---122_148-2020-TT-BCA.doc",
+      "sha256": "b6d4bce974edc48ce62f9be13837ba164b31f9dfa92f65a24e60f4eb38e0ccfd",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

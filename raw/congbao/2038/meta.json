@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2038",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2010-tt-btnmt-2038.htm",
+  "fetched_at": "2026-12-14T09:22:04.133461157Z",
+  "page_sha256": "b037eb446d2f6fe081cea644f42f8961e114ec74f840dfc8d50f400f1b9832e5",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2010",
+    "Ngày hiệu lực": "15/09/2010",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "14/2010/TT-BTNMT",
+    "Trích yếu": "quy định về quy trình dự báo lũ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-2032.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2010-08-25",
+  "files": [
+    {
+      "name": "2010_503 + 504-14_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU9SbWKCDBLHGIVrA9B0z7BJaUKhHxzefW9DkhFy1ZYCa-6oekrEVtA1AZdqFsZJ9&file_name=2010_503+%2b+504-14_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/2038/2010_503---504-14_2010_TT-BTNMT.pdf",
+      "sha256": "d9d1c3423bb817718aabc6284c4c3c68648e25f5f8869657905bdec938165312",
+      "bytes": 307748,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

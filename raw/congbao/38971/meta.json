@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38971",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2023-tt-btc-38971.htm",
+  "fetched_at": "2026-12-14T05:56:58.969140179Z",
+  "page_sha256": "96fc2bef7d746702e70b8058c54ecbf5d90148e9d49d65a83b98004e38045c34",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/02/2023",
+    "Ngày hiệu lực": "20/03/2023",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "07/2023/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định phương án cải tạo, phục hồi môi trường do cơ quan trung ương thực hiện thẩm định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-38969.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2023-02-28",
+  "files": [
+    {
+      "name": "2023_561 + 562_07-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVtLwIUEdICGXIS2MLCK17_6rlRyvgbrqXdyae8yi7kj5IdVfSro2e9ST2vQ3fwcCBfD9SlurkP6VTz2pRZJU4A~~&file_name=2023_561+%2b+562_07-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_561 + 562_07-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVtLwIUEdICGXIS2MLCK172rd5bp_-mC75R3LCDxgLwNeMnjcUqDotzTTPl4mkztNWJrVXgp_xo754N65rhUcNA~~&file_name=2023_561+%2b+562_07-2023-TT-BTC.doc",
+      "path": "raw/congbao/38971/2023_561---562_07-2023-TT-BTC.doc",
+      "sha256": "5365ea1aa5c9ee4c842f80d9ecdf43392932d29720e755da680cfb827cce3541",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

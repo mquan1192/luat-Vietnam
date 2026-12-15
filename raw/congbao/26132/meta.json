@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26132",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2018-tt-btc-26132.htm",
+  "fetched_at": "2026-12-14T08:08:33.325893037Z",
+  "page_sha256": "85d77e7435fa94e904e46d47666187c2583c111cff1a962186dfc0e3b5841110",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/03/2018",
+    "Ngày hiệu lực": "27/04/2018",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "23/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán chứng quyền có bảo đảm đối với công ty chứng khoán là tổ chức phát hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-26130.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2018-03-24",
+  "files": [
+    {
+      "name": "2018_471 + 472_23-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7C8USTrF5hjZj00mST_mJF6M3S5hR3IHedphnJtgVFnqrKKIQ0207i1wUFjTLG31GddigfNeKTu8M2YG-A4asA~~&file_name=2018_471+%2b+472_23-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_471 + 472_23-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7C8USTrF5hjZj00mST_mJHo2JlJ62tJp260y7gh2-sGbV_9HWHr0gT2GU9_0L4lfqbx8Z15pdkJ7amUwPiRSpA~~&file_name=2018_471+%2b+472_23-2018-TT-BTC.doc",
+      "path": "raw/congbao/26132/2018_471---472_23-2018-TT-BTC.doc",
+      "sha256": "a3a13fc59388c6255aabf5d37736c0085a0ce59bcc66ff0348c59cd935130282",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

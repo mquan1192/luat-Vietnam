@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39042",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2022-tt-bkhcn-39042.htm",
+  "fetched_at": "2026-12-14T06:00:36.185344464Z",
+  "page_sha256": "0bef36bf311cf4951b455658de357fc486dc65baf649464be0ccc52be571d31f",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2022",
+    "Ngày hiệu lực": "15/03/2022",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "19/2022/TT-BKHCN",
+    "Trích yếu": "hướng dẫn về Hội đồng quản lý trong tổ chức khoa học và công nghệ công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-39041.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2023-03-12",
+  "files": [
+    {
+      "name": "2023_591 + 592_19-2022-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8JA6aXIsaay4-QqBDERCWBg-suPHML3f4zmtbB295bX8irEFlW6FTeSL38BbfCRze4PF8fQ-pE5AlYsOuUgXhg~~&file_name=2023_591+%2b+592_19-2022-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2023_591 + 592_19-2022-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8JA6aXIsaay4-QqBDERCWCtiRof1JEfkr-f4JvEb9eIv6J6yvjgkRwxqUCDTYjpAhG46mApE3TrKoPxE1v2tZw~~&file_name=2023_591+%2b+592_19-2022-TT-BKHCN.doc",
+      "path": "raw/congbao/39042/2023_591---592_19-2022-TT-BKHCN.doc",
+      "sha256": "e0664a71134bc8dbbb4f649dd917646e90d2914fbd28ff6f63dc033a77fd5918",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

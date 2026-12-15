@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15189",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2012-ttlt-bgtvt-bkhdt-15189.htm",
+  "fetched_at": "2026-12-14T15:02:33.931461113Z",
+  "page_sha256": "fd53668f927fc1f409e5ff09f37b2c167be3d784e3d88196721e970f3d8728c7",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ - BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "17/01/2012",
+    "Ngày hiệu lực": "02/03/2012",
+    "Người ký": "BÙI QUANG VINH - ĐINH LA THĂNG",
+    "Số, ký hiệu": "02/2012/TTLT-BGTVT-BKHĐT",
+    "Trích yếu": "hướng dẫn nội dung, trình tự lập quy hoạch tổng thể phát triển giao thông vận tải cấp tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-15188.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2012-03-31",
+  "files": [
+    {
+      "name": "2012_275 + 276-02_2012_TTLT-BGTVT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuXq5S6lEic5xDvvCEMbTKyZ6FXh8YYurELyLhctTtrVvZ2ASKySLxUFxJNDeUmpld9FxFYUgdTUnSYKSUSeSEQ~~&file_name=2012_275+%2b+276-02_2012_TTLT-BGTVT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/15189/2012_275---276-02_2012_TTLT-BGTVT-BKHĐT.pdf",
+      "sha256": "9b0d970d0bb274983c6da645e7bb0de3711f1ba9a51f2aefc79d9c991817021e",
+      "bytes": 486587,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

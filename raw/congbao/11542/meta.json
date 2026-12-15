@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11542",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2011-tt-bgtvt-11542.htm",
+  "fetched_at": "2026-12-14T12:06:34.732024260Z",
+  "page_sha256": "2ac0d3f89d6ba2b7a7ed2099ed7110e2740c4a1d6500370be49964dd4270d354",
+  "attrs": {
+    "Công báo": "411+ 412",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "47/2011/TT-BGTVT",
+    "Trích yếu": "quy định về tiếp nhận, truyền phát và xử lý thông tin an ninh hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/411-412-11537.htm",
+  "cong_bao_title": "Công báo số 411+ 412 ngày 2011-07-21",
+  "files": [
+    {
+      "name": "2011_411+ 412-47_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSLxmfmHmJfXeotevIpKzWHz9u1MkMDAR6IjbP09CNEQX3EzUVJoLwlm0q1ewCW0CocvBR8_2imCbB6AvsU_xlA~~&file_name=2011_411%2b+412-47_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/11542/2011_411--412-47_2011_TT-BGTVT.pdf",
+      "sha256": "f9e121422c1b08197a14215fc648d916faabd1d823eec6d3d39c156c19e7e322",
+      "bytes": 360127,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

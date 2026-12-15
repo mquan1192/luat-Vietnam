@@ -2795,5 +2795,20 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "102/2010/NĐ-CP",
+      "id": "congbao-1866"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "37/2013/QH13",
+      "id": "congbao-2394"
+    }
+  ]
 }

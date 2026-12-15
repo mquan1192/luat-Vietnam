@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2241",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2011-tt-btc-2241.htm",
+  "fetched_at": "2026-12-14T13:34:03.745733816Z",
+  "page_sha256": "af440c6cf8304a2f8d3ae6e42950fd9a0e4c9224b537f9a50ad6dec4cdf4aaac",
+  "attrs": {
+    "Công báo": "335 + 336",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/05/2011",
+    "Ngày hiệu lực": "20/06/2011",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "57/2011/TT-BTC",
+    "Trích yếu": "quy định bổ sung Mục lục ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/335-336-10423.htm",
+  "cong_bao_title": "Công báo số 335 + 336 ngày 2011-05-23",
+  "files": [
+    {
+      "name": "2011_335 + 336-57_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMr4gUCahDTYG_VI6DGdjLGOvf6Bp1ryAl0JU3od00we5VYcJkxyppjL0kfSHU8gT&file_name=2011_335+%2b+336-57_2011_TT-BTC.pdf",
+      "path": "raw/congbao/2241/2011_335---336-57_2011_TT-BTC.pdf",
+      "sha256": "2e11de541f77e74e1b7bdae00c04a0c5b7708c80ae4c247c2230edd0f8eaa3c8",
+      "bytes": 261773,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

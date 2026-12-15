@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14523",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2014-tt-bct-14523.htm",
+  "fetched_at": "2026-12-14T12:45:27.794303676Z",
+  "page_sha256": "f4935d8e6b8c87798b3f01d463e60d0625fe406b5b6b93676dad52c084bdca4f",
+  "attrs": {
+    "Công báo": "975 + 976",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2014",
+    "Ngày hiệu lực": "08/12/2014",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "37/2014/TT-BCT",
+    "Trích yếu": "quy định việc tạm ngừng kinh doanh tạm nhập, tái xuất gỗ tròn, gỗ xẻ từ rừng tự nhiên từ Lào và Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/975-976-14520.htm",
+  "cong_bao_title": "Công báo số 975 + 976 ngày 2014-11-08",
+  "files": [
+    {
+      "name": "2014_975 + 976-37_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqhCwlDzpBjGpflyy5hzd3wujWtigUv-YnAvnuqj4O7ChnL1cB_ypxia-FO_dgoMaZRrYW-BnYOGcYbkttSGqLw~~&file_name=2014_975+%2b+976-37_2014_TT-BCT.pdf",
+      "path": "raw/congbao/14523/2014_975---976-37_2014_TT-BCT.pdf",
+      "sha256": "0e3b84c43e74a975d5c7c74efb4311c837c8914922b3d300dc108d0a7f1e4205",
+      "bytes": 279222,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

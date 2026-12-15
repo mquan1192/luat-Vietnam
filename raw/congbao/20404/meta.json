@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20404",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2016-tt-nhnn-20404.htm",
+  "fetched_at": "2026-12-14T09:45:02.001814787Z",
+  "page_sha256": "fcdffa5383c5a45e30e216bb576068b76408a7441ed2eb5e5189d7a7f49acfb0",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "22/08/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "17/2016/TT-NHNN",
+    "Trích yếu": "quy định về hoạt động môi giới tiền tệ của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-20399.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2016-08-02",
+  "files": [
+    {
+      "name": "17_2016_TT-NHNN(14965).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROwCCz35HCPml-WmN0Mww8On4LmUk5mFsk5ljZBxvOch6I9vPwsx4w0ltMUm3QLWP&file_name=17_2016_TT-NHNN(14965).pdf",
+      "path": "raw/congbao/20404/17_2016_TT-NHNN-14965-.pdf",
+      "sha256": "787c6500af39dcb7a8540e1faf4946102aa52fd6880e779337f18930d6cb6e9b",
+      "bytes": 294583,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

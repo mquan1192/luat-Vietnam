@@ -2719,5 +2719,23 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "01/2007/UBTVQH12"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2019/QH14",
+      "id": "congbao-29273"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

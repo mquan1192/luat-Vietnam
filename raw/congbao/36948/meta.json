@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36948",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2022-tt-btc-36948.htm",
+  "fetched_at": "2026-12-14T06:18:55.302684889Z",
+  "page_sha256": "733ae00cb604bcda82bdfa8c5571914825c3e9660ae325456a043643120423b4",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/03/2022",
+    "Ngày hiệu lực": "01/06/2022",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "19/2022/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí dịch vụ duy trì hệ thống kiểm tra trạng thái chứng thư số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-36942.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2022-04-04",
+  "files": [
+    {
+      "name": "2022_285 + 286_19-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbmU-ebF7DbVy_jJ9jay9eAUZ1gMVyCKEDz87mLVG5V5m3FOgdMY9LvYkNzlxPsSePsudOFnMNkBIELHGlBk2TQ~~&file_name=2022_285+%2b+286_19-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_285 + 286_19-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbmU-ebF7DbVy_jJ9jay9eLWYEBchHK2DF9IuMyv0U4ptfPYB9Us2RxYthp5HxPzn1psT9RVlhk0PuJL-cjDWSA~~&file_name=2022_285+%2b+286_19-2022-TT-BTC.doc",
+      "path": "raw/congbao/36948/2022_285---286_19-2022-TT-BTC.doc",
+      "sha256": "250db7550736695d5745e1d1e3456643bfe55243ba3aba7feca944dd128332e2",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

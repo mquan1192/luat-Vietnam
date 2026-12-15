@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2013-07-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-vpqh-7114.htm
 fetched_at: 2026-12-13T06:06:48.543308159+00:00
+linh_vuc: ["Y tế, dược, thực phẩm"]
 ---
 
 # Văn bản hợp nhất số 14/VBHN-VPQH: hợp nhất Pháp lệnh dân số.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:06:48.543308159+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Pháp lệnh dân số. |
+| Lĩnh vực (tự phân loại) | Y tế, dược, thực phẩm |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

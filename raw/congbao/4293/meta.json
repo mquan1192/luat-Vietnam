@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4293",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1719-qd-ttg-4293.htm",
+  "fetched_at": "2026-12-14T15:00:35.414855116Z",
+  "page_sha256": "35f3d548c30463ec8996cd27e1daea2264ae69f46de5543da4fcab8773486afd",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/10/2011",
+    "Ngày hiệu lực": "04/10/2011",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "1719/QĐ-TTg",
+    "Trích yếu": "phê duyệt Tiêu chí đánh giá dự án ưu tiên theo Chương trình hỗ trợ ứng phó với biến đổi khí hậu (SP-RCC)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-12808.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2011-10-18",
+  "files": [
+    {
+      "name": "2011_529 + 530-1719_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDoO_eqCdKg1Mfq99EZ-WuxJEnSOeWVkPnHYYdSfE7gBnbAYZe5KzQRqhgW2vriUv&file_name=2011_529+%2b+530-1719_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4293/2011_529---530-1719_QĐ-TTg.pdf",
+      "sha256": "90ff496a2073905a8818ef43229d9574a7406acb9993446885049cb4b37f6e33",
+      "bytes": 386637,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

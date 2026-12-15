@@ -944,5 +944,39 @@
         "|  | Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "24/2018/QH14",
+      "id": "congbao-26894"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "86/2015/QH13",
+      "id": "congbao-18386"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "333/2026/NĐ-CP",
+      "id": "congbao-470335"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "341/2026/NĐ-CP",
+      "id": "congbao-470382"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "343/2026/NĐ-CP",
+      "id": "congbao-470391"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

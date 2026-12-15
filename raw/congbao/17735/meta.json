@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17735",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2015-tt-bgtvt-17735.htm",
+  "fetched_at": "2026-12-14T08:40:28.161604637Z",
+  "page_sha256": "c5135e8db5a0af3e5225b937402279b1c5c44b409e0e9f0f87144dbe3339eebc",
+  "attrs": {
+    "Công báo": "1059+1060",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/09/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "52/2015/TT-BGTVT",
+    "Trích yếu": "quy định về phù hiệu, cờ hiệu, trang phục; phương tiện, thiết bị kỹ thuật của thanh tra ngành Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10591060-17732.htm",
+  "cong_bao_title": "Công báo số 1059+1060 ngày 2015-10-22",
+  "files": [
+    {
+      "name": "2015_1059+1060-52_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzPNk93FyqD55A5ywOaMHyftwpnyMk99jTPMnRSXwHeUDIIRnfN-iM0VJeaO5jia3Z5i1w39zSNxGz_JdwBnZvw~~&file_name=2015_1059%2b1060-52_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/17735/2015_1059-1060-52_2015_TT-BGTVT.pdf",
+      "sha256": "099fbc655f52ecf0bd20f02caf3d568640194477664aef0cf1c0567f45380c71",
+      "bytes": 4684608,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

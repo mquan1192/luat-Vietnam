@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3612",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2011-tt-btp-3612.htm",
+  "fetched_at": "2026-12-14T12:52:59.017131476Z",
+  "page_sha256": "bb649cad6ec1f51fad533c861088508f8b09f9a5552ea8117f0d4c42c04d95bb",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2011",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "25/2011/TT-BTP",
+    "Trích yếu": "về thể thức, kỹ thuật trình bày văn bản quy phạm pháp luật của Chính phủ, Thủ tướng Chính phủ, Bộ trưởng, Thủ trưởng cơ quan ngang Bộ và văn bản quy phạm pháp luật liên tịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-13990.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2012-01-12",
+  "files": [
+    {
+      "name": "2012_85 + 86-25_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR45HEPkYETfg4gsvPPy860SLDlYd53QYmDsOon1NakRPKU_9GqLuO4cQaWFb1a34v&file_name=2012_85+%2b+86-25_2011_TT-BTP.pdf",
+      "path": "raw/congbao/3612/2012_85---86-25_2011_TT-BTP.pdf",
+      "sha256": "2555e249fcbab35e6d8f020640572e70bfb2bddd9a5ba6e3aae3a8fa29edbc00",
+      "bytes": 615835,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "10717",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2014-tt-btnmt-10717.htm",
+  "fetched_at": "2026-12-14T12:25:29.667148718Z",
+  "page_sha256": "09629aa989e70d59cb718c60c3bf874335928a6e0fe6ae1ec46d06f9d80bcb49",
+  "attrs": {
+    "Công báo": "715 + 716 , 717 + 718 , 719 + 720",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/06/2014",
+    "Ngày hiệu lực": "17/07/2014",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "29/2014/TT-BTNMT",
+    "Trích yếu": "quy định chi tiết việc lập, điều chỉnh quy hoạch, kế hoạch sử dụng đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-11868.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2014-07-28",
+  "files": [
+    {
+      "name": "2014_715 + 716-29_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHj58KjEZCSjV_cs1tMNLt7cfooq54LqCS2vO0Qv9KRmsBGp-yvI4JWHnNtSEtYsnq4E5fIPjaKsV8k-Qtm8yNg~~&file_name=2014_715+%2b+716-29_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10717/2014_715---716-29_2014_TT-BTNMT.pdf",
+      "sha256": "f7497c840d1af55a4408bdf1aa3c9c1e64d4422ce186fbcd4a9b502f95bf02d3",
+      "bytes": 2339801,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_717 + 718-29_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHj58KjEZCSjV_cs1tMNLt2-6y51bGv8lYQPWJLYfcY7Hu_u4gxYOBAT4RmL8kdx-3W-OKoL3evSJyRXqRX686A~~&file_name=2014_717+%2b+718-29_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10717/2014_717---718-29_2014_TT-BTNMT.pdf",
+      "sha256": "7c351021262efd57144c78c80eb0fa9b48f10dc68357fa85338d5411d406e1ea",
+      "bytes": 2191379,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_719 + 720-29_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQj7LsEL7abtMz4sVwwJi_WW5d52bcgeh9a3gFxyuHU9Zj_HOB6_6z2m2uzDx1aHApAQ-NIvhYjXI8_iA-3dKZw~~&file_name=2014_719+%2b+720-29_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10717/2014_719---720-29_2014_TT-BTNMT.pdf",
+      "sha256": "e1a728d88ddc602a22c13576dbd61f57e22f79b432f8b1ae48fc9bf8cae7b7a9",
+      "bytes": 4797012,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

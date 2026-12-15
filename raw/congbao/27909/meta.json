@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27909",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2018-tt-nhnn-27909.htm",
+  "fetched_at": "2026-12-14T07:42:27.370149352Z",
+  "page_sha256": "a6711ce3b2b0231624332a05192bb50cbfe4749fdd9a94da06896779553dfa87",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2018",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "31/2018/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với đầu tư ra nước ngoài trong hoạt động dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-27906.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2019-01-01",
+  "files": [
+    {
+      "name": "2019_03 + 04_31-2018-TT-NHNN..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-POnifaR56P4IFOOcKGqt_tcfe-Fg2sEbex9qLI19HCy5O3lpG9g958J2TPycDCQlWviEsvlOcFd5F5J19-mFg~~&file_name=2019_03+%2b+04_31-2018-TT-NHNN..pdf"
+    },
+    {
+      "name": "2019_03 + 04_31-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-POnifaR56P4IFOOcKGqtyOkxjtON7LoZLhSYPWQcGnDYBhnE7u71ZR23wcbbCm6NR8xFGYP2S2kc_88yi29VQ~~&file_name=2019_03+%2b+04_31-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27909/2019_03---04_31-2018-TT-NHNN.doc",
+      "sha256": "5f617077d44ac5210a9f137b688b3371c774f2975c14429fefbf356960b7191b",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

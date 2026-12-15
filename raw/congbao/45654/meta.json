@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45654",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2025-tt-nhnn-45654.htm",
+  "fetched_at": "2026-12-14T04:56:33.903866039Z",
+  "page_sha256": "894dc703d08970b6fa239296ac839269a7306450f116f01664c87e0e0287171d",
+  "attrs": {
+    "Công báo": "1015 + 1016 , 1017 + 1018",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "15/09/2025",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "14/2025/TT-NHNN",
+    "Trích yếu": "quy định tỷ lệ an toàn vốn đối với ngân hàng thương mại, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1015-1016-45651.htm",
+  "cong_bao_title": "Công báo số 1015 + 1016 ngày 2025-07-30",
+  "files": [
+    {
+      "name": "2025_1015 + 1016_14-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREdjizBDZq2HdZ6WLM3oR9XPjN3n5iYwI5B7JJ-Tf9Bdta21KZUhFw6Z_keCP8Jbn6ecgOhQI7KIp-wJoK8izOw~~&file_name=2025_1015+%2b+1016_14-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1015 + 1016_14-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREdjizBDZq2HdZ6WLM3oR9SiRQ-egQhhWYCR6TTpk1Lny1IqOcoAnCnUCiXKHWD1noPB-TGNJI_FPWTabdCPfJA~~&file_name=2025_1015+%2b+1016_14-2025-TT-NHNN.doc",
+      "path": "raw/congbao/45654/2025_1015---1016_14-2025-TT-NHNN.doc",
+      "sha256": "8cde8514a278b1b27e1b0f3b3c1299d4c5cb75cae248647acc1977c251111253",
+      "bytes": 1669632,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1017 + 1018_14-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREdjizBDZq2HdZ6WLM3oR9TynCW-J-Hp6tDYcFOZN5XUn67Hwdmr9SUfE9u61WF3ZDwwQ5izND03yIUlWCu6TQQ~~&file_name=2025_1017+%2b+1018_14-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1017 + 1018_14-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREdjizBDZq2HdZ6WLM3oR9YOxMW2Q3MhuLV5kNUoEaX8J7hQDSFt6RG2ujianhRAaENeZgqdRmSAIpNNeFnHRVQ~~&file_name=2025_1017+%2b+1018_14-2025-TT-NHNN.doc",
+      "path": "raw/congbao/45654/2025_1017---1018_14-2025-TT-NHNN.doc",
+      "sha256": "005c051a65ea238c6280f66fd0a5ee9066fdd941bcac7d55960de73739a051be",
+      "bytes": 2769408,
+      "content_type": "application/msword"
+    }
+  ]
+}

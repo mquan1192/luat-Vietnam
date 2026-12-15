@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "954",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-128-2013-tt-btc-954.htm",
+  "fetched_at": "2026-12-14T12:24:30.128880314Z",
+  "page_sha256": "fad68409d70331a536b3c6dd9a78d13c81dab601f7e3203e309fa8849a2fe320",
+  "attrs": {
+    "Công báo": "689 + 690 , 691 + 692 , 693 + 694 , 695 + 696",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/09/2013",
+    "Ngày hiệu lực": "01/11/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "128/2013/TT-BTC",
+    "Trích yếu": "quy định về thủ tục hải quan; kiểm tra, giám sát hải quan; thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/689-690-8695.htm",
+  "cong_bao_title": "Công báo số 689 + 690 ngày 2013-10-25",
+  "files": [
+    {
+      "name": "2013_689 + 690-128_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRASm0XBWjG7P8Yc5B82DcShLi2jQPReCEsWZFE7TmAiUK_mrIiseM1IxQTfySvkxS&file_name=2013_689+%2b+690-128_2013_TT-BTC.pdf",
+      "path": "raw/congbao/954/2013_689---690-128_2013_TT-BTC.pdf",
+      "sha256": "f2715f3d795643ca6671c4a31fdf42d584ea44e2dcdf5b3fa76fee280ceeb8b2",
+      "bytes": 1061451,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_691 + 692-128_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAkvE8Bximaky_jVlT8ew9wD3_ATD1RS5Rwzlg417HYD09Ta8ZpAdgxTeMopXilko&file_name=2013_691+%2b+692-128_2013_TT-BTC.pdf",
+      "path": "raw/congbao/954/2013_691---692-128_2013_TT-BTC.pdf",
+      "sha256": "358df16e07f518b34c7883964eafe8bceb41afa436575b9d02b086b6c8d0c782",
+      "bytes": 1048641,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_693 + 694-128_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReXjH8vtoPhn4ggqh8t23lQkWpimMKAugy5pU0c_W3fCQc4j4UOOxvyc_CA5VXwtx&file_name=2013_693+%2b+694-128_2013_TT-BTC.pdf",
+      "path": "raw/congbao/954/2013_693---694-128_2013_TT-BTC.pdf",
+      "sha256": "d3c1d5683840f91ed14ca16520cff487df5a051d80641ff10110fe700918c4c7",
+      "bytes": 1228666,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_695 + 696-128_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpxQ5Ta0PTk4TsPedbSdj7muts_1_7hkdsdwEEL2H3Y_U5VlGrEdNYP_ohZYgw5LQ&file_name=2013_695+%2b+696-128_2013_TT-BTC.pdf",
+      "path": "raw/congbao/954/2013_695---696-128_2013_TT-BTC.pdf",
+      "sha256": "30803f4ad5cc6b3c80cf9f8ae1c6e057f9e2eea108d574ef3c2f9046487c131e",
+      "bytes": 1408683,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

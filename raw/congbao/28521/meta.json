@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28521",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2019-tt-btc-28521.htm",
+  "fetched_at": "2026-12-14T07:35:14.701471329Z",
+  "page_sha256": "de2e5aa0eaac4784b31d8c555089467ed694fad5e77139c95c497d5c7ac71a5f",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/02/2019",
+    "Ngày hiệu lực": "01/04/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "09/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số nội dung tại các Phụ lục của Thông tư số 65/2017/TT-BTC ngày 27 tháng 6 năm 2017 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-28519.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2019-03-05",
+  "files": [
+    {
+      "name": "2019_257 + 258_09-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsUSaLqt-Znyt7A92lh28jPrFLYaOmNK-jwULcTZ_vIqWxJ7alBqj524UxKkEeoyoM1Da2lBHdph4GnXuWHSnBw~~&file_name=2019_257+%2b+258_09-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_257 + 258_09-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsUSaLqt-Znyt7A92lh28jBBzjYnxvMMzrASS3NRNioRDxIMhtQ2tRv3UJ-jUsvjfdMFJYmXQlVywY1P0CA8p0g~~&file_name=2019_257+%2b+258_09-2019-TT-BTC.doc",
+      "path": "raw/congbao/28521/2019_257---258_09-2019-TT-BTC.doc",
+      "sha256": "bd73f1f0359fdddf1df9dc64154e5d09e553e26edde1d564c14a4dc52940a045",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

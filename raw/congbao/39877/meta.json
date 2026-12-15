@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "39877",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2023-tt-bgtvt-39877.htm",
+  "fetched_at": "2026-12-14T05:51:17.136300586Z",
+  "page_sha256": "968d5338ce6a17fc216e959de4c356f1be0df84f09179772c9e0d8772f990192",
+  "attrs": {
+    "Công báo": "877 + 878 , 879 + 880",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2023",
+    "Ngày hiệu lực": "01/09/2023",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "19/2023/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung, bãi bỏ một số điều của các Thông tư quy định liên quan đến vận tải hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-39874.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2023-08-02",
+  "files": [
+    {
+      "name": "2023_877 + 878_19-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt0BrXqSXnKq1jHjXltAnMxarF9mTLanr4-8C_qYPjWj8uaLH_CXeG1cW6iNTgZR0-yfsmx6ysQqlfT2keeVB9g~~&file_name=2023_877+%2b+878_19-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_877 + 878_19-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt0BrXqSXnKq1jHjXltAnM5TVSf15ZeBRwrDGoK-fxgt8TjbSxxNh2okNh0_DaCE0ptLv5zTgngB5oifEvZpJPg~~&file_name=2023_877+%2b+878_19-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/39877/2023_877---878_19-2023-TT-BGTVT.doc",
+      "sha256": "4e5f52e9d581500886352c5c549dc49bced7dd3c79f7c5d92738fe4c38188b83",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_879 + 880_19-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt0BrXqSXnKq1jHjXltAnMyFfK6NYWL_hQPhSzbyiAShRKOEN9Qr-rMZWKhMxEsE3MF3ZGPCBCE3tMNn2HJcIgQ~~&file_name=2023_879+%2b+880_19-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_879 + 880_19-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt0BrXqSXnKq1jHjXltAnM-HPxs_HmHKGFHtxXJlIGxrgVgJ_wvCstdKDr9FQj4sYfcHWhEOm0jSHeNAJsBfGDQ~~&file_name=2023_879+%2b+880_19-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/39877/2023_879---880_19-2023-TT-BGTVT.doc",
+      "sha256": "ef6789455a01ae06e2b86cfe64ea99872e41990334feea932cfc82d287fdea5b",
+      "bytes": 1572864,
+      "content_type": "application/msword"
+    }
+  ]
+}

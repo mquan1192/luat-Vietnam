@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10911",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2015-tt-bgtvt-10911.htm",
+  "fetched_at": "2026-12-14T12:23:40.366160779Z",
+  "page_sha256": "ee089e18a5bb6f5f1ed77ea4598c66637eb88a5890053624c2ec87867ea6047c",
+  "attrs": {
+    "Công báo": "539 + 540",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/04/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "08/2015/TT-BGTVT",
+    "Trích yếu": "quy định về công tác cứu hộ và định mức dự toán công tác cứu hộ trên đường cao tốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/539-540-10909.htm",
+  "cong_bao_title": "Công báo số 539 + 540 ngày 2015-05-06",
+  "files": [
+    {
+      "name": "2015_539 + 540-08_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVHQjAWCV7CAEz93aiFBHasK3Eb6p1LoONOZziAsOvZbmI4DYXktJwzXjWH6EDqSVPaCSR5FvI5MZcZMp4kTH8A~~&file_name=2015_539+%2b+540-08_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/10911/2015_539---540-08_2015_TT-BGTVT.pdf",
+      "sha256": "3f8bdd5cec4143e91ef753bb1aedbe9f299ab7471f2cff9b140282d8699784d1",
+      "bytes": 382391,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

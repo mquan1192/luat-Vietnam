@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46554",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2025-tt-bnv-46554.htm",
+  "fetched_at": "2026-12-14T04:49:05.631913873Z",
+  "page_sha256": "6a591933082ac349b3326e1364c7e08be36fe1fc6c7861907c7a74bbbf010c52",
+  "attrs": {
+    "Công báo": "1587 + 1588",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/10/2025",
+    "Ngày hiệu lực": "10/12/2025",
+    "Người ký": "Trương Hải Long",
+    "Số, ký hiệu": "22/2025/TT-BNV",
+    "Trích yếu": "ban hành Nội quy và Quy chế thi tuyển, xét tuyển, công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1587-1588-46551.htm",
+  "cong_bao_title": "Công báo số 1587 + 1588 ngày 2025-11-18",
+  "files": [
+    {
+      "name": "2025_1587 + 1588_22-2025-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXDzipsT11ODTFCOdX5JbAIhWJ2i8TpW90-E8kMd4bwPlkpGTqpWVBdbI0bD8--uUrN5mRyG4jHs6_9WsGAj78Q~~&file_name=2025_1587+%2b+1588_22-2025-TT-BNV.pdf"
+    },
+    {
+      "name": "2025_1587 + 1588_22-2025-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXDzipsT11ODTFCOdX5JbAKRnxXfnLkILH7nvrvcfVc3iLVgUyHr1GBeYmpPcG7bSnfSoj2VHd6bspt9gR-uK5Q~~&file_name=2025_1587+%2b+1588_22-2025-TT-BNV.doc",
+      "path": "raw/congbao/46554/2025_1587---1588_22-2025-TT-BNV.doc",
+      "sha256": "b3b50be9364bcb5655179f5f15dc8fc5e3b8f32843b5a683572c7e4363903381",
+      "bytes": 305152,
+      "content_type": "application/msword"
+    }
+  ]
+}

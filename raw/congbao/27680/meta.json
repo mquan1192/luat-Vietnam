@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27680",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2018-tt-nhnn-27680.htm",
+  "fetched_at": "2026-12-14T07:46:22.198659621Z",
+  "page_sha256": "5242e2e9d8c480864e46995d7117375c9d50fab3cbedc4260ca2fbd273cf3eba",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2018",
+    "Ngày hiệu lực": "10/01/2019",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "27/2018/TT-NHNN",
+    "Trích yếu": "quy định các trường hợp phong tỏa, chấm dứt phong tỏa vốn và tài sản của chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-27677.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2018-12-03",
+  "files": [
+    {
+      "name": "2018_1073 + 1074_27-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwuE6cYV2_EU8uNblT8XDYQznys4sQM2Hl6mkj47L4c7lYmrLBw4i5MyaXuPPIZ5-88pUuYWFC2MxWc73KfBYYw~~&file_name=2018_1073+%2b+1074_27-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_1073 + 1074_27-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwuE6cYV2_EU8uNblT8XDYYZqsdswWQMXtFuf5oE1kfWQaP4i9GRx5e_LXJEyQPVbJmw6zo5WiwE9gU7aU5HR6A~~&file_name=2018_1073+%2b+1074_27-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27680/2018_1073---1074_27-2018-TT-NHNN.doc",
+      "sha256": "cb010793f897211881ac410048c5ab15c0a15fa7a556c119015c08f78e924c16",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

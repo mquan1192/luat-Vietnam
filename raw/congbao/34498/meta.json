@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34498",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2021-tt-bgtvt-34498.htm",
+  "fetched_at": "2026-12-14T06:33:08.299441271Z",
+  "page_sha256": "b4114ec29dec9b77b94a00c2f87b8930ca0d1e60fa0776aa17fd557472b0e8e8",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/09/2021",
+    "Ngày hiệu lực": "01/11/2021",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "18/2021/TT-BGTVT",
+    "Trích yếu": "quy định về tổ chức và hoạt động của Cảng vụ đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-34496.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2021-09-30",
+  "files": [
+    {
+      "name": "2021_829 + 830_18-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9c-UnUhlKon7neRE_07AuLijYQFTfgTP6hLRM-P-n6ww0CYTJ3iXQcxGsa9ovJ33p3jm5yMebZqkrOZ60TgI0A~~&file_name=2021_829+%2b+830_18-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_829 + 830_18-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9c-UnUhlKon7neRE_07AuMc8ybp202rq74idfGMFtqPILBS3bPTxUjwiu_ofQVGfAzNc3bqfNfGrXaypRVwLAg~~&file_name=2021_829+%2b+830_18-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34498/2021_829---830_18-2021-TT-BGTVT.doc",
+      "sha256": "472fa4013359d3cb223de50272bb1fdc3183145f6a55c6a2ba414b2d3785b2e2",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

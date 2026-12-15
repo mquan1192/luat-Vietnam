@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40019",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2023-tt-bnnptnt-40019.htm",
+  "fetched_at": "2026-12-14T05:48:59.737528265Z",
+  "page_sha256": "791e380bec474db1da820116fdc6333d4b188b25e104cf5a7c612bb05ab77bfe",
+  "attrs": {
+    "Công báo": "967 + 968",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2023",
+    "Ngày hiệu lực": "29/09/2023",
+    "Người ký": "Hoàng Trung",
+    "Số, ký hiệu": "04/2023/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục đối tượng kiểm dịch thực vật của nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/967-968-40018.htm",
+  "cong_bao_title": "Công báo số 967 + 968 ngày 2023-08-31",
+  "files": [
+    {
+      "name": "2023_967 + 968_04-2023-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2lKEGpYxW5NxqViXE0xFj4ROLB8P8qsB1zf3prQDQe9Q_c0ntf9scszIIofkeR-FMtU7wbbONx8ES8dNdrpeOA~~&file_name=2023_967+%2b+968_04-2023-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2023_967 + 968_04-2023-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2lKEGpYxW5NxqViXE0xFjxtn_NAOuWgDI_DBT2mzQ4tPS850Jw483C86ZbB9rTeLHmAFJkc5J0Yai9flFfD9ew~~&file_name=2023_967+%2b+968_04-2023-TT-BNNPTNT.doc",
+      "path": "raw/congbao/40019/2023_967---968_04-2023-TT-BNNPTNT.doc",
+      "sha256": "16c05a88a349fe3cc996b73f3bb349fdce1cbe5184bb024a771d55a246b2a340",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41100",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2023-tt-bxd-41100.htm",
+  "fetched_at": "2026-12-14T05:39:37.567360972Z",
+  "page_sha256": "0b7df6b1a98f83194a208b253f990b7b118c56071b92e7e19b7657e02ce18a2e",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "01/03/2024",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "13/2023/TT-BXD",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê ngành Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-41098.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2024-01-28",
+  "files": [
+    {
+      "name": "2024_183 + 184_13-2023-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4OXMqZQoxW_2oSuezYqzaFUzZO2HOhuM3yjD0CpVxnop-jDjOdNR7XSUMyOnUhKgAL81WIH0L-2kyUy8hPOcJA~~&file_name=2024_183+%2b+184_13-2023-TT-BXD.pdf"
+    },
+    {
+      "name": "2024_183 + 184_13-2023-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4OXMqZQoxW_2oSuezYqzaJ0e_d-2vZOAVHFgtzA6aFE7GS8Zb9lOm8dpK1DMGnp_-uOXK-j1-JRh14PsSSgPsg~~&file_name=2024_183+%2b+184_13-2023-TT-BXD.doc",
+      "path": "raw/congbao/41100/2024_183---184_13-2023-TT-BXD.doc",
+      "sha256": "611ae8e3122d9235e6c5fed5f4b32afb686ddfb6a5fbc3330a88e32108637bcb",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

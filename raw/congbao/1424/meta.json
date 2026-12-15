@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1424",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-104-2010-tt-btc-1424.htm",
+  "fetched_at": "2026-12-14T14:36:19.937033968Z",
+  "page_sha256": "5de52c491828299d15a7032fd2bf83d70d364dbc1afbd04fcf306a330b69bd05",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/07/2010",
+    "Ngày hiệu lực": "02/03/2009",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "104/2010/TT-BTC",
+    "Trích yếu": "quy định mức thuế suất thuế nhập khẩu ưu đãi đối với vật tư, linh kiện nhập khẩu để sản xuất thiết bị nâng hạ thuộc Danh mục các sản phẩm cơ khí trọng điểm ban hành kèm theo Quyết định số 10/2009/QĐ-TTg."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-1409.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2010-08-08",
+  "files": [
+    {
+      "name": "2010_449 + 450-104_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyV4wUc_u7MOJcrlPQI8-7ParHKrYKi9UB96FKwJ_XkgiQoK1TJPKsea13IE_EUOq&file_name=2010_449+%2b+450-104_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1424/2010_449---450-104_2010_TT-BTC.pdf",
+      "sha256": "e1daf082e39ba5e56ed23b78490e35dc9272e13ce328f3e1b015b2575ce170d2",
+      "bytes": 271182,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

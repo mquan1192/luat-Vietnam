@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7765",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2011-tt-byt-7765.htm",
+  "fetched_at": "2026-12-14T13:20:32.939854894Z",
+  "page_sha256": "e5d6e51c717d919139ea91b5fa5c698a279d75918e81a95ee3f49a6f37e9a7da",
+  "attrs": {
+    "Công báo": "413 + 414",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/06/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "24/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn việc nhập khẩu trang thiết bị y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/413-414-11559.htm",
+  "cong_bao_title": "Công báo số 413 + 414 ngày 2011-07-22",
+  "files": [
+    {
+      "name": "2011_413 + 414-24_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3z5X0c4QKwPRntDrpHXnAsVu4TXm0e8ZM-10AcXRanGvZK8SGPnvKBrxKuOKzBQH&file_name=2011_413+%2b+414-24_2011_TT-BYT.pdf",
+      "path": "raw/congbao/7765/2011_413---414-24_2011_TT-BYT.pdf",
+      "sha256": "78092d8a6de1c7cb70425ee701616c7efeb1af76339b3656b7889e0c19441a88",
+      "bytes": 386750,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7568",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2013-tt-btttt-7568.htm",
+  "fetched_at": "2026-12-14T13:21:41.438213737Z",
+  "page_sha256": "17f0619cb247029f5e5aeb8af4ec847666d86ca96fc216e640b5e2500e56d8c9",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "17/2013/TT-BTTTT",
+    "Trích yếu": "quy định về hoạt động của điểm Bưu điện - Văn hóa xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-7552.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2013-08-31",
+  "files": [
+    {
+      "name": "2013_515 + 516-17_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjWUa0fUKLvQROMVEGAnhpJBmuH7mbVaN3ESdKL6XqkP0Z1WMOEDB47W5GvK-GIDmw9PiN6HG1zYgcB6Z8JICDA~~&file_name=2013_515+%2b+516-17_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/7568/2013_515---516-17_2013_TT-BTTTT.pdf",
+      "sha256": "ee048488a2f4b4e14ecb860d9e41c03f4462b27a9c8472c9f4dc8817b67bd97d",
+      "bytes": 360606,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

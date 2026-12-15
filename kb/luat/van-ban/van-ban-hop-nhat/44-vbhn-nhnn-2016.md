@@ -6,6 +6,7 @@ co_quan: "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM"
 ngay_ban_hanh: 2016-08-10
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-44-vbhn-nhnn-20773.htm
 fetched_at: 2026-12-14T00:05:52.925157945+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Đất đai, xây dựng, giao thông"]
 ---
 
 # Văn bản hợp nhất số 44/VBHN-NHNN: hợp nhất Thông tư quy định về cho vay hỗ trợ nhà ở theo Nghị quyết số 02/NQ-CP ngày 07 tháng 01 năm 2013 của Chính phủ.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-14T00:05:52.925157945+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN ĐỒNG TIẾN |
 | Trích yếu | hợp nhất Thông tư quy định về cho vay hỗ trợ nhà ở theo Nghị quyết số 02/NQ-CP ngày 07 tháng 01 năm 2013 của Chính phủ. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

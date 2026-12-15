@@ -819,5 +819,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "49/2010/QH12",
+      "id": "congbao-58"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "128/2007/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "157/2004/NĐ-CP",
+      "id": "vanban-13193"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "25/2022/NĐ-CP",
+      "id": "congbao-37031"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

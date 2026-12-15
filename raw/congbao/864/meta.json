@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "864",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-bct-864.htm",
+  "fetched_at": "2026-12-14T09:36:28.147839015Z",
+  "page_sha256": "8305addbfc0a5b72b310445ecc6da8f57987770f76b2ce0c9d1fb8267393a7bc",
+  "attrs": {
+    "Công báo": "185 + 186",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/03/2011",
+    "Ngày hiệu lực": "04/05/2011",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "06/2011/TT-BCT",
+    "Trích yếu": "quy định thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/185-186-8978.htm",
+  "cong_bao_title": "Công báo số 185 + 186 ngày 2011-04-09",
+  "files": [
+    {
+      "name": "2011_185 + 186-06_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDkg-un6H48keKHg4x1pV-Ki1Ed6v2J2Hvppu2uWd_XM73JeqTocJuxjuwypI7A0F&file_name=2011_185+%2b+186-06_2011_TT-BCT.pdf",
+      "path": "raw/congbao/864/2011_185---186-06_2011_TT-BCT.pdf",
+      "sha256": "2bbe3b1da1c1acdf37344c1ab23d8504ec15612a5e538c7cca516158e95a8b69",
+      "bytes": 377339,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27338",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2018-tt-bgddt-27338.htm",
+  "fetched_at": "2026-12-14T07:56:00.169137511Z",
+  "page_sha256": "bf2358018aacc77ea0dd47a3ec7a861e0400d7978815d0a566d2c417041b824d",
+  "attrs": {
+    "Công báo": "945 + 946",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/08/2018",
+    "Ngày hiệu lực": "10/10/2018",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "21/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của trung tâm ngoại ngữ, tin học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/945-946-27334.htm",
+  "cong_bao_title": "Công báo số 945 + 946 ngày 2018-10-01",
+  "files": [
+    {
+      "name": "2018_945 + 946_21-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtbSDFwMwmvr_olDDRipBMKC5ZQ02890wVrr102B6b2-Vj2byBhLEuJwNy87NWpsQ_tq6sA8e4J8wnZu7oIIkfg~~&file_name=2018_945+%2b+946_21-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_945 + 946_21-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtbSDFwMwmvr_olDDRipBMHna5rc2eHe04Upv9BpJnSuAT67_xcaaLBXz98-e5D4G4VMHMLABWXQLTUhR90USbw~~&file_name=2018_945+%2b+946_21-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27338/2018_945---946_21-2018-TT-BGDĐT.doc",
+      "sha256": "ea0e41c6f43ecd1a1283bb8c9abe5c4260830794bb17f2f16a73282a083b5802",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

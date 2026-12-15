@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470076",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-110-2026-tt-bca-470076.htm",
+  "fetched_at": "2026-12-14T04:23:31.318944986Z",
+  "page_sha256": "4cfbc1c36c2710e7e8e1c9a4a2f72a27714b14dd1f24a71bd6dc9e44e3e80967",
+  "attrs": {
+    "Công báo": "433",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "110/2026/TT-BCA",
+    "Trích yếu": "Quy định chi tiết Chương trình đào tạo, huấn luyện an ninh hàng không dân dụng Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/433-47361.htm",
+  "cong_bao_title": "Công báo số 433 ngày 2026-07-24",
+  "files": [
+    {
+      "name": "2026_433_110/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwAocLbnFUo4yxVg3b3uH5BE2nyFqCeQ5bSNMY9oMAK14HUjM4dTxkX6puLMRs4J9bcnOTirklAdD_DhMSDHxAMw~~&file_name=2026_433_110%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/470076/2026_433_110-2026-TT-BCA.docx",
+      "sha256": "4c49936c42ec82b6e4d9cd04b8b2292ce9b9859ec870003ea4ff82e5dc28a0ed",
+      "bytes": 370487,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_433_110/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwAocLbnFUo4yxVg3b3uH5BPSBK1R7gdnlqpO3v7hvhHG0G7gknqrPCxy9N3PsgVRBum0IZ6XpT9s64E4tE-n6Kw~~&file_name=2026_433_110%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

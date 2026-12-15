@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5546",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2011-qd-ttg-5546.htm",
+  "fetched_at": "2026-12-14T14:56:00.842386280Z",
+  "page_sha256": "fe18d86032ef1e49b0ce94df6ad894541809c86dbea5a5b5efd18643c52d89d5",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/03/2011",
+    "Ngày hiệu lực": "16/05/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "18/2011/QĐ-TTg",
+    "Trích yếu": "về chính sách đối với người có uy tín trong đồng bào dân tộc thiểu số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-8661.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2011-03-29",
+  "files": [
+    {
+      "name": "2011_161 + 162-18_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHWRcKAl7cmEJF14-KBHJJR4fhqGFip2XUm128E7jp5agh43aN2ZZVOn9rCXp8jl4&file_name=2011_161+%2b+162-18_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5546/2011_161---162-18_2011_QĐ-TTg.pdf",
+      "sha256": "4328194b68a0dd2400cbcd21532e6296aee7f4c7613494e3959fa6c843ffc89f",
+      "bytes": 280070,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

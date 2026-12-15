@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11566",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2011-tt-byt-11566.htm",
+  "fetched_at": "2026-12-14T09:02:19.496497921Z",
+  "page_sha256": "84715f81b56a9ad576e746648bc44f0d73f73badece728b71793bcf9f63eb1ce",
+  "attrs": {
+    "Công báo": "413 + 414",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2011",
+    "Ngày hiệu lực": "25/07/2011",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "23/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn sử dụng thuốc trong các cơ sở y tế có giường bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/413-414-11559.htm",
+  "cong_bao_title": "Công báo số 413 + 414 ngày 2011-07-22",
+  "files": [
+    {
+      "name": "2011_413 + 414-23_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbsReRqSRG4ApbBhLka5tsl3haPeWO-n8aCfghM_TJLaxDDxXwAIEcCqaPaoBEJoL&file_name=2011_413+%2b+414-23_2011_TT-BYT.pdf",
+      "path": "raw/congbao/11566/2011_413---414-23_2011_TT-BYT.pdf",
+      "sha256": "dc450ee2046330b7caa50c85c4a4018aaab4e0b5cf32fb429ef68dcf829d3ad6",
+      "bytes": 529325,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

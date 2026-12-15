@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37516",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2022-tt-btttt-37516.htm",
+  "fetched_at": "2026-12-14T06:14:40.168641236Z",
+  "page_sha256": "90f8075dd24a4990af1b8c252b63a8136b66c8280d98d1978d1e5428eb37b175",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "08/2022/TT-BTTTT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và xếp lương đối với viên chức chuyên ngành công nghệ thông tin, an toàn thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-37514.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2022-07-18",
+  "files": [
+    {
+      "name": "2022_579 + 580_08-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc_tyoq_18IZDqDCzLPVorxVkbzViGQl99jcqaddU1iMhBnCBavmdoSqhtsuB9sC_9biK_k2vZ4WiqBqfUKVQMw~~&file_name=2022_579+%2b+580_08-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_579 + 580_08-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc_tyoq_18IZDqDCzLPVor6N-Gz-YKCR0Md-IcG6lX8D7oSoX7QAsKbBVyayh4ZmXDQQnL2GjyLjUU35lOz0ZEA~~&file_name=2022_579+%2b+580_08-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/37516/2022_579---580_08-2022-TT-BTTTT.doc",
+      "sha256": "36e3bdd87880d80727d002d975436c931850f196715b909e2324e36b8ce80ed7",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

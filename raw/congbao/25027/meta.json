@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25027",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2017-tt-btnmt-25027.htm",
+  "fetched_at": "2026-12-14T08:30:30.267781314Z",
+  "page_sha256": "1fdb792cf9e6534c7495abce9e74fc9c2ccf80fe363c973ad5cd9fd8788a9f30",
+  "attrs": {
+    "Công báo": "837 + 838",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/10/2017",
+    "Ngày hiệu lực": "08/12/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "44/2017/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về quan trắc ra đa thời tiết và ô dôn - bức xạ cực tím."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/837-838-25024.htm",
+  "cong_bao_title": "Công báo số 837 + 838 ngày 2017-11-21",
+  "files": [
+    {
+      "name": "2017_837 + 838_44-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXPuo1EHUJjHVXi-QaKobJ3g_DH9F9ZPqe814p77kmb1n9vMsVlsYsFtmgQqrYz1aDWbZ3U2dMiFxLr1vIPHZ5w~~&file_name=2017_837+%2b+838_44-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_837 + 838_44-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXPuo1EHUJjHVXi-QaKobJw3yKl3uAC_BY4f9QgQF5oFhY-QoAIFF382OJ9f3ZqXPApisKNdkd-oNpXmxcWxxhw~~&file_name=2017_837+%2b+838_44-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25027/2017_837---838_44-2017-TT-BTNMT.doc",
+      "sha256": "7b1698b5adcf19573b60bfb1409df7c11c93269a6c94f0a0772a43ef41555132",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26147",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2018-tt-btc-26147.htm",
+  "fetched_at": "2026-12-14T08:18:35.809523546Z",
+  "page_sha256": "d85edaef6647d208a892cd9c8964cb617e035ac6759b2867f9f27f0a14ae6c0e",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2018",
+    "Ngày hiệu lực": "29/03/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "18/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều về chế độ tài chính đối với tổ chức tài chính vi mô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-26144.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2018-03-24",
+  "files": [
+    {
+      "name": "2018_473 + 474_18-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR14R3HpzZ5UloY-YntXteyiKs5BzYZp-4oq3urvWa7dVKV4ejpn8DdkBziEtP6_BGk3sH_GA0CCbtAXiuaxHnEA~~&file_name=2018_473+%2b+474_18-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_473 + 474_18-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR14R3HpzZ5UloY-YntXteypIiLv727GDMd3B9Scz8rRsCmMyHbHG4WfSnFBi_jKWQyTtis2zd0kBXuj_rFd3_Rw~~&file_name=2018_473+%2b+474_18-2018-TT-BTC.doc",
+      "path": "raw/congbao/26147/2018_473---474_18-2018-TT-BTC.doc",
+      "sha256": "d9ab8934d710433ed22814b2e0afe6af1a1b77ace8e0da65857e065eee7d8bd1",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

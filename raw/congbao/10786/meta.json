@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10786",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2011-tt-btc-10786.htm",
+  "fetched_at": "2026-12-14T13:59:43.787313180Z",
+  "page_sha256": "e1464c9ccb06b0569ed2bb347acc3232c437c6446490133664cc6a79dfd21694",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/05/2011",
+    "Ngày hiệu lực": "02/07/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "67/2011/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế xuất khẩu đối với mặt hàng quặng sắt và tinh quặng sắt thuộc nhóm 26.01 quy định tại Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-10781.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2011-06-03",
+  "files": [
+    {
+      "name": "2011_349 + 350-67_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFcZy8QHzrUTTSqeJsCIij2dhKBf8Uj7bUOs0F9w0mj-OBU113BnnYe_D2v_ReEbc&file_name=2011_349+%2b+350-67_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10786/2011_349---350-67_2011_TT-BTC.pdf",
+      "sha256": "9147ae8eb07db87a6ae5d868c0d2b2d2bb902dd72a853a00d528883a5621356c",
+      "bytes": 307408,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

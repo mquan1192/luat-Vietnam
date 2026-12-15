@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30619",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2019-tt-bxd-30619.htm",
+  "fetched_at": "2026-12-14T07:12:09.779465185Z",
+  "page_sha256": "0451adf69ac7ee7b6ae85901e79e1969d3151019a5cfc8362781e0d965066ec1",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "10/03/2020",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "20/2019/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định, quản lý chi phí quy hoạch xây dựng và quy hoạch đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-30618.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2020-02-05",
+  "files": [
+    {
+      "name": "2020_183 + 184_20-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpWIe0LUNmXgEuJ8gfKuW6urbgixtmFS_GK6RhdMo4G3pCsMZWnj3FBF5mXuZXVEspwaKsF_j8Pn6WBgWnKjHBA~~&file_name=2020_183+%2b+184_20-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_183 + 184_20-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpWIe0LUNmXgEuJ8gfKuW6rgdbcvoHf_HRYCtU0uQ3-4WXA0XqLMuM-2pkj3GpbY5shJzflrXV2nn812nwOwnBw~~&file_name=2020_183+%2b+184_20-2019-TT-BXD.doc",
+      "path": "raw/congbao/30619/2020_183---184_20-2019-TT-BXD.doc",
+      "sha256": "01aec813212fa9de6d09c19b8279178a36270edc4e98abf369fe0460b33ce30c",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

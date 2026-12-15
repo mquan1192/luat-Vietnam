@@ -363,5 +363,17 @@
         "| Nơi nhận: - Như trên; - ...... - Vụ Pháp chế; Bộ VHTTDL; - Lưu: VT… | LÃNH ĐẠO ĐƠN VỊ (Ký, ghi rõ họ và tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "61/2023/NĐ-CP",
+      "id": "congbao-40006"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

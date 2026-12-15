@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23844",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-96-2017-tt-bqp-23844.htm",
+  "fetched_at": "2026-12-14T09:02:59.036296484Z",
+  "page_sha256": "cd2aaa5ebc6bf54b94e77ae666b91543b9c5c7ec0b9b0b1b867675dc6a9c86e0",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/04/2017",
+    "Ngày hiệu lực": "12/06/2017",
+    "Người ký": "TRUNG TƯỚNG PHAN VĂN GIANG",
+    "Số, ký hiệu": "96/2017/TT-BQP",
+    "Trích yếu": "quy định về định mức giờ chuẩn giảng dạy và nghiên cứu khoa học đối với nhà giáo trong Quân đội nhân dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-23840.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2017-05-31",
+  "files": [
+    {
+      "name": "2017_389 + 390_96-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfhP3tqi4e59PZJ-jjF-gFvraI2CRZEm7Fee9nHY5geemSQcygTxB9Zh_N_Ay1fzw5yBQfgiJyukuzbKu5Pc40Q~~&file_name=2017_389+%2b+390_96-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_389 + 390_96-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfhP3tqi4e59PZJ-jjF-gFtxcADOuYlqgjzj_eEYz694ukqul5-hHpYGrm2Wcl0VkYRb0ZvTSeV_VjO3Pc5fihA~~&file_name=2017_389+%2b+390_96-2017-TT-BQP.doc",
+      "path": "raw/congbao/23844/2017_389---390_96-2017-TT-BQP.doc",
+      "sha256": "1ad960cd6c2ab5d1c6de9e39408c800a87516828c5aeeb48ef9c6cb5649d9689",
+      "bytes": 6078464,
+      "content_type": "application/msword"
+    }
+  ]
+}

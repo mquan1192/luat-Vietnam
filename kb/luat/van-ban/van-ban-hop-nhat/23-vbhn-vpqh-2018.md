@@ -7,6 +7,8 @@ ngay_ban_hanh: 2018-12-10
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-28568.htm
 fetched_at: 2026-12-13T06:01:58.310435242+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 23/VBHN-VPQH: hợp nhất Luật Giao thông đường thủy nội địa.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:01:58.310435242+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Giao thông đường thủy nội địa. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

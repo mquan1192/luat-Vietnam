@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24955",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2017-tt-bng-24955.htm",
+  "fetched_at": "2026-12-14T08:31:23.474822398Z",
+  "page_sha256": "a432edd0f8547361a4e9645c2839ce56b305f12ba696ce5932132fab7b8e52a4",
+  "attrs": {
+    "Công báo": "811 + 812",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/10/2017",
+    "Ngày hiệu lực": "01/12/2017",
+    "Người ký": "BÙI THANH SƠN",
+    "Số, ký hiệu": "05/2017/TT-BNG",
+    "Trích yếu": "hướng dẫn về nghi lễ đối ngoại và đón, tiếp khách nước ngoài thăm địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/811-812-24954.htm",
+  "cong_bao_title": "Công báo số 811 + 812 ngày 2017-11-05",
+  "files": [
+    {
+      "name": "2017_811 + 812_05-2017-TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1hwHmQoNgcfaJ5b61jIkxKmL2iRSrhPAU3hrFPP78szziaC5DYlObl-DO4jvTdBULtYduwYWJDCy7Nq4P9olqQ~~&file_name=2017_811+%2b+812_05-2017-TT-BNG.pdf"
+    },
+    {
+      "name": "2017_811 + 812_05-2017-TT-BNG.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1hwHmQoNgcfaJ5b61jIkxO6ztQCOXv0Evgr9pzMCygQsDMMSkMLM2uLVteYk6eVLWZsDy3fPlKqzF8rc8hlkJQ~~&file_name=2017_811+%2b+812_05-2017-TT-BNG.doc",
+      "path": "raw/congbao/24955/2017_811---812_05-2017-TT-BNG.doc",
+      "sha256": "dc7b0914d4bf49778cc8d6744f223a215c6547c2d9d465f44d2f29f7631de6b7",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

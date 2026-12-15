@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5623",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-07-2014-ttlt-ubdt-bnv-5623.htm",
+  "fetched_at": "2026-12-14T14:55:12.586161629Z",
+  "page_sha256": "705eb2fd04273adda03bc61764a27fa53470edd497ea7df4bbcf9866d5e9de0f",
+  "attrs": {
+    "Công báo": "197 + 198",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "22/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "TRẦN ANH TUẤN - PHAN VĂN HÙNG",
+    "Số, ký hiệu": "07/2014/TTLT-UBDT-BNV",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của cơ quan chuyên môn về công tác dân tộc thuộc ủy ban nhân dân cấp tỉnh, cấp huyện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/197-198-5620.htm",
+  "cong_bao_title": "Công báo số 197 + 198 ngày 2015-02-09",
+  "files": [
+    {
+      "name": "2015_197 + 198-07_2014_TTLT-UBDT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0ax-OFifCkDS5V31y0uwoDgYS-YqAwds9bUUQI6DHQ9_5tCSBFAyOP9nzkhvGpaxj0KsszxepwbZ90LuaFPScQ~~&file_name=2015_197+%2b+198-07_2014_TTLT-UBDT-BNV.pdf",
+      "path": "raw/congbao/5623/2015_197---198-07_2014_TTLT-UBDT-BNV.pdf",
+      "sha256": "3327a4638dab50ae5a1c6c8b3f7c304d8636e233394fdb65818884a00966631f",
+      "bytes": 354932,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

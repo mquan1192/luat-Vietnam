@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8533",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1109-qd-ttg-8533.htm",
+  "fetched_at": "2026-12-14T07:30:47.778153296Z",
+  "page_sha256": "480fe88488c8b6d71b1557d6dbe4ce7ce91de7797d0c195bd8fdd28edb0579d0",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/07/2011",
+    "Ngày hiệu lực": "11/07/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1109/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án thành lập Công ty kinh doanh xổ số tự chọn số điện toán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-11570.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2011-07-24",
+  "files": [
+    {
+      "name": "2011_417 + 418-1109_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkSZ5uMtGXcvaR6I2PCvg-3LhdqmV8-xYikeuUQnUbw9s4G_vR98Q3ej7vje11PhE&file_name=2011_417+%2b+418-1109_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8533/2011_417---418-1109_QĐ-TTg.pdf",
+      "sha256": "55a4cf0acf6558a5e818127870077f830b48b9c3e1fe813f0da250dbf6e5c0ed",
+      "bytes": 483621,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

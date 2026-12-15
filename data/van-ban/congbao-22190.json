@@ -113,5 +113,20 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "2013/NQ-UBTVQHI3"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "794/2009/NQ"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

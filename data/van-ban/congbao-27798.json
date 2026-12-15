@@ -584,5 +584,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2008/PL-UBTVQH12"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "61/2019/NĐ-CP",
+      "id": "congbao-29240"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2024/NĐ-CP",
+      "id": "congbao-41404"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

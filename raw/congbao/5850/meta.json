@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5850",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-16-2013-ttlt-byt-bnnptnt-5850.htm",
+  "fetched_at": "2026-12-14T14:59:54.346740761Z",
+  "page_sha256": "936cee12908d4b827cff1f227b52266e7ff5fa37fcb4612132187b8bf134e38d",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "27/05/2013",
+    "Ngày hiệu lực": "15/07/2013",
+    "Người ký": "VŨ VĂN TÁM - NGUYỄN THANH LONG",
+    "Số, ký hiệu": "16/2013/TTLT-BYT-BNNPTNT",
+    "Trích yếu": "hướng dẫn phối hợp phòng, chống bệnh lây truyền từ động vật sang người."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-5847.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2013-06-27",
+  "files": [
+    {
+      "name": "2013_363 + 364-16_2013_TTLT-BYT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpVchHJPDqhlf3gvG0YwgcT9_abiBcVDvJWem2ru31XZbKj1kGN1JerTASwG0LETHFP1dY_gFS99kLV9e42Zfdw~~&file_name=2013_363+%2b+364-16_2013_TTLT-BYT-BNNPTNT.pdf",
+      "path": "raw/congbao/5850/2013_363---364-16_2013_TTLT-BYT-BNNPTNT.pdf",
+      "sha256": "cb71c2cdf803fe4f9196ca9d1fea8b671a8c0aae06122d6c80a6a9c9c3ac9725",
+      "bytes": 478944,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

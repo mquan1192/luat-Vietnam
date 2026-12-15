@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2256",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-13-2013-qd-ttg-2256.htm",
+  "fetched_at": "2026-12-14T08:55:35.854446673Z",
+  "page_sha256": "e165698dfc0715030ec7642c650ff7f09685e0154e0023c531e04d13f011c3e6",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/02/2013",
+    "Ngày hiệu lực": "26/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "13/2013/QĐ-TTg",
+    "Trích yếu": "về chế độ, chính sách đối với cán bộ Đoàn Thanh Niên Cộng sản Hồ Chí Minh, Hội sinh viên Việt Nam, Hội Liên hiệp Thanh niên Việt Nam trong các cơ sở giáo dục và cơ sở dạy nghề."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-2254.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2013-02-20",
+  "files": [
+    {
+      "name": "2013_121 + 122-13_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz2Io-Cg93iB9km0zOe9BPxHGgy_Eikb43ufCZdu8Qx7E6GOYuVdDdYkZw6YBSkVN&file_name=2013_121+%2b+122-13_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2256/2013_121---122-13_2013_QĐ-TTg.pdf",
+      "sha256": "31c3c3d13d86a22e42cb1955a3e4d49a88722d709d989e0b54e67490ee0099ea",
+      "bytes": 252545,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

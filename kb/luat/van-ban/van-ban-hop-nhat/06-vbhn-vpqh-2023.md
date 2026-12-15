@@ -7,6 +7,8 @@ ngay_ban_hanh: 2023-08-02
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-40450.htm
 fetched_at: 2026-12-13T05:54:37.466408937+00:00
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 06/VBHN-VPQH: hợp nhất Luật Lâm nghiệp.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:54:37.466408937+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Lâm nghiệp. |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

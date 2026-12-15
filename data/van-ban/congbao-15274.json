@@ -1318,5 +1318,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "40/2016/NĐ-CP",
+      "id": "congbao-19929"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2025/NĐ-CP",
+      "id": "congbao-44596"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

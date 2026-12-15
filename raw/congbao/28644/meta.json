@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28644",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2019-tt-btttt-28644.htm",
+  "fetched_at": "2026-12-14T07:34:51.828412131Z",
+  "page_sha256": "d5c324361e4b3ff0a09feda0d7a7cb590c4029e1d23fac05b57ede6b9ce266f1",
+  "attrs": {
+    "Công báo": "327 + 328",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2019",
+    "Ngày hiệu lực": "22/04/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "02/2019/TT-BTTTT",
+    "Trích yếu": "hướng dẫn về quản lý hoạt động thông tin đối ngoại của các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/327-328-28643.htm",
+  "cong_bao_title": "Công báo số 327 + 328 ngày 2019-03-18",
+  "files": [
+    {
+      "name": "2019_327 + 328_02-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLdW4k9xdmu6wIkkOcnM_TbkB5dl9W1YrVOj0DehnstPUdY3UBJEcWpsbeTSF50b7KfRxMWEthKzkmtatnh8XBg~~&file_name=2019_327+%2b+328_02-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_327 + 328_02-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLdW4k9xdmu6wIkkOcnM_TZDDH-7nlyLsyXmFxmacwE87pI9rJdHa_p6Gdnxz33tFsGv2289a6ZxQdTetK6bIxQ~~&file_name=2019_327+%2b+328_02-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/28644/2019_327---328_02-2019-TT-BTTTT.doc",
+      "sha256": "bd9a539ac22ad70ef83a06960f48f563b3ff72d9f14f32df0d463ddd26ac7c7d",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

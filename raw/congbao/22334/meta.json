@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22334",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2016-tt-bca-22334.htm",
+  "fetched_at": "2026-12-14T09:12:20.272858319Z",
+  "page_sha256": "3b5ad9f836d1627022a858734245a177e7928746a7694f9feeb1b0f43758f170",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "57/2016/TT-BCA",
+    "Trích yếu": "quy định mua sắm tài sản, hàng hóa trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-22326.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2017-03-03",
+  "files": [
+    {
+      "name": "57_2016_TT-BCA(16858).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHiXUNfNgOKCKu2XoBEBmPYKURNeLBP1sMSV-4hoH2ATsJXMu9Bm40RPy4hZWiomF&file_name=57_2016_TT-BCA(16858).pdf",
+      "path": "raw/congbao/22334/57_2016_TT-BCA-16858-.pdf",
+      "sha256": "5d5974dd415c1a435e5671bd385ba732d19df03ec1cdbd3d4f85d07ddb823e21",
+      "bytes": 11991271,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

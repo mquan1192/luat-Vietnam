@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14812",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2014-tt-bct-14812.htm",
+  "fetched_at": "2026-12-14T11:47:35.029333225Z",
+  "page_sha256": "de4bb0c32f525449e1cd68338530d79ca6a90af45fe692d6f0b1cc3ebe899122",
+  "attrs": {
+    "Công báo": "1013+1014",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2014",
+    "Ngày hiệu lực": "24/12/2014",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "40/2014/TT-BCT",
+    "Trích yếu": "quy định quy trình điều độ hệ thống điện quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10131014-14810.htm",
+  "cong_bao_title": "Công báo số 1013+1014 ngày 2014-11-29",
+  "files": [
+    {
+      "name": "2014_1013+1014-40_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTNsx-20cr0DKRYOqBNTuz34Fl2sCzvU8ONu9DjQt0wdtxIf-tebwCvQphvZR0zaIaVwYTlVhlwyLzS8Q1O1b6A~~&file_name=2014_1013%2b1014-40_2014_TT-BCT.pdf",
+      "path": "raw/congbao/14812/2014_1013-1014-40_2014_TT-BCT.pdf",
+      "sha256": "abaa50c661dc1652c8d396c4876b595eb3611b067d8ed16cf282fdfc77bb5184",
+      "bytes": 799446,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20728",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-126-2016-tt-btc-20728.htm",
+  "fetched_at": "2026-12-14T09:40:40.538561877Z",
+  "page_sha256": "42f0f2f7ab41e99d80ece98bfa20abf7871ef33459ec456108cb1839e6cf20a3",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/08/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "126/2016/TT-BTC",
+    "Trích yếu": "sửa đổi Thông tư số 168/2015/ TT-BTC ngày 06/11/2015 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Tam Kỳ, quốc lộ 1, tỉnh Quảng Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-20722.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2016-09-07",
+  "files": [
+    {
+      "name": "126_2016_TT-BTC(15249).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLxmtk7AvGrMOuIYoFjSw4HGqJNIkEyBlKZx4uuWrCgGV2imb0f1F0fSQwH4-OCqe&file_name=126_2016_TT-BTC(15249).pdf",
+      "path": "raw/congbao/20728/126_2016_TT-BTC-15249-.pdf",
+      "sha256": "12017f8509db696578dd00a1ba1710dbe6738e79620fb09bd2f0bf5a884e0d60",
+      "bytes": 286079,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

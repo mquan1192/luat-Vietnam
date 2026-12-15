@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8384",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-54-2013-qd-ttg-8384.htm",
+  "fetched_at": "2026-12-14T09:25:05.409139198Z",
+  "page_sha256": "966df1b92ea4baee7be1f01ab2cec2e267a23efb4d4230a159fe7814cdd26cbd",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/09/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "54/2013/QĐ-TTg",
+    "Trích yếu": "về việc ban hành cơ chế quản lý tài chính và biên chế của Kho bạc Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-8381.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2013-10-04",
+  "files": [
+    {
+      "name": "2013_635 + 636-54_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbUffATjkJ51pxEtNuqWGLKrgUAnu0qgntPMcu01R9UIfj2SrpzLpu4NQUrAwij1T&file_name=2013_635+%2b+636-54_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8384/2013_635---636-54_2013_QĐ-TTg.pdf",
+      "sha256": "f9f958fb788f11a2fdddc07e83883dbbef82fd426b0ededa0f5ea05acd2d03ef",
+      "bytes": 366132,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

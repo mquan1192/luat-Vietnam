@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25893",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-btnmt-25893.htm",
+  "fetched_at": "2026-12-14T08:19:29.385995064Z",
+  "page_sha256": "43e0fbb79a622b1c382f0f1b7f3cf0a33d7fec5517971e735db7ac286d39288c",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/02/2018",
+    "Ngày hiệu lực": "26/03/2018",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "01/2018/TT-BTNMT",
+    "Trích yếu": "ban hành quy định định mức kinh tế - kỹ thuật hệ thống trạm quan trắc sóng và dòng chảy bề mặt biển bằng radar."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-25890.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2018-02-22",
+  "files": [
+    {
+      "name": "2018_397 + 398_01-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR12IKmck9w0j5M4SEAd8srJOj8F4FaFgCZWsCPX74PahjiUmMq8dkdFWjuWIa_9az2UaD0Yb4jtgRh13uDfN5pA~~&file_name=2018_397+%2b+398_01-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_397 + 398_01-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR12IKmck9w0j5M4SEAd8srDFP3zqeOPZuSSM9nyg6ADjAdEe5MvUq5pWCwonbQDIZUIYR0YmxuHImcGah40VDIg~~&file_name=2018_397+%2b+398_01-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/25893/2018_397---398_01-2018-TT-BTNMT.doc",
+      "sha256": "2d5c44ea8b39d44ef73064b89bc425a48a6166434cbd1717c4843018bea6a563",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1631",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2012-tt-byt-1631.htm",
+  "fetched_at": "2026-12-14T12:35:11.924926185Z",
+  "page_sha256": "0353638303d33cfb6629a4a9f2583fefc42af8fe1a21878df9a5d7d7ed924b44",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2012",
+    "Ngày hiệu lực": "01/11/2012",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "15/2012/TT-BYT",
+    "Trích yếu": "quy định về điều kiện chung bảo đảm an toàn thực phẩm đối với cơ sở sản xuất, kinh doanh thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-16795.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2012-09-26",
+  "files": [
+    {
+      "name": "2012_603 + 604-15_2012_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlh78MZ05-iUXatgoLdTG6znNam8_JEr-paCq4u9eZ-1TmFrL0ts2byYyHVE2uyuW&file_name=2012_603+%2b+604-15_2012_TT-BYT.pdf",
+      "path": "raw/congbao/1631/2012_603---604-15_2012_TT-BYT.pdf",
+      "sha256": "81051efa6862b8af633ab75602bb0d9b0b15658224ffae53cf87ba2ce556d4e6",
+      "bytes": 298897,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

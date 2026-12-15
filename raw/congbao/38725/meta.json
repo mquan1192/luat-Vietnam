@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38725",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2023-tt-btc-38725.htm",
+  "fetched_at": "2026-12-14T05:57:29.208077129Z",
+  "page_sha256": "4e2e997b57029220382f67031a910989e52ae3887b4415621c48e6163821cdac",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/01/2023",
+    "Ngày hiệu lực": "26/02/2023",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "03/2023/TT-BTC",
+    "Trích yếu": "quy định lập dự toán, quản lý sử dụng và quyết toán kinh phí ngân sách nhà nước thực hiện nhiệm vụ khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-38724.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2023-02-01",
+  "files": [
+    {
+      "name": "2023_291 + 292_03-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe_LsiacEMd8r3ALOah9Gz7dZzU3nQmF_S_LIDXZYR6zRl_CxuKluie2MzGwKURJwZfgzzpxSIH2f3o05Tw0HGQ~~&file_name=2023_291+%2b+292_03-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_291 + 292_03-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe_LsiacEMd8r3ALOah9Gz8ckjmh7UXSUpYsKNgnoTBv2NPZ3wNarDAGwg0LGcGe5vOTRp123wvY2eg1UHcYCVw~~&file_name=2023_291+%2b+292_03-2023-TT-BTC.doc",
+      "path": "raw/congbao/38725/2023_291---292_03-2023-TT-BTC.doc",
+      "sha256": "88c14a57d97c8877c12ac56cda5f3ea1eb5684121045b5ce7937391c5f761305",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

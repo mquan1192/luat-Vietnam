@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44148",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2025-tt-bgddt-44148.htm",
+  "fetched_at": "2026-12-14T05:08:11.890006872Z",
+  "page_sha256": "8fb55abe87b73bc99f51edd140a20e79754a7667b7e191fdae4e10662becfb77",
+  "attrs": {
+    "Công báo": "335 + 336",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2025",
+    "Ngày hiệu lực": "11/03/2025",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "02/2025/TT-BGDĐT",
+    "Trích yếu": "quy định Khung năng lực số cho người học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/335-336-44147.htm",
+  "cong_bao_title": "Công báo số 335 + 336 ngày 2025-02-22",
+  "files": [
+    {
+      "name": "2025_335 + 336_02-2025-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGw0HZbFflYDfH2M6EbBM7P0XD7N5me37kqNhQCxDCaYORue5_Y_IPIcFU4kwt9lQjCyCNc8UpjMscr50WGUXbQ~~&file_name=2025_335+%2b+336_02-2025-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2025_335 + 336_02-2025-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGw0HZbFflYDfH2M6EbBM7FmWNrRdyrz7v74r2E90VlrPpzcrKVSA00iopsi3FFHwCrGxsKN9vHiX-9bUeL6TWw~~&file_name=2025_335+%2b+336_02-2025-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/44148/2025_335---336_02-2025-TT-BGDĐT.doc",
+      "sha256": "a8197c68bfddf51a823fdfd270b09b62f71e9cf22ebe2930126fa302043a7088",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

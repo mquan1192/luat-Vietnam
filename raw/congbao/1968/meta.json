@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1968",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-107-2013-tt-btc-1968.htm",
+  "fetched_at": "2026-12-14T13:13:34.347406294Z",
+  "page_sha256": "2b98504f1af267750cc34152edbc921c3a11d410cf4c5571cb6cec2625aed845",
+  "attrs": {
+    "Công báo": "519 + 520",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/08/2013",
+    "Ngày hiệu lực": "26/09/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "107/2013/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc nhóm 2707, 2902 và 3902 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/519-520-7580.htm",
+  "cong_bao_title": "Công báo số 519 + 520 ngày 2013-09-03",
+  "files": [
+    {
+      "name": "2013_519 + 520-107_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3XQuPkFZyJAx3yNj2q6F8O_5U3m-U8TJ1kbWOtsFTtvyIk-DUide_Y2f6KCzVuu2&file_name=2013_519+%2b+520-107_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1968/2013_519---520-107_2013_TT-BTC.pdf",
+      "sha256": "69ac7faae2f7d8070091302c3f814d1167ee6048a8bda7dbf35e343623527993",
+      "bytes": 400780,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

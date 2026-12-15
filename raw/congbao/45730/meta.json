@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45730",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-76-2025-tt-btc-45730.htm",
+  "fetched_at": "2026-12-14T04:54:23.866486254Z",
+  "page_sha256": "9446b607c2935fbb95215aa7a14cd45af2e79c5404299233ccb77eaa911c7a53",
+  "attrs": {
+    "Công báo": "1051 +1052",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/07/2025",
+    "Ngày hiệu lực": "05/09/2025",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "76/2025/TT-BTC",
+    "Trích yếu": "bãi bỏ các thông tư của Bộ trưởng Bộ Tài chính về tự vay, tự trả của doanh nghiệp do nhà nước sở hữu trên 50% vốn điều lệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-45727.htm",
+  "cong_bao_title": "Công báo số 1051 +1052 ngày 2025-08-10",
+  "files": [
+    {
+      "name": "2025_1051 +1052_76-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgawSh3ZnLf4WLwe8O6980Xq3ZejD78AA5mVwP3qfRVaA17-qAQClNnOpE6jFa_Vy5Ec6EUZfe6tmlitO5IZCUg~~&file_name=2025_1051+%2b1052_76-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_1051 +1052_76-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgawSh3ZnLf4WLwe8O6980U3L17dSzH2v7MSbL-FVHsELTTkzwn8OxM7S2AC42Hw26TwyLDRUHw1k259_pjDZ9w~~&file_name=2025_1051+%2b1052_76-2025-TT-BTC.doc",
+      "path": "raw/congbao/45730/2025_1051--1052_76-2025-TT-BTC.doc",
+      "sha256": "3c9a66c3f80fb7451dc08b108903380b5e3be7eb09e1df7918d7d4bd079d6c6a",
+      "bytes": 65536,
+      "content_type": "application/msword"
+    }
+  ]
+}

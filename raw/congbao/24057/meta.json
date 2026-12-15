@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24057",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2017-tt-btnmt-24057.htm",
+  "fetched_at": "2026-12-14T08:56:11.696250711Z",
+  "page_sha256": "7b03c9b95920b30ea085a4d97ddd316d0884fa3a2d7ae3e7503df98fdd8d92cc",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2017",
+    "Ngày hiệu lực": "24/07/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "09/2017/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật xây dựng, cập nhật cơ sở dữ liệu viễn thám quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-24052.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2017-07-03",
+  "files": [
+    {
+      "name": "2017_477 + 478_09-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2lcBIXCTRfH8NxXrbYby4Su-vMX-_5AGHrVn8A5bEK79t47P8XkZcRaXKEvjYNScI_PwxDPEqFyxyHG7ctmvMQ~~&file_name=2017_477+%2b+478_09-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_477 + 478_09-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2lcBIXCTRfH8NxXrbYby4TMk4CU9x62lEWn6OEOuenee-YfPC_C3Q9xfigtg4JTLnlD4RXq3CzeubIXjQI5R0Q~~&file_name=2017_477+%2b+478_09-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24057/2017_477---478_09-2017-TT-BTNMT.doc",
+      "sha256": "38c3b68b35377bdff7381ec06bf7492a667d6ae646316c7bbcfbe2fee4453e83",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

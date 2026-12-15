@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1277",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2010-tt-btnmt-1277.htm",
+  "fetched_at": "2026-12-14T09:18:15.814569066Z",
+  "page_sha256": "5cb96158a6a6f2cd0f7d9458762c718e0dd2c49206e93538fcda1b57bc3bfbd2",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2010",
+    "Ngày hiệu lực": "15/08/2010",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "09/2010/TT-BTNMT",
+    "Trích yếu": "quy định về định mức kinh tế - kỹ thuật lưới trọng lực quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-1257.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2010-08-07",
+  "files": [
+    {
+      "name": "2010_447 + 448-09_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROPCfE7cNhmQh5FmKyEG81kmcw24BjeYb20fjOmifxSOMVuAI7vK5n50n3193Po7d&file_name=2010_447+%2b+448-09_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/1277/2010_447---448-09_2010_TT-BTNMT.pdf",
+      "sha256": "7015465155eb325c53af6f0c18ae5a7317f6574f1a976516817251126dfa0d46",
+      "bytes": 449671,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8127",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2011-tt-btc-8127.htm",
+  "fetched_at": "2026-12-14T13:59:52.757018079Z",
+  "page_sha256": "4a45c9c2f27900bdc0c9af79afb09236aa2f95eef818d2216bd50a2f76b31833",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/02/2011",
+    "Ngày hiệu lực": "03/04/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "20/2011/TT-BTC",
+    "Trích yếu": "quy định mức thuế suất thuế xuất khẩu mặt hàng phất pho vàng thuộc mã 2804.70.00.00 trong Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-8122.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2011-03-06",
+  "files": [
+    {
+      "name": "2011_115 + 116-20_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx67VHKdi6zLZKLBiSWTYbcRojgY8jjfnns2XGUtyDRJy_xXHfKUlAjoRbuq4fXND&file_name=2011_115+%2b+116-20_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8127/2011_115---116-20_2011_TT-BTC.pdf",
+      "sha256": "f235f0fadb382ad0e6476719f3e2c9509cb2733e4ded7f655a7b75a8697ceee8",
+      "bytes": 265020,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

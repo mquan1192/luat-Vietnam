@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29357",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2019-tt-bvhttdl-29357.htm",
+  "fetched_at": "2026-12-14T07:29:41.683234892Z",
+  "page_sha256": "dcb7ca82b4edb7b3d2e08a0ab523643c4d98240dc93ff84b410414a9386a1a0a",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "01/09/2019",
+    "Người ký": "NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "03/2019/TT-BVHTTDL",
+    "Trích yếu": "quy định quy trình giám định tư pháp đối với di vật, cổ vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-29350.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2019-08-03",
+  "files": [
+    {
+      "name": "2019_611 + 612_03-2019-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUmK0jdzEDV3L2L1nCfwiWRiyxTyHoakn2DNhtrC_LdUIj_a7c5B1rQL7Obw-8E89xeXA_Qp87i8HNuEa9da0XA~~&file_name=2019_611+%2b+612_03-2019-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2019_611 + 612_03-2019-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUmK0jdzEDV3L2L1nCfwiWSmdKlCzJzc4VA5TDMJpIE6q6aSxW_b_KIAsz58K74GYSa30hMG5j3WzdZXthxJlVg~~&file_name=2019_611+%2b+612_03-2019-TT-BVHTTDL.doc",
+      "path": "raw/congbao/29357/2019_611---612_03-2019-TT-BVHTTDL.doc",
+      "sha256": "2fd079fcf9d31d8699e21835e867742266f4da12ab1ea5d83b2e04fd501f3418",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4139",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-06-2014-qd-ttg-4139.htm",
+  "fetched_at": "2026-12-14T09:41:34.073411535Z",
+  "page_sha256": "a6510b46bc089b6c38cb11291df7a367acc4e12e928a552fcf43c30e0316f7bc",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/01/2014",
+    "Ngày hiệu lực": "10/03/2014",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "06/2014/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế phối hợp tìm kiếm, cứu nạn trên biển và trong vùng nước cảng biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-4137.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2014-02-03",
+  "files": [
+    {
+      "name": "2014_165 + 166-06_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5ApXGJjNEslMBD2FU1xa0jtCoKTW7Frxuz5aY_X4Rwj1sZ6ihUpJkFSUt0b5c9xv&file_name=2014_165+%2b+166-06_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4139/2014_165---166-06_2014_QĐ-TTg.pdf",
+      "sha256": "4ba94b31a611ebd978f8a85bbb2e7b59e6dc6ce89b363a1923c9ef27fcd250ea",
+      "bytes": 427606,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

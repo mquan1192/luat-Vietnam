@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "746",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2012-tt-nhnn-746.htm",
+  "fetched_at": "2026-12-14T13:35:55.363771732Z",
+  "page_sha256": "0692d167146854a8bac1951f345e724f6075d60823ff144e697936cda1555e2c",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2012",
+    "Ngày hiệu lực": "10/02/2013",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "34/2012/TT-NHNN",
+    "Trích yếu": "quy định về phát triển và bảo trì phần mềm nghiệp vụ ngân hàng của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-740.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2013-01-15",
+  "files": [
+    {
+      "name": "2013_19 + 20-34_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWDZj5lXDf6nniYzxulYiYf3mE8nilSLoTtE7bUCE4BCbZO3Ale-vnJ0iEJxCkeHr&file_name=2013_19+%2b+20-34_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/746/2013_19---20-34_2012_TT-NHNN.pdf",
+      "sha256": "11ac07abe1e9a86643e0e6ec5fd4b2b75450ed27274aad44052b79f94c0c90e2",
+      "bytes": 350333,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

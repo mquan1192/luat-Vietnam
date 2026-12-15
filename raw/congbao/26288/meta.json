@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26288",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2018-tt-bnv-26288.htm",
+  "fetched_at": "2026-12-14T08:07:56.769027582Z",
+  "page_sha256": "99bf34a6eedfa1f57ce5cd18e335aecec5a7741662586e0c1893e0306cab96fa",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/03/2018",
+    "Ngày hiệu lực": "15/05/2018",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "04/2018/TT-BNV",
+    "Trích yếu": "hướng dẫn về thẩm quyền, thủ tục bổ nhiệm, bổ nhiệm lại, miễn nhiệm, thay thế và phụ cấp trách nhiệm công việc của kế toán trưởng, phụ trách kế toán của các đơn vị kế toán trong lĩnh vực kế toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-26286.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2018-04-27",
+  "files": [
+    {
+      "name": "2018_529 + 530_04-2018-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBTMzKd5h1lRaI6WC8xfJ9auYAIRgKzVWykOTGS5E0djJa---5Gd1rW18BwidGGs6_y6y9cVoGhc14fjYmcjXEQ~~&file_name=2018_529+%2b+530_04-2018-TT-BNV.pdf"
+    },
+    {
+      "name": "2018_529 + 530_04-2018-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBTMzKd5h1lRaI6WC8xfJ9VX9F2zqvAepTGuHLZS6jqD7BJjIxrLS1WTYWtrC3-S-Mdxp5yY0EBPsuzxdcgqzvQ~~&file_name=2018_529+%2b+530_04-2018-TT-BNV.doc",
+      "path": "raw/congbao/26288/2018_529---530_04-2018-TT-BNV.doc",
+      "sha256": "204d6699a405e62397052f7348c86ba7a4f562c79cce079fd093e70e7c267120",
+      "bytes": 5881856,
+      "content_type": "application/msword"
+    }
+  ]
+}

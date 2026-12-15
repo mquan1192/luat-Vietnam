@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10149",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2014-tt-btnmt-10149.htm",
+  "fetched_at": "2026-12-14T13:00:42.348377612Z",
+  "page_sha256": "01a96723bee6de23504da338f40122d60ff791237a49909111b3000c5ffe48ab",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/04/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "17/2014/TT-BTNMT",
+    "Trích yếu": "hướng dẫn việc xác định ranh giới, diện tích và xây dựng cơ sở dữ liệu đất trồng lúa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-10139.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2014-05-26",
+  "files": [
+    {
+      "name": "2014_529 + 530-17_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRErtGpKC6HpGKxHqQVctBDhv3iWP_KqNOtCWdEzcDffyyseEbn5g8L-z1VJpFr09VzsZu6Vt40fXDbAJE5SE37A~~&file_name=2014_529+%2b+530-17_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10149/2014_529---530-17_2014_TT-BTNMT.pdf",
+      "sha256": "1dbabd8510b3f118985834235eb7ee3a782a860341cee9b9086bd285391619b4",
+      "bytes": 484514,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

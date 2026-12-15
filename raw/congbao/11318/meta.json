@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11318",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-34-2011-qd-ttg-11318.htm",
+  "fetched_at": "2026-12-14T12:44:25.141099757Z",
+  "page_sha256": "7012cb09526b561286e4200bb30aca8f2a55182d21243715792bbb662bd4e5c2",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/06/2011",
+    "Ngày hiệu lực": "19/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "34/2011/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều Quy chế quản lý rừng ban hành kèm theo Quyết định số 186/2006/QĐ-TTg ngày 14 tháng 8 năm 2006 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-11316.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2011-07-08",
+  "files": [
+    {
+      "name": "2011_397 + 398-34_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr8zVjgcas1MPr3732mYr8PFmTXf5q4ZZJsTA86DpXKbd4CMB8QevCb9-dBfJmTk_&file_name=2011_397+%2b+398-34_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11318/2011_397---398-34_2011_QĐ-TTg.pdf",
+      "sha256": "05736e9bc75b6790a9deb46af9735d6b8fcdfceee7251703ed732e598244e5e7",
+      "bytes": 289619,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

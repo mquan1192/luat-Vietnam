@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27319",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2018-tt-bnv-27319.htm",
+  "fetched_at": "2026-12-14T07:54:41.103388150Z",
+  "page_sha256": "afc76197bf505fe53f2c040896e76e929ccd2ecd1a85b98d22c0373081c06572",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/09/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "10/2018/TT-BNV",
+    "Trích yếu": "quy định mã số chức danh nghề nghiệp viên chức chuyên ngành giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-27316.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2018-09-30",
+  "files": [
+    {
+      "name": "2018_943 + 944_10-2018-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIlHw58-Mg8gKzeBXL4PPSKBaR3IEt_EHeJI998928pihzLKazyf-Q_ciHZ24hzvZPNeM07XOaD5lFu6Ulxk_Tw~~&file_name=2018_943+%2b+944_10-2018-TT-BNV.pdf"
+    },
+    {
+      "name": "2018_943 + 944_10-2018-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIlHw58-Mg8gKzeBXL4PPSJ2ho-DV_sb2q45zOSVkmRBFdcATQ-BxcrHyE1mIFskKNIDWe5oCLsdxwOORqhcXwA~~&file_name=2018_943+%2b+944_10-2018-TT-BNV.doc",
+      "path": "raw/congbao/27319/2018_943---944_10-2018-TT-BNV.doc",
+      "sha256": "e87cd21c6a9780b4fa3edc506e4c6559fab7e8cd4d61e2f162cd6d5dfd472305",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

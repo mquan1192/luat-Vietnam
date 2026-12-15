@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21103",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2016-tt-nhnn-21103.htm",
+  "fetched_at": "2026-12-14T09:37:06.349831831Z",
+  "page_sha256": "af85e807502d3542bf52801410691293e5e696a875d418955f1c9d43618ca163",
+  "attrs": {
+    "Công báo": "1131+1132",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2016",
+    "Ngày hiệu lực": "15/11/2016",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "27/2016/TT-NHNN",
+    "Trích yếu": "hướng dẫn trình tự, thủ tục xây dựng, ban hành văn bản quy phạm pháp luật của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11311132-21085.htm",
+  "cong_bao_title": "Công báo số 1131+1132 ngày 2016-10-18",
+  "files": [
+    {
+      "name": "27_2016_TT-NHNN(15635).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo61cCuLThSV6G6SzYoSCnucjDErGXdXEuvltqJXTPNyanopbT900s2st4z1OjgLS&file_name=27_2016_TT-NHNN(15635).pdf",
+      "path": "raw/congbao/21103/27_2016_TT-NHNN-15635-.pdf",
+      "sha256": "0046c2195bd6369a36d505cc03e8770876665b04b6786b8562df1c43603affdd",
+      "bytes": 389829,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

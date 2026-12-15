@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "88",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2012-tt-bgddt-88.htm",
+  "fetched_at": "2026-12-14T13:36:53.976697682Z",
+  "page_sha256": "082e58ee3e684edf85dfe903798abd4e48c46ca88e911eaeb42d0fad6e5e1127",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2012",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "52/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ hội thi giáo viên làm tổng phụ trách Đội thiếu niên tiền phong Hồ Chí Minh giỏi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-80.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2013-01-01",
+  "files": [
+    {
+      "name": "2013_01+02-52_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRegxYpjGzybdZ88PYyfEW3qYAZr8mg57YQjO6F0PzKkezxBlTLA_hiUevyE6v2nQ8&file_name=2013_01%2b02-52_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/88/2013_01-02-52_2012_TT-BGDĐT.pdf",
+      "sha256": "270d29b194d5788a86d0cfe199240bb20b68d12ea57605411c9fa149edc5a297",
+      "bytes": 352824,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

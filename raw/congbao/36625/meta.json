@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36625",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-122-2021-tt-btc-36625.htm",
+  "fetched_at": "2026-12-14T06:24:31.917841991Z",
+  "page_sha256": "7bad1f58cc5037cb2e13bf943cca612400c636dc9d3ab75e365e5841f4856f41",
+  "attrs": {
+    "Công báo": "145 + 146",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2021",
+    "Ngày hiệu lực": "07/02/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "122/2021/TT-BTC",
+    "Trích yếu": "quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/145-146-36623.htm",
+  "cong_bao_title": "Công báo số 145 + 146 ngày 2022-01-25",
+  "files": [
+    {
+      "name": "2022_145 + 146_122-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA6qaMWgHtynt9DK3zx8_E9Ky26FhlV4CI7j7E4qXxI_-54kfb9JBQQw576fTl_Fow1SIdOPuScBAOpYaKKjBvw~~&file_name=2022_145+%2b+146_122-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_145 + 146_122-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA6qaMWgHtynt9DK3zx8_E89gVQJ7Ulb3VQWUStA2vR3YF3M3ybJ_PTp0oSJAmlLkyVTeGjUzkLU44_W5K2n2Iw~~&file_name=2022_145+%2b+146_122-2021-TT-BTC.doc",
+      "path": "raw/congbao/36625/2022_145---146_122-2021-TT-BTC.doc",
+      "sha256": "820897fb3c98f867d59cdcf4f71f0fe3002f2f305b0055a97ae942d72d360ee2",
+      "bytes": 37994496,
+      "content_type": "application/msword"
+    }
+  ]
+}

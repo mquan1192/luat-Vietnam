@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30788",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2020-tt-bkhdt-30788.htm",
+  "fetched_at": "2026-12-14T07:10:36.332395258Z",
+  "page_sha256": "c6f570116b5d6afba13e4913b62a938da1f60b6ca6313ae224c359f2710d9a96",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/02/2020",
+    "Ngày hiệu lực": "01/04/2020",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "01/2020/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn phân loại và đánh giá hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-30786.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2020-03-01",
+  "files": [
+    {
+      "name": "2020_253 + 254_01-2020-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzgF7RGAlhfg-ewtJM_nkZBxlTf2v713VnoqVdEiIJ-NAtu1mTG1oE_dL2g-DLv3hQShXUQQG_7dO_18oOV7D6g~~&file_name=2020_253+%2b+254_01-2020-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2020_253 + 254_01-2020-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzgF7RGAlhfg-ewtJM_nkZJ1uOZ0iUjzfgqMIOmDzwCzJ_o-H9BT-ofTf146Y4bDUgbuS0wOj-IMirKkcTJ6osw~~&file_name=2020_253+%2b+254_01-2020-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/30788/2020_253---254_01-2020-TT-BKHĐT.doc",
+      "sha256": "23e8217a241a3fa0d38f22da7b6bc9f49fad72bcf1ad00d96fc4c1167087668f",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

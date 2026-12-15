@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2171",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2014-tt-bgddt-2171.htm",
+  "fetched_at": "2026-12-14T12:36:48.177720560Z",
+  "page_sha256": "ae66486329921d8c8c7aa5660f337807304edf3ea649c59bd3d3d610a02053a7",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2014",
+    "Ngày hiệu lực": "25/01/2015",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "44/2014/TT-BGDĐT",
+    "Trích yếu": "quy đinh về đánh giá, xếp loại \"Cộng đồng học tập\" cấp xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-2149.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2015-01-01",
+  "files": [
+    {
+      "name": "2015_01 + 02-44_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvfKZxVCH4V7IBSHTNL54itEYA9Bl51I3Suf9ue9wbsT0_n0iOigjQj1ONBYD10PI&file_name=2015_01+%2b+02-44_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/2171/2015_01---02-44_2014_TT-BGDĐT.pdf",
+      "sha256": "50b7d11468084f7edd75fddd66bc51f37da87f895a7255544e7a73d96fb06b95",
+      "bytes": 434846,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30720",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2020-tt-bgddt-30720.htm",
+  "fetched_at": "2026-12-14T07:10:47.458416461Z",
+  "page_sha256": "62b64127657d0ef685ddbd96b301adde4e56a6f63cde681fc0e5ff7eb83d0747",
+  "attrs": {
+    "Công báo": "235 + 236",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/02/2020",
+    "Ngày hiệu lực": "27/03/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "03/2020/TT-BGDĐT",
+    "Trích yếu": "quy định chi tiết hướng dẫn về tiêu chuẩn, định mức sử dụng diện tích công trình sự nghiệp thuộc lĩnh vực giáo dục và đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/235-236-30719.htm",
+  "cong_bao_title": "Công báo số 235 + 236 ngày 2020-02-23",
+  "files": [
+    {
+      "name": "2020_235 + 236_03-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCwMSHABHCQecxNd0zElGNlr2gpcXF42Nfml-xB1cLYWyNMq_XniyTU2dgKLHdSZRoW5iNCqZ_3xo2oFlGYCC5A~~&file_name=2020_235+%2b+236_03-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_235 + 236_03-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCwMSHABHCQecxNd0zElGNskuecj9qsYIcpuXXBkTqjSHAWDOgx0hVjms53ue2HRDaRIQIUjBoKXwHRctJmAI-A~~&file_name=2020_235+%2b+236_03-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/30720/2020_235---236_03-2020-TT-BGDĐT.doc",
+      "sha256": "6ec431b80245c8209a07d121c33f84d303d875d3050a1bea080127e4ecd72a73",
+      "bytes": 1425408,
+      "content_type": "application/msword"
+    }
+  ]
+}

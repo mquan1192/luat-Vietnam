@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38110",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2022-tt-bct-38110.htm",
+  "fetched_at": "2026-12-14T06:05:03.619996582Z",
+  "page_sha256": "364a6c7427a2dad53fcf8f0ea45b69a7d7907fa89534e958550aec041dc6a665",
+  "attrs": {
+    "Công báo": "811 + 812",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2022",
+    "Ngày hiệu lực": "22/12/2022",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "17/2022/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 32/2017/TT-BCT ngày 28 tháng 12 năm 2017 của Bộ trưởng Bộ Công Thương quy định cụ thể và hướng dẫn thi hành một số điều của Luật Hóa chất và Nghị định số 113/2017/NĐ-CP ngày 09 tháng 10 năm 2017 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/811-812-38109.htm",
+  "cong_bao_title": "Công báo số 811 + 812 ngày 2022-11-07",
+  "files": [
+    {
+      "name": "2022_811 + 812_17-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyvozs-jlLxXLOdllWYkqmWDdi5oQ_0eWo3o88f2AhdstvSZBn8bSKQLmDV1Kh2RI2GMd1hdSCFXKZHmpwuV-vQ~~&file_name=2022_811+%2b+812_17-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_811 + 812_17-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyvozs-jlLxXLOdllWYkqmXMkJYZUO9fVWvl6PCkHbZNZzOvUQqYVUFuyPuE9cxlz40J5er1ZQ8tcVkcYyTE4wA~~&file_name=2022_811+%2b+812_17-2022-TT-BCT.doc",
+      "path": "raw/congbao/38110/2022_811---812_17-2022-TT-BCT.doc",
+      "sha256": "3e576986fa6c11a47c70b0da8b5fc35bffe580ee52f47ed7ec3104ff89cf7308",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    }
+  ]
+}

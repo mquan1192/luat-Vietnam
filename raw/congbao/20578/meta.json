@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "20578",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2016-tt-bkhdt-20578.htm",
+  "fetched_at": "2026-12-14T09:41:09.390435267Z",
+  "page_sha256": "5814ca9d56a380c31f742390b79bdb6fee5704a87e82f458d8c9f63f53d2e8e6",
+  "attrs": {
+    "Công báo": "861 + 862 , 863 + 864 , 865 + 866",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2016",
+    "Ngày hiệu lực": "01/10/2016",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "11/2016/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn lập hồ sơ mời thầu thiết kế, cung cấp hàng hóa và xây lắp (EPC)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/861-862-20577.htm",
+  "cong_bao_title": "Công báo số 861 + 862 ngày 2016-08-17",
+  "files": [
+    {
+      "name": "11_2016_TT-BKHĐT(15099).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_HWWt-zYMmn2sNlEp8uNsyJgL0mg3feoHxt8hqKGbroiSD9g4tmF2btSJBogfijL&file_name=11_2016_TT-BKH%c4%90T(15099).pdf",
+      "path": "raw/congbao/20578/11_2016_TT-BKHĐT-15099-.pdf",
+      "sha256": "b8bab8c5ecb6eacbb768f150feeb09a40d71aa117be44bf42e2fefb1d2169c87",
+      "bytes": 1171966,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "11_2016_TT-BKHĐT(15101).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_HWWt-zYMmn2sNlEp8uNsxH6ER8e2Z5190xOeMaQ-dQArAXZCzHSVNefMQleFw9R&file_name=11_2016_TT-BKH%c4%90T(15101).pdf",
+      "path": "raw/congbao/20578/11_2016_TT-BKHĐT-15101-.pdf",
+      "sha256": "f8629483319da55b514b87b8a442bcb4e8473827ec7d796ec59f4d98e8ce1955",
+      "bytes": 1087520,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "11_2016_TT-BKHĐT(15103).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_HWWt-zYMmn2sNlEp8uNsxDfUcs-Yzg1IGwruaIYIN9juGqU-_qrly13H7cQpDGz&file_name=11_2016_TT-BKH%c4%90T(15103).pdf",
+      "path": "raw/congbao/20578/11_2016_TT-BKHĐT-15103-.pdf",
+      "sha256": "8e6e98ece37d1ff19f3568254717e7991fe6d7dc961c06f8e160e7fd901005d7",
+      "bytes": 618719,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

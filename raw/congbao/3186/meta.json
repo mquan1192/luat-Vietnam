@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3186",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2010-tt-byt-3186.htm",
+  "fetched_at": "2026-12-14T13:31:11.298920351Z",
+  "page_sha256": "f29975bdc436f601fc6852154a606ec514d68dadf3bc9397e056be75b51e4864",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/09/2010",
+    "Ngày hiệu lực": "01/11/2010",
+    "Người ký": "NGUYỄN QUỐC TRIỆU",
+    "Số, ký hiệu": "39/2010/TT-BYT",
+    "Trích yếu": "quy định tiêu chuẩn, chức năng, nhiệm vụ của nhân viên y tế thôn, bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-3169.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2010-10-04",
+  "files": [
+    {
+      "name": "2010_577 + 578-39_2010_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUrvukwca-VeuKhetrbjuHmxk-IlHD-6fNR_jHh3A9hVchV06q-m38v71V7-JwZeW&file_name=2010_577+%2b+578-39_2010_TT-BYT.pdf",
+      "path": "raw/congbao/3186/2010_577---578-39_2010_TT-BYT.pdf",
+      "sha256": "659057477ded83a00c20094c4498d8b47363b939a2f2fcd4b1175a45c771f7ad",
+      "bytes": 282933,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

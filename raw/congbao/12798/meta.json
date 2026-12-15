@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2012-tt-bkhcn-12798.htm",
+  "fetched_at": "2026-12-14T12:50:40.940538596Z",
+  "page_sha256": "88df9ee7cec4e7dec7658b63c3c0d0474a32ebd1b7e868ffde0b603101c32920",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/11/2012",
+    "Ngày hiệu lực": "07/01/2013",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "23/2012/TT-BKHCN",
+    "Trích yếu": "hướng dẫn vận chuyển an toàn vật liệu phóng xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-17347.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2012-12-14",
+  "files": [
+    {
+      "name": "2012_735 + 736-23_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9KA1o9q-Nq_ykkiRR4KuCY_LAwXUQn3eRwvKpQ9Y70nGoRFWvAHEBNP6D4EmEz8g-PQFfHwl-nAa1gvtpLylWQ~~&file_name=2012_735+%2b+736-23_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/12798/2012_735---736-23_2012_TT-BKHCN.pdf",
+      "sha256": "02f64baf4355150effed8f69740f211e62015fd80ed878b1fd850909eee11850",
+      "bytes": 549682,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

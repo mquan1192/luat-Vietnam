@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29804",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2019-tt-bca-29804.htm",
+  "fetched_at": "2026-12-14T07:24:41.831276337Z",
+  "page_sha256": "4a5bd15f1d3bef90bc4063ce1ca5f958d6a93c7a20e3e2aa51e08f9e40b045ed",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2019",
+    "Ngày hiệu lực": "15/11/2019",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "43/2019/TT-BCA",
+    "Trích yếu": "quy định về các loại mẫu giấy tờ trong công tác dẫn độ, chuyển giao người đang chấp hành án phạt tù thuộc thẩm quyền của Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-29798.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2019-10-20",
+  "files": [
+    {
+      "name": "2019_831 + 832_43-2019-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUFyPG2QEmpjCd8gcbqaKG6sSRuTCBOVPo_3K5vOvexzQmDQCAWd2tJb_ZSz5evajJJBV6ZgN1SrPcZl4JJcotw~~&file_name=2019_831+%2b+832_43-2019-TT-BCA.pdf"
+    },
+    {
+      "name": "2019_831 + 832_43-2019-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUFyPG2QEmpjCd8gcbqaKG0A9sQNLcv4xTgm1psunZN39CQwEEKBCmt19toCmf3BP-YROU34jM8tDFl-qULm1bw~~&file_name=2019_831+%2b+832_43-2019-TT-BCA.doc",
+      "path": "raw/congbao/29804/2019_831---832_43-2019-TT-BCA.doc",
+      "sha256": "7af051c1d17a9b3ac4fedd2dd70f25e2b4baa63290ef46c68c969b60109e9005",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

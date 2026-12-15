@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8601",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-bvhttdl-8601.htm",
+  "fetched_at": "2026-12-14T13:18:09.127088978Z",
+  "page_sha256": "db39c56d1cc60215867a53342206363760bc11fa660b40fdba0722f6c67a5154",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2011",
+    "Ngày hiệu lực": "01/05/2011",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "06/2011/TT-BVHTTDL",
+    "Trích yếu": "quy định mẫu về tổ chức, hoạt động và tiêu chí của Nhà văn hóa - Khu thể thao thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-8661.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2011-03-29",
+  "files": [
+    {
+      "name": "2011_161 + 162-06_2011_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAa6t_huk70lriIFdGhzArz3R-ewTIsdwVSudbzPP5KzjwHsMnRfCx4hcDoOkolJMuUl-Dt6e5u_v2umd9HTkgA~~&file_name=2011_161+%2b+162-06_2011_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/8601/2011_161---162-06_2011_TT-BVHTTDL.pdf",
+      "sha256": "67c784d6eb8e4048cfd36df6e80e9fbeb7e9a36d7bffde7b65f76205599a0127",
+      "bytes": 288918,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

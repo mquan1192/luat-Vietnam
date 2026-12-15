@@ -511,5 +511,63 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "04/2007/QH12",
+      "id": "vanban-51258"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "15/2012/QH13",
+      "id": "congbao-915"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "15/2017/QH14",
+      "id": "congbao-24275"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2012/QH13",
+      "id": "congbao-3559"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "38/2019/QH14",
+      "id": "congbao-29256"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2019/QH14",
+      "id": "congbao-30258"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "67/2011/QH12",
+      "id": "congbao-3623"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "83/2015/QH13",
+      "id": "congbao-15368"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "88/2015/QH13",
+      "id": "congbao-18393"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "149/2025/NĐ-CP",
+      "id": "congbao-45078"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

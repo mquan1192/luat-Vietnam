@@ -7,6 +7,8 @@ ngay_ban_hanh: 2022-12-29
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-19-vbhn-vpqh-38885.htm
 fetched_at: 2026-12-13T05:55:40.089571716+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 19/VBHN-VPQH: hợp nhất Nghị quyết về tiêu chuẩn của đơn vị hành chính và phân loại đơn vị hành chính.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:55:40.089571716+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Nghị quyết về tiêu chuẩn của đơn vị hành chính và phân loại đơn vị hành chính. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

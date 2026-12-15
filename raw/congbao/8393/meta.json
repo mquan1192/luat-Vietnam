@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8393",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2219-qd-btc-8393.htm",
+  "fetched_at": "2026-12-14T13:23:25.219505544Z",
+  "page_sha256": "8e61d5e61603265fe6da52eeefb65bf324eec4252e6a767426e0c1a007322149",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/09/2013",
+    "Ngày hiệu lực": "04/09/2013",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "2219/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 94/2013/TT-BTC ngày 08 tháng 7 năm 2013 hướng dẫn chế độ tài chính đối với quỹ tín dụng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-8381.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2013-10-04",
+  "files": [
+    {
+      "name": "2013_635 + 636-2219_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSSooGeOFWHuMT27eHndBIg3aX5AaRH7i8sRvI0xxgHijZQWe242Ar9qGnkw_ftLm&file_name=2013_635+%2b+636-2219_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/8393/2013_635---636-2219_QĐ-BTC.pdf",
+      "sha256": "7f9eb14a195eac151e4101eb02d4dc2147410b3c39709a7dc69f528666ed8edc",
+      "bytes": 311606,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

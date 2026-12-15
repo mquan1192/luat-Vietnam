@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27933",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2018-tt-byt-27933.htm",
+  "fetched_at": "2026-12-14T07:43:10.294685289Z",
+  "page_sha256": "3a7b304cc6fa3250059a43476c280ccca1693f83208983d5ee9884c873b11ca0",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2018",
+    "Ngày hiệu lực": "15/06/2019",
+    "Người ký": "NGUYỄN TRƯỜNG SƠN",
+    "Số, ký hiệu": "41/2018/TT-BYT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia và quy định kiểm tra, giám sát chất lượng nước sạch sử dụng cho mục đích sinh hoạt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-27930.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2019-01-03",
+  "files": [
+    {
+      "name": "2019_11 + 12_41-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc4Cp0lWzwUgmN5uz5fVX3uk-PVQUxRljnig71AQcQuxR2De5buyPomlECIHqr8pJSI0pu1sQD9N7QvMw7B1ZIQ~~&file_name=2019_11+%2b+12_41-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2019_11 + 12_41-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc4Cp0lWzwUgmN5uz5fVX3rAF9gteGmmLgJCvHo-8Cj0DSVHh2yR8qsviiTIjtTQV6RbqWWb4_25GMwJOVsH7Cg~~&file_name=2019_11+%2b+12_41-2018-TT-BYT.doc",
+      "path": "raw/congbao/27933/2019_11---12_41-2018-TT-BYT.doc",
+      "sha256": "e153fc3d729f8604c443a6855777f0a47977fd0a0cfb969263c39e4b8af13527",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

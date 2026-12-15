@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1671",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-185-2010-tt-btc-1671.htm",
+  "fetched_at": "2026-12-14T12:47:38.031303384Z",
+  "page_sha256": "9f290394677a9ceee17bb77ed21a075ef0204954ba0fb2c86c60a804329f8e25",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2010",
+    "Ngày hiệu lực": "30/12/2010",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "185/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn sửa đổi, bổ sung Chế độ kế toán Hành chính sự nghiệp ban hành kèm theo Quyết định số 19/2006/QĐ-BTC ngày 30/3/2006 của Bộ trưởng Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-6769.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2011-01-10",
+  "files": [
+    {
+      "name": "2011_31 + 32-185_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRztYd8ClJ2ks0NO3J5AhCOl6qlfttoj4xf_eFmD2tmr3YfItr5how0HE_6N86X9BC&file_name=2011_31+%2b+32-185_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1671/2011_31---32-185_2010_TT-BTC.pdf",
+      "sha256": "eb6c496e9af6883bb2d0b981c4bbe7261b37e77677f6fcd134fa3b87ad62e01e",
+      "bytes": 460986,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

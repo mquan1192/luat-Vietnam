@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46102",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2025-tt-bnnmt-46102.htm",
+  "fetched_at": "2026-12-14T04:52:31.199682811Z",
+  "page_sha256": "763ba4b6bf1a017b6d93b4f3a17c4819fa0d073a292934cbeb6846ef79881080",
+  "attrs": {
+    "Công báo": "1317 + 1318",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/08/2025",
+    "Ngày hiệu lực": "16/02/2026",
+    "Người ký": "Nguyễn Văn Cường - NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "48/2025/TT-BNNMT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về bản đồ địa hình quốc gia tỷ lệ 1:25.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1317-1318-46100.htm",
+  "cong_bao_title": "Công báo số 1317 + 1318 ngày 2025-09-12",
+  "files": [
+    {
+      "name": "2025_1317 + 1318_48-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsvg6vLp9iBHqUesVCY3AvvjhM60MwuJGddPcWgaVlIwMGuMRKeAkrGKlVYL4i2_keGcNX-AJ6OljYkF0rFFo1w~~&file_name=2025_1317+%2b+1318_48-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1317 + 1318_48-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsvg6vLp9iBHqUesVCY3AvtBpYaVEJnokkuo775SH8PjITjkz6sVDaw2dMs6vPCFUxOBgjNWcN43ik2h1gt7aRA~~&file_name=2025_1317+%2b+1318_48-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/46102/2025_1317---1318_48-2025-TT-BNNMT.doc",
+      "sha256": "e1560216fb8ec250f95dd8c5d229e6d9726c81a81d2b303d32c434f7b71e1b60",
+      "bytes": 39686144,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2015-12-31
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-18890.htm
 fetched_at: 2026-12-13T06:05:14.487125706+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
 ---
 
 # Văn bản hợp nhất số 06/VBHN-VPQH: hợp nhất Luật đường sắt.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:05:14.487125706+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật đường sắt. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

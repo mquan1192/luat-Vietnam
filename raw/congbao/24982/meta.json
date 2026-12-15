@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24982",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2017-tt-bgddt-24982.htm",
+  "fetched_at": "2026-12-14T08:31:29.306475359Z",
+  "page_sha256": "4d911ce9b1efad225aca227dd7a229cac0312d0986c2d1cfb1b996cb32fa5404",
+  "attrs": {
+    "Công báo": "821 + 822",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/10/2017",
+    "Ngày hiệu lực": "25/11/2017",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "25/2017/TT-BGDĐT",
+    "Trích yếu": "ban hành Danh mục giáo dục, đào tạo cấp IV trình độ thạc sĩ, tiến sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-24979.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2017-11-11",
+  "files": [
+    {
+      "name": "2017_821 + 822_25-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqj9Q83slLXmGVGD6vnQ2PgLeTRFML5cM9DG2a3uvUyncAulxdE3mMAUCax6FMhcY-nkscPtCil0mya3j4Ga3WQ~~&file_name=2017_821+%2b+822_25-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_821 + 822_25-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqj9Q83slLXmGVGD6vnQ2PmPscY4sEn-lqAqR_1_AaOskeHTInSffmoHrw-5TRFwoanO6aiAkzIcsRt3I5_HjDg~~&file_name=2017_821+%2b+822_25-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/24982/2017_821---822_25-2017-TT-BGDĐT.doc",
+      "sha256": "2d33bbebb80f7a085d0f04355aa367bdc0b00eed6c3882339d4823cc99de39d8",
+      "bytes": 1294336,
+      "content_type": "application/msword"
+    }
+  ]
+}

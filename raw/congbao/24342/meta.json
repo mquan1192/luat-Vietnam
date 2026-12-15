@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24342",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2017-tt-btttt-24342.htm",
+  "fetched_at": "2026-12-14T08:53:49.591606834Z",
+  "page_sha256": "1563b346985f2949c9d154c5ef2ccb46ee152dae687f0527b6dfef64dd1ee2c2",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "15/08/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "17/2017/TT-BTTTT",
+    "Trích yếu": "quy định một số nội dung và biện pháp thi hành Quyết định số 45/2016/QĐ-TTg ngày 19 tháng 10 năm 2016 của Thủ tướng Chính phủ về việc tiếp nhận hồ sơ, trả kết quả giải quyết thủ tục hành chính qua dịch vụ bưu chính công ích."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-24339.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2017-08-03",
+  "files": [
+    {
+      "name": "2017_559 + 560_17-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsu3NfDk9vBBEAtoANOU_GkOLGLd_FBU9vrDMOSnZeWOKBGfvZpDJPAxps_BUThOTBb9JZ-g_Xz6d5smqHLokHw~~&file_name=2017_559+%2b+560_17-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_559 + 560_17-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsu3NfDk9vBBEAtoANOU_GgQexivqLcgCtsgXQ9FnKwXIc9MHNxVi6DX0AoJryEj3UBdxzvENXXUxfTPpa-QAeg~~&file_name=2017_559+%2b+560_17-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24342/2017_559---560_17-2017-TT-BTTTT.doc",
+      "sha256": "897ad37f34d865680c2a3c727e36365cdd82b8db531de6148a6942e3fd9fb261",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -186,5 +186,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "04/2011/QH13",
+      "id": "congbao-7028"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "132/2008/NĐ-CP"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "74/2018/NĐ-CP",
+      "id": "congbao-26485"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "86/2012/NĐ-CP",
+      "id": "congbao-7027"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

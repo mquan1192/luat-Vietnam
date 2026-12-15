@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5149",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2011-tt-btp-5149.htm",
+  "fetched_at": "2026-12-14T12:33:57.429453304Z",
+  "page_sha256": "9b7e7cbcc6211de1d789eda5e45aa685c92ed6d56e1d0233a15260e24d43cfba",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "12/2011/TT-BTP",
+    "Trích yếu": "về việc ban hành và hướng dẫn việc ghi chép, lưu trữ, sử dụng biểu mẫu nuôi con nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-11507.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2011-07-18",
+  "files": [
+    {
+      "name": "2011_407 + 408-12_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAJq4fVdRQg4zbQInfrNd0DIzBK_2I1aYm2NiZ0Js00cZK4EeMi-Wy1JgDfWAvO4E&file_name=2011_407+%2b+408-12_2011_TT-BTP.pdf",
+      "path": "raw/congbao/5149/2011_407---408-12_2011_TT-BTP.pdf",
+      "sha256": "2be4125a634501458fd0be1acbd22a95283cbee401f870ddaa2739211604a490",
+      "bytes": 666622,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

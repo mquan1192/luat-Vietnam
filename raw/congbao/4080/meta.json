@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4080",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2014-tt-bnv-4080.htm",
+  "fetched_at": "2026-12-14T13:07:06.867359750Z",
+  "page_sha256": "fcf490b5fe04817c7e3494df0cae3a3213f2a5dfd1b340945fae3888bcc500ec",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/01/2014",
+    "Ngày hiệu lực": "24/02/2014",
+    "Người ký": "TRẦN ANH TUẤN",
+    "Số, ký hiệu": "01/2014/TT-BNV",
+    "Trích yếu": "hướng dẫn xét tặng Kỷ niệm chương về các lĩnh vực thuộc thẩm quyền quản lý của Bộ Nội vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-4075.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2014-02-07",
+  "files": [
+    {
+      "name": "2014_173 + 174-01_2014_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgY2aMIVuMZDOBXJEkaScdpWWRXmRgqPYT6N63P7oudW_QvNFf0vSUso6dDECDgCn&file_name=2014_173+%2b+174-01_2014_TT-BNV.pdf",
+      "path": "raw/congbao/4080/2014_173---174-01_2014_TT-BNV.pdf",
+      "sha256": "ea55e53db976feb58c875c1ee1f15c32d5e7feca309e07d40fcb8454cfa091ba",
+      "bytes": 394428,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

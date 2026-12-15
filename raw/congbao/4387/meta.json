@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4387",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-39-2011-ttlt-byt-btc-4387.htm",
+  "fetched_at": "2026-12-14T14:55:35.623109142Z",
+  "page_sha256": "646eaa7dab972ff372bc236ce10c7449e292513ba146f731a175897a672ca82c",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "11/11/2011",
+    "Ngày hiệu lực": "26/12/2011",
+    "Người ký": "NGUYỄN THỊ MINH - NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "39/2011/TTLT-BYT-BTC",
+    "Trích yếu": "hướng dẫn thủ tục thanh toán chi phí khám bệnh, chữa bệnh đối với người tham gia bảo hiểm y tế bị tai nạn giao thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-13398.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2011-12-01",
+  "files": [
+    {
+      "name": "2011_609 + 610-39_2011_TTLT-BYT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9IbQE9pXcf0RmVGUyaPUzL4EXiOX46_iVijKaxwB0aunB3_SVLdOqxPeRA3DFQ-sXK55trz_1CdKZTYXwbTS2A~~&file_name=2011_609+%2b+610-39_2011_TTLT-BYT-BTC.pdf",
+      "path": "raw/congbao/4387/2011_609---610-39_2011_TTLT-BYT-BTC.pdf",
+      "sha256": "c3a040b0c66cb781ed4e68278b969a5a7554e00a7d81d932431db1fc9b7587cd",
+      "bytes": 448999,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25432",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-133-2017-tt-btc-25432.htm",
+  "fetched_at": "2026-12-14T08:25:27.794849496Z",
+  "page_sha256": "3bcfc37e20c0c6096f2b521e4c5eea42749847beac82527b619d6fe5429ce528",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "133/2017/TT-BTC",
+    "Trích yếu": "quy định về giao dịch điện tử trong hoạt động nghiệp vụ Kho bạc Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-25427.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2018-01-14",
+  "files": [
+    {
+      "name": "2018_37 + 38_133-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk4Xt2-5yeea2R_s4MnTQEKtKd3r8MiftHGt-moNZq3zaDHj_16-2m6l5b1n3x81KDekhZOz2crnGSqD-7qz4hQ~~&file_name=2018_37+%2b+38_133-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_37 + 38_133-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk4Xt2-5yeea2R_s4MnTQECByYDWFi1udD0TKeSr84DNObRrWjKBwtZ3oy6a4sRc2C30LQgWCvgylgMPuINXVRw~~&file_name=2018_37+%2b+38_133-2017-TT-BTC.doc",
+      "path": "raw/congbao/25432/2018_37---38_133-2017-TT-BTC.doc",
+      "sha256": "18b24ce43aa7d710283bf684700ca630808bc450f62d56227f5623437bcf18bf",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

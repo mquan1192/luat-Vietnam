@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18018",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-161-2015-tt-btc-18018.htm",
+  "fetched_at": "2026-12-14T11:53:32.004358511Z",
+  "page_sha256": "2692a0efd168542595595df3389f1ff4296b66cb53f01e067527d5839cf3942b",
+  "attrs": {
+    "Công báo": "1139+1140",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2015",
+    "Ngày hiệu lực": "01/12/2015",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "161/2015/TT-BTC",
+    "Trích yếu": "quy định về định mức chi phí bảo quản và định mức hao hụt hàng dự trữ quốc gia do Tổng cục Dự trữ Nhà nước trực tiếp quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11391140-18016.htm",
+  "cong_bao_title": "Công báo số 1139+1140 ngày 2015-11-23",
+  "files": [
+    {
+      "name": "161_2015_TT-BTC(12645).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiZAyoI96xYWo3NQZLn72e8pgNM4BB9TM6J0Bo1A665Oq2W2qKl3QN_gxczQ3MqwV&file_name=161_2015_TT-BTC(12645).pdf",
+      "path": "raw/congbao/18018/161_2015_TT-BTC-12645-.pdf",
+      "sha256": "275bb7f523da04ad78fef5d7cac1d29493d38f4cea7feddc1bf3b473ea8f706e",
+      "bytes": 2926464,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

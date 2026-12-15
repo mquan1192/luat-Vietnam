@@ -1,0 +1,101 @@
+{
+  "source": "congbao",
+  "id": "15536",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2015-tt-btc-15536.htm",
+  "fetched_at": "2026-12-14T08:50:24.538015586Z",
+  "page_sha256": "3245530c794f12483dfd6245a842536524b03ee3daa3b3d1efdcbde2ce475548",
+  "attrs": {
+    "Công báo": "891 + 892 , 893 + 894 , 895 + 896 , 897 + 898 , 899 + 900 , 901 + 902 , 903 + 904 , 905 + 906 , 907 + 908 , 909 + 910",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2015",
+    "Ngày hiệu lực": "15/08/2015",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "103/2015/TT-BTC",
+    "Trích yếu": "ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/891-892-15534.htm",
+  "cong_bao_title": "Công báo số 891 + 892 ngày 2015-08-05",
+  "files": [
+    {
+      "name": "2015_891 + 892-103_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZSxClq_RxnQoGkT_g0I-VKftV-uNYmrHvYtFvc__iM5UwSTnRgbK_skpQwatuFA47buK7BT19__ZdSoM_5N9w~~&file_name=2015_891+%2b+892-103_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15536/2015_891---892-103_2015_TT-BTC.pdf",
+      "sha256": "145c0500502f43c411d2ec040f9d5efd58be08d31a033199536e8bef9c43b654",
+      "bytes": 68578602,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_893 + 894-103_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZSxClq_RxnQoGkT_g0I-eXdpZL9JTo1gIwIZhdChqzRZKoFDbJAt5iI_jiiK_wngzcSZOfzmMNSS6fjVXwMSg~~&file_name=2015_893+%2b+894-103_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15536/2015_893---894-103_2015_TT-BTC.pdf",
+      "sha256": "6f51a2e4e014583eeb91cd487f3a9738e761ddf5a01145b9edacc13a7cb6472f",
+      "bytes": 71249749,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_895 + 896-103_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZSxClq_RxnQoGkT_g0I-eEnCmEpy_f2T0e7Ivk2uJXw9vpysKbKmtg3_XDuclsiUQVknqpLWdqs2GTo8ElsCw~~&file_name=2015_895+%2b+896-103_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15536/2015_895---896-103_2015_TT-BTC.pdf",
+      "sha256": "92434312dd37ab0c52f3d0d5994a74f40a4523feacead36fa951b830f3a8cd51",
+      "bytes": 69839259,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_897 + 898-103_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZSxClq_RxnQoGkT_g0I-SkzJzEWjCj-rqgdR3UP_qRx_ORPmomPpbRUbN6qln1RA5axO_PIEH4fuNOmrRHxPQ~~&file_name=2015_897+%2b+898-103_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15536/2015_897---898-103_2015_TT-BTC.pdf",
+      "sha256": "2e2eeaba3c0f3dca2cc7d108d111a25320eb5bedfe33cfbf92a8fac4147697cd",
+      "bytes": 70829180,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_899 + 900-103_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZSxClq_RxnQoGkT_g0I-eokeHMkBXPNYLBVfvmLeoJ--VcsaUqBbtlFN-UegkZcBoHMggIZbR1ycAll1U5CFw~~&file_name=2015_899+%2b+900-103_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15536/2015_899---900-103_2015_TT-BTC.pdf",
+      "sha256": "c83edc23dcdbcb8b7444dba46612bd9a8dc8d5d159c9a26d5a515991192e8dbd",
+      "bytes": 71401308,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_901 + 902-103_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZSxClq_RxnQoGkT_g0I-XlAoxKV9GAwn1Qff_mai7Ldd2bFMAIh27ILVKYHNLRS6WlY-LmkqgTqnElN1rKQWQ~~&file_name=2015_901+%2b+902-103_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15536/2015_901---902-103_2015_TT-BTC.pdf",
+      "sha256": "b7a8c26273fd12cc1f819c4ce01611c3b2325a846ee6493c6b0a5c7536dcc786",
+      "bytes": 83566601,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_903 + 904-103_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZSxClq_RxnQoGkT_g0I-f1fkxKr1tPc1Z9pVbAtLP2bZ7eaS1UlwlvIQSErXjuZ24pMZWJlCAmKsBeuTDZ4Eg~~&file_name=2015_903+%2b+904-103_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15536/2015_903---904-103_2015_TT-BTC.pdf",
+      "sha256": "4174ea2816015889422fc5623af7b0f697d7809aeb8c58453f9ba92eb256eed8",
+      "bytes": 76318456,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_905 + 906-103_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZSxClq_RxnQoGkT_g0I-c8I0TDNjl-PM6ZaA7jPUBod2aUhmgvDl9g9LJxOrUszEvXuI2ubvms-VsnqbDjieQ~~&file_name=2015_905+%2b+906-103_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15536/2015_905---906-103_2015_TT-BTC.pdf",
+      "sha256": "899de4825795853d1402d5649c4b7f7cc5c2c472bc59abae51ee3bf6c5e3912a",
+      "bytes": 91666357,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_907 + 908-103_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZSxClq_RxnQoGkT_g0I-SB4qgketQUfDKSfvTywTNMmcXVRFNuse5GVaAHMBP8SOE9felqh9DddYXZdWOHQbQ~~&file_name=2015_907+%2b+908-103_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15536/2015_907---908-103_2015_TT-BTC.pdf",
+      "sha256": "f43e30a4fd994d9adebf002259a300c2b6ceb9a12affabe13a7c6c13d907c0f5",
+      "bytes": 79346091,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_909 + 910-103_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZSxClq_RxnQoGkT_g0I-fJTFDSWdizEMyAXILWj8knCpBfSKF6_vR-OVcvEx09Bikucax_mceERzliBwth6Fg~~&file_name=2015_909+%2b+910-103_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15536/2015_909---910-103_2015_TT-BTC.pdf",
+      "sha256": "a8f37cad6912e233711e69816e5296641c0dd3843467d6fb29e454c8cdcbe6be",
+      "bytes": 72743193,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

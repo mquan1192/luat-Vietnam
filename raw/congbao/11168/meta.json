@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11168",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2015-tt-btc-11168.htm",
+  "fetched_at": "2026-12-14T12:23:36.024006353Z",
+  "page_sha256": "043e017291c73e1f0d87d7c58d33ddd5d0ca2cdcc3a73dbde01a467938a0890c",
+  "attrs": {
+    "Công báo": "545 + 546",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/04/2015",
+    "Ngày hiệu lực": "29/05/2015",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "49/2015/TT-BTC",
+    "Trích yếu": "quy định thủ tục hải quan đối với thư, gói, kiện hàng hóa xuất khẩu, nhập khẩu gửi qua dịch vụ bưu chính của doanh nghiệp được chỉ định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/545-546-11163.htm",
+  "cong_bao_title": "Công báo số 545 + 546 ngày 2015-05-12",
+  "files": [
+    {
+      "name": "2015_545 + 546-49_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUTmdxskcVMfBwozCLNAtw6oippRsCHHByNVzjHWUtCD1gPjxt417_RNYPo1lGNNk&file_name=2015_545+%2b+546-49_2015_TT-BTC.pdf",
+      "path": "raw/congbao/11168/2015_545---546-49_2015_TT-BTC.pdf",
+      "sha256": "d1c6249392338056d0fc936d7377df8889b689211025be481606464607d69dab",
+      "bytes": 471829,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

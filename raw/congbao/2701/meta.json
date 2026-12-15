@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2701",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2012-tt-byt-2701.htm",
+  "fetched_at": "2026-12-14T09:05:44.129276623Z",
+  "page_sha256": "52d18ead5777b3e9ae77630adb2d955680493858bbb99c0e7c76ef6ccf8e8a81",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2012",
+    "Ngày hiệu lực": "25/12/2012",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "19/2012/TT-BYT",
+    "Trích yếu": "hướng dẫn việc công bố hợp quy và công bố phù hợp quy định an toàn thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-17184.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2012-11-25",
+  "files": [
+    {
+      "name": "2012_665 + 666-19_2012_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvo-ULuAbqJfDz2P-K7AeGR15reNyWycQP0CLk2qwp2Ti3mbYU-PNWjbyB5lLrJ-WhWn2TMbhZQ8uVe10f8Pp_w~~&file_name=2012_665+%2b+666-19_2012_TT-BYT.pdf",
+      "path": "raw/congbao/2701/2012_665---666-19_2012_TT-BYT.pdf",
+      "sha256": "82aeb58a5b5820c50fb91534c756b7c44814e7acfa9838f3484c4988a25ce714",
+      "bytes": 300300,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

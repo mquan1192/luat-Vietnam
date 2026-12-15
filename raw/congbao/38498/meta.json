@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38498",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2022-tt-bct-38498.htm",
+  "fetched_at": "2026-12-14T05:59:48.374187054Z",
+  "page_sha256": "09c3c75f130309b1cba283c9f0fb4f789f456ae4a1fddb79f0413bd5c1ee7fd2",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "ĐẶNG HOÀNG AN",
+    "Số, ký hiệu": "42/2022/TT-BCT",
+    "Trích yếu": "quy định về kiểm tra hoạt động điện lực và sử dụng điện, giải quyết tranh chấp hợp đồng mua bán điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-38496.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2023-01-19",
+  "files": [
+    {
+      "name": "2023_37 + 38_42-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgTbw86vkthdRAU_ppzAialSEmnmPiN2HUNU3V9TlitWemz3UqFIcTCz-9JaBSUqCWyuL-BYzOqbbZSAs_74LnQ~~&file_name=2023_37+%2b+38_42-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_37 + 38_42-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgTbw86vkthdRAU_ppzAiat5jmHS-t6ljxI3crun05EQV_7MV1MVKhKKaRiTTS0eTsAGfUeWbRGg6uXeiGWcjag~~&file_name=2023_37+%2b+38_42-2022-TT-BCT.doc",
+      "path": "raw/congbao/38498/2023_37---38_42-2022-TT-BCT.doc",
+      "sha256": "b4d0458a8a98335e8eb5338212dc9d8d8155afd0a437e7bf63a76c337b2bddaf",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

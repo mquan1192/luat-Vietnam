@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37797",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2022-tt-bnv-37797.htm",
+  "fetched_at": "2026-12-14T06:07:21.118730519Z",
+  "page_sha256": "0db9b3f7606d472a3f1defb1e7a65a113443d77fd9b91a8bcb6bb0ba1634e36b",
+  "attrs": {
+    "Công báo": "727 + 728",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2022",
+    "Ngày hiệu lực": "25/09/2020",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "07/2022/TT-BNV",
+    "Trích yếu": "quy định chức danh, mã số, tiêu chuẩn chức danh nghề nghiệp, thi hoặc xét thăng hạng, bổ nhiệm và xếp lương viên chức chuyên ngành lưu trữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-37796.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2022-09-19",
+  "files": [
+    {
+      "name": "2022_727 + 728_07-2022-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcrYaa9nq29o_gHWqW_6B2jlKSHXJ-QLY6yA_8yYXtrcyaD4t_iQWt_wG5-y1yX-AD6vUdNMeFLJxKLVejEYtxg~~&file_name=2022_727+%2b+728_07-2022-TT-BNV.pdf"
+    },
+    {
+      "name": "2022_727 + 728_07-2022-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcrYaa9nq29o_gHWqW_6B2poSDqIlN6G0XAPNeYiVZvlPJdyt3iachrcjB0yHhF0xR-yV2Z_bGkSinTJ5upxjwQ~~&file_name=2022_727+%2b+728_07-2022-TT-BNV.doc",
+      "path": "raw/congbao/37797/2022_727---728_07-2022-TT-BNV.doc",
+      "sha256": "eaef594e93d40210072f1ba14f3995c6f300c1290f1757e7f5ea392593d19375",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

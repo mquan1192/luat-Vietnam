@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3924",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-162-2010-tt-btc-3924.htm",
+  "fetched_at": "2026-12-14T12:33:43.936877023Z",
+  "page_sha256": "790947e11c30fe0a22a28cede281c822c9843cfdc8fce9e19a11fe92e2ec78d3",
+  "attrs": {
+    "Công báo": "620 + 621",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "162/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn sửa đổi, bổ sung Thông tư số 95/2008/TT-BTC ngày 24/10/2008 về hướng dẫn kế toán áp dụng đối với Công ty chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/620-621-3918.htm",
+  "cong_bao_title": "Công báo số 620 + 621 ngày 2010-11-06",
+  "files": [
+    {
+      "name": "2010_620 + 621-162_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNkxXAk87l4sTRnCJmyvjhZ2x5x_gP9RPy0VhalDhevyRrl26hytuH0hj9_-8-CSK7NPmng-vMyxZBZ7US9MJuA~~&file_name=2010_620+%2b+621-162_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3924/2010_620---621-162_2010_TT-BTC.pdf",
+      "sha256": "9aaf3fe1547746300062090af3e2fa8fdc0d04499c3f16a385285d13a15de2ee",
+      "bytes": 362979,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

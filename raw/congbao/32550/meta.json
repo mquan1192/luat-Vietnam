@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32550",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2020-tt-bgtvt-32550.htm",
+  "fetched_at": "2026-12-14T06:55:50.626932183Z",
+  "page_sha256": "98a8fa8b8482a013ea5ec4e6dd724f0beab0a2d7aa1a7031d05a97442c28526e",
+  "attrs": {
+    "Công báo": "1129 + 1130",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2020",
+    "Ngày hiệu lực": "15/01/2021",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "30/2020/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều Thông tư số 17/2016/TT-BGTVT ngày 30 tháng 6 năm 2016 của Bộ trưởng Bộ Giao thông vận tải quy định chi tiết về quản lý, khai thác cảng hàng không, sân bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1129-1130-32544.htm",
+  "cong_bao_title": "Công báo số 1129 + 1130 ngày 2020-12-08",
+  "files": [
+    {
+      "name": "2020_1129 + 1130_30-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQsbuzDu4936Lb3hVdyqzDkrigm9jLY1uwh6i3gUa1wj3Y9eY-7nZXyeVIVly4-VJLb3QwbU_AssNCdyuzcFOaA~~&file_name=2020_1129+%2b+1130_30-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_1129 + 1130_30-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQsbuzDu4936Lb3hVdyqzDpeG6u6ej1WVtF-mivRs5XAcQhwl3ofMj4kU1pnEArYX6NyNb6RuhzkNit6RdX1AqA~~&file_name=2020_1129+%2b+1130_30-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/32550/2020_1129---1130_30-2020-TT-BGTVT.doc",
+      "sha256": "43c8a4897646a374f0fa15771c76795d9e88e5856d6ad42f8cf9e445fd720ced",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

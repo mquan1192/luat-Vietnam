@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22163",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-bnnptnt-22163.htm",
+  "fetched_at": "2026-12-14T09:11:24.473900060Z",
+  "page_sha256": "5e4ed08a64a93bfe48d08c49ae5a84490bacf9c64235d90cce024e6d035dc476",
+  "attrs": {
+    "Công báo": "117 + 118",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/01/2017",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "01/2017/TT-BNNPTNT",
+    "Trích yếu": "bổ sung Danh mục hóa chất, kháng sinh cấm nhập khẩu, sản xuất, kinh doanh và sử dụng trong thức ăn chăn nuôi gia súc, gia cầm tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/117-118-22162.htm",
+  "cong_bao_title": "Công báo số 117 + 118 ngày 2017-02-04",
+  "files": [
+    {
+      "name": "01_2017_TT-BNNPTNT(16704).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIuZu8k3uHo11KSIE_I56jsb00RrW3LBl0bC0VRNyLCagp-KLy4OvJ9YxSLzwY8Ud&file_name=01_2017_TT-BNNPTNT(16704).pdf",
+      "path": "raw/congbao/22163/01_2017_TT-BNNPTNT-16704-.pdf",
+      "sha256": "6ba824db2d12c24494d385322b0052f3f36c65e4c4cf3f095f953b516fe466c9",
+      "bytes": 311919,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5234",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-176-2010-tt-btc-5234.htm",
+  "fetched_at": "2026-12-14T14:38:32.667353233Z",
+  "page_sha256": "cbcc859b7f9c1fcc296091c220700e2490edba41e373dda1d1a88da492e23a1f",
+  "attrs": {
+    "Công báo": "694 + 695",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2010",
+    "Ngày hiệu lực": "20/12/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "176/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn doanh nghiệp trích trước vào chi phí khi xác định thu nhập chịu thuế TNDN để tạo nguồn hỗ trợ cho các huyện nghèo thực hiện Nghị quyết số 30a/2008/NQ-CP ngày 27/12/2008 của Chính phủ về Chương trình hỗ trợ giảm nghèo nhanh và bền vững đối với 61 huyện nghèo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/694-695-5225.htm",
+  "cong_bao_title": "Công báo số 694 + 695 ngày 2010-11-26",
+  "files": [
+    {
+      "name": "2010_694 + 695-176_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-c06fD_wlTEvvRY0Q4FOojfTGc_6aN0q0HD--_IsZKV5rKbCN76BkojvbIQVU5AtO92WkxvAU3uDVSV9eXrcOA~~&file_name=2010_694+%2b+695-176_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5234/2010_694---695-176_2010_TT-BTC.pdf",
+      "sha256": "aef0d010984ae2297bbcf369056b5d8b2364e40bfeece5867622cf548d8ec53b",
+      "bytes": 291636,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

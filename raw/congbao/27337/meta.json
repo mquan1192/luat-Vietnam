@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27337",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2018-tt-bct-27337.htm",
+  "fetched_at": "2026-12-14T07:54:47.693869429Z",
+  "page_sha256": "29aebc66dc951e90bd8c70faf1f03ffd525943768799e4e287f40848ee518a97",
+  "attrs": {
+    "Công báo": "945 + 946",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2018",
+    "Ngày hiệu lực": "26/10/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "25/2018/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 16/2014/TT-BCT ngày 29 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về thực hiện giá bán điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/945-946-27334.htm",
+  "cong_bao_title": "Công báo số 945 + 946 ngày 2018-10-01",
+  "files": [
+    {
+      "name": "2018_945 + 946_25-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnKIiB4GMaNR3SaEmaOxxa-VKiDlbXhZOj2YiW7yV_8Mv6yEfkZOpx4mt-HMec3jyR2KyTAxVLv_DjkO7tu2XCQ~~&file_name=2018_945+%2b+946_25-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_945 + 946_25-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnKIiB4GMaNR3SaEmaOxxa0f5hydhT3nsvdrG7UtdB8lm0w5WX_qTIVJdIqoqASdjmTjGcKH7wbc2T4Y0ZmCxpA~~&file_name=2018_945+%2b+946_25-2018-TT-BCT.doc",
+      "path": "raw/congbao/27337/2018_945---946_25-2018-TT-BCT.doc",
+      "sha256": "1deea5cbc2857f432dfcab5c4ff75775c97dec5b6748dd6a41580e8c1285271b",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28320",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-126-2018-tt-btc-28320.htm",
+  "fetched_at": "2026-12-14T07:40:52.918493680Z",
+  "page_sha256": "ba525041e99f84e7a1d0c6d78aa008cda0fca326d07f2fbb88a5c6d1e024b0dd",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2018",
+    "Ngày hiệu lực": "11/02/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "126/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý và sử dụng kinh phí sự nghiệp thực hiện Đề án “Hỗ trợ học sinh, sinh viên khởi nghiệp đến năm 2025”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-28317.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2019-02-08",
+  "files": [
+    {
+      "name": "2019_159 + 160_126-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReR7EtuBq7ufI2ZMOCV_OOQ-JXP1ltJqejv43wCJvc9GeIGElLymy1_okRWCiCgoUq-fmPZY5tsTqieCwdECyrQ~~&file_name=2019_159+%2b+160_126-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_159 + 160_126-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReR7EtuBq7ufI2ZMOCV_OOYW1SQ4npSHKryf58sEz_HOJt7DYm3qJ9QjeJFZu1QDP4Sjmex6UanVSsthUbQojYg~~&file_name=2019_159+%2b+160_126-2018-TT-BTC.doc",
+      "path": "raw/congbao/28320/2019_159---160_126-2018-TT-BTC.doc",
+      "sha256": "83d1fd229c517d329bc2038e7bf4e08bf8af3ec3b361bb364f2ccd7ef0615e3e",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

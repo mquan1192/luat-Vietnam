@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34771",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2021-tt-btp-34771.htm",
+  "fetched_at": "2026-12-14T06:30:12.790428962Z",
+  "page_sha256": "dfebc14e0b90afdde40abf47d3b8648dbee3d1259e1e9b4890adcf7747fdf4b7",
+  "attrs": {
+    "Công báo": "957 + 958",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "07/2021/TT-BTP",
+    "Trích yếu": "quy định việc ban hành thông cáo báo chí về văn bản quy phạm pháp luật do Chính phủ, Thủ tướng Chính phủ ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/957-958-34770.htm",
+  "cong_bao_title": "Công báo số 957 + 958 ngày 2021-11-16",
+  "files": [
+    {
+      "name": "2021_957 + 958_07-2021-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGokU4_6HDfjzpKVum2PnInIu4fG1qnkCWQh6GN6TDcDCOs7wEhiVRskpDQHKDAtxrr8IXE8hXcaTRrkW-G2FKQ~~&file_name=2021_957+%2b+958_07-2021-TT-BTP.pdf"
+    },
+    {
+      "name": "2021_957 + 958_07-2021-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGokU4_6HDfjzpKVum2PnIg6xJ4BLqvfNmmGytba2nlz7eAXKraxt5jzIoau7ZUMjvnmgnUOs7OfCCkIZfRHD7Q~~&file_name=2021_957+%2b+958_07-2021-TT-BTP.doc",
+      "path": "raw/congbao/34771/2021_957---958_07-2021-TT-BTP.doc",
+      "sha256": "7240774149d4b1bb944658d8ce1cc7ab388a2bc17c977fd53f08f2e80d1985e6",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

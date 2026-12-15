@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2296",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2012-tt-bvhttdl-2296.htm",
+  "fetched_at": "2026-12-14T13:37:58.773601601Z",
+  "page_sha256": "abf5e3d785e5239f41cbcefdc7ab6564cecf6d89c56b8893b34d9c053f6ff214",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2012",
+    "Ngày hiệu lực": "25/01/2013",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "13/2012/TT-BVHTTDL",
+    "Trích yếu": "quy định điều kiện hoạt động của cơ sở thể thao tổ chức hoạt động bóng bàn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-2281.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2013-02-21",
+  "files": [
+    {
+      "name": "2013_123 + 124-13_2012_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIHKruBDhXoYXp6nSdp_IUD0iRxFaoRI1lIXDnAtM5cacXtNzDX0NzxqcNuLOYeztRn__tFa1_fViimY1cdp5Ug~~&file_name=2013_123+%2b+124-13_2012_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/2296/2013_123---124-13_2012_TT-BVHTTDL.pdf",
+      "sha256": "f953ace09a1db391a93e623c29067e33852c6286d7d7458223dbbe3d0d4aa488",
+      "bytes": 222631,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

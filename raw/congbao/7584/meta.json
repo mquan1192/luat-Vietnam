@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7584",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-116-2013-tt-btc-7584.htm",
+  "fetched_at": "2026-12-14T13:20:42.367162722Z",
+  "page_sha256": "4eb68a53b7bfe1fe7a7ad87b313d97303d389fbcadf996cdc6da81d8e23ef20f",
+  "attrs": {
+    "Công báo": "519 + 520",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2013",
+    "Ngày hiệu lực": "04/10/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "116/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn miễn thuế xuất khẩu mặt hàng da trăn có nguồn gốc từ gây sinh sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/519-520-7580.htm",
+  "cong_bao_title": "Công báo số 519 + 520 ngày 2013-09-03",
+  "files": [
+    {
+      "name": "2013_519 + 520-116_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS1f8ugOp8B7lC-El4gfrWXCi9bMoRQN3mPCLrCy4LqjB560DaixawmXMnys2M5sW&file_name=2013_519+%2b+520-116_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7584/2013_519---520-116_2013_TT-BTC.pdf",
+      "sha256": "a6ff6ebbd7cc0c7319a2f121db796abf2d2467186606166639f8d9315f29ca95",
+      "bytes": 325803,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

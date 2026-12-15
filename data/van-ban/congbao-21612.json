@@ -1335,5 +1335,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "62/2017/NĐ-CP",
+      "id": "congbao-23841"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "172/2024/NĐ-CP",
+      "id": "congbao-43688"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "37/2024/QH15",
+      "id": "congbao-42561"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "47/2023/NĐ-CP",
+      "id": "congbao-39713"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

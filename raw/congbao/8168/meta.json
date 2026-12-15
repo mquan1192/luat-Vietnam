@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8168",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2015-tt-btttt-8168.htm",
+  "fetched_at": "2026-12-14T12:29:51.665014380Z",
+  "page_sha256": "032df5ac1cf2576107e43390f8e11d049adc51d20194fbf9ecd8b5a1892ae4b4",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/02/2015",
+    "Ngày hiệu lực": "01/04/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "01/2015/TT-BTTTT",
+    "Trích yếu": "quy định chỉ định phòng thử nghiệm phục vụ quản lý chất lượng chuyên ngành của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-8154.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2015-03-22",
+  "files": [
+    {
+      "name": "2015_367 + 368-01_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdFE6q2Asgk5H-FaoPLMql6fDqqc67QBQ4XmciAzksLBqrxQQapSryce5GRlV07u4fCnk3lGLh1W_blEsBFY3Qw~~&file_name=2015_367+%2b+368-01_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/8168/2015_367---368-01_2015_TT-BTTTT.pdf",
+      "sha256": "04a286cef8db2d202bf360bc80c3ca0fed5f223243ce092f9db50d3523cc3eec",
+      "bytes": 835727,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

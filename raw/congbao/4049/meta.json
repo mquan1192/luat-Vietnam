@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4049",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2013-tt-btc-4049.htm",
+  "fetched_at": "2026-12-14T11:59:29.667967988Z",
+  "page_sha256": "4f773254e2ad5bf11b60d02cb90ae9c34845f6fe281171ad8e0ad7267ffc3d3a",
+  "attrs": {
+    "Công báo": "195 + 196",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/04/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "35/2013/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 180/2010/TT-BTC ngày 10 tháng 11 năm 2010 của Bộ Tài chính hướng dẫn về Giao dịch điện tử trong lĩnh vực thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-196-4038.htm",
+  "cong_bao_title": "Công báo số 195 + 196 ngày 2013-04-17",
+  "files": [
+    {
+      "name": "2013_195 + 196-35_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7SqtbDSiSbQguZLlIH_UL8fctNWmPuoma-TYgRCqXRndccJCVhF2Ja2fOS9-NAI7&file_name=2013_195+%2b+196-35_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4049/2013_195---196-35_2013_TT-BTC.pdf",
+      "sha256": "2dc07701d2bc53f8d7eb9535c517c8c7704dcb851cd1adfbb5a285e280b36943",
+      "bytes": 233432,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

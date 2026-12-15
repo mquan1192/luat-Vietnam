@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15492",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2012-tt-btttt-15492.htm",
+  "fetched_at": "2026-12-14T09:20:27.159192593Z",
+  "page_sha256": "d9867b9bd117dcd4517529be71fa820414e3d6e77c0b016f797d094f1f698e12",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/03/2012",
+    "Ngày hiệu lực": "10/05/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "03/2012/TT-BTTTT",
+    "Trích yếu": "quy định danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-15486.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2012-04-10",
+  "files": [
+    {
+      "name": "2012_307 + 308-03_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnRpEYcrtzkTIQTVs5Mqq4rjubyoynx5IZM0pqTO0lbAquBLQAt6tXP1X5TswIuXSV9EjvcTXJWhp0MDcBi8HoA~~&file_name=2012_307+%2b+308-03_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/15492/2012_307---308-03_2012_TT-BTTTT.pdf",
+      "sha256": "a25eff35eef771c169d5bb5c30a9105e74052048632e81495ca6f7cd55334e27",
+      "bytes": 435105,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

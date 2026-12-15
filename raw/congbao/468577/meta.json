@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468577",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2025-tt-nhnn-468577.htm",
+  "fetched_at": "2026-12-14T04:39:56.985509465Z",
+  "page_sha256": "f09e386b21b9e936736fbc5313f81f91ef32db1d781f266cc99b57e636cbbde1",
+  "attrs": {
+    "Công báo": "30",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "31/12/2025",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "72/2025/TT-NHNN",
+    "Trích yếu": "Hướng dẫn về sử dụng tài khoản để thực hiện các hoạt động ngoại hối tại Trung tâm tài chính quốc tế tại Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/30-46927.htm",
+  "cong_bao_title": "Công báo số 30 ngày 2026-01-21",
+  "files": [
+    {
+      "name": "2026_30_72/2025/TT-NHNN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwm_7YNvI9cPxR4DuADnaOE90rcUJ9IZPD5c1llytxO-y1COsh1lA2bOJTuvJJtZkI&file_name=2026_30_72%2f2025%2fTT-NHNN.docx",
+      "path": "raw/congbao/468577/2026_30_72-2025-TT-NHNN.docx",
+      "sha256": "921d45ccc04d183ff15c8689717d7411d96380f9ded09f7e46084ecba271825b",
+      "bytes": 45812,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_30_72/2025/TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB2GRQ1CDsZaAscMDEml5iR7Rz2Y9fw_ono369lfw6ZBXKAt2KicLZ_ZPUUOKX5TM&file_name=2026_30_72%2f2025%2fTT-NHNN.pdf"
+    }
+  ]
+}

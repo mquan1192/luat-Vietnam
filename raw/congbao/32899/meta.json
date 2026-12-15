@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32899",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2020-tt-bnnptnt-32899.htm",
+  "fetched_at": "2026-12-14T06:52:46.275162082Z",
+  "page_sha256": "cc83d570f0fcd7943312a6e7d2ffe24f8a24f850ade34393c778c16cea40476f",
+  "attrs": {
+    "Công báo": "61 + 62 , 63 + 64",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2020",
+    "Ngày hiệu lực": "11/02/2021",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "16/2020/TT-BNNPTNT",
+    "Trích yếu": "ban hành hệ thống chỉ tiêu thống kê ngành nông nghiệp và phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/61-62-32896.htm",
+  "cong_bao_title": "Công báo số 61 + 62 ngày 2021-01-17",
+  "files": [
+    {
+      "name": "2021_61 + 62_16-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_nGNSyrIsMKaeKzdcxHTDrW3lA_TpVMvmtxhQv-Q8myRMKbClQ0WAUq9Ox16l7wwVeH5MSVWoq-9lI4hef0fnA~~&file_name=2021_61+%2b+62_16-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2021_61 + 62_16-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_nGNSyrIsMKaeKzdcxHTDncDSgOOP48VGEUHuj2EALXmoIkvUqjcZxLJZn7thJlopLIxU6GRyq-4wn02UiTiDw~~&file_name=2021_61+%2b+62_16-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/32899/2021_61---62_16-2020-TT-BNNPTNT.doc",
+      "sha256": "ebfa2e01f88a749f6898cab1ed09010b0774de8fbeab80c1fde4175f48a54163",
+      "bytes": 1196032,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_63 + 64_16-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_nGNSyrIsMKaeKzdcxHTDnPXElCFqMx-o4wMxHtRKKyOrrhqL95Hu8s1JcdLUTc2rn2WO6vDik51a3abNG0pmA~~&file_name=2021_63+%2b+64_16-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2021_63 + 64_16-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_nGNSyrIsMKaeKzdcxHTDsANx-kbeEHunBhp8Xu8dCdU7GoNn0GftHyyDV9DpPBlqBe5T2e3EpV5aeUEu4rChQ~~&file_name=2021_63+%2b+64_16-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/32899/2021_63---64_16-2020-TT-BNNPTNT.doc",
+      "sha256": "2aaa1113e4f1e0de99b2c5037e8ba112604268590501f65d10128b4bfd2bcb16",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

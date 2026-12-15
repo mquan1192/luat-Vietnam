@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24375",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-169-2017-tt-bqp-24375.htm",
+  "fetched_at": "2026-12-14T08:42:47.646662909Z",
+  "page_sha256": "1e0d98efe5cc2591303edac2eb4c42dba793287ddcc64e49a68394dc419300cb",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/07/2017",
+    "Ngày hiệu lực": "01/09/2017",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "169/2017/TT-BQP",
+    "Trích yếu": "quy định thu thập, đăng ký, lưu giữ và công bố thông tin về nhiệm vụ khoa học và công nghệ trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-24371.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2017-08-07",
+  "files": [
+    {
+      "name": "2017_573 + 574_169-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2KWr1e_cXP_sE9YR5lnwMUE0G9ZOstj4iOa3yiayzeXvKjOt25wVro883R56-Fh5-v2qQ1WgXq6ZYLBb-mQqHw~~&file_name=2017_573+%2b+574_169-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_573 + 574_169-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2KWr1e_cXP_sE9YR5lnwMbN70hS8KlXiUY1AvTpakp48ilcTBGAaSynsEo3NdhcmkyQFIu1k42nf_argrenpvg~~&file_name=2017_573+%2b+574_169-2017-TT-BQP.doc",
+      "path": "raw/congbao/24375/2017_573---574_169-2017-TT-BQP.doc",
+      "sha256": "dc5080334f42b9623122a404b0ee930329f0140eeaa1dc21a5fe98fdc8213df3",
+      "bytes": 61456384,
+      "content_type": "application/msword"
+    }
+  ]
+}

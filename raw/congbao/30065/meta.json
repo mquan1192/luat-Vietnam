@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30065",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2019-tt-btc-30065.htm",
+  "fetched_at": "2026-12-14T07:22:54.979646666Z",
+  "page_sha256": "55511cd583153a314f5751f6bbcb14f2642c511ada71d576d848bb5c4cbc31a9",
+  "attrs": {
+    "Công báo": "937 + 938",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/11/2019",
+    "Ngày hiệu lực": "20/12/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "75/2019/TT-BTC",
+    "Trích yếu": "quy định quản lý, sử dụng kinh phí sự nghiệp từ nguồn ngân sách nhà nước thực hiện hoạt động khuyến nông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/937-938-30063.htm",
+  "cong_bao_title": "Công báo số 937 + 938 ngày 2019-12-10",
+  "files": [
+    {
+      "name": "2019_937 + 938_75-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREJigWfs_NJR9VPlN2AZ3b6Lgh9m2VKYlZZjUAdg0wlPcM9MoI5lqLry1hdHLsSb1k-5OCfeJcGINkU5kFtGgKQ~~&file_name=2019_937+%2b+938_75-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_937 + 938_75-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREJigWfs_NJR9VPlN2AZ3b3W5jhYcpoyloke4EbH7M5gsTzG-AYqIokLYI7R7HA4EnFrYqauycY3gCmiYBIx-Pw~~&file_name=2019_937+%2b+938_75-2019-TT-BTC.doc",
+      "path": "raw/congbao/30065/2019_937---938_75-2019-TT-BTC.doc",
+      "sha256": "c7dd65d5e6909e35eb99850a221a37eed50f79b24c48de7afb24cb74b2529b65",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

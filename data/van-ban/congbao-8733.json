@@ -726,5 +726,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "38/2013/QH13",
+      "id": "congbao-3071"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "30/2016/NĐ-CP",
+      "id": "congbao-19554"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "61/2020/NĐ-CP",
+      "id": "congbao-31455"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

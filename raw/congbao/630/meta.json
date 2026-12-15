@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "630",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-599-qd-ttg-630.htm",
+  "fetched_at": "2026-12-14T14:55:06.698180639Z",
+  "page_sha256": "94fe4e51a363fe241c73c5eb6203bf99e2a83e45c6d1d94ae031e6111deeeb4a",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/04/2013",
+    "Ngày hiệu lực": "17/04/2013",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "599/QĐ-TTg",
+    "Trích yếu": "về việc phê duyệt Đề án \"Đào tạo cán bộ ở nước ngoài bằng ngân sách nhà nước giai đoạn 2013 - 2020\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-4502.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2013-04-27",
+  "files": [
+    {
+      "name": "2013_223 + 224-599_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRve45gSFgHqT2igTugitRMX8MSVj_c_CVLxMXF86Xa6exoD2anac_01F0l7njd8Tv&file_name=2013_223+%2b+224-599_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/630/2013_223---224-599_QĐ-TTg.pdf",
+      "sha256": "2e1cadde9fa39948b32cbc50096dcc65837e324aa532c3936d7e05b7d7a3cde8",
+      "bytes": 226160,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

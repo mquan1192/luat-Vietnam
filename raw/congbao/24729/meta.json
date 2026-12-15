@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24729",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2017-tt-bct-24729.htm",
+  "fetched_at": "2026-12-14T08:35:28.437882402Z",
+  "page_sha256": "fe6f92c61d69e79b7bdf913b40929440e582c601801eead4b9dc052a596ecd1d",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2017",
+    "Ngày hiệu lực": "16/10/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "15/2017/TT-BCT",
+    "Trích yếu": "quy định, hướng dẫn thực hiện một số nội dung của Nghị định số 68/2017/NĐ-CP ngày 25 tháng 5 năm 2017 của Chính phủ về quản lý, phát triển cụm công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-24728.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2017-09-26",
+  "files": [
+    {
+      "name": "2017_707 + 708_15-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtX1f9AyZE6MS7HbdfCSfkBcz8n97QDyJKlTQ-SC_s02-WzJd45c5TC-HWJ8G6KSQeTycokMYLDZMB2HRevOUfg~~&file_name=2017_707+%2b+708_15-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_707 + 708_15-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtX1f9AyZE6MS7HbdfCSfkD8Y0H742h3L-YIaODdb8zfIYy5LYN6jqMeR-kWvMnBAFSjMI20L6nfRoFYodfrD7g~~&file_name=2017_707+%2b+708_15-2017-TT-BCT.doc",
+      "path": "raw/congbao/24729/2017_707---708_15-2017-TT-BCT.doc",
+      "sha256": "34d97d2db6635f222774eac324f5ee5259882d14f657e2a0e3607b0fbb6ad79e",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

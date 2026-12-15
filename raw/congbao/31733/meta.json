@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31733",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2020-tt-bct-31733.htm",
+  "fetched_at": "2026-12-14T07:03:52.797299321Z",
+  "page_sha256": "53b6cda78363be38194540a287c63bdad1d7de2bd768c8fad23601da1c1f0e7e",
+  "attrs": {
+    "Công báo": "683 + 684",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2020",
+    "Ngày hiệu lực": "15/08/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "14/2020/TT-BCT",
+    "Trích yếu": "hướng dẫn một số quy định về thanh tra chuyên ngành Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/683-684-31732.htm",
+  "cong_bao_title": "Công báo số 683 + 684 ngày 2020-07-16",
+  "files": [
+    {
+      "name": "2020_683 + 684_14-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6_UxKVQDpGJWfvNG9lSqav9tYnhJ9gGGPl7SWSinRy17KYcQytz9cUtPoCX23fKvLtotfd1NKeAArNKTMbHPhQ~~&file_name=2020_683+%2b+684_14-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_683 + 684_14-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6_UxKVQDpGJWfvNG9lSqaoB1gORd7mHBsBnFHLjPOADhn4F-15lYQsuZs7V3peYuTB_mo4NoPx9n8klweeg6eg~~&file_name=2020_683+%2b+684_14-2020-TT-BCT.doc",
+      "path": "raw/congbao/31733/2020_683---684_14-2020-TT-BCT.doc",
+      "sha256": "5781ba0d9d425a99ef7689447d0eedb2cf1669a1b910b8251eb8d235601d29da",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "792",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2012-tt-bct-792.htm",
+  "fetched_at": "2026-12-14T11:20:43.270796689Z",
+  "page_sha256": "3ab6ea678ca8b7d01b2713d01badd1130bd0c4ba38defb3d2b955c9c3afcd38e",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2012",
+    "Ngày hiệu lực": "03/02/2013",
+    "Người ký": "NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "40/2012/TT-BCT",
+    "Trích yếu": "quy định cấp Giấy xác nhận nội dung quảng cáo thực phẩm thuộc trách nhiệm quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-788.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2013-01-19",
+  "files": [
+    {
+      "name": "2013_29 + 30-40_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTJlGsrIC43A3WwxPbGme5S1kxRjq-8cWXoT-9A3ivsiVtBmoYcafSEznOEgmNUXb&file_name=2013_29+%2b+30-40_2012_TT-BCT.pdf",
+      "path": "raw/congbao/792/2013_29---30-40_2012_TT-BCT.pdf",
+      "sha256": "54cded94c62c3279efa588d3d4d4c3d5b7f5b5bcbd76baa156a015aef0c4afeb",
+      "bytes": 288874,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

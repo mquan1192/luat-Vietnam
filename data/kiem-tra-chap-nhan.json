@@ -1,3 +1,7 @@
 {
-  "congbao-46114": "Phần Công báo số 1325 + 1326 trả HTTP 500 ở cả bản .doc và .pdf khi tải ngày 13/12/2026; thử lại bằng `luat bo-sung-pdf`, có file thì xóa dòng này."
+  "congbao-46114": "Phần Công báo số 1325 + 1326 trả HTTP 500 ở cả bản .doc và .pdf khi tải ngày 13/12/2026; thử lại bằng `luat bo-sung-pdf`, có file thì xóa dòng này.",
+  "congbao-13932": "2 phần PDF (Công báo số 683 + 684, 685 + 686) trả lỗi máy chủ khi tải ngày 14/12/2026; nguồn không có bản Word.",
+  "congbao-34061": "Phần Công báo số 691 + 692 trả lỗi máy chủ ở cả bản .doc và .pdf khi tải ngày 14/12/2026.",
+  "congbao-20142": "50/53 file PDF của nguồn trả lỗi máy chủ (HTTP 500) khi tải ngày 14–15/12/2026; nguồn không có bản Word.",
+  "congbao-22181": "Phần PDF thứ hai của nguồn trả lỗi máy chủ (HTTP 500) khi tải ngày 14–15/12/2026."
 }

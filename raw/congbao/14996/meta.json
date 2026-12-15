@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "14996",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2014-tt-bgtvt-14996.htm",
+  "fetched_at": "2026-12-14T12:44:14.598814428Z",
+  "page_sha256": "c27690c4873ab088a0333f52e95e03fb498d27e7882babed05c97ba745ec7cee",
+  "attrs": {
+    "Công báo": "1049+1050 , 1051+1052 , 1053+1054",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "60/2014/TT-BGTVT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật dịch vụ công ích hoa tiêu hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10491050-14994.htm",
+  "cong_bao_title": "Công báo số 1049+1050 ngày 2014-12-14",
+  "files": [
+    {
+      "name": "2014_1049+1050-60_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJuqu_Kcev4Eu8uW70mTnhN7siL655B50_9oaWm7bDbM9TpfEBIGIEhT2XW6YEdOU3joIPImxstTDGHCn7Yumlg~~&file_name=2014_1049%2b1050-60_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/14996/2014_1049-1050-60_2014_TT-BGTVT.pdf",
+      "sha256": "c93ad755a23d8a64b23eef51157aadcc47eb05a457b3f0d9c7705af9bbbc1551",
+      "bytes": 1475499,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_1051+1052-60_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJuqu_Kcev4Eu8uW70mTnhMpc2IZOOuNyJ39Y-GBOQvNikrAZhvbB-2-O_TwlVucuFwXDEPkzgJy589WaaVZw2g~~&file_name=2014_1051%2b1052-60_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/14996/2014_1051-1052-60_2014_TT-BGTVT.pdf",
+      "sha256": "8d2b0f43b3c4d4c1ba1aa0995d8425de4748e71cd44cdf4c5cc9b399d68f1a65",
+      "bytes": 1363195,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_1053+1054-60_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJuqu_Kcev4Eu8uW70mTnhE3xdNXSU2VsjrawVkoqivVzT-KkucL1-YxWunqYLwah3VixNi61yys8-JkQgvfFcA~~&file_name=2014_1053%2b1054-60_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/14996/2014_1053-1054-60_2014_TT-BGTVT.pdf",
+      "sha256": "ce9acbadafd3f2e2e65d3fa361310a12934afc4c47ec893f7a50d5aa497ee936",
+      "bytes": 645496,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

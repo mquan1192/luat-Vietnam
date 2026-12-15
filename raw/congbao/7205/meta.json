@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7205",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-48-2013-qd-ttg-7205.htm",
+  "fetched_at": "2026-12-14T11:46:06.687090472Z",
+  "page_sha256": "5cb63ab8f264f48e7924e9fd0bf27a4b961473978ab582083122729c998ba71e",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/08/2013",
+    "Ngày hiệu lực": "20/09/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "48/2013/QĐ-TTg",
+    "Trích yếu": "về việc góp vốn, mua cổ phần bắt buộc của tổ chức tín dụng được kiểm soát đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-7203.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2013-08-13",
+  "files": [
+    {
+      "name": "2013_475 + 476-48_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROv8UOEsqbCZtUHkbdVH8XwosWGB6XduvBW_Ii-sXmIlsiFKd9i-KUJmcMx-_8RPN&file_name=2013_475+%2b+476-48_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7205/2013_475---476-48_2013_QĐ-TTg.pdf",
+      "sha256": "cabd3594a11d6faf2a4f23576cabd512e4596ce28b6c77ae94da67402da0dfa4",
+      "bytes": 369491,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

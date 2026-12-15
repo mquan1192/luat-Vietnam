@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40575",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2023-tt-bgddt-40575.htm",
+  "fetched_at": "2026-12-14T05:44:19.638981868Z",
+  "page_sha256": "9cb02a242c56db20331a01f25331d9fe91aaa28cfb6f75a4ee4505add460eebe",
+  "attrs": {
+    "Công báo": "1285 + 1286",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2023",
+    "Ngày hiệu lực": "15/01/2024",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "22/2023/TT-BGDĐT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và bổ nhiệm, xếp lương giáo viên trường dự bị đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1285-1286-40570.htm",
+  "cong_bao_title": "Công báo số 1285 + 1286 ngày 2023-12-06",
+  "files": [
+    {
+      "name": "2023_1285 + 1286_22-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc2vd1xUtWDuewggD-eP9znYf2WFT6GGOz55L5SRFWv1TEzJyHbaHljYQoyEkpfNhzX6OiG7eWzdkxocAoZebXQ~~&file_name=2023_1285+%2b+1286_22-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_1285 + 1286_22-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc2vd1xUtWDuewggD-eP9zsZ_sHdJjEtjkNZU31ZldBiW_D8sq1Pr4QAiXlfqzxyJcXgA02sIHO5O1iUpePNx1A~~&file_name=2023_1285+%2b+1286_22-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/40575/2023_1285---1286_22-2023-TT-BGDĐT.doc",
+      "sha256": "350c820f12da430dbbd7e3c93c57db078e9879ffc67e86aa2cbb60fd09d8b54d",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30511",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2019-tt-bxd-30511.htm",
+  "fetched_at": "2026-12-14T07:15:49.009536722Z",
+  "page_sha256": "110e02e91b08a3ad6a12487abf359f241f5b5795d869bf40d0b663a8adc27765",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "12/2019/TT-BXD",
+    "Trích yếu": "hướng dẫn xây dựng và quản lý hệ thống cơ sở dữ liệu về định mức, giá xây dựng và chỉ số giá xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-30510.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2020-01-26",
+  "files": [
+    {
+      "name": "2020_103 + 104_12-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdzDUH4A7Gj0LMu9MYA_2P9DbbsDv1cKljoGUEOxRhO3_7lp83LbJwxEQ-V-TKRXWsSbyFgg1L8xwKaUtXZrIEA~~&file_name=2020_103+%2b+104_12-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_103 + 104_12-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdzDUH4A7Gj0LMu9MYA_2P_yRJGOj5Kk-YQC0WWclbM7qIP6iJ0TXRaMIWUTh3E1MNnPQVJ_2ArTn5bNo6Ak_FQ~~&file_name=2020_103+%2b+104_12-2019-TT-BXD.doc",
+      "path": "raw/congbao/30511/2020_103---104_12-2019-TT-BXD.doc",
+      "sha256": "d0bac2a838c47c69f22c36eca0094564d4b090c260364217068acdee5ac22ac3",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

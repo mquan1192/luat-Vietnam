@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470371",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-66-2026-tt-bxd-470371.htm",
+  "fetched_at": "2026-12-14T04:17:17.835345062Z",
+  "page_sha256": "837cdef0e609e4e78e7857903f04abec87c30aa8a9e93120cc98de06df888f0f",
+  "attrs": {
+    "Công báo": "507",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/08/2026",
+    "Ngày hiệu lực": "08/10/2026",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "66/2026/TT-BXD",
+    "Trích yếu": "Thông tư Quy định về quản lý, bảo trì công trình hàng không"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-47450.htm",
+  "cong_bao_title": "Công báo số 507 ngày 2026-09-12",
+  "files": [
+    {
+      "name": "2026_507_66/2026/TT-BXD.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwSnd1FVfGLSnGxpYefjWUBl2N41njoh3aRWZqSaXZ0dd8JKyq1gI3oeouqnUpOW6pSqn4VlC2ukPUW1b31J6hfA~~&file_name=2026_507_66%2f2026%2fTT-BXD.docx",
+      "path": "raw/congbao/470371/2026_507_66-2026-TT-BXD.docx",
+      "sha256": "25b2b5adc09dc7c48502024da56d4527263e7a36e6e2ff977dd859dd6833a3ca",
+      "bytes": 152320,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_507_66/2026/TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwSnd1FVfGLSnGxpYefjWUBq9NsjU-d9kROmFvLggTTgbsQNkqtdbPOgKWgohXGL5VIp7xfVKm-7ZCFozP2OduwA~~&file_name=2026_507_66%2f2026%2fTT-BXD.pdf"
+    }
+  ]
+}

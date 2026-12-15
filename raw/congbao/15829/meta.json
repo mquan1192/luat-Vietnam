@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15829",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2012-tt-bca-15829.htm",
+  "fetched_at": "2026-12-14T13:51:07.132046454Z",
+  "page_sha256": "7b28d8966d42d12323cca4c4dacebefb4a400ff11b91bced1f0bfa184ebe1f80",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/04/2012",
+    "Ngày hiệu lực": "18/06/2012",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "23/2012/TT-BCA",
+    "Trích yếu": "quy định về khu dân cư, xã, phường, thị trấn, cơ quan, doanh nghiệp, nhà trường đạt tiêu chuân \"An toàn vê an ninh, trật tự\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-15825.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2012-05-11",
+  "files": [
+    {
+      "name": "2012_363 + 364-23_2012_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZsuAme64a3zJc_e4XehcdNtoJEg16hZPdZM8WU4RVRU3KycakKFfsGFK2a21UPbsQzF8-UI0NSMku2u6rDGAMg~~&file_name=2012_363+%2b+364-23_2012_TT-BCA.pdf",
+      "path": "raw/congbao/15829/2012_363---364-23_2012_TT-BCA.pdf",
+      "sha256": "b547bffde92a886d46e02518fee4bd37d2f43f10c40ed5a52d721c5efd19b21b",
+      "bytes": 257150,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

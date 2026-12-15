@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28289",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2018-tt-bnnptnt-28289.htm",
+  "fetched_at": "2026-12-14T07:47:12.038584053Z",
+  "page_sha256": "859eb2191bc9637be1e80e5737d53458bbd65899d1e95abc7702484d262c793c",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "22/2018/TT-BNNPTNT",
+    "Trích yếu": "quy định về thuyền viên tàu cá, tàu công vụ thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-28286.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2019-02-07",
+  "files": [
+    {
+      "name": "2019_153 + 154_22-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPofDF_47_5momr29q0wViiZb8MD_WCRIsAHsy7rWdECS9q5IN5pntcBPsB2IGugZwpL9bfXcIgAUbwd_h2pGaw~~&file_name=2019_153+%2b+154_22-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_153 + 154_22-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPofDF_47_5momr29q0wVitx3Q0FibrZkG0BkxCQg66yXzkq42PpUREan3XZF1bcjJew7YBJDsuEjRtxSPecbiw~~&file_name=2019_153+%2b+154_22-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28289/2019_153---154_22-2018-TT-BNNPTNT.doc",
+      "sha256": "751b259a8525ed55b6d82219fd16951f61f83f0d4b344290af4515d683980290",
+      "bytes": 2260992,
+      "content_type": "application/msword"
+    }
+  ]
+}

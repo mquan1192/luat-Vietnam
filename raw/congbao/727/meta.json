@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "727",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2012-tt-bkhcn-727.htm",
+  "fetched_at": "2026-12-14T11:57:51.006378374Z",
+  "page_sha256": "d4a65ba38f1ef4a7bc3174afe430528941dae2684832cf923154a71f20907f6f",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2012",
+    "Ngày hiệu lực": "27/01/2013",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "27/2012/TT-BKHCN",
+    "Trích yếu": "quy định việc kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-712.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2013-01-16",
+  "files": [
+    {
+      "name": "2013_21 + 22-27_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa-0VTHoGKBA1Qlakaw4PF0i9NI38xPEzp9Jx_x4JEfqVPV5VPoEmmSObxx5l4RMr&file_name=2013_21+%2b+22-27_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/727/2013_21---22-27_2012_TT-BKHCN.pdf",
+      "sha256": "91449668db390ed382f04b3ebb97a49bc58ecc90f4b7935687c316b33b716914",
+      "bytes": 392559,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

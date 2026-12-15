@@ -426,5 +426,16 @@
         "| Đại diện bên giao (Ký, ghi rõ họ tên) | Đại diện bên nhận (Ký, ghi rõ họ tên) | Xác nhận của cơ sở điều trị bắt buộc (Ký, ghi rõ họ tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "64/2011/NĐ-CP",
+      "id": "congbao-11873"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

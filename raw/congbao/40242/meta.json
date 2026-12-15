@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40242",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2023-tt-nhnn-40242.htm",
+  "fetched_at": "2026-12-14T05:46:59.113970144Z",
+  "page_sha256": "0d1c7f304e90803c81f41a4b93482c509559b617f0b0dad4abf3debddf71ba02",
+  "attrs": {
+    "Công báo": "1071 + 1072",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/10/2023",
+    "Ngày hiệu lực": "27/11/2023",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "12/2023/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các văn bản quy phạm pháp luật quy định về việc triển khai nhiệm vụ quản lý dự trữ ngoại hối nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1071-1072-40240.htm",
+  "cong_bao_title": "Công báo số 1071 + 1072 ngày 2023-10-25",
+  "files": [
+    {
+      "name": "2023_1071 + 1072_12-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtWcMRGBIShW0IrcoPqNdCoJumq6EYmAFMmErtzLoQFDFnAsJBoGlabufRcq7e7MyAjh6TyxTz4-zkA3Gd3JBxw~~&file_name=2023_1071+%2b+1072_12-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_1071 + 1072_12-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtWcMRGBIShW0IrcoPqNdCuif7OB0R3Uq17OtK-zjOhC9WX1ntWp-zA2_h9znjZAyzzRzKHXhavEfxS5l1SL94w~~&file_name=2023_1071+%2b+1072_12-2023-TT-NHNN.doc",
+      "path": "raw/congbao/40242/2023_1071---1072_12-2023-TT-NHNN.doc",
+      "sha256": "8f48726518ba7957a335f04c100f5853bdcc0d35bf3bf15e2896999d94c16c14",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

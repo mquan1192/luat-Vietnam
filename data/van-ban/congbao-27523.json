@@ -109,5 +109,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "1269/2011/UBTVQH12",
+      "id": "congbao-6262"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "1148/2020/UBTVQH14",
+      "id": "congbao-33041"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "979/2020/UBTVQH14",
+      "id": "congbao-31895"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27718",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-bltbxh-27718.htm",
+  "fetched_at": "2026-12-14T07:46:05.600464634Z",
+  "page_sha256": "be22e9ef23e38394ce5dc0e87c9fe325c390f68ce99080093057e937c68e54d4",
+  "attrs": {
+    "Công báo": "1095 + 1096",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "LÊ TẤN DŨNG",
+    "Số, ký hiệu": "20/2018/TT-BLÐTBXH",
+    "Trích yếu": "hướng dẫn cơ chế phối hợp trong việc thực hiện thanh tra chuyên ngành lao động, an toàn, vệ sinh lao động vào ban đêm, ngoài giờ hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1095-1096-27712.htm",
+  "cong_bao_title": "Công báo số 1095 + 1096 ngày 2018-12-09",
+  "files": [
+    {
+      "name": "2018_1095 + 1096_20-2018-TT-BLÐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPoqJI11QYE4GEtJ4lqFOctrNvjrH8_ny4wausB0DiXRFcYHAVAKAps1eA-yZ4_gVCRvaTJ_6ccJAPkC_fl4gZg~~&file_name=2018_1095+%2b+1096_20-2018-TT-BL%c3%90TBXH.pdf"
+    },
+    {
+      "name": "2018_1095 + 1096_20-2018-TT-BLÐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPoqJI11QYE4GEtJ4lqFOch1hHm-VPK7Ws2kxZInR_zekDEkKHY96gzynkr_Cu_BlSZonb3I9rcfL9gj4XKWZzQ~~&file_name=2018_1095+%2b+1096_20-2018-TT-BL%c3%90TBXH.doc",
+      "path": "raw/congbao/27718/2018_1095---1096_20-2018-TT-BLÐTBXH.doc",
+      "sha256": "7b851b57d1d0672123a46e9fe02d646aa7590f755cc1f596198c10699d4f92aa",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

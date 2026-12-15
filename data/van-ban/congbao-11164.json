@@ -105,5 +105,17 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm",
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "168/2026/NĐ-CP",
+      "id": "congbao-469560"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

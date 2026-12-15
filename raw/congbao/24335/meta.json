@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24335",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2017-tt-btttt-24335.htm",
+  "fetched_at": "2026-12-14T08:54:10.677449304Z",
+  "page_sha256": "e13bf94e87be15813b80603ca19b97b642b66d7b486a943db5db2280a709f203",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "15/08/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "12/2017/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số nội dung của Thông tư số 17/2011/TT-BTTTT ngày 30 tháng 6 năm 2011 của Bộ trưởng Bộ Thông tin và Truyền thông ban hành Danh mục thiết bị viễn thông và đài vô tuyến điện bắt buộc kiểm định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-24332.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2017-08-02",
+  "files": [
+    {
+      "name": "2017_557 + 558_12-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3UClt-SnqoGDUVhhKLxPbR0d2S4r3x30g8luo81tP7u4n0YepsGKPxdzDqVqv-5JW8aEuNhmbo2AnCEeRde96Q~~&file_name=2017_557+%2b+558_12-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_557 + 558_12-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3UClt-SnqoGDUVhhKLxPbQ7TttJN-kfU2urfySBuzBX6ysOTF_efTTsiNCHlktFpIFA84kRHJFesiPW06bs1_w~~&file_name=2017_557+%2b+558_12-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24335/2017_557---558_12-2017-TT-BTTTT.doc",
+      "sha256": "561a0e188d6d71ff03c5184c1e6a8bf597d7548451fd3b22e4cd0b7903119b16",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

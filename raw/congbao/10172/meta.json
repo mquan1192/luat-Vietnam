@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10172",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2013-tt-btnmt-10172.htm",
+  "fetched_at": "2026-12-14T13:15:51.686210413Z",
+  "page_sha256": "d32d44d10b8e4fa9d512619400b1f46abb9a08cefda1cf0676ab015f61555c75",
+  "attrs": {
+    "Công báo": "875 + 876",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "39/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật công tác tư liệu khí tượng thủy văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/875-876-10171.htm",
+  "cong_bao_title": "Công báo số 875 + 876 ngày 2013-12-07",
+  "files": [
+    {
+      "name": "2013_875 + 876-39_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLuYZY8yYzNEnKWhJ-nT44cuJdiTsxp6m8mCuHVz1Pm87wsBOcXHYBSdDPCg5zBwdS5HRutBgGqy6GI7DU1MP0g~~&file_name=2013_875+%2b+876-39_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/10172/2013_875---876-39_2013_TT-BTNMT.pdf",
+      "sha256": "8406d2bd76f0b7c0615810cd4b08ab8ec4a16b638cf64ac5961418e5ccba9d61",
+      "bytes": 1580106,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

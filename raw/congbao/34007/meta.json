@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34007",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2021-tt-btc-34007.htm",
+  "fetched_at": "2026-12-14T06:37:27.717081850Z",
+  "page_sha256": "de0e254bfa90882417850b087774cd467ecb400c4bda39007cc51d3712177473",
+  "attrs": {
+    "Công báo": "673 + 674",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/07/2021",
+    "Ngày hiệu lực": "23/08/2021",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "53/2021/TT-BTC",
+    "Trích yếu": "bãi bỏ các Thông tư trong lĩnh vực tài chính ngân hàng do Bộ trưởng Bộ Tài chính ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/673-674-34005.htm",
+  "cong_bao_title": "Công báo số 673 + 674 ngày 2021-07-20",
+  "files": [
+    {
+      "name": "2021_673 + 674_53-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE5S06kbw9xt5Pd1BR5fzdfqVSKHc5_q3YCniZA65FymDkitX0R5ZIjKqNDvIOlkXTrXIOJiQDjOznGF-7ypcHw~~&file_name=2021_673+%2b+674_53-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_673 + 674_53-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE5S06kbw9xt5Pd1BR5fzdcmzf9A46fql1uNysoAzyzQNOJzIjNeAAW3Og5NlNTee0p41ABXQIsds_v8zknjjrA~~&file_name=2021_673+%2b+674_53-2021-TT-BTC.doc",
+      "path": "raw/congbao/34007/2021_673---674_53-2021-TT-BTC.doc",
+      "sha256": "2f70a20bae997419cf8fbd20e9a8cb2fc4a2e3cf9581450bd19dd0e9fe3fd587",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

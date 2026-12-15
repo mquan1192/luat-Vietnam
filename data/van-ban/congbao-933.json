@@ -747,5 +747,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "41/1998/NĐ-CP"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "03/2007/QH12",
+      "id": "vanban-51257"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "89/2018/NĐ-CP",
+      "id": "congbao-26857"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

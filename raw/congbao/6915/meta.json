@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6915",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-22-2013-ttlt-bgddt-byt-6915.htm",
+  "fetched_at": "2026-12-14T13:38:08.603919918Z",
+  "page_sha256": "837162cd11c1775f86e5a568218323c94e3846f39d3ae7c567dc8992ee1f08f8",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "BỘ Y TẾ - BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "18/06/2013",
+    "Ngày hiệu lực": "02/08/2013",
+    "Người ký": "NGUYỄN THANH LONG - NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "22/2013/TTLT-BGDĐT-BYT",
+    "Trích yếu": "quy định đánh giá công tác y tế tại các cơ sở giáo dục mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-6902.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2013-07-27",
+  "files": [
+    {
+      "name": "2013_437 + 438-22_2013_TTLT-BGDĐT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI8WuSR9fReS8IqGvuk_9XwwqS7qypU-N05sy69cNAb7LIVA7aLAX1VCQlpR4cllVwb8I0iC8X4j6mKqFFBS8YQ~~&file_name=2013_437+%2b+438-22_2013_TTLT-BGD%c4%90T-BYT.pdf",
+      "path": "raw/congbao/6915/2013_437---438-22_2013_TTLT-BGDĐT-BYT.pdf",
+      "sha256": "8b28e28bfc3bb800beeb8edc12578d31d5e59038bd32e8e03b9dd1369ae9cf52",
+      "bytes": 363731,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "589",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-1492-qd-btc-589.htm",
+  "fetched_at": "2026-12-14T14:45:00.696023574Z",
+  "page_sha256": "f3643c34fbb36f669e71b865018dc917c4ec694d77297efeade2fa063902ea55",
+  "attrs": {
+    "Công báo": "400 + 401",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2010",
+    "Ngày hiệu lực": "30/06/2010",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "1492/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 68/2010/TT-BTC ngày 26/4/2010 của Bộ Tài chính hướng dẫn về lệ phí trước bạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/400-401-575.htm",
+  "cong_bao_title": "Công báo số 400 + 401 ngày 2010-07-16",
+  "files": [
+    {
+      "name": "2010_400 + 401-1492_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0TRDQ4YCswH48DRJm1H-pofeOoSEHCc__VW_QyupIvGhu5mhdj4dqE3VW0v2eo9f&file_name=2010_400+%2b+401-1492_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/589/2010_400---401-1492_QĐ-BTC.pdf",
+      "sha256": "360f8df05c1711943f7be3cede692b1e20932b27f46fab4129a05d719906e1f3",
+      "bytes": 1518060,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

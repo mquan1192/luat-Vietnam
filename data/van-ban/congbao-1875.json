@@ -564,5 +564,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "67/2013/NĐ-CP",
+      "id": "congbao-1016"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "77/2013/NĐ-CP",
+      "id": "congbao-6969"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "106/2017/NĐ-CP",
+      "id": "congbao-24749"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "371/2025/NĐ-CP",
+      "id": "congbao-468541"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

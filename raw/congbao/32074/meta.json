@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32074",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2020-tt-btttt-32074.htm",
+  "fetched_at": "2026-12-14T07:01:29.709725171Z",
+  "page_sha256": "15d165cc5f6635946c764c6e282d3b441e08f3897d998c68805280b04e880c39",
+  "attrs": {
+    "Công báo": "895 + 896",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/09/2020",
+    "Ngày hiệu lực": "01/11/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "22/2020/TT-BTTTT",
+    "Trích yếu": "quy định về yêu cầu kỹ thuật đối với phần mềm ký số, phần mềm kiểm tra chữ ký số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/895-896-32069.htm",
+  "cong_bao_title": "Công báo số 895 + 896 ngày 2020-09-24",
+  "files": [
+    {
+      "name": "2020_895 + 896_22-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCfv1rD_dbj5x9OSJ_xLB93rLLAJsvLQUOmjr2NymqDuRtTx-GeYKMbwLmlxzFBgq84LkMobJrJQxlkHQaiP5Og~~&file_name=2020_895+%2b+896_22-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_895 + 896_22-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCfv1rD_dbj5x9OSJ_xLB9wfeoeS-xjQ_Q5t89ZBocUPwbDRlkA7hbuHj0ZOMZj5qNdepGuu_2S_gg7Ye-NuLOw~~&file_name=2020_895+%2b+896_22-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32074/2020_895---896_22-2020-TT-BTTTT.doc",
+      "sha256": "8bae5e280da59e7dad3d5ecf1b49b4fccc842ccb8434333054f70e98afa3b8b4",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

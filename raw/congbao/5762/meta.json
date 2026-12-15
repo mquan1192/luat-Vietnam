@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5762",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2013-tt-btnmt-5762.htm",
+  "fetched_at": "2026-12-14T09:19:46.973590743Z",
+  "page_sha256": "b79c773b86a951a4daceb606979805b857d6129540a1ce40e2a5bf173dc18082",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/06/2013",
+    "Ngày hiệu lực": "22/07/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "12/2013/TT-BTNMT",
+    "Trích yếu": "quy định về việc giao nộp, thu nhận, lưu giữ, bảo quản và cung cấp dữ liệu về địa chất, khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-5753.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2013-06-23",
+  "files": [
+    {
+      "name": "2013_343 + 344-12_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnInkW_kpTN-4o54F085b3h19MlfKJOva9LlDTgWVfPk0NdkvsovRtBVnHqRrtls0ZJbdoeEivKh-g6djUUgwqg~~&file_name=2013_343+%2b+344-12_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/5762/2013_343---344-12_2013_TT-BTNMT.pdf",
+      "sha256": "d915a5a544e739032a26ae2c99bf68fa750f20ffcb70ab8694b646e8ab596d87",
+      "bytes": 577905,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

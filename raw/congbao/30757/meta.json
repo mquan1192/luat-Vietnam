@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30757",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2020-tt-bct-30757.htm",
+  "fetched_at": "2026-12-14T07:11:06.473168415Z",
+  "page_sha256": "b8c3d8b4771044d273c76294cbf9dda95d5e83d85253211ed6b4c268fdc80d84",
+  "attrs": {
+    "Công báo": "243 + 244",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2020",
+    "Ngày hiệu lực": "05/03/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "04/2020/TT-BCT",
+    "Trích yếu": "quy định về đấu giá hạn ngạch thuế quan nhập khẩu ô tô đã qua sử dụng theo Hiệp định Đối tác toàn diện và Tiến bộ Xuyên Thái Bình Dương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/243-244-30755.htm",
+  "cong_bao_title": "Công báo số 243 + 244 ngày 2020-02-27",
+  "files": [
+    {
+      "name": "2020_243 + 244_04-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfMBQDSitgld42fxc0raZOWrFkgnGHC8sUMXn9TxmOTun_nmDakcrot84-h1j68d8Obtt8jUoCscIjAnNXNYLyw~~&file_name=2020_243+%2b+244_04-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_243 + 244_04-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfMBQDSitgld42fxc0raZOZWyqSxzjZs_hxSfAGf0fmehPBrCBDJC20XgL9HK8GJxc0GLHSIhcwm1YU0Lmy6Sng~~&file_name=2020_243+%2b+244_04-2020-TT-BCT.doc",
+      "path": "raw/congbao/30757/2020_243---244_04-2020-TT-BCT.doc",
+      "sha256": "2346dcbe9524f17eed84e56baea371c6dbbf22d1eb0f5d1f3fd2412954fed40b",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

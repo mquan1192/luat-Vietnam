@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38499",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2022-tt-btc-38499.htm",
+  "fetched_at": "2026-12-14T05:59:46.941046032Z",
+  "page_sha256": "e87cbeddd27596c75df4e2a5a24d82b7f5a0b431237a317f68cbe2c886499745",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "79/2022/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số văn bản quy phạm pháp luật do Bộ Tài chính ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-38496.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2023-01-19",
+  "files": [
+    {
+      "name": "2023_37 + 38_79-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR02u3uEGfwYZuVzv2bZxjqaPxMh0a-98c8zlqX45_vt14m6q_arT5a8WoY2Lp826FRf4mNGOPgGrn1vOkPF6_ew~~&file_name=2023_37+%2b+38_79-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_37 + 38_79-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR02u3uEGfwYZuVzv2bZxjqXq6EhGKOWxIPI11SGXckmfFAK6YDe0BawSDZABMwBh_jpUZDIh1OjJWJlHxgxDZPQ~~&file_name=2023_37+%2b+38_79-2022-TT-BTC.doc",
+      "path": "raw/congbao/38499/2023_37---38_79-2022-TT-BTC.doc",
+      "sha256": "b4d0458a8a98335e8eb5338212dc9d8d8155afd0a437e7bf63a76c337b2bddaf",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

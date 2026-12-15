@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-09-09
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-161-vbhn-vpqh-46195.htm
 fetched_at: 2026-12-13T05:43:26.408930657+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 161/VBHN-VPQH: hợp nhất Nghị quyết về thi đua, khen thưởng đối với đại biểu Quốc hội; Hội đồng Dân tộc, các Ủy ban của Quốc hội; cán bộ, công chức thuộc thẩm quyền quản lý của Ủy ban Thường vụ Quốc hội; công chức chuyên trách và các cơ quan tham mưu, giúp việc của Đảng ủy Quốc hội; công chức và các Vụ chuyên môn trực thuộc Hội đồng Dân tộc, Ủy ban của Quốc hội.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:43:26.408930657+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Nguyễn Xuân Sang - Lê Quang Tùng |
 | Trích yếu | hợp nhất Nghị quyết về thi đua, khen thưởng đối với đại biểu Quốc hội; Hội đồng Dân tộc, các Ủy ban của Quốc hội; cán bộ, công chức thuộc thẩm quyền quản lý của Ủy ban Thường vụ Quốc hội; công chức chuyên trách và các cơ quan tham mưu, giúp việc của Đảng ủy Quốc hội; công chức và các Vụ chuyên môn trực thuộc Hội đồng Dân tộc, Ủy ban của Quốc hội. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

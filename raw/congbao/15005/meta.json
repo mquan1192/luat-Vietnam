@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15005",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2012-tt-btc-15005.htm",
+  "fetched_at": "2026-12-14T13:53:17.620111825Z",
+  "page_sha256": "9581eb4ade44b38325ead41833a20c5a3c07c53705ac1f4776d9e5e84bed101b",
+  "attrs": {
+    "Công báo": "249 + 250",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/02/2012",
+    "Ngày hiệu lực": "12/04/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "26/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn cấp bù chênh lệch lãi suất cho vay Dự án đầu tư phương tiện vận tải hành khách công cộng bằng xe buýt tại thành phố Hồ Chí Minh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-250-14998.htm",
+  "cong_bao_title": "Công báo số 249 + 250 ngày 2012-03-11",
+  "files": [
+    {
+      "name": "2012_249 + 250-26_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHc2WA_6niUSt09ii0ttsEveeSbGUx93le3yH30xiAUGStNH-KtF0mcjY2wOQdLKUH1zY5E3lKKISgwoU4TQo7A~~&file_name=2012_249+%2b+250-26_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15005/2012_249---250-26_2012_TT-BTC.pdf",
+      "sha256": "2ff6c51fde3110482f7f5e78cbb6a0bdd00d3a08ecd6f518b34055e24af3c855",
+      "bytes": 347283,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

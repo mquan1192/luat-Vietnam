@@ -327,5 +327,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "171/2016/NĐ-CP",
+      "id": "congbao-21825"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "86/2020/NĐ-CP",
+      "id": "congbao-31720"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

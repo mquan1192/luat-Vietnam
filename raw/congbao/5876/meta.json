@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5876",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2015-tt-bnnptnt-5876.htm",
+  "fetched_at": "2026-12-14T12:30:52.270705863Z",
+  "page_sha256": "b55389d891c8de43ac2fe02aba34c4d89dd01754f8a5e6cc270709eb9f5be978",
+  "attrs": {
+    "Công báo": "211 + 212",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2015",
+    "Ngày hiệu lực": "09/03/2015",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "01/2015/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung giống cây trồng được phép sản xuất, kinh doanh ở Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/211-212-5875.htm",
+  "cong_bao_title": "Công báo số 211 + 212 ngày 2015-02-11",
+  "files": [
+    {
+      "name": "2015_211 + 212-01_2015_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3F4SuT-nVdnlF57g-RQVF_nqaitvWSFJ0xchST1pp3JKbmAXCMqasTHrKJ1kSO7gMlNXvkGkL6Q_kS61f2Nffg~~&file_name=2015_211+%2b+212-01_2015_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5876/2015_211---212-01_2015_TT-BNNPTNT.pdf",
+      "sha256": "cecc06075e2990c78523744acb08c530cef70f1c8bf9e9d1508a3eb6f3e183c7",
+      "bytes": 309975,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

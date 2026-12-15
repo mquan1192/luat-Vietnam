@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "86",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2012-tt-bgddt-86.htm",
+  "fetched_at": "2026-12-14T13:37:18.251216991Z",
+  "page_sha256": "987fadc77f31aad052a94c5cc53a9a89e794b001581e9ab5c056472299eb4a7d",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2012",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "50/2012/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung Điều 40; bổ sung điều 40a của Thông tư số 41/2010/TT-BGDĐT ngày 30 tháng 12 năm 2010 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Điều lệ Trường Tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-80.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2013-01-01",
+  "files": [
+    {
+      "name": "2013_01+02-50_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDFomUCEeyCvqq-0HpiXmzVydqilvyImgpQORW9fQFYoJlWQ2ysAgmpS7ZOcZPXph&file_name=2013_01%2b02-50_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/86/2013_01-02-50_2012_TT-BGDĐT.pdf",
+      "sha256": "4b0fe222d49a50eb9003ccfeb3abe3f032f990cbfbe1cb860f55def4cbbb68b8",
+      "bytes": 220469,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

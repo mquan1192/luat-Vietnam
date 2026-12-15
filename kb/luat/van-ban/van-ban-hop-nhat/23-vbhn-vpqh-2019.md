@@ -7,6 +7,8 @@ ngay_ban_hanh: 2019-12-16
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-30920.htm
 fetched_at: 2026-12-13T06:00:05.418383378+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 23/VBHN-VPQH: hợp nhất Luật Nghĩa vụ quân sự.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:00:05.418383378+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Nghĩa vụ quân sự. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

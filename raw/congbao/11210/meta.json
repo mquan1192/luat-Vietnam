@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11210",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-bxd-11210.htm",
+  "fetched_at": "2026-12-14T14:08:03.502503145Z",
+  "page_sha256": "7879a8e63d44a9b5725bbbba4d02dbf8d69d39754108efe0df0a611500694a1a",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/06/2011",
+    "Ngày hiệu lực": "25/07/2011",
+    "Người ký": "NGUYỄN ĐÌNH TOÀN",
+    "Số, ký hiệu": "05/2011/TT-BXD",
+    "Trích yếu": "quy định việc kiểm tra, thẩm định và nghiệm thu công tác khảo sát lập bản đồ địa hình phục vụ quy hoạch và thiết kế xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-11202.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2011-06-28",
+  "files": [
+    {
+      "name": "2011_383 + 384-05_2011_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKLNaOUlSi4mBBPBqcCilynqL9_qOzuQuXQ-H6iwkPBTn79kN3T1M6k46wDINWcLP&file_name=2011_383+%2b+384-05_2011_TT-BXD.pdf",
+      "path": "raw/congbao/11210/2011_383---384-05_2011_TT-BXD.pdf",
+      "sha256": "b5f13456d85888d3fa53030d8bac936595fab09f2e959022e25ed344f0dee370",
+      "bytes": 392945,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

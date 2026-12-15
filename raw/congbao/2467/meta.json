@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2467",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2013-tt-btp-2467.htm",
+  "fetched_at": "2026-12-14T13:14:29.675642484Z",
+  "page_sha256": "8d30beba7c5dbad90697bf1c70c7bf089fe968a4ec079f83f0001c66d4b05c0e",
+  "attrs": {
+    "Công báo": "125 + 126",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/02/2013",
+    "Ngày hiệu lực": "01/04/2013",
+    "Người ký": "PHẠM QUÝ TỴ",
+    "Số, ký hiệu": "06/2013/TT-BTP",
+    "Trích yếu": "hướng dẫn việc quản lý, sử dụng và khai thác cơ sở dữ liệu lý lịch tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/125-126-2449.htm",
+  "cong_bao_title": "Công báo số 125 + 126 ngày 2013-02-22",
+  "files": [
+    {
+      "name": "2013_125 + 126-06_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUgc8pfHEXxgx86zuPLeCf2TIhHbRqktRG1_Aw7F0Mq1BeJU4ycE-xeuq1Iip9iyX&file_name=2013_125+%2b+126-06_2013_TT-BTP.pdf",
+      "path": "raw/congbao/2467/2013_125---126-06_2013_TT-BTP.pdf",
+      "sha256": "7dc4f93b694e76264ac452bf4eecaceaf2bf6bcc4ac8ff305d034ee3485c9b0c",
+      "bytes": 474025,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

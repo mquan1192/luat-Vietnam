@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27047",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2018-tt-bgddt-27047.htm",
+  "fetched_at": "2026-12-14T07:59:27.370374321Z",
+  "page_sha256": "13c9799761a9181b59412202383172a311a87c4998af5cb47b01bab02f1cb292",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/07/2018",
+    "Ngày hiệu lực": "04/09/2018",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "14/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định chuẩn hiệu trưởng cơ sở giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-27045.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2018-08-12",
+  "files": [
+    {
+      "name": "2018_853 + 854_14-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNrRcvkexpLGsa2pZ2qYsNyZ11u6L8MJWhXbCA1GFtmL90JDaiTarm1E4mdkvJ6n9gmVQ5A9tcVIq-F7gk81B8Q~~&file_name=2018_853+%2b+854_14-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_853 + 854_14-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNrRcvkexpLGsa2pZ2qYsNzVBsOs53pQWSyRiyWCfy5QlN1-LvxkQdt9k68i90zeAxH0ORynL5FxtCWy4sjVIPA~~&file_name=2018_853+%2b+854_14-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27047/2018_853---854_14-2018-TT-BGDĐT.doc",
+      "sha256": "a06821f612760d7d9c575194b0a737a7e466abe7e0796b055a17352c9302b2fa",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

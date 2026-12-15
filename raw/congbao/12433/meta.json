@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12433",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2014-tt-bca-12433.htm",
+  "fetched_at": "2026-12-14T12:52:51.961623217Z",
+  "page_sha256": "82ef1972d330ce7530a72d6cc09669dcfda360b4f619720cd34021ac1d9d7b86",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/08/2014",
+    "Ngày hiệu lực": "22/09/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "33/2014/TT-BCA",
+    "Trích yếu": "quy định chi tiết tiêu chuẩn, trình tự, thủ tục bổ nhiệm, miễn nhiệm giám định viên kỹ thuật hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-12432.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2014-08-23",
+  "files": [
+    {
+      "name": "2014_779 + 780-33_2014_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRezpMcSS7cgDmJlj1O1pu0jyZsVrLQL8KwT8TLkBYcY3XxzUKUMeyIlI-INqxOsfp&file_name=2014_779+%2b+780-33_2014_TT-BCA.pdf",
+      "path": "raw/congbao/12433/2014_779---780-33_2014_TT-BCA.pdf",
+      "sha256": "616d969d982509dd3fb80bd10c49b2c40817a4ee574f0604da5afbd15f883250",
+      "bytes": 634367,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26365",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2018-tt-btc-26365.htm",
+  "fetched_at": "2026-12-14T08:07:49.731404661Z",
+  "page_sha256": "3ea3ac7b1f2a8d6692c15c5d16637e8cfbae791738eff2a1294f11bdbfd3a207",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/03/2018",
+    "Ngày hiệu lực": "11/05/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "29/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn lập, quản lý và sử dụng kinh phí Chương trình phát triển công nghiệp hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-26361.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2018-05-17",
+  "files": [
+    {
+      "name": "2018_583 + 584_29-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8iDItQlWDEiXXuvyAV7IIU0fHlINNAAESJHlGM9BwmmX9P545Eo-nw8FKOpLTLppUvC4Qh03_TXYpe2qFya9pA~~&file_name=2018_583+%2b+584_29-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_583 + 584_29-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8iDItQlWDEiXXuvyAV7IIYyZXaCqWtYcmEYa9GoRXFdbyQZ84nUfCFr4YvWj3KExh5hwZORCw7-xLrrTXaZI5g~~&file_name=2018_583+%2b+584_29-2018-TT-BTC.doc",
+      "path": "raw/congbao/26365/2018_583---584_29-2018-TT-BTC.doc",
+      "sha256": "7641316c175518c824815473c16abc6f4f801092a3505a0744e61442b6945829",
+      "bytes": 9633792,
+      "content_type": "application/msword"
+    }
+  ]
+}

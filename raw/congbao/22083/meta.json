@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22083",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-309-2016-tt-btc-22083.htm",
+  "fetched_at": "2026-12-14T09:28:25.982501460Z",
+  "page_sha256": "f1b3f2fbb1a6d19122e953e369b9f61281d5e464c22401367d6442b87433f1f1",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "309/2016/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 146/2013/TT-BTC ngày 22/10/2013 của Bộ Tài chính quy định chế độ quản lý tài chính, tài sản đối với các Cơ quan Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-22077.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2017-01-27",
+  "files": [
+    {
+      "name": "309_2016_TT-BTC(16629).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQcZXAYO3t3eVlg7KHG_tFZbUzNoiwiOiT2au-GfsSQGDXyYzNpN5S0mNyPcsBkiW&file_name=309_2016_TT-BTC(16629).pdf",
+      "path": "raw/congbao/22083/309_2016_TT-BTC-16629-.pdf",
+      "sha256": "6bdc8c4958af57ff828f4f413c74d68858027a83304dc9f62a6ed7b5c823ef5c",
+      "bytes": 340021,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

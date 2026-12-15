@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20884",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2016-tt-btttt-20884.htm",
+  "fetched_at": "2026-12-14T09:38:49.057615537Z",
+  "page_sha256": "6d35de74b28b3b16a1e2ae118cbecf7b5921f9c5b8bb04bc3a070005497993d2",
+  "attrs": {
+    "Công báo": "991 + 992",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "20/2016/TT-BTTTT",
+    "Trích yếu": "hướng dẫn chi tiết thi hành Quyết định số 45/2015/QĐ-TTg ngày 24 tháng 9 năm 2015 của Thủ tướng Chính phủ về cung ứng dịch vụ bưu chính công ích và dịch vụ công ích trong hoạt động phát hành báo chí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/991-992-20879.htm",
+  "cong_bao_title": "Công báo số 991 + 992 ngày 2016-09-25",
+  "files": [
+    {
+      "name": "20_2016_TT-BTTTT(15390).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8RDWwg4DyRTbMEZrupxLAvAhwq4TYyCi07UTonQUp54dG7qvFB35Ys_CrZZY7Wt1&file_name=20_2016_TT-BTTTT(15390).pdf",
+      "path": "raw/congbao/20884/20_2016_TT-BTTTT-15390-.pdf",
+      "sha256": "8372b4b66f21277ad3a2bfc05a25e6a8494c4f2c59a8972d42a77e416791ced2",
+      "bytes": 684195,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

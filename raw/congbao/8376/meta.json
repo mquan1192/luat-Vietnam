@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8376",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2011-tt-btc-8376.htm",
+  "fetched_at": "2026-12-14T13:59:48.190762559Z",
+  "page_sha256": "848560526c4395afa4d3a387460d365ef808f91ad7e6b04da8239812feaa36bd",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2011",
+    "Ngày hiệu lực": "15/04/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "29/2011/TT-BTC",
+    "Trích yếu": "điều chỉnh mức thuế suất thuế nhập khẩu ưu đãi đối với mặt hàng đường thuộc nhóm 17.01 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-8370.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2011-03-19",
+  "files": [
+    {
+      "name": "2011_135 + 136-29_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk-Ssk1eEem2cBLd7Ts-mVu7gYZA3vpHjqo6YNx-ageo6gikaNgehGy3DJe1LDALW&file_name=2011_135+%2b+136-29_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8376/2011_135---136-29_2011_TT-BTC.pdf",
+      "sha256": "8bbfe8d5933fbf0c86c8a0b0ed325723fae498ecdd30bbfc687834dc128a7665",
+      "bytes": 303625,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

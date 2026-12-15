@@ -1192,5 +1192,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "10/2026/NQ-CP",
+      "id": "congbao-469082"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "125/2025/QH15",
+      "id": "congbao-468686"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

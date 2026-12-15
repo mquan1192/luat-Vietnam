@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8494",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2014-tt-bqp-8494.htm",
+  "fetched_at": "2026-12-14T13:02:17.753640640Z",
+  "page_sha256": "8a5d1bd573130e4c0acf0b2c70b71b98d8b71cee6d581db98496e728216d29b5",
+  "attrs": {
+    "Công báo": "435 + 436",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/03/2014",
+    "Ngày hiệu lực": "12/04/2014",
+    "Người ký": "THƯỢNG TƯỚNG TRƯƠNG QUANG KHÁNH",
+    "Số, ký hiệu": "13/2014/TT-BQP",
+    "Trích yếu": "quy định việc kiểm tra, giám sát công tác đào tạo, sát hạch lái xe mô tô, ô tô quân sự và trách nhiệm của cơ quan, đơn vị, tổ chức có liên quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/435-436-8493.htm",
+  "cong_bao_title": "Công báo số 435 + 436 ngày 2014-04-11",
+  "files": [
+    {
+      "name": "2014_435 + 436-13_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ7tQK_9GUdtlhVgMWUjEfm5eP3yaNgrqHRlcpLiehdM41TAPwaD8DUTpDyLU596i&file_name=2014_435+%2b+436-13_2014_TT-BQP.pdf",
+      "path": "raw/congbao/8494/2014_435---436-13_2014_TT-BQP.pdf",
+      "sha256": "b97638c48f6cd19a3e8af8fad925063415166c603012d81a04914fdc3df98b34",
+      "bytes": 302712,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

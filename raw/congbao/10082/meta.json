@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10082",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2013-tt-bnnptnt-10082.htm",
+  "fetched_at": "2026-12-14T08:58:26.159316691Z",
+  "page_sha256": "5cdf151a5e1fe858579e2932bb067970caeb1c4f2acbeecfc54dea0a03703dac",
+  "attrs": {
+    "Công báo": "867 + 868",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/11/2013",
+    "Ngày hiệu lực": "03/01/2014",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "50/2013/TT-BNNPTNT",
+    "Trích yếu": "quy định trình tự, thủ tục soạn thảo, ban hành văn bản quy phạm pháp luật của Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/867-868-10077.htm",
+  "cong_bao_title": "Công báo số 867 + 868 ngày 2013-12-05",
+  "files": [
+    {
+      "name": "2013_867 + 868-50_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTdfxzCEN_LzFyXIftdRL-IBOc2WclDKCcOuErHd7o_vWo0U6Tux-CCbhrd0u8RPfnF3nD1yUt8OzW6KxZlslhA~~&file_name=2013_867+%2b+868-50_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10082/2013_867---868-50_2013_TT-BNNPTNT.pdf",
+      "sha256": "7bb776658bce359ad4ea0a4c4930bfd367fd44a9901db9627fb2c061fa2c1579",
+      "bytes": 498432,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

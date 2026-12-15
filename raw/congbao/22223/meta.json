@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22223",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2016-tt-bxd-22223.htm",
+  "fetched_at": "2026-12-14T09:16:10.223137539Z",
+  "page_sha256": "df62138b3f098f13f1b7f5d1f961098528fdb626716e9b2bdd1a43fd35905f98",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "29/2016/TT-BXD",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn đối với cần trục tháp, máy vận thăng và sàn treo nâng người sử dụng trong thi công xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-22221.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2017-02-12",
+  "files": [
+    {
+      "name": "29_2016_TT-BXD(16756).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC2iDIgx7GX-FEAvTmLU7NHp4U1c4OpLh05UvlR-Wo25eGxYigXPVmv9LJyvQULun&file_name=29_2016_TT-BXD(16756).pdf",
+      "path": "raw/congbao/22223/29_2016_TT-BXD-16756-.pdf",
+      "sha256": "734010a1d206169959fc0a1fd7953fb2c77ec6f6b2d00c2560be8e5ec9e2f494",
+      "bytes": 1248983,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

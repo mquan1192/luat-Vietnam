@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9094",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2013-tt-bgtvt-9094.htm",
+  "fetched_at": "2026-12-14T13:17:00.501398547Z",
+  "page_sha256": "57fe9f83c5772c6317ba34fee0944ca5915f12875a986a73daf1a31497a11f19",
+  "attrs": {
+    "Công báo": "769 + 770",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2013",
+    "Ngày hiệu lực": "15/10/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "32/2013/TT-BGTVT",
+    "Trích yếu": "ban hành mẫu biên bản, mẫu quyết định xử phạt vi phạm hành chính trong lĩnh vực giao thông hàng hải, đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/769-770-9093.htm",
+  "cong_bao_title": "Công báo số 769 + 770 ngày 2013-11-06",
+  "files": [
+    {
+      "name": "2013_769 + 770-32_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0hnKl58biRM2rb_GVKVIYf2SdHBSHHNmZjiJf525mkEyfr2oJNL3FGyA10_tNjrgCP4NKGxnl2hbsoVERx_XLg~~&file_name=2013_769+%2b+770-32_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/9094/2013_769---770-32_2013_TT-BGTVT.pdf",
+      "sha256": "89ccafc1194b373f8eeb8b8ff5b1d0fb5d1a2f4d2c4f0032b02d6553dcad1492",
+      "bytes": 710913,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

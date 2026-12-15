@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18766",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2015-tt-nhnn-18766.htm",
+  "fetched_at": "2026-12-14T09:47:38.200181900Z",
+  "page_sha256": "3177e3e48df8c0aecb155d692c79710e7906c23c68ae6bb7054a142e3f060943",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "34/2015/TT-NHNN",
+    "Trích yếu": "hướng dẫn hoạt động cung ứng dịch vụ nhận và chi, trả ngoại tệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-18757.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2016-01-24",
+  "files": [
+    {
+      "name": "34_2015_TT-NHNN(13364).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJu_lHX_TdseathVGzM8G2BQSFU8w6rDojAjTz1Tg6FGKmg9yz9Xf4X4LCFvEzCtj&file_name=34_2015_TT-NHNN(13364).pdf",
+      "path": "raw/congbao/18766/34_2015_TT-NHNN-13364-.pdf",
+      "sha256": "4f64d1252fe12b967932e82b3db94290793fd1f9c1ffe451fbf53005f630be7a",
+      "bytes": 624255,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24839",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-89-2017-tt-btc-24839.htm",
+  "fetched_at": "2026-12-14T08:36:14.386396857Z",
+  "page_sha256": "976cc9d8e76bed91ad6c5720d8f3df5cbd5c3578ad369d6215fb7ed382e73ac2",
+  "attrs": {
+    "Công báo": "767 + 768",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/08/2017",
+    "Ngày hiệu lực": "06/10/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "89/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 35/2017/NĐ-CP ngày 03 tháng 4 năm 2017 của Chính phủ quy định về thu tiền sử dụng đất, thu tiền thuê đất, thuê mặt nước trong Khu kinh tế, Khu công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/767-768-24837.htm",
+  "cong_bao_title": "Công báo số 767 + 768 ngày 2017-10-12",
+  "files": [
+    {
+      "name": "2017_767 + 768_89-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_ncSFeL2GHrSPJ_WtdFMhtaL7KX24kZ5DIzp93T-iiHKDdVdoofJrBAWXh8ch3hm0_Q7kyte2ZrTqKejKZYM5w~~&file_name=2017_767+%2b+768_89-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_767 + 768_89-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_ncSFeL2GHrSPJ_WtdFMhu20av3-M4yN-7qLTE7I8QBq9set3bImrkZLL96b6SCv_uF0T_JI2HYUp2JLTnFc9w~~&file_name=2017_767+%2b+768_89-2017-TT-BTC.doc",
+      "path": "raw/congbao/24839/2017_767---768_89-2017-TT-BTC.doc",
+      "sha256": "4fe4cc4e28be90fb4a93de385e3130cd799d776526423cc62d9a5d843224ba02",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

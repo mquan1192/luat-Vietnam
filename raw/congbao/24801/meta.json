@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24801",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2017-tt-btttt-24801.htm",
+  "fetched_at": "2026-12-14T08:34:19.129035472Z",
+  "page_sha256": "0518f00773bb05d0a28dacb91cea9287bd8d7f3ef9c089c21d98f2229fd8393d",
+  "attrs": {
+    "Công báo": "743 + 744",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2017",
+    "Ngày hiệu lực": "01/11/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "19/2017/TT-BTTTT",
+    "Trích yếu": "quy định công tác bảo vệ bí mật nhà nước trong ngành thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/743-744-24799.htm",
+  "cong_bao_title": "Công báo số 743 + 744 ngày 2017-10-03",
+  "files": [
+    {
+      "name": "2017_743 + 744_19-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0b4tIqghULP7W7DcjO_c4l0Duae9xDUmo72Ny3BF4G4H0WIULG-qv1qRMTDdnYiOvhmuXT5-pNINA77fsPC_oA~~&file_name=2017_743+%2b+744_19-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_743 + 744_19-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0b4tIqghULP7W7DcjO_c4mi-tqmhP_SsWQx-3daFehWrw6NG-HphrKsoDCc-_M-1VcxfxTrgdsl4pUsL8zsGIA~~&file_name=2017_743+%2b+744_19-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24801/2017_743---744_19-2017-TT-BTTTT.doc",
+      "sha256": "27c3073a9d2f2b2af14ff2b93f74966093f7910448608cc4dc822977fac7acbf",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8138",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-269-qd-ttg-8138.htm",
+  "fetched_at": "2026-12-14T14:32:49.921108868Z",
+  "page_sha256": "13f913e558dc9b593f1002fc354701c8708e9509dcb4754cd99fdf1687df49fb",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/02/2011",
+    "Ngày hiệu lực": "23/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "269/QĐ-TTg",
+    "Trích yếu": "về giá bán điện năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-8122.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2011-03-06",
+  "files": [
+    {
+      "name": "2011_115 + 116-269_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtmSjNusoB3iXZi5q_cz6VAPFHyu68RDwujUKJUCFAMTvRK42LUHGHnNt63nyaZT_&file_name=2011_115+%2b+116-269_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8138/2011_115---116-269_QĐ-TTg.pdf",
+      "sha256": "9524ac746b8e770e560c3a8924754a48c1bba808182f70ee8b6f7b3f2025ab55",
+      "bytes": 266216,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

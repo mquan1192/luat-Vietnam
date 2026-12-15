@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2016-tt-tandtc-19111.htm",
+  "fetched_at": "2026-12-14T11:36:38.937943400Z",
+  "page_sha256": "28da92e8ae083b16ecc9ac226fa7f8c750bf02fc1ad91c8570cfcca6d6c1020c",
+  "attrs": {
+    "Công báo": "201 + 202",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/02/2016",
+    "Ngày hiệu lực": "17/03/2016",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "03/2016/TT-TANDTC",
+    "Trích yếu": "ban hành Quy chế hoạt động của Hội đồng thi tuyển chọn Thẩm phán sơ cấp, Thẩm phán trung cấp, Thẩm phán cao cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/201-202-19109.htm",
+  "cong_bao_title": "Công báo số 201 + 202 ngày 2016-02-28",
+  "files": [
+    {
+      "name": "03_2016_TT-TANDTC(13670).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR70QL7O5khOEdeG1NsRIuXeQKlGEEfYgAyV6zZnlvSgQdF-3k2t20dzXkFCybPaR9&file_name=03_2016_TT-TANDTC(13670).pdf",
+      "path": "raw/congbao/19111/03_2016_TT-TANDTC-13670-.pdf",
+      "sha256": "7ece5f12733d5486cf7bc8461e0fc9938c09d66c216de16475f47fab84b47c69",
+      "bytes": 316999,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

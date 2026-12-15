@@ -118,5 +118,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "21/2009/NĐ-CP"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "16/1999/QH10",
+      "id": "vanban-7231"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "21/2009/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "36/2009/TTLT-BQP-BNV-BLĐTBXH-BTC"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

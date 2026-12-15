@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32998",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2020-tt-bkhcn-32998.htm",
+  "fetched_at": "2026-12-14T06:52:53.208227650Z",
+  "page_sha256": "d43d2e1ddaac1f95723854adf45e8dfea24e2953d5cb54be7e5c31b49a74cd64",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2020",
+    "Ngày hiệu lực": "10/02/2021",
+    "Người ký": "LÊ XUÂN ĐỊNH",
+    "Số, ký hiệu": "09/2020/TT-BKHCN",
+    "Trích yếu": "quy định các biểu mẫu phục vụ thẩm định hoặc có ý kiến về công nghệ dự án đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-32995.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2021-01-26",
+  "files": [
+    {
+      "name": "2021_119 + 120_09-2020-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMBJrFr87yIbKAzIG9mRJAzwIKDFA9_R_doxBto_kjEdDVuHD6q4OtXx8qEtCIb8OkThvj6EDwPcyvzeeFKQhOg~~&file_name=2021_119+%2b+120_09-2020-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2021_119 + 120_09-2020-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMBJrFr87yIbKAzIG9mRJA-8JxdTqLXu6CP7CgJTGCiehvRYPFShiIkPXGRPZCg6ie95RoCh07u6GaIAm5A19Qg~~&file_name=2021_119+%2b+120_09-2020-TT-BKHCN.doc",
+      "path": "raw/congbao/32998/2021_119---120_09-2020-TT-BKHCN.doc",
+      "sha256": "cd864e4dc9ceaf50bde0e0425954d0687e5c45d3ff0b82bae451abcfb3d4f107",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

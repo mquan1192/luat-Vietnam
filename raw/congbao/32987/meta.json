@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32987",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-btc-32987.htm",
+  "fetched_at": "2026-12-14T06:43:59.208878852Z",
+  "page_sha256": "ba4c25b8d6c56250824596263818dec881360075bc0aacc368ca04520456b63a",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/01/2021",
+    "Ngày hiệu lực": "25/02/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "01/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định cấp giấy phép kinh doanh karaoke, vũ trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-32982.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2021-01-25",
+  "files": [
+    {
+      "name": "2021_115 + 116_01-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_bzTonDotp5evB7MApFpQiHXo6g9XrAb4ix8vR1MYdwdssB6Z_nRC8UG4gdcpEMy3xIizGFVLPvJup03sFlldw~~&file_name=2021_115+%2b+116_01-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_115 + 116_01-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_bzTonDotp5evB7MApFpQr868FCwxyyWOaZeP1o4dMY__-3pmxZRa2D9TIQT2z2cPeO9Ysic37fSkqoJoQtaTg~~&file_name=2021_115+%2b+116_01-2021-TT-BTC.doc",
+      "path": "raw/congbao/32987/2021_115---116_01-2021-TT-BTC.doc",
+      "sha256": "61deb7e4ca303334b2081a81ee097e6f4c268d4cd23a35b897ebbe4601bedc06",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

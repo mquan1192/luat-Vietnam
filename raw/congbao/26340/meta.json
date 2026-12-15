@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26340",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2018-tt-btttt-26340.htm",
+  "fetched_at": "2026-12-14T08:05:53.873345105Z",
+  "page_sha256": "2fe9536a99567616144b4c261f3bf1c47b7ff0d5f6e987193e867470d6c128d2",
+  "attrs": {
+    "Công báo": "553 + 554",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/04/2018",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "02/2018/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị đầu cuối thông tin di động E-UTRA - Phần truy nhập vô tuyến”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/553-554-26338.htm",
+  "cong_bao_title": "Công báo số 553 + 554 ngày 2018-05-10",
+  "files": [
+    {
+      "name": "2018_553 + 554_02-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqaWvPGkWmzLn4XIRWc7h2zHj4dsbsCb2QChl4ThnKDRzpjxzYH8ZOICs0Q1jn4wHbXq9Gi8H2EUJXpF28aaoNQ~~&file_name=2018_553+%2b+554_02-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_553 + 554_02-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqaWvPGkWmzLn4XIRWc7h22NfU669RM3oBi7bXD45eKs7Zd1uUhBQ8rT6UNYoRp2CLhFzGFMeeK49wU3AIcXsnw~~&file_name=2018_553+%2b+554_02-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/26340/2018_553---554_02-2018-TT-BTTTT.doc",
+      "sha256": "727044ef7e1795d29bc0c89c98a6b53b479a69ec8c777c9662942a5f7d9c46fc",
+      "bytes": 2015232,
+      "content_type": "application/msword"
+    }
+  ]
+}

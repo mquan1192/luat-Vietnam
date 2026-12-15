@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22131",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2016-tt-bct-22131.htm",
+  "fetched_at": "2026-12-14T09:15:39.234973567Z",
+  "page_sha256": "fc87cb2eea1cf9e81202d97fa4aadd28bf06f2357ce2797bc56948d882408964",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "39/2016/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu thuốc lá nguyên liệu theo hạn ngạch thuế quan năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-22126.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2017-02-01",
+  "files": [
+    {
+      "name": "39_2016_TT-BCT(16674).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJXDxq3Q1oz7IEQwyTefLDu4Ub2n9-zH0XWZ0dfy4YueWHoQEAzpcoeRfzt3QtWtY&file_name=39_2016_TT-BCT(16674).pdf",
+      "path": "raw/congbao/22131/39_2016_TT-BCT-16674-.pdf",
+      "sha256": "844e630e39abb9c65b27efb9aed247b56572737608e048b0c711f81270b428c7",
+      "bytes": 625492,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

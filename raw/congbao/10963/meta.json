@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10963",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-77-2011-tt-bqp-10963.htm",
+  "fetched_at": "2026-12-14T14:08:53.999396189Z",
+  "page_sha256": "1998845645c05e29752b991ba181ee47bc27beac02e148a27ffe398f943636be",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/05/2011",
+    "Ngày hiệu lực": "07/07/2011",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "77/2011/TT-BQP",
+    "Trích yếu": "hướng dẫn việc bảo đảm chế độ báo Quân đội nhân dân đối với Ban chỉ huy quân sự xã, phường, thị trấn, Ban chỉ huy quân sự cơ quan, tổ chức ở cơ sở, Ban chỉ huy quân sự bộ, ngành Trung ương, đơn vị dân quân thường trực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-10957.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2011-06-14",
+  "files": [
+    {
+      "name": "2011_365 + 366-77_2011_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0iHBDI5YwjhZF24PO0OU_BjIcOek51Ap25y0fKlEth3_lK6SOEq9IlVQhnwptKex&file_name=2011_365+%2b+366-77_2011_TT-BQP.pdf",
+      "path": "raw/congbao/10963/2011_365---366-77_2011_TT-BQP.pdf",
+      "sha256": "a463d130ea890259a7bf56dadca87f6dbab5aa0910e05ad8b509e24651c149c5",
+      "bytes": 297353,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

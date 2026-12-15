@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "436",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2012-tt-bgtvt-436.htm",
+  "fetched_at": "2026-12-14T12:49:39.312418231Z",
+  "page_sha256": "18ff9bbef278923752205a0da9a3a4493ec8bd608b9d26407f81d7111fdcd870",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2012",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "53/2012/TT-BGTVT",
+    "Trích yếu": "quy định về bảo vệ môi trường trong hoạt động hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-431.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2013-01-10",
+  "files": [
+    {
+      "name": "2013_13 + 14-53_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJvGJKu3X7vxE8x7aU7WoIwUgHHUr3FCvtlRLnU3pkMwkdhT76_XgzXRrn1tcvK0g&file_name=2013_13+%2b+14-53_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/436/2013_13---14-53_2012_TT-BGTVT.pdf",
+      "sha256": "faa612460dc6939453a5f1c323df599344840c62c5bbf838e6f4f14e94135630",
+      "bytes": 330020,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "26505",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2018-tt-bgtvt-26505.htm",
+  "fetched_at": "2026-12-14T08:03:55.152413808Z",
+  "page_sha256": "77b4e82d5cd188a8d1c7a1fdd484997d256fb9db8735258a389c0f2b64a3a3cd",
+  "attrs": {
+    "Công báo": "657 + 658 , 659 + 660",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "30/2018/TT-BGTVT",
+    "Trích yếu": "ban hành 02 Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-26503.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2018-06-01",
+  "files": [
+    {
+      "name": "2018_657 + 658_30-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKzEpS_u14OhjW5hJDJT51pJgnHj_X2WiEWenB0EOxCX5ZVk5hSDksvpz4-tOORYvGZGtRJug9GvoGGc3dj3lpg~~&file_name=2018_657+%2b+658_30-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_657 + 658_30-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKzEpS_u14OhjW5hJDJT51ta4embJJR7f4g-PUzq1j5Q01nPqPHe7v4XUzELwSxrj-RHDmnZeAlXkGKXgWYrBDg~~&file_name=2018_657+%2b+658_30-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26505/2018_657---658_30-2018-TT-BGTVT.doc",
+      "sha256": "4c73e625174c3f87d08c86f34706ca02694acf788d88f7662dcff1ff421afcd0",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_659 + 660_30-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKzEpS_u14OhjW5hJDJT51iOm-VmEeCmzVHUxMjhd6k9Zwo0ncBbyvGZWkk453zeKRH3Hv7GjbABjnfQtua76FQ~~&file_name=2018_659+%2b+660_30-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_659 + 660_30-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKzEpS_u14OhjW5hJDJT51hQj4jiH1QuYv2eSjRjaP17roig3eFdKjU4SzgY3l8ObAk13WIYZGVAhKP-xHDVx9Q~~&file_name=2018_659+%2b+660_30-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26505/2018_659---660_30-2018-TT-BGTVT.doc",
+      "sha256": "0b2b070a6574d081d7f08b29e3ca8f4f98df99f949dc58390348a1a7a1cb3c91",
+      "bytes": 2097152,
+      "content_type": "application/msword"
+    }
+  ]
+}

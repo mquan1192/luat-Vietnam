@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10974",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2014-tt-bqp-10974.htm",
+  "fetched_at": "2026-12-14T12:57:10.656912079Z",
+  "page_sha256": "2913d059e376ebc2237a64cc18bece7f4ca7c2353cc43c811ccb7b23d1fca4e9",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/06/2014",
+    "Ngày hiệu lực": "20/07/2014",
+    "Người ký": "THƯỢNG TƯỚNG ĐỖ BÁ TỴ",
+    "Số, ký hiệu": "39/2014/TT-BQP",
+    "Trích yếu": "ban hành Chương trình khung giáo dục quốc phòng và an ninh cho người học trong trường của cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-10970.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2014-06-22",
+  "files": [
+    {
+      "name": "2014_609 + 610-39_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA00eScN4bNvkqNEL19-99dIALqdZAdhOqMJig8mibbNTED4X7w6lVa4s4EG7XFLY&file_name=2014_609+%2b+610-39_2014_TT-BQP.pdf",
+      "path": "raw/congbao/10974/2014_609---610-39_2014_TT-BQP.pdf",
+      "sha256": "410d7ed24deefd770556a6107f77027e8dbf8f9278585a7ff011b6708e1bc6f7",
+      "bytes": 330343,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

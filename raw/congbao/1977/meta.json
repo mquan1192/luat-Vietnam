@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1977",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2010-tt-bct-1977.htm",
+  "fetched_at": "2026-12-14T11:47:32.677480185Z",
+  "page_sha256": "0dc37f12bcc114e4e0adbda3c4738a7858ee099209f3e3f74e81fbfd7e2eb1bc",
+  "attrs": {
+    "Công báo": "491+ 492",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2010",
+    "Ngày hiệu lực": "15/09/2010",
+    "Người ký": "ĐỖ HỮU HÀO",
+    "Số, ký hiệu": "32/2010/TT-BCT",
+    "Trích yếu": "quy định hệ thống điện phân phối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/491-492-1953.htm",
+  "cong_bao_title": "Công báo số 491+ 492 ngày 2010-08-16",
+  "files": [
+    {
+      "name": "2010_491+ 492-32_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4lr6EKLciylu10M8f4zUc3GaTvSHSMhMusRvVbp8r61FEybeVMW0fZg57ywp9srA&file_name=2010_491%2b+492-32_2010_TT-BCT.pdf",
+      "path": "raw/congbao/1977/2010_491--492-32_2010_TT-BCT.pdf",
+      "sha256": "0f198f41242570346f38f88009992bbaba223bb7ea04ee28a2ff54353117ec27",
+      "bytes": 731031,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

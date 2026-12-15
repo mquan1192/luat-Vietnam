@@ -533,5 +533,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "01/2016/QH14",
+      "id": "congbao-21612"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "37/2024/QH15",
+      "id": "congbao-42561"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12258",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-49-2011-qd-ttg-12258.htm",
+  "fetched_at": "2026-12-14T11:45:25.621106954Z",
+  "page_sha256": "6492fb2768bf1962c75cdb5471e0519ea53b49bb09ec4d1c1cab03b09aa051a7",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/09/2011",
+    "Ngày hiệu lực": "18/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "49/2011/QĐ-TTg",
+    "Trích yếu": "về việc quy định lộ trình áp dụng tiêu chuẩn khí thải đối với xe ô tô, xe mô tô hai bánh sản xuất, lắp ráp và nhập khẩu mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-12252.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2011-09-07",
+  "files": [
+    {
+      "name": "2011_495 + 496-49_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI3IpuzIrkWE2hIzDENOSA3Za5C3LfwwsfY50xtxxHpLs8P0Nbs3KkkUpCmjE1wyr&file_name=2011_495+%2b+496-49_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12258/2011_495---496-49_2011_QĐ-TTg.pdf",
+      "sha256": "019c647945c839b4f39c0d15689c510b62db169ee1ca917085696c826e12dca7",
+      "bytes": 221929,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

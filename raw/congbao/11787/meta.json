@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11787",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-86-2014-ttlt-btc-nhnnvn-11787.htm",
+  "fetched_at": "2026-12-14T14:56:53.634449777Z",
+  "page_sha256": "d9ef30e2da2361088cf653abc72e26f971f5438530118c9cbc0128eaba08d4e2",
+  "attrs": {
+    "Công báo": "697 + 698",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "02/07/2014",
+    "Ngày hiệu lực": "01/09/2014",
+    "Người ký": "ĐẶNG THANH BÌNH - TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "86/2014/TTLT-BTC-NHNNVN",
+    "Trích yếu": "hướng dẫn hoạt động đại lý bảo hiểm của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài cho doanh nghiệp bảo hiểm nhân thọ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-11786.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2014-07-21",
+  "files": [
+    {
+      "name": "2014_697 + 698-86_2014_TTLT-BTC-NHNNVN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW95RWqML97jFlRKoCIxNB8QoGzQpWkokwKtiSV16tWnbe5NyAzzTeoDRSk1NLr5iLWHkWE0lKBM_jcKUj8ItpQ~~&file_name=2014_697+%2b+698-86_2014_TTLT-BTC-NHNNVN.pdf",
+      "path": "raw/congbao/11787/2014_697---698-86_2014_TTLT-BTC-NHNNVN.pdf",
+      "sha256": "61c425e45ddee1de99a0dc1ee587afe957e34b17d869db7d5dd4ad48243350b3",
+      "bytes": 388007,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

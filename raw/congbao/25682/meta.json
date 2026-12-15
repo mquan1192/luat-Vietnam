@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25682",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2017-tt-btnmt-25682.htm",
+  "fetched_at": "2026-12-14T08:24:31.141318130Z",
+  "page_sha256": "96e58131709c84ec5caed4268ac1666f6fcac0a1bc3506e02d50eb015d285841",
+  "attrs": {
+    "Công báo": "263 + 264",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2017",
+    "Ngày hiệu lực": "05/02/2018",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "65/2017/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật xác định dòng chảy tối thiểu trên sông, suối và xây dựng quy trình vận hành liên hồ chứa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/263-264-25681.htm",
+  "cong_bao_title": "Công báo số 263 + 264 ngày 2018-02-01",
+  "files": [
+    {
+      "name": "2018_263 + 264_65-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnzvsXoE1ofMnWVdHzOrSv4I8Ifk7X6NPjKbUaC9LJatHPNeFRKlEdFE1CjemTtCF-liiFABcxrLzR_odJh8iBg~~&file_name=2018_263+%2b+264_65-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_263 + 264_65-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnzvsXoE1ofMnWVdHzOrSv18ZnX_4DaCQSW_10iw80scjwcds9KsMACB5Tra6M_jMEQg3f_5Ze8Oq6KpSVeTc1w~~&file_name=2018_263+%2b+264_65-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25682/2018_263---264_65-2017-TT-BTNMT.doc",
+      "sha256": "5bffe524c517b7c365893ea38485c369c00f3a367591902cafbea7bb0f34b950",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

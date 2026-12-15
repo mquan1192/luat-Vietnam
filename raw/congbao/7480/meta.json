@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7480",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-btp-7480.htm",
+  "fetched_at": "2026-12-14T13:12:10.613850123Z",
+  "page_sha256": "bea8aa9dc9064963e386342f6356b4dadca642368df255bb9c09dc14183c57d7",
+  "attrs": {
+    "Công báo": "87 + 88",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2011",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "02/2011/TT-BTP",
+    "Trích yếu": "hướng dẫn một số nội dung thống kê trợ giúp pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-88-7465.htm",
+  "cong_bao_title": "Công báo số 87 + 88 ngày 2011-02-07",
+  "files": [
+    {
+      "name": "2011_87 + 88-02_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgpdr8N6SUlkRVfpcIg6c6RR18bO5BgUYljg0GR7ajT7KQOA57HSqTeVLau5yuQrk&file_name=2011_87+%2b+88-02_2011_TT-BTP.pdf",
+      "path": "raw/congbao/7480/2011_87---88-02_2011_TT-BTP.pdf",
+      "sha256": "985bcad0478067ab24fa55c603b67509397b0978e62de284bde7264954c0c52d",
+      "bytes": 456200,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

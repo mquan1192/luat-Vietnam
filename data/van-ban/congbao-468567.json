@@ -1486,5 +1486,13 @@
         "| THÀNH VIÊN THỨ NHẤT (Ký, ghi rõ họ tên) | THÀNH VIÊN THỨ HAI (Ký, ghi rõ họ tên) | THÀNH VIÊN THỨ ….. (Ký, ghi rõ họ tên) |"
       ]
     }
-  ]
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "193/2026/NĐ-CP",
+      "id": "congbao-469703"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

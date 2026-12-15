@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12006",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-29-2011-ttlt-bct-btc-12006.htm",
+  "fetched_at": "2026-12-14T15:03:22.890088358Z",
+  "page_sha256": "50bc7b0e403e67f19000a02e35987988044f03e1ded707293e39c5fa9a00367d",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "04/08/2011",
+    "Ngày hiệu lực": "18/09/2011",
+    "Người ký": "TRẦN VĂN HIẾU - NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "29/2011/TTLT-BCT-BTC",
+    "Trích yếu": "hướng dẫn tổ chức phối hợp kiểm tra giữa cơ quan Quản lý thị trường và cơ quan Quản lý giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-12005.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2011-08-24",
+  "files": [
+    {
+      "name": "2011_463 + 464-29_2011_TTLT-BCT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQk4vuPyX-iOGrGm9orbjqmEMXFOH-J1D6RmsE9gyT0EdA0e47lqX0Pv_F9u4xcCYcx5o8F5g-Y3yACwT4qC-qg~~&file_name=2011_463+%2b+464-29_2011_TTLT-BCT-BTC.pdf",
+      "path": "raw/congbao/12006/2011_463---464-29_2011_TTLT-BCT-BTC.pdf",
+      "sha256": "e7f66dc21f9ba8210a888e5e5a0b567ca19c86ccea60fc0fbf767d84957a328d",
+      "bytes": 301861,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

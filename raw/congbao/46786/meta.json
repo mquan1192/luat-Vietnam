@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46786",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2025-tt-bkhcn-46786.htm",
+  "fetched_at": "2026-12-14T04:44:36.501544236Z",
+  "page_sha256": "44ddd9bef9be2381e20e091dd628816b5864f07bd551a7231a25f965d743c16c",
+  "attrs": {
+    "Công báo": "1705 + 1706",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2025",
+    "Ngày hiệu lực": "01/02/2026",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "42/2025/TT-BKHCN",
+    "Trích yếu": "quy định áp dụng tiêu chuẩn, quy chuẩn kỹ thuật đối với trung tâm dữ liệu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1705-1706-46783.htm",
+  "cong_bao_title": "Công báo số 1705 + 1706 ngày 2025-12-22",
+  "files": [
+    {
+      "name": "2025_1705 + 1706_42-2025-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUYbXbNtQBHVPq7Trook-AKFkdojYsoc8uDHed6_8ovpVtFlW3-otn88rF_9-x-3YSucN9Ys_ToU9eClvMkENqw~~&file_name=2025_1705+%2b+1706_42-2025-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2025_1705 + 1706_42-2025-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUYbXbNtQBHVPq7Trook-ABNqOWm93KkjsL-bCxlDtudfXMwmi1wMGY4RGg0HMe3tpkpMGN-jsE6IHv-n4I-2JQ~~&file_name=2025_1705+%2b+1706_42-2025-TT-BKHCN.doc",
+      "path": "raw/congbao/46786/2025_1705---1706_42-2025-TT-BKHCN.doc",
+      "sha256": "96c1ce635437194e974ea8162b767309330f0a07f349b65f490dca4e93a794f5",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

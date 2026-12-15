@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "15457",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2014-tt-bgddt-15457.htm",
+  "fetched_at": "2026-12-14T12:37:40.276337385Z",
+  "page_sha256": "ae6f047b380150dbb450e53fcaca8d894189a43242de86fba824c4a5d921e7bc",
+  "attrs": {
+    "Công báo": "1155+1156 , 1157+1158 , 1159+1160 , 1161+1162",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2014",
+    "Ngày hiệu lực": "20/01/2015",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "43/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình khung trung cấp chuyên nghiệp các nhóm ngành: Kinh doanh; Kế toán - Kiểm toán; Tài chính - Ngân hàng - Bảo hiểm; Quản trị - Quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11551156-15455.htm",
+  "cong_bao_title": "Công báo số 1155+1156 ngày 2014-12-28",
+  "files": [
+    {
+      "name": "2014_1155+1156-43_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcv9XoLm7h9x_vRy0Yra4n-CRpg6hyyLBy6pkJ7D9iLWePtfg1-D7_HcVteGnBtEhVUIUtLlZR8o3oH9E3kbLXA~~&file_name=2014_1155%2b1156-43_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15457/2014_1155-1156-43_2014_TT-BGDĐT.pdf",
+      "sha256": "31dca48f668358d7023c8caa59c1c7dd5ee4d503dccc6ca530b69ecb249d8018",
+      "bytes": 868399,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_1157+1158-43_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcv9XoLm7h9x_vRy0Yra4nwckpUL64JrlGi7x596miXVcsEJZ361zhH-FLMc3f4bW8SGXljMzw6OtbYBHnWLbog~~&file_name=2014_1157%2b1158-43_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15457/2014_1157-1158-43_2014_TT-BGDĐT.pdf",
+      "sha256": "61d929d4dddf02f2a2904143869df98d8ec855144aabb1ad0f692aca01670e85",
+      "bytes": 1467471,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_1159+1160-43_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcv9XoLm7h9x_vRy0Yra4n71vSfr_kvudFiiXTiX7NbF_oy6OwrRCkELtArvnPYSuwvbM4v2FO3Zu-uzfhYPcaA~~&file_name=2014_1159%2b1160-43_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15457/2014_1159-1160-43_2014_TT-BGDĐT.pdf",
+      "sha256": "fea4168c283b762e1730bce9bc447844a50b00d16f7c03472ee25e49d8bd995b",
+      "bytes": 1387944,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_1161+1162-43_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcv9XoLm7h9x_vRy0Yra4n8QNECSLa06Gj59xJcBj6DW6Ii8YLwpTuh3CDGkwGxXsX1jmDBBJ0eqrIOkQNYovEQ~~&file_name=2014_1161%2b1162-43_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15457/2014_1161-1162-43_2014_TT-BGDĐT.pdf",
+      "sha256": "905814a0a035ff909c53cae3d536329f12931752b989e63ce1e0b760826591de",
+      "bytes": 1411374,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5101",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2014-tt-bnnptnt-5101.htm",
+  "fetched_at": "2026-12-14T12:33:41.821703796Z",
+  "page_sha256": "af1d2e758f3cbf1ff510881464e0580bd0a2d926cc7bb0181bd08063994023b7",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2014",
+    "Ngày hiệu lực": "14/02/2015",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "53/2014/TT-BNNPTNT",
+    "Trích yếu": "về việc sửa đổi, bổ sung một số điều của Thông tư số 27/2009/TT-BNN ngày 28/5/2009 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành quy định về kiểm dịch nhập khẩu trâu, bò từ các nước Lào và Cămpuchia vào Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-5098.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2015-01-24",
+  "files": [
+    {
+      "name": "2015_151 + 152-53_2014_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjW1rBlN0xJvQYiZfQ21NBVLb6AVV0OeeNe7oZDB3XxarNlukkFbRfoUyio6uyiybsgDazVCBC82nP1MV19EdCQ~~&file_name=2015_151+%2b+152-53_2014_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5101/2015_151---152-53_2014_TT-BNNPTNT.pdf",
+      "sha256": "78f4539b5b906019f47d610a19ad5baf3ee84d80e67ad8051a7a12c0ac369ea9",
+      "bytes": 314245,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

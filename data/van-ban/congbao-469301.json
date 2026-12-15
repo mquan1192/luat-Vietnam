@@ -604,5 +604,17 @@
         "| Nơi nhận: - Như trên; - …; - Lưu: | CHỦ TỊCH (Ký/ghi rõ họ tên/đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "72/2020/QH14",
+      "id": "congbao-32703"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

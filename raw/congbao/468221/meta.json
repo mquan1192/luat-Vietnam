@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468221",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2025-tt-bkhcn-468221.htm",
+  "fetched_at": "2026-12-14T04:42:02.741454295Z",
+  "page_sha256": "7f995efd18dbc324d2ac863200505b102d479a0673d150d1b87b3c560a70e971",
+  "attrs": {
+    "Công báo": "14",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2025",
+    "Ngày hiệu lực": "10/02/2026",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "48/2025/TT-BKHCN",
+    "Trích yếu": "Hướng dẫn về quản lý và sử dụng tài nguyên Internet"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/14-46907.htm",
+  "cong_bao_title": "Công báo số 14 ngày 2026-01-13",
+  "files": [
+    {
+      "name": "2026_14_48/2025/TT-BKHCN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwzLDcBX4J-EOIXmSsS3EUxk-s0eWqa3nl915i2b3ocMF-d4N6vsjqbCULD9MtLV2M&file_name=2026_14_48%2f2025%2fTT-BKHCN.docx",
+      "path": "raw/congbao/468221/2026_14_48-2025-TT-BKHCN.docx",
+      "sha256": "cce54ffc5fc33fd6ff8f4695a31ecdccd1c5ceb4777005a0d786a581a4995bb9",
+      "bytes": 127427,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_14_48/2025/TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwzLDcBX4J-EOIXmSsS3EUxksbCsx81E0OJd-s5qq-oNZ_XWkwF53m2YKzoBEXVTJFhnU6fRRb_RfVVXOPSSeUKA~~&file_name=2026_14_48%2f2025%2fTT-BKHCN.pdf"
+    }
+  ]
+}

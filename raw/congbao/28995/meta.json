@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28995",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2019-tt-bgddt-28995.htm",
+  "fetched_at": "2026-12-14T07:32:26.807274049Z",
+  "page_sha256": "af765df0b561acf11d7fa45baf3188bf91971452e356cef98c97dff5934e271f",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/05/2019",
+    "Ngày hiệu lực": "29/06/2019",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "09/2019/TT-BGDĐT",
+    "Trích yếu": "bãi bỏ Thông tư số 31/2018/TT-BGDĐT ngày 24 tháng 12 năm 2018 của Bộ trưởng Bộ Giáo dục và Đào tạo quy định thời gian tập sự theo chức danh nghề nghiệp giáo viên, giảng viên trong các cơ sở giáo dục công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-28992.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2019-05-27",
+  "files": [
+    {
+      "name": "2019_455 + 456_09-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR06_Yo8I0G6OpT7AN1b3KTH7WhXpB8Ywy0bVUO4tucTGPrFldKk9baQEuIzZM4Sa91os42DMj2X0a3X9r-OeCow~~&file_name=2019_455+%2b+456_09-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_455 + 456_09-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR06_Yo8I0G6OpT7AN1b3KTCWhPa60Ejyww0CmZSSBQcX-CWc3jc2Mp12VYONlXtauI0tMFyNLsfRVPN0xTt1PRA~~&file_name=2019_455+%2b+456_09-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/28995/2019_455---456_09-2019-TT-BGDĐT.doc",
+      "sha256": "83aa33fb6b6d694d4902b10bc7d8a1ab681256d3be713b84cd94b9798fbf6424",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

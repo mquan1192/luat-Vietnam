@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32030",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2020-tt-bgddt-32030.htm",
+  "fetched_at": "2026-12-14T07:01:46.616303429Z",
+  "page_sha256": "3f219757badc952b75f3d3e6bc5357af0d2195b12493100de9f2f16ea07f867a",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2020",
+    "Ngày hiệu lực": "11/10/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "26/2020/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế đánh giá, xếp loại học sinh trung học cơ sở và học sinh trung học phổ thông ban hành kèm theo Thông tư số 58/2011/TT-BGDĐT ngày 12 tháng 12 năm 2011 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-32027.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2020-09-19",
+  "files": [
+    {
+      "name": "2020_881 + 882_26-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLsxCbzy8Fc5qNFmxGt0FrpYf3syRpAGzWZpA1yKPQGZlTlpr9g3ZUNx5W-iTNEJkzDiXNRyuXNnXicvrw-wELg~~&file_name=2020_881+%2b+882_26-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_881 + 882_26-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLsxCbzy8Fc5qNFmxGt0Fri9qQ6WnclretW-_zySroAeSyi-PWWV2BSurARdqbj_LifRCchoeVYicfAPacedmhA~~&file_name=2020_881+%2b+882_26-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32030/2020_881---882_26-2020-TT-BGDĐT.doc",
+      "sha256": "da7c692deef9d0cf6b89481ccdc6a3024835d6a0dbe8fc4e0b3ce83fa5f8cddb",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

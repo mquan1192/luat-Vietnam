@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12013",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2015-tt-bkhcn-12013.htm",
+  "fetched_at": "2026-12-14T12:09:16.992279302Z",
+  "page_sha256": "d9278c4cebbb5ff18cd4372dc5884c2270c31d31307c5068921e2ab992366edd",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/05/2015",
+    "Ngày hiệu lực": "20/06/2015",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "08/2015/TT-BKHCN",
+    "Trích yếu": "quy định thực hiện Chương trình hợp tác nghiên cứu song phương và đa phương về khoa học và công nghệ đến năm 2020 và Chương trình tìm kiếm và chuyển giao công nghệ nước ngoài đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-12010.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2015-06-03",
+  "files": [
+    {
+      "name": "2015_583 + 584-08_2015_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG75YJIzBfzZtUglnjEqoFCE7IgkZgxwVIhcc21KMNMsMDW9pRXHlzh0VN9Nry_mDPJdDfJxsaP5SOz63vpR1Mg~~&file_name=2015_583+%2b+584-08_2015_TT-BKHCN.pdf",
+      "path": "raw/congbao/12013/2015_583---584-08_2015_TT-BKHCN.pdf",
+      "sha256": "a00d5ec70595c7a9662c495612448186319bc8fdb1de19428dad5a51471ccdee",
+      "bytes": 1096111,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

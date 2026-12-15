@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10223",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2012-tt-bnnptnt-10223.htm",
+  "fetched_at": "2026-12-14T13:13:10.194014571Z",
+  "page_sha256": "95a6d15dfc4733508c77f51c13e4e3670588ddcce4b5e7a91ed5fea37be12723",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2012",
+    "Ngày hiệu lực": "12/12/2012",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "53/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục sản phẩm nông nghiệp, thủy sản được hỗ trợ theo Quyết định số 01/2012/QĐ-TTg ngày 09/01/2012 của Thủ tướng Chính phủ về một số chính sách hỗ trợ việc áp dụng Quy trình thực hành sản xuất nông nghiệp tốt trong nông nghiệp, lâm nghiệp và thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-17105.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2012-11-11",
+  "files": [
+    {
+      "name": "2012_651 + 652-53_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmnnSVN90BepBcWwsmYHwuXsmB1k_5xw8OxTwGg8wGkVYWebXBVWm5NADYIbvrPyxPEwIZ_3mvZyEWVsJKcL90A~~&file_name=2012_651+%2b+652-53_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10223/2012_651---652-53_2012_TT-BNNPTNT.pdf",
+      "sha256": "d2901de5e807cca776c218fb0394168d5d902febcaa42db6f5728b170f7d6fd9",
+      "bytes": 211994,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

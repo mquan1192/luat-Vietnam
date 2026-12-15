@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28733",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2018-tt-byt-28733.htm",
+  "fetched_at": "2026-12-14T07:38:37.398418495Z",
+  "page_sha256": "d563d8eec87327ada8a9e482c46bf9870cd5b660815cc9138f33b70282ef14cb",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "01/03/2019",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "44/2018/TT-BYT",
+    "Trích yếu": "quy định về kê đơn thuốc cổ truyền, thuốc dược liệu và kê đơn kết hợp thuốc cổ truyền, thuốc dược liệu với thuốc hóa dược."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-28732.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2019-03-29",
+  "files": [
+    {
+      "name": "2019_365 + 366_44-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRik1oyUPdiKYam1-8hk09ZWx6Ml4PjdSX83HQFnCb5420Cp759H_M0pWiOpHs59Ny4AwL5Jpt_sax8Ppo9iADCA~~&file_name=2019_365+%2b+366_44-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2019_365 + 366_44-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRik1oyUPdiKYam1-8hk09ZZmJMOnUs-6_4qW805xxXWEkaY6xA9mspY_3DVJieaVEoXxcENH98VJvDn47mJ72XA~~&file_name=2019_365+%2b+366_44-2018-TT-BYT.doc",
+      "path": "raw/congbao/28733/2019_365---366_44-2018-TT-BYT.doc",
+      "sha256": "0a978dc70030eed9a4ba67c50aa3bfa6386280475367fa5dca97f396e1681bf0",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

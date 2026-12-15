@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27720",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2018-tt-nhnn-27720.htm",
+  "fetched_at": "2026-12-14T07:44:33.943973918Z",
+  "page_sha256": "c371ff0bdea4191c527e3743f61767c78e31255f13d5f7fe18b71b55ab4d3dc7",
+  "attrs": {
+    "Công báo": "1095 + 1096",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2018",
+    "Ngày hiệu lực": "15/01/2019",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "28/2018/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 40/2011/TT-NHNN ngày 15 tháng 12 năm 2011 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về việc cấp Giấy phép và tổ chức, hoạt động của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, văn phòng đại diện của tổ chức tín dụng nước ngoài, tổ chức nước ngoài khác có hoạt động ngân hàng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1095-1096-27712.htm",
+  "cong_bao_title": "Công báo số 1095 + 1096 ngày 2018-12-09",
+  "files": [
+    {
+      "name": "2018_1095 + 1096_28-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH6VL2acbhkqa5tFCu9vDDFSk8GGJn1rqtl0xHvS7nABFz9Hzxy6o0_PeN3XjHRBkcBRmnLO5-aGC2yDxINPl1A~~&file_name=2018_1095+%2b+1096_28-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_1095 + 1096_28-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH6VL2acbhkqa5tFCu9vDDL4gjT0DGOKdKaCu8iSfBWFr84U56sZAna1BFGRxiYPMzUn9x_HTrBlEtKk9sg7vbA~~&file_name=2018_1095+%2b+1096_28-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27720/2018_1095---1096_28-2018-TT-NHNN.doc",
+      "sha256": "f66cb91d18320e86460e14dc881e1d92214a5be1894eaf3d25937cd57d0da98c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25430",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2017-tt-bkhcn-25430.htm",
+  "fetched_at": "2026-12-14T08:33:17.496342386Z",
+  "page_sha256": "4e3b1cde27e3d1484ed1eb32d9da182bfa5aad8acd34cd6dc23fde62d45ba8b6",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "12/2017/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 26/2012/TT-BKHCN ngày 12 tháng 12 năm 2012 của Bộ trưởng Bộ Khoa học và Công nghệ quy định việc kiểm tra nhà nước về chất lượng hàng hóa lưu thông trên thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-25427.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2018-01-14",
+  "files": [
+    {
+      "name": "2018_37 + 38_12-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB2Jsy9cGRl97UfOJyY4hwMvF_kBntv3-fMwLPqP5bfJdMR0hD0XyymKXMiBTZXA3H2ITRCtUbS-eqfRHcB5vCg~~&file_name=2018_37+%2b+38_12-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2018_37 + 38_12-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB2Jsy9cGRl97UfOJyY4hwK-s3vAxx0PD2vTyYDLVVyiCuyurzVDwaH3HKUU0CmocxxV9oa9iAPuD2fyKJAXzwQ~~&file_name=2018_37+%2b+38_12-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/25430/2018_37---38_12-2017-TT-BKHCN.doc",
+      "sha256": "3227a89bea109f49151559531f39ae41eac2a0a0c4638695b5422eeacfeaa594",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

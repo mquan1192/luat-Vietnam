@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "247",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2012-tt-btnmt-247.htm",
+  "fetched_at": "2026-12-14T13:37:02.776294098Z",
+  "page_sha256": "25b898a5c72d7cd529d696eb7d4cbf4ee2ac037f935e9216576932cf59502b3f",
+  "attrs": {
+    "Công báo": "07 + 08 , 09 + 10 , 11 + 12",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2012",
+    "Ngày hiệu lực": "06/02/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "20/2012/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-234.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2013-01-08",
+  "files": [
+    {
+      "name": "2013_07 + 08-20_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzEvEQbNjYtbVtvwa0S06fYtG9Vb5uw0LnAKlwP0QFmTa-LKPVx-pQFNCM92fOGr3&file_name=2013_07+%2b+08-20_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/247/2013_07---08-20_2012_TT-BTNMT.pdf",
+      "sha256": "2c9237f9547c6a586b73eda5fd1dee3d74f4827b22af74e425debc8467aed05b",
+      "bytes": 886936,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_09 + 10-20_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4fQskJ1p0xCfQCSuLv51ghHmcLVm5iKdXi6wcS7thszfFtycedPz22SqfZG_Hxys&file_name=2013_09+%2b+10-20_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/247/2013_09---10-20_2012_TT-BTNMT.pdf",
+      "sha256": "29f1e19ca8a8de436f657f5dab45ec1cd65e25f9c63c2a99ff9fcdf0aa6b4540",
+      "bytes": 2154285,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_11 + 12-20_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0YSl4mixyjnjn-WRWWTXw-fE58auidaWOsMAjn_M3BJTgJbtM-2oVF1VAr1oJ1Ql&file_name=2013_11+%2b+12-20_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/247/2013_11---12-20_2012_TT-BTNMT.pdf",
+      "sha256": "94071bf0280da623d3dba21bf7222b974879d6bbc48fc295d97ae9e7916ecd68",
+      "bytes": 2505263,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1015",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-195-2013-tt-btc-1015.htm",
+  "fetched_at": "2026-12-14T12:08:35.073487569Z",
+  "page_sha256": "7e825cadf72a9f18ba88680e16956008d012ecfef99da082316616ae5170f788",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "03/02/2014",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "195/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ tài chính của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-998.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2014-01-06",
+  "files": [
+    {
+      "name": "2014_27 + 28-195_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTi6nWRgyoVC9HmCVw1Nc_ShCt3Vr8kmvWQd2r6ufuxGJ0LYjeW7gNrpdELBs2AOh&file_name=2014_27+%2b+28-195_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1015/2014_27---28-195_2013_TT-BTC.pdf",
+      "sha256": "9227e061c8221478ba32c28226ed38ec3965d165e22fcce14459f190ebebfd97",
+      "bytes": 385136,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -655,5 +655,22 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [ Phạm Thị Thanh Trà |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "18/2014/NĐ-CP",
+      "id": "congbao-7980"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/2015/NĐ-CP",
+      "id": "congbao-6882"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

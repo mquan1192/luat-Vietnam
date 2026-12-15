@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7019",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2010-tt-bgddt-7019.htm",
+  "fetched_at": "2026-12-14T14:35:43.100578490Z",
+  "page_sha256": "d3da31dc05fc4b98821936d466570d72d4fa0f4a034db01aead9f614f03043b6",
+  "attrs": {
+    "Công báo": "61 + 62",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "42/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định Chuẩn giám đốc trung tâm giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/61-62-7018.htm",
+  "cong_bao_title": "Công báo số 61 + 62 ngày 2011-01-19",
+  "files": [
+    {
+      "name": "2011_61 + 62-42_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbyubXX7rRZACVCeDb6x9f8ErkLpj3GpPcrakyihP_SDgqpi07l6hOR1a7jqppb3a&file_name=2011_61+%2b+62-42_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/7019/2011_61---62-42_2010_TT-BGDĐT.pdf",
+      "sha256": "6569845f4f0000a1345c43b98df38447d4fba12c96a386153e3d8c9039366c00",
+      "bytes": 382752,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

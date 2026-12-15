@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27681",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2018-tt-bct-27681.htm",
+  "fetched_at": "2026-12-14T07:49:58.620341631Z",
+  "page_sha256": "7937cf882f2d770a97cb8d3da80e089e7243a6f0b121fad9fe1e3f40e4a9a563",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2018",
+    "Ngày hiệu lực": "14/12/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "39/2018/TT-BCT",
+    "Trích yếu": "quy định kiểm tra, xác minh xuất xứ hàng hóa xuất khẩu"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-27677.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2018-12-03",
+  "files": [
+    {
+      "name": "2018_1073 + 1074_39-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRekxgXmxKayeOsTP757tn3u2EJBTje7fJJhFuSU95voznzqpt2fz0Ue70TQVCjI4Rvs2rJmbLJvAKV-fIO_f8_g~~&file_name=2018_1073+%2b+1074_39-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_1073 + 1074_39-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRekxgXmxKayeOsTP757tn3pCuzMbixUrhiQlmb6LjW0KfBGXa9_emaXBW-QFd4KBLaiwEgohEG4NSYk4gNbXung~~&file_name=2018_1073+%2b+1074_39-2018-TT-BCT.doc",
+      "path": "raw/congbao/27681/2018_1073---1074_39-2018-TT-BCT.doc",
+      "sha256": "d9c8b09ed77a2ecb4c01fe41b99c28eabb0e8b4d0fd951c32f7b10d7b456652a",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29920",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2019-tt-bnnptnt-29920.htm",
+  "fetched_at": "2026-12-14T07:23:36.631501088Z",
+  "page_sha256": "af9295800d62a5139a0e6427c81da2891c5ab15de5ee68ad16f62e5e71f411bf",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "12/2019/TT-BNNPTNT",
+    "Trích yếu": "quy định về thống kê ngành lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-29918.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2019-11-16",
+  "files": [
+    {
+      "name": "2019_899 + 900_12-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJC2xsDD6GLPYnWa0bGJIqcsqf67GE382SbocWhshNCbXAZJAu7QkiDrRQ5JgTb7HSPX6b9UB8oek6cu-72_ieg~~&file_name=2019_899+%2b+900_12-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_899 + 900_12-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJC2xsDD6GLPYnWa0bGJIqYVo_rYD6a1yE1JK1AalxpXMg7CVV1rHv-sZCLJz-his_uZBNEdjKMYrydCao8Ki-g~~&file_name=2019_899+%2b+900_12-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/29920/2019_899---900_12-2019-TT-BNNPTNT.doc",
+      "sha256": "4edfd10e65dc678ed32746c7d1058f4b2f52d234142b062ce13d860410b337c4",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

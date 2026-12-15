@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22135",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2016-tt-bct-22135.htm",
+  "fetched_at": "2026-12-14T09:15:30.752861696Z",
+  "page_sha256": "b9385827ffbe6aa4b5019499a788bb23759375573db2ff2fba158490c198ccc1",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "43/2016/TT-BCT",
+    "Trích yếu": "quy định về cam kết phát triển dự án và cơ chế xử lý các dự án nhà máy điện không thực hiện đúng tiến độ cam kết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-22132.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2017-02-02",
+  "files": [
+    {
+      "name": "43_2016_TT-BCT(16676).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRougWUx6yfGLQgKn6Xf85TuT6ZPCROYhJTWvshyJSN4R7bHPuRzX5228EumqVqk-e&file_name=43_2016_TT-BCT(16676).pdf",
+      "path": "raw/congbao/22135/43_2016_TT-BCT-16676-.pdf",
+      "sha256": "e630df738a54b1b67bfea5dc451d298aacbe03d85c08ca3f2977f1465e4a3d9d",
+      "bytes": 361317,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

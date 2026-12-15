@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34055",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2021-tt-bct-34055.htm",
+  "fetched_at": "2026-12-14T06:37:00.792768528Z",
+  "page_sha256": "bc6754f2d171979c838f42ce2a0885f935df521a7622681b5d36d4a8aec90b82",
+  "attrs": {
+    "Công báo": "687 + 688",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/07/2021",
+    "Ngày hiệu lực": "01/09/2021",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "04/2021/TT-BCT",
+    "Trích yếu": "quy định về thời giờ làm việc, thời giờ nghỉ ngơi đối với người lao động làm các công việc trong hầm lò"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/687-688-34052.htm",
+  "cong_bao_title": "Công báo số 687 + 688 ngày 2021-08-02",
+  "files": [
+    {
+      "name": "2021_687 + 688_04-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlmfXFXjt2p739rjKc_L9fA8MRqFG71t3SUtsOaFcmFlj1dyXHSUaLf9ECcZhjfk5OOV2Obf7YwRd_GZDZBvQ_g~~&file_name=2021_687+%2b+688_04-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_687 + 688_04-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlmfXFXjt2p739rjKc_L9fAHXMdYKOl0gn6eggZ5KYRI-ufcxbG0iFi3EGicBuw630y6Xsl_YWTFS6BA-ITEB6w~~&file_name=2021_687+%2b+688_04-2021-TT-BCT.doc",
+      "path": "raw/congbao/34055/2021_687---688_04-2021-TT-BCT.doc",
+      "sha256": "38905c6707730f8f581a5e88f1bdd2cf534ba6cda858bc08ca0d02c91bb0ed9b",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

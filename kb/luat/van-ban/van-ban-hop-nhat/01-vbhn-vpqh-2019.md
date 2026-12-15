@@ -7,6 +7,8 @@ ngay_ban_hanh: 2019-01-04
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-28605.htm
 fetched_at: 2026-12-13T06:01:14.530986640+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng", "Doanh nghiệp, đầu tư, thương mại"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 01/VBHN-VPQH: hợp nhất Pháp lệnh Công nghiệp quốc phòng.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:01:14.530986640+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Pháp lệnh Công nghiệp quốc phòng. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

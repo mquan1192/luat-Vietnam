@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470066",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2026-tt-bxd-470066.htm",
+  "fetched_at": "2026-12-14T04:22:01.351419935Z",
+  "page_sha256": "0ba2946c2732a152f69e7d83601e045724f80451a24229acc27b5f8dfaac9352",
+  "attrs": {
+    "Công báo": "432",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "48/2026/TT-BXD",
+    "Trích yếu": "Quy định về vận tải hàng không"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/432-47360.htm",
+  "cong_bao_title": "Công báo số 432 ngày 2026-07-24",
+  "files": [
+    {
+      "name": "2026_432_48/2026/TT-BXD.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwAocLbnFUo4yxVg3b3uH5BPhHohnNSehUaKW0przY4cG-8SKx-PchQKMbjvUBIc4pDl2eN6j9q4eBxl1NLmOGQw~~&file_name=2026_432_48%2f2026%2fTT-BXD.docx",
+      "path": "raw/congbao/470066/2026_432_48-2026-TT-BXD.docx",
+      "sha256": "36cfcd3d4aaf9d6f6e928f84f760231c2670209c2c849985baf5a3623637eb81",
+      "bytes": 326800,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_432_48/2026/TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwAocLbnFUo4yxVg3b3uH5BPU8bQ8A7myCLvm78Bbo61eGCEPh2nydJPfNz8zkn2z4AcWvqp_Lkofc4yLY54n4mg~~&file_name=2026_432_48%2f2026%2fTT-BXD.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31633",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2020-tt-btc-31633.htm",
+  "fetched_at": "2026-12-14T07:05:03.787265204Z",
+  "page_sha256": "2d24e01faf80a67fbb5d9b4a0f428de07c2576bcad7fa87c73084b8413853868",
+  "attrs": {
+    "Công báo": "703 + 704",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/06/2020",
+    "Ngày hiệu lực": "06/08/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "62/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn kiểm soát, thanh toán các khoản chi thường xuyên từ Ngân sách Nhà nước qua Kho bạc Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/703-704-31630.htm",
+  "cong_bao_title": "Công báo số 703 + 704 ngày 2020-07-18",
+  "files": [
+    {
+      "name": "2020_703 + 704_62-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWa6RSJTQXhzI-Bi5KaN6m09sSasXHHrNe8rBKk2ypFmo3WqRvU8bqpAeUXe8o0t4E_U4tApvdjzRv88czfZlNQ~~&file_name=2020_703+%2b+704_62-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_703 + 704_62-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWa6RSJTQXhzI-Bi5KaN6m0iMiu4lF82YLCJntmjicHRdw_vqen6yoI6GeZoxKm-EKxUC60tAOBAG7EiVMFChJA~~&file_name=2020_703+%2b+704_62-2020-TT-BTC.doc",
+      "path": "raw/congbao/31633/2020_703---704_62-2020-TT-BTC.doc",
+      "sha256": "b85ff6b032998a09c7fcd078236ce53a17736808c904138f2eaf7d147dcf999a",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

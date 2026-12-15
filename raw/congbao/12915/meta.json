@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12915",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-36-2011-ttlt-byt-bqp-12915.htm",
+  "fetched_at": "2026-12-14T14:49:48.911279255Z",
+  "page_sha256": "512eaf58372782038cdb45690c152ee0603d20e1835212d252fb59d9a979ca44",
+  "attrs": {
+    "Công báo": "545 + 546",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "17/10/2011",
+    "Ngày hiệu lực": "22/12/2011",
+    "Người ký": "TRUNG TƯỚNG LÊ HỮU ĐỨC - NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "36/2011/TTLT-BYT-BQP",
+    "Trích yếu": "hướng dẫn việc khám sức khỏe thực hiện nghĩa vụ quân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/545-546-12913.htm",
+  "cong_bao_title": "Công báo số 545 + 546 ngày 2011-10-31",
+  "files": [
+    {
+      "name": "2011_545 + 546-36_2011_TTLT-BYT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJJ9LZbdoDmePiE62xZmq2G_buB0QX4X335584x8nFD0ctDDG-03ACp8A6cC-A3qnF6xFpeCIpBCX-_c0_msKww~~&file_name=2011_545+%2b+546-36_2011_TTLT-BYT-BQP.pdf",
+      "path": "raw/congbao/12915/2011_545---546-36_2011_TTLT-BYT-BQP.pdf",
+      "sha256": "b079998d1baa42fcd34c85bc2a134cab2633717c637262e828bbd13cef42b431",
+      "bytes": 1748029,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

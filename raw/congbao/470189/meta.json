@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470189",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2026-tt-btc-470189.htm",
+  "fetched_at": "2026-12-14T04:20:01.417186215Z",
+  "page_sha256": "038b12056d4c40adf0519b603b1a9b2f70efc8cd66e3370dc34556786c95e63d",
+  "attrs": {
+    "Công báo": "466",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/07/2026",
+    "Ngày hiệu lực": "17/07/2026",
+    "Người ký": "Nguyễn Đức Tâm",
+    "Số, ký hiệu": "103/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn về cổ phần hóa doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/466-47397.htm",
+  "cong_bao_title": "Công báo số 466 ngày 2026-08-09",
+  "files": [
+    {
+      "name": "2026_466_103/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwnQwoJLxDfy2cWnjNhzff7kvyyUrika3r4jClQEH5OplCRKO1yTSILxJ3MJGFChGCb868lRqtpKdcbasafb3Qhg~~&file_name=2026_466_103%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/470189/2026_466_103-2026-TT-BTC.docx",
+      "sha256": "6557fded2252a30069e8e02f214ac1adf3aab09847118111e8f9fb26046d0965",
+      "bytes": 64837,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_466_103/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwnQwoJLxDfy2cWnjNhzff7h--gZV4VeBMdgonVqHlprsHYOadsU2rLoNPJnytFARIDdqZ3QVy3LsHnDpxdrvNkQ~~&file_name=2026_466_103%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

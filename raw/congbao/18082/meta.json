@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18082",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2015-tt-bnnptnt-18082.htm",
+  "fetched_at": "2026-12-14T11:48:55.888607627Z",
+  "page_sha256": "827cb102c6321f18ea1ca5a81c567fe73a011fd732ee199097533ea30d7c5110",
+  "attrs": {
+    "Công báo": "1151+1152",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2015",
+    "Ngày hiệu lực": "16/11/2015",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "42/2015/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung hóa chất, kháng sinh cấm nhập khẩu, sản xuất, kinh doanh và sử dụng trong thức ăn chăn nuôi gia súc, gia cầm tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11511152-18076.htm",
+  "cong_bao_title": "Công báo số 1151+1152 ngày 2015-11-27",
+  "files": [
+    {
+      "name": "42_2015_TT-BNNPTNT(12691).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRecVqAEPpxMcbiPvEMpyugTTnOrRWTBLywPSIqy7n8Lt990ZeigFScPCQ0NrFi6_O&file_name=42_2015_TT-BNNPTNT(12691).pdf",
+      "path": "raw/congbao/18082/42_2015_TT-BNNPTNT-12691-.pdf",
+      "sha256": "746f5a3fd6c14214bfece7608b84ebfeb0c7caabf76e6ba23b39752657c465a7",
+      "bytes": 281486,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

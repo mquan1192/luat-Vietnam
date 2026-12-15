@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32888",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-91-2020-tt-btc-32888.htm",
+  "fetched_at": "2026-12-14T06:56:24.810537826Z",
+  "page_sha256": "a77dd4873ffca93f16fd5c52db56f726cbdae76810a5ae1951ee04c8e45a6a95",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "91/2020/TT-BTC",
+    "Trích yếu": "quy định chỉ tiêu an toàn tài chính và biện pháp xử lý đối với tổ chức kinh doanh chứng khoán không đáp ứng chỉ tiêu an toàn tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-32886.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2021-01-16",
+  "files": [
+    {
+      "name": "2021_57 + 58_91-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdVdUbtW9rubefHL_DpKEpIYhhVSqK6Ga3WfG-rrZqyWYXlWHUBwzqdJCDvD52KSVfL7otXcM5MyEf6v9u42SYQ~~&file_name=2021_57+%2b+58_91-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_57 + 58_91-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdVdUbtW9rubefHL_DpKEpOr4oyG2v05Nbq-TM4WadS6gvsHse9fz9_chb8UWYu84XHM2RMMUFYp65_-UBF4JtA~~&file_name=2021_57+%2b+58_91-2020-TT-BTC.doc",
+      "path": "raw/congbao/32888/2021_57---58_91-2020-TT-BTC.doc",
+      "sha256": "996e62e3ab81561877197e053d7aa1576b75929fbe69ae04db99aedd845af955",
+      "bytes": 2768896,
+      "content_type": "application/msword"
+    }
+  ]
+}

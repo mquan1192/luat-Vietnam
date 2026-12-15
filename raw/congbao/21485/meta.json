@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21485",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-52-2016-qd-ttg-21485.htm",
+  "fetched_at": "2026-12-14T08:56:59.929827275Z",
+  "page_sha256": "9168f1d7b798a0c6e2c455edc5ead90318458e2fa398823da3e915b17099cd24",
+  "attrs": {
+    "Công báo": "1233+1234",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/12/2016",
+    "Ngày hiệu lực": "01/02/2017",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "52/2016/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế hoạt động thông tin cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12331234-21478.htm",
+  "cong_bao_title": "Công báo số 1233+1234 ngày 2016-12-14",
+  "files": [
+    {
+      "name": "52_2016_QĐ-TTg(15999).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk8rx7JZbVQBzzswYaf2PosYBUUMZ-cLduYAYms068Y13AGcVyvuurAhL6Mav3-Yr&file_name=52_2016_Q%c4%90-TTg(15999).pdf",
+      "path": "raw/congbao/21485/52_2016_QĐ-TTg-15999-.pdf",
+      "sha256": "575902727078fa1f88e8187192ee297786611e8d093fc416f57dff795bcfdb4c",
+      "bytes": 335117,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

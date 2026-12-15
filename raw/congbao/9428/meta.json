@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9428",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2011-tt-bct-9428.htm",
+  "fetched_at": "2026-12-14T13:15:24.217670441Z",
+  "page_sha256": "4934c012cf6054e251f3eda2ac9b848e40d77e05a2a09964386d5b5c3661c93a",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2011",
+    "Ngày hiệu lực": "15/05/2011",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "11/2011/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung Điều 10 của Quy định Kiểm tra hoạt động điện lực và sử dụng điện, giải quyết tranh chấp hợp đồng mua bán điện ban hành kèm theo Quyết định số 31/2006/QĐ-BCN ngày 06 tháng 9 năm 2006."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-9421.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2011-04-26",
+  "files": [
+    {
+      "name": "2011_225 + 226-11_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTqQtrABRlNdD8CE22ylV0O85Jmk0vO1s09iu_wC88yodX8EJpyavAlkB_R1c5CS6&file_name=2011_225+%2b+226-11_2011_TT-BCT.pdf",
+      "path": "raw/congbao/9428/2011_225---226-11_2011_TT-BCT.pdf",
+      "sha256": "a26eec4d4e204b53db0a826c5f9b1949b5bcff3c27ea71f953edfcaea3f85697",
+      "bytes": 277323,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

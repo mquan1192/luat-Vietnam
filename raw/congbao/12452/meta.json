@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12452",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2011-tt-bgddt-12452.htm",
+  "fetched_at": "2026-12-14T08:41:06.656365211Z",
+  "page_sha256": "c98ffe641d86c0e3392d0a771bbdf22e22a41fe224219680ac0ed0f8a077c5d8",
+  "attrs": {
+    "Công báo": "513 + 514",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2011",
+    "Ngày hiệu lực": "01/11/2011",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "39/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê giáo dục và đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/513-514-12444.htm",
+  "cong_bao_title": "Công báo số 513 + 514 ngày 2011-09-30",
+  "files": [
+    {
+      "name": "2011_513 + 514-39_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs1ECI8ndlffin2arroElhZegtLSyEzTjC4GuV87rUWtElvd3G3vhLn9hJPBv75h5DaLxB6hjxa1AmEoZ0rqN2g~~&file_name=2011_513+%2b+514-39_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12452/2011_513---514-39_2011_TT-BGDĐT.pdf",
+      "sha256": "5029db5ffecea267a1ab4fe5c81d94daca69d04713ba72e974f1a809911ddf33",
+      "bytes": 338250,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

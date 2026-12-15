@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24915",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2017-tt-bct-24915.htm",
+  "fetched_at": "2026-12-14T08:32:46.665801684Z",
+  "page_sha256": "470f3440729129e0183daa97fd8fc451b3ca530c6b92df35d19ac82aa15ecda9",
+  "attrs": {
+    "Công báo": "795 + 796",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2017",
+    "Ngày hiệu lực": "16/11/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "19/2017/TT-BCT",
+    "Trích yếu": "quy định nội dung, phương pháp và trình tự thực hiện nghiên cứu phụ tải điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/795-796-24914.htm",
+  "cong_bao_title": "Công báo số 795 + 796 ngày 2017-10-24",
+  "files": [
+    {
+      "name": "2017_795 + 796_19-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs-ATqP2OL7q76Pfvj4qKEM0uFB5vXYnVEltfX-mcUkL5qLk0Zhhm6G-3AAgvJ1MY9SjoHNl0jLKw_gyPUnnRdg~~&file_name=2017_795+%2b+796_19-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_795 + 796_19-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs-ATqP2OL7q76Pfvj4qKEDLLquh4Tc6jGSweMA0qQPb9qQy8C_JVy2A5jxxG9Ph8DeUR_qWzEeqYNgcDaSxUsg~~&file_name=2017_795+%2b+796_19-2017-TT-BCT.doc",
+      "path": "raw/congbao/24915/2017_795---796_19-2017-TT-BCT.doc",
+      "sha256": "8d50325945ca00b730d7524f1ea4db1032666c039cfe5cf82e71d4c8fd10f4fa",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

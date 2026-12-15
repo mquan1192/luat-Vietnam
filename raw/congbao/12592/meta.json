@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12592",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2014-tt-nhnn-12592.htm",
+  "fetched_at": "2026-12-14T09:21:29.639456777Z",
+  "page_sha256": "d0901c3c1a53badcc52d7f5163daf86ade7e42266fe102194a6e4b8681905a95",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/08/2014",
+    "Ngày hiệu lực": "15/10/2014",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "23/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn việc mở và sử dụng tài khoản thanh toán tại tổ chức cung ứng dịch vụ thanh toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-12588.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2014-09-06",
+  "files": [
+    {
+      "name": "2014_803 + 804-23_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa5IfB5V52okgGsZrcoK4dZpf0nouYo0l7cezSe1Yf9uxJEOOgyDd5GXOLZn_3AgXXQj24wzkJ_ulmTzloVevFQ~~&file_name=2014_803+%2b+804-23_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/12592/2014_803---804-23_2014_TT-NHNN.pdf",
+      "sha256": "f48e6bc2a1c6ab9e13a72c82d843a9f21ec7c73e322ed1afd13da53351c7bb3d",
+      "bytes": 494950,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

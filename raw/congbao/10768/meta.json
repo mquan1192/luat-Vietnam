@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10768",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2011-tt-btttt-10768.htm",
+  "fetched_at": "2026-12-14T13:11:58.318111544Z",
+  "page_sha256": "1185f589af7ffa3fee7c4a7137a1553dbe5837f796705a2c29be960feedeb10b",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/09/2011",
+    "Ngày hiệu lực": "15/11/2011",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "24/2011/TT-BTTTT",
+    "Trích yếu": "Quy định về việc tạo lập, sử dụng và lưu trữ dữ liệu đặc tả trên mạng thông tin điện tử hoặc cổng thông tin điện tử của cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-12634.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2011-10-08",
+  "files": [
+    {
+      "name": "2011_521 + 522-24_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcKi4fJe-vGjjx0UcUnasR0yaFkE5e1p1ZIACSjl0XcVDorAdCBLkPwEbBCySSbCivM0J6eZw4qiHBTjhM0Xcrw~~&file_name=2011_521+%2b+522-24_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/10768/2011_521---522-24_2011_TT-BTTTT.pdf",
+      "sha256": "105c898fc84391f06345bda23b2e8d01dc55248e4e702feccbfd73b84a3bf825",
+      "bytes": 335884,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

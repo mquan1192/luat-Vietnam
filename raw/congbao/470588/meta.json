@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470588",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2026-tt-nhnn-470588.htm",
+  "fetched_at": "2026-12-14T04:14:46.489706503Z",
+  "page_sha256": "b98e8d5dc29dd2f851f5aabc8f184d98eee390f4d3ae01aa6ff7e44a855faaa8",
+  "attrs": {
+    "Công báo": "540",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/09/2026",
+    "Ngày hiệu lực": "09/11/2026",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "48/2026/TT-NHNN",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 26/2021/TT-NHNN hướng dẫn giao dịch ngoại tệ giữa Ngân hàng Nhà nước Việt Nam và tổ chức tín dụng được phép hoạt động ngoại hối"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/540-47512.htm",
+  "cong_bao_title": "Công báo số 540 ngày 2026-10-09",
+  "files": [
+    {
+      "name": "2026_540_48/2026/TT-NHNN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwKFUsjzCAZ-cOdoUETJN1F1vIQRwmebNnZi_Ng_KFQM22OypIVvI9ib4C8IGqNAFKWZcP5_GuUwFNnxPwLFWobA~~&file_name=2026_540_48%2f2026%2fTT-NHNN.docx",
+      "path": "raw/congbao/470588/2026_540_48-2026-TT-NHNN.docx",
+      "sha256": "8050c3fb20654c850212f51fac9725f5cdb5709984b29edb5b4c0c30206e1a6a",
+      "bytes": 93557,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_540_48/2026/TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwKFUsjzCAZ-cOdoUETJN1FyPjAnJ2W08zs5_hiLfBQkSyngAGELbclWX-2-RK1JD1Y2N_GYH_CkIPtmxFgbp9rg~~&file_name=2026_540_48%2f2026%2fTT-NHNN.pdf"
+    }
+  ]
+}

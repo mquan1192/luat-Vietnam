@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16272",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2012-tt-bgddt-16272.htm",
+  "fetched_at": "2026-12-14T13:47:40.965920614Z",
+  "page_sha256": "d67d28e6fe063f493a21188df4ef9e490a252d28ab9e052d78a2d596ed9e057a",
+  "attrs": {
+    "Công báo": "427 + 428",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2012",
+    "Ngày hiệu lực": "12/08/2012",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "23/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình tiếng M'Nông cấp Tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/427-428-16267.htm",
+  "cong_bao_title": "Công báo số 427 + 428 ngày 2012-07-12",
+  "files": [
+    {
+      "name": "2012_427 + 428-23_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnCLycwO66dGla0VWuAxbirrg3aIDAL3lUZFSdycTkmsn8xeCM4q2aqPPBO_cCm649RW1CYX2AZqeOrdoGTBaAQ~~&file_name=2012_427+%2b+428-23_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/16272/2012_427---428-23_2012_TT-BGDĐT.pdf",
+      "sha256": "5288e2a0de82d07c19792f1c69298fb7e8a2a5279736abd20f938a939737961e",
+      "bytes": 495017,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

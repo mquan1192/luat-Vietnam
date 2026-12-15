@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43214",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-70-2024-tt-bca-43214.htm",
+  "fetched_at": "2026-12-14T05:22:04.451373857Z",
+  "page_sha256": "8a8873aedb8523520490543aba066708677ac9fe2d0a7281d7db4032810ebc91",
+  "attrs": {
+    "Công báo": "1275 + 1276",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "70/2024/TT-BCA",
+    "Trích yếu": "quy định về mẫu, việc quản lý, sử dụng, cấp, cấp đổi, cấp lại, thu hồi, tiêu hủy Giấy bảo vệ đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1275-1276-43211.htm",
+  "cong_bao_title": "Công báo số 1275 + 1276 ngày 2024-11-29",
+  "files": [
+    {
+      "name": "2024_1275 + 1276_70-2024-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxZZgXaj3VGKTUTa7OlAi-GWmgto8y3mFBO1DAGOOQkPJBEMMdQjwW8XQk6VMOmcsV8ZYTRCGp-MIwbnfopOAvg~~&file_name=2024_1275+%2b+1276_70-2024-TT-BCA.pdf"
+    },
+    {
+      "name": "2024_1275 + 1276_70-2024-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxZZgXaj3VGKTUTa7OlAi-OL2gV3fGozfWvcohylYvD5AOz01DuM3UR_I_kXi3th6l1t0gOvpzcnjWDvm6vYqlA~~&file_name=2024_1275+%2b+1276_70-2024-TT-BCA.doc",
+      "path": "raw/congbao/43214/2024_1275---1276_70-2024-TT-BCA.doc",
+      "sha256": "7f2f03a31d13e90e0d6e86e09ade0bf67da88c8f623447b50bf8170335929e58",
+      "bytes": 3407872,
+      "content_type": "application/msword"
+    }
+  ]
+}

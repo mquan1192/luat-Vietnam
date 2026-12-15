@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15404",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2014-tt-bnv-15404.htm",
+  "fetched_at": "2026-12-14T12:40:06.338214212Z",
+  "page_sha256": "968bef0ca2563f84409f139826fcce962f36ca25e84037a10ed581a63e651544",
+  "attrs": {
+    "Công báo": "1147+1148",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "18/2014/TT-BNV",
+    "Trích yếu": "quy định việc xác nhận phiên hiệu đơn vị thanh niên xung phong đã được thành lập và hoạt động trong các thời kỳ đối với đơn vị chưa được xác định phiên hiệu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11471148-15402.htm",
+  "cong_bao_title": "Công báo số 1147+1148 ngày 2014-12-25",
+  "files": [
+    {
+      "name": "2014_1147+1148-18_2014_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY0VYEAg2OSazGc17dsnp-mRchvLe-knIJxtyUeVPRkWzwpkyihTwOr3VqwHTTiQi6rNxdQ--oQu3_eEY43xtmQ~~&file_name=2014_1147%2b1148-18_2014_TT-BNV.pdf",
+      "path": "raw/congbao/15404/2014_1147-1148-18_2014_TT-BNV.pdf",
+      "sha256": "56c1cff542343e7b1c8922ac65dadeb313e5b469d25c8b32dab3d3c4f67f8e65",
+      "bytes": 337943,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

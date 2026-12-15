@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24956",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-259-2017-tt-bqp-24956.htm",
+  "fetched_at": "2026-12-14T08:31:14.516608162Z",
+  "page_sha256": "fb99b0fea0f193f7ef6af8701d18986dcb4800331e2d5d9e71505cc395dcc31c",
+  "attrs": {
+    "Công báo": "811 + 812",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/10/2017",
+    "Ngày hiệu lực": "02/12/2017",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "259/2017/TT-BQP",
+    "Trích yếu": "quy định chế độ công tác phí, chế độ chi hội nghị đối với các cơ quan, đơn vị thuộc Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/811-812-24954.htm",
+  "cong_bao_title": "Công báo số 811 + 812 ngày 2017-11-05",
+  "files": [
+    {
+      "name": "2017_811 + 812_259-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM2dmp3yst68dCy7wHFzKHWxX1bxeltdm3noomrnTnalfyJlQ3SABiyk8ok3xFY-M-CRdwDb_t7dydzrC3FEg0g~~&file_name=2017_811+%2b+812_259-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_811 + 812_259-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM2dmp3yst68dCy7wHFzKHbcWq9DqHFnvWvp78ZfO5b7ltASoC6G1nFiYi9q3syiE3E3e-3HdTcuiOJxpvYABkg~~&file_name=2017_811+%2b+812_259-2017-TT-BQP.doc",
+      "path": "raw/congbao/24956/2017_811---812_259-2017-TT-BQP.doc",
+      "sha256": "732dbf5553805c26a51ffcaed5dc400d9859c493566678ab04ddad93cbd607a7",
+      "bytes": 40140800,
+      "content_type": "application/msword"
+    }
+  ]
+}

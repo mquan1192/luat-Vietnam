@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25875",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2018-tt-bgtvt-25875.htm",
+  "fetched_at": "2026-12-14T08:20:24.435236359Z",
+  "page_sha256": "d0ab177acdad0a0b20423c97048ed4c51fe134e3bee5cb455bf36e1d59e7665d",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/01/2018",
+    "Ngày hiệu lực": "15/04/2018",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "04/2018/TT-BGTVT",
+    "Trích yếu": "quy định về việc bảo đảm kỹ thuật nhiên liệu hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-25873.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2018-02-18",
+  "files": [
+    {
+      "name": "2018_383 + 384_04-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7ImqiIeeoxYLy47KUBHsdX8h6ooP5v09cCVSqUGamJK4SiZz60sczqf08LaRxX78exUEguM32CsPnuTRlTU2aQ~~&file_name=2018_383+%2b+384_04-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_383 + 384_04-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7ImqiIeeoxYLy47KUBHsda1HajvV3rM1_GXSGmDpYdrYgVgCdun6MkxxrIRN44hLj9Sab-wb2bifEgcDU5cq3g~~&file_name=2018_383+%2b+384_04-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/25875/2018_383---384_04-2018-TT-BGTVT.doc",
+      "sha256": "82e39c8664ae210737957d75479aa5da42d1f5f2333677e43a786d43a01f1a40",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

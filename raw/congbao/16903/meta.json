@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16903",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2012-tt-bct-16903.htm",
+  "fetched_at": "2026-12-14T13:43:19.392227495Z",
+  "page_sha256": "d535a70cc86458f24849fe9571e973a62f760f3daeaa8cb72508257b32074265",
+  "attrs": {
+    "Công báo": "625 + 626",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/09/2012",
+    "Ngày hiệu lực": "15/11/2012",
+    "Người ký": "VŨ HUY HOÀNG",
+    "Số, ký hiệu": "28/2012/TT-BCT",
+    "Trích yếu": "quy định chi tiết việc đăng ký quyền xuất khẩu, quyền nhập khẩu của thương nhân nước ngoài không có hiện diện tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/625-626-16896.htm",
+  "cong_bao_title": "Công báo số 625 + 626 ngày 2012-10-14",
+  "files": [
+    {
+      "name": "2012_625 + 626-28_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXBw2DFWLtSuefNlXL4IA4ngJ8heLkjUFAw6DLNsZc4dJhx2q59xg5Ahp0AzNh_eaAqdvHN1j9FttbQRdleMAZQ~~&file_name=2012_625+%2b+626-28_2012_TT-BCT.pdf",
+      "path": "raw/congbao/16903/2012_625---626-28_2012_TT-BCT.pdf",
+      "sha256": "461aa52728efdeab3006e6a03d20030aaff23b906830d7b4261a38b958c120d3",
+      "bytes": 395062,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

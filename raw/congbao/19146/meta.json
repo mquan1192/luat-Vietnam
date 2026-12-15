@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19146",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2016-tt-btp-19146.htm",
+  "fetched_at": "2026-12-14T11:36:47.973687313Z",
+  "page_sha256": "a8088fc50e12dfa54c6f5b30c368dc8a8055049dfa680631e0ae51d62d3f1e1b",
+  "attrs": {
+    "Công báo": "209 + 210",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/02/2016",
+    "Ngày hiệu lực": "16/03/2016",
+    "Người ký": "PHAN CHÍ HIẾU",
+    "Số, ký hiệu": "02/2016/TT-BTP",
+    "Trích yếu": "quy định quy trình giải quyết đơn khiếu nại, tố cáo, đề nghị, kiến nghị, phản ánh trong thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/209-210-19145.htm",
+  "cong_bao_title": "Công báo số 209 + 210 ngày 2016-03-03",
+  "files": [
+    {
+      "name": "02_2016_TT-BTP(13690).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROYqnJNXuYBkm_3nEDttDAV9RRXebN636tNxUKALHsGfXkkStE5HwyaJPDwhHRdKL&file_name=02_2016_TT-BTP(13690).pdf",
+      "path": "raw/congbao/19146/02_2016_TT-BTP-13690-.pdf",
+      "sha256": "d956ef3d0c930ee935dcebcce03cd2bb5c49c736b74d452f01963639735501ad",
+      "bytes": 399597,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

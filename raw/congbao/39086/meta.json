@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "39086",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2023-tt-bxd-39086.htm",
+  "fetched_at": "2026-12-14T05:56:32.110895029Z",
+  "page_sha256": "ee36116c473feca1823034896c49bbdb776c8fdec1b6c8e07b2036100eafd825",
+  "attrs": {
+    "Công báo": "615 + 616 , 617 + 618",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/03/2023",
+    "Ngày hiệu lực": "20/04/2023",
+    "Người ký": "Bùi Hồng Minh",
+    "Số, ký hiệu": "02/2023/TT-BXD",
+    "Trích yếu": "hướng dẫn một số nội dung về hợp đồng xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/615-616-39085.htm",
+  "cong_bao_title": "Công báo số 615 + 616 ngày 2023-03-17",
+  "files": [
+    {
+      "name": "2023_615 + 616_02-2023-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjHFXdbJaj9ZrR1sk3cxQRel6QQWcNbhB_bgTmHewGv1RTPpybgRSS-Yi2_NYv9Vp5AiWsDkzPXLu2EZqk2dYCw~~&file_name=2023_615+%2b+616_02-2023-TT-BXD.pdf"
+    },
+    {
+      "name": "2023_615 + 616_02-2023-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjHFXdbJaj9ZrR1sk3cxQRWzxh1yDahvJdcZQT_rly2gAKtv_RNucz3q_hbhjPHvxiw5NpNP0Ur9SZ1PR14MWrQ~~&file_name=2023_615+%2b+616_02-2023-TT-BXD.doc",
+      "path": "raw/congbao/39086/2023_615---616_02-2023-TT-BXD.doc",
+      "sha256": "3be26893bf34a0c647c2f49b4cd4d4e8f505c934774389c1ee43d47a1e307c0f",
+      "bytes": 1540096,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_617 + 618_02-2023-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjHFXdbJaj9ZrR1sk3cxQRchodIMu9Z8UdSqjpcSbHw-LxkQHRG1QltmcczqYFymOqcnlV31PeFz5dL2u3eTkrw~~&file_name=2023_617+%2b+618_02-2023-TT-BXD.pdf"
+    },
+    {
+      "name": "2023_617 + 618_02-2023-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjHFXdbJaj9ZrR1sk3cxQRSCxGdpt97pt11dqNt9tIOTHfJrTLbxQyDwp7YeOpirCHQj0W2vQKFSepwCG3A0jlg~~&file_name=2023_617+%2b+618_02-2023-TT-BXD.doc",
+      "path": "raw/congbao/39086/2023_617---618_02-2023-TT-BXD.doc",
+      "sha256": "5e6b573b4b05ee1289a1ca67d9c09ac60c0cc25444d3d6a44566a8d424edfd69",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

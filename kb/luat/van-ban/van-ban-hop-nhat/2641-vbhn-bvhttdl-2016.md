@@ -6,6 +6,7 @@ co_quan: "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH"
 ngay_ban_hanh: 2016-07-08
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-2641-vbhn-bvhttdl-20834.htm
 fetched_at: 2026-12-13T15:24:23.976853718+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Bộ máy nhà nước, cán bộ, công chức"]
 ---
 
 # Văn bản hợp nhất số 2641/VBHN-BVHTTDL: hợp nhất Thông tư hướng dẫn Nghị định số 32/2012/NĐ-CP ngày 12 tháng 4 năm 2012 của Chính phủ về quản lý xuất khẩu, nhập khẩu văn hóa phẩm không nhằm mục đích kinh doanh.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T15:24:23.976853718+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN NGỌC THIỆN |
 | Trích yếu | hợp nhất Thông tư hướng dẫn Nghị định số 32/2012/NĐ-CP ngày 12 tháng 4 năm 2012 của Chính phủ về quản lý xuất khẩu, nhập khẩu văn hóa phẩm không nhằm mục đích kinh doanh. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4987",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2013-tt-bxd-4987.htm",
+  "fetched_at": "2026-12-14T12:40:37.111638458Z",
+  "page_sha256": "f69480464e946b0c7233aef1589d7ee7b331539b636530241abb7f3aba970a9a",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "NGUYỄN TRẦN NAM",
+    "Số, ký hiệu": "07/2013/TT-BXD",
+    "Trích yếu": "hướng dẫn việc xác định các đối tượng được vay vốn hỗ trợ nhà ở theo Nghị quyết số 02/NQ-CP ngày 07/01/2013 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-4973.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2013-05-31",
+  "files": [
+    {
+      "name": "2013_291 + 292-07_2013_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpQJO6Js_fiTSj84-DvBvWgTcDcC0X2addepY7T7u5PanUQU8oPQwjE6mxgNzDD3d&file_name=2013_291+%2b+292-07_2013_TT-BXD.pdf",
+      "path": "raw/congbao/4987/2013_291---292-07_2013_TT-BXD.pdf",
+      "sha256": "903c7343924fce064fa092478e49624c66d362b455806b344501362db4ee29ff",
+      "bytes": 258785,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

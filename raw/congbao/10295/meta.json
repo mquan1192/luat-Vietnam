@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10295",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2014-tt-bgddt-10295.htm",
+  "fetched_at": "2026-12-14T12:59:09.880620139Z",
+  "page_sha256": "d629f111278b30c3dcbf19f3893809d02ca4d5006cda2cd24fab4cdfecdfa001",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "15/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế đào tạo trình độ thạc sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-10287.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2014-06-01",
+  "files": [
+    {
+      "name": "2014_555 + 556-15_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfwQ-nOXwb7bT25vTbd4OKaHMDFE_yOq9J7YYPttshxiKIKLDFKYgR7sKLTF8280hDkswflhRro9pi6hxwqcUQQ~~&file_name=2014_555+%2b+556-15_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/10295/2014_555---556-15_2014_TT-BGDĐT.pdf",
+      "sha256": "00f4e5765b0c0d30f0c0dee34c838f8575438229ba241dfcc922f0bf32d0cf66",
+      "bytes": 579900,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

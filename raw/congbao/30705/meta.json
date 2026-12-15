@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30705",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2020-tt-bgdt-30705.htm",
+  "fetched_at": "2026-12-14T07:10:55.059197267Z",
+  "page_sha256": "c0051ea282800d62231a05fc586502b4afa773ad91eb9a3fed1fca8fc6ab9438",
+  "attrs": {
+    "Công báo": "229 + 230",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/02/2020",
+    "Ngày hiệu lực": "23/03/2020",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "02/2020/TT-BGDÐT",
+    "Trích yếu": "quy định về tiêu chuẩn đánh giá chất lượng chương trình đào tạo giáo viên trình độ cao đẳng sư phạm và trung cấp sư phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/229-230-30704.htm",
+  "cong_bao_title": "Công báo số 229 + 230 ngày 2020-02-20",
+  "files": [
+    {
+      "name": "2020_229 + 230_02-2020-TT-BGDÐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5Z5JY7HBtoaGBd0BcjbJikpYNQ7y5zJgmzyT3GyJItHmieYcpIyIhVz1IW_zHxP6-a-5dLpztymMoMg1MYAiuw~~&file_name=2020_229+%2b+230_02-2020-TT-BGD%c3%90T.pdf"
+    },
+    {
+      "name": "2020_229 + 230_02-2020-TT-BGDÐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5Z5JY7HBtoaGBd0BcjbJikh-_nC-eKhoqYi-kCyMxi67C2ISnKLFWRytk3uxwZMd4jYY_f_Xn5qIkDHk5UAsTw~~&file_name=2020_229+%2b+230_02-2020-TT-BGD%c3%90T.doc",
+      "path": "raw/congbao/30705/2020_229---230_02-2020-TT-BGDÐT.doc",
+      "sha256": "fad29f63ff650d258f7c5f0c460866aa43cb89c31bcde6f2a3d394a08b098255",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23902",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2017-tt-bkhcn-23902.htm",
+  "fetched_at": "2026-12-14T09:05:05.854713857Z",
+  "page_sha256": "025b35af38241d0a809087494b8cda391cb24caf23e0e035779806394c9f0a8e",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/04/2017",
+    "Ngày hiệu lực": "19/05/2017",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "03/2017/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 07/2014/TT-BKHCN ngày 26 tháng 5 năm 2014 của Bộ trưởng Bộ Khoa học và Công nghệ quy định trình tự, thủ tục xác định nhiệm vụ khoa học và công nghệ cấp quốc gia sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-23901.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2017-06-06",
+  "files": [
+    {
+      "name": "2017_419 + 420_03-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi_y5I2RmIgaRX9vfSc6h2EXNXQpVPpZORamoNAAUYN240PbQZV5oYL1riIPHKdfbwYuL710Z-PHOtO6pokxdcg~~&file_name=2017_419+%2b+420_03-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2017_419 + 420_03-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi_y5I2RmIgaRX9vfSc6h2GqYiZWxi6BhcoB-IdS496fLSX8EPGBE2nVghRY3_FenOVLnik6KxyrFqAuIuXw7Ng~~&file_name=2017_419+%2b+420_03-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/23902/2017_419---420_03-2017-TT-BKHCN.doc",
+      "sha256": "241da13422d304a4d1164869b89781729858234680eeedeffac534ce111191d6",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

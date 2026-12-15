@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11246",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2012-tt-bct-11246.htm",
+  "fetched_at": "2026-12-14T12:56:32.848970529Z",
+  "page_sha256": "ce54c9cef641a9d9e5c2fcf6ba89f05d022b24487fc4b3810a5f7f542e2d25ab",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/08/2012",
+    "Ngày hiệu lực": "20/09/2012",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "23/2012/TT-BCT",
+    "Trích yếu": "quy định việc áp dụng chế độ cấp Giấy phép nhập khẩu tự động đối với một số sản phẩm thép."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-16545.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2012-08-22",
+  "files": [
+    {
+      "name": "2012_509 + 510-23_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm5aYfdZCau_bZYmY8HzZcnnBI_UepKx_p7KMBvOSWy1GCZIufy2eUeWZje6YHDnL04Rvp3lo9Hei2793AKAQqQ~~&file_name=2012_509+%2b+510-23_2012_TT-BCT.pdf",
+      "path": "raw/congbao/11246/2012_509---510-23_2012_TT-BCT.pdf",
+      "sha256": "05482ee3696b0b9736c948d0d24cd559643c8463f722bf5e1f7ab953baaf2508",
+      "bytes": 427775,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11638",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2011-tt-bca-11638.htm",
+  "fetched_at": "2026-12-14T14:06:58.209166653Z",
+  "page_sha256": "b423657734eb99ec5154d0cdb7140f450974d1f999be6a941e93bcfa3cd6671d",
+  "attrs": {
+    "Công báo": "423 + 424",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2011",
+    "Ngày hiệu lực": "14/08/2011",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "43/2011/TT-BCA",
+    "Trích yếu": "hướng dẫn việc cấp giấy thông hành nhập xuất cảnh cho công dân Việt Nam sang các tỉnh, thành phố biên giới của Trung Quốc tiếp giáp Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-11632.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2011-07-27",
+  "files": [
+    {
+      "name": "2011_423 + 424-43_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG_bWHzA83pIUhfSwuJ6jATVNVZWHt9kbASXlNU3R9mwKD1KsWOibtHXyetgsXXYe&file_name=2011_423+%2b+424-43_2011_TT-BCA.pdf",
+      "path": "raw/congbao/11638/2011_423---424-43_2011_TT-BCA.pdf",
+      "sha256": "3207f5a137c4ae5ece47f67e69590dbaeed5ca7df868cffd390bb92450112fb6",
+      "bytes": 318222,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

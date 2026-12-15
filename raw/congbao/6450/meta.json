@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6450",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2331-qd-ttg-6450.htm",
+  "fetched_at": "2026-12-14T14:32:23.997176238Z",
+  "page_sha256": "0169e3c31b7d9e7e0dcdcee0ec1b0f111dd368ae4af4ffe19f59aaa9d7e04863",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/12/2010",
+    "Ngày hiệu lực": "20/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "2331/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục các Chương trình mục tiêu quốc gia năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-6447.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2011-01-03",
+  "files": [
+    {
+      "name": "2011_07 + 08-2331_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZotr40H2hMd0DjsJYOhRWL7IhjEKXDyLZl2uPhEN4Dc07yJPAXS_E6LrimKHaZeO&file_name=2011_07+%2b+08-2331_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6450/2011_07---08-2331_QĐ-TTg.pdf",
+      "sha256": "97f169ac48063762a5319e3db39924dfddfed32f347a5c6b94af88b7854130d3",
+      "bytes": 1558825,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

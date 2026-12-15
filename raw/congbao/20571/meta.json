@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20571",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2016-tt-bca-20571.htm",
+  "fetched_at": "2026-12-14T09:42:21.095170842Z",
+  "page_sha256": "56624b72ae146b4d9ed78b87714f17da3c308cc6197be9ee2f522aeab735bffa",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/07/2016",
+    "Ngày hiệu lực": "20/08/2016",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "29/2016/TT-BCA",
+    "Trích yếu": "hướng dẫn việc cấp, sửa đổi, bổ sung hộ chiếu phổ thông ở trong nước cho công dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-20563.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2016-08-14",
+  "files": [
+    {
+      "name": "29_2016_TT-BCA(15112).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoz09mSljFSaannOS6YY4paVcNR_ytKgqHHmf6dT9ijR885rbOFYArJC9-2R3hrBM&file_name=29_2016_TT-BCA(15112).pdf",
+      "path": "raw/congbao/20571/29_2016_TT-BCA-15112-.pdf",
+      "sha256": "874523fc3841e83b57777adefe7ca6e5c79bf3078ac323685f45aea80f621ecb",
+      "bytes": 7122316,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

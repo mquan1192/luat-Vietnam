@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31264",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2020-tt-bnv-31264.htm",
+  "fetched_at": "2026-12-14T07:08:23.103239640Z",
+  "page_sha256": "cd05f122b6af8bf4def97c05107eaf90330cf07929ebc9cc96973d249feef8ff",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/04/2020",
+    "Ngày hiệu lực": "15/06/2020",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "01/2020/TT-BNV",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nội vụ ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-31262.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2020-04-28",
+  "files": [
+    {
+      "name": "2020_565 + 566_01-2020-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3rys6sqVm_PtC33Nv89jS96XNI1iiXWVIGGrB0ub8L09vBBKRkVcgYkNMX3V-A9XO48dBHcpxFjohfOK2M3buA~~&file_name=2020_565+%2b+566_01-2020-TT-BNV.pdf"
+    },
+    {
+      "name": "2020_565 + 566_01-2020-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3rys6sqVm_PtC33Nv89jS1QROkGmRYnVneiLU19GIlhG7ykcP3EDCwPhBTrEA4flixiiu3rHjDseb58oTN_BWg~~&file_name=2020_565+%2b+566_01-2020-TT-BNV.doc",
+      "path": "raw/congbao/31264/2020_565---566_01-2020-TT-BNV.doc",
+      "sha256": "9c1e8fb2880dc353f521b9e96aa28d2173895fc148e1d2fad50ea3eebb65f86f",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

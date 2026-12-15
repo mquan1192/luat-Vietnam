@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24065",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-ubdt-24065.htm",
+  "fetched_at": "2026-12-14T09:02:26.102541360Z",
+  "page_sha256": "73726407818a753a28ffed9a786b8564c8a4a343c4ca3e49ebe254933c0846eb",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/05/2017",
+    "Ngày hiệu lực": "25/06/2017",
+    "Người ký": "ĐỖ VĂN CHIẾN",
+    "Số, ký hiệu": "01/2017/TT-UBDT",
+    "Trích yếu": "quy định chi tiết thực hiện Dự án 2 (Chương trình 135) thuộc Chương trình mục tiêu quốc gia Giảm nghèo bền vững giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-24060.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2017-07-05",
+  "files": [
+    {
+      "name": "2017_479 + 480_01-2017-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUCwWTLghnU76skTFAiILshMC8jt-mezx6YKWR2D87djfgJ5vB2g8bF98-CEh78J0GD9cahAzJspU6yCJw3dvvA~~&file_name=2017_479+%2b+480_01-2017-TT-UBDT.pdf"
+    },
+    {
+      "name": "2017_479 + 480_01-2017-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUCwWTLghnU76skTFAiILss27EUZZHl5yGIz2AMOiOvkwxs65FlDO-MXXmjLclyoWVMGvgriYYLGGVsLiSq4FMw~~&file_name=2017_479+%2b+480_01-2017-TT-UBDT.doc",
+      "path": "raw/congbao/24065/2017_479---480_01-2017-TT-UBDT.doc",
+      "sha256": "9b085d63b0ce8866bd853d1d1f244dbf6be44b92240684c93618e8fe129a010e",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

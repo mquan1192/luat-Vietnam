@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7042",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-94-2013-tt-btc-7042.htm",
+  "fetched_at": "2026-12-14T13:23:23.014640272Z",
+  "page_sha256": "26cc32cc987a3d814ea975908f5191e8ee10ae72f1acb9cc2671eb488c8d775c",
+  "attrs": {
+    "Công báo": "453 + 454",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "94/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ tài chính đối với quỹ tín dụng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/453-454-7033.htm",
+  "cong_bao_title": "Công báo số 453 + 454 ngày 2013-08-03",
+  "files": [
+    {
+      "name": "2013_453 + 454-94_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYhFEG8ToFFuatu2maVjWAkNk1yMOt4HTeOWSpDC1NwAPwJG7RYEqLPcVbJGYf0FJ&file_name=2013_453+%2b+454-94_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7042/2013_453---454-94_2013_TT-BTC.pdf",
+      "sha256": "0554175a58ab815f650e970713fea087a278a74f05eae3c94cc7cd56d9db2f14",
+      "bytes": 413226,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

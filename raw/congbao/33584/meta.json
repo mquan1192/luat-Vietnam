@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33584",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2021-tt-nhnn-33584.htm",
+  "fetched_at": "2026-12-14T06:42:06.810521952Z",
+  "page_sha256": "7f525a7b532224745068352377b31ca0e830f5313cea8c795a24292bc5d882ca",
+  "attrs": {
+    "Công báo": "539 + 540",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2021",
+    "Ngày hiệu lực": "17/05/2021",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "02/2021/TT-NHNN",
+    "Trích yếu": "hướng dẫn giao dịch ngoại tệ trên thị trường ngoại tệ của các tổ chức tín dụng được phép hoạt động ngoại hối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/539-540-33580.htm",
+  "cong_bao_title": "Công báo số 539 + 540 ngày 2021-04-14",
+  "files": [
+    {
+      "name": "2021_539 + 540_02-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAEsssxwKd5URMWAk0f_ux1E4nmY88UbqLAAm-3wMTX6DTLHpaS_CQxR4obREXvlrUeliMEucXtr02N6K1wikXQ~~&file_name=2021_539+%2b+540_02-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_539 + 540_02-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAEsssxwKd5URMWAk0f_uxzmtv_bX_Enl8WnOl_RFvd3HhEQOmZMgpraue0EhR4CNm1P_yPcRSgIFk6zTUBEvzw~~&file_name=2021_539+%2b+540_02-2021-TT-NHNN.doc",
+      "path": "raw/congbao/33584/2021_539---540_02-2021-TT-NHNN.doc",
+      "sha256": "27d891498edbb1e029f7f8e56d7c57370e022730817cf5eaf7c6196a252ec6b1",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

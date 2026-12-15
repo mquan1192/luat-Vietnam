@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17462",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2015-tt-btp-17462.htm",
+  "fetched_at": "2026-12-14T11:57:18.279074097Z",
+  "page_sha256": "245f06be5e95ae6c38dd8419e5ad75629d9970ad56ef8c995a00fb7834043c76",
+  "attrs": {
+    "Công báo": "1025+1026",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2015",
+    "Ngày hiệu lực": "15/10/2015",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "10/2015/TT-BTP",
+    "Trích yếu": "quy định chế độ báo cáo trong quản lý công tác thi hành pháp luật về xử lý vi phạm hành chính và theo dõi tình hình thi hành pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10251026-17456.htm",
+  "cong_bao_title": "Công báo số 1025+1026 ngày 2015-10-03",
+  "files": [
+    {
+      "name": "2015_1025+1026-10_2015_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbbcJXz2ImYe6efK4l7YRXUQGKXp132oFu3T84s1VpLXgby04szQ-uwkZLP6dL345_pDITsLZsNW5xlR0Y22U4Q~~&file_name=2015_1025%2b1026-10_2015_TT-BTP.pdf",
+      "path": "raw/congbao/17462/2015_1025-1026-10_2015_TT-BTP.pdf",
+      "sha256": "f727f4852fc827aad68ccb59c4661498faa8961010c030c1c25b00206f0a955d",
+      "bytes": 531354,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

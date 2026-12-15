@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11132",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2011-tt-bnnptnt-11132.htm",
+  "fetched_at": "2026-12-14T14:08:22.857068478Z",
+  "page_sha256": "7f0fceddbd6ce1288346d89a064a982580257a0556409266de306f7145f14b32",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2011",
+    "Ngày hiệu lực": "21/07/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "42/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung phân bón được phép sản xuất, kinh doanh và sử dụng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-11121.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2011-06-24",
+  "files": [
+    {
+      "name": "2011_377 + 378-42_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm5kRLsAL5NeCHM9SbHOgh-1cFdoZXbLfxQZy0GW2-Emaci6DrtVXlZXKjzbiGukjRKmfqvG8JudnJQqsa_g4HA~~&file_name=2011_377+%2b+378-42_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/11132/2011_377---378-42_2011_TT-BNNPTNT.pdf",
+      "sha256": "ba2c8500fd96707d67ee4c9ca7c3224841f7b46a6345064a8cea1b2e2b4a477c",
+      "bytes": 508927,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

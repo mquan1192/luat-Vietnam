@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36416",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2021-tt-nhnn-36416.htm",
+  "fetched_at": "2026-12-14T06:24:25.194781733Z",
+  "page_sha256": "78fa697d305670c385dc0840b5b53b3b6a1d239ff3860c32f50cbced013464d5",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2021",
+    "Ngày hiệu lực": "11/02/2022",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "21/2021/TT-NHNN",
+    "Trích yếu": "quy định về việc các tổ chức tín dụng nhà nước duy trì số dư tiền gửi tại Ngân hàng Chính sách xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-36414.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2022-01-10",
+  "files": [
+    {
+      "name": "2022_47 + 48_21-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHpWpIlqFqjZpaTZPS8nxsln4NpSXvN1-2ojbFBEQl3sYFrAaCB1fyNZZ9xp6-wvMV3u4YSENqCMS0PyUjwWIkg~~&file_name=2022_47+%2b+48_21-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_47 + 48_21-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHpWpIlqFqjZpaTZPS8nxshxq55TnRPPvGtbj0O-6pvHJO51aTzt8BbTGSSifrp45GES29t3q8Zur1DrARUkXAg~~&file_name=2022_47+%2b+48_21-2021-TT-NHNN.doc",
+      "path": "raw/congbao/36416/2022_47---48_21-2021-TT-NHNN.doc",
+      "sha256": "7b2683dcd0a3abe29b89928f13d719187aaa8ce87da23a2e4667da9bbafbb4c9",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

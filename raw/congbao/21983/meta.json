@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21983",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2016-tt-nhnn-21983.htm",
+  "fetched_at": "2026-12-14T09:16:30.718611132Z",
+  "page_sha256": "dca63fc9bb18dc31a1c183027a114b490f45e337f263c029f2d2c123c3993c25",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2016",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "35/2016/TT-NHNN",
+    "Trích yếu": "quy định về an toàn, bảo mật cho việc cung cấp dịch vụ ngân hàng trên Internet."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-21982.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2017-01-21",
+  "files": [
+    {
+      "name": "35_2016_TT-NHNN(16519).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqZ-dKJ_D81yzkluZLW3gAnq8GwcLK4Dtp83A9MSNPp7k9GArhU11LORq5X5yKson&file_name=35_2016_TT-NHNN(16519).pdf",
+      "path": "raw/congbao/21983/35_2016_TT-NHNN-16519-.pdf",
+      "sha256": "75cd2752df333d741b708338cd0c3e26ea7fcb4fd6916c3c3d9623842a235602",
+      "bytes": 363932,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

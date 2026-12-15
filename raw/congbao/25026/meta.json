@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25026",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2017-tt-btnmt-25026.htm",
+  "fetched_at": "2026-12-14T08:30:31.886519738Z",
+  "page_sha256": "d2b8ce0055ae819b98e1c3d9da6ed6f88a553ef83bc4fa8e47d0d1d8f1fed219",
+  "attrs": {
+    "Công báo": "837 + 838",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/10/2017",
+    "Ngày hiệu lực": "08/12/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "43/2017/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật kiểm tra trạm khí tượng trên cao và ra đa thời tiết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/837-838-25024.htm",
+  "cong_bao_title": "Công báo số 837 + 838 ngày 2017-11-21",
+  "files": [
+    {
+      "name": "2017_837 + 838_43-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRofQwW_54bPHfGsM9cksqMvHdXlK_t5kQwNbBlcGKxrglpZ2dznFTHnmdlBOzgNEk0m466lRVfAt4KrWYC48EsA~~&file_name=2017_837+%2b+838_43-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_837 + 838_43-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRofQwW_54bPHfGsM9cksqMn9wt6UD83dixme5Nv_QTLsErwKgtWhNZj8qiZPNAOAFzNkcFbCTrFRzYpCdNp6ERw~~&file_name=2017_837+%2b+838_43-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25026/2017_837---838_43-2017-TT-BTNMT.doc",
+      "sha256": "34720e2f3f0bc0f71426aafd84db05faeca1616ba0b1c568a0952c58490d4d49",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

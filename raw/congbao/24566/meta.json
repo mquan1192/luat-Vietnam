@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24566",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-206-2017-tt-bqp-24566.htm",
+  "fetched_at": "2026-12-14T08:36:29.200209728Z",
+  "page_sha256": "37f457cc6fae43fe1ecb6c36741fb864f2398cf3bb51e501f970705ff138f226",
+  "attrs": {
+    "Công báo": "673 + 674",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "08/10/2017",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "206/2017/TT-BQP",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn Máy đánh gỉ đạn sử dụng trong Bộ Quốc phòng (QTKĐ 10:2017/BQP)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/673-674-24563.htm",
+  "cong_bao_title": "Công báo số 673 + 674 ngày 2017-09-09",
+  "files": [
+    {
+      "name": "2017_673 + 674_206-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdS8bszFuE9iyC2wZmTZRwAk-4mjDH6DBSf-1XfDdUCmsGApD6erNLm6yxZwGeOKoqnps0LKe5D2OhPYiclLjCA~~&file_name=2017_673+%2b+674_206-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_673 + 674_206-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdS8bszFuE9iyC2wZmTZRwDPHjOlLuEQ69lIY14hgjttHT2ubcwMbg5b2gyKHbl7hsA87eJ-lB72OJ7R2tLbTag~~&file_name=2017_673+%2b+674_206-2017-TT-BQP.doc",
+      "path": "raw/congbao/24566/2017_673---674_206-2017-TT-BQP.doc",
+      "sha256": "bcad2a3e74ef69fee9d2a2ee10a1225d0bb712074d03f50ad23fceef60318b43",
+      "bytes": 30998528,
+      "content_type": "application/msword"
+    }
+  ]
+}

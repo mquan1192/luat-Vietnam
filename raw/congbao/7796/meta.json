@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7796",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-222-2010-tt-btc-7796.htm",
+  "fetched_at": "2026-12-14T13:16:20.641488804Z",
+  "page_sha256": "b9777638de07f2f06f35087f7c5a4d2d4d8372962a1c279661aec1ab4af6eeae",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "16/02/2011",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "222/2010/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý tài chính, tài sản đối với các Cơ quan Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-7780.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2011-02-26",
+  "files": [
+    {
+      "name": "2011_105 + 106-222_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf3_W4k-MFwPLxtV10-XHG5t0Hfz_1lB3J4j4qHwmx7vI8ret8CY1LdyUlvtGrdIipsDGw_DoW-DraqkBYlw8bA~~&file_name=2011_105+%2b+106-222_2010_TT-BTC.pdf",
+      "path": "raw/congbao/7796/2011_105---106-222_2010_TT-BTC.pdf",
+      "sha256": "73c32fe9ff00126aba69f61fa55d6eb1d7b369e2153dadf562cbba264da71794",
+      "bytes": 597835,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

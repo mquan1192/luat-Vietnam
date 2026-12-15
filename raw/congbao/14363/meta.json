@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14363",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-3187-qd-btc-14363.htm",
+  "fetched_at": "2026-12-14T14:00:18.174660565Z",
+  "page_sha256": "d32699a9802a6f74e56b15e3ad1ca63bd49df4950e0ed6b84f31884c2db4933e",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "3187/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 157/2011/TT-BTC ngày 14/11/2011 của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-14360.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2012-02-08",
+  "files": [
+    {
+      "name": "2012_153 + 154-3187_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFCNbaZu0l1GK8TH8LxuB9PTaMoqrdFuCJqLhz2pooLUm9mJC8bAowpWDB9wSNFnk&file_name=2012_153+%2b+154-3187_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/14363/2012_153---154-3187_QĐ-BTC.pdf",
+      "sha256": "b671936f59f731deb3c25ca1073c9cf5321b016626a274af5b466e4a4d9ea426",
+      "bytes": 1052789,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

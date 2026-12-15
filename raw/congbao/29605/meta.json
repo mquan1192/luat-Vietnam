@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29605",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2019-tt-btc-29605.htm",
+  "fetched_at": "2026-12-14T07:26:51.013521347Z",
+  "page_sha256": "352bd561a7a000d6a7d5c13615ccd6206d12d2993050522bd88bdb8cb1edfeb8",
+  "attrs": {
+    "Công báo": "743 + 744",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2019",
+    "Ngày hiệu lực": "15/10/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "57/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế xử lý rủi ro của Quỹ bảo lãnh tín dụng cho doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/743-744-29601.htm",
+  "cong_bao_title": "Công báo số 743 + 744 ngày 2019-09-08",
+  "files": [
+    {
+      "name": "2019_743 + 744_57-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfqWhjbZF6_NmwXrw9-S-hack6E_dNrtt125LAudOQ5mIev_a7qGWMw1vGLwC-tGzN-LyVAYQLwUo7yf2RND8sw~~&file_name=2019_743+%2b+744_57-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_743 + 744_57-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfqWhjbZF6_NmwXrw9-S-hYB8m_KpirRkbDVm4WpBwwN4-28ar9jIdH6eVTOoK5IeH8xYnasfJPW4EQ39Cp19rw~~&file_name=2019_743+%2b+744_57-2019-TT-BTC.doc",
+      "path": "raw/congbao/29605/2019_743---744_57-2019-TT-BTC.doc",
+      "sha256": "076d2867f48869d3ac42cef3239ba0b382c8aa00c1d6e11c6c336d8f562a4cde",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

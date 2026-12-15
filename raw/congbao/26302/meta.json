@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26302",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2018-tt-bct-26302.htm",
+  "fetched_at": "2026-12-14T08:07:08.009471299Z",
+  "page_sha256": "8fb4effa9de689d43de49673b55b41c0ad0b0def6eb55ab9ee803edd9b1b1b41",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/04/2018",
+    "Ngày hiệu lực": "17/05/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "04/2018/TT-BCT",
+    "Trích yếu": "quy định việc không áp dụng hạn ngạch thuế quan nhập khẩu muối và trứng gia cầm có xuất xứ từ các nước ASEAN."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-26298.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2018-04-30",
+  "files": [
+    {
+      "name": "2018_535 + 536_04-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdni-dZ0ItD5XdxVWhGPKS5ULmo4dO-0Lff9fiVraGyoTyXos5U1TdGYk_zNzpogtjKcGmHgm1ch3b-Xzui6Xww~~&file_name=2018_535+%2b+536_04-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_535 + 536_04-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlYtu5ugHYvBpk22z2LKjYfeMR2eh_7smaxVDI_CznD8NwtSIqJTiLPzB4OVwkpEXUpjeDbzfxKqVR0tsF-teiw~~&file_name=2018_535+%2b+536_04-2018-TT-BCT.doc",
+      "path": "raw/congbao/26302/2018_535---536_04-2018-TT-BCT.doc",
+      "sha256": "90bb5fa48d1bf2cb1e2a22daca61b94c654b452a11c728aaefa8025562cc60ed",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

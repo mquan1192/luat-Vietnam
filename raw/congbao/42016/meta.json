@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42016",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2024-tt-bca-42016.htm",
+  "fetched_at": "2026-12-14T05:32:11.672549024Z",
+  "page_sha256": "cbc9ef6504abbc477314230b89c3d43e8e22f3184f9512206a807dfccbf53967",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "17/2024/TT-BCA",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Căn cước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-42015.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2024-06-16",
+  "files": [
+    {
+      "name": "2024_723 + 724_17-2024-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfBN7lkyrtHwPQl8FbIva6trQdSofwF6I6Qc_VvWuZb3u6Bgz_Kxfn_jaenNJ3DMx-ftfY5ypAVe7Y145B7jIzg~~&file_name=2024_723+%2b+724_17-2024-TT-BCA.pdf"
+    },
+    {
+      "name": "2024_723 + 724_17-2024-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfBN7lkyrtHwPQl8FbIva6t45Rd2YgVTSIdfFlFGucg9WT6gRZpFc-6rJBRKoWzW9N3MfF6HhfgQA4LAbYRUJpQ~~&file_name=2024_723+%2b+724_17-2024-TT-BCA.doc",
+      "path": "raw/congbao/42016/2024_723---724_17-2024-TT-BCA.doc",
+      "sha256": "a7fd21d5ed618151efb80152e5caf5631bb06626813bb84362368f073abd6c58",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38585",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2022-tt-bct-38585.htm",
+  "fetched_at": "2026-12-14T06:01:28.243158817Z",
+  "page_sha256": "34dd7e44c43741cf422f1c1ee6945b865e22917461d2dca8791415fdee58150a",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2022",
+    "Ngày hiệu lực": "04/02/2023",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "34/2022/TT-BCT",
+    "Trích yếu": "quy định Chế độ báo cáo thống kê áp dụng đối với Sở Công Thương các tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-38584.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2023-01-26",
+  "files": [
+    {
+      "name": "2023_103 + 104_34-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5FaFsZHJ3nOq3ycEifoQ2hHeA0WSM0aUAG8ssnxSrl3GfUaDE8cQz6fDNmW0Ss6O7dpAy0MBXJ-vx5FsFc3pA~~&file_name=2023_103+%2b+104_34-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_103 + 104_34-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5FaFsZHJ3nOq3ycEifoQ2nSvWIffyleetfQ76aKgIBrx8Ti9rR4h5pZo1pfZFgX4Yd_t8IlCAPTI_tvWLPDwQ~~&file_name=2023_103+%2b+104_34-2022-TT-BCT.doc",
+      "path": "raw/congbao/38585/2023_103---104_34-2022-TT-BCT.doc",
+      "sha256": "3bf8e6bad343c07484ca4daa50338ff8cafb56f14e9482f3e661fb1502e81e08",
+      "bytes": 1425408,
+      "content_type": "application/msword"
+    }
+  ]
+}

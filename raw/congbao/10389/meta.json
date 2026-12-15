@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "10389",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2014-tt-bkhdt-10389.htm",
+  "fetched_at": "2026-12-14T07:33:27.932612634Z",
+  "page_sha256": "2c1c43cbfd65f475bbe4c52dd18bcc8f5dd1b0ff84abcff8e7c06479902955fa",
+  "attrs": {
+    "Công báo": "571 + 572 , 573 + 574",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/05/2014",
+    "Ngày hiệu lực": "01/08/2014",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "03/2014/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn về đăng ký hợp tác xã và chế độ báo cáo tình hình hoạt động của hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-10379.htm",
+  "cong_bao_title": "Công báo số 571 + 572 ngày 2014-06-08",
+  "files": [
+    {
+      "name": "2014_571 + 572-03_2014_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_1FfJo_x-0y3T5_0uwMuWRy215b76OlCBG549Y18VnQKE43q-0HbeV_vfmLrTdoardvcFYy8Fr6olOSfKOm8zw~~&file_name=2014_571+%2b+572-03_2014_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/10389/2014_571---572-03_2014_TT-BKHĐT.pdf",
+      "sha256": "fcf7237fdaadc0d2124a7f9166c1a0ffa27d8d196fceecd117d638a4fbcbfd74",
+      "bytes": 895053,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_573 + 574-03_2014_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROYjBYoCp3DfK4v5uATARYXjtnWNuCRdbGRO1vcNoJaSRKDWWBw66wWokW6qOpJuSXZf7i_SVJSSSJQK8eOPOHw~~&file_name=2014_573+%2b+574-03_2014_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/10389/2014_573---574-03_2014_TT-BKHĐT.pdf",
+      "sha256": "1695c31ebda3f94725f2a85ded0096c4b08c8c0ef9bde2e5bd7b147f1a5a3183",
+      "bytes": 833396,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

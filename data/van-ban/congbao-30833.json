@@ -171,5 +171,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "29/2018/QH14",
+      "id": "congbao-27789"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "33/2002/NĐ-CP",
+      "id": "vanban-10448"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

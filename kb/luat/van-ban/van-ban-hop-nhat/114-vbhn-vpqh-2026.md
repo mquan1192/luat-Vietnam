@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-05-20
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-114-vbhn-vpqh-469597.htm
 fetched_at: 2026-12-13T05:38:34.826771297+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
 ---
 
 # Văn bản hợp nhất số 114/VBHN-VPQH: hợp nhất Luật Thuế Giá trị gia tăng
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:38:34.826771297+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Thuế Giá trị gia tăng |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "731",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-153-2012-tt-btc-731.htm",
+  "fetched_at": "2026-12-14T09:21:12.090802340Z",
+  "page_sha256": "ae5c7f6cae4f0355e986b1f1196e7cc4c47737d4bba0278c428da5488e76e859",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/09/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "153/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn việc in, phát hành, quản lý và sử dụng các loại chứng từ thu tiền phí, lệ phí thuộc ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-17184.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2012-11-25",
+  "files": [
+    {
+      "name": "2012_665 + 666-153_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8b_9mN9C0oXTZtb5xPOe2Ri0xw0Cbc5iSg1r7vc3-yDmKJotRmVAhEuXZATzQp_O&file_name=2012_665+%2b+666-153_2012_TT-BTC.pdf",
+      "path": "raw/congbao/731/2012_665---666-153_2012_TT-BTC.pdf",
+      "sha256": "fcbdfa933ecaf6b2f7a2c2e3e7e54b3def20851fdc7a1110ac312ebdfce29104",
+      "bytes": 533043,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32321",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2020-tt-nhnn-32321.htm",
+  "fetched_at": "2026-12-14T06:58:12.416082923Z",
+  "page_sha256": "973bdfc3cfe05e7a299d7a6170917b1e7317a850877ebf207846b1f24c89c88e",
+  "attrs": {
+    "Công báo": "1031 + 1032",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/10/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "09/2020/TT-NHNN",
+    "Trích yếu": "quy định về an toàn hệ thống thông tin trong hoạt động ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1031-1032-32319.htm",
+  "cong_bao_title": "Công báo số 1031 + 1032 ngày 2020-11-05",
+  "files": [
+    {
+      "name": "2020_1031 + 1032_09-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmVNqlxCZdO6GvRD5m6AQJAnZop9dRl-QYSsK68zVVr_DRt4DYD-S3StOnUpvbWK5yud-S228hGGXtAjgS9YQ6g~~&file_name=2020_1031+%2b+1032_09-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_1031 + 1032_09-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmVNqlxCZdO6GvRD5m6AQJHMk5GoYxK3rn-ISXYLijF3NoAbeCqtznVLDEWPTRXTn13oV4CdAWI50w-tr5PFWHg~~&file_name=2020_1031+%2b+1032_09-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32321/2020_1031---1032_09-2020-TT-NHNN.doc",
+      "sha256": "d983243299dcbe8d6ac79b5a152fd6b6944e95631a0691010b0f8cc201c08cc8",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

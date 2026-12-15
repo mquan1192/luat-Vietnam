@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38911",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2023-tt-bgddt-38911.htm",
+  "fetched_at": "2026-12-14T05:56:56.626647208Z",
+  "page_sha256": "3a63e162311eb760abd706209c0dca77ad334f00af91e3c370eb64927e0f472d",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/02/2023",
+    "Ngày hiệu lực": "18/03/2023",
+    "Người ký": "NGÔ THỊ MINH",
+    "Số, ký hiệu": "03/2023/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của trường phổ thông dân tộc bán trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-38910.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2023-02-19",
+  "files": [
+    {
+      "name": "2023_497 + 498_03-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRihIRSkCvuEU7ptBy30rDnF0CzUwXXSuj0TsE5UAKvJ7qShx6jK442ELxC5XZ6WHRTccZ8EpvX7qVQbHZZnxDkw~~&file_name=2023_497+%2b+498_03-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_497 + 498_03-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRihIRSkCvuEU7ptBy30rDnH2u1POrD9v3XBZy-Ty49ncYos-nB77n92zo8J90suxE-oEoqqhqfrK5lqlKGFDAsw~~&file_name=2023_497+%2b+498_03-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/38911/2023_497---498_03-2023-TT-BGDĐT.doc",
+      "sha256": "b49e69b101041b6a14047f04853e74485f63fd65fb2b350dbfed6b36915e0905",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

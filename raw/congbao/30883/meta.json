@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30883",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2020-tt-btttt-30883.htm",
+  "fetched_at": "2026-12-14T07:10:05.599890255Z",
+  "page_sha256": "3b0c65dd8cf2cb7b0cec10ca7af802339312d96253d3176aeb3bbc02a5366162",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/03/2020",
+    "Ngày hiệu lực": "01/05/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "05/2020/TT-BTTTT",
+    "Trích yếu": "quy định giá cước kết nối cuộc gọi thoại giữa hai mạng viễn thông di động mặt đất toàn quốc và giữa mạng viễn thông cố định mặt đất nội hạt với mạng viễn thông di động mặt đất toàn quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-30882.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2020-03-23",
+  "files": [
+    {
+      "name": "2020_297 + 298_05-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQgEExSUXqgXO87mpjZXCr5bo3DDvCPGPSUg3YaxUeiU5Lr_3q_rJohMrbLdaDMDcRVtcMMl-CGGVUMNz0ybKCA~~&file_name=2020_297+%2b+298_05-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_297 + 298_05-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQgEExSUXqgXO87mpjZXCr_h5w68nq74DNezihIY3fyYyLaO7_bQkoUeOLtrSBHzIkIvp-rqLJOne_RdqqzT5-w~~&file_name=2020_297+%2b+298_05-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/30883/2020_297---298_05-2020-TT-BTTTT.doc",
+      "sha256": "d3d09c1dc0d92d41e8c138fd29bded8c075447af6c511a412eb6a4994c2b2189",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

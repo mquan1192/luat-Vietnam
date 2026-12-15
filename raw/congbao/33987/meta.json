@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33987",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2021-tt-bgddt-33987.htm",
+  "fetched_at": "2026-12-14T06:38:50.245500020Z",
+  "page_sha256": "f0af1de95cb079738eca370892b69789748298598bfb336d63fccac4ace800ea",
+  "attrs": {
+    "Công báo": "669 + 670",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2021",
+    "Ngày hiệu lực": "15/08/2021",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "18/2021/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tuyển sinh và đào tạo trình độ tiến sĩ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/669-670-33986.htm",
+  "cong_bao_title": "Công báo số 669 + 670 ngày 2021-07-16",
+  "files": [
+    {
+      "name": "2021_669 + 670_18-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNVq2WBRq8LyJxT3mDAdP9-wmXDoRJ2Swbk8CcUYgqt4dQB2GhVX9mOKQ6ON4ZYqVGL4Bi8QxAytcCINFyHdCRA~~&file_name=2021_669+%2b+670_18-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_669 + 670_18-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNVq2WBRq8LyJxT3mDAdP95toW8ek7qzJ-hICGvSxr8VLisN1iyd3nPJIdeGmZsmvZbTD3lTyDBx5efFQxc8_4w~~&file_name=2021_669+%2b+670_18-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33987/2021_669---670_18-2021-TT-BGDĐT.doc",
+      "sha256": "b11141cb8c47c5c2a7f7a3e689a5c48cab2cc4ce2eb32aef86049c954dbf4e6f",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

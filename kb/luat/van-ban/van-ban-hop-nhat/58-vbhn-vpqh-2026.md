@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-58-vbhn-vpqh-469188.htm
 fetched_at: 2026-12-13T05:40:36.209930702+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
 ---
 
 # Văn bản hợp nhất số 58/VBHN-VPQH: hợp nhất Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:40:36.209930702+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6510",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-87-2013-tt-btc-6510.htm",
+  "fetched_at": "2026-12-14T13:23:40.076415487Z",
+  "page_sha256": "cc4d9f5e724f9c09342563fb4baa2ba2732d7798b059544b62955336d1615a07",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2013",
+    "Ngày hiệu lực": "15/08/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "87/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn giao dịch điện tử trên thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-6505.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2013-07-15",
+  "files": [
+    {
+      "name": "2013_415 + 416-87_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4oQtr7QjZ1xpssJ8oXLaK5eZ1D-40p96Cgp9qIwidoQWNmUggP0gCOPN5OVo9TE4&file_name=2013_415+%2b+416-87_2013_TT-BTC.pdf",
+      "path": "raw/congbao/6510/2013_415---416-87_2013_TT-BTC.pdf",
+      "sha256": "43bc82d1057d8a77df25e5743f9ac167fd9ae0080c6aca772b06095206a90f33",
+      "bytes": 610380,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

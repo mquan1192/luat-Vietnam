@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31606",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2020-tt-nhnn-31606.htm",
+  "fetched_at": "2026-12-14T07:03:57.198786137Z",
+  "page_sha256": "24adee15b0bcd4d3d917fa89f196677e9e826fad3e75fc58678cdf0d3e97fe2e",
+  "attrs": {
+    "Công báo": "673 + 674",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2020",
+    "Ngày hiệu lực": "14/08/2020",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "07/2020/TT-NHNN",
+    "Trích yếu": "quy định việc đầu tư, mua sắm hàng hóa phục vụ hoạt động in, đúc tiền của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/673-674-31604.htm",
+  "cong_bao_title": "Công báo số 673 + 674 ngày 2020-07-12",
+  "files": [
+    {
+      "name": "2020_673 + 674_07-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3FobyiC33OYwadOpcoZSach65U0Spelv3yXZZBtN4MKnon-CXCndyxkUu1SbFNo_2NrrrS3-yNsSU_Dd-o1Heg~~&file_name=2020_673+%2b+674_07-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_673 + 674_07-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3FobyiC33OYwadOpcoZSaY0_7Km8q3fDt4cAcSH9sXiaLlnfvszy-U-D26u_axzuN__QpWw6gLHdLAWPNCZGwg~~&file_name=2020_673+%2b+674_07-2020-TT-NHNN.doc",
+      "path": "raw/congbao/31606/2020_673---674_07-2020-TT-NHNN.doc",
+      "sha256": "7e40e65a8b2d7347fb1b47232c0a50b1b71b462a982d58478aeacca3756f4759",
+      "bytes": 512512,
+      "content_type": "application/msword"
+    }
+  ]
+}

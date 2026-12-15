@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "12924",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2011-tt-bldtbxh-12924.htm",
+  "fetched_at": "2026-12-14T14:01:43.300373136Z",
+  "page_sha256": "37dca98b23e929120d707132c2275b07f1de7d8d8a0c8c721268e36726393b65",
+  "attrs": {
+    "Công báo": "549 + 550 , 551+ 552",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/10/2011",
+    "Ngày hiệu lực": "04/12/2011",
+    "Người ký": "NGUYỄN NGỌC PHI",
+    "Số, ký hiệu": "27/2011/TT-BLĐTBXH",
+    "Trích yếu": "quy định về thiết bị dạy nghề Điện dân dụng đào tạo trình độ trung cấp nghề, cao đẳng nghề."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/549-550-12923.htm",
+  "cong_bao_title": "Công báo số 549 + 550 ngày 2011-11-02",
+  "files": [
+    {
+      "name": "2011_549 + 550-27_2011_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJj0KJ5EavL8ICgoaWoged1URFmCDlvvEgsRrpstaZdpvidY1JXWFwf5jk5UlyDld6LOXnsf4-ryvt_Bf5zLqcw~~&file_name=2011_549+%2b+550-27_2011_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/12924/2011_549---550-27_2011_TT-BLĐTBXH.pdf",
+      "sha256": "1aced236da75e73be15521e33a4ba0ce5845c028f253568b7482cf44ef1cc5d9",
+      "bytes": 1510573,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_551+ 552-27_2011_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJj0KJ5EavL8ICgoaWoged7_y-ja4nZL85a1M7LhZCOlnm2Xxty8X_Xjr12MoifkpZnUSB9SnPOri3gGIVkqtmw~~&file_name=2011_551%2b+552-27_2011_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/12924/2011_551--552-27_2011_TT-BLĐTBXH.pdf",
+      "sha256": "7f4a53e07847d8fb2d3c7a5d9f9491644f1897413776fa5de8935f23d28b5a17",
+      "bytes": 1270250,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-131-2026-tt-bca-470111.htm",
+  "fetched_at": "2026-12-14T04:21:41.756067026Z",
+  "page_sha256": "8ba12b7d6039bb59ffc9696fd73316c95068ed7488414d0544386a2298b359ea",
+  "attrs": {
+    "Công báo": "450",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "131/2026/TT-BCA",
+    "Trích yếu": "Quy định về công tác tiếp công dân đến khiếu nại, tố cáo, kiến nghị, phản ánh trong Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/450-47379.htm",
+  "cong_bao_title": "Công báo số 450 ngày 2026-07-29",
+  "files": [
+    {
+      "name": "2026_450_131/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwhEbsqjHrLEpOrRmSRUqVpW6mDF-59d1AO9B9gMp-huGaV8IQth6chd0MirFw_-8-UZK3Uvqe4wHRKe-7bYI1YQ~~&file_name=2026_450_131%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/470111/2026_450_131-2026-TT-BCA.docx",
+      "sha256": "2239f65ab0b397e53f2b9257011ac9f717599f12fddc409be0b1eb05c9a5008d",
+      "bytes": 71938,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_450_131/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwhEbsqjHrLEpOrRmSRUqVpXX9hLOykxsar_SvXfowN9Duu962Gkg-byp4AUIZPlD35BtQsyvZLm3GSJsQdXEiqQ~~&file_name=2026_450_131%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

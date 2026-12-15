@@ -793,5 +793,18 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "40/2021/NĐ-CP",
+      "id": "congbao-33554"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "61/2024/NĐ-CP",
+      "id": "congbao-42042"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

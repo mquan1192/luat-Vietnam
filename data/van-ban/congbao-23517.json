@@ -304,5 +304,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "16/2016/NĐ-CP",
+      "id": "congbao-19303"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "78/2010/NĐ-CP",
+      "id": "congbao-1118"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

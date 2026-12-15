@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26910",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-85-2018-tt-bqp-26910.htm",
+  "fetched_at": "2026-12-14T08:00:46.630075599Z",
+  "page_sha256": "3dd66384ccc6fdc4e46962cadade09e1af1287884c69761ce5c41ce2369fac6a",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "85/2018/TT-BQP",
+    "Trích yếu": "quy định về quản lý hoạt động vật liệu nổ công nghiệp, tiền chất thuốc nổ thuộc thẩm quyền quản lý của Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-26908.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2018-07-16",
+  "files": [
+    {
+      "name": "2018_779 + 780_85-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAI3sxh_nsibfR5_itj28mkGvZdxclPRlBazceDcGG_vxK69w0wQTNSy-vlf0N9a2hQOm5XYHpMGZNMxEE1kfoQ~~&file_name=2018_779+%2b+780_85-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2018_779 + 780_85-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAI3sxh_nsibfR5_itj28mronhA2rlORWztttE-w_CyqIa0sNcLe2T06l7PoJFcE2xO5ZHjsYvzdwgfJsWznOcA~~&file_name=2018_779+%2b+780_85-2018-TT-BQP.doc",
+      "path": "raw/congbao/26910/2018_779---780_85-2018-TT-BQP.doc",
+      "sha256": "8b4520ea23c5f4c61bb07ce6724fd07e49faa1bdaa40b2656304d6061facbff7",
+      "bytes": 25164576,
+      "content_type": "application/msword"
+    }
+  ]
+}

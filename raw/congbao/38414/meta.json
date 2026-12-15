@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38414",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-73-2022-tt-btc-38414.htm",
+  "fetched_at": "2026-12-14T06:01:48.080153990Z",
+  "page_sha256": "72f5c58a0fa5b5ae144f9dc68dffb05e2cc668072aa00a00c721c4bf4b7603b8",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2022",
+    "Ngày hiệu lực": "01/02/2023",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "73/2022/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý, tính hao mòn, trích khấu hao tài sản kết cấu hạ tầng cấp nước sạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-38412.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2023-01-06",
+  "files": [
+    {
+      "name": "2023_05 + 06_73-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFBSN16igQ8pRNsjjSazhm697mFPkWhYrsMlvYwYYR7PVT3LH9weEZ2NZDCll0A9eqLxxYNL_RuqzLjOfxhiD1A~~&file_name=2023_05+%2b+06_73-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_05 + 06_73-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFBSN16igQ8pRNsjjSazhm8IW7m6GgxeGCgE0hgwqq5GwfivCA6k_oF0J6m8TfXNhN3ZZ6L9GgeB3ueo0Tf87WA~~&file_name=2023_05+%2b+06_73-2022-TT-BTC.doc",
+      "path": "raw/congbao/38414/2023_05---06_73-2022-TT-BTC.doc",
+      "sha256": "75fb86b717e5c88aaab0f8fd19bac15c8557dc58e80009ec29033a419b709b8f",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

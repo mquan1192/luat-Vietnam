@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38524",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2022-tt-bgtvt-38524.htm",
+  "fetched_at": "2026-12-14T05:59:08.456784313Z",
+  "page_sha256": "92a8bd4209b2dd2626a04f46e61bb6a47fab9e01f0a8aaed1c0881d07b06698f",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "45/2022/TT-BGTVT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và xếp lương viên chức chuyên ngành đăng kiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-38520.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2023-01-22",
+  "files": [
+    {
+      "name": "2023_51 + 52_45-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7b-5Wf1bGRQPZDPb7E3MYwxVPDft778g5mm880XYOBvVIeE7uoa1xxbZOMrl0dKm3ny85UpkXBAjn7pcvVBhTA~~&file_name=2023_51+%2b+52_45-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_51 + 52_45-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7b-5Wf1bGRQPZDPb7E3MY4-pZjdmficH9WAGM8dRK4lrGXgWPKnh4fH5znKM8am-ApaCTkP-Jgr4rc9o2vXlcw~~&file_name=2023_51+%2b+52_45-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/38524/2023_51---52_45-2022-TT-BGTVT.doc",
+      "sha256": "4bbd916b96d09a99e45862d50881ed260a7e9ba223c0460ade2b0912cef0af24",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

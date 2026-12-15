@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38105",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2022-tt-btc-38105.htm",
+  "fetched_at": "2026-12-14T06:05:05.869427689Z",
+  "page_sha256": "db1053d9a3dbf380c289f077489a5584534cc7d6d5de2e1a3742b9a115356042",
+  "attrs": {
+    "Công báo": "809 + 810",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2022",
+    "Ngày hiệu lực": "09/12/2022",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "64/2022/TT-BTC",
+    "Trích yếu": "ban hành Sửa đổi 2: 2022 QCVN 08: 2018/BTC Quy chuẩn kỹ thuật quốc gia đối với xuồng (tàu) cao tốc dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/809-810-38102.htm",
+  "cong_bao_title": "Công báo số 809 + 810 ngày 2022-11-06",
+  "files": [
+    {
+      "name": "2022_809 + 810_64-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRit4BEWwGHpP87YnGGnBJzCECfYUVowvDbC2vDB6kEBToCycf00T9EzhFpInL920wPUpUB7D_fMfp5D33TBvy7g~~&file_name=2022_809+%2b+810_64-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_809 + 810_64-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRit4BEWwGHpP87YnGGnBJzLz1AdW3ocxjdz5EAOzyb7RwDIcSmvTyb_8_76Tw005jVWsOvsNUB_jTtme7aUjSKA~~&file_name=2022_809+%2b+810_64-2022-TT-BTC.doc",
+      "path": "raw/congbao/38105/2022_809---810_64-2022-TT-BTC.doc",
+      "sha256": "a1f73f54354b6eeeca43e7ac86508edc4f95c86c4e4598007ea6241844115231",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

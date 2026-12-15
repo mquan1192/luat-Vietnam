@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27200",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2018-tt-bct-27200.htm",
+  "fetched_at": "2026-12-14T07:56:29.259962524Z",
+  "page_sha256": "694587808fe207084c39e9425f678bf7a26cfb437a9fb101f4379eac5270a44b",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2018",
+    "Ngày hiệu lực": "18/10/2018",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "21/2018/TT-BCT",
+    "Trích yếu": "sửa đổi một số điều của Thông tư số 47/2014/TT-BCT ngày 05/12/2014 của Bộ Công Thương quy định về quản lý website thương mại điện tử và Thông tư số 59/2015/TT-BCT ngày 31/12/2015 của Bộ Công Thương quy định về quản lý hoạt động thương mại điện tử qua ứng dụng trên thiết bị di động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-27198.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2018-09-06",
+  "files": [
+    {
+      "name": "2018_901 + 902_21-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4g59y6W42LGSGAtLE8FjAvY66ZbECFDUzN_BJ6zokIp6MnNXu8kvqC8dj0FSx2_XIyajnMRaOlMeusLkGIKRDg~~&file_name=2018_901+%2b+902_21-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_901 + 902_21-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4g59y6W42LGSGAtLE8FjAm1gzIS6LBUqBXQNrHRPamLbudo2vRJodf95p8i5Gd8ex5HHyW0WiBghJgrxRkJywg~~&file_name=2018_901+%2b+902_21-2018-TT-BCT.doc",
+      "path": "raw/congbao/27200/2018_901---902_21-2018-TT-BCT.doc",
+      "sha256": "208781183fa82fc74835cf67c3a4eeac4f01a3e45db9b33b2deedcbe5be47245",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

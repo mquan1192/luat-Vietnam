@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25687",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2017-tt-btnmt-25687.htm",
+  "fetched_at": "2026-12-14T08:23:20.908487283Z",
+  "page_sha256": "534df79c782d21f5b91db0f6bfc46d4d5186a39b560b765a58f4f40ecb209f46",
+  "attrs": {
+    "Công báo": "265 + 266",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2017",
+    "Ngày hiệu lực": "19/02/2018",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "68/2017/TT-BTNMT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật lập bản đồ địa chất khoáng sản tỷ lệ 1:50.000 phần đất liền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/265-266-25686.htm",
+  "cong_bao_title": "Công báo số 265 + 266 ngày 2018-02-01",
+  "files": [
+    {
+      "name": "2018_265 + 266_68-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIzsJnSGRy4MsF_2-bdqAjI64cLf9qov7oS0MAtlAf_vsrsRjviNIHgf_OZ3-RHf6cykABwzNRzATzESu8aRntw~~&file_name=2018_265+%2b+266_68-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_265 + 266_68-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIzsJnSGRy4MsF_2-bdqAjLhiEXpv4MC6hZzMk7O0AdHb8U0ezkHC8zh-pnXITofv4RVPFZmjx0g44xz10LBzfw~~&file_name=2018_265+%2b+266_68-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25687/2018_265---266_68-2017-TT-BTNMT.doc",
+      "sha256": "9f1fae285cc624fc545da72068a95e53664ef0591ed09e73b8724c7c686fd602",
+      "bytes": 6029312,
+      "content_type": "application/msword"
+    }
+  ]
+}

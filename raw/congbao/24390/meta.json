@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24390",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2017-tt-btnmt-24390.htm",
+  "fetched_at": "2026-12-14T08:42:16.492766072Z",
+  "page_sha256": "3abbed42b7e63db5a9d24e41f85282d97d6ddb6dd2d4ba459cd5a515a9fb7ef9",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/07/2017",
+    "Ngày hiệu lực": "07/09/2017",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "15/2017/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật Lập quy hoạch, điều chỉnh quy hoạch tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-24389.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2017-08-09",
+  "files": [
+    {
+      "name": "2017_577 + 578_15-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlZkPKwpa7nZQgVcWm-ykPD2uCrOTbq0yAzaVgLs9s9PaR0U1f80SSMUiUj_WpCVdMXRlsUpTenb3Z0iQ6MdpmQ~~&file_name=2017_577+%2b+578_15-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_577 + 578_15-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlZkPKwpa7nZQgVcWm-ykPBBzILSlGpbcu2iE_Ru_5K90A0taSw4o1xXGIkZe7mt5MBhoSEvoE_b3KOeHBwh80w~~&file_name=2017_577+%2b+578_15-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24390/2017_577---578_15-2017-TT-BTNMT.doc",
+      "sha256": "03d51458af38ea5e077e0272a618d991e3028c546a1facb11f0aa17db5cfefbc",
+      "bytes": 2375680,
+      "content_type": "application/msword"
+    }
+  ]
+}

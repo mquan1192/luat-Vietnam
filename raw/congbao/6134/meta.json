@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6134",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2014-tt-bct-6134.htm",
+  "fetched_at": "2026-12-14T12:35:54.357612586Z",
+  "page_sha256": "12efe28255aeeb99fde506a0fd73fa554b22f68a22b74be7870582e88a23eebd",
+  "attrs": {
+    "Công báo": "239 + 240",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2014",
+    "Ngày hiệu lực": "03/02/2015",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "53/2014/TT-BCT",
+    "Trích yếu": "quy định điều kiện bảo đảm an toàn thực phẩm đối với cơ sở sản xuất, kinh doanh bia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/239-240-6125.htm",
+  "cong_bao_title": "Công báo số 239 + 240 ngày 2015-02-14",
+  "files": [
+    {
+      "name": "2015_239 + 240-53_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPimRfKle1606gTac9X4uHgWeZIJT1dauF9IbdJi50HfdIsRuOWtDoXoPq4l8VtPx&file_name=2015_239+%2b+240-53_2014_TT-BCT.pdf",
+      "path": "raw/congbao/6134/2015_239---240-53_2014_TT-BCT.pdf",
+      "sha256": "8750dc8ff9a3b33af85505178e1645ad9f68f0eadf2d0bd228fd2afb5ff21f8b",
+      "bytes": 354122,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

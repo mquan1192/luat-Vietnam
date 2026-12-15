@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16999",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-07-2015-ttlt-bkhdt-btc-16999.htm",
+  "fetched_at": "2026-12-14T09:12:55.411371493Z",
+  "page_sha256": "218cbe9a8d46471e22e9e69c940a3ce07702e4b3222614987d543ec457be27ac",
+  "attrs": {
+    "Công báo": "1001+1002",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "08/09/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "HUỲNH QUANG HẢI - ĐÀO QUANG THU",
+    "Số, ký hiệu": "07/2015/TTLT-BKHĐT-BTC",
+    "Trích yếu": "quy định chi tiết việc cung cấp, đăng tải thông tin về đấu thầu và lựa chọn nhà thầu qua mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10011002-16998.htm",
+  "cong_bao_title": "Công báo số 1001+1002 ngày 2015-09-24",
+  "files": [
+    {
+      "name": "2015_1001+1002-07_2015_TTLT-BKHĐT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQXXjA6uECVbltBpcl4GtN3r2rIwINRIk-rafFcN5qJnEdtbg2QYFXsEKi96IlRyWwOyPrb-thUZnKMFwJVxeNA~~&file_name=2015_1001%2b1002-07_2015_TTLT-BKH%c4%90T-BTC.pdf",
+      "path": "raw/congbao/16999/2015_1001-1002-07_2015_TTLT-BKHĐT-BTC.pdf",
+      "sha256": "6f9096ee99382f0ff4686075e218b24189c124d5148c11ca8b528817ff64af3c",
+      "bytes": 749431,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

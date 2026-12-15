@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4986",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2013-tt-nhnn-4986.htm",
+  "fetched_at": "2026-12-14T09:40:58.354480075Z",
+  "page_sha256": "67473f6b0d404bdae94bab73799a69117072394f97a3d53b45e31023b3beac19",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "11/2013/TT-NHNN",
+    "Trích yếu": "quy định về cho vay hỗ trợ nhà ở theo Nghị quyết số 02/NQ-CP ngày 07 tháng 01 năm 2013 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-4973.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2013-05-31",
+  "files": [
+    {
+      "name": "2013_291 + 292-11_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtLYU1ZWVDyYucfeoTVfx6TRnQ0Qbdq3k4xThCYAlquNZlqqcnGq8Q_sx5-zMBrwN&file_name=2013_291+%2b+292-11_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/4986/2013_291---292-11_2013_TT-NHNN.pdf",
+      "sha256": "fcb3aa7d484ca531eaed74046cd18f519fb780056df94cebc434817f474f2208",
+      "bytes": 445899,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

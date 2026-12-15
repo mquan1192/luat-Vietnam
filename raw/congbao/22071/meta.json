@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22071",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2016-tt-btttt-22071.htm",
+  "fetched_at": "2026-12-14T09:20:46.532746182Z",
+  "page_sha256": "0ecebbbf3d98b499315a096c1e42c6fd7cfac4a1bb089e2bc960d14b26c23a3b",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "01/10/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "42/2016/TT-BTTTT",
+    "Trích yếu": "quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-22066.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2017-01-26",
+  "files": [
+    {
+      "name": "42_2016_TT-BTTTT(16587).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5Xh_GcN7Pt03o6HNOAUy74VIuBm_PU4BCzShp-0dlBygIGbwI7krealyKucT0jQR&file_name=42_2016_TT-BTTTT(16587).pdf",
+      "path": "raw/congbao/22071/42_2016_TT-BTTTT-16587-.pdf",
+      "sha256": "8f5cb522944b1510bf50ec85ae1b68c01d245a67f1c36d300792c6b13f6e4d09",
+      "bytes": 358269,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

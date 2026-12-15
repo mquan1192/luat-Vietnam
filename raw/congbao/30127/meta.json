@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30127",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2019-tt-bnnptnt-30127.htm",
+  "fetched_at": "2026-12-14T07:20:45.195740606Z",
+  "page_sha256": "8a4846a8b505334d637182cada685ec941867945bad26297ef4cd87f38883c5f",
+  "attrs": {
+    "Công báo": "955 + 956",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2019",
+    "Ngày hiệu lực": "07/01/2020",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "20/2019/TT-BNNPTNT",
+    "Trích yếu": "quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/955-956-30126.htm",
+  "cong_bao_title": "Công báo số 955 + 956 ngày 2019-12-15",
+  "files": [
+    {
+      "name": "2019_955 + 956_20-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNL84jwf6UwGKvJ6AUUSoanAYtrC4DN-doz4_zXdjuYzYmxNASwIqfPqjUVE-Ekc94GeFMf2O2wBBSsggBaitTg~~&file_name=2019_955+%2b+956_20-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_955 + 956_20-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNL84jwf6UwGKvJ6AUUSoas13HC_eLEseUWU2_I2dXOcl4U3EiqCL7xpHLFQDrsPh1ZTmOBPA7sdc5SDihKa6ZA~~&file_name=2019_955+%2b+956_20-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30127/2019_955---956_20-2019-TT-BNNPTNT.doc",
+      "sha256": "22e6bff3c5d89f424c0500d6f7d1f9f20159974eead551b9443a3b770ff98ba8",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

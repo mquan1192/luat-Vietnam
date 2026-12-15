@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40757",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2023-tt-bnnptnt-40757.htm",
+  "fetched_at": "2026-12-14T05:42:44.519764396Z",
+  "page_sha256": "6c89c345add3eccdd5a0dc749198902ef293b0fa866a64e23154c79d9e0bb93f",
+  "attrs": {
+    "Công báo": "1363 + 1364",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2023",
+    "Ngày hiệu lực": "01/02/2024",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "19/2023/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục hóa chất, chế phẩm sinh học, vi sinh vật được phép sử dụng trong sản phẩm xử lý chất thải chăn nuôi tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1363-1364-40754.htm",
+  "cong_bao_title": "Công báo số 1363 + 1364 ngày 2023-12-31",
+  "files": [
+    {
+      "name": "2023_1363 + 1364_19-2023-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRslSWmzfNoCN26dORQPMNiwZbTSIl4V-WQCESFX5kHlQ1a8PpOnLDd3wwuzh1wH8vcNU82UjGvvrvyaMfBetoRg~~&file_name=2023_1363+%2b+1364_19-2023-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2023_1363 + 1364_19-2023-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRslSWmzfNoCN26dORQPMNi85_EaVdbHCCAcmla5jHJ_FOYL9RrkdAL60DBOb7qVp3TIThjz2IkIxhwb5TX9X_GQ~~&file_name=2023_1363+%2b+1364_19-2023-TT-BNNPTNT.doc",
+      "path": "raw/congbao/40757/2023_1363---1364_19-2023-TT-BNNPTNT.doc",
+      "sha256": "7d20fb50afd237e33afaff24e5520ed8403425cd6c599071d5db1d978b84cd59",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

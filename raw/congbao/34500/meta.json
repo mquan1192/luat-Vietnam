@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34500",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2021-tt-bgddt-34500.htm",
+  "fetched_at": "2026-12-14T06:33:56.107124002Z",
+  "page_sha256": "b6f32bd0a360f834a88114263ddd97b652d79405b543952055ff07c080831421",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/09/2021",
+    "Ngày hiệu lực": "24/10/2021",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "25/2021/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn triển khai đào tạo trình độ tiến sĩ, trình độ thạc sĩ cho giảng viên các cơ sở giáo dục đại học theo Quyết định số 89/QĐ-TTg ngày 18 tháng 01 năm 2019 của Thủ tướng Chính phủ phê duyệt Đề án Nâng cao năng lực đội ngũ giảng viên, cán bộ quản lý các cơ sở giáo dục đại học đáp ứng yêu cầu đổi mới căn bản, toàn diện giáo dục và đào tạo giai đoạn 2019 - 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-34496.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2021-09-30",
+  "files": [
+    {
+      "name": "2021_829 + 830_25-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1M04YzI_g7E9CqOEB4PGXirXxFeVBs-daTh9NNxMOXThlRrj8uhubfqefi1_vEUR9K2HneZW2Gl-Oz52ajQvyw~~&file_name=2021_829+%2b+830_25-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_829 + 830_25-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1M04YzI_g7E9CqOEB4PGXrZ8gg2QXie_3a7Ng86Jz1HC0GNPi1u_cY3UebjsvX--f-sUm7C_Y1N8hEuU-Q94jw~~&file_name=2021_829+%2b+830_25-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/34500/2021_829---830_25-2021-TT-BGDĐT.doc",
+      "sha256": "cb01b225955f810305a4520567a090b081b05ae26a7517cfa269dbe2f6169cf4",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

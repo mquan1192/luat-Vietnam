@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9318",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2011-tt-btc-9318.htm",
+  "fetched_at": "2026-12-14T13:59:46.043034573Z",
+  "page_sha256": "d5301e62f2910e177a197e95c939eba1f82353f1ab906924cea8b2aa68dc083d",
+  "attrs": {
+    "Công báo": "217 + 218",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/04/2011",
+    "Ngày hiệu lực": "20/05/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "46/2011/TT-BTC",
+    "Trích yếu": "quy định mức thuế suất thuế xuất khẩu mặt hàng dừa quả thuộc mã 0801.19.00.00 trong Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/217-218-9301.htm",
+  "cong_bao_title": "Công báo số 217 + 218 ngày 2011-04-22",
+  "files": [
+    {
+      "name": "2011_217 + 218-46_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXBZbUOVVaSdkJweb9jAycgGDJ0Py4kUs3yoLhnCTAK9MQ2O2MbGqKwKZh1isRGxs&file_name=2011_217+%2b+218-46_2011_TT-BTC.pdf",
+      "path": "raw/congbao/9318/2011_217---218-46_2011_TT-BTC.pdf",
+      "sha256": "0844b21b3b53e594c4477ea19f5b595c087b561692df9d93d46d7739c12e067c",
+      "bytes": 1515950,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

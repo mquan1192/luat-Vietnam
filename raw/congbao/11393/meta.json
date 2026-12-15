@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11393",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2014-tt-btnmt-11393.htm",
+  "fetched_at": "2026-12-14T12:56:55.145291494Z",
+  "page_sha256": "116b018fa73f56df849ebd8bd152ced97f1f1034b806ff95957c100e22a5ce09",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2014",
+    "Ngày hiệu lực": "08/08/2014",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "31/2014/TT-BTNMT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về phương pháp thăm dò từ mặt đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-11387.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2014-07-07",
+  "files": [
+    {
+      "name": "2014_649 + 650-31_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQck6yv7u_axSiZQGFnO81uUJsekTWY2ILFae3txYLwVDQq9SySaDzKp8uXEIkDKSR38218eofl9u787b5QMvQQ~~&file_name=2014_649+%2b+650-31_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/11393/2014_649---650-31_2014_TT-BTNMT.pdf",
+      "sha256": "ab0ea55efee948330676415a64eb412ac1682a3954d9a883e1d72ea139ee7fb1",
+      "bytes": 465252,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

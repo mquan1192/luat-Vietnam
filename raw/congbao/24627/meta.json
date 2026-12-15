@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24627",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2017-tt-btc-24627.htm",
+  "fetched_at": "2026-12-14T09:01:06.409763920Z",
+  "page_sha256": "df9dbf000b34506ffbdb1a5b430879aac0a55dbedbd3f76c9f2cf46c89e9e795",
+  "attrs": {
+    "Công báo": "689 + 690",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "43/2017/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng kinh phí sự nghiệp thực hiện Chương trình mục tiêu quốc gia xây dựng nông thôn mới giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/689-690-24626.htm",
+  "cong_bao_title": "Công báo số 689 + 690 ngày 2017-09-19",
+  "files": [
+    {
+      "name": "2017_689 + 690_43-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR21gtGL0ic1YodM1A0c9Y-DnPBTtr_2eVGJ-kOwpMMgCqV0InU5DKBkkBrKlozxt_fVcc4Q_KqLs-SPJhNbOuuw~~&file_name=2017_689+%2b+690_43-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_689 + 690_43-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR21gtGL0ic1YodM1A0c9Y-MzGO-uAFVZclqhdFw-LbZ2IvOmd5GXpVIewvUC4Ui2TtvfeH9idQFuTOnURrQ35zw~~&file_name=2017_689+%2b+690_43-2017-TT-BTC.doc",
+      "path": "raw/congbao/24627/2017_689---690_43-2017-TT-BTC.doc",
+      "sha256": "b129151c7872b26a20625ee94fac594064cbafe3807498247bde0f56e5cc803c",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "13319",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2012-tt-bgtvt-13319.htm",
+  "fetched_at": "2026-12-14T11:36:56.814651108Z",
+  "page_sha256": "0c075ee4bb941e64fca7319a1b90dc6419d649341aedc68344ce978360098a7e",
+  "attrs": {
+    "Công báo": "583 + 584 , 585 + 586",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2012",
+    "Ngày hiệu lực": "15/09/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "30/2012/TT-BGTVT",
+    "Trích yếu": "quy định chi tiết Chương trình an ninh hàng không dân dụng Việt Nam và kiểm soát chất lượng an ninh hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-16648.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2012-09-06",
+  "files": [
+    {
+      "name": "2012_583 + 584-30_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKXu3eBGuaM8bqMeJK5627-WHKpRTWqWndl50jJ7rOkHiAjb9RgynedS5U_zqhb_j1gFm_DL0PK6fYmixWUjXeg~~&file_name=2012_583+%2b+584-30_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/13319/2012_583---584-30_2012_TT-BGTVT.pdf",
+      "sha256": "78641a8ea5be1719623f68ecc262b0540b1d618b6427d44dc2be881930375d66",
+      "bytes": 941049,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_585 + 586-30_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKXu3eBGuaM8bqMeJK5627ywc6d8_jp9HPj523JVuPBJXdW8NB4Icrls0nTxdk_KLHKVIGNlj6rkzbQB_vg56mg~~&file_name=2012_585+%2b+586-30_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/13319/2012_585---586-30_2012_TT-BGTVT.pdf",
+      "sha256": "6ac78ef2c59eb9bc5b6a18bcf6385438bafdb794406fca40bcfef6818430e28b",
+      "bytes": 995668,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

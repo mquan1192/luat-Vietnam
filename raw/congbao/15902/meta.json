@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15902",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-18-2015-ttlt-btttt-btc-15902.htm",
+  "fetched_at": "2026-12-14T14:54:18.779040656Z",
+  "page_sha256": "c3ad5f5dcfcfc8be74ca203b569560389799ba5bcff88c544b9f1da97bbbfd31",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "17/07/2015",
+    "Ngày hiệu lực": "15/09/2015",
+    "Người ký": "TRẦN VĂN HIẾU - NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "18/2015/TTLT-BTTTT-BTC",
+    "Trích yếu": "hướng dẫn xử lý bưu gửi không có người nhận."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-15900.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2015-08-17",
+  "files": [
+    {
+      "name": "2015_929 + 930-18_2015_TTLT-BTTTT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2G4dOv5rHcFH-_haHtqZgyTwG-eASwZayEGGt_nEhyCnjjRA9hH6U0pOPKS5dVj4j2G5j8By_PVGJZPxmyW9FA~~&file_name=2015_929+%2b+930-18_2015_TTLT-BTTTT-BTC.pdf",
+      "path": "raw/congbao/15902/2015_929---930-18_2015_TTLT-BTTTT-BTC.pdf",
+      "sha256": "ba496a174f62dd79585f2a8051bcda39bc6cbfa467f8c58500127785ce9c3702",
+      "bytes": 329479,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45332",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2025-tt-btc-45332.htm",
+  "fetched_at": "2026-12-14T04:58:09.445793092Z",
+  "page_sha256": "95fc40edbfbb246cd7ba4cfc235c79f2e1167aed9739131209e1ab537f6bbdc1",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "20/07/2025",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "55/2025/TT-BTC",
+    "Trích yếu": "quy định mức thu, miễn, chế độ thu, nộp, quản lý và sử dụng lệ phí phân bổ và phí sử dụng mã, số viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-45331.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2025-07-13",
+  "files": [
+    {
+      "name": "2025_871 + 872_55-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyUMwveVi_NQhcY2t81XKtAaYzhkndxJQm9ChAGSoYAwkIPOaJlfe1eSbwP_KDpagBPqaPikCjeVj3wLuS4wdIQ~~&file_name=2025_871+%2b+872_55-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_871 + 872_55-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyUMwveVi_NQhcY2t81XKtET5UgyAe_--B4Ypcfvyc-QNV592wfrt0BQxzM791T1Q8Z_tlPQ3CMacpevu60xsNg~~&file_name=2025_871+%2b+872_55-2025-TT-BTC.doc",
+      "path": "raw/congbao/45332/2025_871---872_55-2025-TT-BTC.doc",
+      "sha256": "dda1b20c567f4809fe44bc453852dbb5de8dbe73bceb4e0ff22e7254cb3633fe",
+      "bytes": 555520,
+      "content_type": "application/msword"
+    }
+  ]
+}

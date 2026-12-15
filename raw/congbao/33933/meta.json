@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33933",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2021-tt-btc-33933.htm",
+  "fetched_at": "2026-12-14T06:39:58.797522220Z",
+  "page_sha256": "78802ac67d9435482d3546ce7812e98a3de257cf441afe630d1fbe4216c77cc9",
+  "attrs": {
+    "Công báo": "653 + 654",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/06/2021",
+    "Ngày hiệu lực": "02/06/2021",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "41/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn về tổ chức, hoạt động, quản lý, sử dụng và kế toán, quyết toán, công khai tài chính Quỹ vắc-xin phòng Covid-19 Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/653-654-33930.htm",
+  "cong_bao_title": "Công báo số 653 + 654 ngày 2021-07-01",
+  "files": [
+    {
+      "name": "2021_653 + 654_41-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR24WnXNMYnzcvdazvna2e1JW30mxovpRJg21KW3rLbjLFMJDYsKzLYo83F1zfpUhcXRfqZSR92_CnMFFb6Qe6IQ~~&file_name=2021_653+%2b+654_41-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_653 + 654_41-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR24WnXNMYnzcvdazvna2e1KRdggu-iRTiDK5tm8M07Y_O3D5JHDRLFuQxn9NJpTZ-BbHPft93xnFacKRzZoW3Tw~~&file_name=2021_653+%2b+654_41-2021-TT-BTC.doc",
+      "path": "raw/congbao/33933/2021_653---654_41-2021-TT-BTC.doc",
+      "sha256": "a572190e47716ce313a31f7e920a918bb74fb57da193f1e9ea985d34f1ed9e30",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

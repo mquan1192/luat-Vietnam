@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42413",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2024-tt-btc-42413.htm",
+  "fetched_at": "2026-12-14T05:27:45.054119010Z",
+  "page_sha256": "b2c60ebe93b76e57ce98e936ca47cb69f9ac0bfe0b2b15c24537dd373b34fd4c",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/07/2024",
+    "Ngày hiệu lực": "01/09/2024",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "47/2024/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, miễn, quản lý và sử dụng phí khai thác, sử dụng thông tin dữ liệu đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-42412.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2024-08-07",
+  "files": [
+    {
+      "name": "2024_901 + 902_47-2024-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-4h8rjnUgUGvprA0mjU_bvrvd3GYOUV5KKotr1FavEYoMGmw0gQqFK2505Pt-ufk-wORtVfW2yB_Le_ldfZWQA~~&file_name=2024_901+%2b+902_47-2024-TT-BTC.pdf"
+    },
+    {
+      "name": "2024_901 + 902_47-2024-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-4h8rjnUgUGvprA0mjU_bqu7OaXP5YzKZyM6u3TBTBQ7oEMYKRAytC_QH40Dl4Af3mVah1sYPj-Vsbki4J7WCQ~~&file_name=2024_901+%2b+902_47-2024-TT-BTC.doc",
+      "path": "raw/congbao/42413/2024_901---902_47-2024-TT-BTC.doc",
+      "sha256": "f62a29d746951049d57bbb31441d4a5b720cb9dcc0faa40aeb2c577d634bd1d9",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

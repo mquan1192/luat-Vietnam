@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "15061",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2014-tt-bct-15061.htm",
+  "fetched_at": "2026-12-14T09:36:30.344349938Z",
+  "page_sha256": "496790f462a395e7595af9edec22b85ee09570f3bcbbd16cac023ba9cdd270c3",
+  "attrs": {
+    "Công báo": "1059+1060 , 1061+1062 , 1063+1064",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2014",
+    "Ngày hiệu lực": "02/01/2015",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "42/2014/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 21/2010/TT-BCT ngày 17 tháng 5 năm 2010 của Bộ trưởng Bộ Công Thương thực hiện Quy tắc xuất xứ trong Hiệp định thương mại hàng hóa ASEAN."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10591060-15059.htm",
+  "cong_bao_title": "Công báo số 1059+1060 ngày 2014-12-17",
+  "files": [
+    {
+      "name": "2014_1059+1060-42_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqbeOfqTuVbDT0m3VnDsnHjJFcHj89fUyo62CyLwVWIzffczcTiqlnicZA69wUiD3AbV6Ze09qUt4PpA7cehFfQ~~&file_name=2014_1059%2b1060-42_2014_TT-BCT.pdf",
+      "path": "raw/congbao/15061/2014_1059-1060-42_2014_TT-BCT.pdf",
+      "sha256": "e8b31316a2861f4e21fed12f9f9af144a8f59f4ee91b759eb348c1bdf8b0c669",
+      "bytes": 1860196,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_1061+1062-42_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqbeOfqTuVbDT0m3VnDsnHkMqogl5pIC3-K3ALRziSlaAfzrDX6jNo5ocYepm7dsLZwRssoMo4hwPwXjcj8excA~~&file_name=2014_1061%2b1062-42_2014_TT-BCT.pdf",
+      "path": "raw/congbao/15061/2014_1061-1062-42_2014_TT-BCT.pdf",
+      "sha256": "cf425c61f69148a0539a0b07e0bd063b059eb40cb65e7a37f57abea2f2ccb73c",
+      "bytes": 1646854,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_1063+1064-42_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqbeOfqTuVbDT0m3VnDsnHkzLEh-GAhm0ixmoCiIxUwnu6Kv9N3OlcVeKIq-8XvYCT_r1ZD6iTryts_OVEZoDrA~~&file_name=2014_1063%2b1064-42_2014_TT-BCT.pdf",
+      "path": "raw/congbao/15061/2014_1063-1064-42_2014_TT-BCT.pdf",
+      "sha256": "25b50ec5cb412ea7b96981b682e0cf3ffbc8f0ff3adfd6d7b064f93bc86a0245",
+      "bytes": 1922670,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46622",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2025-tt-bct-46622.htm",
+  "fetched_at": "2026-12-14T04:47:07.017963718Z",
+  "page_sha256": "d1c82ae52c085900f943913cc077010914f7b087596a52fbb81d9f69bf7190bb",
+  "attrs": {
+    "Công báo": "1629 + 1630",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "50/2025/TT-BCT",
+    "Trích yếu": "quy định lộ trình áp dụng tỷ lệ phối trộn nhiên liệu sinh học với nhiên liệu truyền thống tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1629-1630-46621.htm",
+  "cong_bao_title": "Công báo số 1629 + 1630 ngày 2025-11-28",
+  "files": [
+    {
+      "name": "2025_1629 + 1630_50-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgAhkHt8fhGRdDWEOm5rnopZrF73QrV4Q0ccjtx5vL6iX0KkRXoyoUV96RIoURbGGSFZi-yJkxX27LSAXIWE5Ow~~&file_name=2025_1629+%2b+1630_50-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_1629 + 1630_50-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgAhkHt8fhGRdDWEOm5rnoqOV-e22hrDjra3ZfXDh_6YxkK8rojkOrYFRctKv48pFVPv8DaYhGnxKN-FJSl7_nQ~~&file_name=2025_1629+%2b+1630_50-2025-TT-BCT.doc",
+      "path": "raw/congbao/46622/2025_1629---1630_50-2025-TT-BCT.doc",
+      "sha256": "7b77dc04c056d9e984bc7de031bced468cbec5aee76ac4e4b4cb51f7b7ce499e",
+      "bytes": 610816,
+      "content_type": "application/msword"
+    }
+  ]
+}

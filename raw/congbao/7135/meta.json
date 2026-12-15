@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7135",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2010-tt-bvhttdl-7135.htm",
+  "fetched_at": "2026-12-14T14:35:39.286071725Z",
+  "page_sha256": "854c88745480d361c1e9590865521da0d55f57229264112cd7b8806d4f93fd62",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "13/2010/TT-BVHTTDL",
+    "Trích yếu": "quy định trình tự, thủ tục đề nghị công nhận bảo vật quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-7128.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2011-01-20",
+  "files": [
+    {
+      "name": "2011_63 + 64-13_2010_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiCGRAinJzv1rTzCxkTuRkdS1gXCXoRq5Go63SXspIZuMvAjmmI9fK26ZSCHQ5AFf1yEyDStA5Il1e1rzLMQL3A~~&file_name=2011_63+%2b+64-13_2010_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/7135/2011_63---64-13_2010_TT-BVHTTDL.pdf",
+      "sha256": "03a6848a1b93193933fc3a38fc55de6ca8c2a84095e2a054d9726241bf1dfc61",
+      "bytes": 365248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

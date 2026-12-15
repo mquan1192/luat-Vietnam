@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20837",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-118-2016-tt-bqp-20837.htm",
+  "fetched_at": "2026-12-14T09:39:37.405303427Z",
+  "page_sha256": "50919d1d2480df415a446f3ffc09c688cac946a0fbd1659320218374ddc4e65c",
+  "attrs": {
+    "Công báo": "951 + 952",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "118/2016/TT-BQP",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn đối với thiết bị an định Hecxozen sử dụng trong Bộ Quốc phòng (QTKĐ 02:2016/BQP)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/951-952-20836.htm",
+  "cong_bao_title": "Công báo số 951 + 952 ngày 2016-09-20",
+  "files": [
+    {
+      "name": "118_2016_TT-BQP(15334).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH9i1rOref5lCWK3NFBRjKVPzL7DhXBysp2MY75PAeZEI2XzaMKRtHhkYQLUci0XA&file_name=118_2016_TT-BQP(15334).pdf",
+      "path": "raw/congbao/20837/118_2016_TT-BQP-15334-.pdf",
+      "sha256": "19b9352523b71fcc3b92d6f0e0d301122f309ad728739531431801d94f7340ce",
+      "bytes": 10892288,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

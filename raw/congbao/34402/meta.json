@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34402",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2021-tt-bxd-34402.htm",
+  "fetched_at": "2026-12-14T06:33:58.299274484Z",
+  "page_sha256": "af70a71707c2b5ada48eed6a63d04b5962f9fa29d1be89aeb4109ed0b4520a44",
+  "attrs": {
+    "Công báo": "827 + 828",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/09/2021",
+    "Ngày hiệu lực": "01/11/2021",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "14/2021/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định chi phí bảo trì công trình xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/827-828-34400.htm",
+  "cong_bao_title": "Công báo số 827 + 828 ngày 2021-09-25",
+  "files": [
+    {
+      "name": "2021_827 + 828_14-2021-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsMT5YIDXvBuTCiLJeJPwK2y9bgFrqj9cNqTSKfZyETUt_xzEwW4pSsW7k8jNnGDulU-etF416QYKvKFflHhEgA~~&file_name=2021_827+%2b+828_14-2021-TT-BXD.pdf"
+    },
+    {
+      "name": "2021_827 + 828_14-2021-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsMT5YIDXvBuTCiLJeJPwK_ZmuDsTWFsHPH_MAAsN62Or5V6cuVxV57Im6CztjJ8Nt4LeS82SLT8zTLwZxyl1hw~~&file_name=2021_827+%2b+828_14-2021-TT-BXD.doc",
+      "path": "raw/congbao/34402/2021_827---828_14-2021-TT-BXD.doc",
+      "sha256": "8dfb1ff16f270040947399b03e721b5ee636474c7fd4a091531cc219fc6ddd24",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

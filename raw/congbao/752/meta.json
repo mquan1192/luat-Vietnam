@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "752",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2012-tt-nhnn-752.htm",
+  "fetched_at": "2026-12-14T13:34:59.476897582Z",
+  "page_sha256": "c3a71d704b3bfaedde093e523c5792aafe171c35725901cba97cd4a4ae1c7012",
+  "attrs": {
+    "Công báo": "261 + 262",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2012",
+    "Ngày hiệu lực": "02/05/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "03/2012/TT-NHNN",
+    "Trích yếu": "quy định cho vay bằng ngoại tệ của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng vay là người cư trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/261-262-15237.htm",
+  "cong_bao_title": "Công báo số 261 + 262 ngày 2012-03-16",
+  "files": [
+    {
+      "name": "2012_261 + 262-03_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ34QlR3C5ixN2h-9ZfiumLkCQWWJEfpYlKAicCrfS9VIH2uexUN6zPNRJnnYRnj7&file_name=2012_261+%2b+262-03_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/752/2012_261---262-03_2012_TT-NHNN.pdf",
+      "sha256": "1ea2c232f6798a7589f8d520dc631dfb0762e2270875eb193777a9f92a8a18b2",
+      "bytes": 255279,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

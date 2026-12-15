@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25339",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-104-2017-tt-btc-25339.htm",
+  "fetched_at": "2026-12-14T08:32:00.769781496Z",
+  "page_sha256": "88f6da19b58c4e5be3fc18cf299678e6b150eb3fae48eee5576864a6d5cae167",
+  "attrs": {
+    "Công báo": "1067 + 1068",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2017",
+    "Ngày hiệu lực": "20/11/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "104/2017/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng kinh phí thực hiện chế độ đối với người đã hiến bộ phận cơ thể người, hiến xác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1067-1068-25337.htm",
+  "cong_bao_title": "Công báo số 1067 + 1068 ngày 2017-12-31",
+  "files": [
+    {
+      "name": "2017_1067 + 1068_104-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuP_QZDpfyTepmjqimfcczRpxoajpXjBuOEXv90YvdrrvyvMvzdeeQyk9wV3zY0vtfsq1mS4FeW0Z3Y0G0opxZg~~&file_name=2017_1067+%2b+1068_104-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_1067 + 1068_104-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuP_QZDpfyTepmjqimfcczXGxstU0fWppOgOGl6RhJ7ANtVZWXsgnU3d3Tj1uqnYK9ZOLDZu1wSxKkPVsbvs6pg~~&file_name=2017_1067+%2b+1068_104-2017-TT-BTC.doc",
+      "path": "raw/congbao/25339/2017_1067---1068_104-2017-TT-BTC.doc",
+      "sha256": "7f04fc7ae4e367f31590b9eb709ff33418e6bedf910c9f7b3b3f7bc5cda51039",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29198",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-bgtvt-29198.htm",
+  "fetched_at": "2026-12-14T07:30:56.580498122Z",
+  "page_sha256": "590a4acfb1d8f174b952d4a7636136b8444f4c20c12e886b435dd26ac1b1e8c0",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/06/2019",
+    "Ngày hiệu lực": "01/08/2019",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "22/2019/TT-BGTVT",
+    "Trích yếu": "quy định về đăng ký xe máy chuyên dùng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-29195.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2019-07-10",
+  "files": [
+    {
+      "name": "2019_547 + 548_22-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaj_k_eUs3BTvV97a52vcYVVqGliwRR9o_RWF8mpoMVzMwASkpZU-QMJhi6twkE9ZkBQfXA422-ZAEiF2vxUbIQ~~&file_name=2019_547+%2b+548_22-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_547 + 548_22-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaj_k_eUs3BTvV97a52vcYfzVX3XpYhFAp_V_LJAs7U5PVv5DJ0v1GXGjXvhVY3VCMsKdP7rl9QFD6QSOs-9K6Q~~&file_name=2019_547+%2b+548_22-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/29198/2019_547---548_22-2019-TT-BGTVT.doc",
+      "sha256": "b07eaabfca2003621d40fa5ff019054ecaf7abe57c00ed918686c6f376bb7c92",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

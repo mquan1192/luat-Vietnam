@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44496",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2025-tt-btnmt-44496.htm",
+  "fetched_at": "2026-12-14T05:05:19.656789630Z",
+  "page_sha256": "67a38f6a9f0dbff467cdf2526188cd3dc2326b9d5f0c3ba0a006ab4c784eee0b",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/02/2025",
+    "Ngày hiệu lực": "01/09/2025",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "05/2025/TT-BTNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về nước thải sinh hoạt và nước thải đô thị, khu dân cư tập trung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-44494.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2025-03-19",
+  "files": [
+    {
+      "name": "2025_559 + 560_05-2025-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR81o28Is87iq64GSOJhcv55E12cOHrVq5vdHifs_idVUQOG9N9GZsjQh-iVTdTTrgIR3xXeVa0kaVtJVD-sFcEw~~&file_name=2025_559+%2b+560_05-2025-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2025_559 + 560_05-2025-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR81o28Is87iq64GSOJhcv50NK2mWx4YMN-kMoy-zSOWzp-GvgWnu9pZacFaWpJwds8rLjkahiPH5JleQ_R-3qjg~~&file_name=2025_559+%2b+560_05-2025-TT-BTNMT.doc",
+      "path": "raw/congbao/44496/2025_559---560_05-2025-TT-BTNMT.doc",
+      "sha256": "d370100220e0ffb4c05194498fe1cb9284fe0281e40470ffd808c515cf6b68b0",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

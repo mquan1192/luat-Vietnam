@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23850",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2017-tt-bgddt-23850.htm",
+  "fetched_at": "2026-12-14T09:04:45.098107039Z",
+  "page_sha256": "e5c79efa082d21fe981c539ee0967ed3e4de7574e1f96d9355a24270cb4b2426",
+  "attrs": {
+    "Công báo": "393 + 394",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/04/2017",
+    "Ngày hiệu lực": "20/05/2017",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "09/2017/TT-BGDĐT",
+    "Trích yếu": "quy định điều kiện, trình tự, thủ tục mở ngành hoặc chuyên ngành đào tạo và đình chỉ tuyển sinh, thu hồi quyết định mở ngành hoặc chuyên ngành đào tạo trình độ thạc sĩ, trình độ tiến sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/393-394-23849.htm",
+  "cong_bao_title": "Công báo số 393 + 394 ngày 2017-06-01",
+  "files": [
+    {
+      "name": "2017_393 + 394_09-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhPJl0gnQdyJQYVGpwtpRNoQXhSS_HttsMFGixRGKHSvh8KhnXfi6_7USgR6miidS41z6hjNo3Ay5HZ5Nf-nmkw~~&file_name=2017_393+%2b+394_09-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_393 + 394_09-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhPJl0gnQdyJQYVGpwtpRNrbPm0vI8JkvATdjiLHVeq0cbB5fMCncvm0C92TVU7DpyU8nK3roop8mEoqlMBfGqQ~~&file_name=2017_393+%2b+394_09-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/23850/2017_393---394_09-2017-TT-BGDĐT.doc",
+      "sha256": "23a7e1aac5f1add4440029eb440ba68c8635272622b0fe37b5990199e7187162",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

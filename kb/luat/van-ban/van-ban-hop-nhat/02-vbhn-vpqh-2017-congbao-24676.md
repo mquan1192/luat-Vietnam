@@ -7,6 +7,8 @@ ngay_ban_hanh: 2017-06-28
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-24676.htm
 fetched_at: 2026-12-13T06:04:35.971467851+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 02/VBHN-VPQH: hợp nhất Luật Đấu thầu.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:04:35.971467851+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Đấu thầu. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

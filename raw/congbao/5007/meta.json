@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5007",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-170-2010-tt-btc-5007.htm",
+  "fetched_at": "2026-12-14T12:47:40.666577261Z",
+  "page_sha256": "af16fc3d7b5893c136d60d4432f18c851e8c6d6337f1086149f07ea665ce17bf",
+  "attrs": {
+    "Công báo": "686 + 687",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "170/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn mức thu, chế độ thu, nộp, quản lý và sử dụng phí tham quan di tích lịch sử Dinh Độc Lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/686-687-4995.htm",
+  "cong_bao_title": "Công báo số 686 + 687 ngày 2010-11-21",
+  "files": [
+    {
+      "name": "2010_686 + 687-170_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGd95UhuczZBUQ9awWlyjRQff82wEd3tlJd2JQhOk9-GVfk6IAdJoo_H8SgTAn0emWPopoz_DKktPxvC2vGZ_WA~~&file_name=2010_686+%2b+687-170_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5007/2010_686---687-170_2010_TT-BTC.pdf",
+      "sha256": "8d9964422a8a50f647e6b429e079e27387ed54b406cd8cbdab1c06a6a4e935a1",
+      "bytes": 282455,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

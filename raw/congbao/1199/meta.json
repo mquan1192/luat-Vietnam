@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1199",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-89-qd-ttg-1199.htm",
+  "fetched_at": "2026-12-14T12:36:50.354097771Z",
+  "page_sha256": "88a5cf0004c0939c15f44669c6dce035f94c639d9df99a16c880a9b332ebb666",
+  "attrs": {
+    "Công báo": "49 + 50",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "09/01/2013",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "89/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án \"Xây dựng xã hội học tập giai đoạn 2012 - 2020\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-1195.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2013-01-25",
+  "files": [
+    {
+      "name": "2013_49 + 50-89_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAUVeZtoYaxWwKuneGCzRR97-StKVWjygrY2oS7ggq6syj8rvQeMJ6KuoXuSPqr6q&file_name=2013_49+%2b+50-89_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1199/2013_49---50-89_QĐ-TTg.pdf",
+      "sha256": "ed1766b336dab6ee65462acd194e62d9ab74283ab636fc71aff87e1739b1cf86",
+      "bytes": 406688,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

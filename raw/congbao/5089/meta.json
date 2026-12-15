@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "5089",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2010-tt-bnnptnt-5089.htm",
+  "fetched_at": "2026-12-14T14:38:34.729183187Z",
+  "page_sha256": "3d19b4e8b2cd3faf78beecf8720a7d6c8897d00d8bf28cc279615194bf4b77b8",
+  "attrs": {
+    "Công báo": "690 + 691 , 692 + 693",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2010",
+    "Ngày hiệu lực": "20/12/2010",
+    "Người ký": "DIỆP KỈNH TẦN",
+    "Số, ký hiệu": "65/2010/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung giống cây trồng, phân bón được phép sản xuất, kinh doanh, sử dụng và Danh mục thuốc thú y, vắc xin, chế phẩm sinh học, vi sinh vật, hóa chất dùng trong thú y được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/690-691-5080.htm",
+  "cong_bao_title": "Công báo số 690 + 691 ngày 2010-11-24",
+  "files": [
+    {
+      "name": "2010_690 + 691-65_2010_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlmQK9hs3TMYWu6kCZoo3CubAmmNFrWjNwTlhQ72zXsrbPRNT91zUxzBaoclOrvLEcsgwvApJJ1m1VvrwpguvqA~~&file_name=2010_690+%2b+691-65_2010_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5089/2010_690---691-65_2010_TT-BNNPTNT.pdf",
+      "sha256": "afb45d969977fa4385a11ff36809065c834d216f86302beb7dbd8b684ed1b5ce",
+      "bytes": 2019805,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_692 + 693-65_2010_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhC1vOleUgEgwHcPA246x04FmwGaqOefA1bmwG_3sko0iB99ZMvQfvkeYVNt_PJLVqQbCkQVbgXxR7SnZbEytvA~~&file_name=2010_692+%2b+693-65_2010_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5089/2010_692---693-65_2010_TT-BNNPTNT.pdf",
+      "sha256": "b7e84a08825f8662bf274dddc6efc1972cb25d4cf5b204c58d4f3d70dd63cc5d",
+      "bytes": 1135425,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

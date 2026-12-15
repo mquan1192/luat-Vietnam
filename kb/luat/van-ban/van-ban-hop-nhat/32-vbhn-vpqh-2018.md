@@ -7,6 +7,8 @@ ngay_ban_hanh: 2018-12-10
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-32-vbhn-vpqh-28161.htm
 fetched_at: 2026-12-13T06:02:42.522820969+00:00
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 32/VBHN-VPQH: hợp nhất Luật Đa dạng sinh học.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:02:42.522820969+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Đa dạng sinh học. |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

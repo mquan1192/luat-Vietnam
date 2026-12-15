@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10196",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-btttt-10196.htm",
+  "fetched_at": "2026-12-14T14:31:16.306251120Z",
+  "page_sha256": "f781091a8716d451a749852705345cf1de7bdd82f3bff8ae3c5b1bdf95fb0f01",
+  "attrs": {
+    "Công báo": "289 + 290",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2011",
+    "Ngày hiệu lực": "15/05/2011",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "08/2011/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 37/2009/TT-BTTTT ngày 14 tháng 12 năm 2009 của Bộ trưởng Bộ Thông tin và Truyền thông Quy định về hồ sơ và thủ tục liên quan đến cấp phép, đăng ký, công nhận các tổ chức cung cấp dịch vụ chứng thực chữ ký số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/289-290-10178.htm",
+  "cong_bao_title": "Công báo số 289 + 290 ngày 2011-05-18",
+  "files": [
+    {
+      "name": "2011_289 + 290-08_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxmTAQjk9kqQHS29cdthEJXu4J75hRK1Ul-tYN0xcnIOVeF1ElOx-IwqzW9gAaVvQNjbqj46bZonRrZVovDI_cg~~&file_name=2011_289+%2b+290-08_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/10196/2011_289---290-08_2011_TT-BTTTT.pdf",
+      "sha256": "aded0c8d1c35dc89d2bd3efcf7a94e03b3ff1790511b68076f723ee2a61fa37c",
+      "bytes": 375066,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

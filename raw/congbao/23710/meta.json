@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23710",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-99-2017-tt-bqp-23710.htm",
+  "fetched_at": "2026-12-14T09:03:05.387507055Z",
+  "page_sha256": "880fa75bb6a8e7e1878e10652ee707cb08c4b972110fac1623db152379fb8798",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/04/2017",
+    "Ngày hiệu lực": "15/06/2017",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "99/2017/TT-BQP",
+    "Trích yếu": "hướng dẫn một số nội dung về công tác giám sát và đánh giá đầu tư trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-23708.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2017-05-24",
+  "files": [
+    {
+      "name": "2017_367 + 368_99-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4wkYLeNh9di75n1vTZ2wJMLNQ1aRhuQJZHlo8M9ziSgCls_4bMX9T4PEVTLWy_Ip7oIDKxWq61y_np2ngQsrbw~~&file_name=2017_367+%2b+368_99-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_367 + 368_99-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4wkYLeNh9di75n1vTZ2wJNycVgYhaC7Y9nsMeDzhHTla1i4U8xz-JGxX2hIN8Xc8B6BrtfDnSKmZCB1s1C_aPg~~&file_name=2017_367+%2b+368_99-2017-TT-BQP.doc",
+      "path": "raw/congbao/23710/2017_367---368_99-2017-TT-BQP.doc",
+      "sha256": "cfb977129f3f0857624b541fbb8b889a03d7b55ae32ce9ce3d7229388e31c216",
+      "bytes": 53936128,
+      "content_type": "application/msword"
+    }
+  ]
+}

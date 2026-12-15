@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31499",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2020-tt-btttt-31499.htm",
+  "fetched_at": "2026-12-14T07:06:23.055240081Z",
+  "page_sha256": "16c8e89014e8ab179978b66b7c030e2b64a08c1d66e93c440b0598a37e0df00a",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2020",
+    "Ngày hiệu lực": "14/07/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "12/2020/TT-BTTTT",
+    "Trích yếu": "hướng dẫn xác định chi phí thuê dịch vụ công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước theo phương pháp tính chi phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-31498.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2020-06-22",
+  "files": [
+    {
+      "name": "2020_649 + 650_12-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6BPF88TMwx8plvIxElFUImJdd4PXvoJuxjINg1M5G22n2Nk_7DJ8NzpcKY6dMtI2NsJZKB184VHGVdnGv0V6lA~~&file_name=2020_649+%2b+650_12-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_649 + 650_12-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6BPF88TMwx8plvIxElFUIiMRodiqrDhhgIoVEKXpZMgfai5cveA21SNDHKC-2k7ZK1efzJXEB5BVcEGkgXYLEw~~&file_name=2020_649+%2b+650_12-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31499/2020_649---650_12-2020-TT-BTTTT.doc",
+      "sha256": "7ccb1ea87dd1e63f96385ae11bdd8f14ad56783695a966cfbef9f2059c9c038f",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

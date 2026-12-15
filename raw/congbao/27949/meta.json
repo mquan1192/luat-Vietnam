@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27949",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-118-2018-tt-btc-27949.htm",
+  "fetched_at": "2026-12-14T07:44:43.222695371Z",
+  "page_sha256": "9d27bd4de798d4ce489beb381cb6447010fd82725f888705021647979347b70f",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2018",
+    "Ngày hiệu lực": "15/01/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "118/2018/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý, sử dụng phí thẩm định xác nhận nguồn gốc nguyên liệu thủy sản; lệ phí cấp giấy phép khai thác, hoạt động thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-27945.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2019-01-04",
+  "files": [
+    {
+      "name": "2019_13 + 14_118-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREmju4m6FWfiaQ4aaQ4oJUxE8fUTO20s4YmfasVUtHJebYOGNRw77Fg4aCWTzuVBgUxVHf5pItR1IT9tUYnZ1Zg~~&file_name=2019_13+%2b+14_118-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_13 + 14_118-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREmju4m6FWfiaQ4aaQ4oJU7rdhxvmUAA3lY4rUFY9eg3H171Iv0LXZDSoxH5D0bhHdPuY4uSf5I1byQamXBVJtw~~&file_name=2019_13+%2b+14_118-2018-TT-BTC.doc",
+      "path": "raw/congbao/27949/2019_13---14_118-2018-TT-BTC.doc",
+      "sha256": "68474ad73468ba309bfbdbf241315d11121ec2cdd921864914835830915945b9",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

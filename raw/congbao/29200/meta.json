@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29200",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2019-tt-nhnn-29200.htm",
+  "fetched_at": "2026-12-14T07:30:00.041356372Z",
+  "page_sha256": "b9a73583448f5871feb7e25abf748f9be4e0c5c4a3e491fbad82ea1059b2124b",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/07/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "07/2019/TT-NHNN",
+    "Trích yếu": "quy định các giới hạn, tỷ lệ bảo đảm an toàn trong hoạt động của Ngân hàng Phát triển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-29195.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2019-07-10",
+  "files": [
+    {
+      "name": "2019_547 + 548_07-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWOVBOMOLx0Uqh_gVloRqNKtSgj1CfBbXz6Hz67tm-BFja5mYCHaMkbFWlANBK7wIYvLPfwK0mVGBtBfncmnjqg~~&file_name=2019_547+%2b+548_07-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_547 + 548_07-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWOVBOMOLx0Uqh_gVloRqNIzcI6iuZ7kyH29IkFkVh-COuhh9heGrkoUNYkb8B5Y-Y5G4At-Xm3p1i9GNHtG6GA~~&file_name=2019_547+%2b+548_07-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29200/2019_547---548_07-2019-TT-NHNN.doc",
+      "sha256": "9fcd17a52ab28b5831b6e084b8926de39c331d31cc295105170298dfe35d2b8e",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

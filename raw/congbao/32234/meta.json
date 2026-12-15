@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32234",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2020-tt-bqp-32234.htm",
+  "fetched_at": "2026-12-14T06:58:39.058559105Z",
+  "page_sha256": "564d42fb939c7a26fa9f34e9bf6351a1f0dd4435cbfcfdca7dd4434ca996e333",
+  "attrs": {
+    "Công báo": "967 + 968",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2020",
+    "Ngày hiệu lực": "22/11/2020",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "121/2020/TT-BQP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật về quân sự, quốc phòng do Bộ trưởng Bộ Quốc phòng ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/967-968-32231.htm",
+  "cong_bao_title": "Công báo số 967 + 968 ngày 2020-10-21",
+  "files": [
+    {
+      "name": "2020_967 + 968_121-2020-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTsU00u0IBahJol4imscgDTmqsgmURikbjwhx3le4rH4wTncTZyLqY0T029GfjRcAtYd5WN5jgN4p-6kbDKS-wA~~&file_name=2020_967+%2b+968_121-2020-TT-BQP.pdf"
+    },
+    {
+      "name": "2020_967 + 968_121-2020-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTsU00u0IBahJol4imscgDcwNP7LcYZLrPr3Ux4h2YLLFSEnbQIsfliFWCRidF29yC2TYq_exPZyC-5HIFewrSw~~&file_name=2020_967+%2b+968_121-2020-TT-BQP.doc",
+      "path": "raw/congbao/32234/2020_967---968_121-2020-TT-BQP.doc",
+      "sha256": "3b525f451c3f11f53e3222550c5c06d1e4136a6cc2ebf23e6bb1626e559139aa",
+      "bytes": 2129920,
+      "content_type": "application/msword"
+    }
+  ]
+}

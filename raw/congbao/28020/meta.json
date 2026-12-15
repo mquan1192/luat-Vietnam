@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28020",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2018-tt-bldtbxh-28020.htm",
+  "fetched_at": "2026-12-14T07:49:54.132551944Z",
+  "page_sha256": "71d65c2769d1f306536e90f414b2494799e377b940e31052794f57619c55c32d",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2018",
+    "Ngày hiệu lực": "18/12/2018",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "18/2018/TT-BLĐTBXH",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư liên quan đến thủ tục hành chính thuộc phạm vi chức năng quản lý nhà nước của Bộ Lao động - Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-28019.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2019-01-15",
+  "files": [
+    {
+      "name": "2019_53 + 54_18-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmwQ3SUld-1c2mZ3Iuv30ToRy2wWm8eTj2_Pge59ZBA836SBVbIIIxQVlgQYXVzvmw9hFdKfWBpLrPkYjMOTAhQ~~&file_name=2019_53+%2b+54_18-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_53 + 54_18-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmwQ3SUld-1c2mZ3Iuv30TuYyLqmWCGsEt0GIo8yFPeW7n4kZegU6eGS0P8VG34LzsN3wddJJv3geEkyEuthGag~~&file_name=2019_53+%2b+54_18-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/28020/2019_53---54_18-2018-TT-BLĐTBXH.doc",
+      "sha256": "23b5413182413f2b680630a504f955d539af29f8c6810d2e4be33aad45684f6e",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

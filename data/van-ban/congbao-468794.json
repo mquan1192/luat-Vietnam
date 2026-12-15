@@ -1664,5 +1664,21 @@
         "|  | …., ngày…tháng…….năm…. LÃNH ĐẠO TỔ CHỨC (Ký tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "154/2018/NĐ-CP",
+      "id": "congbao-27627"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "68/2006/QH11",
+      "id": "vanban-30035"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

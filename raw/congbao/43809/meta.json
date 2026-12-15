@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "43809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2025-tt-bkhdt-43809.htm",
+  "fetched_at": "2026-12-14T05:10:10.749254091Z",
+  "page_sha256": "2a279150bf062bfd0264e6323a8919de891bd337640606de56de1bba96d35e6e",
+  "attrs": {
+    "Công báo": "135 + 136 , 137 + 138",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/01/2025",
+    "Ngày hiệu lực": "10/03/2025",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "02/2025/TT-BKHĐT",
+    "Trích yếu": "quy định Bộ chỉ tiêu thống kê phát triển bền vững của Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-43807.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2025-01-21",
+  "files": [
+    {
+      "name": "2025_135 + 136_02-2025-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKOWwkk1im__f0PKv2jW8T31Wo3XRsWBbw2A-3rOtLVcR88cOMzxdSFO3He64DnpmwI4Zz40AH5KSI-qV5KlYvQ~~&file_name=2025_135+%2b+136_02-2025-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2025_135 + 136_02-2025-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKOWwkk1im__f0PKv2jW8T1bJo-mRxrgD3ec0ewXbC_hleOx9HVUdq8fmpSCHC91H6g2LaYf09c9gVPvoFOWBvQ~~&file_name=2025_135+%2b+136_02-2025-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/43809/2025_135---136_02-2025-TT-BKHĐT.doc",
+      "sha256": "58da51d1b2dbc787793af0c4a6f489cb6caef4d59b93d41afbde49841799f1d7",
+      "bytes": 1294336,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_137 + 138_02-2025-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKOWwkk1im__f0PKv2jW8T46x9904ze-XXTmLImeD7U8qvPVQ7scMYIhd-PgCIJtSMEVOYb0VhLXcazCag1tc4g~~&file_name=2025_137+%2b+138_02-2025-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2025_137 + 138_02-2025-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKOWwkk1im__f0PKv2jW8T7Q3vOtFhTE_ASotjtVDqWBFykQLO72NpMwaulTXPpO8Rsyjmx7KY5zH98d0SIOUEg~~&file_name=2025_137+%2b+138_02-2025-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/43809/2025_137---138_02-2025-TT-BKHĐT.doc",
+      "sha256": "dca8c92edff4ea9e3b89d020eac4b8f0b6430450548907f3862a2b6462e1275e",
+      "bytes": 1196032,
+      "content_type": "application/msword"
+    }
+  ]
+}

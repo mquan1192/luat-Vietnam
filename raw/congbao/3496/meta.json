@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3496",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2010-tt-bkhcn-3496.htm",
+  "fetched_at": "2026-12-14T14:41:58.999910033Z",
+  "page_sha256": "4768e207ef9db2fc6826ac95921481f3564c9a7aeddbbc58e614dbaf2f742064",
+  "attrs": {
+    "Công báo": "591+ 592",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2010",
+    "Ngày hiệu lực": "10/10/2010",
+    "Người ký": "HOÀNG VĂN PHONG",
+    "Số, ký hiệu": "14/2010/TT-BKHCN",
+    "Trích yếu": "quy định chi tiết tiêu chuẩn, quy trình và thủ tục xét tặng Giải thưởng Hồ Chí Minh, Giải thưởng Nhà nước về khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-3490.htm",
+  "cong_bao_title": "Công báo số 591+ 592 ngày 2010-10-15",
+  "files": [
+    {
+      "name": "2010_591+ 592-14_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl_hkRMPEtHyIod4RRDd9D0UV4MASf4_yXhjiyDfaOwGFr1Y2o1M5ESvIt2JvyQ83Hi4idraFLLz7LKtmFa58rA~~&file_name=2010_591%2b+592-14_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/3496/2010_591--592-14_2010_TT-BKHCN.pdf",
+      "sha256": "8a350a59d715668c5c380237c00450a50246498db65fc33e108b98863d1a7293",
+      "bytes": 691939,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

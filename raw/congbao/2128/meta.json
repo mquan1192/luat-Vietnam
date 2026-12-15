@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2128",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-bkhcn-2128.htm",
+  "fetched_at": "2026-12-14T13:33:22.463056284Z",
+  "page_sha256": "e89ac057c5522e8ef3fcf4d1c88f626e01e175b598293f8f8dc85344aaa80c17",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2013",
+    "Ngày hiệu lực": "04/04/2013",
+    "Người ký": "NGHIÊM VŨ KHẢI",
+    "Số, ký hiệu": "02/2013/TT-BKHCN",
+    "Trích yếu": "quy định đánh giá nghiệm thu dự án thuộc Chương trình Hỗ trợ ứng dụng và chuyển giao tiến bộ khoa học và công nghệ phục vụ phát triển kinh tế - xã hội nông thôn và miền núi giai đoạn 2011 -2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-2123.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2013-02-17",
+  "files": [
+    {
+      "name": "2013_109 + 110-02_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXnCvFdCx90Wj3w9zSQaIUxgMrNVpyENfs7Ltb8HrKOVSCPK9y2UHiZXoSMCMmkp9&file_name=2013_109+%2b+110-02_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/2128/2013_109---110-02_2013_TT-BKHCN.pdf",
+      "sha256": "ec32b73689222e4709f224e248369819e47cd7bf791a8c56405fac3c711c5966",
+      "bytes": 411313,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

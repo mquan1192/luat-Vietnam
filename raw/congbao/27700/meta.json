@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27700",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2018-tt-bgtvt-27700.htm",
+  "fetched_at": "2026-12-14T07:46:30.037868239Z",
+  "page_sha256": "ce99402578c40bb36af822077a74321a784df35fe36dec097037ecf169ba25c6",
+  "attrs": {
+    "Công báo": "1083 + 1084",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2018",
+    "Ngày hiệu lực": "15/01/2019",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "55/2018/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước các cảng biển thuộc địa phận tỉnh Bình Định, tỉnh Phú Yên và khu vực quản lý của Cảng vụ Hàng hải Quy Nhơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1083-1084-27698.htm",
+  "cong_bao_title": "Công báo số 1083 + 1084 ngày 2018-12-06",
+  "files": [
+    {
+      "name": "2018_1083 + 1084_55-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpvfj41K5lHefR8gVqt4Yxok9cdYxaSyDOFzz0aZ8k3uT5bcESCg78sqX8m_l3RCyVSxnPIcLGkxQbYD4v7mskw~~&file_name=2018_1083+%2b+1084_55-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_1083 + 1084_55-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpvfj41K5lHefR8gVqt4YxmceHbznkPvZmM9LUMY2GcwWNFmiJMRvmPn9nGPWvotUu-a04Kpy8BUs4PTbsVGjPA~~&file_name=2018_1083+%2b+1084_55-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/27700/2018_1083---1084_55-2018-TT-BGTVT.doc",
+      "sha256": "2987e4bb5489c6fa971ee5266b159b4e4d32f4ddcdfd3b1f43c46f75767e7759",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

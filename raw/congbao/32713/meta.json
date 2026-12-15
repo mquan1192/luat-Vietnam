@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32713",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2020-tt-bnv-32713.htm",
+  "fetched_at": "2026-12-14T06:54:07.389784960Z",
+  "page_sha256": "7e9f0ec0efcffce9d1972f483895af4549d7c34acf3e93d6f7af6f6615248f01",
+  "attrs": {
+    "Công báo": "1193 + 1194",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2020",
+    "Ngày hiệu lực": "20/01/2021",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "06/2020/TT-BNV",
+    "Trích yếu": "ban hành Quy chế tổ chức thi tuyển, xét tuyển công chức, viên chức, thi nâng ngạch công chức, thi hoặc xét thăng hạng chức danh nghề nghiệp viên chức; Nội quy thi tuyển, xét tuyển công chức, viên chức, thi nâng ngạch công chức, thi hoặc xét thăng hạng chức danh nghề nghiệp viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1193-1194-32712.htm",
+  "cong_bao_title": "Công báo số 1193 + 1194 ngày 2020-12-26",
+  "files": [
+    {
+      "name": "2020_1193 + 1194_06-2020-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRENCo7_FweUs6EgDsSY22viQYm1LeK7un4XPrMCaUk1-aLgQl6Gro9edB1lRKpRmkJGkTMcbwzViByOwlBYydCA~~&file_name=2020_1193+%2b+1194_06-2020-TT-BNV.pdf"
+    },
+    {
+      "name": "2020_1193 + 1194_06-2020-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRENCo7_FweUs6EgDsSY22vnmtLpYnKNuJ5uzlj9mAAeNnkRbDS9C9zldJJOw33CRqzqvW4Q7ZNL1h-tJCUeFMIg~~&file_name=2020_1193+%2b+1194_06-2020-TT-BNV.doc",
+      "path": "raw/congbao/32713/2020_1193---1194_06-2020-TT-BNV.doc",
+      "sha256": "0f8b941edb821d38c7a5b3d95aec734dbe5128763c162c5e3859ba419697a7e4",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

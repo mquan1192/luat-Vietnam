@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7012",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2010-tt-bxd-7012.htm",
+  "fetched_at": "2026-12-14T14:36:32.677039112Z",
+  "page_sha256": "9cd54923ce5854e32ec3bab675ea117c281e586745172f2a95f077f6eb43eaa9",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2010",
+    "Ngày hiệu lực": "06/02/2011",
+    "Người ký": "CAO LẠI QUANG",
+    "Số, ký hiệu": "24/2010/TT-BXD",
+    "Trích yếu": "hướng dẫn việc tổ chức triển khai đầu tư xây dựng Khu xử lý chất thải rắn vùng liên tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-6998.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2011-01-18",
+  "files": [
+    {
+      "name": "2011_59 + 60-24_2010_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV1-Tq9awHxicY3cp71Dq6IGmpGGt05w6mp2UqGLKL6Uxwh5fhFccr6J8wtCnaWl8&file_name=2011_59+%2b+60-24_2010_TT-BXD.pdf",
+      "path": "raw/congbao/7012/2011_59---60-24_2010_TT-BXD.pdf",
+      "sha256": "1ba4c838f207e3fab75d13e7e09c0d6e4e8afa53d7deb2c77c0802adf2896427",
+      "bytes": 280192,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

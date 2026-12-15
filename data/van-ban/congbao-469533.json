@@ -290,5 +290,16 @@
         "Trần Thanh Mẫn"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2022/QH15",
+      "id": "congbao-37498"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

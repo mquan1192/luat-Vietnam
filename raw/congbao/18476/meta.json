@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18476",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2015-tt-nhnn-18476.htm",
+  "fetched_at": "2026-12-14T11:45:27.876447423Z",
+  "page_sha256": "93520d76afa84177d0a3e2df36f139852a9c3aece49eee5cb547cd97e4744c05",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/12/2015",
+    "Ngày hiệu lực": "10/12/2015",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "26/2015/TT-NHNN",
+    "Trích yếu": "hướng dẫn trình tự, thủ tục thế chấp và giải chấp tài sản là dự án đầu tư xây dựng nhà ở, nhà ở hình thành trong tương lai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-18473.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2016-01-01",
+  "files": [
+    {
+      "name": "26_2015_TT-NHNN(13111).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRohvUr9IftY-9AXHgUvukpxMKTKuQPHUuBl_lWBLbFdVaaJHOiyHS2xX23baAcraP&file_name=26_2015_TT-NHNN(13111).pdf",
+      "path": "raw/congbao/18476/26_2015_TT-NHNN-13111-.pdf",
+      "sha256": "084263d5e21a23419a781c7f3304e1839c3d68b5a3992ceb78ea2a252bd71197",
+      "bytes": 330155,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

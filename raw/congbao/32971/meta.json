@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32971",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-145-2020-tt-bca-32971.htm",
+  "fetched_at": "2026-12-14T06:51:18.677761421Z",
+  "page_sha256": "6e94925cb422ee3b8fbdadfe9fb00df23171daf15b2765f84fdf103fc331e7a6",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "145/2020/TT-BCA",
+    "Trích yếu": "quy định thẩm quyền, trình tự, thủ tục, biện pháp bảo vệ tính mạng, sức khỏe, tài sản, danh dự, nhân phẩm của người tố cáo về hành vi tham nhũng, lãng phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-32970.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2021-01-22",
+  "files": [
+    {
+      "name": "2021_107 + 108_145-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjFxVQUHpmxXVZS_UHUK1EoUHLMpHLax7nDZ7EO11l2p7c_BZOyLbMHNtmYmh8aPWsp3BrSgnFsFk_9qk6DlU9A~~&file_name=2021_107+%2b+108_145-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_107 + 108_145-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjFxVQUHpmxXVZS_UHUK1Eqn-os9vQxOE_t0yMsEr_fYWNjSs5NLzqlmh-SJ5H7MRIW9cnInoFP8Z6_jtX8RGJA~~&file_name=2021_107+%2b+108_145-2020-TT-BCA.doc",
+      "path": "raw/congbao/32971/2021_107---108_145-2020-TT-BCA.doc",
+      "sha256": "b3e224eefff0829d73d87b4b0848faf309b11f933bc245af85b12c03e36c0196",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

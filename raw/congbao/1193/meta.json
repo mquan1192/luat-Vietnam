@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "1193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2011-tt-bnnptnt-1193.htm",
+  "fetched_at": "2026-12-14T13:14:16.519113613Z",
+  "page_sha256": "48d2b5bc699ea7529c5bdf682c45743f14c33074f60f5c25615fd3f935346e20",
+  "attrs": {
+    "Công báo": "489 + 490 , 491 + 492 , 493 + 494",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/08/2011",
+    "Ngày hiệu lực": "17/09/2011",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "55/2011/TT-BNNPTNT",
+    "Trích yếu": "kiểm tra, chứng nhận chất lượng, an toàn thực phẩm thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-12206.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2011-09-05",
+  "files": [
+    {
+      "name": "2011_489 + 490-55_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5vdteGyJTdUJJE0ZPBecFV1ZUQsJSN7SQvlbFCQipg5i6q2opbLH2SgICwzVgwIOU81zi4i9bBuZtQGEYTWhlg~~&file_name=2011_489+%2b+490-55_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1193/2011_489---490-55_2011_TT-BNNPTNT.pdf",
+      "sha256": "e50182f61607afa779a54edcb5ea13ead67e1fe3658d46c6669201517e185c6a",
+      "bytes": 2111243,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_491 + 492-55_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5835TRqVqWSRdBJYvnH4vbbNkUJ2a4ETr2RHlP2FyN_KitLu6y2LmtX_7Hgz91hJ0vGsC1xykBsvD9urlHD-Vw~~&file_name=2011_491+%2b+492-55_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1193/2011_491---492-55_2011_TT-BNNPTNT.pdf",
+      "sha256": "34bcb47a61146c98ae4b733db837b335a37428334e72f2ed52c91a0839a777fd",
+      "bytes": 1836559,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_493 + 494-55_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpEXdTa08DHgXeOhRUeA3TC8GvzSnVIgUwpKbTetAPg863r1zaHKVGwSray64dMEAnowe1KsfXJmo8TM_QmAWeA~~&file_name=2011_493+%2b+494-55_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1193/2011_493---494-55_2011_TT-BNNPTNT.pdf",
+      "sha256": "72ecdbd53da1bb347ff256cd4dbba9b373fb40b66db3c5acdc1ec33e46d95761",
+      "bytes": 1726729,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

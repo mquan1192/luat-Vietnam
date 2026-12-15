@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1925",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2010-tt-bldtbxh-1925.htm",
+  "fetched_at": "2026-12-14T14:43:00.747896693Z",
+  "page_sha256": "24a399f50d559d76c5bb479e721040e7dc4cca724523a0bac7efa9ea50ba39d2",
+  "attrs": {
+    "Công báo": "499 + 500",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/08/2010",
+    "Ngày hiệu lực": "20/09/2010",
+    "Người ký": "NGUYỄN TRỌNG ĐÀM",
+    "Số, ký hiệu": "21/2010/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Quy chế quản lý, tư vấn, dạy nghề và giải quyết việc làm cho người sau cai nghiện ma túy tại Trung tâm Quản lý sau cai nghiện và Trung tâm Chữa bệnh - Giáo dục - Lao động xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-1921.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2010-08-21",
+  "files": [
+    {
+      "name": "2010_499 + 500-21_2010_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaI8jMFvOPUuv-ohup6hm-MxdgwPmNHGSPP_g7tOUSvH2lNJr2hBX333wdjZ49JxYzfCLhilhWwzEdfL2VYXfLg~~&file_name=2010_499+%2b+500-21_2010_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/1925/2010_499---500-21_2010_TT-BLĐTBXH.pdf",
+      "sha256": "f0f5e0f84346526b2223b827fa4e8529ac226094fbb902a7bd41ae283cd57e29",
+      "bytes": 538838,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

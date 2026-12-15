@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27748",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2018-tt-nhnn-27748.htm",
+  "fetched_at": "2026-12-14T07:44:32.512447181Z",
+  "page_sha256": "a04818b2a100d0aa1105b8a738d68bb258483664a883e14fe1162844da83981a",
+  "attrs": {
+    "Công báo": "1107 + 1108",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2018",
+    "Ngày hiệu lực": "18/01/2019",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "29/2018/TT-NHNN",
+    "Trích yếu": "hướng dẫn việc xác nhận, quản lý tiền ký quỹ của doanh nghiệp bán hàng đa cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1107-1108-27746.htm",
+  "cong_bao_title": "Công báo số 1107 + 1108 ngày 2018-12-14",
+  "files": [
+    {
+      "name": "2018_1107 + 1108_29-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoZb7YUsRlVK56U8Cq7jZgZmdlx17nQKIPicQuzlNkmErC_wuZQ7CgGfbrWQOWMlve5Rs_R6NBhTfhMPXPbA3qQ~~&file_name=2018_1107+%2b+1108_29-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_1107 + 1108_29-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoZb7YUsRlVK56U8Cq7jZgcF3aLeVru3sZe4hXT-huhbtkaNfyRMLPFDqF8RyMlbSFLZPfKqnvYzPGilOd7JuMg~~&file_name=2018_1107+%2b+1108_29-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27748/2018_1107---1108_29-2018-TT-NHNN.doc",
+      "sha256": "979ecd4d1f602df6878442f413e94775bf884cc8415913ded798e49e2be5f53b",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

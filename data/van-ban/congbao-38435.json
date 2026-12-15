@@ -252,5 +252,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "129/2021/NĐ-CP",
+      "id": "congbao-36432"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "38/2021/NĐ-CP",
+      "id": "congbao-33559"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

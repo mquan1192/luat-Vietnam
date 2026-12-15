@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "37763",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2022-tt-bkhdt-37763.htm",
+  "fetched_at": "2026-12-14T06:08:04.336576017Z",
+  "page_sha256": "d169723acaae44dee98c7fdc16c81b340b5067c5c07ceec92b8ee6194db476be",
+  "attrs": {
+    "Công báo": "719 + 720 , 721 + 722",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/08/2022",
+    "Ngày hiệu lực": "01/10/2022",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "19/2022/TT-BKHĐT",
+    "Trích yếu": "quy định chế độ báo cáo thống kê ngành Kế hoạch, Đầu tư và Thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-37765.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2022-09-12",
+  "files": [
+    {
+      "name": "2022_719 + 720_19-2022-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6cvLtVoLdD5cAYj_MOALWttS4F3CaOm4z82SC1Rnp1D0HVL_gNjicu0budYNSVIU8qyHIDN58g7Y65qMKFPYLQ~~&file_name=2022_719+%2b+720_19-2022-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/37763/2022_719---720_19-2022-TT-BKHĐT.doc",
+      "sha256": "44ef2a57153a6e4762863cafd33fc021905106309ca04118acc567ef449e4a63",
+      "bytes": 2883584,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_719 + 720_19-2022-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6cvLtVoLdD5cAYj_MOALWj8D4SlG0SsfFSVx4NJ_8HAN7tIpkF7ssmq07Vca6XU8ml9rE3VWDfuB6l1bUTdUxQ~~&file_name=2022_719+%2b+720_19-2022-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2022_721 + 722_19-2022-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6cvLtVoLdD5cAYj_MOALWmKYca3XGFth0vr3bEoK-5_ZjLFlYEA-fPTgd2zli7lBuOy2qnI84w6YJyHdI4EhcA~~&file_name=2022_721+%2b+722_19-2022-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2022_721 + 722_19-2022-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6cvLtVoLdD5cAYj_MOALWpKVy2l6x4UNShQHlgdNDeVUld9Z27B71EDh8AskOSx9gVi9R5P-M7pIwJ1pLC34lQ~~&file_name=2022_721+%2b+722_19-2022-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/37763/2022_721---722_19-2022-TT-BKHĐT.doc",
+      "sha256": "5022e9420b4e61ce90d211a882721bbc4a532fbaa7f76208c00b7c37d0db348f",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

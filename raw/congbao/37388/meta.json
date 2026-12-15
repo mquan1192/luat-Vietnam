@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37388",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2022-tt-bgtvt-37388.htm",
+  "fetched_at": "2026-12-14T06:15:43.239296158Z",
+  "page_sha256": "c1b3321cc896a5c6033dc1fd2ae149cd0d16554e87b52ae4b4fc82479a90befe",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2022",
+    "Ngày hiệu lực": "16/06/2022",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "08/2022/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-37385.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2022-06-29",
+  "files": [
+    {
+      "name": "2022_487 + 488_08-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyTfOyA0sZJd-fgcmT-TDo3FPKQouGOZWHFllC-HWQJAjX58wtrWASBxLhN4F9MHhgZqCvP9wrI0N138SoxBvHQ~~&file_name=2022_487+%2b+488_08-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_487 + 488_08-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyTfOyA0sZJd-fgcmT-TDo1LmCJzjD4nBAYU4e_fYu29KTzyZkFtDH3ijSEYB7tqfp-I1FJYKlA9lcsWrXnXyeg~~&file_name=2022_487+%2b+488_08-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/37388/2022_487---488_08-2022-TT-BGTVT.doc",
+      "sha256": "e3312fb09802087017f7c15ef124fe7bc070ebc6acd4adeb0d2715eb6b0544e7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29489",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2019-tt-btttt-29489.htm",
+  "fetched_at": "2026-12-14T07:27:22.708869476Z",
+  "page_sha256": "e7cca198fa32f2566b7fec28ad43f94986083191fb34ef1ac1d56f285686d12e",
+  "attrs": {
+    "Công báo": "681 + 682",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/08/2019",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "07/2019/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về chất lượng dịch vụ điện thoại trên mạng viễn thông cố định mặt đất”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/681-682-29487.htm",
+  "cong_bao_title": "Công báo số 681 + 682 ngày 2019-08-31",
+  "files": [
+    {
+      "name": "2019_681 + 682_07-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdHkZavub4z9CFHPeuBMAzfvfJKWhi_D4qhALJSlVLqKLx2C9GzizJFlgl6pZuCL7hVg_fLAvF_MDwE1tC_56yg~~&file_name=2019_681+%2b+682_07-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_681 + 682_07-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdHkZavub4z9CFHPeuBMAzW-v1vynBnluX3ZHe1rRokQa3oQox7psLpJVIrctxA9YEvsjsVNSm8WXij7Upt4D4A~~&file_name=2019_681+%2b+682_07-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/29489/2019_681---682_07-2019-TT-BTTTT.doc",
+      "sha256": "db310e3932034d672a7c94639d76b9cfa8acc4d732ef076f09fc75dbe78b38cf",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

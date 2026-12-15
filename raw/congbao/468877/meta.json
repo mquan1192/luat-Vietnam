@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468877",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2026-tt-bct-468877.htm",
+  "fetched_at": "2026-12-14T04:36:40.872063886Z",
+  "page_sha256": "0275c515b877dc502deae0df73c22a51036fbd38326d3aeab2f6065a3156d772",
+  "attrs": {
+    "Công báo": "101",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/01/2026",
+    "Ngày hiệu lực": "15/03/2026",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "03/2026/TT-BCT",
+    "Trích yếu": "Quy định về hạn ngạch thuế quan nhập khẩu mặt hàng muối, trứng gia cầm năm 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-46999.htm",
+  "cong_bao_title": "Công báo số 101 ngày 2026-02-11",
+  "files": [
+    {
+      "name": "2026_101_03/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwKwUgLVhCKsJ9AAvfdG5iTw4otf9qYSS2iYcXBirHSmrFf9rcMcIykJt6aMeD3Gva&file_name=2026_101_03%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/468877/2026_101_03-2026-TT-BCT.docx",
+      "sha256": "e6b928541ade2b0df5005c1a0b0a8c5fe7dbc4d1a3be918b1bc25e824cb67193",
+      "bytes": 39192,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_101_03/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwf7kTul2TQJ-KpRzASNC67_Y2xOVQLh_KYWqNmKA9qrgd-eSfDc8mHaaxl-m6s78LYbsdgQSvgYmxDSu996NdwA~~&file_name=2026_101_03%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

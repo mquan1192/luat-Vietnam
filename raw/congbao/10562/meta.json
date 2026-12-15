@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10562",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2014-tt-bct-10562.htm",
+  "fetched_at": "2026-12-14T12:57:55.244940489Z",
+  "page_sha256": "39b6459344780cf6ced5452b7f41672d53e67818100d03d960227429f405faf5",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/05/2014",
+    "Ngày hiệu lực": "10/12/2014",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "15/2014/TT-BCT",
+    "Trích yếu": "quy định về mua, bán công suất phản kháng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-10559.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2014-06-10",
+  "files": [
+    {
+      "name": "2014_575 + 576-15_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnqvL8XAvh1T5coJVFS01f-aO6pw23LsttNarsPZqOtiZAX5_vzK0S0zp0lHeqGan&file_name=2014_575+%2b+576-15_2014_TT-BCT.pdf",
+      "path": "raw/congbao/10562/2014_575---576-15_2014_TT-BCT.pdf",
+      "sha256": "088cb97361fd23d7ef2051c39a8c7b67f48ad7639ce2e5c6e5c4ac6559ce7159",
+      "bytes": 329346,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

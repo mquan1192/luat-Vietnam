@@ -616,5 +616,16 @@
         "Trần Thanh Mẫn"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2007/QH12",
+      "id": "vanban-50875"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

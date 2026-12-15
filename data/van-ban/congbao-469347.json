@@ -218,5 +218,42 @@
         "(5) Tên cơ quan nhà nước có thẩm quyền định khung giá hoặc giá tối đa hoặc giá tối thiểu."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "140/2025/QH15",
+      "id": "congbao-468700"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "16/2023/QH15",
+      "id": "congbao-39825"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "44/2024/QH15",
+      "id": "congbao-43548"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "61/2024/QH15",
+      "id": "congbao-43586"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "85/2024/NĐ-CP",
+      "id": "congbao-42318"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "95/2025/QH15",
+      "id": "congbao-45582"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

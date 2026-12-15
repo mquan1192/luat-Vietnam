@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27780",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-112-2018-tt-btc-27780.htm",
+  "fetched_at": "2026-12-14T07:47:56.130304310Z",
+  "page_sha256": "8d507946abf5884514269d45137185dcce36eb7c1fbbce97811f2f3e2edc61b2",
+  "attrs": {
+    "Công báo": "1127 + 1128",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "112/2018/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều tại Thông tư số 174/2015/TT-BTC ngày 10 tháng 11 năm 2015 của Bộ trưởng Bộ Tài chính hướng dẫn kế toán nghiệp vụ thuế và thu khác đối với hàng hóa xuất khẩu, nhập khẩu"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1127-1128-27778.htm",
+  "cong_bao_title": "Công báo số 1127 + 1128 ngày 2018-12-20",
+  "files": [
+    {
+      "name": "2018_1127 + 1128_112-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR67k8FZVTwIx1bLj7wa3rea6g-AZQaub0LEXu_oVghTxUEap0LY9ba6plOfI8Sn_EUJhyWGMWxhzTd3KY-I1p7A~~&file_name=2018_1127+%2b+1128_112-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1127 + 1128_112-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR67k8FZVTwIx1bLj7wa3reZdQsqVf17SlPd7rhPwKrHgsjDbIKwdi-wiAr6QLKZfpRIUlcNlJADuiydOwVO8cHA~~&file_name=2018_1127+%2b+1128_112-2018-TT-BTC.doc",
+      "path": "raw/congbao/27780/2018_1127---1128_112-2018-TT-BTC.doc",
+      "sha256": "299408103f2ab209b724ef6fc178aa02ad72fef87db7d087f669cf4e8b7830d5",
+      "bytes": 1884160,
+      "content_type": "application/msword"
+    }
+  ]
+}

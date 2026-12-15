@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27578",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-71-2018-tt-btc-27578.htm",
+  "fetched_at": "2026-12-14T07:57:03.395090745Z",
+  "page_sha256": "a51d560f7313ea414f49ddf87153bd998193b8638ace88f0e06a0efa04f2f504",
+  "attrs": {
+    "Công báo": "1029 + 1030",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/08/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "71/2018/TT-BTC",
+    "Trích yếu": "quy định chế độ tiếp khách nước ngoài vào làm việc tại Việt Nam, chế độ chi tổ chức hội nghị, hội thảo quốc tế tại Việt Nam và chế độ tiếp khách trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1029-1030-27576.htm",
+  "cong_bao_title": "Công báo số 1029 + 1030 ngày 2018-11-10",
+  "files": [
+    {
+      "name": "2018_1029 + 1030_71-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSi3nWl8Yu9H63YHywLSRA3-yREt-Mt_xn0kw3nYovA8EoMP0mhK4RHHUu0Hf9VBoGgUcSPbNIXP1hGGbYIIL5g~~&file_name=2018_1029+%2b+1030_71-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1029 + 1030_71-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIFSQHbcxrAdSITQZMtoO_A3IiICJcLTw6fwxXKj2vT7PTLQUCVHVlhrzDVOxpMDAk8qKh_ybUxoWcAXIxWIqww~~&file_name=2018_1029+%2b+1030_71-2018-TT-BTC.doc",
+      "path": "raw/congbao/27578/2018_1029---1030_71-2018-TT-BTC.doc",
+      "sha256": "d256b3c79a05a3fdfeda835f881380eef291580b8311688ac9837a3356701a05",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

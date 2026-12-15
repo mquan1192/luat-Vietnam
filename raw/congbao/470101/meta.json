@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470101",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2026-tt-bvhttdl-470101.htm",
+  "fetched_at": "2026-12-14T04:21:48.974595982Z",
+  "page_sha256": "a063371071316bf2a8389551599565188b2188d6e8143184cbf7769b3e93d248",
+  "attrs": {
+    "Công báo": "448",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Lâm Thị Phương Thanh",
+    "Số, ký hiệu": "19/2026/TT-BVHTTDL",
+    "Trích yếu": "Quy định chi tiết hồ sơ, thủ tục cấp, đổi, cấp lại và thu hồi thẻ nhà báo, thẩm quyền tổ chức, chương trình và yêu cầu của lớp bồi dưỡng nghiệp vụ báo chí, đạo đức nghề nghiệp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/448-47377.htm",
+  "cong_bao_title": "Công báo số 448 ngày 2026-07-28",
+  "files": [
+    {
+      "name": "2026_448_19/2026/TT-BVHTTDL.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB8Po6FcV1IByJhAA70jSSUGEdllHAPYymoOG_zMtsOJpeBZCcTgCack1AKS3o3CaDBxCBUNHh6AklAJPtyEBbA~~&file_name=2026_448_19%2f2026%2fTT-BVHTTDL.docx",
+      "path": "raw/congbao/470101/2026_448_19-2026-TT-BVHTTDL.docx",
+      "sha256": "156aa41dfd13a3f587a90324258a4ace4be281250ee3d201afec863553dd8306",
+      "bytes": 997203,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_448_19/2026/TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB8Po6FcV1IByJhAA70jSSYACG7DhBtpYgCwTgi7kCiIIYjY3ekmlizZGbAw0V1up_PfktaEPVLQS21snNLHoqg~~&file_name=2026_448_19%2f2026%2fTT-BVHTTDL.pdf"
+    }
+  ]
+}

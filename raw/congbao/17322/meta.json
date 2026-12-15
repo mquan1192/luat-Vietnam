@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17322",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1860-qd-nhnn-17322.htm",
+  "fetched_at": "2026-12-14T13:20:04.507055218Z",
+  "page_sha256": "566d7c33024c6be6c65696e4995de4b69845d17a8c768413d75199bd4118bd6e",
+  "attrs": {
+    "Công báo": "1017+1018",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/09/2015",
+    "Ngày hiệu lực": "15/09/2015",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "1860/QĐ-NHNN",
+    "Trích yếu": "về việc đính chính Thông tư số 14/2015/TT-NHNN ngày 28/8/2015 của Thống đốc Ngân hàng Nhà nước sửa đổi, bổ sung một số điều của Thông tư số 19/2013/TT-NHNN ngày 06/9/2013 của Thống đốc Ngân hàng Nhà nước quy định về việc mua, bán và xử lý nợ xấu của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10171018-17319.htm",
+  "cong_bao_title": "Công báo số 1017+1018 ngày 2015-09-29",
+  "files": [
+    {
+      "name": "2015_1017+1018-1860_QĐ-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlbQul0zOp_gCAmjmttk2Z0rEBv98j1ZEe9mRrMrnIe5xXSn55KB4vuhib3uq8Ng2ok2b6zHf31W7rb_pIbThQg~~&file_name=2015_1017%2b1018-1860_Q%c4%90-NHNN.pdf",
+      "path": "raw/congbao/17322/2015_1017-1018-1860_QĐ-NHNN.pdf",
+      "sha256": "98a21e58924689d1ec49406c42bace59635459859fa2b2d3fe3a5db2b00d2b7f",
+      "bytes": 295468,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

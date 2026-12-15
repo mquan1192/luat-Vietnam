@@ -1082,5 +1082,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "203/2026/NĐ-CP",
+      "id": "congbao-469744"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "247/2026/NĐ-CP",
+      "id": "congbao-469956"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "236/2026/NĐ-CP",
+      "id": "congbao-469899"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "426/2026/NĐ-CP",
+      "id": "congbao-472045"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

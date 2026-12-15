@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12102",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2418-qd-bgddt-12102.htm",
+  "fetched_at": "2026-12-14T13:23:09.289668040Z",
+  "page_sha256": "608c41e229473610aa713d675ec0b484985185470e57e17dc7421a99636f6e9f",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/07/2014",
+    "Ngày hiệu lực": "11/07/2014",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "2418/QĐ-BGDĐT",
+    "Trích yếu": "về việc đính chính Thông tư số 25/2013/TT-BGDĐT ngày 15/7/2013 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Quy chế tổ chức và hoạt động của Hội đồng Chức danh giáo sư nhà nước, các Hội đồng Chức danh giáo sư ngành, liên ngành và Hội đồng Chức danh giáo sư cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-12091.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2014-08-02",
+  "files": [
+    {
+      "name": "2014_731 + 732-2418_QĐ-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU5-Z4xHIve3kF4abrVx-g39_lCJa61KVvdW2eC0Qo8hskZ5Sp1ieExYbnaeB3WHt&file_name=2014_731+%2b+732-2418_Q%c4%90-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12102/2014_731---732-2418_QĐ-BGDĐT.pdf",
+      "sha256": "84570d35f80fec04b3cbed4e7c1c872bd6386f19eef12bd027100df88d0c18dc",
+      "bytes": 334121,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

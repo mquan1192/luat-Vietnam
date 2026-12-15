@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3733",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2010-tt-bca-3733.htm",
+  "fetched_at": "2026-12-14T12:34:31.344885286Z",
+  "page_sha256": "27825ae8b8548a8e449241464d0eb8bd63ff4114b3736bcaa6c1f0b996b2cf10",
+  "attrs": {
+    "Công báo": "626 + 627",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2010",
+    "Ngày hiệu lực": "20/11/2010",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "33/2010/TT-BCA",
+    "Trích yếu": "quy đinh cụ thể điều kiện về an ninh, trật tự đối với một số ngành, nghề kinh doanh có điều kiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/626-627-4414.htm",
+  "cong_bao_title": "Công báo số 626 + 627 ngày 2010-11-11",
+  "files": [
+    {
+      "name": "2010_626 + 627-33_2010_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZSoEoH3hCdmxjwpqD7IYtSE6pTKdUSr_jNa_mjZdK59fNQOIfcrzOyDOHK31L65g&file_name=2010_626+%2b+627-33_2010_TT-BCA.pdf",
+      "path": "raw/congbao/3733/2010_626---627-33_2010_TT-BCA.pdf",
+      "sha256": "0882c8567b7a14b3e190876cdfd4d1bac5fdb2d88443c7a229adbb796be3e082",
+      "bytes": 380071,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

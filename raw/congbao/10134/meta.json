@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10134",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-68-2011-ttlt-bgtvt-btc-10134.htm",
+  "fetched_at": "2026-12-14T14:57:18.708822954Z",
+  "page_sha256": "da7eb8748f78ad62e4693172da6ec220ff4cbea054258b3dd18377e9de1d45ad",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "TRẦN VĂN HIẾU - NGUYỄN HỒNG TRƯỜNG",
+    "Số, ký hiệu": "68/2011/TTLT-BGTVT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính đối với Cục Đăng kiểm Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-14028.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2012-01-20",
+  "files": [
+    {
+      "name": "2012_105 + 106-68_2011_TTLT-BGTVT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH2DgeRPrvVTEFzuQGMMOWLwenkUjdNvjP0RxpQxROK5uPva2SVTGXT6EV-XKvFnbcKB8HxsuEHhwmMD74o3YRA~~&file_name=2012_105+%2b+106-68_2011_TTLT-BGTVT-BTC.pdf",
+      "path": "raw/congbao/10134/2012_105---106-68_2011_TTLT-BGTVT-BTC.pdf",
+      "sha256": "848a84b3ba1320b6036600108f121d7fb717161928c8bbb231a5e00723cdc821",
+      "bytes": 528097,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

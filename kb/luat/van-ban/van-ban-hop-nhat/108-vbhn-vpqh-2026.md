@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-05-19
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-108-vbhn-vpqh-469573.htm
 fetched_at: 2026-12-13T05:38:46.824933415+00:00
+linh_vuc: ["Đối ngoại, hội nhập"]
 ---
 
 # Văn bản hợp nhất số 108/VBHN-VPQH: hợp nhất Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:38:46.824933415+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài |
+| Lĩnh vực (tự phân loại) | Đối ngoại, hội nhập |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

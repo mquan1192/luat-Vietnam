@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30485",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2019-tt-bct-30485.htm",
+  "fetched_at": "2026-12-14T07:18:57.213746520Z",
+  "page_sha256": "8a27487cef695d82ae71dc385b615c7d17e50dca0b0cc78af08b5ece85133c7d",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2019",
+    "Ngày hiệu lực": "05/02/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "42/2019/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số quy định về chế độ báo cáo định kỳ tại các Thông tư do Bộ trưởng Bộ Công Thương ban hành hoặc liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-30482.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2020-01-23",
+  "files": [
+    {
+      "name": "2020_85 + 86_42-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFHo0r1xBDDsVZznCU-sQ_wUQt58SfSiW23UJNjHhdBqarzAHrqyVtTb3dAiixQjE1SsPPCRGwqDI6YrQl13JUA~~&file_name=2020_85+%2b+86_42-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_85 + 86_42-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFHo0r1xBDDsVZznCU-sQ_7VnhfFwNlu8h4uHXI-mLQxZjgW0w2-bMBVVC0YLc1FGll6vl_HbY6A9Fbecx9pQ8g~~&file_name=2020_85+%2b+86_42-2019-TT-BCT.doc",
+      "path": "raw/congbao/30485/2020_85---86_42-2019-TT-BCT.doc",
+      "sha256": "afd633686412702849b93e3ff428efeb155f3e44bf7ce88fa4788e3166d6c009",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    }
+  ]
+}

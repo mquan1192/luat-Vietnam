@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24431",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2017-tt-nhnn-24431.htm",
+  "fetched_at": "2026-12-14T08:40:41.134817684Z",
+  "page_sha256": "0a60d80460aa42bc59fdcc68f1a2e2c71b39b3ee8d46111ca8cb819e832d1b3e",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "07/2017/TT-NHNN",
+    "Trích yếu": "quy định về giám sát tiêu hủy tiền không đủ tiêu chuẩn lưu thông, tiền đình chỉ lưu hành và tiêu hủy tiền in hỏng, đúc hỏng, giấy in tiền hỏng, kim loại đúc tiền hỏng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-24430.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2017-08-19",
+  "files": [
+    {
+      "name": "2017_599 + 600_07-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgZWT8wp1igvtSDuaQ0h-J9D0nK826sCV5bNNy02B4py2YVvgCyR4kU3Z59Gff4an6WODO7OyYWQzFVSwH_Wb4g~~&file_name=2017_599+%2b+600_07-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2017_599 + 600_07-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgZWT8wp1igvtSDuaQ0h-J1A5jNgXhVOHM69TT-IXPb9I44ax353nCjrQUyn_V9bpAS19kQt6039yMBtlU_PAKA~~&file_name=2017_599+%2b+600_07-2017-TT-NHNN.doc",
+      "path": "raw/congbao/24431/2017_599---600_07-2017-TT-NHNN.doc",
+      "sha256": "896efddce3377abfdc0aa4ed6812ac180fcf0cc5eb8360e6f8e7bae7662fb7d9",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    }
+  ]
+}

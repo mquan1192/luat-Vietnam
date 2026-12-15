@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29892",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2019-tt-nhnn-29892.htm",
+  "fetched_at": "2026-12-14T07:23:15.998500695Z",
+  "page_sha256": "73ea4b7514e29355b8605e8a47eac9c99d25dc778f2be065ba93bca8620ba687",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2019",
+    "Ngày hiệu lực": "16/12/2019",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "17/2019/TT-NHNN",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng ngành Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-29890.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2019-11-08",
+  "files": [
+    {
+      "name": "2019_869 + 870_17-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg_N0WgRxHo6FYi4psfNC-lbtUdb38eX8-fdOL1qS_0ewNKOujN3TX3gC1U1-Gf4y_NDh7nxS1yHzkDaqzT5cMw~~&file_name=2019_869+%2b+870_17-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_869 + 870_17-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg_N0WgRxHo6FYi4psfNC-jyLxh1ehHIG7nHnIknv1fwz1CyniC7E2YOVs6hvfwdVuNpMnw2mz20TsqalCC3nYw~~&file_name=2019_869+%2b+870_17-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29892/2019_869---870_17-2019-TT-NHNN.doc",
+      "sha256": "bea9e706dec7db07769e5d84fcff84a7ecfc8fdb349383859e642edc7ceb9e54",
+      "bytes": 1523712,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12756",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2015-tt-bct-12756.htm",
+  "fetched_at": "2026-12-14T12:06:37.087054677Z",
+  "page_sha256": "2ae0fa0cc5e6ac773c2d595b2e9c9b1f92671b6473f87064b1de3af2664bc98c",
+  "attrs": {
+    "Công báo": "593 + 594",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2015",
+    "Ngày hiệu lực": "10/07/2015",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "09/2015/TT-BCT",
+    "Trích yếu": "quy định trình tự, thủ tục phê duyệt chủ trương mua, bán điện với nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/593-594-12754.htm",
+  "cong_bao_title": "Công báo số 593 + 594 ngày 2015-06-12",
+  "files": [
+    {
+      "name": "2015_593 + 594-09_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrFFSzltNoL6O3N-FGQHshJM1xtYrNZQAgXcl7PGD22Ej0iOAdio_cycGoJf82Ql2&file_name=2015_593+%2b+594-09_2015_TT-BCT.pdf",
+      "path": "raw/congbao/12756/2015_593---594-09_2015_TT-BCT.pdf",
+      "sha256": "96134172ef80d8127cefc3949d97229aa045881bc6fb225b5e553d341d943e7c",
+      "bytes": 328826,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

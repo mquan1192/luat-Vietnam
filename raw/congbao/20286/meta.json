@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "20286",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2016-tt-bkhdt-20286.htm",
+  "fetched_at": "2026-12-14T09:47:40.368524869Z",
+  "page_sha256": "090c00ec682f81b6abf94f41b0cd421766479e5e6f13e5eec724a5e8e95a926f",
+  "attrs": {
+    "Công báo": "773 + 774 , 775 + 776",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "07/2016/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết lập hồ sơ mời thầu, hồ sơ yêu cầu mua sắm hàng hóa đối với đấu thầu qua mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-20285.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2016-07-26",
+  "files": [
+    {
+      "name": "07_2016_TT-BKHĐT(14854).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxM6xMqDiO6GyqOwwmuYA9Dg_Z7VBpzqpXjz4F0iZ2ywfaxrjL9xcoPpLWTzwP1eQ&file_name=07_2016_TT-BKH%c4%90T(14854).pdf",
+      "path": "raw/congbao/20286/07_2016_TT-BKHĐT-14854-.pdf",
+      "sha256": "16d6d81289620b149b67524b2d92cb7d9dd4ab679412caa37ab8a79be93c7ab4",
+      "bytes": 1172096,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "07_2016_TT-BKHĐT(14856).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxM6xMqDiO6GyqOwwmuYA9DtXWIPudgMw8OKlnIKtTwoGU8Bm0NGQcsd33ZJwomlW&file_name=07_2016_TT-BKH%c4%90T(14856).pdf",
+      "path": "raw/congbao/20286/07_2016_TT-BKHĐT-14856-.pdf",
+      "sha256": "dd4bce1403aa6b337e2ce1c1688fa841f6b392f4ad5e5b2686a3b9225630af8c",
+      "bytes": 844851,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

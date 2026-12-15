@@ -1932,5 +1932,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "49/2014/QH13",
+      "id": "congbao-3728"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "63/2018/NĐ-CP",
+      "id": "congbao-26370"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "120/2018/NĐ-CP",
+      "id": "congbao-27300"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

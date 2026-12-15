@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7100",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2014-tt-btc-7100.htm",
+  "fetched_at": "2026-12-14T13:04:07.380590639Z",
+  "page_sha256": "ec495c899765dea7accdf1f599390a459860b6d71fe542fac23eed70c29567fe",
+  "attrs": {
+    "Công báo": "341 + 342",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/02/2014",
+    "Ngày hiệu lực": "12/04/2014",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "28/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính của Quỹ đầu tư phát triển địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/341-342-7098.htm",
+  "cong_bao_title": "Công báo số 341 + 342 ngày 2014-03-21",
+  "files": [
+    {
+      "name": "2014_341 + 342-28_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD4r2aaGY4bb95UjPwVHtJiYRpzq50Sp-vkIvRuzXFjYzR-bKW82glLNgxMgOtXx0&file_name=2014_341+%2b+342-28_2014_TT-BTC.pdf",
+      "path": "raw/congbao/7100/2014_341---342-28_2014_TT-BTC.pdf",
+      "sha256": "0a9bfd80fc632874e6ba7e1fa5413af62bb3e7f51ae6ce683d23c36e5a8c11e2",
+      "bytes": 594237,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

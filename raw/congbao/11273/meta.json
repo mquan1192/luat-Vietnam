@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11273",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2011-tt-bgddt-11273.htm",
+  "fetched_at": "2026-12-14T14:07:45.999514613Z",
+  "page_sha256": "e9513e58bef6826e03c4287d038bf54a2e4e62636143c3a894bb843609dc95a5",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2011",
+    "Ngày hiệu lực": "30/07/2011",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "25/2011/TT-BGDĐT",
+    "Trích yếu": "quy định tổ chức và hoạt động của Hội đồng Hiệu trưởng các trường đại học, cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-11270.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2011-07-01",
+  "files": [
+    {
+      "name": "2011_391 + 392-25_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoZqy1rDNPf-5EKqBrBQ7pFB2hg0bzXAWSBJl3LwTbQnBh103u9UHZlNPjzP02E56SPx56SA2N_AWvMUIA6TJuQ~~&file_name=2011_391+%2b+392-25_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/11273/2011_391---392-25_2011_TT-BGDĐT.pdf",
+      "sha256": "350a857dea60a806a9c9d54f1de68fb8e2eb3fd6f4c8e630cc4a20463ce95560",
+      "bytes": 302296,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

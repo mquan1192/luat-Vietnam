@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28374",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-133-2018-tt-btc-28374.htm",
+  "fetched_at": "2026-12-14T07:38:47.272646369Z",
+  "page_sha256": "c435ac9113ee5dc1fb6b41b1c664e0c32ac203dc874c8c7e6e90538958764d76",
+  "attrs": {
+    "Công báo": "193 + 194",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "133/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn lập Báo cáo tài chính nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/193-194-28372.htm",
+  "cong_bao_title": "Công báo số 193 + 194 ngày 2019-02-15",
+  "files": [
+    {
+      "name": "2019_193 + 194_133-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgc-KTx3yyytGd6cXdtk6gZaoV2gQIM_eCnSsqFX8hy1Dk0hB0W1xY53-iQ2UDC4hLjiOV-9OYAs_uPI9eiPWmg~~&file_name=2019_193+%2b+194_133-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_193 + 194_133-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgc-KTx3yyytGd6cXdtk6gRt4ZHiUOMtcwTYFeecxNRK_mRjvUsMr0AeRtBLbrESSvrO-0HGWlFqcEScOZ2duig~~&file_name=2019_193+%2b+194_133-2018-TT-BTC.doc",
+      "path": "raw/congbao/28374/2019_193---194_133-2018-TT-BTC.doc",
+      "sha256": "f3f9236e7171b05400029bd6b45a4d3617f63cbe71c155fbb1595bbccbccadf9",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

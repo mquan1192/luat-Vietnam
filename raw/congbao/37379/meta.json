@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37379",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2022-tt-nhnn-37379.htm",
+  "fetched_at": "2026-12-14T06:15:45.482646675Z",
+  "page_sha256": "f072106f061a96c452815ca1f95e1d63672f20ab8bd8d39a6482129599c5de34",
+  "attrs": {
+    "Công báo": "481 + 482",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2022",
+    "Ngày hiệu lực": "01/08/2022",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "04/2022/TT-NHNN",
+    "Trích yếu": "quy định về việc áp dụng lãi suất rút trước hạn tiền gửi tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/481-482-37377.htm",
+  "cong_bao_title": "Công báo số 481 + 482 ngày 2022-06-27",
+  "files": [
+    {
+      "name": "2022_481 + 482_04-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4kK3pYx8hYYj-a6GOwRqJhZrQAAwG4BtQQdoOc9-xxLVoj5PYq9iA0oaoL1UFRxdjDttDbfnjeyRwM7hnevaEg~~&file_name=2022_481+%2b+482_04-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_481 + 482_04-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4kK3pYx8hYYj-a6GOwRqJle-ds0Abuny0c9CHe9FzgiQdvBbNBK6e_drmh2daks_pgu0uzDyeFMaCyB98JvwQA~~&file_name=2022_481+%2b+482_04-2022-TT-NHNN.doc",
+      "path": "raw/congbao/37379/2022_481---482_04-2022-TT-NHNN.doc",
+      "sha256": "cf3e3aca581c424066b4e59e77dc330d2ae564bc2225ad7f95741ca84015554d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

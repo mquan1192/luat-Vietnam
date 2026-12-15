@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22076",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2016-tt-btttt-22076.htm",
+  "fetched_at": "2026-12-14T09:20:44.386448501Z",
+  "page_sha256": "8b0f7e6fcc9e6f6936f24e3b4ceb183c43e0676fd515d9e8ec32e76f07b0848f",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "10/02/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "43/2016/TT-BTTTT",
+    "Trích yếu": "ban hành Danh mục sản phẩm nội dung thông tin số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-22072.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2017-01-27",
+  "files": [
+    {
+      "name": "43_2016_TT-BTTTT(16592).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDNzbYQVlFIHsIWKZacEuisuRtLHbdT-nQkVy78goqD0QCrmUeNgwixi5gs-al6IW&file_name=43_2016_TT-BTTTT(16592).pdf",
+      "path": "raw/congbao/22076/43_2016_TT-BTTTT-16592-.pdf",
+      "sha256": "eec51607ac58830b459abaaa89cb471a577a84728cfa8d9f2a4b94f6b9409d40",
+      "bytes": 332704,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

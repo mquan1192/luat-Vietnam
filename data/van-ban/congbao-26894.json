@@ -787,5 +787,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "53/2022/NĐ-CP",
+      "id": "congbao-39253"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "116/2025/QH15",
+      "id": "congbao-468678"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32511",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2020-tt-btttt-32511.htm",
+  "fetched_at": "2026-12-14T06:56:35.269358223Z",
+  "page_sha256": "5dbc7edfb30b71de8a92fca391496e030ac7abcf96abdec40394646b956aefac",
+  "attrs": {
+    "Công báo": "1115 + 1116",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/11/2020",
+    "Ngày hiệu lực": "28/12/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "36/2020/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 40/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của Bộ trưởng Bộ Thông tin và Truyền thông Quy định về đào tạo, cấp, gia hạn, cấp lại, thu hồi chứng chỉ vô tuyến điện viên hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1115-1116-32507.htm",
+  "cong_bao_title": "Công báo số 1115 + 1116 ngày 2020-12-02",
+  "files": [
+    {
+      "name": "2020_1115 + 1116_36-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcB5RLB27MNQfpl54x3LLFEn6PpL57H2I9CceWZ8k13ngDM-KkdFBHs719dHgZWMxWHwUTdAyazO_nMQvdLKEbg~~&file_name=2020_1115+%2b+1116_36-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_1115 + 1116_36-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcB5RLB27MNQfpl54x3LLFJepSM-aVdeUZvLk7vLYKirphCxSw6GodFasrJZahMB1XnF-kFKNrAzwYxBzomCF6w~~&file_name=2020_1115+%2b+1116_36-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32511/2020_1115---1116_36-2020-TT-BTTTT.doc",
+      "sha256": "7a30255bcbbad528b1358420da67e5f78a5e4067de4a0236011ea0410e804bc1",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

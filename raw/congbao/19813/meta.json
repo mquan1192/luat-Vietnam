@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19813",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2016-tt-bnnptnt-19813.htm",
+  "fetched_at": "2026-12-14T11:21:20.682653095Z",
+  "page_sha256": "c52f429dd121b480c2e31117ed1237bd2b7a79908721566cc1aa2b63e447880d",
+  "attrs": {
+    "Công báo": "393 + 394",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/05/2016",
+    "Ngày hiệu lực": "15/07/2016",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "07/2016/TT-BNNPTNT",
+    "Trích yếu": "quy định về phòng, chống dịch bệnh động vật trên cạn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/393-394-19803.htm",
+  "cong_bao_title": "Công báo số 393 + 394 ngày 2016-06-18",
+  "files": [
+    {
+      "name": "07_2016_TT-BNNPTNT(14293).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfOeOYx-yyJnn8FO3S9y20WfxTbt7RiC0nW3PjIXVOtFaybRL8aPbiZHJziOth80Z&file_name=07_2016_TT-BNNPTNT(14293).pdf",
+      "path": "raw/congbao/19813/07_2016_TT-BNNPTNT-14293-.pdf",
+      "sha256": "ead69559dad0a54a5f0c392332070b1fec68b1f64a24d44c2b322cd1305a0c00",
+      "bytes": 1377079,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

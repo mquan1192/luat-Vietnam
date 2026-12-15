@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27394",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-btnmt-27394.htm",
+  "fetched_at": "2026-12-14T07:54:19.730434362Z",
+  "page_sha256": "32a35f95d1f87e03646d538577c08d33b3a950bd79ccd8e9df1b489851016877",
+  "attrs": {
+    "Công báo": "969 + 970",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/09/2018",
+    "Ngày hiệu lực": "29/10/2018",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "09/2018/TT-BTNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/969-970-27390.htm",
+  "cong_bao_title": "Công báo số 969 + 970 ngày 2018-10-11",
+  "files": [
+    {
+      "name": "2018_969 + 970_09-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREqbgWAhoH0iQMukjPHSRwlBHcgHRrdQ40ar-o1xzKe6x7LdUSx61fDwoG0u6r4RNjtvOjwxG5AmwGD62_CL3fg~~&file_name=2018_969+%2b+970_09-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_969 + 970_09-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREqbgWAhoH0iQMukjPHSRwlBkwvNX-ZedV6N9diGAM5g54LcmXpw2ElOZCU490zlMrHtgKMo6h1jEE53XE0n0nA~~&file_name=2018_969+%2b+970_09-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27394/2018_969---970_09-2018-TT-BTNMT.doc",
+      "sha256": "124c938dc67aae7fb61daf0218a61d28921c57a266de370775dd0e519b18bde8",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

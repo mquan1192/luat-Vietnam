@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19030",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2016-tt-btc-19030.htm",
+  "fetched_at": "2026-12-14T11:37:34.937970331Z",
+  "page_sha256": "46e8c79c83da965eb99a8ccda7fad043ed52bf1a23765acad60f32b0a42658e0",
+  "attrs": {
+    "Công báo": "181 + 182",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/01/2016",
+    "Ngày hiệu lực": "10/03/2016",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "10/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thế chấp tài sản để bảo đảm cho khoản vay được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/181-182-19028.htm",
+  "cong_bao_title": "Công báo số 181 + 182 ngày 2016-02-15",
+  "files": [
+    {
+      "name": "10_2016_TT-BTC(13613).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8wyp5hVXw20w0kOJ_0QDX-tFfQPstWfaCNerrUxeF9aqvDqmhJYnA_I5n89PeUVS&file_name=10_2016_TT-BTC(13613).pdf",
+      "path": "raw/congbao/19030/10_2016_TT-BTC-13613-.pdf",
+      "sha256": "586281d1f1d364bba4472a2655c6f361479f372197f81d230b6ddf338b4bdef0",
+      "bytes": 572434,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

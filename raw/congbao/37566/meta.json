@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "37566",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2022-tt-bkhdt-37566.htm",
+  "fetched_at": "2026-12-14T06:15:47.642045814Z",
+  "page_sha256": "6f7f736342dd39e2b744cc70edca665bcde2414d499043d3143912eb41ad7b7f",
+  "attrs": {
+    "Công báo": "621 + 622 , 623 + 624",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2022",
+    "Ngày hiệu lực": "01/08/2022",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "10/2022/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết việc cung cấp, đăng tải thông tin và lựa chọn nhà đầu tư trên Hệ thống mạng đấu thầu quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-37565.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2022-07-25",
+  "files": [
+    {
+      "name": "2022_621 + 622_10-2022-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbEuOMrm2gvehapZwmiHievG-sTuxSxWR9fXIjdX1EaTwqtFq-kY8UhGAefSPVqq-nRKabxpWxJ9kuNa4-sa__g~~&file_name=2022_621+%2b+622_10-2022-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2022_621 + 622_10-2022-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbEuOMrm2gvehapZwmiHiespLX4GdMP2CSUAkl0yCxMYOjOvMTjQ3qFtuS6a2vf50AL1YPW5YcINmnbta5xT5Gw~~&file_name=2022_621+%2b+622_10-2022-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/37566/2022_621---622_10-2022-TT-BKHĐT.doc",
+      "sha256": "84ff03ba549d45fadcfd7ffc69d22cf5dcad6f0acf67fcca4ab212a7bf01c423",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_623 + 624_10-2022-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbEuOMrm2gvehapZwmiHieouy_dkGYPWaz64jm80u9ySOxBDLqm4JoOx1qp66cdSWHpuRb7cpCjRc4v7Wnx_U2w~~&file_name=2022_623+%2b+624_10-2022-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2022_623 + 624_10-2022-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbEuOMrm2gvehapZwmiHiej-SfjwxZFWdeRtBFvGZU2P6oNHAdpk4U8aXWeBOobwCqnLhzXcCZ8e6l46DpuzDRg~~&file_name=2022_623+%2b+624_10-2022-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/37566/2022_623---624_10-2022-TT-BKHĐT.doc",
+      "sha256": "92e0b2b2aafccfc2e7bea1192602bca974fa496fb41d99756a2d37c47283e90d",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27932",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-170-2018-tt-bqp-27932.htm",
+  "fetched_at": "2026-12-14T07:42:37.931357612Z",
+  "page_sha256": "cfea778722245481dc64e004d08e6fee5f32bf59216493815518364e11916bf8",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2018",
+    "Ngày hiệu lực": "30/01/2019",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "170/2018/TT-BQP",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 102/2018/NĐ-CP ngày 20 tháng 7 năm 2018 của Chính phủ quy định chế độ hỗ trợ và một số chế độ đãi ngộ khác đối với người Việt Nam có công với cách mạng, người tham gia kháng chiến, chiến tranh bảo vệ Tổ quốc và làm nhiệm vụ quốc tế đang định cư ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-27930.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2019-01-03",
+  "files": [
+    {
+      "name": "2019_11 + 12_170-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdFCwtv-dsgt497W5AF2JvlUanWbd6b-LSgW2NjMntEOUBw8kxZoHs_QuPhYPf6Q_TrFRWtNXLh1G2-l1jj0fFQ~~&file_name=2019_11+%2b+12_170-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_11 + 12_170-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdFCwtv-dsgt497W5AF2JvgdidTqneYJLI7NKUhdOfwlFWqEgHRSrTWx2EFBSmQruAwAhS16_1Le88MNS7yIeYA~~&file_name=2019_11+%2b+12_170-2018-TT-BQP.doc",
+      "path": "raw/congbao/27932/2019_11---12_170-2018-TT-BQP.doc",
+      "sha256": "c6f425569d8e5953278b158fc00464a27bf062e978197c7cfe56559595b495b8",
+      "bytes": 22740992,
+      "content_type": "application/msword"
+    }
+  ]
+}

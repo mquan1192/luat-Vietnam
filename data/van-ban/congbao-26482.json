@@ -675,5 +675,17 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "10/2017/QH14",
+      "id": "congbao-24252"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2010/NĐ-CP"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

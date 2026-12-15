@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46609",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-101-2025-tt-bca-46609.htm",
+  "fetched_at": "2026-12-14T04:47:18.431843007Z",
+  "page_sha256": "d5fecd083cca248f453ae121a0e8673654c137ca1f32abc428e9ba829cb62006",
+  "attrs": {
+    "Công báo": "1623 + 1624",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/11/2025",
+    "Ngày hiệu lực": "03/11/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "101/2025/TT-BCA",
+    "Trích yếu": "quy định về tuyển chọn và thực hiện chế độ, chính sách đối với công dân thực hiện nghĩa vụ tham gia Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1623-1624-46608.htm",
+  "cong_bao_title": "Công báo số 1623 + 1624 ngày 2025-11-27",
+  "files": [
+    {
+      "name": "2025_1623 + 1624_101-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBsyfxL2TnyJ_UF7O2giZYT903BKzqnYpPHb3aA_Ihe0JW-aksOuVS1HMRNAExBO1GSlFPOd7wtC1kKHX1yAzWA~~&file_name=2025_1623+%2b+1624_101-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_1623 + 1624_101-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBsyfxL2TnyJ_UF7O2giZYZB7QTpXGlPjdSR-ovuiuSvFBjsF1Ka__JHovWgPp9bCaNdv948GOr_2sGgzr5Bhtw~~&file_name=2025_1623+%2b+1624_101-2025-TT-BCA.doc",
+      "path": "raw/congbao/46609/2025_1623---1624_101-2025-TT-BCA.doc",
+      "sha256": "e2102f61dffb78e0d8eed5069f47786a6143716bbddcf1292e32009b6919a9ff",
+      "bytes": 316416,
+      "content_type": "application/msword"
+    }
+  ]
+}

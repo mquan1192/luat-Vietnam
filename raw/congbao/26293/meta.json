@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26293",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2018-tt-btc-26293.htm",
+  "fetched_at": "2026-12-14T08:08:02.377575228Z",
+  "page_sha256": "fb1a78bdb4a34eefb6e04f657617f9c82daf83821a9b2d9dc8a1e03e7e291614",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/03/2018",
+    "Ngày hiệu lực": "04/05/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "27/2018/TT-BTC",
+    "Trích yếu": "quy định chế độ tài chính cho hoạt động tổ chức Giải thưởng sáng tạo khoa học công nghệ Việt Nam, Hội thi sáng tạo kỹ thuật và Cuộc thi sáng tạo Thanh thiếu niên nhi đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-26290.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2018-04-29",
+  "files": [
+    {
+      "name": "2018_531 + 532_27-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvCMfd_cwTgOprwTkrix5MmHJzGBJFmQ6bDj7NLWTBFZj5DZwMPzLL9NID-TUY_uULrbWQOSePVjgx8WhFu2dkA~~&file_name=2018_531+%2b+532_27-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_531 + 532_27-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvCMfd_cwTgOprwTkrix5Mjc0kyriaZYCdtTfZeB6KEG0Ky03mSgUGGEsZhrz53uxEOtaXC-lPTAPsD2yywAglA~~&file_name=2018_531+%2b+532_27-2018-TT-BTC.doc",
+      "path": "raw/congbao/26293/2018_531---532_27-2018-TT-BTC.doc",
+      "sha256": "d671d6e9c67e631495879386d773bd3dbe1435eb004759d8370078496e384376",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

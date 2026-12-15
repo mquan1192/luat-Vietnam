@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15568",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2012-tt-btc-15568.htm",
+  "fetched_at": "2026-12-14T13:52:03.349600335Z",
+  "page_sha256": "294254b4b6bf51552c5b04abca237ff2fcc8c7bb225b195be444b9e4b2b62a21",
+  "attrs": {
+    "Công báo": "329 + 330",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/04/2012",
+    "Ngày hiệu lực": "25/05/2012",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "55/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn phương pháp xác định giá trị vườn cây cà phê, vườn cây chè gắn với cơ sở chế biến khi cổ phần hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/329-330-15562.htm",
+  "cong_bao_title": "Công báo số 329 + 330 ngày 2012-04-18",
+  "files": [
+    {
+      "name": "2012_329 + 330-55_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtK0u7YV_XmhzvgVuQNff4xbtiG3-S1JkixFSefsbf-LAmYjxh1v5et0wm9XpksPRCU9kwaZcb_To6pIeW4NtrA~~&file_name=2012_329+%2b+330-55_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15568/2012_329---330-55_2012_TT-BTC.pdf",
+      "sha256": "fae966d51618bad9b9d6dee65feae845875998aee076903b1e03b6b4e29cefee",
+      "bytes": 227630,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

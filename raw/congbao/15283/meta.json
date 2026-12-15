@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15283",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2014-tt-bnv-15283.htm",
+  "fetched_at": "2026-12-14T12:40:20.488798865Z",
+  "page_sha256": "f05b02ba2f62e2a42231ab37b5065c776eea9efc8e4a2f678844099b5d2c74c8",
+  "attrs": {
+    "Công báo": "1081+1082",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "16/2014/TT-BNV",
+    "Trích yếu": "hướng dẫn giao, nhận tài liệu lưu trữ vào Lưu trữ lịch sử các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10811082-15279.htm",
+  "cong_bao_title": "Công báo số 1081+1082 ngày 2014-12-23",
+  "files": [
+    {
+      "name": "2014_1081+1082-16_2014_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF6LleJUprUk60ZL0KCoiWjrUFdNXiRPG8GKSi3NVWDpD9jF5MO9KPWhtuaiNnuO8d4B9z-n4EU06xSxt0O8W6g~~&file_name=2014_1081%2b1082-16_2014_TT-BNV.pdf",
+      "path": "raw/congbao/15283/2014_1081-1082-16_2014_TT-BNV.pdf",
+      "sha256": "8a967d0c7562ed418439bc1b56a36fb5a78adc0b6c26029c8c04b7c17b23068f",
+      "bytes": 356352,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

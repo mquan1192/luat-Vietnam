@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2015-12-31
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-vpqh-18896.htm
 fetched_at: 2026-12-13T06:05:12.366993812+00:00
+linh_vuc: ["Lao động, việc làm, an sinh xã hội", "Y tế, dược, thực phẩm"]
 ---
 
 # Văn bản hợp nhất số 10/VBHN-VPQH: hợp nhất Luật bảo hiểm y tế.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:05:12.366993812+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật bảo hiểm y tế. |
+| Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội; Y tế, dược, thực phẩm |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

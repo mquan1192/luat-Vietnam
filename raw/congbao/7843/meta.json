@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7843",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-bct-7843.htm",
+  "fetched_at": "2026-12-14T13:18:43.021420535Z",
+  "page_sha256": "e3f1d517c4e8de61a5e49d62b3efa81c5e5e5d56c5f947ad5e5d411072e22466",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2011",
+    "Ngày hiệu lực": "14/03/2011",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "02/2011/TT-BCT",
+    "Trích yếu": "quy định hướng dẫn Nghị định số 119/2007/NĐ-CPngày 18 tháng 7 năm 2007 của Chính phủ về sản xuất và kinh doanh thuốc lá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-7836.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2011-02-28",
+  "files": [
+    {
+      "name": "2011_109 + 110-02_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN4Hewa9mNie7cgVN-AVsjHYjNDB43yMwdv1cTP6Pg9KUU26_lDBOroOI9ZAiMFeR&file_name=2011_109+%2b+110-02_2011_TT-BCT.pdf",
+      "path": "raw/congbao/7843/2011_109---110-02_2011_TT-BCT.pdf",
+      "sha256": "486591c2b91f1ce8163459e88aeb898b164be2290f2b96cc2f30ea70ba0cc959",
+      "bytes": 460755,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

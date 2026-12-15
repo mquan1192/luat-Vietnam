@@ -244,5 +244,16 @@
         "- Vùng IV, gồm các xã, phường còn lại."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "293/2025/NĐ-CP",
+      "id": "congbao-46568"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

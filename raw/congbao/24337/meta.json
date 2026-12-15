@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24337",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2017-tt-btttt-24337.htm",
+  "fetched_at": "2026-12-14T08:54:01.683691572Z",
+  "page_sha256": "7240c9f3e9471b3567df0eac752a7a18f33934cc1ac83bc54391b1c4b83a9afc",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "15/08/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "14/2017/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số nội dung của Thông tư số 18/2011/TT-BTTTT ngày 30 tháng 6 năm 2011 của Bộ trưởng Bộ Thông tin và Truyền thông ban hành Quy trình kiểm định trạm gốc điện thoại di động mặt đất công cộng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-24332.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2017-08-02",
+  "files": [
+    {
+      "name": "2017_557 + 558_14-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHIyILsAc88uAZyVVZLWncPUcFUPJ8gvE1dEIJ_juDMSmxWIF__Bm32b9-avcpX8XOe9vfVOLZDeuHIr9C57Vzw~~&file_name=2017_557+%2b+558_14-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_557 + 558_14-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHIyILsAc88uAZyVVZLWncAFrw08ymrWCiig7PAwIOvpImJTtIg3XaYPpQaJq18xt9S9tlsWT4Sk00YqMamTj1g~~&file_name=2017_557+%2b+558_14-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24337/2017_557---558_14-2017-TT-BTTTT.doc",
+      "sha256": "56fc8fb48c37777145dde9d71e0659afe785a2ef207c084cad58a809a69bfe46",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

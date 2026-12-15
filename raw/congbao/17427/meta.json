@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17427",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-132-2015-tt-btc-17427.htm",
+  "fetched_at": "2026-12-14T09:10:02.885687120Z",
+  "page_sha256": "6b4486bc447828f5e3945bfc9c9a37ad616c9f945f159460650beed5352baafd",
+  "attrs": {
+    "Công báo": "1021+1022",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "132/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính đối với Quỹ Bảo vệ môi trường Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10211022-17425.htm",
+  "cong_bao_title": "Công báo số 1021+1022 ngày 2015-09-30",
+  "files": [
+    {
+      "name": "2015_1021+1022-132_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5K_PjgADGovnEocIhSu-fDTFzh9raVAer7Bjpt49_uNm0P3k726YDatudbQKR_xFvOrKevu_Ok544R7CO6RbPQ~~&file_name=2015_1021%2b1022-132_2015_TT-BTC.pdf",
+      "path": "raw/congbao/17427/2015_1021-1022-132_2015_TT-BTC.pdf",
+      "sha256": "0caae8ea0095389d17ea4ccb3f55ebc56f6a29ec8e269e906d14b3410a4409e9",
+      "bytes": 499547,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

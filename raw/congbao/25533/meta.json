@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "25533",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2017-tt-bct-25533.htm",
+  "fetched_at": "2026-12-14T08:23:56.431262414Z",
+  "page_sha256": "bcb948b6a982250be07b218685f40443dc317a8f00fe77d6c8ccfadf524a9593",
+  "attrs": {
+    "Công báo": "135 + 136 , 137 + 138",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2017",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "30/2017/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật Quốc gia về an toàn vì chống thủy lực sử dụng trong mỏ than hầm lò."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-25530.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2018-01-22",
+  "files": [
+    {
+      "name": "2018_135 + 136_30-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP9ZbtybB2Q9GwjSuBiFqVVultXCV2XSxqltnrZbipsJB0y7EuWL6Z8TQfhAP-_0GHYzyblBVkwiwmADH2s7DQg~~&file_name=2018_135+%2b+136_30-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_135 + 136_30-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP9ZbtybB2Q9GwjSuBiFqVe9mykhV76zD_hUscHNDclx01qXPLMh7pW7tgb_fBptzz47nCj__hg8tUGG-5GCtMw~~&file_name=2018_135+%2b+136_30-2017-TT-BCT.doc",
+      "path": "raw/congbao/25533/2018_135---136_30-2017-TT-BCT.doc",
+      "sha256": "fc8bd2839b9f2b8400d91cc176c9026aeba7a28ea7056e3d011942c6ec6d9876",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_137 + 138_30-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP9ZbtybB2Q9GwjSuBiFqVaA7YClQkxWMWoIUzXJfhvFni_wXcKV1_-esVXtFeGkqn9BI4c05BWmuRTm0NgJjdQ~~&file_name=2018_137+%2b+138_30-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_137 + 138_30-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP9ZbtybB2Q9GwjSuBiFqVWm5Cy6_5fSHj5nDGbcrRqDDaNfCXqRB-jvZ_2hDibaYgr2pbDZANmzobRgsDPt-ig~~&file_name=2018_137+%2b+138_30-2017-TT-BCT.doc",
+      "path": "raw/congbao/25533/2018_137---138_30-2017-TT-BCT.doc",
+      "sha256": "5ee8122e056ece7c73b609b9b4b9ce17d162791d3273533b24c0c08957cfa592",
+      "bytes": 2572288,
+      "content_type": "application/msword"
+    }
+  ]
+}

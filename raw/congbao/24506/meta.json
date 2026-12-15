@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24506",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2017-tt-byt-24506.htm",
+  "fetched_at": "2026-12-14T08:44:28.538112259Z",
+  "page_sha256": "0eb0035347bfd809ad730a542841d07532dfdcd38ff3f87b78b35bbd343a922a",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "TRƯƠNG QUỐC CƯỜNG",
+    "Số, ký hiệu": "27/2017/TT-BYT",
+    "Trích yếu": "quy định tiêu chuẩn và sử dụng xe ô tô cứu thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-24500.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2017-09-02",
+  "files": [
+    {
+      "name": "2017_649 + 650_27-2017-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH9lITdpWs0TTWDcT1p2phqq9QIJURpnltzDUn9-4oRfOhctoOzmTXXgj35r4wVYatncUN6pVSu3_5z1RBQNYZw~~&file_name=2017_649+%2b+650_27-2017-TT-BYT.pdf"
+    },
+    {
+      "name": "2017_649 + 650_27-2017-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH9lITdpWs0TTWDcT1p2phn5-2uVi1PgBb-kUxLgZ80WjtEKkMWRs5qmO-7O6r1gi8nWkEdU05CMjhyFGNPl4fA~~&file_name=2017_649+%2b+650_27-2017-TT-BYT.doc",
+      "path": "raw/congbao/24506/2017_649---650_27-2017-TT-BYT.doc",
+      "sha256": "f4dd99ab49a5ac91b950259ff8830df896f14de64aa8377ab40b6a00fed52b61",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

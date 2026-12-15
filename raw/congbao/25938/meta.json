@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25938",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-142-2017-tt-btc-25938.htm",
+  "fetched_at": "2026-12-14T08:21:29.521272165Z",
+  "page_sha256": "f6867baca820b3eec4f4b7737c037ad36b44d52410b6ceebf9bac1b9b22370a7",
+  "attrs": {
+    "Công báo": "411 + 412",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "15/02/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "142/2017/TT-BTC",
+    "Trích yếu": "quy định cơ chế tài chính thực hiện Chương trình hỗ trợ phát triển doanh nghiệp khoa học và công nghệ và tổ chức khoa học và công nghệ công lập thực hiện cơ chế tự chủ, tự chịu trách nhiệm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/411-412-25936.htm",
+  "cong_bao_title": "Công báo số 411 + 412 ngày 2018-02-27",
+  "files": [
+    {
+      "name": "2018_411 + 412_142-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxP3OMOQP8Q84gKXWzOO7YNruiOoHACCoXQiXpzfnppYuj275OPN1pu5Ec9ejt-7H0TrGNsZHy3fDRvzbk54eIA~~&file_name=2018_411+%2b+412_142-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_411 + 412_142-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxP3OMOQP8Q84gKXWzOO7YJqVXUGVUAvdc_ZtE3L__5v6ZkxJIquoV_crFMKjMNRRBwukN08aOJiRkI6blpLNEA~~&file_name=2018_411+%2b+412_142-2017-TT-BTC.doc",
+      "path": "raw/congbao/25938/2018_411---412_142-2017-TT-BTC.doc",
+      "sha256": "df1a9ef0939c0f8d6c76280e1dd63b11f2ed44474fb5d6bd14bf0dbea4b2342d",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

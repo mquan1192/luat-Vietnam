@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15759",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2012-tt-bgddt-15759.htm",
+  "fetched_at": "2026-12-14T13:52:09.286100668Z",
+  "page_sha256": "67b71ef5cdc81dbbfec5e47a0270a45d5ea9985b71c095dfaabe66210ea6c281",
+  "attrs": {
+    "Công báo": "355 + 356",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/04/2012",
+    "Ngày hiệu lực": "21/05/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "13/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về Tiêu chuẩn đánh giá trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/355-356-15754.htm",
+  "cong_bao_title": "Công báo số 355 + 356 ngày 2012-04-30",
+  "files": [
+    {
+      "name": "2012_355 + 356-13_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5aGZpfInJa3IozlMt3Wyl3_8NrCmHK2xUE11IMbX19arPelDJQwTc1qZHJbbo1knFCvzgRmDxJggSH6YtET6Yw~~&file_name=2012_355+%2b+356-13_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15759/2012_355---356-13_2012_TT-BGDĐT.pdf",
+      "sha256": "e35b897e0cbebf278672c0c76bb27d2b2be68bb21e7c7be49c339ef97ca294cb",
+      "bytes": 286949,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

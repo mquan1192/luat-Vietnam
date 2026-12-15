@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5560",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2012-ttlt-btp-bgtvt-5560.htm",
+  "fetched_at": "2026-12-14T14:58:54.444127143Z",
+  "page_sha256": "159656142fea51572b724daad669b949c68031daa35c3012ed8a3a118e37e1e6",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI - BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "30/03/2012",
+    "Ngày hiệu lực": "15/05/2012",
+    "Người ký": "ĐINH LA THĂNG - HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "02/2012/TTLT-BTP-BGTVT",
+    "Trích yếu": "hướng dẫn việc đăng ký, cung cấp thông tin về cầm cố tàu bay, thế chấp tàu bay, thế chấp tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-15741.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2012-04-27",
+  "files": [
+    {
+      "name": "2012_351 + 352-02_2012_TTLT-BTP-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL9luaGnBPS3iLCt1HwXGC8KB--WhZQ450v7rhRb61yDPlnvbzdR4EP0MXOrCUBwsY1U4VvfdwCsecwm7aCeUZA~~&file_name=2012_351+%2b+352-02_2012_TTLT-BTP-BGTVT.pdf",
+      "path": "raw/congbao/5560/2012_351---352-02_2012_TTLT-BTP-BGTVT.pdf",
+      "sha256": "5095d8739b9aade3ea420385f90166b5eeb4d1560a037a46d4d41102ff1632a8",
+      "bytes": 712370,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

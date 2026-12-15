@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "16519",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2012-tt-bldtbxh-16519.htm",
+  "fetched_at": "2026-12-14T13:46:24.646673609Z",
+  "page_sha256": "3e94b22841d3a83a3059190edbbe9e9156a1ebe5278cb838eb9ec120f46b45c7",
+  "attrs": {
+    "Công báo": "495 + 496 , 497 + 498",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2012",
+    "Ngày hiệu lực": "11/09/2012",
+    "Người ký": "NGUYỄN NGỌC PHI",
+    "Số, ký hiệu": "17/2012/TT-BLĐTBXH",
+    "Trích yếu": "ban hành chương trình khung trình độ trung cấp nghề, chương trình khung trình độ cao đẳng nghề cho một số nghề thuộc các nhóm nghề: Công nghệ kỹ thuật - Sản xuất và chế biến - Nghệ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-16507.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2012-08-17",
+  "files": [
+    {
+      "name": "2012_495 + 496-17_2012_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLKvtXZMvJ-48KUkcmQqdOaXBKaWT64CH7ehdYu_86k4wd4Xvhs8oT_nhjthXahb193KpSFtTluWqK73sItkqHw~~&file_name=2012_495+%2b+496-17_2012_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/16519/2012_495---496-17_2012_TT-BLĐTBXH.pdf",
+      "sha256": "83195102c119f86af49771428774977d77e1580e536f5136e7bf42540edff7fb",
+      "bytes": 1195066,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_497 + 498-17_2012_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLKvtXZMvJ-48KUkcmQqdOcyZdxa4_MGGUeWcWUJf_dpQHO2ZBy4pLE3JJ5JQSlG625lWJFjvF8yEURqj3zAMwQ~~&file_name=2012_497+%2b+498-17_2012_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/16519/2012_497---498-17_2012_TT-BLĐTBXH.pdf",
+      "sha256": "c01ff2c6d654f5573bed27360d10cea88fe7211a4a2e8add82c390e7917a6558",
+      "bytes": 1240424,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

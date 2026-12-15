@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16780",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2015-tt-bgddt-16780.htm",
+  "fetched_at": "2026-12-14T11:57:16.067894598Z",
+  "page_sha256": "2809efa289b86cd868dfd8bc15ca72fe5afa8bba08f470582882c26882513573",
+  "attrs": {
+    "Công báo": "993 + 994",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/09/2015",
+    "Ngày hiệu lực": "16/10/2015",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "17/2015/TT-BGDĐT",
+    "Trích yếu": "ban hành Khung năng lực tiếng Việt dùng cho người nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/993-994-16773.htm",
+  "cong_bao_title": "Công báo số 993 + 994 ngày 2015-09-20",
+  "files": [
+    {
+      "name": "2015_993 + 994-17_2015_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrHCvUfAJN79CoJoQXEB2asCfjNe5Br-_hkYmtQ_yna0BvIn1vSs9zXEsKvYIU8-dmqJMIFGsUiOUAjiEtEwILA~~&file_name=2015_993+%2b+994-17_2015_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/16780/2015_993---994-17_2015_TT-BGDĐT.pdf",
+      "sha256": "e4a1455242e1133900f390ba668813e62debf5a965b739218bc5eb4ff8c1ea0d",
+      "bytes": 554236,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -2756,5 +2756,16 @@
         "(4) Người đứng đầu của Tổ chức sở hữu tài sản công hoặc Tổ chức sở hữu tài sản công."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "14/2026/NĐ-CP",
+      "id": "congbao-468762"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

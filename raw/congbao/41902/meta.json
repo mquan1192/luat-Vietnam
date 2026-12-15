@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41902",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2024-tt-btttt-41902.htm",
+  "fetched_at": "2026-12-14T05:32:23.532614900Z",
+  "page_sha256": "3d409e49f772aaf942070ee6cf0e85635c25cd493c453b7aa1e2167fb23dedc7",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/05/2024",
+    "Ngày hiệu lực": "24/06/2024",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "04/2024/TT-BTTTT",
+    "Trích yếu": "quy hoạch băng tần 880-915 MHz và 925-960 MHz cho hệ thống thông tin di động mặt đất công cộng IMT của Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-41899.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2024-05-24",
+  "files": [
+    {
+      "name": "2024_667 + 668_04-2024-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5CulVYG_9UwmMt7PzHLt1Dv7BEOHfFapk6IqZT9P6wRu2RspxOmaqN-FV18AXsNdB38U4Q_CIKmZin8iX53J_Q~~&file_name=2024_667+%2b+668_04-2024-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2024_667 + 668_04-2024-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5CulVYG_9UwmMt7PzHLt1HutK-GBTy1Ge_R0P6fKsTgqa-iDWFr-zC_24o62UzeBtjyltaJYAxl8bSOwRU1T3Q~~&file_name=2024_667+%2b+668_04-2024-TT-BTTTT.doc",
+      "path": "raw/congbao/41902/2024_667---668_04-2024-TT-BTTTT.doc",
+      "sha256": "c9d989bca5ea7ed07716318120d030ec45f836f28f23032c49c644ce77586c71",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

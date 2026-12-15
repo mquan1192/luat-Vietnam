@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1843",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2013-tt-btc-1843.htm",
+  "fetched_at": "2026-12-14T13:34:18.968554742Z",
+  "page_sha256": "c3ed918b4fdee9a921924cbe68d7f00ab373f3d482dcf473cad9cf67bf47f53e",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/01/2013",
+    "Ngày hiệu lực": "25/02/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "05/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ tài chính đối với tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-1823.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2013-02-07",
+  "files": [
+    {
+      "name": "2013_83 + 84-05_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgRfHqrhbn5MD99uV2-zWEonHx5AsWBDI-sR89U9Kbgc-S7GtQxpGgoP7W0ITrvEw&file_name=2013_83+%2b+84-05_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1843/2013_83---84-05_2013_TT-BTC.pdf",
+      "sha256": "d83152367fe325bd9c4c7f15d7355a3dd6fc631b203348440f1edcea3df0718d",
+      "bytes": 595807,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

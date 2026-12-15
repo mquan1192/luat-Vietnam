@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "28252",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2018-tt-btnmt-28252.htm",
+  "fetched_at": "2026-12-14T07:42:49.856598960Z",
+  "page_sha256": "5e4d36ccaa53095bb0c110ff6b1e3c644bcf7e016dd33daefd846ce011bd6cd9",
+  "attrs": {
+    "Công báo": "139 + 140 , 141 + 142",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2018",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "25/2018/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật kiểm tra, thẩm định, nghiệm thu chất lượng sản phẩm đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/139-140-28251.htm",
+  "cong_bao_title": "Công báo số 139 + 140 ngày 2019-02-04",
+  "files": [
+    {
+      "name": "2019_139 + 140_25-2018-TT-BTNMT..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzXeprYX9oOKPTFm0JPTzNk6094RMd65bdWTcznhp7qmwfKHFEj85l82SGcN0K2dHmRGLY32UwPvF29acW4Pteg~~&file_name=2019_139+%2b+140_25-2018-TT-BTNMT..pdf"
+    },
+    {
+      "name": "2019_139 + 140_25-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzXeprYX9oOKPTFm0JPTzNn2m2nxd2t122HB9sVmlQxrPcEAifrLckOLHKXKYirzQbk_5KFLjOWvSKwkiG2ePvA~~&file_name=2019_139+%2b+140_25-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28252/2019_139---140_25-2018-TT-BTNMT.doc",
+      "sha256": "d1d13793c1a36e8821add0df488403974d09f49a7ba5b9b6966bd6ef00501514",
+      "bytes": 3751936,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_141 + 142_25-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzXeprYX9oOKPTFm0JPTzNpdcL0N__SYAtYPPGggAyMCMeUFlgTthKVxSYOlBJZylVXTyKhdpuqFVdpbOIYp4kQ~~&file_name=2019_141+%2b+142_25-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_141 + 142_25-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzXeprYX9oOKPTFm0JPTzNo0hJLmSSyWzOPo3DmnUAZMlveCBHXXCLMqgYGkQ57q5W8B70o3QxDofGmCLgmk69w~~&file_name=2019_141+%2b+142_25-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28252/2019_141---142_25-2018-TT-BTNMT.doc",
+      "sha256": "55a7f27589e0ea839f6a5bb746aeaa250b1d91bb27083707bf16910f806b8c0d",
+      "bytes": 1490944,
+      "content_type": "application/msword"
+    }
+  ]
+}

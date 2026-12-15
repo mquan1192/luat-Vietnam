@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17158",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2012-tt-bgddt-17158.htm",
+  "fetched_at": "2026-12-14T13:41:33.755171325Z",
+  "page_sha256": "84b0ee3e8665df33742e996c545517f3531d0a8af5212e6f42d04a562f46a2bb",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/11/2012",
+    "Ngày hiệu lực": "17/12/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "38/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế nghiên cứu khoa học, kỹ thuật cấp quốc gia học sinh trung học cơ sở và trung học phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-17156.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2012-11-19",
+  "files": [
+    {
+      "name": "2012_657 + 658-38_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReFMY_YPX2_FOhj_jcRfyxj-izohdmfAXejAPFZE7XgszDS8on4cP87aGK38M1UN5xOXYyc-Nw4kaGAN0i5DXag~~&file_name=2012_657+%2b+658-38_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/17158/2012_657---658-38_2012_TT-BGDĐT.pdf",
+      "sha256": "e370b6d62b61a9fd88b5abe5ed6e94d7ae0993ec88a8d2f0e09a5d6dc6fe71a9",
+      "bytes": 242175,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

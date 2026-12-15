@@ -328,5 +328,32 @@
         "Ghi chú: Danh mục tại Phụ lục này xây dựng trên cơ sở mã hàng và mô tả hàng hóa theo Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam và Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế của Chính phủ. Tổ chức, cá nhân thực hiện tra cứu Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam và Biểu thuế xuất khẩu, nhập khẩu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định của Chính phủ có hiệu lực tại thời điểm phát sinh tờ khai để áp dụng mã hàng đối với hàng hóa xuất khẩu, nhập khẩu."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "144/2026/NĐ-CP",
+      "id": "congbao-469482"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "181/2025/NĐ-CP",
+      "id": "congbao-45379"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "359/2025/NĐ-CP",
+      "id": "congbao-468511"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "48/2024/QH15",
+      "id": "congbao-43576"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -605,5 +605,17 @@
         "Trần Thanh Mẫn"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "14/2012/QH13",
+      "id": "congbao-1246"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

@@ -1634,5 +1634,17 @@
       ]
     }
   ],
-  "ghi_chu": "THIẾU PHẦN: nguồn chia văn bản thành 3 file, mới có 2 file trên máy; nội dung dưới đây chưa đủ (chạy `luat bo-sung-pdf`). Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "THIẾU PHẦN: nguồn chia văn bản thành 3 file, mới có 2 file trên máy; nội dung dưới đây chưa đủ (chạy `luat bo-sung-pdf`). Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "107/2023/QH15",
+      "id": "congbao-40679"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

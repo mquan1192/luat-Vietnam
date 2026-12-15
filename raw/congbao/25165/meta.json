@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25165",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2017-tt-bct-25165.htm",
+  "fetched_at": "2026-12-14T08:27:55.008916090Z",
+  "page_sha256": "a795ccb7305bc9fee8ef3022897a84359ba289e85cd59183563035e6d71129b8",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2017",
+    "Ngày hiệu lực": "02/01/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "23/2017/TT-BCT",
+    "Trích yếu": "quy định nội dung, trình tự thực hiện các chương trình điều chỉnh phụ tải điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-25164.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2017-12-09",
+  "files": [
+    {
+      "name": "2017_907 + 908_23-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRal_aKfW11ge5C25KQv-CposgG1OBLGSvTf6PBuI5diGGt9-lip_q4oohuJ9lGOL7lLcEBSqUXeEAfOMhIUcSw~~&file_name=2017_907+%2b+908_23-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_907 + 908_23-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRal_aKfW11ge5C25KQv-CrWp7iOSC0a1ZE2AMm4eN5CGYNdcERWpMqBdawRXCukmg5Pg4avrIDEk3pWhlRoEzw~~&file_name=2017_907+%2b+908_23-2017-TT-BCT.doc",
+      "path": "raw/congbao/25165/2017_907---908_23-2017-TT-BCT.doc",
+      "sha256": "eeeabd5e38b6375f95d6d96414115ce1d6655ca03a785d5334e1919753d82c19",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32793",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-96-2020-tt-btc-32793.htm",
+  "fetched_at": "2026-12-14T06:56:01.061815555Z",
+  "page_sha256": "d51290006750d1a48a0d95368034f99acdbf2d721667be0098952f1d48d3eaed",
+  "attrs": {
+    "Công báo": "13 + 14 , 15 + 16",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "96/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn công bố thông tin trên thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-32792.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2021-01-04",
+  "files": [
+    {
+      "name": "2021_13 + 14_96-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbVJHL_8O7ZgUT0F46vbbA-xNZ_sF4YIMrVA6Sm4Aalbsm6e9Yf5B1IqAlYfxmvMU58opdDE00AqCO3CoywGo_g~~&file_name=2021_13+%2b+14_96-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_13 + 14_96-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbVJHL_8O7ZgUT0F46vbbA3bHUmZsy8Fjkx1kPT-mgvhp9pSE0aK_tDXaV8CVhLR8LmbXKteMKgEWljio4sP0vg~~&file_name=2021_13+%2b+14_96-2020-TT-BTC.doc",
+      "path": "raw/congbao/32793/2021_13---14_96-2020-TT-BTC.doc",
+      "sha256": "78f1eb18e6e1bf484fb48a2a4eda9b2017ef51053e3b3f78d3a8585f3a2a3ff7",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_15 + 16_96-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbVJHL_8O7ZgUT0F46vbbAy7Ggx-a9Izx7GyepUoICb5INR5nAY9cOwe6cfwnTS7EcjPiZrn15jZR3cBJxj8rEQ~~&file_name=2021_15+%2b+16_96-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_15 + 16_96-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbVJHL_8O7ZgUT0F46vbbA7gZYTNYbXdmUsTiw2i3xZQXk5x7PDMiDa40FeD92YT4TQScmqYcSl4HDNFrFOQGnw~~&file_name=2021_15+%2b+16_96-2020-TT-BTC.doc",
+      "path": "raw/congbao/32793/2021_15---16_96-2020-TT-BTC.doc",
+      "sha256": "102b855a3a4fccd47c37a77f4bbdd9d72a5c6eb2e38063d490f7fb9b77e36c3f",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

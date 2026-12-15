@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "4451",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2010-tt-bgddt-4451.htm",
+  "fetched_at": "2026-12-14T14:39:11.245474079Z",
+  "page_sha256": "ce124b0dbad419aadebb19d688fa1a8d7ddb03d036cae6b10189be2d4c66857e",
+  "attrs": {
+    "Công báo": "630 + 631 , 632 + 633",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2010",
+    "Ngày hiệu lực": "10/12/2010",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "26/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình giáo dục thường xuyên đáp ứng yêu cầu của người học, cập nhật kiến thức, kỹ năng, chuyển giao công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/630-631-4447.htm",
+  "cong_bao_title": "Công báo số 630 + 631 ngày 2010-11-14",
+  "files": [
+    {
+      "name": "2010_630 + 631-26_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKihyFR6G17IQ3BatMUTsgAeMYKxO8HJm_ehYQX2DGSV8qMeiAuBQeQaeuPIWweUho-Qtvs2iPAfgsZsYlABpUQ~~&file_name=2010_630+%2b+631-26_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/4451/2010_630---631-26_2010_TT-BGDĐT.pdf",
+      "sha256": "dff7cd071cc1cfb111b6e76d04b8e20e9f229ebb771d7a0eccfbfd939dd09e58",
+      "bytes": 1937756,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_632 + 633-26_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKihyFR6G17IQ3BatMUTsgGx9um5qo7vQ70o2ufYQyZ00_214bszpzTEX8v4dLb-pJyxiRwu5hs3aL8kUMRIVRg~~&file_name=2010_632+%2b+633-26_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/4451/2010_632---633-26_2010_TT-BGDĐT.pdf",
+      "sha256": "7b7d7426770b4049cad0d94a4372bd2dae122c761459000192dd72865f15d4d5",
+      "bytes": 575597,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

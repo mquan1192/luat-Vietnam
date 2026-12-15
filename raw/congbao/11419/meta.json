@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11419",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2014-tt-bnnptnt-11419.htm",
+  "fetched_at": "2026-12-14T12:01:57.737932915Z",
+  "page_sha256": "0e26a8dcd112d5e5c49f70204787afd8bdc9263c6f14ea610ac29f7db6bddb42",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2014",
+    "Ngày hiệu lực": "08/08/2014",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "18/2014/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung giống vật nuôi được phép sản xuất, kinh doanh tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-11415.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2014-07-08",
+  "files": [
+    {
+      "name": "2014_651 + 652-18_2014_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRklMgFtugJ1d6ZCLj_1W5ihZFaedsBlIzJaiKatztaVORunQhY4O5glgjgWehr9MI63cGlNfDd5Nqer4_pD-XmA~~&file_name=2014_651+%2b+652-18_2014_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/11419/2014_651---652-18_2014_TT-BNNPTNT.pdf",
+      "sha256": "25f89d3a256324ebc6efc9fd4e709470763e947cf5281bbf2b686be06aeb7bec",
+      "bytes": 281269,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

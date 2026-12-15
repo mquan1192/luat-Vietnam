@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-02-21
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-44375.htm
 fetched_at: 2026-12-13T05:50:22.594237621+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 01/VBHN-VPQH: hợp nhất Luật Cư trú.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:50:22.594237621+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Cư trú. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

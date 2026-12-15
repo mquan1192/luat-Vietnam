@@ -337,5 +337,13 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "10/2017/QH14",
+      "id": "congbao-24252"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

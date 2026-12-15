@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7706",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2011-tt-bxd-7706.htm",
+  "fetched_at": "2026-12-14T09:42:41.387085739Z",
+  "page_sha256": "6d8493427a76fe1bf5fc62f89290620b0f577605f3187721c7122f3d669f07f7",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "NGUYỄN ĐÌNH TOÀN",
+    "Số, ký hiệu": "01/2011/TT-BXD",
+    "Trích yếu": "hướng dẫn đánh giá môi trường chiến lược trong đồ án quy hoạch xây dựng, quy hoạch đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-7695.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2011-02-20",
+  "files": [
+    {
+      "name": "2011_99 + 100-01_2011_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU3jCSd0tjxtiXMzzi8e0SAggvb9-HK1VI9KcRvqtfKqa1LgEbYcIBmb-1xt3FpjO&file_name=2011_99+%2b+100-01_2011_TT-BXD.pdf",
+      "path": "raw/congbao/7706/2011_99---100-01_2011_TT-BXD.pdf",
+      "sha256": "26b125eea6462cf4fd93ed6cf3154cdba25af285f11ca96e49be1add6d794bcc",
+      "bytes": 333345,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

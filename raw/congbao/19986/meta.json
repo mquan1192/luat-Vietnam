@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19986",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2016-tt-bnnptnt-19986.htm",
+  "fetched_at": "2026-12-14T11:27:14.860537875Z",
+  "page_sha256": "f4965ad82c45c1db9c2a8de42b6966821e8bd3936e46c443a9627c3fab23ed02",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/06/2016",
+    "Ngày hiệu lực": "16/07/2016",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "09/2016/TT-BNNPTNT",
+    "Trích yếu": "quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-19981.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2016-07-09",
+  "files": [
+    {
+      "name": "09_2016_TT-BNNPTNT(14459).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwDOFuRObV8hm8bhgNLn3tLsvrH27_JHfkYvUxS2W1V9NJFUofCKAT3CIXY891huh&file_name=09_2016_TT-BNNPTNT(14459).pdf",
+      "path": "raw/congbao/19986/09_2016_TT-BNNPTNT-14459-.pdf",
+      "sha256": "226955f6d5616f7ef2146abbe282de50ec312efc732fdc30b5b08fddfbc2382c",
+      "bytes": 1072539,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

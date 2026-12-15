@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470048",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2026-tt-bxd-470048.htm",
+  "fetched_at": "2026-12-14T04:24:01.714761916Z",
+  "page_sha256": "8f9f5a21a1176e8ed6a9de88a7a76b193045163ea35c34d5b44de978e68d7872",
+  "attrs": {
+    "Công báo": "415",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Bùi Xuân Dũng",
+    "Số, ký hiệu": "38/2026/TT-BXD",
+    "Trích yếu": "ban hành định mức xây dựng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-47340.htm",
+  "cong_bao_title": "Công báo số 415 ngày 2026-07-19",
+  "files": [
+    {
+      "name": "2026_415_38/2026/TT-BXD.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwPtAmG7_q-0DHFToDyS_lJvx7ax6YR2T51aXm1ue6e-Pmt7q1dB9tDAOGMBYDQxsZVEzUOXUr379LGwc4pBMBTw~~&file_name=2026_415_38%2f2026%2fTT-BXD.docx",
+      "path": "raw/congbao/470048/2026_415_38-2026-TT-BXD.docx",
+      "sha256": "1cf82a025bde509997719f79500def1ce7e3217cf5f7b347c5e308763d4b42b3",
+      "bytes": 1539630,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_415_38/2026/TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwPtAmG7_q-0DHFToDyS_lJpKHh-aUZuFK4R4xv-9ZRc_mzxmWhHp3vYvVtgePcyxq9pp0Gqxq-fabpU_TupG5uQ~~&file_name=2026_415_38%2f2026%2fTT-BXD.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29376",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-106-2019-tt-bqp-29376.htm",
+  "fetched_at": "2026-12-14T07:28:42.508297132Z",
+  "page_sha256": "6977e7d9973513d8af4d8e48954288461703c3e0cddeaea5d82e940cb2373968",
+  "attrs": {
+    "Công báo": "615 + 616",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/07/2019",
+    "Ngày hiệu lực": "08/09/2019",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "106/2019/TT-BQP",
+    "Trích yếu": "hướng dẫn điều chỉnh trợ cấp hàng tháng đối với quân nhân, người làm công tác cơ yếu hưởng lương như đối với quân nhân đã phục viên, xuất ngũ, thôi việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/615-616-29370.htm",
+  "cong_bao_title": "Công báo số 615 + 616 ngày 2019-08-08",
+  "files": [
+    {
+      "name": "2019_615 + 616_106-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZXuYIsNjVV8qoBKPjPmXr7cNzrI_OJiOpHtDoEr-ynq88niEGjUaWYUv8o0aA5L9yPTtbRRYJGAvR_xWLpORxw~~&file_name=2019_615+%2b+616_106-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_615 + 616_106-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZXuYIsNjVV8qoBKPjPmXr08f7zl6I-xR9JtUP8GvMFQA63J4z1KO4M21OogYHrU3uBsxLV1mJ7hqTD8vjJp6uA~~&file_name=2019_615+%2b+616_106-2019-TT-BQP.doc",
+      "path": "raw/congbao/29376/2019_615---616_106-2019-TT-BQP.doc",
+      "sha256": "c28479d9ee7e5b2d9c560448a7b25a22b857414ba37c73c5d029723989496b9a",
+      "bytes": 4784128,
+      "content_type": "application/msword"
+    }
+  ]
+}

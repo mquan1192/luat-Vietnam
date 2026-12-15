@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9178",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2011-tt-bkhcn-9178.htm",
+  "fetched_at": "2026-12-14T13:18:13.600006809Z",
+  "page_sha256": "016e2aaf02397272e1bda2d8db9401d8e33f7a31ad13b10eaf919215e1b72da5",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2011",
+    "Ngày hiệu lực": "20/08/2011",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "15/2011/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy định về việc chứng nhận chuẩn đo lường để kiểm định phương tiện đo ban hành kèm theo Quyết định số 28/2007/QĐ-BKHCN ngày 25/12/2007 của Bộ trưởng Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-12808.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2011-10-18",
+  "files": [
+    {
+      "name": "2011_529 + 530-15_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs7d6b6_Ani_NQXfN418UgR4n_KljippFgYraUnXc8a4TqzMl96jx6zvNb8pgC-LLGwxRHFZo_6qloN0dkjBVqg~~&file_name=2011_529+%2b+530-15_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/9178/2011_529---530-15_2011_TT-BKHCN.pdf",
+      "sha256": "84f7083696732a9ccd8fdd2bd67e23843bc8f23c6b66a57d0a5757e4fca740fb",
+      "bytes": 239449,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

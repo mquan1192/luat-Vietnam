@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3497",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-147-2010-tt-btc-3497.htm",
+  "fetched_at": "2026-12-14T14:40:47.772282700Z",
+  "page_sha256": "cca587f7b6a2eeeeefe6f4ec0bc7497998a7684cdd6b8e828734ed1bd13cebcd",
+  "attrs": {
+    "Công báo": "591+ 592",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/09/2010",
+    "Ngày hiệu lực": "08/11/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "147/2010/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế xuất khẩu đối với một số mặt hàng thuộc nhóm 2601 tại Danh mục mức thuế suất của Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-3490.htm",
+  "cong_bao_title": "Công báo số 591+ 592 ngày 2010-10-15",
+  "files": [
+    {
+      "name": "2010_591+ 592-147_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJB_VYqF0oS3L9Qf9DROZjaka2Q3uRG1Kdap5wRgLrmRSFbJIx9sB3X83decWdTOd&file_name=2010_591%2b+592-147_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3497/2010_591--592-147_2010_TT-BTC.pdf",
+      "sha256": "95ea59540d1797569f72cce5766bf30b5769fb6fcb773f6320ad64afc069730b",
+      "bytes": 289246,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ ngay_ban_hanh: 2014-04-03
 ngay_hieu_luc: 2014-04-03
 nguon: https://congbao.chinhphu.vn/van-ban/chi-thi-so-1118-ct-bnn-tctl-9201.htm
 fetched_at: 2026-12-14T00:25:19.929234244+00:00
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Chỉ thị số 1118/CT-BNN-TCTL: về việc tăng cường công tác quản lý, vận hành khai thác công trình cấp nước tập trung nông thôn.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-14T00:25:19.929234244+00:00
 | Ngày hiệu lực | 03/04/2014 |
 | Người ký | HOÀNG VĂN THẮNG |
 | Trích yếu | về việc tăng cường công tác quản lý, vận hành khai thác công trình cấp nước tập trung nông thôn. |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

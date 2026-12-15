@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27165",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2018-tt-bxd-27165.htm",
+  "fetched_at": "2026-12-14T07:57:10.005466743Z",
+  "page_sha256": "6bcd9ab5bb4d857332afc6c3ae2b637d606d82cac8c61fde5ea617f3d33c84d4",
+  "attrs": {
+    "Công báo": "893 + 894",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/08/2018",
+    "Ngày hiệu lực": "25/09/2018",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "07/2018/TT-BXD",
+    "Trích yếu": "quy định chế độ báo cáo thống kê ngành Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/893-894-27163.htm",
+  "cong_bao_title": "Công báo số 893 + 894 ngày 2018-09-01",
+  "files": [
+    {
+      "name": "2018_893 + 894_07-2018-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfbsFo0HAiupCgWYSd3lg_Yn5BWZzPDVkMhaw46GqkRVTkaUqeuiCUNYDf1H7Qb75PaeBfIwZXuZEipw9RJfvrA~~&file_name=2018_893+%2b+894_07-2018-TT-BXD.pdf"
+    },
+    {
+      "name": "2018_893 + 894_07-2018-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfbsFo0HAiupCgWYSd3lg_WuS1OIsNB0wrBHKThd0fnEG7Sw_pnkd_ATQ0qvXslOymVNuNVq4nqj4QV4UtGQUPg~~&file_name=2018_893+%2b+894_07-2018-TT-BXD.doc",
+      "path": "raw/congbao/27165/2018_893---894_07-2018-TT-BXD.doc",
+      "sha256": "33e9cb4fa0f19241c5c0b57f843ddb5607f0512c15e4bbc855a210e940fe6ce9",
+      "bytes": 1490944,
+      "content_type": "application/msword"
+    }
+  ]
+}

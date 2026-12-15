@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6176",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2010-tt-btp-6176.htm",
+  "fetched_at": "2026-12-14T09:00:23.314853548Z",
+  "page_sha256": "fb168878544f543e946e3a169db9658e06efaceb59566940d89f705ce497d5e4",
+  "attrs": {
+    "Công báo": "737 + 738",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2010",
+    "Ngày hiệu lực": "24/01/2011",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH",
+    "Số, ký hiệu": "23/2010/TT-BTP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thực hiện Nghị định số 17/2010/NĐ-CP ngày 04 tháng 3 năm 2010 của Chính phủ về bán đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/737-738-6172.htm",
+  "cong_bao_title": "Công báo số 737 + 738 ngày 2010-12-28",
+  "files": [
+    {
+      "name": "2010_737 + 738-23_2010_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtLntZ4uYkzSVAg4x4bsf5J9pjGz1W6fpKpAmKPtIuEo6SVEUUCKGabvLiuxhv1sX&file_name=2010_737+%2b+738-23_2010_TT-BTP.pdf",
+      "path": "raw/congbao/6176/2010_737---738-23_2010_TT-BTP.pdf",
+      "sha256": "577fc742e0f2d9a69fb04e5f3b85405ae0175c102da5d04a636857b4778f871b",
+      "bytes": 397368,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

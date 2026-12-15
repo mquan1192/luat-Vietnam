@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26044",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2018-tt-bgddt-26044.htm",
+  "fetched_at": "2026-12-14T08:20:08.809586266Z",
+  "page_sha256": "150e7856465343c66e242bcde86d38901c6f4775ec710f97aa865c783d56682a",
+  "attrs": {
+    "Công báo": "435 + 436",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/01/2018",
+    "Ngày hiệu lực": "16/03/2018",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "03/2018/TT-BGDĐT",
+    "Trích yếu": "quy định về giáo dục hòa nhập đối với người khuyết tật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/435-436-26042.htm",
+  "cong_bao_title": "Công báo số 435 + 436 ngày 2018-03-14",
+  "files": [
+    {
+      "name": "2018_435 + 436_03-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-CsAw4ohOXIOtwgalf4KJiyDAXCh57Vpkge8j0JYVGa4WG3p0wKqkqMuwpbPHre2Xmmv79P3JZrds5CY8xULqw~~&file_name=2018_435+%2b+436_03-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_435 + 436_03-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-CsAw4ohOXIOtwgalf4KJuUilZclIxf2ngGj4aHGV_oOPirUggAVRzk1aYb8wfFBkUz8yUrC3lNlBbN5ZGptyw~~&file_name=2018_435+%2b+436_03-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/26044/2018_435---436_03-2018-TT-BGDĐT.doc",
+      "sha256": "710361548341c246bb73e30c961898b6daff12b0e884f19de7f9bdaafa83a8ee",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

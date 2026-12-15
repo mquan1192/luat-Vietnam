@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43520",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-98-2024-tt-bqp-43520.htm",
+  "fetched_at": "2026-12-14T05:19:27.140239454Z",
+  "page_sha256": "3d1e45d6c06c9105e2b594e2e8285847c455bb1b02cc57f504fbb10d659a00e8",
+  "attrs": {
+    "Công báo": "1507 + 1508",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Thượng tướng Phạm Hoài Nam",
+    "Số, ký hiệu": "98/2024/TT-BQP",
+    "Trích yếu": "quy định về quản lý hoạt động vật liệu nổ công nghiệp, tiền chất thuốc nổ thuộc thẩm quyền quản lý của Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1507-1508-43516.htm",
+  "cong_bao_title": "Công báo số 1507 + 1508 ngày 2024-12-28",
+  "files": [
+    {
+      "name": "2024_1507 + 1508_98-2024-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlaIQh1pQfxinLyAzG8t7TzM_WXwxywTqGW2aUEeuoQ9WhJdguYFLjcGUvxB_5Xb1FeReUHMA-NBwH8qXMJ_iCg~~&file_name=2024_1507+%2b+1508_98-2024-TT-BQP.pdf"
+    },
+    {
+      "name": "2024_1507 + 1508_98-2024-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlaIQh1pQfxinLyAzG8t7T4ofZf8ZgI5xRdfDxJVQDaiX8IOpXb2XsxExmdSLnuNLQFgfyUULmOCW2bMYv6DsEg~~&file_name=2024_1507+%2b+1508_98-2024-TT-BQP.doc",
+      "path": "raw/congbao/43520/2024_1507---1508_98-2024-TT-BQP.doc",
+      "sha256": "cac3cc07e52bbeb53acd99d50665d575150c38c44620eb966b857a3ca0c19738",
+      "bytes": 228507648,
+      "content_type": "application/msword"
+    }
+  ]
+}

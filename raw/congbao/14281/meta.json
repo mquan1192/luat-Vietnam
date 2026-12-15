@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "14281",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2012-tt-bgddt-14281.htm",
+  "fetched_at": "2026-12-14T13:54:58.241487884Z",
+  "page_sha256": "d24de49321a0797c99114466e4e378e7e641f455735c09cce6317633401e9ce0",
+  "attrs": {
+    "Công báo": "139 + 140 , 141 + 142 , 143 + 144",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2012",
+    "Ngày hiệu lực": "27/02/2012",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "01/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Bộ chương trình khung giáo dục đại học khối ngành Khoa học Sức khỏe, trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/139-140-14270.htm",
+  "cong_bao_title": "Công báo số 139 + 140 ngày 2012-01-30",
+  "files": [
+    {
+      "name": "2012_139 + 140-01_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREzEXh_DeAaXd0mqFufFFpBBYwEo6_hEBlBjzzgxdMDq3Y9y1HGM8IBd7eihca-o1nYBVpABMIe58pCaB_W00-A~~&file_name=2012_139+%2b+140-01_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/14281/2012_139---140-01_2012_TT-BGDĐT.pdf",
+      "sha256": "a75163743054cba8501a346e18f77f3b271ca3abd65631d4341aaf339907294b",
+      "bytes": 596219,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_141 + 142-01_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsZ-iV7fx7p0KZnWk98WPV1QOBC7bzPtPurlwQjZIDKoc5jwAwZnQqj8OJchAkP7XxocNFJKFt2aXB9eDBSZp0Q~~&file_name=2012_141+%2b+142-01_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/14281/2012_141---142-01_2012_TT-BGDĐT.pdf",
+      "sha256": "2c9cf469ae97b5d2475d7f7bc9bf45fbf83f528185125360ce08c0c113cfe023",
+      "bytes": 1043442,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_143 + 144-01_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsZ-iV7fx7p0KZnWk98WPV97DU1PnXSRJ20W6tdem6fvfW-96Xh59h_98dhPEJuLdzAyFzYrzcPIhDIevKT-6IQ~~&file_name=2012_143+%2b+144-01_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/14281/2012_143---144-01_2012_TT-BGDĐT.pdf",
+      "sha256": "c82788868de4fdd3f2ced22e89f7dc46885ee8dbad28a6c6732adc8334ee4579",
+      "bytes": 1057717,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

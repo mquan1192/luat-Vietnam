@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22172",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2017-tt-bqp-22172.htm",
+  "fetched_at": "2026-12-14T09:11:53.662223345Z",
+  "page_sha256": "2a4e74fa3300976a6f50e6211914898be8d44c54c692ef09705de845a275a6b8",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/01/2017",
+    "Ngày hiệu lực": "22/02/2017",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "08/2017/TT-BQP",
+    "Trích yếu": "quy định hoạt động kiểm định kỹ thuật an toàn máy, thiết bị, vật tư có yêu cầu nghiêm ngặt về an toàn lao động trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-22168.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2017-02-05",
+  "files": [
+    {
+      "name": "08_2017_TT-BQP(16710).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO5LYkH97qGPZ2eJzb9qe2sA246BWDhsbtacZyzsfWX35jfrcz827cAqYbu4wd5ij&file_name=08_2017_TT-BQP(16710).pdf",
+      "path": "raw/congbao/22172/08_2017_TT-BQP-16710-.pdf",
+      "sha256": "8c2044e3e0a1c2ff63511fb9efff25b41f66d38219b3597ad3bd9c87f7b1a284",
+      "bytes": 26283122,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

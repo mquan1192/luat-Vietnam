@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25599",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2017-tt-nhnn-25599.htm",
+  "fetched_at": "2026-12-14T08:22:41.014183951Z",
+  "page_sha256": "a160d1ed866187162a6fcd4cb2a14b0035f6171b5d0670e3cd53c5f9478924ba",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "26/2017/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 19/2016/TT-NHNN ngày 30 tháng 6 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về hoạt động thẻ ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-25592.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_205 + 206_26-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO9akOe8C54kZjAt00I_puebzi9Z0dPAYTBkYyGIKeBU75UvrVogmmHxuYu6ZECzv7LBC9lehlxazhI-nAlB0QA~~&file_name=2018_205+%2b+206_26-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_205 + 206_26-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO9akOe8C54kZjAt00I_puQO3JHx2a-6GYX-qG1gREsfftz2sJ9n582QMb7VW1wvdoLsurE78JrVJKqNJ1GFFqw~~&file_name=2018_205+%2b+206_26-2017-TT-NHNN.doc",
+      "path": "raw/congbao/25599/2018_205---206_26-2017-TT-NHNN.doc",
+      "sha256": "c9f6f4eefe6c02128aa6bc6d5de6d8cdf2008fb826e2b200b5ffdc484ab604d2",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

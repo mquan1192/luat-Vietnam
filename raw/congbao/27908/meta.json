@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27908",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-169-2018-tt-bqp-27908.htm",
+  "fetched_at": "2026-12-14T07:43:17.541290424Z",
+  "page_sha256": "2b636f9ff538fc68e165a16a7e90830ac19552745993323fda2a16e099e7f1ee",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2018",
+    "Ngày hiệu lực": "28/01/2019",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "169/2018/TT-BQP",
+    "Trích yếu": "ban hành Quy chuẩn QCVN 11:2018/BQP, Quy chuẩn kỹ thuật quốc gia về kho bảo quản vũ khí, vật liệu nổ và công cụ hỗ trợ tiếp nhận, thu gom thuộc phạm vi Bộ Quốc phòng quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-27906.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2019-01-01",
+  "files": [
+    {
+      "name": "2019_03 + 04_169-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN7Bu_xj0or7SCx9SJrL0TszBqeaCZu5zHiEbimjTSoXIpc7ubt5FFEGSrRPFUhd7W5yit-awQY3KCHOnbENu9A~~&file_name=2019_03+%2b+04_169-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_03 + 04_169-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN7Bu_xj0or7SCx9SJrL0TudYjG2vSEtfXr1om0TAb8lT9HDNIYgCpJRjh-R6g3tNeOv8Fz53JCIBDa8Ie7Tvhg~~&file_name=2019_03+%2b+04_169-2018-TT-BQP.doc",
+      "path": "raw/congbao/27908/2019_03---04_169-2018-TT-BQP.doc",
+      "sha256": "dd7430611ea8214e936b00c183ff41280c5dcdfc7a99e7da5592cd4e5fe53807",
+      "bytes": 51740672,
+      "content_type": "application/msword"
+    }
+  ]
+}

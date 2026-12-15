@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25062",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2017-tt-bgtvt-25062.htm",
+  "fetched_at": "2026-12-14T08:28:05.133267818Z",
+  "page_sha256": "4cafb60f805a9c2dcd86d66d20087bd00b9238616003f15b08d9bd9f47958109",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "NGUYỄN VĂN THỂ",
+    "Số, ký hiệu": "43/2017/TT-BGTVT",
+    "Trích yếu": "quy định về đào tạo, bồi dưỡng, huấn luyện an ninh hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-25060.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2017-11-29",
+  "files": [
+    {
+      "name": "2017_853 + 854_43-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7IIunBYthRng7Z79mMq-pkyGf5cwEOLwe64kqdbBcLRBxZ8klozP5cCehgTej8JebzGyqzcvvSbvq_FYDgUh0w~~&file_name=2017_853+%2b+854_43-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_853 + 854_43-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7IIunBYthRng7Z79mMq-ppAgnELRHpBTY49Bb1CSZltVFeb_foXI4sG9c51oahB0Pm3fMGyAJhFadHdS6BjYNw~~&file_name=2017_853+%2b+854_43-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25062/2017_853---854_43-2017-TT-BGTVT.doc",
+      "sha256": "fc3bc561f63ffed087c9ad8a8b4b1762cddf0ed2e6ba655425c56bf3821a2d43",
+      "bytes": 1458176,
+      "content_type": "application/msword"
+    }
+  ]
+}

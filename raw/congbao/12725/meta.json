@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12725",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-05-2015-ttlt-btp-bca-byt-12725.htm",
+  "fetched_at": "2026-12-14T14:54:49.558786732Z",
+  "page_sha256": "00f6bf27721b0a5c3b367f9f298200ecb7a8bcfd2e22884f5ab255b78e4f2cbc",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ Y TẾ - BỘ CÔNG AN - BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "15/05/2015",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "THƯỢNG TƯỚNG LÊ QUÝ VƯƠNG - PHẠM LÊ TUẤN - ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "05/2015/TTLT-BTP-BCA-BYT",
+    "Trích yếu": "hướng dẫn thực hiện liên thông các thủ tục hành chính về đăng ký khai sinh, đăng ký thường trú, cấp thẻ bảo hiểm y tế cho trẻ em dưới 6 tuổi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-12723.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2015-06-17",
+  "files": [
+    {
+      "name": "2015_599 + 600-05_2015_TTLT-BTP-BCA-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmAWHxmG2phBCzBWRPewJvyJis0uyUX0ftrxEEUHabUYBDOZ2HUaNCKdsJTno2oRsaULl06ldvt2-Ui_mdn131w~~&file_name=2015_599+%2b+600-05_2015_TTLT-BTP-BCA-BYT.pdf",
+      "path": "raw/congbao/12725/2015_599---600-05_2015_TTLT-BTP-BCA-BYT.pdf",
+      "sha256": "e1edbee5d5d99a4dd25e881f2d9d2642c6208becf604054228ffb369a9dd5577",
+      "bytes": 334035,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

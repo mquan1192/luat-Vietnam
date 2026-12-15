@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8572",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-116-2012-tt-btc-8572.htm",
+  "fetched_at": "2026-12-14T13:18:20.071844584Z",
+  "page_sha256": "0a2bb10e5f23d7b6c55598d75dc73dcb31d3b7dee3289c618f2203fe464aa42e",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/07/2012",
+    "Ngày hiệu lực": "01/09/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "116/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn áp dụng thí điểm chính sách thuế thu nhập doanh nghiệp đối với Tổ chức tài chính quy mô nhỏ trách nhiệm hữu hạn một thành viên Tình Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-16427.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2012-07-31",
+  "files": [
+    {
+      "name": "2012_467 + 468-116_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqSj3wbD1H_SWFS-5kNa5YfTJB5oZGxH8O8O0p-aRJGckjTdN5XHije-cKDzimwJ8U-O8JSLtuSNqqxwePY3-Gg~~&file_name=2012_467+%2b+468-116_2012_TT-BTC.pdf",
+      "path": "raw/congbao/8572/2012_467---468-116_2012_TT-BTC.pdf",
+      "sha256": "180ac42e2622266f4c94f4e6064c012d31895857a5af89c77ba56617eeaf3fc8",
+      "bytes": 216001,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

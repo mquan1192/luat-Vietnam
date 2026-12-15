@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26247",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2018-tt-bgddt-26247.htm",
+  "fetched_at": "2026-12-14T08:18:05.838635326Z",
+  "page_sha256": "f61b13529b1b48f3163a47c1987b7680cdae9ead3d7b870b2027a9664b2c1a31",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2018",
+    "Ngày hiệu lực": "16/04/2018",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "07/2018/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung tên và một số điều của Quy chế tuyển sinh đại học hệ chính quy; tuyển sinh cao đẳng nhóm ngành đào tạo giáo viên hệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-26244.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2018-04-16",
+  "files": [
+    {
+      "name": "2018_503 + 504_07-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzP-o-SvkYsQ70krk9bED9gQQovOExzu9bRcz6Rprks7nz7YMd4reewMDg88Rl5G9rWeg881j2RtU_QfgOXNuoA~~&file_name=2018_503+%2b+504_07-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_503 + 504_07-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNpLTknnAYKrhtoGEsuIXUEcadv5mMT2l2vu57QPAl5a4rmeTqat12oX8KNVRVPtPu0WHynmsa2795aLnQzc_Jg~~&file_name=2018_503+%2b+504_07-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/26247/2018_503---504_07-2018-TT-BGDĐT.doc",
+      "sha256": "e23204bf386e648f862ee7e792f4d7cf81c88c0c5df5bd58641d74dfd423e3f6",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

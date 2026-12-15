@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24937",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2017-tt-btnmt-24937.htm",
+  "fetched_at": "2026-12-14T08:31:52.580737067Z",
+  "page_sha256": "e9ff9212d2fc1b56e63bb38b1a1827e9b2bd0f4b77f6e008900d326bd2a908b4",
+  "attrs": {
+    "Công báo": "805 + 806",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/10/2017",
+    "Ngày hiệu lực": "21/11/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "37/2017/TT-BTNMT",
+    "Trích yếu": "ban hành quy định kỹ thuật và định mức kinh tế - kỹ thuật điều tra, đánh giá hiện trạng xả nước thải vào nguồn nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/805-806-24935.htm",
+  "cong_bao_title": "Công báo số 805 + 806 ngày 2017-10-31",
+  "files": [
+    {
+      "name": "2017_805 + 806_37-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWSWED2DqNQeJyaN2hNTvhoZ1FT5y5ZpAzp79i50_DgIMV-_Dr9HAi-SdoxwtDf_gD6-hDcWf6OIUUVP93UtgGA~~&file_name=2017_805+%2b+806_37-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_805 + 806_37-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWSWED2DqNQeJyaN2hNTvhufgZD2gpal-avJ1Y2k5P1leeuJfDp8sB9E-jr50vQx8MwZQo6Lb3hgvnjF82rCPsQ~~&file_name=2017_805+%2b+806_37-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24937/2017_805---806_37-2017-TT-BTNMT.doc",
+      "sha256": "0f73781c083d502a30f9d1c50792ae8120db3bc5c355a9447708ec0d888d7c57",
+      "bytes": 1556480,
+      "content_type": "application/msword"
+    }
+  ]
+}

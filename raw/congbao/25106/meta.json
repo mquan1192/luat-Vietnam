@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25106",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-99-2017-tt-btc-25106.htm",
+  "fetched_at": "2026-12-14T08:32:34.259735840Z",
+  "page_sha256": "f4806979cfdce6bbea6e349eda16babb3b58842718aa3f95f94630b8b69c3160",
+  "attrs": {
+    "Công báo": "875 + 876",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2017",
+    "Ngày hiệu lực": "20/11/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "99/2017/TT-BTC",
+    "Trích yếu": "quy định về quản lý, sử dụng kinh phí thực hiện chính sách cấp một số ấn phẩm báo, tạp chí cho vùng dân tộc thiểu số và miền núi, vùng đặc biệt khó khăn giai đoạn 2017 - 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/875-876-25103.htm",
+  "cong_bao_title": "Công báo số 875 + 876 ngày 2017-12-05",
+  "files": [
+    {
+      "name": "2017_875 + 876_99-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4U-gPvvRkawcuCQjpe2ScePY0UdrR--2kvpUb5sbqaODcPpcGnaceCADk2mEJAzCypgOzFTxrnsXS3bjvvBYSw~~&file_name=2017_875+%2b+876_99-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_875 + 876_99-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4U-gPvvRkawcuCQjpe2ScakzRW0Lv6qKBbXInm_ockRSHaWELe-HU030Ml26e-31oRgMVneTEUrgFOSF8GYGlw~~&file_name=2017_875+%2b+876_99-2017-TT-BTC.doc",
+      "path": "raw/congbao/25106/2017_875---876_99-2017-TT-BTC.doc",
+      "sha256": "856eb6ada8c6e60fbe2a2224d9aba3d47334ad78a0a078d56bc099caf3b4c556",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

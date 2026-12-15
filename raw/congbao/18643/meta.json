@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18643",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2015-tt-btttt-18643.htm",
+  "fetched_at": "2026-12-14T11:42:35.564262004Z",
+  "page_sha256": "92345614068897cffc4b6d25c286b88e1bcdf8796e682a84868b5211b4963ab2",
+  "attrs": {
+    "Công báo": "79 + 80",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "37/2015/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị truyền dẫn dữ liệu tốc độ trung bình dải tần 5,8 GHz ứng dụng trong lĩnh vực giao thông vận tải”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/79-80-18641.htm",
+  "cong_bao_title": "Công báo số 79 + 80 ngày 2016-01-18",
+  "files": [
+    {
+      "name": "37_2015_TT-BTTTT(13265).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDjB4CcOqYb7u5CBpWT7rCbC6hrZrkgcvt120sjHevubGJLZYLj5F5S4g9cf_IJ5U&file_name=37_2015_TT-BTTTT(13265).pdf",
+      "path": "raw/congbao/18643/37_2015_TT-BTTTT-13265-.pdf",
+      "sha256": "f4a0ef17398fe3c73c630e84a91cfae56a9bd1c34733e88af5cee05bee2267ee",
+      "bytes": 1180541,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

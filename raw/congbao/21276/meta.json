@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21276",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2016-tt-bkhcn-21276.htm",
+  "fetched_at": "2026-12-14T09:38:15.626533652Z",
+  "page_sha256": "5db80ac67cf2a658160b37471b3b0be4e569d72f9869ed11400e5b3c2c70ab92",
+  "attrs": {
+    "Công báo": "1177+1178",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/09/2016",
+    "Ngày hiệu lực": "18/10/2016",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "18/2016/TT-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý Dự án khoa học và công nghệ cấp quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11771178-21274.htm",
+  "cong_bao_title": "Công báo số 1177+1178 ngày 2016-11-16",
+  "files": [
+    {
+      "name": "18_2016_TT-BKHCN(15797).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKgrS6kk9LxAZQ-al0XPGT4-73VkcCaSPEaOaH09_iWa4XGTBCbQE89hsPErIVryp&file_name=18_2016_TT-BKHCN(15797).pdf",
+      "path": "raw/congbao/21276/18_2016_TT-BKHCN-15797-.pdf",
+      "sha256": "63445f9635080e5384ee10509b3a386bfadfee20a60a5cff72335785334dbda2",
+      "bytes": 740128,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21473",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2016-tt-btnmt-21473.htm",
+  "fetched_at": "2026-12-14T09:27:18.860934122Z",
+  "page_sha256": "1e2d8a7aa8246b54813838e305a4422052ada8b27ccb2e301a302e3f7709d1d2",
+  "attrs": {
+    "Công báo": "1231+1232",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2016",
+    "Ngày hiệu lực": "16/01/2017",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "35/2016/TT-BTNMT",
+    "Trích yếu": "quy định quy trình công bố siêu dữ liệu viễn thám quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12311232-21468.htm",
+  "cong_bao_title": "Công báo số 1231+1232 ngày 2016-12-12",
+  "files": [
+    {
+      "name": "35_2016_TT-BTNMT(15991).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5BXVSDBzAdnViqIDpNepU-AM0IT3cbITHxu_sTpqmvzTAGP-A7qA8VnO0y8XMUJ5&file_name=35_2016_TT-BTNMT(15991).pdf",
+      "path": "raw/congbao/21473/35_2016_TT-BTNMT-15991-.pdf",
+      "sha256": "c63a6639c3555eeea36998e85321f237805beae8775a0f86932e274a0800adb1",
+      "bytes": 379640,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

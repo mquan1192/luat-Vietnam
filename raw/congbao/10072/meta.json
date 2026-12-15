@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10072",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2013-tt-btp-10072.htm",
+  "fetched_at": "2026-12-14T13:14:27.693624040Z",
+  "page_sha256": "0dd8ca8879966e2bda4d63b15bafddb51c670e568f78366ccd96616cc7865f6e",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2013",
+    "Ngày hiệu lực": "10/01/2014",
+    "Người ký": "LÊ HỒNG SƠN",
+    "Số, ký hiệu": "16/2013/TT-BTP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 13/2011/TT-BTP ngày 27 tháng 6 năm 2011 của Bộ trưởng Bộ Tư pháp về việc ban hành và hướng dẫn sử dụng biểu mẫu và mẫu sổ lý lịch tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-10064.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2013-12-05",
+  "files": [
+    {
+      "name": "2013_863 + 864-16_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm6eu0FYOq2s4NwCZ5WX7XUJfQBgxdNjKaJYiwsEuU57kTU3vutBAcwGiUrXRMZw6ZF1ibV8azQ07vfYhqYJdPg~~&file_name=2013_863+%2b+864-16_2013_TT-BTP.pdf",
+      "path": "raw/congbao/10072/2013_863---864-16_2013_TT-BTP.pdf",
+      "sha256": "b647aac4431a9abbf70a9b8792cee8bf21141b252ea45c8c6f9854c82a319810",
+      "bytes": 806779,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

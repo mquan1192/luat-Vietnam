@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15288",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2014-tt-nhnn-15288.htm",
+  "fetched_at": "2026-12-14T12:37:30.429544887Z",
+  "page_sha256": "7422a631b11c6ef6b62b20a84551a0e8bf9c8854f8960f306a2d4f273390d311",
+  "attrs": {
+    "Công báo": "1081+1082",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "38/2014/TT-NHNN",
+    "Trích yếu": "quy định về hồ sơ, trình tự, thủ tục chấp thuận việc nhà đầu tư nước ngoài mua cổ phần của tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10811082-15279.htm",
+  "cong_bao_title": "Công báo số 1081+1082 ngày 2014-12-23",
+  "files": [
+    {
+      "name": "2014_1081+1082-38_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLCjf595TXzjamw0P4mIHLMAnkYqPM7Nt6G6y32ThpHqi-TtRfGekc4K2a9fZIB1Orc47Ggql-gbkVrRWAhAP4g~~&file_name=2014_1081%2b1082-38_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/15288/2014_1081-1082-38_2014_TT-NHNN.pdf",
+      "sha256": "445607c02b95d693c1640330a208422404bf3c4bb4782e481c62899c0f7afe3f",
+      "bytes": 411379,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

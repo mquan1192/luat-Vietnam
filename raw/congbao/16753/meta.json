@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16753",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-130-2012-tt-btc-16753.htm",
+  "fetched_at": "2026-12-14T11:52:23.982612524Z",
+  "page_sha256": "48e232476a18bc8ca620344dcf726e7c4ca471342e766183d5e0ea2728fea2d8",
+  "attrs": {
+    "Công báo": "597 + 598",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/08/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "130/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn việc mua lại cổ phiếu, bán cổ phiếu quỹ và một số trường hợp phát hành thêm cổ phiếu của công ty đại chúng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/597-598-16751.htm",
+  "cong_bao_title": "Công báo số 597 + 598 ngày 2012-09-20",
+  "files": [
+    {
+      "name": "2012_597 + 598-130_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-_gs4alQG4fJj5VXIresATqA7FaWQny-p-AHnQB5kOODRpBtH3PgTdtZCHK3N853o5FsCGwk_VJhJYu2ztLgUw~~&file_name=2012_597+%2b+598-130_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16753/2012_597---598-130_2012_TT-BTC.pdf",
+      "sha256": "53199fbcfb93666062036a3a2c8d7556a9b948498f3ce9981993accfe861fa79",
+      "bytes": 399406,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

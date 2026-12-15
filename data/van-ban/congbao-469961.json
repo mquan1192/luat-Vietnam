@@ -1155,5 +1155,21 @@
         "Một khoản chi phí hoặc giá trị chỉ được tính vào một thành phần giá trị nội địa hóa. Trường hợp một khoản chi phí đáp ứng đồng thời nhiều thành phần thì chỉ được tính vào một thành phần theo nguyên tắc ưu tiên quy định tại Phụ lục này."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "133/2025/QH15",
+      "id": "congbao-468693"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "10/2024/NĐ-CP",
+      "id": "congbao-41263"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

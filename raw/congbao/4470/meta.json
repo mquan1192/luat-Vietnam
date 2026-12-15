@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4470",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-ttcp-4470.htm",
+  "fetched_at": "2026-12-14T13:29:41.631155716Z",
+  "page_sha256": "24c283f4b6d57b8ca2db56219b76f0894bc70af89fbfe6763c6cf6d5c927d82a",
+  "attrs": {
+    "Công báo": "215 + 216",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/04/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "02/2013/TT-TTCP",
+    "Trích yếu": "quy định về việc soạn thảo, thẩm định, ban hành văn bản quy phạm pháp luật thuộc trách nhiệm của Thanh tra Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/215-216-4467.htm",
+  "cong_bao_title": "Công báo số 215 + 216 ngày 2013-04-24",
+  "files": [
+    {
+      "name": "2013_215 + 216-02_2013_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJD0e7FBQw3k4YgG1CHPjbdNBWNLOAv77j1m-nawZi9qXJ-motlAI74HSxjja0g_m&file_name=2013_215+%2b+216-02_2013_TT-TTCP.pdf",
+      "path": "raw/congbao/4470/2013_215---216-02_2013_TT-TTCP.pdf",
+      "sha256": "cab5fe065b68ebf969643093e31150ac1d20d8e004ec05f823bcce0a97143bdd",
+      "bytes": 292615,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

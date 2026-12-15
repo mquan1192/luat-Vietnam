@@ -1437,5 +1437,43 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "49/2010/QH12",
+      "id": "congbao-58"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "59/2005/QH11",
+      "id": "vanban-29555"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/NQ-CP",
+      "id": "congbao-25402"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "118/2015/NĐ-CP",
+      "id": "congbao-18123"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "37/2020/NĐ-CP",
+      "id": "congbao-31038"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "03/2016/QH14",
+      "id": "congbao-21630"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

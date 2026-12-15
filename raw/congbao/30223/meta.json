@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30223",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2019-tt-ubdt-30223.htm",
+  "fetched_at": "2026-12-14T07:19:34.848164073Z",
+  "page_sha256": "9b68c5f6362f1e5100b32d30afd9f40824fe7e477844eceaa58dc56ca75746c0",
+  "attrs": {
+    "Công báo": "989 + 990",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2019",
+    "Ngày hiệu lực": "20/01/2020",
+    "Người ký": "ĐỖ VĂN CHIẾN",
+    "Số, ký hiệu": "02/2019/TT-UBDT",
+    "Trích yếu": "bãi bỏ một số Thông tư do Bộ trưởng, Chủ nhiệm Ủy ban Dân tộc liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/989-990-30217.htm",
+  "cong_bao_title": "Công báo số 989 + 990 ngày 2019-12-24",
+  "files": [
+    {
+      "name": "2019_989 + 990_02-2019-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHgPFwEuJKbIBeBXBC1SS2B1ZrdFxZyE_5fzL3EZY60tW6LOCmP8eszI2AZO_i_fpj8QhHPbwUXDadBTmyNyASQ~~&file_name=2019_989+%2b+990_02-2019-TT-UBDT.pdf"
+    },
+    {
+      "name": "2019_989 + 990_02-2019-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHgPFwEuJKbIBeBXBC1SS2LZis5uW8neLnOdxzBLAF9Fr-NLUTEpwz7SpcFCeFiQjYpbL-v8Gdg82JF60OK7-Hw~~&file_name=2019_989+%2b+990_02-2019-TT-UBDT.doc",
+      "path": "raw/congbao/30223/2019_989---990_02-2019-TT-UBDT.doc",
+      "sha256": "c72c73eba54b8639256668a250f4d358c1c34cea8c46ca09fac0e53fa5fdb923",
+      "bytes": 577536,
+      "content_type": "application/msword"
+    }
+  ]
+}

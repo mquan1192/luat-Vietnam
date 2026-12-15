@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25641",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2017-tt-bxd-25641.htm",
+  "fetched_at": "2026-12-14T08:26:54.110223417Z",
+  "page_sha256": "0c854be481f3b927b4d6b7c88e61b2bf1df28adc09ce50916c507028b0635092",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "PHAN THỊ MỸ LINH",
+    "Số, ký hiệu": "12/2017/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định và quản lý chi phí liên quan đến đầu tư phát triển đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-25635.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2018-01-30",
+  "files": [
+    {
+      "name": "2018_225 + 226_12-2017-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiP2pi6d35ytQ8PMDadIekTR_RFpq68lzANT6NdTtFbzC5P_9W6XOp8S8_2PFHkZhCbPdIEvCh3V-AIXCnE8E9w~~&file_name=2018_225+%2b+226_12-2017-TT-BXD.pdf"
+    },
+    {
+      "name": "2018_225 + 226_12-2017-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiP2pi6d35ytQ8PMDadIekYRLYvV9ryl-FRw0bL77CAYDSNMsV_bwnLP_3xsUMY01Zt424eZMYlJDvCq6kH54Sw~~&file_name=2018_225+%2b+226_12-2017-TT-BXD.doc",
+      "path": "raw/congbao/25641/2018_225---226_12-2017-TT-BXD.doc",
+      "sha256": "f9a34439224bb4e11634e70433284a04faeab762f43848d7081f69993be9c36a",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

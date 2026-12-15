@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20752",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2016-tt-bgtvt-20752.htm",
+  "fetched_at": "2026-12-14T09:16:24.833792018Z",
+  "page_sha256": "eee846b43f6adebb184a6aab20c6e0dd9e39bc6c48ef1f6f0139ed41d0da2770",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/09/2016",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "19/2016/TT-BGTVT",
+    "Trích yếu": "quy định về khảo sát luồng phục vụ quản lý và thông báo luồng đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-20747.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2016-09-08",
+  "files": [
+    {
+      "name": "19_2016_TT-BGTVT(15256).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyfDj40VeoipO5DR96nGX0n5xCtbTgBItHroR0vtFAZITvuILWVEX0m-2LXCDgSYa&file_name=19_2016_TT-BGTVT(15256).pdf",
+      "path": "raw/congbao/20752/19_2016_TT-BGTVT-15256-.pdf",
+      "sha256": "8400e92adb5f2a440d8f10bd8a81fee2162dfb0b4d79d73583f43cb4ce5d66c3",
+      "bytes": 401367,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

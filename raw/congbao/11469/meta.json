@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11469",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2015-tt-btc-11469.htm",
+  "fetched_at": "2026-12-14T12:22:29.518718066Z",
+  "page_sha256": "00a03fc3e656e33cfe57fef980d27e976192e09732557eda59f1c71a0cc72d5e",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2015",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "57/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn bàn giao, tiếp nhận, xử lý các khoản nợ và tài sản loại trừ khi sắp xếp, chuyển đổi sở hữu doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-11466.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2015-05-24",
+  "files": [
+    {
+      "name": "2015_563 + 564-57_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDV3UrHYHIjzj62mB8bPdwxXxyRd4AVvcqNjb516PDRTVSTnP9fXtB7Cz_r6cdrZG&file_name=2015_563+%2b+564-57_2015_TT-BTC.pdf",
+      "path": "raw/congbao/11469/2015_563---564-57_2015_TT-BTC.pdf",
+      "sha256": "be327665ba7663d83d92d7e18d9c798707cc888117b9f98ceea27a1f6db1957e",
+      "bytes": 551716,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16532",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2012-tt-bnnptnt-16532.htm",
+  "fetched_at": "2026-12-14T13:46:06.512521709Z",
+  "page_sha256": "d0aa167e1c1d489662dd85366587102080b51f97e4afa9ddc381004a28b68e8b",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2012",
+    "Ngày hiệu lực": "13/09/2012",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "37/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục sửa đổi, bổ sung sản phẩm xử lý, cải tạo môi trường nuôi trồng thủy sản được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-16531.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2012-08-20",
+  "files": [
+    {
+      "name": "2012_505 + 506-37_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVTJe2tB3ZTxG9BSr1_T3SNOETKCYBe7uLZLnxFrRZzyIEsTZxASQMD5Cm_M09dYXqvzEOVOICJae8dp2rqvGsA~~&file_name=2012_505+%2b+506-37_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/16532/2012_505---506-37_2012_TT-BNNPTNT.pdf",
+      "sha256": "3d594f452cbe862d637330a33fe062583c3eb920db5413fdc3eb0417d0ce5fe9",
+      "bytes": 1563667,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

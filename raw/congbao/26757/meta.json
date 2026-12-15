@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26757",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2018-tt-btc-26757.htm",
+  "fetched_at": "2026-12-14T08:07:11.271110024Z",
+  "page_sha256": "8317e42ef07587da66fe1aaee1d1cc33cb9cc960b3891b7bbd5aeddd9fea6aea",
+  "attrs": {
+    "Công báo": "737 + 738",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2018",
+    "Ngày hiệu lực": "14/05/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "31/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn việc xử lý tài sản hình thành từ nhiều nguồn vốn khi hợp tác xã, liên hiệp hợp tác xã giải thể, phá sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/737-738-26754.htm",
+  "cong_bao_title": "Công báo số 737 + 738 ngày 2018-06-25",
+  "files": [
+    {
+      "name": "2018_737 + 738_31-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkNIr4P8pE4EA60hcNObZNFa7RF6kP1V8dpw3opn5Pj-ewWx7JPOzza6qB26eG_xBlOJxvaTqr-03mLzXVCbK_Q~~&file_name=2018_737+%2b+738_31-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_737 + 738_31-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkNIr4P8pE4EA60hcNObZNILSGJAPyTSloJSmY0Q0vNKf2Bjf_JhIub7CAJNg0ImcMM3uNX0nCbwb8rrv56HMvw~~&file_name=2018_737+%2b+738_31-2018-TT-BTC.doc",
+      "path": "raw/congbao/26757/2018_737---738_31-2018-TT-BTC.doc",
+      "sha256": "f159995cc5085627ea923b17eda94499125edd1e143a2995ea038473c3d02fdb",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

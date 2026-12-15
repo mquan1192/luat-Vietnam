@@ -360,5 +360,16 @@
         "23. Tiếng Ý"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "250/2025/QH15"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

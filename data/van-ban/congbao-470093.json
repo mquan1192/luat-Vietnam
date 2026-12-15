@@ -190,5 +190,17 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG da Hồ Quốc Dũng |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "123/2024/NĐ-CP",
+      "id": "congbao-42851"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

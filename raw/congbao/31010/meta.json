@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31010",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2020-tt-btc-31010.htm",
+  "fetched_at": "2026-12-14T07:09:29.998244117Z",
+  "page_sha256": "12357ee0507ee3c689ef2adafa1952799aadd29b74457efaed8eaccc96d796c1",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/03/2020",
+    "Ngày hiệu lực": "19/03/2020",
+    "Người ký": "ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "14/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 127/2018/TT-BTC ngày 27 tháng 12 năm 2018 của Bộ trưởng Bộ Tài chính quy định giá dịch vụ trong lĩnh vực chứng khoán áp dụng tại Sở giao dịch chứng khoán và Trung tâm lưu ký chứng khoán Việt Nam nhằm hỗ trợ các tổ chức, cá nhân liên quan chịu ảnh hưởng do dịch Covid-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-31008.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2020-04-02",
+  "files": [
+    {
+      "name": "2020_333 + 334_14-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUhwdfUmHLSrldehYQWHIO12WKqtC-_IKxXQBQKhNsxKRu1j_eZwDJ6soPGPgnfmJ9uT66QY8jbvkhnHQB9BtaQ~~&file_name=2020_333+%2b+334_14-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_333 + 334_14-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUhwdfUmHLSrldehYQWHIO48lTDsUgSk-RDhPwN_LT3gohBm8-nVmHSFqSAXZvqinfmxh_Z9wVIVct4RkY115zw~~&file_name=2020_333+%2b+334_14-2020-TT-BTC.doc",
+      "path": "raw/congbao/31010/2020_333---334_14-2020-TT-BTC.doc",
+      "sha256": "d69e00dfd2cc6d1a6d1ecb8c815398f9e004be1e943932a39da79340ad3e95fb",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

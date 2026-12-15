@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11828",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2015-tt-bgtvt-11828.htm",
+  "fetched_at": "2026-12-14T12:22:58.414883514Z",
+  "page_sha256": "62c76ed88f6dcbf13fa0ac596d49ffc7e5e3f68712c5f3f0d365e2f14bfd0505",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/04/2015",
+    "Ngày hiệu lực": "20/10/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "12/2015/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về khai thác đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-11826.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2015-05-29",
+  "files": [
+    {
+      "name": "2015_577 + 578-12_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQYnRhUnSexjhlVyiIEuo5UoLGt5tZS1vczpSMTHgUMgA8289TdJKi323C10VONrh4QvM8w9vYUa-y0MrTKaxbA~~&file_name=2015_577+%2b+578-12_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/11828/2015_577---578-12_2015_TT-BGTVT.pdf",
+      "sha256": "b39b57c0a0e55b97e23ae77b9fe90bfa2456a7c5c3f904e1c8c268d78f9c7182",
+      "bytes": 1626362,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

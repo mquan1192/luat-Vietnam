@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27008",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2018-tt-bct-27008.htm",
+  "fetched_at": "2026-12-14T07:59:33.165050967Z",
+  "page_sha256": "bca85987e59a5ab8aa1265ac09c634be5c431d949809acef1ce1c98596a131cd",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/07/2018",
+    "Ngày hiệu lực": "03/09/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "18/2018/TT-BCT",
+    "Trích yếu": "quy định về hoạt động kiểm soát thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-27007.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2018-08-04",
+  "files": [
+    {
+      "name": "2018_831 + 832_18-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4mJ1jJGCk4z2mplLis0PTvJsDaXJLHQf4Q3bqf7-O706KHWYQT9eSdTToX45uxVK8gjbRvmmoZiW8-97T6O4zQ~~&file_name=2018_831+%2b+832_18-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_831 + 832_18-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4mJ1jJGCk4z2mplLis0PTqPxK7kiRRB9U83XWbNQvX1dvEzlYFryvTLBYlfGqyE-fEXXnOq_Or8k2klONsFf4w~~&file_name=2018_831+%2b+832_18-2018-TT-BCT.doc",
+      "path": "raw/congbao/27008/2018_831---832_18-2018-TT-BCT.doc",
+      "sha256": "c014129ef4265b72a1a95e95928430eb4d069580e635099d57989e4c3f50ac86",
+      "bytes": 599040,
+      "content_type": "application/msword"
+    }
+  ]
+}

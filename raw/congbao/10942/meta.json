@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10942",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2013-tt-nhnn-10942.htm",
+  "fetched_at": "2026-12-14T09:37:07.830407360Z",
+  "page_sha256": "1981ccbd8eac73aa1d8320b569744c642f7c21409e15df9751ac2112e70182f2",
+  "attrs": {
+    "Công báo": "991 + 992",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/12/2013",
+    "Ngày hiệu lực": "24/01/2014",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "30/2013/TT-NHNN",
+    "Trích yếu": "quy định trình tự, thủ tục soạn thảo, ban hành văn bản quy phạm pháp luật của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/991-992-10939.htm",
+  "cong_bao_title": "Công báo số 991 + 992 ngày 2013-12-27",
+  "files": [
+    {
+      "name": "2013_991 + 992-30_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjEFlH6AmnkPBJ6W9oAlfKyawclb2WB67HIwr7UTGiVe3aQV4KMPdk0AIr4n1nRJ_R2HuJbs6OqRl1RBxqVGuYQ~~&file_name=2013_991+%2b+992-30_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/10942/2013_991---992-30_2013_TT-NHNN.pdf",
+      "sha256": "e71d4b9e52341dacb00e80f62bb1d53e604f82e0fa6a24a6c4a469afe00f18dd",
+      "bytes": 399395,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

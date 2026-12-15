@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "24547",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2017-tt-bkhcn-24547.htm",
+  "fetched_at": "2026-12-14T08:53:24.568463327Z",
+  "page_sha256": "c1de33e1c4ae2047fbdffc600eae22ccd13434d605f0e8d690928b1dfe10b3fc",
+  "attrs": {
+    "Công báo": "667 + 668 , 669 + 670",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/06/2017",
+    "Ngày hiệu lực": "16/08/2017",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "08/2017/TT-BKHCN",
+    "Trích yếu": "quy định tuyển chọn, giao trực tiếp tổ chức và cá nhân thực hiện nhiệm vụ khoa học và công nghệ cấp quốc gia sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-24546.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2017-09-07",
+  "files": [
+    {
+      "name": "2017_667 + 668_08-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6kxyWNl_xG_XgrU-2x8JB5bOk-vqVw65AEiKf_wE_YldcYCzMmlbRFvHgrY8c8tbr4-TVTtYd12HdF97dbPegA~~&file_name=2017_667+%2b+668_08-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2017_667 + 668_08-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6kxyWNl_xG_XgrU-2x8JB_xWHCytgyuumRBPhbDK01hw3BK6kxDSbC5FEzHZNoO7rqDJx2gVV0J6iSf1ZzzRLA~~&file_name=2017_667+%2b+668_08-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/24547/2017_667---668_08-2017-TT-BKHCN.doc",
+      "sha256": "82c26ce2db52318a6622bd5b4d2c19db02e99fb5141010c26706d7eac9e32b48",
+      "bytes": 2162688,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_669 + 670_08-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6kxyWNl_xG_XgrU-2x8JB5gwuinz4vnnMUd1BFY3V465HiIxAhF8RMRoU9Kxvx8_YY_DfWbC-0LWABPMYDfxUw~~&file_name=2017_669+%2b+670_08-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2017_669 + 670_08-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6kxyWNl_xG_XgrU-2x8JB_ZK6icdFrYwMzJbchjnzwA0gpMbxO1YrWz_blRtWdsC7dpOETQo0QbKXA0c7MCW5w~~&file_name=2017_669+%2b+670_08-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/24547/2017_669---670_08-2017-TT-BKHCN.doc",
+      "sha256": "0e626d625aecfca6a070b2c9d8a2307389d0523283bfc2cf0580f61aaade40e5",
+      "bytes": 2736128,
+      "content_type": "application/msword"
+    }
+  ]
+}

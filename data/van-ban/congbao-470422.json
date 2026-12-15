@@ -422,5 +422,17 @@
         "(2) Giấy phép hoạt động dịch vụ đưa người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2017/NĐ-CP",
+      "id": "congbao-22520"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

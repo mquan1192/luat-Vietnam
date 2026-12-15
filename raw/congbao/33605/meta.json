@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33605",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2021-tt-nhnn-33605.htm",
+  "fetched_at": "2026-12-14T06:42:00.970392671Z",
+  "page_sha256": "ba54a84900f7e5e4ee4baf1de9e323c50d233b6c5cae51d18552822b03869447",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/04/2021",
+    "Ngày hiệu lực": "17/05/2021",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "03/2021/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 01/2020/TT-NHNN ngày 13 tháng 3 năm 2020 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về việc tổ chức tín dụng, chi nhánh ngân hàng nước ngoài cơ cấu lại thời hạn trả nợ, miễn, giảm lãi, phí, giữ nguyên nhóm nợ nhằm hỗ trợ khách hàng chịu ảnh hưởng bởi dịch Covid - 19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-33604.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2021-04-17",
+  "files": [
+    {
+      "name": "2021_547 + 548_03-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAxMuwENXYG-EN9qJuvIgjB5-hg57MMD9qG-0oh1nYa4vn4iKsQg98ZPQlrXFbl329tgyBq_QW0kupCOhgB-Tzw~~&file_name=2021_547+%2b+548_03-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_547 + 548_03-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAxMuwENXYG-EN9qJuvIgjOrG8q4g6mBXeB2OcLJlUrqlw1cam-5Wv1LQXkPfW__uX3_JpNNn5erm8D2QnzlKVQ~~&file_name=2021_547+%2b+548_03-2021-TT-NHNN.doc",
+      "path": "raw/congbao/33605/2021_547---548_03-2021-TT-NHNN.doc",
+      "sha256": "d542622d1831e307e07e81bea1ea37335cf0e0edc9fe6ba81579cf6b5c390aaf",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

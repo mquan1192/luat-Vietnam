@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2593",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-123-2010-tt-btc-2593.htm",
+  "fetched_at": "2026-12-14T14:42:39.058423121Z",
+  "page_sha256": "f6a0f6d72f6bfab329a8fcd3128061de93610eafad7c51bb8ae34a1d7e257654",
+  "attrs": {
+    "Công báo": "558 + 559",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/08/2010",
+    "Ngày hiệu lực": "03/10/2010",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "123/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính đối với Dự án Giảm nghèo các tỉnh miền núi phía Bắc giai đoạn 2."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/558-559-2563.htm",
+  "cong_bao_title": "Công báo số 558 + 559 ngày 2010-09-19",
+  "files": [
+    {
+      "name": "2010_558 + 559-123_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv-Zrgp64ITF_PA6mN2Fj-nW1H5rOa3mOG7V0IRV7bSBY1nJP_DoI8NeiSRv6vJNB&file_name=2010_558+%2b+559-123_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2593/2010_558---559-123_2010_TT-BTC.pdf",
+      "sha256": "fcba463208b88bd2f13a1cbcf8e281fba01d310cba15525f72aad96cec0b0808",
+      "bytes": 365637,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

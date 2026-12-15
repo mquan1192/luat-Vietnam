@@ -1310,5 +1310,26 @@
         "|  | Quy hoạch tổng hợp tài nguyên nước và hạ tầng thủy lợi lưu vực sông liên tỉnh | Luật Tài nguyên nước; Luật Thủy lợi | Quy hoạch tài nguyên nước, thủy lợi và phòng, chống thiên tai |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "2/2025/NQ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "21/2017/QH15"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "70/2026/NĐ-CP",
+      "id": "congbao-469089"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

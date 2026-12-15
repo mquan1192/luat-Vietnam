@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "22274",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2016-tt-btnmt-22274.htm",
+  "fetched_at": "2026-12-14T09:18:00.820245914Z",
+  "page_sha256": "9edab290131936505f23dc565f39fd31dc8fdbc546c037772530f1dcc618de34",
+  "attrs": {
+    "Công báo": "151 + 152 , 153 + 154",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "48/2016/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật cơ sở dữ liệu địa lý tỷ lệ 1:250.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-22270.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2017-02-23",
+  "files": [
+    {
+      "name": "48_2016_TT-BTNMT(16801).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgUyHvhMtWVz1gZ3SuQLVHuU4JcGXwOUZ0t-p3nY7BCq_3vqNGWEkT4b2ANC6xySl&file_name=48_2016_TT-BTNMT(16801).pdf",
+      "path": "raw/congbao/22274/48_2016_TT-BTNMT-16801-.pdf",
+      "sha256": "65ce33999e0cc54dae60bc5432311623f531c4d2d716b800b1d139c17415a1b4",
+      "bytes": 1322061,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "48_2016_TT-BTNMT(16803).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgUyHvhMtWVz1gZ3SuQLVHtj8ugXklYIfHGuftIhiBwC-J1Ls9jmeVJIN6NGRu34b&file_name=48_2016_TT-BTNMT(16803).pdf",
+      "path": "raw/congbao/22274/48_2016_TT-BTNMT-16803-.pdf",
+      "sha256": "a570acdf5d5cd56f74106b006993afd39e3ad0ace90697c12242f4225393a2a0",
+      "bytes": 1372314,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

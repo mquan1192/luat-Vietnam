@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4044",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2011-tt-bgddt-4044.htm",
+  "fetched_at": "2026-12-14T13:30:17.678522909Z",
+  "page_sha256": "db3aad0d9854198501b7483e8526028f918cd8e7e89d0d281521a6d6026d7ea2",
+  "attrs": {
+    "Công báo": "533 + 534",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/10/2011",
+    "Ngày hiệu lực": "24/11/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "44/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về chế độ thỉnh giảng trong các cơ sở giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/533-534-12852.htm",
+  "cong_bao_title": "Công báo số 533 + 534 ngày 2011-10-23",
+  "files": [
+    {
+      "name": "2011_533 + 534-44_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSa1I5OLDgCJxZe3CodbYyKLH0rUAAQrGY25lx05H-l2eO7g1wKAlQLtsDAclvcXbn_-yFZRFgFhOeHSL545HIQ~~&file_name=2011_533+%2b+534-44_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/4044/2011_533---534-44_2011_TT-BGDĐT.pdf",
+      "sha256": "1c4f68e9da6213fc618360516576c4e848d70f6063e5c91523f984c4791dd306",
+      "bytes": 255204,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17468",
+  "url": "https://congbao.chinhphu.vn/van-ban/cong-van-so-7131-byt-vpb1-17468.htm",
+  "fetched_at": "2026-12-14T13:38:33.850224292Z",
+  "page_sha256": "0412932576c6683b5e237119573f2b5fdb8383462ad3078b4b1d8e6360ca77cc",
+  "attrs": {
+    "Công báo": "1025+1026",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Công văn",
+    "Ngày ban hành": "25/09/2015",
+    "Ngày hiệu lực": "25/09/2015",
+    "Người ký": "PHẠM THANH BÌNH",
+    "Số, ký hiệu": "7131/BYT-VPB1",
+    "Trích yếu": "về việc đính chính Thông tư số 26/2012/TT-BYT ngày 30/11/2012 của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10251026-17456.htm",
+  "cong_bao_title": "Công báo số 1025+1026 ngày 2015-10-03",
+  "files": [
+    {
+      "name": "2015_1025+1026-7131_BYT-VPB1.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB39AP7tv38DdGBS_mM3qAtF2IHOJDammkjtjglrNSVrp26D3zmiFfs2bs1F0mfe9hGQ2zpw07U2IJ_Zgvu0J6Q~~&file_name=2015_1025%2b1026-7131_BYT-VPB1.pdf",
+      "path": "raw/congbao/17468/2015_1025-1026-7131_BYT-VPB1.pdf",
+      "sha256": "b7dbca4dd765d2ead886b8ba101a9c566030abcc845d11c6b7eb88b4b8aedb88",
+      "bytes": 626638,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

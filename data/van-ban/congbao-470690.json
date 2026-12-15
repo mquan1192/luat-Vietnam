@@ -2337,5 +2337,16 @@
         "(ký, ghi rõ họ tên, đóng dấu)"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "18/2026/QH16",
+      "id": "congbao-470429"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

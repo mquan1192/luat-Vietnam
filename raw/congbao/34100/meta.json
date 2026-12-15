@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34100",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2021-tt-bgtvt-34100.htm",
+  "fetched_at": "2026-12-14T06:36:38.408412844Z",
+  "page_sha256": "c89483060a64476f0b7ab20cc6480fd585e8cd168f1202702c5f4249c7dca306",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "13/2021/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 21/2018/TT-BGTVT ngày 27 tháng 4 năm 2018 của Bộ trưởng Bộ Giao thông vận tải quy định về đăng ký phương tiện giao thông đường sắt, di chuyển của phương tiện giao thông đường sắt trong trường hợp đặc biệt"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-34099.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2021-08-12",
+  "files": [
+    {
+      "name": "2021_701 + 702_13-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRahTn7iUuD7IMT6KTb_quWgqWBewfZxVFDkmQ6QyvUiXvCC3vS9SnyjD0Ovgia4oW9J6dHCi-zclmuXtZMHyPlQ~~&file_name=2021_701+%2b+702_13-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_701 + 702_13-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRahTn7iUuD7IMT6KTb_quWg6nE2tiUJBjj4sDa8lsVIibcWCoq2VYUiu_4KOCx_wEmVpxTneaOl2lJYWbSiip8w~~&file_name=2021_701+%2b+702_13-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34100/2021_701---702_13-2021-TT-BGTVT.doc",
+      "sha256": "70f5262f743a364d18bf7fab7929c1e03c780f905aa0876111a0390424fb7c65",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

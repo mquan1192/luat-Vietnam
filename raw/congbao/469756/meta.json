@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469756",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2026-tt-bct-469756.htm",
+  "fetched_at": "2026-12-14T04:26:25.025928588Z",
+  "page_sha256": "d02bfa065770dbecaf756bd1c1bb563de735bd59f315b07bd1560345509612b5",
+  "attrs": {
+    "Công báo": "345",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "31/2026/TT-BCT",
+    "Trích yếu": "Quy định về truy xuất nguồn gốc sản phẩm, hàng hóa thuộc phạm vi quản lý của Bộ Công Thương"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-47265.htm",
+  "cong_bao_title": "Công báo số 345 ngày 2026-06-24",
+  "files": [
+    {
+      "name": "2026_345_31/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHHPlC85JvPX_A1-dPktWoY_SzPB0OP9o6NWTtn5hdqKJ6NY9yaX_92o2Zf_vTsXwTRXtkXlKEGGk6caW_YdvBQ~~&file_name=2026_345_31%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/469756/2026_345_31-2026-TT-BCT.docx",
+      "sha256": "e531be8190aa93f726926a23f416ee78f83e5d46a7b43db7679b9488538635dc",
+      "bytes": 73349,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_345_31/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHHPlC85JvPX_A1-dPktWoU7PJGRYwjd1dvKu6tCmMhMTbvfNxTXgsyYvmeXqpDz_E96ke88aRs7qSPWEoW_1CQ~~&file_name=2026_345_31%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

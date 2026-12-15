@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7926",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-50-2014-qd-ttg-7926.htm",
+  "fetched_at": "2026-12-14T11:42:50.903118651Z",
+  "page_sha256": "f7f7fd092a9d93f64ffa2fac996733e08e42b7a41fe8d1a8b57ef3a2a9be7695",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/09/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "50/2014/QĐ-TTg",
+    "Trích yếu": "về chính sách hỗ trợ nâng cao hiệu quả chăn nuôi nông hộ giai đoạn 2015 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-12931.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2014-09-16",
+  "files": [
+    {
+      "name": "2014_855 + 856-50_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn3s8Gxv810_g_2qbMEwiVuLvPXTfLBvJGim4xQEwxS9Ue3fsgXmJvBRToSw4gpoe&file_name=2014_855+%2b+856-50_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7926/2014_855---856-50_2014_QĐ-TTg.pdf",
+      "sha256": "c335d819c8e62b3d55581b041523ee8751b9211f8f1acd6c8cffc47a96a61f43",
+      "bytes": 311694,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

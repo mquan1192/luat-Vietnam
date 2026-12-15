@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29483",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2019-tt-btnmt-29483.htm",
+  "fetched_at": "2026-12-14T07:29:37.283377389Z",
+  "page_sha256": "20b63249048c4ccfa1670ec5eacea1e17b440cadd69a95f5719d3b2585a031e7",
+  "attrs": {
+    "Công báo": "677 + 678",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "20/08/2019",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "07/2019/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật Đo khống chế ảnh viễn thám."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/677-678-29482.htm",
+  "cong_bao_title": "Công báo số 677 + 678 ngày 2019-08-31",
+  "files": [
+    {
+      "name": "2019_677 + 678_07-2019-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBvesvKvrrEflvxJUTApcs7PWnAbgLRMJ7-dCLF0YcXYUBr-mBWmMHdZWlOxRrY_bq1ybCkUwswYUpi3ilD6GZg~~&file_name=2019_677+%2b+678_07-2019-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_677 + 678_07-2019-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBvesvKvrrEflvxJUTApcs9absdCHJcGSywa5IipKt7mNEeLPdeo90ZfZYvrFul1WjtLa00Q1VrJaMMTj5L-vKg~~&file_name=2019_677+%2b+678_07-2019-TT-BTNMT.doc",
+      "path": "raw/congbao/29483/2019_677---678_07-2019-TT-BTNMT.doc",
+      "sha256": "719a29894b2412dbb98429ed2347f0c4d4c78526724fee725d3725ee1b1bd7f0",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    }
+  ]
+}

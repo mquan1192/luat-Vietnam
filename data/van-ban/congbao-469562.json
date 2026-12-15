@@ -956,5 +956,32 @@
         "| 18 | Phạm nhân viết thu hoạch học tập, cảm tưởng bản thân; viết cam kết không tái phạm khi trở về địa phương | 4 |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "09/2023/NĐ-CP",
+      "id": "congbao-39099"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "127/2025/QH15",
+      "id": "congbao-468573"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "118/2024/NĐ-CP",
+      "id": "congbao-42840"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2022/QH15",
+      "id": "congbao-37454"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

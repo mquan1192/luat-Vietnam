@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6042",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2010-tt-btp-6042.htm",
+  "fetched_at": "2026-12-14T13:12:41.887750607Z",
+  "page_sha256": "d79e3edb67219589ea4a7f55f8ee47e5bba9293909f9f789c1f5ef87761ed88b",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/12/2010",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH",
+    "Số, ký hiệu": "21/2010/TT-BTP",
+    "Trích yếu": "ban hành Quy chế tập sự hành nghề luật sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-6030.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2010-12-20",
+  "files": [
+    {
+      "name": "2010_723 + 724-21_2010_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8K7mXMSDa-Rxka4G5JADNu1J08cLvlCpJadnQHnvcpDVsRQGU8PD35l8FMG50AQc&file_name=2010_723+%2b+724-21_2010_TT-BTP.pdf",
+      "path": "raw/congbao/6042/2010_723---724-21_2010_TT-BTP.pdf",
+      "sha256": "f5fb9575688384f1a9a6553c69fc593c9fb0f4948328b25f5ec589dd840332fe",
+      "bytes": 363586,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

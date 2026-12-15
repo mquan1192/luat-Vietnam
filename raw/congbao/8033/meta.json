@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8033",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2011-tt-bnv-8033.htm",
+  "fetched_at": "2026-12-14T12:44:35.968106515Z",
+  "page_sha256": "1a01108f6b02cb649fb9613b38b807b08496c2cb179993d0a9522ed773c7be81",
+  "attrs": {
+    "Công báo": "113 + 114",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/02/2011",
+    "Ngày hiệu lực": "26/03/2011",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "04/2011/TT-BNV",
+    "Trích yếu": "hướng dẫn bổ sung nhiệm vụ, tổ chức và biên chế của Sở Nội vụ, Phòng Nội vụ thuộc Ủy ban nhân dân cấp tỉnh, cấp huyện về công tác thanh niên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/113-114-8029.htm",
+  "cong_bao_title": "Công báo số 113 + 114 ngày 2011-03-03",
+  "files": [
+    {
+      "name": "2011_113 + 114-04_2011_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaPptsw_ASbFZxKG9KJc-98_aDQYJL3v2WPpFCJyuJ6RFMVjM7mnCNstw8Tgc5vLa&file_name=2011_113+%2b+114-04_2011_TT-BNV.pdf",
+      "path": "raw/congbao/8033/2011_113---114-04_2011_TT-BNV.pdf",
+      "sha256": "51307e58afa81d4974c52b33885294c22aee671831529f2b092e1305f0b0be94",
+      "bytes": 264594,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

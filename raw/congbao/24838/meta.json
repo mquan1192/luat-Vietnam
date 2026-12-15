@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24838",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2017-tt-bnv-24838.htm",
+  "fetched_at": "2026-12-14T08:33:34.183361708Z",
+  "page_sha256": "a759a7cf6261a6b9c70a48dd83d47249c2fe4ea1f9baee72858fe0f1317637bd",
+  "attrs": {
+    "Công báo": "767 + 768",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/09/2017",
+    "Ngày hiệu lực": "15/11/2017",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "06/2017/TT-BNV",
+    "Trích yếu": "quy định mã số chức danh nghề nghiệp giáo viên dự bị đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/767-768-24837.htm",
+  "cong_bao_title": "Công báo số 767 + 768 ngày 2017-10-12",
+  "files": [
+    {
+      "name": "2017_767 + 768_06-2017-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYfuiG-eVccTjycvS82uMI0GlYooSeEPoj4u_L4B1uVdK9TdLkqR6JTa8YkRsCLtDw-0x_Gk7JXUPE9lpTiwkSA~~&file_name=2017_767+%2b+768_06-2017-TT-BNV.pdf"
+    },
+    {
+      "name": "2017_767 + 768_06-2017-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYfuiG-eVccTjycvS82uMIxQQ8sawh0unHnRFGRhlirKgB3-bA8KfWnTzvvLFeqLQoiUuIDRUzjY49lqeIoQGUw~~&file_name=2017_767+%2b+768_06-2017-TT-BNV.doc",
+      "path": "raw/congbao/24838/2017_767---768_06-2017-TT-BNV.doc",
+      "sha256": "51c02351089a3f6d22c3fe7053a9eec2a410826f3451c4856bb81862e1876d41",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

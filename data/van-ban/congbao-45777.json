@@ -1133,5 +1133,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "109/2015/NĐ-CP",
+      "id": "congbao-17948"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "109/2017/NĐ-CP",
+      "id": "congbao-24767"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "39/2024/NĐ-CP",
+      "id": "congbao-41732"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "86/2005/NĐ-CP"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

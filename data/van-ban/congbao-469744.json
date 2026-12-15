@@ -386,5 +386,22 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "184/2025/NĐ-CP",
+      "id": "congbao-45448"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2020/NĐ-CP",
+      "id": "congbao-31107"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

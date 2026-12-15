@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28297",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2018-tt-nhnn-28297.htm",
+  "fetched_at": "2026-12-14T07:37:34.552214562Z",
+  "page_sha256": "c2743bc81572542414e1a247ef2911423f391af82a3a33efb7817f382fa907a1",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "50/2018/TT-NHNN",
+    "Trích yếu": "quy định về hồ sơ, trình tự, thủ tục chấp thuận một số nội dung thay đổi của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-28292.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2019-02-07",
+  "files": [
+    {
+      "name": "2019_157 + 158_50-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtu6sfW9Pv1hUxmXbMEWh-laCD_UuV2VmQHhpBnVOC6jGldf68_YyBfzSfCN4bjh79LP4_NX4BLWja76sGOz-sw~~&file_name=2019_157+%2b+158_50-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_157 + 158_50-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtu6sfW9Pv1hUxmXbMEWh-vJX-Ql40_2C9JzJZt05-65cD9VkRipgA65aDnoHcXDV6bMzzlIElelfanPWXg1znA~~&file_name=2019_157+%2b+158_50-2018-TT-NHNN.doc",
+      "path": "raw/congbao/28297/2019_157---158_50-2018-TT-NHNN.doc",
+      "sha256": "8b826e34b6b03dc871f85b3a298264e0384aebbc963bca946a957c6abf2b1cfd",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17169",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2012-tt-btttt-17169.htm",
+  "fetched_at": "2026-12-14T13:41:28.707359262Z",
+  "page_sha256": "51a45126f58ccdd2305aac02fdb7502a5b24259952347d456cde478e1094581d",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2012",
+    "Ngày hiệu lực": "20/12/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "17/2012/TT-BTTTT",
+    "Trích yếu": "quy định việc tổ chức và đảm bảo thông tin liên lạc phục vụ công tác chỉ đạo, điều hành phòng, chống thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-17167.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2012-11-21",
+  "files": [
+    {
+      "name": "2012_659 + 660-17_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZKlI44NgQ1H6zwFC_jPVwBXTi9W93BY3OXxfGqp-1XVhyk0MSWq-Kjyn-tZU4gDHsK14N4zr2i9Ec6tooaKHpg~~&file_name=2012_659+%2b+660-17_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/17169/2012_659---660-17_2012_TT-BTTTT.pdf",
+      "sha256": "4ff4635b954ff8554645b0837e89d8bc99e576052cb950269f7ebf3ee365186d",
+      "bytes": 290546,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

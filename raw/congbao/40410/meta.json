@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40410",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2023-tt-bgtvt-40410.htm",
+  "fetched_at": "2026-12-14T05:45:19.295520835Z",
+  "page_sha256": "86810deccb164c367f265b8753961c8f54db83cdb57f32873441fd9dcd19eb27",
+  "attrs": {
+    "Công báo": "1187 + 1188",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Nguyễn Danh Huy",
+    "Số, ký hiệu": "31/2023/TT-BGTVT",
+    "Trích yếu": "hướng dẫn thực hiện công tác thi đua, khen thưởng ngành Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1187-1188-40409.htm",
+  "cong_bao_title": "Công báo số 1187 + 1188 ngày 2023-11-23",
+  "files": [
+    {
+      "name": "2023_1187 + 1188_31-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhNz7X6xhSh7DLnhKrkf2xMzMRKSzNPVPNxw1LcJql9_t-eBka-lCfwXLaui4RRgwtJMcg51-jk_4K9FEZGyrYQ~~&file_name=2023_1187+%2b+1188_31-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_1187 + 1188_31-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhNz7X6xhSh7DLnhKrkf2xIfnVKhgVzfzjntzkNXBofgmC8aVMWxcrWo5RAuKbTa52ddDRYwzXjcbH5ecAK_lng~~&file_name=2023_1187+%2b+1188_31-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/40410/2023_1187---1188_31-2023-TT-BGTVT.doc",
+      "sha256": "07876ce0eaa15f2bb20d440558d96eb67d384093d43d4607eff05a4530717943",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

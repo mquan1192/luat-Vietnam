@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1626",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2013-tt-byt-1626.htm",
+  "fetched_at": "2026-12-14T13:33:44.355082463Z",
+  "page_sha256": "4cd1dc8cf3798341fe74475ee31e2174d2b73b8c6821bc4d513340530adc0247",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "03/2013/TT-BYT",
+    "Trích yếu": "hướng dẫn việc hạch toán ngân sách nhà nước áp dụng cho các khoản viện trợ không hoàn lại do Bộ Y tế quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1591.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2013-02-01",
+  "files": [
+    {
+      "name": "2013_71 + 72-03_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZQvB72k9dEFMhhLcSqdmAyJ1ghhsYrllklqYmGHC64Z5f_1VltprvDrZTUxH9OKF&file_name=2013_71+%2b+72-03_2013_TT-BYT.pdf",
+      "path": "raw/congbao/1626/2013_71---72-03_2013_TT-BYT.pdf",
+      "sha256": "19b080b96c15f87fc02b36ee6d1da2decd1b0c3a3b0c3509b83fd0375da6b5f5",
+      "bytes": 668126,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

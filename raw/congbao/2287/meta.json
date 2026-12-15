@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2287",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2013-tt-bnnptnt-2287.htm",
+  "fetched_at": "2026-12-14T11:58:38.665047751Z",
+  "page_sha256": "77bee5f3ec2714f37e9ddf35aba1fbc00c417eb67e3632445ceea928f0f99718",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/02/2013",
+    "Ngày hiệu lực": "22/03/2013",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "11/2013/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung loài cây trồng được bảo hộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-2281.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2013-02-21",
+  "files": [
+    {
+      "name": "2013_123 + 124-11_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4vnzg42zJiYv5VAlS8-Bn-CKesvl3G1rOtUA8ze05gEdwNQyAT_TO6_zFVxifymsHa0PbdpchVh7zVyJsrRArQ~~&file_name=2013_123+%2b+124-11_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/2287/2013_123---124-11_2013_TT-BNNPTNT.pdf",
+      "sha256": "d47e9c07d912d55cb328a9f8418a083f6de69ab32367d9aca16c6508cf062cc8",
+      "bytes": 230964,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

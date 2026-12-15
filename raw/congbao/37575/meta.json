@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37575",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2022-tt-nhnn-37575.htm",
+  "fetched_at": "2026-12-14T06:14:05.707531063Z",
+  "page_sha256": "e45b37003a3528d96ea1bdd47808b74232aa56b621c0cb1d4595b941d46c9a90",
+  "attrs": {
+    "Công báo": "627 + 628",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "01/09/2022",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "08/2022/TT-NHNN",
+    "Trích yếu": "quy định về trình tự, thủ tục giám sát ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-37574.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2022-07-27",
+  "files": [
+    {
+      "name": "2022_627 + 628_08-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbPjElw4Kme13U5jdwPFwo5UIuWyHIRvuqW5U4nfkLuSvcJMlalL9YyN7MHU3uM7N0-ZWB_UYQS04Ej8d678YgQ~~&file_name=2022_627+%2b+628_08-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_627 + 628_08-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbPjElw4Kme13U5jdwPFwo2eaaoMt8IWRUJAAx5nFMoQ6nHqMxudNUGo8gS-IAV8DtJ1mTjPtUNGchrh3DQlz2w~~&file_name=2022_627+%2b+628_08-2022-TT-NHNN.doc",
+      "path": "raw/congbao/37575/2022_627---628_08-2022-TT-NHNN.doc",
+      "sha256": "7c894b69977f3f644b7a1883104dc62361cfe3c0f5c0ef8dd9af91392ae1cca5",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

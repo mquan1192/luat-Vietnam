@@ -7,6 +7,8 @@ ngay_ban_hanh: 2018-12-10
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-31-vbhn-vpqh-28581.htm
 fetched_at: 2026-12-13T06:01:46.185345247+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 31/VBHN-VPQH: hợp nhất Luật Tiêu chuẩn và quy chuẩn kỹ thuật.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:01:46.185345247+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Tiêu chuẩn và quy chuẩn kỹ thuật. |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

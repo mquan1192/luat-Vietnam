@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27240",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2018-tt-btc-27240.htm",
+  "fetched_at": "2026-12-14T07:59:13.701496127Z",
+  "page_sha256": "3800b52555e9a983fcc4f6866311ced6243e18dd9e3f5e1e6d266c32afa507af",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2018",
+    "Ngày hiệu lực": "15/09/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "63/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 70/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ quy định việc quản lý, sử dụng tài sản được hình thành thông qua việc triển khai thực hiện nhiệm vụ khoa học và công nghệ sử dụng vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-27236.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2018-09-16",
+  "files": [
+    {
+      "name": "2018_909 + 910_63-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuVihySihmZADCXKG57aTf0Udw9L-HLyM8lMsU8-R9r0JUqhvMrak0U78IVcNYex1all0Zmh4fwXkY-M64AJR_Q~~&file_name=2018_909+%2b+910_63-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_909 + 910_63-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuVihySihmZADCXKG57aTf0sf1gmlZ8poqE2T_MnMMdkqcsa4OqGpW0J_ojmAikoyhg54UWM1mLBtm8Rv1ptbGg~~&file_name=2018_909+%2b+910_63-2018-TT-BTC.doc",
+      "path": "raw/congbao/27240/2018_909---910_63-2018-TT-BTC.doc",
+      "sha256": "d113ddd9a6e3cd2f4a9b276b7b35699e5e69b520f163edac2b34aa67b3b5920a",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

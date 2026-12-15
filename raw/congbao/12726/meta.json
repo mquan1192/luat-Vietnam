@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12726",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2015-tt-bct-12726.htm",
+  "fetched_at": "2026-12-14T08:40:38.373855695Z",
+  "page_sha256": "886f5b8385e6ff34ad6ff6e5ff4234e66cbe8185663e31a87c15dc5558a5ddda",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2015",
+    "Ngày hiệu lực": "12/07/2015",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "10/2015/TT-BCT",
+    "Trích yếu": "quy định về trình tự, thủ tục cấp, thu hồi và thời hạn của giấy phép hoạt động điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-12723.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2015-06-17",
+  "files": [
+    {
+      "name": "2015_599 + 600-10_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJMyxWGYlAR2rtb28Uba7IEK-ftpvCmmpUPMb9hFrQE-XBYAmruGBeWDdI4VeT9JU&file_name=2015_599+%2b+600-10_2015_TT-BCT.pdf",
+      "path": "raw/congbao/12726/2015_599---600-10_2015_TT-BCT.pdf",
+      "sha256": "81ea548658b77067bc91b515786f1683801b7fc8499e41a659781ff4eea549a9",
+      "bytes": 714426,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

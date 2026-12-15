@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4803",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2013-tt-bgtvt-4803.htm",
+  "fetched_at": "2026-12-14T13:28:21.418486034Z",
+  "page_sha256": "addb5dc7282158f6af063a3453f8bdd8f33dc55b05ac6255f84d86e16563d1ac",
+  "attrs": {
+    "Công báo": "279 + 280",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "07/2013/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý, vận hành và khai thác hệ thống thông tin giấy phép lái xe."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/279-280-4801.htm",
+  "cong_bao_title": "Công báo số 279 + 280 ngày 2013-05-21",
+  "files": [
+    {
+      "name": "2013_279 + 280-07_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlCqrupQb0hF5aUjJCkEPTVr5wnkvbwuzfguALqSrmvFO8Ly4meOnsfgKvLMf8lyECVEceWGkNwP0MafsQ92f3Q~~&file_name=2013_279+%2b+280-07_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/4803/2013_279---280-07_2013_TT-BGTVT.pdf",
+      "sha256": "bf95649a9be5b5a3682eb198b5f3121c9bf9fa177222344624a01e2c9ae0966b",
+      "bytes": 253050,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

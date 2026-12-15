@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27412",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-87-2018-tt-btc-27412.htm",
+  "fetched_at": "2026-12-14T07:53:24.733811556Z",
+  "page_sha256": "402538b83f0ecf814f80e32b33bee3ddad5b32004a695071d14557936b9b6bcb",
+  "attrs": {
+    "Công báo": "979 + 980",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/09/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "87/2018/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 215/2013/TT-BTC ngày 31/12/2013 của Bộ Tài chính hướng dẫn về cưỡng chế thi hành quyết định hành chính thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-27410.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2018-10-16",
+  "files": [
+    {
+      "name": "2018_979 + 980_87-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_GwGUyhp8C3UcmNiNrhbE6PUs-wmxdbf8z70ZSFu1Y11g_Wyf59MO5Ms_jGeP_o25vx810HiwSSJajTZJt26mg~~&file_name=2018_979+%2b+980_87-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_979 + 980_87-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_GwGUyhp8C3UcmNiNrhbE8P6L8hnBDQAivlCEgtTd_oDH2pCBILsvRn2P6MtLyuozKtjPLyMh-E4Kec0mAv7og~~&file_name=2018_979+%2b+980_87-2018-TT-BTC.doc",
+      "path": "raw/congbao/27412/2018_979---980_87-2018-TT-BTC.doc",
+      "sha256": "4bff8457083e1ae45429746dc39f2f08bc86b43b728eaf559e878b3196e7dc77",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

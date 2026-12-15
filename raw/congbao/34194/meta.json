@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34194",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2021-tt-btttt-34194.htm",
+  "fetched_at": "2026-12-14T06:35:30.943591311Z",
+  "page_sha256": "19cd800188ef1706e3ca9b138dc4f6d43f640a78c949770785b81ed253f3c6b3",
+  "attrs": {
+    "Công báo": "727 + 728 , 729 + 730",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/08/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "04/2021/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thủ tục cấp giấy phép sử dụng tần số vô tuyến điện; cho thuê, cho mượn thiết bị vô tuyến điện; sử dụng chung tần số vô tuyến điện"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-34191.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2021-08-27",
+  "files": [
+    {
+      "name": "2021_727 + 728_04-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwCLdOm7sG-velDwkiCSrrjx1s_d7A0ntkg9_dSVYqsV0Oa4lMY6U-Sfkte-bl5jDQf38omkZwwmSv27ZVCfnpg~~&file_name=2021_727+%2b+728_04-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_727 + 728_04-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwCLdOm7sG-velDwkiCSrrnWtVZyMsppejF7RwWy30RRuKbs07a6wj_dgbMk8ysZGQrsEiDq2gITKU-M7O437eQ~~&file_name=2021_727+%2b+728_04-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/34194/2021_727---728_04-2021-TT-BTTTT.doc",
+      "sha256": "489ebb132a31854205a25a438ee96f992acc8dc85ef13c539a57b2313ebbedd6",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_729 + 730_04-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwCLdOm7sG-velDwkiCSrro35yLWXt2Mvhga5CltxhdxtRc7yfIGuG68vEWxcWbG6cZTPHqvejy3cgApPo3cU9Q~~&file_name=2021_729+%2b+730_04-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_729 + 730_04-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwCLdOm7sG-velDwkiCSrro6gesNFkFxPYhqeeZqznfpGCCFB2mtc0QnNv2N5ihNe8XaN-c3z_Yy3CLVpC1IZcw~~&file_name=2021_729+%2b+730_04-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/34194/2021_729---730_04-2021-TT-BTTTT.doc",
+      "sha256": "977c6820f80b6acdb806489d55bfba4783fba1946672708f2ee69d998cacad1b",
+      "bytes": 1949696,
+      "content_type": "application/msword"
+    }
+  ]
+}

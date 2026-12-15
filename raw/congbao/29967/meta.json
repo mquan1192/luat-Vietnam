@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29967",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2019-tt-bgtvt-29967.htm",
+  "fetched_at": "2026-12-14T07:22:29.060733391Z",
+  "page_sha256": "056f8404d56e450b33f415a972ede349cf5a6f5bdc80323b552f329934e08e7e",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2019",
+    "Ngày hiệu lực": "10/05/2020",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "45/2019/TT-BGTVT",
+    "Trích yếu": "ban hành 03 Quy chuẩn kỹ thuật quốc gia về ắc quy, động cơ sử dụng cho xe đạp điện và động cơ sử dụng cho xe mô tô, xe gắn máy điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-29966.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2019-11-24",
+  "files": [
+    {
+      "name": "2019_909 + 910_45-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs2-s3NOkV4KdtofD0NaFMOxKxEekfXPJ2VDqA_aJ-sy0eJwW-QLAW7Wdp6tDbRA5eyo6GQoENxNxfBGqPwXrLg~~&file_name=2019_909+%2b+910_45-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_909 + 910_45-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs2-s3NOkV4KdtofD0NaFMChVV-CcuwWeau2ocZko_2yFN04WAO8HaoOXO1XUrKUpOMqA0CesI6OkjFn3wT8FIg~~&file_name=2019_909+%2b+910_45-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/29967/2019_909---910_45-2019-TT-BGTVT.doc",
+      "sha256": "98b5d5df4b39923fddb9d0745f8eff6d9043eb600cfb33838686e025136b4a29",
+      "bytes": 1376256,
+      "content_type": "application/msword"
+    }
+  ]
+}

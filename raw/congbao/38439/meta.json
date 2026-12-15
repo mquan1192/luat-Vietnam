@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38439",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2022-tt-bnnptnt-38439.htm",
+  "fetched_at": "2026-12-14T06:01:21.587370428Z",
+  "page_sha256": "6ac408cf2941def52ba6209c8c28d8c283ee8bfa3302d7b89720fcd7f7f5b97d",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2022",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "20/2022/TT-BNNPTNT",
+    "Trích yếu": "quy định về giám định tư pháp trong lĩnh vực nông nghiệp và phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-38432.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2023-01-10",
+  "files": [
+    {
+      "name": "2023_11 + 12_20-2022-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcjpW8lUoI4DrkxPgErVfSsaQ-ti9_zj86FU375POV7o8wsyRCzZMTXiepsje1HXAUhA8hUk743ZdDTg6Svz5Bw~~&file_name=2023_11+%2b+12_20-2022-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2023_11 + 12_20-2022-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcjpW8lUoI4DrkxPgErVfSr-HOTAF8uTIy3zzHT2hwClGn6373c-1-NAhuxNi-cUxuxnXgLsq9TKubShHqnYVtg~~&file_name=2023_11+%2b+12_20-2022-TT-BNNPTNT.doc",
+      "path": "raw/congbao/38439/2023_11---12_20-2022-TT-BNNPTNT.doc",
+      "sha256": "aabd7be4076e1d49806bd3db7cbb277a668163138d275f7debe0942f3babcbd9",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

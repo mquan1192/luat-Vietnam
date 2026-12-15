@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "10644",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2014-tt-bldtbxh-10644.htm",
+  "fetched_at": "2026-12-14T12:58:15.329326532Z",
+  "page_sha256": "252b73c2f3a88015b3c76b62acad3979bda095effd081c4c15459fc308b551f7",
+  "attrs": {
+    "Công báo": "587 + 588 , 589 + 590",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/05/2014",
+    "Ngày hiệu lực": "12/07/2014",
+    "Người ký": "NGUYỄN NGỌC PHI",
+    "Số, ký hiệu": "09/2014/TT-BLĐTBXH",
+    "Trích yếu": "ban hành chương trình khung trình độ trung cấp nghề, chương trình khung trình độ cao đẳng nghề cho 04 nghề thuộc nhóm nghề Kinh doanh và Quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/587-588-10642.htm",
+  "cong_bao_title": "Công báo số 587 + 588 ngày 2014-06-16",
+  "files": [
+    {
+      "name": "2014_587 + 588-09_2014_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw_WA9ofLEWsP9X_x2uI_-zlOVmoT_ELVRRCWzg6ioYXaN0phVLDA8yZTw7txkoE0UtSMk8tZiE4aUAHkEA4XOQ~~&file_name=2014_587+%2b+588-09_2014_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/10644/2014_587---588-09_2014_TT-BLĐTBXH.pdf",
+      "sha256": "eba36b2bcb797e7f96d05e480a7e3db5621ee2fcf867b5bcc707f947fd0c6644",
+      "bytes": 1234263,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_589 + 590-09_2014_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLxclGOlNAduDGNgxkv1JO5UzrLyZ9W1qBmHA1qaAzXZ7xCQ4C6UwF74PUZ6NEXztMGEBB_yMPJE-w-6qG4rGTg~~&file_name=2014_589+%2b+590-09_2014_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/10644/2014_589---590-09_2014_TT-BLĐTBXH.pdf",
+      "sha256": "eb8c65bfddf484058cfe0fe92828e04479e7b28838650299a408de63d884d04e",
+      "bytes": 450874,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

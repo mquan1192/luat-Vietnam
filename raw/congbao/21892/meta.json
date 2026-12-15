@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "21892",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2016-tt-bct-21892.htm",
+  "fetched_at": "2026-12-14T09:26:53.592891035Z",
+  "page_sha256": "17c133b8a0b443509374e963fe40569dc527d7f8a9363bec81f86887251c36e0",
+  "attrs": {
+    "Công báo": "55 + 56 , 57 + 58",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2016",
+    "Ngày hiệu lực": "25/01/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "26/2016/TT-BCT",
+    "Trích yếu": "quy định nội dung lập, thẩm định và phê duyệt dự án đầu tư xây dựng, thiết kế xây dựng và dự toán xây dựng công trình mỏ khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-21891.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2017-01-16",
+  "files": [
+    {
+      "name": "26_2016_TT-BCT(16368).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqGMmSVm2C2_VW5C3TUxcDWLNLZbxzGM381IZCf-_aQKAqw57gQZOsRAcHH1laIaG&file_name=26_2016_TT-BCT(16368).pdf",
+      "path": "raw/congbao/21892/26_2016_TT-BCT-16368-.pdf",
+      "sha256": "13d88e4e3399beb202e4951b708e342c09c319f9630dabf53df54ec1e4c49d07",
+      "bytes": 1399271,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "26_2016_TT-BCT(16424).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqGMmSVm2C2_VW5C3TUxcDckAZV1xNfhh3856c677P57nPpu7Hy2jRPGBTm3-WQxy&file_name=26_2016_TT-BCT(16424).pdf",
+      "path": "raw/congbao/21892/26_2016_TT-BCT-16424-.pdf",
+      "sha256": "9ec7cb630d5f02eb694c36bb0646f0e6e8689e020202ec431f6122ec17b561cd",
+      "bytes": 725180,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

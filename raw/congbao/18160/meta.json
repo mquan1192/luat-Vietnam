@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18160",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2015-tt-bnnptnt-18160.htm",
+  "fetched_at": "2026-12-14T11:47:27.752747986Z",
+  "page_sha256": "f2c189a84f86fb72f9ceb4dd65032823bd5f5242d678006d9389ecc4e07f9465",
+  "attrs": {
+    "Công báo": "1171+1172",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/11/2015",
+    "Ngày hiệu lực": "10/01/2016",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "44/2015/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục giống cây trồng lâm nghiệp chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11711172-18147.htm",
+  "cong_bao_title": "Công báo số 1171+1172 ngày 2015-12-06",
+  "files": [
+    {
+      "name": "44_2015_TT-BNNPTNT(12751).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Uk8bqAGHdTmW61O4lrf311DuTGtEMmom0jQJctOZyr1ZicFxnSZ-9X8q9PV0GDJ&file_name=44_2015_TT-BNNPTNT(12751).pdf",
+      "path": "raw/congbao/18160/44_2015_TT-BNNPTNT-12751-.pdf",
+      "sha256": "909df28a1fc1e701a3f25bd78d34a7ed3448e43564a499019cfd395a14c0176b",
+      "bytes": 292210,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

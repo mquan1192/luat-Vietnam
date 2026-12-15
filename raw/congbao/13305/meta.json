@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13305",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2015-tt-btnmt-13305.htm",
+  "fetched_at": "2026-12-14T12:06:46.004042257Z",
+  "page_sha256": "b50ec7635485d491ea7bdd87b39b8bff70a704b34503cc88883943f3f94bb852",
+  "attrs": {
+    "Công báo": "621 + 622",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/05/2015",
+    "Ngày hiệu lực": "20/07/2015",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "25/2015/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ phần đất liền tỉnh Phú Yên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-13304.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2015-06-25",
+  "files": [
+    {
+      "name": "2015_621 + 622-25_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaxeV-ovwwkW-HAnIqKvt9heJ_uYl9XL1ypeQn1kwzvxdKNnqe2jqOC_cE4ZwssSYG34iUcmQvVqaqakYQ8hKWA~~&file_name=2015_621+%2b+622-25_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/13305/2015_621---622-25_2015_TT-BTNMT.pdf",
+      "sha256": "e87bf45acbf8f8134657f1c7e6b5013833a3a426d3ba23be660af47ad12a8dfe",
+      "bytes": 125311760,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

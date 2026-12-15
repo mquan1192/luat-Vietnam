@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25016",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2017-tt-btnmt-25016.htm",
+  "fetched_at": "2026-12-14T08:34:27.900747987Z",
+  "page_sha256": "f675dcd60a236a8fa3d6ab547581ab9c0c31a620387826ec73f70876acb30041",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/09/2017",
+    "Ngày hiệu lực": "01/11/2017",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "28/2017/TT-BTNMT",
+    "Trích yếu": "quy định tiêu chí, chỉ số đánh giá chất lượng dịch vụ sự nghiệp công về quan trắc tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-25013.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2017-11-18",
+  "files": [
+    {
+      "name": "2017_831 + 832_28-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd8DMY5gJr-N9O2KyoZny-eKD3iQWwG-vcl6j-QWQNGuhv5lArU2H6beImT0AWo7pVIt15yqhkRvyRILw0GSWjQ~~&file_name=2017_831+%2b+832_28-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_831 + 832_28-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd8DMY5gJr-N9O2KyoZny-clqwIbV6CXdD38uUKFFbo02oRvS1RQ7TA40Qkj5RWWk1kDcUaNAlCUywuzq3viEMg~~&file_name=2017_831+%2b+832_28-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25016/2017_831---832_28-2017-TT-BTNMT.doc",
+      "sha256": "c64168d11299681d734eedd7826c8266fecd4f6f46fbdc33af106a02e4b9bf3b",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45335",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2025-tt-ttcp-45335.htm",
+  "fetched_at": "2026-12-14T04:58:07.283968879Z",
+  "page_sha256": "603ae2d1dcf7753e25f17b5418ed909c87758f439a1df9f73bf4b292e2d6b6e8",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Lê Tiến Đạt",
+    "Số, ký hiệu": "02/2025/TT-TTCP",
+    "Trích yếu": "hướng dẫn thực hiện một số quy định thuộc lĩnh vực quản lý nhà nước của Thanh tra Chính phủ liên quan đến chính quyền địa phương 02 cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-45331.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2025-07-13",
+  "files": [
+    {
+      "name": "2025_871 + 872_02-2025-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPbKb2MgFMZZtqEoodwMz5Hui13u2gDA0MxM8MqJ-uDxrkPm0TwHuraLQO4-40iqAyf8sX1d43X2csYTDZP8q-g~~&file_name=2025_871+%2b+872_02-2025-TT-TTCP.pdf"
+    },
+    {
+      "name": "2025_871 + 872_02-2025-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPbKb2MgFMZZtqEoodwMz5LOodU1UnPr5wkpG50WPiU_fA6QIdVykJln4R7RO7AoP9A21pzV4492cUIcsd5ouFg~~&file_name=2025_871+%2b+872_02-2025-TT-TTCP.doc",
+      "path": "raw/congbao/45335/2025_871---872_02-2025-TT-TTCP.doc",
+      "sha256": "6810d48c1d8c1f1dba7dc47abe6cc40de9e8beb216ad225a86c7ccb5a3a86de2",
+      "bytes": 495616,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17650",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2015-tt-bldtbxh-17650.htm",
+  "fetched_at": "2026-12-14T09:33:27.970577070Z",
+  "page_sha256": "ce0d585a11ee2825c9b43019a5e2571249136bd348d4364e6c2af3e7f7d62b3a",
+  "attrs": {
+    "Công báo": "1053+1054",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2015",
+    "Ngày hiệu lực": "16/10/2015",
+    "Người ký": "PHẠM MINH HUÂN",
+    "Số, ký hiệu": "31/2015/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn quản lý lao động, tiền lương, thù lao và tiền thưởng trong Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10531054-17647.htm",
+  "cong_bao_title": "Công báo số 1053+1054 ngày 2015-10-19",
+  "files": [
+    {
+      "name": "2015_1053+1054-31_2015_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRABEMG-xXvRorvPYARj8hMx1PRsMLBLv1PJPnapMHzBOGybvBDcVzPvMvll9JHAY_9AjeHVGMEwomLNp0oiY6qA~~&file_name=2015_1053%2b1054-31_2015_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/17650/2015_1053-1054-31_2015_TT-BLĐTBXH.pdf",
+      "sha256": "e83d18486fda96a45289d8bd3aec1f4298ff9597ee2c2a57707177e9dae288f1",
+      "bytes": 311575,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

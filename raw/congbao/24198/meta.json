@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24198",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2017-tt-bnnptnt-24198.htm",
+  "fetched_at": "2026-12-14T08:43:33.869028976Z",
+  "page_sha256": "c3deca10c372189e8190b49448f8b66ba28c27c636b79d6e331de7cc3702a47b",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2017",
+    "Ngày hiệu lực": "22/08/2017",
+    "Người ký": "HOÀNG VĂN THẮNG",
+    "Số, ký hiệu": "14/2017/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn thực hiện một số nội dung về đầu tư theo hình thức đối tác công tư trong lĩnh vực nông nghiệp, nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-24197.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2017-07-23",
+  "files": [
+    {
+      "name": "2017_507 + 508_14-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAZz9I4blOaoXKtlaivmG-EQE5c6RHbSarjZkwS1kE9KKS6ot3zGeATFPQkE0BiSlIiOh7NWMJHGh_31Lh8FN6g~~&file_name=2017_507+%2b+508_14-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2017_507 + 508_14-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAZz9I4blOaoXKtlaivmG-B5qxxp6TdiVD1i1KPKozgSDA6QUAE-SxNLxAtibrB57z13vzB9XyGNJkXZPQXKdEw~~&file_name=2017_507+%2b+508_14-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/24198/2017_507---508_14-2017-TT-BNNPTNT.doc",
+      "sha256": "05fedfd31978eb2ca3b8f803325e072eac5c2a6c431be34fda140fe0e6c59e12",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

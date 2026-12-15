@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46598",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2025-tt-nhnn-46598.htm",
+  "fetched_at": "2026-12-14T04:46:57.429164944Z",
+  "page_sha256": "0f78dfd5df97a1a03a30f34e590d826ede4c371cad7f7892e01d59695420c84d",
+  "attrs": {
+    "Công báo": "1615 + 1616",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "42/2025/TT-NHNN",
+    "Trích yếu": "quy định về kiểm toán độc lập đối với tổ chức tín dụng là hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1615-1616-46595.htm",
+  "cong_bao_title": "Công báo số 1615 + 1616 ngày 2025-11-25",
+  "files": [
+    {
+      "name": "2025_1615 + 1616_42-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3E-Euyk99Du1UjWANXXMjRaEODEW-AY48ilTikGhv09uOhrP6yqF1ZSuII-IKSJTJ2_tBnKsWWuFEGLdJ2o9mw~~&file_name=2025_1615+%2b+1616_42-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1615 + 1616_42-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3E-Euyk99Du1UjWANXXMjbzLNEF1Sl7cHpHu-Hs3nlIFu5J6pg7eDxQzo_2ZuRCwten3AGwSmq5YIe48BYkkNQ~~&file_name=2025_1615+%2b+1616_42-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46598/2025_1615---1616_42-2025-TT-NHNN.doc",
+      "sha256": "945fab9aa1e6910bb84c951f2a6c424b4d0b473ce79db031fe2caab7c49d3893",
+      "bytes": 531968,
+      "content_type": "application/msword"
+    }
+  ]
+}

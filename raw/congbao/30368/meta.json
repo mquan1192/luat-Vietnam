@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30368",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2019-tt-nhnn-30368.htm",
+  "fetched_at": "2026-12-14T07:13:36.474771776Z",
+  "page_sha256": "d13c7f9eac4c11074a153f2100e8a06994877d12c6cfc47fdbf4b3cc8b7cb5f3",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "14/02/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "34/2019/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với nguồn vốn ngoại tệ của chương trình, dự án tài chính vi mô của tổ chức chính trị, tổ chức chính trị -xã hội, tổ chức phi chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-30365.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2020-01-10",
+  "files": [
+    {
+      "name": "2020_29 + 30_34-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1aKB1Xn3MeIZ5OCpqE0J60NDHkjEMuTlSFayw2X0iT331y_UTcMQObO3QxKvQNeoAQYPjop1G97eH5xeqL6eOw~~&file_name=2020_29+%2b+30_34-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_29 + 30_34-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1aKB1Xn3MeIZ5OCpqE0J67WfvMnL_kLmnRatDI7keRZLjPBe1DoLKuLmR6hws3pVgG0y-i0jRH1INol6nXRd0w~~&file_name=2020_29+%2b+30_34-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30368/2020_29---30_34-2019-TT-NHNN.doc",
+      "sha256": "c3187bd838da472dc4bc4a2f0fd37b90b97ba4715f79723dbaeb5715235956e6",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

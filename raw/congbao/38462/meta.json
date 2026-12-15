@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "38462",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2022-tt-nhnn-38462.htm",
+  "fetched_at": "2026-12-14T06:00:07.013237806Z",
+  "page_sha256": "fccc02dcad881760202d94eb0ff72164532cc8e7c13dffae0ef967a889bb023b",
+  "attrs": {
+    "Công báo": "19 + 20 , 21 + 22",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "19/2022/TT-NHNN",
+    "Trích yếu": "hướng dẫn vị trí việc làm công chức nghiệp vụ chuyên ngành Ngân hàng trong cơ quan, tổ chức hành chính thuộc ngành, lĩnh vực Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-38460.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2023-01-15",
+  "files": [
+    {
+      "name": "2023_19 + 20_19-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLVHvSiRHX5Tk2lCECtmp1tQVsjT9Qt9enPFHPyReyI-X_sCVxupZ2pZX3hey_VJrDCMdWCcGH2JyvHxpWZ2Z4w~~&file_name=2023_19+%2b+20_19-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_19 + 20_19-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLVHvSiRHX5Tk2lCECtmp1rBoL1Khn05Mz7vXG6FjHk3QasevCiCfvhf-yAbZoqemEwq_r7Gpg3ZivO1hUjE_zA~~&file_name=2023_19+%2b+20_19-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38462/2023_19---20_19-2022-TT-NHNN.doc",
+      "sha256": "5e8da58120e4333ed6d580754e9ba16ceb4c483e7904aea3e2d060b7ab4c4492",
+      "bytes": 1392640,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_21 + 22_19-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLVHvSiRHX5Tk2lCECtmp1kaEj_FtK3ZPr0N8WIkHraK-8khH7cIxDO5Z7P0-tkNDaOnlwB7ShjEmsxb3b-2a5Q~~&file_name=2023_21+%2b+22_19-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_21 + 22_19-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLVHvSiRHX5Tk2lCECtmp1p6ixAD-RA3eFd2cXg7w0FAzC2ud_fWrish4ezq9EFy8aVsOTKYEP_PBnesYtNT8gQ~~&file_name=2023_21+%2b+22_19-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38462/2023_21---22_19-2022-TT-NHNN.doc",
+      "sha256": "bc5b0b9fcd86e43866294d472f1899b38fdc3f8bc33a2374df89b22f9dfbccab",
+      "bytes": 1900544,
+      "content_type": "application/msword"
+    }
+  ]
+}

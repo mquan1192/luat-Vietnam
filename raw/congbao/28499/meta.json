@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28499",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2019-tt-bldtbxh-28499.htm",
+  "fetched_at": "2026-12-14T07:37:24.273785186Z",
+  "page_sha256": "0c23b962ec72649d4ef9bdf35d964913e893fb746dc1aa239d771c37b6d66ec5",
+  "attrs": {
+    "Công báo": "249 + 250",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/01/2019",
+    "Ngày hiệu lực": "15/03/2019",
+    "Người ký": "LÊ TẤN DŨNG",
+    "Số, ký hiệu": "01/2019/TT-BLĐTBXH",
+    "Trích yếu": "quy định về việc xác định mức độ khuyết tật do Hội đồng xác định mức độ khuyết tật thực hiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-250-28497.htm",
+  "cong_bao_title": "Công báo số 249 + 250 ngày 2019-03-02",
+  "files": [
+    {
+      "name": "2019_249 + 250_01-2019-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXb65s2o8C6XZNMTSzcNhD5UgnFn-A2F9yusJbzqhOG-F0ECeFWDrT1MiwGPWgmEg3SQyG_DGjGcJvgw_rbOM3A~~&file_name=2019_249+%2b+250_01-2019-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_249 + 250_01-2019-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXb65s2o8C6XZNMTSzcNhDz-3vYiO7FURsSUf7AP9xX5FFZWVdnDrsHB_zAqkwjddy8KgW8rzZ2RyNI5rCyuM_Q~~&file_name=2019_249+%2b+250_01-2019-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/28499/2019_249---250_01-2019-TT-BLĐTBXH.doc",
+      "sha256": "d86770aec732a85506b757694477a4c533ccbea40d3f783bb0570370a557ee33",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

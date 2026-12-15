@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24408",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2017-tt-bldtbxh-24408.htm",
+  "fetched_at": "2026-12-14T08:43:56.600272556Z",
+  "page_sha256": "96f2562bccb676af2dc6e4f56b0c94b3edbc2629f1f2beb0d1da3fe42749b2d7",
+  "attrs": {
+    "Công báo": "587 + 588",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "DOÃN MẬU DIỆP",
+    "Số, ký hiệu": "18/2017/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn điều chỉnh lương hưu, trợ cấp bảo hiểm xã hội và trợ cấp hàng tháng quy định tại các khoản 1, 2, 3 và khoản 8 Điều 1 Nghị định số 76/2017/NĐ-CP ngày 30 tháng 6 năm 2017 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/587-588-24406.htm",
+  "cong_bao_title": "Công báo số 587 + 588 ngày 2017-08-14",
+  "files": [
+    {
+      "name": "2017_587 + 588_18-2017-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM3hwTuW3uMxKcCFHAxkcHr8St8A4E8WOm2Fd_QdwNyDWi_4q-_lclGhQsK7WEcMQrAv4qWUbcmiEtru7YF9fLA~~&file_name=2017_587+%2b+588_18-2017-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2017_587 + 588_18-2017-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM3hwTuW3uMxKcCFHAxkcHjxOkfG7K28hQIfVhhdlf3pLX2sKGo9wkZbKzWhaACOqt84qVjzAt8xbdVEaP24Heg~~&file_name=2017_587+%2b+588_18-2017-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/24408/2017_587---588_18-2017-TT-BLĐTBXH.doc",
+      "sha256": "cca23f260950e7aa90dd0e00c41381e5e6c30b15c96ef85cee331f54ffaddeb8",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

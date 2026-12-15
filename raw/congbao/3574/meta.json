@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3574",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-152-2010-tt-btc-3574.htm",
+  "fetched_at": "2026-12-14T14:40:30.903771753Z",
+  "page_sha256": "11d24165ac058be55fd3e6f14441c1ed60ac42c3f4fbea85f9bf45c93b35ff42",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "152/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng đối với Trung tâm Lưu ký chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-3567.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2010-10-17",
+  "files": [
+    {
+      "name": "2010_595 + 596-152_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnhbjFT9mmQ7iK1rghvzvZHMW105IG5wi2QqimDRYPtYOMPOT78xeCymvWiJjfJIr&file_name=2010_595+%2b+596-152_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3574/2010_595---596-152_2010_TT-BTC.pdf",
+      "sha256": "d6206fe72777e8fbdbf1024bb8009f1c2adcf2bbe773bba9f0fdf40f9c664600",
+      "bytes": 2405545,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28000",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-15-2018-ttlt-btp-tandtc-vksndtc-28000.htm",
+  "fetched_at": "2026-12-14T14:49:02.542593540Z",
+  "page_sha256": "c67249855b89bb114357b318eea7f5c90afdab15d025f836f574222002cceae7",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - TÒA ÁN NHÂN DÂN TỐI CAO - VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "27/11/2018",
+    "Ngày hiệu lực": "12/01/2019",
+    "Người ký": "NGUYỄN TRÍ TUỆ - NGUYỄN VĂN QUẢNG - ĐỖ QUÝ DOÃN",
+    "Số, ký hiệu": "15/2018/TTLT-BTP-TANDTC-VKSNDTC",
+    "Trích yếu": "bãi bỏ Thông tư liên tịch số 04/2014/TTLT-BTP-TANDTC-VKSNDTC ngày 23 tháng 01 năm 2014 giữa Bộ trưởng Bộ Tư pháp với Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao hướng dẫn thực hiện trách nhiệm hoàn trả của người thi hành công vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-27996.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2019-01-10",
+  "files": [
+    {
+      "name": "2019_35 + 36_15-2018-TTLT-BTP-TANDTC-VKSNDTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfTtbUC7wm5kVE_GvHi8lFBZhf5sqakB3yqMM1lDdk9BoUohh8Hy_IjI2hDKXYJRGkinFFOpRHqbs0vNlZxoIynFJe5zQG9M7ctW_q7xUDyc~&file_name=2019_35+%2b+36_15-2018-TTLT-BTP-TANDTC-VKSNDTC.pdf"
+    },
+    {
+      "name": "2019_35 + 36_15-2018-TTLT-BTP-TANDTC-VKSNDTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfTtbUC7wm5kVE_GvHi8lFESjjFkStlTlK5BqLZyINt3NqH2ziPtLXv9VNrzvGiwtnZlpmo4mTVNjVj0hKNNE9LJFIy4zRn_DiMm5X4x5ll8~&file_name=2019_35+%2b+36_15-2018-TTLT-BTP-TANDTC-VKSNDTC.doc",
+      "path": "raw/congbao/28000/2019_35---36_15-2018-TTLT-BTP-TANDTC-VKSNDTC.doc",
+      "sha256": "49a6ec0c68abd75a0c89782196611611217ec0d18f104d5d2635bdeec87e74b8",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

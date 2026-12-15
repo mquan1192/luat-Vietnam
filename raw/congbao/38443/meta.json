@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38443",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-74-2022-tt-btc-38443.htm",
+  "fetched_at": "2026-12-14T06:01:19.446960650Z",
+  "page_sha256": "ffd2286f0fc982864043efff7a117ba0473b2f673aeaa93a3520b146d4b1c5af",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2022",
+    "Ngày hiệu lực": "22/12/2022",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "74/2022/TT-BTC",
+    "Trích yếu": "quy định về hình thức, thời hạn thu, nộp, kê khai các khoản phí, lệ phí thuộc thẩm quyền quy định của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-38440.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2023-01-12",
+  "files": [
+    {
+      "name": "2023_13 + 14_74-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRni0js-B2O8OcB9Ofr7GFb-aPrGLeplHdVGfPdkrg6FbhNN0rUf4iuKl69ynWiU0a3D1fBFLJ7QiFuCMbqWw30g~~&file_name=2023_13+%2b+14_74-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_13 + 14_74-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRni0js-B2O8OcB9Ofr7GFb7slJ3Y2E5uzt08NO2vimy9i9LYSN_V5h4slkq1S0weL7y1JxNaTibAvUJVaHyNBrw~~&file_name=2023_13+%2b+14_74-2022-TT-BTC.doc",
+      "path": "raw/congbao/38443/2023_13---14_74-2022-TT-BTC.doc",
+      "sha256": "3d4458c273af47e954f4b35ae729f7f071024df727955b6d3e6ad103c2598440",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

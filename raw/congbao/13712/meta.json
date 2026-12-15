@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13712",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-76-2011-tt-bca-13712.htm",
+  "fetched_at": "2026-12-14T13:59:01.162605602Z",
+  "page_sha256": "ca7ba7dd2fd348ce7e7b40596f8d6539797b29e9d1b8ac9b90d2d4627b4bd65d",
+  "attrs": {
+    "Công báo": "645 + 646",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2011",
+    "Ngày hiệu lực": "09/01/2012",
+    "Người ký": "TRUNG TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "76/2011/TT-BCA",
+    "Trích yếu": "quy định phân công trách nhiệm và quan hệ phối hợp trong công tác điều tra, giải quyết tai nạn giao thông của lực lượng Cảnh sát nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/645-646-13705.htm",
+  "cong_bao_title": "Công báo số 645 + 646 ngày 2011-12-23",
+  "files": [
+    {
+      "name": "2011_645 + 646-76_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcX6EboSWk2TsCQM9Qs0jp6aDPQORNCbF7zdCtyO77M0cQ3HmHjbVNigAecEDKzKPE646BzblDVe-H2gXWBJeoQ~~&file_name=2011_645+%2b+646-76_2011_TT-BCA.pdf",
+      "path": "raw/congbao/13712/2011_645---646-76_2011_TT-BCA.pdf",
+      "sha256": "499fde8ae78db492bf4f2d82a42f0038e6d22bd143426e8c4374786ef88fd3e0",
+      "bytes": 250139,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

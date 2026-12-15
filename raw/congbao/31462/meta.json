@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31462",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2020-tt-bgddt-31462.htm",
+  "fetched_at": "2026-12-14T07:07:05.122103506Z",
+  "page_sha256": "9bebf6ac5a98308a2c0426ca2dcffa9d1e3dd44893e0329ea571cf98b5986e5f",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2020",
+    "Ngày hiệu lực": "07/07/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "12/2020/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn về chức năng, nhiệm vụ, quyền hạn của Sở Giáo dục và Đào tạo thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Phòng Giáo dục và Đào tạo thuộc Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-31460.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2020-06-14",
+  "files": [
+    {
+      "name": "2020_639 + 640_12-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn9iyTfYe5KZQVC-6kQpvr0Ad7LLU8iH5ojmynYPvcHqWQRklYoJlgrpZBaC0GgOi1TCrz7CqbFc220m7UV_-XA~~&file_name=2020_639+%2b+640_12-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_639 + 640_12-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn9iyTfYe5KZQVC-6kQpvr7LzCBgLttwRAMgfdljQ9_H8tzLZg3P40M2dqmIYuUKxgw7dly33XYefleRE9M-xQw~~&file_name=2020_639+%2b+640_12-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31462/2020_639---640_12-2020-TT-BGDĐT.doc",
+      "sha256": "e9bb6332840a2f8728cdce8685a6ad2e21ef5c3e88a96882a0b095e167b37b64",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

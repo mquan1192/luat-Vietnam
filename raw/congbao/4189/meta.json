@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4189",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2011-tt-btc-4189.htm",
+  "fetched_at": "2026-12-14T09:30:11.788180201Z",
+  "page_sha256": "d5431b2b920f7fe6c2d459ffc97726d31262880c49fee425080cb97f374c4ffe",
+  "attrs": {
+    "Công báo": "169 + 170",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2011",
+    "Ngày hiệu lực": "01/05/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "38/2011/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu nộp, quản lý và sử dụng phí hoạt động chứng khoán áp dụng tại các tổ chức kinh doanh dịch vụ chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/169-170-8878.htm",
+  "cong_bao_title": "Công báo số 169 + 170 ngày 2011-04-04",
+  "files": [
+    {
+      "name": "2011_169 + 170-38_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWp1OHql4j29QUICpxmKn9u1WaioBTS-GBlEMutVhzaRKFiE2Dufz6nJDdfzQdbzz&file_name=2011_169+%2b+170-38_2011_TT-BTC.pdf",
+      "path": "raw/congbao/4189/2011_169---170-38_2011_TT-BTC.pdf",
+      "sha256": "f698ccbbfd8eb8149530aec1888c89631d0259ba138064adfd4f316aa0c0e2f5",
+      "bytes": 274024,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

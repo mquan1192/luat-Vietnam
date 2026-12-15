@@ -7,6 +7,7 @@ ngay_ban_hanh: 2025-08-27
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-107-vbhn-vpqh-46020.htm
 fetched_at: 2026-12-13T05:45:39.965858891+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 107/VBHN-VPQH: hợp nhất Luật Tư pháp người chưa thành niên.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T05:45:39.965858891+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Đức - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Tư pháp người chưa thành niên. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

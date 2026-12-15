@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "24984",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2017-tt-vpcp-24984.htm",
+  "fetched_at": "2026-12-14T08:29:52.592049802Z",
+  "page_sha256": "39ae9a8ccfb8474f6e0b3ced471fa3148ffd97c30d89e21ff3f75e82fe32446a",
+  "attrs": {
+    "Công báo": "823 + 824 , 825 + 826",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2017",
+    "Ngày hiệu lực": "15/12/2017",
+    "Người ký": "MAI TIẾN DŨNG",
+    "Số, ký hiệu": "02/2017/TT-VPCP",
+    "Trích yếu": "hướng dẫn về nghiệp vụ kiểm soát thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/823-824-24983.htm",
+  "cong_bao_title": "Công báo số 823 + 824 ngày 2017-11-12",
+  "files": [
+    {
+      "name": "2017_823 + 824_02-2017-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2EhWb4uqTKka6VZ0mW8Z1cC0_biuUUEA-Jg1rWOS-9-4wemSZnCWsgSXLzmyX0Y2QsAB2Awn9B7VK_J4D7Z_ig~~&file_name=2017_823+%2b+824_02-2017-TT-VPCP.pdf"
+    },
+    {
+      "name": "2017_825 + 826_02-2017-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2EhWb4uqTKka6VZ0mW8Z1RPSlsqHJBaimbf6UPEEgs6OhktRZ9MBREr7CP3QvZm5i_ksWutmf0-RVOFGthCmyA~~&file_name=2017_825+%2b+826_02-2017-TT-VPCP.pdf"
+    },
+    {
+      "name": "2017_825 + 826_02-2017-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2EhWb4uqTKka6VZ0mW8Z1So2rMqs3WFSYHLI-4zLXamMpomDuB_Gw9SZCSR9PVt94eV-FATVV6vdANlUfGtAXA~~&file_name=2017_825+%2b+826_02-2017-TT-VPCP.doc",
+      "path": "raw/congbao/24984/2017_825---826_02-2017-TT-VPCP.doc",
+      "sha256": "a8a362caba4b858d59b0016297fb276ef090b2925e3ed6381ca1ee464ad27315",
+      "bytes": 2113536,
+      "content_type": "application/msword"
+    }
+  ]
+}

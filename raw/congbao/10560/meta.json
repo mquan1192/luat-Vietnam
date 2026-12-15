@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10560",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-58-2014-ttlt-btc-btp-10560.htm",
+  "fetched_at": "2026-12-14T12:43:55.668127833Z",
+  "page_sha256": "e666130bb9ba25241ac9fa3d88a07e9951f031b1587a2987e756faab1eab63c8",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "08/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN THÚY HIỀN - VŨ THỊ MAI",
+    "Số, ký hiệu": "58/2014/TTLT-BTC-BTP",
+    "Trích yếu": "hướng dẫn chế độ quản lý, cấp phát trang phục của Trợ giúp viên pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-10559.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2014-06-10",
+  "files": [
+    {
+      "name": "2014_575 + 576-58_2014_TTLT-BTC-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvxJaxhacnlrE1N2xOxb2CsTlZBahwaV68UcFlJCvfH5iPadnmFOsX4zvBBh4mWRkPBQhSZ6zBCGYZ2NSLOlCg~~&file_name=2014_575+%2b+576-58_2014_TTLT-BTC-BTP.pdf",
+      "path": "raw/congbao/10560/2014_575---576-58_2014_TTLT-BTC-BTP.pdf",
+      "sha256": "1c748c842eb8cb7cc8ec0bc64d6eae4086e8dbe68fa2219de2d0e10aed29c250",
+      "bytes": 322023,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

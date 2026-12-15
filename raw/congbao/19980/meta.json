@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19980",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-bct-19980.htm",
+  "fetched_at": "2026-12-14T11:20:18.865220798Z",
+  "page_sha256": "f334eafb18a7514c91f72c84a79ba02beae0d114e3d98a4e8f7e6c3225888677",
+  "attrs": {
+    "Công báo": "461 + 462",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/06/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "11/VBHN-BCT",
+    "Trích yếu": "hợp nhất Thông tư quy định cấp Giấy xác nhận nội dung quảng cáo thực phẩm thuộc trách nhiệm quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-19974.htm",
+  "cong_bao_title": "Công báo số 461 + 462 ngày 2016-07-08",
+  "files": [
+    {
+      "name": "11_VBHN-BCT(14457).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoJmHQ85nK2XYChKaM3Y162IrInMCnxKqvhQqt2zQWFMmUalUTvgr5DqekbEtmTpl&file_name=11_VBHN-BCT(14457).pdf",
+      "path": "raw/congbao/19980/11_VBHN-BCT-14457-.pdf",
+      "sha256": "aef72b73d5b4dcfd77e547168b00856bb128d1bc06cf4967aef393a50d5b78b2",
+      "bytes": 695961,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

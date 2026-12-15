@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "982",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-93-2010-tt-btc-982.htm",
+  "fetched_at": "2026-12-14T14:45:17.380686672Z",
+  "page_sha256": "02c4e3588aaa5952af1fc6c3d571f8afba1e2ea2f6f0cab298310574c162c93b",
+  "attrs": {
+    "Công báo": "430 + 431",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2010",
+    "Ngày hiệu lực": "12/08/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "93/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn việc xác định các hành vi vi phạm hành chính trong lĩnh vực tài chính là hành vi buôn lậu, gian lận thương mại và hàng giả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/430-431-964.htm",
+  "cong_bao_title": "Công báo số 430 + 431 ngày 2010-07-25",
+  "files": [
+    {
+      "name": "2010_430 + 431-93_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgz1ZqA9BJjZMJ0f_x3TAwBlV5LmKuwbLCHKp04bsoHfm-DUruQHRObK7rIc3fGnw&file_name=2010_430+%2b+431-93_2010_TT-BTC.pdf",
+      "path": "raw/congbao/982/2010_430---431-93_2010_TT-BTC.pdf",
+      "sha256": "4c6c79755d1e6ef9da6e02ce025431e84a0529cfe6ba4a308ac99ffb80b8ed74",
+      "bytes": 323251,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10785",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2011-tt-btc-10785.htm",
+  "fetched_at": "2026-12-14T13:41:07.127436747Z",
+  "page_sha256": "96c3d52b5bb6a00195997bf9c020aa0154d38577a2321770df0ffacaa50335aa",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "65/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn hỗ trợ lãi suất vay vốn và cấp bù chênh lệch lãi suất do thực hiện chính sách hỗ trợ nhằm giảm tổn thất sau thu hoạch đối với nông sản, thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-10781.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2011-06-03",
+  "files": [
+    {
+      "name": "2011_349 + 350-65_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1aD1jA3MtA4v9rsEDXyjXeywjL5MUe_g4wND9V_vHl0HVCfXM3vrIQSuB6cnfA8Y&file_name=2011_349+%2b+350-65_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10785/2011_349---350-65_2011_TT-BTC.pdf",
+      "sha256": "768dcbc1c495f10aaa50d30a195e6028d318d573e5649cd0eb3f07f92ad4dc23",
+      "bytes": 329794,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

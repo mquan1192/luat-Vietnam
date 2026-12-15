@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469080",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2026-tt-btc-469080.htm",
+  "fetched_at": "2026-12-14T04:34:46.411309922Z",
+  "page_sha256": "7d5af6adbb1600151f5e8aea10ac5962e02dedb702fe662c5233247553647bf0",
+  "attrs": {
+    "Công báo": "159",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/03/2026",
+    "Ngày hiệu lực": "05/03/2026",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "18/2026/TT-BTC",
+    "Trích yếu": "Quy định về hồ sơ, thủ tục quản lý thuế đối với hộ kinh doanh, cá nhân kinh doanh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-47073.htm",
+  "cong_bao_title": "Công báo số 159 ngày 2026-03-25",
+  "files": [
+    {
+      "name": "2026_159_18/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwth3Z8MXJWj0Y0b1097zzz-yVSCh9FwVBAjjddI_8iBRW-UbSXKjlthf3_nL_itW4sXquQM4bz56haJOFTUxaqQ~~&file_name=2026_159_18%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/469080/2026_159_18-2026-TT-BTC.docx",
+      "sha256": "5f92260b53373bf8dc3a4521549ab4c27aba12ae062f360c6af93ecf833b9d17",
+      "bytes": 304776,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_159_18/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwth3Z8MXJWj0Y0b1097zzzzhlvs4SC3tmFntOajf8-PmdVpcaJ9mRR95i9yUK7ksLxjao4jfkCCgQWjGRDo3eLQ~~&file_name=2026_159_18%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

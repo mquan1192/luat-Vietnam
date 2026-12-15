@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4864",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2013-tt-bkhcn-4864.htm",
+  "fetched_at": "2026-12-14T12:26:42.980174551Z",
+  "page_sha256": "53599a821253fadc5ae5a21071857ce14f0f810cd154f33dbd654c5d91da9f6d",
+  "attrs": {
+    "Công báo": "285 + 286",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/03/2013",
+    "Ngày hiệu lực": "13/05/2013",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "12/2013/TT-BKHCN",
+    "Trích yếu": "hướng dẫn viêc xét duyệt, thẩm định và phê duyệt Dự án khoa học và công nghệ phát triển sản phẩm quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-4860.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2013-05-25",
+  "files": [
+    {
+      "name": "2013_285 + 286-12_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhUFQ9jL5hapnc4dEdRMbqQV6nm9lh8v5ffTBnKGCKppTwA3ZKD5c0vzcahd6znviGtsUZu8RLh_5En4b37ga0w~~&file_name=2013_285+%2b+286-12_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/4864/2013_285---286-12_2013_TT-BKHCN.pdf",
+      "sha256": "7e865a3131d09cd2448f32646c4d8c860bd607cc7cc5eea9313a55d24d1d79bb",
+      "bytes": 920585,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

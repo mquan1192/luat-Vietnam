@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19203",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2016-tt-btc-19203.htm",
+  "fetched_at": "2026-12-14T09:31:40.597591811Z",
+  "page_sha256": "c0878b0f9b7bc2719aa175e8e92f3435ab458f5b0f94e4e8d013e7d385591a7e",
+  "attrs": {
+    "Công báo": "227 + 228",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/02/2016",
+    "Ngày hiệu lực": "09/04/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "29/2016/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 32/2013/TT-BTC ngày 19/3/2013 của Bộ trưởng Bộ Tài chính quy định chế độ thu, nộp, quản lý và sử dụng phí sát hạch và lệ phí cấp giấy phép lái xe trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/227-228-19197.htm",
+  "cong_bao_title": "Công báo số 227 + 228 ngày 2016-03-15",
+  "files": [
+    {
+      "name": "29_2016_TT-BTC(13742).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrmloEy3ms1tyMg627kY7XgeV6Okcc-bMbUkGGnYv69n-aapYzSXy2mhTM1MREvpr&file_name=29_2016_TT-BTC(13742).pdf",
+      "path": "raw/congbao/19203/29_2016_TT-BTC-13742-.pdf",
+      "sha256": "cb1d35eb4b7fa1f770e6f565edd5cc1fbb78d3634aeb39fc47d40b813a2d7063",
+      "bytes": 300806,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

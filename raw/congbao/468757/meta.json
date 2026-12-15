@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468757",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-94-2025-tt-bnnmt-468757.htm",
+  "fetched_at": "2026-12-14T04:38:39.331049967Z",
+  "page_sha256": "c3940dcfdcccc8be8e7783b9cced612202a7277b8aac57ef9faf8df0a8482a3a",
+  "attrs": {
+    "Công báo": "59",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "94/2025/TT-BNNMT",
+    "Trích yếu": "Hướng dẫn chi tiết một số điều của Luật Chăn nuôi"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-46957.htm",
+  "cong_bao_title": "Công báo số 59 ngày 2026-01-27",
+  "files": [
+    {
+      "name": "2026_59_94/2025/TT-BNNMT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwkSwkAquVURwm8AJN4OKOgDnRqDmjMriNMiF3L3PHapSL_XPhxMY18VlvzJDEsOEQ&file_name=2026_59_94%2f2025%2fTT-BNNMT.docx",
+      "path": "raw/congbao/468757/2026_59_94-2025-TT-BNNMT.docx",
+      "sha256": "b0356f7314ea2a5f68ca1ac450de655de1ac4f5b28fadc2973a34c6e17097608",
+      "bytes": 228497,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_59_94/2025/TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvhmmzvWJ7eXq5tgsBC5fb7E6mbXie54oBp5uq7CcUazl5zW6IKXmP5PyNaAZGOq5&file_name=2026_59_94%2f2025%2fTT-BNNMT.pdf"
+    }
+  ]
+}

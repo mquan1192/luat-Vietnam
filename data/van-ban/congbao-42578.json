@@ -105,5 +105,42 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "27/2023/QH15",
+      "id": "congbao-40856"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "29/2023/QH15",
+      "id": "congbao-40868"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "31/2024/QH15",
+      "id": "congbao-41329"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "32/2024/QH15",
+      "id": "congbao-41339"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "45/2013/QH13",
+      "id": "congbao-5391"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "47/2010/QH12",
+      "id": "congbao-3099"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

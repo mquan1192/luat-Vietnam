@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15116",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-354-qd-btc-15116.htm",
+  "fetched_at": "2026-12-14T13:55:08.996559814Z",
+  "page_sha256": "3af2e4e6c8c96b1740c9daffd094c50580fb9a37e19b307e3d6bef515ca497c7",
+  "attrs": {
+    "Công báo": "247 + 248",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/02/2012",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "354/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 04/2012/TT-BTC của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/247-248-15108.htm",
+  "cong_bao_title": "Công báo số 247 + 248 ngày 2012-03-09",
+  "files": [
+    {
+      "name": "2012_247 + 248-354_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSZGvNDJxf9_r4MKsu_TsBJgXGwWXgsKrlhwPRIEzl2DIwT1ur-IFGW7hYol4DApu&file_name=2012_247+%2b+248-354_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/15116/2012_247---248-354_QĐ-BTC.pdf",
+      "sha256": "4eacbc2fa4254a7d2005d17a161a4adaa35307fd12f94cdc1f94d53ad2a5ea3b",
+      "bytes": 213854,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

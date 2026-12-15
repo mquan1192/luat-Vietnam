@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39089",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2023-tt-bgddt-39089.htm",
+  "fetched_at": "2026-12-14T05:56:44.144385664Z",
+  "page_sha256": "dbf9618fcd2e6108165035d5463cccb2ea6e6ab36503ff0b59b35d616ac8d9e3",
+  "attrs": {
+    "Công báo": "619 + 620",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/02/2023",
+    "Ngày hiệu lực": "15/04/2023",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "05/2023/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của trường trung học phổ thông chuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-39088.htm",
+  "cong_bao_title": "Công báo số 619 + 620 ngày 2023-03-18",
+  "files": [
+    {
+      "name": "2023_619 + 620_05-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR67BS9qQffhdPg-fkDTSjyVYrmfiYe7a73OsSvAVi_JdhUmxcyBqox16wz3fXOvbOMed-F3WlHWvpzfXZnMnc6A~~&file_name=2023_619+%2b+620_05-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_619 + 620_05-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR67BS9qQffhdPg-fkDTSjyXVUJ7kDOqizyqOr7w0m9CGjtEIfVi1SqvRpv8lI5yV--Iw6h1Wn81smr5KwHf9nLQ~~&file_name=2023_619+%2b+620_05-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/39089/2023_619---620_05-2023-TT-BGDĐT.doc",
+      "sha256": "01b7ffa8a58df88842d6b519ba762e246572ceb94a2e91a2d7797fa7a6d19ea5",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

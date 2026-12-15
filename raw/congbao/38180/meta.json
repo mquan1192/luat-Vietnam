@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38180",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2022-tt-bct-38180.htm",
+  "fetched_at": "2026-12-14T06:04:28.512189048Z",
+  "page_sha256": "09d288ee4d331ec8d695a7f60d7bfabd9fff0aea4031ba6ab22cfccdf3dc6c86",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2022",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "22/2022/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp -thuốc nổ ANFO chịu nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-38175.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2022-11-20",
+  "files": [
+    {
+      "name": "2022_853 + 854_22-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwTv7NLLqgmCjxqiC8ij8tlNmvEx8XNbVmY5sPwW06xoikhud53q5W4mKpxiQyktIyc1-7UonpmBfX5pzx2GSLA~~&file_name=2022_853+%2b+854_22-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_853 + 854_22-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwTv7NLLqgmCjxqiC8ij8tl4biV21iSLEq5FL9FkZ4_hGBlBzCduurUJiU1ERay54JpHxJ9xLoSZTwIZRWIWAbw~~&file_name=2022_853+%2b+854_22-2022-TT-BCT.doc",
+      "path": "raw/congbao/38180/2022_853---854_22-2022-TT-BCT.doc",
+      "sha256": "afc664c1e488ba467c8743e4040ed26e2eb8af42ccb05d7c7045de116d8c5d26",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

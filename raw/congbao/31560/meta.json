@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31560",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2020-tt-btc-31560.htm",
+  "fetched_at": "2026-12-14T07:05:25.320124901Z",
+  "page_sha256": "809c060ea97d1f60ff1b65f412df025690924cfed0e72693b19227f137f3a5b0",
+  "attrs": {
+    "Công báo": "663 + 664",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/06/2020",
+    "Ngày hiệu lực": "03/08/2020",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "60/2020/TT-BTC",
+    "Trích yếu": "thông tư bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tài chính ban hành trong lĩnh vực tài chính doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-31558.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2020-07-06",
+  "files": [
+    {
+      "name": "2020_663 + 664_60-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReJFM7fyp-v-GqNFt7U9vDnvWzV4yiL3Ot3jCrwiy9Jx8XOJTkvntLYxGgzj3xtw0BRzbF50J0XJexwm9Uwj4Og~~&file_name=2020_663+%2b+664_60-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_663 + 664_60-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReJFM7fyp-v-GqNFt7U9vDp_GRjFzFCmvTZpXHrqKBnHPb2vN5u4pjEGWii984UYN3RTE-5oHaWO6zE8JKHAM8Q~~&file_name=2020_663+%2b+664_60-2020-TT-BTC.doc",
+      "path": "raw/congbao/31560/2020_663---664_60-2020-TT-BTC.doc",
+      "sha256": "081356864a6db25bafbe3e2de1a0e1211ec2eeaba62aca9fb3141869c126b8c6",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

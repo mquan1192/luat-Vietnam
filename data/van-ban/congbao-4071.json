@@ -810,5 +810,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "89/2019/NĐ-CP",
+      "id": "congbao-29993"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "15/2024/NĐ-CP",
+      "id": "congbao-41350"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "89/2019/NĐ-CP",
+      "id": "congbao-29993"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

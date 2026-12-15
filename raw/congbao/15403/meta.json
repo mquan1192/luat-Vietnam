@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15403",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-179-2014-ttlt-btc-btnmt-15403.htm",
+  "fetched_at": "2026-12-14T12:53:35.698513504Z",
+  "page_sha256": "5f316727c04f330ad366a605c402b9bfec8adb6a4c1cf9be70827f12fb08bd2e",
+  "attrs": {
+    "Công báo": "1147+1148",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "26/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "NGUYỄN MẠNH HIỂN - TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "179/2014/TTLT-BTC-BTNMT",
+    "Trích yếu": "hướng dẫn sử dụng kinh phí cho hoạt động kiểm kê đất đai, lập bản đồ hiện trạng sử dụng đất năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11471148-15402.htm",
+  "cong_bao_title": "Công báo số 1147+1148 ngày 2014-12-25",
+  "files": [
+    {
+      "name": "2014_1147+1148-179_2014_TTLT-BTC-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4ReN6Cba71DXACGAXJD6xgsPlq1HHFJHRZqtE5GIFJU4RpHYN3StDTehBY8k7kw5xHanizpVllq3Okkuu9g2fg~~&file_name=2014_1147%2b1148-179_2014_TTLT-BTC-BTNMT.pdf",
+      "path": "raw/congbao/15403/2014_1147-1148-179_2014_TTLT-BTC-BTNMT.pdf",
+      "sha256": "c7e7f7603693b3df3c3698282b8e49d5e9d04869a23646adcd5e4c9fff7556b9",
+      "bytes": 324915,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

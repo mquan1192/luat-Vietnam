@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36788",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2022-tt-bct-36788.htm",
+  "fetched_at": "2026-12-14T06:19:55.896756508Z",
+  "page_sha256": "a138ea52b56fcbfe899c9486271cf02ac32b9e7a3d44b3d8c38071e26f7acdc4",
+  "attrs": {
+    "Công báo": "233 + 234",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2022",
+    "Ngày hiệu lực": "15/03/2022",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "03/2022/TT-BCT",
+    "Trích yếu": "quy định về việc tạm ngừng kinh doanh tạm nhập, tái xuất mặt hàng khẩu trang y tế, găng tay y tế và bộ trang phục, phòng chống dịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/233-234-36787.htm",
+  "cong_bao_title": "Công báo số 233 + 234 ngày 2022-02-15",
+  "files": [
+    {
+      "name": "2022_233 + 234_03-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC_BwMmYTDzeNEgtbdV-rTz4wCTXQrzRL4Mgd-FWSkbnv9cEVlQhchiBAgQ2bk4xlMeFD-Ws1Naxfd76BlMuxxA~~&file_name=2022_233+%2b+234_03-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_233 + 234_03-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC_BwMmYTDzeNEgtbdV-rT2t0rtkBIOCVu3awi7BgtrHTAItOmiXc7ckOCRCjsYJrCqF63dnrX4jkCQgSpws48Q~~&file_name=2022_233+%2b+234_03-2022-TT-BCT.doc",
+      "path": "raw/congbao/36788/2022_233---234_03-2022-TT-BCT.doc",
+      "sha256": "270f2378f9bf0a023c14cba1821192d2cd15707f39dd7ca0adf583300512c4d3",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

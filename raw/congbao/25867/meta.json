@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25867",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-nhnn-25867.htm",
+  "fetched_at": "2026-12-14T08:20:13.485707117Z",
+  "page_sha256": "bee99f6723d331c41c05dc329bca781df15bb2cd4f0d10542ca810bb7a12239c",
+  "attrs": {
+    "Công báo": "379 + 380",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/01/2018",
+    "Ngày hiệu lực": "29/01/2018",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "01/2018/TT-NHNN",
+    "Trích yếu": "quy định về cho vay đặc biệt đối với tổ chức tín dụng được kiểm soát đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/379-380-25865.htm",
+  "cong_bao_title": "Công báo số 379 + 380 ngày 2018-02-17",
+  "files": [
+    {
+      "name": "2018_379 + 380_01-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTVr8y0FMgsTrpFlGlJxkw6KM_6qDKv_-yJZnA_novpPa-pupkOHQMpRiKw9wIMg_JTzPh7CSQFWXS7NwtI3X6Q~~&file_name=2018_379+%2b+380_01-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_379 + 380_01-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTVr8y0FMgsTrpFlGlJxkwwcj04sj8msp3vsqid9jUkz2GAoxtCqt7mWPID9PSmU9qPqxwr0MFcoUnWLLtszO1g~~&file_name=2018_379+%2b+380_01-2018-TT-NHNN.doc",
+      "path": "raw/congbao/25867/2018_379---380_01-2018-TT-NHNN.doc",
+      "sha256": "f5c74b14c49260bcb19f664055a7b7db37212b55bf693bf467d9a0069d4bbcc9",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

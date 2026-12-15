@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29619",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2019-tt-btttt-29619.htm",
+  "fetched_at": "2026-12-14T07:27:11.526676614Z",
+  "page_sha256": "71ccd0da5750e6509cadea2c345dc9dfb9a8ea0a4e777616d7254dfdb7df8653",
+  "attrs": {
+    "Công báo": "747 + 748",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/08/2019",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "08/2019/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về chất lượng dịch vụ truy nhập Internet băng rộng cố định mặt đất”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/747-748-29617.htm",
+  "cong_bao_title": "Công báo số 747 + 748 ngày 2019-09-09",
+  "files": [
+    {
+      "name": "2019_747 + 748_08-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvML94Qj_tVnXyYQbtyyAFcLX9HNJAFmbxkrIwK9ODLU5ygG0P4jAgls3JSwUvgMInv3w28OqIyLNotNmd-FikQ~~&file_name=2019_747+%2b+748_08-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_747 + 748_08-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvML94Qj_tVnXyYQbtyyAFUlWBsUjNZFK0AwnidqMgB2FYU-dbpTsGzZPmUOO1hxcnlIz1QF70OdiTFOBiVSsJg~~&file_name=2019_747+%2b+748_08-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/29619/2019_747---748_08-2019-TT-BTTTT.doc",
+      "sha256": "a8d4327f4e22ef68600054e4f312ae64e89987e061afeba6af2371a0f072508d",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

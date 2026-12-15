@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20096",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2016-tt-bkhcn-20096.htm",
+  "fetched_at": "2026-12-14T11:19:44.912301242Z",
+  "page_sha256": "2dd01a5e05330b57a2cbc9cdcf9053a487fdc07d618cc2998dc4c978dfceb72c",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/06/2016",
+    "Ngày hiệu lực": "28/07/2016",
+    "Người ký": "PHẠM CÔNG TẠC",
+    "Số, ký hiệu": "10/2016/TT-BKHCN",
+    "Trích yếu": "quy định nội dung Báo cáo phân tích an toàn trong hồ sơ đề nghị cấp phép xây dựng nhà máy điện hạt nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-20094.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2016-07-15",
+  "files": [
+    {
+      "name": "10_2016_TT-BKHCN(14596).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsKzDRZ86zqXrEDNvDJ7RotVXDEOk6tnl8mhssTF-TVhVTLPOV3WGQo_q1RZACAVJ&file_name=10_2016_TT-BKHCN(14596).pdf",
+      "path": "raw/congbao/20096/10_2016_TT-BKHCN-14596-.pdf",
+      "sha256": "a8026f933124b64777ad5a6cf838d7f432f79be564f8e09e8978cb4ec65922a9",
+      "bytes": 1019285,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

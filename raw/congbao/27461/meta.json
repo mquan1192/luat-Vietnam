@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27461",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-94-2018-tt-btc-27461.htm",
+  "fetched_at": "2026-12-14T07:52:13.330868779Z",
+  "page_sha256": "096c5b8a090de374f374829ac473867c68f016ae684beab7dc671b051902f380",
+  "attrs": {
+    "Công báo": "1007 + 1008",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2018",
+    "Ngày hiệu lực": "19/11/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "94/2018/TT-BTC",
+    "Trích yếu": "quy định cơ chế tài chính thực hiện Đề án Biên soạn Bách khoa toàn thư Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1007-1008-27459.htm",
+  "cong_bao_title": "Công báo số 1007 + 1008 ngày 2018-10-26",
+  "files": [
+    {
+      "name": "2018_1007 + 1008_94-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5UdBOiuOnt0V5bQwNTG072oRJK-L7PTIXeSVE4xA0krwDC5pX2a7SUw1rMV9pLtTQRUUQVf7HisZJVQpwbcGHA~~&file_name=2018_1007+%2b+1008_94-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1007 + 1008_94-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5UdBOiuOnt0V5bQwNTG076yXjhof1n0XrqAVj2zQBgoI2rjIAdwCux-omxvEmOadQcRIiMmVCdjnrq_UjqoquQ~~&file_name=2018_1007+%2b+1008_94-2018-TT-BTC.doc",
+      "path": "raw/congbao/27461/2018_1007---1008_94-2018-TT-BTC.doc",
+      "sha256": "c04749d706b5fa2df9f0f07f78b04608f58395fa2744b17c42c5435fdd4a2957",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "859",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2012-tt-bct-859.htm",
+  "fetched_at": "2026-12-14T09:15:16.535528237Z",
+  "page_sha256": "dbf11c6d6890370db105a9575809a1dffba364d66db97cac82e297675c02e34e",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/07/2012",
+    "Ngày hiệu lực": "05/09/2012",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "20/2012/TT-BCT",
+    "Trích yếu": "quy định chế độ báo cáo Thống kê tổng hợp áp dụng đối với Sở Công Thương các tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-16448.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2012-08-05",
+  "files": [
+    {
+      "name": "2012_477 + 478-20_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDLNSMJyh562gENk78xHC9Ta45qZLrUSNWWhzA3nntUWrseLilSBZhOnzK2sXDjCx&file_name=2012_477+%2b+478-20_2012_TT-BCT.pdf",
+      "path": "raw/congbao/859/2012_477---478-20_2012_TT-BCT.pdf",
+      "sha256": "c43b4254ed5e75c6faecbfe14413786b883aeacfee30854a4460a89080fc6341",
+      "bytes": 1205757,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

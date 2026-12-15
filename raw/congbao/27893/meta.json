@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27893",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-bxd-27893.htm",
+  "fetched_at": "2026-12-14T07:47:54.684517081Z",
+  "page_sha256": "458b6a31e7ad37cc1c323c3ed71e684bd7cafedf81e4d3c5d58b858f06933efd",
+  "attrs": {
+    "Công báo": "1163 + 1164",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "09/2018/TT-BXD",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn đối với máy khoan, máy ép cọc, đóng cọc sử dụng trong thi công xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1163-1164-27892.htm",
+  "cong_bao_title": "Công báo số 1163 + 1164 ngày 2018-12-29",
+  "files": [
+    {
+      "name": "2018_1163 + 1164_09-2018-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe0-ls-pXJZXixgX65J-AwN8srqYt_Oat6AEjIcH_gdMPRd1a5-twI_6PV5Un8aabNrsWFA3Vg-8GBiYVlkY0AA~~&file_name=2018_1163+%2b+1164_09-2018-TT-BXD.pdf"
+    },
+    {
+      "name": "2018_1163 + 1164_09-2018-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe0-ls-pXJZXixgX65J-AwO-H4dAJ049B8K4AuiG4-PyqMqMmGISWQvGUYEGw1kwaj_2ahmFB6n07EozWd6IpGQ~~&file_name=2018_1163+%2b+1164_09-2018-TT-BXD.doc",
+      "path": "raw/congbao/27893/2018_1163---1164_09-2018-TT-BXD.doc",
+      "sha256": "9cc842d45c2bb3ad1ded19ac1f9cffdf120d469f7e8a52818c3f76859b4e07fc",
+      "bytes": 4505600,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30696",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2020-tt-bct-30696.htm",
+  "fetched_at": "2026-12-14T07:11:10.921931498Z",
+  "page_sha256": "9827271e712654fb74a2668af6f84f80328d9930f3bd48b3f17816135bef4964",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2020",
+    "Ngày hiệu lực": "29/02/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "02/2020/TT-BCT",
+    "Trích yếu": "quy định về nguyên tắc điều hành nhập khẩu theo hạn ngạch thuế quan đối với mặt hàng muối và trứng gia cầm năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-30695.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2020-02-19",
+  "files": [
+    {
+      "name": "2020_225 + 226_02-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH3ItNgo6OGsuSrXAoxFoKf1ag-SuTrejCkLo6aHHjWczTV6rxxe97Ga33MXrb4vSoo30--YvEhnMSOy4AiJgig~~&file_name=2020_225+%2b+226_02-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_225 + 226_02-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH3ItNgo6OGsuSrXAoxFoKbkRjRbXZ2veETFbVInWnVDHPy3n8Wc-2D_N2mgsQNdlOozHHy-JfXyb49VH2pq0xA~~&file_name=2020_225+%2b+226_02-2020-TT-BCT.doc",
+      "path": "raw/congbao/30696/2020_225---226_02-2020-TT-BCT.doc",
+      "sha256": "dc0d7c930600ff64eb9a63a384529dee3d9c271631b4bd9494b18832a217451b",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

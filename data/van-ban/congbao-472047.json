@@ -4039,5 +4039,26 @@
         "(3) Tổ chức tôn giáo hoặc tổ chức tôn giáo trực thuộc tiếp nhận tài trợ."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "07/2026/QH16",
+      "id": "congbao-469534"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "124/2025/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "95/2023/NĐ-CP",
+      "id": "congbao-40889"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

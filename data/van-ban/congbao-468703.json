@@ -1704,5 +1704,28 @@
         "|  |  | Dịch vụ xử lý dữ liệu cá nhân |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "61/2020/QH14",
+      "id": "congbao-31682"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "96/2026/NĐ-CP",
+      "id": "congbao-469246"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "24/2026/QH16",
+      "id": "congbao-470458"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

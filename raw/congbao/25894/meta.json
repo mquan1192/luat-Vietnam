@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25894",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-btp-25894.htm",
+  "fetched_at": "2026-12-14T08:19:36.368404971Z",
+  "page_sha256": "4783166e35d75da22b35a6357f977fccefb6ef0a407040c5cf4b142f315683b3",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/02/2018",
+    "Ngày hiệu lực": "20/03/2018",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "01/2018/TT-BTP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tư pháp ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-25890.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2018-02-22",
+  "files": [
+    {
+      "name": "2018_397 + 398_01-2018-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4UZjTMvrM6f3T3uUM74HGtznLOgIct_2L957TVo86Awj_WHsVe619oNgqOwFDUjfhw6Avk-teWRTYTD6sVpFcw~~&file_name=2018_397+%2b+398_01-2018-TT-BTP.pdf"
+    },
+    {
+      "name": "2018_397 + 398_01-2018-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4UZjTMvrM6f3T3uUM74HGnQCg5JHMdNZ2Y7ns_3ejE2lCdi9SZQ3H8Uhk6YvqfNzSD3R0LRkApnl0_cdGBC3iA~~&file_name=2018_397+%2b+398_01-2018-TT-BTP.doc",
+      "path": "raw/congbao/25894/2018_397---398_01-2018-TT-BTP.doc",
+      "sha256": "393fa8cc74b30131e1a6ff904f9db4764391b940bd751f99baf875dcc289a79e",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -118,5 +118,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "137/2015/NĐ-CP",
+      "id": "congbao-18607"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "59/2014/QH13",
+      "id": "congbao-7667"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

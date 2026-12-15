@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31401",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2020-tt-bgddt-31401.htm",
+  "fetched_at": "2026-12-14T07:07:20.985405793Z",
+  "page_sha256": "28c710c03ee7e278445675ef352c241c0680b6dcda13859a2ff4b2e8ee8abfc2",
+  "attrs": {
+    "Công báo": "601 + 602",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/05/2020",
+    "Ngày hiệu lực": "29/06/2020",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "10/2020/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của đại học vùng và các cơ sở giáo dục đại học thành viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-31399.htm",
+  "cong_bao_title": "Công báo số 601 + 602 ngày 2020-05-31",
+  "files": [
+    {
+      "name": "2020_601 + 602_10-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQxeu5cACkgGcnX3JOqzFPX2Y92eFLAYIFQuNAVzprtZo8UXQ9fcwlGPmYTX8_zKMoRjAh1ck1s24WwczVQtyDw~~&file_name=2020_601+%2b+602_10-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_601 + 602_10-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQxeu5cACkgGcnX3JOqzFPWojUPeY8b8QQXajirPvlQcs8OO30mE50RBA-6Jykl0nVw6ytAfvYEmD9Q-sqCscjA~~&file_name=2020_601+%2b+602_10-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31401/2020_601---602_10-2020-TT-BGDĐT.doc",
+      "sha256": "643a7a4bf105abab4c529f7f226e704b66a3250983d66075719e56d7c27a6f75",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -633,5 +633,31 @@
         "| Nơi nhận: - Như trên; - Người quyết định đầu tư (để báo cáo); - Cơ quan thẩm tra quyết toán; - Cơ quan thanh toán; - Lưu .... | CHỦ ĐẦU TƯ (Ký, ghi rõ họ tên và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "193/2025/QH15",
+      "id": "congbao-44288"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "254/2025/NĐ-CP",
+      "id": "congbao-46303"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "358/2025/NĐ-CP",
+      "id": "congbao-468567"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "88/2025/NĐ-CP",
+      "id": "congbao-44730"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

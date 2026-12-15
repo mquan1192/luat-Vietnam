@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37395",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2022-tt-bgddt-37395.htm",
+  "fetched_at": "2026-12-14T06:16:34.387295047Z",
+  "page_sha256": "1e02d6abdd96b030a04832a582a7ed93d7921c2fcdb82e13ca55efbdfef9a9e4",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2022",
+    "Ngày hiệu lực": "22/07/2022",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "08/2022/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tuyển sinh đại học, tuyển sinh cao đẳng ngành Giáo dục Mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-37394.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2022-06-30",
+  "files": [
+    {
+      "name": "2022_493 + 494_08-2022-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHSFerWhXMqgM8e7OBbLdUixQdlYqg6kldqfJj5Xi13rmLyKaa_6hiahgzWoq7Zw78coNPiZVaB7Q82cigS9-pw~~&file_name=2022_493+%2b+494_08-2022-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_493 + 494_08-2022-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHSFerWhXMqgM8e7OBbLdUt1vGZR0tsofSVrWlzwEeWG4-VNr9idbiyUDLXPcSAwzliEV3sifN9n-MxuhYjW0Dw~~&file_name=2022_493+%2b+494_08-2022-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/37395/2022_493---494_08-2022-TT-BGDĐT.doc",
+      "sha256": "5031e64517aac9e8b80a2205e5e50664540399c7627bed9a5c395e6ca38881a0",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

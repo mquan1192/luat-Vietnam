@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8728",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-bkhcn-8728.htm",
+  "fetched_at": "2026-12-14T14:31:57.474235282Z",
+  "page_sha256": "68863a0ccbaba2f8558f3173bae9a609ad32bdbcadfd5adc321905439d055504",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "02/2011/TT-BKHCN",
+    "Trích yếu": "hướng dẫn thực hiện kiểm soát vật liệu hạt nhân, vật liệu hạt nhân nguồn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-8723.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2011-03-31",
+  "files": [
+    {
+      "name": "2011_163 + 164-02_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt49rNZ2ld-7ZvbLZ7sVkyzxokvvIvZJBuz2mlYq_Hpl68rqUtYS57etap2fWb1_HmKKi7AUFslg7ppbb4bbgiA~~&file_name=2011_163+%2b+164-02_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/8728/2011_163---164-02_2011_TT-BKHCN.pdf",
+      "sha256": "172eddd9687a3ad5d7e73369c59df02889aedda2a635cca457fad6392e5b93c8",
+      "bytes": 641436,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

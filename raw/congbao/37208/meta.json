@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37208",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2022-tt-btc-37208.htm",
+  "fetched_at": "2026-12-14T06:17:53.052995998Z",
+  "page_sha256": "0dc80a661b37253a50795b1d106c92215dfd3ed1cb4725fda3ae5ab0ebe4c6b9",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/05/2022",
+    "Ngày hiệu lực": "26/06/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "26/2022/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế tài chính thực hiện Khung trình độ quốc gia Việt Nam đối với các trình độ của giáo dục đại học giai đoạn 2020 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-37205.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2022-06-01",
+  "files": [
+    {
+      "name": "2022_389 + 390_26-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGvly3-FUnJMSQ8M2rfDMU0g25KbvfUcntYZwLtD2cJhvD4p93CxVloYDdW2XHH6159e6xVXHpcQec1dh7LlRQg~~&file_name=2022_389+%2b+390_26-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_389 + 390_26-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGvly3-FUnJMSQ8M2rfDMUwXjXuV6HpDm4qjxCIypxVy2e7cXpVh82XlckcLHAKjmEX7s9b0k912-jQx8NuaNYg~~&file_name=2022_389+%2b+390_26-2022-TT-BTC.doc",
+      "path": "raw/congbao/37208/2022_389---390_26-2022-TT-BTC.doc",
+      "sha256": "f27f0b7665f173c2c80744b06c505091f4e3a3df43bbf687f55f3958d44dc3a2",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

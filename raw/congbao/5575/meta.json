@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5575",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2013-tt-bct-5575.htm",
+  "fetched_at": "2026-12-14T13:07:35.883458660Z",
+  "page_sha256": "cc23f2681ce8a92c01f6a12a5347875d5840fafb0b7af8aa975923f670e10288",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2013",
+    "Ngày hiệu lực": "06/03/2014",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "45/2013/TT-BCT",
+    "Trích yếu": "quy định Danh mục vật liệu nổ công nghiệp được phép sản xuất, kinh doanh và sử dụng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-5573.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2014-02-27",
+  "files": [
+    {
+      "name": "2014_231 + 232-45_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn3NOT8dogf9eh1l7icZ69cOgJCZIZHl6S6LRc4tTuC6y7jfw0wZPgXB03l_T6TX_&file_name=2014_231+%2b+232-45_2013_TT-BCT.pdf",
+      "path": "raw/congbao/5575/2014_231---232-45_2013_TT-BCT.pdf",
+      "sha256": "14b3c83f1a62743771d3f069c781ddff31d88c6d4998243ff87ba29d64a7db8f",
+      "bytes": 630892,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

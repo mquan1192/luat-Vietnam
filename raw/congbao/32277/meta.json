@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32277",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2020-tt-bnv-32277.htm",
+  "fetched_at": "2026-12-14T06:58:29.989429510Z",
+  "page_sha256": "618d8487162c6de89a7314ac7e1b0a342ac41bb8a7b1169501df17975f3b57bc",
+  "attrs": {
+    "Công báo": "1005 + 1006",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/10/2020",
+    "Ngày hiệu lực": "01/12/2020",
+    "Người ký": "TRẦN ANH TUẤN",
+    "Số, ký hiệu": "04/2020/TT-BNV",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành một số điều của Nghị định số 93/2019/NĐ-CP ngày 25 tháng 11 năm 2019 của Chính phủ về tổ chức, hoạt động của quỹ xã hội, quỹ từ thiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1005-1006-32275.htm",
+  "cong_bao_title": "Công báo số 1005 + 1006 ngày 2020-10-29",
+  "files": [
+    {
+      "name": "2020_1005 + 1006_04-2020-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd_f5GnHVlz18NMf627AAW_CCPKh0fcULZqGa1cWQEvwBZZQhd_sjM3vsGFWczyG5zwXrz8_EkpKdgnQlEBAomQ~~&file_name=2020_1005+%2b+1006_04-2020-TT-BNV.pdf"
+    },
+    {
+      "name": "2020_1005 + 1006_04-2020-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd_f5GnHVlz18NMf627AAW-acSYaWaDOJirwK-TOkLuRbTekSwMc9abkfPMJq11wZtv1MbkWk96C2orS1iQYPbw~~&file_name=2020_1005+%2b+1006_04-2020-TT-BNV.doc",
+      "path": "raw/congbao/32277/2020_1005---1006_04-2020-TT-BNV.doc",
+      "sha256": "8fe4460a66ebd0f800ddc060cf9b459872aa44c9f3b7bcb3b3e4f9db86dac826",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

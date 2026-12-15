@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10898",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2011-tt-bnnptnt-10898.htm",
+  "fetched_at": "2026-12-14T12:04:55.419547777Z",
+  "page_sha256": "362260d35576ec228728eae4fd1e34bc5100fceeadaf701b2d2806dcdf191623",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/05/2011",
+    "Ngày hiệu lực": "08/07/2011",
+    "Người ký": "HỒ XUÂN HÙNG",
+    "Số, ký hiệu": "39/2011/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn xây dựng quy hoạch tổng thể, quy hoạch chi tiết về di dân tái định cư và tổ chức phát triển sản xuất nông, lâm, ngư nghiêp gắn với chế biến tiêu thụ sản phẩm vùng tái định cư các dự án thủy lợi, thủy điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-10890.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2011-06-12",
+  "files": [
+    {
+      "name": "2011_363 + 364-39_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdjARrdsp9BCeSzyrWlhuB_wzqH0hk3jrdPOEsCL2gz6ANWE5XnkHJ7sjKX8FN1m4vkO-Zdj5T3mWAe18l3vadw~~&file_name=2011_363+%2b+364-39_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10898/2011_363---364-39_2011_TT-BNNPTNT.pdf",
+      "sha256": "0d02ef03af952767b05c514fa8e4d43d3c7ebebbf5f5a9e2d9b8af86a1e61751",
+      "bytes": 315855,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

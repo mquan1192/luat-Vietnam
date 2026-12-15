@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2522",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-130-2012-tt-bqp-2522.htm",
+  "fetched_at": "2026-12-14T13:09:54.248447019Z",
+  "page_sha256": "36c03664bf60f1fbca327e86bf4449b55f0bb86cfc822170b4b4206d24b1c21c",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2012",
+    "Ngày hiệu lực": "18/01/2013",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "130/2012/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện công tác quốc phòng ở các bộ, ngành và các địa phương năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-17409.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2012-12-20",
+  "files": [
+    {
+      "name": "2012_755 + 756-130_2012_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBgKUNlXrh0Sg_56w2bd-1bGqvieZxGRsJXn_1Q1OPgar60Iigz2RPQdIMJjfF8mZodjkilMRux3kWzqoT-oMcA~~&file_name=2012_755+%2b+756-130_2012_TT-BQP.pdf",
+      "path": "raw/congbao/2522/2012_755---756-130_2012_TT-BQP.pdf",
+      "sha256": "edf4ebbeded84771bfc3e83b0e7e85a128d18080c4a7fb07d75ccc28279738c8",
+      "bytes": 244105,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

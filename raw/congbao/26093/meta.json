@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26093",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2018-tt-byt-26093.htm",
+  "fetched_at": "2026-12-14T08:18:42.606689422Z",
+  "page_sha256": "09363a34fe6f1469b391d2616be4003cb2e39b4a164e0a902791133f0dbcd0f4",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/02/2018",
+    "Ngày hiệu lực": "26/03/2018",
+    "Người ký": "TRƯƠNG QUỐC CƯỜNG",
+    "Số, ký hiệu": "03/2018/TT-BYT",
+    "Trích yếu": "quy định về Thực hành tốt phân phối thuốc, nguyên liệu làm thuốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-26091.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2018-03-20",
+  "files": [
+    {
+      "name": "2018_457 + 458_03-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRon1ySw5zInetWFyegN6mdnYXMpJL82t1Rw29jOsCrWe7wPO6vUaEExu8tUcYF87NcQVK9Z0UKLqITVRP6xHDsQ~~&file_name=2018_457+%2b+458_03-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2018_457 + 458_03-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRon1ySw5zInetWFyegN6mdgjw1AmHogG5L9rBZ1RZVXMyhD_pSh2OxZk3BEUngX8478cGc2-TPTjAjNra7YPq2Q~~&file_name=2018_457+%2b+458_03-2018-TT-BYT.doc",
+      "path": "raw/congbao/26093/2018_457---458_03-2018-TT-BYT.doc",
+      "sha256": "c8b88e0564e69ce06db5f775e09212af8ef05bf9d70bac50103241ba50ea9a35",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

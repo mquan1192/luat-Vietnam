@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43931",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2025-tt-bct-43931.htm",
+  "fetched_at": "2026-12-14T05:08:41.865191624Z",
+  "page_sha256": "49d65a2cd66186b23e9c1371c099f26905e242bf4c42d7a97d81891275fbb889",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/01/2025",
+    "Ngày hiệu lực": "02/03/2025",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "01/2025/TT-BCT",
+    "Trích yếu": "quy định về hạn ngạch thuế quan nhập khẩu mặt hàng muối, trứng gia cầm năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-43930.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2025-01-30",
+  "files": [
+    {
+      "name": "2025_203 + 204_01-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGSN_Pz0OfQJSd8vtN33OjUkTf66Tza3eTarJ_PQtvz1S0kQlovGz2A6fjUG8qc3kHhnIyP9gakz1qLzV1ZUung~~&file_name=2025_203+%2b+204_01-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_203 + 204_01-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGSN_Pz0OfQJSd8vtN33OjbgE9nd1e4zwdyKBkMk3G_8wX1gZgAFYU6ROty-wtlGdnJraNPzwQvL2I7Z5Yzqasw~~&file_name=2025_203+%2b+204_01-2025-TT-BCT.doc",
+      "path": "raw/congbao/43931/2025_203---204_01-2025-TT-BCT.doc",
+      "sha256": "ab76748886ce91dd51c9f7bd4763c06d77b04ed8624a0842ec4297daffeeedcd",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

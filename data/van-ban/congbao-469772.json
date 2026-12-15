@@ -790,5 +790,16 @@
         "2.6. Đối với các khoản mục chi phí phát sinh tại nguồn gốc từ nước ngoài, có thể sử dụng nguồn cơ sở dữ liệu, thông tin về giá được cơ quan, tổ chức có thẩm quyền nơi phát sinh chi phí ban hành, công bố."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "135/2025/QH15",
+      "id": "congbao-468695"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

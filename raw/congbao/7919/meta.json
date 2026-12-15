@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7919",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-bgtvt-7919.htm",
+  "fetched_at": "2026-12-14T12:23:18.297391148Z",
+  "page_sha256": "3b30ab065722c2d248873fe985fdd1ec5fc6c14724ba423559ce0042d7b40994",
+  "attrs": {
+    "Công báo": "571 + 572",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2013",
+    "Ngày hiệu lực": "15/10/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "23/2013/TT-BGTVT",
+    "Trích yếu": "quy định về cung cấp, quản lý và sử dụng dữ liệu từ thiết bị giám sát hành trình của xe ô tô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-7918.htm",
+  "cong_bao_title": "Công báo số 571 + 572 ngày 2013-09-18",
+  "files": [
+    {
+      "name": "2013_571 + 572-23_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMCVPcur3MFIcleC80moYxEg90AueKclNtZezNC-1FKgt_4JX361XEiBKR-1IcYru1qjXIHXRHw921WuUT0m0Dg~~&file_name=2013_571+%2b+572-23_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/7919/2013_571---572-23_2013_TT-BGTVT.pdf",
+      "sha256": "77e2421083518d92a1a6f1ae000c25313f09cbb480c7419dc95223a336e2cbde",
+      "bytes": 572365,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

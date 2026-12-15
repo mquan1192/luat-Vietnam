@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17328",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2012-tt-bgtvt-17328.htm",
+  "fetched_at": "2026-12-14T13:40:05.340965974Z",
+  "page_sha256": "20dfa9d0526d90d6f551ab99c66406ef152a55d913f656c5152247cb92008a2f",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2012",
+    "Ngày hiệu lực": "15/05/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "48/2012/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về Trạm dừng nghỉ đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-17324.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2012-12-09",
+  "files": [
+    {
+      "name": "2012_729 + 730-48_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKBOKTD1nIzxcXtaOdwtsi4UAYjzuXflyP6JM6BSzhbrNUeobb0peChoJSJjsQm3m8NP-9KWib7Wio3bKkPHjsA~~&file_name=2012_729+%2b+730-48_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/17328/2012_729---730-48_2012_TT-BGTVT.pdf",
+      "sha256": "ca0ce36f862fb904a994004f48d286f824ebbbcaee9924e6dc1032f618c658ad",
+      "bytes": 2229913,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

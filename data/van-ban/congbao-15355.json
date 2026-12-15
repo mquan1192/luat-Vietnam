@@ -1839,5 +1839,43 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2006/QH11",
+      "id": "vanban-28955"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "115/2015/NĐ-CP",
+      "id": "congbao-18101"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "134/2015/NĐ-CP",
+      "id": "congbao-18598"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "143/2018/NĐ-CP",
+      "id": "congbao-27485"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "33/2016/NĐ-CP",
+      "id": "congbao-19648"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2024/QH15",
+      "id": "congbao-42576"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

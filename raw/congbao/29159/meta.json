@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29159",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2019-tt-btc-29159.htm",
+  "fetched_at": "2026-12-14T07:32:00.633744667Z",
+  "page_sha256": "ed43d4901d7ca27d1cf2e68dbd787bffd6ba2ed9aa73b28b866496d27f60d812",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/05/2019",
+    "Ngày hiệu lực": "15/07/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "30/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn đăng ký, lưu ký, niêm yết, giao dịch và thanh toán giao dịch công cụ nợ của Chính phủ, trái phiếu được Chính phủ bảo lãnh do ngân hàng chính sách phát hành và trái phiếu chính quyền địa phương"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-29154.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2019-07-05",
+  "files": [
+    {
+      "name": "2019_521 + 522_30-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi2DPHdJAcXo9VRpP__8bbbFBsV1PC8AJYjaIHbAAEvtzlqRycW17cHLIuc1t55Z-Mhs1O8xsPnARTjuehzI2yw~~&file_name=2019_521+%2b+522_30-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_521 + 522_30-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi2DPHdJAcXo9VRpP__8bbbDXkwP2Ku-GVxZOTQk3cTrPncLdsMVZZwVu6ajTV1w_l2Rk9PrGpojrcggdwpfy5w~~&file_name=2019_521+%2b+522_30-2019-TT-BTC.doc",
+      "path": "raw/congbao/29159/2019_521---522_30-2019-TT-BTC.doc",
+      "sha256": "467ade517316d8d9cf1ec94441ca92b1901876218af4f50adcba4f898b42b7ba",
+      "bytes": 2162688,
+      "content_type": "application/msword"
+    }
+  ]
+}

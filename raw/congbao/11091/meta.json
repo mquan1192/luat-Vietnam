@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11091",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2011-tt-bqp-11091.htm",
+  "fetched_at": "2026-12-14T14:08:34.952286368Z",
+  "page_sha256": "33b6886c2d1a4e1e8d6e2579482057fac87d72c2e62e0f204143dabb915034d9",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/06/2011",
+    "Ngày hiệu lực": "16/07/2011",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "80/2011/TT-BQP",
+    "Trích yếu": "quy định về quy trình kiểm tra, kiểm soát trên biển của Lực lượng Cảnh sát biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-11087.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2011-06-18",
+  "files": [
+    {
+      "name": "2011_369 + 370-80_2011_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwftXylP9IciXP9Qb23Zqg2okW3ObR9NuoFP9pZh8uKUdJkOWk4F64ziZ5eB7_hCb&file_name=2011_369+%2b+370-80_2011_TT-BQP.pdf",
+      "path": "raw/congbao/11091/2011_369---370-80_2011_TT-BQP.pdf",
+      "sha256": "cdf3198bdc9beced14b9ce5158d7b37eb4b1dde9751df5c32a0d50ecc9e82bc8",
+      "bytes": 313848,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

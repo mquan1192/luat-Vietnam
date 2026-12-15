@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "7543",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2013-tt-bnnptnt-7543.htm",
+  "fetched_at": "2026-12-14T12:56:04.506577731Z",
+  "page_sha256": "7e78f523dfc854f4bcfdd343ae0f721279fc0805a8d6cab59a58a2faeccadc70",
+  "attrs": {
+    "Công báo": "509 + 510 , 511 + 512",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/08/2013",
+    "Ngày hiệu lực": "23/09/2013",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "38/2013/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung phân bón được phép sản xuất, kinh doanh và sử dụng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-7542.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2013-08-29",
+  "files": [
+    {
+      "name": "2013_509 + 510-38_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6OQtXZOwrJ4muNPTnMeIe-sOgd5W_WW41UWc6FGkYDnc3t6H_PdSNvKOKHeAclk0ix9-9rkdFd_GceWh5ih4lA~~&file_name=2013_509+%2b+510-38_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/7543/2013_509---510-38_2013_TT-BNNPTNT.pdf",
+      "sha256": "7e6e53f9ddbe538f4f7a409802bfb93d51d3c490c488ffaf31f92104f8b0fc6d",
+      "bytes": 1203364,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_511 + 512-38_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReLRFfBsRGCZ1bAIzwFWHHXccikoVikUpQ1dm45RaT9P245Co7yAPLP8PnXC742iFvAvH_evh5XukCR5sLVK-iQ~~&file_name=2013_511+%2b+512-38_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/7543/2013_511---512-38_2013_TT-BNNPTNT.pdf",
+      "sha256": "3840123ae650ff761633c06ec57b5c8a59c4d445bff7628af592fdae985d7aea",
+      "bytes": 714624,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

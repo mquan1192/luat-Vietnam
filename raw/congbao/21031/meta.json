@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "21031",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2016-tt-bct-21031.htm",
+  "fetched_at": "2026-12-14T09:37:29.701468427Z",
+  "page_sha256": "fcda898ba9b8cdfe053b7ba60bc7fa3283e0501ffd5f20335e745df586ff485a",
+  "attrs": {
+    "Công báo": "1089+1090 , 1091+1092 , 1093+1094 , 1095+1096",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/09/2016",
+    "Ngày hiệu lực": "05/10/2016",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "21/2016/TT-BCT",
+    "Trích yếu": "quy định thực hiện Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do giữa Việt Nam và Liên minh Kinh tế Á - Âu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10891090-21030.htm",
+  "cong_bao_title": "Công báo số 1089+1090 ngày 2016-10-08",
+  "files": [
+    {
+      "name": "21_2016_TT-BCT(15560).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC3LkIMRKm30MbcioJXF1PmCcEA9d4oRjOwubsGB_SsmaYGeYiwkbNyt3I-Xxi9iT&file_name=21_2016_TT-BCT(15560).pdf",
+      "path": "raw/congbao/21031/21_2016_TT-BCT-15560-.pdf",
+      "sha256": "262d754fde9d7a7212985f12d88dd8b07ed7dbe77956339641fbaa1194e8f569",
+      "bytes": 1578235,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "21_2016_TT-BCT(15562).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC3LkIMRKm30MbcioJXF1PieG6b6gin6sVZfNSZj1hs1bNHKMZ4GshAtfIIvDidQx&file_name=21_2016_TT-BCT(15562).pdf",
+      "path": "raw/congbao/21031/21_2016_TT-BCT-15562-.pdf",
+      "sha256": "b9be0adcec1c2a638e5f782de611930b6f89f6385a1e4850a242e1b2723574f9",
+      "bytes": 1688599,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "21_2016_TT-BCT(15565).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC3LkIMRKm30MbcioJXF1PpbZHN17KDjlTi4pTJi-EdbfKjblVxwedifGH1bEehVp&file_name=21_2016_TT-BCT(15565).pdf",
+      "path": "raw/congbao/21031/21_2016_TT-BCT-15565-.pdf",
+      "sha256": "0f0a80c5d7273abe326faf121ca4ae61fd06bd8bf0fd192dc7f36a494ece6969",
+      "bytes": 1614720,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "21_2016_TT-BCT(15567).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC3LkIMRKm30MbcioJXF1PmmFzMuKQiNsjTaByVGlUUPLU2bsJquwGKCXAec3J29M&file_name=21_2016_TT-BCT(15567).pdf",
+      "path": "raw/congbao/21031/21_2016_TT-BCT-15567-.pdf",
+      "sha256": "2313e5f28d89867218e85d1c2edf44f5b4a89cab3e62fa1969d165cd621adf02",
+      "bytes": 999771,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

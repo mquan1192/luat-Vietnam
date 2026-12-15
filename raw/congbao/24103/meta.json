@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24103",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2017-tt-btnmt-24103.htm",
+  "fetched_at": "2026-12-14T09:03:22.167689388Z",
+  "page_sha256": "c2fed60cf3b615ee63f94c82946a8591131d3303bd895c3134305a9009e097f0",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/04/2017",
+    "Ngày hiệu lực": "15/07/2017",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "05/2017/TT-BTNMT",
+    "Trích yếu": "quy định về quy trình xây dựng cơ sở dữ liệu đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-24098.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2017-07-12",
+  "files": [
+    {
+      "name": "2017_487 + 488_05-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs0Vq8HN6bN1pHseBK7mxQ-SvE92xZc9A8KqDuVjY4jOLdOxVEyeI-tEfjMZ3ckVtEJfmwwEJjxEK_Lmee91nuw~~&file_name=2017_487+%2b+488_05-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_487 + 488_05-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs0Vq8HN6bN1pHseBK7mxQ-WOYvXYiyE7EzTCmg-pvd__uBR0QNpa6wCEpP0tMsiAQcS4AfWGhqELwvZDz6Qayw~~&file_name=2017_487+%2b+488_05-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24103/2017_487---488_05-2017-TT-BTNMT.doc",
+      "sha256": "375b2e840cf15988dda10e40a2828dc8e062d8f4de599bd6079dfe7adb0a48ae",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10338",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2014-tt-nhnn-10338.htm",
+  "fetched_at": "2026-12-14T12:58:51.237327814Z",
+  "page_sha256": "b5f8950f5b1707ce582e6eb0170203c6c83d21e5d88028f74170381e2c824acd",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2014",
+    "Ngày hiệu lực": "22/05/2014",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "14/2014/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy định về phân loại nợ, trích lập và sử dụng dự phòng để xử lý rủi ro tín dụng trong hoạt động ngân hàng của tổ chức tín dụng ban hành theo Quyết định số 493/2005/QĐ-NHNN ngày 22/4/2005 của Thống đốc Ngân hàng Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-10336.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2014-06-06",
+  "files": [
+    {
+      "name": "2014_565 + 566-14_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQOwVjqRHQ2vG__4CjVhNAheQ5mUBIt-5Nqi5UcjDUaCxdK2ik9LLy_bzUv8RlP7IVgm72-GdDq2YHw0EumaArw~~&file_name=2014_565+%2b+566-14_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/10338/2014_565---566-14_2014_TT-NHNN.pdf",
+      "sha256": "7cecc390b7de45c5ce022a4a4b7ae75995cce3ae33ba44e9538894e4f55072cb",
+      "bytes": 379073,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

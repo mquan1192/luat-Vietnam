@@ -1,0 +1,49 @@
+{
+  "source": "congbao",
+  "id": "32781",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2020-tt-bldtbxh-32781.htm",
+  "fetched_at": "2026-12-14T06:54:44.344560661Z",
+  "page_sha256": "927e34db24e2fa3838e3fa7e18ef1830c89f6b0b3b7562e8914f197a60a5b846",
+  "attrs": {
+    "Công báo": "09 + 10 , 11 + 12",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/11/2020",
+    "Ngày hiệu lực": "15/01/2021",
+    "Người ký": "LÊ TẤN DŨNG",
+    "Số, ký hiệu": "12/2020/TT-BLĐTBXH",
+    "Trích yếu": "ban hành quy định cơ sở vật chất trong thực hành, thực nghiệm, thí nghiệm đào tạo trình độ trung cấp, trình độ cao đẳng cho 02 ngành, nghề: Cắt gọt kim loại; Kỹ thuật máy lạnh và điều hòa không khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-32779.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2021-01-03",
+  "files": [
+    {
+      "name": "2021_09 + 10_12-2020-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRluxH3nZW49Dey5_o2v3oxILRZoV0PdnEnhD8T-P6Xi5BxmM1ujd5wk-nqnvCDkiE-TAZCdu-NAJmKv0HTcEBg~~&file_name=2021_09+%2b+10_12-2020-TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/32781/2021_09---10_12-2020-TT-BLĐTBXH.pdf",
+      "sha256": "505ae98cd6f3da083f987f9bd50bca4c17d101d89fe9d854780aa84d675588f1",
+      "bytes": 3238733,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2021_09 + 10_12-2020-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRluxH3nZW49Dey5_o2v3o491lDjsIVeYsy-KPUhiO0kTUtrvjf9omsaPCG7GIE2EjfKTJ1QKMA9qWwClD0kXyw~~&file_name=2021_09+%2b+10_12-2020-TT-BL%c4%90TBXH.doc"
+    },
+    {
+      "name": "2021_11 + 12_12-2020-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRluxH3nZW49Dey5_o2v3o6MEWZc2ilwRRfyo8Oz2jCBwnHgzfEKEzIbWiBtkaAdLaQxrFLw1jak4SiIwZUYd1A~~&file_name=2021_11+%2b+12_12-2020-TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/32781/2021_11---12_12-2020-TT-BLĐTBXH.pdf",
+      "sha256": "ceebf04a93850b93e53d46e371e899fe9fbb969d732e914e9bab355fe52fe11c",
+      "bytes": 1849496,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2021_11 + 12_12-2020-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRluxH3nZW49Dey5_o2v3o8_cWDZndkZ0s0YGce6hWKOliz2ALtyhpaOoDs4dPz8VpmbhApUE4IQeuKpk3U6LoA~~&file_name=2021_11+%2b+12_12-2020-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/32781/2021_11---12_12-2020-TT-BLĐTBXH.doc",
+      "sha256": "ecb41c444563708a87f4e3d66128ad4cfe04e555e7cf4567b35aee8689fa4c5c",
+      "bytes": 4636672,
+      "content_type": "application/msword"
+    }
+  ]
+}

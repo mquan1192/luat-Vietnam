@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "743",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2012-tt-bxd-743.htm",
+  "fetched_at": "2026-12-14T09:44:22.443117268Z",
+  "page_sha256": "f66bf655784c779f11a347dcc6907aa35149ec4b65e17a08d54a948f9323d2be",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2012",
+    "Ngày hiệu lực": "06/02/2013",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "10/2012/TT-BXD",
+    "Trích yếu": "hướng dẫn chi tiết một số nội dung của Nghị định số 64/2012/NĐ-CP ngày 04/9/2012 của Chính phủ về cấp giấy phép xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-740.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2013-01-15",
+  "files": [
+    {
+      "name": "2013_19 + 20-10_2012_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFsmAP29SSIuOVvPpAMB_8iUTBzOtW8YD_BePg-cwtax1YO9lacY0e-At3s3CGUtk&file_name=2013_19+%2b+20-10_2012_TT-BXD.pdf",
+      "path": "raw/congbao/743/2013_19---20-10_2012_TT-BXD.pdf",
+      "sha256": "e48d0b31dea5e4a4bcb368339ce5c72399f95fc7e60f1b64037388e0b9285d7f",
+      "bytes": 479802,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11731",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2011-tt-bct-11731.htm",
+  "fetched_at": "2026-12-14T14:05:53.884236123Z",
+  "page_sha256": "10a0929487980db97567657df8a4c0bf3f817341d821f04683549921ef823c32",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/07/2011",
+    "Ngày hiệu lực": "15/09/2011",
+    "Người ký": "NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "28/2011/TT-BCT",
+    "Trích yếu": "Hướng dẫn quản lý kinh doanh xăng dầu tại khu vực biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-11727.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2011-08-05",
+  "files": [
+    {
+      "name": "2011_437 + 438-28_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbx_vebWMr21KP7wl7oQ1Ut_iL_KvBoQzWCzeELBMfQr33tw6AbvPO4iQR31tjq3b&file_name=2011_437+%2b+438-28_2011_TT-BCT.pdf",
+      "path": "raw/congbao/11731/2011_437---438-28_2011_TT-BCT.pdf",
+      "sha256": "1c659af050917101325e80264f026bab4ea7dda367a66e24bba832713ca44480",
+      "bytes": 321200,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

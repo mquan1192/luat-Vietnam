@@ -1174,5 +1174,34 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/2009/QH12",
+      "id": "vanban-91026"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "178/2025/NĐ-CP",
+      "id": "congbao-45368"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "144/2025/QH15",
+      "id": "congbao-468704"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "34/2026/NĐ-CP",
+      "id": "congbao-468844"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

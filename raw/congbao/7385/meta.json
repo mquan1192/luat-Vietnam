@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7385",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2011-tt-bnnptnt-7385.htm",
+  "fetched_at": "2026-12-14T13:44:47.130062051Z",
+  "page_sha256": "8c86f8c944eb40e31227789b1a2f7d8fa973a9f0bfd32c503b0c2aebde4a38f7",
+  "attrs": {
+    "Công báo": "411+ 412",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "HỒ XUÂN HÙNG",
+    "Số, ký hiệu": "47/2011/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn thực hiện thí điểm bảo hiểm nông nghiệp trong trồng trọt, chăn nuôi, nuôi thủy sản theo Quyết định số 315/QĐ-TTg ngày 01 tháng 3 năm 2011 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/411-412-11537.htm",
+  "cong_bao_title": "Công báo số 411+ 412 ngày 2011-07-21",
+  "files": [
+    {
+      "name": "2011_411+ 412-47_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf1avkkD54gDcVZo5iH5pD9dfLGxEqdNaqdQmUtiLSNKcOAcMtebPLkC4UPyDxn1QHy6BOkQDIDNrbQ7ex11Ujg~~&file_name=2011_411%2b+412-47_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/7385/2011_411--412-47_2011_TT-BNNPTNT.pdf",
+      "sha256": "fa8df3f9d12148e8633bfe957eed3ee9cdbe162f1e3d8523683c0dd0595c7a7d",
+      "bytes": 550500,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17632",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2015-tt-bgddt-17632.htm",
+  "fetched_at": "2026-12-14T11:56:40.780897979Z",
+  "page_sha256": "e2a46d2019f7be39d9de18c888e0bc8128d3a561a3adc088599bc8cd41a29ded",
+  "attrs": {
+    "Công báo": "1045+1046",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/09/2015",
+    "Ngày hiệu lực": "24/10/2015",
+    "Người ký": "PHẠM MẠNH HÙNG",
+    "Số, ký hiệu": "19/2015/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế quản lý bằng tốt nghiệp trung học cơ sở, bằng tốt nghiệp trung học phổ thông, văn bằng giáo dục đại học và chứng chỉ của hệ thống giáo dục quốc dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10451046-17629.htm",
+  "cong_bao_title": "Công báo số 1045+1046 ngày 2015-10-16",
+  "files": [
+    {
+      "name": "2015_1045+1046-19_2015_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtErZIMIjt5DHL9a1VWkfYoyhWcoSVWiF_oWxCQAJpUNeQmKjSGvvgTm_2nyNfYC9d52wAlBt0ummDmsu3shejQ~~&file_name=2015_1045%2b1046-19_2015_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/17632/2015_1045-1046-19_2015_TT-BGDĐT.pdf",
+      "sha256": "bd81a9bf784a5751da0691b7cd9c588dd1ef5e1435eddc6db8bbf75fdb788d2a",
+      "bytes": 535645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24534",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-bgddt-24534.htm",
+  "fetched_at": "2026-12-14T08:37:39.443854298Z",
+  "page_sha256": "3e4f826a44ebd11830b7d73d8dffc5b746b9bfca08fa3f6c5a50bc7f88f5db2d",
+  "attrs": {
+    "Công báo": "663 + 664",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/08/2017",
+    "Ngày hiệu lực": "03/10/2017",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "20/2017/TT-BGDĐT",
+    "Trích yếu": "quy định tiêu chuẩn, điều kiện, nội dung, hình thức thi thăng hạng chức danh nghề nghiệp giáo viên mầm non, phổ thông công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-24533.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2017-09-06",
+  "files": [
+    {
+      "name": "2017_663 + 664_20-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL7iToux-Xob47vm5kNYaD_BBuDY_LShFBcI0b8Dia9N3txjcjIeh8QYSD3sWTcS-TPrKqUP-54mcY56KYZP7_w~~&file_name=2017_663+%2b+664_20-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_663 + 664_20-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL7iToux-Xob47vm5kNYaD50xRWkBd7Wqn5OTtD0Y3pMvrMP--6nOMk1aBjzWMKYudws8RQeyrfBG0GDBB1zbIA~~&file_name=2017_663+%2b+664_20-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/24534/2017_663---664_20-2017-TT-BGDĐT.doc",
+      "sha256": "f83b16b4506fc0f1aa8a698b05c94fb11838948391303e4584111a8ae0c1e721",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

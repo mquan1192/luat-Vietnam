@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22368",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2016-tt-btnmt-22368.htm",
+  "fetched_at": "2026-12-14T09:19:51.416172736Z",
+  "page_sha256": "7419ee1369ca960c954ccdab12bd3ff23eca7f7891a4b4945c75ba9211763b47",
+  "attrs": {
+    "Công báo": "175 + 176",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "10/02/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "42/2016/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về đánh giá tiềm năng khoáng sản rắn phần đất liền trong điều tra cơ bản địa chất về khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/175-176-22365.htm",
+  "cong_bao_title": "Công báo số 175 + 176 ngày 2017-03-06",
+  "files": [
+    {
+      "name": "42_2016_TT-BTNMT(16892).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReDLABkKZFziAYrHAF1cPN8Rw9kKIWaFKXua8jWN2ctWXvNlHVZrhsE6qY-gAq6hX&file_name=42_2016_TT-BTNMT(16892).pdf",
+      "path": "raw/congbao/22368/42_2016_TT-BTNMT-16892-.pdf",
+      "sha256": "c1045ccedc4a2bc56e53ececfedd7c16fc8a4a704c80c4601fb17d9ba0dcc027",
+      "bytes": 365641,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -797,5 +797,25 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "111/2010/NĐ-CP",
+      "id": "congbao-2463"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "216/2026/NĐ-CP",
+      "id": "congbao-469818"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "107/2025/QH15",
+      "id": "congbao-468669"
+    }
+  ]
 }

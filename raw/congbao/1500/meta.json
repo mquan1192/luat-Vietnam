@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1500",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2011-tt-bnnptnt-1500.htm",
+  "fetched_at": "2026-12-14T09:49:47.374425371Z",
+  "page_sha256": "09804d46ced535c978afc0b0d1d5b1fffb0b406580ad1622c5fa4ce848a4bafd",
+  "attrs": {
+    "Công báo": "625 + 626",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/11/2011",
+    "Ngày hiệu lực": "07/01/2012",
+    "Người ký": "HỨA ĐỨC NHỊ",
+    "Số, ký hiệu": "80/2011/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn phương pháp xác định tiền chi trả dịch vụ môi trường rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/625-626-13665.htm",
+  "cong_bao_title": "Công báo số 625 + 626 ngày 2011-12-18",
+  "files": [
+    {
+      "name": "2011_625 + 626-80_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9Moj1rzyZKu7Qk2B-cVx5_aHzsW1jZt1ZM5lvkDgk6w_2KoG53q2APdjNlaJuBx7G3NVTwvNjTVLupFRe01Nsg~~&file_name=2011_625+%2b+626-80_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1500/2011_625---626-80_2011_TT-BNNPTNT.pdf",
+      "sha256": "b9876f8170962b1bf032fe1a58fb95eb89556f2003dc6ab1008d058cd115f878",
+      "bytes": 322221,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26291",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2018-tt-btc-26291.htm",
+  "fetched_at": "2026-12-14T08:20:20.036445307Z",
+  "page_sha256": "ca53c37c5b33c5444e56fa71dbceff15146905201f902791d13e47205d625d23",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2018",
+    "Ngày hiệu lực": "02/04/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "07/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý và sử dụng kinh phí thực hiện Đề án “Xây dựng xã hội học tập giai đoạn 2012 - 2020”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-26290.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2018-04-29",
+  "files": [
+    {
+      "name": "2018_531 + 532_07-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnEkhQUwwhIT9K5VEL5mfEf4ZkZUmTGUkvAaAfO-G_dSqqeX2v3GFxnUY-m5r6Yo7Z0AQblCG0SVqPEslNTsVeg~~&file_name=2018_531+%2b+532_07-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_531 + 532_07-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnEkhQUwwhIT9K5VEL5mfES35Gl45eJ4SQvXeW8nQiAZWT7KaKcL_29xztSF9JdqisHuyApietW06pmK0H8YKKQ~~&file_name=2018_531+%2b+532_07-2018-TT-BTC.doc",
+      "path": "raw/congbao/26291/2018_531---532_07-2018-TT-BTC.doc",
+      "sha256": "37a0bcac4bcd18c847a40ec74e9bd340cdf938519004b13c7ce18eab6a7ced57",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

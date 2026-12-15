@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10505",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-61-2011-tt-btc-10505.htm",
+  "fetched_at": "2026-12-14T14:28:18.786311330Z",
+  "page_sha256": "3069595c148487d794f654144820f2e735a7335d805e6d9ebce1ffbebd82fa45",
+  "attrs": {
+    "Công báo": "337 + 338",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "61/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 41/2005/TT-BTC ngày 26/5/2005 của Bộ Tài chính hướng dẫn một số điều của Nghị định số 10/2005/NĐ-CP ngày 31/10/2005 của Chính phủ quy định về cờ truyền thống, cờ hiệu, biểu tượng, hải quan hiệu, phù hiệu, cấp hiệu, trang phục, giấy chứng minh hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/337-338-10495.htm",
+  "cong_bao_title": "Công báo số 337 + 338 ngày 2011-05-25",
+  "files": [
+    {
+      "name": "2011_337 + 338-61_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqz1EViyLHy28GcVKUQ6ScMrT4hnaxNN5aRLkNi6jZ9rho5dO9LfQpQUYsqWy0dfZ&file_name=2011_337+%2b+338-61_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10505/2011_337---338-61_2011_TT-BTC.pdf",
+      "sha256": "1bbaff79ec709e6dc4ee906e35c9105c70d9454dbdafac91821e5d50bb5c7ae6",
+      "bytes": 272738,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1010,5 +1010,21 @@
         "(7) Địa danh."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "131/2025/NĐ-CP",
+      "id": "congbao-45085"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/2025/NĐ-CP",
+      "id": "congbao-45098"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

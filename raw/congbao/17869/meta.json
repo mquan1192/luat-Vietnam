@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17869",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-01-2015-ttlt-vpcp-bnv-17869.htm",
+  "fetched_at": "2026-12-14T14:53:42.760322670Z",
+  "page_sha256": "4bcae454d2fad1a36f40d242d74c79f30096ab2a081c1f34bd456ddd2448d96c",
+  "attrs": {
+    "Công báo": "1081+1082",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "23/10/2015",
+    "Ngày hiệu lực": "15/12/2015",
+    "Người ký": "TRẦN ANH TUẤN - KIỀU ĐÌNH THỤ",
+    "Số, ký hiệu": "01/2015/TTLT-VPCP-BNV",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10811082-17865.htm",
+  "cong_bao_title": "Công báo số 1081+1082 ngày 2015-11-04",
+  "files": [
+    {
+      "name": "2015_1081+1082-01_2015_TTLT-VPCP-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG_G-PWHobA7B154O_NrYTtenFhOzjx0a5KjgwCeTeXSD4mzUoP4DWekgsqfHyl652kzofuCX4d-1jUGa_egicw~~&file_name=2015_1081%2b1082-01_2015_TTLT-VPCP-BNV.pdf",
+      "path": "raw/congbao/17869/2015_1081-1082-01_2015_TTLT-VPCP-BNV.pdf",
+      "sha256": "f30655b3f851cc6ace0ef6fb231e7976fc3fb8cbbc0e5b25dff6844e1c87ea6d",
+      "bytes": 320238,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

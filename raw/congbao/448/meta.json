@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "448",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2012-tt-bkhcn-448.htm",
+  "fetched_at": "2026-12-14T13:22:06.880427215Z",
+  "page_sha256": "bd867fd681574a8c21c794d33e1b7bcacb4f623775dc9c90de4f3aac1bf45d1f",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2012",
+    "Ngày hiệu lực": "26/01/2013",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "25/2012/TT-BKHCN",
+    "Trích yếu": "quy định danh mục và yêu cầu kiểm soát vật liệu và thiết bị trong chu trình nhiên liệu hạt nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-431.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2013-01-10",
+  "files": [
+    {
+      "name": "2013_13 + 14-25_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE0Y8CLLWRUrYvm59mKy5GYjX03gB5VSFvzuozZQP6tdqVXtlqg7y8qVVwzOPdAy9&file_name=2013_13+%2b+14-25_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/448/2013_13---14-25_2012_TT-BKHCN.pdf",
+      "sha256": "b06d5b65be99b2f012c407da2d8fdf227fe6dd512ac270c0a640d7b4039615dd",
+      "bytes": 485499,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1586",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1427-qd-ttg-1586.htm",
+  "fetched_at": "2026-12-14T15:02:28.589819171Z",
+  "page_sha256": "490fc9a348920a864ff468dfdd53d48a7d51ce5165ed3d6f4a519fb911515e95",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/08/2011",
+    "Ngày hiệu lực": "18/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1427/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chương trình hành động phòng, chống tội phạm mua bán người giai đoạn 2011 -2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-12015.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2011-08-26",
+  "files": [
+    {
+      "name": "2011_465 + 466-1427_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6jF5hxCKL1mmKchtQiVVKeUH6eA1y1pENgj4-aigizOBWPGtR0zoDlDih5ZSFnYe&file_name=2011_465+%2b+466-1427_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1586/2011_465---466-1427_QĐ-TTg.pdf",
+      "sha256": "ed10e31df91403818e27981c8ae82beec1b203a5b0acc13f8dd7ab5221239242",
+      "bytes": 539213,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

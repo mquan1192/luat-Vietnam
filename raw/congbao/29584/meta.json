@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "29584",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2019-tt-bct-29584.htm",
+  "fetched_at": "2026-12-14T07:28:17.270527476Z",
+  "page_sha256": "a9a9f99e5b281c7cf4d7e234ad68eb4770312230792d555ccc53404674451fcf",
+  "attrs": {
+    "Công báo": "733 + 734 , 735 + 736",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2019",
+    "Ngày hiệu lực": "13/09/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "13/2019/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 20/2014/TT-BCT ngày 25 tháng 6 năm 2014 của Bộ trưởng Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định Khu vực thương mại tự do ASEAN - Hàn Quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-29583.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2019-09-05",
+  "files": [
+    {
+      "name": "2019_733 + 734_13-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIrzwmgVJB3i6S-3_dySRav7IwPBwFJaiBAccVuExZoW5i9hGDhlXUWVyIJMFSBX6jlviQhlQJLQVBUMIBfy-Jw~~&file_name=2019_733+%2b+734_13-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_733 + 734_13-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIrzwmgVJB3i6S-3_dySRaqQk8yk6ruoS06xPRgzhUTqq_jR_hYHmw9euci0cZTZt67dVGmmkHfxXnuyGI0ptQQ~~&file_name=2019_733+%2b+734_13-2019-TT-BCT.doc",
+      "path": "raw/congbao/29584/2019_733---734_13-2019-TT-BCT.doc",
+      "sha256": "17a56ed9f3e06660528ec080c3daa7656b8487869c70afd7ada64a417a86879e",
+      "bytes": 1982464,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_735 + 736_13-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIrzwmgVJB3i6S-3_dySRatEEAYuQPYeyYOszbZ2MGVaUXq6HiXivBPS7jnTzFpa9lTdtyZBK-BCLF_n0h9zC0w~~&file_name=2019_735+%2b+736_13-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_735 + 736_13-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIrzwmgVJB3i6S-3_dySRasSVrO_QOS3-S1c3qj7WdOlzq9teOpqC4_5BmJ09F4vtI3A8uDnelvXly8txNlwWGA~~&file_name=2019_735+%2b+736_13-2019-TT-BCT.doc",
+      "path": "raw/congbao/29584/2019_735---736_13-2019-TT-BCT.doc",
+      "sha256": "dc5d29f1a5d939ee909a43b8ca1931b0fa15d80bab61acae9cc5af87a4391ff4",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

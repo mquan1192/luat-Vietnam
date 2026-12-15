@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20705",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2016-tt-byt-20705.htm",
+  "fetched_at": "2026-12-14T09:43:42.364694341Z",
+  "page_sha256": "b6488e0f55c314e682184a45b610f3acc002c96bb3e4b729ec81a8b3e9510f74",
+  "attrs": {
+    "Công báo": "905 + 906",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "29/2016/TT-BYT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về bức xạ ion hóa - Giới hạn liều tiếp xúc bức xạ ion hóa tại nơi làm việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/905-906-20699.htm",
+  "cong_bao_title": "Công báo số 905 + 906 ngày 2016-09-04",
+  "files": [
+    {
+      "name": "29_2016_TT-BYT(15239).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6Ce8Fg6Q5MYmwJLu2k-gdBDIaozjMWhlt3E6RhvJxSfAAqmQNxYxlStFZx0uAoAe&file_name=29_2016_TT-BYT(15239).pdf",
+      "path": "raw/congbao/20705/29_2016_TT-BYT-15239-.pdf",
+      "sha256": "0cf71d7859457ad8f3dbbf57124bc74a1db25d630164bbdfae157b985ac1d3b2",
+      "bytes": 472744,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

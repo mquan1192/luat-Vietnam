@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28122",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2018-tt-bkhdt-28122.htm",
+  "fetched_at": "2026-12-14T07:40:17.988124205Z",
+  "page_sha256": "52c3299189fba82c6e50f0c9dae2744c22254cbf92f84b6358ab12b0c496c9ad",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2018",
+    "Ngày hiệu lực": "10/02/2019",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "07/2018/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng ngành Kế hoạch và Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-28121.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2019-01-24",
+  "files": [
+    {
+      "name": "2019_83 + 84_07-2018-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSPUyOi25kUWkVY6LhndQjz1OgkDBw-Uj6p7LoBYKpq1XVaF0VjpvmAqT2JuDnlsyRUp5NlU3NPAFVf0nT9-yBA~~&file_name=2019_83+%2b+84_07-2018-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2019_83 + 84_07-2018-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSPUyOi25kUWkVY6LhndQj0R0zNskGoVXaHAkOo5lyDUhiw8q9-ealIH2fHIVZv1C9URLOlNOswneOE9qkmJpbA~~&file_name=2019_83+%2b+84_07-2018-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/28122/2019_83---84_07-2018-TT-BKHĐT.doc",
+      "sha256": "0b61273f46398bb8e67407c8f41079fba46c0dae4f139e618a08d9bffef60185",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

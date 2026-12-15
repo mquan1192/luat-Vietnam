@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14721",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2012-tt-nhnn-14721.htm",
+  "fetched_at": "2026-12-14T12:44:10.919658025Z",
+  "page_sha256": "b1a2e3ab2e2771880eeb3f06bb6a6795ca513ed0e0b38e6e1028312430a100e0",
+  "attrs": {
+    "Công báo": "271 + 272",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2012",
+    "Ngày hiệu lực": "02/05/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "04/2012/TT-NHNN",
+    "Trích yếu": "quy định về nghiệp vụ nhận ủy thác và ủy thác của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/271-272-15151.htm",
+  "cong_bao_title": "Công báo số 271 + 272 ngày 2012-03-22",
+  "files": [
+    {
+      "name": "2012_271 + 272-04_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjB-4w3PHaWR8rfbtBxhLUYDN-LY2jKwS_0LTQOIUJFjJeVqD5H6xpzMnirWZLyn4REJSMuy5Ki6CWaQWBz49vw~~&file_name=2012_271+%2b+272-04_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/14721/2012_271---272-04_2012_TT-NHNN.pdf",
+      "sha256": "fe68df40b5187f666f1ab6e0ee6e0c2419ed9d379d8ea3f605ff4d07ce127c29",
+      "bytes": 305977,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

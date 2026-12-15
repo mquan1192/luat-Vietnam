@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25170",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2017-tt-btnmt-25170.htm",
+  "fetched_at": "2026-12-14T08:27:37.828082243Z",
+  "page_sha256": "fda90b93ba898dc15cba752dfe73130bf4f572c6866f406009d963a634b6ace1",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2017",
+    "Ngày hiệu lực": "21/05/2018",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "48/2017/TT-BTNMT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về mã luật khí tượng trên cao và ra đa thời tiết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-25167.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2017-12-10",
+  "files": [
+    {
+      "name": "2017_909 + 910_48-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL9FFPclrG4taBiLkMztNtE5WGHqOptAfTNr0xKaNEid3mIdgN88RP-aoUae9h_Xejzs6uwrWgv-1c-hwgUj4ew~~&file_name=2017_909+%2b+910_48-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_909 + 910_48-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL9FFPclrG4taBiLkMztNtO0ymLxd07EZ1CK3ATi4J7Pn3g_ESrZ72Y8tPKWf8gPBh-1XbvAekN74QgMTw73L6Q~~&file_name=2017_909+%2b+910_48-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25170/2017_909---910_48-2017-TT-BTNMT.doc",
+      "sha256": "dd91c4d29aab1b0232bf908358bdefb083e78947c8de83fc45041ca23a4155fd",
+      "bytes": 3719168,
+      "content_type": "application/msword"
+    }
+  ]
+}

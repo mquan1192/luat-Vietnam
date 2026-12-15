@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7703",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2011-tt-btc-7703.htm",
+  "fetched_at": "2026-12-14T13:21:03.856909624Z",
+  "page_sha256": "9589932247e2960b0bf19218723a60875e1a9a23cbe59e39ea64c9235180f186",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/01/2011",
+    "Ngày hiệu lực": "12/03/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "12/2011/TT-BTC",
+    "Trích yếu": "sửa đổi Thông tư số 84/2008/TT-BTC ngày 30/9/2008 của Bộ Tài chính hướng dẫn thi hành một số điều của Luật Thuế thu nhập cá nhân và sửa đổi Thông tư số 02/2010/TT-BTC ngày 11/01/2010 của Bộ Tài chính hướng dẫn bổ sung Thông tư số 84/2008/TT-BTC ngày 30/9/2008 của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-7695.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2011-02-20",
+  "files": [
+    {
+      "name": "2011_99 + 100-12_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR4APPSvzG9idO2XUqvdiWoU2lfli1isbFPE9GwxEWskJVJaqDelGzOtwVXKcPiTi&file_name=2011_99+%2b+100-12_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7703/2011_99---100-12_2011_TT-BTC.pdf",
+      "sha256": "a3c43f244f7101d45d149cfef743f0271cdda48c43c7c5277d83a8c2feca2e22",
+      "bytes": 287596,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

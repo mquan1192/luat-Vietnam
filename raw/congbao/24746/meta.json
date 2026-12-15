@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24746",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-81-2017-tt-btc-24746.htm",
+  "fetched_at": "2026-12-14T08:38:59.000157277Z",
+  "page_sha256": "5cb1b2e5373993d2dc9a9753f24e14addfbef520694565254bb3df6c6d77afde",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/08/2017",
+    "Ngày hiệu lực": "01/10/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "81/2017/TT-BTC",
+    "Trích yếu": "quy định chế độ thù lao cho người đọc, nghe, xem để kiểm tra báo chí lưu chiểu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-24744.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2017-09-29",
+  "files": [
+    {
+      "name": "2017_719 + 720_81-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp4W6LseEmMoYBob1jPJDwtJMpqtdDxxLWJ4oxZpwei4CSjxc_LeQxiez7N6TxGrCY5ISVD4iOpgNliZVP8ERjQ~~&file_name=2017_719+%2b+720_81-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_719 + 720_81-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp4W6LseEmMoYBob1jPJDwmxBx9QCJMSRIQ9nJ5mHSYnHrBBpuVeK1HQmrwEZzHDCdLvOu749ZCUkjVw0lV50mA~~&file_name=2017_719+%2b+720_81-2017-TT-BTC.doc",
+      "path": "raw/congbao/24746/2017_719---720_81-2017-TT-BTC.doc",
+      "sha256": "40fd5a91cdd5b2a733ca47dfc1390cb2bcaa5b20097d5833005327b68c5c215d",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

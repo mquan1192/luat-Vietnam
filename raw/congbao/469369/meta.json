@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469369",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2026-tt-bgddt-469369.htm",
+  "fetched_at": "2026-12-14T04:31:55.828409737Z",
+  "page_sha256": "1d85fe7e596f65857c6f0d60e3f68ebba93ee3b029264450341a8873d872b182",
+  "attrs": {
+    "Công báo": "249",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/04/2026",
+    "Ngày hiệu lực": "22/05/2026",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "22/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định tiêu chuẩn, quy trình chuyển thể, chỉnh sửa cập nhật sách giáo khoa bản in sang sách giáo khoa điện tử; tổ chức thẩm định sách giáo khoa điện tử"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-47167.htm",
+  "cong_bao_title": "Công báo số 249 ngày 2026-04-26",
+  "files": [
+    {
+      "name": "2026_249_22/2026/TT-BGDĐT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwEoRXYtkdX_P1Q6B3lbtd-4bDkCqkhOrVK8jpq9OCqqiXZ87k4TCxqWTpe3CPFySpIyRco-skwD_2A-RuNl24xw~~&file_name=2026_249_22%2f2026%2fTT-BGD%c4%90T.docx",
+      "path": "raw/congbao/469369/2026_249_22-2026-TT-BGDĐT.docx",
+      "sha256": "2c7f7c9962f777ffd69e9099f43005d6b2f766b780abe11197300e9fe3ce17dd",
+      "bytes": 69732,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_249_22/2026/TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwEoRXYtkdX_P1Q6B3lbtd-1hNRioqAm5eQ09rU2FcMFsfEr-s1cJU3tyUqdMmoXjBI9E0-EFkpPQTirguTqFWbA~~&file_name=2026_249_22%2f2026%2fTT-BGD%c4%90T.pdf"
+    }
+  ]
+}

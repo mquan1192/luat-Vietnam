@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19874",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2016-tt-bct-19874.htm",
+  "fetched_at": "2026-12-14T11:20:12.229210527Z",
+  "page_sha256": "e5e671b6978860301ecc829d03bd555049f3d6dedd4fea485d43eff7dcb22d93",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2016",
+    "Ngày hiệu lực": "20/07/2016",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "05/2016/TT-BCT",
+    "Trích yếu": "quy định về việc cung cấp dịch vụ công trực tuyến của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-19873.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2016-06-27",
+  "files": [
+    {
+      "name": "05_2016_TT-BCT(14345).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSLiwWpB8_dirpVzknKRpgll3sxowD16lToH-N2DMQGvTpRz52ja7KXoQSMBi6JpI&file_name=05_2016_TT-BCT(14345).pdf",
+      "path": "raw/congbao/19874/05_2016_TT-BCT-14345-.pdf",
+      "sha256": "4901c85396e8a61ca82c456db7e6262cadb256ad238c8920b53b407df78fd80e",
+      "bytes": 338052,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

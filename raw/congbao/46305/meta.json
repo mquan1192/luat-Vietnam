@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46305",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2025-tt-nhnn-46305.htm",
+  "fetched_at": "2026-12-14T04:53:45.474363174Z",
+  "page_sha256": "1b5e106107c68ba89bf342c8d01e2a03d98d56e9e40b7a1a5284395ea0292444",
+  "attrs": {
+    "Công báo": "1435 + 1436",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2025",
+    "Ngày hiệu lực": "01/11/2025",
+    "Người ký": "Lê Quang Mạnh - ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "21/2025/TT-NHNN",
+    "Trích yếu": "quy định xếp hạng tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1435-1436-46304.htm",
+  "cong_bao_title": "Công báo số 1435 + 1436 ngày 2025-10-09",
+  "files": [
+    {
+      "name": "2025_1435 + 1436_21-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoe_aU-JpJevBT41vKjJTHlxer_spQxZ6y3ytCTQBuQvYc87VAVJ68nQTO1vLJHNzL9m-5wOE0zZk_a5x-ZXmYg~~&file_name=2025_1435+%2b+1436_21-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1435 + 1436_21-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoe_aU-JpJevBT41vKjJTHjHuThTkixp0t4NmrJt5eBvyzoKPNAaFgURN7jQ42XbVXXJqnYGhQCBiDlF6_RhhMQ~~&file_name=2025_1435+%2b+1436_21-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46305/2025_1435---1436_21-2025-TT-NHNN.doc",
+      "sha256": "22ac5054bbe400a5a9064ac3bd17f90e1784526139b97ab4f01279007d27928a",
+      "bytes": 1281536,
+      "content_type": "application/msword"
+    }
+  ]
+}

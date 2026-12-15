@@ -1634,5 +1634,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "31/2001/NĐ-CP",
+      "id": "vanban-9285"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "02/2011/NĐ-CP",
+      "id": "congbao-7130"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "75/2010/NĐ-CP",
+      "id": "congbao-1048"
+    }
+  ]
 }

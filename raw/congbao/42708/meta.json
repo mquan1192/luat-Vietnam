@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42708",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2024-tt-nhnn-42708.htm",
+  "fetched_at": "2026-12-14T05:25:29.768088698Z",
+  "page_sha256": "cabea22ec95147b7e93c1cb7c7299fbfffa1c7ed4832788003702e4f0193e4cb",
+  "attrs": {
+    "Công báo": "1045 + 1046 , 1047 + 1048",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2024",
+    "Ngày hiệu lực": "16/10/2024",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "45/2024/TT-NHNN",
+    "Trích yếu": "quy định về quản lý và tổ chức thực hiện các nhiệm vụ khoa học và công nghệ của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1045-1046-42706.htm",
+  "cong_bao_title": "Công báo số 1045 + 1046 ngày 2024-09-17",
+  "files": [
+    {
+      "name": "2024_1045 + 1046_45-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5dQ_CjMQ-0sCzsa33vlrRrAcNCIC9zz9sSVPJ_BoW50MbZJHyUlTfvwhmowUlsN8EtZSs13zEuwllQnORf4hjQ~~&file_name=2024_1045+%2b+1046_45-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_1045 + 1046_45-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5dQ_CjMQ-0sCzsa33vlrRii8Cb9dt8EWVJ3QL0wUJixEqEgJiRx0JiEY4PtlU2IMLDczqGE7jw42FA902pboGA~~&file_name=2024_1045+%2b+1046_45-2024-TT-NHNN.doc",
+      "path": "raw/congbao/42708/2024_1045---1046_45-2024-TT-NHNN.doc",
+      "sha256": "d45556154b5e42f17d27be3f0cc7a478122f9c20a2db9667d7cb6b845e9692be",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_1047 + 1048_45-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5dQ_CjMQ-0sCzsa33vlrRtKfg_sjXVjJ8IVhvXAUF1waG_mQNKUJiIZ45bW7NY3irtPxOvNor0UWCgZmui8www~~&file_name=2024_1047+%2b+1048_45-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_1047 + 1048_45-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5dQ_CjMQ-0sCzsa33vlrRl8dM-3Gp8p-VNZHkjum7D2W4a-hDrvrnP9iItOKyDzXahsWEcoucHmAHRS_L_VxZQ~~&file_name=2024_1047+%2b+1048_45-2024-TT-NHNN.doc",
+      "path": "raw/congbao/42708/2024_1047---1048_45-2024-TT-NHNN.doc",
+      "sha256": "dd443a2838e223d8aa2bd2704f0d81b709bfe110e2e75e76f74e4c59b0344a29",
+      "bytes": 2015232,
+      "content_type": "application/msword"
+    }
+  ]
+}

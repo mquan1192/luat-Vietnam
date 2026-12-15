@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7975",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2011-tt-byt-7975.htm",
+  "fetched_at": "2026-12-14T12:28:07.456050003Z",
+  "page_sha256": "36a685d90861c4d4502707d6160afde3dac9aa6e277495a9d447d8b62edb624b",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2011",
+    "Ngày hiệu lực": "30/10/2011",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "33/2011/TT-BYT",
+    "Trích yếu": "quy định việc xét nghiệm HIV bắt buộc trong một số trường hợp cần thiết để chẩn đoán và điều trị cho người bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-12308.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2011-09-15",
+  "files": [
+    {
+      "name": "2011_501+ 502-33_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR01Na5KSyBP7WF8dCrUPO-uz7nhL6KqaL6fNHJyHlXUtM8CVsswYBmBP0NwBK1x0_&file_name=2011_501%2b+502-33_2011_TT-BYT.pdf",
+      "path": "raw/congbao/7975/2011_501--502-33_2011_TT-BYT.pdf",
+      "sha256": "fab8c9319d67ad54cc6164e776b870bc16f8467cfe36726f5d3e05f047cb207f",
+      "bytes": 264238,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

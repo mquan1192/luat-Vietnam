@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27529",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2018-tt-tandtc-27529.htm",
+  "fetched_at": "2026-12-14T07:53:45.526607427Z",
+  "page_sha256": "11098512d376f7d802bb5b9246d79179596a481a7bb28b4ede1da2d0127910ab",
+  "attrs": {
+    "Công báo": "1019 + 1020",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/09/2018",
+    "Ngày hiệu lực": "01/12/2018",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "02/2018/TT-TANDTC",
+    "Trích yếu": "quy định chi tiết việc xét xử vụ án hình sự có người tham gia tố tụng là người dưới 18 tuổi thuộc thẩm quyền của Tòa gia đình và người chưa thành niên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1019-1020-27522.htm",
+  "cong_bao_title": "Công báo số 1019 + 1020 ngày 2018-11-02",
+  "files": [
+    {
+      "name": "2018_1019 + 1020_02-2018-TT-TANDTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGO9o282HVn2vj1wr6jajONoZtyTrr09G-rRug3K3WgGGhqHHTf4tIImGNOdcL6JzvjfFUQdI-_hsej86O6zs1Q~~&file_name=2018_1019+%2b+1020_02-2018-TT-TANDTC.pdf"
+    },
+    {
+      "name": "2018_1019 + 1020_02-2018-TT-TANDTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGO9o282HVn2vj1wr6jajOPe33utG0xTvBrDijOMH_0Ta65w1iJgJJJLsFfO86v3SfyfcRqrnqdm31s_TGtasTw~~&file_name=2018_1019+%2b+1020_02-2018-TT-TANDTC.doc",
+      "path": "raw/congbao/27529/2018_1019---1020_02-2018-TT-TANDTC.doc",
+      "sha256": "3d7027496479ba27c39390ef159e7ae667319e9410ec1d6307d374a540db0df4",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

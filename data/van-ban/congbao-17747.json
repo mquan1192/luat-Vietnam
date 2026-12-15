@@ -797,5 +797,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "121/2020/NĐ-CP",
+      "id": "congbao-32244"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "140/2020/NĐ-CP",
+      "id": "congbao-32601"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "167/2024/NĐ-CP",
+      "id": "congbao-43710"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "32/2018/NĐ-CP",
+      "id": "congbao-26099"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45678",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2025-tt-nhnn-45678.htm",
+  "fetched_at": "2026-12-14T04:56:28.827713109Z",
+  "page_sha256": "146fe096ff1faa49db133153cddb6d7dc8639286277127a9116688190edafba4",
+  "attrs": {
+    "Công báo": "1023 + 1024 , 1025 + 1026",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "14/08/2025",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "13/2025/TT-NHNN",
+    "Trích yếu": "quy định về quản lý và tổ chức thực hiện nhiệm vụ khoa học và công nghệ cấp bộ của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-45676.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2025-07-31",
+  "files": [
+    {
+      "name": "2025_1023 + 1024_13-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAjhZNoFkJuw0uUDbpKu4oVR0Oq2m6xVNW4eR_OeNQuGWl0RuxBX-xlMpDMthXpchPSG1qS4-wkoz5jANF4kGkg~~&file_name=2025_1023+%2b+1024_13-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1023 + 1024_13-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAjhZNoFkJuw0uUDbpKu4oTWPO514M3klWQcoz3yqYo6jRCBp4l402YDiQ14aCGG3qEPE2D-cYHKvkXdAQq9XQQ~~&file_name=2025_1023+%2b+1024_13-2025-TT-NHNN.doc",
+      "path": "raw/congbao/45678/2025_1023---1024_13-2025-TT-NHNN.doc",
+      "sha256": "622f9024ac2f81ccd43ee6730d3b27f95b1bd88f8bdeef3b99726340f18f29bd",
+      "bytes": 1708544,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1025 + 1026_13-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAjhZNoFkJuw0uUDbpKu4ocZocQGkzuKOs_3v5D_b5ba4A1U6rjTOcxtP5DVxpRtrRt5Jqe7Gwg-Q48O60hoEkA~~&file_name=2025_1025+%2b+1026_13-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1025 + 1026_13-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAjhZNoFkJuw0uUDbpKu4ofoX4bZTs-tfmrN7KumP3MsKzXUY0tCQ0FIn-7VaHEpusMYWvr-iumbovTLT7mgfdg~~&file_name=2025_1025+%2b+1026_13-2025-TT-NHNN.doc",
+      "path": "raw/congbao/45678/2025_1025---1026_13-2025-TT-NHNN.doc",
+      "sha256": "5c8cf6a5340195bc583bbf4519bd42330e46c5851d035ea424924f2669946b12",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

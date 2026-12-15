@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8137",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-267-qd-ttg-8137.htm",
+  "fetched_at": "2026-12-14T15:02:45.755979638Z",
+  "page_sha256": "1b1fdd3eb8137161206cdce5a7fd5e65b8ed24f426e521cf1138cf13b94a198f",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/02/2011",
+    "Ngày hiệu lực": "22/02/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "267/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chương trình quốc gia bảo vệ trẻ em giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-8122.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2011-03-06",
+  "files": [
+    {
+      "name": "2011_115 + 116-267_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROXwlnl8TD2jZQuGYgn-DvhZeoHWeR8Y3KeAr13i4_n4Uxej6GzDKXQTBUNjHsKc2&file_name=2011_115+%2b+116-267_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8137/2011_115---116-267_QĐ-TTg.pdf",
+      "sha256": "da30ff5c5e5b24e1bd75b132bb501a4277398e10baf8d1e34d0d4da94496ac90",
+      "bytes": 305167,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

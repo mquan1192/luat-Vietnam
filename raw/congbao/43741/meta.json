@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43741",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2024-tt-nhnn-43741.htm",
+  "fetched_at": "2026-12-14T05:12:30.329755093Z",
+  "page_sha256": "c7badbbdd99aceb9806416e27670a8aef3d5987f796093a9668407c3b1279096",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2024",
+    "Ngày hiệu lực": "14/02/2025",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "58/2024/TT-NHNN",
+    "Trích yếu": "hướng dẫn về xử lý tiền giả, tiền nghi giả trong ngành ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-43740.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2025-01-16",
+  "files": [
+    {
+      "name": "2025_83 + 84_58-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Sffz0hgknoSDvPEuJkU16U8RZP7d81NEF2IRvJ8BDSjFbPWFKiC5ot0QIqlXIC_tM32xn9OTRV7szYYb3Amhw~~&file_name=2025_83+%2b+84_58-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_83 + 84_58-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Sffz0hgknoSDvPEuJkU1zofhqpLar-7OJyXXma-V116N4mIqTkOr5ReZHee4O1VxKj_f_f5YGWFEb0n30ToHg~~&file_name=2025_83+%2b+84_58-2024-TT-NHNN.doc",
+      "path": "raw/congbao/43741/2025_83---84_58-2024-TT-NHNN.doc",
+      "sha256": "3d2df87bea35960630d023705c08551929c865f5e9953735982fff781cf85aa6",
+      "bytes": 131072,
+      "content_type": "application/msword"
+    }
+  ]
+}

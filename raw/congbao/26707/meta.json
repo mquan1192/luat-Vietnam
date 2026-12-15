@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26707",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2018-tt-bqp-26707.htm",
+  "fetched_at": "2026-12-14T08:03:28.944142996Z",
+  "page_sha256": "887910ec74bdf96c6214c14105c57ecdcb8bce92bf1998fd4ba8ff303b1eaff9",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "THƯỢNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "64/2018/TT-BQP",
+    "Trích yếu": "quy định thực hiện cung cấp thông tin trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-26705.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2018-06-16",
+  "files": [
+    {
+      "name": "2018_709 + 710_64-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQRHg4D-s5D-2B7mIQgXwrcM0uCvMH03p6l2kARaMmzJLiADeJgBiERp6Hb_E1lnImiTvePzPHAIP_oegKkLLLQ~~&file_name=2018_709+%2b+710_64-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2018_709 + 710_64-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQRHg4D-s5D-2B7mIQgXwrevbfjyznuQNIvdCgWNQFwETbzvYCA_LZ1wu_88rWCRnvmw9VV2mFsLBIbJSPHM5uQ~~&file_name=2018_709+%2b+710_64-2018-TT-BQP.doc",
+      "path": "raw/congbao/26707/2018_709---710_64-2018-TT-BQP.doc",
+      "sha256": "4272d640a54b2b88807cce5c8bc7da8ff317508e82669c2f4f65957b4ebf43ac",
+      "bytes": 9109504,
+      "content_type": "application/msword"
+    }
+  ]
+}

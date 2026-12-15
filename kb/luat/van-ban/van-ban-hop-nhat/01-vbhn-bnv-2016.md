@@ -6,6 +6,7 @@ co_quan: "BỘ NỘI VỤ"
 ngay_ban_hanh: 2016-10-17
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-bnv-21216.htm
 fetched_at: 2026-12-13T14:23:07.877447914+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Lao động, việc làm, an sinh xã hội"]
 ---
 
 # Văn bản hợp nhất số 01/VBHN-BNV: hợp nhất Nghị định về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T14:23:07.877447914+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | TRẦN ANH TUẤN |
 | Trích yếu | hợp nhất Nghị định về chế độ tiền lương đối với cán bộ, công chức, viên chức và lực lượng vũ trang. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Lao động, việc làm, an sinh xã hội |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

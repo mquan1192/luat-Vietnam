@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24338",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2017-tt-btttt-24338.htm",
+  "fetched_at": "2026-12-14T08:53:58.194682114Z",
+  "page_sha256": "eff85ab6152dea826c9396aa08c334cd516971ed78e9cfa4e42ba5480507030e",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "07/08/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "15/2017/TT-BTTTT",
+    "Trích yếu": "quy định Hệ thống chỉ tiêu thống kê ngành Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-24332.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2017-08-02",
+  "files": [
+    {
+      "name": "2017_557 + 558_15-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgAPpBgn2ZJVsjoy_YIcRaRWi4EJ7Bq-R-tQoXZBmoxdIShDbu84RY52CA81cHL74vL39cYX15AI7SCrxuC1giA~~&file_name=2017_557+%2b+558_15-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_557 + 558_15-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgAPpBgn2ZJVsjoy_YIcRac7vGyRebRYFJc5rEFTQO45MpE08CDTonExP64OcqAZJFY-RrHBR40axS9aX2eyq0Q~~&file_name=2017_557+%2b+558_15-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24338/2017_557---558_15-2017-TT-BTTTT.doc",
+      "sha256": "f3bddbe2dd4ade5b886a3e186740743964aad7f8988495525293ce8b8344ec07",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

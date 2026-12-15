@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12882",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2011-tt-byt-12882.htm",
+  "fetched_at": "2026-12-14T14:31:10.281039523Z",
+  "page_sha256": "f162dbe56174c5a600c2ac8638981d0b5f534e771699c824c473f92524df69dc",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "13/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn phân tuyến các nhiệm vụ, chỉ tiêu kiểm nghiệm và quy trình phục vụ quản lý nhà nước về chất lượng, vệ sinh an toàn thực phẩm trong ngành y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-12875.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2011-10-25",
+  "files": [
+    {
+      "name": "2011_535 + 536-13_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoJq_FUpiZocbF5o_MeE_VAI73ey169ZvHYIWmerUAmuxDd7VRmIzlnue7ggkGlTR&file_name=2011_535+%2b+536-13_2011_TT-BYT.pdf",
+      "path": "raw/congbao/12882/2011_535---536-13_2011_TT-BYT.pdf",
+      "sha256": "1b2a7a98de98d53ef16225169e3e5e644edcdda4d19861deead729bb28365caf",
+      "bytes": 233200,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

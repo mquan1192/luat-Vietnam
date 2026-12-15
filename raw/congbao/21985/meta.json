@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21985",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2016-tt-m1nn-21985.htm",
+  "fetched_at": "2026-12-14T09:16:04.288420037Z",
+  "page_sha256": "25d22fa388de2868d152d3c596914b288c78f28ff335d3e9fd73eaa90b3e2ce0",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "18/02/2017",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "36/2016/TT-M1NN",
+    "Trích yếu": "ban hành quy định về ừình tự, thủ tục thanh tra chuyên ngành Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-21982.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2017-01-21",
+  "files": [
+    {
+      "name": "36_2016_TT-M1NN(16520).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTCOIy4y3cUnck4nXDEphDM63zlNK3GAtLbOHD3rTyvXQHzVea9RB8GhWbd3YUDTu&file_name=36_2016_TT-M1NN(16520).pdf",
+      "path": "raw/congbao/21985/36_2016_TT-M1NN-16520-.pdf",
+      "sha256": "4930c6256996de54d6282ab3e75ad4a56b38a97aecf53a0abd6eef9e6c0cc18d",
+      "bytes": 910658,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

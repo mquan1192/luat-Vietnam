@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30810",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2020-tt-btttt-30810.htm",
+  "fetched_at": "2026-12-14T07:10:21.802303994Z",
+  "page_sha256": "02e8835b78ed8dc79768b4b888dfd14f6cebd1cdbf51a47262d62b1d9780750c",
+  "attrs": {
+    "Công báo": "261 + 262",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/02/2020",
+    "Ngày hiệu lực": "09/04/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "04/2020/TT-BTTTT",
+    "Trích yếu": "quy định về lập và quản lý chi phí dự án đầu tư ứng dụng công nghệ thông tin"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/261-262-30808.htm",
+  "cong_bao_title": "Công báo số 261 + 262 ngày 2020-03-06",
+  "files": [
+    {
+      "name": "2020_261 + 262_04-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4zSgywFliK3ktxLC5r94LdLho53KpdIZxJ1xJN4kaerpCOl_eFDkyWd7Z5jvZIM4WKQnGVmY2UiYbMWfafaTNA~~&file_name=2020_261+%2b+262_04-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_261 + 262_04-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4zSgywFliK3ktxLC5r94LadNTwoOeGHpPkvN-Vqq5TBU35soYqpH89bE41-GGmWSKMGEIVzS5vv_serY5KghAw~~&file_name=2020_261+%2b+262_04-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/30810/2020_261---262_04-2020-TT-BTTTT.doc",
+      "sha256": "d48c710398b483847a4ea532353e5a45f746c0ed8c03753cbbc848f4a0a7fd19",
+      "bytes": 2080768,
+      "content_type": "application/msword"
+    }
+  ]
+}

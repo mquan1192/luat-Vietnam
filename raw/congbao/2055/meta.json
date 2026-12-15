@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2055",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-bgtvt-2055.htm",
+  "fetched_at": "2026-12-14T09:50:22.294964311Z",
+  "page_sha256": "70b457a9354c806f98ee169b0cb0262021c06a89863e611fbb9e169d390c8278",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/01/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "01/2013/TT-BGTVT",
+    "Trích yếu": "quy định về đăng ký phương tiện giao thông đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-2051.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2013-02-12",
+  "files": [
+    {
+      "name": "2013_103 + 104-01_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXCcsj_Ph2elKmdH-vZUweD_CZ4nrf0trRmcqSHnKIZ1n0105HW_nW08Wml88xrIf&file_name=2013_103+%2b+104-01_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/2055/2013_103---104-01_2013_TT-BGTVT.pdf",
+      "sha256": "b2c033dcfde715c7bae59c4592b85f5917b7a9edaf4078a817bb3970fbe7ecaa",
+      "bytes": 327906,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

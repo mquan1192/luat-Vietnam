@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "30418",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2019-tt-btttt-30418.htm",
+  "fetched_at": "2026-12-14T07:17:20.832318357Z",
+  "page_sha256": "ae677ce83f9b975e5e18f030e03614fd0f55d43397c3e797376c4fd16b70aaa6",
+  "attrs": {
+    "Công báo": "49 + 50 , 51 + 52",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "18/2019/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về cấu trúc, định dạng dữ liệu gói tin phục vụ kết nối Cổng Dịch vụ công quốc gia với Cổng Dịch vụ công, hệ thống thông tin một cửa điện tử cấp bộ, cấp tỉnh và các cơ sở dữ liệu quốc gia, chuyên ngành”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-30416.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2020-01-18",
+  "files": [
+    {
+      "name": "2020_49 + 50_18-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgoY4Fqjv-IlJFh000tqapKF24JvHv16Uw88ys-kEhnNvD9zHwh0aoJ3rs6WKWbwQskNEtOPI3DckOa939bVf8g~~&file_name=2020_49+%2b+50_18-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_49 + 50_18-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgoY4Fqjv-IlJFh000tqapFWGntBdg3vuScuxGzs-AxBhiz2X26Yoipm7K0gCy9vFEsAI9ONzwxUeWngNE2d63A~~&file_name=2020_49+%2b+50_18-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/30418/2020_49---50_18-2019-TT-BTTTT.doc",
+      "sha256": "d417b96b4a8a1f878cc904b8dc4958a3298b657dc37eaa0a47530da3a94b4115",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_51 + 52_18-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgoY4Fqjv-IlJFh000tqapMcWCtwz9vHriQlj27LmiOnPq99YyHf3qP4o1CJDhhWUNagB29Ttw4BMxKvyndy-1g~~&file_name=2020_51+%2b+52_18-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_51 + 52_18-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgoY4Fqjv-IlJFh000tqapJ0JyjkqLMcATvhgKNAfJRmSmBDnPCmCK7ox38imTSL48ili9CpxrsvNahOLqRc6vg~~&file_name=2020_51+%2b+52_18-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/30418/2020_51---52_18-2019-TT-BTTTT.doc",
+      "sha256": "859b4e82bb22ca438151d5dd57274190a0caeb6ad3481a295c3ca5a2497f4f2d",
+      "bytes": 2555904,
+      "content_type": "application/msword"
+    }
+  ]
+}

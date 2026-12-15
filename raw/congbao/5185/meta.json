@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5185",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-197-2014-tt-bqp-5185.htm",
+  "fetched_at": "2026-12-14T12:33:21.929441749Z",
+  "page_sha256": "a966ab1cae4d024f906aceb0937337aa1dd4191533d62a167f266fcee7f6b5e3",
+  "attrs": {
+    "Công báo": "167 + 168",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "THƯỢNG TƯỚNG ĐỖ BÁ TỴ",
+    "Số, ký hiệu": "197/2014/TT-BQP",
+    "Trích yếu": "quy định việc thực hiện công tác quốc phòng, quân sự ở bộ, ngành và địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-5183.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2015-01-29",
+  "files": [
+    {
+      "name": "2015_167 + 168-197_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4pLuG37a5l9fvZz9uBTth-5v_lzpnq-6HfTVejRWCVDt609kSHPPxDKsk26typup-z8wYDghY8YjBi3gth4bXA~~&file_name=2015_167+%2b+168-197_2014_TT-BQP.pdf",
+      "path": "raw/congbao/5185/2015_167---168-197_2014_TT-BQP.pdf",
+      "sha256": "121fe2465e5ff13bedd1d60e99c6c85a7aa05e0bfe6affbdbb277db59bad5550",
+      "bytes": 305695,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

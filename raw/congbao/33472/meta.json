@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33472",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2020-tt-bgddt-33472.htm",
+  "fetched_at": "2026-12-14T06:44:19.442439580Z",
+  "page_sha256": "d152976f64bde6bad1aec20ddef29ef16cb25433b191640b5f9fa64a27832d84",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "31/03/2021",
+    "Người ký": "NGÔ THỊ MINH",
+    "Số, ký hiệu": "49/2020/TT-BGDĐT",
+    "Trích yếu": "quy định tiêu chuẩn, quy trình biên soạn, chỉnh sửa chương trình giáo dục mầm non; tổ chức và hoạt động của Hội đồng quốc gia thẩm định chương trình giáo dục mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-33471.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2021-03-30",
+  "files": [
+    {
+      "name": "2021_485 + 486_49-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRugOyBDw8fLvbkCzE1YidNUvSJF-gbNmhNMeg-6rnHuln2dJ_kswrwOWeqYPeQmSOsLSoxjcijj5Pa1io8gdEFg~~&file_name=2021_485+%2b+486_49-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_485 + 486_49-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRugOyBDw8fLvbkCzE1YidNX3Y-umfhlNNUgYbgoH5UTFI1ShDMroKUY1baH3QtbTZJuFjXUUj6uX9qBdEIY9B6A~~&file_name=2021_485+%2b+486_49-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33472/2021_485---486_49-2020-TT-BGDĐT.doc",
+      "sha256": "5014020a92a93b7672dd94081d935b32703439541ae16ee5271d1fb25f665f16",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

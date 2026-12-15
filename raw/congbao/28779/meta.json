@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28779",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2019-tt-btc-28779.htm",
+  "fetched_at": "2026-12-14T07:34:21.332036991Z",
+  "page_sha256": "7788ae219c4d30137c1fe2d15abb12b413828b02e54398c2aae42d13950cbfda",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/03/2019",
+    "Ngày hiệu lực": "10/05/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "16/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, sử dụng kinh phí được trích để thực hiện chế độ ưu tiên đối với cán bộ, công chức, viên chức và người lao động của Kiểm toán nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-28773.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2019-04-07",
+  "files": [
+    {
+      "name": "2019_377 + 378_16-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREbs-jNpOH_bxvXzQuFFBqCoGGMLQvLRKdxOG109-UG72mAbmCdQXgG2lHtZM5djM53Ynu_-LvgFFS4omBQwWXQ~~&file_name=2019_377+%2b+378_16-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_377 + 378_16-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREbs-jNpOH_bxvXzQuFFBqBTrJhOZh7ne8LpGwhFDn2ryOR_8tnCuPXDMzzV8IevZ2lhIWu9py76XmASd8CQzWw~~&file_name=2019_377+%2b+378_16-2019-TT-BTC.doc",
+      "path": "raw/congbao/28779/2019_377---378_16-2019-TT-BTC.doc",
+      "sha256": "edd41030bf567c10fdbd65464e251e9b5b636591dac5eb85054308c46922f127",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33569",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2021-tt-btc-33569.htm",
+  "fetched_at": "2026-12-14T06:43:01.278880998Z",
+  "page_sha256": "3752c4cf8c25abe357e5b3ed4def6ba0fa2f0d374c2f3c414887a38859a06a98",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/02/2021",
+    "Ngày hiệu lực": "05/04/2021",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "15/2021/TT-BTC",
+    "Trích yếu": "quy định về chế độ và biểu mẫu báo cáo tình hình thực hiện, thanh toán vốn đầu tư công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-33566.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2021-04-13",
+  "files": [
+    {
+      "name": "2021_529 + 530_15-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwz5vmUlM3nWnfoPDEZFIrhzp7dxiRWsGDBvTA_bylDhYZBsI-uzcAdJskXz10PwI7YLOjdZyIC42wvmRWFVI6g~~&file_name=2021_529+%2b+530_15-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_529 + 530_15-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwz5vmUlM3nWnfoPDEZFIrr4FDovPmPRPDIvzUgu8y-vF5We3xWesqtGT4ulBJgkMMqyWK9BH635KWTSLHTmeiA~~&file_name=2021_529+%2b+530_15-2021-TT-BTC.doc",
+      "path": "raw/congbao/33569/2021_529---530_15-2021-TT-BTC.doc",
+      "sha256": "b622a22e61921e1e0cb3efe7cf7ac5c75d2fac55d5f8ae8ba3bec757b39353b2",
+      "bytes": 3227648,
+      "content_type": "application/msword"
+    }
+  ]
+}

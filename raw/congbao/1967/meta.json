@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1967",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2013-tt-btc-1967.htm",
+  "fetched_at": "2026-12-14T13:13:36.756612636Z",
+  "page_sha256": "9a180d1303d9ee2a6c89b29688da037a7915e373ac1a0e69bd77555aef6849a3",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/06/2013",
+    "Ngày hiệu lực": "22/07/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "79/2013/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc nhóm 17.02 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-5847.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2013-06-27",
+  "files": [
+    {
+      "name": "2013_363 + 364-79_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiWkDJmhOXUqJiL0G7hzSsBq9ot82KHySp2cbU9CotN5HFmMLRDTL4KxBPxJyiV3a&file_name=2013_363+%2b+364-79_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1967/2013_363---364-79_2013_TT-BTC.pdf",
+      "sha256": "ceb9b3b2dbc4fc812506093d42154af27ab8b28fd9a535f7175cfab9637bd01d",
+      "bytes": 382621,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

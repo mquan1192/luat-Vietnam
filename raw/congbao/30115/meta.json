@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30115",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2019-tt-bnnptnt-30115.htm",
+  "fetched_at": "2026-12-14T07:21:31.160225154Z",
+  "page_sha256": "9f3752ac25000aa6ec92cda6ee8d88936b481edcfc8fbf71cd41973e22e451cb",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "17/2019/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục loài cây trồng chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-30113.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2019-12-14",
+  "files": [
+    {
+      "name": "2019_949 + 950_17-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuEzszYOI1PyPCOqFYUZY30kRm6Uq7HQnPS5meLnEcLyWDDONxOLQKd6vr1NaywlutYAY-fNFoQRJM6Xufmr-3w~~&file_name=2019_949+%2b+950_17-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_949 + 950_17-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuEzszYOI1PyPCOqFYUZY3-3u9Ci9uEMcwTrysrfqJeTITKlDBOAyZ-9zZG4SVMuOs-07Z5SntVyCTizaNj3jTA~~&file_name=2019_949+%2b+950_17-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30115/2019_949---950_17-2019-TT-BNNPTNT.doc",
+      "sha256": "35e582ed64bfe33647b56ced97feded97ab05bc2d3e0a9e99fc9871d95a291ac",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

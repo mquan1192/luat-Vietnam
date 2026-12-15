@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20102",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2016-tt-bnnptnt-20102.htm",
+  "fetched_at": "2026-12-14T11:21:18.445959750Z",
+  "page_sha256": "f4d06921f99fdfacc9349ec31e603fc716d5065e3358d6b4f69d29ba65d3a79f",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/06/2016",
+    "Ngày hiệu lực": "19/07/2016",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "14/2016/TT-BNNPTNT",
+    "Trích yếu": "quy định về vùng, cơ sở an toàn dịch bệnh động vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-20097.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2016-07-16",
+  "files": [
+    {
+      "name": "14_2016_TT-BNNPTNT(14601).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRee1ONGnANIsLIT7kbuVoT4ALm5a-mTQxa4_1ehi0gBGh_3hOZ8BbbHDI6roxBSsY&file_name=14_2016_TT-BNNPTNT(14601).pdf",
+      "path": "raw/congbao/20102/14_2016_TT-BNNPTNT-14601-.pdf",
+      "sha256": "78574d0fb67fe225fdf774238187a0450b34e21040b862847e8426d36c322a22",
+      "bytes": 1639294,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

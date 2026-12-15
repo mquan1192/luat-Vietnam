@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15060",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2012-tt-bct-15060.htm",
+  "fetched_at": "2026-12-14T12:40:32.879415567Z",
+  "page_sha256": "23c911a72381af5d407044e7114a3750c5e85745293b0b0f0b831fae06849b05",
+  "attrs": {
+    "Công báo": "617 + 618",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/09/2012",
+    "Ngày hiệu lực": "31/10/2012",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "24/2012/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 21/2010/TT-BCT ngày 17 tháng 5 năm 2010 của Bộ Công Thương thực hiện Quy tắc xuất xứ trong Hiệp định thương mại hàng hóa ASEAN."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/617-618-16843.htm",
+  "cong_bao_title": "Công báo số 617 + 618 ngày 2012-10-01",
+  "files": [
+    {
+      "name": "2012_617 + 618-24_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLS0QedcYIn6wRAz1ovhJUK_1ruaVJqfT90ycDT4VMwKPBDFX07FbxAscztxpaq4Y2r8ZY6vs6PpsUDG7lCdZTg~~&file_name=2012_617+%2b+618-24_2012_TT-BCT.pdf",
+      "path": "raw/congbao/15060/2012_617---618-24_2012_TT-BCT.pdf",
+      "sha256": "674143a2a1680b0fcfbb0a2822d87f79d8b8dbcb18ae0aed4e067586ba630034",
+      "bytes": 210562,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6033",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2010-tt-bct-6033.htm",
+  "fetched_at": "2026-12-14T14:37:39.262362951Z",
+  "page_sha256": "69b4cfb65c36e59f96bfe4e963d314c66ec1049254befa5a28ed0119e0b4d206",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2010",
+    "Ngày hiệu lực": "17/01/2011",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "38/2010/TT-BCT",
+    "Trích yếu": "về việc nhập khẩu theo hạn ngạch thuế quan năm 2011 với thuế suất thuế nhập khẩu 0% đối với hàng hóa có xuất xứ từ Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-6030.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2010-12-20",
+  "files": [
+    {
+      "name": "2010_723 + 724-38_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA6E1bnsahKoI6_KEymc6baB8pTA_56vJxOmmVB5WyftQkvlRrWWrN2MNwfNm-eeK&file_name=2010_723+%2b+724-38_2010_TT-BCT.pdf",
+      "path": "raw/congbao/6033/2010_723---724-38_2010_TT-BCT.pdf",
+      "sha256": "0ab5ed617a9bd2c14cd25420188c03cd5152802c1759d0a3f32ef7b7b2480d43",
+      "bytes": 279482,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

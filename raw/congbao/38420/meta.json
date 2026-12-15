@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38420",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-77-2022-tt-btc-38420.htm",
+  "fetched_at": "2026-12-14T06:00:57.593315236Z",
+  "page_sha256": "5f7cda5b0bcbd244a4158cfd91a7add15824e02cb508541a0706220bb602ce46",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2022",
+    "Ngày hiệu lực": "26/12/2022",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "77/2022/TT-BTC",
+    "Trích yếu": "bãi bỏ Thông tư số 90/2020/ TT-BTC ngày 11 tháng 11 năm 2020 của Bộ trưởng Bộ Tài chính quy định các biểu mẫu sử dụng để xử phạt vi phạm hành chính trong lĩnh vực hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-38418.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2023-01-07",
+  "files": [
+    {
+      "name": "2023_07 + 08_77-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUbAqJItzXlihM_zaoYPVmgndw8w9sH2qkiaHIkpymHeMQ-ZRcaa654a5P_PyKVpczQsSUlnLYgilp9lDifisHQ~~&file_name=2023_07+%2b+08_77-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_07 + 08_77-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUbAqJItzXlihM_zaoYPVmuI4dDihht-tznleHABkfEyo8iYIYWvSEwwwhRk8M8ScJztsI9bhYNoR42F3FMXicw~~&file_name=2023_07+%2b+08_77-2022-TT-BTC.doc",
+      "path": "raw/congbao/38420/2023_07---08_77-2022-TT-BTC.doc",
+      "sha256": "2460f13eb3b7a4491f3e0154af3353627ae11d5844fac9afe3988e6a9dd26842",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

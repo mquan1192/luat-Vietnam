@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34179",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2021-tt-btc-34179.htm",
+  "fetched_at": "2026-12-14T06:36:17.477723188Z",
+  "page_sha256": "d2b242e07279ac45ba98c8d05e88cd2d89f64aa16ce0efceba2b306ce1f1d029",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2021",
+    "Ngày hiệu lực": "15/09/2021",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "65/2021/TT-BTC",
+    "Trích yếu": "quy định về lập dự toán, quản lý, sử dụng và quyết toán kinh phí bảo dưỡng, sửa chữa tài sản công"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-34173.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2021-08-23",
+  "files": [
+    {
+      "name": "2021_723 + 724_65-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2t9iaFL2t9bPKNaCAWQrxyXAyqqN-aDQoslp4zW60QyGfNhBCymdbg8DaBYf4T2PGQbNX7P8qA6Y5SAIY2kS1g~~&file_name=2021_723+%2b+724_65-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_723 + 724_65-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2t9iaFL2t9bPKNaCAWQrxzxtznBRhSoGQ-85Aw5UftYX4XoaNTuBnws-F8bUfuNid7TDMrgYf7K8EkOaYOW1vw~~&file_name=2021_723+%2b+724_65-2021-TT-BTC.doc",
+      "path": "raw/congbao/34179/2021_723---724_65-2021-TT-BTC.doc",
+      "sha256": "6464488ce0b36959614e7081fc537b4f4baf698fdfc1e9cabd72c54754b91840",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

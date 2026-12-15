@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11733",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-ubdt-11733.htm",
+  "fetched_at": "2026-12-14T11:59:52.209332528Z",
+  "page_sha256": "268a74d7728326e38b5dc2792b6f211f1d82929720ec31e3f5d8b19ca05d844c",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "GIÀNG SEO PHỬ",
+    "Số, ký hiệu": "02/2011/TT-UBDT",
+    "Trích yếu": "Quy định về tiếp công dân và giải quyết khiếu nại, tố cáo của Ủy ban Dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-11727.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2011-08-05",
+  "files": [
+    {
+      "name": "2011_437 + 438-02_2011_TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkO3l7-p9yr3OqqXkNtjzCr0rLpGSh54IPqJ21z51-QK23jYGW1r9bSv78Exyj14aM81w-sTzHt-cNfUB6ttCIQ~~&file_name=2011_437+%2b+438-02_2011_TT-UBDT.pdf",
+      "path": "raw/congbao/11733/2011_437---438-02_2011_TT-UBDT.pdf",
+      "sha256": "5b969052a5a19c8b1d685fc5de1da82fa396c569f97a47ac305b8ed81a6b6db0",
+      "bytes": 407659,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

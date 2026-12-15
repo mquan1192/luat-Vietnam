@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11094",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-73-2011-tt-btc-11094.htm",
+  "fetched_at": "2026-12-14T14:08:48.452553881Z",
+  "page_sha256": "f7c4ccf9afe84ccf1ae5b04feda3b62ca5135c93249a598253094cfd783fad95",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/05/2011",
+    "Ngày hiệu lực": "15/07/2011",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "73/2011/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý tài chính Quỹ Hỗ trợ, vận động cộng đồng người Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-11087.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2011-06-18",
+  "files": [
+    {
+      "name": "2011_369 + 370-73_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxHuY9umrlF5KKYXHF9fnqZ-SsWEVuhHsxT1QAIQCkBxJ0nz6AnFu2hTzIt0sSYKU&file_name=2011_369+%2b+370-73_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11094/2011_369---370-73_2011_TT-BTC.pdf",
+      "sha256": "3106c30d9b2d3954a57c75f8c8f1090c2ff9b2f1607afa1d67aff0254baf4d55",
+      "bytes": 326832,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

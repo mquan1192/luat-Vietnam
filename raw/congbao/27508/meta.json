@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27508",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2018-tt-bct-27508.htm",
+  "fetched_at": "2026-12-14T07:51:46.201022001Z",
+  "page_sha256": "db0b60c6abc0b7cb4c8f23737c406a067ee916b36f89d6c021ad260d04dd7a9f",
+  "attrs": {
+    "Công báo": "1015 + 1016",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/10/2018",
+    "Ngày hiệu lực": "26/11/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "34/2018/TT-BCT",
+    "Trích yếu": "quy định về việc nghiệm thu, kiểm tra khối lượng đất đá bóc trong khai thác than bằng phương pháp lộ thiên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1015-1016-27506.htm",
+  "cong_bao_title": "Công báo số 1015 + 1016 ngày 2018-11-01",
+  "files": [
+    {
+      "name": "2018_1015 + 1016_34-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-T3g8qWIJJJYlzqZgyZaQnxyH_0wcPhh-fCqcRsJro4F0wJfBuFl1Fe6t7Rwx0ZvH3yXApNx9cCz_w5XAENraQ~~&file_name=2018_1015+%2b+1016_34-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_1015 + 1016_34-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-T3g8qWIJJJYlzqZgyZaQvmE37bnJa-hH3kio9wNykxsKnVRhSqx7Tp6H9BGaNaoS3NVLjKj-sYqxmmwl1BJIA~~&file_name=2018_1015+%2b+1016_34-2018-TT-BCT.doc",
+      "path": "raw/congbao/27508/2018_1015---1016_34-2018-TT-BCT.doc",
+      "sha256": "832d0814246af41bc62ec88603a9545b9bec166a9f9bd0bdaa196c293c96e6c3",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

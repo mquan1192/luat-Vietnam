@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20001",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2016-tt-btnmt-20001.htm",
+  "fetched_at": "2026-12-14T11:28:32.143744830Z",
+  "page_sha256": "f08d231f9d2317eae0bbd701924f125d811a7018fdd9dc721e3281209e96a71f",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "08/2016/TT-BTNMT",
+    "Trích yếu": "quy định về đánh giá tác động của biến đổi khí hậu và đánh giá khí hậu quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-20000.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2016-07-11",
+  "files": [
+    {
+      "name": "08_2016_TT-BTNMT(14478).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLQ6CGxiOqIHmnx4zeSgMNa1W9lBIK9sLvX9yr_oRHpEFsiAbjIEuS0vTCBsJsnpV&file_name=08_2016_TT-BTNMT(14478).pdf",
+      "path": "raw/congbao/20001/08_2016_TT-BTNMT-14478-.pdf",
+      "sha256": "8cbb0d644e9cb1d77211025abd15c46d418326e1c13f8565e0a1aee1829a6ae2",
+      "bytes": 303634,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

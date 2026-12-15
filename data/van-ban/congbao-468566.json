@@ -1086,5 +1086,17 @@
         "| 5 | Lịch sử giao dịch của sản phẩm bất động sản theo mã định danh sản phẩm bất động sản | - Mã định danh sản phẩm bất động sản; - Thông tin về sản phẩm bất động sản (địa chỉ, vị trí, pháp lý, diện tích, tầng cao,…); - Lịch sử giao dịch bất động sản (giá bán, cho thuê, thuê mua cụ thể theo mốc thời gian giao dịch). |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2024/NĐ-CP",
+      "id": "congbao-42447"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

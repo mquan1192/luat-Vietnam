@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28207",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-122-2018-tt-btc-28207.htm",
+  "fetched_at": "2026-12-14T07:42:53.609868550Z",
+  "page_sha256": "6d3080024196ffbc31beea95760d52104af6cc5a88961d11390e5004032a0611",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2018",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "122/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý, sử dụng số tiền thu được từ hoạt động bán đấu giá thuốc lá ngoại nhập lậu bị tịch thu đảm bảo chất lượng để xuất khẩu ra nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-28206.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2019-01-30",
+  "files": [
+    {
+      "name": "2019_111 + 112_122-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHs9DUUZrpRuXOKJM5eKPc1nitMfiISrZbPb7PtE260ZMwgKFUzQbqTJzRMC1sDQC88b5dDB995QkDw8zjfePkA~~&file_name=2019_111+%2b+112_122-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_111 + 112_122-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHs9DUUZrpRuXOKJM5eKPcxfvuU_QqQnmtB3i7Ajn0FS4grVeKddDAAcqBcSYSO9-Y2gQspJBN5THPkeaBNNDMg~~&file_name=2019_111+%2b+112_122-2018-TT-BTC.doc",
+      "path": "raw/congbao/28207/2019_111---112_122-2018-TT-BTC.doc",
+      "sha256": "d5bbb2b5b66d4988a2a446fe511edf3077885ba61841103fe7de232fa22e431f",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

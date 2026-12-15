@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36544",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-125-2021-tt-bca-36544.htm",
+  "fetched_at": "2026-12-14T06:23:21.273359656Z",
+  "page_sha256": "c3afe4fe44665eddd5e4c0874f858784303115e7a5529f5f7b08a8e444230e20",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "01/03/2022",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "125/2021/TT-BCA",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, bảo quản, sử dụng và tiêu hủy pháo hoa, pháo hoa nổ; Danh mục pháo hoa, pháo hoa nổ; Danh mục chi tiết mã số HS pháo hoa, pháo hoa nổ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-36543.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2022-01-22",
+  "files": [
+    {
+      "name": "2022_123 + 124_125-2021-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtstBwz1E_nmR7bI2uxVqiVn-Ft23Dim7umLwXV9hHCDIGObxvKmWOyOGBsFKdIMLATTiQrgztYhhMnSXlfb65Q~~&file_name=2022_123+%2b+124_125-2021-TT-BCA.pdf"
+    },
+    {
+      "name": "2022_123 + 124_125-2021-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtstBwz1E_nmR7bI2uxVqiZae60hcUh2eCnAdryqFlEzHm5GXrRxIkW5AOc-CRM-xO9lwiTZ3S9TZzF7LymDgeQ~~&file_name=2022_123+%2b+124_125-2021-TT-BCA.doc",
+      "path": "raw/congbao/36544/2022_123---124_125-2021-TT-BCA.doc",
+      "sha256": "44a0a6f1947662090c05e51f605a5b0631982519c16c54342bdb34525dfea214",
+      "bytes": 1228800,
+      "content_type": "application/msword"
+    }
+  ]
+}

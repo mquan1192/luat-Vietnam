@@ -7,6 +7,8 @@ ngay_ban_hanh: 2012-08-07
 ngay_hieu_luc: 2012-08-07
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-16629.htm
 fetched_at: 2026-12-13T06:07:14.560709195+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 02/VBHN-VPQH: hợp nhất Luật tổ chức Quốc hội.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:07:14.560709195+00:00
 | Ngày hiệu lực | 07/08/2012 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật tổ chức Quốc hội. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8670",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2011-tt-btc-8670.htm",
+  "fetched_at": "2026-12-14T09:28:38.545544363Z",
+  "page_sha256": "0bb6376f347002be0e92b72895c4170babb34db6315e3f73eab598bee05986db",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/03/2011",
+    "Ngày hiệu lực": "01/05/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "32/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn về khởi tạo, phát hành và sử dụng hóa đơn điện tử bán hàng hóa, cung ứng dịch vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-8661.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2011-03-29",
+  "files": [
+    {
+      "name": "2011_161 + 162-32_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcyTaKxAeYuTMaHtZe9SENE8G5ZwtTz3lfqV4lVr35OJ_iEbEeuhMLxO0-9qzSXTq&file_name=2011_161+%2b+162-32_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8670/2011_161---162-32_2011_TT-BTC.pdf",
+      "sha256": "a2c2ac63004b5f1422b12056ebf3259de370458fe951357e79959fe4f8dd1064",
+      "bytes": 376297,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

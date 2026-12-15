@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20766",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-113-2016-tt-bqp-20766.htm",
+  "fetched_at": "2026-12-14T09:40:12.550424450Z",
+  "page_sha256": "3b8c3a2b829f41eaec8aa03a76159315652abd85d98ce45430e8fde66c1439d4",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/08/2016",
+    "Ngày hiệu lực": "08/10/2016",
+    "Người ký": "TRUNG TƯỚNG PHAN VĂN GIANG",
+    "Số, ký hiệu": "113/2016/TT-BQP",
+    "Trích yếu": "quy định chế độ nghỉ của quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-20761.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2016-09-09",
+  "files": [
+    {
+      "name": "113_2016_TT-BQP(15267).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRatgrleQDHZl1RQRBVpw8BVfVtjSMKNuU0ymzZmuCjxwyCeKHLJLYXsPu8T4klJki&file_name=113_2016_TT-BQP(15267).pdf",
+      "path": "raw/congbao/20766/113_2016_TT-BQP-15267-.pdf",
+      "sha256": "4c9ae35822d5db986f23cfb03e448174244ebaf18b00d2751f8a9f525d9508d2",
+      "bytes": 2217530,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

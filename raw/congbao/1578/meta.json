@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1578",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-54-2011-tt-bnnptnt-1578.htm",
+  "fetched_at": "2026-12-14T13:33:54.818773343Z",
+  "page_sha256": "904d08b45cd9936d8f54a0dee20fc4c9b2156e82dda52cb02ec2db425a665b8d",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/08/2011",
+    "Ngày hiệu lực": "17/09/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "54/2011/TT-BNNPTNT",
+    "Trích yếu": "yêu cầu năng lực phòng thử nghiệm về chất lượng, an toàn thực phẩm Nông lâm thủy sản và muối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-11960.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2011-08-16",
+  "files": [
+    {
+      "name": "2011_455 + 456-54_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxV8BUICVAwlgx8MzQg8hfOKFaLfnSbkL1CUZJSURRIYw6EuWJ88XXb8bdT7iBbOpkQ8xp0xMT4fTxi9BFGcCPg~~&file_name=2011_455+%2b+456-54_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1578/2011_455---456-54_2011_TT-BNNPTNT.pdf",
+      "sha256": "1a047dc5dc2fa10f65fc15b5954270dd122675890b51ac7d48228e1c0194e563",
+      "bytes": 353314,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

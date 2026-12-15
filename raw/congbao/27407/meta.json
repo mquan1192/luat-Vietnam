@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27407",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2018-tt-bgddt-27407.htm",
+  "fetched_at": "2026-12-14T07:58:01.410879057Z",
+  "page_sha256": "a9087e67be221363f1c146619250a32af2401a5c3229b755670cf4633e8e8adf",
+  "attrs": {
+    "Công báo": "975 + 976",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/08/2018",
+    "Ngày hiệu lực": "18/09/2018",
+    "Người ký": "PHẠM MẠNH HÙNG",
+    "Số, ký hiệu": "16/2018/TT-BGDĐT",
+    "Trích yếu": "quy định về tài trợ cho các cơ sở giáo dục thuộc hệ thống giáo dục quốc dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/975-976-27405.htm",
+  "cong_bao_title": "Công báo số 975 + 976 ngày 2018-10-15",
+  "files": [
+    {
+      "name": "2018_975 + 976_16-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReeuhlGq6FYJKMP-uEzLxKGaT8AEWh1OoUpJlVYUsoRaDrGMPgWay9I_39CW3bCpzYcktERKQyklt0rWD_VQwFg~~&file_name=2018_975+%2b+976_16-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_975 + 976_16-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReeuhlGq6FYJKMP-uEzLxKKQMzmIgE5iwr1h_VzPbnun6JeRXMHkKHXsn2M52IBGvZ_gQVOuXPtpbzlaZnFmlZg~~&file_name=2018_975+%2b+976_16-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27407/2018_975---976_16-2018-TT-BGDĐT.doc",
+      "sha256": "86a1d607c8148ee3d3cbf8fb568bd121d252376d9b333146a5e6a74b7f05d2eb",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

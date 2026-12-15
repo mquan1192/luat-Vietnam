@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15564",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2012-tt-bct-15564.htm",
+  "fetched_at": "2026-12-14T09:18:26.098661260Z",
+  "page_sha256": "139c395192e756f054abb54fb3ad6912d40251fd2794428888c500ef8f6a4937",
+  "attrs": {
+    "Công báo": "329 + 330",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/04/2012",
+    "Ngày hiệu lực": "19/05/2012",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "07/2012/TT-BCT",
+    "Trích yếu": "quy định dán nhãn năng lượng cho các phương tiện và thiết bị sử dụng năng lượng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/329-330-15562.htm",
+  "cong_bao_title": "Công báo số 329 + 330 ngày 2012-04-18",
+  "files": [
+    {
+      "name": "2012_329 + 330-07_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0p_HodRgSSkmcsJGGBi4xjYfRYl-KMxOPB8V0GNG-uBvKTGpE2OMzXNAMqIVc16H6WyQ7wQkOprIbxStCLyYvw~~&file_name=2012_329+%2b+330-07_2012_TT-BCT.pdf",
+      "path": "raw/congbao/15564/2012_329---330-07_2012_TT-BCT.pdf",
+      "sha256": "13bf1ce0918967488a24e00448af68860e3220cc1f2a0ce28b7e8ff46393da0b",
+      "bytes": 1697668,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3399",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2013-tt-btttt-3399.htm",
+  "fetched_at": "2026-12-14T12:05:04.319135701Z",
+  "page_sha256": "5202e4324d9517d4895f204d41e6e6e9765e8d2cda6683f7b04b4b1596eaf374",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/03/2013",
+    "Ngày hiệu lực": "20/04/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "05/2013/TT-BTTTT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong ngành Thông tin và Truyền Thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-3388.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2013-03-21",
+  "files": [
+    {
+      "name": "2013_165 + 166-05_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-bdNhCrnHnvHfu7lKKfCfpRXpCUPwLHlRX1smvnYlHXoECVxwpL3i1criMhVace3UbdsE-aN1C4hd_838aZ7Kw~~&file_name=2013_165+%2b+166-05_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/3399/2013_165---166-05_2013_TT-BTTTT.pdf",
+      "sha256": "93890d6e889804b516a4b1f594a27ac2099f548e39c901848266df0ec28cdf8a",
+      "bytes": 506945,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

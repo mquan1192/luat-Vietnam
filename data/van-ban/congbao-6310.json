@@ -2168,5 +2168,51 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "114/2006/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2005/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "69/2011/NĐ-CP",
+      "id": "congbao-9562"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2011/NĐ-CP",
+      "id": "congbao-4003"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "93/2011/NĐ-CP",
+      "id": "congbao-1179"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/2011/NĐ-CP",
+      "id": "congbao-9563"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "117/2020/NĐ-CP",
+      "id": "congbao-32160"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "117/2020/NĐ-CP",
+      "id": "congbao-32160"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

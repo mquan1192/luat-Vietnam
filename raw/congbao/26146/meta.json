@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26146",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2018-tt-bca-26146.htm",
+  "fetched_at": "2026-12-14T08:08:48.078568757Z",
+  "page_sha256": "9fc6f817554cfb9424665f1b5b4cc9805c88e74168a39c9918291aa9f8b1bac8",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/03/2018",
+    "Ngày hiệu lực": "25/04/2018",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "08/2018/TT-BCA",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 83/2017/NĐ-CP ngày 18/7/2017 quy định về công tác cứu nạn, cứu hộ của lực lượng phòng cháy và chữa cháy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-26144.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2018-03-24",
+  "files": [
+    {
+      "name": "2018_473 + 474_08-2018-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZSDjA01lsHGdu6zN_Rh4pbDaw_tOWzelvCcsuVQ_JelmjIHu8VmBCY0txIozy3eqIHQg9SpGluQop_Sd8hjEWw~~&file_name=2018_473+%2b+474_08-2018-TT-BCA.pdf"
+    },
+    {
+      "name": "2018_473 + 474_08-2018-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZSDjA01lsHGdu6zN_Rh4peq_62-dV4-zeTyypE6tSId-3dw4KDOfFIwg8XCcIbBAnWe-54t9tVvK2sWr8iVg6g~~&file_name=2018_473+%2b+474_08-2018-TT-BCA.doc",
+      "path": "raw/congbao/26146/2018_473---474_08-2018-TT-BCA.doc",
+      "sha256": "baf6e5ede71c7bd54c6699d8112cbcfebd73eec88e4e105aa601e9f2bc51d75c",
+      "bytes": 16613376,
+      "content_type": "application/msword"
+    }
+  ]
+}

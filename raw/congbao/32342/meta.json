@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32342",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2020-tt-btttt-32342.htm",
+  "fetched_at": "2026-12-14T06:57:48.329289879Z",
+  "page_sha256": "d3f69577c7993f27a6435e68ac99e4ca57e49803c388669f472e98335a128cb1",
+  "attrs": {
+    "Công báo": "1041 + 1042",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/10/2020",
+    "Ngày hiệu lực": "12/12/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "30/2020/TT-BTTTT",
+    "Trích yếu": "hướng dẫn bổ nhiệm và xếp lương đối với chức danh nghề nghiệp viên chức âm thanh viên, phát thanh viên, kỹ thuật dựng phim, quay phim thuộc chuyên ngành Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1041-1042-32341.htm",
+  "cong_bao_title": "Công báo số 1041 + 1042 ngày 2020-11-09",
+  "files": [
+    {
+      "name": "2020_1041 + 1042_30-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiHZHHACyQOeheKQazT8V61BCWxBmux132HXMwLJTupSsVnIMB-QIFNmYs4Ntux4n-OsDcv6GyLckbEGaCk30Kw~~&file_name=2020_1041+%2b+1042_30-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_1041 + 1042_30-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiHZHHACyQOeheKQazT8V6xIxxiwlWgS553pWvGCl8QObz3cxhoGT1Q0xzhGJ-n94lBqinCL5BockiJ0v42w5SQ~~&file_name=2020_1041+%2b+1042_30-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32342/2020_1041---1042_30-2020-TT-BTTTT.doc",
+      "sha256": "2284858e31b03e00f49aea02ccdde06ff4f69c9de5e7eeb0e8bf6087b7e4d163",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ ngay_ban_hanh: 2018-12-10
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-52-vbhn-vpqh-28604.htm
 fetched_at: 2026-12-13T06:01:18.385597545+00:00
+linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 52/VBHN-VPQH: hợp nhất Luật Lao động.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:01:18.385597545+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Lao động. |
+| Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

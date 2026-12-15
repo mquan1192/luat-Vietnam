@@ -711,5 +711,22 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2013/NĐ-CP",
+      "id": "congbao-4903"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2010/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2017/NĐ-CP",
+      "id": "congbao-24442"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

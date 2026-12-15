@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "548",
+  "url": "https://congbao.chinhphu.vn/van-ban/cong-van-so-18029-btc-cst-548.htm",
+  "fetched_at": "2026-12-14T13:53:01.462090173Z",
+  "page_sha256": "e160b2a96abe744c87fa8953fb62dea35126b589274cfb10f683a85629a34a5c",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Công văn",
+    "Ngày ban hành": "27/12/2012",
+    "Ngày hiệu lực": "27/12/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "18029/BTC-CST",
+    "Trích yếu": "về việc thực hiện Thỏa thuận ưu đãi thuế Việt - Lào năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-531.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2013-01-12",
+  "files": [
+    {
+      "name": "2013_15 + 16-18029_BTC-CST.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRViCKfMWE8svSWTcYt6aHWM5szmUb7Z7tK8N175DNw2dP_RsM2isr7OemCVLyJsVb&file_name=2013_15+%2b+16-18029_BTC-CST.pdf",
+      "path": "raw/congbao/548/2013_15---16-18029_BTC-CST.pdf",
+      "sha256": "44a22f375708e02e446fc8673befb9c179ed3e6a424f6b4f40a15c446b7a2ad3",
+      "bytes": 252285,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

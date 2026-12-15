@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2526",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2012-tt-btttt-2526.htm",
+  "fetched_at": "2026-12-14T13:10:26.601407351Z",
+  "page_sha256": "13b91337c74b509238f93aaee4edf8e419d06a3202b524d9e8dbd618e2f64ed8",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/05/2012",
+    "Ngày hiệu lực": "15/07/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "05/2012/TT-BTTTT",
+    "Trích yếu": "phân loại các dịch vụ viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-15989.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2012-06-01",
+  "files": [
+    {
+      "name": "2012_381 + 382-05_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPmLfmNvQb72xPPsvI8TC6GgWjvYZFvm61a3zrGmIYJNRHE_rORDIth36gq53L5LDQEOQg6VzwjztLmNxJCA9xA~~&file_name=2012_381+%2b+382-05_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/2526/2012_381---382-05_2012_TT-BTTTT.pdf",
+      "sha256": "6a1c50e621ce4249cff280b99c2b2942a0db4c7f7397c1c8eede1ae4343cd426",
+      "bytes": 232805,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "131",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-139-2011-tt-btc-131.htm",
+  "fetched_at": "2026-12-14T13:13:01.496692817Z",
+  "page_sha256": "ad00d586b483444b55dd30caeaa7e90446619a2cb0b92ede0416b7babfcefb23",
+  "attrs": {
+    "Công báo": "541+ 542",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/10/2011",
+    "Ngày hiệu lực": "01/12/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "139/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 12/2010/TT-BTC ngày 20/01/2010 của Bộ Tài chính hướng dẫn việc xử lý tang vật vi phạm hành chính là hàng hóa, vật phẩm dễ bị hư hỏng và quản lý số tiền thu được từ xử lý tang vật, phương tiện tịch thu sung quỹ nhà nước do vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/541-542-12891.htm",
+  "cong_bao_title": "Công báo số 541+ 542 ngày 2011-10-29",
+  "files": [
+    {
+      "name": "2011_541+ 542-139_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH7JR64HdrMVgYmDb312Je9Ppx5hu1vxU7JX3zePoUPUxGBu2J8KdxvGfDUJcIsjW&file_name=2011_541%2b+542-139_2011_TT-BTC.pdf",
+      "path": "raw/congbao/131/2011_541--542-139_2011_TT-BTC.pdf",
+      "sha256": "9b16c49294415428a52dfdc84a91b71dfa48a8ef1118c19bc70d19c7c5eab318",
+      "bytes": 231839,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

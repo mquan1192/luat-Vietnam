@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23885",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2017-tt-bgtvt-23885.htm",
+  "fetched_at": "2026-12-14T08:59:40.584762991Z",
+  "page_sha256": "b1d364e6ca7552fb56a7ef480eb4460131a17336e8696b2e731d7592e2d72b72",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2017",
+    "Ngày hiệu lực": "15/07/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "16/2017/TT-BGTVT",
+    "Trích yếu": "hướng dẫn tuyến đường vận chuyển quá cảnh hàng hóa qua lãnh thổ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-23882.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2017-06-04",
+  "files": [
+    {
+      "name": "2017_417 + 418_16-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8qOu2L6d2d8pc1POY0fR_8TQuSFfWXt7JkfWDKoot5EfLUx4WZVmQdqXhL4CAAYkiGeMVvcl3NKbmlFUKBSctQ~~&file_name=2017_417+%2b+418_16-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_417 + 418_16-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8qOu2L6d2d8pc1POY0fR_yFZcJPpF4WrUnt7f8XtCd3dgyocG21lwmDuIWIbb3juvbl6lnv8-UECy7FlL_-3JA~~&file_name=2017_417+%2b+418_16-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/23885/2017_417---418_16-2017-TT-BGTVT.doc",
+      "sha256": "44264741bc9f4820a36f828eb9168852ea1b41eca56f3f7cef9263e650a91acc",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

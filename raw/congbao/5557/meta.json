@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5557",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-btp-5557.htm",
+  "fetched_at": "2026-12-14T11:57:11.700988637Z",
+  "page_sha256": "58277e75313a8a1ba21ce0b697060e1878c2281e1cb2647521516a059fd0044b",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/02/2011",
+    "Ngày hiệu lực": "20/04/2011",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "05/2011/TT-BTP",
+    "Trích yếu": "hướng dẫn một số vấn đề về đăng ký, cung cấp thông tin về giao dịch bảo đảm, hợp đồng, thông báo việc kê biên tài sản thi hành án theo phương thức trực tiếp, bưu điện, fax, thư điện tử tại Trung tâm Đăng ký giao dịch, tài sản của Cục Đăng ký quốc gia giao dịch bảo đảm thuộc Bộ Tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-8907.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2011-04-05",
+  "files": [
+    {
+      "name": "2011_171 + 172-05_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpFhVpeYPnfJBh6pHNnBu8TFMip1IEaEaSZNaeaXpRbkGwo4kzQgG-17B6V9TGfUx&file_name=2011_171+%2b+172-05_2011_TT-BTP.pdf",
+      "path": "raw/congbao/5557/2011_171---172-05_2011_TT-BTP.pdf",
+      "sha256": "1e0d2f6a5f82d9493384f41250b4119f5b84750ab626c4dda8d2641995627985",
+      "bytes": 2093400,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

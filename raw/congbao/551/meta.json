@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "551",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2010-tt-bgddt-551.htm",
+  "fetched_at": "2026-12-14T13:55:59.048030676Z",
+  "page_sha256": "533f4580bb422b9bc51dbd87c4a771fa90faea84f43fe9dab19fcc95744cf422",
+  "attrs": {
+    "Công báo": "396 + 397",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2010",
+    "Ngày hiệu lực": "12/08/2010",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "16/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về Chương trình khung trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/396-397-549.htm",
+  "cong_bao_title": "Công báo số 396 + 397 ngày 2010-07-15",
+  "files": [
+    {
+      "name": "2010_396 + 397-16_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3feiyQFqWgBH1B3WdTQSTPtmo_wEgAD6Vffi5BXU_Nwqk6nBP1xbcaVcY9xzT-oA&file_name=2010_396+%2b+397-16_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/551/2010_396---397-16_2010_TT-BGDĐT.pdf",
+      "sha256": "b6eff4ae71a1b55bd63e774b6a0bf2674108dda3bd1c7d0bb7d632061e297eee",
+      "bytes": 320439,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

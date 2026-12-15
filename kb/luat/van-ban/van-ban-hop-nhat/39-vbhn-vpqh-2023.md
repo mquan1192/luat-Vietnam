@@ -7,6 +7,8 @@ ngay_ban_hanh: 2023-12-27
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-39-vbhn-vpqh-41385.htm
 fetched_at: 2026-12-13T05:53:01.015768531+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 39/VBHN-VPQH: hợp nhất Luật Công nghệ thông tin.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:53:01.015768531+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Công nghệ thông tin. |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

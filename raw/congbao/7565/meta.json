@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7565",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-109-2013-tt-btc-7565.htm",
+  "fetched_at": "2026-12-14T13:21:10.269881698Z",
+  "page_sha256": "3dfe710a7e46e32948c2b05da8243d9e4a52984d27cb9c140a1e9663e710c7a5",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/08/2013",
+    "Ngày hiệu lực": "13/08/2013",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "109/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn hỗ trợ lãi suất tiền vay ngân hàng để mua tạm trữ thóc, gạo vụ Hè Thu năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-7552.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2013-08-31",
+  "files": [
+    {
+      "name": "2013_515 + 516-109_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ6vAtgZO6Z-6eaSYhBMdv3X4bfzgREnB4Sx1Th7M4DsoN5_OWInRQuxZUPfxWwii&file_name=2013_515+%2b+516-109_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7565/2013_515---516-109_2013_TT-BTC.pdf",
+      "sha256": "58c1b4f1daa78dd81fcb8000ec42b73e984f5d2cb1c7b84697a99a2ae9c5078f",
+      "bytes": 390815,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

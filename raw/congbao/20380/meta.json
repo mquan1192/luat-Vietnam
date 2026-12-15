@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20380",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2016-tt-bca-20380.htm",
+  "fetched_at": "2026-12-14T09:42:07.708594628Z",
+  "page_sha256": "f8054f677ad3d4b3c48377e9c0245d1efdee2fd8ac296adb386cf4af9598f9c7",
+  "attrs": {
+    "Công báo": "797 + 798",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2016",
+    "Ngày hiệu lực": "25/08/2016",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "31/2016/TT-BCA",
+    "Trích yếu": "quy định công tác của Cảnh sát quản giáo ở cơ sở giáo dục bắt buộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-20375.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2016-08-01",
+  "files": [
+    {
+      "name": "31_2016_TT-BCA(14947).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuJYr_VTrYibU5BGNUflKpKdq7MmLbIk7M907b7bEDVDU9FBcrS5R_aBZxHF-Y9DE&file_name=31_2016_TT-BCA(14947).pdf",
+      "path": "raw/congbao/20380/31_2016_TT-BCA-14947-.pdf",
+      "sha256": "4ebafd506e78c7b8a257b7232b783fdcf49d2f3845a4b5746c937ee4be3b1e00",
+      "bytes": 355296,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

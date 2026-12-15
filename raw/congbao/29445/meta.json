@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29445",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-129-2019-tt-bqp-29445.htm",
+  "fetched_at": "2026-12-14T07:27:29.287353302Z",
+  "page_sha256": "fd5bafec82774e86339c8930e4f06443d7c975aed1bdde9087074a39cc0d96e7",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2019",
+    "Ngày hiệu lực": "30/09/2019",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "129/2019/TT-BQP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật về quân sự, quốc phòng do Bộ trưởng Bộ Quốc phòng ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-29444.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2019-08-28",
+  "files": [
+    {
+      "name": "2019_651 + 652_129-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReLO4P7BQn_WXPQxFr_2X43gBq3lxrOUWgUfe0Na3niGFtLBK4oBx4dZeUBtLrS-hKRJuCEKD0wyJfJLXlye76A~~&file_name=2019_651+%2b+652_129-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_651 + 652_129-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReLO4P7BQn_WXPQxFr_2X48z06bLTZtvSS18Ml2k14N4LGKlKY1D_eaDpAOUFWNYx5Q7SQYqGPCHJNW1IjzICVg~~&file_name=2019_651+%2b+652_129-2019-TT-BQP.doc",
+      "path": "raw/congbao/29445/2019_651---652_129-2019-TT-BQP.doc",
+      "sha256": "7a00126c115256e53897ad837a58cb8dd2cbbafa95859539f35afcaf3d20bd41",
+      "bytes": 6586368,
+      "content_type": "application/msword"
+    }
+  ]
+}

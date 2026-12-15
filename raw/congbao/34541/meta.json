@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34541",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2021-tt-bgtvt-34541.htm",
+  "fetched_at": "2026-12-14T06:32:45.419269911Z",
+  "page_sha256": "8941a30ba6c88a6d179eebe99957ef2173fa29df175bd71df9f3ae4a459b5e3b",
+  "attrs": {
+    "Công báo": "847 + 848",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/09/2021",
+    "Ngày hiệu lực": "10/11/2021",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "20/2021/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chế phối hợp giữa doanh nghiệp được giao quản lý tài sản kết cấu hạ tầng hàng không với cơ quan thực hiện chức năng quản lý nhà nước chuyên ngành hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-34538.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2021-10-10",
+  "files": [
+    {
+      "name": "2021_847 + 848_20-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_phLptu59EOnHlNi9fsw-_YyLB8USzEU_k6Jx_TMmAB7MBuZ86f1nEVNB6TprBZGOz7sfvb3fcXe8sC5lB1Lwg~~&file_name=2021_847+%2b+848_20-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_847 + 848_20-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_phLptu59EOnHlNi9fsw-1iLIjJRqg28iIc_1V3tbzvbwhQ0zHCeu1Zb82Budhw2QW70uwtPR09Es9ovmW6VGg~~&file_name=2021_847+%2b+848_20-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34541/2021_847---848_20-2021-TT-BGTVT.doc",
+      "sha256": "66169be3d7bbfc0ab532a6d2f4c8ff87a483643b236f43dcb574d254b2f89816",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

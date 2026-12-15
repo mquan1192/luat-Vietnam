@@ -362,5 +362,17 @@
         "(7) Nơi xảy ra vụ việc."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "59/2024/QH15",
+      "id": "congbao-43598"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

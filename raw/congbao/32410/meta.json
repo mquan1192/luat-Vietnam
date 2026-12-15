@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32410",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2020-tt-btttt-32410.htm",
+  "fetched_at": "2026-12-14T06:57:13.470913450Z",
+  "page_sha256": "eb0a2e762c5658c438566dedfc5c234c57effe3d559f4b371040f58f06304631",
+  "attrs": {
+    "Công báo": "1073 + 1074",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/11/2020",
+    "Ngày hiệu lực": "15/12/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "32/2020/TT-BTTTT",
+    "Trích yếu": "quy định Danh mục dịch vụ viễn thông bắt buộc quản lý chất lượng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1073-1074-32409.htm",
+  "cong_bao_title": "Công báo số 1073 + 1074 ngày 2020-11-14",
+  "files": [
+    {
+      "name": "2020_1073 + 1074_32-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK5oBKBdvX8hVzze-guyx7p5YM6luKMIT8WnFTc2DvPXDwQfLI-fzPlxq2USS2y8Z7FiPUtcvPP8HqPI_1R3kUg~~&file_name=2020_1073+%2b+1074_32-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_1073 + 1074_32-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK5oBKBdvX8hVzze-guyx7jc8nJVpxymtZxVPejOdOWdouUJjhgq2dZs0HZYzPJavnlkEhPLrSOekN3dUs9wkNw~~&file_name=2020_1073+%2b+1074_32-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32410/2020_1073---1074_32-2020-TT-BTTTT.doc",
+      "sha256": "47c4ce3ea6a36fabe1c168f25c6e436c287dbe28883ccf81c95efdc061c0da27",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

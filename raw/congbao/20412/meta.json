@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20412",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-39-vbhn-nh-20412.htm",
+  "fetched_at": "2026-12-14T09:44:31.205766675Z",
+  "page_sha256": "4c811a49e8dca63823e6a06a13450e13fb6a7fe760321fa0de64a5a59f2f73c5",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "39/VBHN-NH",
+    "Trích yếu": "hợp nhất Thông tư hướng dẫn thi hành Nghị định số 10/2010/NĐ-CP ngày 12/02/2010 của Chính phủ về hoạt động thông tin tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-20407.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2016-08-02",
+  "files": [
+    {
+      "name": "39_VBHN-NH(14975).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6XRY1BS1nL7ulMIN2f2DQjnemzfrWU9lqU1lvSpCSEvvQu4yQ37GlJmcPCUotVy&file_name=39_VBHN-NH(14975).pdf",
+      "path": "raw/congbao/20412/39_VBHN-NH-14975-.pdf",
+      "sha256": "d15760e2ee4a7661c38e76ec2f75bb3f7c1c9408e81b95097fb008ea77e588ac",
+      "bytes": 754582,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27501",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2018-tt-btttt-27501.htm",
+  "fetched_at": "2026-12-14T07:51:07.348145039Z",
+  "page_sha256": "693e05f0116d932c5f44153b466073382b6992854be4af2df15e9ec9c6fdc653",
+  "attrs": {
+    "Công báo": "1011 + 1012",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2018",
+    "Ngày hiệu lực": "01/12/2018",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "12/2018/TT-BTTTT",
+    "Trích yếu": "quy định mức giá cước tối đa dịch vụ bưu chính phổ cập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1011-1012-27497.htm",
+  "cong_bao_title": "Công báo số 1011 + 1012 ngày 2018-10-30",
+  "files": [
+    {
+      "name": "2018_1011 + 1012_12-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh5NLFSKCPrT5YrGx1FsDLG7gNJrGhtsd5UTaRv2lq-dxo98PTLG1I0G26qaGTQjq_2eFweJT0wU6n7SlK7iCRA~~&file_name=2018_1011+%2b+1012_12-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_1011 + 1012_12-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh5NLFSKCPrT5YrGx1FsDLCH_cRsdJXlElgW4oZSzMS-oiG3T-ZkVKgKBI_oYY50hkaIM6yR_GwpHsYeUToFigQ~~&file_name=2018_1011+%2b+1012_12-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/27501/2018_1011---1012_12-2018-TT-BTTTT.doc",
+      "sha256": "d2473726eb7838454ea83a81a1a2166692eb24e03acba2ff665620a4a657f6c7",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

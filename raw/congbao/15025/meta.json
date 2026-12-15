@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15025",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2014-tt-ttcp-15025.htm",
+  "fetched_at": "2026-12-14T12:40:10.759131390Z",
+  "page_sha256": "94e57a7ae9f23e863c7cbec04464d37d649149eab8b4ee8b3ceb218f12dda33c",
+  "attrs": {
+    "Công báo": "1053+1054",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "09/2014/TT-TTCP",
+    "Trích yếu": "quy định tiêu chuẩn chức danh Phó Chánh Thanh tra Bộ, cơ quan ngang Bộ, Phó Chánh Thanh tra tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10531054-15024.htm",
+  "cong_bao_title": "Công báo số 1053+1054 ngày 2014-12-14",
+  "files": [
+    {
+      "name": "2014_1053+1054-09_2014_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo1XxAxVQj6iGmHRQUkRo1ibYJaj5tDh1X4chByoNVzdeEQJuIup-eUAoVnk3gFHsHluZttd7LRSqzOx5-ye0Gw~~&file_name=2014_1053%2b1054-09_2014_TT-TTCP.pdf",
+      "path": "raw/congbao/15025/2014_1053-1054-09_2014_TT-TTCP.pdf",
+      "sha256": "09cfa141a5501a677d7a79e27c60d9d02752b1ab2d4e2aba047fd77b88823a4b",
+      "bytes": 297339,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

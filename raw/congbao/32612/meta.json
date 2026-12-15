@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32612",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2020-tt-bct-32612.htm",
+  "fetched_at": "2026-12-14T06:54:17.627481033Z",
+  "page_sha256": "b5c7867c2afab354ce8f5b62cc8409176ad00dceb84fbd5255aba6e755417770",
+  "attrs": {
+    "Công báo": "1167 + 1168",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2020",
+    "Ngày hiệu lực": "01/06/2021",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "39/2020/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1167-1168-32611.htm",
+  "cong_bao_title": "Công báo số 1167 + 1168 ngày 2020-12-18",
+  "files": [
+    {
+      "name": "2020_1167 + 1168_39-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk-y-wbiCRCOs_HnOdjo2OvopkYrX1VRnKW7eKHkvum4aivtiHN8rfHmWS2--xtB-qqgedmX9bHZEVwnqi--G4Q~~&file_name=2020_1167+%2b+1168_39-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_1167 + 1168_39-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk-y-wbiCRCOs_HnOdjo2OkjcXarCAqDPovvGpeAmJJjLBwe9AVVv_AJ9CQ7fcYcoZblUXKiwHaTu9zvVTRgfhw~~&file_name=2020_1167+%2b+1168_39-2020-TT-BCT.doc",
+      "path": "raw/congbao/32612/2020_1167---1168_39-2020-TT-BCT.doc",
+      "sha256": "bd186ae5baef1b349e8f547990996c4535726e91e907053ea6bcbf0510c0e015",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

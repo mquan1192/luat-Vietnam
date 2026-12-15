@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13610",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2011-tt-bgtvt-13610.htm",
+  "fetched_at": "2026-12-14T13:56:03.635713238Z",
+  "page_sha256": "89dc4c27c169403b3aa31eea44066a3387a786a76157971d1c638156b4cf36e2",
+  "attrs": {
+    "Công báo": "623 + 624",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2011",
+    "Ngày hiệu lực": "12/01/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "58/2011/TT-BGTVT",
+    "Trích yếu": "quy định về vùng hoa tiêu hàng hải bắt buộc của Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/623-624-13604.htm",
+  "cong_bao_title": "Công báo số 623 + 624 ngày 2011-12-16",
+  "files": [
+    {
+      "name": "2011_623 + 624-58_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp7mMn2sj-1lw78GULDjkD5stTNpY9KVcmw5UUo82cxwaMgKZqZ5c7wUgkEjxep81e3DeNqzHjyWK4bNposYWXw~~&file_name=2011_623+%2b+624-58_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/13610/2011_623---624-58_2011_TT-BGTVT.pdf",
+      "sha256": "c11c3b4fd235032f265d676f4895c2c6d175f27da2d7d2c9f79a9bbac04fa10b",
+      "bytes": 230915,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

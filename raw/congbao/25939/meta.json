@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25939",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-76-2017-tt-btnmt-25939.htm",
+  "fetched_at": "2026-12-14T08:21:27.357680527Z",
+  "page_sha256": "f2a550840f24ed2c6b6083e9899fb040c5f0ce47501719eb4dc6419c09277132",
+  "attrs": {
+    "Công báo": "411 + 412",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "76/2017/TT-BTNMT",
+    "Trích yếu": "quy định về đánh giá khả năng tiếp nhận nước thải, sức chịu tải của nguồn nước sông, hồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/411-412-25936.htm",
+  "cong_bao_title": "Công báo số 411 + 412 ngày 2018-02-27",
+  "files": [
+    {
+      "name": "2018_411 + 412_76-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC8ms4qGw6O12sDvxZNw5BwhAK7mJuIpnrKKsJiuMfE0VH6ja30L4_JLvkOZy1Iv4eO-aQmtcEa8p6ZHpq4Q-5A~~&file_name=2018_411+%2b+412_76-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_411 + 412_76-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC8ms4qGw6O12sDvxZNw5ByyC2B1aYMTIXXpoCTAoR2HryVPT4ucP0vVv2rh5mSGurXTjx9eQQk64INuAczJ0bg~~&file_name=2018_411+%2b+412_76-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25939/2018_411---412_76-2017-TT-BTNMT.doc",
+      "sha256": "a8f095e24e02a5e0a0dc270e22e3e1bf8a1de561cf063d7d11e3814928f3bf43",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

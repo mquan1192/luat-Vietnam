@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33196",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2020-tt-bgddt-33196.htm",
+  "fetched_at": "2026-12-14T06:44:26.017257429Z",
+  "page_sha256": "90b6a7037a3600fb2e918794046becb17c8cfdf056725c99ce547deb03abf02f",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "NGÔ THỊ MINH",
+    "Số, ký hiệu": "48/2020/TT-BGDĐT",
+    "Trích yếu": "quy định về hoạt động thể thao trong nhà trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-33193.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2021-02-18",
+  "files": [
+    {
+      "name": "2021_307 + 308_48-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrl4pHnQpGu-Icd-o28l6wo7nOJdwY4XjDLsU4k8Pcep-RCIurdAWFpRMPynPLxiLYBmur54iPSz-ppcwHSQ4WQ~~&file_name=2021_307+%2b+308_48-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_307 + 308_48-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrl4pHnQpGu-Icd-o28l6wsCt30Qia0VlpVv3WXQuUuLV10eegdb9hEOsp9Otr0z0nLf5CmwH9WQuuwg3LLaVVw~~&file_name=2021_307+%2b+308_48-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33196/2021_307---308_48-2020-TT-BGDĐT.doc",
+      "sha256": "7effb3a3ed32832ebca2924fe1afb2ea1bda27f4b188fb19f9bf1876a6345b29",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

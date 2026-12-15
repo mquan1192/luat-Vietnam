@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16537",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2012-tt-bct-16537.htm",
+  "fetched_at": "2026-12-14T13:45:57.124482780Z",
+  "page_sha256": "fb02e6f8f0b15161fb3a99a120e2eac7441999ff71aca1e4ab978c059515fdcb",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/08/2012",
+    "Ngày hiệu lực": "06/08/2012",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "22/2012/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu các mặt hàng muối, đường, trứng gia cầm theo hạn ngạch thuế quan năm 2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-16535.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2012-08-21",
+  "files": [
+    {
+      "name": "2012_507 + 508-22_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPsgu3A1GPy_i1LjVefbWMvSLzLAb4RD_5aLj8ORrFImblldS9vy6jMsliJrp1x8YTbxI4lSbpLdGbUAEzSFp2Q~~&file_name=2012_507+%2b+508-22_2012_TT-BCT.pdf",
+      "path": "raw/congbao/16537/2012_507---508-22_2012_TT-BCT.pdf",
+      "sha256": "17719e3569d50322e3d1a86937a80574eb9fce9290108b964b855373b985ce28",
+      "bytes": 213164,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

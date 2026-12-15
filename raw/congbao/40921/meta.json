@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40921",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2023-tt-byt-40921.htm",
+  "fetched_at": "2026-12-14T05:38:20.676130739Z",
+  "page_sha256": "c5543c091bb08484dd0e2b6dea16cc5aff6a34a3f1bea05eb29e5131a0614901",
+  "attrs": {
+    "Công báo": "73 + 74",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "ĐỖ XUÂN TUYÊN",
+    "Số, ký hiệu": "29/2023/TT-BYT",
+    "Trích yếu": "hướng dẫn nội dung, cách ghi thành phần dinh dưỡng, giá trị dinh dưỡng trên nhãn thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/73-74-40917.htm",
+  "cong_bao_title": "Công báo số 73 + 74 ngày 2024-01-16",
+  "files": [
+    {
+      "name": "2024_73 + 74_29-2023-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGosF7J31YaNs3qEWYo3SjqaSipF9mnBRZRkq2WTtSdyY8lYO_KbYDBpNtDa_v3VV_dXG3fssFezfunRuAvx6vQ~~&file_name=2024_73+%2b+74_29-2023-TT-BYT.pdf"
+    },
+    {
+      "name": "2024_73 + 74_29-2023-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGosF7J31YaNs3qEWYo3Sji-_BsASTAAsTPS-7qdOnmixLRq0GcgFwDV8fpTVU_wvSrCTajhtTSa2IxX9dCIldw~~&file_name=2024_73+%2b+74_29-2023-TT-BYT.doc",
+      "path": "raw/congbao/40921/2024_73---74_29-2023-TT-BYT.doc",
+      "sha256": "acbff0b4160a8f11fac538b729abc14f250f74477e9ba5ee3332382b81a8dc22",
+      "bytes": 609792,
+      "content_type": "application/msword"
+    }
+  ]
+}

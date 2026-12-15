@@ -1382,5 +1382,27 @@
         "| Nơi nhận: - Như trên; - Các cơ quan liên quan; - Lưu: ....... | ĐẠI DIỆN HỘI ĐỒNG/CƠ QUAN THẨM ĐỊNH (Ký, ghi rõ họ tên, chức vụ và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "132/2025/NĐ-CP",
+      "id": "congbao-45068"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "133/2025/NĐ-CP",
+      "id": "congbao-45182"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "04/2025/NQ-CP",
+      "id": "congbao-45883"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

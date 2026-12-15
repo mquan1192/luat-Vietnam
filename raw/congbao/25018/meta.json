@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25018",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2017-tt-btnmt-25018.htm",
+  "fetched_at": "2026-12-14T08:30:36.290388535Z",
+  "page_sha256": "d55028f0f9ab6e91ac8060893df2246f1bec43be21600516794ae3b222ec0964",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/10/2017",
+    "Ngày hiệu lực": "08/12/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "41/2017/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật đánh giá chất lượng dự báo, cảnh báo khí tượng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-25013.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2017-11-18",
+  "files": [
+    {
+      "name": "2017_831 + 832_41-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQr9FbS66rOi2idwxP2y7HmpPgODS5WNodUMmG3DdU3OEZVFe_1AHsg4au9_TN5kZ4xXsAZ8sjR_eVEm06hMggg~~&file_name=2017_831+%2b+832_41-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_831 + 832_41-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQr9FbS66rOi2idwxP2y7HvE2VJwxP-zQJJvNO8PFOrgtljIAtkAp6-GSgDM_muCKoUd0fxV6KGr5W3A65Bnjvw~~&file_name=2017_831+%2b+832_41-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25018/2017_831---832_41-2017-TT-BTNMT.doc",
+      "sha256": "afc653a40b1448050488d3d1b6bf58f47adfde38f1b7ffdfe74b44d1371cd0c8",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

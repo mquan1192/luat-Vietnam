@@ -642,5 +642,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "335/2025/NĐ-CP",
+      "id": "congbao-467921"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "48/2023/NĐ-CP",
+      "id": "congbao-39807"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "233/2026/NĐ-CP",
+      "id": "congbao-469904"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

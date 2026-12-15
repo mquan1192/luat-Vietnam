@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "6481",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2013-tt-bnnptnt-6481.htm",
+  "fetched_at": "2026-12-14T13:25:06.005574541Z",
+  "page_sha256": "66f147006be9fb33312057ad350dad3ec591265a6f1807939568aeb9fd7ad267",
+  "attrs": {
+    "Công báo": "411 + 412 , 413 + 414",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/06/2013",
+    "Ngày hiệu lực": "21/12/2013",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "33/2013/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật Quốc gia về khảo nghiệm giống cây trồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/411-412-6480.htm",
+  "cong_bao_title": "Công báo số 411 + 412 ngày 2013-07-14",
+  "files": [
+    {
+      "name": "2013_411 + 412-33_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQRXXhu_AoqNJZp69X4THmDLOOgij8SQpCdq_CN8_jy3d646KlAla0I3SI3LsLUrmKb5yEEKtSCsfcpcwrswItg~~&file_name=2013_411+%2b+412-33_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/6481/2013_411---412-33_2013_TT-BNNPTNT.pdf",
+      "sha256": "a9f4a7c9f912db0fdd8f282af894d1526a1f15a4871bcad1a2932cdad1206391",
+      "bytes": 4082982,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_413 + 414-33_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1FcIL_gv3iiVC7CZzHKvz7lyAZebQGDtBGoFLWT-mPaR9ck0ldF03NH0JEu_auSrpz-ZoonYeXW3jjiz7NDxXQ~~&file_name=2013_413+%2b+414-33_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/6481/2013_413---414-33_2013_TT-BNNPTNT.pdf",
+      "sha256": "0f2fc50c86dab2d5241b5c66110563caf50c43f195c915e843056e7a63bdee7b",
+      "bytes": 2354985,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

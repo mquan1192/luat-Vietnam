@@ -1,0 +1,61 @@
+{
+  "source": "congbao",
+  "id": "19932",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2016-tt-bgtvt-19932.htm",
+  "fetched_at": "2026-12-14T11:31:00.288194485Z",
+  "page_sha256": "98ef94dfa7d74a2c928dce1ab681209e61dacca143991042aa5295553dd26748",
+  "attrs": {
+    "Công báo": "447 + 448 , 449 + 450 , 451 + 452 , 453 + 454 , 455 + 456",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2016",
+    "Ngày hiệu lực": "01/11/2016",
+    "Người ký": "NGUYỄN HỒNG TRƯỜNG",
+    "Số, ký hiệu": "06/2016/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-19930.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2016-07-03",
+  "files": [
+    {
+      "name": "06_2016_TT-BGTVT(14411).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRelybIzD_qsOitm8ozRdHAjDMuDJe6Nh3U-fP03CcXZDAIQe4Q8ib4YH69n-W3OKg&file_name=06_2016_TT-BGTVT(14411).pdf",
+      "path": "raw/congbao/19932/06_2016_TT-BGTVT-14411-.pdf",
+      "sha256": "31c55536a7f154fa7c507245764103bd1af96eb47848d00ebbac1d0e3548a987",
+      "bytes": 1684524,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "06_2016_TT-BGTVT(14413).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRelybIzD_qsOitm8ozRdHArzrj0QbBYuPJPZWBZ_AzRYthRPUmopMlxCEpwaVJ7yH&file_name=06_2016_TT-BGTVT(14413).pdf",
+      "path": "raw/congbao/19932/06_2016_TT-BGTVT-14413-.pdf",
+      "sha256": "b56bcfdf38e2565ffb196af2cbd79f7ba7ec40b81eacc582595b2261e1603a6f",
+      "bytes": 6689272,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "06_2016_TT-BGTVT(14415).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRelybIzD_qsOitm8ozRdHAv3oLuvC5hjxNOL0rUA4FHCmFso3RIVlhK8-1CnTJo08&file_name=06_2016_TT-BGTVT(14415).pdf",
+      "path": "raw/congbao/19932/06_2016_TT-BGTVT-14415-.pdf",
+      "sha256": "7c682efb1ebd9e7cdb87d19b92b26be99efc18dddaaae8d6326e21fb25370c4e",
+      "bytes": 14936599,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "06_2016_TT-BGTVT(14420).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRelybIzD_qsOitm8ozRdHAnd1x6IykgBpWYNeb48M5hOjE7W6ouRjwy1Ne_3sTqcY&file_name=06_2016_TT-BGTVT(14420).pdf",
+      "path": "raw/congbao/19932/06_2016_TT-BGTVT-14420-.pdf",
+      "sha256": "8016d6d55e4e1ef99ca289896447d593573f5d696d264802504d61c5f3565d29",
+      "bytes": 38770192,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "06_2016_TT-BGTVT(14432).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRelybIzD_qsOitm8ozRdHAiCgpinrjiM_M9MZdqpcMrjUC95DbCjH2durA8iOwZrh&file_name=06_2016_TT-BGTVT(14432).pdf",
+      "path": "raw/congbao/19932/06_2016_TT-BGTVT-14432-.pdf",
+      "sha256": "cd7023176321ebe0e47aedc16493ee0f2769087a9be2c064f06accc4485bcceb",
+      "bytes": 1233993,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

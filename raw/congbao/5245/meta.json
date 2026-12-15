@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "5245",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2010-tt-btttt-5245.htm",
+  "fetched_at": "2026-12-14T12:25:17.400414249Z",
+  "page_sha256": "d87592308543ba243f29b40e5d38b4b8e7c7838159fec3285309f839d6b894af",
+  "attrs": {
+    "Công báo": "694 + 695 , 696 + 697",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/10/2010",
+    "Ngày hiệu lực": "15/12/2010",
+    "Người ký": "LÊ DOÃN HỢP",
+    "Số, ký hiệu": "24/2010/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thủ tục cấp giấy phép sử dụng tần số vô tuyến điện; cho thuê, cho mượn thiết bị vô tuyến điện; sử dụng chung tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/694-695-5225.htm",
+  "cong_bao_title": "Công báo số 694 + 695 ngày 2010-11-26",
+  "files": [
+    {
+      "name": "2010_694 + 695-24_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgvRLdylhLzkfVDyCDhcElyiyQlEMub0lZXMVO8Y6CfZ559dJD5Pgs4oy4z1AiUPnMCpiC91P97UnmTcYjfISdA~~&file_name=2010_694+%2b+695-24_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/5245/2010_694---695-24_2010_TT-BTTTT.pdf",
+      "sha256": "70ab5d971af2b92df60e3dfb40d6d8969d7456c7d2c90e36e8c35cb5215fd321",
+      "bytes": 1898922,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_696 + 697-24_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgvRLdylhLzkfVDyCDhcElyF4ypcXdULgFivvJSP4g-pszKjXDCY3e3c8lTp6dfSkPsXULA74XB3zu-vuxdC-4w~~&file_name=2010_696+%2b+697-24_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/5245/2010_696---697-24_2010_TT-BTTTT.pdf",
+      "sha256": "972ffdc45218d7783707c40e3bc8ae1b77920577b43f300fd2c484bea99ddbe4",
+      "bytes": 840188,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

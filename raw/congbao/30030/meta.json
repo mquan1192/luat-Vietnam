@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30030",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2019-tt-bvhttdl-30030.htm",
+  "fetched_at": "2026-12-14T07:22:24.683413463Z",
+  "page_sha256": "32719c5d84062ee49268e056dc23c7629fee252e4391b3fe9e5b62e19dba0e26",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "11/2019/TT-BVHTTDL",
+    "Trích yếu": "quy định về điều kiện để cơ sở đào tạo, nghiên cứu được tổ chức thực hiện các chương trình bồi dưỡng viên chức ngành văn hóa, thể thao và du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-30025.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2019-12-06",
+  "files": [
+    {
+      "name": "2019_929 + 930_11-2019-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMrdqh05R5on8qDOz3wTNJFHRcqIXZ0Cf9xBFIKNg20E4-cAffklk4jigqjZry4BlwjOv4O7pDLAdgweQ6kgfAA~~&file_name=2019_929+%2b+930_11-2019-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2019_929 + 930_11-2019-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMrdqh05R5on8qDOz3wTNJNyL6vNxCvnho6-SB6INr71hyLQ2VNtuIPyh_QS5fcHrcmby5XjkTfhKaQDzHgnAaA~~&file_name=2019_929+%2b+930_11-2019-TT-BVHTTDL.doc",
+      "path": "raw/congbao/30030/2019_929---930_11-2019-TT-BVHTTDL.doc",
+      "sha256": "285ef8c62ca82e94b8e6c00f87f322e684190dd10e72594d023c3aa628e1c60b",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

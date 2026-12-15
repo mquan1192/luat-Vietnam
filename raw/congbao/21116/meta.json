@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21116",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-bgddt-21116.htm",
+  "fetched_at": "2026-12-14T09:37:14.392601475Z",
+  "page_sha256": "ecb3b32c898f8a7ae5fc069b5d2aed35e1086bf75560947c86cfc0ff750fa969",
+  "attrs": {
+    "Công báo": "1135+1136",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "28/09/2016",
+    "Ngày hiệu lực": "28/09/2016",
+    "Người ký": "PHÙNG XUÂN NHẠ",
+    "Số, ký hiệu": "03/VBHN-BGDĐT",
+    "Trích yếu": "hợp nhất Thông tư ban hành Quy định đánh giá học sinh tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11351136-21123.htm",
+  "cong_bao_title": "Công báo số 1135+1136 ngày 2016-10-20",
+  "files": [
+    {
+      "name": "03_VBHN-BGDĐT(15658).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAaEaQLUvLND8WruWBEKr1RelSPfU4fXRzEZ2xZSpfBhGQTvG7k-P2iYuT8T68KJc&file_name=03_VBHN-BGD%c4%90T(15658).pdf",
+      "path": "raw/congbao/21116/03_VBHN-BGDĐT-15658-.pdf",
+      "sha256": "90ddf66bb7b5e0d4bb4081c9b241df72c7ed93f8a294a686ca7104f566b85caf",
+      "bytes": 386637,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

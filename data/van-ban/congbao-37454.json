@@ -105,5 +105,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "09/2023/NĐ-CP",
+      "id": "congbao-39099"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "09/2023/NĐ-CP",
+      "id": "congbao-39099"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "170/2026/NĐ-CP",
+      "id": "congbao-469562"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

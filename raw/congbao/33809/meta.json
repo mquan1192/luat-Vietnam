@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2021-tt-btc-33809.htm",
+  "fetched_at": "2026-12-14T06:40:10.269393998Z",
+  "page_sha256": "9ea387525b09b0fb0a57e9eb5ea91ba77d7fae8544c5a6639fa4612c93449908",
+  "attrs": {
+    "Công báo": "637 + 638",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/05/2021",
+    "Ngày hiệu lực": "15/07/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "38/2021/TT-BTC",
+    "Trích yếu": "bãi bỏ Thông tư số 21/2008/TT-BTC ngày 04 tháng 4 năm 2008 của Bộ trưởng Bộ Tài chính hướng dẫn về phương thức thu phí và mức thu phí, giá thuê sử dụng kết cấu hạ tầng đường sắt quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/637-638-33805.htm",
+  "cong_bao_title": "Công báo số 637 + 638 ngày 2021-06-16",
+  "files": [
+    {
+      "name": "2021_637 + 638_38-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-yF1vk87FBSBnwu-qCZ7F31IVdNLu_lKha6PZEi7WO15Ccjj0d2kezufcXTuPFvBXU9Z5ec5f56VkN4dOCQBUQ~~&file_name=2021_637+%2b+638_38-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_637 + 638_38-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-yF1vk87FBSBnwu-qCZ7F4k4-crBfYPAJuZ63UdFC4WTt0FLbymPKJ0ZT5lVUNbvI6nKHuRY5S_w-0xpVrLSJg~~&file_name=2021_637+%2b+638_38-2021-TT-BTC.doc",
+      "path": "raw/congbao/33809/2021_637---638_38-2021-TT-BTC.doc",
+      "sha256": "55c0e179a466024fe61bfaf7a00037b3fcda119db940b9e4caccb7082c4cd62a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

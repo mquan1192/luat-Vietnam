@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "46092",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2014-tt-bct-46092.htm",
+  "fetched_at": "2026-12-14T12:36:29.436702196Z",
+  "page_sha256": "61aaf37cfd9a4964ea93afba65d085f54f1b5324fedacec1cab44ed8e855648d",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "VŨ HUY HOÀNG",
+    "Số, ký hiệu": "49/2014/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu thuốc lá nguyên liệu theo hạn ngạch thuế quan năm 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-2928.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2015-01-05",
+  "files": [
+    {
+      "name": "2015_21 + 22_49-2014-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhrN4HaL5_T9dovUTuWLESgM3N1EWTiAbz2gr5MwHMSVA3I8_-BRBgF115bQq8Xk-K7lVQ31DMwdjjEDzjqLc4Q~~&file_name=2015_21+%2b+22_49-2014-TT-BCT.pdf",
+      "path": "raw/congbao/46092/2015_21---22_49-2014-TT-BCT.pdf",
+      "sha256": "269deb97fc03263fb5519b359f1db2373123a6e0896a3330fd5e9f5926be70eb",
+      "bytes": 295309,
+      "content_type": "application/pdf"
+    }
+  ]
+}

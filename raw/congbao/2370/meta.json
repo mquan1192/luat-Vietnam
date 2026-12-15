@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2370",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-04-2010-ttlt-bca-byt-2370.htm",
+  "fetched_at": "2026-12-14T14:53:53.366009013Z",
+  "page_sha256": "e4e3a27576a90591b7b9976d53be2eee65d0db8c4b8452e5d15e80d827f3aefd",
+  "attrs": {
+    "Công báo": "536 + 537",
+    "Cơ quan ban hành": "BỘ Y TẾ - BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "09/08/2010",
+    "Ngày hiệu lực": "01/10/2010",
+    "Người ký": "NGUYỄN THỊ XUYÊN - TRUNG TƯỚNG ĐẶNG VĂN HIẾU",
+    "Số, ký hiệu": "04/2010/TTLT-BCA-BYT",
+    "Trích yếu": "hướng dẫn việc khám bệnh, chữa bệnh cho người bị tạm giữ, tạm giam, phạm nhân, trại viên cơ sở giáo dục, học sinh trường giáo dưỡng tại bệnh viện của Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/536-537-2357.htm",
+  "cong_bao_title": "Công báo số 536 + 537 ngày 2010-09-08",
+  "files": [
+    {
+      "name": "2010_536 + 537-04_2010_TTLT-BCA-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFwqhW1uBueKBeLX2oeeW1R1LbAzzq11e17gmPsaSHF_HHxeBdFdjLCtL9VpSSBom2VYHTjs3L0bMlElGtIhg1w~~&file_name=2010_536+%2b+537-04_2010_TTLT-BCA-BYT.pdf",
+      "path": "raw/congbao/2370/2010_536---537-04_2010_TTLT-BCA-BYT.pdf",
+      "sha256": "ec7c3a44b33cd2dd99ca169cf5d2b0fac56739ac3486319d6b6a3992acd9f1fc",
+      "bytes": 305067,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -488,5 +488,16 @@
         "|  | ..., ngày ... tháng ... năm ... CÁ NHÂN KINH DOANH (Ký, ghi rõ họ tên) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "198/2025/QH15",
+      "id": "congbao-44898"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

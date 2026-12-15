@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45041",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2025-tt-bca-45041.htm",
+  "fetched_at": "2026-12-14T05:01:33.315041680Z",
+  "page_sha256": "13f1ee93d66a378be4af0b3258f666d978fa02a7720c15a66b6bf87baab5fd06",
+  "attrs": {
+    "Công báo": "767 + 768",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2025",
+    "Ngày hiệu lực": "20/07/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "39/2025/TT-BCA",
+    "Trích yếu": "quy định về các biểu mẫu sử dụng để xử phạt vi phạm hành chính thuộc thẩm quyền của Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/767-768-45040.htm",
+  "cong_bao_title": "Công báo số 767 + 768 ngày 2025-06-22",
+  "files": [
+    {
+      "name": "2025_767 + 768_39-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlOnyE8cE_bDjRiVwA8PAVYI0kIF9DN53zJ2nAZbeLOSiSfsmTF5HEFAO8ZWd4_vxLAuHmm4vBq8AcUaHxAnPeA~~&file_name=2025_767+%2b+768_39-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_767 + 768_39-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlOnyE8cE_bDjRiVwA8PAVcJU2Nk8SFgOuyujcAZ-unGnWTczeiwhBzjAri-rGjhkvtFEp1mrehWVPwb6nxEpSg~~&file_name=2025_767+%2b+768_39-2025-TT-BCA.doc",
+      "path": "raw/congbao/45041/2025_767---768_39-2025-TT-BCA.doc",
+      "sha256": "2232d7a4db6c7a2bb6a1a66b48419c7b62f02a3f93951b618bef6931ccbaa9ff",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

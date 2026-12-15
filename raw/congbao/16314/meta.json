@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16314",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2012-tt-bgddt-16314.htm",
+  "fetched_at": "2026-12-14T13:47:33.947696478Z",
+  "page_sha256": "34b8ec1d1fc4dbed5b85d9ce853666bdde477ca045b2b04455b1a18af1cf61a1",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2012",
+    "Ngày hiệu lực": "14/08/2012",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "25/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ Hội thi giáo viên dạy giỏi trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-16310.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2012-07-19",
+  "files": [
+    {
+      "name": "2012_455 + 456-25_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnxG5OHtbeD4pQlIG7V-lZq9hJ-3DcSJ7w_ukmbHsabHVYmn2ElYrz7Lkko4jaWCOhY0ag_9WSMlvar3pC3Ydgg~~&file_name=2012_455+%2b+456-25_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/16314/2012_455---456-25_2012_TT-BGDĐT.pdf",
+      "sha256": "4d08eb244c1a4d42aab668aceb8c9f7b44e57ca9123b47d54ed1b10dafa219d1",
+      "bytes": 323904,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

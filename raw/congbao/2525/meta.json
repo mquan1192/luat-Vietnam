@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2525",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-223-2013-tt-bqp-2525.htm",
+  "fetched_at": "2026-12-14T12:33:26.366899855Z",
+  "page_sha256": "9ae1d78b3285f4d04b7f1f0f95e4ff2ccdc5308bb96b2863112dae6079999861",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2013",
+    "Ngày hiệu lực": "07/02/2014",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "223/2013/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện công tác quốc phòng ở bộ, ngành và địa phương năm 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-2514.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2014-01-15",
+  "files": [
+    {
+      "name": "2014_107 + 108-223_2013_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfkiivIa3zWA6VeK0Ha3hbUqZ5J0x0UQuTEyqXOO8qYc_gkQwF-JRnP-xp-6WA5wF&file_name=2014_107+%2b+108-223_2013_TT-BQP.pdf",
+      "path": "raw/congbao/2525/2014_107---108-223_2013_TT-BQP.pdf",
+      "sha256": "17801e544fe15958536dd037d77dc2abf4fa1d47bd85c9bc7b7421ae5c026fb4",
+      "bytes": 311029,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

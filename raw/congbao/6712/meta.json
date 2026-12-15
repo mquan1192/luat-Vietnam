@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6712",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2013-tt-bldtbxh-6712.htm",
+  "fetched_at": "2026-12-14T13:25:32.079283298Z",
+  "page_sha256": "3559bed991564f7de159e292ebd5cec486e29c974f27151b68cf9db402056381",
+  "attrs": {
+    "Công báo": "429 + 430",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2013",
+    "Ngày hiệu lực": "01/08/2013",
+    "Người ký": "BÙI HỒNG LĨNH",
+    "Số, ký hiệu": "10/2013/TT-BLĐTBXH",
+    "Trích yếu": "ban hành danh mục các công việc và nơi làm việc cấm sử dụng lao động là người chưa thành niên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/429-430-6710.htm",
+  "cong_bao_title": "Công báo số 429 + 430 ngày 2013-07-21",
+  "files": [
+    {
+      "name": "2013_429 + 430-10_2013_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP98y9UX8eNL-eiN4kmh2CNoIClWSNGkEMejgTspwzHSvM4DZ6GjC3pKlAXA6zHm9UCAvz8jm1Pz-BAdVqg_gBQ~~&file_name=2013_429+%2b+430-10_2013_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/6712/2013_429---430-10_2013_TT-BLĐTBXH.pdf",
+      "sha256": "be036ed46d84417417c693148af950d41de675359d4ece20990aa594973b72a8",
+      "bytes": 406847,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

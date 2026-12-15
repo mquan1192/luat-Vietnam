@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28776",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2019-tt-bqp-28776.htm",
+  "fetched_at": "2026-12-14T07:34:12.553883105Z",
+  "page_sha256": "886e8a7e6c6d32c35b68622c265e35f64414f6e602b3e4823a27627f4e7b14ec",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/03/2019",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "THƯỢNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "25/2019/TT-BQP",
+    "Trích yếu": "quy định chế độ bồi dưỡng đối với các đối tượng trong Quân đội làm nhiệm vụ tiếp công dân, xử lý đơn khiếu nại, tố cáo, kiến nghị, phản ánh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-28773.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2019-04-07",
+  "files": [
+    {
+      "name": "2019_377 + 378_25-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4kA308A1dybNXWF8-7flzvBdSRxaiXfcb7NaUS0X3U17mcJW5gJWjeWhpL0ylHI4PSgpAgq_YWju7jwqGc81-w~~&file_name=2019_377+%2b+378_25-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_377 + 378_25-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4kA308A1dybNXWF8-7flzrClehgk82UukTB5IXI4SWhSJBJ3_pB3m7A-BXXGOIW0oK17x0nVMFkuB2_2_DoYUA~~&file_name=2019_377+%2b+378_25-2019-TT-BQP.doc",
+      "path": "raw/congbao/28776/2019_377---378_25-2019-TT-BQP.doc",
+      "sha256": "9306c001526bc5b65f4f659da06df07d6654c890f2bfe8e5aaaf2c608aca01fe",
+      "bytes": 3735552,
+      "content_type": "application/msword"
+    }
+  ]
+}

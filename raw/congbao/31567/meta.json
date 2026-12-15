@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31567",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2020-tt-bqp-31567.htm",
+  "fetched_at": "2026-12-14T07:05:23.116810996Z",
+  "page_sha256": "cd2df8debbb38420f7691652b1bce79438e2a8af3d03400e5bfb548ee592754c",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/06/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "THƯỢNG TƯỚNG PHAN VĂN GIANG",
+    "Số, ký hiệu": "75/2020/TT-BQP",
+    "Trích yếu": "quy định việc áp dụng các hình thức kỷ luật, trình tự, thủ tục, thời hiệu, thời hạn và thẩm quyền xử lý kỷ luật đối với Dân quân tự vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-31562.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2020-07-08",
+  "files": [
+    {
+      "name": "2020_665 + 666_75-2020-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxwVES9NcVJWgJ_cd8bumrvYh2ZCCnDS-v3m37167dpD09vdaKm14HjUpAcI64dNPxyYho4BfhseH1qDPdqoE4A~~&file_name=2020_665+%2b+666_75-2020-TT-BQP.pdf"
+    },
+    {
+      "name": "2020_665 + 666_75-2020-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxwVES9NcVJWgJ_cd8bumrooI_vveuFHcyeyAuZPJpxPC-ECE6VUwhdwrTpmGGEOWe4nDcpHGUr4_qGoeOkH_iQ~~&file_name=2020_665+%2b+666_75-2020-TT-BQP.doc",
+      "path": "raw/congbao/31567/2020_665---666_75-2020-TT-BQP.doc",
+      "sha256": "09d8ccd2a1ab97219caebaed9ad15dbd45c603ddfd9703eb13ea5e0142cb3455",
+      "bytes": 1785856,
+      "content_type": "application/msword"
+    }
+  ]
+}

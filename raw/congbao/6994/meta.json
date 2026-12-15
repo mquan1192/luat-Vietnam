@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6994",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16a-2010-tt-btp-6994.htm",
+  "fetched_at": "2026-12-14T11:48:13.770980644Z",
+  "page_sha256": "de5360ecd3ece306c8d81037db20a3318a615aebad7ddf5e466f3688dd4bb5a3",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2010",
+    "Ngày hiệu lực": "01/12/2010",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "16a/2010/TT-BTP",
+    "Trích yếu": "về việc sửa đổi biểu mẫu hộ tịch ban hành kèm theo Thông tư số O8.a/2010/ TT-BTP."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-6987.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2011-01-16",
+  "files": [
+    {
+      "name": "2011_57 + 58-16a_2010_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_fShECm7ah9TodZXc4s9RpiZ8p_B3uF9K2Jns7tM3S3vIZSUrbUtMnipZghXT7mt&file_name=2011_57+%2b+58-16a_2010_TT-BTP.pdf",
+      "path": "raw/congbao/6994/2011_57---58-16a_2010_TT-BTP.pdf",
+      "sha256": "d8ad75b960ee3fd760e2f44c6a43ab91ae510817e35ac07a05ced326057cc95b",
+      "bytes": 268865,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

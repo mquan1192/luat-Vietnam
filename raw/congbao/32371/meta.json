@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32371",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2020-tt-bgddt-32371.htm",
+  "fetched_at": "2026-12-14T06:58:03.464243797Z",
+  "page_sha256": "8ab5ad8819dcaa5579fe759006962a61bae429e499fc3ffdbc226d43ab4c1456",
+  "attrs": {
+    "Công báo": "1051 + 1052",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2020",
+    "Ngày hiệu lực": "12/12/2020",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "40/2020/TT-BGDĐT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp, bổ nhiệm và xếp lương đối với viên chức giảng dạy trong các cơ sở giáo dục đại học công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-32370.htm",
+  "cong_bao_title": "Công báo số 1051 + 1052 ngày 2020-11-11",
+  "files": [
+    {
+      "name": "2020_1051 + 1052_40-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBlQn-TuhH7mCJ904tM3D6GdpcPZcbHgrz9u4P51FfJpmLPR6AVkXRii8ieW2S8N5t1FF7rtvM0AqTLarZfAsTg~~&file_name=2020_1051+%2b+1052_40-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_1051 + 1052_40-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBlQn-TuhH7mCJ904tM3D6Nzdu0CeFEF2JD5twnyJlPKStTBlM6TI6G3RgMSFlY32M4OF_5dTIKg-R-twPdcOng~~&file_name=2020_1051+%2b+1052_40-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32371/2020_1051---1052_40-2020-TT-BGDĐT.doc",
+      "sha256": "783b4b060d389656d2411cc4ec2f11ab2efcc19c69721879306358777115ba20",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

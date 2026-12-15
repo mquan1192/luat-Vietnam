@@ -129,5 +129,32 @@
         "(Ký và ghi rõ họ tên)"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "100/2024/NĐ-CP",
+      "id": "congbao-42431"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "261/2025/NĐ-CP",
+      "id": "congbao-46375"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "27/2023/QH15",
+      "id": "congbao-40856"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2026/NĐ-CP",
+      "id": "congbao-468940"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

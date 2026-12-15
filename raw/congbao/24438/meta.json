@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24438",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2017-tt-btp-24438.htm",
+  "fetched_at": "2026-12-14T08:41:00.054705274Z",
+  "page_sha256": "b31ef6d88f51f569c90f135c1189fcdc7c83cd964591d36937319873a7f1c1e8",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "PHAN CHÍ HIẾU",
+    "Số, ký hiệu": "07/2017/TT-BTP",
+    "Trích yếu": "quy định về điểm số, hướng dẫn cách tính điểm các chỉ tiêu tiếp cận pháp luật, Hội đồng đánh giá tiếp cận pháp luật và một số nội dung về xây dựng xã, phường, thị trấn đạt chuẩn tiếp cận pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-24436.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2017-08-21",
+  "files": [
+    {
+      "name": "2017_605 + 606_07-2017-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZXyvDSA5SBQYz-FJayh1Yv8EQGTkoVK-URcyJVbSmCBDko8rv-huIjU8uZtz6-k16rrz3PodFfQIaVHlOqHu_w~~&file_name=2017_605+%2b+606_07-2017-TT-BTP.pdf"
+    },
+    {
+      "name": "2017_605 + 606_07-2017-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO6B1gyWMAqeSEZfdkknAFL01m9VNnGeEhXSWa_deB9CzaAxa_IaNevvDqIORwPnwyyaqueMYC9P0bx4jvP5X9Q~~&file_name=2017_605+%2b+606_07-2017-TT-BTP.doc",
+      "path": "raw/congbao/24438/2017_605---606_07-2017-TT-BTP.doc",
+      "sha256": "15e79817c6f0204485f9109a7f6b40a831afdef5bfeffb8729a30d2fa4ed8372",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

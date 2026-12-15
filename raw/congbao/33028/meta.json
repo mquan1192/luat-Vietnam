@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33028",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-111-2020-tt-btc-33028.htm",
+  "fetched_at": "2026-12-14T06:51:16.511369707Z",
+  "page_sha256": "cf45196f84cc48d843ce45ccc1f30c82afc53efb070074efb573857ae8d3259f",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "111/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn một số nội dung về xử lý tài chính, xác định giá trị đơn vị sự nghiệp công lập, bán cổ phần lần đầu và quản lý, sử dụng tiền thu từ chuyển đổi đơn vị sự nghiệp công lập thành công ty cổ phần."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-33027.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2021-01-29",
+  "files": [
+    {
+      "name": "2021_127 + 128_111-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtJ8ltdvWsSkk72u3E04Z9-Ldfo6VAqDDEDzNzLgIiZ84DCU77imzxih7Mrqf5mVSNzr8uc4QiMVVV1WZKbIsJg~~&file_name=2021_127+%2b+128_111-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_127 + 128_111-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtJ8ltdvWsSkk72u3E04Z95E66bTXTRNVjIdsO1Q4quN_Cp-PTFhd1RsFVIDn0nuwDwqewq12rxWKIsWP9W9i_w~~&file_name=2021_127+%2b+128_111-2020-TT-BTC.doc",
+      "path": "raw/congbao/33028/2021_127---128_111-2020-TT-BTC.doc",
+      "sha256": "26c1dbda4a37ef0a89fe5d741f1d53b33f162b18533242851d5f7b912b3a3713",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

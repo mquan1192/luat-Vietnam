@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44859",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2025-tt-bca-44859.htm",
+  "fetched_at": "2026-12-14T05:03:22.386847569Z",
+  "page_sha256": "0d40ee7ba2f917fd628e37e6c69fcd9090b46b43dc1d10c8bcc7698512eb7742",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/05/2025",
+    "Ngày hiệu lực": "27/06/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "34/2025/TT-BCA",
+    "Trích yếu": "quy định một số hoạt động hợp pháp liên quan đến ma túy vì mục đích quốc phòng, an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-44857.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2025-05-22",
+  "files": [
+    {
+      "name": "2025_701 + 702_34-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjTiGYc_sanaQmTqo5x_RhxYhqKCqjMWZrQDfsOoxqgZ6Rp47_K5RrEpj1Cduj6XqKa5nXOsQKlHrDBo21490lg~~&file_name=2025_701+%2b+702_34-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_701 + 702_34-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjTiGYc_sanaQmTqo5x_RhxZ2v25m25bVagJTdgFZv6UopLazh2B2Ibqn7jdi_QhoxhIsmdT_OApniX_lirmZhQ~~&file_name=2025_701+%2b+702_34-2025-TT-BCA.doc",
+      "path": "raw/congbao/44859/2025_701---702_34-2025-TT-BCA.doc",
+      "sha256": "26f6b62e0dd1db86d3f009fb8b6cfa2a77928e97dc94cbd6aaf6a0c3b6f1de76",
+      "bytes": 393216,
+      "content_type": "application/msword"
+    }
+  ]
+}

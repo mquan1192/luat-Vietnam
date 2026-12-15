@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32858",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2020-tt-btttt-32858.htm",
+  "fetched_at": "2026-12-14T06:53:03.085502962Z",
+  "page_sha256": "6b479ed62c593981c2449590f93d4e3418a32e474474743ac1808a9aa13eabb8",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "41/2020/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn việc cấp giấy phép hoạt động báo in, tạp chí in và báo điện tử, tạp chí điện tử, xuất bản thêm ấn phẩm, thực hiện hai loại hình báo chí, mở chuyên trang của báo điện tử và tạp chí điện tử, xuất bản phụ trương, xuất bản bản tin, xuất bản đặc san."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-32856.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2021-01-11",
+  "files": [
+    {
+      "name": "2021_35 + 36_41-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk9FUX7e-enrhx3rkghkmCQ5b8K3J-vHeasP6TRIZyQLdMu7YojQvD3WakQh4H1sqacyodEO8Sz-lyrpmlBKBew~~&file_name=2021_35+%2b+36_41-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_35 + 36_41-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk9FUX7e-enrhx3rkghkmCYUNBqYjNbZF-pvTxfvVs4bABvjxeyo67LP_y4-1kFmGspJKW2SUAxaffTGrMofQKw~~&file_name=2021_35+%2b+36_41-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32858/2021_35---36_41-2020-TT-BTTTT.doc",
+      "sha256": "1a67064b78ea814357542e2db74dfbe18fe38e899ef0bfe60dbe26cf0b30e96b",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

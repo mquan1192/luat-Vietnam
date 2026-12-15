@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37132",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2022-tt-btc-37132.htm",
+  "fetched_at": "2026-12-14T06:17:55.252887404Z",
+  "page_sha256": "84454b7e5cc5fe98dfca7fade7947e3b4c99b0b9e2ce24510787bd6566c6e486",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/05/2022",
+    "Ngày hiệu lực": "01/07/2022",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "27/2022/TT-BTC",
+    "Trích yếu": "bãi bỏ Quyết định số 59/2007/QĐ-BTC ngày 11 tháng 7 năm 2007 của Bộ trưởng Bộ Tài chính phê duyệt Điều lệ tổ chức và hoạt động của Quỹ Hỗ trợ phát triển hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-37131.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2022-05-27",
+  "files": [
+    {
+      "name": "2022_357 + 358_27-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzMb6RYpPMAofd0flIDFMmrOxM7xf10dBiQKOZM2ld5bwFE5i36caDgAA0V5G5b3yQGsw1qAIAQjqVRwwAKHz-Q~~&file_name=2022_357+%2b+358_27-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_357 + 358_27-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzMb6RYpPMAofd0flIDFMmrY_xJsfKx6spYGjCzMj3S2VGQKuEi327nNM5mPgkiMgU7QMAriWXHsApkpVQj8LVA~~&file_name=2022_357+%2b+358_27-2022-TT-BTC.doc",
+      "path": "raw/congbao/37132/2022_357---358_27-2022-TT-BTC.doc",
+      "sha256": "46b2351b32506c203916d6f937448d08e8c99f4db22def3a5e4ad9f2d1dd77a3",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

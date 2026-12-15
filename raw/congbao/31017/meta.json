@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31017",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2020-tt-bgddt-31017.htm",
+  "fetched_at": "2026-12-14T07:09:27.751841466Z",
+  "page_sha256": "ec51fd6d55b1c02ccc010552edd4cd98a2921d68a53257b39ae3a32946b08131",
+  "attrs": {
+    "Công báo": "339 + 340",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/03/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "05/2020/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình giáo dục quốc phòng và an ninh trong trường trung cấp sư phạm, cao đẳng sư phạm và cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-340-31015.htm",
+  "cong_bao_title": "Công báo số 339 + 340 ngày 2020-04-03",
+  "files": [
+    {
+      "name": "2020_339 + 340_05-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrG8zxk38D33MYvjzGa09qWA4L42eDY7ISeNKv1hjxBLKrGp5Xv59m5HGBlZtN-UqyJ6PnTZBCdnpF9TEIl-ojQ~~&file_name=2020_339+%2b+340_05-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_339 + 340_05-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrG8zxk38D33MYvjzGa09qQDUZKzdTX4NhwxS3RoDrldfTNabUy2RAs5CSzNTkoZYA5XloFMeLUoQVxZfyUJw4Q~~&file_name=2020_339+%2b+340_05-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31017/2020_339---340_05-2020-TT-BGDĐT.doc",
+      "sha256": "d3104bfc805d3d8516a2d53ae76187ec6fa76bb20290d8e3aa22cb2717dd90eb",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25438",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2017-tt-bvhttdl-25438.htm",
+  "fetched_at": "2026-12-14T08:27:27.821858951Z",
+  "page_sha256": "2637390cdcfb0229b0115e243800069222b98b009314998a15a593d76b6a0414",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "",
+    "Số, ký hiệu": "05/2017/TT-BVHTTDL",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-25433.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2018-01-14",
+  "files": [
+    {
+      "name": "2018_39 + 40_05-2017-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRazO_HOm2XxYjkwseV2Cm-fBjt-N_XNk3drIwzTeAQjb_Mnf6KVCJVnv8V51OBwtjhVwZaLCqQloVY_AUHPD6Cg~~&file_name=2018_39+%2b+40_05-2017-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2018_39 + 40_05-2017-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRazO_HOm2XxYjkwseV2Cm-cWwnMLW7GRGH8Z09Yz7nJ4c4K6_DkntV-NWU4ibeMJ4qhhSDdgjBIg6fjPffAS_wg~~&file_name=2018_39+%2b+40_05-2017-TT-BVHTTDL.doc",
+      "path": "raw/congbao/25438/2018_39---40_05-2017-TT-BVHTTDL.doc",
+      "sha256": "b9ba4cad9a39b777555ac7604f019c24ea13a684b370ec8d2083d8d2e453ac73",
+      "bytes": 2392064,
+      "content_type": "application/msword"
+    }
+  ]
+}

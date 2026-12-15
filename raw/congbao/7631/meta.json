@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7631",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-btc-7631.htm",
+  "fetched_at": "2026-12-14T14:34:03.858125701Z",
+  "page_sha256": "3f0248a287c4d2422f9ba34c8a91ca1116cd8e5eee46892f157725f5e1a566b6",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/01/2011",
+    "Ngày hiệu lực": "07/03/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "09/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn về thuế giá trị gia tăng, thuế thu nhập doanh nghiệp đối với lĩnh vực kinh doanh bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-7621.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2011-02-12",
+  "files": [
+    {
+      "name": "2011_95 + 96-09_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQjDZudmRXlu7K4RTF-k0XVMyYm4xxcZ-32Dn7FFmuQSXLOdoQ8Vjd4ZcKMu4_3CJ&file_name=2011_95+%2b+96-09_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7631/2011_95---96-09_2011_TT-BTC.pdf",
+      "sha256": "d0a1659ac8fc6e6c7a0e1aa71f17e2d3c6b253cb538f3798f9c05d25a2bf1824",
+      "bytes": 326632,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

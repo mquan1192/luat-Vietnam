@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9885",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2013-tt-ttcp-9885.htm",
+  "fetched_at": "2026-12-14T09:17:35.013592091Z",
+  "page_sha256": "8c4ec7a1cb8eab017b5e8239f696595e0a5674f6bbbc925d23da9312b60a3e8a",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2013",
+    "Ngày hiệu lực": "16/12/2013",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "07/2013/TT-TTCP",
+    "Trích yếu": "quy định quy trình giải quyết khiếu nại hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-9882.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2013-12-01",
+  "files": [
+    {
+      "name": "2013_841 + 842-07_2013_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfKgWV9ynGGPTWf0OVRu7zMK20DFp5csspFuykmqSn3OmlLMfyu4fqEKiWWCGTbkJd8Ohkf7pIFeEn6pycsWx9Q~~&file_name=2013_841+%2b+842-07_2013_TT-TTCP.pdf",
+      "path": "raw/congbao/9885/2013_841---842-07_2013_TT-TTCP.pdf",
+      "sha256": "092826393ae9b41d29ed3c2a6d02017cdb41dad59eaa173bc113b161cbf1cbcf",
+      "bytes": 567218,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

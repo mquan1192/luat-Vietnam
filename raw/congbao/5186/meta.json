@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5186",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2014-tt-btp-5186.htm",
+  "fetched_at": "2026-12-14T11:52:43.406918262Z",
+  "page_sha256": "59e46ef39d144748003aad85f8340441f4bfd41e6728e16c3f3816952575d1ca",
+  "attrs": {
+    "Công báo": "525 + 526",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/04/2014",
+    "Ngày hiệu lực": "15/06/2014",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "13/2014/TT-BTP",
+    "Trích yếu": "hướng dẫn việc thực hiện pháp điển hệ thống quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/525-526-10124.htm",
+  "cong_bao_title": "Công báo số 525 + 526 ngày 2014-05-24",
+  "files": [
+    {
+      "name": "2014_525 + 526-13_2014_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnPtgYiVoYRN7tLjRNVRoVTFiaYQwRnn95xTrwXSrAZzrsxOUn4n6MdvxY611dyYq&file_name=2014_525+%2b+526-13_2014_TT-BTP.pdf",
+      "path": "raw/congbao/5186/2014_525---526-13_2014_TT-BTP.pdf",
+      "sha256": "f626f9e3e835282076c66e7a289a4c20f2bcd3141338ca0bdfa51d1858433b0b",
+      "bytes": 360718,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

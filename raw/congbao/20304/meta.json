@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20304",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1467-qd-btc-20304.htm",
+  "fetched_at": "2026-12-14T13:56:34.867684348Z",
+  "page_sha256": "9a3e1f8b216a400d18eeb16abccb9663850e9337f9a043a0bbe47ef13ef83523",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/06/2016",
+    "Ngày hiệu lực": "28/06/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "1467/QĐ-BTC",
+    "Trích yếu": "về việc bãi bỏ một phần quy định tại Thông tư số 219/2009/TT-BTC và Thông tư số 192/2011/TT-BTC của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-20300.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2016-07-27",
+  "files": [
+    {
+      "name": "1467_QĐ-BTC(14895).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdR9gvIupgZDrPA41986eujE---5WMwfS1vA585HTUbOIFReZLBu7n0o4iV__P2Z8&file_name=1467_Q%c4%90-BTC(14895).pdf",
+      "path": "raw/congbao/20304/1467_QĐ-BTC-14895-.pdf",
+      "sha256": "a17e02978b8c389730bdd45ac0a2091322a489869288417c448a5671166fcd07",
+      "bytes": 638894,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

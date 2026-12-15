@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23711",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2017-tt-btc-23711.htm",
+  "fetched_at": "2026-12-14T09:03:03.937579655Z",
+  "page_sha256": "1f10d2c05b52fd27f1aba7cbbc4d423961278c8edd1abffb6911ea155d770e75",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/04/2017",
+    "Ngày hiệu lực": "12/06/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "37/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 39/2014/TT-BTC ngày 31/3/2014 của Bộ Tài chính, Thông tư số 26/2015/TT-BTC ngày 27/02/2015 của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-23708.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2017-05-24",
+  "files": [
+    {
+      "name": "2017_367 + 368_37-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoJJU-u_ajnUxZEtKEb4x_5kOjWzs3qWmcgoCE3AVpxTrIf6_kgtsYG1VV2Htbf0RMMacBNoexcbP2-SZyXOVOQ~~&file_name=2017_367+%2b+368_37-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_367 + 368_37-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoJJU-u_ajnUxZEtKEb4x_5tAceYjLsElkgWZNZ2KPGlEN-0-QKKQUjNxVM2nt4CBddbg2byipN_Gz47F15aIYQ~~&file_name=2017_367+%2b+368_37-2017-TT-BTC.doc",
+      "path": "raw/congbao/23711/2017_367---368_37-2017-TT-BTC.doc",
+      "sha256": "c9a98b6076eeb94b1ad42dcb4f8c40919f90825848ee02731618b667f7ef52cd",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

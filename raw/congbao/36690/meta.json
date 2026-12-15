@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36690",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2022-tt-btc-36690.htm",
+  "fetched_at": "2026-12-14T06:20:28.788266222Z",
+  "page_sha256": "3cb9801d293067a54679d9c9f287fea7476b0403db3ae7192d5a390508db852d",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/01/2022",
+    "Ngày hiệu lực": "11/01/2022",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "02/2022/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định cấp giấy phép môi trường do cơ quan trung ương thực hiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-36684.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2022-02-01",
+  "files": [
+    {
+      "name": "2022_183 + 184_02-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxpjHw7pvEt91g1HgV9GSLW1UJqOdCyAjtbY7_-frMvAVckEkRf4_OYIpAVTnOfE7yVdG_5-igHBWS21UpLy9dQ~~&file_name=2022_183+%2b+184_02-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_183 + 184_02-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxpjHw7pvEt91g1HgV9GSLTQYsBxzCMVkolz-2xmyoC-qXrTLam-mkIa-GYD-aLUg630GSeKvJYX9xN6QKLVPOg~~&file_name=2022_183+%2b+184_02-2022-TT-BTC.doc",
+      "path": "raw/congbao/36690/2022_183---184_02-2022-TT-BTC.doc",
+      "sha256": "9275dde859e5a65a82cf194db29362fe303899f2684ca4a215e877bb6738a8fb",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9153",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-62-2013-qd-ttg-9153.htm",
+  "fetched_at": "2026-12-14T11:37:21.411784871Z",
+  "page_sha256": "70d05bb7afa4b3a185347844dd989bb37d677212bb2cf77ba1d9c219da13524b",
+  "attrs": {
+    "Công báo": "775 + 776",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/10/2013",
+    "Ngày hiệu lực": "10/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "62/2013/QĐ-TTg",
+    "Trích yếu": "về chính sách khuyến khích phát triển hợp tác, liên kết sản xuất gắn với tiêu thụ nông sản, xây dựng cánh đồng lớn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/775-776-9146.htm",
+  "cong_bao_title": "Công báo số 775 + 776 ngày 2013-11-10",
+  "files": [
+    {
+      "name": "2013_775 + 776-62_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz4_dq6eVjcqezXh8szUx0QrVROwgkA_czBbIbCSIjjE59o7WqawChDVURJqKI3ii&file_name=2013_775+%2b+776-62_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9153/2013_775---776-62_2013_QĐ-TTg.pdf",
+      "sha256": "56334f758a8c6031a5410742a8b1eda185ab9259c34946e1dacd83f8cd1af506",
+      "bytes": 338190,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

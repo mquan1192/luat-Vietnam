@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45279",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2025-tt-bct-45279.htm",
+  "fetched_at": "2026-12-14T04:58:42.629040452Z",
+  "page_sha256": "6fcfd1396c22d2e41be73f36db825ab17d435fb1c4bea227a0151353abb2b294",
+  "attrs": {
+    "Công báo": "855 + 856",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/06/2025",
+    "Ngày hiệu lực": "08/08/2025",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "41/2025/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/855-856-45277.htm",
+  "cong_bao_title": "Công báo số 855 + 856 ngày 2025-07-01",
+  "files": [
+    {
+      "name": "2025_855 + 856_41-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ51z6rNpnNO-NZsnYf-f3L6471qXucnaNNQ-6d7hGFW6nfAZ2wQlw4oknurj1qYqqOvoJioQZu-4g3M0xBYbAA~~&file_name=2025_855+%2b+856_41-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_855 + 856_41-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ51z6rNpnNO-NZsnYf-f3H2EjseGJNKlEhPYm7a1nQVM9PWsckP0d1uhY-8LAH4ZhFTcVYecAk_geeD7I93wgw~~&file_name=2025_855+%2b+856_41-2025-TT-BCT.doc",
+      "path": "raw/congbao/45279/2025_855---856_41-2025-TT-BCT.doc",
+      "sha256": "234502b3765e98e6da76521ac5019de237b6cfd90af2fc3540f0422495840ac9",
+      "bytes": 2288128,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27438",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2018-tt-btnmt-27438.htm",
+  "fetched_at": "2026-12-14T07:53:10.154711249Z",
+  "page_sha256": "e32cd0b398ae3037e47972bd7e77e3959d47063de55c2db8b97b3587c777e5d6",
+  "attrs": {
+    "Công báo": "993 + 994 , 995 + 996",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "10/2018/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ phần đất liền tỉnh Cà Mau."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/993-994-27437.htm",
+  "cong_bao_title": "Công báo số 993 + 994 ngày 2018-10-21",
+  "files": [
+    {
+      "name": "2018_993 + 994_10-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGq2XOIaCHsEbFI6a2b0h46V4zJB7i9956-MDLVYVcJcepaUlbgke3mH8xoMqh_d3R3B16GvjefES_GMZrzXPOA~~&file_name=2018_993+%2b+994_10-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_993 + 994_10-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGq2XOIaCHsEbFI6a2b0h4-cWWKQPRQxojf4gtWs8F5VH31Pg4CNASvVckt3FKCgookPC1fMF2rGe0zypSgNUYw~~&file_name=2018_993+%2b+994_10-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27438/2018_993---994_10-2018-TT-BTNMT.doc",
+      "sha256": "304c79f0e83770a6b1ad505e9f030b0e63ce82a622295606ed5e2fc3b52ccf44",
+      "bytes": 4898816,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_995 + 996_10-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGq2XOIaCHsEbFI6a2b0h45y3IoPTpIuf0CvjHZW3glWVLXEqtaFn9l5AWzZ0bNJYekKTy1AiBTCSkkhtkkKRwg~~&file_name=2018_995+%2b+996_10-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_995 + 996_10-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGq2XOIaCHsEbFI6a2b0h40GlYvZ1huZTa6vIuXQUamzPzIKRbwkojV47Je7_LR-ulbiHskiALKzTgWdNg72oCQ~~&file_name=2018_995+%2b+996_10-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27438/2018_995---996_10-2018-TT-BTNMT.doc",
+      "sha256": "5091c7bf96f36d088dfdc709b4208ce3229feb1f6eff343b251654930aec54e7",
+      "bytes": 4259840,
+      "content_type": "application/msword"
+    }
+  ]
+}

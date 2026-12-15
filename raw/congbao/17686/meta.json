@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17686",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-120-2010-tt-btc-17686.htm",
+  "fetched_at": "2026-12-14T14:42:56.482452273Z",
+  "page_sha256": "a0cbd49b4e55756d38cc23f387cb600618b50370ccb6ba6370c4ac4519dfb359",
+  "attrs": {
+    "Công báo": "521",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/08/2010",
+    "Ngày hiệu lực": "25/09/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "120/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn việc điều chỉnh mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng phân bón tại Danh mục mức thuế suất của Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-17680.htm",
+  "cong_bao_title": "Công báo số 521 ngày 2010-08-31",
+  "files": [
+    {
+      "name": "2010_521-120_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD5Uy-pBKHtyQxVX47jOnjzHOWpteErVtAMXCxOY__TaayLGB6qkIMaJxWFvi0AE5&file_name=2010_521-120_2010_TT-BTC.pdf",
+      "path": "raw/congbao/17686/2010_521-120_2010_TT-BTC.pdf",
+      "sha256": "c6668aa7641db4e084389840715da6bb8d88c86abc6685a27bf19a4fd5b22011",
+      "bytes": 1544565,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

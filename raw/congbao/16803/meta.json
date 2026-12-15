@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16803",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-144-2012-tt-btc-16803.htm",
+  "fetched_at": "2026-12-14T13:44:23.383326113Z",
+  "page_sha256": "074af869f99a727a15c6a2865aba8b8b165b43fa01d4795da2a5bc8986be3484",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/09/2012",
+    "Ngày hiệu lực": "20/10/2012",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "144/2012/TT-BTC",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí bảo đảm cho công tác tương trợ tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-16795.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2012-09-26",
+  "files": [
+    {
+      "name": "2012_603 + 604-144_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRypOqSox4_O39eyfAEd_7GaJfjPjkcM6Sm1hfW7SX-5e8YtNctzU0JGqrMOVYaFMuY1AHjpCylbXXYf7oYxa5gQ~~&file_name=2012_603+%2b+604-144_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16803/2012_603---604-144_2012_TT-BTC.pdf",
+      "sha256": "73a7d51773ec4dca9ce9f7fcbb88de28b6149c996ba64a175452e02b786b6f97",
+      "bytes": 246181,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

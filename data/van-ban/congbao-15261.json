@@ -2204,5 +2204,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "18/2004/PL-UBTVQH10"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "35/2016/NĐ-CP",
+      "id": "congbao-19781"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "80/2022/NĐ-CP",
+      "id": "congbao-38051"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

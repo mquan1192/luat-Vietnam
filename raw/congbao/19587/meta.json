@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19587",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2016-tt-nhnn-19587.htm",
+  "fetched_at": "2026-12-14T11:30:54.519050520Z",
+  "page_sha256": "fcfe9b0453ffa588ad194bca6ee24c90c96bb1305731fca2d275ef7d5c78a58c",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/04/2016",
+    "Ngày hiệu lực": "01/06/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "04/2016/TT-NHNN",
+    "Trích yếu": "quy định về việc lưu ký và sử dụng giấy tờ có giá tại Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-19581.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2016-05-15",
+  "files": [
+    {
+      "name": "04_2016_TT-NHNN(14099).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRej_R0z02pCvKLOaPfma7pFYVOWo01yG34veyPt8plzNgCcHvWkoQ2emDJBr9Q8ej&file_name=04_2016_TT-NHNN(14099).pdf",
+      "path": "raw/congbao/19587/04_2016_TT-NHNN-14099-.pdf",
+      "sha256": "e6f417aa77fd47b53d30d7b2639b2ed92f655717808dde006efef24961ca222b",
+      "bytes": 461217,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4837",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-17-2011-qd-ttg-4837.htm",
+  "fetched_at": "2026-12-14T13:28:31.425555289Z",
+  "page_sha256": "c7a2d0b75ed7fceb04d5ad0f0cf84cc4faa037f3855e9aaefb52c4b6b8af8598",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/03/2011",
+    "Ngày hiệu lực": "01/05/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "17/2011/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế báo áp thấp nhiệt đới, bão, lũ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-8661.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2011-03-29",
+  "files": [
+    {
+      "name": "2011_161 + 162-17_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbtO1oN073wF9z4KHWdW4fpPOmRoKvLD2FNeLdjKM61Err5Z7P6bXeEPF9F8ZBHlM&file_name=2011_161+%2b+162-17_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4837/2011_161---162-17_2011_QĐ-TTg.pdf",
+      "sha256": "e9bb048990a0f02418dfd02c36c7d86911858e545717a0ff03e30e135d2e4c96",
+      "bytes": 493835,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

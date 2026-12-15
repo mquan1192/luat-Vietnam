@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14901",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2014-tt-nhnn-14901.htm",
+  "fetched_at": "2026-12-14T12:40:28.416171506Z",
+  "page_sha256": "4069b87aeaccec5d5e0bc04ed684aaabf84c3d38c6da13b65fdf5a199ac8701e",
+  "attrs": {
+    "Công báo": "1033+1034",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "34/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý tiền ký quỹ của doanh nghiệp kinh doanh lữ hành quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10331034-14896.htm",
+  "cong_bao_title": "Công báo số 1033+1034 ngày 2014-12-06",
+  "files": [
+    {
+      "name": "2014_1033+1034-34_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_OLKUMYWoO8il63lCipK5k4OV6IbgrOTmI0nzkTA_aT7VcuCkPi_C-vBseSFDMlpg9Kv8m2RRmp2lWs-yKDklQ~~&file_name=2014_1033%2b1034-34_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/14901/2014_1033-1034-34_2014_TT-NHNN.pdf",
+      "sha256": "d97fbf1de30c86a165ff2315755d52e4397352b7effe66ef6db7b79dad4336dd",
+      "bytes": 330543,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

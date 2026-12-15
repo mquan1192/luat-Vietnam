@@ -181,5 +181,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "107/2010/NĐ-CP",
+      "id": "congbao-5291"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "108/2010/NĐ-CP",
+      "id": "congbao-5014"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "22/2011/NĐ-CP",
+      "id": "congbao-7278"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

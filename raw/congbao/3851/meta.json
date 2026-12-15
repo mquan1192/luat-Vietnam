@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3851",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-03-2014-qd-ttg-3851.htm",
+  "fetched_at": "2026-12-14T14:54:08.440835Z",
+  "page_sha256": "2863439e8d8b072d4ec48c7628d6cccff8551c3c8431c536d96e4320ae11b6eb",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/01/2014",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "03/2014/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế quản lý nhà nước đối với hoạt động xúc tiến đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-3847.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2014-01-30",
+  "files": [
+    {
+      "name": "2014_159 + 160-03_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp78ufZaM3ss3KS2-xwIPAumYP3l_bbxUmDhak5GEq89Ky3aW1FRnVrF6e7UB5nPu&file_name=2014_159+%2b+160-03_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3851/2014_159---160-03_2014_QĐ-TTg.pdf",
+      "sha256": "3dd51447fc107834b9b677918b175ab8d215c204d35f04d9151b34a16c3d303d",
+      "bytes": 381975,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12001",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2011-tt-btnmt-12001.htm",
+  "fetched_at": "2026-12-14T12:49:00.180263195Z",
+  "page_sha256": "253c065a7ab5423178b5286ed4abef3261ce9a8e92631de8ebaa1b7f3a7f4e7b",
+  "attrs": {
+    "Công báo": "461+ 462",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2011",
+    "Ngày hiệu lực": "15/09/2011",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "31/2011/TT-BTNMT",
+    "Trích yếu": "quy định quy trình kỹ thuật quan trắc môi trường nước biển (bao gồm cả trầm tích đáy và sinh vật biển)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-11993.htm",
+  "cong_bao_title": "Công báo số 461+ 462 ngày 2011-08-21",
+  "files": [
+    {
+      "name": "2011_461+ 462-31_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIlleujNL7RkH9vjobXMQrWkvVBXmBDSTAtaEN7yuG6j41EgsUjbPhL13RwFtxwiJk-JUiTweAtT5u0iaP13f_g~~&file_name=2011_461%2b+462-31_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/12001/2011_461--462-31_2011_TT-BTNMT.pdf",
+      "sha256": "5ee3aa21d1dacadd1dbc9cdaf356624201c48d6e3fcc620c68609f8aa950a864",
+      "bytes": 341176,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

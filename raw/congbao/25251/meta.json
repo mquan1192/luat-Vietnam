@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25251",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2017-tt-bgtvt-25251.htm",
+  "fetched_at": "2026-12-14T08:27:21.229790288Z",
+  "page_sha256": "f470b7bc913cf031373935f80a8f49b5b63cfd41aa5b14d0c27fea38e179e1e0",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "NGUYỄN VĂN THỂ",
+    "Số, ký hiệu": "46/2017/TT-BGTVT",
+    "Trích yếu": "quy định về an toàn và phòng ngừa ô nhiễm môi trường khi vận chuyển hàng nguy hiểm bằng tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-25250.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2017-12-18",
+  "files": [
+    {
+      "name": "2017_943 + 944_46-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxxfGouBgMR3Az5mZAGUDJvx37BCKJgU40d5cRFjy7ayXj8ZY9CSbEYgpGvLpsxDMcrMIIUuFVmc0E4ixf7_bLA~~&file_name=2017_943+%2b+944_46-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_943 + 944_46-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxxfGouBgMR3Az5mZAGUDJkT5uVL3fTTe2S6c_r2_bvpAgd1cWtbJauFyvIK8Hu9Lpn-xO_Dqza_d0yGwKSf7xw~~&file_name=2017_943+%2b+944_46-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25251/2017_943---944_46-2017-TT-BGTVT.doc",
+      "sha256": "7505da6a8db6cf99f0b1a76e4eee36ce29927ce870582a902f15e855e39e161b",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

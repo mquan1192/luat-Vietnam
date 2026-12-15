@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7032",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2013-tt-nhnn-7032.htm",
+  "fetched_at": "2026-12-14T13:23:03.513107305Z",
+  "page_sha256": "37ed35e9cee020d31b35209fb78371c0d84050853162d3f613019ddee9869ea6",
+  "attrs": {
+    "Công báo": "451 + 452",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/07/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "17/2013/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với việc phát hành trái phiếu quốc tế của doanh nghiệp không được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-7020.htm",
+  "cong_bao_title": "Công báo số 451 + 452 ngày 2013-08-02",
+  "files": [
+    {
+      "name": "2013_451 + 452-17_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh1d94x11r8BJgH4buCa0GFE4qJUb3Iw0H0h6x1G-_5adpPPDQge9pw5aveKHDrlA&file_name=2013_451+%2b+452-17_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/7032/2013_451---452-17_2013_TT-NHNN.pdf",
+      "sha256": "cfbeeed9d12e23b7533fb11f680d6bc06ae3eea345b492124a71e193178b5337",
+      "bytes": 547046,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22338",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-btc-22338.htm",
+  "fetched_at": "2026-12-14T09:12:02.856617343Z",
+  "page_sha256": "af20097bf8c4956a9d1bd39f916d707881bd8aa79eb12b4c1a3f027913d3edf5",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2017",
+    "Ngày hiệu lực": "21/02/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "01/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ tài chính đối với Công ty quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-22335.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2017-03-01",
+  "files": [
+    {
+      "name": "01_2017_TT-BTC(16864).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi-3XSDsttWcWITSuNMZFsN-Mpo3Ra4nuujY2BlGlPY4MaE8d3FeE9zsizyqzLU1P&file_name=01_2017_TT-BTC(16864).pdf",
+      "path": "raw/congbao/22338/01_2017_TT-BTC-16864-.pdf",
+      "sha256": "8e249b06c9f802e6049876d28e2b747b9e17ddb73d0704e72e3211ec0dfcef62",
+      "bytes": 362681,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

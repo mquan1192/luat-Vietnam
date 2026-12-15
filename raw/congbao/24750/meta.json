@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24750",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-88-2017-tt-btc-24750.htm",
+  "fetched_at": "2026-12-14T08:36:27.690212391Z",
+  "page_sha256": "84ea725b95a1c1b1523c66f4ccd9d1669ea067e7c1f2da6fa80d8e0b139b94c1",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "07/10/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "88/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế tài chính thực hiện Đề án đào tạo, bồi dưỡng nhân lực khoa học và công nghệ ở trong nước và nước ngoài bằng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-24748.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2017-09-30",
+  "files": [
+    {
+      "name": "2017_721 + 722_88-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREsr-KxH-tlcPVcvvxO9kghrV9PpFQzYeLR9tM2vpQTjVXOQjYB9goaPTgHJ26ROqodg0ROFP4LjelCrVMSdjqA~~&file_name=2017_721+%2b+722_88-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_721 + 722_88-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREsr-KxH-tlcPVcvvxO9kgt8AJGwxt5WMP0Y3UQC_t1xnQkQfWwBJ_0LzzpfZaNFxYei5-ZhnKjuJrd6Q4AZh6A~~&file_name=2017_721+%2b+722_88-2017-TT-BTC.doc",
+      "path": "raw/congbao/24750/2017_721---722_88-2017-TT-BTC.doc",
+      "sha256": "edaf578af4e605e5594cbf877db8f867415d4571da851af7bf4c66f1a43aee50",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

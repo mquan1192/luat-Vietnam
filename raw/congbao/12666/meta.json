@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12666",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2011-tt-bkhcn-12666.htm",
+  "fetched_at": "2026-12-14T11:46:55.397036147Z",
+  "page_sha256": "abbf06281b202cd5e444cb56553a21dceeb3d8da227d6eb61ffaf7e76d5f3a69",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/09/2011",
+    "Ngày hiệu lực": "06/11/2011",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "23/2011/TT-BKHCN",
+    "Trích yếu": "quy định chế độ báo cáo thống kê tổng hợp về khoa học và công nghệ áp dụng đối với Sở Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-12664.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2011-10-10",
+  "files": [
+    {
+      "name": "2011_523 + 524-23_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvK5r75CpS1rhJ2tro0BERe6mBiQ6j2EYEefnbbwvqpi4jIJqssu0fDSYigQk6poWpn29yjr252BOD8xvbw1waw~~&file_name=2011_523+%2b+524-23_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/12666/2011_523---524-23_2011_TT-BKHCN.pdf",
+      "sha256": "d03ef7a1a7ee4e6cfb00ef9990d2532888b32214557ecfeb5ff92ac84df1af6b",
+      "bytes": 1792455,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

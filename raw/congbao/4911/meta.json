@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4911",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2013-tt-btc-4911.htm",
+  "fetched_at": "2026-12-14T13:27:54.860839026Z",
+  "page_sha256": "dafd3514edf91f929b7ab63823bec7f8f4d09aae54dda325cac2856aef8adb86",
+  "attrs": {
+    "Công báo": "287 + 288",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "55/2013/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng các nguồn kinh phí thực hiện Đề án xây dựng đời sống văn hóa công nhân ở các khu công nghiệp đến năm 2015, định hướng đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/287-288-4901.htm",
+  "cong_bao_title": "Công báo số 287 + 288 ngày 2013-05-27",
+  "files": [
+    {
+      "name": "2013_287 + 288-55_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFwxNW9fpdGaN3QuayEURBnF1TJnn3wgAeAD9ZlEW-jt6OoXrmPcoZ025RaR4FTQh&file_name=2013_287+%2b+288-55_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4911/2013_287---288-55_2013_TT-BTC.pdf",
+      "sha256": "18a071eb3cbeda7aa14e6b7f6c2fa2b35774d734100856cf73438c7eaf06fd77",
+      "bytes": 241170,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ ngay_ban_hanh: 2020-07-15
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-32391.htm
 fetched_at: 2026-12-13T05:58:30.191600253+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 11/VBHN-VPQH: hợp nhất Luật Phòng, chống tham nhũng.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T05:58:30.191600253+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Phòng, chống tham nhũng. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

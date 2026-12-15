@@ -1328,5 +1328,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "03/2007/QH12",
+      "id": "vanban-51257"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "103/2010/NĐ-CP",
+      "id": "congbao-933"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

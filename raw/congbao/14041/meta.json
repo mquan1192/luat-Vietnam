@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14041",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-66-2011-tt-bgddt-14041.htm",
+  "fetched_at": "2026-12-14T13:55:57.611685859Z",
+  "page_sha256": "097681183feb59f168c0765da8b7d48a01e238b928a0052e5d94551b6b61e522",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "14/02/2012",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "66/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình học phần Kỹ năng giao tiếp trong chương trình đào tạo trình độ trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-14037.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2012-01-21",
+  "files": [
+    {
+      "name": "2012_107 + 108-66_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8VkAeA_kqWI1OOhOi88kWHVFXiWtfXyRPOviQYrkvsrqRBL_22gBO7aS3cXzr354DQKLuBhHgz8S5x3f6sWv-g~~&file_name=2012_107+%2b+108-66_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/14041/2012_107---108-66_2011_TT-BGDĐT.pdf",
+      "sha256": "246d255ea4bcd67e5e920d918b1ab43274ea19bdcefce7184465397da57db93a",
+      "bytes": 269264,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

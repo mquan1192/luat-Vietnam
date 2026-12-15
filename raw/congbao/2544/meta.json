@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2544",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2013-tt-btttt-2544.htm",
+  "fetched_at": "2026-12-14T13:09:13.544909958Z",
+  "page_sha256": "933aebec00c295fa75a8e35013bcaa2b796105bad7b9b9d4a9e72db00ff58aa1",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "20/02/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "25/2013/TT-BTTTT",
+    "Trích yếu": "quy định về hồ sơ giám định tư pháp và các biểu mẫu giám định tư pháp trong lĩnh vực thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-2537.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2014-01-16",
+  "files": [
+    {
+      "name": "2014_109 + 110-25_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9obXzMmlCDeYBdXwoa-2_Ouvi85vcnsosjTwKzv9varre7rM7fpZicN011lqxY1hZgAsuDuZGYEr9dHXZZ81Pw~~&file_name=2014_109+%2b+110-25_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/2544/2014_109---110-25_2013_TT-BTTTT.pdf",
+      "sha256": "2913cba448c10f4bfff23baad08bd71bb89e8e66d87c924916c8388f54384d49",
+      "bytes": 335573,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

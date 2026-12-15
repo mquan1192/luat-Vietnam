@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36476",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2021-tt-bgddt-36476.htm",
+  "fetched_at": "2026-12-14T06:23:47.774055841Z",
+  "page_sha256": "ba7dde4f978aaafe06baf0aee023350547d28ac6851cad72dd6ded01a81f4776",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "14/02/2021",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "42/2021/TT-BGDĐT",
+    "Trích yếu": "quy định về cơ sở dữ liệu giáo dục và đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-36474.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2022-01-17",
+  "files": [
+    {
+      "name": "2022_85 + 86_42-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5OFjJR2BuUHNSUsyMKkR40YEZ2ObXF7stDabn1StH7ZhdBX7DmwU98oMk_QvMMlEYcVzGOeLX2ctWbkO0MWYVQ~~&file_name=2022_85+%2b+86_42-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_85 + 86_42-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5OFjJR2BuUHNSUsyMKkR46bNEK-d81NByXgSOEyriRkvjLEyfh07W-Xj-CtOHDuoQTfnZGOXXRapIdpDtesymQ~~&file_name=2022_85+%2b+86_42-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/36476/2022_85---86_42-2021-TT-BGDĐT.doc",
+      "sha256": "a99b2b6bc6d594737fa9d3bd4d19967826d1bcba86bf3712957186ed260def4b",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

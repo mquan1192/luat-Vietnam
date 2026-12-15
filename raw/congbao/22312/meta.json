@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22312",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2017-tt-bgtvt-22312.htm",
+  "fetched_at": "2026-12-14T09:11:12.351637323Z",
+  "page_sha256": "9cb63929147e605bf8a3517ffb9155e2b555fee7443130288d095656a4fd19f3",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/01/2017",
+    "Ngày hiệu lực": "15/03/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "02/2017/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 56/2014/TT-BGTVT ngày 24 tháng 10 năm 2014 của Bộ trưởng Bộ Giao thông vận tải quy định thi, kiểm tra, cấp, cấp lại, chuyển đổi giấy chứng nhận khả năng chuyên môn, chứng chỉ chuyên môn thuyền viên, người lái phương tiện thủy nội địa và đảm nhiệm chức danh thuyền viên phương tiện thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-22310.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2017-02-28",
+  "files": [
+    {
+      "name": "02_2017_TT-BGTVT(16830).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyGvlotf82Cg1syudVsFMg5sfNFHTajEjOB3g3biacSjcS7ceJTopMTaETeI3BLNS&file_name=02_2017_TT-BGTVT(16830).pdf",
+      "path": "raw/congbao/22312/02_2017_TT-BGTVT-16830-.pdf",
+      "sha256": "2c1c1340efd2be6931c3bac188563689d02a1979ac037d3fa4cd7078f907f325",
+      "bytes": 661456,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

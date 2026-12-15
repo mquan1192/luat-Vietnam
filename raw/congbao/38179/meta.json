@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38179",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2022-tt-bct-38179.htm",
+  "fetched_at": "2026-12-14T06:04:30.850639585Z",
+  "page_sha256": "7fad6f90ad5cf1698c970f27ceef0d54b1a5844f83c3040ca2c4bd164b3493a7",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2022",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "21/2022/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp -kíp khởi nổ phi điện (cuộn dây LIL)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-38175.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2022-11-20",
+  "files": [
+    {
+      "name": "2022_853 + 854_21-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL0qImeDHM3c2aXcnMYPWkKac6kt8Vx4trfuAf64r0SRVfULJcPpgk3bF2NtP4S0nkyHhzevf9QehBZdR8E-_Dw~~&file_name=2022_853+%2b+854_21-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_853 + 854_21-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL0qImeDHM3c2aXcnMYPWkE6qoOtDH5YCRPAzkUgsXWm07vFRTHv0pI7qD0WcNyrfrQwoJzTVD1-9_wAsQ-L2vA~~&file_name=2022_853+%2b+854_21-2022-TT-BCT.doc",
+      "path": "raw/congbao/38179/2022_853---854_21-2022-TT-BCT.doc",
+      "sha256": "6440e1df28f97ea7fff3cf793fee6571bb5d8dd741b91c9d5a846fa9480f49ba",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

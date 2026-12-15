@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8561",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2012-ttlt-bca-bqp-btp-bgddt-8561.htm",
+  "fetched_at": "2026-12-14T13:18:36.817311275Z",
+  "page_sha256": "5298bab8c4cf528129686c07da7663ed59a8e4c9ef3cfe568ab01b1c6e08adb9",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO - BỘ TƯ PHÁP - BỘ QUỐC PHÒNG - BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "06/02/2012",
+    "Ngày hiệu lực": "26/03/2012",
+    "Người ký": "THƯỢNG TƯỚNG LÊ THÀNH CUNG - TRUNG TƯỚNG LÊ QUÝ VƯƠNG - HOÀNG THẾ LIÊN - NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "02/2012/TTLT-BCA-BQP-BTP-BGDĐT",
+    "Trích yếu": "hướng dẫn việc tổ chức dạy văn hóa, giáo dục pháp luật, giáo dục công dân, phổ biến thông tin thời sự, chính sách và thực hiện chế độ sinh hoạt, giải trí cho phạm nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-14601.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2012-02-26",
+  "files": [
+    {
+      "name": "2012_173 + 174-02_2012_TTLT-BCA-BQP-BTP-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQfiE7NMquI482Fl_L1nosziy9jwoFtJL4SmFzgCs-InmpTlqrx-vBKsmgK3VPhLHSU-AggBSh2U0V_jvdVQ6Gg~~&file_name=2012_173+%2b+174-02_2012_TTLT-BCA-BQP-BTP-BGD%c4%90T.pdf",
+      "path": "raw/congbao/8561/2012_173---174-02_2012_TTLT-BCA-BQP-BTP-BGDĐT.pdf",
+      "sha256": "4b4df53062f01e460fdb72eec63117d214b8fa8bb4da5a2143d71f594ba13aa5",
+      "bytes": 263250,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

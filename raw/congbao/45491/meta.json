@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45491",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2025-tt-bca-45491.htm",
+  "fetched_at": "2026-12-14T04:56:07.747958362Z",
+  "page_sha256": "adf1022a216d86f81062be73f70981fcd9422dfcb6d74b0f01c5a38c3a4dd87e",
+  "attrs": {
+    "Công báo": "945 + 946",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "55/2025/TT-BCA",
+    "Trích yếu": "quy định công tác lưu trữ tài liệu hình thành phổ biến trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/945-946-45489.htm",
+  "cong_bao_title": "Công báo số 945 + 946 ngày 2025-07-21",
+  "files": [
+    {
+      "name": "2025_945 + 946_55-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ilYt0FgM8OVshfdSU28swFZkuDulsLm6MXbSegppZHSE9WmyFzxG4CKEn8MBvRqdFERb3o4tbE38AnngeTLPA~~&file_name=2025_945+%2b+946_55-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_945 + 946_55-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ilYt0FgM8OVshfdSU28swnuw5UtQY9kICQ5cPlG43B9aENdyu9bTWHN2Hf87jVSV7wVdG70B2sg4o26tly9bg~~&file_name=2025_945+%2b+946_55-2025-TT-BCA.doc",
+      "path": "raw/congbao/45491/2025_945---946_55-2025-TT-BCA.doc",
+      "sha256": "7ebbcafa4520348eca9ccbf13e9310d38ca9fa4346ff1f098687fc8b595b1654",
+      "bytes": 1460224,
+      "content_type": "application/msword"
+    }
+  ]
+}

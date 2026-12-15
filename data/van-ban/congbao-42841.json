@@ -90,5 +90,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "139/2018/NĐ-CP",
+      "id": "congbao-27451"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "139/2018/NĐ-CP",
+      "id": "congbao-27451"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/2023/NĐ-CP",
+      "id": "congbao-39598"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

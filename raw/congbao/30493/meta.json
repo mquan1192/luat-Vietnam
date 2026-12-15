@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30493",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2019-tt-bct-30493.htm",
+  "fetched_at": "2026-12-14T07:20:11.172878717Z",
+  "page_sha256": "5c179fd96608c166dda0b4414d2ccc4c16255b09db2cb19806d6adabbad54064",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/11/2019",
+    "Ngày hiệu lực": "14/01/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "39/2019/TT-BCT",
+    "Trích yếu": "quy định định mức tiêu hao năng lượng trong ngành công nghiệp sản xuất đường mía."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-30492.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2020-01-24",
+  "files": [
+    {
+      "name": "2020_91 + 92_39-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRib2w5cky3bUyDoZsBtgz8VNzMPXrRplHKwOMgll-lq1n982QzSu2-43G4AvmBCDQSINDGBcABnw3sUFksLYJhw~~&file_name=2020_91+%2b+92_39-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_91 + 92_39-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRib2w5cky3bUyDoZsBtgz8YlgcjDp6-_LprYysgUheu4qhy80Jjr0RrF6WLS0hNsCid9HmZAmLTTBmNGye-BKSA~~&file_name=2020_91+%2b+92_39-2019-TT-BCT.doc",
+      "path": "raw/congbao/30493/2020_91---92_39-2019-TT-BCT.doc",
+      "sha256": "932bb55e16bf26d861da17e93f672b7fe8ab99c7d4a6e7ddc2efcd4fd60b8571",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

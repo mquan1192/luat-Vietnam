@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10604",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2013-tt-bgtvt-10604.htm",
+  "fetched_at": "2026-12-14T11:58:08.545120919Z",
+  "page_sha256": "c22a28e0b0ef4bc3b57680ccf247cdce80439908dc690e4c8fd379f568704a78",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/11/2013",
+    "Ngày hiệu lực": "05/01/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "45/2013/TT-BGTVT",
+    "Trích yếu": "quy định thủ tục cấp, phê duyệt, thu hồi Bản công bố phù hợp Lao động hàng hải và Giấy chứng nhận Lao động hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-10603.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2013-12-14",
+  "files": [
+    {
+      "name": "2013_901 + 902-45_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn9gmQnZDFk3XddjU8NtN47GH11jkQCCKb8lNOBJmKJHrD7tED97q_pmCL7UXXxE0Kjser2g3UfNx5T9BC27-4g~~&file_name=2013_901+%2b+902-45_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/10604/2013_901---902-45_2013_TT-BGTVT.pdf",
+      "sha256": "80bf87cfcf5db6de7467d2dacced36f24e093454ca2244f03c46d825ce3c4a32",
+      "bytes": 695266,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

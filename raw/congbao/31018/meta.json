@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31018",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2020-tt-bqp-31018.htm",
+  "fetched_at": "2026-12-14T07:09:47.547867222Z",
+  "page_sha256": "55ab1f110c247d6049cc6d4d35e004601ed509be589b304b58246f8ae0b24e93",
+  "attrs": {
+    "Công báo": "339 + 340",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "THƯỢNG TƯỚNG PHAN VĂN GIANG",
+    "Số, ký hiệu": "29/2020/TT-BQP",
+    "Trích yếu": "quy định mối quan hệ công tác của ban chỉ huy quân sự xã, phường, thị trấn và ban chỉ huy quân sự cơ quan, tổ chức; chức trách, nhiệm vụ, mối quan hệ công tác của các chức vụ chỉ huy Dân quân tự vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-340-31015.htm",
+  "cong_bao_title": "Công báo số 339 + 340 ngày 2020-04-03",
+  "files": [
+    {
+      "name": "2020_339 + 340_29-2020-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6YAw6cV_BM9eU-Y23MmcyDcuey4rIkBhMM6sWG9rS4_H_ymLhDEEMyItQ56z65aD1RfxJ9VABEOD2tndOfZkzw~~&file_name=2020_339+%2b+340_29-2020-TT-BQP.pdf"
+    },
+    {
+      "name": "2020_339 + 340_29-2020-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6YAw6cV_BM9eU-Y23MmcyCAl87GamsM6C8TuvX-OMHkxqNRfYWXTbRawgfCpPHQyLK6Go8u1k3o-FWr8W4usHg~~&file_name=2020_339+%2b+340_29-2020-TT-BQP.doc",
+      "path": "raw/congbao/31018/2020_339---340_29-2020-TT-BQP.doc",
+      "sha256": "ef612b65328dd6cb857d36944e5a333f37718968ccab847b89e293abe4d375a6",
+      "bytes": 26329088,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "11949",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2011-tt-bldtbxh-11949.htm",
+  "fetched_at": "2026-12-14T14:05:40.134010233Z",
+  "page_sha256": "239c5783b3348955c922be249b95e25146ac734a10af454f88b79e313053aff7",
+  "attrs": {
+    "Công báo": "453 + 454 , 455 + 456",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2011",
+    "Ngày hiệu lực": "12/09/2011",
+    "Người ký": "NGUYỄN NGỌC PHI",
+    "Số, ký hiệu": "21/2011/TT-BLĐTBXH",
+    "Trích yếu": "quy định Chương trình khung trình độ trung cấp nghề, Chương trình khung trình độ cao đẳng nghề cho một số nghề thuộc các nhóm nghề Công nghệ kỹ thuật cơ khí - Mỹ thuật ứng dụng - Kế toán, kiểm toán - Công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/453-454-11946.htm",
+  "cong_bao_title": "Công báo số 453 + 454 ngày 2011-08-16",
+  "files": [
+    {
+      "name": "2011_453 + 454-21_2011_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv9RmCMS-d03gtd5sJeZoG0jBhgk6ndej6Aq1PURGdMYK1DxTfuoEjij3L_h835-dpZy7WNCdaCNpe_PtBLtYrQ~~&file_name=2011_453+%2b+454-21_2011_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/11949/2011_453---454-21_2011_TT-BLĐTBXH.pdf",
+      "sha256": "6e7efacd545c1af40746eb84303a991d90fd61e6a7610d253f8d5920fd46316d",
+      "bytes": 1050276,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_455 + 456-21_2011_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2KDjYhqSvaZZvNcR64n44AyZXQhFlklv4YWLV0GrlHHcWRlaAHbBtgSyUfM6iFNmDjUyB0Amel9wEJWbaU6Kdg~~&file_name=2011_455+%2b+456-21_2011_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/11949/2011_455---456-21_2011_TT-BLĐTBXH.pdf",
+      "sha256": "a6a81d810d149913c1a1ce3f5a48663e58a09a978ba01c433309b6fde8c5f842",
+      "bytes": 626458,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

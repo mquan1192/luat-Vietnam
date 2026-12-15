@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14899",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2014-tt-nhnn-14899.htm",
+  "fetched_at": "2026-12-14T12:40:30.672546390Z",
+  "page_sha256": "64b42c4050b5b5d3e4951b7ffc065bfe64b0343abda641e86f1747c5f48b6eda",
+  "attrs": {
+    "Công báo": "1033+1034",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "33/2014/TT-NHNN",
+    "Trích yếu": "quy định một số trường hợp được thanh toán bằng tiền mặt của các tổ chức sử dụng vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10331034-14896.htm",
+  "cong_bao_title": "Công báo số 1033+1034 ngày 2014-12-06",
+  "files": [
+    {
+      "name": "2014_1033+1034-33_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSRZexRo3inEmOMFVO4KlJDsmdxDWI1p_oxuqnri4P7V0XFDs35daZkFKh2uK10CJmpqnNh-2TGZ8Y_KNe1Logg~~&file_name=2014_1033%2b1034-33_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/14899/2014_1033-1034-33_2014_TT-NHNN.pdf",
+      "sha256": "74714b15b3605542f6fa24b66ef3e16db3437fa23157a36653fd94bd110d214f",
+      "bytes": 330596,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

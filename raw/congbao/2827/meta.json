@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2827",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2013-tt-btttt-2827.htm",
+  "fetched_at": "2026-12-14T13:09:11.317629539Z",
+  "page_sha256": "4a497125674418687fa1582b2f3cf99ab5ceeecd8cee9af9b8fcdcbabf12494d",
+  "attrs": {
+    "Công báo": "117 + 118",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "12/02/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "26/2013/TT-BTTTT",
+    "Trích yếu": "quy hoạch sử dụng kênh tần số cho truyền hình mặt đất băng tần UHF (470 - 806) MHz đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/117-118-2811.htm",
+  "cong_bao_title": "Công báo số 117 + 118 ngày 2014-01-20",
+  "files": [
+    {
+      "name": "2014_117 + 118-26_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUeiPjikfTMrI91Ps8HBbIipVuLkkKhsPRUxx2kNSO6kgsoQrRw_biuslKB9bi7InPbeKVu3owIcu4ZMRZR8ajA~~&file_name=2014_117+%2b+118-26_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/2827/2014_117---118-26_2013_TT-BTTTT.pdf",
+      "sha256": "7b1b0e764173583a82e7a1ccfe20fa06ba3f02f21f74ed95c7b03f68acc2da70",
+      "bytes": 355778,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

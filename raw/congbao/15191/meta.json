@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15191",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-04-2012-ttlt-bca-bct-15191.htm",
+  "fetched_at": "2026-12-14T15:02:19.597610775Z",
+  "page_sha256": "f32c9e9dd82486d61ea3f926e58ccf32e3c85370db5a5e4493c0d7365cdafb46",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG - BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "08/03/2012",
+    "Ngày hiệu lực": "05/05/2012",
+    "Người ký": "VŨ HUY HOÀNG - THƯỢNG TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "04/2012/TTLT-BCA-BCT",
+    "Trích yếu": "quy định về thiết bị phát tín hiệu của xe được quyền ưu tiên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-15188.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2012-03-31",
+  "files": [
+    {
+      "name": "2012_275 + 276-04_2012_TTLT-BCA-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGJKAVTuuCcUR33aaXg4MmXce15Xd5ZgZjsHaszHmRjY-nPBc2dJeE2-hPCru_a2LoQdPpEhvF9X7YWgFnmnINg~~&file_name=2012_275+%2b+276-04_2012_TTLT-BCA-BCT.pdf",
+      "path": "raw/congbao/15191/2012_275---276-04_2012_TTLT-BCA-BCT.pdf",
+      "sha256": "bfbf950c67c0329812c2bd55f67ece8adfe2861d1ee9b8ed9fbf2eaa75bc9da8",
+      "bytes": 256663,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

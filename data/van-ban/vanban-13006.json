@@ -968,5 +968,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "20/CP",
+      "id": "vanban-3136"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "221/2013/NĐ-CP",
+      "id": "congbao-2658"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "61/2011/NĐ-CP",
+      "id": "congbao-2657"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "80/2018/NĐ-CP",
+      "id": "congbao-26568"
+    }
+  ]
 }

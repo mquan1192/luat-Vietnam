@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12350",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2011-tt-nhnn-12350.htm",
+  "fetched_at": "2026-12-14T14:04:14.582935867Z",
+  "page_sha256": "c39f3634922b187e94a5cac18f4a991033f2941691669ab0833439d7f2bff5ad",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "27/2011/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số Điều của Quy chế dự trữ bắt buộc đối với các tổ chức tín dụng ban hành kèm theo Quyết định số 581/2003/QĐ- NHNN ngày 09 tháng 6 năm 2003 của Thống đốc Ngân hàng Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-12328.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2011-09-17",
+  "files": [
+    {
+      "name": "2011_503 + 504-27_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPqw1pXKgMjSEKpPrgiFLKK39GT0h4RPu3N-aQFsH8QGWpmZizqoqPi0CpaxlQd4Vutx_wDDQ7zT_Yb1ueOL3oQ~~&file_name=2011_503+%2b+504-27_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/12350/2011_503---504-27_2011_TT-NHNN.pdf",
+      "sha256": "27244a337acfe26c89d3fde38d5522f322b5c757af934803eb65d8ca45b21e7a",
+      "bytes": 323449,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

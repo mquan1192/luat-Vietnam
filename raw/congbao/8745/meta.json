@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8745",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2015-tt-btttt-8745.htm",
+  "fetched_at": "2026-12-14T09:03:40.322657268Z",
+  "page_sha256": "9d7df5787d9f222db2758b56a13bbb1a8031d52a9881b85c33e5ad66c53e7419",
+  "attrs": {
+    "Công báo": "401 + 402",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2015",
+    "Ngày hiệu lực": "20/04/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "04/2015/TT-BTTTT",
+    "Trích yếu": "quy định triển khai hệ thống thông tin di động IMT trên các băng tần 824-835 MHz, 869-915 MHz, 925-960 MHz, 1710-1785 MHz và 1805-1880 MHz."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-8743.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2015-04-02",
+  "files": [
+    {
+      "name": "2015_401 + 402-04_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdJ6geLNzZMeM0q-iHh7UWcqA-tj3Fy7Cip_hzON71CrTNJTxjKmo0PXmfukhzk0kNaizwLgdDxLuDMrX_FzZYA~~&file_name=2015_401+%2b+402-04_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/8745/2015_401---402-04_2015_TT-BTTTT.pdf",
+      "sha256": "78f1d8921971b00464dbebf1e0fe32bd025036f292410611edc35f3bf476fdb8",
+      "bytes": 282670,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

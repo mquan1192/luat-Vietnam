@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11769",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1244-qd-ttg-11769.htm",
+  "fetched_at": "2026-12-14T13:51:37.611431220Z",
+  "page_sha256": "253ce8509f541a829d91dd5318933154ed1de0f13fd7a1bf6fb4841fde761d8e",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/07/2011",
+    "Ngày hiệu lực": "25/07/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1244/QĐ-TTg",
+    "Trích yếu": "Về việc phê duyệt phương hướng, mục tiêu, nhiệm vụ khoa học và công nghệ chủ yếu giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-11756.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2011-08-08",
+  "files": [
+    {
+      "name": "2011_443 + 444-1244_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVA0_HYwUO1G--UnMAryECDmcPR6rBbb_gqEf55FropOGp4xFWnaoTDDkIODOL9ag&file_name=2011_443+%2b+444-1244_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11769/2011_443---444-1244_QĐ-TTg.pdf",
+      "sha256": "aafaacb0ec31ac1966f6e9aeef717ccf9fffe0f3ebece0cfb7a87587e1673d14",
+      "bytes": 326117,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29012",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2019-tt-btc-29012.htm",
+  "fetched_at": "2026-12-14T07:33:07.900760127Z",
+  "page_sha256": "10bb487742a3f53d71b88c650a35c3490b6771adbe7aaa524a23726f2f4d8630",
+  "attrs": {
+    "Công báo": "461 + 462",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/04/2019",
+    "Ngày hiệu lực": "05/06/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "23/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 218/2016/TT-BTC ngày 10 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định điều kiện thuộc lĩnh vực an ninh; phí sát hạch cấp chứng chỉ nghiệp vụ bảo vệ; lệ phí cấp giấy phép quản lý pháo; lệ phí cấp giấy phép quản lý vũ khí, vật liệu nổ, công cụ hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-29011.htm",
+  "cong_bao_title": "Công báo số 461 + 462 ngày 2019-06-01",
+  "files": [
+    {
+      "name": "2019_461 + 462_23-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpo2BgFc5e6PNep8wFLo5ZgrG4q-hIxETiSsBLbtK-kzhVJNrVJLa84zdLPA6rHMI4l3npSA-Wk0u9e0Ie0bgPQ~~&file_name=2019_461+%2b+462_23-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_461 + 462_23-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpo2BgFc5e6PNep8wFLo5ZhIF6qflBrqr7SHfzMeT6Mgm0g6ubcaHg6ey8eK01UbzBMEpKp7BwA6mtdMYGJq4OA~~&file_name=2019_461+%2b+462_23-2019-TT-BTC.doc",
+      "path": "raw/congbao/29012/2019_461---462_23-2019-TT-BTC.doc",
+      "sha256": "e7abc11b5c25d2bccc9b3091810bc5a97d9a2f0046ce64aa39cfdde79bbd539f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

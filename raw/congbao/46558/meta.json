@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46558",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2025-tt-bkhcn-46558.htm",
+  "fetched_at": "2026-12-14T04:47:16.877446171Z",
+  "page_sha256": "48da7b8078b252b7cf1451b66257c56954c8ad053dda7b59639c0d0ec25c5265",
+  "attrs": {
+    "Công báo": "1589 + 1590",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "28/2025/TT-BKHCN",
+    "Trích yếu": "quy định định dạng thông tin trên chứng thư chữ ký số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1589-1590-46555.htm",
+  "cong_bao_title": "Công báo số 1589 + 1590 ngày 2025-11-18",
+  "files": [
+    {
+      "name": "2025_1589 + 1590_28-2025-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbN72826pcwoHLOwrlFdwHibnRJzn0mEB7dr0KoULUYU0-XhCYYeB1nsY4d-6Dr7DheP-yovClPyiSAeRD4Ry0g~~&file_name=2025_1589+%2b+1590_28-2025-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2025_1589 + 1590_28-2025-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbN72826pcwoHLOwrlFdwHkx85YMecHRpB3qG9GhcJ3HA6j_ePQU_bU_aMQyX7b1EyZrx6_ViCVUwyQ7oGkxj3w~~&file_name=2025_1589+%2b+1590_28-2025-TT-BKHCN.doc",
+      "path": "raw/congbao/46558/2025_1589---1590_28-2025-TT-BKHCN.doc",
+      "sha256": "8d8d5249234d7b7107e2ddc09de9ee8dbcb49d63ca0dd7565badef94b101ee99",
+      "bytes": 262656,
+      "content_type": "application/msword"
+    }
+  ]
+}

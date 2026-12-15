@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-02-26
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-469050.htm
 fetched_at: 2026-12-13T05:41:51.221987829+00:00
+linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
 ---
 
 # Văn bản hợp nhất số 23/VBHN-VPQH: hợp nhất Luật Người cao tuổi
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:41:51.221987829+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Người cao tuổi |
+| Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

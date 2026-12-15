@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18216",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-126-2015-tt-btc-18216.htm",
+  "fetched_at": "2026-12-14T11:58:01.918168531Z",
+  "page_sha256": "72606e31ec42e63544216c7034bf660b3f744e654929f1a3a69a7a37b8c76af0",
+  "attrs": {
+    "Công báo": "1189+1190",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "126/2015/TT-BTC",
+    "Trích yếu": "ban hành Tiêu chuẩn thẩm định giá Việt Nam số 08, 09 và 10."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11891190-18213.htm",
+  "cong_bao_title": "Công báo số 1189+1190 ngày 2015-12-14",
+  "files": [
+    {
+      "name": "126_2015_TT-BTC(12804).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_tmOKK7EKonQmxhmSBbpXQRIXvJjubVMx42Op8t426pmTBRktyu4jruEclhtc5tP&file_name=126_2015_TT-BTC(12804).pdf",
+      "path": "raw/congbao/18216/126_2015_TT-BTC-12804-.pdf",
+      "sha256": "df7ab5c4386425a49d1a3d43931a677445f455b15d2b271fd8803e3dcc77d25a",
+      "bytes": 839630,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13000",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-110-2014-tt-bqp-13000.htm",
+  "fetched_at": "2026-12-14T12:51:03.433099868Z",
+  "page_sha256": "184ee37056b066cb87e038bee647159232852a112d9654eb1cb74bae8951382f",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2014",
+    "Ngày hiệu lực": "10/10/2014",
+    "Người ký": "THƯỢNG TƯỚNG ĐỖ BÁ TỴ",
+    "Số, ký hiệu": "110/2014/TT-BQP",
+    "Trích yếu": "ban hành Quy chế quản lý, cung cấp và sử dụng dịch vụ Internet trong Quân đội nhân dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-12995.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2014-09-20",
+  "files": [
+    {
+      "name": "2014_863 + 864-110_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRobpy6vfHyn-ZBA7JF6Mb7fbqapPjFB6xanUW3OUh3eSrijPAA0JWnq6v34LZyeb8nWY2OCdKUOa_6tq9g_Y2CA~~&file_name=2014_863+%2b+864-110_2014_TT-BQP.pdf",
+      "path": "raw/congbao/13000/2014_863---864-110_2014_TT-BQP.pdf",
+      "sha256": "c57854d9a01593ae5deb0911e35f9a3eb98a89c90d1085f7e5cd8f5857504422",
+      "bytes": 405718,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

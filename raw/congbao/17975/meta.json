@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17975",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2015-tt-ttcp-17975.htm",
+  "fetched_at": "2026-12-14T11:52:41.227213169Z",
+  "page_sha256": "d3a47bcc000de43a6c0e1ca8c41c475d153457e7a4bee71a8303cdb619dea9ec",
+  "attrs": {
+    "Công báo": "1131+1132",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/10/2015",
+    "Ngày hiệu lực": "08/12/2015",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "06/2015/TT-TTCP",
+    "Trích yếu": "quy định về rà soát, hệ thống hóa, pháp điển, kiểm tra, xử lý văn bản quy phạm pháp luật; theo dõi tình hình thi hành pháp luật thuộc trách nhiệm của Thanh tra Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11311132-17972.htm",
+  "cong_bao_title": "Công báo số 1131+1132 ngày 2015-11-20",
+  "files": [
+    {
+      "name": "06_2015_TT-TTCP(12614).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuC_NmMIa1VZlzEsu0BckpjCXgWjxARRxjkiib4rTLb11vDlNmy_tPwAmD9x9IrvK&file_name=06_2015_TT-TTCP(12614).pdf",
+      "path": "raw/congbao/17975/06_2015_TT-TTCP-12614-.pdf",
+      "sha256": "d048942c2b1a413319969e293a644e2fe00ad30ee978d47f837573aa66e95cac",
+      "bytes": 398624,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

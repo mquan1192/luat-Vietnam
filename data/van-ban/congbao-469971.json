@@ -331,5 +331,21 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Tiến Châu |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "102/2021/NĐ-CP",
+      "id": "congbao-34839"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "63/2019/NĐ-CP",
+      "id": "congbao-29305"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

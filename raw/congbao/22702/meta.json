@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22702",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2017-tt-bqp-22702.htm",
+  "fetched_at": "2026-12-14T09:05:12.329369876Z",
+  "page_sha256": "8f3217027dc43c9970c85cefeec5b761a8d61b186221b8023ad104d1709f0d45",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/04/2017",
+    "Ngày hiệu lực": "16/05/2017",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "68/2017/TT-BQP",
+    "Trích yếu": "quy định và hướng dẫn quản lý sử dụng nhà ở công vụ trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-22696.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2017-04-25",
+  "files": [
+    {
+      "name": "68_2017_TT-BQP(17289).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj7b4v9suAgib355yvd1uEYd5FchEFSnUEWmUnfr62iF4DSrpa8DlkuGkOrm1CpPJ&file_name=68_2017_TT-BQP(17289).pdf",
+      "path": "raw/congbao/22702/68_2017_TT-BQP-17289-.pdf",
+      "sha256": "71ce1972de5cdf15c80b346f8c83464ee2e71270fb087988865638c86c425ad1",
+      "bytes": 37870289,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7081",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-19-2014-qd-ttg-7081.htm",
+  "fetched_at": "2026-12-14T12:46:17.457960445Z",
+  "page_sha256": "5e06077655f1b35a4acb7180073816defd4a12c4ed6829fc13b29f9b7eb7d987",
+  "attrs": {
+    "Công báo": "339 + 340",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/03/2014",
+    "Ngày hiệu lực": "18/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "19/2014/QĐ-TTg",
+    "Trích yếu": "về việc áp dụng Hệ thống quản lý chất lượng theo Tiêu chuẩn quốc gia TCVN ISO 9001:2008 vào hoạt động của các cơ quan, tổ chức thuộc hệ thống hành chính nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-340-7078.htm",
+  "cong_bao_title": "Công báo số 339 + 340 ngày 2014-03-20",
+  "files": [
+    {
+      "name": "2014_339 + 340-19_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgYd4DCPeYYtPDnC6eXqj7KYf4f44OcGbl8WK8O3-j5RjZipjJc2lPY_QWQK85EPD&file_name=2014_339+%2b+340-19_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7081/2014_339---340-19_2014_QĐ-TTg.pdf",
+      "sha256": "8d35c089a35b672b92d5e23b31cb71d17068643faf7119222740c228e26afc64",
+      "bytes": 367567,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

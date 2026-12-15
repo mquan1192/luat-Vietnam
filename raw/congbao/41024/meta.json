@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41024",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2023-tt-bgtvt-41024.htm",
+  "fetched_at": "2026-12-14T05:38:09.704104437Z",
+  "page_sha256": "31c9e4885ff810b7a510e0dba430fafd15cddcc3d85e9c31a2d05fdd561d4214",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2023",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "47/2023/TT-BGTVT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về bến xe hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-41022.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2024-01-22",
+  "files": [
+    {
+      "name": "2024_131 + 132_47-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRptN0OdRbcQo14a648XOyf-q8DyyP3_2kW8Lk3dNEJcLwzXrcYA809VxrYOXjd2Qpl7gbZ7hYsmTY8yRHZrnFAw~~&file_name=2024_131+%2b+132_47-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2024_131 + 132_47-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRptN0OdRbcQo14a648XOyf3Sqg0ttzZTN1uTDpvXlLc-2evFSnwalRE3jxOLKVnfZCURGK_3aoZZIuU1nqsWvCw~~&file_name=2024_131+%2b+132_47-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/41024/2024_131---132_47-2023-TT-BGTVT.doc",
+      "sha256": "34829980cfcd0f835c811f0f98b6a6bc0c9b25c0451bbb5fe0689c6a103c8102",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

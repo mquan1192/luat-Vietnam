@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14257",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-193-2011-tt-btc-14257.htm",
+  "fetched_at": "2026-12-14T13:56:43.852085306Z",
+  "page_sha256": "50747f9896f16cfc22956fa784ce5c5995b53bad67fe159a59d4178a53ab9204",
+  "attrs": {
+    "Công báo": "137 + 138",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2011",
+    "Ngày hiệu lực": "12/02/2012",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "193/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý tài chính, giải ngân đối với các chương trình, dự án tài trợ bằng nguồn vốn Quỹ OPEC về Phát triển quốc tế (OFID)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/137-138-14244.htm",
+  "cong_bao_title": "Công báo số 137 + 138 ngày 2012-01-29",
+  "files": [
+    {
+      "name": "2012_137 + 138-193_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZqFQHBnGVRK9kBZqwOlg3N31MupVueI_pP6JfSUqzcE1swOGZesjuRvjWOGB_K8UanqMjgKeG08bWbJ1dmdbyg~~&file_name=2012_137+%2b+138-193_2011_TT-BTC.pdf",
+      "path": "raw/congbao/14257/2012_137---138-193_2011_TT-BTC.pdf",
+      "sha256": "cd0b1dffe5739fcd6b084b49f8b5cd25decf9bcd290ac43ec07a9b4f09caaccd",
+      "bytes": 326023,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

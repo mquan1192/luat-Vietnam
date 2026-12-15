@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "5191",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-212-2014-tt-btc-5191.htm",
+  "fetched_at": "2026-12-14T11:49:45.986363455Z",
+  "page_sha256": "9998baed66c8a487e06282ac87196a91e8445476cf84fdbba0c2afe2393e576d",
+  "attrs": {
+    "Công báo": "167 + 168 , 169 + 170",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "212/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán nghiệp vụ thuế và thu khác đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-5183.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2015-01-29",
+  "files": [
+    {
+      "name": "2015_167 + 168-212_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfmbFhkmWUwgH-LgoSjvIjDnHqbn8dwHOtpnbkttCxfBl0X8zzLa66WU-f_TH-K5TTSfTrI2wsVSwOSGGUOuQsg~~&file_name=2015_167+%2b+168-212_2014_TT-BTC.pdf",
+      "path": "raw/congbao/5191/2015_167---168-212_2014_TT-BTC.pdf",
+      "sha256": "fbe81577f527b56becdf08e29bedbbce0303bd5b364bc0058174bb9149f28fa1",
+      "bytes": 1514627,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_169 + 170-212_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfmbFhkmWUwgH-LgoSjvIjOPIT2kshbVv3uR-qthbHZ3VLg-0aYlBk0rOgF687maDA4euO7gGRZD406-MnK4mvw~~&file_name=2015_169+%2b+170-212_2014_TT-BTC.pdf",
+      "path": "raw/congbao/5191/2015_169---170-212_2014_TT-BTC.pdf",
+      "sha256": "34d37106a99093c457b097d0c13074f55d3b62ade3302ad40546a9da214fbf3d",
+      "bytes": 1433264,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

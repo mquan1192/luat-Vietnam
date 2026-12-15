@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39045",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2023-tt-nhnn-39045.htm",
+  "fetched_at": "2026-12-14T05:56:34.716427686Z",
+  "page_sha256": "05363d08d91a7ca525d04bb0006c2039ca22c4c75e88c9b05364debe86a0ea69",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2023",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "01/2023/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 04/2015/TT-NHNN ngày 31/3/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về quỹ tín dụng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-39041.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2023-03-12",
+  "files": [
+    {
+      "name": "2023_591 + 592_01-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ3JBIctZTPL1Z1RQK9H_iQOcD4NleGSc_veJdklQM73ddSdFh2wP-LMqK9b9tOiJNqEC9tW55az0td9sf2hopA~~&file_name=2023_591+%2b+592_01-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_591 + 592_01-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ3JBIctZTPL1Z1RQK9H_iWn5H27MPLkrf__MJQ_kGPCLyanWpRzNKJxegvwDsXMKwJ_g4EpuXZ0FOrl0-U8X0A~~&file_name=2023_591+%2b+592_01-2023-TT-NHNN.doc",
+      "path": "raw/congbao/39045/2023_591---592_01-2023-TT-NHNN.doc",
+      "sha256": "460021b6d8492f66353cabd3f3166730338a497a710d6ad7326d0ce6bf708486",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

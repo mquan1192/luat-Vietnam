@@ -589,5 +589,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "28/2013/NĐ-CP",
+      "id": "congbao-1243"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "12/2026/QH16",
+      "id": "congbao-470447"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25949",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2018-tt-btc-25949.htm",
+  "fetched_at": "2026-12-14T08:20:17.847052665Z",
+  "page_sha256": "e3aa22570a584af130a5eae6d89082848687354270e24390f06538f57c2f972b",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/01/2018",
+    "Ngày hiệu lực": "12/03/2018",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "08/2018/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong hoạt động hóa chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-25947.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2018-03-01",
+  "files": [
+    {
+      "name": "2018_415 + 416_08-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR10TQYp1rfbIQPEzjvERTdlb0ze_ctaDf8cEFWlC5I-4jQXjkxOH8mwbhA6vObaJkqPav95aBDVU0CiOp-bnNyA~~&file_name=2018_415+%2b+416_08-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_415 + 416_08-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR10TQYp1rfbIQPEzjvERTdiwByS5bZGJGIrsQzWCckSZIQdTzHxv_NbuYnNpQhPPxwo2XP2G9-_DAtfqsxIYkyQ~~&file_name=2018_415+%2b+416_08-2018-TT-BTC.doc",
+      "path": "raw/congbao/25949/2018_415---416_08-2018-TT-BTC.doc",
+      "sha256": "5d39574e68d67684f311372583c52b605ae8ae256297840bbbd1a32761cee224",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

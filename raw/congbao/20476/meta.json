@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20476",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2016-tt-bgddt-20476.htm",
+  "fetched_at": "2026-12-14T09:50:24.503360668Z",
+  "page_sha256": "aee387f5d5dfcee3605e45c1ee0291263f69c20879ccd237809dfb0a835f6d47",
+  "attrs": {
+    "Công báo": "821 + 822",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/06/2016",
+    "Ngày hiệu lực": "11/08/2016",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "18/2016/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế xét tặng Giải thưởng “Sinh viên nghiên cứu khoa học”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-20472.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2016-08-04",
+  "files": [
+    {
+      "name": "18_2016_TT-BGDĐT(15014).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9PBdARcw-iektr2f_DNwHwqswbY4cfRgD1RIUZPCKTkS0dNaorZ1J9BkgsygPKGQ&file_name=18_2016_TT-BGD%c4%90T(15014).pdf",
+      "path": "raw/congbao/20476/18_2016_TT-BGDĐT-15014-.pdf",
+      "sha256": "59bc8150f92c78f5f15d924b804e1f999a27b2ecd8d4c02e88f6edaaa8f60de4",
+      "bytes": 613706,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

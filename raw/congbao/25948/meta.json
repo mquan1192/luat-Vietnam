@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25948",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2018-tt-btc-25948.htm",
+  "fetched_at": "2026-12-14T08:20:34.342198486Z",
+  "page_sha256": "d62b2869a6f72bb12e178dbd2e621d00a1af943c0de143d98c653eb4bb85be7c",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2018",
+    "Ngày hiệu lực": "16/03/2018",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "05/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn thí điểm về khai, nộp lệ phí trước bạ điện tử đối với ô tô, xe máy và trao đổi dữ liệu điện tử thu nộp lệ phí trước bạ đối với ô tô, xe máy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-25947.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2018-03-01",
+  "files": [
+    {
+      "name": "2018_415 + 416_05-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7OgM5t_cnsyGEtWeWZIAzCeASSvzpUo2mX2vnNKr2P8h3j-VA-qoiLpDqO2qsaT87CFVjDzv_DJm6S3yvlsJsw~~&file_name=2018_415+%2b+416_05-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_415 + 416_05-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7OgM5t_cnsyGEtWeWZIAzAdbMXDxkdMbmROgfqVpxpohpFkfIS2CxD2V422kKVK5Tm0LQ1ZcIAa7xGxbunyYVg~~&file_name=2018_415+%2b+416_05-2018-TT-BTC.doc",
+      "path": "raw/congbao/25948/2018_415---416_05-2018-TT-BTC.doc",
+      "sha256": "242b62f496744a9ba891a5f7841c8d89a5866fc068e81ab35639bb5b8b385d3f",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

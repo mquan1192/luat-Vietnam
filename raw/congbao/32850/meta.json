@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32850",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2020-tt-bnnptnt-32850.htm",
+  "fetched_at": "2026-12-14T06:52:51.008611906Z",
+  "page_sha256": "82c6774b8988ae4170e62d04aa9418e11fd4b73f52600befe2bd72420817ec2c",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2020",
+    "Ngày hiệu lực": "26/02/2021",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "18/2020/TT-BNNPTNT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và xếp lương viên chức chuyên ngành khuyến nông, chuyên ngành quản lý bảo vệ rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-32846.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2021-01-10",
+  "files": [
+    {
+      "name": "2021_33 + 34_18-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdRQa5qKQxVmuX9d90eFDY45azbBIf155VRgHMnAQoXFJyeHGDw4rwuqpefLAP4jBB_VqgU_U9XegvaWqqB1hmw~~&file_name=2021_33+%2b+34_18-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2021_33 + 34_18-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdRQa5qKQxVmuX9d90eFDYzW47hwFm9ds7mFSFcpIQ4YHCJKzAbHw1k6Ic5KFIm6JRmFfrIwTgr8UaHbgPbQ4_A~~&file_name=2021_33+%2b+34_18-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/32850/2021_33---34_18-2020-TT-BNNPTNT.doc",
+      "sha256": "763dbf8773a85dc746bc6c6676ee30101d7c0db5868ad5a8487a6d5edd4c8005",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

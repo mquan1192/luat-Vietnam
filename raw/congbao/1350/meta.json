@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1350",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2012-tt-bvhttdl-1350.htm",
+  "fetched_at": "2026-12-14T13:38:03.167526581Z",
+  "page_sha256": "ba06cb8a17c82cfadeaa88294c37cce3dffd02c0add7676a6309721fe8e99982",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2012",
+    "Ngày hiệu lực": "25/01/2013",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "14/2012/TT-BVHTTDL",
+    "Trích yếu": "quy đinh điều kiên hoạt động của cơ sở thể thao tổ chức hoạt động cầu lông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-1331.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_53 + 54-14_2012_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUYpmj278HZg3OLg_VYy0J9wY1-YlywVWkBdnU_3DqOK9kvl-1gg8ZRq4w8m2YiyC6JX4IJgSXHC5OOO1HkCezA~~&file_name=2013_53+%2b+54-14_2012_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/1350/2013_53---54-14_2012_TT-BVHTTDL.pdf",
+      "sha256": "6b77909f4b0dac895a0d07fae32d2794d1ecf3ca528f12e60b0176713988231f",
+      "bytes": 224709,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

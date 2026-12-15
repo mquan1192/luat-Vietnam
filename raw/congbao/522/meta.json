@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "522",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2010-tt-bkh-522.htm",
+  "fetched_at": "2026-12-14T11:43:34.058984272Z",
+  "page_sha256": "62fd481137c1ac7a02b13532b142d2cab66f10154e6a519b9e320d01bab41562",
+  "attrs": {
+    "Công báo": "394 + 395",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2010",
+    "Ngày hiệu lực": "01/09/2010",
+    "Người ký": "VÕ HỒNG PHÚC",
+    "Số, ký hiệu": "15/2010/TT-BKH",
+    "Trích yếu": "quy định chi tiết lập Báo cáo đánh giá hồ sơ dự thầu đối với gói thầu dịch vụ tư vấn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/394-395-510.htm",
+  "cong_bao_title": "Công báo số 394 + 395 ngày 2010-07-14",
+  "files": [
+    {
+      "name": "2010_394 + 395-15_2010_TT-BKH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdcEnyEwwSmceFzGs7mpEsp-Iu9kZ6uZQMLp3ZPhEB7kkjsUQ8PVr3rHal8yxTfgW&file_name=2010_394+%2b+395-15_2010_TT-BKH.pdf",
+      "path": "raw/congbao/522/2010_394---395-15_2010_TT-BKH.pdf",
+      "sha256": "e8c2a0fa3a8b4e18ef90a6d4b5ebb8a7e46723fb33692332bce4fde24ba99805",
+      "bytes": 444918,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

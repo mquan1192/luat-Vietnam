@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27219",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-nhnn-27219.htm",
+  "fetched_at": "2026-12-14T07:55:40.182953650Z",
+  "page_sha256": "94e17f17eda955097b34b22171ed532195c7a285a96a5c0de0d330fe6ab0042f",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "20/2018/TT-NHNN",
+    "Trích yếu": "quy định về giám sát các hệ thống thanh toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-27214.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2018-09-09",
+  "files": [
+    {
+      "name": "2018_903 + 904_20-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgFZFxzvtaS5TqcgwOYk388_P3jkN50OQfrjBDe_9W2S5E3Reh9ipt3ktzymbglWiOAFinWfS1atdwwRx0U_WoQ~~&file_name=2018_903+%2b+904_20-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_903 + 904_20-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgFZFxzvtaS5TqcgwOYk3843l-BkYEn2nUfCPlWIXacayW659g2_Eme69JeEpXdydSMfTGME9hQcHu_TouGNn8Q~~&file_name=2018_903+%2b+904_20-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27219/2018_903---904_20-2018-TT-NHNN.doc",
+      "sha256": "30d24050ba1b81f6a4d552e3774f4acca4367f9ccc01217b6aa23daeeb7f7081",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21075",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2016-tt-bgtvt-21075.htm",
+  "fetched_at": "2026-12-14T09:37:43.374853078Z",
+  "page_sha256": "f96b196cd2cac794f6664106cfe4b4afb3fbe050506db55888d41fbb72872908",
+  "attrs": {
+    "Công báo": "1127+1128",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2016",
+    "Ngày hiệu lực": "01/11/2016",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "24/2016/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật vận hành, khai thác và bảo dưỡng Hệ thống AIS."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11271128-21073.htm",
+  "cong_bao_title": "Công báo số 1127+1128 ngày 2016-10-17",
+  "files": [
+    {
+      "name": "24_2016_TT-BGTVT(15617).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMHxqOosJd5tll-lDBgKfVwjyFAZHxB2lQ7vIc6xVO8X7xHCKnU4YnGyQlDjm8V8A&file_name=24_2016_TT-BGTVT(15617).pdf",
+      "path": "raw/congbao/21075/24_2016_TT-BGTVT-15617-.pdf",
+      "sha256": "9055e4f8aa639adb7f17913915c93d1516328d86eddb090f29bd8bab0a783296",
+      "bytes": 643400,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

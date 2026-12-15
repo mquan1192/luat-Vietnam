@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43200",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2024-tt-bct-43200.htm",
+  "fetched_at": "2026-12-14T05:22:27.864677335Z",
+  "page_sha256": "b6e1154daa3bfc789b3d8635de232af91b3098497c331bb0489cde9e5b7672a0",
+  "attrs": {
+    "Công báo": "1273 + 1274",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2024",
+    "Ngày hiệu lực": "15/01/2025",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "22/2024/TT-BCT",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn lao động chai LPG composite."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1273-1274-43198.htm",
+  "cong_bao_title": "Công báo số 1273 + 1274 ngày 2024-11-27",
+  "files": [
+    {
+      "name": "2024_1273 + 1274_22-2024-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHKxEAr4t31B4TUQqkxEgh3zhBgtHjeGTEm7EEaZYwyrGphC5tn3-RTgXMG47yfZOnMfVRwZtKv0LDt-K5m6nfw~~&file_name=2024_1273+%2b+1274_22-2024-TT-BCT.pdf"
+    },
+    {
+      "name": "2024_1273 + 1274_22-2024-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHKxEAr4t31B4TUQqkxEgh9XF_vmcR0mfXkj7DPxGZC4U_mxeAVF73QdrSoaBjT8BSfGTAkEApY6RegEkCYikNQ~~&file_name=2024_1273+%2b+1274_22-2024-TT-BCT.doc",
+      "path": "raw/congbao/43200/2024_1273---1274_22-2024-TT-BCT.doc",
+      "sha256": "aceee974a64335fd4138cd3dce3f293090d393f4c7e8ca31ab49715492ea19bf",
+      "bytes": 209408,
+      "content_type": "application/msword"
+    }
+  ]
+}

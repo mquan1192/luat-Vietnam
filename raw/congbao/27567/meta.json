@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27567",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2018-tt-btnmt-27567.htm",
+  "fetched_at": "2026-12-14T07:50:43.481359137Z",
+  "page_sha256": "7467b81817aa05913e0ad0faeb71e4ad5f6a7d36eaae4ff905afd62a571ee771",
+  "attrs": {
+    "Công báo": "1027 + 1028",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/10/2018",
+    "Ngày hiệu lực": "03/11/2018",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "13/2018/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật thành lập bản đồ nhiệt độ bề mặt nước biển và bản đồ hàm lượng diệp lục bề mặt nước biển tỷ lệ 1:500.000, 1:1.000.000 bằng dữ liệu viễn thám quang học độ phân giải thấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1027-1028-27564.htm",
+  "cong_bao_title": "Công báo số 1027 + 1028 ngày 2018-11-08",
+  "files": [
+    {
+      "name": "2018_1027 + 1028_13-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp7M7WS1Im2auHnuLxtV4O5tizzwOisiSyGbeZ6LARhxvmBMOq1y6eOXi2y57yrMCptMVFN2PRJE_XyHsF_luAQ~~&file_name=2018_1027+%2b+1028_13-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_1027 + 1028_13-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp7M7WS1Im2auHnuLxtV4O5CG37XT7yzt2Fs-u7hbxTT1xqNIV_rqGkuSVbNFQH6ezPqOR7xyHckDO70lqrIJVQ~~&file_name=2018_1027+%2b+1028_13-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27567/2018_1027---1028_13-2018-TT-BTNMT.doc",
+      "sha256": "54b9b9c4894828d39342dcc17a1aa4d768097630fbe0189448ab0d29f37a5776",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

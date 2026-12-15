@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "43701",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2024-tt-btnmt-43701.htm",
+  "fetched_at": "2026-12-14T05:16:52.675573124Z",
+  "page_sha256": "c68b5771af4175249c8d104aa198c85ff6ab11ebbcc3e10768281ac5a0d5cf93",
+  "attrs": {
+    "Công báo": "59 + 60 , 61 + 62",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2024",
+    "Ngày hiệu lực": "15/01/2025",
+    "Người ký": "Lê Minh Ngân",
+    "Số, ký hiệu": "26/2024/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về đo đạc lập bản đồ địa chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-43698.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2025-01-14",
+  "files": [
+    {
+      "name": "2025_59 + 60_26-2024-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR70dhx1-7LQd60Qw2Y8vJlYJdFMMN9Xcyn5sPYNKR2M_VsITGGuRcym89ZLBAqZ4BXWNzAauTxyl3TASUiLll6Q~~&file_name=2025_59+%2b+60_26-2024-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2025_59 + 60_26-2024-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR70dhx1-7LQd60Qw2Y8vJlTk1H14EZyHvL1Olusv94zLk-F27mPB3AJIG3_0zpTP_AqC2T3cr_5xkgBk_wbiB6A~~&file_name=2025_59+%2b+60_26-2024-TT-BTNMT.doc",
+      "path": "raw/congbao/43701/2025_59---60_26-2024-TT-BTNMT.doc",
+      "sha256": "bcd93fb78e4c03a2fbbbb7326884cb7b0e2ca8997bdbdcd8f13abadb79e5fb65",
+      "bytes": 1392640,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_61 + 62_26-2024-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR70dhx1-7LQd60Qw2Y8vJlSw4i4ZDFbrw1FF-fYjVnVyFLILgYzV4igYtdaZ4KA7bUxIBj7FX-OiozXPSAPINWQ~~&file_name=2025_61+%2b+62_26-2024-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2025_61 + 62_26-2024-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR70dhx1-7LQd60Qw2Y8vJlcPWacfLfXHKOXcXEjkPWIFFSPZqZirdPNlbaxdrk8TwZcirQm6NnGnoVLqG9Yzvqw~~&file_name=2025_61+%2b+62_26-2024-TT-BTNMT.doc",
+      "path": "raw/congbao/43701/2025_61---62_26-2024-TT-BTNMT.doc",
+      "sha256": "a1a0eb5703ef722b6bddc3d20b546c8400683c8ffca30ca568ceb09f260c89e8",
+      "bytes": 6193152,
+      "content_type": "application/msword"
+    }
+  ]
+}

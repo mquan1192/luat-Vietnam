@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11698",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2011-tt-byt-11698.htm",
+  "fetched_at": "2026-12-14T14:08:18.433264089Z",
+  "page_sha256": "a0d5d70ad615f6eb55c865ff72aa8dc30c5de192e767f659772568e0d33bfca1",
+  "attrs": {
+    "Công báo": "433 + 434",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "NGUYỄN QUỐC TRIỆU",
+    "Số, ký hiệu": "20/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn công tác Thi đua, Khen thưởng trong ngành Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/433-434-11695.htm",
+  "cong_bao_title": "Công báo số 433 + 434 ngày 2011-08-03",
+  "files": [
+    {
+      "name": "2011_433 + 434-20_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWXh15fhjXCwAQVLKSDlF9iACGUXbMym08LAf2IjswDilvoHms2uksf9NDrcvLLNz&file_name=2011_433+%2b+434-20_2011_TT-BYT.pdf",
+      "path": "raw/congbao/11698/2011_433---434-20_2011_TT-BYT.pdf",
+      "sha256": "ceceeed1d258e939e1f10ad08d6b65369cda1c46b4c84898bfc9486730b0259d",
+      "bytes": 503285,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

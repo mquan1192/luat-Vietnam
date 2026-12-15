@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-13
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-33-vbhn-vpqh-469118.htm
 fetched_at: 2026-12-13T05:41:30.218512481+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông", "Tài nguyên, môi trường, nông nghiệp"]
 ---
 
 # Văn bản hợp nhất số 33/VBHN-VPQH: hợp nhất Luật Quy hoạch đô thị và nông thôn
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:41:30.218512481+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Quy hoạch đô thị và nông thôn |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông; Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

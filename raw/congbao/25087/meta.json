@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25087",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2017-tt-nhnn-25087.htm",
+  "fetched_at": "2026-12-14T08:29:15.225475243Z",
+  "page_sha256": "5b6d67aedd4c8fe17e63ff70ecab1bf91fcc1a26170006756c44d50272ebaef5",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "16/2017/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 27/2016/TT-NHNN ngày 28 tháng 9 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn trình tự, thủ tục xây dựng, ban hành văn bản quy phạm pháp luật của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-25086.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2017-12-03",
+  "files": [
+    {
+      "name": "2017_871 + 872_16-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYKBu_K2r5XlQrM0pe-i1Y2Tb1ixFL-TZD_NtOBSNeJg6LIoxlOirczVFKLPr7rBDd51aLTctVnPQt4KZK2bYmg~~&file_name=2017_871+%2b+872_16-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2017_871 + 872_16-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYKBu_K2r5XlQrM0pe-i1Y1WYMvNXvoILa0diNMTvnE_hySk13YRo3GnmLkKoyBzrv7OCCzpM6m5DWe6jfEca_w~~&file_name=2017_871+%2b+872_16-2017-TT-NHNN.doc",
+      "path": "raw/congbao/25087/2017_871---872_16-2017-TT-NHNN.doc",
+      "sha256": "68d4556925df95361e8123edb421e61ccd4dfb8300dacee11d617bc88520864c",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

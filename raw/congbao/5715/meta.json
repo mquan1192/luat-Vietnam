@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5715",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2013-tt-btnmt-5715.htm",
+  "fetched_at": "2026-12-14T09:19:22.888733163Z",
+  "page_sha256": "a745ebaabff4f3e0cf1afed93dfaf7577a613fde6ffb7048dfcc9413b8166e40",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/05/2013",
+    "Ngày hiệu lực": "15/07/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "11/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Quy định thời hạn bảo quản hồ sơ, tài liệu chuyên ngành tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-5701.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2013-06-16",
+  "files": [
+    {
+      "name": "2013_333 + 334-11_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjqbvZ7qPK0YLrX_PmZUAMEPWtDXmuLeAmTYWKEJ_VvZEfmfAHPDXYOV76QPk9CT_WgnGJmGuxpy8ZJEwmSJDiw~~&file_name=2013_333+%2b+334-11_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/5715/2013_333---334-11_2013_TT-BTNMT.pdf",
+      "sha256": "8dc757100e0bb840ec9b99354c7496426d3154e919ae68f4e457ac6362c97276",
+      "bytes": 641328,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470000",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2026-tt-btc-470000.htm",
+  "fetched_at": "2026-12-14T04:22:29.396402851Z",
+  "page_sha256": "1c563fe553ec7b998221af7d2b16403325969592996687db4a687424c7b33f66",
+  "attrs": {
+    "Công báo": "420",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "16/08/2026",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "80/2026/TT-BTC",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của Thông tư số 19/2025/TT-BTC ngày 5 tháng 5 năm 2025 của bộ trưởng Bộ Tài chính quy định việc đăng ký công ty đại chúng, hủy tư cách công ty đại chúng, báo cáo về vốn điều lệ đã góp được kiểm toán"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/420-47345.htm",
+  "cong_bao_title": "Công báo số 420 ngày 2026-07-20",
+  "files": [
+    {
+      "name": "2026_420_80/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRtXqUylC2raG8h7fhEFKbVqcrucs3NQwlTeqAZ_6C7K5MdtmY9Vpd5QAHv5ptRmBIY6wIUEJB08PU8KLHw2Hbg~~&file_name=2026_420_80%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/470000/2026_420_80-2026-TT-BTC.docx",
+      "sha256": "fa1be504c93962b8a3e8713625609310e77550b7aea032532d37672aed74206e",
+      "bytes": 164039,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_420_80/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwRtXqUylC2raG8h7fhEFKbYKBqxtO_KXn9T7mC9EAe-1E1yiPvtlxUF3IBKnpz56eOKo02XdiYTs6ebXWMWAvKA~~&file_name=2026_420_80%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

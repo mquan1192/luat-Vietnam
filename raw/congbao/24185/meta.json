@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24185",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2017-tt-btp-24185.htm",
+  "fetched_at": "2026-12-14T09:00:21.122950462Z",
+  "page_sha256": "33dcf4fa8cc2674021db0862992ce9a5331e43fdbb9bf3d69ff1466f6c05d63a",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRẦN TIẾN DŨNG",
+    "Số, ký hiệu": "06/2017/TT-BTP",
+    "Trích yếu": "quy định về chương trình khung của khóa đào tạo nghề đấu giá, cơ sở đào tạo nghề đấu giá, việc tập sự và kiểm tra kết quả tập sự hành nghề đấu giá và biểu mẫu trong lĩnh vực đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-24184.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2017-07-22",
+  "files": [
+    {
+      "name": "2017_505 + 506_06-2017-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVxvfek6jUQG_Za65Eun24XVWYlu7ILNu8oam1wOv9XmmOBgxcZFOtDaaIb0_gHstAHWsXmT8NXtt-gPxQ9CZiw~~&file_name=2017_505+%2b+506_06-2017-TT-BTP.pdf"
+    },
+    {
+      "name": "2017_505 + 506_06-2017-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVxvfek6jUQG_Za65Eun24XpXklceWmhtTRiOwghoH94VYz9nE_j_qYaXVdDeYyF1HRlByBpwdwYGsDSvB2oB5w~~&file_name=2017_505+%2b+506_06-2017-TT-BTP.doc",
+      "path": "raw/congbao/24185/2017_505---506_06-2017-TT-BTP.doc",
+      "sha256": "bd98dc5c8b7aab4d0693ebcf712c31227d95f2c47c7cd821251d7aa7c6ba40a3",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29801",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2019-tt-bgtvt-29801.htm",
+  "fetched_at": "2026-12-14T07:24:31.426594010Z",
+  "page_sha256": "5ded8ab0aedd59ee5c5d2e6c9b411cde8c643c55135a5899283083a91c25d218",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/10/2019",
+    "Ngày hiệu lực": "01/12/2019",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "37/2019/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Quảng Ngãi và khu vực quản lý của Cảng vụ Hàng hải Quảng Ngãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-29798.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2019-10-20",
+  "files": [
+    {
+      "name": "2019_831 + 832_37-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiRHPALQM0qvtwEWWrnolNoVWdY0R3wAI0x_EywehdcrkQ69BsDTjAsnGZvR0eeNz0zXjNwee-NtNZAGsbx4KHQ~~&file_name=2019_831+%2b+832_37-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_831 + 832_37-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiRHPALQM0qvtwEWWrnolNpd1EddI9eZj_ENnHwXmPJZY0w0GN1OJepv5rpwD3tMOBVD_ggZwLPXdZhGYbF6-KQ~~&file_name=2019_831+%2b+832_37-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/29801/2019_831---832_37-2019-TT-BGTVT.doc",
+      "sha256": "d9b9db8a645d4892b179b41f2fb5f4c754e320c091bf8b2f9e9e983d655c146c",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

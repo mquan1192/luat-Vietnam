@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28535",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2018-tt-bnnptnt-28535.htm",
+  "fetched_at": "2026-12-14T07:46:47.295365488Z",
+  "page_sha256": "74f7f1832af1d2de72696730d777d082402fb3f6351609e8fb0c4d1328e2c805",
+  "attrs": {
+    "Công báo": "269 + 270",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "29/2018/TT-BNNPTNT",
+    "Trích yếu": "quy định về các biện pháp lâm sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/269-270-28534.htm",
+  "cong_bao_title": "Công báo số 269 + 270 ngày 2019-03-07",
+  "files": [
+    {
+      "name": "2019_269 + 270_29-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7zN7F4upiSnlZfgbWLOJ0AXwDeVfOmjge09L1MKnEf5h67A3T_5-htHkegvhNVeykICi1J8U83gOWnE-pXrAJw~~&file_name=2019_269+%2b+270_29-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_269 + 270_29-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7zN7F4upiSnlZfgbWLOJ0N3f0VH-bN9jlC9GTogLTAcJydrTCFG-DeN-f0_HHwo6i1oViOELnMggDaYXm7_VNw~~&file_name=2019_269+%2b+270_29-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28535/2019_269---270_29-2018-TT-BNNPTNT.doc",
+      "sha256": "9ce1d57ac86472d438e398eee1549984dd5a7fcd673107a5390c050b90d8fbec",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

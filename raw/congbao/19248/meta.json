@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19248",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2016-tt-btnmt-19248.htm",
+  "fetched_at": "2026-12-14T11:35:00.139011324Z",
+  "page_sha256": "9c5e291de9d5e00a3daeadd1e92aae0ee94051ad2908c05e61ebe2e7d6710171",
+  "attrs": {
+    "Công báo": "245 + 246",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2016",
+    "Ngày hiệu lực": "01/05/2016",
+    "Người ký": "NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "03/2016/TT-BTNMT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/245-246-19247.htm",
+  "cong_bao_title": "Công báo số 245 + 246 ngày 2016-03-24",
+  "files": [
+    {
+      "name": "03_2016_TT-BTNMT(13796).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRksKZAR70v2tley6M7IX74mqn4br3UzwpHIEok2VC629GlHcdvbyvkVFu7sNSZyYq&file_name=03_2016_TT-BTNMT(13796).pdf",
+      "path": "raw/congbao/19248/03_2016_TT-BTNMT-13796-.pdf",
+      "sha256": "ee06cd9276ce4738472d74ddc527d60386bb0379e7d6d510dae58f63bbf4c6fb",
+      "bytes": 513223,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

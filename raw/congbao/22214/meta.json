@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22214",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-300-2016-tt-btc-22214.htm",
+  "fetched_at": "2026-12-14T09:28:08.005268660Z",
+  "page_sha256": "a9f1128303f2a96b35c638149c3250f7d654a156a24f689da61defed1fa7ff2e",
+  "attrs": {
+    "Công báo": "133 + 134",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "300/2016/TT-BTC",
+    "Trích yếu": "quy định sửa đổi, bổ sung hệ thống mục lục ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/133-134-22211.htm",
+  "cong_bao_title": "Công báo số 133 + 134 ngày 2017-02-11",
+  "files": [
+    {
+      "name": "300_2016_TT-BTC(16748).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQsj01g709TyR1PTnKECXEGKEEwsBDPh0HCjU-4fh7YSXOPG0nQFsxGNwxMOx6SWQ&file_name=300_2016_TT-BTC(16748).pdf",
+      "path": "raw/congbao/22214/300_2016_TT-BTC-16748-.pdf",
+      "sha256": "5782b1451bd65ad086b75d9e2286880fa961f3ad435460ca7f1cbcf32f3f8d9a",
+      "bytes": 8847976,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

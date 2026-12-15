@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1948",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2012-tt-bvhttdl-1948.htm",
+  "fetched_at": "2026-12-14T13:35:20.204134145Z",
+  "page_sha256": "1178d11f07cb5178f4c88826e94dfc61b15fac0a63f9fc89de5194e4a8591eb8",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "15/02/2013",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "20/2012/TT-BVHTTDL",
+    "Trích yếu": "quy định về hồ sơ và thủ tục gửi, nhận gửi tư liệu di sản văn hóa phi vật thể, di vật, cổ vật, bảo vật quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-1944.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2013-02-11",
+  "files": [
+    {
+      "name": "2013_99 + 100-20_2012_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmcSdJiARpx_8BsxftSHSTN9scxaLCzQB5FJVce19I51L1IwbpnNHNeP2aAFk3qd8yk38U5lUPS1d2AlJZOFV3w~~&file_name=2013_99+%2b+100-20_2012_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/1948/2013_99---100-20_2012_TT-BVHTTDL.pdf",
+      "sha256": "44cfcd5fb61a1a5415b66870a8df8a25455c0741e08ff5282ee2bf7b11833699",
+      "bytes": 415994,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

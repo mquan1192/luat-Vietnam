@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30104",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2019-tt-bct-30104.htm",
+  "fetched_at": "2026-12-14T07:21:56.415430089Z",
+  "page_sha256": "266cd7228388db083c5f721a04a75c3943eac717dd516e8791c6ecf544dc1c60",
+  "attrs": {
+    "Công báo": "947 + 948",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "26/2019/TT-BCT",
+    "Trích yếu": "quy định biểu mẫu kê khai của hộ gia đình, cá nhân sản xuất rượu thủ công không nhằm mục đích kinh doanh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/947-948-30103.htm",
+  "cong_bao_title": "Công báo số 947 + 948 ngày 2019-12-12",
+  "files": [
+    {
+      "name": "2019_947 + 948_26-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_kF-9zUIGK0CEDIb0hhVa2MQpnK7HACu-5CJAjGQzSv8DxUOAHFtenIhJhLePkzE5h3bpOcLR0W4_ZiSKVznmw~~&file_name=2019_947+%2b+948_26-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_947 + 948_26-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_kF-9zUIGK0CEDIb0hhVa66yIS-LwJP2laAAx0Ny0bbU7O6cY-uaSm6D4s7i5B4hwG1nBgbO2Y3ZZQYJIymT3A~~&file_name=2019_947+%2b+948_26-2019-TT-BCT.doc",
+      "path": "raw/congbao/30104/2019_947---948_26-2019-TT-BCT.doc",
+      "sha256": "6ff5475786e815cd4178530b8b3aab341a2749a642a328abe301d75818b724e7",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

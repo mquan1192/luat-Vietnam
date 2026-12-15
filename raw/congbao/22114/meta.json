@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22114",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-267-2016-tt-btc-22114.htm",
+  "fetched_at": "2026-12-14T09:29:28.936144342Z",
+  "page_sha256": "2ef12b410be893728ccc37b897ab30f6e483c21f6959357c9b4770fb7c9b971a",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "267/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước bảo đảm cho công tác nuôi con nuôi và cấp, gia hạn, sửa đổi giấy phép hoạt động của tổ chức con nuôi nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-22112.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2017-02-01",
+  "files": [
+    {
+      "name": "267_2016_TT-BTC(16660).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2RkOi4HvPaLSwmZp0fTsIfA4RRdxH2GGUiRj-UX-4dKIaKI_V4LIDyCXQl46YLJs&file_name=267_2016_TT-BTC(16660).pdf",
+      "path": "raw/congbao/22114/267_2016_TT-BTC-16660-.pdf",
+      "sha256": "97f1d899253b5565b9416650575c502cc1976b807fa8b1c9320a50d405c28c27",
+      "bytes": 337008,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

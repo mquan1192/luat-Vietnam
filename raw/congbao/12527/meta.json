@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12527",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2014-tt-btnmt-12527.htm",
+  "fetched_at": "2026-12-14T12:53:00.617226378Z",
+  "page_sha256": "17156bec7287b2005804f5db4ebfbc00ff9ed4f5078ba248da06b2983161e093",
+  "attrs": {
+    "Công báo": "789 + 790",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2014",
+    "Ngày hiệu lực": "16/09/2014",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "45/2014/TT-BTNMT",
+    "Trích yếu": "quy định về hồ sơ giám định tư pháp và các mẫu giám định tư pháp trong lĩnh vực tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/789-790-12523.htm",
+  "cong_bao_title": "Công báo số 789 + 790 ngày 2014-08-28",
+  "files": [
+    {
+      "name": "2014_789 + 790-45_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6x9HtYvOpqTpnmk41BCN59ZdpFt3RZtLQrL0INYm-Qmb3jkaG3Cnx5S3ai4LJUPw9T4CKj9Tl1iWPQAEAAIG4A~~&file_name=2014_789+%2b+790-45_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/12527/2014_789---790-45_2014_TT-BTNMT.pdf",
+      "sha256": "3b94fed1a39fdc17979f476cdf40e0ea742b0a0056b661c272ebe027ce70c91a",
+      "bytes": 325214,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

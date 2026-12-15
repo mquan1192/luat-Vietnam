@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2022-tt-bqp-37798.htm",
+  "fetched_at": "2026-12-14T06:07:23.178904186Z",
+  "page_sha256": "13130d0c6277d3b489c1289015c99dcc96e4c702eab1bace964df0d0ff03fbbf",
+  "attrs": {
+    "Công báo": "727 + 728",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2022",
+    "Ngày hiệu lực": "15/10/2022",
+    "Người ký": "",
+    "Số, ký hiệu": "59/2022/TT-BQP",
+    "Trích yếu": "ban hành Quy chuẩn QCVN 01:2022/BQP, Quy chuẩn kỹ thuật quốc gia về rà phá bom mìn vật nổ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-37796.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2022-09-19",
+  "files": [
+    {
+      "name": "2022_727 + 728_59-2022-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpPfYuVOisvjHTlQBZMtySdYL_W7aBegYGVak_KJRch0fAlzmezCxk8blxbZcYhzZnqZ9TqYgBblozMmlxXmH7g~~&file_name=2022_727+%2b+728_59-2022-TT-BQP.pdf"
+    },
+    {
+      "name": "2022_727 + 728_59-2022-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpPfYuVOisvjHTlQBZMtySb80b3kjX5Y-KS8KpiSKgkKeaciYylJVbFA702m3vzE0MjmSqvmaCjxsnZuzziN03g~~&file_name=2022_727+%2b+728_59-2022-TT-BQP.doc",
+      "path": "raw/congbao/37798/2022_727---728_59-2022-TT-BQP.doc",
+      "sha256": "4679411185da3fbf321b4ab3dc9b1cc0af1a7ba5d63ca6e946c8205aa4eba54b",
+      "bytes": 7749632,
+      "content_type": "application/msword"
+    }
+  ]
+}

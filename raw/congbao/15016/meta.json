@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15016",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2012-tt-bnnptnt-15016.htm",
+  "fetched_at": "2026-12-14T13:53:13.331382183Z",
+  "page_sha256": "d0ea7e80d81d886e1aba871514e004466afb01fd91441d3c712db95c0019cf1b",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2012",
+    "Ngày hiệu lực": "15/04/2012",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "12/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành \"Danh mục bổ sung giống cây trồng được phép sản xuất, kinh doanh ở Việt Nam\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-15013.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2012-03-12",
+  "files": [
+    {
+      "name": "2012_251 + 252-12_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRADpxkGzthL7buwcU6wEHI0vNd3i5omyMUfVgvR4BVzZ3JIKVI5QFwjs9rZIPS8H6kcjNifZBDUxj_ZNXFrIkHw~~&file_name=2012_251+%2b+252-12_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/15016/2012_251---252-12_2012_TT-BNNPTNT.pdf",
+      "sha256": "8c46bf4c4a21d08e07ced3b577ca224b4ad1304d5dbe619227900b0197ed76b8",
+      "bytes": 300732,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

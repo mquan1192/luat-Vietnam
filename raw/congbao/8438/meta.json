@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8438",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-bnv-8438.htm",
+  "fetched_at": "2026-12-14T14:32:06.381768056Z",
+  "page_sha256": "16b51f9f5c7d12d3a87e6c551eba7d1d475817a80f8430f502e32ffccd315b7a",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2011",
+    "Ngày hiệu lực": "15/04/2011",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "06/2011/TT-BNV",
+    "Trích yếu": "ban hành chức danh, mã số các ngạch viên chức hộ sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-8435.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2011-03-23",
+  "files": [
+    {
+      "name": "2011_153 + 154-06_2011_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMsbUk5SizrvTq8_NoS-V1sP5iRnNduKjbS3HmW0pfeKP0TiHoMXMZY-dSlSuKaDr&file_name=2011_153+%2b+154-06_2011_TT-BNV.pdf",
+      "path": "raw/congbao/8438/2011_153---154-06_2011_TT-BNV.pdf",
+      "sha256": "5e9e22facc83f14261533c8e4d95b49b71a714112ba716aa30f582567634fbcd",
+      "bytes": 263905,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

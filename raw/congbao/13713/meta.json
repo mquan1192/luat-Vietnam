@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13713",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2011-tt-bgddt-13713.htm",
+  "fetched_at": "2026-12-14T13:39:24.112904236Z",
+  "page_sha256": "b24002baf0d76854a8e26c287176fbb62932278903f832ccaf26733cb8a5bbc4",
+  "attrs": {
+    "Công báo": "645 + 646",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/11/2011",
+    "Ngày hiệu lực": "09/01/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "56/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế thi chọn học sinh giỏi cấp quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/645-646-13705.htm",
+  "cong_bao_title": "Công báo số 645 + 646 ngày 2011-12-23",
+  "files": [
+    {
+      "name": "2011_645 + 646-56_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYDfyhVw8bvXQ5ype7O0jV1zHZ1dsE5fHdvHAeRkgPNVe4gxd3wlImjUgAGnJGYkHRI1pLtgsF53CA_S6T95tYw~~&file_name=2011_645+%2b+646-56_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/13713/2011_645---646-56_2011_TT-BGDĐT.pdf",
+      "sha256": "817099e2f738d6e675fde73697311642de754366e17297a9b92bf81ad7bb33d0",
+      "bytes": 430838,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

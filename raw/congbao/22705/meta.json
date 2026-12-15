@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "22705",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2016-tt-byt-22705.htm",
+  "fetched_at": "2026-12-14T09:12:59.556335862Z",
+  "page_sha256": "d35fa82605675e9ca25541470c04401bd312cf9b538104bdf3884d2d24558e95",
+  "attrs": {
+    "Công báo": "295 + 296 , 297 + 298",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "50/2016/TT-BYT",
+    "Trích yếu": "quy định giới hạn tối đa dư lượng thuốc bảo vệ thực vật trong thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-296-22703.htm",
+  "cong_bao_title": "Công báo số 295 + 296 ngày 2017-04-27",
+  "files": [
+    {
+      "name": "50_2016_TT-BYT(17293).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQFXWh9yU5Wkj37nob_Bj9nppbz0OBFqXpalAmHeWbvb1tx7epgGhMcHwfq_4g_Vg&file_name=50_2016_TT-BYT(17293).pdf",
+      "path": "raw/congbao/22705/50_2016_TT-BYT-17293-.pdf",
+      "sha256": "3c84aec751aa4b76d9a8958b02eff9883b2d84b2d42b8e2c83bc98a1114378bb",
+      "bytes": 1713782,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "50_2016_TT-BYT(17295).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQFXWh9yU5Wkj37nob_Bj9rYTVJ1n8mFiY5CuTMIeDBnl7AVrje8Iq-q6AJ8zTxY5&file_name=50_2016_TT-BYT(17295).pdf",
+      "path": "raw/congbao/22705/50_2016_TT-BYT-17295-.pdf",
+      "sha256": "2f70ffde8fb21826b435db14c8316812499ce887eb6bbac2fdfc201f63bb06bd",
+      "bytes": 2417065,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "25193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2017-tt-btttt-25193.htm",
+  "fetched_at": "2026-12-14T08:27:32.231300884Z",
+  "page_sha256": "e7f13acc1469a855f9993cb18bf361a26ed29a6e2b672699495f92091f10ca74",
+  "attrs": {
+    "Công báo": "927 + 928 , 929 + 930",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2017",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "33/2017/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị vi ba số điểm - điểm”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/927-928-25192.htm",
+  "cong_bao_title": "Công báo số 927 + 928 ngày 2017-12-12",
+  "files": [
+    {
+      "name": "2017_927 + 928_33-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD6IPTkZJNPujh1N-gtWTKum5DVDjsPl1bQrSPNRnOs3KVfCN884OV7KmmB_MjlKAggqYogxePi_HhTKUkSW0nw~~&file_name=2017_927+%2b+928_33-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25193/2017_927---928_33-2017-TT-BTTTT.doc",
+      "sha256": "19e40b504e6bd44916658f865b1c85c16544657b032ae8f9d7c67476563314bf",
+      "bytes": 9125888,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_927 + 928_33-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD6IPTkZJNPujh1N-gtWTKtXE5LVYIZEvkdcQBrbECvY7wOn-OAff8KH5iGg7sb6gYbcw0l2clWRJtCLAKR0bCw~~&file_name=2017_927+%2b+928_33-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_929 + 930_33-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD6IPTkZJNPujh1N-gtWTKjh6-n8TzVSRqCaY-wXwxGWzqQAuWdmShofDas1v9BDLj3BazSZzfL_1cE_0MyK1Jw~~&file_name=2017_929+%2b+930_33-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_929 + 930_33-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD6IPTkZJNPujh1N-gtWTKgev8tg9gSzndYpKu0cbHDU054rCqyUTH-_es0nccN-_97ELSbGbYhS7HkbirNMx0A~~&file_name=2017_929+%2b+930_33-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25193/2017_929---930_33-2017-TT-BTTTT.doc",
+      "sha256": "8fa4d1002ba7cab2e0a99f8497d57cfe54dd8382e05817595691230f1db0ccc4",
+      "bytes": 2211840,
+      "content_type": "application/msword"
+    }
+  ]
+}

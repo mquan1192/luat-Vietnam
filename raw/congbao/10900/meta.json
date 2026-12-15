@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10900",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2011-tt-bnnptnt-10900.htm",
+  "fetched_at": "2026-12-14T14:08:50.637488516Z",
+  "page_sha256": "46fc8daa87ce10ca45d27318780da02babd76e6d07c917e7431b566cc4570773",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/05/2011",
+    "Ngày hiệu lực": "11/07/2011",
+    "Người ký": "ĐÀO XUÂN HỌC",
+    "Số, ký hiệu": "40/2011/TT-BNNPTNT",
+    "Trích yếu": "quy định năng lực của tổ chức, cá nhân tham gia quản lý, khai thác công trình thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-10890.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2011-06-12",
+  "files": [
+    {
+      "name": "2011_363 + 364-40_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_x5QTBGy28pJ_RlCq1oaK2rbp65d9kz0aRx-tAAWhLHVK1zfZPQLgiQ9qTZQ4KGiRaJzug9cC-NnH5Ffsq1WQw~~&file_name=2011_363+%2b+364-40_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10900/2011_363---364-40_2011_TT-BNNPTNT.pdf",
+      "sha256": "e908b4e10ad9f896dea2eb716ffbf33ab9070598a2b0402e20c2980e0508f562",
+      "bytes": 321323,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

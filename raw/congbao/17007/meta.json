@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17007",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2012-tt-bgddt-17007.htm",
+  "fetched_at": "2026-12-14T13:39:26.137843015Z",
+  "page_sha256": "a33f7cbe8763ae533896b056d999066125505bd4a902cd3a6f2ee07fb6bdd8d9",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/11/2012",
+    "Ngày hiệu lực": "04/01/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "40/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định tổ chức dạy, học và đánh giá kết quả học tập môn học Giáo dục quốc phòng - an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-17329.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2012-12-10",
+  "files": [
+    {
+      "name": "2012_731 + 732-40_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR700uUFOl5KwLhfXnKIK7WHPxRq56UY761MdYv94o6feeQvww8HrLfXsth89ps1pB32a6Gu8LXKE7Tp7gbrSiIw~~&file_name=2012_731+%2b+732-40_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/17007/2012_731---732-40_2012_TT-BGDĐT.pdf",
+      "sha256": "296f8ac1e33c789c107755a7e231e1982f0a2dbd4ce08fd5f4a70e69d70c6d99",
+      "bytes": 259330,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

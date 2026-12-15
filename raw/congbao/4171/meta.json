@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4171",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-122-2011-ttlt-btc-btp-4171.htm",
+  "fetched_at": "2026-12-14T12:37:23.892102996Z",
+  "page_sha256": "a7c7cebe2037d4dac0c889ae7a35a1efb2c3f50775f286ac8706d61378e58f9f",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "17/08/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "ĐINH TRUNG TỤNG - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "122/2011/TTLT-BTC-BTP",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí bảo đảm cho công tác kiểm tra, xử lý, rà soát, hệ thống hóa văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-12252.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2011-09-07",
+  "files": [
+    {
+      "name": "2011_495 + 496-122_2011_TTLT-BTC-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiN4830WLAKfl8EbXhpJ7nKkMc49_2KnrM9Z_C38ykUqyAvDbdaNOxrg4a3WD6JKrl3F7qpxo40fhf8r5uwqNtw~~&file_name=2011_495+%2b+496-122_2011_TTLT-BTC-BTP.pdf",
+      "path": "raw/congbao/4171/2011_495---496-122_2011_TTLT-BTC-BTP.pdf",
+      "sha256": "8e8f16d7021d6acb52c1eea709f5b59782a8219b680d05340ce5ae7ea1fb7f23",
+      "bytes": 273705,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

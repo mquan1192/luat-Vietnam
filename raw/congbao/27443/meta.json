@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27443",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2018-tt-btnmt-27443.htm",
+  "fetched_at": "2026-12-14T07:53:04.443736162Z",
+  "page_sha256": "aa86bdc22a53af98c942b2651274d95fc9c91a84ed50e25c64d36085eafe10c8",
+  "attrs": {
+    "Công báo": "997 + 998 , 999 + 1000",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "11/2018/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ phần đất liền tỉnh Bạc Liêu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/997-998-27440.htm",
+  "cong_bao_title": "Công báo số 997 + 998 ngày 2018-10-22",
+  "files": [
+    {
+      "name": "2018_997 + 998_11-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLnMcc54z0NPqVGGuurAib1Vx66Z85U3LnirjAznzjlvrMJfpeN_o9ZfiAHlp40M0NavpE-3OIrfsdhHP06z0gw~~&file_name=2018_997+%2b+998_11-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_997 + 998_11-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLnMcc54z0NPqVGGuurAib2e5WlNzQkZxNcl0rxZJ2jYirBcMaSBncn9QwFKdcvDCV6Cp5MClpvhbgaC5fY2GWg~~&file_name=2018_997+%2b+998_11-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27443/2018_997---998_11-2018-TT-BTNMT.doc",
+      "sha256": "d04138599a1847e1861bf6ae5b2efccfa5b8822cb158df4864b760472d38bc2d",
+      "bytes": 1720320,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_999 + 1000_11-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLnMcc54z0NPqVGGuurAib5q--0qqtSbC3QDCn5qg5pHq7L9WKFgxNHoxTIhkLwSqAatn9hPQWCbcR0TWg--5HQ~~&file_name=2018_999+%2b+1000_11-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_999 + 1000_11-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLnMcc54z0NPqVGGuurAibw-GQtkd2-mlrH3u_z8ynw7DSbL6m15lPiaeH5qSOspP9ZXdhvTDFKrou7fEzrAHTQ~~&file_name=2018_999+%2b+1000_11-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27443/2018_999---1000_11-2018-TT-BTNMT.doc",
+      "sha256": "a624164d3b754d10c6d3a4f188d20ea13e21bc50c24135cc25bcb9d6a1b76e4f",
+      "bytes": 4014080,
+      "content_type": "application/msword"
+    }
+  ]
+}

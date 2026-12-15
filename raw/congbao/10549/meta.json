@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10549",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2015-tt-byt-10549.htm",
+  "fetched_at": "2026-12-14T11:32:30.286716900Z",
+  "page_sha256": "e39ca0291a6441c0a7c549a9eaca074cf0070bd99d46ab2a126ed1def605c11d",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/04/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "07/2015/TT-BYT",
+    "Trích yếu": "quy định chi tiết điều kiện, thủ tục cho phép áp dụng kỹ thuật mới, phương pháp mới trong khám bệnh, chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-10542.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2015-04-30",
+  "files": [
+    {
+      "name": "2015_531 + 532-07_2015_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXccDdWyN_0bTNcrHemep1G6ask-Jha4mRNLLLFq4af88WYXIUAWHa3QIRKPvPr3w&file_name=2015_531+%2b+532-07_2015_TT-BYT.pdf",
+      "path": "raw/congbao/10549/2015_531---532-07_2015_TT-BYT.pdf",
+      "sha256": "98e2f34089949ec66710ee4e02410b4cf69d5526e9768c22f3291f16dc80ab97",
+      "bytes": 423393,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

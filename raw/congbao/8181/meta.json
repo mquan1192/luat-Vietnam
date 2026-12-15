@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8181",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2015-tt-bkhcn-8181.htm",
+  "fetched_at": "2026-12-14T12:27:23.632626438Z",
+  "page_sha256": "46fad978d367f9b882bd71f14ef4a306f10417ef39052939b46e74bf87b6dae6",
+  "attrs": {
+    "Công báo": "375 + 376",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/03/2015",
+    "Ngày hiệu lực": "23/04/2015",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "03/2015/TT-BKHCN",
+    "Trích yếu": "ban hành Điều lệ mẫu về tổ chức và hoạt động của Quỹ phát triển khoa học và công nghệ của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/375-376-8178.htm",
+  "cong_bao_title": "Công báo số 375 + 376 ngày 2015-03-26",
+  "files": [
+    {
+      "name": "2015_375 + 376-03_2015_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5Ns8gKAMFXeIpzYQG752A7T6AwxBoBIqB5jhW7h_U839bXmgGFg4hyajjtX6PCqenDFjMg2FKMlA44RUwPoiYQ~~&file_name=2015_375+%2b+376-03_2015_TT-BKHCN.pdf",
+      "path": "raw/congbao/8181/2015_375---376-03_2015_TT-BKHCN.pdf",
+      "sha256": "40303bf4e2cfeeb82a2e618912f9d5f0347eaedd540c9341b978e4c2d103a708",
+      "bytes": 394403,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1046,5 +1046,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "119/2020/NĐ-CP",
+      "id": "congbao-32212"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "15/2020/NĐ-CP",
+      "id": "congbao-30682"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "211/2025/NĐ-CP",
+      "id": "congbao-45739"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

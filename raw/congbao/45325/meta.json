@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45325",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2025-tt-btp-45325.htm",
+  "fetched_at": "2026-12-14T04:58:11.654667290Z",
+  "page_sha256": "432ff2ed147aed091fa2caa45b40eca4755b33bf6327e8ac3161af879a6fc9e6",
+  "attrs": {
+    "Công báo": "867 + 868",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Thanh Tú",
+    "Số, ký hiệu": "11/2025/TT-BTP",
+    "Trích yếu": "sửa đổi, bổ sung, bãi bỏ một số điều của các thông tư thuộc lĩnh vực quản lý nhà nước của Bộ Tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/867-868-45324.htm",
+  "cong_bao_title": "Công báo số 867 + 868 ngày 2025-07-11",
+  "files": [
+    {
+      "name": "2025_867 + 868_11-2025-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnKoomFfNyyGcb8um5iTkT1mijGmp__HF1BA7oYCaaZ5OO11fZ7i7c17nMwhDLaAglD1stI-nXqHzYmGq6tLRYA~~&file_name=2025_867+%2b+868_11-2025-TT-BTP.pdf"
+    },
+    {
+      "name": "2025_867 + 868_11-2025-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnKoomFfNyyGcb8um5iTkT_Gw5JJepMvGYlqJjMRGNoC7iC2FhIz2RGkl2GqO5LkYl5rfZDB-Prs26XVV_Eh0jA~~&file_name=2025_867+%2b+868_11-2025-TT-BTP.doc",
+      "path": "raw/congbao/45325/2025_867---868_11-2025-TT-BTP.doc",
+      "sha256": "9a6130cb5486168c3480465cc39bfcbadd874b19dca24a38420cf82208e1a5b9",
+      "bytes": 43183104,
+      "content_type": "application/msword"
+    }
+  ]
+}

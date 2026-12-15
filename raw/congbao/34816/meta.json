@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34816",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2021-tt-bgtvt-34816.htm",
+  "fetched_at": "2026-12-14T06:29:56.040429882Z",
+  "page_sha256": "3783086f54cca39ce167d1154d5b26fdf18339b45c799e89b38d1d92bdeebda9",
+  "attrs": {
+    "Công báo": "991 + 992 , 993 + 994",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2021",
+    "Ngày hiệu lực": "25/12/2021",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "23/2021/TT-BGTVT",
+    "Trích yếu": "hướng dẫn về lập, phê duyệt, công bố danh mục dự án; phương pháp, tiêu chuẩn đánh giá hồ sơ dự thầu và đấu thầu lựa chọn nhà đầu tư các công trình dịch vụ chuyên ngành hàng không tại cảng hàng không, sân bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/991-992-34815.htm",
+  "cong_bao_title": "Công báo số 991 + 992 ngày 2021-11-24",
+  "files": [
+    {
+      "name": "2021_991 + 992_23-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDrroQtbYwcmb8W_hN9VvDc4SubOHzLaEFvxywek1-2o7wcmfS6W4htZzSCVzSmJx2dKLitDTLzGdGK5I__JYmA~~&file_name=2021_991+%2b+992_23-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_991 + 992_23-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDrroQtbYwcmb8W_hN9VvDaSPcWSKZYroymPg0Muafw5BKui4R5GY80Fvg3MNsdc_Bjme7J6HWuj_-dLovWIAGQ~~&file_name=2021_991+%2b+992_23-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34816/2021_991---992_23-2021-TT-BGTVT.doc",
+      "sha256": "1efdaa15bcff722ae81f0459135b808a45e0e573710355e20d15e88dcff67c06",
+      "bytes": 1212416,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_993 + 994_23-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDrroQtbYwcmb8W_hN9VvDT6nfGidsV3pzZgDFiryBMvYNlp0mmehyuNL9eAVMM5qWGVderVE61MxwPz-R5uYjA~~&file_name=2021_993+%2b+994_23-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_993 + 994_23-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDrroQtbYwcmb8W_hN9VvDZyy_BMocHX6g58uA1-jcNEsEQoL1z4uIztLOvKhWogrpKDQj2og9QOI0_8kEg-2Zg~~&file_name=2021_993+%2b+994_23-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34816/2021_993---994_23-2021-TT-BGTVT.doc",
+      "sha256": "332e0f96d41c242f81c168ddb820934a469eabfe9c151355d6eccf47900f734e",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    }
+  ]
+}

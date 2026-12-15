@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12321",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-125-2011-tt-btc-12321.htm",
+  "fetched_at": "2026-12-14T14:04:04.773224845Z",
+  "page_sha256": "e1dfccaf70d86549fbb227aa3f5fa5cb2042fc439f372dcb38d421ebbfd1f9b0",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/09/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "125/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng đối với Công ty quản lý Quỹ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-12308.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2011-09-15",
+  "files": [
+    {
+      "name": "2011_501+ 502-125_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7r2mUDcKqMLPpOal8eK8SYvS3uiSHMzY3nr9ovJMwFIUvuRzsERQi3SX0I995mAe8cJS9GGADXcMAsfAYI3Q0g~~&file_name=2011_501%2b+502-125_2011_TT-BTC.pdf",
+      "path": "raw/congbao/12321/2011_501--502-125_2011_TT-BTC.pdf",
+      "sha256": "f4140d1ac0723ae6aa1b42380c2a71fe3421125ca1520180f20e690089a0182b",
+      "bytes": 1861323,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

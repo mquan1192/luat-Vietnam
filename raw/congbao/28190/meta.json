@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28190",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-128-2018-tt-btc-28190.htm",
+  "fetched_at": "2026-12-14T07:40:05.974049008Z",
+  "page_sha256": "7701e62b903dc0be31342010df37097af9f5dfedb11befbc165c6629d23668d8",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "128/2018/TT-BTC",
+    "Trích yếu": "quy định giá dịch vụ trong lĩnh vực chứng khoán áp dụng tại các tổ chức kinh doanh chứng khoán, ngân hàng thương mại tham gia vào thị trường chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-28189.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2019-01-29",
+  "files": [
+    {
+      "name": "2019_105 + 106_128-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpuVjqYhwwb9eeJGLfXoXY5_-LmYEFkiRXm3MxR2wvT64vhW51VpT8791a34KyfAuq7tE1YGxC0zlYK0ojzpZbA~~&file_name=2019_105+%2b+106_128-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_105 + 106_128-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpuVjqYhwwb9eeJGLfXoXY9mU9xtBuXxXAKIXYWzmfgjnKl3fNXYIuLJ2159ezBEecVJlhdCDCd1egeli_mx6Zg~~&file_name=2019_105+%2b+106_128-2018-TT-BTC.doc",
+      "path": "raw/congbao/28190/2019_105---106_128-2018-TT-BTC.doc",
+      "sha256": "a4ad28b085072898f846fa1381bfaf921b577c98b74ec2f6663bd3cc71a8d85c",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

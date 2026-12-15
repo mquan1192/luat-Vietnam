@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2445",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2014-tt-byt-2445.htm",
+  "fetched_at": "2026-12-14T11:51:43.942950735Z",
+  "page_sha256": "5165dd931389b078c9241b8d3f19fecc38d02ec0ea82a83853b731d68f288e99",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "40/2014/TT-BYT",
+    "Trích yếu": "ban hành và hướng dẫn thực hiện danh mục thuốc tân dược thuộc phạm vi thanh toán của quỹ bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-2431.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2015-01-03",
+  "files": [
+    {
+      "name": "2015_07 + 08-40_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdN2OmaS2jLgYCoOGT1te75AE2m1EcDXhlsFGrQJSdxD4e9bsxDibU1astULRWF03&file_name=2015_07+%2b+08-40_2014_TT-BYT.pdf",
+      "path": "raw/congbao/2445/2015_07---08-40_2014_TT-BYT.pdf",
+      "sha256": "f439c276a9d0f6d629a3a8f68878577615a189404dd78eaa6f5696829d15f10b",
+      "bytes": 873916,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

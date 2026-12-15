@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42876",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2024-tt-bct-42876.htm",
+  "fetched_at": "2026-12-14T05:24:17.995134158Z",
+  "page_sha256": "4462d9bed3b162f8fd6c7aa905b835ebff4b159766ab11b4ce5e5875e7d8c1ef",
+  "attrs": {
+    "Công báo": "1123 + 1124",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "18/2024/TT-BCT",
+    "Trích yếu": "quy định về danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1123-1124-42875.htm",
+  "cong_bao_title": "Công báo số 1123 + 1124 ngày 2024-10-21",
+  "files": [
+    {
+      "name": "2024_1123 + 1124_18-2024-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK3sMZh6W7TUreGqFTU1MPbnv9bVEnn_N7zj-81vuXbpi7jLnyFnKHR0zPScAPPZDmlYiLS43uSTkndKgfUFBOw~~&file_name=2024_1123+%2b+1124_18-2024-TT-BCT.pdf"
+    },
+    {
+      "name": "2024_1123 + 1124_18-2024-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK3sMZh6W7TUreGqFTU1MPU4eAQ0ZX4SwXLC3FzDjakT2k1v4jlTGRZBrFQcN6J_ZZHvQFRw9CXiavhy7UIL5iw~~&file_name=2024_1123+%2b+1124_18-2024-TT-BCT.doc",
+      "path": "raw/congbao/42876/2024_1123---1124_18-2024-TT-BCT.doc",
+      "sha256": "40f572968c24c2a33619bbbfa7b1a74753c7c1edf27ed9db19d93a9179127edb",
+      "bytes": 163840,
+      "content_type": "application/msword"
+    }
+  ]
+}

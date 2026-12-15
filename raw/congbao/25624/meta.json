@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25624",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-146-2017-tt-btc-25624.htm",
+  "fetched_at": "2026-12-14T08:22:30.829812030Z",
+  "page_sha256": "6d4090e0217aba1bba007de14ad548528347f025b947f10d5cfa7fa310f5052e",
+  "attrs": {
+    "Công báo": "221 + 222",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "146/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, giám sát việc thu thuế đối với hoạt động kinh doanh casino."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-222-25622.htm",
+  "cong_bao_title": "Công báo số 221 + 222 ngày 2018-01-29",
+  "files": [
+    {
+      "name": "2018_221 + 222_146-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREwMwDwt5sSSZJXwMLp36XhskUuqIH7PL1A1Cth-feA5K-x7HWiQWWEs3Y893QyLppuXEZJv4z2Lw1fm_jkPRaw~~&file_name=2018_221+%2b+222_146-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_221 + 222_146-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREwMwDwt5sSSZJXwMLp36XtZR2LZ_nXYVFYKkgv2JYmHUSv1CdE5kT2zfqtC412OnfTFy-8WALncRO9ci2l8c2g~~&file_name=2018_221+%2b+222_146-2017-TT-BTC.doc",
+      "path": "raw/congbao/25624/2018_221---222_146-2017-TT-BTC.doc",
+      "sha256": "cea82acf94628bf85936e89092e0ef1b600893f341fa7d44d25c984530ce7467",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

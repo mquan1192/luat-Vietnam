@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32038",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2020-tt-bct-32038.htm",
+  "fetched_at": "2026-12-14T07:01:20.973311998Z",
+  "page_sha256": "cd2f095a12293dc2adaff7533b6c4507088a30b8bea82ab79c85ef75e2171495",
+  "attrs": {
+    "Công báo": "883 + 884",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2020",
+    "Ngày hiệu lực": "26/10/2020",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "21/2020/TT-BCT",
+    "Trích yếu": "quy định về trình tự, thủ tục cấp giấy phép hoạt động điện lực"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/883-884-32032.htm",
+  "cong_bao_title": "Công báo số 883 + 884 ngày 2020-09-20",
+  "files": [
+    {
+      "name": "2020_883 + 884_21-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjdDhQv9NbkwjkuBVepVs9ZVxq1cJzLVmuqU6ow3vZfuBOcC1eDtOzvzyD5LEHO7NwBvGw6K0BcseqfYEw3lyoA~~&file_name=2020_883+%2b+884_21-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_883 + 884_21-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjdDhQv9NbkwjkuBVepVs9bATjcKU0JT2wJZp5VLL1QnHykTTF_knlUF3_oBtjFm7iidH7Q0YNgIHBxkGXocqog~~&file_name=2020_883+%2b+884_21-2020-TT-BCT.doc",
+      "path": "raw/congbao/32038/2020_883---884_21-2020-TT-BCT.doc",
+      "sha256": "0aee7dcd4513e794a71bb635f08756c69156000458d132bd3c5f63e66da0f1d8",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

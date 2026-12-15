@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40105",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2023-tt-btttt-40105.htm",
+  "fetched_at": "2026-12-14T05:48:17.078420257Z",
+  "page_sha256": "fdaf52f3955b6d55679e86a8d6cb115fcb8af1388abe68199ab7715c66e8edf2",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/09/2023",
+    "Ngày hiệu lực": "05/09/2023",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "10/2023/TT-BTTTT",
+    "Trích yếu": "ngưng hiệu lực áp dụng quy định thi hành một phần/toàn bộ của một số quy chuẩn kỹ thuật tại Thông tư số 04/2023/TT-BTTTT ngày 31 tháng 5 năm 2023 của Bộ trưởng Bộ Thông tin và Truyền thông quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-40102.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2023-09-22",
+  "files": [
+    {
+      "name": "2023_1023 + 1024_10-2023-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPq-RUcThlRZdbmCkwWKXLMJSZnJHbd6Zgn7VdqQJqxZb4elFBe5fPH7k2fEU_FUQ0O0PMt090eRoFpmnB1H8hg~~&file_name=2023_1023+%2b+1024_10-2023-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2023_1023 + 1024_10-2023-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPq-RUcThlRZdbmCkwWKXLFx7aQtKa6KqzIw4-gAJ9CvJaC5rSvihSR9lYhnXylqKHEqAwdEiOmVf9Pn13zBZ4g~~&file_name=2023_1023+%2b+1024_10-2023-TT-BTTTT.doc",
+      "path": "raw/congbao/40105/2023_1023---1024_10-2023-TT-BTTTT.doc",
+      "sha256": "1243929dd3bbe351bc7553f5f49a6750a36c87304719384b1092fccb2629f268",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

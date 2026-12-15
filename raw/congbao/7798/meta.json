@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2011-tt-btc-7798.htm",
+  "fetched_at": "2026-12-14T14:33:31.304342405Z",
+  "page_sha256": "0847091fff4b4131d17a33732c8ae5fdc5158e3b875a7f21c94725a2c74b3ce0",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2011",
+    "Ngày hiệu lực": "01/04/2011",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "14/2011/TT-BTC",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí bầu cử đại biểu Quốc hội khóa XIII và bầu cử đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2011 - 2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-7780.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2011-02-26",
+  "files": [
+    {
+      "name": "2011_105 + 106-14_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFX-4CcPZoslle2PdoYZoHy-pNI0SxUPr2m0F8m_znInYPfg86T3l948Qi3MaAmQn&file_name=2011_105+%2b+106-14_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7798/2011_105---106-14_2011_TT-BTC.pdf",
+      "sha256": "9133d485384d7ca3749f828cad39e3ed08f5960bc255596e9389c533e9d99f86",
+      "bytes": 305098,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

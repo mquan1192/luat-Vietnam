@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16275",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-88-2012-tt-btc-16275.htm",
+  "fetched_at": "2026-12-14T13:49:40.829796994Z",
+  "page_sha256": "5deb50d3ec068110d1587a16a84f45592d3a8bcfe02bb942c278ceb815c54fcc",
+  "attrs": {
+    "Công báo": "427 + 428",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/05/2012",
+    "Ngày hiệu lực": "11/07/2012",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "88/2012/TT-BTC",
+    "Trích yếu": "về việc ban hành khung giá tiêu thụ nước sạch sinh hoạt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/427-428-16267.htm",
+  "cong_bao_title": "Công báo số 427 + 428 ngày 2012-07-12",
+  "files": [
+    {
+      "name": "2012_427 + 428-88_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-qyvGI7s2uQAy7PVwrG1G64B_zCYd-cV58xIO2hwArowo2nd_vB9cmWFS6Hi9J6dKibLSWRbyF-s8XhLGtM6nw~~&file_name=2012_427+%2b+428-88_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16275/2012_427---428-88_2012_TT-BTC.pdf",
+      "sha256": "5041723ee1c213821459eba882fdb306adb2ce540608168e7918445f83adfa41",
+      "bytes": 258480,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

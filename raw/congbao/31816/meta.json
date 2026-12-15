@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31816",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2020-tt-bgddt-31816.htm",
+  "fetched_at": "2026-12-14T07:03:01.688259390Z",
+  "page_sha256": "c10bb40c024bae0ff7c1e415d503074573ad0cbd5bf38a412be5f4ec5012cc7b",
+  "attrs": {
+    "Công báo": "823 + 824",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/07/2020",
+    "Ngày hiệu lực": "11/09/2020",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "20/2020/TT-BGDĐT",
+    "Trích yếu": "quy định chế độ làm việc của giảng viên cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/823-824-31813.htm",
+  "cong_bao_title": "Công báo số 823 + 824 ngày 2020-08-12",
+  "files": [
+    {
+      "name": "2020_823 + 824_20-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgbjMSRyo4Ulv7AAjt5AtsrlSqk-msNsZvOrlkhchIn2kViArjTNpl5A7lruluN5AcQx7cJHd-QWvM-45Z42Asw~~&file_name=2020_823+%2b+824_20-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_823 + 824_20-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgbjMSRyo4Ulv7AAjt5AtsjrAsra2m5yDlxMzhxTMnBdlcEzki40In-hd_R7BkmilMuKumH5-7tVC6k11lf1RrA~~&file_name=2020_823+%2b+824_20-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31816/2020_823---824_20-2020-TT-BGDĐT.doc",
+      "sha256": "960986933f8c51cc6c2db67f57ac8e821d900733fe6d0f16c5115b1b62c448a7",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

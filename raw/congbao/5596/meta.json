@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5596",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2014-qd-ttg-5596.htm",
+  "fetched_at": "2026-12-14T12:30:14.111637269Z",
+  "page_sha256": "161ace83a0cc01e7dd1e301dfea3451dcdb497a88d430c26d15ea191fd7e5c3f",
+  "attrs": {
+    "Công báo": "235 + 236",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/02/2014",
+    "Ngày hiệu lực": "05/04/2014",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "14/2014/QĐ-TTg",
+    "Trích yếu": "về hoạt động tư vấn, phản biện và giám định xã hội của Liên hiệp các Hội Khoa học và Kỹ thuật Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/235-236-5593.htm",
+  "cong_bao_title": "Công báo số 235 + 236 ngày 2014-02-28",
+  "files": [
+    {
+      "name": "2014_235 + 236-14_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnByzipKALiMpDKS6i25lP1fQcyJLloH5EEo2uxwrc-xFQhGJf2rh7_f9YMoEKFw8&file_name=2014_235+%2b+236-14_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5596/2014_235---236-14_2014_QĐ-TTg.pdf",
+      "sha256": "7eb47ea81187250bf81b82087a4bcf2e62dea7795782fb34c0dd1890a7940cb4",
+      "bytes": 305295,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

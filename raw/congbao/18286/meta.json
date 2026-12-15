@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18286",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2015-tt-bct-18286.htm",
+  "fetched_at": "2026-12-14T11:46:31.499701238Z",
+  "page_sha256": "2b4b7db33725e563baf64623121850c93babebb929002b4a2fe0652bb210a2fb",
+  "attrs": {
+    "Công báo": "1213+1214",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/12/2015",
+    "Ngày hiệu lực": "18/01/2016",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "42/2015/TT-BCT",
+    "Trích yếu": "quy định đo đếm điện năng trong hệ thống điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12131214-18280.htm",
+  "cong_bao_title": "Công báo số 1213+1214 ngày 2015-12-21",
+  "files": [
+    {
+      "name": "42_2015_TT-BCT(12863).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx5A94i7dHHhMqNVFnK9dbuQuTqiSO2IyedLxLsOAHzSaZGzkGLoLN9xqoemsMaIq&file_name=42_2015_TT-BCT(12863).pdf",
+      "path": "raw/congbao/18286/42_2015_TT-BCT-12863-.pdf",
+      "sha256": "d9160531ae483e4665b1376fcf4bba23d62b5e8ed31f96f02cbce80b5b739807",
+      "bytes": 869036,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

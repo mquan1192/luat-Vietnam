@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27220",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2018-tt-bgtvt-27220.htm",
+  "fetched_at": "2026-12-14T07:56:02.417071680Z",
+  "page_sha256": "eb7e940577eedafb8c3c855df32af77739c9d4041a4f6cfe8a754decb603fb64",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/08/2018",
+    "Ngày hiệu lực": "15/10/2018",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "47/2018/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Kiên Giang và khu vực quản lý của Cảng vụ Hàng hải Kiên Giang"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-27214.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2018-09-09",
+  "files": [
+    {
+      "name": "2018_903 + 904_47-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLlht01YFfpzXuB1HiNe7_TN9KVyUxHaknQXElVPrsRWfLHNvJsmauSK5TxBXVKCacQ90uTdhUdf28TA2fk6rQA~~&file_name=2018_903+%2b+904_47-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_903 + 904_47-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLlht01YFfpzXuB1HiNe7_WNyR4K92r1hofPkfnbkrbLtlip_9tQQ5gHpZGyfM9sfux6NIXRKiZ-AQTyzDo_A0A~~&file_name=2018_903+%2b+904_47-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/27220/2018_903---904_47-2018-TT-BGTVT.doc",
+      "sha256": "bc64e10c804f968dfe8244da67a360739f42f2ebda277edcd9ce8099b0978a73",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

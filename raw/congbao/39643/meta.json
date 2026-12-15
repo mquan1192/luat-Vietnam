@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39643",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2023-tt-bct-39643.htm",
+  "fetched_at": "2026-12-14T05:53:11.145640285Z",
+  "page_sha256": "e479b2073b8241a1cb73e371633c6ca49e623881a1390fbd9c8cc4e27bd3d386",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/06/2023",
+    "Ngày hiệu lực": "25/07/2023",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "13/2023/TT-BCT",
+    "Trích yếu": "quy định về hạn ngạch thuế quan nhập khẩu muối, trứng gia cầm năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-39642.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2023-07-04",
+  "files": [
+    {
+      "name": "2023_799 + 800_13-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNIs7iPmsdH9tUkdcjYJFJHevJL4NWJ2TGNBzze7DqCxGcRkD0U7VPGKkAFCC74CjbqnLQfI62Xq6jgLrQSMP7A~~&file_name=2023_799+%2b+800_13-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_799 + 800_13-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNIs7iPmsdH9tUkdcjYJFJJrfwYv4AO6OlcNj-2CHbhmhdCuKFDmPv1TqdxAGDrwWr61H2mYhmMsae-qd77cMkg~~&file_name=2023_799+%2b+800_13-2023-TT-BCT.doc",
+      "path": "raw/congbao/39643/2023_799---800_13-2023-TT-BCT.doc",
+      "sha256": "dc4760f9dbd926a1c380cb37c0e3dc9a8562b7a0d1287ab6f794c46c157b77b2",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

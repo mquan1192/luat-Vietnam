@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17573",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2012-tt-btttt-17573.htm",
+  "fetched_at": "2026-12-14T13:37:22.659967104Z",
+  "page_sha256": "faec8b2c92fc570b470cbdb7c9475c5c8b47f454ea1b0d7101e432268815acc8",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/12/2012",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "21/2012/TT-BTTTT",
+    "Trích yếu": "quy định về hoạt động của Tổng công ty Bưu điện Việt Nam trong các tổ chức quốc tế về bưu chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-17565.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2012-12-31",
+  "files": [
+    {
+      "name": "2012_801 + 802-21_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfofMgWzW5zPX5e_OWn4x3SBFP7zqs0xvV7f9rZ8rpIJa5LqED4RfliD951qS1IdBzARUkJR9V7gbPY0mlvxu5Q~~&file_name=2012_801+%2b+802-21_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/17573/2012_801---802-21_2012_TT-BTTTT.pdf",
+      "sha256": "534576c080a7ad9cec1774e088d7b715843ae2920becf76b3444cfc46d9a43ac",
+      "bytes": 239875,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

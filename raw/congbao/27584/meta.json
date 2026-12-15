@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27584",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2018-tt-bng-27584.htm",
+  "fetched_at": "2026-12-14T07:49:37.687190104Z",
+  "page_sha256": "11827bc0f61071f03c820b849a9558e3dc3a2437a07965b669c429798a42a58f",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "03/2018/TT-BNG",
+    "Trích yếu": "hướng dẫn thực hiện công tác thi đua, khen thưởng trong ngành Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-27583.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2018-11-12",
+  "files": [
+    {
+      "name": "2018_1033 + 1034_03-2018-TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSMfNEkmFRseoedU6fFx5plnFMcDTb0aiufXN92A-I__qhJ2f9vr8DQdWg7r3BEvcatciVcupaIJBy5F6Mazv8w~~&file_name=2018_1033+%2b+1034_03-2018-TT-BNG.pdf"
+    },
+    {
+      "name": "2018_1033 + 1034_03-2018-TT-BNG.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSMfNEkmFRseoedU6fFx5podHmzANbvg4ESEv5mxHupQnrh2zvyO4kckEaY4AN1Z3w_UFgy6uQquAjf_INambrg~~&file_name=2018_1033+%2b+1034_03-2018-TT-BNG.doc",
+      "path": "raw/congbao/27584/2018_1033---1034_03-2018-TT-BNG.doc",
+      "sha256": "8e2d3c562972004689dffb1cbeea17ba4132cf8a497795585b1e2a38d38109c6",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

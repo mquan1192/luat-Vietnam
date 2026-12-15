@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10268",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2011-tt-bnnptnt-10268.htm",
+  "fetched_at": "2026-12-14T11:20:55.328863713Z",
+  "page_sha256": "0772c0dc906f15c8bed570d442950a773821bf8bc7a0cfb16e151cac06e39d9e",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/05/2011",
+    "Ngày hiệu lực": "06/11/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "33/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về điều kiện vệ sinh thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-10266.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2011-05-20",
+  "files": [
+    {
+      "name": "2011_291 + 292-33_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDerXDS8RQhTyGTCa_l6llOQp2toIpJxQ8n_NF-q3qwJPI6e95p6y7Jl9fT9_ZMmKerI01M4sXuPPb4D_t_AHXg~~&file_name=2011_291+%2b+292-33_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10268/2011_291---292-33_2011_TT-BNNPTNT.pdf",
+      "sha256": "8158bb453ab331c32228580fb448f8f8299c6cfc154b7df040e4f78a03b62b52",
+      "bytes": 405649,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38031",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2022-tt-btc-38031.htm",
+  "fetched_at": "2026-12-14T06:07:01.208285848Z",
+  "page_sha256": "da3400b088018503e7121aca624b68dc1317da522624ef6ce3e2401b815a536e",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/09/2022",
+    "Ngày hiệu lực": "01/11/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "56/2022/TT-BTC",
+    "Trích yếu": "hướng dẫn một số nội dung về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập; xử lý tài sản, tài chính khi tổ chức lại, giải thể đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-38030.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2022-10-20",
+  "files": [
+    {
+      "name": "2022_781 + 782_56-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR95GJszX2DnbfRuSBB1yYuezSV3jQoXJSKwxauE7jwCUqjxnj09QFWXqeu7F7QNNbxJzuT1qmTsFotgtEUDx7ig~~&file_name=2022_781+%2b+782_56-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_781 + 782_56-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR95GJszX2DnbfRuSBB1yYuapY2BQuJ8UC9yxLUpCDtx4Puw6s3cXb9XssHEQjZOVtI9jmzvuJUznUTJA6qP1e7g~~&file_name=2022_781+%2b+782_56-2022-TT-BTC.doc",
+      "path": "raw/congbao/38031/2022_781---782_56-2022-TT-BTC.doc",
+      "sha256": "abd05ac907b9b3630f523fafece9e46b9b490d292f9569b1b78dedd295bb3c6d",
+      "bytes": 1474560,
+      "content_type": "application/msword"
+    }
+  ]
+}

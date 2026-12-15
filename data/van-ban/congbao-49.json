@@ -895,5 +895,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "116/2003/NĐ-CP",
+      "id": "vanban-12269"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "121/2006/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "101/2017/NĐ-CP",
+      "id": "congbao-24577"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "56/2015/NĐ-CP",
+      "id": "congbao-13559"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

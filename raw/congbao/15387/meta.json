@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15387",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2012-tt-bgddt-15387.htm",
+  "fetched_at": "2026-12-14T13:52:59.136302017Z",
+  "page_sha256": "cfb1e50b9c9d353ed35f48f30bf522cb1c436406f6134f7034a0850f41287c6e",
+  "attrs": {
+    "Công báo": "295 + 296",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/03/2012",
+    "Ngày hiệu lực": "20/04/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "08/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định Chuẩn nghiệp vụ sư phạm giáo viên trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-296-15382.htm",
+  "cong_bao_title": "Công báo số 295 + 296 ngày 2012-04-04",
+  "files": [
+    {
+      "name": "2012_295 + 296-08_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRispYTaByTCiAUvOPhK3ZNVukWVhZOT5j4srhSByVOrnT_6MXl89itM_ap6hhefZUhzhaWi0neHW1LGP09juQrw~~&file_name=2012_295+%2b+296-08_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15387/2012_295---296-08_2012_TT-BGDĐT.pdf",
+      "sha256": "729fa02642c319e58e08472cd635ed5ba51c191b8bb0d2f5f0b488492cb6ccdb",
+      "bytes": 259990,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

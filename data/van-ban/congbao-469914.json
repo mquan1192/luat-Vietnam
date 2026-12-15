@@ -1321,5 +1321,27 @@
         "7. Thông tin về tình hình cấp giấy phép lưu hành xe quá tải, xe quá khổ giới hạn, xe bánh xích, xe vận chuyển hàng siêu trường, siêu trọng trên đường bộ."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "165/2024/NĐ-CP",
+      "id": "congbao-43729"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "35/2024/QH15",
+      "id": "congbao-42568"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "36/2024/QH15",
+      "id": "congbao-42555"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

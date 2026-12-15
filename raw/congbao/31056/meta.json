@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31056",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2020-tt-nhnn-31056.htm",
+  "fetched_at": "2026-12-14T07:09:03.399041816Z",
+  "page_sha256": "b49302e5605a821d88dbb44757676a306d022824aecdaabef6ec864be8e3e788",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2020",
+    "Ngày hiệu lực": "15/05/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "02/2020/TT-NHNN",
+    "Trích yếu": "hướng dẫn hoạt động thanh toán và chuyển tiền liên quan đến kinh doanh chuyển khẩu hàng hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-31052.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2020-04-09",
+  "files": [
+    {
+      "name": "2020_353 + 354_02-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPGnAu_84wvVPPkFGsmeYkMUgjFwRmwgcytx5eYI-LtIHRukesvFICS2EvtpQNLQBD6pzJwsVrzvZwCBj28uGXw~~&file_name=2020_353+%2b+354_02-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_353 + 354_02-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPGnAu_84wvVPPkFGsmeYkJGlL9BNT9Wime9TFfe7MUi3jAvC_06GihwNPPEbsMlIr9o88jCDAcDmlSb_S-RbJQ~~&file_name=2020_353+%2b+354_02-2020-TT-NHNN.doc",
+      "path": "raw/congbao/31056/2020_353---354_02-2020-TT-NHNN.doc",
+      "sha256": "f37b1316216d15781ecd1496c1b509041ff2fb20c6bfb7d1dbbe2cbca39a0816",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

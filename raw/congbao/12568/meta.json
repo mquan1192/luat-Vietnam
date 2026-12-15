@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12568",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-113-2014-tt-btc-12568.htm",
+  "fetched_at": "2026-12-14T12:51:07.211307921Z",
+  "page_sha256": "5e85433861462f0c87588a2196ced1eea16f8085565501637391702238fe3051",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2014",
+    "Ngày hiệu lực": "05/10/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "113/2014/TT-BTC",
+    "Trích yếu": "bãi bỏ Quyết định số 16/2001/QĐ-BTC ngày 23/3/2001 của Bộ trưởng Bộ Tài chính về việc ban hành mức thu phí qua cầu Hồ Kiều 2."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-12557.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2014-09-03",
+  "files": [
+    {
+      "name": "2014_799 + 800-113_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Nm4NE5MqS31NnXF7IgKzKoafvef56kko2p9qSvEZru8P4-P7dmGF4jbgUm8jUcuaqz6E-bfC8QL1Z7LkDF9Yg~~&file_name=2014_799+%2b+800-113_2014_TT-BTC.pdf",
+      "path": "raw/congbao/12568/2014_799---800-113_2014_TT-BTC.pdf",
+      "sha256": "d62cdd3a335ffdaa1a4d7bb7d116bcd4697529322ee05f95e7eb665b154050fa",
+      "bytes": 314273,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

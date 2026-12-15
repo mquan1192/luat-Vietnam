@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15957",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-110-2015-tt-btc-15957.htm",
+  "fetched_at": "2026-12-14T09:47:16.735870448Z",
+  "page_sha256": "348af1506b06a48eeabec9b425e047094689db727ad9c74cccd077bcc698a39f",
+  "attrs": {
+    "Công báo": "937 + 938",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2015",
+    "Ngày hiệu lực": "10/09/2015",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "110/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn giao dịch điện tử trong lĩnh vực thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/937-938-15950.htm",
+  "cong_bao_title": "Công báo số 937 + 938 ngày 2015-08-20",
+  "files": [
+    {
+      "name": "2015_937 + 938-110_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWwyjvEhRN0KsbF1MMO8A3nbYqzN5CjdMdqJRtq3-oNMk6NFdIZ62J_Q1QNWy1skZOLDPh2NAAuiQh_ErMHiGOQ~~&file_name=2015_937+%2b+938-110_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15957/2015_937---938-110_2015_TT-BTC.pdf",
+      "sha256": "bbb0ac8b32c3ee919c3c45fa332165068097f22002fc6f4f23aff915ff555b62",
+      "bytes": 690375,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

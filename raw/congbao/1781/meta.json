@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1781",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2010-tt-btc-1781.htm",
+  "fetched_at": "2026-12-14T14:43:34.651850447Z",
+  "page_sha256": "5ef771c96fff7b271d6631abcf41131849e34e93415b0c53bed3786121b46ed6",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2010",
+    "Ngày hiệu lực": "09/09/2010",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "108/2010/TT-BTC",
+    "Trích yếu": "quy định việc lập dự toán, quản lý và sử dụng kinh phí bảo đảm cho hoạt động triển khai hệ thống thông tin quản lý ngân sách và kho bạc thuộc dự án Cải cách quản lý Tài chính công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-1752.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2010-08-14",
+  "files": [
+    {
+      "name": "2010_489 + 490-108_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgpf80Gnt4OCA-yFjWONVBwXiKeI7sw1AdcM9gSpu1nShPt2qp-YTP5J_Wxb6Ukq9&file_name=2010_489+%2b+490-108_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1781/2010_489---490-108_2010_TT-BTC.pdf",
+      "sha256": "801b57cfb5a0fe721887641e99d4e9e7da70532def96b39c08e7f4d24eec114a",
+      "bytes": 271419,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

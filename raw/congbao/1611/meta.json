@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1611",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-btc-1611.htm",
+  "fetched_at": "2026-12-14T11:30:08.317089673Z",
+  "page_sha256": "5f775111e1aefad6dfe54d6d6014294d2ddcba9e2242d3f66d8e15d25a1dd0d7",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/01/2013",
+    "Ngày hiệu lực": "08/01/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "02/2013/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 27/2010/TT-BTC ngày 26/02/2010 của Bộ Tài chính quy định mức thu, chế độ thu nộp, quản lý và sử dụng phí hoạt động chứng khoán áp dụng tại các Sở giao dịch chứng khoán và Trung tâm Lưu ký chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1591.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2013-02-01",
+  "files": [
+    {
+      "name": "2013_71 + 72-02_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDYK6tXoFd6Mn-_ww6F7O8XdrRI4mfFKrQrymETwvnbZcOLaFQcah0aX_XNnKIiOJ&file_name=2013_71+%2b+72-02_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1611/2013_71---72-02_2013_TT-BTC.pdf",
+      "sha256": "819be464618de5633efdd49780614a6244316e1847e686d8a073837f0cfeb92f",
+      "bytes": 209144,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

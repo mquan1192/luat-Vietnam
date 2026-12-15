@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24100",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2017-tt-btc-24100.htm",
+  "fetched_at": "2026-12-14T09:00:29.677942144Z",
+  "page_sha256": "09021198f60d83b39377265378f4d3784e54fcbdf3440eec97c5cebc7498405a",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "48/2017/TT-BTC",
+    "Trích yếu": "quy định chế độ tài chính trong hoạt động đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-24098.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2017-07-12",
+  "files": [
+    {
+      "name": "2017_487 + 488_48-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6u3W5IKnwyumw1nvPYmvmbHx_zRDPQHcIIftHVYEjNkZ9gXmlNm0-7K6FhchoEezOX_lOQZ55Y2S5HCCmBgnog~~&file_name=2017_487+%2b+488_48-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_487 + 488_48-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6u3W5IKnwyumw1nvPYmvmQGKVjR8KVCUNxgOb4gNXbeeukc9y4DjGQSqxEnrXjGBRF0oajPuHupiRaKbb2cKlA~~&file_name=2017_487+%2b+488_48-2017-TT-BTC.doc",
+      "path": "raw/congbao/24100/2017_487---488_48-2017-TT-BTC.doc",
+      "sha256": "b688e63f22c2ea304c47dfb66f1f43a9ab34b088ef39e8e2f76353f940b983af",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

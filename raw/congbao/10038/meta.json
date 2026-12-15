@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10038",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2011-tt-btc-10038.htm",
+  "fetched_at": "2026-12-14T13:48:23.882562672Z",
+  "page_sha256": "a7b94ae612fac494cf95f1d02d5dff739f9020e53be32e6e544df89caf141efc",
+  "attrs": {
+    "Công báo": "261 + 262",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/04/2011",
+    "Ngày hiệu lực": "06/06/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "52/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 21/2011/QĐ-TTg ngày 06 tháng 4 năm 2011 của Thủ tướng Chính phủ về việc gia hạn nộp thuế thu nhập doanh nghiệp của doanh nghiệp nhỏ và vừa nhằm tháo gỡ khó khăn, góp phần thúc đẩy phát triển kinh tế năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/261-262-10023.htm",
+  "cong_bao_title": "Công báo số 261 + 262 ngày 2011-05-12",
+  "files": [
+    {
+      "name": "2011_261 + 262-52_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7JQoDnMkE18abZG4z2IbYIU2NGATJgmG7UacsyLYG4IQHeBugdiqCq6JsDbeh3hv&file_name=2011_261+%2b+262-52_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10038/2011_261---262-52_2011_TT-BTC.pdf",
+      "sha256": "286d660ccf3c6d0a3227f01daa19082e03c4509035c175ad901976be38edd4ca",
+      "bytes": 290470,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

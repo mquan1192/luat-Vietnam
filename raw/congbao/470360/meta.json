@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470360",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-139-2026-tt-bca-470360.htm",
+  "fetched_at": "2026-12-14T04:19:29.913271369Z",
+  "page_sha256": "9d6b4ea4fdf43f0bce4cc67fdca5d7e7ae5054c29561dc65718b653821f6a798",
+  "attrs": {
+    "Công báo": "506",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2026",
+    "Ngày hiệu lực": "09/08/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "139/2026/TT-BCA",
+    "Trích yếu": "Quy định về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập trong Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/506-47449.htm",
+  "cong_bao_title": "Công báo số 506 ngày 2026-09-11",
+  "files": [
+    {
+      "name": "2026_506_139/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwSnd1FVfGLSnGxpYefjWUBsckqZ5VUUkRF30JaDPhtOCsJyCdZBa1tM1SBXsSjuc1B_WWresFJKcO9Uj2Q16Mgw~~&file_name=2026_506_139%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/470360/2026_506_139-2026-TT-BCA.docx",
+      "sha256": "d62982401209dd8c15eeaf72c9fee51b9c596c7247657393ba8975e2dc9bc089",
+      "bytes": 181516,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_506_139/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwSnd1FVfGLSnGxpYefjWUBlRHHAG6yzDfChbgnTUpHPLmNRSGHbOaPhRGMg2TfseU-u4B2UzK8yHeSd8mb_CnNA~~&file_name=2026_506_139%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

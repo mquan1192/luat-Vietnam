@@ -1090,5 +1090,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "58/2015/NĐ-CP",
+      "id": "congbao-13564"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "63/2019/NĐ-CP",
+      "id": "congbao-29305"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

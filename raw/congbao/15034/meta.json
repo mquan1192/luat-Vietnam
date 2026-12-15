@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15034",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-18-2012-ttlt-btc-btttt-15034.htm",
+  "fetched_at": "2026-12-14T14:41:16.919409423Z",
+  "page_sha256": "fb647c29409f9bde43fb906f3cf050f0a7dc136931b309fcd34d4a3f13f7fb8f",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "14/02/2012",
+    "Ngày hiệu lực": "01/04/2012",
+    "Người ký": "ĐỖ QUÝ DOÃN - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "18/2012/TTLT-BTC-BTTTT",
+    "Trích yếu": "hướng dẫn quản lý, sử dụng kinh phí hỗ trợ tác phẩm báo chí chất lượng cao ở Trung ương và địa phương giai đoạn 2011 -2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-15032.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2012-03-14",
+  "files": [
+    {
+      "name": "2012_253 + 254-18_2012_TTLT-BTC-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyWUc-xxGc7a1Y9pjX54ruEFtUG0flWN0pjGCxdtn5CEIbJBP4QIJLja9cZ_9CJ7S9wRUY49MCuOhgxAraDq36g~~&file_name=2012_253+%2b+254-18_2012_TTLT-BTC-BTTTT.pdf",
+      "path": "raw/congbao/15034/2012_253---254-18_2012_TTLT-BTC-BTTTT.pdf",
+      "sha256": "f892551a92fb12da7ea301d21d3aee51a122cd26011fdd335b5b0bb324d20762",
+      "bytes": 261301,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

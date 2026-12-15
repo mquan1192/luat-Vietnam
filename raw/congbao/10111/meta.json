@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2011-tt-bgtvt-10111.htm",
+  "fetched_at": "2026-12-14T12:45:42.714804862Z",
+  "page_sha256": "69f977c1a4953be3904f3612991f0f932c19f4d69eceb64a208259263e717997",
+  "attrs": {
+    "Công báo": "283 + 284",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/04/2011",
+    "Ngày hiệu lực": "30/05/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "30/2011/TT-BGTVT",
+    "Trích yếu": "quy định về kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường trong sản xuất, lắp ráp xe cơ giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-284-10108.htm",
+  "cong_bao_title": "Công báo số 283 + 284 ngày 2011-05-14",
+  "files": [
+    {
+      "name": "2011_283 + 284-30_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_idLLpX5j6bXGG_vDUjfZpWVRod9C-bi5m9yqYkn_uHlfCJnmhRgDCApamfHUUOZgVYw7OvjpCM2LKY0uKbZbw~~&file_name=2011_283+%2b+284-30_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/10111/2011_283---284-30_2011_TT-BGTVT.pdf",
+      "sha256": "35be7c7302fa51bf40a4c9990329e9ff0359a2f03bf2c8899db5c9ff7ed158b5",
+      "bytes": 1851649,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

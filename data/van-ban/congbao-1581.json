@@ -1857,5 +1857,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2006/QĐ-BTS"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "37/2006/TT-BNN"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "615/TY-KD"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "95/2007/QĐ-BNN"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "96/2004/TTLT-BVHTT-BNN"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

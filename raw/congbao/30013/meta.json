@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30013",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2019-tt-bgddt-30013.htm",
+  "fetched_at": "2026-12-14T07:22:20.991879091Z",
+  "page_sha256": "f4a48d8ed45b9b715b109c3a9dc5726b790a5dca24a71d0485135ce93cc4df18",
+  "attrs": {
+    "Công báo": "925 + 926",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2019",
+    "Ngày hiệu lực": "28/12/2019",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "19/2019/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế bồi dưỡng thường xuyên giáo viên, cán bộ quản lý cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông và giáo viên trung tâm giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/925-926-30011.htm",
+  "cong_bao_title": "Công báo số 925 + 926 ngày 2019-12-04",
+  "files": [
+    {
+      "name": "2019_925 + 926_19-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbuCOJ-tHhKc4gFtshMS5opjythChYvzZtnTbm3LQRt-iygeLhPTsR0JLPY9k4e_0YQR_bZ_npdvum6qPmzFfBw~~&file_name=2019_925+%2b+926_19-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_925 + 926_19-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbuCOJ-tHhKc4gFtshMS5orc9zdekgmqxPwyVq7vTZsd8fj7teQl5FlwwnaCcB82rreSKImFxtCPQcaC5x_XyAw~~&file_name=2019_925+%2b+926_19-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/30013/2019_925---926_19-2019-TT-BGDĐT.doc",
+      "sha256": "75bc1f0d94ca5b1dcfb3db847b096f02b182a21f87ea7926c5fb63b0dc1ef37b",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27948",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-117-2018-tt-btc-27948.htm",
+  "fetched_at": "2026-12-14T07:44:45.728588788Z",
+  "page_sha256": "0322adcb5e969a40c620bee71d8ad11975096c72ff3363f3372166116226e271",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2018",
+    "Ngày hiệu lực": "15/01/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "117/2018/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 279/2016/TT-BTC ngày 14 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong công tác an toàn vệ sinh thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-27945.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2019-01-04",
+  "files": [
+    {
+      "name": "2019_13 + 14_117-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-oHQsYOzAvRsDrkwvECOgYhZH84JzLhFnczZQma5TRPxaY_bi3ZOk7EzaH-aeyn6Q8xU3y9BFjSrtEfPNL2RNg~~&file_name=2019_13+%2b+14_117-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_13 + 14_117-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-oHQsYOzAvRsDrkwvECOgYy4bdC-UVA7TD-8zDyNEmZRZvIj7ARxtlTiBnhnfKLf0fUziinVXio3Sp4jECH9xg~~&file_name=2019_13+%2b+14_117-2018-TT-BTC.doc",
+      "path": "raw/congbao/27948/2019_13---14_117-2018-TT-BTC.doc",
+      "sha256": "fe4d50d892200032d313a5246747cab1e44dfca0b0762cde0f750b800a759d1a",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

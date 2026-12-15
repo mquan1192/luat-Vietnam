@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22768",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2016-tt-btnmt-22768.htm",
+  "fetched_at": "2026-12-14T09:12:57.401526010Z",
+  "page_sha256": "8efd4bffcd29b23ec3261e408673052c7354c27f3db2dbcd67f112970e720c56",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/06/2017",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "50/2016/TT-BTNMT",
+    "Trích yếu": "quy định về tổ chức và hoạt động của Hội đồng thẩm định loài động vật hoang dã, thực vật hoang dã thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-22765.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2017-05-04",
+  "files": [
+    {
+      "name": "50_2016_TT-BTNMT(17342).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPuWIKt6iorQSIdkesJwYRX4nY_JgAkEKJpo_cDE7WqkGLsYTs0pvnnZezEdi9HsR&file_name=50_2016_TT-BTNMT(17342).pdf",
+      "path": "raw/congbao/22768/50_2016_TT-BTNMT-17342-.pdf",
+      "sha256": "c41b8ee866e35253cfd3f850337689518cbef00ca3adb0d782f22721ba4999bc",
+      "bytes": 415220,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

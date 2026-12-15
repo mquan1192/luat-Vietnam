@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32154",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2020-tt-bct-32154.htm",
+  "fetched_at": "2026-12-14T07:00:25.232387669Z",
+  "page_sha256": "1c0216b9e0520cfaabdc140ce2a43106fdf7cac5df44a6e655991c6f6467901b",
+  "attrs": {
+    "Công báo": "937 + 938",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/09/2020",
+    "Ngày hiệu lực": "06/11/2020",
+    "Người ký": "ĐẶNG HOÀNG AN",
+    "Số, ký hiệu": "24/2020/TT-BCT",
+    "Trích yếu": "quy định về phân cấp và lập báo cáo tài nguyên, trữ lượng dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/937-938-32149.htm",
+  "cong_bao_title": "Công báo số 937 + 938 ngày 2020-10-07",
+  "files": [
+    {
+      "name": "2020_937 + 938_24-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVxe1JrBX-i77oo3SePGhxSr0kas4urGMwKvQQr7WNHTOPp6gmNA7-SwrMXIY9WteylJR_klAK2PONl_MuxQAOQ~~&file_name=2020_937+%2b+938_24-2020-TT-BCT.doc",
+      "path": "raw/congbao/32154/2020_937---938_24-2020-TT-BCT.doc",
+      "sha256": "9cd45ebbcb5b184bf32a6c74ff874c5bd85f3b8c1c6dee81453bf181e7f065cb",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_937 + 938_24-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVxe1JrBX-i77oo3SePGhxVrDN7PizPs0hrFOgwuCY5GCvmfMBonWGQqHnISpXKE8EXKr7009VQcjwjSa1Y3JHQ~~&file_name=2020_937+%2b+938_24-2020-TT-BCT.pdf"
+    }
+  ]
+}

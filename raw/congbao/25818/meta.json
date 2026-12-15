@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25818",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2017-tt-btnmt-25818.htm",
+  "fetched_at": "2026-12-14T08:21:52.745106144Z",
+  "page_sha256": "990fac3c0fe47b63b75076efeb65dbcea9313ed1e52f366e81220465e09dd607",
+  "attrs": {
+    "Công báo": "355 + 356",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "72/2017/TT-BTNMT",
+    "Trích yếu": "quy định về việc xử lý, trám lấp giếng không sử dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/355-356-25816.htm",
+  "cong_bao_title": "Công báo số 355 + 356 ngày 2018-02-07",
+  "files": [
+    {
+      "name": "2018_355 + 356_72-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2SOXiUdPFxN4HWFHNhMylI6-MI7GM8aWjwnLV6g08U_kYJscO-bdnZVevU9Qf7ZiXhQj9XTOLRi6mqwmWdyNHw~~&file_name=2018_355+%2b+356_72-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_355 + 356_72-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2SOXiUdPFxN4HWFHNhMylPsxZFoAFLntNp7ZvE0xr8M4gvE7utLUJgWA2WTLzmVkqGQaAwL2JqvnryaIzxhvkA~~&file_name=2018_355+%2b+356_72-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25818/2018_355---356_72-2017-TT-BTNMT.doc",
+      "sha256": "b8dcd74c253e9db17c266375a0090287b015f9879304c1c0bc6531289a76e344",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

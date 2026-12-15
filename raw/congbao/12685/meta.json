@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12685",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2011-tt-bgddt-12685.htm",
+  "fetched_at": "2026-12-14T14:03:12.464649372Z",
+  "page_sha256": "1ae33eb49c095461da45276e7b91062751bdfcc6477012051adfc4b37e2931e7",
+  "attrs": {
+    "Công báo": "525 + 526",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/09/2011",
+    "Ngày hiệu lực": "11/11/2011",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "42/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định giáo trình sử dụng chung, tổ chức biên soạn và duyệt giáo trình sử dụng chung trình độ trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/525-526-12684.htm",
+  "cong_bao_title": "Công báo số 525 + 526 ngày 2011-10-12",
+  "files": [
+    {
+      "name": "2011_525 + 526-42_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMN3HB3wgTk5s_e0DKGahHpv2ZRMfMZOvn5aIE-XxukBypbFHBDsb5RoCv66Jh7myQf4uMGSwxE2w6gH9j4METQ~~&file_name=2011_525+%2b+526-42_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12685/2011_525---526-42_2011_TT-BGDĐT.pdf",
+      "sha256": "8a2d3434437abb6fffe5ca717fcf01f1555c9037ba669ac21916aca14a09a067",
+      "bytes": 296479,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

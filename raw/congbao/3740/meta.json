@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3740",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-73-2013-qd-ttg-3740.htm",
+  "fetched_at": "2026-12-14T12:22:27.084945925Z",
+  "page_sha256": "937d379ebe95c3abb55d1d3fa4e9fdf9a2bd6daae201ec29daa9b2ca7777d6b0",
+  "attrs": {
+    "Công báo": "897 + 898",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/11/2013",
+    "Ngày hiệu lực": "01/02/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "73/2013/QĐ-TTg",
+    "Trích yếu": "về việc thí điểm thực hiện cơ chế nạo vét, duy tu các tuyến luồng hàng hải do Bộ Giao thông vận tải quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/897-898-10414.htm",
+  "cong_bao_title": "Công báo số 897 + 898 ngày 2013-12-12",
+  "files": [
+    {
+      "name": "2013_897 + 898-73_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwOlfUO554BFTy1dsrKBFVZxtH07BVQzTL6pKFtu438I3Kv0CtuO0zxiFI6g7pB0O&file_name=2013_897+%2b+898-73_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3740/2013_897---898-73_2013_QĐ-TTg.pdf",
+      "sha256": "ec57a9ef4c34484a43f24f3a4b47bdbf3164ce9bc1a9e15a7e4261041be25fbb",
+      "bytes": 348617,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

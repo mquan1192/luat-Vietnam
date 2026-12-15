@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2023-tt-vpcp-39193.htm",
+  "fetched_at": "2026-12-14T05:55:46.504577020Z",
+  "page_sha256": "0a0af67a0c2b811568324d659cc588469df84ba8dd5f88f963e00291958a02e4",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/04/2023",
+    "Ngày hiệu lực": "25/05/2023",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "01/2023/TT-VPCP",
+    "Trích yếu": "quy định một số nội dung và biện pháp thi hành trong số hóa hồ sơ, kết quả giải quyết thủ tục hành chính và thực hiện thủ tục hành chính trên môi trường điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-39188.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2023-04-19",
+  "files": [
+    {
+      "name": "2023_671 + 672_01-2023-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw7XbLiGRChl8jwQcOlKZXJfCOnjdggQWkKM_O0zT-wrFCBCNlc90eH9Aza7gXY2sIu-Q44M3WOVGbmOjz8XCXg~~&file_name=2023_671+%2b+672_01-2023-TT-VPCP.pdf"
+    },
+    {
+      "name": "2023_671 + 672_01-2023-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw7XbLiGRChl8jwQcOlKZXF40LWeAQb31VzQLLZT4OLVPKHcIigDa3gIdXFH6byaCxWVasE5_K2DWRF2FlbKQtQ~~&file_name=2023_671+%2b+672_01-2023-TT-VPCP.doc",
+      "path": "raw/congbao/39193/2023_671---672_01-2023-TT-VPCP.doc",
+      "sha256": "d0a8cbc3f151de3bad2f120f80582c56aa8b50991d129d51e7abf9c59b7fa4b2",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "20777",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2016-tt-bkhcn-20777.htm",
+  "fetched_at": "2026-12-14T11:30:12.849622341Z",
+  "page_sha256": "03ced5882cad59616a5550b450538df6698204e1c31d74eb803fa0eb46e9fc7d",
+  "attrs": {
+    "Công báo": "917 + 918 , 919 + 920",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2016",
+    "Ngày hiệu lực": "10/06/2016",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "08/2016/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 32/2014/TT-BKHCN ngày 06 tháng 11 năm 2014 của Bộ trưởng Bộ Khoa học và Công nghệ quy định quản lý Chương trình phát triển thị trường khoa học và công nghệ đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/917-918-20776.htm",
+  "cong_bao_title": "Công báo số 917 + 918 ngày 2016-09-11",
+  "files": [
+    {
+      "name": "08_2016_TT-BKHCN(15274).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY7SxdPZGY7vcbNeYkxXY1FR0uyn0bPka9B2WM02ox4WkUCwqxOYL20wgF7j8TYjs&file_name=08_2016_TT-BKHCN(15274).pdf",
+      "path": "raw/congbao/20777/08_2016_TT-BKHCN-15274-.pdf",
+      "sha256": "28fb6f56ff3eaaf75476d5af0995e63ab83900e2f8fd9be38748593635d5c525",
+      "bytes": 1129042,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "08_2016_TT-BKHCN(15276).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY7SxdPZGY7vcbNeYkxXY1KIOTAieeHyrB6jB91YqgaicUs23C1GvmU2HhyV6QrmZ&file_name=08_2016_TT-BKHCN(15276).pdf",
+      "path": "raw/congbao/20777/08_2016_TT-BKHCN-15276-.pdf",
+      "sha256": "bd31f9c73e6a66f57e1fe85ebe407d1a29b169f40b094f97a7df052b5cd87d1f",
+      "bytes": 1155414,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

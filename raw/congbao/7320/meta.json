@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7320",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2010-tt-bkhcn-7320.htm",
+  "fetched_at": "2026-12-14T12:46:30.575447898Z",
+  "page_sha256": "1e1614578b2ad94a8d7c8a52b220c793dd0430efb57bdeefe3496b408a1969f8",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2010",
+    "Ngày hiệu lực": "22/02/2010",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "26/2010/TT-BKHCN",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 111/2009/NĐ-CP ngày 11/12/2009 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực năng lượng nguyên tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-7312.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2011-01-28",
+  "files": [
+    {
+      "name": "2011_71 + 72-26_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXKLonorLiPYeEF7LmOzti1Bb7DhoktsPYsrjuuAMBYnigkq9_snxWbXYYgGrH4jx&file_name=2011_71+%2b+72-26_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/7320/2011_71---72-26_2010_TT-BKHCN.pdf",
+      "sha256": "b08ecd9f403a6a901601901d5eaeee028ccc0633840c8effdf9e47748187a97b",
+      "bytes": 307597,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

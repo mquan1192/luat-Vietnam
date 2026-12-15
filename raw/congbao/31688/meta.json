@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31688",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2020-tt-btttt-31688.htm",
+  "fetched_at": "2026-12-14T07:03:36.058427729Z",
+  "page_sha256": "d61629236fe9370bd73c7d148f36bff3f3ff0ee67aa320f377ff26e8a9a5856d",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/07/2020",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "15/2020/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về pin lithium cho thiết bị cầm tay”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-31687.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2020-07-27",
+  "files": [
+    {
+      "name": "2020_721 + 722_15-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBC2nntzQU45ztIDYh2u4mjx8B4ukhyPCCJRVsnAYrpDgzLgmnAhoXUDMcxlDuVoYTyZLeU7MuejLfOxuZT8IDg~~&file_name=2020_721+%2b+722_15-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_721 + 722_15-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBC2nntzQU45ztIDYh2u4mjiTRTvw61jbLg5KZ3uw2raUIqU2AYNgzjIxeCyXmBVl26X2blctuZHVpZ-V3Ij5rA~~&file_name=2020_721+%2b+722_15-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31688/2020_721---722_15-2020-TT-BTTTT.doc",
+      "sha256": "e4f7330321e5ade91986166d279de6315f4598d8ff86bcb65059f6c43dad262c",
+      "bytes": 7667712,
+      "content_type": "application/msword"
+    }
+  ]
+}

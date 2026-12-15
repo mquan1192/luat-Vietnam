@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "46268",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2025-tt-nhnn-46268.htm",
+  "fetched_at": "2026-12-14T04:50:49.256533006Z",
+  "page_sha256": "ec8a02dd8d9c1e851e5d2c72ac89265e94314b9a320d0d3e5312ae2431628b50",
+  "attrs": {
+    "Công báo": "1413 + 1414 , 1415 + 1416",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2025",
+    "Ngày hiệu lực": "01/11/2025",
+    "Người ký": "NGUYỄN TẤN DŨNG - Phạm Tiến Dũng",
+    "Số, ký hiệu": "27/2025/TT-NHNN",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Luật Phòng, chống rửa tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1413-1414-46266.htm",
+  "cong_bao_title": "Công báo số 1413 + 1414 ngày 2025-09-30",
+  "files": [
+    {
+      "name": "2025_1413 + 1414_27-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCpKyHHBLCFY-0MAxLAwO2shzOHlqvK5-qjIdkjKLHBiLKARJlqzRVmdPsdAtwKqLqoMW52USU8TnaW9qGc0wHQ~~&file_name=2025_1413+%2b+1414_27-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1413 + 1414_27-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCpKyHHBLCFY-0MAxLAwO2q65YmaC262-t4LWt0hewTwXKKV26_V3xK4mXimOcHgu2lE1Vz5G2Rl6H5znJjNv3A~~&file_name=2025_1413+%2b+1414_27-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46268/2025_1413---1414_27-2025-TT-NHNN.doc",
+      "sha256": "8f9f27d6e2d54c5668a08ad0708491261dda6826cb4fa3458b052d57fa58b967",
+      "bytes": 1392128,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1415 + 1416_27-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCpKyHHBLCFY-0MAxLAwO2kgjKJVRVqvYFNJQ6Sq1-lYIKTX6Ewicg7uFPNa_yejw5639uMkLbxNtDNraA4FdpQ~~&file_name=2025_1415+%2b+1416_27-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1415 + 1416_27-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCpKyHHBLCFY-0MAxLAwO2nOFlf5avcdvG1jBPGi3iHQ1VniICKSs9sLf09xgsv45V5ejZjHPxitqlE3xZyrf6w~~&file_name=2025_1415+%2b+1416_27-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46268/2025_1415---1416_27-2025-TT-NHNN.doc",
+      "sha256": "48b242da9c167f1bc8dba72bb896c1cec5345825e860d29ac892c9ca527a3455",
+      "bytes": 1441280,
+      "content_type": "application/msword"
+    }
+  ]
+}

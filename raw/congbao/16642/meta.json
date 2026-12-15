@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16642",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-132-2012-tt-btc-16642.htm",
+  "fetched_at": "2026-12-14T09:24:54.311309416Z",
+  "page_sha256": "d7d6aee7bf616bc2c2a549809dcd21e5b6fb6ceaab9ba05f731e43b3c132da4b",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/08/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "132/2012/TT-BTC",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia đối với phao tròn cứu sinh dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-16634.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2012-09-04",
+  "files": [
+    {
+      "name": "2012_581 + 582-132_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP-Fx1IW_wttdwuK0UEtUIHCDdGDgUoX6oBJxlLC3hhXf1TjqBamRRSoRKjX3rSblPbDb9LNpAjnf-Nfvfrjvow~~&file_name=2012_581+%2b+582-132_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16642/2012_581---582-132_2012_TT-BTC.pdf",
+      "sha256": "7fde484f5705c215ac74069c2803c97fe3697bf0e22e1f4ffd3ed08dd6e08fff",
+      "bytes": 294888,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

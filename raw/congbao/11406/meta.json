@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11406",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2015-tt-btttt-11406.htm",
+  "fetched_at": "2026-12-14T12:22:34.040671411Z",
+  "page_sha256": "1ceb2405fa6afc340b4db2fde5cfc36b2090b69be699c2a298e2545ceffa6fbc",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2015",
+    "Ngày hiệu lực": "15/06/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "09/2015/TT-BTTTT",
+    "Trích yếu": "quy định về quản lý, tổ chức hoạt động ủng hộ qua Cổng thông tin điện tử nhân đạo quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-11403.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2015-05-22",
+  "files": [
+    {
+      "name": "2015_559 + 560-09_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtItIZIsEnoOKudaloyDM6SBS7H99fZPuknjqgHpCV5a9imPYxeca5l7pCSywT-esvPceickPWf4bjQrEMpIeHg~~&file_name=2015_559+%2b+560-09_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/11406/2015_559---560-09_2015_TT-BTTTT.pdf",
+      "sha256": "9f01a1fccb832ea9b121dac9cedbfae1a8747657f7a9372d7170a2a3374f937a",
+      "bytes": 367683,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

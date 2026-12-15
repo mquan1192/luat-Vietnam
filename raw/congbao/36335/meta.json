@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36335",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2021-tt-bgtvt-36335.htm",
+  "fetched_at": "2026-12-14T06:25:57.403019810Z",
+  "page_sha256": "a7839d6ece89c02200fad75a79a782d1b6d5ab4e561caf35ffc96f8d2fea50ec",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2021",
+    "Ngày hiệu lực": "15/12/2021",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "33/2021/TT-BGTVT",
+    "Trích yếu": "hướng dẫn định mức cho hoạt động quy hoạch có tính chất kỹ thuật, chuyên ngành trong lĩnh vực giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-36334.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2022-01-01",
+  "files": [
+    {
+      "name": "2022_03 + 04_33-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7SFL-sHMeWradqBCK5iHxuMNcpjW417Qpc0gykabOo-meYd6gLjytBqNqUp6sOZvCtgQQxj5siNTfKh-2MIlhA~~&file_name=2022_03+%2b+04_33-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_03 + 04_33-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7SFL-sHMeWradqBCK5iHxu3EgxgJ_ziELOunCea7-y2c7GDqjRDoubyB1XjPHJ4Rdxz7qjae_vSoCJu_gS3VFA~~&file_name=2022_03+%2b+04_33-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/36335/2022_03---04_33-2021-TT-BGTVT.doc",
+      "sha256": "0e0d553ee3bf8af6f01be9d561e10e50d5abae10211a113604781051f8b06deb",
+      "bytes": 1556480,
+      "content_type": "application/msword"
+    }
+  ]
+}

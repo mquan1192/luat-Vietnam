@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38284",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2022-tt-btttt-38284.htm",
+  "fetched_at": "2026-12-14T06:03:06.018023170Z",
+  "page_sha256": "1f1198548964f7410753e4224086b384e8cedab8bfea1284479735e4a075dd14",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/11/2022",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "21/2022/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về phơi nhiễm trường điện từ của các trạm gốc điện thoại di động mặt đất công cộng”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-38282.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2022-12-13",
+  "files": [
+    {
+      "name": "2022_903 + 904_21-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL1X2rgX7YlqVvMxVdEffXrpIpp_2OBtkcMrHn24ojXVaTXUkvEuZG-8ohCpZ8o4Txwo8Q5vD3E_xpVrNL_Ykhg~~&file_name=2022_903+%2b+904_21-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_903 + 904_21-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL1X2rgX7YlqVvMxVdEffXvnF6nVTteNNjYI8CQW1qmjIic5dNHT34GFUh-ptWqCCsCn6ng4b_6UNFONd2Our8w~~&file_name=2022_903+%2b+904_21-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/38284/2022_903---904_21-2022-TT-BTTTT.doc",
+      "sha256": "ba59a24894ec9c5f5c7be395e558f4009e997aa40a17b9e59acd2be73175b1e9",
+      "bytes": 3932160,
+      "content_type": "application/msword"
+    }
+  ]
+}

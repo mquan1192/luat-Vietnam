@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27717",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2018-tt-bct-27717.htm",
+  "fetched_at": "2026-12-14T07:46:25.652801116Z",
+  "page_sha256": "e2b1a30ca7df95a793158fe65306bf2a94feca804ed0abe110f96584ea8fb880",
+  "attrs": {
+    "Công báo": "1095 + 1096",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/11/2018",
+    "Ngày hiệu lực": "07/01/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "49/2018/TT-BCT",
+    "Trích yếu": "bãi bỏ Thông tư số 42/2013/ TT-BCT ngày 31 tháng 12 năm 2013 của Bộ trưởng Bộ Công Thương quy định quản lý, kiểm soát tiền chất trong lĩnh vực công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1095-1096-27712.htm",
+  "cong_bao_title": "Công báo số 1095 + 1096 ngày 2018-12-09",
+  "files": [
+    {
+      "name": "2018_1095 + 1096_49-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbmorh1h1ZYSec33IdTZaMq6UgpKaisfGMXyyCvCajzRg54IN2UOKNGINmUxF_O2Ivt-MXGhepTJCkJ-bWJDYow~~&file_name=2018_1095+%2b+1096_49-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_1095 + 1096_49-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbmorh1h1ZYSec33IdTZaMrO-EQraT4yXWP5fl4MUnYKEsmgJC3ioV1p29UULVe30zKlx065yo6N-avOi3F3Ljg~~&file_name=2018_1095+%2b+1096_49-2018-TT-BCT.doc",
+      "path": "raw/congbao/27717/2018_1095---1096_49-2018-TT-BCT.doc",
+      "sha256": "b4fb5e7bb233f6468aa690c348d7e18638efe58d6a812c37e6d02ae95ec08425",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

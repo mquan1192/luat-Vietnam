@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-27
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-116-vbhn-vpqh-46065.htm
 fetched_at: 2026-12-13T05:44:52.799624526+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông", "Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 116/VBHN-VPQH: hợp nhất Luật Quy hoạch đô thị và nông thôn.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:44:52.799624526+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Vũ Mạnh Hà - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Quy hoạch đô thị và nông thôn. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông; Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

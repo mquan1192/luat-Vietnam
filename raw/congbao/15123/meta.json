@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15123",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-184-2014-tt-btc-15123.htm",
+  "fetched_at": "2026-12-14T12:39:33.565153016Z",
+  "page_sha256": "3dd6ab6c1ee10eb96a304b719a04ac5a0d0b3bad67d51bae03b5920bc2689a6e",
+  "attrs": {
+    "Công báo": "1073+1074",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/12/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "184/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý, sử dụng, khai thác Phần mềm Quản lý đăng ký tài sản nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10731074-15122.htm",
+  "cong_bao_title": "Công báo số 1073+1074 ngày 2014-12-21",
+  "files": [
+    {
+      "name": "2014_1073+1074-184_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREDmuGkrVUPpEJJpy6Dv_3sLM6jqijh43mgZZ1IPqIxnMD_RvQMUgsmcfoGJIF46VwuWHUpKpknJxf5oPrpZ06g~~&file_name=2014_1073%2b1074-184_2014_TT-BTC.pdf",
+      "path": "raw/congbao/15123/2014_1073-1074-184_2014_TT-BTC.pdf",
+      "sha256": "6721469b2590c0da794c730b8aa1b71af78115027c8eb1fbe506fec319693063",
+      "bytes": 355808,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

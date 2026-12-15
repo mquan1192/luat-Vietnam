@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45616",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2025-tt-bnnmt-45616.htm",
+  "fetched_at": "2026-12-14T04:54:47.031124848Z",
+  "page_sha256": "602286ce49fcf599ef2d97d2bb6efd4721ac0ed6d1cf3562ff6be9035bfe59de",
+  "attrs": {
+    "Công báo": "985 + 986",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/07/2025",
+    "Ngày hiệu lực": "01/09/2025",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "41/2025/TT-BNNMT",
+    "Trích yếu": "hướng dẫn kỹ thuật về phòng ngừa, ứng phó sự cố chất thải và phục hồi môi trường sau sự cố môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/985-986-45613.htm",
+  "cong_bao_title": "Công báo số 985 + 986 ngày 2025-07-27",
+  "files": [
+    {
+      "name": "2025_985 + 986_41-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9fuR1ByJwD-ugSFXtrQSK2XVtRgNPIrMdbcO0hh1K6arJQOhEl61qGXle5UxSV7ujA7dZoqlJmWGD5vkUqib0w~~&file_name=2025_985+%2b+986_41-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_985 + 986_41-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9fuR1ByJwD-ugSFXtrQSKzkGd6vxMU35EhsVNQbyJqq0tovM-6vOP82MAfdlFmEm1gS2uXM4MkNgAdDfqaxTbA~~&file_name=2025_985+%2b+986_41-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45616/2025_985---986_41-2025-TT-BNNMT.doc",
+      "sha256": "14bd34611e71ac6655637fb7fdcb7c2c8da2e4bd3a2e9947e06a0295110ca4d9",
+      "bytes": 728064,
+      "content_type": "application/msword"
+    }
+  ]
+}

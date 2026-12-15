@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40970",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2023-tt-bgddt-40970.htm",
+  "fetched_at": "2026-12-14T05:40:38.942615622Z",
+  "page_sha256": "56192cc2a5791c3129256aa1dfdd6c3b45199f2883d60cc7787d9a8f63ad3e6d",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2023",
+    "Ngày hiệu lực": "12/02/2024",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "28/2023/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế đào tạo từ xa trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-40967.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2024-01-19",
+  "files": [
+    {
+      "name": "2024_91 + 92_28-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3D_CNn-ou-BrYx-cqihuXlWCoxHZyvQYL4xqdVyfxikgIpQjrHobwczk1zzXTQO2ym93Sw9WQZRp9_5_BCIZMw~~&file_name=2024_91+%2b+92_28-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2024_91 + 92_28-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3D_CNn-ou-BrYx-cqihuXtKPrw8-iAVJ5ehT4ud3RA4UaseWHs7NuA0BGz2U-zHP2Bh1OH3zR6lJjrLnxraKBQ~~&file_name=2024_91+%2b+92_28-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/40970/2024_91---92_28-2023-TT-BGDĐT.doc",
+      "sha256": "c83b5489223d7613a4ec6a3ce837efb3f2389e3fb7294ce8abcd4958e30083ca",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

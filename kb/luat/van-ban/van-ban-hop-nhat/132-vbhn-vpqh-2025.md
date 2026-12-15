@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-29
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-132-vbhn-vpqh-46136.htm
 fetched_at: 2026-12-13T05:44:23.071823108+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 132/VBHN-VPQH: hợp nhất Luật Nhà ở.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:44:23.071823108+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Phạm Quốc Hưng |
 | Trích yếu | hợp nhất Luật Nhà ở. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

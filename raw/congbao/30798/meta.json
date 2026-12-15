@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2020-tt-btttt-30798.htm",
+  "fetched_at": "2026-12-14T07:10:23.961824699Z",
+  "page_sha256": "42921b919dd060c0efa03fd04828b7d0c0824ce565a763db6f86534a5d8c89d7",
+  "attrs": {
+    "Công báo": "255 + 256",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/02/2020",
+    "Ngày hiệu lực": "09/04/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "03/2020/TT-BTTTT",
+    "Trích yếu": "quy định về lập đề cương và dự toán chi tiết đối với hoạt động ứng dụng công nghệ thông tin sử dụng kinh phí chi thường xuyên thuộc nguồn vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-256-30794.htm",
+  "cong_bao_title": "Công báo số 255 + 256 ngày 2020-03-03",
+  "files": [
+    {
+      "name": "2020_255 + 256_03-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSVJv9YvTgu5xFF-atNLg2BU-4FACvwWVfeBdzZ8fk1g0247YzecqZQ_nHMZXbT-eDmjevSa4E76nUbN_XpBuhA~~&file_name=2020_255+%2b+256_03-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_255 + 256_03-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSVJv9YvTgu5xFF-atNLg2NNeIWfSD0pzQr1LIoDjtEB64_mqBOvS_5KBmtvl95Rw6_EYa_QY9IxRJDsT5OcLGQ~~&file_name=2020_255+%2b+256_03-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/30798/2020_255---256_03-2020-TT-BTTTT.doc",
+      "sha256": "8f9b3ad23d37818ec155868f1b6e099c9a3e3cd28044af2753491b4099ae63ba",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

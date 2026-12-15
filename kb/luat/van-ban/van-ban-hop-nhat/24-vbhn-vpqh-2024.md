@@ -7,6 +7,7 @@ ngay_ban_hanh: 2024-09-16
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-24-vbhn-vpqh-42951.htm
 fetched_at: 2026-12-13T05:51:13.969353843+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 24/VBHN-VPQH: hợp nhất Luật Cảnh vệ.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T05:51:13.969353843+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Cảnh vệ. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

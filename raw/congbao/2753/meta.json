@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2753",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-106-2012-ttlt-btc-nhnn-2753.htm",
+  "fetched_at": "2026-12-14T13:35:15.838486344Z",
+  "page_sha256": "565f4150b2b131b5d092c6f3272a120716fbd16197fed6a994f0d0dc0c56c8dc",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "28/06/2012",
+    "Ngày hiệu lực": "14/08/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN - TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "106/2012/TTLT-BTC-NHNN",
+    "Trích yếu": "hướng dẫn việc phát hành tín phiếu kho bạc qua Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-16310.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2012-07-19",
+  "files": [
+    {
+      "name": "2012_455 + 456-106_2012_TTLT-BTC-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXFZ6POxBr8QA5oQtANqA5Y-gx8CbhyTzxHKXFNfqk0tGRu65bZhSPCWlvshUHM3mDdRZ4l3x9EUAlUJpIR5Vqg~~&file_name=2012_455+%2b+456-106_2012_TTLT-BTC-NHNN.pdf",
+      "path": "raw/congbao/2753/2012_455---456-106_2012_TTLT-BTC-NHNN.pdf",
+      "sha256": "848905cbe7ffd22369a01726b5b4facd5ffb77f8a1db3b2f6c849dcc83843a1a",
+      "bytes": 418721,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16330",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2015-tt-btttt-16330.htm",
+  "fetched_at": "2026-12-14T11:58:29.712979992Z",
+  "page_sha256": "d1d0980273d58cc64d61e9e422d71bdc7f3f0441e37f16e52c2df3b4f9569b9b",
+  "attrs": {
+    "Công báo": "961 + 962",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/08/2015",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "23/2015/TT-BTTTT",
+    "Trích yếu": "“Quy chuẩn kỹ thuật quốc gia về thiết bị đầu cuối thông tin di động W-CDMA FDD”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/961-962-16326.htm",
+  "cong_bao_title": "Công báo số 961 + 962 ngày 2015-08-31",
+  "files": [
+    {
+      "name": "2015_961+ 962-23_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc5pKIiLfC42DSPNYumgdrxsjTefXOK4Oh_YnDD4b4B6zJuPsCZvEdTpdctz35izqK7-dKFai8ldg8QXqRmv2bA~~&file_name=2015_961%2b+962-23_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/16330/2015_961--962-23_2015_TT-BTTTT.pdf",
+      "sha256": "7bb91d70e3034c79863fefd185dfc1db1810d9fa9a8a64827b81f08d03d48198",
+      "bytes": 1444805,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

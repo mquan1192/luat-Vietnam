@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11395",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2014-tt-btnmt-11395.htm",
+  "fetched_at": "2026-12-14T12:56:50.732078321Z",
+  "page_sha256": "86ba4fce709a434e9daf0f1c5a962fd1e4ef88d4ba969f49ca03814d7a381526",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2014",
+    "Ngày hiệu lực": "08/08/2014",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "33/2014/TT-BTNMT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về phương pháp thăm dò điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-11387.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2014-07-07",
+  "files": [
+    {
+      "name": "2014_649 + 650-33_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRslKmdlaXejiuC5pbe3OczyF1lr4CjUthJPbp8_3BntSQajOPOG69NXe2ZsP0SiSgi5ck73zCPYmh_zsDuS13mQ~~&file_name=2014_649+%2b+650-33_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/11395/2014_649---650-33_2014_TT-BTNMT.pdf",
+      "sha256": "5b0bfd6e50436d509fbe98910753a75c9951762395aaaf4beed527ba50647826",
+      "bytes": 459613,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

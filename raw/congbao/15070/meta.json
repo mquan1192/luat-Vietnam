@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15070",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2014-tt-byt-15070.htm",
+  "fetched_at": "2026-12-14T12:43:05.980094572Z",
+  "page_sha256": "4858725842923da516f92836141bf83b69b9c48e4539a808b2538f7175e87dc6",
+  "attrs": {
+    "Công báo": "1065+1066",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "35/2014/TT-BYT",
+    "Trích yếu": "quy định định mức kinh tế kỹ thuật làm cơ sở xây dựng giá dịch vụ điều trị nghiện các chất dạng thuốc phiện bằng thuốc thay thế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10651066-15066.htm",
+  "cong_bao_title": "Công báo số 1065+1066 ngày 2014-12-18",
+  "files": [
+    {
+      "name": "2014_1065+1066-35_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW-ueuE3M4gaQg23F2E-s7h_4tx23m6DY6ER-ZvPH1NiWQ057cGNAge3Pxmyf8pMldbnAzv6YsZCN0mHe5ZlN5g~~&file_name=2014_1065%2b1066-35_2014_TT-BYT.pdf",
+      "path": "raw/congbao/15070/2014_1065-1066-35_2014_TT-BYT.pdf",
+      "sha256": "a074b5bd184198e225d3f128157a8e9a051cfc5e6607cb2d0683cafb57e556da",
+      "bytes": 614729,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

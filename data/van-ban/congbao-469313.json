@@ -1262,5 +1262,22 @@
         "- Liệt kê rõ tài liệu kèm theo."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "08/2022/QH15",
+      "id": "congbao-37510"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "46/2023/NĐ-CP",
+      "id": "congbao-39715"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

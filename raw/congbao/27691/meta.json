@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27691",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-54-2018-tt-bgtvt-27691.htm",
+  "fetched_at": "2026-12-14T07:48:52.670330355Z",
+  "page_sha256": "aecfa26466289b9b9c148403b20a37792403bbc451a6cc18878a3aba1d88f227",
+  "attrs": {
+    "Công báo": "1077 + 1078",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "54/2018/TT-BGTVT",
+    "Trích yếu": "ban hành biểu khung giá dịch vụ hoa tiêu, dịch vụ sử dụng cầu, bến, phao neo, dịch vụ bốc dỡ container và dịch vụ lai dắt tại cảng biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1077-1078-27687.htm",
+  "cong_bao_title": "Công báo số 1077 + 1078 ngày 2018-12-04",
+  "files": [
+    {
+      "name": "2018_1077 + 1078_54-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReR8GjaGHn_KayfGCOP4Ae9vDkzejNAeCz9EWsEWCXQQXMvPok-HObZ1h80RFRhRJ4Wkvbe85xHujvXJHW5XHeg~~&file_name=2018_1077+%2b+1078_54-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_1077 + 1078_54-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReR8GjaGHn_KayfGCOP4Ae6xEaZ_LbcKiSYlNa-plJSRvBv4K0_tfrNZ9f7hCIF_FpgVRewfWo-z7ctM3acugIA~~&file_name=2018_1077+%2b+1078_54-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/27691/2018_1077---1078_54-2018-TT-BGTVT.doc",
+      "sha256": "86c866d807d1b3015e5bf6bf0014b3bfdaaa5faab5767f23d46156ce429fd48c",
+      "bytes": 1179648,
+      "content_type": "application/msword"
+    }
+  ]
+}

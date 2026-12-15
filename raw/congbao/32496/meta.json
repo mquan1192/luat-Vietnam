@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32496",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2020-tt-btttt-32496.htm",
+  "fetched_at": "2026-12-14T06:57:34.716842841Z",
+  "page_sha256": "de0cf7ee59610f7da168565b93f23052a96e2de3b6b02007794d24422c5abc82",
+  "attrs": {
+    "Công báo": "1109 + 1110",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2020",
+    "Ngày hiệu lực": "25/12/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "31/2020/TT-BTTTT",
+    "Trích yếu": "ban hành Quy chế chứng thực của Tổ chức cung cấp dịch vụ chứng thực chữ ký số quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1109-1110-32493.htm",
+  "cong_bao_title": "Công báo số 1109 + 1110 ngày 2020-11-28",
+  "files": [
+    {
+      "name": "2020_1109 + 1110_31-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKdBKjxqnXNdAfwMHkj6_d720vIgDrQX_1lStOsnPfg7evcyHHEKIRCcM-fsf9f8uLrqnw_NX-4fzVtv97E0rQg~~&file_name=2020_1109+%2b+1110_31-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_1109 + 1110_31-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKdBKjxqnXNdAfwMHkj6_d7rilQIPAw76Pwo6yoGj0dXM35xLD1C4a_GJkg1g3L4Bx57kQPWzhcyyH8ktUG3CEg~~&file_name=2020_1109+%2b+1110_31-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32496/2020_1109---1110_31-2020-TT-BTTTT.doc",
+      "sha256": "c8e71d38a50ec083ef608e69f4c20f11e7c729bb909a9aa8c8099c390f7f8dbd",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

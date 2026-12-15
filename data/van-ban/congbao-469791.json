@@ -1464,5 +1464,17 @@
         "| 17 | Lai Châu | LAC | 34 | Vĩnh Long | VIL |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "111/2024/NĐ-CP",
+      "id": "congbao-42732"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

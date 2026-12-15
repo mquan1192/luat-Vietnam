@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31505",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2020-tt-btc-31505.htm",
+  "fetched_at": "2026-12-14T07:06:20.834497938Z",
+  "page_sha256": "04143a5987399bf7e8595eea2168a3e413efabacde2e64e41bf871e997313db0",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2020",
+    "Ngày hiệu lực": "15/07/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "48/2020/TT-BTC",
+    "Trích yếu": "ban hành Sửa đổi 1: 2020 QCVN 08:2018/BTC quy chuẩn kỹ thuật quốc gia đối với xuồng (tàu) cao tốc dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-31504.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2020-06-24",
+  "files": [
+    {
+      "name": "2020_651 + 652_48-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREuIPBp-n906iFM0e86dc7bP3QlkzZIG9vOPylbZuj6Xk24RK7LHNR-diexPqTgB-0ZPHpSNI5VoaHHDTToc83w~~&file_name=2020_651+%2b+652_48-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_651 + 652_48-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREuIPBp-n906iFM0e86dc7TS_DwpX9n6vkmRvhvC9WV7gX0tRWOP-vh5thfzrL2TCqwprCnBUtDGokvR5tJO5eg~~&file_name=2020_651+%2b+652_48-2020-TT-BTC.doc",
+      "path": "raw/congbao/31505/2020_651---652_48-2020-TT-BTC.doc",
+      "sha256": "55e3ef0af3e8fc486ea89037461285c550930cb60d8cc13dfbd560e8118e7630",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25613",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-74-2017-tt-btnmt-25613.htm",
+  "fetched_at": "2026-12-14T08:22:37.307659666Z",
+  "page_sha256": "88c2462dc5e68083fe056c4967c200ca1bd49833038be70551ace30e28fb8f5c",
+  "attrs": {
+    "Công báo": "217 + 218",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "19/02/2018",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "74/2017/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về lập quy hoạch tổng thể khai thác, sử dụng bền vững tài nguyên vùng bờ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/217-218-25612.htm",
+  "cong_bao_title": "Công báo số 217 + 218 ngày 2018-01-28",
+  "files": [
+    {
+      "name": "2018_217 + 218_74-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvs_VJtV42QAw3ncmR79thhRz9uIuaY9rhl6aihbZaHKd8IpWIoxk0kfn3qfhxoE-ceOqpMQC2zO42zBBYVkUGA~~&file_name=2018_217+%2b+218_74-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_217 + 218_74-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvs_VJtV42QAw3ncmR79thq0zjQnGHPZVwyu8NwjIPddBkRkT0kNOl0Ao3Y5B8kQenfu9dgxMS3QGG_pP7KvQPw~~&file_name=2018_217+%2b+218_74-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25613/2018_217---218_74-2017-TT-BTNMT.doc",
+      "sha256": "aa0672f82397e38910096ab75190d41aeb0b57dc0316a75a7e26787c245035a1",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

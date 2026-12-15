@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22715",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2017-tt-btp-22715.htm",
+  "fetched_at": "2026-12-14T09:04:35.657224235Z",
+  "page_sha256": "48227c1308c77473846b76310aae5783a35905bf161c4913b33a7a849bfd209e",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/04/2017",
+    "Ngày hiệu lực": "22/05/2017",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "03/2017/TT-BTP",
+    "Trích yếu": "quy định chức danh, mã số ngạch và tiêu chuẩn nghiệp vụ các ngạch công chức chuyên ngành Thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-22712.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2017-04-28",
+  "files": [
+    {
+      "name": "03_2017_TT-BTP(17304).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDxRkI_nikFPp-jsEH8QKqMsmKynKwASUB1Rm5HMUgtrZA6JMnu3wTXPyGvMByW9j&file_name=03_2017_TT-BTP(17304).pdf",
+      "path": "raw/congbao/22715/03_2017_TT-BTP-17304-.pdf",
+      "sha256": "51c93f368c06a8e664d7e8f0916e49d1beecc95ce50a3678761b2dcb3cdaa78b",
+      "bytes": 415352,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

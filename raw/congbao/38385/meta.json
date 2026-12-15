@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38385",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2022-tt-bnv-38385.htm",
+  "fetched_at": "2026-12-14T06:01:37.770035212Z",
+  "page_sha256": "19619a7766ed82feb7b45d13a2b2b0c572d831dcba73a7bad853214eb03937c5",
+  "attrs": {
+    "Công báo": "961 + 962",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "10/2022/TT-BNV",
+    "Trích yếu": "quy định thời hạn bảo quản tài liệu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/961-962-38382.htm",
+  "cong_bao_title": "Công báo số 961 + 962 ngày 2022-12-30",
+  "files": [
+    {
+      "name": "2022_961 + 962_10-2022-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9Fp6_ud8gOJ07D8WwQZuDSepPhibrKQeq2hsb6KfKGjCOYxAxe4Ld2KVNO1i0iSFa_4VQqTXwarPMISTON8XLQ~~&file_name=2022_961+%2b+962_10-2022-TT-BNV.pdf"
+    },
+    {
+      "name": "2022_961 + 962_10-2022-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9Fp6_ud8gOJ07D8WwQZuDUBU8R1ugSPYOnYfx08wQwQwSv1WCosbejnKb26zzvuK-4DJqQJ_7OVFWtNF8crLzw~~&file_name=2022_961+%2b+962_10-2022-TT-BNV.doc",
+      "path": "raw/congbao/38385/2022_961---962_10-2022-TT-BNV.doc",
+      "sha256": "10055619a3e36e1870a110eb02f71c7f20eaecb9cca92b3a32fba30fe9bc8035",
+      "bytes": 1671168,
+      "content_type": "application/msword"
+    }
+  ]
+}

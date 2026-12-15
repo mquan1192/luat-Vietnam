@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22116",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-339-2016-tt-btc-22116.htm",
+  "fetched_at": "2026-12-14T09:18:38.914625091Z",
+  "page_sha256": "369f082ef00f95d967414027ef3cc53a2988ce75e210f835f20b13f0c5458cf6",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "339/2016/TT-BTC",
+    "Trích yếu": "quy định lập dự toán, quản lý, sử dụng và quyết toán kinh phí đảm bảo hoạt động của Ban Chỉ đạo chống buôn lậu, gian lận thương mại và hàng giả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-22112.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2017-02-01",
+  "files": [
+    {
+      "name": "339_2016_TT-BTC(16662).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGkoTKiY1R_GVeZa-SqKGax1Fm6P90TXefRefiX0nScfFltggp5T-QReMdlx6BEjw&file_name=339_2016_TT-BTC(16662).pdf",
+      "path": "raw/congbao/22116/339_2016_TT-BTC-16662-.pdf",
+      "sha256": "68554b64d22d5fb1bf6c0c89a46e17d8b7cab46c6217cd0d612723471304dc32",
+      "bytes": 677313,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

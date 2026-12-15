@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "7391",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2013-tt-btnmt-7391.htm",
+  "fetched_at": "2026-12-14T13:21:47.390487613Z",
+  "page_sha256": "9a96ee32b3a2bbf9d9936b60a44fbfbf3793bd1aa4cd289bb4ef703eab356a50",
+  "attrs": {
+    "Công báo": "499 + 500 , 501 + 502",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2013",
+    "Ngày hiệu lực": "16/09/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "20/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Phú Thọ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-7388.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2013-08-26",
+  "files": [
+    {
+      "name": "2013_499 + 500-20_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtigJTiYHa6admCQ7ixpO3QafbTx9RVznewPuq6jNFPphclpcMQ7evX5JtZtM2dsAKJlufEH9-cxyBELTtJfVqw~~&file_name=2013_499+%2b+500-20_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/7391/2013_499---500-20_2013_TT-BTNMT.pdf",
+      "sha256": "4d558abf6cd1f7d1a1677729b481794a6005e8a3dec18c3cb488b1b0be652ff6",
+      "bytes": 2178054,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_501 + 502-20_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjKm33S0T46Hahx3YYS85gWOVykias4PIXMiTiIT-68Qdoo8IJi3B9dxWxSAnqqr5MahVnh1Rljuq022S765sfA~~&file_name=2013_501+%2b+502-20_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/7391/2013_501---502-20_2013_TT-BTNMT.pdf",
+      "sha256": "3562e1af735eefffcb8df879d88021e5502f0cf057e9352da72b4445e3b71dec",
+      "bytes": 2677854,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

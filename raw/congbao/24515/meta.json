@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24515",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2017-tt-bldtbxh-24515.htm",
+  "fetched_at": "2026-12-14T08:38:38.097836286Z",
+  "page_sha256": "e7a117bf23348d9b3cd50f1e20020673e2b02110844fe27a6bcc6d5aad0287fa",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2017",
+    "Ngày hiệu lực": "02/10/2017",
+    "Người ký": "DOÃN MẬU DIỆP",
+    "Số, ký hiệu": "23/2017/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn thực hiện cấp giấy phép lao động cho người lao động nước ngoài làm việc tại Việt Nam qua mạng điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-24514.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2017-09-02",
+  "files": [
+    {
+      "name": "2017_651 + 652_23-2017-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuxUvNqgd5SOsBXhNYDysQjwX8WmOzLXAwx53quYVlXO_cpatUxFuBXTI7g52XBhisL4bFBqYSI_s361tTV04vg~~&file_name=2017_651+%2b+652_23-2017-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2017_651 + 652_23-2017-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuxUvNqgd5SOsBXhNYDysQocFPmuX0ba5QvCMzUmUs7-knHjFgNmWV71Mjy8SMlhZ_opsj74wgBo545xOiu1Fmw~~&file_name=2017_651+%2b+652_23-2017-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/24515/2017_651---652_23-2017-TT-BLĐTBXH.doc",
+      "sha256": "79926edcac65b288588cb2e130e24a4ec182c25d29c93091f03242aec74cdc91",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

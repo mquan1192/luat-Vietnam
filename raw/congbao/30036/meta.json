@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30036",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2019-tt-bca-30036.htm",
+  "fetched_at": "2026-12-14T07:23:52.296535823Z",
+  "page_sha256": "3c73adbd3cb142d2162f4dd582fa910fe95372c576662347e3b735483935277c",
+  "attrs": {
+    "Công báo": "931 + 932",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2019",
+    "Ngày hiệu lực": "01/12/2019",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "48/2019/TT-BCA",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 11/2016/TT-BCA ngày 04 tháng 3 năm 2016 của Bộ Công an quy định về trình tự cấp, đổi, cấp lại thẻ Căn cước công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/931-932-30034.htm",
+  "cong_bao_title": "Công báo số 931 + 932 ngày 2019-12-07",
+  "files": [
+    {
+      "name": "2019_931 + 932_48-2019-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRChq3wih1eWBKa32JAfiD2ttgS2mDsmkbRvdx7ykiLNIkjcdaWdlmKNYRmeCOBASqFuuXfzlQ1r9qRZ0Llfz3Zw~~&file_name=2019_931+%2b+932_48-2019-TT-BCA.pdf"
+    },
+    {
+      "name": "2019_931 + 932_48-2019-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRChq3wih1eWBKa32JAfiD2sUAFmEM6Yp8XGOg1zjLPLLvQezdFFJ-3op-MCB1OSnwz49o2Bchz83-1OHYRM9T_A~~&file_name=2019_931+%2b+932_48-2019-TT-BCA.doc",
+      "path": "raw/congbao/30036/2019_931---932_48-2019-TT-BCA.doc",
+      "sha256": "d4e987d297d68b57a13af3450de585dc4817007e2e1b8f8c23770084bc1489a4",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

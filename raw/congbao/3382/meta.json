@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3382",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-145-2010-tt-btc-3382.htm",
+  "fetched_at": "2026-12-14T14:40:52.161476216Z",
+  "page_sha256": "1dd4f6a944c404fc4a5893b98a2d8a219923b6a1d3f740de8281620b2a0256e4",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/09/2010",
+    "Ngày hiệu lực": "07/11/2010",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "145/2010/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 71/2009/TT-BTC ngày 07/4/2009 của Bộ Tài chính hướng dẫn đặt hàng, quản lý tài chính trong lĩnh vực cung ứng dịch vụ phát thanh, truyền hình trực tuyến trên internet phục vụ người Việt Nam ở nước ngoài của Tổng công ty Truyền thông đa phương tiện giai đoạn 2008 - 2010."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-3362.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2010-10-10",
+  "files": [
+    {
+      "name": "2010_585 + 586-145_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUd7INZWVOExB7dNBZ5V-mRKEWfAxqzGeyehBd7oS8rhI6na7Vr2OTBZEY0YqhPVa&file_name=2010_585+%2b+586-145_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3382/2010_585---586-145_2010_TT-BTC.pdf",
+      "sha256": "928d4b42aaeac307e56bfbf7b551720980c41448e39b202d410482986d1e197f",
+      "bytes": 275819,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

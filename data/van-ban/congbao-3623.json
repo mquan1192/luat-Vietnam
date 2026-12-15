@@ -1062,5 +1062,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "97/2015/QH13",
+      "id": "congbao-18431"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "17/2012/NĐ-CP",
+      "id": "congbao-3624"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "56/2024/QH15",
+      "id": "congbao-43561"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "90/2025/NĐ-CP",
+      "id": "congbao-44737"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

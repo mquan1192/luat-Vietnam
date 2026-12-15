@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7319",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2010-tt-bkhcn-7319.htm",
+  "fetched_at": "2026-12-14T11:59:58.938924838Z",
+  "page_sha256": "e63f856513d7d2e8d0d84dba6cb2fed2af26269e8b25b7b3093d8918482e3c99",
+  "attrs": {
+    "Công báo": "61 + 62",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2010",
+    "Ngày hiệu lực": "12/02/2011",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "23/2010/TT-BKHCN",
+    "Trích yếu": "hướng dẫn bảo đảm an ninh nguồn phóng xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/61-62-7018.htm",
+  "cong_bao_title": "Công báo số 61 + 62 ngày 2011-01-19",
+  "files": [
+    {
+      "name": "2011_61 + 62-23_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-C1EixuZT4MJmtwvuXGyxC1rZnc4HI3RbG7ub5D9ND-UoPd7yalNaFB19mnqB6vHiFU2ld9vgY86Zl57yjdmHg~~&file_name=2011_61+%2b+62-23_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/7319/2011_61---62-23_2010_TT-BKHCN.pdf",
+      "sha256": "8c218c651389cf577b54500a8fd80043b5b447fa44145c2fdb07b89d88c3ee0d",
+      "bytes": 320030,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

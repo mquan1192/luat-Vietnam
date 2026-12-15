@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468946",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2026-tt-bca-468946.htm",
+  "fetched_at": "2026-12-14T04:36:18.228575889Z",
+  "page_sha256": "587c52569bce31a6c75397b8c83841ee60427298110257ef4f84579d0468ffaf",
+  "attrs": {
+    "Công báo": "122",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/02/2026",
+    "Ngày hiệu lực": "03/02/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "14/2026/TT-BCA",
+    "Trích yếu": "Quy định chi tiết Chương trình an ninh hàng không và kiểm soát chất lượng an ninh hàng không Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/122-47021.htm",
+  "cong_bao_title": "Công báo số 122 ngày 2026-02-26",
+  "files": [
+    {
+      "name": "2026_122_14/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwpCNJa38tpWk6COKZTKwzRn7_XG-9BRQiLSydN6iabXV6ghMN9cioxBP2Z2emhK10&file_name=2026_122_14%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/468946/2026_122_14-2026-TT-BCA.docx",
+      "sha256": "017c24aca1129a0318f8e8227309b56b1ad10fbb01016060a2fa2e57c81e8ab2",
+      "bytes": 7960839,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_122_14/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwnDJqPPRfpJemcUSMZGGnZNmdRWHQY_4cspMLe1IcFr4b4_dfW2RknRxScKWWAM2R&file_name=2026_122_14%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

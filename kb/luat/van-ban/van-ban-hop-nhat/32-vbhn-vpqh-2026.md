@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-13
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-32-vbhn-vpqh-469117.htm
 fetched_at: 2026-12-13T05:41:32.221632963+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
 ---
 
 # Văn bản hợp nhất số 32/VBHN-VPQH: hợp nhất Luật Chuyển giao công nghệ
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:41:32.221632963+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Chuyển giao công nghệ |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

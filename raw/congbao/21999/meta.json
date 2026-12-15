@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21999",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2016-tt-btnmt-21999.htm",
+  "fetched_at": "2026-12-14T09:31:00.193823926Z",
+  "page_sha256": "ac9bbaee022134bf40f6750e6c61da135c0cdee9625a1ab61b1f4dd85bbf9510",
+  "attrs": {
+    "Công báo": "79 + 80",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "34/2016/TT-BTNMT",
+    "Trích yếu": "quy định về trang phục, phù hiệu, biển hiệu của thanh tra viên, cán bộ, công chức cơ quan thanh tra nhà nước và công chức được giao thực hiện nhiệm vụ thanh tra chuyên ngành tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/79-80-21995.htm",
+  "cong_bao_title": "Công báo số 79 + 80 ngày 2017-01-22",
+  "files": [
+    {
+      "name": "34_2016_TT-BTNMT(16528).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnRdXcc_ANy6S7gCqbk8HA9FitBDWT0f0aV-5bka5oIvZqYpMbCkbjxzwGWFABFVP&file_name=34_2016_TT-BTNMT(16528).pdf",
+      "path": "raw/congbao/21999/34_2016_TT-BTNMT-16528-.pdf",
+      "sha256": "092fe33f0b9a6219ed33246824383682124162a079e0f32ace291da23d49be7a",
+      "bytes": 13019765,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

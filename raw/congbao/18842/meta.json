@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18842",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2015-tt-btnmt-18842.htm",
+  "fetched_at": "2026-12-14T08:56:19.829969446Z",
+  "page_sha256": "c37da39b27d2f0810d13ee541ece06c2b5d651ecafb838f19ecb0080670c282a",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "68/2015/TT-BTNMT",
+    "Trích yếu": "2015 quy định kỹ thuật đo đạc trực tiếp địa hình phục vụ thành lập bản đồ địa hình và cơ sở dữ liệu nền địa lý tỷ lệ 1:500, 1:1000, 1:2000, 1:5000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-18840.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2016-01-29",
+  "files": [
+    {
+      "name": "68_2015_TT-BTNMT(13437).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREs_sY37JVQz1C7eGvzqKcU1h363m_eY5Fff0I7lJVAYx2Q-3zFieITGOsFsp41Ix&file_name=68_2015_TT-BTNMT(13437).pdf",
+      "path": "raw/congbao/18842/68_2015_TT-BTNMT-13437-.pdf",
+      "sha256": "06e6d32fd76eded30264b54d14ef80f2e6de5de8258dac317e0c78d4c126a62b",
+      "bytes": 1037947,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

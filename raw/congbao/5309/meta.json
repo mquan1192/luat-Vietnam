@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5309",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2010-tt-nhnn-5309.htm",
+  "fetched_at": "2026-12-14T09:14:44.437229351Z",
+  "page_sha256": "6ced326160729963ac3f36c1cb30ecb26b9106dbaa0a37f85025f557c9d9780c",
+  "attrs": {
+    "Công báo": "704 + 705",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "23/2010/TT-NHNN",
+    "Trích yếu": "quy định về việc quản lý, vận hành và sử dụng Hệ thống Thanh toán điện tử liên ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/704-705-5299.htm",
+  "cong_bao_title": "Công báo số 704 + 705 ngày 2010-11-29",
+  "files": [
+    {
+      "name": "2010_704 + 705-23_2010_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXaxz_xwEbot4rLrdmkSp0acxHm_bha1Xqh22TpUJmmpxzAb2-HSUV1NdHkGKS9cyyl4rYk7Ki0INOwoggwWRnA~~&file_name=2010_704+%2b+705-23_2010_TT-NHNN.pdf",
+      "path": "raw/congbao/5309/2010_704---705-23_2010_TT-NHNN.pdf",
+      "sha256": "c0d20944d901b83ae8865463beab3084e7e5573a490e39c7d162b08239b71d7b",
+      "bytes": 620946,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

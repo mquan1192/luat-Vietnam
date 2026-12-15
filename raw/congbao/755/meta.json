@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "755",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2011-tt-nhnn-755.htm",
+  "fetched_at": "2026-12-14T13:34:57.280340724Z",
+  "page_sha256": "f7d4b841ccdd2595f5b719eb442ed920d6a34e0fb8e2735f661881c2ab276a8d",
+  "attrs": {
+    "Công báo": "287 + 288",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/04/2011",
+    "Ngày hiệu lực": "01/05/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "11/2011/TT-NHNN",
+    "Trích yếu": "quy định về chấm dứt huy động và cho vay vốn bằng vàng của tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/287-288-10169.htm",
+  "cong_bao_title": "Công báo số 287 + 288 ngày 2011-05-16",
+  "files": [
+    {
+      "name": "2011_287 + 288-11_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlMhWc4pQhGUXx7Dwi1xJopESbn1-z0D_e6pl5rlUzj6ALyIU-5TnG_mlq7kkkdB2&file_name=2011_287+%2b+288-11_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/755/2011_287---288-11_2011_TT-NHNN.pdf",
+      "sha256": "b3782354b146897d5a2b4c6593f7b0c2ed91f4bf6b37505861e6177093cd1c79",
+      "bytes": 314087,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

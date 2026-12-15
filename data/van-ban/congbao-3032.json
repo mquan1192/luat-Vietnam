@@ -183,5 +183,39 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "125/2025/QH15",
+      "id": "congbao-468686"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "117/2016/NĐ-CP",
+      "id": "congbao-20542"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "99/2019/NĐ-CP",
+      "id": "congbao-30348"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2015/NĐ-CP",
+      "id": "congbao-12080"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "91/2026/NĐ-CP",
+      "id": "congbao-469244"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

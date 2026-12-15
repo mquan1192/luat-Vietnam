@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5005",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-169-2010-tt-btc-5005.htm",
+  "fetched_at": "2026-12-14T09:31:47.859392587Z",
+  "page_sha256": "bdf14d42ad2de0784eb035d0c8a15e1b42ba961fadf77a6867dcaa72c2887f08",
+  "attrs": {
+    "Công báo": "686 + 687",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "169/2010/TT-BTC",
+    "Trích yếu": "quy định về mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/686-687-4995.htm",
+  "cong_bao_title": "Công báo số 686 + 687 ngày 2010-11-21",
+  "files": [
+    {
+      "name": "2010_686 + 687-169_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs9JlCRIxGLv37sJXURijdpgSutIa-ESMRW-HnhKnzgT_INjgm5rf17fMA485qAHBsfg2XHHnMCMpuShKLwjhZg~~&file_name=2010_686+%2b+687-169_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5005/2010_686---687-169_2010_TT-BTC.pdf",
+      "sha256": "66bf2f03f0da36e04c493bf4732ad6bb8bd950901a46b9335ebf690806bc49b6",
+      "bytes": 340611,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

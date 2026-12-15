@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2864",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2013-tt-bct-2864.htm",
+  "fetched_at": "2026-12-14T13:27:33.391973659Z",
+  "page_sha256": "a772d0d8fe3a370a76cebd145280a126c543110bb99ef6453997576ed3d858be",
+  "attrs": {
+    "Công báo": "139 + 140",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/02/2013",
+    "Ngày hiệu lực": "04/04/2013",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "05/2013/TT-BCT",
+    "Trích yếu": "quy định về hoạt động kinh doanh tạm nhập tái xuất một số loại hàng hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/139-140-2859.htm",
+  "cong_bao_title": "Công báo số 139 + 140 ngày 2013-03-09",
+  "files": [
+    {
+      "name": "2013_139 + 140-05_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb7qYRx7A9mn7TZR-Pck1KavB_PTJP2GJlcyg69AoWoErIeXpN3y2icDnFTRwGSfZ&file_name=2013_139+%2b+140-05_2013_TT-BCT.pdf",
+      "path": "raw/congbao/2864/2013_139---140-05_2013_TT-BCT.pdf",
+      "sha256": "8b2b1b8828510b94c0baa8b7ed1b947a5a594eb884c6f7b78ff3703fa3d415fc",
+      "bytes": 970353,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

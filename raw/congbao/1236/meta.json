@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1236",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2010-tt-bgddt-1236.htm",
+  "fetched_at": "2026-12-14T14:43:57.621662385Z",
+  "page_sha256": "e2f4e3bd8e3aeba5c034831cc5ea5950d38cf0f887b534764c16696fb0214f47",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/07/2010",
+    "Ngày hiệu lực": "04/09/2010",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "21/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ hội thi giáo viên dạy giỏi các cấp học phổ thông và giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-1235.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2010-08-06",
+  "files": [
+    {
+      "name": "2010_445 + 446-21_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKLZ3wRB-NK0CaVex7JmCDsRSgNsLSFDVY_YJUdBT962CBnZzZHgPhGweXPV_mPKq&file_name=2010_445+%2b+446-21_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/1236/2010_445---446-21_2010_TT-BGDĐT.pdf",
+      "sha256": "b83686f259cec80b1e63edbf6747960ebe2258867e05bd046558ea7eea4a4bd0",
+      "bytes": 318800,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

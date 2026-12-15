@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37673",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2022-tt-bkhcn-37673.htm",
+  "fetched_at": "2026-12-14T06:08:32.641098022Z",
+  "page_sha256": "3b12309b21f7fe6faa0107555318b74ef5f9a0321154e8eba6e1d794cebdaf7d",
+  "attrs": {
+    "Công báo": "685 + 686",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2022",
+    "Ngày hiệu lực": "28/07/2022",
+    "Người ký": "LÊ XUÂN ĐỊNH",
+    "Số, ký hiệu": "09/2022/TT-BKHCN",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật lập, thẩm định, công bố, điều chỉnh quy hoạch phát triển, ứng dụng năng lượng nguyên tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/685-686-37672.htm",
+  "cong_bao_title": "Công báo số 685 + 686 ngày 2022-08-19",
+  "files": [
+    {
+      "name": "2022_685 + 686_09-2022-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZDd_ak3QdysJ6hUoAdsEgDBzUeBesqJawyVkCztOg6-hy1lbTZrOMpWLcVHjfVsHs-wflhkA_lwZDiT6tH9BjA~~&file_name=2022_685+%2b+686_09-2022-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2022_685 + 686_09-2022-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZDd_ak3QdysJ6hUoAdsEgLh6q09KeIM1lA1OuRqfzt45Ahjgi1--5HFX9TnSlmPbtVKZ2WFB6uzmx7i58VZyNw~~&file_name=2022_685+%2b+686_09-2022-TT-BKHCN.doc",
+      "path": "raw/congbao/37673/2022_685---686_09-2022-TT-BKHCN.doc",
+      "sha256": "8a608ea483b2aa41da5169ba34c59bb21e73d21537e76e330f6a58a592b9dd61",
+      "bytes": 2506752,
+      "content_type": "application/msword"
+    }
+  ]
+}

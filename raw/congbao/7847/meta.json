@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7847",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-bnv-7847.htm",
+  "fetched_at": "2026-12-14T14:33:21.080001023Z",
+  "page_sha256": "163285e5a9ef8d677a28c9e22553c4093a3a8fad3d346ffe31afb1643790f256",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2011",
+    "Ngày hiệu lực": "12/02/2011",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "05/2011/TT-BNV",
+    "Trích yếu": "hướng dẫn tổ chức, hoạt động của các tổ chức phụ trách bầu cử đại biểu Quốc hội khóa XIII và bầu cử đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2011 -2016."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-7836.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2011-02-28",
+  "files": [
+    {
+      "name": "2011_109 + 110-05_2011_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK4T5aLdhhlM-bvViTdN-4a4bZ6B9Ia7pDirlaTBNVYZufVgPyKHGrOjgE4CF9Eml&file_name=2011_109+%2b+110-05_2011_TT-BNV.pdf",
+      "path": "raw/congbao/7847/2011_109---110-05_2011_TT-BNV.pdf",
+      "sha256": "7c5a0db6c3491e586a322728a31f883d7ea5349b06074b41fdd147317c9ed188",
+      "bytes": 297700,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21574",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2016-tt-btttt-21574.htm",
+  "fetched_at": "2026-12-14T09:25:43.378462098Z",
+  "page_sha256": "61577148bd1a2e3b75edd025acb6830677d5e572fc1ee3a2288c9e5134e72bcb",
+  "attrs": {
+    "Công báo": "1245+1246",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/12/2016",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "27/2016/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị vô tuyến trong nghiệp vụ di động hàng không băng tần 117,975-137 MHz dùng trên mặt đất sử dụng điều chế AM”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12451246-21572.htm",
+  "cong_bao_title": "Công báo số 1245+1246 ngày 2016-12-22",
+  "files": [
+    {
+      "name": "27_2016_TT-BTTTT(16089).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGlDqzj_oFlAWydFd0pbDCNwCPgfPWS0OdolVB2OENzQV7zRQlr5K7P1j6YuQyqI5&file_name=27_2016_TT-BTTTT(16089).pdf",
+      "path": "raw/congbao/21574/27_2016_TT-BTTTT-16089-.pdf",
+      "sha256": "b40bf04c0dc7674080de04fe8b2f050f2a111071666591f95ac8fc1350d92a64",
+      "bytes": 884623,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

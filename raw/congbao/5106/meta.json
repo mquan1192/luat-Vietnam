@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5106",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2011-tt-btttt-5106.htm",
+  "fetched_at": "2026-12-14T12:33:39.702281603Z",
+  "page_sha256": "40f7c644c2641a3af1c3c5f3eb13aad53681470847aeb4b9e1a1e80df73c27dd",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "14/2011/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết thi hành Nghị định số 12/2006/NĐ-CP ngày 23 tháng 01 năm 2006 của Chính phủ đối với hàng hóa thuộc diện quản lý ngành của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-11202.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2011-06-28",
+  "files": [
+    {
+      "name": "2011_383 + 384-14_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVprX5p3MfkEbCbBEst92mqPPJv0sowm8-ELxCGkkVmrFMnJhjWfb0xhMbjtUf8uTCWtgIHOqmz6Up3rjAKHJtg~~&file_name=2011_383+%2b+384-14_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/5106/2011_383---384-14_2011_TT-BTTTT.pdf",
+      "sha256": "7ed006b0ccd8c9bf82f60b70a2deef03ae84007320950f41108e814bf0a700ca",
+      "bytes": 374863,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

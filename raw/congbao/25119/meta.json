@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25119",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-115-2017-tt-btc-25119.htm",
+  "fetched_at": "2026-12-14T08:30:10.506523639Z",
+  "page_sha256": "02b6b9e3371d0697278fdd6c49707975041f62da20393351fbd53257ad331b21",
+  "attrs": {
+    "Công báo": "879 + 880",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2017",
+    "Ngày hiệu lực": "08/12/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "115/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn giám sát giao dịch chứng khoán trên thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/879-880-25115.htm",
+  "cong_bao_title": "Công báo số 879 + 880 ngày 2017-12-07",
+  "files": [
+    {
+      "name": "2017_879 + 880_115-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6pPUpVBE7PvQr3PEpuOuC2RptDdeirJ-qhiP9ObyUTg8--0PicHX6-v0Pz49jTd-_8mPAyGTc6bc3r7T6A0nbg~~&file_name=2017_879+%2b+880_115-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_879 + 880_115-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6pPUpVBE7PvQr3PEpuOuC68zBHzwSc-H9y-ENCwGmTL1a9TjxMuNmo1A6gD3pfXeBizq_LkOm8g0-cPHt9RVWg~~&file_name=2017_879+%2b+880_115-2017-TT-BTC.doc",
+      "path": "raw/congbao/25119/2017_879---880_115-2017-TT-BTC.doc",
+      "sha256": "cd24e9f07571f15e73f17d0a488deeb2a388a47f06daf25fb2f01e80a241f2fd",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

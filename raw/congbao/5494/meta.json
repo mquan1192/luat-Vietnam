@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "5494",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2014-tt-bgtvt-5494.htm",
+  "fetched_at": "2026-12-14T13:06:03.263762582Z",
+  "page_sha256": "4c886d80cbcdccaf204444cffa3827bbfb513d1e9ff4ad877b4d7cf56f66cc26",
+  "attrs": {
+    "Công báo": "221 + 222 , 223 + 224",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2014",
+    "Ngày hiệu lực": "15/03/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "01/2014/TT-BGTVT",
+    "Trích yếu": "quy định chi tiết về mẫu hồ sơ yêu cầu và hồ sơ mời thầu cho thuê khai thác kết cấu hạ tầng bến cảng, cầu cảng được đầu tư bằng vốn Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-222-5492.htm",
+  "cong_bao_title": "Công báo số 221 + 222 ngày 2014-02-24",
+  "files": [
+    {
+      "name": "2014_221 + 222-01_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR43Yy9l9jk_GwJry3qw4MYnQAwkunvbM95Xe4RogSX0WIHigLBTWlUqSYYUZOe5hNm4AOn-i_N9c4KCQQENFOCQ~~&file_name=2014_221+%2b+222-01_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/5494/2014_221---222-01_2014_TT-BGTVT.pdf",
+      "sha256": "3e01d722eec11acb3b4a8c30076e6cedca77a792a0431fdfbacebb1b33649159",
+      "bytes": 868699,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_223 + 224-01_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCi7gSptjHunWI2fs-05QrmK6Fcx1WK69GcJHSJvmCz1TO0FkNNklbwH_52jl8_b_DWQBKmL7Oir423IpDEpEow~~&file_name=2014_223+%2b+224-01_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/5494/2014_223---224-01_2014_TT-BGTVT.pdf",
+      "sha256": "d80bd61c506d3392c1c26743817e6bbb4c0d775fe41e55d946e791697e8efc38",
+      "bytes": 931946,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

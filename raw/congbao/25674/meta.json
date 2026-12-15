@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25674",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2018-tt-bnv-25674.htm",
+  "fetched_at": "2026-12-14T08:20:53.190331415Z",
+  "page_sha256": "d6651b7f747233d553f111098bbf6c04f2ae517004764ced5cd76f431a204068",
+  "attrs": {
+    "Công báo": "259 + 260",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/01/2018",
+    "Ngày hiệu lực": "15/02/2018",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "02/2018/TT-BNV",
+    "Trích yếu": "quy định mã số chức danh nghề nghiệp viên chức chuyên ngành công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/259-260-25669.htm",
+  "cong_bao_title": "Công báo số 259 + 260 ngày 2018-02-01",
+  "files": [
+    {
+      "name": "2018_259 + 260_02-2018-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl2UFifPe3VZ7y0Sx8pEuILvg7vMkQzd7jAUhd1Fylh8KgsfBBZajaxTf6zaZnaTNgiBveRw1BYkl5ICyK_GkGg~~&file_name=2018_259+%2b+260_02-2018-TT-BNV.pdf"
+    },
+    {
+      "name": "2018_259 + 260_02-2018-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl2UFifPe3VZ7y0Sx8pEuINvnrR74146oP0jzsxEt_J8IGeoWOdeiK4NqhzbrXYon8e3AqxT5xd2C_oyraBpLQQ~~&file_name=2018_259+%2b+260_02-2018-TT-BNV.doc",
+      "path": "raw/congbao/25674/2018_259---260_02-2018-TT-BNV.doc",
+      "sha256": "ac820913d8cc5ebf41e090408b3914b87b4234866f032e8d52d2ade36fc86073",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

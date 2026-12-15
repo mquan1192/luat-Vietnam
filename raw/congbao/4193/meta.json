@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2011-tt-btc-4193.htm",
+  "fetched_at": "2026-12-14T13:07:52.137830151Z",
+  "page_sha256": "e43cf080f4301c0e2395a8deeebdb1f18d0cec9ce05b8c3902171ae653e776fb",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/03/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "40/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điểm của Thông tư số 108/2007/TT-BTC ngày 07/9/2007 của Bộ Tài chính về hướng dẫn cơ chế quản lý tài chính đối với các chương trình, dự án hỗ trợ phát triển chính thức (ODA)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-9353.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2011-04-25",
+  "files": [
+    {
+      "name": "2011_223 + 224-40_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8UTtQe2FUIQjuggiBtnS41a49HMM4sH8H-BRnMomezKUWloKIaziBdPcSm19I5Lo&file_name=2011_223+%2b+224-40_2011_TT-BTC.pdf",
+      "path": "raw/congbao/4193/2011_223---224-40_2011_TT-BTC.pdf",
+      "sha256": "0e5fa90ef3799bfd237ee45e6c8f85735316f4df5a548c323a22158f0cf37989",
+      "bytes": 326715,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

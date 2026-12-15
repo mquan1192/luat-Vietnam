@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "20610",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-177-2015-tt-btc-20610.htm",
+  "fetched_at": "2026-12-14T11:49:07.618496765Z",
+  "page_sha256": "fadcf6d4d8e0253cbbdf09bff5eaeb35825506706ee56dbb69dd93c3e68fd11c",
+  "attrs": {
+    "Công báo": "875 + 876 , 877 + 878",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "177/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ kế toán áp dụng đối với Bảo hiểm tiền gửi Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/875-876-20606.htm",
+  "cong_bao_title": "Công báo số 875 + 876 ngày 2016-08-21",
+  "files": [
+    {
+      "name": "177_2015_TT-BTC(15148).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfpaVjCflu7U6FJlDe76HGU-4TP2LgZ3iu6rd2Jkdq4kanVoNZcnUlMl-QonwsV4q&file_name=177_2015_TT-BTC(15148).pdf",
+      "path": "raw/congbao/20610/177_2015_TT-BTC-15148-.pdf",
+      "sha256": "301363c0ccabff6c2681e2f0faa1144b040b3e04d7958ae1dab7b045e1ab3d1c",
+      "bytes": 1170884,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "177_2015_TT-BTC(15143).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfpaVjCflu7U6FJlDe76HGf0TjjdmNdMa0OwufEO7Lwi3jRCA_qIcvtlQklGac8wE&file_name=177_2015_TT-BTC(15143).pdf",
+      "path": "raw/congbao/20610/177_2015_TT-BTC-15143-.pdf",
+      "sha256": "e14b993eca55b9b9f3ccf9a5282910d03867e6da444bdeab395fd64a83b0e7d5",
+      "bytes": 957973,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

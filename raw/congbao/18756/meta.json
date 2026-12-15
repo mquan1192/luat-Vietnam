@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18756",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2015-tt-nhnn-18756.htm",
+  "fetched_at": "2026-12-14T11:40:15.220126508Z",
+  "page_sha256": "0299b91175b89b69bca81893cd89719877cae378259272480336ac761c7e1af7",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "33/2015/TT-NHNN",
+    "Trích yếu": "quy định các tỷ lệ bảo đảm an toàn trong hoạt động của tổ chức tài chính vi mô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-18748.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2016-01-24",
+  "files": [
+    {
+      "name": "33_2015_TT-NHNN(13359).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR43WQOpO2Bltst9Rp4yXV6cmLC-3SO9TJqCQns_2pB1lZjwglBwnIhx6Wy8aVcGQo&file_name=33_2015_TT-NHNN(13359).pdf",
+      "path": "raw/congbao/18756/33_2015_TT-NHNN-13359-.pdf",
+      "sha256": "b902b4c710557b9f7220c02e9b326c4390357c791815b61f72438e4f25cf2a57",
+      "bytes": 345150,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

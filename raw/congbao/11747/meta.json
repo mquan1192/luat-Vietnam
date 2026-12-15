@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11747",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2011-tt-btnmt-11747.htm",
+  "fetched_at": "2026-12-14T12:50:55.130865694Z",
+  "page_sha256": "44a4d7882782eded232ba5999396686353c0b9d3dfbe7cdc2a863fb4c4e781d0",
+  "attrs": {
+    "Công báo": "439 + 440",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/07/2011",
+    "Ngày hiệu lực": "10/01/2012",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "23/2011/TT-BTNMT",
+    "Trích yếu": "Quy định Quy chuẩn kỹ thuật quốc gia về chuẩn hóa địa danh phục vụ công tác thành lập bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/439-440-11746.htm",
+  "cong_bao_title": "Công báo số 439 + 440 ngày 2011-08-06",
+  "files": [
+    {
+      "name": "2011_439 + 440-23_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5XwDTPcqI-tUf-THngqoyg1VjISrLa44yHkjp1zKbbYUDidU8ZMqZ8XyfJpRQIQGH0D77WByX1ckQoJqS43v6A~~&file_name=2011_439+%2b+440-23_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/11747/2011_439---440-23_2011_TT-BTNMT.pdf",
+      "sha256": "5267cf62afcd8d652746b52007f4eaff010a5d59731d85c9f169b522324e1448",
+      "bytes": 36549861,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

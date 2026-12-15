@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39955",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2023-tt-bnv-39955.htm",
+  "fetched_at": "2026-12-14T05:49:34.220760124Z",
+  "page_sha256": "12a8943061e30619a887d16ab513858481be0a2ed47b7605dc532a2156fefb72",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2023",
+    "Ngày hiệu lực": "15/09/2023",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "11/2023/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện điều chỉnh mức trợ cấp hằng tháng đối với cán bộ xã, phường, thị trấn già yếu đã nghỉ việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-39950.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2023-08-14",
+  "files": [
+    {
+      "name": "2023_929 + 930_11-2023-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb8NH31pngIYoKGdoooz2u9tOYceq1rCADCc3v7x71bB7ImKKDt2IxdHh1xREsMMgAbj9AU47vTpvztwnZRjfxw~~&file_name=2023_929+%2b+930_11-2023-TT-BNV.pdf"
+    },
+    {
+      "name": "2023_929 + 930_11-2023-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb8NH31pngIYoKGdoooz2u8-DTgxKSFGA0d-FEB37nQV3mMfRBWbj16sWuL13EaUJTyzpA93_Rk6rP5Fk4EtsVA~~&file_name=2023_929+%2b+930_11-2023-TT-BNV.doc",
+      "path": "raw/congbao/39955/2023_929---930_11-2023-TT-BNV.doc",
+      "sha256": "426c087441932451779ddae1763d4746fe83c423b0b77fb780d813d7ecb04432",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

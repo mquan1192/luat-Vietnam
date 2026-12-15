@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24969",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2017-tt-bca-24969.htm",
+  "fetched_at": "2026-12-14T08:30:57.788578426Z",
+  "page_sha256": "a877473b57ca00b87512d99c3718e4d85be4bb18251a2c58bc1a7009cea4290b",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2017",
+    "Ngày hiệu lực": "06/12/2017",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "42/2017/TT-BCA",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 96/2016/NĐ-CP ngày 01/7/2016 quy định điều kiện về an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-24968.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2017-11-09",
+  "files": [
+    {
+      "name": "2017_817 + 818_42-2017-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR29_C8ymCgTn_qv07rxA6XdSMh5aMvneTF1bttan3MOBZfARbvmG-9wxHgyrtjanQGC4WEFnNujDaHoKXFr8Cug~~&file_name=2017_817+%2b+818_42-2017-TT-BCA.pdf"
+    },
+    {
+      "name": "2017_817 + 818_42-2017-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR29_C8ymCgTn_qv07rxA6XdxjdyhT7LfIkz4MUTEUe8VSD0lgcWA3Gr0QAn5Aa0t6XNuKWkZUdufCP0i0WLKu6w~~&file_name=2017_817+%2b+818_42-2017-TT-BCA.doc",
+      "path": "raw/congbao/24969/2017_817---818_42-2017-TT-BCA.doc",
+      "sha256": "2f16c0bc1d857582acaef7027f08048a4e76d7f411825a7fe05b994d2c4013bc",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

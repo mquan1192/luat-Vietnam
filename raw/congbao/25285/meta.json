@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25285",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2017-tt-bct-25285.htm",
+  "fetched_at": "2026-12-14T08:27:13.418005938Z",
+  "page_sha256": "08f91251c7cfafa4ca59f929c95acfb40238785756c987a62fb0283bea67a781",
+  "attrs": {
+    "Công báo": "1039 + 1040",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/11/2017",
+    "Ngày hiệu lực": "18/01/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "26/2017/TT-BCT",
+    "Trích yếu": "quy định phương pháp, trình tự xác định chi phí hàng năm và giá điện của nhà máy thủy điện chiến lược đa mục tiêu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1039-1040-25284.htm",
+  "cong_bao_title": "Công báo số 1039 + 1040 ngày 2017-12-21",
+  "files": [
+    {
+      "name": "2017_1039 + 1040_26-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxLAz8ufM-UMSjVuJE96Z1tj_QMcfE0JXWBNZpJu4PvKZmQgVOniR0lVcL4R4LJSVZ3oGYlPbAak8KhTBUsj03g~~&file_name=2017_1039+%2b+1040_26-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_1039 + 1040_26-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxLAz8ufM-UMSjVuJE96Z1hHJz61dW2Py8c6i0YsM5WO4gfNCdFzZwzqaVed-wCqfhVhINJgtiy2s4S2qCE8Myw~~&file_name=2017_1039+%2b+1040_26-2017-TT-BCT.doc",
+      "path": "raw/congbao/25285/2017_1039---1040_26-2017-TT-BCT.doc",
+      "sha256": "68c1490196f5c389871cc47cf063cecaf9b91b0bebcd0ffb74bfdb4e1003c7d2",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "20679",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2016-tt-byt-20679.htm",
+  "fetched_at": "2026-12-14T11:28:36.389804763Z",
+  "page_sha256": "e3f34646a039b29d4b4ba6958423041c2ad6d0dd632108d2f86bf93d0c354286",
+  "attrs": {
+    "Công báo": "899 + 900 , 901 + 902",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "15/2016/TT-BYT",
+    "Trích yếu": "quy định về bệnh nghề nghiệp được hưởng bảo hiểm xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-20672.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2016-09-02",
+  "files": [
+    {
+      "name": "15_2016_TT-BYT(15203).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6RmHxOg--iS-gqBwkNA2U28KbfZtcoLlkp042YvUg7rh7KqS1U9NN07Dy9AYz_v6&file_name=15_2016_TT-BYT(15203).pdf",
+      "path": "raw/congbao/20679/15_2016_TT-BYT-15203-.pdf",
+      "sha256": "d801425c608cf49495401ce66f1a34a060fd04d5da8a8d168ca15c882fcda8dc",
+      "bytes": 1637560,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "15_2016_TT-BYT(15205).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6RmHxOg--iS-gqBwkNA2UyzBYVXlFpKDxLK4L7Tqxg7scpOkYNu-oPhcz_15uiGI&file_name=15_2016_TT-BYT(15205).pdf",
+      "path": "raw/congbao/20679/15_2016_TT-BYT-15205-.pdf",
+      "sha256": "0560701a69ce9d39219da06283b2ca74080bf38e29dd57e262cae00358b4873f",
+      "bytes": 957986,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

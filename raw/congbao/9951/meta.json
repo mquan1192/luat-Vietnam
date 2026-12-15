@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9951",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2015-tt-btc-9951.htm",
+  "fetched_at": "2026-12-14T11:39:12.485909929Z",
+  "page_sha256": "b5cfbd895bd00311cf79decc74aa7429ec59b5cdaf1330fdcd0971470ee494a5",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/03/2015",
+    "Ngày hiệu lực": "01/04/2015",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "42/2015/TT-BTC",
+    "Trích yếu": "quy định về thủ tục hải quan đối với phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-9947.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2015-04-18",
+  "files": [
+    {
+      "name": "2015_503 + 504-42_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwIc73XketZ5Kpsa2YTxhf5Sq-KifM5B1SeK1tABShSKNg_21tav-iJJEDBQGYgAY&file_name=2015_503+%2b+504-42_2015_TT-BTC.pdf",
+      "path": "raw/congbao/9951/2015_503---504-42_2015_TT-BTC.pdf",
+      "sha256": "ead35fe506478c11064d0becffef53a6d723dac10d3e9be91c56f303076981a0",
+      "bytes": 1605610,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

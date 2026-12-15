@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13942",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2011-tt-bct-13942.htm",
+  "fetched_at": "2026-12-14T13:53:03.702534231Z",
+  "page_sha256": "dc83d637fa63d265e560dfc7ec56bc4806ab31c123c09563d4c2380ce1bc5177",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "44/2011/TT-BCT",
+    "Trích yếu": "về việc nhập khẩu theo hạn ngạch thuế quan năm 2012 với thuế suất thuế nhập khẩu 0% đối với hàng hóa có xuất xứ từ Cộng hòa DCND Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-13940.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2012-01-07",
+  "files": [
+    {
+      "name": "2012_57 + 58-44_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG8T5D8uLzUlzB_hGWPjqnS7O0NKIx3uo8rSLwFDTKQNqQAUr2bQnrcYWNa6xUT9B&file_name=2012_57+%2b+58-44_2011_TT-BCT.pdf",
+      "path": "raw/congbao/13942/2012_57---58-44_2011_TT-BCT.pdf",
+      "sha256": "65dd43c4af1f742ca841f61c5432919c9552122cee1f3470528c8da2c34381cb",
+      "bytes": 245193,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

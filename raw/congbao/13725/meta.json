@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13725",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-67-2011-qd-ttg-13725.htm",
+  "fetched_at": "2026-12-14T13:40:48.689545476Z",
+  "page_sha256": "b834e45ee00403e8ae5f2e5e5aa2101534d58e3935bc2755b63c7a4a649107f2",
+  "attrs": {
+    "Công báo": "647 + 648",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "67/2011/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế quản lý thống nhất các hoạt động đối ngoại của Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/647-648-13722.htm",
+  "cong_bao_title": "Công báo số 647 + 648 ngày 2011-12-25",
+  "files": [
+    {
+      "name": "2011_647 + 648-67_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy1SF8hV8ceKsyzZbpYkwqMu9aBfL8JVDQAlm16jiU4gCwIUQH-Id8NAmSQWCxmheWyLZlu0T5fbPpppZRQMmuA~~&file_name=2011_647+%2b+648-67_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/13725/2011_647---648-67_2011_QĐ-TTg.pdf",
+      "sha256": "a07bfab53a4af9ee0ea98f9bde6862b40b53b4672fb228c8eaa55e7faa6ef3d3",
+      "bytes": 454530,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

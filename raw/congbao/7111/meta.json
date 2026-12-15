@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7111",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1215-qd-ttg-7111.htm",
+  "fetched_at": "2026-12-14T11:36:28.608685663Z",
+  "page_sha256": "d878858adbdcf731124362eb3c2cb0a6f1171ee6d5aa9d7a8601becc398fc8eb",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/07/2013",
+    "Ngày hiệu lực": "23/07/2013",
+    "Người ký": "VŨ VĂN NINH",
+    "Số, ký hiệu": "1215/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chiến lược phát triển ngành Bảo hiểm xã hội Việt Nam đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-7109.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2013-08-08",
+  "files": [
+    {
+      "name": "2013_463 + 464-1215_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYK99L-PeF5D5wBGjpHOFKsD4PeZh2nSQDn4FogGYUaSjN4i2HojlBkA6ukRBasHF&file_name=2013_463+%2b+464-1215_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7111/2013_463---464-1215_QĐ-TTg.pdf",
+      "sha256": "6c94421703294c2b122aec48c3e849487b6f8f18445027de21f4ebefc8e8329e",
+      "bytes": 371972,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

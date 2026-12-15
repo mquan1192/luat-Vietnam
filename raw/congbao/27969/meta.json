@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27969",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2018-tt-btc-27969.htm",
+  "fetched_at": "2026-12-14T07:43:27.376170021Z",
+  "page_sha256": "115ead1e70f0810a2cb5299792be049e357c4b6185f09eb1e05e2324010f6163",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2018",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "121/2018/TT-BTC",
+    "Trích yếu": "quy định về lập dự toán, quản lý, sử dụng và quyết toán kinh phí để thực hiện công tác ứng cứu sự cố, bảo đảm an toàn thông tin mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-27968.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2019-01-06",
+  "files": [
+    {
+      "name": "2019_21 + 22_121-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZda_GpZ39Mva3EhpQVsUTCWBR5dEZOIdYD1PZuUF1_hcnBxIQ_3FstXkAUiPGLsf0dEXIoeEAXlZhhM6UoEI0A~~&file_name=2019_21+%2b+22_121-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_21 + 22_121-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZda_GpZ39Mva3EhpQVsUTHCXMml_Du3AjT6Ow2aWyFSWJbHMgXDc6RWNHZ2tfnLSPXGxw-_AUhrfEqmDG8znig~~&file_name=2019_21+%2b+22_121-2018-TT-BTC.doc",
+      "path": "raw/congbao/27969/2019_21---22_121-2018-TT-BTC.doc",
+      "sha256": "1db669462ff2609b1844d5ae9283d92cbb959de3fd6ea9d569d6d1a438d8e1e0",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

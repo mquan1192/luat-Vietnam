@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "20949",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2016-tt-bgtvt-20949.htm",
+  "fetched_at": "2026-12-14T09:38:07.204696337Z",
+  "page_sha256": "4b89cdb3b3b852a46c1a6ac73b47ab8706653c01ca6092768314b9a1d1f78e59",
+  "attrs": {
+    "Công báo": "1017+1018 , 1019+1020",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "23/2016/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật vận hành, khai thác và bảo dưỡng hệ thống quản lý hành hải tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10171018-20948.htm",
+  "cong_bao_title": "Công báo số 1017+1018 ngày 2016-09-29",
+  "files": [
+    {
+      "name": "23_2016_TT-BGTVT(15458).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdwY-hnb_cHD2BAB-RWrae2TtwROHQ7gFlkiLHmtwze0ZYbXklb8yF3Bw2upmWlGl&file_name=23_2016_TT-BGTVT(15458).pdf",
+      "path": "raw/congbao/20949/23_2016_TT-BGTVT-15458-.pdf",
+      "sha256": "02e6bbe69f2fc8fb97ec77c2357d983fc5145d102bc251c54d0c81c16530561c",
+      "bytes": 1451441,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "23_2016_TT-BGTVT(15460).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRabtbOf-yXy4VBdh_tdZzqA_jEG_s6EISuIDeA0Y97kF1PjG1O9mfxRJOjaDymkPR&file_name=23_2016_TT-BGTVT(15460).pdf",
+      "path": "raw/congbao/20949/23_2016_TT-BGTVT-15460-.pdf",
+      "sha256": "da4c9bb96bd310c38b6d8887c37a3b2ebdc03798c1f90b8fad2e84a382d73891",
+      "bytes": 661778,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

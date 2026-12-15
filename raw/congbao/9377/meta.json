@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9377",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2014-tt-bgtvt-9377.htm",
+  "fetched_at": "2026-12-14T13:02:04.887286026Z",
+  "page_sha256": "d4a25878fb668f008ad8ee60cbc1cb1cecdb434e737ffe7c5e74dc81d9a9d377",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2014",
+    "Ngày hiệu lực": "15/05/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "05/2014/TT-BGTVT",
+    "Trích yếu": "ban hành mẫu biên bản, mẫu quyết định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ, đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-9376.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2014-05-03",
+  "files": [
+    {
+      "name": "2014_473 + 474-05_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0feaOo6eO8TiXgMYvgX8pyPcID0lUPvummixGPheMnUIqzFQxoDkNVIDpIFh5oonzIFkYWT2EgRTllo6ze7ODw~~&file_name=2014_473+%2b+474-05_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/9377/2014_473---474-05_2014_TT-BGTVT.pdf",
+      "sha256": "4f638916b4ce022e1bf773527efcfa93e16a6f57f4894b2318d13caeffaedd4b",
+      "bytes": 523965,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

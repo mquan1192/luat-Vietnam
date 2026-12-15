@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9088",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1129-qd-byt-9088.htm",
+  "fetched_at": "2026-12-14T13:14:23.239450633Z",
+  "page_sha256": "3fd4681dac7d4bef971582058717b067d81e69e2e05653eecb36da2f7f83c6b4",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/04/2014",
+    "Ngày hiệu lực": "02/04/2014",
+    "Người ký": "PHẠM LÊ TUẤN",
+    "Số, ký hiệu": "1129/QĐ-BYT",
+    "Trích yếu": "về việc đính chính Thông tư số 37/2013/TT-BYT ngày 11 tháng 11 năm 2013 của Bộ Y tế hướng dẫn lập Hồ sơ mời thầu mua thuốc trong các cơ sở y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-9079.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2014-04-27",
+  "files": [
+    {
+      "name": "2014_463 + 464-1129_QĐ-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIwdSZVl4wPnOG17BEKaB9TMSmhKKlpt4bGbW87DFD9f-fs2hnxwTKe4JU6nrvyg6&file_name=2014_463+%2b+464-1129_Q%c4%90-BYT.pdf",
+      "path": "raw/congbao/9088/2014_463---464-1129_QĐ-BYT.pdf",
+      "sha256": "8eaf1b0e7876fbd85e6a4c0829e48d197c6ac888babf1e9072a0aa4707677088",
+      "bytes": 629042,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

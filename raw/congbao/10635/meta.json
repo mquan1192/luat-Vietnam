@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10635",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2014-tt-bgtvt-10635.htm",
+  "fetched_at": "2026-12-14T08:59:42.782400786Z",
+  "page_sha256": "4e4cca1177745a296099e52a3b00b1973f303ebb17b392fb4f6b85db302cb80a",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/05/2014",
+    "Ngày hiệu lực": "01/08/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "15/2014/TT-BGTVT",
+    "Trích yếu": "hướng dẫn về tuyến đường vận chuyển quá cảnh hàng hóa qua lãnh thổ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-10633.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2014-06-15",
+  "files": [
+    {
+      "name": "2014_585 + 586-15_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR86HSvNGUM-9lfHr4u4Bte8YEp-zqoOk3yj572CEaiwOqa5KcYu2DMsd-SdAasnmeD_DYw7YSY60BJ362Kg4gEw~~&file_name=2014_585+%2b+586-15_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/10635/2014_585---586-15_2014_TT-BGTVT.pdf",
+      "sha256": "1eb76afc718c3d82c54f27288a99655a5d114ae3d4da62cad66b3be2a61bf749",
+      "bytes": 424460,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5070",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-01-2011-ttlt-vpcp-bnv-5070.htm",
+  "fetched_at": "2026-12-14T14:55:24.457551411Z",
+  "page_sha256": "726b7bd72c6bca1120128468c0ce3a7720a6f73838abaa7e8359113912b596fa",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "26/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "TRẦN VĂN TUẤN - NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "01/2011/TTLT-VPCP-BNV",
+    "Trích yếu": "hướng dẫn về chức năng, nhiệm vụ, quyền hạn, tổ chức và biên chế của bộ phận kiểm soát thủ tục hành chính thuộc Văn phòng Bộ, cơ quan ngang Bộ và Văn phòng Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-8310.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2011-03-14",
+  "files": [
+    {
+      "name": "2011_127 + 128-01_2011_TTLT-VPCP-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRycXP1b1osgR3PHBdJN6sTuOwbI5GgBqYURvOQu0gwckYY4rVESPIOrn_LYQgIkm0egjyZDzB3Wm4MSuVy9Gdow~~&file_name=2011_127+%2b+128-01_2011_TTLT-VPCP-BNV.pdf",
+      "path": "raw/congbao/5070/2011_127---128-01_2011_TTLT-VPCP-BNV.pdf",
+      "sha256": "b995c4f37f2fa83997081c6131e70c17a8492e499c305883dd102e3694a26e59",
+      "bytes": 307157,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44543",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2025-tt-bgddt-44543.htm",
+  "fetched_at": "2026-12-14T05:05:10.863320705Z",
+  "page_sha256": "3c3f7602892f08bf82212d2efdec7becce87ca570359bbc99181f42128b7a3f1",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/03/2025",
+    "Ngày hiệu lực": "22/04/2025",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "05/2025/TT-BGDĐT",
+    "Trích yếu": "quy định chế độ làm việc đối với giáo viên phổ thông, dự bị đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-44541.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2025-03-21",
+  "files": [
+    {
+      "name": "2025_591 + 592_05-2025-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkEQrjLHNsKD_x6YaVkaE--EWQFPhoMDgmbHx8R2KnhjUn8f_JSEcfjvLz_Lq-4RgS2OxJ3hMZ_sHq-N-A_KGAQ~~&file_name=2025_591+%2b+592_05-2025-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2025_591 + 592_05-2025-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkEQrjLHNsKD_x6YaVkaE-xKnnaGERMkKuo5CnbmP-fruYFo9T5LGe4MTP2QC9zh_PE5Tum6yAObWmmCMDuAVoA~~&file_name=2025_591+%2b+592_05-2025-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/44543/2025_591---592_05-2025-TT-BGDĐT.doc",
+      "sha256": "97425fe2f6d0c24bce384c49234659d127d31b449e21dfa951efb51d63df09bd",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

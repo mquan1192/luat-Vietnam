@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8623",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-nhnn-8623.htm",
+  "fetched_at": "2026-12-14T13:48:02.370639267Z",
+  "page_sha256": "c255f4b07e79a82ac1511dd4fb05184d3e49f05b2383f1450097ade6316cd581",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2011",
+    "Ngày hiệu lực": "01/05/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "03/2011/TT-NHNN",
+    "Trích yếu": "hướng dẫn chi tiết thực hiện Quyết định số 63/2010/QĐ-TTg ngày 15/10/2010 của Thủ tướng Chính phủ về chính sách hỗ trợ nhằm giảm tổn thất sau thu hoạch đối với nông sản, thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-8612.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2011-03-25",
+  "files": [
+    {
+      "name": "2011_157 + 158-03_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx2J5EW0J8Dvs9VDJx2fwEtMWvWQ7jTAGOOJPMs_RpfuG5rh_Pf53SoJNFlVHbQkx&file_name=2011_157+%2b+158-03_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/8623/2011_157---158-03_2011_TT-NHNN.pdf",
+      "sha256": "f3059d6c0ff1a68584b450ecdfe83960c648053849235e471d72c5d2e78563f3",
+      "bytes": 323472,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

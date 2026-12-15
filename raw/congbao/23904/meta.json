@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23904",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2017-tt-btc-23904.htm",
+  "fetched_at": "2026-12-14T09:02:09.482016805Z",
+  "page_sha256": "b9b3223ebd39c49bec43c2c85561ee272b0b70e8fa5f11cd8559c0d4db989470",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "44/2017/TT-BTC",
+    "Trích yếu": "quy định về khung giá tính thuế tài nguyên đối với nhóm, loại tài nguyên có tính chất lý, hóa giống nhau."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-23901.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2017-06-06",
+  "files": [
+    {
+      "name": "2017_419 + 420_44-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlmx8GQK120zBSa1Ymvh6AXbLKrQC3CmaYTVBxdi4PfdIRqgXDdd5bDNeAxU4ZU09hbuXhPz3K3VV6nwfOXU3zQ~~&file_name=2017_419+%2b+420_44-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_419 + 420_44-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlmx8GQK120zBSa1Ymvh6AQd-U8aSlRSDBRhi6iYC03RkOjqlgP2MKv8mtKzcPeJKflnyKcOM_vDNGHpt9KGUyA~~&file_name=2017_419+%2b+420_44-2017-TT-BTC.doc",
+      "path": "raw/congbao/23904/2017_419---420_44-2017-TT-BTC.doc",
+      "sha256": "493d2bfbec269552028385a09ea101397762ab5d7f97897d2b693c5249446fd5",
+      "bytes": 2244608,
+      "content_type": "application/msword"
+    }
+  ]
+}

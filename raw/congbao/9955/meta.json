@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9955",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2015-tt-bca-9955.htm",
+  "fetched_at": "2026-12-14T12:27:46.168503491Z",
+  "page_sha256": "46bff785733d1ffba9326c962348c1b5497fdb3948dfcb9f30e66131739972f7",
+  "attrs": {
+    "Công báo": "501 + 502",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/03/2015",
+    "Ngày hiệu lực": "20/04/2015",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "11/2015/TT-BCA",
+    "Trích yếu": "quy định quy trình giải quyết khiếu nại trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-9953.htm",
+  "cong_bao_title": "Công báo số 501 + 502 ngày 2015-04-17",
+  "files": [
+    {
+      "name": "2015_501 + 502-11_2015_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrayqO_K8mFZhYJjRn7Y0kJ57peV2GyVcpzZ-cJvXwJu_1U__35OKQc6CrvOLrkAr&file_name=2015_501+%2b+502-11_2015_TT-BCA.pdf",
+      "path": "raw/congbao/9955/2015_501---502-11_2015_TT-BCA.pdf",
+      "sha256": "d84ace17004599aa8c9e57b60d9f10847d6d24e99d460781f946d51336e98628",
+      "bytes": 355155,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

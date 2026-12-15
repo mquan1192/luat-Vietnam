@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "1194",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-bnnptnt-1194.htm",
+  "fetched_at": "2026-12-14T12:38:17.085297525Z",
+  "page_sha256": "b710912546023b9b134fde379cdaaa399ba3b6147b0cb3489a926afa290cf98f",
+  "attrs": {
+    "Công báo": "47 + 48 , 49 + 50",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/01/2013",
+    "Ngày hiệu lực": "17/02/2013",
+    "Người ký": "NGUYỄN THỊ XUÂN THU",
+    "Số, ký hiệu": "01/2013/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 14/2011 /TT-BNNPTNT ngày 29/3/2011 quy đinh việc kiểm tra, đánh giá cơ sở sản xuât kinh doanh vật tư nông nghiệp và sản phẩm nông lâm thủy sản và thay thế một số biểu mẫu được ban hành kèm theo Thông tư số 53/2011/TT-BNNPTNT ngày 02/8/2011 sửa đổi, bổ sung Thông tư số 14/2011/TT-BNNPTNT ngày 29/3/2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-1175.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2013-01-25",
+  "files": [
+    {
+      "name": "2013_47 + 48-01_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjI_orLWamDJX7EKPtrRjnV0mcLfycWZhDuXwuhnUzW1kIuMX6xjdXZ8ZaCSX3G0h&file_name=2013_47+%2b+48-01_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1194/2013_47---48-01_2013_TT-BNNPTNT.pdf",
+      "sha256": "d8407f9bcc2ebd3ca3d1368e0f0f33b51d1a46e5a49da2dfe3d1de4ee9ae08f2",
+      "bytes": 822248,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_49 + 50-01_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx39pmTxxjOBsj9cIYraczChzJoANkIwzBYsjgdDzz1LZ5dUX6nlfJ186IBTbYXWV&file_name=2013_49+%2b+50-01_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1194/2013_49---50-01_2013_TT-BNNPTNT.pdf",
+      "sha256": "dcd14ce19523a9dfe18f8ca548505187c5b7d3d48fbdf8a88db3cb3592a69188",
+      "bytes": 908772,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

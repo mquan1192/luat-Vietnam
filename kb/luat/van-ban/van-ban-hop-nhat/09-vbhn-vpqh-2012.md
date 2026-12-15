@@ -7,6 +7,8 @@ ngay_ban_hanh: 2012-12-12
 ngay_hieu_luc: 2012-12-12
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-17538.htm
 fetched_at: 2026-12-13T06:07:08.565547041+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 09/VBHN-VPQH: hợp nhất Luật Quản lý thuế.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:07:08.565547041+00:00
 | Ngày hiệu lực | 12/12/2012 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Quản lý thuế. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

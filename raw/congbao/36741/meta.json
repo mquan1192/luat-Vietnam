@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36741",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-123-2022-tt-btc-36741.htm",
+  "fetched_at": "2026-12-14T06:23:00.692701671Z",
+  "page_sha256": "bcbb6c2f8f2b51c2c64cbe68bab4aa198580c95f1a2cb7e875842a7dba395189",
+  "attrs": {
+    "Công báo": "207 + 208",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "20/02/2022",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "123/2022/TT-BTC",
+    "Trích yếu": "sửa đổi khoản 2 Điều 4 Điều lệ tổ chức và hoạt động của Công ty trách nhiệm hữu hạn một thành viên Mua bán nợ Việt Nam ban hành kèm theo Thông tư số 42/2021/TT-BTC ngày 04/6/2021 của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/207-208-36737.htm",
+  "cong_bao_title": "Công báo số 207 + 208 ngày 2022-02-04",
+  "files": [
+    {
+      "name": "2022_207 + 208_123-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn0uyBKL_P0lDQYXEK39bwkb5N46lkIt59D-yBTaQ_S9RORcCnggZK8W6JBJliy0tHQdoRSI_Did2h_M0-u9u5Q~~&file_name=2022_207+%2b+208_123-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_207 + 208_123-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn0uyBKL_P0lDQYXEK39bwufjbMNaNo1gWr4RAl8T9K1ph09pyURVt6Zeyo0E8p3wmKf0bK07iUmMjWxknorpzw~~&file_name=2022_207+%2b+208_123-2022-TT-BTC.doc",
+      "path": "raw/congbao/36741/2022_207---208_123-2022-TT-BTC.doc",
+      "sha256": "85c04ed990f733f54fa52161e9290b984b489418d69ecc48a027623cf8327495",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

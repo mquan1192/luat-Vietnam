@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1496",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2013-qd-ttg-1496.htm",
+  "fetched_at": "2026-12-14T12:48:02.876305908Z",
+  "page_sha256": "b2e609cfcf7b245515046995f4a2bc555e009ad3728a101e795c6134593d7922",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/01/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "02/2013/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế hoạt động ứng phó sự cố tràn dầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-1493.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2013-01-28",
+  "files": [
+    {
+      "name": "2013_59 + 60-02_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQsKh3CqjCMu6edRqj9Sg-BXc3QkeuoN8Io7cOe8Mh7ieffYMa-DgUybaTAVjvzbX&file_name=2013_59+%2b+60-02_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1496/2013_59---60-02_2013_QĐ-TTg.pdf",
+      "sha256": "f5d966016d54f763c8f675764a80dbda177393a4867c6a9ad3623d8b759efe99",
+      "bytes": 389830,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18342",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2015-tt-bct-18342.htm",
+  "fetched_at": "2026-12-14T09:24:58.822584032Z",
+  "page_sha256": "4b5698df4238df4909c2210d02b08ed2bbb9c926a49f4db4ea7c869a549a65e1",
+  "attrs": {
+    "Công báo": "1225+1226",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "41/2015/TT-BCT",
+    "Trích yếu": "quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12251226-18339.htm",
+  "cong_bao_title": "Công báo số 1225+1226 ngày 2015-12-25",
+  "files": [
+    {
+      "name": "41_2015_TT-BCT(12913).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_DhNOahR8IQRzZPGHJdqUssv7a4OrUXKZt2YUd2v_w4duQklTJ8rZISpr63GM-o5&file_name=41_2015_TT-BCT(12913).pdf",
+      "path": "raw/congbao/18342/41_2015_TT-BCT-12913-.pdf",
+      "sha256": "b80c51638dc6819793895daa9ed9672a307174fc4db8019fb9152845c313633d",
+      "bytes": 416456,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

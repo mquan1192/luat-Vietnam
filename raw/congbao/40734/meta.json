@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40734",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2023-tt-bgtvt-40734.htm",
+  "fetched_at": "2026-12-14T05:42:59.190547541Z",
+  "page_sha256": "98137768f2c2d657ce04cca1abea40cd4b48b95206e8665ef503c0b75fabe474",
+  "attrs": {
+    "Công báo": "1349 + 1350",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2023",
+    "Ngày hiệu lực": "01/03/2024",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "37/2023/TT-BGTVT",
+    "Trích yếu": "về quản lý hoạt động vận tải đường bộ qua biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1349-1350-40732.htm",
+  "cong_bao_title": "Công báo số 1349 + 1350 ngày 2023-12-29",
+  "files": [
+    {
+      "name": "2023_1349 + 1350_37-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkExwSdR6vNK9dPqIJ7jwx95Va4h1Un4uTj0W1XdEqVfw6wkzHiDTTjmfYhuzfhu_B3l3DFqNn225kz0ACE8qvA~~&file_name=2023_1349+%2b+1350_37-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_1349 + 1350_37-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkExwSdR6vNK9dPqIJ7jwx8JY71iGPDjfQxc7W4uFmiIXtDfwzYSlAbK3bQ-IogrM0bc-ln6KGkAz8iUxpvdzIA~~&file_name=2023_1349+%2b+1350_37-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/40734/2023_1349---1350_37-2023-TT-BGTVT.doc",
+      "sha256": "601d4899eff4239e6f62d93a6551fe4c7e807066c5d4f7dda45c9f7968476fe2",
+      "bytes": 3457024,
+      "content_type": "application/msword"
+    }
+  ]
+}

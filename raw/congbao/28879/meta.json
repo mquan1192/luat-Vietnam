@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28879",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2019-tt-bkhdt-28879.htm",
+  "fetched_at": "2026-12-14T07:33:50.928799621Z",
+  "page_sha256": "0231b92115440b899423369f4f785926d8f03ba70cd3fa82b6e9e3cafaa07422",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/03/2019",
+    "Ngày hiệu lực": "12/05/2019",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "05/2019/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn hỗ trợ phát triển nguồn nhân lực cho doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-28878.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2019-04-29",
+  "files": [
+    {
+      "name": "2019_405 + 406_05-2019-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKcYTx-Wsp8oxanjlH4LC3uf8hISINhoPq3xJ11Tn6mCGOOo3oEVnEWx07sY7XerPlWrff7h9WYNrU6rQLLczsQ~~&file_name=2019_405+%2b+406_05-2019-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2019_405 + 406_05-2019-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKcYTx-Wsp8oxanjlH4LC3jC8lT-uuGcHOswddOWA8GC5X5i2egi0W5hJWGzJURj48FhyN-9EyGc3vzqKC9b9Og~~&file_name=2019_405+%2b+406_05-2019-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/28879/2019_405---406_05-2019-TT-BKHĐT.doc",
+      "sha256": "6c2629a8b9de51cda8b8122c841a34b3ccdc7a4b9b1439462966b1a068ff6c2e",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

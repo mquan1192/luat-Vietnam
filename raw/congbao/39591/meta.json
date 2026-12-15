@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39591",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2023-tt-bldtbxh-39591.htm",
+  "fetched_at": "2026-12-14T05:52:50.263727904Z",
+  "page_sha256": "47b9e9b6636d4d676c48580760c51c79df27e2f82defddcf0c5d62d3564b937c",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2023",
+    "Ngày hiệu lực": "30/07/2023",
+    "Người ký": "LÊ TẤN DŨNG",
+    "Số, ký hiệu": "05/2023/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Danh mục ngành, nghề học nặng nhọc, độc hại, nguy hiểm trình độ trung cấp, trình độ cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-39588.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2023-06-25",
+  "files": [
+    {
+      "name": "2023_779 + 780_05-2023-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSINRYg5lchxImxnS5PbJRmq8dkAULG5CKA3wUEnsvO0tM304_toIjtzbTz6RLI6cTC7GdYav8WSeqmvDZ8LOJQ~~&file_name=2023_779+%2b+780_05-2023-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2023_779 + 780_05-2023-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSINRYg5lchxImxnS5PbJRtExNr3guMSOBzb-3IMDR9uNZPZsr6g_K0iGuWUE9pT4Jefdo3JhotwRZMef8uF0Ew~~&file_name=2023_779+%2b+780_05-2023-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/39591/2023_779---780_05-2023-TT-BLĐTBXH.doc",
+      "sha256": "7048799501826cecdcb94b6a64eb6464c59d2f5c7d6d62513a015c8566a5c6f9",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

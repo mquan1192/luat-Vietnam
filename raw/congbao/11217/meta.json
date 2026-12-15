@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11217",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2011-tt-btnmt-11217.htm",
+  "fetched_at": "2026-12-14T14:07:55.839417997Z",
+  "page_sha256": "40f32e81f0a2b1e7ddb967d36637bd316a4616c08b517f69a20feb4bfb31b74f",
+  "attrs": {
+    "Công báo": "385 + 386",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "19/2011/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về lập quy hoạch, điều chỉnh quy hoạch sử dụng tài nguyên và bảo vệ môi trường biển, hải đảo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/385-386-11216.htm",
+  "cong_bao_title": "Công báo số 385 + 386 ngày 2011-06-29",
+  "files": [
+    {
+      "name": "2011_385 + 386-19_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpG6d05L5ZtA4StrAxF2KA-J-UoDwRjLUkUsuPlKIQt0oU2AX3MtTGBAwZMrN2X3MUQ-pbrlQ6tKJT_idnuceJQ~~&file_name=2011_385+%2b+386-19_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/11217/2011_385---386-19_2011_TT-BTNMT.pdf",
+      "sha256": "50da2dfb491ff35353832a797d13736b62ddfbd523ddc3b189b7b524d4150f72",
+      "bytes": 388786,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

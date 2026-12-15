@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13293",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-188-2011-tt-bqp-13293.htm",
+  "fetched_at": "2026-12-14T09:07:02.055395898Z",
+  "page_sha256": "06dc8063fc501173aee65a575191e6c362fef9cf9cc354d9b8d956f96221c270",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2011",
+    "Ngày hiệu lực": "22/12/2011",
+    "Người ký": "TRUNG TƯỚNG NGUYỄN THÀNH CUNG",
+    "Số, ký hiệu": "188/2011/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện thí điểm thủ tục biên phòng điện tử cảng biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-13292.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2011-11-22",
+  "files": [
+    {
+      "name": "2011_595 + 596-188_2011_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhMgViQl9OTBl-fMPZokP6RsJQ9PYCmb-LUh5l_5LUCDd4_8SJoXNjhyVE_BfBQ8kalGRbCvn_ZVBbtwLjD6GJA~~&file_name=2011_595+%2b+596-188_2011_TT-BQP.pdf",
+      "path": "raw/congbao/13293/2011_595---596-188_2011_TT-BQP.pdf",
+      "sha256": "1cc145efd48f7da8c51037c73ecb222c1b558422ca59cdf8e00e832cb989bda4",
+      "bytes": 650959,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

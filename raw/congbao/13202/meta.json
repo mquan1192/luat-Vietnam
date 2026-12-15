@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13202",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-142-2011-tt-btc-13202.htm",
+  "fetched_at": "2026-12-14T14:01:31.274504359Z",
+  "page_sha256": "ad8d931a341635edb5e057bd77ed1ba1d0287a5ee0feb52e1b85669e5f89bdf2",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2011",
+    "Ngày hiệu lực": "15/12/2011",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "142/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý tài chính đối với nguồn vốn vay quỹ Kuwait và Quỹ Saudi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-13200.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2011-11-12",
+  "files": [
+    {
+      "name": "2011_583 + 584-142_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC__p21i8kk4eDvNiUOK6l5idg5VtDuG5iUJDZxviejZewxbLiTourwgFyK84bmT_WI6gRPaWGVdj9CY1MiLaPg~~&file_name=2011_583+%2b+584-142_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13202/2011_583---584-142_2011_TT-BTC.pdf",
+      "sha256": "2c288fd116b0e5df5ee69204dc4a76561a141e89525d4586e44280edbc478ab2",
+      "bytes": 274075,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

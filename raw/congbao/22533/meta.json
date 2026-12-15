@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22533",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2017-tt-bqp-22533.htm",
+  "fetched_at": "2026-12-14T09:06:51.353979526Z",
+  "page_sha256": "2f90145a1887e2ab5d655e33728b30c0e515e3c13046686f5602d53546fa6160",
+  "attrs": {
+    "Công báo": "219 + 220",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2017",
+    "Ngày hiệu lực": "21/04/2017",
+    "Người ký": "TRUNG TƯỚNG PHAN VĂN GIANG",
+    "Số, ký hiệu": "49/2017/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 10/2016/QĐ-TTg ngày 03 tháng 3 năm 2016 của Thủ tướng Chính phủ về thực hiện thủ tục biên phòng điện tử cảng biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/219-220-22528.htm",
+  "cong_bao_title": "Công báo số 219 + 220 ngày 2017-03-31",
+  "files": [
+    {
+      "name": "49_2017_TT-BQP(17045).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4EeTqrLzpfjoe9dTgw2pXnFTms2NI-xCW45w59xCIPpIp_5FNdFCL38Dw4Y34zuQ&file_name=49_2017_TT-BQP(17045).pdf",
+      "path": "raw/congbao/22533/49_2017_TT-BQP-17045-.pdf",
+      "sha256": "41cc0a34fdb899dc0a7443966af89f1d39ca2ee865f462066f1b38965c596095",
+      "bytes": 29373877,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

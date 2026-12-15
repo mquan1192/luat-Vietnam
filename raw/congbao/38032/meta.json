@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38032",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2022-tt-btc-38032.htm",
+  "fetched_at": "2026-12-14T06:06:51.293066419Z",
+  "page_sha256": "45c7ec4352ffa753d2595742b9ca8b77180c11cb9e6bb3d82205696b8f08843f",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/09/2022",
+    "Ngày hiệu lực": "10/11/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "58/2022/TT-BTC",
+    "Trích yếu": "quy định nội dung và mức chi thực hiện một số hoạt động của Chương trình “Đào tạo, đào tạo lại nâng cao kỹ năng nguồn nhân lực đáp ứng yêu cầu của cuộc Cách mạng công nghiệp lần thứ tư”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-38030.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2022-10-20",
+  "files": [
+    {
+      "name": "2022_781 + 782_58-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROxCdyPOxXEHQ5AanrGKV_5DTREjgOdioEl8CkaEF-FUvTlEJ5xxRADF0EeUaZdGfAAlgt-8xcvbNpPVg2kcsbQ~~&file_name=2022_781+%2b+782_58-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_781 + 782_58-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROxCdyPOxXEHQ5AanrGKV_1u36bOQbo1lZIkttfNC9omO-YuyDlRAwIJoaLEoIlRZKT5kh0cX6Ib4SguRnNrZTQ~~&file_name=2022_781+%2b+782_58-2022-TT-BTC.doc",
+      "path": "raw/congbao/38032/2022_781---782_58-2022-TT-BTC.doc",
+      "sha256": "e39dbdb1c86ee755b42c78905ac7f5051309baa001be3e6bf4f9b284c9ecc1b4",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

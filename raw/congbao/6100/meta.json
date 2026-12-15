@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6100",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2010-tt-btnmt-6100.htm",
+  "fetched_at": "2026-12-14T14:30:23.974093757Z",
+  "page_sha256": "8f1764fa34c0bd61413387b6b328d9d22e8b30f34e8f3d15d3684365f4fe13b5",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2010",
+    "Ngày hiệu lực": "22/01/2011",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "32/2010/TT-BTNMT",
+    "Trích yếu": "quy định về cấp phép hoạt động đo đạc và bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-6079.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2010-12-22",
+  "files": [
+    {
+      "name": "2010_725 + 726-32_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQOBe07CaWLDbBDBH9uvyW_g6l_Gj3zs57qOmdwtjp189pOWlFpBlDOa9jDdhTkVAUuXY2C0cUPHDTkF2cj4sSg~~&file_name=2010_725+%2b+726-32_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/6100/2010_725---726-32_2010_TT-BTNMT.pdf",
+      "sha256": "224d693a1422f8cb18d5bd7a57a70988cf44d49832e2fec79cc826854e40112e",
+      "bytes": 383183,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

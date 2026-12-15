@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40170",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2023-tt-btc-40170.htm",
+  "fetched_at": "2026-12-14T05:48:12.683398888Z",
+  "page_sha256": "ad87fb6ce626a1765e0ddb261cad2ee29ef3758fdb3536e467926c9dafd3e83e",
+  "attrs": {
+    "Công báo": "1051 + 1052",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/09/2023",
+    "Ngày hiệu lực": "22/10/2023",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "60/2023/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, miễn, quản lý lệ phí đăng ký, cấp biển phương tiện giao thông cơ giới đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1051-1052-40169.htm",
+  "cong_bao_title": "Công báo số 1051 + 1052 ngày 2023-10-09",
+  "files": [
+    {
+      "name": "2023_1051 + 1052_60-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRabySTfVTL-Yfc46wrYT01t9xXwsC0sVaL9wDtmUV9nR1An4eMDWuKyaP21E3cfB8vsrsxjYNvHRb1HAsOUaw9w~~&file_name=2023_1051+%2b+1052_60-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_1051 + 1052_60-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRabySTfVTL-Yfc46wrYT01tKwWtM7BVml65KlFmR3z3G3ck5qF6v_ExaBdhvMAVdw-xNTpmFPEWA2q_kDCWdteg~~&file_name=2023_1051+%2b+1052_60-2023-TT-BTC.doc",
+      "path": "raw/congbao/40170/2023_1051---1052_60-2023-TT-BTC.doc",
+      "sha256": "7bf38ebfc7a082313abfada0d5804ee55b79c7e22183a71fc0a3ba0659bc96ec",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

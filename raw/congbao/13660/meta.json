@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13660",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2012-tt-btttt-13660.htm",
+  "fetched_at": "2026-12-14T12:04:50.911431702Z",
+  "page_sha256": "73eceb56b918d3082524e4681f48a5e9b148b01bedc6bdc92b24314198571bac",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "18/2012/TT-BTTTT",
+    "Trích yếu": "danh mục doanh nghiệp viễn thông, nhóm doanh nghiệp viễn thông có vị trí thống lĩnh thị trường đối với các dịch vụ viễn thông quan trọng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-17296.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2012-12-05",
+  "files": [
+    {
+      "name": "2012_725 + 726-18_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReOiuNfimRK7KVa2EgJJzjF0psTH8rdppyVuJJPpza_4RAEzeVufFO_3sf5bMnmrtqDoX3-v-CDTMXra7s7fYew~~&file_name=2012_725+%2b+726-18_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/13660/2012_725---726-18_2012_TT-BTTTT.pdf",
+      "sha256": "0c205bcfbdee550b5d39aa1bd7e3d76febaa36b00ea2446cd15b8f5d63e7a1d7",
+      "bytes": 295336,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

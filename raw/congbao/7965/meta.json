@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7965",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2014-tt-btnmt-7965.htm",
+  "fetched_at": "2026-12-14T12:30:33.959218523Z",
+  "page_sha256": "49ce71388ba4eec25a3e4a49f9e492d55eba49153c53360e33bb05fe8eca0afd",
+  "attrs": {
+    "Công báo": "879 + 880",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2014",
+    "Ngày hiệu lực": "11/09/2014",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "42/2014/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật thống kê, kiểm kê đất đai và lập bản đồ hiện trạng sử dụng đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/879-880-13101.htm",
+  "cong_bao_title": "Công báo số 879 + 880 ngày 2014-09-27",
+  "files": [
+    {
+      "name": "2014_879 + 880-42_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrCXkCKnSWCSA1RzwKMQINzZEuXF-sYMj7HloB5ENTKLYWxbAVeoNO7DkyYbtMaroABOpZR0np-ucfL9Ph-CfAA~~&file_name=2014_879+%2b+880-42_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/7965/2014_879---880-42_2014_TT-BTNMT.pdf",
+      "sha256": "32fbb224fad410d79bbfc02485fca9cfa8411891e797fdedcf9487859115fd83",
+      "bytes": 1298987,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

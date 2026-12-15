@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "46574",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2025-tt-bca-46574.htm",
+  "fetched_at": "2026-12-14T04:47:12.924413117Z",
+  "page_sha256": "0c2f26bb4fcd1028068a032d192595ad360480b89e62afcf1e155b38c46093df",
+  "attrs": {
+    "Công báo": "1595 + 1596 , 1597 + 1598",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/11/2025",
+    "Ngày hiệu lực": "30/12/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "103/2025/TT-BCA",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về trang bị, bố trí phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho nhà và công trình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1595-1596-46571.htm",
+  "cong_bao_title": "Công báo số 1595 + 1596 ngày 2025-11-20",
+  "files": [
+    {
+      "name": "2025_1595 + 1596_103-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBbtWf0mUCx8FtPJQJdNJq7mrQPDy1c-rxsdkAXsYwkqJiQktyos1JyFGc9gzN5xuY2Z3BMv0S6dUHsIZnBZonw~~&file_name=2025_1595+%2b+1596_103-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_1595 + 1596_103-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBbtWf0mUCx8FtPJQJdNJq-BW8cRWSyUWIU-xYA1W0jt0q47Wbxy1rUJB3DXi1jXhChyn6b1tvR5NklF6FyUe0Q~~&file_name=2025_1595+%2b+1596_103-2025-TT-BCA.doc",
+      "path": "raw/congbao/46574/2025_1595---1596_103-2025-TT-BCA.doc",
+      "sha256": "a5a26a0da3a1743f5b7a6d3513d77261ac1b846f6d2bfc79f406572736beff90",
+      "bytes": 747520,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1597 + 1598_103-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBbtWf0mUCx8FtPJQJdNJqzcZtAa55WlM_isJ_HjV9-kjpnBwPY7TFNR3MZmKDvE10nwaTEFZLsOpb3lxZDJEdA~~&file_name=2025_1597+%2b+1598_103-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_1597 + 1598_103-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBbtWf0mUCx8FtPJQJdNJq4bO298BmICf1BdeDybXCQLLIBhsvhsp4dPI8yuWcaDjl5JQhqwnM-ezrJKB-wGFRw~~&file_name=2025_1597+%2b+1598_103-2025-TT-BCA.doc",
+      "path": "raw/congbao/46574/2025_1597---1598_103-2025-TT-BCA.doc",
+      "sha256": "7ced95f2f9e660b486d76a426eff236c1b67e4ab0b0f3097cf79abdf2d0ce0ec",
+      "bytes": 1388032,
+      "content_type": "application/msword"
+    }
+  ]
+}

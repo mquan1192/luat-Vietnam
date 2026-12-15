@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31079",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2020-tt-nhnn-31079.htm",
+  "fetched_at": "2026-12-14T07:08:56.840333706Z",
+  "page_sha256": "15f7b4274cc71db5fe306dd5ce32b078fe36b784ab945ea1a3a62b2695327b43",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2020",
+    "Ngày hiệu lực": "15/05/2020",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "03/2020/TT-NHNN",
+    "Trích yếu": "quy định về tiêu hủy tiền của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-31077.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2020-04-15",
+  "files": [
+    {
+      "name": "2020_361 + 362_03-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREJIBVGfBEJY8DBb-On7iFbWiST2aiIPtF8XJmV8y0thMYGBGAmPBIzfD1X1wze9J6iv7KjQNDpikbwS0B5lk7Q~~&file_name=2020_361+%2b+362_03-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_361 + 362_03-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREJIBVGfBEJY8DBb-On7iFXC7e_KO5s_UlcisB5znzGU7jgsupsOSn0qRdNJP-zV3Jxli3flzp6q-_d1MsmALxA~~&file_name=2020_361+%2b+362_03-2020-TT-NHNN.doc",
+      "path": "raw/congbao/31079/2020_361---362_03-2020-TT-NHNN.doc",
+      "sha256": "0cbf1568a57e0c924232b57aec5e28427ae53411642ca41d3d08460380d77322",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

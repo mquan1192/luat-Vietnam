@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1600",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-bct-1600.htm",
+  "fetched_at": "2026-12-14T13:33:48.112635783Z",
+  "page_sha256": "4585b61a9f48fdd4701a1cebecf56287c7c84e92aab046508e0fbf04237158f4",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/01/2013",
+    "Ngày hiệu lực": "18/01/2013",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "02/2013/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu thuốc lá nguyên liệu nhập khẩu theo hạn nghạch thuế quan năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1591.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2013-02-01",
+  "files": [
+    {
+      "name": "2013_71 + 72-02_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx_bVX0j8w8kaUZ9GG2QXcTltoekrEauauvU7KEmVJcdskRYGd50N0gD_qJ9pFvLe&file_name=2013_71+%2b+72-02_2013_TT-BCT.pdf",
+      "path": "raw/congbao/1600/2013_71---72-02_2013_TT-BCT.pdf",
+      "sha256": "aa366b0b3a4185ce09c3d9b1378e627b6bb030c6e3708acd2e1cb323827bfa9c",
+      "bytes": 202993,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

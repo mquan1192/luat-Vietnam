@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11647",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2011-tt-btttt-11647.htm",
+  "fetched_at": "2026-12-14T14:07:10.280998066Z",
+  "page_sha256": "87d5d7e761da79e38d11d3d3b27cffa2a7a8675feee411d8d4cfde38931eb9ea",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2011",
+    "Ngày hiệu lực": "12/08/2011",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "15/2011/TT-BTTTT",
+    "Trích yếu": "quy định về quản lý chất lượng dịch vụ bưu chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-11641.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2011-07-28",
+  "files": [
+    {
+      "name": "2011_425 + 426-15_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrTC0Ce_koDEuidq8lljZIEUXbJw8lmphCFoNaYkisSv6edvPUAXKIwSEB8YyJFxGKVSONltd8PXoCduOH_HnkQ~~&file_name=2011_425+%2b+426-15_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/11647/2011_425---426-15_2011_TT-BTTTT.pdf",
+      "sha256": "915a7ec5a22e05c30d1700b707ac8a4f820055d2dcd2208d7a6f659016ed9902",
+      "bytes": 467920,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

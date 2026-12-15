@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469868",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-88-2026-tt-bca-469868.htm",
+  "fetched_at": "2026-12-14T04:26:27.226701297Z",
+  "page_sha256": "c631fe97a7435bf49284a742613289cc08f06f622c9ab4a5efe3d3f28eeecff1",
+  "attrs": {
+    "Công báo": "377",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "88/2026/TT-BCA",
+    "Trích yếu": "Quy định về chế độ gặp, nhận quà và liên lạc của phạm nhân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-47297.htm",
+  "cong_bao_title": "Công báo số 377 ngày 2026-07-09",
+  "files": [
+    {
+      "name": "2026_377_88/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwKdKfLEJRbuhK990e9jEHt1S-y3o6h6dEsgBKERINmo6Jgni6JmMGD41Gve8nxIuvkFYZMVzBZbIDkK0ZDkePDw~~&file_name=2026_377_88%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/469868/2026_377_88-2026-TT-BCA.docx",
+      "sha256": "f14d8085a8c4d26dba2c5c3fae68682339d11405740a3d7bd9f73c90efea1689",
+      "bytes": 70907,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_377_88/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwKdKfLEJRbuhK990e9jEHt0XvKnkJjNdo5_Q02aMlCgva39kmEnh-ZT4iQwNVc3GSJSfxq6Kqdm3iuNXqxAWuYg~~&file_name=2026_377_88%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

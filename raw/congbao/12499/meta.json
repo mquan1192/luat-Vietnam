@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12499",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-ubdt-12499.htm",
+  "fetched_at": "2026-12-14T12:53:09.404134213Z",
+  "page_sha256": "87f9c70d6a37efa2ac1877dc243b701f70aec125637d0ad2fe568bc65ff396c0",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2011",
+    "Ngày hiệu lực": "10/12/2011",
+    "Người ký": "GIÀNG SEO PHỬ",
+    "Số, ký hiệu": "03/2011/TT-UBDT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 03/2010/TT-UBDT ngày 15 tháng 01 năm 2010 của Bộ trưởng, Chủ nhiệm Ủy ban Dân tộc quy định về trình tự, thủ tục soạn thảo, thẩm định, ban hành văn bản quy phạm pháp luật trong lĩnh vực công tác dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-13134.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2011-11-08",
+  "files": [
+    {
+      "name": "2011_575 + 576-03_2011_TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR724fDyGr5MpIr-nbBna3PPZSLX_S4dMCrJx7hfcVCdJG_ha9ahR5_3EDV3auF8rHFX5Jt0FxgrF_uRC6BVPBfw~~&file_name=2011_575+%2b+576-03_2011_TT-UBDT.pdf",
+      "path": "raw/congbao/12499/2011_575---576-03_2011_TT-UBDT.pdf",
+      "sha256": "63fd5369bc07d75eb0e91295e7e17923d226315c6fc24413cdd717e1e6455c02",
+      "bytes": 243946,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3719",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2010-tt-btp-3719.htm",
+  "fetched_at": "2026-12-14T14:40:08.059878752Z",
+  "page_sha256": "9477c20594c02af3cb0de8ce88d848cdc239d0b3d2f470265a30ffa3f712bdb6",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/10/2010",
+    "Ngày hiệu lực": "18/11/2010",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "15/2010/TT-BTP",
+    "Trích yếu": "quy định về tiêu chuẩn nghiệp vụ các ngạch viên chức trợ giúp viên pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-3702.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2010-10-21",
+  "files": [
+    {
+      "name": "2010_599 + 600-15_2010_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKcdqNHU3Eyu6aG0CPSN1_Y_3nQPpd3PFfE4-CJ3iX9Zh0Kcq-TAmWT7UbPxcUk5L&file_name=2010_599+%2b+600-15_2010_TT-BTP.pdf",
+      "path": "raw/congbao/3719/2010_599---600-15_2010_TT-BTP.pdf",
+      "sha256": "0cd4f05142dc799ae7f3b527d313e26d3e1a8df9cafc3d61e71a0eb8a3fa2896",
+      "bytes": 289946,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "8713",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2015-tt-bldtbxh-8713.htm",
+  "fetched_at": "2026-12-14T12:27:08.190457232Z",
+  "page_sha256": "39ab657b6fe780edebdf32e05c1c6a79355e4e02f122da95d8799e04f6684ca6",
+  "attrs": {
+    "Công báo": "391 + 392 , 393 + 394",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/03/2015",
+    "Ngày hiệu lực": "25/04/2015",
+    "Người ký": "NGUYỄN THANH HÒA",
+    "Số, ký hiệu": "11/2015/TT-BLĐTBXH",
+    "Trích yếu": "quy định Chế độ báo cáo thống kê tổng hợp về Lao động, Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-8711.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2015-03-31",
+  "files": [
+    {
+      "name": "2015_391 + 392-11_2015_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3EXRhB-7dbRKjfnU2M8iev6HhOHWlju3R8MH1yTAEu-CE2uiqGUPzAMpYE0PJ9tWrI_D3EASbvJ_UCD6Eq3yCg~~&file_name=2015_391+%2b+392-11_2015_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/8713/2015_391---392-11_2015_TT-BLĐTBXH.pdf",
+      "sha256": "f6c44f94b8e0e0471c383dfcd1a9f1dd4ea9e0efc7e527098a06afd2a9402b4e",
+      "bytes": 1363422,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_393 + 394-11_2015_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRco1x-e6yJU26Yq4TtVpHs8CJIyYPAnStiX9SXmW1vgBaomKpz4HUmK8AAB3qExJFyulGyz5H3pllj0wcYmpx_Q~~&file_name=2015_393+%2b+394-11_2015_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/8713/2015_393---394-11_2015_TT-BLĐTBXH.pdf",
+      "sha256": "affe1b7c2671a45490aa1a97e76a0c7c9a342a7b97b4fd96bcdff9bfa666cc81",
+      "bytes": 597944,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

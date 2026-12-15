@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-09-05
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-149-vbhn-vpqh-46193.htm
 fetched_at: 2026-12-13T05:43:34.411308080+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 149/VBHN-VPQH: hợp nhất Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa án nhân dân.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:43:34.411308080+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Nguyễn Sinh Nhật Tân - Lê Quang Tùng |
 | Trích yếu | hợp nhất Pháp lệnh Trình tự, thủ tục xem xét, quyết định áp dụng các biện pháp xử lý hành chính tại Tòa án nhân dân. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

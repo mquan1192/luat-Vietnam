@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7801",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2011-tt-btc-7801.htm",
+  "fetched_at": "2026-12-14T13:39:28.547678265Z",
+  "page_sha256": "8c2bb140d9e805462290b36062745482632c60024a1719dc0347c46f2c3e6fc3",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/02/2011",
+    "Ngày hiệu lực": "01/04/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "16/2011/TT-BTC",
+    "Trích yếu": "về việc sửa đổi, bổ sung Thông tư số 61/2006/TT-BTC ngày 29/6/2006 của Bộ Tài chính hướng dẫn chính sách thuế đối với hàng nông sản chưa qua chế biến do phía Việt Nam hỗ trợ đầu tư, trồng tại Campuchia nhập khẩu về nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-7780.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2011-02-26",
+  "files": [
+    {
+      "name": "2011_105 + 106-16_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqSNVwIhc7ryXecT-RUpyh8v6PwyHKOFa9thmv39Z09ZSa02bjCgij_hvF66-j_sZ&file_name=2011_105+%2b+106-16_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7801/2011_105---106-16_2011_TT-BTC.pdf",
+      "sha256": "967ef002ea07a286df21a1f39fd1904149483f26a6d249ea7a85c213f7b56d79",
+      "bytes": 272617,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6295",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-200-2010-tt-btc-6295.htm",
+  "fetched_at": "2026-12-14T09:31:43.273811703Z",
+  "page_sha256": "368f4a37e2cd32a402b2cb315e33c6e8406c1bcb289468e7354e420b1b734b4b",
+  "attrs": {
+    "Công báo": "743 + 744",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2010",
+    "Ngày hiệu lực": "27/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "200/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn mức thu, chế độ thu, nộp, quản lý và sử dụng phí tham quan Bảo tàng phụ nữ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/743-744-6288.htm",
+  "cong_bao_title": "Công báo số 743 + 744 ngày 2010-12-30",
+  "files": [
+    {
+      "name": "2010_743 + 744-200_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS9H_yO-xZkV0Ef6nK94ob-o9SA0nQZa4kDBMZJr1la6JAbVClyGgSEtBeErBiEh42YabFnaneQtqK7V9bc4MOA~~&file_name=2010_743+%2b+744-200_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6295/2010_743---744-200_2010_TT-BTC.pdf",
+      "sha256": "2165c177552ed7adf94297182236f8cc361f30b087f13a68374cecc306bbd1ab",
+      "bytes": 268466,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

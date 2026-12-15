@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9019",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-btnmt-9019.htm",
+  "fetched_at": "2026-12-14T12:57:53.045091463Z",
+  "page_sha256": "b3aeba16f4377743c22e5e21cc43bbcb84c38e744bbeea1cd88f283dc3dc0f09",
+  "attrs": {
+    "Công báo": "199 + 200",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/03/2011",
+    "Ngày hiệu lực": "11/05/2011",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "08/2011/TT-BTNMT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 30/2009/TT-BTNMT ngày 31 tháng 12 năm 2009 của Bộ Tài nguyên và Môi trường Quy định về Quy trình và Định mức kinh tế - kỹ thuật xây dựng cơ sở dữ liệu tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/199-200-9018.htm",
+  "cong_bao_title": "Công báo số 199 + 200 ngày 2011-04-15",
+  "files": [
+    {
+      "name": "2011_199 + 200-08_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ0BZmvBcE4UPBc2xDIg8lHwxB3q-d5Ol1Rbn85T6y6KZq0OlIMrZaFfXpdLC6l1IzuEvqdWNS-IWgEKi3s0MbA~~&file_name=2011_199+%2b+200-08_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/9019/2011_199---200-08_2011_TT-BTNMT.pdf",
+      "sha256": "80b3af185c958e6272d0af173e2e92b31206e3ee2d68a28b2194509f4aee3985",
+      "bytes": 301345,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

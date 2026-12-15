@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29363",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2019-tt-bct-29363.htm",
+  "fetched_at": "2026-12-14T07:29:30.559852624Z",
+  "page_sha256": "bfe3472f586bdace4daa9d18f6e25c2fefcbab6023dab432bdcc7fcf53856e1b",
+  "attrs": {
+    "Công báo": "613 + 614",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2019",
+    "Ngày hiệu lực": "21/08/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "09/2019/TT-BCT",
+    "Trích yếu": "quy định về quản lý an toàn đập, hồ chứa thủy điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/613-614-29361.htm",
+  "cong_bao_title": "Công báo số 613 + 614 ngày 2019-08-05",
+  "files": [
+    {
+      "name": "2019_613 + 614_09-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlQnTymr1iDkaH9S0CU3m7MDhsuSbSXqK7fQhAsAnRJERNEI95ftz15EO3FTHEikZrKrKwlWThnSTRfs1KFaaIQ~~&file_name=2019_613+%2b+614_09-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_613 + 614_09-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlQnTymr1iDkaH9S0CU3m7IkX5H4A03Lg1B9oW9dZCOjYq9nykFLg1-2iHCL_4pkbR9CFn0m8SxUzegEnwi6k-Q~~&file_name=2019_613+%2b+614_09-2019-TT-BCT.doc",
+      "path": "raw/congbao/29363/2019_613---614_09-2019-TT-BCT.doc",
+      "sha256": "49a91692fb553abff59a734ffc4909bb4274c9d5901ab7edcc3949fea9168e76",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

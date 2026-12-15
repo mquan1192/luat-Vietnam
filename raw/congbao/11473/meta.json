@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11473",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2015-tt-btc-11473.htm",
+  "fetched_at": "2026-12-14T09:04:08.187713523Z",
+  "page_sha256": "a2a026edad47364e53dfc256945b82ce6c0fd8897022898eea564b6922699ba0",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/05/2015",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "62/2015/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 162/2012/TT-BTC ngày 03 tháng 10 năm 2012 của Bộ Tài chính quy định việc tạm ứng vốn Kho bạc Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-11472.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2015-05-23",
+  "files": [
+    {
+      "name": "2015_561 + 562-62_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FCqfX0xexOvHLAGE2SNf929Ks3HDnzRYYUemiAi9RpRV5VU7VdZPkZnsApWgSQ0&file_name=2015_561+%2b+562-62_2015_TT-BTC.pdf",
+      "path": "raw/congbao/11473/2015_561---562-62_2015_TT-BTC.pdf",
+      "sha256": "36f0b4f2c2f3fc87128a59ddf0ad066f65e05c36b11d5901a37b8375abe0f5b5",
+      "bytes": 360038,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10643",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2012-tt-bkhcn-10643.htm",
+  "fetched_at": "2026-12-14T12:58:19.284217884Z",
+  "page_sha256": "767e2900732de27aaad5fd2a8b1ab9d6637a8bdfb3f61649e53b1a89dc83f4bd",
+  "attrs": {
+    "Công báo": "373 + 374",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/03/2012",
+    "Ngày hiệu lực": "26/04/2012",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "06/2012/TT-BKHCN",
+    "Trích yếu": "về việc xác định nhiệm vụ khoa học và công nghệ thuộc các chương trình khoa học và công nghệ trọng điểm cấp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/373-374-15886.htm",
+  "cong_bao_title": "Công báo số 373 + 374 ngày 2012-05-23",
+  "files": [
+    {
+      "name": "2012_373 + 374-06_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm2etXrdHdUV0ZACFNfnkSWR8jKcMsz3xup2e2MdvW02GFYwgYyuY1ychqVT0BYC8weRG-k0z4a54R9U8vDFgtg~~&file_name=2012_373+%2b+374-06_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/10643/2012_373---374-06_2012_TT-BKHCN.pdf",
+      "sha256": "a397e8b2868a953cb840dc35bb5fe8c6e25f10f840980aa20323dd37d29bbef4",
+      "bytes": 710270,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

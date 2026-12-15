@@ -971,5 +971,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2021/NĐ-CP",
+      "id": "congbao-33408"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "31/2021/NĐ-CP",
+      "id": "congbao-33579"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1803,5 +1803,23 @@
         "| VIII | Bao bì, dụng cụ tiếp xúc trực tiếp với thực phẩm trong quá trình sản xuất, chế biến, kinh doanh thực phẩm thuộc lĩnh vực được phân công quản lý. |  |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "55/2010/QH12",
+      "id": "congbao-562"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "09/2026/NQ-CP",
+      "id": "congbao-468928"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

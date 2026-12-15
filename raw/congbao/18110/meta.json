@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "18110",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2015-tt-bgtvt-18110.htm",
+  "fetched_at": "2026-12-14T11:50:45.175895574Z",
+  "page_sha256": "8d7f5e1d21238c7ad989078fb3f9b4ff17151d8d2d09605aeda3176f9d50be77",
+  "attrs": {
+    "Công báo": "1157+1158 , 1159+1160",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "65/2015/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật sửa chữa phương tiện chuyên dùng trong công tác quản lý, bảo trì đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11571158-18106.htm",
+  "cong_bao_title": "Công báo số 1157+1158 ngày 2015-11-30",
+  "files": [
+    {
+      "name": "65_2015_TT-BGTVT(12715).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb4F9rlHclMgGJAENM7h4Q6laDEoqkyrK_JniHLXomVrJ1TenDnAsoIRBJfqc_K1z&file_name=65_2015_TT-BGTVT(12715).pdf",
+      "path": "raw/congbao/18110/65_2015_TT-BGTVT-12715-.pdf",
+      "sha256": "481d7eef84242f1272fab943ff81faf1bd3ddc86ab0989c245cfa48888993a30",
+      "bytes": 1034493,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "65_2015_TT-BGTVT(12717).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb4F9rlHclMgGJAENM7h4Q4SyrD7T928HGgEwrGgQjkDRb_mifrc1ZJKbAtguNhDz&file_name=65_2015_TT-BGTVT(12717).pdf",
+      "path": "raw/congbao/18110/65_2015_TT-BGTVT-12717-.pdf",
+      "sha256": "261893065f88b9366dad56c33a4f94a9cd5c6bad062103bfc7c1ad6eae34ba1b",
+      "bytes": 1216521,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

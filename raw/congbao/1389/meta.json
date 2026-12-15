@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1389",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-153-2010-tt-btc-1389.htm",
+  "fetched_at": "2026-12-14T13:26:43.663629220Z",
+  "page_sha256": "6815a58734211e25b29b2e80596c1e3b3a60e9a7e18cc26238a1b75bd13dcc4e",
+  "attrs": {
+    "Công báo": "597 + 598",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "153/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành Nghị định số 51/2010/NĐ-CP ngày 14 tháng 5 năm 2010 của Chính phủ quy định về hóa đơn bán hàng hóa, cung ứng dịch vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/597-598-3638.htm",
+  "cong_bao_title": "Công báo số 597 + 598 ngày 2010-10-18",
+  "files": [
+    {
+      "name": "2010_597 + 598-153_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqINgGiJTiEc6pDPkiENRXndiOKC25N81YjT8WLziMLpPNfMzsL1xb_OG-Pe1IYBk&file_name=2010_597+%2b+598-153_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1389/2010_597---598-153_2010_TT-BTC.pdf",
+      "sha256": "1a1f01f8e3dbd4709397c816a7710c3f296370d45006b4063b7ef2e976bbf07c",
+      "bytes": 572996,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

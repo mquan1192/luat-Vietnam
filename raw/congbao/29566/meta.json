@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "29566",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2018-tt-bldtbxh-29566.htm",
+  "fetched_at": "2026-12-14T07:37:50.586093410Z",
+  "page_sha256": "d226d5c460c7d128c436f3c2258a956557303bd53eef32b68e54a3b316ad4cad",
+  "attrs": {
+    "Công báo": "723 + 724 , 725 + 726",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "10/02/2019",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "55/2018/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Quy định khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trình độ trung cấp, trình độ cao đẳng các ngành, nghề thuộc lĩnh vực du lịch, khách sạn, thể thao và dịch vụ cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-29565.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2019-09-04",
+  "files": [
+    {
+      "name": "2019_723 + 724_55-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH8sCRjkOu7MSq-KSB6D6Ho6ZIJOB_0TBQJpnzRIWRWH-ZxE3EENEbWQAYdWMP6HGYue8A3rmJt0W8O3gd_itbw~~&file_name=2019_723+%2b+724_55-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_723 + 724_55-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH8sCRjkOu7MSq-KSB6D6HjxowmAtABrHZcX1Yi5AwJNg2H8X1Et1aLF5EGx6ei79o668jUstbbZ-j-oSaP2lJw~~&file_name=2019_723+%2b+724_55-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/29566/2019_723---724_55-2018-TT-BLĐTBXH.doc",
+      "sha256": "40978f70d3361e3b6215983d6df7d440f02ebaeacb078d5850535d210c55c0d5",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_725 + 726_55-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH8sCRjkOu7MSq-KSB6D6HorD_-2GVtz0rGMj9acvxvREo1edfWY-eeuLoox8UBfH2jbLSgH_E0SbFoz7D97c5Q~~&file_name=2019_725+%2b+726_55-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_725 + 726_55-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH8sCRjkOu7MSq-KSB6D6HrBl880HNUCrEtzsamzJkNLnos-NHGnYJLu9m3k9M08xkIc-m-pu1ZvfwkfUBx5mNg~~&file_name=2019_725+%2b+726_55-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/29566/2019_725---726_55-2018-TT-BLĐTBXH.doc",
+      "sha256": "27b319bb61da624b217f48c97d6e1964ff38b6635bc531cba4cbc0d831336e19",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

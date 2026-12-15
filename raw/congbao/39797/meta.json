@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39797",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2023-tt-nhnn-39797.htm",
+  "fetched_at": "2026-12-14T05:51:40.741268901Z",
+  "page_sha256": "79276feeacdec383c2d2c1228dfd966c535269a52751e435c4f4b65c4593b807",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2023",
+    "Ngày hiệu lực": "15/08/2023",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "08/2023/TT-NHNN",
+    "Trích yếu": "quy định về điều kiện vay nước ngoài không được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-39794.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2023-07-26",
+  "files": [
+    {
+      "name": "2023_849 + 850_08-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNeHxGRqjZr5KZgE_KIVpK1TRgrr5Vw--LO3wycH1tN8wmEyJMxsiaorNBnEcqBiMuoEMKlVzGPxJph8MJtxXyg~~&file_name=2023_849+%2b+850_08-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_849 + 850_08-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNeHxGRqjZr5KZgE_KIVpK-t9Cjv0YMrAPzCT5Xldwlcia_h6-qjPF86fvL1vtXZJVj7HXPFUlEXX72gNBFDdMA~~&file_name=2023_849+%2b+850_08-2023-TT-NHNN.doc",
+      "path": "raw/congbao/39797/2023_849---850_08-2023-TT-NHNN.doc",
+      "sha256": "be8d548f10a04fee8d64168a5f3eb4539e268132e2ae4658efbf911b3b28856b",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

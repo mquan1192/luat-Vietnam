@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2850",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2014-tt-btc-2850.htm",
+  "fetched_at": "2026-12-14T12:23:09.454889471Z",
+  "page_sha256": "bb365f6cc7285bd1e090a9bb66df02382415de46816309d1b979c605b50d0784",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/01/2014",
+    "Ngày hiệu lực": "15/02/2014",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "03/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn về việc bàn giao đường giao thông, hệ thống điện, công trình thủy lợi, trường học của các đơn vị thành viên thuộc Tập đoàn Công nghiệp Cao su Việt Nam về địa phương và Tập đoàn Điện lực Việt Nam quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-2846.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2014-01-21",
+  "files": [
+    {
+      "name": "2014_119 + 120-03_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzD3R87R6pwnLN2kt7TXcreAo-xs-qV86EiLMgxl0ZFCOURwzGWv_TlxtU3RPYRQ4&file_name=2014_119+%2b+120-03_2014_TT-BTC.pdf",
+      "path": "raw/congbao/2850/2014_119---120-03_2014_TT-BTC.pdf",
+      "sha256": "166f506fabc4b19c2acd83e8d1931649d97545c2a04469e8e0b571fa70ec3c03",
+      "bytes": 328348,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

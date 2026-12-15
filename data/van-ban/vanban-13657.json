@@ -1138,5 +1138,51 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "105/2005/NĐ-CP",
+      "id": "vanban-14833"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "106/2005/NĐ-CP",
+      "id": "vanban-14834"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "14/2014/NĐ-CP",
+      "id": "congbao-6339"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "03/2022/QH15",
+      "id": "congbao-36795"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "137/2013/NĐ-CP",
+      "id": "congbao-4707"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "24/2012/QH13",
+      "id": "congbao-953"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "51/2020/NĐ-CP",
+      "id": "congbao-31279"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "61/2024/QH15",
+      "id": "congbao-43586"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

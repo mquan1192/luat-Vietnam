@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26259",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2018-tt-bgtvt-26259.htm",
+  "fetched_at": "2026-12-14T08:06:12.852765733Z",
+  "page_sha256": "d2d588936becea0b2c3e7b4c8c0a5ae76dbea13495b04a18971169fc7fb6d3f3",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/04/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "17/2018/TT-BGTVT",
+    "Trích yếu": "quy định quản lý và khai thác thông tin nhận dạng tự động của tàu thuyền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-26258.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2018-04-18",
+  "files": [
+    {
+      "name": "2018_505 + 506_17-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAxR6bPmUwHBGikBy_zFdFsx7NhNKgLQ5uCpSTqA9YbibW0m07wFpSMZ09c2GURuUKTnEtZZeWx_MwhZp7o0Ew~~&file_name=2018_505+%2b+506_17-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_505 + 506_17-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAxR6bPmUwHBGikBy_zFdNnzrUagsJb0s4tv1ESr05V0pRvHdQLA3Xhvz3SRuP39cOj8SwBF_vkcFAJGCWLoEA~~&file_name=2018_505+%2b+506_17-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26259/2018_505---506_17-2018-TT-BGTVT.doc",
+      "sha256": "52d4dac1030236dc31cf2d802bbb5b33247b19135fc8d5a3d4457ee3ffbaf7ac",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-02-28
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-45-vbhn-vpqh-44508.htm
 fetched_at: 2026-12-13T05:48:06.193043412+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 45/VBHN-VPQH: hợp nhất Luật Đất đai.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:48:06.193043412+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Đất đai. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

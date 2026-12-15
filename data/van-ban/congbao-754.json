@@ -373,5 +373,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "232/2025/NĐ-CP",
+      "id": "congbao-46028"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "390/2026/NĐ-CP",
+      "id": "congbao-470840"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

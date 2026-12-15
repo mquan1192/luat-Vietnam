@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40175",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2023-tt-bkhdt-40175.htm",
+  "fetched_at": "2026-12-14T05:47:24.906003424Z",
+  "page_sha256": "79438ab8aee730eb9636cac1e4f5c3047bc3268937f6bb5bcd97d3a6ab4ab732",
+  "attrs": {
+    "Công báo": "1053 + 1054",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/10/2023",
+    "Ngày hiệu lực": "15/11/2023",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "08/2023/TT-BKHĐT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chuyên môn, nghiệp vụ và xếp lương đối với các ngạch công chức chuyên ngành thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1053-1054-40174.htm",
+  "cong_bao_title": "Công báo số 1053 + 1054 ngày 2023-10-11",
+  "files": [
+    {
+      "name": "2023_1053 + 1054_08-2023-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnfuTAvMfVIs-3RHHU7kvg4e2ql_rpbNBhafdrRTyOwamIJHHAjoM4bzfPK7gr-wSHdOqYq1GjeUdfWak05NZpQ~~&file_name=2023_1053+%2b+1054_08-2023-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2023_1053 + 1054_08-2023-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnfuTAvMfVIs-3RHHU7kvg77Q37xCQuuZYMQ6Z7H5epMurmc25iRGG1YNpoDXV5LLAHmPN1SnzUO2pbn4v4180w~~&file_name=2023_1053+%2b+1054_08-2023-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/40175/2023_1053---1054_08-2023-TT-BKHĐT.doc",
+      "sha256": "d8d7281fe9fed6db1151da4389cd0f1ce103b50a5c00c4242c2e769e3b9d5d3d",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

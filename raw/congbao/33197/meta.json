@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33197",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-bgddt-33197.htm",
+  "fetched_at": "2026-12-14T06:43:35.187368391Z",
+  "page_sha256": "c15cb4bec6431b67a333378d449c6f8eb0b9c42be29fbfb07948124ec5c8c3f0",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/02/2021",
+    "Ngày hiệu lực": "20/03/2021",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "01/2021/TT-BGDĐT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và bổ nhiệm, xếp lương viên chức giảng dạy trong các cơ sở giáo dục mầm non công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-33193.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2021-02-18",
+  "files": [
+    {
+      "name": "2021_307 + 308_01-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZvU6xutWxVvhiphxxTe2wISORoLY51biVxogjW6LqG4M2jbwcjqzvWOR00ohS0svlrmc6uF-j4J0njAdDZcOKQ~~&file_name=2021_307+%2b+308_01-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_307 + 308_01-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZvU6xutWxVvhiphxxTe2wFz1RBeqJPHxawAeC0CFlJesXtufdsNCSHbh3ZoEFJOsIwlfygOcSvJV653uPlK0zA~~&file_name=2021_307+%2b+308_01-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33197/2021_307---308_01-2021-TT-BGDĐT.doc",
+      "sha256": "249afc819d9c978cafb6f3b71eca208cd949c4094e87fe947eefa9732f5dd489",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

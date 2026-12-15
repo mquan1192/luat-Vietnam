@@ -373,5 +373,22 @@
         "| 26 | Triển khai các giải pháp hiệu quả chống lại sự xâm nhập của các yếu tố ngoại lai phản cảm, phi văn hóa, nhất là trên các nền tảng trực tuyến xuyên biên giới. | Bộ Công an, Bộ VHTTDL theo chức năng, nhiệm vụ | Bộ Khoa học và Công nghệ, các bộ, ngành, địa phương | Chiến dịch, chương trình | Thường xuyên |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "155/NQ-CP",
+      "id": "congbao-469800"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "299/NQ-CP",
+      "id": "congbao-470607"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

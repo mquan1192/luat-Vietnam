@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22314",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2017-tt-bnnptnt-22314.htm",
+  "fetched_at": "2026-12-14T09:09:38.183890611Z",
+  "page_sha256": "9a9a0c9583865d0e2b39d97cfd7aa8fc8444faed3a6a8c2a21344a55caa2b072",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/02/2017",
+    "Ngày hiệu lực": "13/08/2017",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "03/2017/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về yêu cầu bảo đảm an toàn thực phẩm trong sản xuất kinh doanh thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-22310.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2017-02-28",
+  "files": [
+    {
+      "name": "03_2017_TT-BNNPTNT(16833).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ-LUfeBppd3AK6FkJj1Wgvuk1LqFYvp97DmQPA6ZXaYMZbl2qFn-VxDEh46WTVvz&file_name=03_2017_TT-BNNPTNT(16833).pdf",
+      "path": "raw/congbao/22314/03_2017_TT-BNNPTNT-16833-.pdf",
+      "sha256": "fd96fca3830bbdd7cf3ff26cfc544ddeaddedaf6b243eced5b511bfe6ed8a83b",
+      "bytes": 498282,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

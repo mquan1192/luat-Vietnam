@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29293",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2019-tt-btttt-29293.htm",
+  "fetched_at": "2026-12-14T07:29:25.965631796Z",
+  "page_sha256": "f20065a85d0f16ffd8c0d62821672b43d12c60df2039d2ccb3d4ea16e5706aab",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/07/2019",
+    "Ngày hiệu lực": "01/09/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "05/2019/TT-BTTTT",
+    "Trích yếu": "quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-29292.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2019-07-24",
+  "files": [
+    {
+      "name": "2019_589 + 590_05-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM5Ps5Dc2wOV-MXp5XbZ8rT7ip0hGgtr3Mt0E7JiDeJtSn2e53HUxZMMnoMpugPGYwJfRvZ4utJx-Tpmc5UO-DA~~&file_name=2019_589+%2b+590_05-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_589 + 590_05-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM5Ps5Dc2wOV-MXp5XbZ8rYCwG1xaicOG-u79bKWhumtyPVxVgFKcQq-J-bGEVi98oBKhoQ0utma-tjQucwxmIA~~&file_name=2019_589+%2b+590_05-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/29293/2019_589---590_05-2019-TT-BTTTT.doc",
+      "sha256": "ba6b38b831e6a43edc792d725eda0d41fafae7c16711e4c4988acbc3318ae738",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

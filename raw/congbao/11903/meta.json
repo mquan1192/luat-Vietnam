@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11903",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2011-tt-btttt-11903.htm",
+  "fetched_at": "2026-12-14T14:06:40.198608331Z",
+  "page_sha256": "b08254c1e9687f16922767dcd10684d335607ac072d406972dd5680ca9a44794",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "20/2011/TT-BTTTT",
+    "Trích yếu": "Quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-11899.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2011-08-12",
+  "files": [
+    {
+      "name": "2011_449 + 450-20_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVOKax_rb8i5pO02avA9mxjRmxMVLVHSxZA1k6hb8jEnSJ1rpmIuyZS3Vo4e32O0GNK3ayaIWu44TfOQ9ZmAlrA~~&file_name=2011_449+%2b+450-20_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/11903/2011_449---450-20_2011_TT-BTTTT.pdf",
+      "sha256": "c186cda967e6ef78db8c3f8be27f72072f95b278a4356bc9a9ccef9fd14a7fdf",
+      "bytes": 294935,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

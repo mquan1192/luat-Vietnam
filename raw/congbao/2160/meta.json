@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2160",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2151-qd-ttg-2160.htm",
+  "fetched_at": "2026-12-14T14:55:45.275327400Z",
+  "page_sha256": "9cb474bb79bd8b53e869e0177e4c4773a5246e97a21832e1206fd41739cb709b",
+  "attrs": {
+    "Công báo": "815 + 816",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/11/2013",
+    "Ngày hiệu lực": "11/11/2013",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "2151/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chương trình Xúc tiến du lịch quốc gia giai đoạn 2013 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/815-816-9510.htm",
+  "cong_bao_title": "Công báo số 815 + 816 ngày 2013-11-24",
+  "files": [
+    {
+      "name": "2013_815 + 816-2151_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR08SVcetnd0uSFu0dBJ2j472bDm0ipGAbje1OzD8_I9JaqHKzdGLLtq82FvFC9pYl&file_name=2013_815+%2b+816-2151_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2160/2013_815---816-2151_QĐ-TTg.pdf",
+      "sha256": "ae1ce3cef983c73d97bbad640a0386cc6ed4e531a3f9f603e35d88c068d6fbc9",
+      "bytes": 342837,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

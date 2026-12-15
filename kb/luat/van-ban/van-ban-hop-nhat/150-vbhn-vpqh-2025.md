@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-09-05
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-150-vbhn-vpqh-46197.htm
 fetched_at: 2026-12-13T05:43:30.409918076+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp", "Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 150/VBHN-VPQH: hợp nhất Pháp lệnh Chi phí tố tụng.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:43:30.409918076+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Nguyễn Sinh Nhật Tân - Lê Quang Tùng |
 | Trích yếu | hợp nhất Pháp lệnh Chi phí tố tụng. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp; Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

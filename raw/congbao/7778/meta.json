@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7778",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-251-qd-btc-7778.htm",
+  "fetched_at": "2026-12-14T14:36:55.325430833Z",
+  "page_sha256": "2dc5c99d75b12f0772f433f11956e246e30fe42b0564308b4b1fb9f7b1f7db65",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/02/2011",
+    "Ngày hiệu lực": "26/03/2011",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "251/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 205/2010/TT-BTC ngày 15/12/2010 của Bộ Tài chính hướng dẫn Nghị định số 40/2007/NĐ-CPngày 16/3/2007 của Chính phủ quy định việc xác định trị giá hải quan đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-7770.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2011-02-24",
+  "files": [
+    {
+      "name": "2011_103 + 104-251_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRueg-I_mSU2C7k_lIEJdpouR_5Il4NkfnMEcQRKR2Np_qi0hmr83SVQU7BSrC7Pyx&file_name=2011_103+%2b+104-251_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/7778/2011_103---104-251_QĐ-BTC.pdf",
+      "sha256": "e9c84dbf5a6acac9815dcc61a64e2752ca933d5b094a000b6ffd5433007d2556",
+      "bytes": 275191,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

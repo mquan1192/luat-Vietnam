@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-29
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-130-vbhn-vpqh-46131.htm
 fetched_at: 2026-12-13T05:44:25.471698031+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 130/VBHN-VPQH: hợp nhất Luật Phí và Lệ phí.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:44:25.471698031+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Đại tướng Lương Tam Quang - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Phí và Lệ phí. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

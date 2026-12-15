@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33007",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-08-2021-ttlt-bqp-bca-vksndtc-33007.htm",
+  "fetched_at": "2026-12-14T14:48:41.651713566Z",
+  "page_sha256": "cf6b7a58f643980540c7faf8b4ee0c14ec2e30da85f0310637e596bb5e37eab5",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG - BỘ CÔNG AN - VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "14/01/2021",
+    "Ngày hiệu lực": "09/03/2021",
+    "Người ký": "THƯỢNG TƯỚNG LÊ QUÝ VƯƠNG - THƯỢNG TƯỚNG LÊ CHIÊM - NGUYỄN HUY TIẾN",
+    "Số, ký hiệu": "08/2021/TTLT-BQP-BCA-VKSNDTC",
+    "Trích yếu": "quy định về phối hợp trong việc bắt, tạm giữ và kiểm sát việc bắt, tạm giữ của cơ quan, người được giao nhiệm vụ tiến hành một số hoạt động điều tra của Bộ đội Biên phòng, lực lượng Cảnh sát biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-33006.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2021-01-28",
+  "files": [
+    {
+      "name": "2021_123 + 124_08-2021-TTLT-BQP-BCA-VKSNDTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJpFWWePhtToIdarrAaFj3dPtySdtt4qZdT9watC61eocGwueD2ZWZJGKJc61LuGhkaIPUKoC8EVU_c_CWRgi03nknB3Gcbq0fRQRDZmV440~&file_name=2021_123+%2b+124_08-2021-TTLT-BQP-BCA-VKSNDTC.pdf"
+    },
+    {
+      "name": "2021_123 + 124_08-2021-TTLT-BQP-BCA-VKSNDTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJpFWWePhtToIdarrAaFj3WLvApUAe9QL5JgvBCfcPmjZ3SZNAk6NtpCIGhm1DF5_9ocVdXu3qcE2vt3xrYmmyZwqpAqcdLF9fW88yEN_UxM~&file_name=2021_123+%2b+124_08-2021-TTLT-BQP-BCA-VKSNDTC.doc",
+      "path": "raw/congbao/33007/2021_123---124_08-2021-TTLT-BQP-BCA-VKSNDTC.doc",
+      "sha256": "4d9d2f77007e04fbfde4973783519eb4d6e44d426d74efcdabe7a4e394dd2017",
+      "bytes": 2031616,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30790",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2019-tt-bxd-30790.htm",
+  "fetched_at": "2026-12-14T07:11:29.606780893Z",
+  "page_sha256": "07f13fad45bf173d74bb47c8a93d7cdd2aa8a947beeda004d969c5b4f8d19ab1",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "21/2019/TT-BXD",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về Nhà chung cư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-30786.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2020-03-01",
+  "files": [
+    {
+      "name": "2020_253 + 254_21-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-qDL-_mzohP9Ecx3WDb2dhYmG-0kTf6YoTO0b99WtapP8LWlw--BYZBMcMdCZup8gwyAARPMP6BiHIOpecmZHQ~~&file_name=2020_253+%2b+254_21-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_253 + 254_21-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-qDL-_mzohP9Ecx3WDb2dgWdv7QJkEOi_6NVujVmwO5gk4k4T7BPvrkSBNPQVtS65CRqUK6E-IN0zepk8X43bw~~&file_name=2020_253+%2b+254_21-2019-TT-BXD.doc",
+      "path": "raw/congbao/30790/2020_253---254_21-2019-TT-BXD.doc",
+      "sha256": "eb24b1c56a86956b809dcee53b12de14faa3de102e7311d5012afaf58d7956e8",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

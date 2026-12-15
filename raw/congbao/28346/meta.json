@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28346",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2018-tt-btnmt-28346.htm",
+  "fetched_at": "2026-12-14T07:40:50.754107699Z",
+  "page_sha256": "6a86954017c8a609899ef5b97bd93461dc188910844aabfdc9f73a4d136bb692",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2018",
+    "Ngày hiệu lực": "11/02/2019",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "30/2018/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về quan trắc và cung cấp thông tin, dữ liệu khí tượng thủy văn đối với trạm khí tượng thủy văn chuyên dùng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-28345.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2019-02-13",
+  "files": [
+    {
+      "name": "2019_177 + 178_30-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRftG6OIOwmyZm2prPDG7aopLqVuBKum9pjdDNkNcXcdTI1Xl24rh9NJXTa_ExvbVsf-j6O1-vCVnFehiMv7w1Og~~&file_name=2019_177+%2b+178_30-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_177 + 178_30-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRftG6OIOwmyZm2prPDG7aomGdJktk3Iv85MbY5pZBp1gXIJXc_XQLZbxYoYuXCMwmjLlePMsFcdADkO1pjOVpbg~~&file_name=2019_177+%2b+178_30-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28346/2019_177---178_30-2018-TT-BTNMT.doc",
+      "sha256": "f3d28c49a05137a7e6d0fc83f61a6d557396ffd70f255623d988c29ecf80fe6a",
+      "bytes": 2048000,
+      "content_type": "application/msword"
+    }
+  ]
+}

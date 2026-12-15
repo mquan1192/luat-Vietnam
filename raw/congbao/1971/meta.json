@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1971",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-125-2013-tt-btc-1971.htm",
+  "fetched_at": "2026-12-14T13:13:27.978378726Z",
+  "page_sha256": "d3c4e0341434c9220cc6fbff89fc079ad1fa0c3aa863c3032ce7cd41c4a59ed1",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2013",
+    "Ngày hiệu lực": "14/10/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "125/2013/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc mã số 2836.30.00, 2916.31.00, 3302.10.90, 3824.90.70 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-8110.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2013-09-18",
+  "files": [
+    {
+      "name": "2013_573 + 574-125_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS2FfudvR5cwOdmNWiUa9BWUHpHgvZ2w-4BR7IBYyifBaneiS88Io3dkqROzDm2Qn&file_name=2013_573+%2b+574-125_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1971/2013_573---574-125_2013_TT-BTC.pdf",
+      "sha256": "648449552272f6d47c8967b5b74aeee57fff071174a211a73bddff17ef280569",
+      "bytes": 382155,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

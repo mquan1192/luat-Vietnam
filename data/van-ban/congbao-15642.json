@@ -1305,5 +1305,33 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "26/2008/QH12",
+      "id": "vanban-81143"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "152/2024/NĐ-CP",
+      "id": "congbao-43212"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "33/2020/NĐ-CP",
+      "id": "congbao-30918"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "152/2026/NĐ-CP",
+      "id": "congbao-469524"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

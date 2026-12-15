@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11836",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2015-tt-bca-11836.htm",
+  "fetched_at": "2026-12-14T12:08:52.522569109Z",
+  "page_sha256": "f3bfe6c4fcfa3f9e713ec311c91544e5c7da1719701ce0f0c03609dfb04cfd7c",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/05/2015",
+    "Ngày hiệu lực": "29/06/2015",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "20/2015/TT-BCA",
+    "Trích yếu": "ban hành Nội quy trường giáo dưỡng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-11829.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2015-05-31",
+  "files": [
+    {
+      "name": "2015_579 + 580-20_2015_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6c-C98x1Gbs42dgQrvNOxSDIOa0FSJbMM2yxdXT8NHsH9WO4x9lKJUey4_gGS-aH&file_name=2015_579+%2b+580-20_2015_TT-BCA.pdf",
+      "path": "raw/congbao/11836/2015_579---580-20_2015_TT-BCA.pdf",
+      "sha256": "3ca6466420f56e6b3dda14b5d67e8ee1333553e418b9420e43aa0a7f70f5efb0",
+      "bytes": 309642,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

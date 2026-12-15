@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12423",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-128-2011-tt-btc-12423.htm",
+  "fetched_at": "2026-12-14T14:03:45.103459503Z",
+  "page_sha256": "0f65d767e1d685c8b7eef9e45c6677b838e73a0aabaed01c93591eaf7370d7fa",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "128/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thuế giá trị gia tăng và thuế thu nhập doanh nghiệp đối với cơ sở y tế công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-12419.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2011-09-23",
+  "files": [
+    {
+      "name": "2011_509 + 510-128_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbS25jW7NpQJB1MC6iP3umxRSqj1JeZuRi3zFtpKG7YlEUwRvITii_tMJ-Rh4JCbAG9XvsTDmRlKFO_RsCFSWmw~~&file_name=2011_509+%2b+510-128_2011_TT-BTC.pdf",
+      "path": "raw/congbao/12423/2011_509---510-128_2011_TT-BTC.pdf",
+      "sha256": "a85f0fe6e1db72b057aabebb5a73ae3bb33be7c9d187887309d9e25370168d13",
+      "bytes": 263993,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "33792",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2021-tt-btc-33792.htm",
+  "fetched_at": "2026-12-14T06:40:44.261922126Z",
+  "page_sha256": "23bc30a5ab676c61c33ed466bd5d34c79fefc6a845713b0a2532b97760a13099",
+  "attrs": {
+    "Công báo": "631 + 632 , 633 + 634",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/05/2021",
+    "Ngày hiệu lực": "17/05/2021",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "32/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn bán cổ phần lần đầu và quản lý, sử dụng tiền thu từ cổ phần hóa của doanh nghiệp nhà nước và công ty trách nhiệm hữu hạn một thành viên do doanh nghiệp nhà nước đầu tư 100% vốn điều lệ chuyển đổi thành công ty cổ phần"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/631-632-33788.htm",
+  "cong_bao_title": "Công báo số 631 + 632 ngày 2021-06-09",
+  "files": [
+    {
+      "name": "2021_631 + 632_32-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX-2gmC3PGRQNmy3sC5BvF2KcZiq-juruNYzbgFhX0NqeVWnW6d_aEZagWOYBDjufw_x_QDmmJLk0andV_tfJ_Q~~&file_name=2021_631+%2b+632_32-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_631 + 632_32-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX-2gmC3PGRQNmy3sC5BvF3VZ6qzOaKxADv0_pcJ06sG0a3li95Q3_Vk5fKJfZ3wlVtNWyPZciRxnCJ2HwFj2bA~~&file_name=2021_631+%2b+632_32-2021-TT-BTC.doc",
+      "path": "raw/congbao/33792/2021_631---632_32-2021-TT-BTC.doc",
+      "sha256": "44b219eb22f17ba9e489603dc82d8b55d6aafe61637542dae1767ef5d5055569",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_633 + 634_32-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX-2gmC3PGRQNmy3sC5BvF8aLMFbz4zI8H7yRGaQqjudDQBZCME8E1GaSNU5zn6JPcfWhmYe80EDjeWZB3z-Frg~~&file_name=2021_633+%2b+634_32-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_633 + 634_32-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX-2gmC3PGRQNmy3sC5BvFx178moUQNsokuWTVD8J3LK-lS1Sdl2y94fGIx2G4j6O5ICBOdqj1BpJXSPPZAi9Ag~~&file_name=2021_633+%2b+634_32-2021-TT-BTC.doc",
+      "path": "raw/congbao/33792/2021_633---634_32-2021-TT-BTC.doc",
+      "sha256": "341e765c943a3a2d8c1c36a20fd2396d1a70572e8116613e9527b7b6a74fbf78",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

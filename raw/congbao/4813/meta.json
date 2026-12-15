@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4813",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2014-tt-nhnn-4813.htm",
+  "fetched_at": "2026-12-14T13:06:08.461491214Z",
+  "page_sha256": "9c906a5b6f169a5fff9f89b15a580f7ab441b50a0e328ec52bda613b57fd9be5",
+  "attrs": {
+    "Công báo": "209 + 210",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/01/2014",
+    "Ngày hiệu lực": "15/03/2014",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "03/2014/TT-NHNN",
+    "Trích yếu": "quy định về Quỹ bảo đảm an toàn hệ thống quỹ tín dụng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/209-210-4811.htm",
+  "cong_bao_title": "Công báo số 209 + 210 ngày 2014-02-18",
+  "files": [
+    {
+      "name": "2014_209 + 210-03_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRugEwDbloZM22yoZCZ8gsItGVjXXZWq9k9TyDqN3BO5ZG5sMk6zxNdBPqamTFZAuH&file_name=2014_209+%2b+210-03_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/4813/2014_209---210-03_2014_TT-NHNN.pdf",
+      "sha256": "cef50a646243bada136c5120f2facc5ebff9e3fbadfcb47b01e8cef1661a9ba1",
+      "bytes": 311262,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1527,5 +1527,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2002/PL-UBTVQH11"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2002/QH10"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "225/2025/QH15",
+      "id": "congbao-45408"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "82/2025/QH15",
+      "id": "congbao-45507"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

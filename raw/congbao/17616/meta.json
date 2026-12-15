@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17616",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2015-tt-btnmt-17616.htm",
+  "fetched_at": "2026-12-14T08:54:32.659360511Z",
+  "page_sha256": "3f94c656ff67780f366804c5bc26d0b6600ebdb883d16bcf6fe8c013167c0f61",
+  "attrs": {
+    "Công báo": "1041+1042",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2015",
+    "Ngày hiệu lực": "27/10/2015",
+    "Người ký": "NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "41/2015/TT-BTNMT",
+    "Trích yếu": "về bảo vệ môi trường trong nhập khẩu phế liệu làm nguyên liệu sản xuất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10411042-17612.htm",
+  "cong_bao_title": "Công báo số 1041+1042 ngày 2015-10-12",
+  "files": [
+    {
+      "name": "2015_1041+1042-41_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJQZclkXCqHbl5rrfpSTvylTCwBiPWQScbLCyewttcRciggjg3KCyOB1nKxMbhttbJ8iNTx0wq5kNLclifVBzEQ~~&file_name=2015_1041%2b1042-41_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/17616/2015_1041-1042-41_2015_TT-BTNMT.pdf",
+      "sha256": "d7ed1a4e9996a77c3745224ce2700ba3484a4c9bbd6cc7e85eb0ee40a7de2e96",
+      "bytes": 691136,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

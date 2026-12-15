@@ -1217,5 +1217,27 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Trần Hồng Hà |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "123/2021/NĐ-CP",
+      "id": "congbao-36413"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "139/2021/NĐ-CP",
+      "id": "congbao-36439"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "142/2017/NĐ-CP",
+      "id": "congbao-25280"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

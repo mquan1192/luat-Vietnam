@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26767",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-54-2018-tt-btc-26767.htm",
+  "fetched_at": "2026-12-14T08:01:27.565155977Z",
+  "page_sha256": "7af96c8ca24fef1926fd9a479b646f5e0cacbb5a124fb3883d7ce50f7ec6857c",
+  "attrs": {
+    "Công báo": "741 + 742",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/06/2018",
+    "Ngày hiệu lực": "23/07/2018",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "54/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2019 và kế hoạch tài chính - ngân sách nhà nước 03 năm 2019 - 2021."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/741-742-26764.htm",
+  "cong_bao_title": "Công báo số 741 + 742 ngày 2018-06-26",
+  "files": [
+    {
+      "name": "2018_741 + 742_54-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo8AI7kVwStDReVVrTAEwvRCPbNgH9IYbGai9UNhcqeNo9l2KhM-0PBwxPLvzlqeA0sKZwG1OLbGkSi5ofX9bGA~~&file_name=2018_741+%2b+742_54-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_741 + 742_54-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo8AI7kVwStDReVVrTAEwvT4xJQvckSAF9wmvjJ12vzR07dm6Gs49EPzbIG9_h96gXKo-OsIUplazSOMarfuDOg~~&file_name=2018_741+%2b+742_54-2018-TT-BTC.doc",
+      "path": "raw/congbao/26767/2018_741---742_54-2018-TT-BTC.doc",
+      "sha256": "8585f1d7b163d1b7c8084ecd54afba01232a6924a5f391848171e63e3877d8a8",
+      "bytes": 4882432,
+      "content_type": "application/msword"
+    }
+  ]
+}

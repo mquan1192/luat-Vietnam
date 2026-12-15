@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32844",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2020-tt-nhnn-32844.htm",
+  "fetched_at": "2026-12-14T06:51:14.942563127Z",
+  "page_sha256": "8425fe467c0148643647e3c4762703a8743ff9135b50c0465a80e456e2f31485",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "19/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 26/2013/TT-NHNN ngày 05 tháng 12 năm 2013 của Ngân hàng Nhà nước Việt Nam ban hành Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-32838.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2021-01-09",
+  "files": [
+    {
+      "name": "2021_31 + 32_19-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv68518W_AVCfl5soiw5ezal8SNl0gVJ5N6W0JHZNy3sEbS-J6kfBaSiMr7wbqM-owhMgVF8v3FvvPdDeOyGX5A~~&file_name=2021_31+%2b+32_19-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_31 + 32_19-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv68518W_AVCfl5soiw5ezWWX-6pKwQvJYbLISN3TZqZuKBTGsyWduID2zoQs4nzHV7k2P9o2tRyN7N6SOckqEQ~~&file_name=2021_31+%2b+32_19-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32844/2021_31---32_19-2020-TT-NHNN.doc",
+      "sha256": "188ac33ace380e0d55d4abe0f2100eca3c8d4bf653f20d9f55554eb6e54d721e",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

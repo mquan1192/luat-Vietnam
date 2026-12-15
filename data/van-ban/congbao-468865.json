@@ -2573,5 +2573,17 @@
         "| BÊN NHẬN (Ký, ghi rõ họ tên) | BÊN GIAO (Ký, ghi rõ họ tên) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "154/2018/NĐ-CP",
+      "id": "congbao-27627"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

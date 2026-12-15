@@ -1128,5 +1128,27 @@
         "| 3 | Có đấu nối với hệ thống điện quốc gia và không bán sản lượng điện dư |  |  |  |  |  |  |  |  |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "57/2025/NĐ-CP",
+      "id": "congbao-44534"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "58/2025/NĐ-CP",
+      "id": "congbao-44542"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "61/2024/QH15",
+      "id": "congbao-43586"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

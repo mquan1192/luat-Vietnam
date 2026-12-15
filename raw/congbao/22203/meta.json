@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22203",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2016-tt-btnmt-22203.htm",
+  "fetched_at": "2026-12-14T09:19:16.464883034Z",
+  "page_sha256": "75d419479879f0766272602cf12d9a405e003e95ad6f5f230b1ecdcb5aa498ce",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2016",
+    "Ngày hiệu lực": "10/02/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "46/2016/TT-BTNMT",
+    "Trích yếu": "quy định thời hạn bảo quản hồ sơ, tài liệu chuyên ngành tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-22200.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2017-02-09",
+  "files": [
+    {
+      "name": "46_2016_TT-BTNMT(16739).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRysrt1q550rWoC4UdK7p6AevxFpbQf7COGjf7ojMw4XEsQTQUXnuQnlK24nAeh5p5&file_name=46_2016_TT-BTNMT(16739).pdf",
+      "path": "raw/congbao/22203/46_2016_TT-BTNMT-16739-.pdf",
+      "sha256": "1514f6263ddd93a12082331202c5b7882d4d7e57e377ed9cf287760a29b66cc9",
+      "bytes": 828345,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

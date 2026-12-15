@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28022",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2018-tt-btnmt-28022.htm",
+  "fetched_at": "2026-12-14T07:47:38.133658114Z",
+  "page_sha256": "b31ece371c7398f36942b0ca45c96ab21a62d76b0b66610869f418c96fc56a00",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "04/01/2019",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "22/2018/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật đo vẽ bản đồ địa hình đáy biển tỷ lệ 1:5000"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-28019.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2019-01-15",
+  "files": [
+    {
+      "name": "2019_53 + 54_22-2018-TT-BTNMT..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGllDBEE-qVhm5GVRyFXBDYlnEfNywjjMSmf2HXXMzz68NQzmiuO1ysaCCoaOgyRtUpZUGVpfZtZgRsCKXBgguQ~~&file_name=2019_53+%2b+54_22-2018-TT-BTNMT..pdf"
+    },
+    {
+      "name": "2019_53 + 54_22-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGllDBEE-qVhm5GVRyFXBDVMH0A69rFyCpo-VamsLpVCwmBSTijfeFJjv4vhp-b3IfDRlamINgJmiyY1bFyleVQ~~&file_name=2019_53+%2b+54_22-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28022/2019_53---54_22-2018-TT-BTNMT.doc",
+      "sha256": "ce46253178234037cb82c4aabace7a34f02d199b0b96bed093613b94b98cadcb",
+      "bytes": 2342912,
+      "content_type": "application/msword"
+    }
+  ]
+}

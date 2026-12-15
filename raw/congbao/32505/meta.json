@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32505",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2020-tt-nhnn-32505.htm",
+  "fetched_at": "2026-12-14T06:56:22.609956604Z",
+  "page_sha256": "abbca027a213ad5f386dd3de06982cec25d58b1c2fdcc79db749d51b4fb61cb5",
+  "attrs": {
+    "Công báo": "1113 + 1114",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "14/2020/TT-NHNN",
+    "Trích yếu": "quy định về giám định tư pháp trong lĩnh vực tiền tệ và ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1113-1114-32504.htm",
+  "cong_bao_title": "Công báo số 1113 + 1114 ngày 2020-12-01",
+  "files": [
+    {
+      "name": "2020_1113 + 1114_14-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuel_6b1d_HPdatjVKB_UHvYAGaX--0bJw5ZoAMUMyvSxbrjXfKAiPFbBuJZIHDVqGA0VrvVZjEmRRKd-AlZ_0g~~&file_name=2020_1113+%2b+1114_14-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_1113 + 1114_14-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuel_6b1d_HPdatjVKB_UHo0lDeAjAFKnm93qH0x4gUMdML0IW_HFaZUUOxwKXyMvOHoTs3TIdWhWJd5wf8YfSw~~&file_name=2020_1113+%2b+1114_14-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32505/2020_1113---1114_14-2020-TT-NHNN.doc",
+      "sha256": "6728ee27441fa5b74d3c5e5181c1ceb8173328338c43d286098b0ec1aa0937e8",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

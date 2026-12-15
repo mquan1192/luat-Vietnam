@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-11-21
 ngay_hieu_luc: 2025-11-14
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1902-nq-ubtvqh15-46699.htm
 fetched_at: 2026-12-13T22:39:18.043307917+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Nghị quyết số 1902/NQ-UBTVQH15: phê duyệt kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân Thành phố Hồ Chí Minh khóa X, nhiệm kỳ 2021 - 2026.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T22:39:18.043307917+00:00
 | Ngày hiệu lực | 14/11/2025 |
 | Người ký | Nguyễn Thị Thanh |
 | Trích yếu | phê duyệt kết quả miễn nhiệm Phó Chủ tịch Hội đồng nhân dân Thành phố Hồ Chí Minh khóa X, nhiệm kỳ 2021 - 2026. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

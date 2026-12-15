@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30903",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2020-tt-bca-30903.htm",
+  "fetched_at": "2026-12-14T07:09:53.952266359Z",
+  "page_sha256": "70274d027f4939482a781db39785706a2de7617e85a04cd2ca61a96c626923b2",
+  "attrs": {
+    "Công báo": "303 + 304",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "24/2020/TT-BCA",
+    "Trích yếu": "ban hành biểu mẫu sử dụng trong công tác bảo vệ bí mật nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/303-304-30902.htm",
+  "cong_bao_title": "Công báo số 303 + 304 ngày 2020-03-25",
+  "files": [
+    {
+      "name": "2020_303 + 304_24-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdX6v2L_aj2ONweB7HFXZjdQkz-Buvsa-XnMzKfEBQZBSbQYJzTK3PObuExYZyCYR9EcM0adhvlomLb7SFtEZOA~~&file_name=2020_303+%2b+304_24-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2020_303 + 304_24-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdX6v2L_aj2ONweB7HFXZjfrIxpJNccmpdJ8rEjalpez90qeWvWNDdsxqT4QcthpvvIlkAfRVTsgyaTaUWmwRXQ~~&file_name=2020_303+%2b+304_24-2020-TT-BCA.doc",
+      "path": "raw/congbao/30903/2020_303---304_24-2020-TT-BCA.doc",
+      "sha256": "6be35fe24044670f2ad76e9edb722bae796bc6579eb428bd26709e49c9c493c7",
+      "bytes": 2424832,
+      "content_type": "application/msword"
+    }
+  ]
+}

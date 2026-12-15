@@ -462,5 +462,55 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "27/2008/QH12",
+      "id": "vanban-81144"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "84/1998/NĐ-CP",
+      "id": "vanban-5381"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "08/2003/QH11",
+      "id": "vanban-93621"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "149/2003/NĐ-CP",
+      "id": "vanban-12400"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "156/2005/NĐ-CP",
+      "id": "vanban-15064"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "21/L/CTN",
+      "id": "vanban-1816"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "43/L/CTN",
+      "id": "vanban-2666"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "57/2005/QH11",
+      "id": "vanban-55855"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "97/CP",
+      "id": "vanban-2741"
+    }
+  ]
 }

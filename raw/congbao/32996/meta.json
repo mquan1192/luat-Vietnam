@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32996",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-139-2020-tt-bca-32996.htm",
+  "fetched_at": "2026-12-14T06:53:17.931477225Z",
+  "page_sha256": "1a98881f2a3e4fe62acf443ba692d13b822b7d6ce692b811bb1a68cffe876c20",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2020",
+    "Ngày hiệu lực": "08/02/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "139/2020/TT-BCA",
+    "Trích yếu": "quy định về công tác thường trực sẵn sàng chữa cháy và cứu nạn, cứu hộ của lực lượng Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-32995.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2021-01-26",
+  "files": [
+    {
+      "name": "2021_119 + 120_139-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVWzNlU58eivxCylD-jCTgM7s76RqaUV7rGfKIwYYJjlKwt4bquiKBMx1ofsXTjTScLsg8WjUkV9MOq4mjG-gbg~~&file_name=2021_119+%2b+120_139-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_119 + 120_139-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVWzNlU58eivxCylD-jCTgMieWzjrzb5F6fMJ5SVM0vj4l6FEPunjI1fKf8ZRY7oGjB7oElUQ6bV9MTTHbFJ3KA~~&file_name=2021_119+%2b+120_139-2020-TT-BCA.doc",
+      "path": "raw/congbao/32996/2021_119---120_139-2020-TT-BCA.doc",
+      "sha256": "56244917a8ac8d5ad2cb86ef0c8a44758416daf8a838c432a567f33d05176b5c",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

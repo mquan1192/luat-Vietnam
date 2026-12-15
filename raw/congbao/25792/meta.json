@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25792",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2017-tt-bgddt-25792.htm",
+  "fetched_at": "2026-12-14T08:24:08.188317440Z",
+  "page_sha256": "169aa2f5c782f7c7e4f62f098448f9afd9a7f53394beb319fa17be9de12c39d6",
+  "attrs": {
+    "Công báo": "345 + 346",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2017",
+    "Ngày hiệu lực": "09/02/2018",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "34/2017/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế quản lý công dân Việt Nam học tập ở nước ngoài ban hành kèm theo Thông tư số 10/2014/TT-BGDĐT ngày 11 tháng 4 năm 2014 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-346-25790.htm",
+  "cong_bao_title": "Công báo số 345 + 346 ngày 2018-02-06",
+  "files": [
+    {
+      "name": "2018_345 + 346_34-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9uILEqCbbeMVKLe8gauAf-ngXNbM5L2MrZLkCM5hr8idV0Yp7jRH9gFO1MuRMb41x7pcRVbZvLA30lGgg9JgSg~~&file_name=2018_345+%2b+346_34-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_345 + 346_34-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9uILEqCbbeMVKLe8gauAf5Wnz0jiuY5_1hwVAdpG0E9yhzEiWPR6C69mUNzCM0gwLT8EZL8dCWlhAwjM8BwOlg~~&file_name=2018_345+%2b+346_34-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/25792/2018_345---346_34-2017-TT-BGDĐT.doc",
+      "sha256": "a382873a987253b8eff9a53c80ab90d15ab0eeeeb944769266f55c12a9f74894",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

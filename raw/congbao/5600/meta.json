@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5600",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2013-tt-btnmt-5600.htm",
+  "fetched_at": "2026-12-14T13:06:01.257023381Z",
+  "page_sha256": "a0f378048f215b2ed7084fc2386abd707c0bc5d3c292f6ef1c3e1b84eabd2bcc",
+  "attrs": {
+    "Công báo": "793 + 794",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "32/2013/TT-BTNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/793-794-9294.htm",
+  "cong_bao_title": "Công báo số 793 + 794 ngày 2013-11-17",
+  "files": [
+    {
+      "name": "2013_793 + 794-32_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7J1U8CoArWu0aVuEFK4i2JsVRXqmx-a1zQVt8o_jmVpY8NCdPsu0iLNp_XYoPjSYb9PSvyjN4O9q5zXSIfqHIw~~&file_name=2013_793+%2b+794-32_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/5600/2013_793---794-32_2013_TT-BTNMT.pdf",
+      "sha256": "94d3376acf94d5536ddafe8e0164489272a01de4fb64a7d482316664689ee883",
+      "bytes": 606836,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

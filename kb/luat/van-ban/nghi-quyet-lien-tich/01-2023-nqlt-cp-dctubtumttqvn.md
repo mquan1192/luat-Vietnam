@@ -7,6 +7,8 @@ ngay_ban_hanh: 2023-10-10
 ngay_hieu_luc: 2023-10-10
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-lien-tich-so-01-2023-nqlt-cp-dctubtumttqvn-40411.htm
 fetched_at: 2026-12-14T00:15:57.765299095+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Nghị quyết liên tịch số 01/2023/NQLT-CP-ĐCTUBTƯMTTQVN: về công tác phối hợp giữa Chính phủ với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-14T00:15:57.765299095+00:00
 | Ngày hiệu lực | 10/10/2023 |
 | Người ký | ĐỖ VĂN CHIẾN - Phạm Minh Chính |
 | Trích yếu | về công tác phối hợp giữa Chính phủ với Đoàn Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

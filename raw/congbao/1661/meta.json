@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1661",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-211-qd-ttg-1661.htm",
+  "fetched_at": "2026-12-14T14:59:31.430426854Z",
+  "page_sha256": "10c20a4d25ad04e3dd1b40f8b272746ba030d946d8ce36619d9bed0798ecceae",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "23/01/2013",
+    "Ngày hiệu lực": "23/01/2013",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "211/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án tổ chức Olympic Hóa học Quốc tế lần thứ 46 năm 2014 tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-1657.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2013-02-03",
+  "files": [
+    {
+      "name": "2013_75 + 76-211_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP0EY7NbukoPZYGlSRGN3t1-EKNNnn4uRyQzNfdonnsXo0cSAw0IbLePbRoekaSpv&file_name=2013_75+%2b+76-211_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1661/2013_75---76-211_QĐ-TTg.pdf",
+      "sha256": "4d7df6a04a5bb32013c19d84f47ec8e9b9da3f28e82f5ad456428a211a91e926",
+      "bytes": 222009,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

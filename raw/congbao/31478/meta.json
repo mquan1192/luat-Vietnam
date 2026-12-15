@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31478",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2020-tt-btc-31478.htm",
+  "fetched_at": "2026-12-14T07:06:35.151211294Z",
+  "page_sha256": "1575b1cdf947ec1b4544fc7697f7cd18abe4616836ff7228ffb04ad17cfae45c",
+  "attrs": {
+    "Công báo": "641 + 642",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/05/2020",
+    "Ngày hiệu lực": "27/05/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "46/2020/TT-BTC",
+    "Trích yếu": "quy định mức thu, nộp phí, lệ phí trong lĩnh vực hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/641-642-31475.htm",
+  "cong_bao_title": "Công báo số 641 + 642 ngày 2020-06-15",
+  "files": [
+    {
+      "name": "2020_641 + 642_46-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxcyY5FIVQeIrStw_8ksHiiZpyoDzWknppflN5oZxn3eOvzK9Uys-MMNPT6XGwf_i4QEp3Pic3XEVhmzJKWmkng~~&file_name=2020_641+%2b+642_46-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_641 + 642_46-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxcyY5FIVQeIrStw_8ksHioH3JSMK4QanIHtVJAwiUOPApySllVJDDO7E8jhXV556dfuUu-UFP4qTZmrZy9TIhw~~&file_name=2020_641+%2b+642_46-2020-TT-BTC.doc",
+      "path": "raw/congbao/31478/2020_641---642_46-2020-TT-BTC.doc",
+      "sha256": "e27b49eab90941bf9cca5abe7c99a370e050bf5ced745d5d3488502b9d5a01ab",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

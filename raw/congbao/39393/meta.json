@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39393",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2023-tt-bkhcn-39393.htm",
+  "fetched_at": "2026-12-14T05:53:58.883683752Z",
+  "page_sha256": "23937102230e7ca507ed967281c7c8531aeaef5c8e69fbe55b4b380c6e812651",
+  "attrs": {
+    "Công báo": "733 + 734",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/05/2023",
+    "Ngày hiệu lực": "15/07/2023",
+    "Người ký": "LÊ XUÂN ĐỊNH",
+    "Số, ký hiệu": "09/2023/TT-BKHCN",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia đối với thiết bị X-quang đo mật độ xương dùng trong y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/733-734-39389.htm",
+  "cong_bao_title": "Công báo số 733 + 734 ngày 2023-06-12",
+  "files": [
+    {
+      "name": "2023_733 + 734_09-2023-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmWy5p36BpA3FteCyTJ9ivZ6jQFMnv43jRLaxfFYqTkN98DX9E0B8cZv1lFBlvIdSwilSbEDSeAKWMiOx2hG8-g~~&file_name=2023_733+%2b+734_09-2023-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2023_733 + 734_09-2023-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmWy5p36BpA3FteCyTJ9ivUzBLNse5EJDaFzy3TfYjM4PdNRZ2LPDK2wd_ALCJ65lfHnzgphpt-7WXHgnbs7y3g~~&file_name=2023_733+%2b+734_09-2023-TT-BKHCN.doc",
+      "path": "raw/congbao/39393/2023_733---734_09-2023-TT-BKHCN.doc",
+      "sha256": "9ec22cda07c16c7952f9c2700b930cef173c08e4b1cad0351d8c64aeb77fc5fc",
+      "bytes": 2375680,
+      "content_type": "application/msword"
+    }
+  ]
+}

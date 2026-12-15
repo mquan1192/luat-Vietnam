@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26228",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-nhnn-26228.htm",
+  "fetched_at": "2026-12-14T08:07:38.159960816Z",
+  "page_sha256": "bd958a7c6088c3e6f79c25e4cff08f1ba7019a7fc9b5aa93f8d08d51db37eeb5",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2018",
+    "Ngày hiệu lực": "15/06/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "09/2018/TT-NHNN",
+    "Trích yếu": "quy định về mạng lưới hoạt động của tổ chức tín dụng là hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-26226.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2018-04-08",
+  "files": [
+    {
+      "name": "2018_497 + 498_09-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbSbw417gUeO4r0e8HF90DFttr1qwqO9kCGmhCtdN3gsuoLQ-uc_R-Qy_e0Z4S5iCcDU4nP2-wpzRPhFN88nFDg~~&file_name=2018_497+%2b+498_09-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_497 + 498_09-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbSbw417gUeO4r0e8HF90DESUmbyT7aiiOWAMpteZz1AVdeHqM3HTISqNhXWpEbS321amW-9FZxRoWfWvJjnOKA~~&file_name=2018_497+%2b+498_09-2018-TT-NHNN.doc",
+      "path": "raw/congbao/26228/2018_497---498_09-2018-TT-NHNN.doc",
+      "sha256": "ed856c1ec97e0701fbbd3f6999092e403959d7241a822102ca9878f30640f899",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9335",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-150-2013-tt-btc-9335.htm",
+  "fetched_at": "2026-12-14T09:47:20.728731273Z",
+  "page_sha256": "6baa39f5e676eaa53804744585d0b6f907a088121206f4e391fa8fadfd567a5e",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "150/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn về lập, quản lý và việc thực hiện hoàn thuế từ Quỹ hoàn thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-9332.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2013-11-19",
+  "files": [
+    {
+      "name": "2013_799 + 800-150_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Ez_1xXU9u5ISD0bJZgFSgfuyOQNoPgLwOqSxSeRHCAwxyPtOeA0C8cfVqeO4mxLEfDpiL19vwiHeGThBt_HLQ~~&file_name=2013_799+%2b+800-150_2013_TT-BTC.pdf",
+      "path": "raw/congbao/9335/2013_799---800-150_2013_TT-BTC.pdf",
+      "sha256": "efe75de332ec1eaf84b64981103ef64ac1a54dcc1f7540c269d3dd732a22f27b",
+      "bytes": 403534,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

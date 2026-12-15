@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31803",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2020-tt-btc-31803.htm",
+  "fetched_at": "2026-12-14T07:03:29.321790405Z",
+  "page_sha256": "60f65eaa8e57b28a6f6ac53524ad660ef7acfe3d3a60b5269d90bc38a9ffb9f3",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2020",
+    "Ngày hiệu lực": "01/09/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "68/2020/TT-BTC",
+    "Trích yếu": "quy định quản lý, sử dụng và thanh quyết toán kinh phí chi thường xuyên thực hiện duy tu, bảo dưỡng đê điều và xử lý cấp bách sự cố đê điều."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-31802.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2020-08-10",
+  "files": [
+    {
+      "name": "2020_819 + 820_68-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTcFQMj-FascPCIHnqZ9sksKDHRGWUkpnG2Icsr9OvY0zbrnIQ17gl7nI6MWFlbg3t1ATSdsrtSumI_fn91RJ0A~~&file_name=2020_819+%2b+820_68-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_819 + 820_68-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTcFQMj-FascPCIHnqZ9sksSuC-xUrdfP2sU6nr-1sBNCQil-7CvHnq6y6lDPhWYe9BTiibdnTyo92UMqsEKP6w~~&file_name=2020_819+%2b+820_68-2020-TT-BTC.doc",
+      "path": "raw/congbao/31803/2020_819---820_68-2020-TT-BTC.doc",
+      "sha256": "92237f26dd14de15cf04c4e85e34833ffe332ebda63f2cf26f31cf4cd929f7dc",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

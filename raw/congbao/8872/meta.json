@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8872",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-624-qd-btc-8872.htm",
+  "fetched_at": "2026-12-14T14:34:06.175887152Z",
+  "page_sha256": "edd163f13a6e91bf0251a611089254a49775ffa99e1dce422291f76a67efc5b7",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/03/2011",
+    "Ngày hiệu lực": "18/03/2011",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "624/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 09/2011/TT-BTC ngày 21/01/2011 của Bộ Tài chính hướng dẫn về thuế giá trị gia tăng, thuế thu nhập doanh nghiệp đối với lĩnh vực kinh doanh bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-8864.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2011-04-01",
+  "files": [
+    {
+      "name": "2011_165 + 166-624_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHrdsLPEZ67tLH6WRwNN2Z6fbAsaFe3bh_pITj1vRBlVkBz7CgFqpqoeZlAU9R-Xu&file_name=2011_165+%2b+166-624_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/8872/2011_165---166-624_QĐ-BTC.pdf",
+      "sha256": "bc6669cbea36baaf379c6565aa8a7fdc8ada081802b96edb3c9a09002f785a8c",
+      "bytes": 294161,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

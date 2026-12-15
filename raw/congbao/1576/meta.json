@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1576",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2011-tt-bnnptnt-1576.htm",
+  "fetched_at": "2026-12-14T11:54:29.550845380Z",
+  "page_sha256": "93b4cf66532fe460754389d5f9efa74939743150e91d0d190f88f3222f00a5e6",
+  "attrs": {
+    "Công báo": "213 + 214",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/04/2011",
+    "Ngày hiệu lực": "16/05/2011",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "16/2011/TT-BNNPTNT",
+    "Trích yếu": "quy định về đánh giá, chỉ định và quản lý phòng thử nghiệm ngành nông nghiệp và phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/213-214-9204.htm",
+  "cong_bao_title": "Công báo số 213 + 214 ngày 2011-04-19",
+  "files": [
+    {
+      "name": "2011_213 + 214-16_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbfOWO3CUjRmUairoo0vsLMAgV00OIvebl0KQlKaf2M2DUkTRMDhLnEYF_REwBvEYW-CMryoY1Dr-Vj0lEgkiqQ~~&file_name=2011_213+%2b+214-16_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1576/2011_213---214-16_2011_TT-BNNPTNT.pdf",
+      "sha256": "7d612b9b5335cf83cff688cd1d75833817febe689b6a2e6e37d7d45e98b2ec72",
+      "bytes": 339504,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

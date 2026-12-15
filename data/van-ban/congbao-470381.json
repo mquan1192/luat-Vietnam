@@ -110,5 +110,22 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phan Văn Giang |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2003/QH11",
+      "id": "vanban-93588"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "140/2004/NĐ-CP",
+      "id": "vanban-13033"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

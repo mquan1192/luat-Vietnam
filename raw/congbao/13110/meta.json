@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13110",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2014-tt-btnmt-13110.htm",
+  "fetched_at": "2026-12-14T12:49:20.111594058Z",
+  "page_sha256": "28040c7a5b9be7d14c2ea2f5b2a61ce3b5d7223567f86b51e8d408f22fa8bdd1",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2014",
+    "Ngày hiệu lực": "27/10/2014",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "52/2014/TT-BTNMT",
+    "Trích yếu": "quy định về phân cấp trữ lượng và cấp tài nguyên nước khoáng, nước nóng thiên nhiên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-13105.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2014-09-28",
+  "files": [
+    {
+      "name": "2014_881 + 882-52_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRHDKmx4c9z10SNMsTrNj5dYA9Jj2rRWYBh_DYOwQJ--OmDZObpZXEHrkYdVKe-B--0xggh0AKnDeTjE9HGq3Hg~~&file_name=2014_881+%2b+882-52_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/13110/2014_881---882-52_2014_TT-BTNMT.pdf",
+      "sha256": "ed7fae40de986ec6ab686634b608862f1f76c357e0b961e6c595fedb45fc62bb",
+      "bytes": 386966,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

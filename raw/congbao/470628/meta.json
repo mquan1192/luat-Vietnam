@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470628",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-81-2026-tt-bgddt-470628.htm",
+  "fetched_at": "2026-12-14T04:14:28.608488854Z",
+  "page_sha256": "55d2db20ddda8ce0a9b1881f9b84c1125206d38340606c01c00e944528529caf",
+  "attrs": {
+    "Công báo": "549",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2026",
+    "Ngày hiệu lực": "15/11/2026",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "81/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành Điều lệ Ban đại diện cha mẹ học sinh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/549-47537.htm",
+  "cong_bao_title": "Công báo số 549 ngày 2026-10-14",
+  "files": [
+    {
+      "name": "2026_549_81/2026/TT-BGDĐT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw5l3KSgjIuAdh9MG8TN2kni5RqoHCZ_qEdjKOvrfRXsbl7UL0LOspAOws5LmLe_7RvNM8WQ4VMbNm0pvScVX38g~~&file_name=2026_549_81%2f2026%2fTT-BGD%c4%90T.docx",
+      "path": "raw/congbao/470628/2026_549_81-2026-TT-BGDĐT.docx",
+      "sha256": "101ad7bebdf73d9926223354da031cc5db5a1b51e27d0fa30934e056485a2209",
+      "bytes": 69476,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_549_81/2026/TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw5l3KSgjIuAdh9MG8TN2kniV-Z1of6ufFzRRUbo71W3EqW8MTXDBFs-omAv802BmSxTYtb-MwB2Rc1HbEOrwm7w~~&file_name=2026_549_81%2f2026%2fTT-BGD%c4%90T.pdf"
+    }
+  ]
+}

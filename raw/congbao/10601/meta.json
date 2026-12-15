@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10601",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-109-2011-tt-btc-10601.htm",
+  "fetched_at": "2026-12-14T12:59:20.817569726Z",
+  "page_sha256": "f048e593e59d960e3bdfc911387882d25184fe38e3c112a11eeec97e82b943e3",
+  "attrs": {
+    "Công báo": "461+ 462",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2011",
+    "Ngày hiệu lực": "15/09/2011",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "109/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn mở và sử dụng tài khoản tại Kho bạc Nhà nước trong điều kiện áp dụng TABMIS."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-11993.htm",
+  "cong_bao_title": "Công báo số 461+ 462 ngày 2011-08-21",
+  "files": [
+    {
+      "name": "2011_461+ 462-109_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRifTMnuXipGd0-lweX6YU4gXVHpUw8Hb0y3-et2C6P5gvRseh4--k2MRG58I26PALybT1h1v-QJCcc7PUEzrDCw~~&file_name=2011_461%2b+462-109_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10601/2011_461--462-109_2011_TT-BTC.pdf",
+      "sha256": "26c273311c82b68be9258ff089fd7216e9b2234c3eed134b6cd9a8c9953831bf",
+      "bytes": 445005,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

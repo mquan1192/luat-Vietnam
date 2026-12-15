@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13669",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-34-2011-ttlt-btttt-bng-13669.htm",
+  "fetched_at": "2026-12-14T15:02:55.881511434Z",
+  "page_sha256": "d0f5d6ea80c5200f508196a889ad1017c7c299f49b73741dafcdfb2cca3442ee",
+  "attrs": {
+    "Công báo": "625 + 626",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO - BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "24/11/2011",
+    "Ngày hiệu lực": "09/01/2012",
+    "Người ký": "NGUYỄN PHƯƠNG NGA - ĐỖ QUÝ DOÃN",
+    "Số, ký hiệu": "34/2011/TTLT-BTTTT-BNG",
+    "Trích yếu": "hướng dẫn việc phối hợp thi hành Quy chế quản lý nhà nước về thông tin đối ngoại ban hành kèm theo Quyết định số 79/2010/QĐ-TTg ngày 30 tháng 11 năm 2010 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/625-626-13665.htm",
+  "cong_bao_title": "Công báo số 625 + 626 ngày 2011-12-18",
+  "files": [
+    {
+      "name": "2011_625 + 626-34_2011_TTLT-BTTTT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP4Aqaz81sI8Q0H75kcOYiHR8o1J0nHjdRbKquQPpCga09VASPBgsM2FuqLGWjzDVFQUh8vOlzme4Q5DqVjQTNg~~&file_name=2011_625+%2b+626-34_2011_TTLT-BTTTT-BNG.pdf",
+      "path": "raw/congbao/13669/2011_625---626-34_2011_TTLT-BTTTT-BNG.pdf",
+      "sha256": "3e0f5a869f92171a785d6105514c1bb91eee63de223a67986a1c46753cd5b72d",
+      "bytes": 242222,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

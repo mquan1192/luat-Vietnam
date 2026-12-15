@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27242",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2018-tt-btc-27242.htm",
+  "fetched_at": "2026-12-14T07:57:40.063897986Z",
+  "page_sha256": "15e64ae9c30e3d19e09d1b4131a7c64b7d78a29355beec60043e057ad20d49e8",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/08/2018",
+    "Ngày hiệu lực": "19/09/2018",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "68/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn xác định nhu cầu, nguồn và phương thức chi thực hiện điều chỉnh mức lương cơ sở theo Nghị định số 72/2018/NĐ-CP ngày 15 tháng 5 năm 2018 và điều chỉnh trợ cấp hàng tháng đối với cán bộ xã đã nghỉ việc theo Nghị định số 88/2018/NĐ-CP ngày 15 tháng 6 năm 2018 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-27236.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2018-09-16",
+  "files": [
+    {
+      "name": "2018_909 + 910_68-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG7KqVvBf-PLrZlqZ8e-uw47-qxlwCz5EB-Zb2SDfVFh7tucbRx2NfvoOdvxqU6M23muXZZ6SrNkAGfGsEI5-Nw~~&file_name=2018_909+%2b+910_68-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_909 + 910_68-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG7KqVvBf-PLrZlqZ8e-uw2PRlCLyGSBFq7Y2xOl8_b4ga0uxuhi6gRtV__61e3-Fk9OEIgDc_-549YnE014Vwg~~&file_name=2018_909+%2b+910_68-2018-TT-BTC.doc",
+      "path": "raw/congbao/27242/2018_909---910_68-2018-TT-BTC.doc",
+      "sha256": "eb0326ef5fb76af54b7ae2e72a68c6516e641f14ea355927c20b085d27748bd6",
+      "bytes": 42680320,
+      "content_type": "application/msword"
+    }
+  ]
+}

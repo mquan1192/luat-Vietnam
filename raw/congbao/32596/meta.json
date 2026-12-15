@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32596",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-102-2020-tt-btc-32596.htm",
+  "fetched_at": "2026-12-14T06:55:41.840579581Z",
+  "page_sha256": "e956e4a3bbad23ef351159b60b9a9fb48f547f4dbb6368a8f2cddd9392fac306",
+  "attrs": {
+    "Công báo": "1157 + 1158",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/11/2020",
+    "Ngày hiệu lực": "08/01/2021",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "102/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí bầu cử đại biểu Quốc hội khóa XV và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1157-1158-32594.htm",
+  "cong_bao_title": "Công báo số 1157 + 1158 ngày 2020-12-16",
+  "files": [
+    {
+      "name": "2020_1157 + 1158_102-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8bmior6tv1iIQ2KWiIjGa2bn0ZPNr2k5DQ-_R9ktLkEdiwAj1GZJ7MOJ5M29FE_C7rDUyFF9VplSmmVB2AaF6A~~&file_name=2020_1157+%2b+1158_102-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1157 + 1158_102-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8bmior6tv1iIQ2KWiIjGa9eMR-UsggpFAdQ1cSOyKHPuy72PXPInCdKQdNxdZball5nz6SpQ4q3wHRECRP8GIQ~~&file_name=2020_1157+%2b+1158_102-2020-TT-BTC.doc",
+      "path": "raw/congbao/32596/2020_1157---1158_102-2020-TT-BTC.doc",
+      "sha256": "7c73a7ada1542b8112357d058518733b2132bac849eac4c185d5655dc9d1a9cc",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

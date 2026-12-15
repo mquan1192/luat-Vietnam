@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42323",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2024-tt-bnnptnt-42323.htm",
+  "fetched_at": "2026-12-14T05:28:46.222809400Z",
+  "page_sha256": "8c670caaa16505df18a607ffe908b4967ec1498c85edd146a94532f62ab27a2e",
+  "attrs": {
+    "Công báo": "863 + 864 , 865 + 866",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2024",
+    "Ngày hiệu lực": "15/08/2024",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "08/2024/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 18/2015/TT-BNNPTNT ngày 24 tháng 4 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định quản lý nhiệm vụ khoa học và công nghệ của Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-42321.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2024-07-27",
+  "files": [
+    {
+      "name": "2024_863 + 864_08-2024-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwArADZoM7QbHDq2gHxBKBlQNtFsgxMLd1XZvsW3Ep6nEabGfAPIut2Gre1loIFvhZIMgYXpTedhf5aDGqfJGzA~~&file_name=2024_863+%2b+864_08-2024-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2024_863 + 864_08-2024-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwArADZoM7QbHDq2gHxBKBsg7YCSFis9ZQ6Y0dQaEyOq2hXlVb9J4R9iqQGN8J6SPvY82_OvnEPQ097IDgNua3Q~~&file_name=2024_863+%2b+864_08-2024-TT-BNNPTNT.doc",
+      "path": "raw/congbao/42323/2024_863---864_08-2024-TT-BNNPTNT.doc",
+      "sha256": "fed96da95d8ae56008005f779f6b5390e847f71a9157b1f1fb1960d24041fa48",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_865 + 866_08-2024-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwArADZoM7QbHDq2gHxBKBm2FnsmJ1omqyy7hcEJX-kCnpPCJu2-3wWGwlMYR0C9QiRl7mv6TRITXStnGd428tA~~&file_name=2024_865+%2b+866_08-2024-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2024_865 + 866_08-2024-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwArADZoM7QbHDq2gHxBKBuLv2cEY78AMQ4NS13X6R58414yyYN-k6kTwMwAD20w1Up3LjMiV3SBvF50ziQapcg~~&file_name=2024_865+%2b+866_08-2024-TT-BNNPTNT.doc",
+      "path": "raw/congbao/42323/2024_865---866_08-2024-TT-BNNPTNT.doc",
+      "sha256": "479dfd9ce048be238d0473480405b623c5c415702eb3a9983a485fcbd4e833d9",
+      "bytes": 2064384,
+      "content_type": "application/msword"
+    }
+  ]
+}

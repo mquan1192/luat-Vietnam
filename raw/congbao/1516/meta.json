@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1516",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-53-2012-qd-ttg-1516.htm",
+  "fetched_at": "2026-12-14T11:57:55.306924832Z",
+  "page_sha256": "b447405c7413a2a42abc8c4b9803161a5cd386e791f25703d367f1a62b658523",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/11/2012",
+    "Ngày hiệu lực": "15/01/2013",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "53/2012/QĐ-TTg",
+    "Trích yếu": "về việc ban hành lộ trình áp dụng tỷ lệ phối trộn nhiên liệu sinh học với nhiên liệu truyền thống."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-17296.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2012-12-05",
+  "files": [
+    {
+      "name": "2012_725 + 726-53_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7oiHE-6D7uwpb-pYTqB7N1JK-mJQFMwE05XzvAmJc75X4dN29QHz68QjXj7u1jesI30shRWVo4Xa3vN5cEFsZg~~&file_name=2012_725+%2b+726-53_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1516/2012_725---726-53_2012_QĐ-TTg.pdf",
+      "sha256": "ef313143a3110dc96dcf34f72a48f5599190bd187aa16b3d0bc2e5a09b98cfbd",
+      "bytes": 228784,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

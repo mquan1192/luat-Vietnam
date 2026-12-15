@@ -523,5 +523,31 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "128/2025/QH15",
+      "id": "congbao-468688"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "113/2021/NĐ-CP",
+      "id": "congbao-35006"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "120/2017/NĐ-CP",
+      "id": "congbao-25006"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "121/2017/NĐ-CP",
+      "id": "congbao-25007"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

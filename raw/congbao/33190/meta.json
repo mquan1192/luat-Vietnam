@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33190",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2021-tt-btc-33190.htm",
+  "fetched_at": "2026-12-14T06:43:47.725785201Z",
+  "page_sha256": "749ea8f046419446982da5b81bd4d19c68344553110ad5ae09e7c4059ba26b54",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2021",
+    "Ngày hiệu lực": "08/03/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "06/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành một số điều của Luật Quản lý thuế ngày 13 tháng 6 năm 2019 về quản lý thuế đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-33189.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2021-02-17",
+  "files": [
+    {
+      "name": "2021_305 + 306_06-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB9kMiUdGO8T-ReknwISfgVyP7bNg3j17cKJE0mVoIu-gH4lq7PkptyXxxydAnsWfd1gPkTyMbtSgLBJLXMyk5Q~~&file_name=2021_305+%2b+306_06-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_305 + 306_06-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB9kMiUdGO8T-ReknwISfgZk-BENc15wGhqU2GOtLtLWiaCUi172Gm9yBwrcfB5_5ly2fgIu6teuHhYl8nxToFg~~&file_name=2021_305+%2b+306_06-2021-TT-BTC.doc",
+      "path": "raw/congbao/33190/2021_305---306_06-2021-TT-BTC.doc",
+      "sha256": "1e3d22b05bc897b2b0417ccda4998b02d2f70a30acd9f784b5270940f46c40c3",
+      "bytes": 1605632,
+      "content_type": "application/msword"
+    }
+  ]
+}

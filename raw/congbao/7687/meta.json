@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7687",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-193-qd-ttg-7687.htm",
+  "fetched_at": "2026-12-14T14:28:15.608784350Z",
+  "page_sha256": "96ffffe9cc56916948e5550c35a5dda6f510c10540a191b0f6c4398ee38b9b16",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/01/2011",
+    "Ngày hiệu lực": "30/01/2011",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "193/QĐ-TTg",
+    "Trích yếu": "phê duyệt Quy hoạch tổng thể di dân, tái đinh cư Dự án thủy điện Lai Châu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-7670.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2011-02-14",
+  "files": [
+    {
+      "name": "2011_97 + 98-193_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl31CqZ5I4iuZGqUJnm9cuiuFm7R5SKWsRq1A0AUFXjJG7-ymgu8QgrCOykkatGhc&file_name=2011_97+%2b+98-193_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7687/2011_97---98-193_QĐ-TTg.pdf",
+      "sha256": "d605d76be67b92bfedb102000014f71497387f2ad9ad95b8483f181d4ea67b34",
+      "bytes": 301614,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

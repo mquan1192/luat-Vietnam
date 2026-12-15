@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28608",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2019-tt-btttt-28608.htm",
+  "fetched_at": "2026-12-14T07:34:57.303361731Z",
+  "page_sha256": "26ba496c3213808c5d44b13af91008af5aa19831cdf7ce1e3eed870766fdd5fa",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/03/2019",
+    "Ngày hiệu lực": "19/04/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "01/2019/TT-BTTTT",
+    "Trích yếu": "quy định tiêu chuẩn chức danh Giám đốc và Phó Giám đốc Sở Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-28607.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2019-03-13",
+  "files": [
+    {
+      "name": "2019_305 + 306_01-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRybIOG9YV8HzVvkTb-AXgrty-OOc5ct7v78tg5-1aLZEjIUHYhAgUVfeEvU0UIy2e3Lbazcb6kKkjmJdzcSPhZg~~&file_name=2019_305+%2b+306_01-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_305 + 306_01-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRybIOG9YV8HzVvkTb-AXgrlPV_ctZ3-oAVr3c62_11AWHZmdx-W3emk-b6iTkXTrZw92wVrQLjpgf0p6ZYVUMdw~~&file_name=2019_305+%2b+306_01-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/28608/2019_305---306_01-2019-TT-BTTTT.doc",
+      "sha256": "7aed7622fdb3c589990c61649ddc6a79177f8db4f06e5ef1a0fb8bb8f0627886",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4461",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2010-tt-btnmt-4461.htm",
+  "fetched_at": "2026-12-14T14:39:06.740381888Z",
+  "page_sha256": "4d86b29f597550368bd86dff495b2ddc784eea4e7d339701280d0601d58d3958",
+  "attrs": {
+    "Công báo": "632 + 633",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "24/2010/TT-BTNMT",
+    "Trích yếu": "Quy định về đo đạc, thành lập bản đồ địa hình đáy biển bằng máy đo sâu hồi âm đa tia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/632-633-4453.htm",
+  "cong_bao_title": "Công báo số 632 + 633 ngày 2010-11-14",
+  "files": [
+    {
+      "name": "2010_632 + 633-24_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYxlI9V_SbcuPPXzoJxL0d7ubYwxo5uBPRSs75Y-80zTE-ItibM5aLBGvy4f8B-Hx3NH6x-T9T9_6fO0NQBVFNg~~&file_name=2010_632+%2b+633-24_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/4461/2010_632---633-24_2010_TT-BTNMT.pdf",
+      "sha256": "cd3679519fb10a0ecab346f85609a0cc31e7e0fdf39d722d85cb633b9cdf60a0",
+      "bytes": 2668304,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

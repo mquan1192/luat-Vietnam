@@ -1516,5 +1516,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "82/2015/QH13",
+      "id": "congbao-15274"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2013/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "25/2009/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2025/NĐ-CP",
+      "id": "congbao-44596"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

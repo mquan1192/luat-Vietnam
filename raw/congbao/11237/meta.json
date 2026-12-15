@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11237",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-60-2011-ttlt-btc-bct-bca-11237.htm",
+  "fetched_at": "2026-12-14T12:48:04.908927060Z",
+  "page_sha256": "e83991dcf08cf93ba8b8aaf904e8dbf6328b3a92b41ec825b04ca76c83489443",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ CÔNG AN - BỘ CÔNG THƯƠNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "12/05/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "PHẠM QUÝ NGỌ - NGUYỄN CẨM TÚ - ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "60/2011/TTLT-BTC-BCT-BCA",
+    "Trích yếu": "hướng dẫn chế độ hóa đơn, chứng từ đối với hàng hóa nhập khẩu lưu thông trên thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-11232.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2011-06-30",
+  "files": [
+    {
+      "name": "2011_389 + 390-60_2011_TTLT-BTC-BCT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTvCTsn-XZWqtuRYy5Vz5POol93XKqWdenRnqQPKit_kV7nYTQ6VZW8UHvr-FFEtDvfJgCktTdNfD5VQ3iz8WEA~~&file_name=2011_389+%2b+390-60_2011_TTLT-BTC-BCT-BCA.pdf",
+      "path": "raw/congbao/11237/2011_389---390-60_2011_TTLT-BTC-BCT-BCA.pdf",
+      "sha256": "a5fe078efc6b52176790e90b8def50674948add9cae1b0f69cdb835c7f39adc1",
+      "bytes": 328420,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32090",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2020-tt-bgddt-32090.htm",
+  "fetched_at": "2026-12-14T07:01:01.874016192Z",
+  "page_sha256": "bd13f5e3e495326b4d0644926a3e9d1c9d2345453364936a64d7243b2ea11e03",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2020",
+    "Ngày hiệu lực": "01/11/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "32/2020/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-32084.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2020-09-29",
+  "files": [
+    {
+      "name": "2020_901 + 902_32-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6xqGK1ltItn6NW7mSeM9LnYhWoSqt8In_71PFp193ehVbcHHpbEA1hoDJZbhZA-yk4cWu3eHmibYoJ8lFo2yiw~~&file_name=2020_901+%2b+902_32-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_901 + 902_32-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6xqGK1ltItn6NW7mSeM9LqjCWXkrOfoIAaYboMHd9gyc6pCxrc59Nyeo_NA6fzYoDCtm-NDFcEfHb4IXlVyDLQ~~&file_name=2020_901+%2b+902_32-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32090/2020_901---902_32-2020-TT-BGDĐT.doc",
+      "sha256": "772ed652f124b65064fdac46c4172eccc263bb9165c0a7be75b6861f8f406ea5",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

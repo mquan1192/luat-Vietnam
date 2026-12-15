@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21196",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-bgddt-21196.htm",
+  "fetched_at": "2026-12-14T11:40:52.731632866Z",
+  "page_sha256": "599e06d7238ee66b125530ace2ad1e978758d53e52c0e1af647d8252ba8b1ae6",
+  "attrs": {
+    "Công báo": "1157+1158",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "07/10/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "PHẠM MẠNH HÙNG",
+    "Số, ký hiệu": "04/VBHN-BGDĐT",
+    "Trích yếu": "hợp nhất Thông tư quy định danh mục các vị trí công tác phải thực hiện định kỳ chuyển đổi đối với công chức, viên chức không giữ chức vụ lãnh đạo, quản lý trong ngành giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11571158-21195.htm",
+  "cong_bao_title": "Công báo số 1157+1158 ngày 2016-11-06",
+  "files": [
+    {
+      "name": "04_VBHN-BGDĐT(15728).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcuU91i6SYsdcnPXFZ3QmA9z5xQrEEZX9wSNcZ6NGIdg6-DX6UDMVGtr2PoEfaMQL&file_name=04_VBHN-BGD%c4%90T(15728).pdf",
+      "path": "raw/congbao/21196/04_VBHN-BGDĐT-15728-.pdf",
+      "sha256": "8de18ce44019e9e79055ca5126af9219ab30d66d4055ee94e0bcb6abee35bac5",
+      "bytes": 691625,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

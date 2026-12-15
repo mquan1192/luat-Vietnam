@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6298",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-203-2010-tt-btc-6298.htm",
+  "fetched_at": "2026-12-14T13:55:40.287762897Z",
+  "page_sha256": "67df018e441ff8cb3c5db4c8eb1e5646a6283cecb8271662d173c40b25dcdd7c",
+  "attrs": {
+    "Công báo": "743 + 744",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2010",
+    "Ngày hiệu lực": "01/02/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "203/2010/TT-BTC",
+    "Trích yếu": "về viêc quy định lãi suất cho vay tín dụng đầu tư, tín dụng xuất khẩu của Nhà nước và mức chênh lệch lãi suất được tính hỗ trợ sau đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/743-744-6288.htm",
+  "cong_bao_title": "Công báo số 743 + 744 ngày 2010-12-30",
+  "files": [
+    {
+      "name": "2010_743 + 744-203_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-yrMZpuJPE5vz9bVcsqriWEB78qDdATlv18amuARrPNGYHEnfB7dpsNpTZ2KHsWqaoXjZPfNMDf22u3GYawKRA~~&file_name=2010_743+%2b+744-203_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6298/2010_743---744-203_2010_TT-BTC.pdf",
+      "sha256": "47c5298abca1686abf0953ca5252a382c1909035212c7905d7b4613d6dc58bb7",
+      "bytes": 266446,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

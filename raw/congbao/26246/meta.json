@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26246",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2018-tt-bgtvt-26246.htm",
+  "fetched_at": "2026-12-14T08:06:55.487998879Z",
+  "page_sha256": "d610c9585c5711b0b0e2e09c569606798fcafae6a47c5024b5425df2054318dd",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/04/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "16/2018/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý, bảo trì công trình đường sắt quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-26244.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2018-04-16",
+  "files": [
+    {
+      "name": "2018_503 + 504_16-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2FNES4PcPT-FnqJfznXlMtO-COPR8xWpgScN68_6w9vaIrzemHONfScYsPvVJl5lbkIUHd2mC9GPJ57DwZmHgw~~&file_name=2018_503+%2b+504_16-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_503 + 504_16-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2FNES4PcPT-FnqJfznXlMhA4Ej8WSz30qwSTbm3iqcXDKBxvGoo9NiO8yyzl7_QpK-FvNgDa0jAhChOUmHP_nw~~&file_name=2018_503+%2b+504_16-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26246/2018_503---504_16-2018-TT-BGTVT.doc",
+      "sha256": "d2f853e84dc241a0d8ac0169a570c2007f1e7f532ae0c5682a5d18ddf3393ad4",
+      "bytes": 1376256,
+      "content_type": "application/msword"
+    }
+  ]
+}

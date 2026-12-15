@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19209",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2015-tt-bct-19209.htm",
+  "fetched_at": "2026-12-14T09:26:22.241896162Z",
+  "page_sha256": "7738349bfc6d91b3c6fbd476072233e1982eaa7e9bfd294eb48cb7b986b2e296",
+  "attrs": {
+    "Công báo": "229 + 230",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "15/04/2016",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "57/2015/TT-BCT",
+    "Trích yếu": "quy định điều kiện bảo đảm an toàn thực phẩm trong sản xuất thực phẩm nhỏ lẻ thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/229-230-19206.htm",
+  "cong_bao_title": "Công báo số 229 + 230 ngày 2016-03-17",
+  "files": [
+    {
+      "name": "57_2015_TT-BCT(13750).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsd6UlGVWCi58yOIYIXFRb4OsFHC-NbrGks-SSZ81jaAajGUOEXAlHOOhe5Y9zEma&file_name=57_2015_TT-BCT(13750).pdf",
+      "path": "raw/congbao/19209/57_2015_TT-BCT-13750-.pdf",
+      "sha256": "37dfa98a8e0fb3f04a78b76f21ecb52a9e274c1895c4fa5c8c758d0c43320cce",
+      "bytes": 376112,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

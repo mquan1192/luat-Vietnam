@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "26927",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2018-tt-bgtvt-26927.htm",
+  "fetched_at": "2026-12-14T08:02:48.739016503Z",
+  "page_sha256": "df80f5811fadf7ec6e559d520c580f8d0e1d76bfe117b371f2cc8a783ce61713",
+  "attrs": {
+    "Công báo": "785 + 786 , 787 + 788",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "32/2018/TT-BGTVT",
+    "Trích yếu": "ban hành 02 Quy chuẩn kỹ thuật quốc gia về đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/785-786-26926.htm",
+  "cong_bao_title": "Công báo số 785 + 786 ngày 2018-07-18",
+  "files": [
+    {
+      "name": "2018_785 + 786_32-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREvutiC3jQcyPidl4D1m3BO0ilVCbMVEmNOH97FUWq7-Yw423bLM2iw53OJ6dkc4oo0VpSJAKNB10FpvetlcHcg~~&file_name=2018_785+%2b+786_32-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_785 + 786_32-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREvutiC3jQcyPidl4D1m3BJ0ylylz1lwGouW0xOlwZ5R17fmlCqRflFcqHnpXsXaNHvjuQweH9_bzbMWWFrMcUQ~~&file_name=2018_785+%2b+786_32-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26927/2018_785---786_32-2018-TT-BGTVT.doc",
+      "sha256": "c8c41871f861825ea13e45682fe84ed8ba630ebbe7beacc4388e3be1d7637409",
+      "bytes": 5783552,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_787 + 788_32-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREvutiC3jQcyPidl4D1m3BHXtTJC4P54GpnsfmMwteD76DMOGfpAC1Ld_J_NChdbtVdBSXo1dTcdjOOoXFZIUzQ~~&file_name=2018_787+%2b+788_32-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_787 + 788_32-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREvutiC3jQcyPidl4D1m3BA0WXCsfC8PWCSfpvR9vSvH_n2qMqPeWO-giUOcDE1ncuw00CITXhCku6bFUTeamrQ~~&file_name=2018_787+%2b+788_32-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26927/2018_787---788_32-2018-TT-BGTVT.doc",
+      "sha256": "d8af2f2e90c6c985e439eb11490d90533a8d1488342b9203dc4768d295160bcf",
+      "bytes": 58933248,
+      "content_type": "application/msword"
+    }
+  ]
+}

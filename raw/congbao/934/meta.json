@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "934",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2012-tt-byt-934.htm",
+  "fetched_at": "2026-12-14T12:38:09.009059973Z",
+  "page_sha256": "03fddf53127c14e23448eebcf67e0923453da7f9da8a2ace6c5b1cf29ee32e4a",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2012",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "32/2012/TT-BYT",
+    "Trích yếu": "quy định về khai báo y tế đối với người nhập cảnh, xuất cảnh, quá cảnh tại các cửa khẩu Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-920.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2013-01-22",
+  "files": [
+    {
+      "name": "2013_39 + 40-32_2012_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW4nLWTS1AU9KHVBelfoL_LO3IbqM9jwQhTbgwp3F_BKBF8kwrJ0zZvHGD4sy21Hv&file_name=2013_39+%2b+40-32_2012_TT-BYT.pdf",
+      "path": "raw/congbao/934/2013_39---40-32_2012_TT-BYT.pdf",
+      "sha256": "ad03adfac80a4b743e8ecd68319f49026ab98d72b1174501fa924a2124c5fb4f",
+      "bytes": 3186411,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

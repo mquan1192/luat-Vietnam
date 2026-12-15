@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18021",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2015-tt-nhnn-18021.htm",
+  "fetched_at": "2026-12-14T11:52:39.549201483Z",
+  "page_sha256": "14c52a1b129dfe8c8391656d568e23546f32e0b9a1c9bfc96aa6305ea033e9e0",
+  "attrs": {
+    "Công báo": "1139+1140",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/10/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "17/2015/TT-NHNN",
+    "Trích yếu": "quy định về hệ thống mã ngân hàng dùng trong hoạt động, nghiệp vụ ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11391140-18016.htm",
+  "cong_bao_title": "Công báo số 1139+1140 ngày 2015-11-23",
+  "files": [
+    {
+      "name": "17_2015_TT-NHNN(12647).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXFpqak46yRSHW1gOKI0rZaVfgb6Z0TT6GsF2OfCn7TN4aAZaG4KMHiUgZeM0dTD3&file_name=17_2015_TT-NHNN(12647).pdf",
+      "path": "raw/congbao/18021/17_2015_TT-NHNN-12647-.pdf",
+      "sha256": "7ef98d5975a526a5526dc21d297cfd6a2f3fc262d08be9f82a1db75c78c69523",
+      "bytes": 768138,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

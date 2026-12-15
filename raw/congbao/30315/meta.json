@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30315",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2019-tt-nhnn-30315.htm",
+  "fetched_at": "2026-12-14T07:14:42.660734543Z",
+  "page_sha256": "58e12145eb10fd5e5ebfb4876ded993480e200fbdf6fefd25bfe74fc6a343d63",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2019",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "30/2019/TT-NHNN",
+    "Trích yếu": "quy định về thực hiện dự trữ bắt buộc của các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-30314.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2020-01-03",
+  "files": [
+    {
+      "name": "2020_13 + 14_30-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyiu_cvjxGuGk5X8oerIJojHKc075If_igC6Pw24MlvHu2NI0HNa0VnIhUkABkDmU5s-MjM2--ZWSXbVG5NLGXA~~&file_name=2020_13+%2b+14_30-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_13 + 14_30-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyiu_cvjxGuGk5X8oerIJohzcDrjgTZow3SpiwQnPYvOWUaaCFBSJIT3gcLvdAy-H758kB-f6kMj9WV7GPWIjPA~~&file_name=2020_13+%2b+14_30-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30315/2020_13---14_30-2019-TT-NHNN.doc",
+      "sha256": "0becb9120786761386cc956fe379c1db9e73b097cbbb2a23059651842590b89f",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

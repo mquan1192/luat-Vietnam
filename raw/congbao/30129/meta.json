@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30129",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-bnnptnt-30129.htm",
+  "fetched_at": "2026-12-14T07:20:09.131108212Z",
+  "page_sha256": "52cdae1d674d64119753d8fb0c4c73300ecb9a745a8a2a3e4a459083bbf1842c",
+  "attrs": {
+    "Công báo": "955 + 956",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2019",
+    "Ngày hiệu lực": "15/01/2020",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "22/2019/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn một số điều của Luật Chăn nuôi về quản lý giống và sản phẩm giống vật nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/955-956-30126.htm",
+  "cong_bao_title": "Công báo số 955 + 956 ngày 2019-12-15",
+  "files": [
+    {
+      "name": "2019_955 + 956_22-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTD33j0gYEMNWPBZaTqthMqJrge4bZDTu6WKntUXhJB_Wy5wgtUHAl0Bz9-8vUGeJM0_hX_FYD5j1nS602BNJNA~~&file_name=2019_955+%2b+956_22-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_955 + 956_22-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTD33j0gYEMNWPBZaTqthMsbWeUjjXk9mW6FNqBS2CnuZGI8ICBb7GQr_-ortzYN7ppJjbUy8F9DeTPF3S4UIxg~~&file_name=2019_955+%2b+956_22-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30129/2019_955---956_22-2019-TT-BNNPTNT.doc",
+      "sha256": "d145ca7f416acbb8472a219fb93cbbaa64e0fe663ade22582bee86a581c63308",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

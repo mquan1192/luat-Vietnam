@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10070",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2013-tt-bnnptnt-10070.htm",
+  "fetched_at": "2026-12-14T09:49:50.437368355Z",
+  "page_sha256": "920a49f9f5dccb5d5305865be424b7ff2217dd5d1cb99e0eb58841b8fa68f7e1",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "47/2013/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn việc chuyển đổi từ trồng lúa sang trồng cây hàng năm, kết hợp nuôi trồng thủy sản trên đất trồng lúa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-10064.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2013-12-05",
+  "files": [
+    {
+      "name": "2013_863 + 864-47_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKsvymUGSXjOYcq8EDgFUD4HtFDEcSIvZAdazSthJ7JVCRRDK6z4A68euVszRFruvUnCEd38r1mY7C_7-JURRIQ~~&file_name=2013_863+%2b+864-47_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10070/2013_863---864-47_2013_TT-BNNPTNT.pdf",
+      "sha256": "71eb922c52697d9f6b9a81a87f18a5c9a920d801f874f6c1ce85fdc84efecf73",
+      "bytes": 355890,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

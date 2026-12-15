@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12855",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2011-tt-bgtvt-12855.htm",
+  "fetched_at": "2026-12-14T12:48:51.378377095Z",
+  "page_sha256": "c183ae65087ceb30effadf36905d3babf2cbae30c43733275f07020d260c0cb6",
+  "attrs": {
+    "Công báo": "533 + 534",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2011",
+    "Ngày hiệu lực": "14/11/2011",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "50/2011/TT-BGTVT",
+    "Trích yếu": "hướng dẫn việc tiếp nhận, xử lý phản ánh, kiến nghị về quy định hành chính thuộc phạm vi quản lý của Bộ Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/533-534-12852.htm",
+  "cong_bao_title": "Công báo số 533 + 534 ngày 2011-10-23",
+  "files": [
+    {
+      "name": "2011_533 + 534-50_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU2VgC3YZ3bcmaPMYdx5vKaGhY5Y7q-oiX-jCgTQfQ-UC5nCiafXSxoldUzvES5Hy3eKYAQIxRhNOrCB5fEs9xw~~&file_name=2011_533+%2b+534-50_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/12855/2011_533---534-50_2011_TT-BGTVT.pdf",
+      "sha256": "1925fbb578c538726d84099ad880fe20308c698b18c52cd2191b2a268c357624",
+      "bytes": 246851,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

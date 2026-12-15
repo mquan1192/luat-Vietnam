@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "10253",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-btnmt-10253.htm",
+  "fetched_at": "2026-12-14T09:18:07.452911205Z",
+  "page_sha256": "86d345c9737696dbdeed25a9060d0f17d13bd3bdb5ffcc271e536c8d3a859d33",
+  "attrs": {
+    "Công báo": "301 + 302 , 303 + 304",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/03/2012",
+    "Ngày hiệu lực": "04/05/2012",
+    "Người ký": "NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "02/2012/TT-BTNMT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về chuẩn thông tin địa lý cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-15444.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2012-04-08",
+  "files": [
+    {
+      "name": "2012_301 + 302-02_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROfRC2hXtC3-Q-uEAQGATvc339meVSmOPPtUPGzkc0IvdHEyRyeVFBn1qBeuEHNKAn_bUe7Uur__kE_Nq4bQiNg~~&file_name=2012_301+%2b+302-02_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/10253/2012_301---302-02_2012_TT-BTNMT.pdf",
+      "sha256": "09ca2f57c5096bc1c34af8f40046e423af6cf53c6816650636013c7d16bc9a57",
+      "bytes": 975092,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_303 + 304-02_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROfRC2hXtC3-Q-uEAQGATvfMCY34wfvOmVwr4GZ5MbohX0Cw7S-KlKS0mepjYOZnm4hdExG3Yx8xlHJ-7CfnaRg~~&file_name=2012_303+%2b+304-02_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/10253/2012_303---304-02_2012_TT-BTNMT.pdf",
+      "sha256": "7364b8fd438a1d2792080934c3971a457f7fce7418c5dcecb0730a9f2e6c2c8c",
+      "bytes": 1873208,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

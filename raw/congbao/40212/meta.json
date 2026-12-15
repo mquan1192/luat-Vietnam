@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40212",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2023-tt-btttt-40212.htm",
+  "fetched_at": "2026-12-14T05:47:02.806812144Z",
+  "page_sha256": "08702d733a7a5e9e4c495b5639c35ab3e3bc8d8c5bebb3340baf02069b8fc201",
+  "attrs": {
+    "Công báo": "1065 + 1066",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/10/2023",
+    "Ngày hiệu lực": "27/11/2023",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "12/2023/TT-BTTTT",
+    "Trích yếu": "quy hoạch băng tần 1920-1980 MHz và 2110-2170 MHz cho hệ thống thông tin di động IMT của Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1065-1066-40210.htm",
+  "cong_bao_title": "Công báo số 1065 + 1066 ngày 2023-10-19",
+  "files": [
+    {
+      "name": "2023_1065 + 1066_12-2023-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm54NqV0rJ7BjXFQccrikBEMSxuruJEVz88bUlZbtBlKlqOXfeVls5Fshwfi_5xl3ym9Pk1ppuua-In-emdC-uw~~&file_name=2023_1065+%2b+1066_12-2023-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2023_1065 + 1066_12-2023-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm54NqV0rJ7BjXFQccrikBFRvkH7beuVppmLDoATjQRPIr6iQGxDoEP-LGnMmmx_1d6t5wZDZE99WoIybUs0mnA~~&file_name=2023_1065+%2b+1066_12-2023-TT-BTTTT.doc",
+      "path": "raw/congbao/40212/2023_1065---1066_12-2023-TT-BTTTT.doc",
+      "sha256": "08e2d6783796908abefdbfb3947e44d434e35fd9e4ac9c5301464237f9a6b407",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

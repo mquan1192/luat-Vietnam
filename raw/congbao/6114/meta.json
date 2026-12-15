@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6114",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2010-tt-bct-6114.htm",
+  "fetched_at": "2026-12-14T14:37:21.513703671Z",
+  "page_sha256": "20554e92219e81dc0a05e7f4b366ded7745ebe5efd35782ec00e7b6cc9386fc0",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/12/2010",
+    "Ngày hiệu lực": "09/12/2010",
+    "Người ký": "NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "39/2010/TT-BCT",
+    "Trích yếu": "quy định việc thực hiện Chương trình xúc tiến thương mại biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-6112.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2010-12-24",
+  "files": [
+    {
+      "name": "2010_729 + 730-39_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsEYyamvnbUu_a4RBLxaBEoObbDw9FQO6KxAIWfDTTuUBTEuTvdiKKURDMgK5KQrn&file_name=2010_729+%2b+730-39_2010_TT-BCT.pdf",
+      "path": "raw/congbao/6114/2010_729---730-39_2010_TT-BCT.pdf",
+      "sha256": "a7b08322c4a4256f00db7a155f0f0d088ce00ecc4bba53629273bb39d5ab628d",
+      "bytes": 298745,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

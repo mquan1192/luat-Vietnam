@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8228",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2014-tt-bgtvt-8228.htm",
+  "fetched_at": "2026-12-14T08:56:39.555255223Z",
+  "page_sha256": "7fc4e71c9b32c7a8fa1971432910e2be7c31e3c555fedb0b1671580579376cbe",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2014",
+    "Ngày hiệu lực": "01/05/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "03/2014/TT-BGTVT",
+    "Trích yếu": "quy định về bay kiểm tra, hiệu chuẩn hệ thống, thiết bị dẫn đường, giám sát và bay đánh giá phương thức bay bằng thiết bị trong lĩnh vực hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-8219.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2014-04-04",
+  "files": [
+    {
+      "name": "2014_415 + 416-03_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrdy8bXIg-13fmUfuqU6E7La7Su7dJ2YaxRc5l1U8-Qi1I5blRUwrrjB1xADBXDcpQE4GCpbqdOxdSTPCehe2Sg~~&file_name=2014_415+%2b+416-03_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/8228/2014_415---416-03_2014_TT-BGTVT.pdf",
+      "sha256": "e9126b0ba65e392da69493f05af1c2b968cc836d64f308ff3f1c188b97186d72",
+      "bytes": 567685,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

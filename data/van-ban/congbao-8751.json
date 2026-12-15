@@ -1167,5 +1167,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "82/2006/QH11",
+      "id": "vanban-29495"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "29/2015/NĐ-CP",
+      "id": "congbao-8752"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "46/2024/QH15",
+      "id": "congbao-43574"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

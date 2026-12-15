@@ -626,5 +626,10 @@
         "| ĐẠI DIỆN BỘ TÀI CHÍNH | ĐẠI DIỆN NGÂN HÀNG PHỤC VỤ |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

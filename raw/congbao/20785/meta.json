@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20785",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1722-qd-ttg-20785.htm",
+  "fetched_at": "2026-12-14T08:57:02.100496027Z",
+  "page_sha256": "0289213513205349ecb4ec99bc77b9d930f8f5e32101242b60bb151e4b48dd37",
+  "attrs": {
+    "Công báo": "921 + 922",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "02/09/2016",
+    "Ngày hiệu lực": "02/09/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "1722/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chương trình mục tiêu quốc gia Giảm nghèo bền vững giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/921-922-20779.htm",
+  "cong_bao_title": "Công báo số 921 + 922 ngày 2016-09-12",
+  "files": [
+    {
+      "name": "1722_QĐ-TTg(15282).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVYwEX3oG_FPXyaRtl9gHj9BSwACofoA4leyw2mLc0Yu7ciRdbHZQlQLz6vZ1BGFN&file_name=1722_Q%c4%90-TTg(15282).pdf",
+      "path": "raw/congbao/20785/1722_QĐ-TTg-15282-.pdf",
+      "sha256": "2f468e891a66e3fe044ec2720a4340daf68eb2764c71c9e95b5e1c62406d44ac",
+      "bytes": 422523,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

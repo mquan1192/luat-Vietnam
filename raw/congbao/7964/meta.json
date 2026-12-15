@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7964",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2014-tt-btnmt-7964.htm",
+  "fetched_at": "2026-12-14T11:43:59.647812586Z",
+  "page_sha256": "d3630b20554f816860fc106cad7ca09ad023e21f278667833ab03b1664705d71",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2014",
+    "Ngày hiệu lực": "13/08/2014",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "36/2014/TT-BTNMT",
+    "Trích yếu": "quy định chi tiết phương pháp định giá đất; xây dựng, điều chỉnh bảng giá đất; định giá đất cụ thể và tư vấn xác định giá đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-12397.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2014-08-19",
+  "files": [
+    {
+      "name": "2014_773 + 774-36_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtjiAjWqYKWqPpcEoIeq-v6x1sW6rg1uZYwM9zJEugweN3yfhs7yEpWmXQn5CKZnSPlx87ULkm1ylqPDsOdwKnA~~&file_name=2014_773+%2b+774-36_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/7964/2014_773---774-36_2014_TT-BTNMT.pdf",
+      "sha256": "591e1d15c67beb1d9c3e374398ac2352cc6dc53b7052cdc1fbafffdb3ab25343",
+      "bytes": 1038490,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

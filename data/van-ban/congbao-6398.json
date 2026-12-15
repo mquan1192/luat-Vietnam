@@ -496,5 +496,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "15/2014/NĐ-CP",
+      "id": "congbao-6628"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2026/QH16",
+      "id": "congbao-470451"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

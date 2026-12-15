@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24333",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2017-tt-bgddt-24333.htm",
+  "fetched_at": "2026-12-14T08:43:08.718355192Z",
+  "page_sha256": "28fea566ffbd1c58eb03d09cbc32b6f097ad8529293e028e582eed3f773288c1",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/07/2017",
+    "Ngày hiệu lực": "28/08/2017",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "16/2017/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn danh mục khung vị trí việc làm và định mức số lượng người làm việc trong các cơ sở giáo dục phổ thông công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-24332.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2017-08-02",
+  "files": [
+    {
+      "name": "2017_557 + 558_16-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdd4LT2qS1s_BXPEzCW3-PRBVsuavGP4ghRh0lqxP5DXER9taoRznBHQJ0M651i81F1w2rRgnrFqPxsHIDRMBAw~~&file_name=2017_557+%2b+558_16-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_557 + 558_16-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdd4LT2qS1s_BXPEzCW3-PefdUdxRCv7YCM5pwCUmTZ2uM6rce6ffkp6-me6Px_V8Gw5ohIejXcih5hXSWugkIw~~&file_name=2017_557+%2b+558_16-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/24333/2017_557---558_16-2017-TT-BGDĐT.doc",
+      "sha256": "da6955df8c4a7d4fe1cf5ece8b668f5ea9b07a45a217a994f935cd2eed5aa9a7",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

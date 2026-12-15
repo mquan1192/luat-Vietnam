@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21238",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1982-qd-ttg-21238.htm",
+  "fetched_at": "2026-12-14T09:03:50.612464738Z",
+  "page_sha256": "426bf711dca56e703d5d69c6cd963cfb8da9826db450e456810194929ddba3d7",
+  "attrs": {
+    "Công báo": "1171+1172",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/10/2016",
+    "Ngày hiệu lực": "18/10/2016",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "1982/QĐ-TTg",
+    "Trích yếu": "phê duyệt Khung trình độ quốc gia Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11711172-21236.htm",
+  "cong_bao_title": "Công báo số 1171+1172 ngày 2016-11-10",
+  "files": [
+    {
+      "name": "1982_QĐ-TTg(15772).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqtyr9z5O03-2iZfJ1vR2NA6WkL2SJCLydV6jn7qNXvoxJ6r4Av73SyEytINvswJ2&file_name=1982_Q%c4%90-TTg(15772).pdf",
+      "path": "raw/congbao/21238/1982_QĐ-TTg-15772-.pdf",
+      "sha256": "f844e934ca9020639f915c2a9ed38fd9af543d27a896930ed55cf0693dab56a3",
+      "bytes": 357641,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

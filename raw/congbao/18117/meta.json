@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18117",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-bct-18117.htm",
+  "fetched_at": "2026-12-14T11:51:21.225305610Z",
+  "page_sha256": "d449cba41ff693deaa667c5558087613f048aa9286b61d043d57a71f517d9f4a",
+  "attrs": {
+    "Công báo": "1161+1162",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2015",
+    "Ngày hiệu lực": "15/12/2015",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "38/2015/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số nội dung về đầu tư theo hình thức đối tác công tư thuộc phạm vi quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11611162-18112.htm",
+  "cong_bao_title": "Công báo số 1161+1162 ngày 2015-12-01",
+  "files": [
+    {
+      "name": "38_2015_TT-BCT(12721).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRny363qn3fcOFqILV2SASV-YRufTwwZkMEJQUYRV31vLPaCOQ3dMinjq6Ux-1pgcu&file_name=38_2015_TT-BCT(12721).pdf",
+      "path": "raw/congbao/18117/38_2015_TT-BCT-12721-.pdf",
+      "sha256": "01a101a6e3efbb1cd6c20f191cdd24c434cf05d9a3693cb195e84009dd4a0d2c",
+      "bytes": 347592,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6188",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2014-tt-bct-6188.htm",
+  "fetched_at": "2026-12-14T09:26:11.113963336Z",
+  "page_sha256": "d9b8fe8b8a212d075280e48b9c9959ba19067c9c48ca2b500635b1bebec56fe3",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2014",
+    "Ngày hiệu lực": "06/02/2015",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "58/2014/TT-BCT",
+    "Trích yếu": "quy định cấp, thu hồi Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm thuộc trách nhiệm quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-6180.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2015-02-15",
+  "files": [
+    {
+      "name": "2015_241 + 242-58_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe-49Qwt2sfPAm3He6DouLNORU-ZANCdQmKS5FabmL62DZuAB93BK4_jqoxDWMB6O&file_name=2015_241+%2b+242-58_2014_TT-BCT.pdf",
+      "path": "raw/congbao/6188/2015_241---242-58_2014_TT-BCT.pdf",
+      "sha256": "a45726a1ad718d3946797e6d880d768b97ae84a8ed070187a3ab6c669b7394f5",
+      "bytes": 583874,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

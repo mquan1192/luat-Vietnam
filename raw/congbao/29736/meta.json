@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29736",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2019-tt-bct-29736.htm",
+  "fetched_at": "2026-12-14T07:25:10.784744560Z",
+  "page_sha256": "0b09c1a90f16b2e91bc7ab5543bfd8df3b7c2b8e1ec72c40e47e1caacdb19caa",
+  "attrs": {
+    "Công báo": "805 + 806",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/09/2019",
+    "Ngày hiệu lực": "02/11/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "16/2019/TT-BCT",
+    "Trích yếu": "hướng dẫn về đấu giá thí điểm hạn ngạch thuế quan nhập khẩu đường năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/805-806-29734.htm",
+  "cong_bao_title": "Công báo số 805 + 806 ngày 2019-10-05",
+  "files": [
+    {
+      "name": "2019_805 + 806_16-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3mNT4uLVcWFhQEZKYUiHWn51I3SySwp0Gmtfx47d7_HPSJgEzaNb4ssdooe1_LX2sNdaFdLXBjdHua14wMELpw~~&file_name=2019_805+%2b+806_16-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_805 + 806_16-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3mNT4uLVcWFhQEZKYUiHWm0ioVpBBlVeJNqqJooxV9cg23EFrBasams_YbYuc9AGTlqO5ba2FkYm0ldWTgzXkw~~&file_name=2019_805+%2b+806_16-2019-TT-BCT.doc",
+      "path": "raw/congbao/29736/2019_805---806_16-2019-TT-BCT.doc",
+      "sha256": "22aeb99ef79f988b4a2dfd18c27d4d85171fb69dc5c9e6afe9d8fb349f1118a8",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

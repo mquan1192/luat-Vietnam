@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9943",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2015-tt-ttcp-9943.htm",
+  "fetched_at": "2026-12-14T09:08:50.677243823Z",
+  "page_sha256": "f6c503a3a523afe2588157e046908d5fbd8b5dd4046572c57a1addcee51392b5",
+  "attrs": {
+    "Công báo": "499 + 500",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2015",
+    "Ngày hiệu lực": "04/05/2015",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "02/2015/TT-TTCP",
+    "Trích yếu": "quy định về trang phục của cán bộ, thanh tra viên, công chức, viên chức thuộc các cơ quan thanh tra nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-9936.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2015-04-16",
+  "files": [
+    {
+      "name": "2015_499 + 500-02_2015_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTIBgOvUq-R7_fBx1iddXB-exFDVPnFHz28-RimR7dsoY8Aklq0abhuo77bipVG1K&file_name=2015_499+%2b+500-02_2015_TT-TTCP.pdf",
+      "path": "raw/congbao/9943/2015_499---500-02_2015_TT-TTCP.pdf",
+      "sha256": "328caf78d2920c86ac7d2feba4a04386119c0aab79105ed14ba3281503173a8a",
+      "bytes": 9307864,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

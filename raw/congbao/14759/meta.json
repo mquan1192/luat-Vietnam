@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14759",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-161-2014-tt-btc-14759.htm",
+  "fetched_at": "2026-12-14T12:44:31.698570259Z",
+  "page_sha256": "1ca804f940481b62da1dc5cd96687a80ca9c6aa4bca7d2376c5e5304f585ed52",
+  "attrs": {
+    "Công báo": "1001+1002",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "161/2014/TT-BTC",
+    "Trích yếu": "quy định công tác bảo vệ bí mật nhà nước của ngành Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10011002-14744.htm",
+  "cong_bao_title": "Công báo số 1001+1002 ngày 2014-11-26",
+  "files": [
+    {
+      "name": "2014_1001+1002-161_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRicbnp_Tvu6EutBb1thieumMAaj-JMLPVRs8oH4KxhIlfWbK5UyQPZacwQtuEb2fJVIrgmBPtCz7kuHgYM2gRhQ~~&file_name=2014_1001%2b1002-161_2014_TT-BTC.pdf",
+      "path": "raw/congbao/14759/2014_1001-1002-161_2014_TT-BTC.pdf",
+      "sha256": "ae8f255ac16a234d7be49c470cd03b2a614f5c3ad97e8e4959db838b72177ad5",
+      "bytes": 741314,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7258",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-101-2013-tt-btc-7258.htm",
+  "fetched_at": "2026-12-14T13:22:11.392670201Z",
+  "page_sha256": "aca9c2d770c583cd28bbc2557d54010de6d7dc7d389b11c03d53776637bc0991",
+  "attrs": {
+    "Công báo": "483 + 484",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "101/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý, sử dụng Quỹ bảo vệ người được bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/483-484-7253.htm",
+  "cong_bao_title": "Công báo số 483 + 484 ngày 2013-08-16",
+  "files": [
+    {
+      "name": "2013_483 + 484-101_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtQTR7vQZ5ltcPd9fKmyulxaMPccC_pQss8IPb0IAhIxkJYsi_2l8CGn_3aJ6srmN&file_name=2013_483+%2b+484-101_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7258/2013_483---484-101_2013_TT-BTC.pdf",
+      "sha256": "45d1159437823b4055799a3b7ca675e1caf61ab613e72c6fd5471931c869880a",
+      "bytes": 638383,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

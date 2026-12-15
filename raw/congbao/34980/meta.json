@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34980",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2021-tt-bct-34980.htm",
+  "fetched_at": "2026-12-14T06:26:21.443994542Z",
+  "page_sha256": "f0200cd910352ced2e84ec877179a66e8a9d19bdee0e6810bbced908803a24ce",
+  "attrs": {
+    "Công báo": "1063 + 1064",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2021",
+    "Ngày hiệu lực": "24/01/2022",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "21/2021/TT-BCT",
+    "Trích yếu": "quy định cửa khẩu nhập khẩu ô tô chở người dưới 16 chỗ ngồi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-34979.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2021-12-26",
+  "files": [
+    {
+      "name": "2021_1063 + 1064_21-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIAtvsinYr9OPIMCyL8IzQHjtT2IPsG7vj6xi09NSD5VJRJW4lGxS3eYui_7yQjyX_td3vYQDn_lB6bB-QasCqw~~&file_name=2021_1063+%2b+1064_21-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_1063 + 1064_21-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIAtvsinYr9OPIMCyL8IzQPSP185q320JYcHx4eO_6xxYGSm4PPc-hMlfAcJmoeAfMw6OymK1Ph4Mo70p8XlV7w~~&file_name=2021_1063+%2b+1064_21-2021-TT-BCT.doc",
+      "path": "raw/congbao/34980/2021_1063---1064_21-2021-TT-BCT.doc",
+      "sha256": "1a68fe235fcf9665bd99a5ae7c2075fce05100c7f1b24814282304ad3abd2d71",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

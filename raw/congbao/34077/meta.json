@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34077",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2021-tt-bldtbxh-34077.htm",
+  "fetched_at": "2026-12-14T06:36:58.595222823Z",
+  "page_sha256": "ddc274999fc14f332335bb81c30f339c1a3db80ac9b9d2a703bf57a32b301c69",
+  "attrs": {
+    "Công báo": "697 + 698",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/07/2021",
+    "Ngày hiệu lực": "01/09/2021",
+    "Người ký": "LÊ VĂN THANH",
+    "Số, ký hiệu": "07/2021/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn phương pháp rà soát, phân loại hộ nghèo, hộ cận nghèo; xác định thu nhập của hộ làm nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp có mức sống trung bình giai đoạn 2022 - 2025 và mẫu biểu báo cáo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-34069.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2021-08-07",
+  "files": [
+    {
+      "name": "2021_697 + 698_07-2021-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3L04lVWtb1D-yO8xNWTh9EhUtVtvlFtveiiHw7t6Hdecfo5dm1af5C-HF_Q3VfgmKlF6ojWRb0SpJX00LXW3NA~~&file_name=2021_697+%2b+698_07-2021-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2021_697 + 698_07-2021-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3L04lVWtb1D-yO8xNWTh9Jv-xix8bDCa3gkYwKchLTtKqZjhWX53RxC0mdA-15j1lOwfeYHsi-DAtlM2BdqlPg~~&file_name=2021_697+%2b+698_07-2021-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/34077/2021_697---698_07-2021-TT-BLĐTBXH.doc",
+      "sha256": "64c0882eb6a7ed7cfda2b773e3550f66c53933bafac09a7bdbac1fd40c3ae7ca",
+      "bytes": 3211264,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ ngay_ban_hanh: 2025-02-26
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-21-vbhn-vpqh-44459.htm
 fetched_at: 2026-12-13T05:49:13.591765259+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 21/VBHN-VPQH: hợp nhất Luật Phòng chống thiên tai.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T05:49:13.591765259+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Phòng chống thiên tai. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 
