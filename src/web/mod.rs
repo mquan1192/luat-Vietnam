@@ -311,6 +311,78 @@ fonts!(
     "source-serif-4-latin-wght-normal.woff2",
 );
 
+/// Bộ icon: favicon, icon màn hình chính iOS, icon cài ứng dụng (PWA). Dựng từ ấn son đầu trang.
+const ICONS: &[(&str, &str, &[u8])] = &[
+    (
+        "favicon.ico",
+        "image/x-icon",
+        include_bytes!("icons/favicon.ico"),
+    ),
+    (
+        "favicon.svg",
+        "image/svg+xml",
+        include_bytes!("icons/favicon.svg"),
+    ),
+    (
+        "apple-touch-icon.png",
+        "image/png",
+        include_bytes!("icons/apple-touch-icon.png"),
+    ),
+    (
+        "icon-192.png",
+        "image/png",
+        include_bytes!("icons/icon-192.png"),
+    ),
+    (
+        "icon-512.png",
+        "image/png",
+        include_bytes!("icons/icon-512.png"),
+    ),
+    (
+        "icon-maskable-512.png",
+        "image/png",
+        include_bytes!("icons/icon-maskable-512.png"),
+    ),
+];
+
+async fn icon(AxPath(name): AxPath<String>) -> Response {
+    match ICONS.iter().find(|(n, _, _)| *n == name) {
+        Some((_, mime, bytes)) => (
+            [
+                (header::CONTENT_TYPE, *mime),
+                (header::CACHE_CONTROL, "public, max-age=604800"),
+            ],
+            *bytes,
+        )
+            .into_response(),
+        None => StatusCode::NOT_FOUND.into_response(),
+    }
+}
+
+/// Trình duyệt hay hỏi thẳng /favicon.ico ở gốc, kể cả khi trang đã khai thẻ link.
+async fn favicon() -> Response {
+    icon(AxPath("favicon.ico".to_string())).await
+}
+
+/// Khai báo ứng dụng web: tên, màu, icon; đường dẫn theo LUAT_BASE.
+async fn manifest(State(app): St) -> Response {
+    let b = &app.base;
+    let body = format!(
+        r##"{{"name":"Tra cứu luật Việt Nam","short_name":"Tra cứu luật","lang":"vi","start_url":"{b}/","scope":"{b}/","display":"standalone","background_color":"#F7F4F0","theme_color":"#7C0B13","icons":[{{"src":"{b}/static/icons/icon-192.png","sizes":"192x192","type":"image/png"}},{{"src":"{b}/static/icons/icon-512.png","sizes":"512x512","type":"image/png"}},{{"src":"{b}/static/icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}}]}}"##
+    );
+    (
+        [
+            (
+                header::CONTENT_TYPE,
+                "application/manifest+json; charset=utf-8",
+            ),
+            (header::CACHE_CONTROL, "public, max-age=86400"),
+        ],
+        body,
+    )
+        .into_response()
+}
+
 // CSS và JS mang mã phiên bản trên URL (xem html::asset_v) nên trình duyệt được giữ lâu.
 const CACHE_LONG: &str = "public, max-age=31536000, immutable";
 
@@ -469,6 +541,9 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
         .route("/static/logo.svg", get(logo))
+        .route("/static/icons/{name}", get(icon))
+        .route("/favicon.ico", get(favicon))
+        .route("/manifest.webmanifest", get(manifest))
         .route("/static/fonts/{name}", get(font))
         .route("/healthz", get(healthz))
         .route("/robots.txt", get(robots))

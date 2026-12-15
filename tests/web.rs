@@ -303,6 +303,42 @@ fn logo_route() {
 }
 
 #[test]
+fn icon_routes() {
+    for base in ["", "/luat"] {
+        for (path, mime) in [
+            ("/static/icons/favicon.ico", "image/x-icon"),
+            ("/static/icons/favicon.svg", "image/svg+xml"),
+            ("/static/icons/apple-touch-icon.png", "image/png"),
+            ("/static/icons/icon-192.png", "image/png"),
+            ("/static/icons/icon-512.png", "image/png"),
+            ("/static/icons/icon-maskable-512.png", "image/png"),
+            ("/favicon.ico", "image/x-icon"),
+        ] {
+            let path = format!("{base}{path}");
+            let res = get(base, &path);
+            assert_eq!(res.status(), 200, "{path}");
+            assert_eq!(res.headers()["content-type"], mime, "{path}");
+        }
+        assert_eq!(
+            get(base, &format!("{base}/static/icons/khong-co.png")).status(),
+            404
+        );
+        let res = get(base, &format!("{base}/manifest.webmanifest"));
+        assert_eq!(res.status(), 200);
+        let m: serde_json::Value = serde_json::from_str(&res.text().unwrap()).unwrap();
+        assert_eq!(m["start_url"], format!("{base}/"));
+        assert_eq!(m["icons"].as_array().unwrap().len(), 3);
+        let home = get(base, &format!("{base}/")).text().unwrap();
+        assert!(home.contains(&format!(
+            r#"<link rel="apple-touch-icon" href="{base}/static/icons/apple-touch-icon.png"#
+        )));
+        assert!(home.contains(&format!(
+            r#"<link rel="manifest" href="{base}/manifest.webmanifest">"#
+        )));
+    }
+}
+
+#[test]
 fn huong_dan_route() {
     for (base, path) in [("", "/huong-dan"), ("/luat", "/luat/huong-dan")] {
         let res = get(base, path);

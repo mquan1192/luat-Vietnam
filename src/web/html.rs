@@ -207,7 +207,11 @@ pub fn layout(app: &App, p: Page) -> String {
 {seo}
 <script>{HEAD_JS}</script>
 <link rel="preload" href="{b}/static/fonts/be-vietnam-pro-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" type="image/svg+xml" href="{b}/static/logo.svg?v={v}">
+<link rel="icon" href="{b}/static/icons/favicon.ico?v={v}" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="{b}/static/icons/favicon.svg?v={v}">
+<link rel="apple-touch-icon" href="{b}/static/icons/apple-touch-icon.png?v={v}">
+<link rel="manifest" href="{b}/manifest.webmanifest">
+<meta name="theme-color" content="{mau}">
 <link rel="stylesheet" href="{b}/static/style.css?v={v}">
 <script src="{b}/static/app.js?v={v}" defer></script>
 </head><body>
@@ -234,6 +238,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <div class="list" id="soList"></div>
 <footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
 </body></html>"#,
+        mau = "#7C0B13",
         title = esc(p.title),
         seo = seo_head(app, &p),
         v = asset_v(),
