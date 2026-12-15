@@ -1311,47 +1311,110 @@ fn hit_li(app: &App, h: &super::search::Hit, q: &str, in_group: bool) -> String 
     )
 }
 
-/// Gom các điều của trang hiện tại theo văn bản, theo thứ tự xuất hiện đầu tiên.
-fn grouped(app: &App, q: &str, hits: &[super::search::Hit]) -> String {
-    let mut order: Vec<&str> = Vec::new();
-    for h in hits {
-        if !order.contains(&h.id.as_str()) {
-            order.push(&h.id);
-        }
-    }
+/// "Nghị định 47/2017/NĐ-CP" (bỏ phần trống).
+fn loai_so(c: &CatItem) -> String {
+    [c.loai.as_str(), c.so_ky_hieu.as_str()]
+        .iter()
+        .filter(|x| !x.is_empty())
+        .copied()
+        .collect::<Vec<_>>()
+        .join(" ")
+}
+
+/// Kết quả gom: mỗi thẻ là một văn bản (bản mới nhất trong họ văn bản cùng tên), tối đa ba điều
+/// khớp nhất, liên kết tới các điều khác, và dòng "bản cùng chủ đề ban hành trước" thay cho việc lặp
+/// lại cùng một nội dung qua từng năm (vd. nghị định lương cơ sở).
+fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
     let mut s = String::from(r#"<div class="grps">"#);
-    for (n, id) in order.iter().enumerate() {
-        let hs: Vec<&super::search::Hit> = hits.iter().filter(|h| h.id == *id).collect();
-        let cat = app.by_id.get(*id).map(|&i| &app.catalog[i]);
-        let (name, sub) = match cat {
-            Some(c) => (
-                ten_gon(c),
-                [c.loai.as_str(), c.so_ky_hieu.as_str()]
-                    .iter()
-                    .filter(|x| !x.is_empty())
-                    .copied()
-                    .collect::<Vec<_>>()
-                    .join(" "),
+    for (n, g) in nhom.iter().enumerate() {
+        let d = &g.dau;
+        let cat = app.by_id.get(&d.id).map(|&i| &app.catalog[i]);
+        let (name, mut sub) = match cat {
+            Some(c) => (ten_gon(c), loai_so(c)),
+            None => (
+                d.hits.first().map(|h| h.title.clone()).unwrap_or_default(),
+                String::new(),
             ),
-            None => (hs[0].title.clone(), String::new()),
+        };
+        if let Some(y) = cat
+            .map(|c| c.nam())
+            .filter(|y| !y.is_empty() && !sub.contains(y.as_str()))
+        {
+            let _ = write!(sub, " ({y})");
+        }
+        let dem = if d.so_dieu == 0 {
+            "khớp tên văn bản".to_string()
+        } else {
+            format!("{} điều khớp", fmt_num(d.so_dieu))
         };
         let sub = if sub.is_empty() {
-            String::new()
+            dem
         } else {
-            format!("{sub} · ")
+            format!("{sub} · {dem}")
         };
         let _ = write!(
             s,
-            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong>{name}</strong><small class="num">{sub}{k} điều khớp trong trang này</small></span></summary><ol class="gli">"#,
+            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong>{name}</strong><small class="num">{sub}</small></span></summary><ol class="gli">"#,
             open = if n < 3 { " open" } else { "" },
-            k = hs.len(),
+            k = if d.so_dieu == 0 {
+                "VB".to_string()
+            } else {
+                fmt_num(d.so_dieu)
+            },
             name = esc(&name),
             sub = esc(&sub),
         );
-        for h in hs {
+        for h in &d.hits {
             s.push_str(&hit_li(app, h, q, true));
         }
         s.push_str("</ol>");
+        let shown = d.hits.iter().filter(|h| h.kind == "dieu").count();
+        if d.so_dieu > shown {
+            let _ = write!(
+                s,
+                r#"<p class="gmore"><a href="{}/van-ban/{}">Mở văn bản, còn {} điều khớp khác</a></p>"#,
+                app.base,
+                esc(&d.id),
+                fmt_num(d.so_dieu - shown)
+            );
+        }
+        if !g.ban_khac.is_empty() {
+            let _ = write!(
+                s,
+                r#"<div class="bkhac"><span>Bản cùng chủ đề ban hành trước ({}):</span><ul>"#,
+                g.ban_khac.len()
+            );
+            for b in &g.ban_khac {
+                let c = app.by_id.get(&b.id).map(|&i| &app.catalog[i]);
+                let label = c
+                    .map(|c| {
+                        let so = if c.so_ky_hieu.is_empty() {
+                            c.id.as_str()
+                        } else {
+                            c.so_ky_hieu.as_str()
+                        };
+                        let y = c.nam();
+                        if y.is_empty() || so.contains(y.as_str()) {
+                            so.to_string()
+                        } else {
+                            format!("{so} ({y})")
+                        }
+                    })
+                    .unwrap_or_else(|| b.id.clone());
+                let href = if b.anchor.is_empty() {
+                    format!("{}/van-ban/{}", app.base, b.id)
+                } else {
+                    format!("{}/van-ban/{}#{}", app.base, b.id, b.anchor)
+                };
+                let _ = write!(
+                    s,
+                    r#"<li><a class="num" href="{}">{}</a></li>"#,
+                    esc(&href),
+                    esc(&label)
+                );
+            }
+            s.push_str("</ul></div>");
+        }
         if let Some(c) = cat {
             let _ = write!(s, r#"<div class="gsrc">{}</div>"#, src_line(c));
         }
@@ -1385,27 +1448,47 @@ pub fn results(
             String::new()
         } else {
             format!(
-                r#"<p class="lede num">{} kết quả, mỗi điều là một kết quả.</p>"#,
-                fmt_num(r.total)
+                r#"<p class="lede num">{} văn bản, {} điều khớp.</p>"#,
+                fmt_num(r.total),
+                fmt_num(r.total_dieu)
             )
         }
     );
     s.push_str(r#"<div class="srch">"#);
     s.push_str(&facets(app, q, loai, nam, xem, r));
     s.push_str(r#"<div class="srr">"#);
-    if r.total > 200 {
-        let gom = if xem == "dieu" {
-            format!(
+    if r.so_muc > 200 {
+        let mut cach = vec!["thu hẹp bằng cột bên trái".to_string()];
+        // Nhiều từ mà chưa có ngoặc kép: gợi ý tìm đúng cụm (khớp liền nhau, ít kết quả lạc hơn).
+        let cum = q.trim();
+        if cum.split_whitespace().count() > 1 && !cum.contains('"') {
+            cach.push(format!(
+                r#"<a href="{}">tìm đúng cụm “{}”</a>"#,
+                tim_url(app, &format!("\"{cum}\""), loai, nam, xem, 0),
+                esc(cum)
+            ));
+        }
+        if xem == "dieu" {
+            cach.push(format!(
                 r#"<a href="{}">xem gom theo văn bản</a>"#,
                 tim_url(app, q, loai, nam, "", 0)
-            )
-        } else {
-            "xem gom theo văn bản".to_string()
+            ));
+        }
+        let cach = match cach.len() {
+            1 => cach[0].clone(),
+            n => format!("{}, hoặc {}", cach[..n - 1].join(", "), cach[n - 1]),
         };
+        let mut cach_hoa = cach.clone();
+        cach_hoa.replace_range(..1, "T");
         let _ = write!(
             s,
-            r#"<p class="many"><b class="num">{}</b><span>kết quả. Thu hẹp bằng cột bên trái, hoặc {gom}.</span></p>"#,
-            fmt_num(r.total)
+            r#"<p class="many"><b class="num">{}</b><span>{}. {cach_hoa}.</span></p>"#,
+            fmt_num(r.so_muc),
+            if xem == "dieu" {
+                "điều khớp"
+            } else {
+                "kết quả"
+            }
         );
     }
     let pill = |v: &str, label: &str| {
@@ -1426,7 +1509,7 @@ pub fn results(
         pill("dieu", "Từng điều"),
         pill("luat", "Ưu tiên luật trước")
     );
-    if r.hits.is_empty() {
+    if r.so_muc == 0 {
         s.push_str(concat!(
             r#"<p class="empty">"#,
             ic!(
@@ -1443,13 +1526,13 @@ pub fn results(
             }
             s.push_str("</ol>");
         } else {
-            s.push_str(&grouped(app, q, &r.hits));
+            s.push_str(&grouped(app, q, &r.nhom));
         }
         let pp: Vec<(&str, &str)> = [("q", q), ("loai", loai), ("nam", nam), ("xem", xem)]
             .into_iter()
             .filter(|(k, v)| *k == "q" || !v.is_empty())
             .collect();
-        s.push_str(&pager(app, "tim", &pp, page, r.total.min(1000), per));
+        s.push_str(&pager(app, "tim", &pp, page, r.so_muc.min(1000), per));
     }
     s.push_str("</div></div>");
     layout(
@@ -1915,14 +1998,14 @@ pub fn huong_dan(app: &App) -> String {
         &mut s,
         1,
         "Tìm điều luật",
-        "Gõ từ khóa, số hiệu hoặc tên văn bản vào ô tìm, có dấu hay không dấu đều được. Gõ đúng số hiệu (ví dụ 31/2024/QH15) sẽ mở thẳng văn bản. Mỗi điều luật là một kết quả; từ khóa khớp được tô sáng trong đoạn trích. Đặt cụm từ trong ngoặc kép để tìm đúng cụm.",
+        "Gõ từ khóa, số hiệu hoặc tên văn bản vào ô tìm, có dấu hay không dấu đều được. Gõ đúng số hiệu (ví dụ 31/2024/QH15) sẽ mở thẳng văn bản. Mặc định mỗi văn bản là một kết quả, kèm tối đa ba điều khớp nhất; từ khóa khớp được tô sáng trong đoạn trích. Văn bản cùng chủ đề ban hành lại qua nhiều năm (ví dụ nghị định lương cơ sở, các lần hợp nhất một luật) gộp vào bản mới nhất, các bản trước ghi gọn bên dưới. Các từ đứng liền nhau đúng thứ tự được xếp trên; đặt cụm từ trong ngoặc kép để chỉ tìm đúng cụm.",
         r#"<div class="hd-demo"><span class="hd-q">thoi han su dung dat</span><span>tìm ra cả <mark>thời hạn sử dụng đất</mark></span></div>"#,
     );
     sec(
         &mut s,
         2,
         "Thu hẹp kết quả",
-        "Cột bên trái liệt kê loại văn bản và năm ban hành kèm số kết quả của chính truy vấn đang xem. Bấm một dòng để lọc, bấm lại để bỏ lọc. Phía trên danh sách có ba cách xem: gom theo văn bản, từng điều, và ưu tiên luật trước (Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất được đẩy lên đầu khi mức khớp ngang nhau).",
+        "Cột bên trái liệt kê loại văn bản và năm ban hành kèm số văn bản khớp với chính truy vấn đang xem. Bấm một dòng để lọc, bấm lại để bỏ lọc. Phía trên danh sách có ba cách xem: gom theo văn bản, từng điều, và ưu tiên luật trước (Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất được đẩy lên đầu khi mức khớp ngang nhau).",
         r#"<div class="hd-demo"><span class="pill on">Gom theo văn bản</span><span class="pill">Từng điều</span><span class="pill">Ưu tiên luật trước</span></div>"#,
     );
     sec(

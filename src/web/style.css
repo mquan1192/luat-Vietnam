@@ -756,3 +756,10 @@ dialog#helpDlg::backdrop{background:rgb(20 6 8/.55)}
 @media(max-width:620px){.vis{order:1}.map{max-height:180px}.hero .wrap{gap:16px}}
 /* Màn cảm ứng: bỏ dịch chuyển khi hover để hiệu ứng không "dính" sau khi chạm. */
 @media(hover:none){.top nav a:hover .ic,.asof li:hover,.chip:hover,.hit:hover,.facts>div:hover,.totop:hover .ic,.active a:hover i,.moc li a:hover,.thang a:hover,.js .chips.seen .chip:hover,.tile:hover,.nam a:hover i{transform:none}}
+/* Kết quả gom: liên kết tới các điều còn lại và các bản cùng tên ban hành trước. */
+.gmore{margin:0;padding:0 16px 10px;font-size:14px}
+.gmore a{color:var(--pri);font-weight:600}
+.bkhac{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline;margin:0 16px 12px;padding:10px 12px;border-radius:10px;background:var(--wash);border:1px dashed var(--line);font-size:13.5px;color:var(--mute)}
+.bkhac ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.bkhac a{display:inline-block;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none}
+.bkhac a:hover,.bkhac a:focus-visible{border-color:var(--pri);color:var(--pri)}

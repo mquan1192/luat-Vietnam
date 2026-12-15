@@ -1,26 +1,34 @@
 //! Chỉ mục tìm kiếm Tantivy dựng từ `data/`: mỗi Điều là một mục, cộng một mục cho mỗi văn bản.
 //! Tìm được cả khi gõ không dấu (trường *_kd gập dấu về ASCII).
+//!
+//! Một lượt tìm chấm điểm mọi mục khớp một lần (bộ thu `MoiMuc`), rồi gom ở Rust: theo văn bản
+//! (một văn bản một kết quả), theo "họ" văn bản cùng tên (vd. các nghị định lương cơ sở ban hành
+//! lại mỗi năm: bản mới nhất đứng đầu, bản cũ ghi gọn bên dưới), và đếm cột lọc theo văn bản.
 
 use crate::build::VanBan;
 use crate::structure::Kind;
 use anyhow::{Context, Result};
-use std::collections::BTreeSet;
+use std::collections::HashMap;
 use std::fs;
 use std::path::{Path, PathBuf};
-use tantivy::collector::{Count, TopDocs};
-use tantivy::query::{BooleanQuery, ConstScoreQuery, Occur, Query, QueryParser, TermQuery};
+use tantivy::collector::{Collector, SegmentCollector};
+use tantivy::columnar::Column;
+use tantivy::query::{BooleanQuery, BoostQuery, Occur, Query, QueryParser};
 use tantivy::schema::{
-    Field, IndexRecordOption, Schema, TextFieldIndexing, TextOptions, Value, STORED, STRING,
+    Field, IndexRecordOption, Schema, TextFieldIndexing, TextOptions, Value, FAST, STORED, STRING,
 };
 use tantivy::snippet::SnippetGenerator;
 use tantivy::tokenizer::{
     AsciiFoldingFilter, LowerCaser, RemoveLongFilter, SimpleTokenizer, TextAnalyzer,
 };
-use tantivy::{doc, Index, IndexReader, ReloadPolicy, Searcher, TantivyDocument, Term};
+use tantivy::{
+    doc, DocAddress, DocId, Index, IndexReader, ReloadPolicy, Score, SegmentOrdinal, SegmentReader,
+    TantivyDocument,
+};
 use unicode_normalization::UnicodeNormalization;
 
 /// Đổi số này khi đổi schema để chỉ mục tự dựng lại.
-const SCHEMA_VERSION: &str = "1";
+const SCHEMA_VERSION: &str = "2";
 
 #[derive(Clone, Copy)]
 pub struct Fields {
@@ -34,22 +42,52 @@ pub struct Fields {
     body_kd: Field,
     vb: Field,
     vb_kd: Field,
-    loai: Field,
-    nam: Field,
+    /// Số thứ tự văn bản trong danh mục × 2, cộng 1 nếu mục là một Điều (FAST, để gom nhanh).
+    vbn: Field,
+}
+
+/// Thuộc tính một văn bản dùng khi gom, lọc và xếp hạng (lấy từ danh mục, cùng thứ tự `ids`).
+#[derive(Debug, Clone, Default)]
+pub struct DocMeta {
+    pub id: String,
+    pub loai: String,
+    pub so_ky_hieu: String,
+    pub co_quan: String,
+    pub trich_yeu: String,
+    pub ngay_ban_hanh: Option<chrono::NaiveDate>,
+}
+
+impl DocMeta {
+    fn nam(&self) -> String {
+        self.ngay_ban_hanh
+            .map(|d| d.format("%Y").to_string())
+            .unwrap_or_default()
+    }
 }
 
 pub struct Search {
     index: Index,
     reader: IndexReader,
     f: Fields,
-    /// Mọi giá trị loại và năm có trong chỉ mục, để đếm theo từng giá trị khi lọc.
-    loai_vals: Vec<String>,
-    nam_vals: Vec<String>,
+    meta: Vec<DocMeta>,
+    nam_of: Vec<String>,
+    /// Mã "họ" của mỗi văn bản: văn bản cùng loại, cùng cơ quan, cùng chủ đề chung một mã.
+    ho: Vec<u32>,
 }
 
 /// Loại văn bản được đẩy lên khi chọn "Ưu tiên luật trước".
 pub const LOAI_LUAT: [&str; 4] = ["Luật", "Bộ luật", "Hiến pháp", "Văn bản hợp nhất"];
 
+/// Cách gom kết quả.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Xem {
+    /// Mỗi văn bản (hoặc họ văn bản cùng tên) một kết quả.
+    VanBan,
+    /// Từng điều, mỗi điều một kết quả.
+    Dieu,
+}
+
+#[derive(Debug, Clone)]
 pub struct Hit {
     pub id: String,
     pub kind: String,
@@ -60,34 +98,191 @@ pub struct Hit {
     pub snippet_html: String,
 }
 
-pub struct Results {
-    pub total: usize,
+/// Một văn bản khớp: vài điều khớp nhất (đã có đoạn trích) và tổng số điều khớp.
+#[derive(Debug, Clone)]
+pub struct VbHit {
+    pub id: String,
     pub hits: Vec<Hit>,
-    /// Số kết quả theo từng loại (đã áp bộ lọc năm), chỉ các loại có kết quả.
+    /// Số điều khớp trong văn bản (không tính mục "cả văn bản").
+    pub so_dieu: usize,
+    /// Neo của điều khớp nhất (rỗng nếu chỉ khớp tên văn bản).
+    pub anchor: String,
+}
+
+/// Một kết quả khi gom theo văn bản: văn bản đứng đầu (mới nhất trong họ) và các bản khác
+/// cùng tên, mới trước (chỉ có mã, số điều khớp và neo; không có đoạn trích).
+#[derive(Debug, Clone)]
+pub struct Nhom {
+    pub dau: VbHit,
+    pub ban_khac: Vec<VbHit>,
+}
+
+pub struct Results {
+    /// Số văn bản khớp (sau lọc).
+    pub total: usize,
+    /// Số điều khớp (sau lọc).
+    pub total_dieu: usize,
+    /// Số mục để phân trang theo cách xem: số họ văn bản, hoặc số điều.
+    pub so_muc: usize,
+    /// Kết quả từng điều của trang (cách xem `Dieu`).
+    pub hits: Vec<Hit>,
+    /// Kết quả gom của trang (cách xem `VanBan`).
+    pub nhom: Vec<Nhom>,
+    /// Số văn bản theo từng loại (đã áp bộ lọc năm), chỉ các loại có kết quả.
     pub loai: Vec<(String, usize)>,
-    /// Số kết quả theo từng năm (đã áp bộ lọc loại), năm mới trước.
+    /// Số văn bản theo từng năm (đã áp bộ lọc loại), năm mới trước.
     pub nam: Vec<(String, usize)>,
 }
 
-fn term_values(searcher: &Searcher, field: Field) -> Result<Vec<String>> {
-    let mut set = BTreeSet::new();
-    for seg in searcher.segment_readers() {
-        let inv = seg.inverted_index(field)?;
-        let mut st = inv.terms().stream()?;
-        while st.advance() {
-            if let Ok(v) = std::str::from_utf8(st.key()) {
-                set.insert(v.to_string());
+/// Bộ thu mọi mục khớp kèm điểm: (giá trị `vbn`, điểm, địa chỉ).
+struct MoiMuc {
+    field: String,
+}
+
+struct MoiMucSeg {
+    ord: SegmentOrdinal,
+    col: Column<u64>,
+    out: Vec<(u64, Score, DocAddress)>,
+}
+
+impl Collector for MoiMuc {
+    type Fruit = Vec<(u64, Score, DocAddress)>;
+    type Child = MoiMucSeg;
+
+    fn for_segment(&self, ord: SegmentOrdinal, seg: &SegmentReader) -> tantivy::Result<MoiMucSeg> {
+        Ok(MoiMucSeg {
+            ord,
+            col: seg.fast_fields().u64(&self.field)?,
+            out: Vec::new(),
+        })
+    }
+
+    fn requires_scoring(&self) -> bool {
+        true
+    }
+
+    fn merge_fruits(&self, parts: Vec<Self::Fruit>) -> tantivy::Result<Self::Fruit> {
+        Ok(parts.into_iter().flatten().collect())
+    }
+}
+
+impl SegmentCollector for MoiMucSeg {
+    type Fruit = Vec<(u64, Score, DocAddress)>;
+
+    fn collect(&mut self, doc: DocId, score: Score) {
+        if let Some(v) = self.col.first(doc) {
+            self.out.push((v, score, DocAddress::new(self.ord, doc)));
+        }
+    }
+
+    fn harvest(self) -> Self::Fruit {
+        self.out
+    }
+}
+
+/// Trích yếu chuẩn hóa thành dãy từ thường, bỏ dấu câu.
+fn tu_trich_yeu(t: &str) -> Vec<String> {
+    t.to_lowercase()
+        .chars()
+        .map(|c| if c.is_alphanumeric() { c } else { ' ' })
+        .collect::<String>()
+        .split_whitespace()
+        .map(str::to_string)
+        .collect()
+}
+
+/// Văn bản có thể gom họ: đủ dài (dễ trùng nhầm nếu ngắn), không phải văn bản sửa đổi, hợp nhất,
+/// đính chính (những loại này trỏ tới văn bản khác, gom vào sẽ lẫn).
+fn gom_duoc(m: &DocMeta, w: &[String]) -> bool {
+    w.len() >= 6
+        && !m.loai.is_empty()
+        && m.loai != "Văn bản hợp nhất"
+        && m.loai != "Đính chính"
+        && !la_sua_doi(w)
+}
+
+fn la_sua_doi(w: &[String]) -> bool {
+    w.iter().take(3).any(|x| x == "sửa")
+}
+
+/// Luật, pháp lệnh, văn bản hợp nhất: trích yếu là tên gọi ("Luật Đất đai", "Hợp nhất Luật Công
+/// chứng"), trùng hẳn tên thì là các lần ban hành / hợp nhất của cùng một văn bản, gom dù tên ngắn.
+fn gom_theo_ten(m: &DocMeta, w: &[String]) -> bool {
+    matches!(
+        m.loai.as_str(),
+        "Luật" | "Bộ luật" | "Pháp lệnh" | "Hiến pháp" | "Văn bản hợp nhất"
+    ) && w.len() >= 2
+        && !la_sua_doi(w)
+}
+
+/// Hai trích yếu cùng chủ đề: trùng hẳn, hoặc bản ngắn (≥ 10 từ) nằm trọn trong bản dài với cùng
+/// 5 từ đầu và 5 từ cuối, vd. "Quy định mức lương cơ sở đối với ... lực lượng vũ trang" và
+/// "Quy định mức lương cơ sở và chế độ tiền thưởng đối với ... lực lượng vũ trang".
+fn cung_chu_de(a: &[String], b: &[String]) -> bool {
+    if a == b {
+        return true;
+    }
+    let (ngan, dai) = if a.len() <= b.len() { (a, b) } else { (b, a) };
+    if ngan.len() < 10 || dai.len() > ngan.len() * 3 / 2 {
+        return false;
+    }
+    let k = 5;
+    if ngan[..k] != dai[..k] || ngan[ngan.len() - k..] != dai[dai.len() - k..] {
+        return false;
+    }
+    let set: std::collections::HashSet<&String> = dai.iter().collect();
+    ngan.iter().all(|w| set.contains(w))
+}
+
+/// Gán mã họ cho mỗi văn bản. Chỉ so trong cùng loại, cùng cơ quan, cùng 5 từ đầu trích yếu,
+/// nên mỗi nhóm so rất nhỏ. Văn bản không gom được có mã riêng.
+fn gan_ho(meta: &[DocMeta]) -> Vec<u32> {
+    let words: Vec<Vec<String>> = meta.iter().map(|m| tu_trich_yeu(&m.trich_yeu)).collect();
+    let mut cha: Vec<usize> = (0..meta.len()).collect();
+    fn goc(cha: &mut [usize], mut i: usize) -> usize {
+        while cha[i] != i {
+            cha[i] = cha[cha[i]];
+            i = cha[i];
+        }
+        i
+    }
+    let mut xo: HashMap<String, Vec<usize>> = HashMap::new();
+    for (i, m) in meta.iter().enumerate() {
+        if gom_theo_ten(m, &words[i]) {
+            // Cơ quan không đưa vào khóa: văn bản hợp nhất cùng tên có thể ghi cơ quan khác nhau.
+            let k = format!("ten|{}|{}", m.loai.to_lowercase(), words[i].join(" "));
+            xo.entry(k).or_default().push(i);
+        } else if gom_duoc(m, &words[i]) {
+            let k = format!(
+                "{}|{}|{}",
+                m.loai.to_lowercase(),
+                m.co_quan.to_lowercase(),
+                words[i][..5].join(" ")
+            );
+            xo.entry(k).or_default().push(i);
+        }
+    }
+    for v in xo.values() {
+        for (x, &i) in v.iter().enumerate() {
+            for &j in &v[x + 1..] {
+                if words[i] == words[j] || cung_chu_de(&words[i], &words[j]) {
+                    let (gi, gj) = (goc(&mut cha, i), goc(&mut cha, j));
+                    if gi != gj {
+                        cha[gi.max(gj)] = gi.min(gj);
+                    }
+                }
             }
         }
     }
-    Ok(set.into_iter().collect())
+    (0..meta.len()).map(|i| goc(&mut cha, i) as u32).collect()
 }
 
-fn term_q(field: Field, v: &str) -> Box<dyn Query> {
-    Box::new(TermQuery::new(
-        Term::from_field_text(field, v),
-        IndexRecordOption::Basic,
-    ))
+/// Hệ số ưu tiên văn bản mới: 1,0 cho văn bản trước 1990, tăng đều tới 1,12 cho năm 2026 trở đi.
+/// Đủ để xếp bản mới lên trên bản cũ gần như trùng chữ, không lấn át độ khớp.
+fn he_so_moi(d: Option<chrono::NaiveDate>) -> f32 {
+    use chrono::Datelike;
+    let y = d.map(|d| d.year()).unwrap_or(1990);
+    1.0 + 0.12 * ((y - 1990).clamp(0, 36) as f32 / 36.0)
 }
 
 fn schema() -> (Schema, Fields) {
@@ -115,8 +310,7 @@ fn schema() -> (Schema, Fields) {
         body_kd: b.add_text_field("body_kd", text("vi_kd", false)),
         vb: b.add_text_field("vb", text("vi", false)),
         vb_kd: b.add_text_field("vb_kd", text("vi_kd", false)),
-        loai: b.add_text_field("loai", STRING),
-        nam: b.add_text_field("nam", STRING),
+        vbn: b.add_u64_field("vbn", FAST),
     };
     (b.build(), f)
 }
@@ -176,8 +370,9 @@ fn clear_dir(dir: &Path, fp_path: &Path) -> Result<()> {
 
 impl Search {
     /// Mở chỉ mục ở `index_dir`; dựng lại nếu dữ liệu hoặc schema đổi.
-    pub fn open_or_build(data_root: &Path, index_dir: &Path, ids: &[String]) -> Result<Self> {
-        let fp = fingerprint(data_root)?;
+    /// `meta` theo đúng thứ tự danh mục: vị trí trong `meta` là số thứ tự văn bản trong chỉ mục.
+    pub fn open_or_build(data_root: &Path, index_dir: &Path, meta: Vec<DocMeta>) -> Result<Self> {
+        let fp = format!("{}:{}", fingerprint(data_root)?, meta_fp(&meta));
         let fp_path = index_dir.join("fingerprint");
         let fresh = fs::read_to_string(&fp_path)
             .map(|s| s == fp)
@@ -194,7 +389,7 @@ impl Search {
             }
             let index = Index::create_in_dir(index_dir, schema)?;
             register_tokenizers(&index);
-            Self::fill(&index, f, data_root, ids)?;
+            Self::fill(&index, f, data_root, &meta)?;
             fs::write(&fp_path, &fp)?;
             index
         };
@@ -203,35 +398,37 @@ impl Search {
             .reader_builder()
             .reload_policy(ReloadPolicy::Manual)
             .try_into()?;
-        let searcher = reader.searcher();
-        let loai_vals = term_values(&searcher, f.loai)?;
-        let mut nam_vals = term_values(&searcher, f.nam)?;
-        nam_vals.reverse();
+        let ho = gan_ho(&meta);
+        let nam_of = meta.iter().map(DocMeta::nam).collect();
         Ok(Search {
             index,
             reader,
             f,
-            loai_vals,
-            nam_vals,
+            meta,
+            nam_of,
+            ho,
         })
     }
 
-    fn fill(index: &Index, f: Fields, data_root: &Path, ids: &[String]) -> Result<()> {
+    fn fill(index: &Index, f: Fields, data_root: &Path, meta: &[DocMeta]) -> Result<()> {
         // Một luồng, 50 MB, đọc từng văn bản một: chậm hơn chút nhưng giữ RAM thấp trên máy nhà.
         let mut w = index.writer_with_num_threads(1, 50_000_000)?;
-        for id in ids {
-            let d = load_doc(data_root, id)?;
+        for (i, m) in meta.iter().enumerate() {
+            let d = load_doc(data_root, &m.id)?;
             let d = &d;
-            let title = if d.so_ky_hieu.is_empty() {
-                format!("{}: {}", d.loai, d.trich_yeu)
+            let vbn = (i as u64) * 2;
+            // Loại và trích yếu lấy từ danh mục (đã bù khi nguồn để trống).
+            let ty = if m.trich_yeu.is_empty() {
+                &d.trich_yeu
             } else {
-                format!("{} {}: {}", d.loai, d.so_ky_hieu, d.trich_yeu)
+                &m.trich_yeu
             };
-            let vb = format!("{} {} {} {}", d.loai, d.so_ky_hieu, d.trich_yeu, d.co_quan);
-            let nam = d
-                .ngay_ban_hanh
-                .map(|x| x.format("%Y").to_string())
-                .unwrap_or_default();
+            let title = if d.so_ky_hieu.is_empty() {
+                format!("{}: {}", m.loai, ty)
+            } else {
+                format!("{} {}: {}", m.loai, d.so_ky_hieu, ty)
+            };
+            let vb = format!("{} {} {} {}", m.loai, d.so_ky_hieu, ty, d.co_quan);
             let intro: String = d
                 .cau_truc
                 .iter()
@@ -250,7 +447,7 @@ impl Search {
                 f.heading => title.clone(), f.heading_kd => title.clone(),
                 f.body => intro.clone(), f.body_kd => intro,
                 f.vb => vb.clone(), f.vb_kd => vb.clone(),
-                f.loai => d.loai.clone(), f.nam => nam.clone(),
+                f.vbn => vbn,
             ))?;
             for n in d.cau_truc.iter().filter(|n| n.kind == Kind::Dieu) {
                 let body = n.noi_dung.join("\n");
@@ -260,7 +457,7 @@ impl Search {
                     f.heading => heading.clone(), f.heading_kd => heading,
                     f.body => body.clone(), f.body_kd => body,
                     f.vb => vb.clone(), f.vb_kd => vb.clone(),
-                    f.loai => d.loai.clone(), f.nam => nam.clone(),
+                    f.vbn => vbn + 1,
                 ))?;
             }
         }
@@ -269,6 +466,7 @@ impl Search {
         Ok(())
     }
 
+    /// Tìm từng điều (giữ cho mã cũ và kiểm thử).
     pub fn search(
         &self,
         q: &str,
@@ -277,11 +475,12 @@ impl Search {
         offset: usize,
         limit: usize,
     ) -> Result<Results> {
-        self.search_ex(q, loai, nam, offset, limit, false)
+        self.search_ex(q, loai, nam, offset, limit, false, Xem::Dieu)
     }
 
     /// `luat_truoc`: cộng điểm cho Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất để chúng lên đầu
     /// trong các kết quả khớp ngang nhau (không loại kết quả nào, không đổi tổng số).
+    #[allow(clippy::too_many_arguments)]
     pub fn search_ex(
         &self,
         q: &str,
@@ -290,6 +489,7 @@ impl Search {
         offset: usize,
         limit: usize,
         luat_truoc: bool,
+        xem: Xem,
     ) -> Result<Results> {
         let f = self.f;
         let q: String = q.nfc().collect();
@@ -304,48 +504,97 @@ impl Search {
         qp.set_field_boost(f.body_kd, 0.5);
         qp.set_field_boost(f.vb_kd, 0.7);
         let (main, _errors) = qp.parse_query_lenient(&q);
-        let mut clauses: Vec<(Occur, Box<dyn Query>)> = vec![(Occur::Must, main.box_clone())];
-        if let Some(l) = loai.filter(|s| !s.is_empty()) {
-            clauses.push((
-                Occur::Must,
-                Box::new(TermQuery::new(
-                    Term::from_field_text(f.loai, l),
-                    IndexRecordOption::Basic,
-                )),
-            ));
+        // Gõ nhiều từ thường (chưa có ngoặc kép, toán tử): mục có các từ đứng liền nhau đúng thứ
+        // tự được cộng điểm, để "luong co so" xếp "lương cơ sở" lên trên "so sánh ... lương".
+        let words: Vec<&str> = q.split_whitespace().collect();
+        let tron = words.len() > 1
+            && words.len() <= 8
+            && q.chars().all(|c| c.is_alphanumeric() || c.is_whitespace());
+        let scored: Box<dyn Query> = if tron {
+            let (cum, _) = qp.parse_query_lenient(&format!("\"{}\"", words.join(" ")));
+            Box::new(BooleanQuery::new(vec![
+                (Occur::Must, main.box_clone()),
+                (Occur::Should, Box::new(BoostQuery::new(cum, 2.0))),
+            ]))
+        } else {
+            main.box_clone()
+        };
+        let searcher = self.reader.searcher();
+        let all = searcher.search(
+            &*scored,
+            &MoiMuc {
+                field: "vbn".into(),
+            },
+        )?;
+        let loai = loai.filter(|s| !s.is_empty());
+        let nam = nam.filter(|s| !s.is_empty());
+
+        // Điểm từng mục sau khi cộng ưu tiên (luật trước, văn bản mới).
+        let n_vb = self.meta.len();
+        let diem = |vb: usize, s: Score| -> f32 {
+            let m = &self.meta[vb];
+            let mut s = s * he_so_moi(m.ngay_ban_hanh);
+            if luat_truoc && LOAI_LUAT.contains(&m.loai.as_str()) {
+                s += 12.0;
+            }
+            s
+        };
+
+        // Gom theo văn bản: điểm cao nhất, số điều khớp, các mục khớp nhất.
+        struct Acc {
+            best: f32,
+            so_dieu: usize,
+            muc: Vec<(f32, DocAddress, bool)>,
         }
-        if let Some(y) = nam.filter(|s| !s.is_empty()) {
-            clauses.push((
-                Occur::Must,
-                Box::new(TermQuery::new(
-                    Term::from_field_text(f.nam, y),
-                    IndexRecordOption::Basic,
-                )),
-            ));
+        let mut by_vb: HashMap<usize, Acc> = HashMap::new();
+        for &(v, s, addr) in &all {
+            let vb = (v / 2) as usize;
+            if vb >= n_vb {
+                continue;
+            }
+            let la_dieu = v % 2 == 1;
+            let d = diem(vb, s);
+            let a = by_vb.entry(vb).or_insert(Acc {
+                best: f32::MIN,
+                so_dieu: 0,
+                muc: Vec::new(),
+            });
+            a.best = a.best.max(d);
+            a.so_dieu += la_dieu as usize;
+            a.muc.push((d, addr, la_dieu));
         }
-        if luat_truoc {
-            for l in LOAI_LUAT {
-                clauses.push((
-                    Occur::Should,
-                    Box::new(ConstScoreQuery::new(term_q(f.loai, l), 12.0)),
-                ));
+
+        // Cột lọc: đếm văn bản theo loại (áp lọc năm) và theo năm (áp lọc loại).
+        let mut loai_n: HashMap<&str, usize> = HashMap::new();
+        let mut nam_n: HashMap<&str, usize> = HashMap::new();
+        for &vb in by_vb.keys() {
+            let (l, y) = (self.meta[vb].loai.as_str(), self.nam_of[vb].as_str());
+            if nam.is_none_or(|x| x == y) && !l.is_empty() {
+                *loai_n.entry(l).or_default() += 1;
+            }
+            if loai.is_none_or(|x| x == l) && !y.is_empty() {
+                *nam_n.entry(y).or_default() += 1;
             }
         }
-        let query = BooleanQuery::new(clauses);
-        let searcher = self.reader.searcher();
-        let (top, total) = searcher.search(
-            &query,
-            &(
-                TopDocs::with_limit(limit.max(1))
-                    .and_offset(offset)
-                    .order_by_score(),
-                Count,
-            ),
-        )?;
-        let mut snip_body = SnippetGenerator::create(&searcher, &*main, f.body)?;
-        snip_body.set_max_num_chars(240);
-        let mut hits = Vec::new();
-        for (_score, addr) in top {
+        let mut loai_v: Vec<(String, usize)> = loai_n
+            .into_iter()
+            .map(|(k, v)| (k.to_string(), v))
+            .collect();
+        loai_v.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(&b.0)));
+        let mut nam_v: Vec<(String, usize)> =
+            nam_n.into_iter().map(|(k, v)| (k.to_string(), v)).collect();
+        nam_v.sort_by(|a, b| b.0.cmp(&a.0));
+
+        let keep = |vb: usize| {
+            loai.is_none_or(|x| x == self.meta[vb].loai) && nam.is_none_or(|x| x == self.nam_of[vb])
+        };
+        by_vb.retain(|&vb, _| keep(vb));
+        let total = by_vb.len();
+        let total_dieu: usize = by_vb.values().map(|a| a.so_dieu).sum();
+
+        let mut snip = SnippetGenerator::create(&searcher, &*main, f.body)?;
+        snip.set_max_num_chars(240);
+        let make_hit = |addr: DocAddress| -> Result<Hit> {
             let d: TantivyDocument = searcher.doc(addr)?;
             let s = |fl: Field| {
                 d.get_first(fl)
@@ -353,7 +602,7 @@ impl Search {
                     .unwrap_or("")
                     .to_string()
             };
-            let mut snippet_html = snip_body.snippet_from_doc(&d).to_html();
+            let mut snippet_html = snip.snippet_from_doc(&d).to_html();
             if snippet_html.trim().is_empty() {
                 // Gõ không dấu: bộ tô sáng không khớp được trường có dấu, lấy đoạn đầu.
                 let body = s(f.body);
@@ -363,50 +612,134 @@ impl Search {
                     snippet_html.push('…');
                 }
             }
-            hits.push(Hit {
+            Ok(Hit {
                 id: s(f.id),
                 kind: s(f.kind),
                 anchor: s(f.anchor),
                 title: s(f.title),
                 heading: s(f.heading),
                 snippet_html,
+            })
+        };
+        let by_score = |a: f32, b: f32| b.partial_cmp(&a).unwrap_or(std::cmp::Ordering::Equal);
+
+        if xem == Xem::Dieu {
+            // Từng điều; mục "cả văn bản" chỉ giữ khi văn bản không có điều nào khớp.
+            let mut flat: Vec<(f32, DocAddress)> = by_vb
+                .values()
+                .flat_map(|a| {
+                    let co_dieu = a.so_dieu > 0;
+                    a.muc
+                        .iter()
+                        .filter(move |m| m.2 || !co_dieu)
+                        .map(|m| (m.0, m.1))
+                })
+                .collect();
+            flat.sort_by(|a, b| by_score(a.0, b.0).then(a.1.cmp(&b.1)));
+            let so_muc = flat.len();
+            let hits = flat
+                .iter()
+                .skip(offset)
+                .take(limit)
+                .map(|m| make_hit(m.1))
+                .collect::<Result<Vec<_>>>()?;
+            return Ok(Results {
+                total,
+                total_dieu,
+                so_muc,
+                hits,
+                nhom: Vec::new(),
+                loai: loai_v,
+                nam: nam_v,
             });
         }
-        // Cột lọc: đếm theo từng loại với bộ lọc năm, và theo từng năm với bộ lọc loại.
-        let loai = loai.filter(|s| !s.is_empty());
-        let nam = nam.filter(|s| !s.is_empty());
-        let count = |field: Field, v: &str, other: Option<(Field, &str)>| -> Result<usize> {
-            let mut c: Vec<(Occur, Box<dyn Query>)> = vec![
-                (Occur::Must, main.box_clone()),
-                (Occur::Must, term_q(field, v)),
-            ];
-            if let Some((of, ov)) = other {
-                c.push((Occur::Must, term_q(of, ov)));
-            }
-            Ok(searcher.search(&BooleanQuery::new(c), &Count)?)
-        };
-        let mut loai_n = Vec::new();
-        for v in &self.loai_vals {
-            let n = count(f.loai, v, nam.map(|y| (f.nam, y)))?;
-            if n > 0 {
-                loai_n.push((v.clone(), n));
-            }
+
+        // Gom theo họ văn bản cùng tên.
+        let mut ho_map: HashMap<u32, Vec<usize>> = HashMap::new();
+        for &vb in by_vb.keys() {
+            ho_map.entry(self.ho[vb]).or_default().push(vb);
         }
-        loai_n.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(&b.0)));
-        let mut nam_n = Vec::new();
-        for v in &self.nam_vals {
-            let n = count(f.nam, v, loai.map(|l| (f.loai, l)))?;
-            if n > 0 {
-                nam_n.push((v.clone(), n));
+        let mut ho_list: Vec<(f32, Vec<usize>)> = ho_map
+            .into_values()
+            .map(|mut v| {
+                // Mới trước; cùng ngày thì điểm cao trước.
+                v.sort_by(|&a, &b| {
+                    self.meta[b]
+                        .ngay_ban_hanh
+                        .cmp(&self.meta[a].ngay_ban_hanh)
+                        .then(by_score(by_vb[&a].best, by_vb[&b].best))
+                        .then(a.cmp(&b))
+                });
+                let best = v.iter().map(|vb| by_vb[vb].best).fold(f32::MIN, f32::max);
+                (best, v)
+            })
+            .collect();
+        ho_list.sort_by(|a, b| by_score(a.0, b.0).then(a.1[0].cmp(&b.1[0])));
+        let so_muc = ho_list.len();
+        let vb_hit = |vb: usize, n_snip: usize| -> Result<VbHit> {
+            let a = &by_vb[&vb];
+            let mut muc: Vec<&(f32, DocAddress, bool)> = a.muc.iter().collect();
+            // Ưu tiên điều; mục "cả văn bản" chỉ dùng khi không có điều nào khớp.
+            muc.sort_by(|x, y| y.2.cmp(&x.2).then(by_score(x.0, y.0)).then(x.1.cmp(&y.1)));
+            if a.so_dieu > 0 {
+                muc.retain(|m| m.2);
             }
+            let hits = muc
+                .iter()
+                .take(n_snip)
+                .map(|m| make_hit(m.1))
+                .collect::<Result<Vec<_>>>()?;
+            let anchor = match hits.first() {
+                Some(h) => h.anchor.clone(),
+                None => {
+                    let d: TantivyDocument = searcher.doc(muc[0].1)?;
+                    d.get_first(f.anchor)
+                        .and_then(|v| v.as_str())
+                        .unwrap_or("")
+                        .to_string()
+                }
+            };
+            Ok(VbHit {
+                id: self.meta[vb].id.clone(),
+                hits,
+                so_dieu: a.so_dieu,
+                anchor,
+            })
+        };
+        let mut nhom = Vec::new();
+        for (_, v) in ho_list.iter().skip(offset).take(limit) {
+            let dau = vb_hit(v[0], 3)?;
+            let ban_khac = v[1..]
+                .iter()
+                .take(12)
+                .map(|&vb| vb_hit(vb, 0))
+                .collect::<Result<Vec<_>>>()?;
+            nhom.push(Nhom { dau, ban_khac });
         }
         Ok(Results {
             total,
-            hits,
-            loai: loai_n,
-            nam: nam_n,
+            total_dieu,
+            so_muc,
+            hits: Vec::new(),
+            nhom,
+            loai: loai_v,
+            nam: nam_v,
         })
     }
+}
+
+/// Dấu vân tay của phần danh mục ảnh hưởng tới chỉ mục (thứ tự, loại, trích yếu).
+fn meta_fp(meta: &[DocMeta]) -> String {
+    let mut s = String::new();
+    for m in meta {
+        s.push_str(&m.id);
+        s.push('\u{1f}');
+        s.push_str(&m.loai);
+        s.push('\u{1f}');
+        s.push_str(&m.trich_yeu);
+        s.push('\u{1e}');
+    }
+    crate::store::sha256_hex(s.as_bytes())[..16].to_string()
 }
 
 pub fn load_doc(data_root: &Path, id: &str) -> Result<VanBan> {
@@ -417,4 +750,49 @@ pub fn load_doc(data_root: &Path, id: &str) -> Result<VanBan> {
 
 pub fn default_index_dir(data_root: &Path) -> PathBuf {
     data_root.join(".index")
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn m(loai: &str, ty: &str) -> DocMeta {
+        DocMeta {
+            loai: loai.into(),
+            co_quan: "CHÍNH PHỦ".into(),
+            trich_yeu: ty.into(),
+            ..Default::default()
+        }
+    }
+
+    #[test]
+    fn gom_ho_van_ban() {
+        let meta = vec![
+            m("Nghị định", "Quy định mức lương cơ sở đối với cán bộ, công chức, viên chức và lực lượng vũ trang."),
+            m("Nghị định", "quy định mức lương cơ sở đối với cán bộ, công chức, viên chức và lực lượng vũ trang"),
+            m("Nghị định", "Quy định mức lương cơ sở và chế độ tiền thưởng đối với cán bộ, công chức, viên chức và lực lượng vũ trang"),
+            m("Nghị định", "Quy định chi tiết một số điều của Luật Bảo hiểm xã hội"),
+            m("Nghị định", "Quy định chi tiết một số điều của Luật Bảo hiểm y tế"),
+            m("Thông tư", "Quy định mức lương cơ sở đối với cán bộ, công chức, viên chức và lực lượng vũ trang"),
+            m("Nghị định", "Sửa đổi, bổ sung một số điều của Nghị định về lương cơ sở"),
+            m("Nghị định", "Sửa đổi, bổ sung một số điều của Nghị định về lương cơ sở"),
+            m("Luật", "Luật Đất đai"),
+            m("Luật", "Luật Đất đai."),
+            m("Luật", "Luật Đầu tư"),
+            m("Luật", "Luật sửa đổi, bổ sung một số điều của Luật Đất đai"),
+            m("Luật", "Luật sửa đổi, bổ sung một số điều của Luật Đất đai"),
+        ];
+        let ho = gan_ho(&meta);
+        assert_eq!(ho[0], ho[1]);
+        assert_eq!(ho[0], ho[2], "thêm vài từ ở giữa vẫn cùng chủ đề");
+        assert_ne!(ho[3], ho[4], "khác tên luật là khác văn bản");
+        assert_ne!(ho[0], ho[5], "khác loại không gom");
+        assert_ne!(ho[6], ho[7], "văn bản sửa đổi không gom");
+        assert_eq!(
+            ho[8], ho[9],
+            "luật cùng tên là các lần ban hành của một luật"
+        );
+        assert_ne!(ho[8], ho[10]);
+        assert_ne!(ho[11], ho[12], "luật sửa đổi không gom");
+    }
 }

@@ -18,8 +18,8 @@ Nghĩa là: các loại văn bản liệt kê dưới đây đã được đối
 |---|---|---|---|---|
 | congbao | Chỉ thị | 14/12/2026 07:16 (giờ VN) | 14/12/2026 07:16 (giờ VN) | 274 |
 | congbao | Luật | 13/12/2026 12:23 (giờ VN) | 13/12/2026 12:23 (giờ VN) | 574 |
-| congbao | Nghị định | 13/12/2026 21:06 (giờ VN) | 13/12/2026 21:06 (giờ VN) | 3642 |
-| congbao | Nghị quyết | 14/12/2026 05:36 (giờ VN) | 14/12/2026 05:36 (giờ VN) | 2153 |
+| congbao | Nghị định | 13/12/2026 21:06 (giờ VN) | 13/12/2026 21:06 (giờ VN) | 3644 |
+| congbao | Nghị quyết | 14/12/2026 05:36 (giờ VN) | 14/12/2026 05:36 (giờ VN) | 2154 |
 | congbao | Nghị quyết liên tịch | 14/12/2026 07:15 (giờ VN) | 14/12/2026 07:15 (giờ VN) | 5 |
 | congbao | Văn bản hợp nhất (chỉ `vbhn-vpqh`) | 13/12/2026 13:25 (giờ VN) | 13/12/2026 13:25 (giờ VN) | 612 |
 | vanban | Chính phủ | 14/12/2026 01:59 (giờ VN) | 14/12/2026 01:59 (giờ VN) | 0 |

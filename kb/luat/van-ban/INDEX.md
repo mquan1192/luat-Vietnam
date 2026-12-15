@@ -4,36 +4,23 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 
 | Loại | Số văn bản |
 |---|---|
-| [](#) | 7 |
 | [Chỉ thị](#chi-thi) | 274 |
-| [Công văn](#cong-van) | 4 |
+| [Công văn](#cong-van) | 5 |
 | [Công điện](#cong-dien) | 3 |
 | [Hiến pháp](#hien-phap) | 2 |
 | [Hướng dẫn](#huong-dan) | 1 |
 | [Luật](#luat) | 574 |
 | [Lệnh](#lenh) | 1 |
-| [Nghị quyết](#nghi-quyet) | 2153 |
+| [Nghị quyết](#nghi-quyet) | 2154 |
 | [Nghị quyết liên tịch](#nghi-quyet-lien-tich) | 5 |
-| [Nghị định](#nghi-dinh) | 3642 |
+| [Nghị định](#nghi-dinh) | 3644 |
 | [Pháp lệnh](#phap-lenh) | 10 |
-| [Quyết định](#quyet-dinh) | 199 |
+| [Quyết định](#quyet-dinh) | 200 |
 | [Thông báo](#thong-bao) | 6 |
-| [Thông tư](#thong-tu) | 935 |
+| [Thông tư](#thong-tu) | 937 |
 | [Thông tư liên tịch](#thong-tu-lien-tich) | 112 |
 | [Văn bản hợp nhất](#van-ban-hop-nhat) | 632 |
 | [Đính chính](#dinh-chinh) | 4 |
-
-## 
-
-| Số, ký hiệu | Ban hành | Hiệu lực | Cơ quan | Trích yếu |
-|---|---|---|---|---|
-| [31/NQ-CP](khac/31-nq-cp-2014.md) | 13/05/2014 |  |  |  |
-| [127/2013/NĐ-CP](khac/127-2013-nd-cp.md) | 15/10/2013 |  |  |  |
-| [1605/TTg-KGVX](khac/1605-ttg-kgvx-2013.md) | 09/10/2013 |  | THỦ TƯỚNG CHÍNH PHỦ | về việc đính chính văn bản. |
-| [52/2012/NĐ-CP](khac/52-2012-nd-cp.md) | 14/06/2012 |  |  |  |
-| [141/2011/TT-BTC](khac/141-2011-tt-btc.md) | 20/10/2011 |  |  |  |
-| [85/2011/TT-BTC](khac/85-2011-tt-btc.md) | 17/06/2011 |  |  |  |
-| [19/2011/QĐ-TTg](khac/19-2011-qd-ttg.md) | 23/03/2011 |  |  |  |
 
 ## Chỉ thị
 
@@ -321,6 +308,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [86/CP-NC](cong-van/86-cp-nc-2016.md) | 28/03/2016 |  | CHÍNH PHỦ | về việc đính chính Nghị định số 71/2015/NĐ-CP ngày 03/9/2015 của Chính phủ về quản lý hoạt động của người, phương tiện trong khu vực biên giới biển nước Cộng hòa xã hội chủ nghĩa Việt Nam. |
 | [230/CP-KGVX](cong-van/230-cp-kgvx-2015.md) | 20/05/2015 |  | CHÍNH PHỦ | về việc đính chính văn bản. |
 | [739/BCT-CNN](cong-van/739-bct-cnn-2014.md) | 24/01/2014 | 24/01/2014 | BỘ CÔNG THƯƠNG | về việc đính chính Thông tư số 21/2013/TT-BCT ngày 25 tháng 9 năm 2013 của Bộ Công Thương. |
+| [1605/TTg-KGVX](cong-van/1605-ttg-kgvx-2013.md) | 09/10/2013 |  | THỦ TƯỚNG CHÍNH PHỦ | về việc đính chính văn bản. |
 | [2103/BNN-VP](cong-van/2103-bnn-vp-2011.md) | 19/04/2011 | 19/04/2011 | BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN | về việc đính chính ngày, tháng trích dẫn văn bản. |
 
 ## Công điện
@@ -2841,6 +2829,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [43/NQ-CP](nghi-quyet/43-nq-cp-2014.md) | 06/06/2014 | 06/06/2014 | CHÍNH PHỦ | về một số nhiệm vụ trọng tâm cải cách thủ tục hành chính trong hình thành và thực hiện dự án đầu tư có sử dụng đất để cải thiện môi trường kinh doanh.q |
 | [35/NQ-CP](nghi-quyet/35-nq-cp-2014.md) | 03/06/2014 | 03/06/2014 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 5 năm 2014. |
 | [759/2014/UBTVQH13](nghi-quyet/759-2014-ubtvqh13.md) | 15/05/2014 | 01/07/2014 | ỦY BAN THƯỜNG VỤ QUỐC HỘI | quy định chi tiết về hoạt động tiếp công dân của các cơ quan của Quốc hội, đại biểu Quốc hội, Hội đồng nhân dân và đại biểu Hội đồng nhân dân các cấp. |
+| [31/NQ-CP](nghi-quyet/31-nq-cp-2014.md) | 13/05/2014 |  |  | Ban hành Chương trình hành động của Chính phủ thực hiện Nghị quyết số 22-NQ/TW ngày 10 tháng 4 năm 2013 của Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam về hội nhập quốc tế |
 | [29/NQ-CP](nghi-quyet/29-nq-cp-2014.md) | 02/05/2014 | 02/05/2014 | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 4 năm 2014. |
 | [23/NQ-CP](nghi-quyet/23-nq-cp-2014.md) | 04/04/2014 |  | CHÍNH PHỦ | phiên họp Chính phủ thường kỳ tháng 3 năm 2014. |
 | [22/NQ-CP](nghi-quyet/22-nq-cp-2014.md) | 22/03/2014 | 22/03/2014 | CHÍNH PHỦ | phiên họp Chính phủ chuyên đề xây dựng pháp luật tháng 3 năm 2014. |
@@ -5462,6 +5451,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [131/2013/NĐ-CP](nghi-dinh/131-2013-nd-cp.md) | 16/10/2013 | 15/12/2013 | CHÍNH PHỦ | quy định xử phạt vi phạm hành chính về quyền tác giả, quyền liên quan. |
 | [132/2013/NĐ-CP](nghi-dinh/132-2013-nd-cp.md) | 16/10/2013 | 02/12/2013 | CHÍNH PHỦ | quy đinh chức năng, nhiêm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông. |
 | [126/2013/NĐ-CP](nghi-dinh/126-2013-nd-cp.md) | 15/10/2013 | 15/10/2013 | CHÍNH PHỦ | hướng dẫn thi hành Nghị quyết số 49/2013/QH13 ngày 21 tháng 6 năm 2013 của Quốc hội về kéo dài thời hạn sử dụng đất trồng cây hàng năm, đất nuôi trồng thủy sản, đất làm muối của hộ gia đình, cá nhân. |
+| [127/2013/NĐ-CP](nghi-dinh/127-2013-nd-cp.md) | 15/10/2013 |  |  | Quy định xử phạt vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan |
 | [128/2013/NĐ-CP](nghi-dinh/128-2013-nd-cp.md) | 15/10/2013 | 12/12/2013 | CHÍNH PHỦ | về xử lý tài sản chìm đắm trên tuyến đường thủy nội địa, vùng nước cảng biển và vùng biển Việt Nam. |
 | [123/2013/NĐ-CP](nghi-dinh/123-2013-nd-cp.md) | 14/10/2013 | 28/11/2013 | CHÍNH PHỦ | quy định chi tiết một số điều và biện pháp thi hành Luật luật sư. |
 | [124/2013/NĐ-CP](nghi-dinh/124-2013-nd-cp.md) | 14/10/2013 | 01/12/2013 | CHÍNH PHỦ | quy định chính sách ưu đãi, hỗ trợ người đi đào tạo trong lĩnh vực năng lượng nguyên tử. |
@@ -5635,6 +5625,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [55/2012/NĐ-CP](nghi-dinh/55-2012-nd-cp.md) | 28/06/2012 | 15/08/2012 | CHÍNH PHỦ | quy định về thành lập, tổ chức lại, giải thể đơn vị sự nghiệp công lập. |
 | [54/2012/NĐ-CP](nghi-dinh/54-2012-nd-cp.md) | 22/06/2012 | 10/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp. |
 | [53/2012/NĐ-CP](nghi-dinh/53-2012-nd-cp.md) | 20/06/2012 | 10/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của các Nghị định về lĩnh vực thủy sản. |
+| [52/2012/NĐ-CP](nghi-dinh/52-2012-nd-cp.md) | 14/06/2012 |  |  | Quy định xử phạt vi phạm hành chính trong lĩnh vực phòng cháy và chữa cháy |
 | [50/2012/NĐ-CP](nghi-dinh/50-2012-nd-cp.md) | 11/06/2012 | 15/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 70/2007/NĐ-CP ngày 20 tháng 4 năm 2007 của Chính phủ về đăng ký quốc tịch và đăng ký các quyền đối với tàu bay dân dụng. |
 | [51/2012/NĐ-CP](nghi-dinh/51-2012-nd-cp.md) | 11/06/2012 | 01/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 81/2010/NĐ-CP ngày 14 tháng 7 năm 2010 của Chính phủ về an ninh hàng không dân dụng. |
 | [48/2012/NĐ-CP](nghi-dinh/48-2012-nd-cp.md) | 04/06/2012 | 01/08/2012 | CHÍNH PHỦ | sửa đổi, bổ sung một số điều của Nghị định số 157/2005/NĐ-CP ngày 23 tháng 12 năm 2005 của Chính phủ quy định một số chế độ đối với cán bộ, công chức công tác nhiệm kỳ tại cơ quan Việt Nam ở nước ngoài. |
@@ -6936,6 +6927,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [448/QĐ-TTg](quyet-dinh/448-qd-ttg-2011.md) | 25/03/2011 | 25/03/2011 | THỦ TƯỚNG CHÍNH PHỦ | về việc phê duyệt Chiến lược phát triển Hải quan đến năm 2020. |
 | [450/QĐ-TTg](quyet-dinh/450-qd-ttg-2011.md) | 25/03/2011 | 25/03/2011 | THỦ TƯỚNG CHÍNH PHỦ | phê duyệt Đề án "Triển khai các biện pháp bảo đảm an ninh trong lĩnh vực năng lượng nguyên tử". |
 | [20/2011/QĐ-TTg](quyet-dinh/20-2011-qd-ttg.md) | 24/03/2011 | 15/05/2011 | THỦ TƯỚNG CHÍNH PHỦ | ban hành Quy chế quản lý hoạt động truyền hình trả tiền. |
+| [19/2011/QĐ-TTg](quyet-dinh/19-2011-qd-ttg.md) | 23/03/2011 |  |  | Về việc thí điểm thực hiện tiếp nhận bản khai hàng hóa, các chứng từ có liên quan và thông quan điện tử đối với tàu biển nhập cảnh, xuất cảnh |
 | [418/QĐ-TTg](quyet-dinh/418-qd-ttg-2011.md) | 21/03/2011 | 21/03/2011 | THỦ TƯỚNG CHÍNH PHỦ | phê duyệt Điều lệ tổ chức và hoạt động của Tập đoàn Công nghiệp Than - Khoáng sản Việt Nam. |
 | [339/QĐ-TTg](quyet-dinh/339-qd-ttg-2011.md) | 07/03/2011 | 07/03/2011 | THỦ TƯỚNG CHÍNH PHỦ | phê duyệt Điều lệ tổ chức và hoạt động của Công ty trách nhiệm hữu hạn một thành viên - Tổng công ty Lương thực miền Nam. |
 | [340/QĐ-TTg](quyet-dinh/340-qd-ttg-2011.md) | 07/03/2011 | 07/03/2011 | THỦ TƯỚNG CHÍNH PHỦ | phê duyệt Điều lệ tổ chức và hoạt động của Tập đoàn Dệt May Việt Nam. |
@@ -7841,6 +7833,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [39/2011/TT-BCT](thong-tu/39-2011-tt-bct.md) | 28/10/2011 | 15/12/2011 | BỘ CÔNG THƯƠNG | quy định về đào tạo, cấp chứng chỉ quản lý năng lượng và kiểm toán viên năng lượng. |
 | [145/2011/TT-BTC](thong-tu/145-2011-tt-btc.md) | 24/10/2011 | 08/12/2011 | BỘ TÀI CHÍNH | quy định mức thuế suất thuế xuất khẩu một số mặt hàng bằng cao su thuộc nhóm 40.01, 40.02, 40.05 trong Biểu thuế xuất khẩu. |
 | [29/2011/TT-BLĐTBXH](thong-tu/29-2011-tt-bldtbxh.md) | 24/10/2011 | 01/01/2012 | BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI | quy định về đăng ký hoạt động dạy nghề. |
+| [141/2011/TT-BTC](thong-tu/141-2011-tt-btc.md) | 20/10/2011 |  |  | Quy định về chế độ thanh toán tiền nghỉ phép hàng năm đối với cán bộ, công chức, viên chức, lao động hợp đồng làm việc trong các cơ quan nhà nước và đơn vị sự nghiệp công lập |
 | [33/2011/TT-NHNN](thong-tu/33-2011-tt-nhnn.md) | 08/10/2011 | 10/10/2011 | NGÂN HÀNG NHÀ NƯỚC VIỆT NAM | sửa đổi, bổ sung một số điều của Thông tư số 13/2010/TT-NHNN ngày 20 tháng 5 năm 2010 quy định về các tỷ lệ bảo đảm an toàn trong hoạt động của tổ chức tín dụng và Quy chế cho vay của tổ chức tín dụng đối với khách hàng ban hành kèm theo Quyết định số 1627/2001/QĐ-NHNN ngày 31 tháng 12 năm 2001 của Thống đốc Ngân hàng Nhà nước. |
 | [43/2011/TT-BGDĐT](thong-tu/43-2011-tt-bgddt.md) | 04/10/2011 | 20/11/2011 | BỘ GIÁO DỤC VÀ ĐÀO TẠO | sửa đổi, bổ sung một số điều của Thông tư số 14/2009/TT-BGDĐT ngày 28 tháng 5 năm 2009 ban hành Điều lệ trường cao đẳng và Quyết định số 06/2008/QĐ-BGDĐT ngày 13 tháng 02 năm 2008 quy định đào tạo liên thông trình độ cao đẳng, đại học. |
 | [30/2011/TT-NHNN](thong-tu/30-2011-tt-nhnn.md) | 28/09/2011 | 01/10/2011 | NGÂN HÀNG NHÀ NƯỚC VIỆT NAM | quy định lãi suất tối đa đối với tiền gửi bằng đồng Việt Nam của tổ chức, cá nhân tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài. |
@@ -7872,6 +7865,7 @@ _Trang sinh tự động bởi `luat build`; không sửa tay._
 | [06/2011/TT-BXD](thong-tu/06-2011-tt-bxd.md) | 21/06/2011 | 05/08/2011 | BỘ XÂY DỰNG | sửa đổi, bổ sung một số điều quy định về thủ tục hành chính trong lĩnh vực xây dựng; kiến trúc, quy hoạch xây dựng thực thi Nghị quyết số 55/NQ-CP ngày 14/12/2010 của Chính phủ về việc đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Bộ Xây dựng. |
 | [01/2011/TT-BNG](thong-tu/01-2011-tt-bng.md) | 20/06/2011 | 04/08/2011 | BỘ NGOẠI GIAO | quy định thủ tục cấp Giấy phép nhập cảnh thi hài, hài cốt, tro cốt về Việt Nam. |
 | [91/2011/TT-BTC](thong-tu/91-2011-tt-btc.md) | 20/06/2011 | 04/08/2011 | BỘ TÀI CHÍNH | sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng trong Biểu thuế nhập khẩu ưu đãi. |
+| [85/2011/TT-BTC](thong-tu/85-2011-tt-btc.md) | 17/06/2011 |  |  | Hướng dẫn quy trình tổ chức phối hợp thu ngân sách nhà nước giữa Kho bạc Nhà nước - Tổng cục Thuế - Tổng cục Hải quan và các ngân hàng thương mại |
 | [88/2011/TT-BTC](thong-tu/88-2011-tt-btc.md) | 17/06/2011 | 01/08/2011 | BỘ TÀI CHÍNH | hướng dẫn cơ chế tài chính hỗ trợ từ ngân sách nhà nước để thực hiện chương trình Xúc tiến thương mại quốc gia. |
 | [83/2011/TT-BTC](thong-tu/83-2011-tt-btc.md) | 16/06/2011 | 31/07/2011 | BỘ TÀI CHÍNH | hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2012. |
 | [84/2011/TT-BTC](thong-tu/84-2011-tt-btc.md) | 16/06/2011 | 01/08/2011 | BỘ TÀI CHÍNH | hướng dẫn một số chính sách tài chính khuyến khích doanh nghiệp đầu tư vào nông nghiệp, nông thôn theo Nghị định số 61/2010/ NĐ-CP ngày 04/6/2010 của Chính phủ. |
