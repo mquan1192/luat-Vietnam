@@ -618,7 +618,7 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
         .max(1);
     let _ = write!(
         s,
-        r#"<section id="linh-vuc" class="blk"><h2 class="sec">{ICON_COT}Theo lĩnh vực</h2><p class="note">Mười hai nhóm gom từ chủ đề của Bộ pháp điển. Một văn bản có thể thuộc hai nhóm. {LV_NOTE}</p><nav class="lvt" aria-label="Lĩnh vực">"#
+        r#"<section id="linh-vuc" class="blk"><h2 class="sec">{ICON_COT}Theo lĩnh vực</h2><p class="note">Mười hai nhóm, xếp tự động theo từ khóa trong trích yếu. Một văn bản có thể thuộc hai nhóm. {LV_NOTE}</p><nav class="lvt" aria-label="Lĩnh vực">"#
     );
     for (k, (t, n)) in lvs.iter().enumerate() {
         let _ = write!(
