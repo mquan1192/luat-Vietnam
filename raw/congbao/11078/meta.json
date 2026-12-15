@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11078",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2015-tt-bgddt-11078.htm",
+  "fetched_at": "2026-12-14T12:22:54.079141841Z",
+  "page_sha256": "80241390c6a7860f960d4ca876640e5f2ffb4708b5caa59353db962c1f449e62",
+  "attrs": {
+    "Công báo": "541 + 542",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/04/2015",
+    "Ngày hiệu lực": "04/06/2015",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "08/2015/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy định đào tạo liên thông trình độ cao đẳng, đại học ban hành kèm theo Thông tư số 55/2012/TT-BGDĐT ngày 25 tháng 12 năm 2012 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/541-542-11069.htm",
+  "cong_bao_title": "Công báo số 541 + 542 ngày 2015-05-08",
+  "files": [
+    {
+      "name": "2015_541 + 542-08_2015_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiAtf8-c7qI7oZFgvxrprymMlVOyTCc-T7EgZ7bpc6ZcZHNZ95kKFvXpKYzDMdehpFgn97URX1VNvi1t5DMGeVQ~~&file_name=2015_541+%2b+542-08_2015_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/11078/2015_541---542-08_2015_TT-BGDĐT.pdf",
+      "sha256": "44adc21c21d864669e1ce4f8d560e7f88a0c2d105562331654554c475d2f78e2",
+      "bytes": 309538,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

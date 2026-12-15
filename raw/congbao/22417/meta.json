@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22417",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-btttt-22417.htm",
+  "fetched_at": "2026-12-14T09:09:04.889033105Z",
+  "page_sha256": "0874358fa4cf964579662e8904086f4eccf9911bcaa8421a1b310c0e1e159db0",
+  "attrs": {
+    "Công báo": "189 + 190",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/02/2017",
+    "Ngày hiệu lực": "02/04/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "01/2017/TT-BTTTT",
+    "Trích yếu": "ban hành Danh mục sản phẩm công nghệ thông tin trọng điểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/189-190-22416.htm",
+  "cong_bao_title": "Công báo số 189 + 190 ngày 2017-03-16",
+  "files": [
+    {
+      "name": "01_2017_TT-BTTTT(16943).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosHIO_OpufezYdWIo0uM4ALgog_HoDCwfm5O_08cOIlQj7xWGLX73KJwiko9UGFV&file_name=01_2017_TT-BTTTT(16943).pdf",
+      "path": "raw/congbao/22417/01_2017_TT-BTTTT-16943-.pdf",
+      "sha256": "942011d46cf43ca4c3183f3465b04ef4e995ffa1d1edfe59a67737b6dbc3c867",
+      "bytes": 298839,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

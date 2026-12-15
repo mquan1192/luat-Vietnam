@@ -393,5 +393,17 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Y tế, dược, thực phẩm"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "47/2013/NĐ-CP",
+      "id": "congbao-4852"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

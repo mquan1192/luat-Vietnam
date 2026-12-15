@@ -280,5 +280,16 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2024/QH15",
+      "id": "congbao-43591"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

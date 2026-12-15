@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41356",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2024-tt-bgddt-41356.htm",
+  "fetched_at": "2026-12-14T05:36:17.748865572Z",
+  "page_sha256": "f97ea6540846fbca6f3452c90eb428a7db716d8ed3b40530825a09bb2b491ce4",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/02/2024",
+    "Ngày hiệu lực": "22/03/2024",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "01/2024/TT-BGDĐT",
+    "Trích yếu": "ban hành Chuẩn cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-41354.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2024-03-04",
+  "files": [
+    {
+      "name": "2024_377 + 378_01-2024-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgqwGFEaw30SXuuPAHNiy_T_CLJaQiOYOW5TVkcDKSaEQvf-CSBe9C487ABSsoLuhSnc9I92REFT2AaNEBwWpGQ~~&file_name=2024_377+%2b+378_01-2024-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2024_377 + 378_01-2024-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgqwGFEaw30SXuuPAHNiy_WM2DDT4IvorbaycM8blPsqTf33hbNkHPn0HGQ2v9VztsWNtj__gS4mbjdKLBxX0Mg~~&file_name=2024_377+%2b+378_01-2024-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/41356/2024_377---378_01-2024-TT-BGDĐT.doc",
+      "sha256": "d42c4ed4bf7e51f6da7423724c3e318e128bd8f33af048e29735fc7d6571a653",
+      "bytes": 1196032,
+      "content_type": "application/msword"
+    }
+  ]
+}

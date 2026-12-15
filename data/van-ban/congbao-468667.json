@@ -871,5 +871,39 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "13/2012/QH13",
+      "id": "congbao-2305"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "177/2026/NĐ-CP",
+      "id": "congbao-469618"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "85/2013/NĐ-CP",
+      "id": "congbao-2432"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "157/2020/NĐ-CP",
+      "id": "congbao-32857"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "56/2020/QH14",
+      "id": "congbao-31657"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

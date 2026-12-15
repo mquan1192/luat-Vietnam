@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32497",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-nhnn-32497.htm",
+  "fetched_at": "2026-12-14T06:56:38.935504512Z",
+  "page_sha256": "0844f0f61df7b929b1fded3bd0edc937384f3b809644a6856054676c68a64a11",
+  "attrs": {
+    "Công báo": "1109 + 1110",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/11/2020",
+    "Ngày hiệu lực": "28/12/2020",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "13/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 22/2018/TT-NHNN ngày 05 tháng 9 năm 2018 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về thủ tục, hồ sơ chấp thuận danh sách dự kiến nhân sự của ngân hàng thương mại, tổ chức tín dụng phi ngân hàng và chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1109-1110-32493.htm",
+  "cong_bao_title": "Công báo số 1109 + 1110 ngày 2020-11-28",
+  "files": [
+    {
+      "name": "2020_1109 + 1110_13-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAwDXcWn0CFnRdG63pDBMcD7ckm73HDe_ZQX4EMWQDrjfNMsOQwB3GfaXddr-Ywb4Wc7E-n21g1RFcXt56CqzDg~~&file_name=2020_1109+%2b+1110_13-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_1109 + 1110_13-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAwDXcWn0CFnRdG63pDBMcDddRX3plMxxPJZF9AR_-eS8Ed2rkovOejwWMagbW6i916sXIjorfr_2JJNGF_sizQ~~&file_name=2020_1109+%2b+1110_13-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32497/2020_1109---1110_13-2020-TT-NHNN.doc",
+      "sha256": "7afbf4425b5a997d692e9e6a7458dcd15a7faf1a2e9d62f5b02aef5c67baa92c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

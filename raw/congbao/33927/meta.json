@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33927",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-54-2021-tt-bca-33927.htm",
+  "fetched_at": "2026-12-14T06:41:01.937883124Z",
+  "page_sha256": "ad3debf54d4b8b521d594302b0d70a57e9d6b2c8215ffd7f72087032641ed8ad",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "54/2021/TT-BCA",
+    "Trích yếu": "quy định về công tác điều ước quốc tế và công tác thỏa thuận quốc tế trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-33925.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2021-06-30",
+  "files": [
+    {
+      "name": "2021_651 + 652_54-2021-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPS1aBkb9U9ILDauA_m8679jnlXU3k1x4EWxoOLaKsu6pc_lqQqevkA5I3ak5Hw1sLVNajOS_JPMkjoCUKzf1-Q~~&file_name=2021_651+%2b+652_54-2021-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_651 + 652_54-2021-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPS1aBkb9U9ILDauA_m867wMjBFt0Z0-16Iwt09KQsg09owQRbPAbQj63IRr4E1_mMDkVOE00tyXm7WcV5GlzfQ~~&file_name=2021_651+%2b+652_54-2021-TT-BCA.doc",
+      "path": "raw/congbao/33927/2021_651---652_54-2021-TT-BCA.doc",
+      "sha256": "0e130a3b71e9ba3476e9de7948d1fa44afb7e67baddd8bada951b42bd8203ab4",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

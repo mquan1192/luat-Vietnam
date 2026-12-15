@@ -7,6 +7,8 @@ ngay_ban_hanh: 2019-01-04
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-02-vbhn-vpqh-28610.htm
 fetched_at: 2026-12-13T06:01:11.093330713+00:00
+linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 02/VBHN-VPQH: hợp nhất Pháp lệnh Ưu đãi người có công với cách mạng.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:01:11.093330713+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Pháp lệnh Ưu đãi người có công với cách mạng. |
+| Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

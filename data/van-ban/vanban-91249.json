@@ -72,5 +72,9 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ]
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44860",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2025-tt-bct-44860.htm",
+  "fetched_at": "2026-12-14T05:03:34.457183884Z",
+  "page_sha256": "68badb2f67499587bcfca4a6db43c1fa40fe09402592ed4466c6f2f6ce041232",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/05/2025",
+    "Ngày hiệu lực": "05/05/2025",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "23/2025/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 05/2018/TT-BCT ngày 03 tháng 4 năm 2018 của Bộ trưởng Bộ Công Thương quy định về xuất xứ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-44857.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2025-05-22",
+  "files": [
+    {
+      "name": "2025_701 + 702_23-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbAgM0xB-vNkyol0DLLwAmHDTjZF3cI4Z87beOBJ46yqv0n34w8zEbWTb063pKHf2pHUpz-RFOva7eZ8UTAKo8w~~&file_name=2025_701+%2b+702_23-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_701 + 702_23-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbAgM0xB-vNkyol0DLLwAmNuXDpV09MyWkik-12vswQPzK83qqUDaen0FMiiW1aQuACApawmVlcNG-o0v95Nc0Q~~&file_name=2025_701+%2b+702_23-2025-TT-BCT.doc",
+      "path": "raw/congbao/44860/2025_701---702_23-2025-TT-BCT.doc",
+      "sha256": "0b17ed6c65c7e77c4ab978ef5ef4b38c380ae9de262490253264c3f8b9fc2662",
+      "bytes": 81920,
+      "content_type": "application/msword"
+    }
+  ]
+}

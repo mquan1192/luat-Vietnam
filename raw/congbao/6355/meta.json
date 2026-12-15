@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6355",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2013-tt-btttt-6355.htm",
+  "fetched_at": "2026-12-14T13:25:10.815376649Z",
+  "page_sha256": "05271445bc8b0b7f21cbd22c94538e7035e8f284023c1f47bcf61d045b2480d5",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/06/2013",
+    "Ngày hiệu lực": "15/08/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "14/2013/TT-BTTTT",
+    "Trích yếu": "hướng dẫn việc lập, phê duyệt và tổ chức thực hiện quy hoạch hạ tầng kỹ thuật viễn thông thụ động tại địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-6352.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2013-07-12",
+  "files": [
+    {
+      "name": "2013_403 + 404-14_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt_hye5vcm0yAosUYh6jfaSX3gtyYDbChN0ozOYIYtGuLqRXnYduUlsiWX_X_30iicD0oL9BIeLKjrkPBLtv2QQ~~&file_name=2013_403+%2b+404-14_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/6355/2013_403---404-14_2013_TT-BTTTT.pdf",
+      "sha256": "79303a60ffe8599341f7c81aee329325a73c24e5b8d17ebcd8ccddb88714acd8",
+      "bytes": 643645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

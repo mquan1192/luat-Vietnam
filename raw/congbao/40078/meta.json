@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40078",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2023-tt-bnv-40078.htm",
+  "fetched_at": "2026-12-14T05:48:21.492181106Z",
+  "page_sha256": "35bc8bc6940a672ad58b15d96134fa87aa821dd7d3fa9cc07b55f96ab2099e30",
+  "attrs": {
+    "Công báo": "1013 + 1014",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2023",
+    "Ngày hiệu lực": "15/10/2023",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "13/2023/TT-BNV",
+    "Trích yếu": "hướng dẫn lưu trữ hồ sơ thủ tục hành chính điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1013-1014-40077.htm",
+  "cong_bao_title": "Công báo số 1013 + 1014 ngày 2023-09-18",
+  "files": [
+    {
+      "name": "2023_1013 + 1014_13-2023-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN07d5bJZtKlQiRuuFp9m0XSdpoXCXJbAg0tQmufAw3kFwpXPm2QC0y1fj6AdRDyXzVOHubmsS1EyTY0xA6lN1Q~~&file_name=2023_1013+%2b+1014_13-2023-TT-BNV.pdf"
+    },
+    {
+      "name": "2023_1013 + 1014_13-2023-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN07d5bJZtKlQiRuuFp9m0X25mhvivp6eS-UC6GhERTmGQtGqGiMozfyTCLrA5EHTuSMBobgqdE-LJM41uYqUKA~~&file_name=2023_1013+%2b+1014_13-2023-TT-BNV.doc",
+      "path": "raw/congbao/40078/2023_1013---1014_13-2023-TT-BNV.doc",
+      "sha256": "bb9688932bfa52871e584f863e34f72467607daf335ec363be04a6c010fdcb56",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

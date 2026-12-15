@@ -1912,5 +1912,13 @@
         "|  | Người đại diện theo pháp luật của thương nhân (Ký tên, ghi rõ họ, tên, chức danh và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "05/2017/QH14",
+      "id": "congbao-24234"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

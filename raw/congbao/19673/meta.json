@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19673",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2016-tt-btc-19673.htm",
+  "fetched_at": "2026-12-14T11:30:45.761784748Z",
+  "page_sha256": "4b1124552e416e79ddcaf6f48f039a78a079cb51843d70f2c96fc22814fac685",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/04/2016",
+    "Ngày hiệu lực": "01/06/2016",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "62/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện quy chế quản lý tài chính đối với Ngân hàng Chính sách xã hội ban hành kèm theo Quyết định số 180/2002/QĐ-TTg ngày 19/12/2002 và Quyết định số 30/2015/QĐ-TTg ngày 31/7/2015 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-19669.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2016-05-25",
+  "files": [
+    {
+      "name": "62_2016_TT-BTC(14172).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR01_XNX_Jd99LMGuntPKaVM7XkLYRb3zDTprEjZQcOMExh40fs4gXZ5VEyg9roFnc&file_name=62_2016_TT-BTC(14172).pdf",
+      "path": "raw/congbao/19673/62_2016_TT-BTC-14172-.pdf",
+      "sha256": "bf22b59d4a5281ac195ce3016d45805627ded23209a7d46a1b5379b7f9f140c6",
+      "bytes": 868403,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8288",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2011-tt-btc-8288.htm",
+  "fetched_at": "2026-12-14T14:32:52.856155575Z",
+  "page_sha256": "5191a4bf1388dc5f8cb61101920a473bf30146a296225ec795a8e3c50149efa0",
+  "attrs": {
+    "Công báo": "125 + 126",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/02/2011",
+    "Ngày hiệu lực": "15/04/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "25/2011/TT-BTC",
+    "Trích yếu": "quy định về đấu giá bán hàng dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/125-126-8286.htm",
+  "cong_bao_title": "Công báo số 125 + 126 ngày 2011-03-12",
+  "files": [
+    {
+      "name": "2011_125 + 126-25_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyieAdidpKer8JII_6q6AdkLB0J05KZxamI3odL6QBMx3PNEFgUTkBAPsc7Vnxt21&file_name=2011_125+%2b+126-25_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8288/2011_125---126-25_2011_TT-BTC.pdf",
+      "sha256": "d103ad57300004b11dbc114ea947012d243214b0ca251f7881e16153b13cbb93",
+      "bytes": 301731,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

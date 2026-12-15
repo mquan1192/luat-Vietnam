@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32537",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-90-2020-tt-btc-32537.htm",
+  "fetched_at": "2026-12-14T06:56:47.987312674Z",
+  "page_sha256": "ec0cae6ad87e95510361daf78bf1bd13a63f6d06bc7b8be303f6a227569443bb",
+  "attrs": {
+    "Công báo": "1121 + 1122 , 1123 + 1124",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2020",
+    "Ngày hiệu lực": "26/12/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "90/2020/TT-BTC",
+    "Trích yếu": "quy định các biểu mẫu sử dụng để xử phạt vi phạm hành chính trong lĩnh vực hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1121-1122-32536.htm",
+  "cong_bao_title": "Công báo số 1121 + 1122 ngày 2020-12-06",
+  "files": [
+    {
+      "name": "2020_1121 + 1122_90-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbfjDomjNGPdB_CBGPaQwzTLHSn3HZEjw1hWJVsYTbGPi2vvQ8eyAfSY4TpFPN8mW-aew5bpO4p-WjhULY21d0g~~&file_name=2020_1121+%2b+1122_90-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1121 + 1122_90-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbfjDomjNGPdB_CBGPaQwzZtU2KUp-JPcqM6xd373A-jJmT3J-MhVlzNzLAjt4PgTu8fXX3GHYPfMzcl_RBYB0Q~~&file_name=2020_1121+%2b+1122_90-2020-TT-BTC.doc",
+      "path": "raw/congbao/32537/2020_1121---1122_90-2020-TT-BTC.doc",
+      "sha256": "2e2cc325f7466bcfc161a358e08ffe86e36aa72a49f3ddf470ff288b8c5bbd75",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_1123 + 1124_90-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbfjDomjNGPdB_CBGPaQwzT_sUpUEgCBdo71UdN2uu_ooT5p80qQ_9uDKqKNdq_gvICDNY2I2GdhD1zZ2Pp4OXA~~&file_name=2020_1123+%2b+1124_90-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1123 + 1124_90-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbfjDomjNGPdB_CBGPaQwzZpxXN3HNI1vDKbtNdhXoNmNTTo4_JngFwG1ebmBX2M1RuL2MucK9jV3UWutw5nc1A~~&file_name=2020_1123+%2b+1124_90-2020-TT-BTC.doc",
+      "path": "raw/congbao/32537/2020_1123---1124_90-2020-TT-BTC.doc",
+      "sha256": "276bd0084377923c282613b447a90cb1271941681a7fbf6d621313a7a5bdfa6c",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    }
+  ]
+}

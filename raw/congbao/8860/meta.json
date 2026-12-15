@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8860",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-140-2013-tt-btc-8860.htm",
+  "fetched_at": "2026-12-14T09:28:49.134586742Z",
+  "page_sha256": "ae6dca645398d0cad2e2d3b7e55dd22d8880c9ae777e537ed5c2a2cf83027e94",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/10/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "140/2013/TT-BTC",
+    "Trích yếu": "Thông tư sửa đổi, bổ sung Thông tư số 34/2013/TT-BTC ngày 28/3/2013 của Bộ Tài chính hướng dẫn về lệ phí trước bạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-8849.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2013-11-03",
+  "files": [
+    {
+      "name": "2013_719 + 720-140_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUKU2ko93sPTHs9UMgizEHIR6Ne9CI8DFM2LgMAj_RQU-zSMJKTmEl35N8TXBh-kdIsCoFXjfbbgCN1uWQjZ4Nw~~&file_name=2013_719+%2b+720-140_2013_TT-BTC.pdf",
+      "path": "raw/congbao/8860/2013_719---720-140_2013_TT-BTC.pdf",
+      "sha256": "f3b7bda3b4b7bc0a48c4736b2c485e773283d552661692e737869b1073489775",
+      "bytes": 352536,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

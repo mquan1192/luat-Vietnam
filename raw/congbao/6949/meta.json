@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6949",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-212-2010-tt-btc-6949.htm",
+  "fetched_at": "2026-12-14T13:20:02.274955291Z",
+  "page_sha256": "650fb0f6679d405386f87a1b19e4b54d7bcf2454ffb2994162445c9998b34777",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2010",
+    "Ngày hiệu lực": "04/02/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "212/2010/TT-BTC",
+    "Trích yếu": "quy định chế độ thu, nộp, quản lý và sử dụng lệ phí cấp giấy đăng ký và biển số phương tiện giao thông cơ giới đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-6927.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2011-01-13",
+  "files": [
+    {
+      "name": "2011_51 + 52-212_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUZ1DN6vBCggiK5B4KGN9L7oeBe-4bzzhjHs4ZwNzK7PPNSVbP_J3xfREAKS1NdgE&file_name=2011_51+%2b+52-212_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6949/2011_51---52-212_2010_TT-BTC.pdf",
+      "sha256": "572b72200bed9201c25feceae4dbfbd5d100ed4db8f4f1ca80f0220629e87652",
+      "bytes": 303778,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

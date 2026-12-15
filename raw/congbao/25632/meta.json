@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25632",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2017-tt-bct-25632.htm",
+  "fetched_at": "2026-12-14T08:23:29.423905243Z",
+  "page_sha256": "fe02942e79bc3a835c94ec84ec12614e60f46c14f41fcbc636b446375c0d33bf",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "33/2017/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung mã số HS trong Danh mục ban hành kèm theo Thông tư số 29/2016/TT-BCT ngày 13 tháng 12 năm 2016 của Bộ trưởng Bộ Công Thương quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-25629.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2018-01-29",
+  "files": [
+    {
+      "name": "2018_223 + 224_33-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRujP5h9LwQwIH1D7SvQLT8lwX4MEkzzKy_-TmOg7L7tJajOo4jZrUmypQ39l8PlU1rD7JLalTRhHjXfwLu6b87w~~&file_name=2018_223+%2b+224_33-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_223 + 224_33-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRujP5h9LwQwIH1D7SvQLT8p4tW4uNQdqwZORj64dvslaxoii29F3h0b533LrAo1IcjMwSNc-I7l8RdpcWcOi8wg~~&file_name=2018_223+%2b+224_33-2017-TT-BCT.doc",
+      "path": "raw/congbao/25632/2018_223---224_33-2017-TT-BCT.doc",
+      "sha256": "b0473e86ede57e521c2b6c27bc0e55a8f627e1d379c686136d4e3a4a61a9f6df",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22127",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2017-qd-ttg-22127.htm",
+  "fetched_at": "2026-12-14T08:57:17.504860251Z",
+  "page_sha256": "0caa10d279835708aa7f73dfd3303baff73c372671457e3515d40266ba444aa4",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/01/2017",
+    "Ngày hiệu lực": "05/03/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "02/2017/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung Quy hoạch phổ tần số vô tuyến điện quốc gia ban hành kèm theo Quyết định số 71/2013/QĐ-TTg ngày 21 tháng 11 năm 2013 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-22126.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2017-02-01",
+  "files": [
+    {
+      "name": "02_2017_QĐ-TTg(16670).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVx1IjbxnAxlDmgMeYcxpzNJgRf8C0jzx0WNnzP5kFBfKS7JG5_37cfuBh9ai-iw7&file_name=02_2017_Q%c4%90-TTg(16670).pdf",
+      "path": "raw/congbao/22127/02_2017_QĐ-TTg-16670-.pdf",
+      "sha256": "3912120debe27b3933f51f42748a01dd51b9c3bda0baefef6c2c312e912ab4f7",
+      "bytes": 572572,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

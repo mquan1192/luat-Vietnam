@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29399",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2019-tt-bvhttdl-29399.htm",
+  "fetched_at": "2026-12-14T07:29:09.037649588Z",
+  "page_sha256": "caa77dbb3bc5b21534709a01091b78d536acf29bf69b5354c8e37dd4fa74afcc",
+  "attrs": {
+    "Công báo": "621 + 622",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/07/2019",
+    "Ngày hiệu lực": "01/09/2019",
+    "Người ký": "NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "04/2019/TT-BVHTTDL",
+    "Trích yếu": "ban hành Danh mục hoạt động thể thao bắt buộc có người hướng dẫn tập luyện, Danh mục hoạt động thể thao mạo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-29392.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2019-08-16",
+  "files": [
+    {
+      "name": "2019_621 + 622_04-2019-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR47rMo4NW3yTwvmeLaKr-MSxiZVSWz4sd5judqfyeVfY_FRgD6In6qXbZUm3FYHZpVacnBh922oPBDo_BdJR1CA~~&file_name=2019_621+%2b+622_04-2019-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2019_621 + 622_04-2019-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR47rMo4NW3yTwvmeLaKr-Maq89RZkQWkcBpPUXAQoo_-i0f_ZUd99rJo1-kmr58JWfJMtpQA5Vs04LIas7lN2zg~~&file_name=2019_621+%2b+622_04-2019-TT-BVHTTDL.doc",
+      "path": "raw/congbao/29399/2019_621---622_04-2019-TT-BVHTTDL.doc",
+      "sha256": "f83a22baf91da5de89cfbebeb4f010409dc04b458564b9b73b0780c55f153173",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

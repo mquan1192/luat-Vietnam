@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26942",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2018-tt-bkhcn-26942.htm",
+  "fetched_at": "2026-12-14T08:02:44.343403549Z",
+  "page_sha256": "abffe806dd258682588fca13bfd2ac95a6c4dc801f731a31879bd9a96572971a",
+  "attrs": {
+    "Công báo": "795 + 796",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "04/2018/TT-BKHCN",
+    "Trích yếu": "về việc quy định các cuộc điều tra thống kê khoa học và công nghệ ngoài Chương trình điều tra thống kê quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/795-796-26941.htm",
+  "cong_bao_title": "Công báo số 795 + 796 ngày 2018-07-23",
+  "files": [
+    {
+      "name": "2018_795 + 796_04-2018-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIfqaeHQ1geUI_eRckJNLBHuebTdQfE-2A2Br67C9wtMmVYAYRxFNNVyHz_W8ErHlP926uRDwfoxcUkF75qlWxw~~&file_name=2018_795+%2b+796_04-2018-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2018_795 + 796_04-2018-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIfqaeHQ1geUI_eRckJNLBMLK_u83cYBgnpOAjsWihClRGwembUITbNTsML680qFrEGFiGxNjU7ZDWWQpQibdSw~~&file_name=2018_795+%2b+796_04-2018-TT-BKHCN.doc",
+      "path": "raw/congbao/26942/2018_795---796_04-2018-TT-BKHCN.doc",
+      "sha256": "eb96651731bc288301e77aec04e61f03c57e130cd6d503a6d9bbd4d2f7ef1e07",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

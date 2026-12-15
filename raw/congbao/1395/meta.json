@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1395",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-btc-1395.htm",
+  "fetched_at": "2026-12-14T09:33:59.971334053Z",
+  "page_sha256": "9018afe63f9c6c81e23860445ea181868aa9eb920d6dc256b9f519f638ff8b0e",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/01/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "01/2013/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 36/2004/TT-BTC ngày 26/4/2004 của Bộ Tài chính quy định chế độ thu, nộp và quản lý sử dụng lệ phí hợp pháp hóa, chứng nhận lãnh sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-1352.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2013-01-27",
+  "files": [
+    {
+      "name": "2013_55 + 56-01_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNS-hfCbGBZ-iKd02HFT22SgJ_cWHNgUlba8pSVkBZqDtJcnOOLBEXjF4DhpGu4nN&file_name=2013_55+%2b+56-01_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1395/2013_55---56-01_2013_TT-BTC.pdf",
+      "sha256": "f6f6ffbf4b20cbb976fb1467f88ce79c56ffc547cf7fb3ff17bbf21964927e35",
+      "bytes": 225253,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

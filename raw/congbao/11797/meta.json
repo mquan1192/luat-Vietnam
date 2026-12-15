@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11797",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-100-2011-tt-btc-11797.htm",
+  "fetched_at": "2026-12-14T14:06:17.339046820Z",
+  "page_sha256": "e38489b053c95f72f06a80385bae2d07c79902ecf56e3aa1b81d446e89fdb92f",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/07/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "100/2011/TT-BTC",
+    "Trích yếu": "quy định việc quản lý, sử dụng số thu lệ phí xuất nhập cảnh phải nộp Ngân sách nhà nước để thực hiện Đề án \"Sản xuất và phát hành hộ chiếu điện tử Việt Nam\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-11794.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2011-08-09",
+  "files": [
+    {
+      "name": "2011_445 + 446-100_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPvjJzF_CpKc6sB6PXoFmQ8dZ8u6SmC3ol1tvRCH5abEUYO3ImTkN6KuEXCdroE8UIhVAFIgoGs46vDTfapcjNg~~&file_name=2011_445+%2b+446-100_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11797/2011_445---446-100_2011_TT-BTC.pdf",
+      "sha256": "345fc566a7901fe2a562904696a87167e6c0de263aebe99f6b1ddec075df6368",
+      "bytes": 298550,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

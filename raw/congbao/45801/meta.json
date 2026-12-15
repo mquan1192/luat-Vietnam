@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45801",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2025-tt-bnnmt-45801.htm",
+  "fetched_at": "2026-12-14T04:53:30.741090105Z",
+  "page_sha256": "1dc938230e26c95cc692ba9f696b25fabed9400a85a00383883ddbb0e345c931",
+  "attrs": {
+    "Công báo": "1075 + 1076",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/08/2025",
+    "Ngày hiệu lực": "09/02/2026",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "46/2025/TT-BNNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về đồng xử lý chất thải trong lò nung xi măng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1075-1076-45800.htm",
+  "cong_bao_title": "Công báo số 1075 + 1076 ngày 2025-08-20",
+  "files": [
+    {
+      "name": "2025_1075 + 1076_46-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcZ2x_uQleoMqhj036Q56ll5D5uxBLQ_PGFU1X597rWYDCpwzsTTnW_m79wcGwH-N9Ebq2gcqSahwaoJ5e7K21g~~&file_name=2025_1075+%2b+1076_46-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1075 + 1076_46-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcZ2x_uQleoMqhj036Q56lttq57YMHyCNUs8ctbpSIzu2UaWrLIb23ToUjI52WuLFvhxzlI__XRBPib1qcl2T9g~~&file_name=2025_1075+%2b+1076_46-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45801/2025_1075---1076_46-2025-TT-BNNMT.doc",
+      "sha256": "19ae2fb66222b3867478d7df38ec49316778373df58792d85b257044eb166fb7",
+      "bytes": 124928,
+      "content_type": "application/msword"
+    }
+  ]
+}

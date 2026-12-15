@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3521",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2013-tt-nhnn-3521.htm",
+  "fetched_at": "2026-12-14T11:57:37.806370704Z",
+  "page_sha256": "d77ed2cea4d0cf43e130f8959e5ff6def0d904376d19a9f055285a9025d84281",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/03/2013",
+    "Ngày hiệu lực": "13/03/2013",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "06/2013/TT-NHNN",
+    "Trích yếu": "hướng dẫn hoạt động mua, bán vàng miếng trên thị trường trong nước của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-3504.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2013-03-26",
+  "files": [
+    {
+      "name": "2013_171 + 172-06_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkeySrOPz9ZDP6VU30Tr6CqQHzY7vERmILHkORsUNEZXQGkYGz6AiYyXfSJw8iNXj&file_name=2013_171+%2b+172-06_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/3521/2013_171---172-06_2013_TT-NHNN.pdf",
+      "sha256": "c4035bcaa924ae89e55e4b42450aed6143976db35028ec4a11f8867e79c4e8e2",
+      "bytes": 356445,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

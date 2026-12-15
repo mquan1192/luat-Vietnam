@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36838",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-bldtbxh-36838.htm",
+  "fetched_at": "2026-12-14T06:19:58.026597361Z",
+  "page_sha256": "f493259da9a36d7380f14b379e1286f698de3e3494cfa04c59b1ca3dc7350e7b",
+  "attrs": {
+    "Công báo": "259 + 260",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/01/2022",
+    "Ngày hiệu lực": "10/03/2022",
+    "Người ký": "LÊ VĂN THANH",
+    "Số, ký hiệu": "01/2022/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn thu thập, lưu trữ, tổng hợp thông tin thị trường lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/259-260-36835.htm",
+  "cong_bao_title": "Công báo số 259 + 260 ngày 2022-03-05",
+  "files": [
+    {
+      "name": "2022_259 + 260_01-2022-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR72z7Tj0Eu3s42lWh1HjxIZHWazfaHGEItb5oqs7kiictmXdRqFk3x1dNne0QC8Cm1-tABAFpgdEflYbA-qCApg~~&file_name=2022_259+%2b+260_01-2022-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2022_259 + 260_01-2022-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR72z7Tj0Eu3s42lWh1HjxIbdDfA3Vy4I4B0CH7K0DoCudLJp4tLuoOaGVoEr42ybvGYePc1lc1u_07ztCMSwC9g~~&file_name=2022_259+%2b+260_01-2022-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/36838/2022_259---260_01-2022-TT-BLĐTBXH.doc",
+      "sha256": "28bdaea293113349b810dd8411097a70b3de14cc56e7c7228c2671e7a67ac086",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

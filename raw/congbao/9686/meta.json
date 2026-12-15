@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9686",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2012-tt-bgddt-9686.htm",
+  "fetched_at": "2026-12-14T13:00:46.793751620Z",
+  "page_sha256": "6036d111f074df452d6522b4fb2f7296f23febd21b8214e461692eec1385c767",
+  "attrs": {
+    "Công báo": "261 + 262",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/02/2012",
+    "Ngày hiệu lực": "31/03/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "06/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của trường trung học phổ thông chuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/261-262-15237.htm",
+  "cong_bao_title": "Công báo số 261 + 262 ngày 2012-03-16",
+  "files": [
+    {
+      "name": "2012_261 + 262-06_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSnPMyalLboe9zNOpjbbkf8mGPaSCiksMEsgVFCk0EFIkZxiSMVkUQCv_alQfD5QJBJl7Sr22sC2J3uWInGoLdw~~&file_name=2012_261+%2b+262-06_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/9686/2012_261---262-06_2012_TT-BGDĐT.pdf",
+      "sha256": "fb147622fbf142d2f7eb99beeff47291ad6da93a6ce3c373bfa87c684dfc00b3",
+      "bytes": 322817,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

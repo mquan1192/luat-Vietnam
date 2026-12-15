@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "14448",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2014-tt-byt-14448.htm",
+  "fetched_at": "2026-12-14T12:51:26.941894627Z",
+  "page_sha256": "374cc6f82cfb7ba1833a0049171dc6be05362c99d72cc8181d2a8d1f57785080",
+  "attrs": {
+    "Công báo": "957 + 958 , 959 + 960",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/08/2014",
+    "Ngày hiệu lực": "01/10/2014",
+    "Người ký": "PHẠM LÊ TUẤN",
+    "Số, ký hiệu": "28/2014/TT-BYT",
+    "Trích yếu": "quy định nội dung hệ thống chỉ tiêu thống kê ngành Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/957-958-14446.htm",
+  "cong_bao_title": "Công báo số 957 + 958 ngày 2014-10-28",
+  "files": [
+    {
+      "name": "2014_957 + 958-28_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsTGIEs1S5DSgzK-ZLIAKrgQuMse3psUlP_g0xRafC_gcNCLxDHFOWwMuFvcB6E45&file_name=2014_957+%2b+958-28_2014_TT-BYT.pdf",
+      "path": "raw/congbao/14448/2014_957---958-28_2014_TT-BYT.pdf",
+      "sha256": "6acb05bb741bab7f4807d9a44b0942d2b5f564df0bd24b87ba0fa9b1e2ad9b13",
+      "bytes": 1092166,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_959 + 960-28_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsTGIEs1S5DSgzK-ZLIAKrgMCXlTM1e4XijSMFPWnS4Xbmv5THTUvR4IqK4ICX_RT&file_name=2014_959+%2b+960-28_2014_TT-BYT.pdf",
+      "path": "raw/congbao/14448/2014_959---960-28_2014_TT-BYT.pdf",
+      "sha256": "e107d76753c0c152d49ef641cabfe4f36d81000905e4a28d8b750a3697dc3765",
+      "bytes": 935235,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

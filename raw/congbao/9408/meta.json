@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9408",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2014-tt-bca-9408.htm",
+  "fetched_at": "2026-12-14T13:01:45.217931611Z",
+  "page_sha256": "fa9f255b44feb5c067ea5c7979427b3020ec76d87a24b55194b985205bfbc51b",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/04/2014",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "15/2014/TT-BCA",
+    "Trích yếu": "quy định về đăng ký xe"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-9406.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2014-05-05",
+  "files": [
+    {
+      "name": "2014_475 + 476-15_2014_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrHMUESPFIw9rcGbBakK7eugpgi2P5kdF_cL8cnSd82z60_gFGtgCrDknLagMCnas&file_name=2014_475+%2b+476-15_2014_TT-BCA.pdf",
+      "path": "raw/congbao/9408/2014_475---476-15_2014_TT-BCA.pdf",
+      "sha256": "e670401f119488ebb220c1831e3abd0f77920155b1615895289f8c2884373b07",
+      "bytes": 818558,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

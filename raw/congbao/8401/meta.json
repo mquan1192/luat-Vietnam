@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8401",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-129-2013-tt-btc-8401.htm",
+  "fetched_at": "2026-12-14T13:18:53.720360181Z",
+  "page_sha256": "398474121581beb1f98444ca60395314fbfec0e7fef5e23636baac1b08c9dc1b",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/09/2013",
+    "Ngày hiệu lực": "10/11/2013",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "129/2013/TT-BTC",
+    "Trích yếu": "quy định việc quản lý và sử dụng kinh phí ngân sách nhà nước bảo đảm cho công tác điều ước quốc tế và công tác thỏa thuận quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-8398.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2013-10-06",
+  "files": [
+    {
+      "name": "2013_639 + 640-129_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWSBUBjyfFWduDSkMPN-V5XKaQKBCsZl7a1eqbnKayBtJ21jGaN8U0YO45AqN3iNJ&file_name=2013_639+%2b+640-129_2013_TT-BTC.pdf",
+      "path": "raw/congbao/8401/2013_639---640-129_2013_TT-BTC.pdf",
+      "sha256": "21c7dc20b54f50be4db2fb66604dda40aae73347ada0f60675a5e214799131e7",
+      "bytes": 390876,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8060",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2014-tt-nhnn-8060.htm",
+  "fetched_at": "2026-12-14T09:14:08.675514434Z",
+  "page_sha256": "fd09cec8df5f01ec749585dda846199f1f51bf56b0be55bbb6f0a000d7d67b77",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/03/2014",
+    "Ngày hiệu lực": "18/03/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "08/2014/TT-NHNN",
+    "Trích yếu": "quy định lãi suất cho vay ngắn hạn bằng đồng Việt Nam của tổ chức tín dụng đối với khách hàng vay để đáp ứng nhu cầu vốn phục vụ một số lĩnh vực, ngành kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-8046.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2014-03-28",
+  "files": [
+    {
+      "name": "2014_403 + 404-08_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6WZn6oZUckWIJVB4rUmdmm6No_HBQZtIKQDVPGk8h2JaQJe4961ecE6RlnjAmD2Y&file_name=2014_403+%2b+404-08_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/8060/2014_403---404-08_2014_TT-NHNN.pdf",
+      "sha256": "76889a5ecea238964bd740909d4a7d9fc2bccd0651451decc27f7e9c729fa97c",
+      "bytes": 303179,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

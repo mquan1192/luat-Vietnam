@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8274",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2011-tt-btc-8274.htm",
+  "fetched_at": "2026-12-14T13:59:50.482031697Z",
+  "page_sha256": "f26f786dc9c7ec28eefa88889cacf280f73a44c4744ce8b4db2a78c8367cfb22",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/02/2011",
+    "Ngày hiệu lực": "24/02/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "24/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc nhóm 2710 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-8269.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2011-03-10",
+  "files": [
+    {
+      "name": "2011_119 + 120-24_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtk8zB8vF8BxecYKdSmvb3p5tgFadSwAzt4yn5GrPr-U5AkykNE0pGse_fQPkuWol&file_name=2011_119+%2b+120-24_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8274/2011_119---120-24_2011_TT-BTC.pdf",
+      "sha256": "298b65a54d274f675818acc1a236da7f287efd544d72daf30a5f21c62c9c7f68",
+      "bytes": 310480,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

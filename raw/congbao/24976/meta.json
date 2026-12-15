@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24976",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2017-tt-bnv-24976.htm",
+  "fetched_at": "2026-12-14T08:29:54.105112739Z",
+  "page_sha256": "0eeb3421390eccd400acbf45a520e7fc9c7092a3b8ab0182b45c8c03c58541b6",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2017",
+    "Ngày hiệu lực": "15/12/2017",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "08/2017/TT-BNV",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Nghị định số 91/2017/NĐ-CP ngày 31 tháng 7 năm 2017 của Chính phủ quy định chi tiết thi hành một số điều của Luật thi đua, khen thưởng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-24975.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2017-11-10",
+  "files": [
+    {
+      "name": "2017_819 + 820_08-2017-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH3LVzVxT3kmEt-7YZ90Iwe6QT7EFnwzgAu3XGDvIt8UZy9ZuQC4vwqdEZUYmDlrKh17FInr-jwTMB3IoGSMl2w~~&file_name=2017_819+%2b+820_08-2017-TT-BNV.pdf"
+    },
+    {
+      "name": "2017_819 + 820_08-2017-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH3LVzVxT3kmEt-7YZ90IwdIQo-atrT4jeng9iJOlmhcszTTUw4D20Ya8LycG1Y9n8V0YJvc5qeknVe3GrofmiA~~&file_name=2017_819+%2b+820_08-2017-TT-BNV.doc",
+      "path": "raw/congbao/24976/2017_819---820_08-2017-TT-BNV.doc",
+      "sha256": "75d71dd1e46a26e483aa56d403923efa3a7e9f53513f227f927a9a8d8d4c4fc5",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

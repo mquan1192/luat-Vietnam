@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1334",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2012-tt-bkhcn-1334.htm",
+  "fetched_at": "2026-12-14T13:29:54.540463024Z",
+  "page_sha256": "a2f5a948adf79dc96e95bf37999fbe7fea49715062ecbcb86e25350f2386645a",
+  "attrs": {
+    "Công báo": "247 + 248",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/01/2012",
+    "Ngày hiệu lực": "03/03/2012",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "01/2012/TT-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý Chương trình phát triển sản phẩm quốc gia đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/247-248-15108.htm",
+  "cong_bao_title": "Công báo số 247 + 248 ngày 2012-03-09",
+  "files": [
+    {
+      "name": "2012_247 + 248-01_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuWFNmR-GPpYDSfa30wA0t4hmQZtEqv4sZTZm1X9WuyL8oPh1aJsRh6dsUz_smr3eXVmhNezsq81emMa8SIeYBw~~&file_name=2012_247+%2b+248-01_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/1334/2012_247---248-01_2012_TT-BKHCN.pdf",
+      "sha256": "cb1d2e0ef30171a86b5068fe5cefa7f8e323fdbccca00ca3013f3dc8e0ead5ec",
+      "bytes": 912795,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

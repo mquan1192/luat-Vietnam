@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24942",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2017-tt-bnv-24942.htm",
+  "fetched_at": "2026-12-14T08:31:33.724933358Z",
+  "page_sha256": "3ca844b7333fd5b72cea4a4db5607e7107334b7d5c64a1c5ccfe80abe1ea2bf1",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/10/2017",
+    "Ngày hiệu lực": "01/12/2017",
+    "Người ký": "TRẦN ANH TUẤN",
+    "Số, ký hiệu": "07/2017/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện chế độ tiền lương đối với người làm việc trong tổ chức cơ yếu hưởng lương và phụ cấp từ ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-24939.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2017-11-01",
+  "files": [
+    {
+      "name": "2017_807 + 808_07-2017-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJaiF38T1XmmGdYgOCEeCQTVW8MoWR1xTRnQl_CfiHJzBgoAVNswoKmCKSD8kHq3RvRDFm_818JZZn782vMeeIg~~&file_name=2017_807+%2b+808_07-2017-TT-BNV.pdf"
+    },
+    {
+      "name": "2017_807 + 808_07-2017-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJaiF38T1XmmGdYgOCEeCQY5-kvJz6WgiUMEEWCUZiC-8Ogkf21B95qWKv-fcs2xI-Sg7EFntt84bIR2FZ3yRRg~~&file_name=2017_807+%2b+808_07-2017-TT-BNV.doc",
+      "path": "raw/congbao/24942/2017_807---808_07-2017-TT-BNV.doc",
+      "sha256": "057445d727d885e2a67a26dfb0b2b9fde21a005703c4cef60d9cd41199159504",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8656",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2011-tt-btc-8656.htm",
+  "fetched_at": "2026-12-14T09:31:54.558873090Z",
+  "page_sha256": "8aa1d49f96c53e35c6d79c8cad94d6e58d071885d6a9b40d20182ad4164005fb",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/03/2011",
+    "Ngày hiệu lực": "01/05/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "33/2011/TT-BTC",
+    "Trích yếu": "sửa đổi Thông tư số 47/2005/TT-BTC ngày 08/6/2005 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí, lệ phí quản lý nhà nước về đảm bảo trật tự, an toàn giao thông đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-8649.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2011-03-26",
+  "files": [
+    {
+      "name": "2011_159 + 160-33_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX6bNt50MQVYRyGMZIO0B9NB0XYUj7uJjmztf0RuftpcqnpQymuQT-YAAPSQEURyd&file_name=2011_159+%2b+160-33_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8656/2011_159---160-33_2011_TT-BTC.pdf",
+      "sha256": "311ac75ede19480f1febee6667b4745a863340e028648f918e4335d275d012e1",
+      "bytes": 266384,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

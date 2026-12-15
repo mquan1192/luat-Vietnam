@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14373",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2012-tt-bqp-14373.htm",
+  "fetched_at": "2026-12-14T13:53:58.932627771Z",
+  "page_sha256": "73cfcfd75e982667db4681a06f82330699e273b282b06e6e8797a6cf73c04258",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/02/2012",
+    "Ngày hiệu lực": "20/03/2012",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "07/2012/TT-BQP",
+    "Trích yếu": "quy định tuyển chọn và gọi công dân nhập ngũ lẻ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-14365.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2012-02-10",
+  "files": [
+    {
+      "name": "2012_155 + 156-07_2012_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVhL43eN31Fekd8kR6mw7vIXXiLG3m4mdWkbZGFO50Mqmw2e8cOn_-B3xyEBz0nKv&file_name=2012_155+%2b+156-07_2012_TT-BQP.pdf",
+      "path": "raw/congbao/14373/2012_155---156-07_2012_TT-BQP.pdf",
+      "sha256": "7aef028d1aa12df014f5c19a5b83279e6fad271529f7f147e1ffa0aabcc6e76a",
+      "bytes": 224482,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "so_van_ban": 8564,
+  "so_van_ban": 7385,
   "so_loi": 0,
-  "so_canh_bao": 315,
+  "so_canh_bao": 328,
   "van_de": [
     {
       "id": "congbao-13095",
@@ -15,14 +15,6 @@
       "id": "congbao-19024",
       "so_ky_hieu": "41/NQ-HĐBCQG",
       "kb_path": "kb/luat/van-ban/nghi-quyet/41-nq-hdbcqg-2016.md",
-      "muc": "chua_co_toan_van",
-      "loi": false,
-      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
-    },
-    {
-      "id": "congbao-21358",
-      "so_ky_hieu": "105/2016/TTLT-BQP-BCA-BLĐTBXH",
-      "kb_path": "kb/luat/van-ban/thong-tu-lien-tich/105-2016-ttlt-bqp-bca-bldtbxh.md",
       "muc": "chua_co_toan_van",
       "loi": false,
       "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
@@ -108,14 +100,6 @@
       "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
     },
     {
-      "id": "congbao-6820",
-      "so_ky_hieu": "85/2011/TT-BNNPTNT",
-      "kb_path": "kb/luat/van-ban/thong-tu/85-2011-tt-bnnptnt.md",
-      "muc": "chua_co_toan_van",
-      "loi": false,
-      "chi_tiet": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
-    },
-    {
       "id": "vanban-10387",
       "so_ky_hieu": "21/2002/NĐ-CP",
       "kb_path": "kb/luat/van-ban/nghi-dinh/21-2002-nd-cp.md",
@@ -138,6 +122,14 @@
       "muc": "chua_co_toan_van",
       "loi": false,
       "chi_tiet": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+    },
+    {
+      "id": "congbao-10279",
+      "so_ky_hieu": "2224/BYT-TCDS",
+      "kb_path": "kb/luat/van-ban/cong-van/2224-byt-tcds-2011.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 4"
     },
     {
       "id": "congbao-18257",
@@ -164,6 +156,78 @@
       "chi_tiet": "điều đầu tiên là Điều 5"
     },
     {
+      "id": "congbao-19971",
+      "so_ky_hieu": "04/VBHN-BCT",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/04-vbhn-bct-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 5"
+    },
+    {
+      "id": "congbao-19978",
+      "so_ky_hieu": "09/VBHN-BCT",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/09-vbhn-bct-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 4"
+    },
+    {
+      "id": "congbao-19980",
+      "so_ky_hieu": "11/VBHN-BCT",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/11-vbhn-bct-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 5"
+    },
+    {
+      "id": "congbao-20330",
+      "so_ky_hieu": "30/VBHN-NHNN",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/30-vbhn-nhnn-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 3"
+    },
+    {
+      "id": "congbao-20363",
+      "so_ky_hieu": "35/VBHN-NHNN",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/35-vbhn-nhnn-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 3"
+    },
+    {
+      "id": "congbao-20374",
+      "so_ky_hieu": "36/VBHN-NHNN",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/36-vbhn-nhnn-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 4"
+    },
+    {
+      "id": "congbao-20420",
+      "so_ky_hieu": "40/VBHN-NHNN",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/40-vbhn-nhnn-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 4"
+    },
+    {
+      "id": "congbao-20422",
+      "so_ky_hieu": "41/VBHN-NHNN",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/41-vbhn-nhnn-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 4"
+    },
+    {
+      "id": "congbao-20581",
+      "so_ky_hieu": "13/VBHN-BCT",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/13-vbhn-bct-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 3"
+    },
+    {
       "id": "congbao-20599",
       "so_ky_hieu": "03/VBHN-BCA",
       "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/03-vbhn-bca-2016.md",
@@ -180,9 +244,49 @@
       "chi_tiet": "điều đầu tiên là Điều 3"
     },
     {
+      "id": "congbao-20795",
+      "so_ky_hieu": "13/VBHN-BTC",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/13-vbhn-btc-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 5"
+    },
+    {
+      "id": "congbao-21163",
+      "so_ky_hieu": "45/VBHN-NHNN",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/45-vbhn-nhnn-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 3"
+    },
+    {
       "id": "congbao-21253",
       "so_ky_hieu": "16/VBHN-BTC",
       "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/16-vbhn-btc-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 3"
+    },
+    {
+      "id": "congbao-21364",
+      "so_ky_hieu": "13/VBHN-BNNPTNT",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/13-vbhn-bnnptnt-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 4"
+    },
+    {
+      "id": "congbao-21369",
+      "so_ky_hieu": "47/VBHN-NHNN",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/47-vbhn-nhnn-2016.md",
+      "muc": "khong_bat_dau_dieu_1",
+      "loi": false,
+      "chi_tiet": "điều đầu tiên là Điều 4"
+    },
+    {
+      "id": "congbao-21384",
+      "so_ky_hieu": "49/VBHN-NHNN",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/49-vbhn-nhnn-2016.md",
       "muc": "khong_bat_dau_dieu_1",
       "loi": false,
       "chi_tiet": "điều đầu tiên là Điều 3"
@@ -319,6 +423,38 @@
       "id": "congbao-11849",
       "so_ky_hieu": "230/CP-KGVX",
       "kb_path": "kb/luat/van-ban/cong-van/230-cp-kgvx-2015.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-15117",
+      "so_ky_hieu": "764/BYT-DP",
+      "kb_path": "kb/luat/van-ban/dinh-chinh/764-byt-dp-2012.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-1568",
+      "so_ky_hieu": "9013/BGDĐT-NGCBQLGD",
+      "kb_path": "kb/luat/van-ban/cong-van/9013-bgddt-ngcbqlgd-2012.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-1632",
+      "so_ky_hieu": "461/BYT-ATTP",
+      "kb_path": "kb/luat/van-ban/cong-van/461-byt-attp-2013.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-17468",
+      "so_ky_hieu": "7131/BYT-VPB1",
+      "kb_path": "kb/luat/van-ban/cong-van/7131-byt-vpb1-2015.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -591,14 +727,6 @@
       "id": "congbao-19547",
       "so_ky_hieu": "135/2016/QH13",
       "kb_path": "kb/luat/van-ban/nghi-quyet/135-2016-qh13.md",
-      "muc": "nguon_chi_co_bia",
-      "loi": false,
-      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
-    },
-    {
-      "id": "congbao-19720",
-      "so_ky_hieu": "64/2016/TT-BQP",
-      "kb_path": "kb/luat/van-ban/thong-tu/64-2016-tt-bqp.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -1916,6 +2044,30 @@
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
     },
     {
+      "id": "congbao-548",
+      "so_ky_hieu": "18029/BTC-CST",
+      "kb_path": "kb/luat/van-ban/cong-van/18029-btc-cst-2012.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-5482",
+      "so_ky_hieu": "701/TTg-KTN",
+      "kb_path": "kb/luat/van-ban/cong-van/701-ttg-ktn-2013.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-6854",
+      "so_ky_hieu": "9231/BKH-QLĐT",
+      "kb_path": "kb/luat/van-ban/cong-van/9231-bkh-qldt-2010.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
       "id": "congbao-8136",
       "so_ky_hieu": "260/ĐC-TTg",
       "kb_path": "kb/luat/van-ban/dinh-chinh/260-dc-ttg-2011.md",
@@ -1927,6 +2079,22 @@
       "id": "congbao-8174",
       "so_ky_hieu": "51/2012/NĐ-CP",
       "kb_path": "kb/luat/van-ban/nghi-dinh/51-2012-nd-cp.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-8749",
+      "so_ky_hieu": "722/BTTTT-VP",
+      "kb_path": "kb/luat/van-ban/cong-van/722-btttt-vp-2015.md",
+      "muc": "nguon_chi_co_bia",
+      "loi": false,
+      "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+    },
+    {
+      "id": "congbao-9069",
+      "so_ky_hieu": "4126/BTC-CST",
+      "kb_path": "kb/luat/van-ban/cong-van/4126-btc-cst-2014.md",
       "muc": "nguon_chi_co_bia",
       "loi": false,
       "chi_tiet": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
@@ -1954,22 +2122,6 @@
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 62–63, thiếu Điều 80"
-    },
-    {
-      "id": "congbao-11193",
-      "so_ky_hieu": "51/2015/TT-BTC",
-      "kb_path": "kb/luat/van-ban/thong-tu/51-2015-tt-btc.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 15"
-    },
-    {
-      "id": "congbao-11383",
-      "so_ky_hieu": "18/2014/TT-BCT",
-      "kb_path": "kb/luat/van-ban/thong-tu/18-2014-tt-bct.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 4, thiếu Điều 6, thiếu Điều 8, thiếu Điều 11, thiếu Điều 14, thiếu Điều 16"
     },
     {
       "id": "congbao-1573",
@@ -2012,14 +2164,6 @@
       "chi_tiet": "thiếu Điều 73"
     },
     {
-      "id": "congbao-19113",
-      "so_ky_hieu": "14/2016/TT-BTC",
-      "kb_path": "kb/luat/van-ban/thong-tu/14-2016-tt-btc.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 5"
-    },
-    {
       "id": "congbao-19611",
       "so_ky_hieu": "102/2016/QH13",
       "kb_path": "kb/luat/van-ban/luat/102-2016-qh13.md",
@@ -2036,14 +2180,6 @@
       "chi_tiet": "thiếu Điều 13"
     },
     {
-      "id": "congbao-1962",
-      "so_ky_hieu": "44/2013/TT-BTC",
-      "kb_path": "kb/luat/van-ban/thong-tu/44-2013-tt-btc.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 2"
-    },
-    {
       "id": "congbao-20400",
       "so_ky_hieu": "10/VBHN-BTC",
       "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/10-vbhn-btc-2016.md",
@@ -2052,41 +2188,17 @@
       "chi_tiet": "thiếu Điều 23"
     },
     {
-      "id": "congbao-20555",
-      "so_ky_hieu": "97/2016/TT-BTC",
-      "kb_path": "kb/luat/van-ban/thong-tu/97-2016-tt-btc.md",
+      "id": "congbao-21366",
+      "so_ky_hieu": "46/VBHN-NHNN",
+      "kb_path": "kb/luat/van-ban/van-ban-hop-nhat/46-vbhn-nhnn-2016.md",
       "muc": "nhay_coc",
       "loi": false,
-      "chi_tiet": "thiếu Điều 3–4"
-    },
-    {
-      "id": "congbao-21527",
-      "so_ky_hieu": "169/2016/TT-BTC",
-      "kb_path": "kb/luat/van-ban/thong-tu/169-2016-tt-btc.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 2"
-    },
-    {
-      "id": "congbao-21671",
-      "so_ky_hieu": "307/2016/TT-BTC",
-      "kb_path": "kb/luat/van-ban/thong-tu/307-2016-tt-btc.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 4"
+      "chi_tiet": "thiếu Điều 31–32"
     },
     {
       "id": "congbao-22191",
       "so_ky_hieu": "326/2016/UBTVQH14",
       "kb_path": "kb/luat/van-ban/nghi-quyet/326-2016-ubtvqh14.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 31"
-    },
-    {
-      "id": "congbao-2889",
-      "so_ky_hieu": "03/2013/TT-BCT",
-      "kb_path": "kb/luat/van-ban/thong-tu/03-2013-tt-bct.md",
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 31"
@@ -2218,14 +2330,6 @@
       "muc": "nhay_coc",
       "loi": false,
       "chi_tiet": "thiếu Điều 53"
-    },
-    {
-      "id": "congbao-9531",
-      "so_ky_hieu": "66/2013/QĐ-TTg",
-      "kb_path": "kb/luat/van-ban/quyet-dinh/66-2013-qd-ttg.md",
-      "muc": "nhay_coc",
-      "loi": false,
-      "chi_tiet": "thiếu Điều 5"
     },
     {
       "id": "vanban-10533",

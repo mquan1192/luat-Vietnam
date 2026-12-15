@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20643",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1433-qd-btttt-20643.htm",
+  "fetched_at": "2026-12-14T09:49:32.693889105Z",
+  "page_sha256": "960ae5ea8c400851b0a88b7410912b173fa66d7e027a4e55da49700dc7845ee6",
+  "attrs": {
+    "Công báo": "891 + 892",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/08/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "PHAN TÂM",
+    "Số, ký hiệu": "1433/QĐ-BTTTT",
+    "Trích yếu": "về việc đính chính Thông tư số 16/2016/TT-BTTTT ngày 28/6/2016 của Bộ trưởng Bộ Thông tin và Truyền thông hướng dẫn chuyển nhượng quyền sử dụng tên miền Internet được cấp không thông qua đấu giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/891-892-20639.htm",
+  "cong_bao_title": "Công báo số 891 + 892 ngày 2016-08-29",
+  "files": [
+    {
+      "name": "1433_QĐ-BTTTT(15176).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9_f8g8HrV0gbFSCk2OK54cPAHKqUYxI2oe5UVqK4NRysHoy3PpU5TkwnPp4Ab-TJ&file_name=1433_Q%c4%90-BTTTT(15176).pdf",
+      "path": "raw/congbao/20643/1433_QĐ-BTTTT-15176-.pdf",
+      "sha256": "f906ba42824dad8e6011524e88e5db1168f6c080cb5abe1d0b071b0db3dd8343",
+      "bytes": 614590,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

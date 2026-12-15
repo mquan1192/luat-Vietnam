@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20685",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2016-tt-byt-20685.htm",
+  "fetched_at": "2026-12-14T09:43:54.669951436Z",
+  "page_sha256": "7f64c9e77a7e32995f814bad7644f81020e66566d5a08f42a4d89d4433e94f7e",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "23/2016/TT-BYT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về bức xạ tử ngoại - Mức tiếp xúc cho phép bức xạ tử ngoại tại nơi làm việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-20682.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2016-09-02",
+  "files": [
+    {
+      "name": "23_2016_TT-BYT(15208).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlJ70GDyqcL6cb0fLh8TR91otYmDuxB8CGv6f-Road8OS0J9ujOMplMyeZC9BoWNK&file_name=23_2016_TT-BYT(15208).pdf",
+      "path": "raw/congbao/20685/23_2016_TT-BYT-15208-.pdf",
+      "sha256": "55fffb8348aefb7af401a26880bf9ae1b2937a7063b98cc8869a5779d74c74b9",
+      "bytes": 889030,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

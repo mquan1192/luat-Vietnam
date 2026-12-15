@@ -2083,5 +2083,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "11/2003/QH11",
+      "id": "vanban-79677"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "47/2019/QH14",
+      "id": "congbao-30237"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "65/2025/QH15",
+      "id": "congbao-44590"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

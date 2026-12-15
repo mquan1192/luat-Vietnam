@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11934",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-85-2014-tt-btc-11934.htm",
+  "fetched_at": "2026-12-14T12:55:27.197420644Z",
+  "page_sha256": "f4b82d2fd09349dfdf3d7cb2c0115a737083f8ccf8ee68b7ccf984f3b73a68e2",
+  "attrs": {
+    "Công báo": "721 + 722",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2014",
+    "Ngày hiệu lực": "15/08/2014",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "85/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, thanh toán, quyết toán vốn đầu tư từ ngân sách nhà nước thực hiện Kế hoạch bảo vệ và phát triển rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-11925.htm",
+  "cong_bao_title": "Công báo số 721 + 722 ngày 2014-07-30",
+  "files": [
+    {
+      "name": "2014_721 + 722-85_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmRuh_T7fBd6hrs_fjtQmuNEJhBwV5kOHIQ9s8sc_6hDk6cQ-z43r3weWMZP50aHG&file_name=2014_721+%2b+722-85_2014_TT-BTC.pdf",
+      "path": "raw/congbao/11934/2014_721---722-85_2014_TT-BTC.pdf",
+      "sha256": "27d2ce42b24e39d255248761b7d43201e07988e14deea61e16fb1487bfc04f5f",
+      "bytes": 959396,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

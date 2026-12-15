@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36882",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2021-tt-btc-36882.htm",
+  "fetched_at": "2026-12-14T06:36:15.049494403Z",
+  "page_sha256": "30047e0dfb37fca0ca79bb46f40e083f72bd1381aae49b3df10fe2b54a06b8b5",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "64/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước phục vụ hoạt động hỗ trợ pháp lý cho doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-36879.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2021-08-26",
+  "files": [
+    {
+      "name": "2021_725 + 726_64-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRakMkZJ-mviDqBuZBN1NaZfGeIgydZ5-V_5xQGZZtHlNF4iHNewnLc3s-i0kzxaRrRWgY51yt5rhEB_TI97PKSA~~&file_name=2021_725+%2b+726_64-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_725 + 726_64-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRakMkZJ-mviDqBuZBN1NaZSf-xHq11S635gcmN5jOnSXvHIsJl4berGOh77LVaSTkrB-K7b3ZzCZH3oKmGiGpRw~~&file_name=2021_725+%2b+726_64-2021-TT-BTC.doc",
+      "path": "raw/congbao/36882/2021_725---726_64-2021-TT-BTC.doc",
+      "sha256": "3d384cf084b4875844f082bb8f700d274d26d90a1a3a06f59bb082b04f28185f",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

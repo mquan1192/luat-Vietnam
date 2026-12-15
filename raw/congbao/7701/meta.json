@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7701",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-bnnptnt-7701.htm",
+  "fetched_at": "2026-12-14T14:33:46.898671596Z",
+  "page_sha256": "feebedebaea212749d7635a295ab2e3d035e55b122ae040b61fbdb76f1861819",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2011",
+    "Ngày hiệu lực": "14/03/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "06/2011/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung một số quy định của Thông tư số 37/2009/TT- BNNPTNT ngày 26 tháng 6 năm 2009 và Thông tư số 38/2009/TT-BNNPTNT ngày 26 tháng 6 năm 2009."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-7695.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2011-02-20",
+  "files": [
+    {
+      "name": "2011_99 + 100-06_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRca3du2KrKWlWBZO1hWUgDizcrINeEWuZPruKrH6PyBF_rP3OyMWscjLdmv-I2ja6bqPEvD2G9HFFzfbmeXh9Qw~~&file_name=2011_99+%2b+100-06_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/7701/2011_99---100-06_2011_TT-BNNPTNT.pdf",
+      "sha256": "78733ab004cead60ca77715a564a1a4a3e92f99bc7c7b7192edb85368cff721e",
+      "bytes": 290009,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

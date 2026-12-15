@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-22
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-88-vbhn-vpqh-45976.htm
 fetched_at: 2026-12-13T05:46:10.120221583+00:00
+linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 88/VBHN-VPQH: hợp nhất Luật Quảng cáo.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:46:10.120221583+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Phạm Quốc Hưng - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Quảng cáo. |
+| Lĩnh vực (tự phân loại) | Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

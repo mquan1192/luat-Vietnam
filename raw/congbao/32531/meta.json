@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32531",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-94-2020-tt-btc-32531.htm",
+  "fetched_at": "2026-12-14T06:56:18.209797586Z",
+  "page_sha256": "7ac01747debc85fa647cfa177082f4c9b6627801a3cfa9e2bbe1662818247c7a",
+  "attrs": {
+    "Công báo": "1119 + 1120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "94/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 307/2016/TT-BTC ngày 15 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí quyền cung cấp dịch vụ truyền hình trả tiền và lệ phí cấp giấy chứng nhận đăng ký cung cấp kênh chương trình nước ngoài trên truyền hình trả tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1119-1120-32530.htm",
+  "cong_bao_title": "Công báo số 1119 + 1120 ngày 2020-12-05",
+  "files": [
+    {
+      "name": "2020_1119 + 1120_94-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjLsJPUlQcy8t0OjyR_hqorF5x56lbmGYUFJeCMxQXn6Bxo001-bfLXZhDHxUOp_oRWwR5zuYpAZafNWihwspRg~~&file_name=2020_1119+%2b+1120_94-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1119 + 1120_94-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjLsJPUlQcy8t0OjyR_hqopum_W7LCLOAeY64RIUlO_nG6Q_XrePXaXw801DtZSIUpU2lKU-lKJxoJnc0H11xdw~~&file_name=2020_1119+%2b+1120_94-2020-TT-BTC.doc",
+      "path": "raw/congbao/32531/2020_1119---1120_94-2020-TT-BTC.doc",
+      "sha256": "f61b50d67a30836bd464deab962d4f5710dc207b215e00fbe4437fa3988ee1fd",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

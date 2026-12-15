@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19992",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2016-tt-btnmt-19992.htm",
+  "fetched_at": "2026-12-14T11:28:34.344667526Z",
+  "page_sha256": "4f5721189692f4ba5b607bf0ce90ec6213760d4f940ee1c7a7d85c0015fb4222",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "CHU PHẠM NGỌC HIỀN",
+    "Số, ký hiệu": "07/2016/TT-BTNMT",
+    "Trích yếu": "quy định các bộ dữ liệu, chuẩn dữ liệu và xây dựng, quản lý cơ sở dữ liệu khí tượng thủy văn quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-19990.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2016-07-10",
+  "files": [
+    {
+      "name": "07_2016_TT-BTNMT(14472).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFqGwpcPWkvDGbVhiAfZPFY0DwYA_9NKl7fBHfjcsjz0Dege6eYBUKovHUhvSPPb_&file_name=07_2016_TT-BTNMT(14472).pdf",
+      "path": "raw/congbao/19992/07_2016_TT-BTNMT-14472-.pdf",
+      "sha256": "3111ffb3f5928aa6421722ba6cf72ebef022e572f11e8b4371c08bf76c75f01c",
+      "bytes": 380657,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

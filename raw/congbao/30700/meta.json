@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30700",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2020-tt-bct-30700.htm",
+  "fetched_at": "2026-12-14T07:11:08.672039350Z",
+  "page_sha256": "caa0701f18ad64fa6d91ce1f4c16170c753dab5ff962ad0d31b08ff54f66b30f",
+  "attrs": {
+    "Công báo": "227 + 228",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2020",
+    "Ngày hiệu lực": "29/02/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "03/2020/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu thuốc lá nguyên liệu theo hạn ngạch thuế quan theo Hiệp định Đối tác toàn diện và Tiến bộ Xuyên Thái Bình Dương"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/227-228-30698.htm",
+  "cong_bao_title": "Công báo số 227 + 228 ngày 2020-02-20",
+  "files": [
+    {
+      "name": "2020_227 + 228_03-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJeE0aBYJizMq9SrxZVeO9og-lbAeqDdNLBGfhFpOnmhYS_1wQQFZsKWqLogUxfGAV2umJrsXflg7Q0-pKgVEzA~~&file_name=2020_227+%2b+228_03-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_227 + 228_03-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJeE0aBYJizMq9SrxZVeO9uEc2m0lu917oJ8s3WTA8AuV4J_ddMPTIngYpELFGla7fdu_7ghf2FUWMH2zc5QcqQ~~&file_name=2020_227+%2b+228_03-2020-TT-BCT.doc",
+      "path": "raw/congbao/30700/2020_227---228_03-2020-TT-BCT.doc",
+      "sha256": "2df774637c3ecb7f7ada652fc16775f8398d9b95e5821afa8dca69fea9aacc5c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

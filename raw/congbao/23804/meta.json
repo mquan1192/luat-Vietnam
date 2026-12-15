@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23804",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2017-tt-btc-23804.htm",
+  "fetched_at": "2026-12-14T09:01:08.267267420Z",
+  "page_sha256": "fa5b158c17741288ba9ce64c9ae2bb7744c1e02cef75172447b6193744ddc11b",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/02/2017",
+    "Ngày hiệu lực": "02/04/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "15/2017/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng kinh phí sự nghiệp thực hiện Chương trình mục tiêu quốc gia Giảm nghèo bền vững giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-23800.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2017-05-29",
+  "files": [
+    {
+      "name": "2017_381 + 382_15-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGvNp1QtIAvsQZ4tfJqsQZuw9P5AZiXkAYP2c7CgEwwtnUqE5v0o_uV0uxnxCe-iTdMsd74abnqeAex0JeaWClg~~&file_name=2017_381+%2b+382_15-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_381 + 382_15-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGvNp1QtIAvsQZ4tfJqsQZnynb48xjhIIoJgbEO5MN3f4lBje3-24TXx60F7xR70XCkmBONJm3UubZyrf2WflWg~~&file_name=2017_381+%2b+382_15-2017-TT-BTC.doc",
+      "path": "raw/congbao/23804/2017_381---382_15-2017-TT-BTC.doc",
+      "sha256": "591b52d1864041d7df0c68bca619954a541add335b2c1eac4f9ae44776eba94e",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

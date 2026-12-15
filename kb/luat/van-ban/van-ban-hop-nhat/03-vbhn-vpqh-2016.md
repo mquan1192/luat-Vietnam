@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2016-04-28
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-19602.htm
 fetched_at: 2026-12-13T06:05:00.414404749+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
 ---
 
 # Văn bản hợp nhất số 03/VBHN-VPQH: hợp nhất Luật quản lý thuế.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:05:00.414404749+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật quản lý thuế. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

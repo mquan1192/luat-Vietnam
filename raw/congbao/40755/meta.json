@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40755",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2023-tt-bnnptnt-40755.htm",
+  "fetched_at": "2026-12-14T05:42:55.532353713Z",
+  "page_sha256": "d02b9a780ebdeff9691aec2440644da403f5f4f4cb42876c9196848154896a44",
+  "attrs": {
+    "Công báo": "1363 + 1364",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2023",
+    "Ngày hiệu lực": "05/02/2024",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "15/2023/TT-BNNPTNT",
+    "Trích yếu": "bãi bỏ các thông tư do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1363-1364-40754.htm",
+  "cong_bao_title": "Công báo số 1363 + 1364 ngày 2023-12-31",
+  "files": [
+    {
+      "name": "2023_1363 + 1364_15-2023-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcp6jwuLdxslLsgeeb0jadakCfm64pUO5ve6BKcABe7oqCpVhJRqRwHYgGicaUjSkRkkmJ4_kd9eapWwb1PIUQQ~~&file_name=2023_1363+%2b+1364_15-2023-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2023_1363 + 1364_15-2023-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcp6jwuLdxslLsgeeb0jada7a2O9GQOKpAhghnDVqsOQYQ6EqgBQcf7rqWDQDLUGWVhWobkHNiEZia1zKmyyAYQ~~&file_name=2023_1363+%2b+1364_15-2023-TT-BNNPTNT.doc",
+      "path": "raw/congbao/40755/2023_1363---1364_15-2023-TT-BNNPTNT.doc",
+      "sha256": "2cfe7dc3797bb492fa7eedff2e3d129de2f19cd38f4b00d0f3e7b54e58bdf9f5",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

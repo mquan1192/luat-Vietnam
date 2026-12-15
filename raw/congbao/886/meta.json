@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "886",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2012-tt-bnv-886.htm",
+  "fetched_at": "2026-12-14T07:56:17.250504916Z",
+  "page_sha256": "f3dfd8f6404f73714fbb961dce12957dbdc11d33caf539fdbf3f9f75a3fd55a8",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2012",
+    "Ngày hiệu lực": "15/02/2013",
+    "Người ký": "TRẦN ANH TUẤN",
+    "Số, ký hiệu": "12/2012/TT-BNV",
+    "Trích yếu": "quy định về chức danh nghề nghiệp và thay đổi chức danh nghề nghiệp đối với viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-873.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2013-01-21",
+  "files": [
+    {
+      "name": "2013_35 + 36-12_2012_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJYQe_4oHXi_RVNi0JKccskGDgy3tFqvfS-mpRvb_FjNo1kBXEr-uFziFIV0F9hIp&file_name=2013_35+%2b+36-12_2012_TT-BNV.pdf",
+      "path": "raw/congbao/886/2013_35---36-12_2012_TT-BNV.pdf",
+      "sha256": "1bffe979a41588ecae1c947411694db33b64306c0bb51c6678f7d0fe830ffd06",
+      "bytes": 538329,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

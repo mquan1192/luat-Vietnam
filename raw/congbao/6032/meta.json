@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6032",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2010-tt-bct-6032.htm",
+  "fetched_at": "2026-12-14T14:37:41.477020690Z",
+  "page_sha256": "3cbeb9dab7b04eae0eb28e96f1063217ad5207db7e4166b4076cbad2374e2eff",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2010",
+    "Ngày hiệu lực": "17/01/2011",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "37/2010/TT-BCT",
+    "Trích yếu": "về việc nhập khẩu theo hạn ngạch thuế quan năm 2010 và 2011 với thuế suất thuế nhập khẩu 0% đối với hàng hóa có xuất xứ Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-6030.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2010-12-20",
+  "files": [
+    {
+      "name": "2010_723 + 724-37_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdBjQm4Zg6kPFQjGAzGrO4Skwqh1H5pWFDXNlCfvFCatlf41WbULQm7Gx0vwskGtZ&file_name=2010_723+%2b+724-37_2010_TT-BCT.pdf",
+      "path": "raw/congbao/6032/2010_723---724-37_2010_TT-BCT.pdf",
+      "sha256": "4a04a15ef53f96dc46cbd2319d058d1658edeecd68ae664a37ff07666a37920e",
+      "bytes": 280188,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

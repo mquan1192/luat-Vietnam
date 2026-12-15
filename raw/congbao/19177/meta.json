@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19177",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2016-tt-nhnn-19177.htm",
+  "fetched_at": "2026-12-14T11:35:41.349489256Z",
+  "page_sha256": "85e464f351c664407da1a505ecdb5fd133e6fac7540adac84faaa80fd9b5218e",
+  "attrs": {
+    "Công báo": "221 + 222",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/02/2016",
+    "Ngày hiệu lực": "09/04/2016",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "02/2016/TT-NHNN",
+    "Trích yếu": "về dịch vụ bảo quản tài sản, cho thuê tủ, két an toàn của tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-222-19175.htm",
+  "cong_bao_title": "Công báo số 221 + 222 ngày 2016-03-12",
+  "files": [
+    {
+      "name": "02_2016_TT-NHNN(13725).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxNv4SilFXbcilzFA5oqlhQNW6mqCqq3bR8CjsIqdZJFiXlJAIGCu_CXq0D0o-M4b&file_name=02_2016_TT-NHNN(13725).pdf",
+      "path": "raw/congbao/19177/02_2016_TT-NHNN-13725-.pdf",
+      "sha256": "245ce2f0bab12b506c220222a8052e3649a14be36753c0d28b6f5a8b4e4e4945",
+      "bytes": 369565,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

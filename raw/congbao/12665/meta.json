@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12665",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2011-tt-bct-12665.htm",
+  "fetched_at": "2026-12-14T14:03:10.408218223Z",
+  "page_sha256": "0a0b53c936d0b93be920bad2520404fd6858c1ccc13789e9d45ef71e831ad0fb",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2011",
+    "Ngày hiệu lực": "16/11/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "36/2011/TT-BCT",
+    "Trích yếu": "quy định quản lý các nhiệm vụ, dự án bảo vệ môi trường ngành công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-12664.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2011-10-10",
+  "files": [
+    {
+      "name": "2011_523 + 524-36_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4rbdCdkKL432LlnEyXdvQHGVgsSMDaWZwgSc0cYIIPSa6N0IO2G1jo--CfBasiJA&file_name=2011_523+%2b+524-36_2011_TT-BCT.pdf",
+      "path": "raw/congbao/12665/2011_523---524-36_2011_TT-BCT.pdf",
+      "sha256": "fe0052d31f16761a802b488b0a6302ea25cbb142f3122c39b1626ca322504b87",
+      "bytes": 744216,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

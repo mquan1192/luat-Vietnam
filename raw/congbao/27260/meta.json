@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27260",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-82-2018-tt-btc-27260.htm",
+  "fetched_at": "2026-12-14T07:55:37.950339586Z",
+  "page_sha256": "b9dd3dd15c54b89eb03204f059b698daf5e02e40b7d48ea1cc09cb373a93d06f",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2018",
+    "Ngày hiệu lực": "15/10/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "82/2018/TT-BTC",
+    "Trích yếu": "bãi bỏ nội dung ví dụ 37 quy định tại điểm a.4 Khoản 10 Điều 7 Thông tư số 219/2013/TT-BTC ngày 31/12/2013 của Bộ Tài chính hướng dẫn thi hành Luật Thuế giá trị gia tăng và Nghị định số 209/2013/NĐ-CP ngày 18/12/2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế giá trị gia tăng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-27259.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2018-09-20",
+  "files": [
+    {
+      "name": "2018_913 + 914_82-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH5uIhMBA-jYJAxr0hoDY8SWfJ0QVl-E7_8FtsfJ_w4lW2niexpitPUG5PD0385rbtw8PtIJXFwzqg8gP1J3kjQ~~&file_name=2018_913+%2b+914_82-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_913 + 914_82-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH5uIhMBA-jYJAxr0hoDY8aeN72XCZWL2s3IdoploZbgv42AN2EDOFHbpuebgw1azL5x_LdCfIFN4_4CuBCbY0A~~&file_name=2018_913+%2b+914_82-2018-TT-BTC.doc",
+      "path": "raw/congbao/27260/2018_913---914_82-2018-TT-BTC.doc",
+      "sha256": "be57202850985765b239d26e3bee788d3c2619fba42f6394dab81f765b066f29",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

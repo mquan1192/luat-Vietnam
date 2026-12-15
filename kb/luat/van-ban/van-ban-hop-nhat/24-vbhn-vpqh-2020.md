@@ -7,6 +7,8 @@ ngay_ban_hanh: 2020-07-15
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-24-vbhn-vpqh-32460.htm
 fetched_at: 2026-12-13T05:57:53.983602518+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 24/VBHN-VPQH: hợp nhất Luật Tổ chức Quốc hội.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:57:53.983602518+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Tổ chức Quốc hội. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

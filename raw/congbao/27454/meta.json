@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27454",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2018-tt-btc-27454.htm",
+  "fetched_at": "2026-12-14T07:59:07.413363053Z",
+  "page_sha256": "f251c01ef78c744c7cd8c06292de2e13c0596ba286a3377b8d4e611a25121d34",
+  "attrs": {
+    "Công báo": "1005 + 1006",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2018",
+    "Ngày hiệu lực": "15/09/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "62/2018/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng kinh phí sự nghiệp thực hiện Chương trình mục tiêu Phát triển lâm nghiệp bền vững giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1005-1006-27450.htm",
+  "cong_bao_title": "Công báo số 1005 + 1006 ngày 2018-10-24",
+  "files": [
+    {
+      "name": "2018_1005 + 1006_62-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYBNQspxcXdXO-aIHjEdo5cPx8bv-LQeXtSL_gloYh95k4A1677-stAuCtrb69xUJtrJCf4Lz4uIAcgibUAMe4Q~~&file_name=2018_1005+%2b+1006_62-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1005 + 1006_62-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYBNQspxcXdXO-aIHjEdo5Tzl8-SY_yyG-e2xUIzBXx6pzjSZtbFs0OSvZhP9O8_rayQPHVqe-y3mkfSqtyU6zA~~&file_name=2018_1005+%2b+1006_62-2018-TT-BTC.doc",
+      "path": "raw/congbao/27454/2018_1005---1006_62-2018-TT-BTC.doc",
+      "sha256": "7f4f64db2c1149789bd6532d4bc80c9eb39dc9c38909e891e74a0c61fe01f765",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

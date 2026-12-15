@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25644",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2017-tt-btnmt-25644.htm",
+  "fetched_at": "2026-12-14T08:24:34.787185278Z",
+  "page_sha256": "804ce08b23424b7012f0dd6d00e96cbea9351ead880fba009a046bce0815acf5",
+  "attrs": {
+    "Công báo": "227 + 228",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2017",
+    "Ngày hiệu lực": "05/02/2018",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "64/2017/TT-BTNMT",
+    "Trích yếu": "quy định về xác định dòng chảy tối thiểu trên sông, suối và hạ lưu các hồ chứa, đập dâng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/227-228-25643.htm",
+  "cong_bao_title": "Công báo số 227 + 228 ngày 2018-01-30",
+  "files": [
+    {
+      "name": "2018_227 + 228_64-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiZdnluWfzg2Ho2RvxysuPYtn3NglpcX769gBJ1CjJ18x6Gr2UZFOUnCH4JhK66FZ_yyYx2WrUhYIbsUCwCAqZQ~~&file_name=2018_227+%2b+228_64-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_227 + 228_64-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiZdnluWfzg2Ho2RvxysuPbksRAMH-8pBG_pFXsdPDptKTU5zqCee--H_qJ06wAu2ar5fAD-wJPLVeIPSHQRxGg~~&file_name=2018_227+%2b+228_64-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25644/2018_227---228_64-2017-TT-BTNMT.doc",
+      "sha256": "556c7e532017f429444a68770f86602ef3d1e7bae4afa5c34b5ccc1714fb7bd7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

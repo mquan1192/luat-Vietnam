@@ -86,5 +86,12 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "719/2014/UBTVQH13",
+      "id": "congbao-3480"
+    }
+  ]
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4910",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1780-qd-ttg-4910.htm",
+  "fetched_at": "2026-12-14T13:28:01.333830833Z",
+  "page_sha256": "9b1ba1f44032d2f7d0c3f0e39eadb7c56d88002051114d844550519459b772ca",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/10/2011",
+    "Ngày hiệu lực": "12/10/2011",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "1780/QĐ-TTg",
+    "Trích yếu": "phê duyệt Đề án xây dựng đời sống văn hóa công nhân ở các khu công nghiệp đến năm 2015, định hướng đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-12821.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2011-10-21",
+  "files": [
+    {
+      "name": "2011_531 + 532-1780_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx4i1CDFpq3qWMgNcpnrvtqRyx7u6I_a8Clc-2JSrZkVsMzm2OsUi_l2RC-7-1sj-&file_name=2011_531+%2b+532-1780_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4910/2011_531---532-1780_QĐ-TTg.pdf",
+      "sha256": "5ba3fd327573d7946c0c88833219464f1e1086158479687024e4e75e1869acc2",
+      "bytes": 258174,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

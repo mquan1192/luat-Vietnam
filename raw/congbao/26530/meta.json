@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26530",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2018-tt-btc-26530.htm",
+  "fetched_at": "2026-12-14T08:08:00.145190840Z",
+  "page_sha256": "7282102dbe08661bdab83377e4e5dcbb497abcebedfbe2a5a8d7ea8a07e281b5",
+  "attrs": {
+    "Công báo": "667 + 668",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/03/2018",
+    "Ngày hiệu lực": "07/05/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "26/2018/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng kinh phí sự nghiệp thực hiện Chương trình mục tiêu Y tế -Dân số giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/667-668-26529.htm",
+  "cong_bao_title": "Công báo số 667 + 668 ngày 2018-06-02",
+  "files": [
+    {
+      "name": "2018_667 + 668_26-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-h_08lHBKrwXQ8tQTwAjaJ64Q05z8uYtOFNNNQSZwHRLC-7BCzg6QHA0gp3mAyuiX6e0NDfI7qIEATbKrZoYiA~~&file_name=2018_667+%2b+668_26-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_667 + 668_26-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-h_08lHBKrwXQ8tQTwAjaI_-4Z7SLqSvejRAAQr-6Q0UpdIZlTBFsJmUbV5Y5BwLA4JfFyrb7Z2Rg6CO4mqdLA~~&file_name=2018_667+%2b+668_26-2018-TT-BTC.doc",
+      "path": "raw/congbao/26530/2018_667---668_26-2018-TT-BTC.doc",
+      "sha256": "f15a20f0284f325e228d8e9664afca64abcf4caac43c93ef4dd5a88e10b912d8",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

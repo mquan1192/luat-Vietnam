@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9820",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2014-tt-btc-9820.htm",
+  "fetched_at": "2026-12-14T09:30:42.153688549Z",
+  "page_sha256": "579f539a1c317e6aac659ad880da5ae8f7d18c74ea3b867ed4c7f893152eb0c3",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2014",
+    "Ngày hiệu lực": "08/06/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "51/2014/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí cầu Bến Thủy và trạm thu phí cầu Bến Thủy II, Quốc lộ 1."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-9812.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2014-05-18",
+  "files": [
+    {
+      "name": "2014_505 + 506-51_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFaNQsx9IGe8FykceC8tdNSp-rUAJsqi4YWSNZxYo4hPQubbi9VhGNVS28KhAVJOQ&file_name=2014_505+%2b+506-51_2014_TT-BTC.pdf",
+      "path": "raw/congbao/9820/2014_505---506-51_2014_TT-BTC.pdf",
+      "sha256": "4abc31600f702f6eaa61f5b5dfbaedd46b9f0eea3aded88a045f4bae486ddc16",
+      "bytes": 316508,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

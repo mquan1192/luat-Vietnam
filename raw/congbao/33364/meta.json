@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33364",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-bvhttdl-33364.htm",
+  "fetched_at": "2026-12-14T06:43:24.511178247Z",
+  "page_sha256": "a0d8bee60ed5d846247f3345d22b6ad9107f9f5abf545a821248a1877f6cf8b0",
+  "attrs": {
+    "Công báo": "435 + 436",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/02/2021",
+    "Ngày hiệu lực": "20/03/2021",
+    "Người ký": "NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "01/2021/TT-BVHTTDL",
+    "Trích yếu": "quy định một số biện pháp thực hiện chức năng quản lý nhà nước về thể dục, thể thao đối với hội thể thao quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/435-436-33363.htm",
+  "cong_bao_title": "Công báo số 435 + 436 ngày 2021-03-09",
+  "files": [
+    {
+      "name": "2021_435 + 436_01-2021-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU-_weZoQvqlSmQVltKbnPkp_hAoiyteRVDSpfe0hxlMpP_4nsIsV85TdMqkIvztu3ay3ly846UnZCB-IvC4q9A~~&file_name=2021_435+%2b+436_01-2021-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2021_435 + 436_01-2021-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU-_weZoQvqlSmQVltKbnPnhJLpdBTgKE_b08OH2cTQ_T7e7V8tTc3Fu6zkMDzgalQ1NETzNgBfhaJhTkvurYYw~~&file_name=2021_435+%2b+436_01-2021-TT-BVHTTDL.doc",
+      "path": "raw/congbao/33364/2021_435---436_01-2021-TT-BVHTTDL.doc",
+      "sha256": "c6da96b5e6e45261298afe20cb0b810474330101e7625868b8d72df287e8a888",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

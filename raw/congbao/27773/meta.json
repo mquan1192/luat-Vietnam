@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27773",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2018-tt-bkhdt-27773.htm",
+  "fetched_at": "2026-12-14T07:43:58.546237200Z",
+  "page_sha256": "5381f557d8cd146e03cb85d17012f9892331252c1de279e53705eccc56a88bee",
+  "attrs": {
+    "Công báo": "1123 + 1124",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2018",
+    "Ngày hiệu lực": "21/01/2019",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "04/2018/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn thực hiện Nghị định số 57/2018/NĐ-CP ngày 17 tháng 4 năm 2018 của Chính phủ về cơ chế, chính sách khuyến khích doanh nghiệp đầu tư vào nông nghiệp, nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1123-1124-27772.htm",
+  "cong_bao_title": "Công báo số 1123 + 1124 ngày 2018-12-18",
+  "files": [
+    {
+      "name": "2018_1123 + 1124_04-2018-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD_yBREDOSpQbl1dk2-QIyoVRphvGz-tcudJYgSqBho0Eu2mgMyrMoR-e7Rl1PMVBJgeWJqmJINoSp0ygx_OfzQ~~&file_name=2018_1123+%2b+1124_04-2018-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2018_1123 + 1124_04-2018-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD_yBREDOSpQbl1dk2-QIyp2ESDNCa2I8Q_ekBadVcJXXUI0FEuNSw5gn3Co-MkrlCudsQKhZL9NfskXrbs8oog~~&file_name=2018_1123+%2b+1124_04-2018-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/27773/2018_1123---1124_04-2018-TT-BKHĐT.doc",
+      "sha256": "dd148e73753cb1d1f74a0dae1210daabfcf1dc1a375fb8fdadea7f2e16ae3575",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

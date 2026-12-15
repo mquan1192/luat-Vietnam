@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32688",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2020-tt-tandtc-32688.htm",
+  "fetched_at": "2026-12-14T06:56:10.130989741Z",
+  "page_sha256": "fc761124773def23775215d67f65ad1a853e7d97b83d50344cdd379a49e1d398",
+  "attrs": {
+    "Công báo": "1179 + 1180",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "03/2020/TT-TANDTC",
+    "Trích yếu": "quy định chi tiết về trình tự nhận, xử lý đơn khởi kiện, đơn yêu cầu tại Tòa án và chỉ định Hòa giải viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1179-1180-32680.htm",
+  "cong_bao_title": "Công báo số 1179 + 1180 ngày 2020-12-23",
+  "files": [
+    {
+      "name": "2020_1179 + 1180_03-2020-TT-TANDTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMZLwm1C8z1iWRu770ToRkFykeF2f4gYUWKTDQUbDHxGLv6AZfXtfK4U9yx1rAHkvyUXwrZ3zYDDezGyGmBxc9Q~~&file_name=2020_1179+%2b+1180_03-2020-TT-TANDTC.pdf"
+    },
+    {
+      "name": "2020_1179 + 1180_03-2020-TT-TANDTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMZLwm1C8z1iWRu770ToRkOAYtbvb41jdd5n6npvZyLQlHHgXvUqGC8oXAIEXC52zOtXh30CAqupcuANhiuIDNA~~&file_name=2020_1179+%2b+1180_03-2020-TT-TANDTC.doc",
+      "path": "raw/congbao/32688/2020_1179---1180_03-2020-TT-TANDTC.doc",
+      "sha256": "fb70c244c269a94a7612c87b68360ac7c46c41f0652f0d62cf40d6fc7088ba9d",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

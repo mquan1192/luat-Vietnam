@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1970",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-124-2013-tt-btc-1970.htm",
+  "fetched_at": "2026-12-14T13:13:30.147589639Z",
+  "page_sha256": "182ed9890225114f436d14caded9178903d926fff7f3efb6ccb9d7fc834a7287",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "124/2013/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế xuất khẩu đối với các mặt hàng than thuộc nhóm 27.01 tại Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-7898.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2013-09-14",
+  "files": [
+    {
+      "name": "2013_567 + 568-124_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ2O3DGeLePikq2If8iJAoBEsvVw41bj9DDeMIpEu7ATnS3CiHKBM-Bd5Cx1VZRHL&file_name=2013_567+%2b+568-124_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1970/2013_567---568-124_2013_TT-BTC.pdf",
+      "sha256": "e522f4c7b1206fee269629371a794e6e85b1f2294935e5749fee9f80a75e4804",
+      "bytes": 359667,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

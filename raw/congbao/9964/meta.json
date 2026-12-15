@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9964",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2011-tt-bca-9964.htm",
+  "fetched_at": "2026-12-14T14:29:55.828217890Z",
+  "page_sha256": "fb9a62d8effe32ab810ce327a44358bac809cfffe5adae9fb8eb387cd48ef2c4",
+  "attrs": {
+    "Công báo": "255 + 256",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/04/2011",
+    "Ngày hiệu lực": "20/04/2011",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "19/2011/TT-BCA",
+    "Trích yếu": "quy định chi tiết thi hành biện pháp xử lý hành chính đưa vào trường giáo dưỡng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-256-9961.htm",
+  "cong_bao_title": "Công báo số 255 + 256 ngày 2011-05-11",
+  "files": [
+    {
+      "name": "2011_255 + 256-19_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsfVfArBGul5ykkNs6GoyYylGPG5Ua_hwNQq3niRj97V-ZLkSMsVSTGc9DdgEHskS&file_name=2011_255+%2b+256-19_2011_TT-BCA.pdf",
+      "path": "raw/congbao/9964/2011_255---256-19_2011_TT-BCA.pdf",
+      "sha256": "fbcd7e1cef0829d59781e61007be81931b97018ecf3964661e095237fe099867",
+      "bytes": 360457,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

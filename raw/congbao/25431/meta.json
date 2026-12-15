@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25431",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2017-tt-bnnptnt-25431.htm",
+  "fetched_at": "2026-12-14T08:24:20.397674282Z",
+  "page_sha256": "004cc8fda984f27c51d56ca9171d914081200ddcc1fb7f5dbadca069b605fbab",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2017",
+    "Ngày hiệu lực": "15/02/2018",
+    "Người ký": "TRẦN THANH NAM",
+    "Số, ký hiệu": "27/2017/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn kiểm tra chất lượng, an toàn thực phẩm muối nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-25427.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2018-01-14",
+  "files": [
+    {
+      "name": "2018_37 + 38_27-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI18kL4aIwbyeF8EGmP7uCGbQ24EO5NeqX9U5Ct6FYIg_K45_fs5YkUpnl_rSqz1WAtkNCNmaLbEYpCAyDBnaBg~~&file_name=2018_37+%2b+38_27-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2018_37 + 38_27-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI18kL4aIwbyeF8EGmP7uCB_uLP2rjoEx3icw8jwSq-5Y4Gt3WZpJKcxoHNgv3JvN44hWQ5ok3Yy2r02BN2Sqzw~~&file_name=2018_37+%2b+38_27-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/25431/2018_37---38_27-2017-TT-BNNPTNT.doc",
+      "sha256": "9a04732b96d4c2489530f9528a2d14a73e89618f60b085cc3e3ac6ec9f7e2af9",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

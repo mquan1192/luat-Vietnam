@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36829",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-btttt-36829.htm",
+  "fetched_at": "2026-12-14T06:19:31.603365952Z",
+  "page_sha256": "dff6004f75e8868e5d159db2baa9d9237761739a8d0401fec3452bd2eff74704",
+  "attrs": {
+    "Công báo": "255 + 256",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/02/2022",
+    "Ngày hiệu lực": "15/09/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "01/2022/TT-BTTTT",
+    "Trích yếu": "sửa đổi 1:2022 QCVN 102:2016/BTTTT Quy chuẩn kỹ thuật quốc gia về cấu trúc mã định danh và định dạng dữ liệu gói tin phục vụ kết nối các hệ thống quản lý văn bản và điều hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-256-36827.htm",
+  "cong_bao_title": "Công báo số 255 + 256 ngày 2022-03-01",
+  "files": [
+    {
+      "name": "2022_255 + 256_01-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF28xU0HW680CdP6heSG9RdMfkJUNJXKv4PMdlkLw8nULNvYlHsZcqRoXVk48aAu30zv0HWEJisUninN_Z_j7DQ~~&file_name=2022_255+%2b+256_01-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_255 + 256_01-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF28xU0HW680CdP6heSG9RUpcoeOitvGkVrcZB8Y9Ra26EbEXLUK6dtvETmB1u1-cPZIJjtN88LgSc4ewlEa7YQ~~&file_name=2022_255+%2b+256_01-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/36829/2022_255---256_01-2022-TT-BTTTT.doc",
+      "sha256": "d40c568dd1b14efccc53f1e941e20f0771549687acc9558864ad43372ae90cb8",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

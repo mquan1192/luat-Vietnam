@@ -7,6 +7,8 @@ ngay_ban_hanh: 2011-11-16
 ngay_hieu_luc: 2011-11-16
 nguon: https://congbao.chinhphu.vn/van-ban/chi-thi-so-2051-ct-ttg-13354.htm
 fetched_at: 2026-12-13T15:27:11.516722753+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng", "Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Chỉ thị số 2051/CT-TTg: về việc tăng cường các biện pháp nhằm bình ổn giá cả, thị trường, bao đảm trật tự an toàn xã hội trước và sau Tết Nguyên đán Nhâm Thìn 2012.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T15:27:11.516722753+00:00
 | Ngày hiệu lực | 16/11/2011 |
 | Người ký | NGUYỄN TẤN DŨNG |
 | Trích yếu | về việc tăng cường các biện pháp nhằm bình ổn giá cả, thị trường, bao đảm trật tự an toàn xã hội trước và sau Tết Nguyên đán Nhâm Thìn 2012. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

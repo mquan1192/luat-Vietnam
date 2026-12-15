@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10147",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2014-tt-btc-10147.htm",
+  "fetched_at": "2026-12-14T12:59:23.012001750Z",
+  "page_sha256": "8b9525779f9b826b2c804fd3b50c96791189411781c72d4e15ccf64dd6a5e6e5",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2014",
+    "Ngày hiệu lực": "10/07/2014",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "60/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ thu, nộp, quản lý và sử dụng hội phí tham gia Tổ chức Hàng không dân dụng quốc tế (ICAO)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-10139.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2014-05-26",
+  "files": [
+    {
+      "name": "2014_529 + 530-60_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFt-O0bEnm7Bh0rG_VtFxlQsPiOH0mQ2eyR09iF_4wQOyZiPO7ORcj2KUeEhaKtma&file_name=2014_529+%2b+530-60_2014_TT-BTC.pdf",
+      "path": "raw/congbao/10147/2014_529---530-60_2014_TT-BTC.pdf",
+      "sha256": "0c246a6dc04403e54edeaa61d97d63263304b641260bdf1efe3cb30f3475c4da",
+      "bytes": 346017,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

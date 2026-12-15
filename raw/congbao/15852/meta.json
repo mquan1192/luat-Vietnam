@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15852",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2012-tt-btc-15852.htm",
+  "fetched_at": "2026-12-14T13:40:01.992075406Z",
+  "page_sha256": "b17a4ae92c488490e15afab8f3143b2f77718625aa084c84704d0201150bff9e",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/04/2012",
+    "Ngày hiệu lực": "11/06/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "67/2012/TT-BTC",
+    "Trích yếu": "điều chỉnh mức thuế suất thuế nhập khẩu ưu đãi đối với mặt hàng thép không gỉ dạng thanh và que thuộc phân nhóm 7222.30 lo tại Biêu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-15849.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2012-05-14",
+  "files": [
+    {
+      "name": "2012_365 + 366-67_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvmVh2mXf_mGGSuc0rhsFloryPBanHYuGJvPiZMf_bzW3_JRxR5tffLxJtqlgMjS8S5cgJTymcPbF5Xya6q-OVw~~&file_name=2012_365+%2b+366-67_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15852/2012_365---366-67_2012_TT-BTC.pdf",
+      "sha256": "a8daa990ef0f9b9cd7e4cb6565e07115a08d79f4752a7a00a1832db1320bbde1",
+      "bytes": 253435,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

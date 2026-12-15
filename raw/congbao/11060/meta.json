@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11060",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2013-tt-bgtvt-11060.htm",
+  "fetched_at": "2026-12-14T09:35:48.884232501Z",
+  "page_sha256": "39a7e81d50be39e2c9eaabfcd1ee0a9a2f57bfa37fc3df8d6c926dc779656b02",
+  "attrs": {
+    "Công báo": "1013+1014",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2013",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "49/2013/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước các cảng biển thuộc địa phận tỉnh Hà Tĩnh và khu vực quản lý của Cảng vụ Hàng hải Hà Tĩnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10131014-11053.htm",
+  "cong_bao_title": "Công báo số 1013+1014 ngày 2013-12-31",
+  "files": [
+    {
+      "name": "2013_1013+1014-49_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmXOGeHl-Mu_VK4_UcCEEhp-Ef_1ub0dzwC0KsqC7cvOFFXjcvRIsYFFh2x1FJfF7w8O4Af6vQ3h5CrHUaUKNvQ~~&file_name=2013_1013%2b1014-49_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/11060/2013_1013-1014-49_2013_TT-BGTVT.pdf",
+      "sha256": "ad8a1fef1278073ae8023cab81fbcc652be66830ec32de95e13f696f42d415b0",
+      "bytes": 313303,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

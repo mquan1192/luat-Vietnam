@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33379",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2021-tt-btc-33379.htm",
+  "fetched_at": "2026-12-14T06:42:54.689957385Z",
+  "page_sha256": "bb1d1c3d4965bf828def335ba5d0bd3d7398ba6b9eb2443e5c60f6dcc49212ab",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/02/2021",
+    "Ngày hiệu lực": "12/04/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "17/2021/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều tại Thông tư số 14/2015/TT-BTC ngày 30 tháng 01 năm 2015 của Bộ trưởng Bộ Tài chính hướng dẫn về phân loại hàng hóa, phân tích để phân loại hàng hóa; phân tích để kiểm tra chất lượng, kiểm tra an toàn thực phẩm đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-33376.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2021-03-12",
+  "files": [
+    {
+      "name": "2021_445 + 446_17-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWX5AyHi1JC0HRe39qq-f-hKET2B0qliQuuFuLIuCMJE9Y3v4eOrYDH7gA8AMs59HcdJcSh2SS1pxzmI7g8vqnQ~~&file_name=2021_445+%2b+446_17-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_445 + 446_17-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWX5AyHi1JC0HRe39qq-f-guTNedOJOdIHgHY8aM0AoGtA7YQ6_GF0cNJ2xxOSiqs0-280hV-8XGk0YvflW117A~~&file_name=2021_445+%2b+446_17-2021-TT-BTC.doc",
+      "path": "raw/congbao/33379/2021_445---446_17-2021-TT-BTC.doc",
+      "sha256": "c90097560d6c95da68c8c50a4d2c895aeed0269ac6f191dc030731ed2daff85e",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

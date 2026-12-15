@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17959",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2015-tt-bgddt-17959.htm",
+  "fetched_at": "2026-12-14T11:51:35.100914478Z",
+  "page_sha256": "ca9149939c377c458fd2bbb3470c8d70a9cdb1785b0a1d77ae532b459f6be02b",
+  "attrs": {
+    "Công báo": "1127+1128",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2015",
+    "Ngày hiệu lực": "15/12/2015",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "26/2015/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng thường xuyên cán bộ quản lý trường tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11271128-17954.htm",
+  "cong_bao_title": "Công báo số 1127+1128 ngày 2015-11-18",
+  "files": [
+    {
+      "name": "26_2015_TT-BGDĐT(12599).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr9yFD1ZD61rRJy7NyG-HXFAPd4Myf-zmld9wgw8nXBQBPuEc4vS1jhlahONyrgh3&file_name=26_2015_TT-BGD%c4%90T(12599).pdf",
+      "path": "raw/congbao/17959/26_2015_TT-BGDĐT-12599-.pdf",
+      "sha256": "76fb047d1622ff0112c107d475962113ba6bc2ed789055c2a8b9a6fa53454b72",
+      "bytes": 413698,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

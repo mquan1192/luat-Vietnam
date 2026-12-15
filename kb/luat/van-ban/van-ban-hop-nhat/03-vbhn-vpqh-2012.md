@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2012-09-12
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-16806.htm
 fetched_at: 2026-12-13T06:07:13.533870240+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
 ---
 
 # Văn bản hợp nhất số 03/VBHN-VPQH: hợp nhất Luật Bầu cử đại biểu Quốc hội.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:07:13.533870240+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Bầu cử đại biểu Quốc hội. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12837",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2011-tt-btttt-12837.htm",
+  "fetched_at": "2026-12-14T14:02:30.750355489Z",
+  "page_sha256": "3d5c9c2431fc2ed624982c9ef5330e07d90f4b951e3f495f5e86f5dcba03925e",
+  "attrs": {
+    "Công báo": "531 + 532",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/10/2011",
+    "Ngày hiệu lực": "15/11/2011",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "27/2011/TT-BTTTT",
+    "Trích yếu": "quy định về điều phối các hoạt động ứng cứu sự cố mạng Internet Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/531-532-12821.htm",
+  "cong_bao_title": "Công báo số 531 + 532 ngày 2011-10-21",
+  "files": [
+    {
+      "name": "2011_531 + 532-27_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6YjXWE-uWZq8e6KsUhRVhpBkcRsGi_LHt3DbpgIRsnq6saqYbtTLwVjRZ_gsqHbIPQu73IPSQNOiyTusGsKxAA~~&file_name=2011_531+%2b+532-27_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/12837/2011_531---532-27_2011_TT-BTTTT.pdf",
+      "sha256": "2b4f73a8a4f15d7d3c6d1b0fa449791db1db24a082ed6ac3fffb30876983e639",
+      "bytes": 341597,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -96,5 +96,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "20/2006/NĐ-CP",
+      "id": "vanban-15159"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "120/2011/NĐ-CP",
+      "id": "congbao-3679"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "20/2006/NĐ-CP",
+      "id": "vanban-15159"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

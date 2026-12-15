@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11144",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2011-tt-btc-11144.htm",
+  "fetched_at": "2026-12-14T11:57:28.836697492Z",
+  "page_sha256": "949483b3db6946ecc2a52afbbe4039844c1af08c036c045ee0382ca5c64efb00",
+  "attrs": {
+    "Công báo": "379 + 380",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/06/2011",
+    "Ngày hiệu lực": "23/07/2011",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "79/2011/TT-BTC",
+    "Trích yếu": "ban hành Điều lệ tổ chức và hoạt động của Công ty trách nhiệm hữu hạn một thành viên Mua bán nợ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/379-380-11137.htm",
+  "cong_bao_title": "Công báo số 379 + 380 ngày 2011-06-26",
+  "files": [
+    {
+      "name": "2011_379 + 380-79_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLB_mtzGdZx5SyNuANomlBXPlaNJHfhCwLOZRFpXkjgPMqzLdUKOdNfdeHaVB8goF&file_name=2011_379+%2b+380-79_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11144/2011_379---380-79_2011_TT-BTC.pdf",
+      "sha256": "22d0b7451ec6d2cad256287f27bd15005ac4ea3eb95be3cd14cfac6b2717c491",
+      "bytes": 397761,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

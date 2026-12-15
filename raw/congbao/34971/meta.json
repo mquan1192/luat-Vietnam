@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34971",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2021-tt-btp-34971.htm",
+  "fetched_at": "2026-12-14T06:38:59.088971032Z",
+  "page_sha256": "b939167d454184a1eea2b20bf68c1bf906d3c6035ba1979fe2ff64d99e729c80",
+  "attrs": {
+    "Công báo": "1055 + 1056 , 1057 + 1058",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/06/2021",
+    "Ngày hiệu lực": "10/08/2021",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "05/2021/TT-BTP",
+    "Trích yếu": "hướng dẫn một số điều và biện pháp thi hành Luật Luật sư, Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Luật sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1055-1056-34969.htm",
+  "cong_bao_title": "Công báo số 1055 + 1056 ngày 2021-12-24",
+  "files": [
+    {
+      "name": "2021_1055 + 1056_05-2021-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1E9Koys5qyigU_a8KqxE3wVY9CoGDaNKiLvDKxUk_BLPPTox6p-uqqcubNliekRH8oz2K4J8OaImWymtCJ02ew~~&file_name=2021_1055+%2b+1056_05-2021-TT-BTP.pdf"
+    },
+    {
+      "name": "2021_1055 + 1056_05-2021-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1E9Koys5qyigU_a8KqxE36y5vTE8jqSG6-CHpTpgN1FAxWEWdz8CalJeDD_gfx5WUeZlPKtECbQttYvtbp_dug~~&file_name=2021_1055+%2b+1056_05-2021-TT-BTP.doc",
+      "path": "raw/congbao/34971/2021_1055---1056_05-2021-TT-BTP.doc",
+      "sha256": "315288c6f139b4e6f34428589c0460d5a8f6f238ea3c416074936595757d608e",
+      "bytes": 1212416,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_1057 + 1058_05-2021-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1E9Koys5qyigU_a8KqxE36NuJJIv7HNV6z197vJJvXHPhI8X9xx3DmHivnoHrn5MZdy43_SXviWghsS8EN487g~~&file_name=2021_1057+%2b+1058_05-2021-TT-BTP.pdf"
+    },
+    {
+      "name": "2021_1057 + 1058_05-2021-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1E9Koys5qyigU_a8KqxE3xW0hQGRn4eiHSiATcAZqGuew8u_0bvLO0PGlz2yYJEA_wfJFox3AaAboCQl682q8g~~&file_name=2021_1057+%2b+1058_05-2021-TT-BTP.doc",
+      "path": "raw/congbao/34971/2021_1057---1058_05-2021-TT-BTP.doc",
+      "sha256": "02024d966d77bbfa121f84b7d75d2bcc8f9b9ab33025dd752a4a5a1c1e205ead",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

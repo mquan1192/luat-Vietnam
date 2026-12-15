@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18609",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-21-2015-ttlt-bkhcn-bnv-btc-18609.htm",
+  "fetched_at": "2026-12-14T13:28:05.251640136Z",
+  "page_sha256": "1618572f744a48ba2b7572a1cc44cb2079fddea25ba818ed5ac734e3a586d5a7",
+  "attrs": {
+    "Công báo": "67 + 68",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ - BỘ NỘI VỤ - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "06/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN QUỐC KHÁNH - TRẦN ANH TUẤN - HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "21/2015/TTLT-BKHCN-BNV-BTC",
+    "Trích yếu": "hướng dẫn thực hiện chính sách sử dụng, trọng dụng cá nhân hoạt động khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/67-68-18604.htm",
+  "cong_bao_title": "Công báo số 67 + 68 ngày 2016-01-14",
+  "files": [
+    {
+      "name": "21_2015_TTLT-BKHCN-BNV-BTC(13238).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmNICjLq1rwM5frqJkVye0rgVVHks728qmMI_ewnJF4a1F6zP5hAJOjX6vBRyZBlibWGwLbPjt2PQ4c4Na2q_pg~~&file_name=21_2015_TTLT-BKHCN-BNV-BTC(13238).pdf",
+      "path": "raw/congbao/18609/21_2015_TTLT-BKHCN-BNV-BTC-13238-.pdf",
+      "sha256": "bfb04e032d1573282124b99e5240e33613bc68d313c428d06a11ce35b40c4c41",
+      "bytes": 450260,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

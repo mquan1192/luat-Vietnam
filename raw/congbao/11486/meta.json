@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11486",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2011-tt-btnmt-11486.htm",
+  "fetched_at": "2026-12-14T14:07:28.642368649Z",
+  "page_sha256": "90eb23d1b2bc3f8c0f5ddbf90b361066a84e684daa5db24756e2a4fed652bf4e",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/06/2011",
+    "Ngày hiệu lực": "06/08/2011",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "21/2011/TT-BTNMT",
+    "Trích yếu": "sửa đổi, bổ sung một số nội dung của Quy phạm thành lập bản đồ địa chính tỷ lệ 1:200, 1:500, 1:1000, 1:2000, 1:5000 và 1:10000 ban hành kèm theo Quyết định số 08/2008/QĐ-BTNMT ngày 10 tháng 11 năm 2008 của Bộ trưởng Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-11476.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2011-07-14",
+  "files": [
+    {
+      "name": "2011_403 + 404-21_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmUuV6ssoPCi2BH2jFmoYSQzabVRT7c1JkKJg_A3yCouQr4oL1n3bH2YwP_3nVs13yYjfD2B8089qcESY6jHMgg~~&file_name=2011_403+%2b+404-21_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/11486/2011_403---404-21_2011_TT-BTNMT.pdf",
+      "sha256": "d37a2a11e954b621500fd4bbcae1bee130c396b055d08b4377aeef9329348e85",
+      "bytes": 386248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

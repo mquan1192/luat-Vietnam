@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3598",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2013-tt-bnnptnt-3598.htm",
+  "fetched_at": "2026-12-14T12:01:59.968048033Z",
+  "page_sha256": "a78acb87e7a34a7a4688bef6b26826c4e5241acb8ed69e8be15802784f6b71ce",
+  "attrs": {
+    "Công báo": "175 + 176",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/03/2013",
+    "Ngày hiệu lực": "28/04/2013",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "18/2013/TT-BNNPTNT",
+    "Trích yếu": "Ban hành Danh mục bổ sung giống vật nuôi được phép sản xuất, kinh doanh tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/175-176-3575.htm",
+  "cong_bao_title": "Công báo số 175 + 176 ngày 2013-03-28",
+  "files": [
+    {
+      "name": "2013_175 + 176-18_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRamW55eUL-k6IWHRzHwM3nmZuub3aEka_HyUVOg3UXkHmSD0KDbZVhX0fLif_9Nvj6a1fZJCI-Bx9_LkvgqjCJA~~&file_name=2013_175+%2b+176-18_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/3598/2013_175---176-18_2013_TT-BNNPTNT.pdf",
+      "sha256": "b250c722f3ee6472acfdd8416f7610f1c56845c5b4d1c2f2157b7f5435f7fddf",
+      "bytes": 205573,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17137",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2012-tt-bgddt-17137.htm",
+  "fetched_at": "2026-12-14T13:41:31.561558718Z",
+  "page_sha256": "6b65428332099bb9d2caa357589a9de8443deb91edb550c32ae1fb368e54529d",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2012",
+    "Ngày hiệu lực": "20/12/2012",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "39/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của trường trung cấp chuyên nghiệp tư thục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-17133.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2012-11-16",
+  "files": [
+    {
+      "name": "2012_655 + 656-39_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZdWY2kHBZ5GLPIjM0dp22FATFrSAWjrwUFtYb9n8t5o8kzlkQo4vm43TmjdkZ4GcTxbgiRfQhoiCIwYqpH_Dkw~~&file_name=2012_655+%2b+656-39_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/17137/2012_655---656-39_2012_TT-BGDĐT.pdf",
+      "sha256": "ea9c38d3c883823b23e1d3c3918d1c3d5afda845dcf357bec4ade2580b025d25",
+      "bytes": 310257,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

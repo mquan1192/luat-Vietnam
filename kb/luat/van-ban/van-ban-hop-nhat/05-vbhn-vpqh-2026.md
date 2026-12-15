@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-02-05
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-468934.htm
 fetched_at: 2026-12-13T05:42:30.228115007+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
 ---
 
 # Văn bản hợp nhất số 05/VBHN-VPQH: hợp nhất Luật Khoa học, công nghệ và đổi mới sáng tạo
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:42:30.228115007+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Khoa học, công nghệ và đổi mới sáng tạo |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

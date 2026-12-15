@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7071",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2011-tt-btc-7071.htm",
+  "fetched_at": "2026-12-14T13:22:45.696261133Z",
+  "page_sha256": "ca3c86208513dfa5dfcf1139d127ddf8c2fbee3a1ae90e5f7c6c683456312d14",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/08/2011",
+    "Ngày hiệu lực": "01/10/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "121/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều của Quyết định số 315/QĐ-TTg ngày 01/3/2011 của Thủ tướng Chính phủ về thực hiện thí điểm bảo hiểm nông nghiệp giai đoạn 2011 - 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-12361.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2011-09-19",
+  "files": [
+    {
+      "name": "2011_505 + 506-121_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuOmKwI-gRBCb8Akx1IsZSrYMqaX5TnD_vxfEHgh7bVbvO2a6qbmdNPuRcDLys0v8&file_name=2011_505+%2b+506-121_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7071/2011_505---506-121_2011_TT-BTC.pdf",
+      "sha256": "328f810af16589b7717e89d4fb69d2410899f12fe20a0f7ac57e69cc14254639",
+      "bytes": 1268806,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36817",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-12-2021-ttlt-btp-36817.htm",
+  "fetched_at": "2026-12-14T14:48:30.525605484Z",
+  "page_sha256": "a7d7413cf1e717b14252a7048812dd19b827fc525dace5fc7e222663825fdae2",
+  "attrs": {
+    "Công báo": "243 + 244",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "29/12/2021",
+    "Ngày hiệu lực": "25/02/2022",
+    "Người ký": "NGUYỄN TRÍ TUỆ - Nguyễn Duy Giảng - MAI LƯƠNG KHÔI",
+    "Số, ký hiệu": "12/2021/TTLT-BTP",
+    "Trích yếu": "-VKSNDTC-TANDTC quy định về phối hợp trong thống kê thi hành án dân sự, theo dõi thi hành án hành chính liên ngành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/243-244-36815.htm",
+  "cong_bao_title": "Công báo số 243 + 244 ngày 2022-02-24",
+  "files": [
+    {
+      "name": "2022_243 + 244_12-2021-TTLT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXQTDimPzeRbpfGP-BDVDahXJu-IWR3e_ROgLTK3A3P3cJPsVVSvmobH4mCV6BT5n7i88Eym3qCXgHtbiuZrXlw~~&file_name=2022_243+%2b+244_12-2021-TTLT-BTP.pdf"
+    },
+    {
+      "name": "2022_243 + 244_12-2021-TTLT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXQTDimPzeRbpfGP-BDVDagZIeGu1DilyfLjmCtd4cFqCTigbsf_3INt7JyIcljxKWbVhouC3fE5m0WNwSJsO6Q~~&file_name=2022_243+%2b+244_12-2021-TTLT-BTP.doc",
+      "path": "raw/congbao/36817/2022_243---244_12-2021-TTLT-BTP.doc",
+      "sha256": "2551bf8fd76b0584b0721a788feb52160ff6cc2c202b1243615576ca53b90009",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    }
+  ]
+}

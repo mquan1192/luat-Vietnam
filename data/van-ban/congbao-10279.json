@@ -1,0 +1,59 @@
+{
+  "id": "congbao-10279",
+  "so_ky_hieu": "2224/BYT-TCDS",
+  "loai": "Công văn",
+  "co_quan": "BỘ Y TẾ",
+  "ngay_ban_hanh": "2011-04-26",
+  "ngay_hieu_luc": "2011-04-26",
+  "trich_yeu": "về việc đính chính Thông tư số 10/2011/TT-BYT.",
+  "nguoi_ky": "NGUYỄN BÁ THỦY",
+  "nguon": {
+    "ten": "Công báo (congbao.chinhphu.vn)",
+    "url": "https://congbao.chinhphu.vn/van-ban/cong-van-so-2224-byt-tcds-10279.htm",
+    "fetched_at": "2026-12-14T14:32:38.673202086Z",
+    "page_sha256": "fb917fbcfe828c529d1277ded7b0c64642a411ef657be7bc833cf559abbe3614",
+    "cong_bao": "Công báo số 291 + 292 ngày 2011-05-20",
+    "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-10266.htm",
+    "files": [
+      {
+        "name": "2011_291 + 292-2224_BYT-TCDS.pdf",
+        "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROHdFrZb98x_mdGL1RZkKjuT9W-9gyIzZAGd3Moleb9rlCbTbaYgWnAl3jJcQLyTp&file_name=2011_291+%2b+292-2224_BYT-TCDS.pdf",
+        "path": "raw/congbao/10279/2011_291---292-2224_BYT-TCDS.pdf",
+        "sha256": "7331caf34f914367999388d5f2d3725c1e57ae29e6cf86af5b5a9b6a1628fb98",
+        "bytes": 1514308,
+        "content_type": "application/octet-stream"
+      }
+    ]
+  },
+  "kb_path": "kb/luat/van-ban/cong-van/2224-byt-tcds-2011.md",
+  "so_dieu": 1,
+  "cau_truc": [
+    {
+      "kind": "mo_dau",
+      "noi_dung": [
+        "BỘ Y TẾ BỘ Y TẾ ________",
+        "Số: 2224/BYT-TCDS V/v đính chính Thông tư số 10/2011/TT-BYT",
+        "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "Độc lập - Tự do - Hạnh phúc ________________________ Hà Nội, ngày 26 tháng 4 năm 2011 Kính gửi: - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ;",
+        "- Viện Kiểm sát nhân dân tối cao, Tòa án nhân dân tối cao;",
+        "- UBND các tỉnh, thành phố trực thuộc Trung ương;",
+        "- Sở Y tế, Sở Nội vụ, Sở Tài chính, Chi cục DS-KHHGĐ các tỉnh, thành phố trực thuộc Trung ương.",
+        "Bộ Y tế đã ban hành Thông tư số 10/2011/TT-BYT ngày 25 tháng 02 năm 2011 Hướng dẫn về biên chế của Trung tâm Dân số - Kế hoạch hóa gia đình huyện, quận, thị xã, thành phố thuộc tỉnh.",
+        "Do sơ suất trong quá trình soạn thảo và đánh máy tại Điều 4 Thông tư nêu trên, Bộ Y tế xin đính chính nội dung như sau:",
+        "Vị trí Nội dung trong thông tư số 10/2011/TT-BYT Nội dung đính chính"
+      ]
+    },
+    {
+      "kind": "dieu",
+      "so": "4",
+      "noi_dung": [
+        "Hiệu lực Thông tư này có hiệu lực kể từ Thông tư này có hiệu lực kể từ thi hành ngày 26 tháng 03 năm 2011. ngày 28 tháng 4 năm 2011.",
+        "Bộ Y tế xin thông báo để các cơ quan liên quan được biết và thực hiện theo quy định./.",
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG",
+        "Nguyễn Bá Thủy"
+      ]
+    }
+  ],
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "tinh_trang": "con_hieu_luc"
+}

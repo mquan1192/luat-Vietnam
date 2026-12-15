@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3317",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-ubdt-3317.htm",
+  "fetched_at": "2026-12-14T09:35:38.533889838Z",
+  "page_sha256": "5da5ecfe3205d2bae6d94acb0ddc29c9ccd57ba8052fc0efb4a50298f8934fa1",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2013",
+    "Ngày hiệu lực": "15/04/2013",
+    "Người ký": "GIÀNG SEO PHỬ",
+    "Số, ký hiệu": "01/2013/TT-UBDT",
+    "Trích yếu": "ban hành Quy định về quản lý, thực hiện nhiệm vụ khoa học và công nghệ của Ủy ban Dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-3309.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2013-03-17",
+  "files": [
+    {
+      "name": "2013_161 + 162-01_2013_TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtfqRfCmGYBO5D-thlbyW8buoWcVdOJxWH278NuKoKi5UOou0V2-h6OrsWKU-aVJo&file_name=2013_161+%2b+162-01_2013_TT-UBDT.pdf",
+      "path": "raw/congbao/3317/2013_161---162-01_2013_TT-UBDT.pdf",
+      "sha256": "0f83c6abf4385121d2425abcbfdd7d262cd0de1a81593130f46ccaca45277658",
+      "bytes": 897931,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

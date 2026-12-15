@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5929",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2014-tt-byt-5929.htm",
+  "fetched_at": "2026-12-14T12:51:31.797914392Z",
+  "page_sha256": "21d7561c0178ebbbfe217fca284e3b00658b481703d49b22307d4c0c2eaffd5c",
+  "attrs": {
+    "Công báo": "269 + 270",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2014",
+    "Ngày hiệu lực": "15/03/2014",
+    "Người ký": "PHẠM LÊ TUẤN",
+    "Số, ký hiệu": "06/2014/TT-BYT",
+    "Trích yếu": "ban hành danh mục hệ thống chỉ số thống kê cơ bản ngành Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/269-270-5925.htm",
+  "cong_bao_title": "Công báo số 269 + 270 ngày 2014-03-06",
+  "files": [
+    {
+      "name": "2014_269 + 270-06_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmq-kelzfcXeXPXdvASXRHxqNinuVTX1qXytyz4KjI7PO3XEWLD0Yiaz3-FMzIj8u&file_name=2014_269+%2b+270-06_2014_TT-BYT.pdf",
+      "path": "raw/congbao/5929/2014_269---270-06_2014_TT-BYT.pdf",
+      "sha256": "4253d7429cc3dbaed0f10d830ab620b2d3ea7b185471a433f40d9b71248aed09",
+      "bytes": 649623,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

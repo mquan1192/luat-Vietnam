@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8549",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2013-tt-byt-8549.htm",
+  "fetched_at": "2026-12-14T13:18:51.121119377Z",
+  "page_sha256": "5a9d737c34b98f279fccfee41bf2cff9045010a98d42d64a63a1b29ace8f70fb",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/09/2013",
+    "Ngày hiệu lực": "15/11/2013",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "27/2013/TT-BYT",
+    "Trích yếu": "ban hành Danh mục vật tư y tế thuộc phạm vi thanh toán của Quỹ bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-8546.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2013-10-12",
+  "files": [
+    {
+      "name": "2013_651 + 652-27_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq2mP8Ohy2Lu2F0rFku8Z9mDO2iBRm1G870RkWQgDqZeiNCqoo--HMNwvuChjarrc&file_name=2013_651+%2b+652-27_2013_TT-BYT.pdf",
+      "path": "raw/congbao/8549/2013_651---652-27_2013_TT-BYT.pdf",
+      "sha256": "7873ed3b51f6f8fda6b7db282a38c84e4d4768b1107863a3fddfaf64560a1d82",
+      "bytes": 677944,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

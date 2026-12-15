@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3682",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2014-qd-ttg-3682.htm",
+  "fetched_at": "2026-12-14T09:05:51.557719959Z",
+  "page_sha256": "7f4afa08d35875fc09c583ded5079b30162da039403795cff6252afc865593b6",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/12/2014",
+    "Ngày hiệu lực": "20/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "78/2014/QĐ-TTg",
+    "Trích yếu": "về tổ chức và hoạt động của Quỹ Bảo vệ môi trường Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-3678.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2015-01-12",
+  "files": [
+    {
+      "name": "2015_47 + 48-78_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRctboOUO0MawpfnzFi_P-v7EDQ9HvujWSMJgI4ttLxjyPIsFO8C5H8xSZwMOiQsH&file_name=2015_47+%2b+48-78_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3682/2015_47---48-78_2014_QĐ-TTg.pdf",
+      "sha256": "ab1642df2e69550454318ab1b8c1ffcc090e07398f00f7234c14ca13ffd4d6c2",
+      "bytes": 315576,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

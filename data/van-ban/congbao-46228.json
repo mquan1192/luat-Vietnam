@@ -44,5 +44,16 @@
   "kb_path": "kb/luat/van-ban/nghi-dinh/243-2025-nd-cp.md",
   "so_dieu": 0,
   "cau_truc": [],
-  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "64/2020/QH14",
+      "id": "congbao-31685"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

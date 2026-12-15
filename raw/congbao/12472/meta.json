@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12472",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2011-tt-bvhttdl-12472.htm",
+  "fetched_at": "2026-12-14T12:54:09.261929586Z",
+  "page_sha256": "612a15d17122e383802cc6a690a67065f874d28f3964b7520e650aa2f7856fd5",
+  "attrs": {
+    "Công báo": "169 + 170",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "22/2011/TT-BVHTTDL",
+    "Trích yếu": "quy định về điều kiện thành lập và hoạt động của cơ sở giám định cổ vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/169-170-14594.htm",
+  "cong_bao_title": "Công báo số 169 + 170 ngày 2012-02-23",
+  "files": [
+    {
+      "name": "2012_169 + 170-22_2011_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRos7aGprbA-mHjI-tMKwVfj1tG9L9TwrH3F8BFABtwnDXRdbo6SAFbxvvdOBdfbUc71X3CZT0sb2wRKbpPwMdyQ~~&file_name=2012_169+%2b+170-22_2011_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/12472/2012_169---170-22_2011_TT-BVHTTDL.pdf",
+      "sha256": "644fbf5d5f84d3b9198de97c0b5ca8a477c21ba8a6947c915c2ee0a88ec60e21",
+      "bytes": 380395,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

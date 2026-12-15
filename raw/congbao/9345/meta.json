@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9345",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2014-tt-nhnn-9345.htm",
+  "fetched_at": "2026-12-14T13:00:57.742210240Z",
+  "page_sha256": "5ede2df1d085cc3499f943ad4ef8c80d174114d6573084f958dcdedc6e3a0e06",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/04/2014",
+    "Ngày hiệu lực": "12/05/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "13/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn việc cho vay theo Quyết định số 68/2013/QĐ-TTg ngày 14 tháng 11 năm 2013 của Thủ tướng Chính phủ về chính sách hỗ trợ nhằm giảm tổn thất trong nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-9338.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2014-05-01",
+  "files": [
+    {
+      "name": "2014_471 + 472-13_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgLdYjFM9xpJc5G3l6NUHFaNwiz6itlcihYOAZjOjq1V-ic_SF-mwoYFYCP8fgu32&file_name=2014_471+%2b+472-13_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/9345/2014_471---472-13_2014_TT-NHNN.pdf",
+      "sha256": "a7669b6dd5c026adb9fb3957e90065eb5f9f404a640a721f8e6939d24691c4d8",
+      "bytes": 379511,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

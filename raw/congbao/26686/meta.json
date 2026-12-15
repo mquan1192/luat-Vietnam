@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26686",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2018-tt-bca-26686.htm",
+  "fetched_at": "2026-12-14T08:03:37.426957408Z",
+  "page_sha256": "b71691ec2e504e4b113917b238460cb32dfc55a60ae75529815345de5d718c57",
+  "attrs": {
+    "Công báo": "699 + 700",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "16/2018/TT-BCA",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/699-700-26685.htm",
+  "cong_bao_title": "Công báo số 699 + 700 ngày 2018-06-14",
+  "files": [
+    {
+      "name": "2018_699 + 700_16-2018-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfmnFwPkV80UcRZuMxP03KRwxyKW1vLOfPNMQX6pELql9R2n7A9zqdOCxeGsZea7ZL3AIDZK8xkBO3SZOprjOLw~~&file_name=2018_699+%2b+700_16-2018-TT-BCA.pdf"
+    },
+    {
+      "name": "2018_699 + 700_16-2018-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfmnFwPkV80UcRZuMxP03KQrDeDXQMDlnYQN5g5NxhbN3XO5_5e_KLN8ooPNGCLaZYcZ40nt4yC1UwMBJQo1kTg~~&file_name=2018_699+%2b+700_16-2018-TT-BCA.doc",
+      "path": "raw/congbao/26686/2018_699---700_16-2018-TT-BCA.doc",
+      "sha256": "ed37761e882679b3b2aa62c536f6f39717611e4ba254cd95461cd85a46238ac2",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

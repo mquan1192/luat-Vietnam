@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "21435",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2016-tt-btnmt-21435.htm",
+  "fetched_at": "2026-12-14T09:32:19.464998364Z",
+  "page_sha256": "3a9c4838821807f03eafc7f9d47d7ff37c8fb63512909b44e77d5b852e2e2760",
+  "attrs": {
+    "Công báo": "1223+1224 , 1225+1226",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2016",
+    "Ngày hiệu lực": "22/12/2016",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "33/2016/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật điều tra, đánh giá đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12231224-21434.htm",
+  "cong_bao_title": "Công báo số 1223+1224 ngày 2016-12-05",
+  "files": [
+    {
+      "name": "33_2016_TT-BTNMT(15960).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMoQ9GPNRyyDGHCzB9pCpVq7VTYMgKIPHgZCvAQ5wLp738ncF0g9Wtoww12xUXv9s&file_name=33_2016_TT-BTNMT(15960).pdf",
+      "path": "raw/congbao/21435/33_2016_TT-BTNMT-15960-.pdf",
+      "sha256": "a9f87ca2128728af20c2e11d7e6dd6fff48c7e862941873a7679e9e439ac50dc",
+      "bytes": 1272104,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "33_2016_TT-BTNMT(15962).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMoQ9GPNRyyDGHCzB9pCpVqEe3RxqDi31Lo4NDbPHfSRkLDXGtqtzre-h87PO1NTx&file_name=33_2016_TT-BTNMT(15962).pdf",
+      "path": "raw/congbao/21435/33_2016_TT-BTNMT-15962-.pdf",
+      "sha256": "664ef48848b7f763d0dc963410785fc58267cbcbd659d91a1f70c0d7bf5b883a",
+      "bytes": 2402910,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

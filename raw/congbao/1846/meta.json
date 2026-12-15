@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1846",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2013-tt-btc-1846.htm",
+  "fetched_at": "2026-12-14T13:25:39.929930584Z",
+  "page_sha256": "d12f49b5b3ef41c4d76f1fd1f3db799bdb59fc0557fb09203374ce7cbb5b23a5",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/01/2013",
+    "Ngày hiệu lực": "17/01/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "09/2013/TT-BTC",
+    "Trích yếu": "sửa đổi Thông tư số 104/2012/TT-BTC ngày 25/6/2012 của Bộ Tài chính quy định lãi suất cho vay tín dụng đầu tư, tín dụng xuất khẩu của Nhà nước và mức chênh lệch lãi suất được tính hỗ trợ sau đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-1823.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2013-02-07",
+  "files": [
+    {
+      "name": "2013_83 + 84-09_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFMht6jQOFswD9xATGHZSXUVsAEAYfmGGtgUGth-ZsmFFyY8fHUYOpluKdI-iZxZK&file_name=2013_83+%2b+84-09_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1846/2013_83---84-09_2013_TT-BTC.pdf",
+      "sha256": "582292f5dbe2d340c7c5efc1610bfdfeecb6679b13dfbff36d6e57f13e3d40eb",
+      "bytes": 207583,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

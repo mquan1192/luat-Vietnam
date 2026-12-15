@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "5887",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2011-tt-bnnptnt-5887.htm",
+  "fetched_at": "2026-12-14T13:25:51.282143848Z",
+  "page_sha256": "656c364a7030600389fa56efb8d3f72cea315aa1949a174698bf819efa94eb73",
+  "attrs": {
+    "Công báo": "279 + 280 , 281 + 282",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/04/2011",
+    "Ngày hiệu lực": "05/06/2011",
+    "Người ký": "DIỆP KỈNH TẦN",
+    "Số, ký hiệu": "32/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục vắc xin, chế phẩm sinh học, vi sinh vật, hóa chất dùng trong thú y được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/279-280-10097.htm",
+  "cong_bao_title": "Công báo số 279 + 280 ngày 2011-05-13",
+  "files": [
+    {
+      "name": "2011_279 + 280-32_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWmnQoHHSyJ6hy-IzqChSi3oLj532Eqy0uGgJdC8VCrEvwwDWuXgQtB6z2zeFgzZRXc71sUxRb8qSGDN1PcdmYQ~~&file_name=2011_279+%2b+280-32_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5887/2011_279---280-32_2011_TT-BNNPTNT.pdf",
+      "sha256": "dd9e483ea962bc37b148dfcd5ded41122c0b67b73c96c243b113c583e3d0dbc7",
+      "bytes": 2294603,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_281 + 282-32_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcxMv1--BTgWAO9OWfTkA95aZLxOYCczpCZCgZJB8YTxzZxIR_c3d_yszPOsozFYPr5kym4-jBeh3_ktbHyHG2g~~&file_name=2011_281+%2b+282-32_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5887/2011_281---282-32_2011_TT-BNNPTNT.pdf",
+      "sha256": "04ea5e023fedf57bbe9d01144ebee3b1d2a45345b1f6f77c4006e98931e5c0d1",
+      "bytes": 2982119,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

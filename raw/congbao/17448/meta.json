@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17448",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2015-tt-bca-17448.htm",
+  "fetched_at": "2026-12-14T11:56:36.354054323Z",
+  "page_sha256": "99730bec5fdd07892b6e13ae480bb30e3ed6abdf61b2357d69094d93f92b3ba1",
+  "attrs": {
+    "Công báo": "1023+1024",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2015",
+    "Ngày hiệu lực": "26/10/2015",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "43/2015/TT-BCA",
+    "Trích yếu": "quy định về thăm gặp; nhận, gửi thư, tiền, quà; liên lạc điện thoại đối với học sinh trường giáo dưỡng, trại viên cơ sở giáo dục bắt buộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10231024-17444.htm",
+  "cong_bao_title": "Công báo số 1023+1024 ngày 2015-10-01",
+  "files": [
+    {
+      "name": "2015_1023+1024-43_2015_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVaxZqVsrxl6VLbKazwIxT2cSkv9ubrRWNHYhSrS3z0UcJ3-B_Cbr44G4qGIwg6UuTX_Yo6vMj36CxDJO_CDtDQ~~&file_name=2015_1023%2b1024-43_2015_TT-BCA.pdf",
+      "path": "raw/congbao/17448/2015_1023-1024-43_2015_TT-BCA.pdf",
+      "sha256": "fadeb222e946c61ebbcf089c2c5f89174681cb00c8ba21c5fe52ee09e714206a",
+      "bytes": 347625,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

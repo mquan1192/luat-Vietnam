@@ -545,5 +545,44 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "45/2005/QH11",
+      "id": "vanban-93625"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "134/2016/NĐ-CP",
+      "id": "congbao-21147"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "141/2016/NĐ-CP",
+      "id": "congbao-21148"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "18/2021/NĐ-CP",
+      "id": "congbao-33438"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "182/2025/NĐ-CP",
+      "id": "congbao-45370"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "90/2025/QH15",
+      "id": "congbao-45389"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

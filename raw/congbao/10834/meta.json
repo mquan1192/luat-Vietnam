@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10834",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2014-tt-bkhcn-10834.htm",
+  "fetched_at": "2026-12-14T12:58:23.152134135Z",
+  "page_sha256": "fb9ee919d2f040e7d20962ce0ff817f0ff95e234ff4adee05c91e8a714fb0ae3",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/05/2014",
+    "Ngày hiệu lực": "10/07/2014",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "08/2014/TT-BKHCN",
+    "Trích yếu": "quy định nội dung Báo cáo phân tích an toàn trong hồ sơ phê duyệt dự án đầu tư xây dựng nhà máy điện hạt nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-10833.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2014-06-21",
+  "files": [
+    {
+      "name": "2014_605 + 606-08_2014_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK0k6sjBWxAiMO4ErUOfPOGaX_qDVxWIDz46fwNcgK8K0R27ABKi5-UD8u9kzx7Gefy4LnjMWOQdoDiBhkNwMOQ~~&file_name=2014_605+%2b+606-08_2014_TT-BKHCN.pdf",
+      "path": "raw/congbao/10834/2014_605---606-08_2014_TT-BKHCN.pdf",
+      "sha256": "6eba6af81c685fca991e121244069ec4ea815e748169af83b6a68eab98eb208d",
+      "bytes": 634415,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

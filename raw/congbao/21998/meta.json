@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21998",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2016-tt-bnnptnt-21998.htm",
+  "fetched_at": "2026-12-14T09:43:05.719952690Z",
+  "page_sha256": "42929b21053c35f734271a958f5546cee2fb4c3383b0e7431afea40c0e08f7c5",
+  "attrs": {
+    "Công báo": "79 + 80",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "23/2016/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn một số nội dung quản lý công trình lâm sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/79-80-21995.htm",
+  "cong_bao_title": "Công báo số 79 + 80 ngày 2017-01-22",
+  "files": [
+    {
+      "name": "23_2016_TT-BNNPTNT(16527).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRrlVrE-F3SzzCEyPSuwwW1VqecGYDYukp9sKOxjcUU3ceHs8CF2t9dsSVTkU9HxZ&file_name=23_2016_TT-BNNPTNT(16527).pdf",
+      "path": "raw/congbao/21998/23_2016_TT-BNNPTNT-16527-.pdf",
+      "sha256": "5d73a4914d6f88a4bd7e5888a8885c132e567c666b985be443df789537074bc5",
+      "bytes": 2791662,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

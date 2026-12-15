@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34679",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2021-tt-ttcp-34679.htm",
+  "fetched_at": "2026-12-14T06:32:07.281103024Z",
+  "page_sha256": "1284f6b27f87d9f88ed19d2e0519bdb596ba218f9b4bd55781ce96e8eb3b36a5",
+  "attrs": {
+    "Công báo": "921 + 922",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2021",
+    "Ngày hiệu lực": "15/11/2021",
+    "Người ký": "Đoàn Hồng Phong",
+    "Số, ký hiệu": "04/2021/TT-TTCP",
+    "Trích yếu": "quy định quy trình tiếp công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/921-922-34683.htm",
+  "cong_bao_title": "Công báo số 921 + 922 ngày 2021-10-29",
+  "files": [
+    {
+      "name": "2021_921 + 922_04-2021-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFtr1NPcezAuqQcn1HT3KLy3gJrYjeCyx6MzjBCL2MZg-ltAlEdJNyS_nDIw5Xo4kcL83jB58Yn1GJmq2EtKIUQ~~&file_name=2021_921+%2b+922_04-2021-TT-TTCP.doc",
+      "path": "raw/congbao/34679/2021_921---922_04-2021-TT-TTCP.doc",
+      "sha256": "ff7fe8fd5ee8c1f6dca5657712bcf5acc7db79291557160a177d90ea4436b7e0",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_921 + 922_04-2021-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFtr1NPcezAuqQcn1HT3KLyibkkSSt6tonZwrV3t9_lGXCRPWsDsWBr5EtWzDsttgvH1XKmF_oQqQTBTSvoHHqQ~~&file_name=2021_921+%2b+922_04-2021-TT-TTCP.pdf"
+    }
+  ]
+}

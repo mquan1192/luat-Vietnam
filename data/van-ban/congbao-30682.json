@@ -3036,5 +3036,43 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "174/2013/NĐ-CP",
+      "id": "congbao-9920"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "49/2017/NĐ-CP",
+      "id": "congbao-23639"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "174/2026/NĐ-CP",
+      "id": "congbao-469616"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "401/2026/NĐ-CP",
+      "id": "congbao-470923"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "14/2022/NĐ-CP",
+      "id": "congbao-36772"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "211/2025/NĐ-CP",
+      "id": "congbao-45739"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

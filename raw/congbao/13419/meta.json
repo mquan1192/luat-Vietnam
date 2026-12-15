@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13419",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2011-tt-bnnptnt-13419.htm",
+  "fetched_at": "2026-12-14T11:44:29.702994877Z",
+  "page_sha256": "f0d780dc38e4b9390cd39661c7534094b8e4f1f6c1353dff3a9bc96a8928f98c",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2011",
+    "Ngày hiệu lực": "29/12/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "79/2011/TT-BNNPTNT",
+    "Trích yếu": "quy định về chứng nhận và công bố chất lượng giống cây trồng phù hợp quy chuẩn kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-13398.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2011-12-01",
+  "files": [
+    {
+      "name": "2011_609 + 610-79_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbsoxKsZ271EUptEkvy-71ETWxkZPryVzFnELOOxyOkF2MaP8mPKSOaug7x6Qau1KJWfSVkLiUtd4MKCJtndtuQ~~&file_name=2011_609+%2b+610-79_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/13419/2011_609---610-79_2011_TT-BNNPTNT.pdf",
+      "sha256": "1d2aa68fc7261209f4c5417703d031cb3de6f64dbfcb219456c301d9ab91c3c5",
+      "bytes": 506343,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

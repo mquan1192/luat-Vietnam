@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27993",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2018-tt-nhnn-27993.htm",
+  "fetched_at": "2026-12-14T07:39:53.863145991Z",
+  "page_sha256": "33c2f6f4555a0b73292bb4ca236799d33d477660bc189b4933a5e0d0ba22d9b4",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "42/2018/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 24/2015/TT-NHNN ngày 08 tháng 12 năm 2015 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định cho vay bằng ngoại tệ của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng vay là người cư trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-27989.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2019-01-09",
+  "files": [
+    {
+      "name": "2019_33 + 34_42-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh1Il8NA1JoSJ-WZUzgFE9reDBTMFK0ssTCBCf9hMPuheXaz7PJNmnXyTZbtYkipq_LdFV_PA_L2eCV_PxCCqQw~~&file_name=2019_33+%2b+34_42-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_33 + 34_42-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh1Il8NA1JoSJ-WZUzgFE9tbu9YeOZH3JyKrHT7D1b6GEKaiW0vT-6k79JtsZgcuK_y6W-A4PI1UrRhR82XV7nA~~&file_name=2019_33+%2b+34_42-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27993/2019_33---34_42-2018-TT-NHNN.doc",
+      "sha256": "5f8ebfc7534748c937c339fbca2cf010d3fd564809a02da24e6051f1b28cb888",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

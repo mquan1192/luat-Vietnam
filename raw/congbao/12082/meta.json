@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12082",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2015-tt-bgtvt-12082.htm",
+  "fetched_at": "2026-12-14T12:23:16.062458883Z",
+  "page_sha256": "ce082c22490a8d3cc3c25073b68e8257d213ab845f9b5f6744e2a42b044d8053",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/04/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "09/2015/TT-BGTVT",
+    "Trích yếu": "quy định về cung cấp, quản lý và sử dụng dữ liệu từ thiết bị giám sát hành trình của xe ô tô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-12079.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2015-06-05",
+  "files": [
+    {
+      "name": "2015_585 + 586-09_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRloTxFRXJ3CCLqsqlfBIgWwjd4LgIMcXs_GoUz23u78JdBP3PdDHj2jHKVPKsqGIJySmD2qnScep0M2GAg29h5A~~&file_name=2015_585+%2b+586-09_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/12082/2015_585---586-09_2015_TT-BGTVT.pdf",
+      "sha256": "8dd19c3a5e2ad3119677d56c58873386bdc9e259cb2199c25fe1da74bd5641f1",
+      "bytes": 1003088,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

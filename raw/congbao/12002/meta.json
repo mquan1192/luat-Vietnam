@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12002",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2011-tt-btnmt-12002.htm",
+  "fetched_at": "2026-12-14T12:48:57.858826570Z",
+  "page_sha256": "3cfea529d46ba8edb3558060bbd044c98dd25d41a0317a21719caa91eb98c16f",
+  "attrs": {
+    "Công báo": "461+ 462",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2011",
+    "Ngày hiệu lực": "15/09/2011",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "32/2011/TT-BTNMT",
+    "Trích yếu": "quy định quy trình kỹ thuật quan trắc chất lượng nước mưa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-11993.htm",
+  "cong_bao_title": "Công báo số 461+ 462 ngày 2011-08-21",
+  "files": [
+    {
+      "name": "2011_461+ 462-32_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd37J--kKiTqmOKqZGymW-AhZtdulhuzMWkgQWG1u2c1ttL4IoQR4XHlL8XuoG-JcRwXsHKlIlnkf5EVel9uzgw~~&file_name=2011_461%2b+462-32_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/12002/2011_461--462-32_2011_TT-BTNMT.pdf",
+      "sha256": "b911304b4e31e9593fdc8e0b938e581f1bdf22ae507cf50fe20646bb0b466929",
+      "bytes": 334244,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

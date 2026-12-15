@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16431",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2012-tt-btttt-16431.htm",
+  "fetched_at": "2026-12-14T09:48:49.635152377Z",
+  "page_sha256": "63a6587c7fae71e8ff7bb757071b4cff16043d7b080cfdde83c175d4cc1569fe",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/07/2012",
+    "Ngày hiệu lực": "22/08/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "09/2012/TT-BTTTT",
+    "Trích yếu": "ban hành danh mục kênh chương trình truyền hình trong nước phục vụ nhiệm vụ chính trị, thông tin tuyên truyền thiết yếu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-16427.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2012-07-31",
+  "files": [
+    {
+      "name": "2012_467 + 468-09_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTxvKSXpAcVQsCZaXFjIP6Sy1Gg0U7HNJ0769NuouHz2n_L--KiUdge5AxoIMzFx4W4ZLWIeU9FzLcRIKidjgCA~~&file_name=2012_467+%2b+468-09_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/16431/2012_467---468-09_2012_TT-BTTTT.pdf",
+      "sha256": "a24b69f65b7a6e4bce197b82bec4da69b48863745eb9723788db4a727987eb54",
+      "bytes": 291824,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

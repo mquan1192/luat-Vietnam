@@ -1150,5 +1150,43 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "42/2013/QH13",
+      "id": "congbao-4233"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "26/2004/QH11",
+      "id": "vanban-80078"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "53/2005/NĐ-CP",
+      "id": "vanban-14679"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "58/2005/QH11",
+      "id": "vanban-55857"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "62/2002/NĐ-CP",
+      "id": "vanban-10722"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "02/2011/QH13",
+      "id": "congbao-1007"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2011/QH13",
+      "id": "congbao-2397"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

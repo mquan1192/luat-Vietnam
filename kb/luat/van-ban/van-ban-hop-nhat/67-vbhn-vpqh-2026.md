@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-67-vbhn-vpqh-469197.htm
 fetched_at: 2026-12-13T05:40:17.206863638+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
 ---
 
 # Văn bản hợp nhất số 67/VBHN-VPQH: hợp nhất Luật Sở hữu trí tuệ
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:40:17.206863638+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Sở hữu trí tuệ |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

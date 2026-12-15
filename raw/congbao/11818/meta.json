@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11818",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2014-tt-bct-11818.htm",
+  "fetched_at": "2026-12-14T12:55:33.032140462Z",
+  "page_sha256": "9cd0b39cde4778402ccc530b8384b75b42bd58458e1968029ea59ffb93ffb720",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2014",
+    "Ngày hiệu lực": "01/09/2014",
+    "Người ký": "VŨ HUY HOÀNG",
+    "Số, ký hiệu": "22/2014/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số nội dung của Quy chế điều hành hoạt động tại các cửa khẩu biên giới đất liền ban hành kèm theo Quyết định số 45/2013/QĐ-TTg ngày 25 tháng 7 năm 2013 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-11811.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2014-07-24",
+  "files": [
+    {
+      "name": "2014_707 + 708-22_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSfUFpkF-6mT479Ml34aCGRl8oXhoeE3YIg-CaBPy6x-Ut1qQxY40iofzx5Ifnnad&file_name=2014_707+%2b+708-22_2014_TT-BCT.pdf",
+      "path": "raw/congbao/11818/2014_707---708-22_2014_TT-BCT.pdf",
+      "sha256": "85184540c916b8cd07d4c61d355789fa277dac1fa5578181b1d625b340d2404a",
+      "bytes": 313636,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8697",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2012-tt-btc-8697.htm",
+  "fetched_at": "2026-12-14T13:19:04.800027814Z",
+  "page_sha256": "42aff7b7e17e88069cfc2ef5b6670fe643ff8d2074ab6aa2002f6e446a5fc978",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/01/2012",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "01/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn viêc thông quan hàng hóa xuất khẩu, nhập khẩu phải kiểm dịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-14037.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2012-01-21",
+  "files": [
+    {
+      "name": "2012_107 + 108-01_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvX7x4ZLO7W46fgy7qtrhkYb86Sw1EgAfs7yL3vX9uQ3f2_e_cTxcxaMe2o1avFzg&file_name=2012_107+%2b+108-01_2012_TT-BTC.pdf",
+      "path": "raw/congbao/8697/2012_107---108-01_2012_TT-BTC.pdf",
+      "sha256": "24e40ca22cdaad543bbf46fe7620d75b465805f80fcbaa24f43b02a4df45e0dd",
+      "bytes": 246329,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

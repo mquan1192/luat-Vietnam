@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22188",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2017-tt-bgddt-22188.htm",
+  "fetched_at": "2026-12-14T09:11:26.649032326Z",
+  "page_sha256": "dffc3de1d2fa5a8c597d35671abedc667ad41f2a699da9e87ba33d6e78122f8e",
+  "attrs": {
+    "Công báo": "125 + 126",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2017",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "03/2017/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình giáo dục quốc phòng và an ninh trong trường trung cấp sư phạm, cao đẳng sư phạm và cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/125-126-22183.htm",
+  "cong_bao_title": "Công báo số 125 + 126 ngày 2017-02-07",
+  "files": [
+    {
+      "name": "03_2017_TT-BGDĐT(16727).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUfnMd6SbZQqo1qT96xC5i1amMfkuc-GKxUnUYrk_bN5ATPJl9bdknDFTNNZ0dKAX&file_name=03_2017_TT-BGD%c4%90T(16727).pdf",
+      "path": "raw/congbao/22188/03_2017_TT-BGDĐT-16727-.pdf",
+      "sha256": "83dee062eb0f6fbcc1dcb6b44e4ff4e247254413095814e6948602809c5fe8ef",
+      "bytes": 727910,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32985",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-113-2020-tt-btc-32985.htm",
+  "fetched_at": "2026-12-14T06:50:42.606552282Z",
+  "page_sha256": "7e579f04c7bd7982516808ed023aaa1dba982e7faa7d6b87c515c8f909ef6380",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "113/2020/TT-BTC",
+    "Trích yếu": "quy định lập dự toán, quản lý, sử dụng và quyết toán kinh phí chi thường xuyên hoạt động kinh tế giao thông đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-32982.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2021-01-25",
+  "files": [
+    {
+      "name": "2021_115 + 116_113-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGBLSuO7ipKfvYNmZer68KmhJOhJUBaFnDY6sVvf9Fb5jquLPqIvCph0EIfbT3oG-DIy1BY6TQXVrBxi-9p2B-g~~&file_name=2021_115+%2b+116_113-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_115 + 116_113-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGBLSuO7ipKfvYNmZer68Km8oSJly3PTGbEeQS__PWrQU-FrjujxbJT8ZN4IC1reMK5v1tKFKXvW9Stt9RddaJg~~&file_name=2021_115+%2b+116_113-2020-TT-BTC.doc",
+      "path": "raw/congbao/32985/2021_115---116_113-2020-TT-BTC.doc",
+      "sha256": "e467f61a8434b0702c041e9cdd25a8803d780e519b1f9848d3bbf42bd0a596e1",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8088",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2014-tt-btttt-8088.htm",
+  "fetched_at": "2026-12-14T13:03:45.599558813Z",
+  "page_sha256": "2161300cf370f50f6786925be2d4c078961dce8315600f266a4082c483fb59b8",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2014",
+    "Ngày hiệu lực": "29/08/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "02/2014/TT-BTTTT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-8084.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2014-03-31",
+  "files": [
+    {
+      "name": "2014_405 + 406-02_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4NAZ6iQ5FZJF9u7g4A_6qsfQB8mikw7XUr53vJJji2_wOrKT1071AKX5bYZxTgbZ9qoo-OrkSF7kQG5bulnSnw~~&file_name=2014_405+%2b+406-02_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/8088/2014_405---406-02_2014_TT-BTTTT.pdf",
+      "sha256": "056862f217125199c805bb46174c0716cf0e6c0e46ff1825d7e18c3cb4cfb356",
+      "bytes": 753256,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

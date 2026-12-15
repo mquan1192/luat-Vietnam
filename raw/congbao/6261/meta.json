@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6261",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2015-tt-bgtvt-6261.htm",
+  "fetched_at": "2026-12-14T12:30:56.765745192Z",
+  "page_sha256": "f2c91e982baf39d0e2136b463ba6171e4cb75226cf6dc9f11614fed134505fd8",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/01/2015",
+    "Ngày hiệu lực": "15/03/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "01/2015/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Kiên Giang và khu vực quản lý của Cảng vụ Hàng hải Kiên Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-6255.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2015-02-18",
+  "files": [
+    {
+      "name": "2015_257 + 258-01_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKpnhrZEHou3moZpg5vWRgZmjWQ71Ffa9h2zRh77999rKxHX1lv2iWT2Zf9zX5gCi3F5fx9Gv5Ik7vXb302Tgyg~~&file_name=2015_257+%2b+258-01_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/6261/2015_257---258-01_2015_TT-BGTVT.pdf",
+      "sha256": "d6b127728b7deac72f113d3c8dda570ca3b16a06c80b13bbd973eae911d27368",
+      "bytes": 304079,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

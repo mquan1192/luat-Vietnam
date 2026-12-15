@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2443",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2011-tt-byt-2443.htm",
+  "fetched_at": "2026-12-14T11:51:41.789794319Z",
+  "page_sha256": "072825697adc57341883830e636597a48fc7a76ab686f2c67a5911d2ad18f07c",
+  "attrs": {
+    "Công báo": "433 + 434",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2011",
+    "Ngày hiệu lực": "25/08/2011",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "31/2011/TT-BYT",
+    "Trích yếu": "ban hành và hướng dẫn thực hiện Danh mục thuốc chủ yếu sử dụng tại các cơ sở khám bệnh, chữa bệnh được quỹ bảo hiểm y tế thanh toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/433-434-11695.htm",
+  "cong_bao_title": "Công báo số 433 + 434 ngày 2011-08-03",
+  "files": [
+    {
+      "name": "2011_433 + 434-31_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiUjnti6r5lc2l5Ep9UmxIONigrGT_5kHMly59usPFY0QJzYSL42Oj2puihqz_xSr&file_name=2011_433+%2b+434-31_2011_TT-BYT.pdf",
+      "path": "raw/congbao/2443/2011_433---434-31_2011_TT-BYT.pdf",
+      "sha256": "d9a4829a5838182f118a3395762e8118dcb5665062f3f6bcde70ee7b5f0d935a",
+      "bytes": 816501,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

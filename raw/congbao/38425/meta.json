@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38425",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2022-tt-bgddt-38425.htm",
+  "fetched_at": "2026-12-14T06:01:25.993586257Z",
+  "page_sha256": "8a70651e7d284c4d57c28d6390f7fc61420e7cc0afd62d150226f77a7c7dd4fa",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2022",
+    "Ngày hiệu lực": "06/02/2023",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "19/2022/TT-BGDĐT",
+    "Trích yếu": "ban hành Danh mục thiết bị dạy học tối thiểu môn học Giáo dục quốc phòng và an ninh trong các trường tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học, trường cao đẳng sư phạm và cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-38424.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2023-01-08",
+  "files": [
+    {
+      "name": "2023_09 + 10_19-2022-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbwo114mGSsD0LD1aXJCvUKRTWWzEjvJaYrgYnomfnZX_nR0IP15BU2BZnRYOiQluXrpqQCDMqENLIky4n9Kk7Q~~&file_name=2023_09+%2b+10_19-2022-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_09 + 10_19-2022-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbwo114mGSsD0LD1aXJCvUPn44Jbevm8nhhuRez4Xk83K29kZLRoyxWlroIaOVk6VhBvjCZrg3S6tQDri9spavw~~&file_name=2023_09+%2b+10_19-2022-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/38425/2023_09---10_19-2022-TT-BGDĐT.doc",
+      "sha256": "d7459f8339f53ef6d1be1d455cab06cd00a8d8fed1bae825339ccff6be1e248c",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

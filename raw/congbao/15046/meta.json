@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15046",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2012-tt-bca-15046.htm",
+  "fetched_at": "2026-12-14T13:53:56.734178733Z",
+  "page_sha256": "4317dacf7b6b91f69ee0c7cec7cf9c256dc297b73b1d089d7bfe8294b043c63c",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/02/2012",
+    "Ngày hiệu lực": "22/03/2012",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "08/2012/TT-BCA",
+    "Trích yếu": "quy định về Giấy bảo vệ đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-15032.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2012-03-14",
+  "files": [
+    {
+      "name": "2012_253 + 254-08_2012_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREaf7D99QRbJT5Os2WjAwMWAvZRJQ-oWoWYf9e4x1XFFeduTrKmvwpQQYC9_fXSh3fYlJmuoNN_PZvupMc8-LMg~~&file_name=2012_253+%2b+254-08_2012_TT-BCA.pdf",
+      "path": "raw/congbao/15046/2012_253---254-08_2012_TT-BCA.pdf",
+      "sha256": "d6c040dcf38a5a822a32d2f526a469b7d2c967f0df4bd9dd972c339867a1404a",
+      "bytes": 245517,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

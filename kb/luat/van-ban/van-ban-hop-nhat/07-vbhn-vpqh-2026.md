@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-02-05
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-468936.htm
 fetched_at: 2026-12-13T05:42:26.226962725+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 ---
 
 # Văn bản hợp nhất số 07/VBHN-VPQH: hợp nhất Luật Điện lực
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:42:26.226962725+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Điện lực |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470625",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-77-2026-tt-bgddt-470625.htm",
+  "fetched_at": "2026-12-14T04:14:42.042192751Z",
+  "page_sha256": "b154c3c5a6398a2f5f574ebfab42caefcba248d9a9445ed18e8b798591a99bca",
+  "attrs": {
+    "Công báo": "548",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/09/2026",
+    "Ngày hiệu lực": "01/12/2026",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "77/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành danh mục ngành, nghề đào tạo trong giáo dục nghề nghiệp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/548-47536.htm",
+  "cong_bao_title": "Công báo số 548 ngày 2026-10-14",
+  "files": [
+    {
+      "name": "2026_548_77/2026/TT-BGDĐT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw5l3KSgjIuAdh9MG8TN2knq5CMLckFuhKj_Ho5j02nDo5a_SBmftwa8CnT4axaasZDibsFc4fn0AII_8G-8cD2g~~&file_name=2026_548_77%2f2026%2fTT-BGD%c4%90T.docx",
+      "path": "raw/congbao/470625/2026_548_77-2026-TT-BGDĐT.docx",
+      "sha256": "06ca5bc1aea1bc63907f93748f0802f10e757b1a5e5328a185b9ecb2d962e83d",
+      "bytes": 227100,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_548_77/2026/TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw5l3KSgjIuAdh9MG8TN2kngr6AqR8DHpuA7VTRVkTpVwkGI6ikrrzaruj3qPZox8gtzyYZpKVHYlK_6oVsgl_Og~~&file_name=2026_548_77%2f2026%2fTT-BGD%c4%90T.pdf"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28141",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2018-tt-bxd-28141.htm",
+  "fetched_at": "2026-12-14T07:40:13.589139110Z",
+  "page_sha256": "b4367af348e778a0f42a1c17548280dce956080081d4ccc641808f7583b5453d",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "NGUYỄN ĐÌNH TOÀN",
+    "Số, ký hiệu": "13/2018/TT-BXD",
+    "Trích yếu": "hướng dẫn phương pháp định giá dịch vụ thoát nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-28139.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2019-01-27",
+  "files": [
+    {
+      "name": "2019_95 + 96_13-2018-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAv4jKnuCuDTs5sJNwvnwPTym82AQ9onmdzFfV2vEv_yhelrtIXdrhdePhDlNO_Cg_5GaSYx2oAv6y2LZnFpcDg~~&file_name=2019_95+%2b+96_13-2018-TT-BXD.pdf"
+    },
+    {
+      "name": "2019_95 + 96_13-2018-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAv4jKnuCuDTs5sJNwvnwPV8k69SwmRHrFs5ePY5_HAjs6NI2ar_OFz3XokOLPlR7_3DfPHr-47JTCbYxANNjSA~~&file_name=2019_95+%2b+96_13-2018-TT-BXD.doc",
+      "path": "raw/congbao/28141/2019_95---96_13-2018-TT-BXD.doc",
+      "sha256": "8cf5b06594b7c3fc9a9e4f2e382020b42884f8230c7fa3c5c9e995fbf2d4ce5b",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

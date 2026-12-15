@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8011",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-05-2011-ttlt-bvhttdl-bgtvt-8011.htm",
+  "fetched_at": "2026-12-14T14:54:47.210027976Z",
+  "page_sha256": "e21d9ab51ba2adafd74aa3c1e1c2d08dbb5b61ccbea85314f8d073f02299a128",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI - BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "26/01/2011",
+    "Ngày hiệu lực": "12/03/2011",
+    "Người ký": "LÊ MẠNH HÙNG - HỒ ANH TUẤN",
+    "Số, ký hiệu": "05/2011/TTLT-BVHTTDL-BGTVT",
+    "Trích yếu": "quy định về vận chuyển khách du lịch bằng ôtô và cấp biển hiệu cho xe ôtô vận chuyển khách du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-8006.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2011-03-01",
+  "files": [
+    {
+      "name": "2011_111 + 112-05_2011_TTLT-BVHTTDL-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSMvq2FUIbFml1GOOUaHqPGRTCtBM8v5PgJRS2C9VrkapzgqKBHcVlsUzbcDHCEdiMQoCYYt4HID8Ygk4VDfLSA~~&file_name=2011_111+%2b+112-05_2011_TTLT-BVHTTDL-BGTVT.pdf",
+      "path": "raw/congbao/8011/2011_111---112-05_2011_TTLT-BVHTTDL-BGTVT.pdf",
+      "sha256": "743716d301e4c64d1426cf54484f700e9dfee0659cbd4cf7e7ff1836fb26e460",
+      "bytes": 582569,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

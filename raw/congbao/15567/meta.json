@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15567",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-bkhdt-15567.htm",
+  "fetched_at": "2026-12-14T13:52:10.990806323Z",
+  "page_sha256": "2ed76e673e190b38dd946520865d64ff8fd89ea815101849eab3be0c5a29e5e0",
+  "attrs": {
+    "Công báo": "329 + 330",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/04/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "02/2012/TT-BKHĐT",
+    "Trích yếu": "quy định năm 2010 làm năm góc thay cho năm gốc 1994 để tính các chỉ tiêu thống kê theo giá so sánh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/329-330-15562.htm",
+  "cong_bao_title": "Công báo số 329 + 330 ngày 2012-04-18",
+  "files": [
+    {
+      "name": "2012_329 + 330-02_2012_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR1TnubL5rhJntfs_RLr1MseHRYXuGvGC8-6LZ3l9KJYPRH-nhKLxXhp8VSsu1SqoHk_lVz6Rs7Wv17IH0NCypA~~&file_name=2012_329+%2b+330-02_2012_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/15567/2012_329---330-02_2012_TT-BKHĐT.pdf",
+      "sha256": "789776b55aefecbb8bc45c685fc6017c9184fb1f7195d1a45bb69378a4664316",
+      "bytes": 1330691,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

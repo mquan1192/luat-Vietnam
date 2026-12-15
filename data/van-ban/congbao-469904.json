@@ -533,5 +533,17 @@
         "| ....,ngày ....tháng....năm.... VIÊN CHỨC TỰ XẾP LOẠI (Ký tên, ghi rõ họ tên) . | ...., ngày ....tháng....năm..... CẤP CÓ THẨM QUYỀN XẾP LOẠI (Ký tên, ghi rõ họ tên) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/2020/NĐ-CP",
+      "id": "congbao-31896"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19221",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2016-tt-btc-19221.htm",
+  "fetched_at": "2026-12-14T11:36:01.227330234Z",
+  "page_sha256": "dfa358195217ebfc22c4756329f1f913c81a36a2abf7584f542f5d467b945b52",
+  "attrs": {
+    "Công báo": "235 + 236",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/02/2016",
+    "Ngày hiệu lực": "01/04/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "22/2016/TT-BTC",
+    "Trích yếu": "quy định Quy tắc, điều khoản, biểu phí và mức trách nhiệm bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/235-236-19217.htm",
+  "cong_bao_title": "Công báo số 235 + 236 ngày 2016-03-19",
+  "files": [
+    {
+      "name": "22_2016_TT-BTC(13763).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREqvj534FDcsNAQgXGaQYQ0QRVdZji3OCISjnHnQi7YEoOqgTumelEcFN8sQ3h1rG&file_name=22_2016_TT-BTC(13763).pdf",
+      "path": "raw/congbao/19221/22_2016_TT-BTC-13763-.pdf",
+      "sha256": "398526658c2be550732363f478732ba30f90420890a45470b5a8defabd466010",
+      "bytes": 3141246,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

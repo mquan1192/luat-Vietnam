@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4441",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2010-tt-btnmt-4441.htm",
+  "fetched_at": "2026-12-14T14:39:19.511925095Z",
+  "page_sha256": "8ea26f633c1ef5ef151cf37ae401382a12137169a0291566e348e3f22d07bb77",
+  "attrs": {
+    "Công báo": "628 + 629",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "22/2010/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật khảo sát điều tra tổng hợp tài nguyên và môi trường biển bằng tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/628-629-4438.htm",
+  "cong_bao_title": "Công báo số 628 + 629 ngày 2010-11-12",
+  "files": [
+    {
+      "name": "2010_628 + 629-22_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu_tc4sWeA_rKU4gjwOFqDbmNx8K4lf6w0yfFCp3hFiwXb4TrIIisbDQvLwQ576-m6QzjXwBImCmU6onRK3YdCg~~&file_name=2010_628+%2b+629-22_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/4441/2010_628---629-22_2010_TT-BTNMT.pdf",
+      "sha256": "e5eef573833d2d58e135d7f1a93c64772efbd38934252311a5d5ba0055b5b35d",
+      "bytes": 619277,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

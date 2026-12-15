@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "10837",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2014-tt-btnmt-10837.htm",
+  "fetched_at": "2026-12-14T12:57:36.193395777Z",
+  "page_sha256": "6cf788b75b3f2ebf68cc71df48c9eb2df5978c29e413e871c1a1b0899a8ec295",
+  "attrs": {
+    "Công báo": "605 + 606 , 607 + 608",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/05/2014",
+    "Ngày hiệu lực": "15/07/2014",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "27/2014/TT-BTNMT",
+    "Trích yếu": "quy định việc đăng ký khai thác nước dưới đất, mẫu hồ sơ cấp, gia hạn, điều chỉnh, cấp lại giấy phép tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-10833.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2014-06-21",
+  "files": [
+    {
+      "name": "2014_605 + 606-27_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKjtEfTLaT7ZdcqY8XJp4ewAJ4voPwGgwDjidNCToIxHHft2pu9vqU8trGtkDR0MfLwNHsbM2pZJNYEmqAkJI8g~~&file_name=2014_605+%2b+606-27_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10837/2014_605---606-27_2014_TT-BTNMT.pdf",
+      "sha256": "16312b75d89b5a0120475627f1ccc05672e82cd8f2f79b0286b629052e87f168",
+      "bytes": 944615,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_607 + 608-27_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7eaBpxsglbiQ9tKPjDbP-eQhbbfMOBbwKeLq9qoy_3iT9jXLny2gZNKUDbnX5WNI4-gVrXH0npECQBPqOUvnOg~~&file_name=2014_607+%2b+608-27_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10837/2014_607---608-27_2014_TT-BTNMT.pdf",
+      "sha256": "bf5e61e5ef1195065638bef4071e6d94363b630485f1afedf6ccdab2ad4e6de7",
+      "bytes": 1316023,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

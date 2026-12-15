@@ -920,5 +920,22 @@
         "| Nơi nhận: - Như Điều 3; - Các cơ quan có liên quan; - Lưu:… | NGƯỜI ĐẠI DIỆN CƠ QUAN/ TỔ CHỨC PHÊ DUYỆT (Ký, ghi rõ họ và tên, chức vụ và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "123/2025/NĐ-CP",
+      "id": "congbao-45052"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "67/2026/NĐ-CP",
+      "id": "congbao-469046"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

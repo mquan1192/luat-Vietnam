@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34843",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2021-tt-nhnn-34843.htm",
+  "fetched_at": "2026-12-14T06:27:35.197284251Z",
+  "page_sha256": "e60511f3a3a5a6ca3fc3de0fa0d4989d50b7c77e0f1e3985092312762b163cee",
+  "attrs": {
+    "Công báo": "1001 + 1002",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2021",
+    "Ngày hiệu lực": "07/01/2022",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "18/2021/TT-NHNN",
+    "Trích yếu": "quy định về hoạt động tái chiết khấu công cụ chuyển nhượng giữa các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1001-1002-34838.htm",
+  "cong_bao_title": "Công báo số 1001 + 1002 ngày 2021-11-29",
+  "files": [
+    {
+      "name": "2021_1001 + 1002_18-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRLelF3YIhc_v67rvtwNctK99RvVMQnqudl1CY5WMW1TMNb1FPB5ERgnVBTsg5MqHNaRcYiLbBOfjyyaYy8IVsg~~&file_name=2021_1001+%2b+1002_18-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_1001 + 1002_18-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRLelF3YIhc_v67rvtwNctOl7lqtbPObDblD8hV0E1YuDiWyfhc-vXytEdIJqbVIkNOl6h5oc8e_2QctdYZQh7Q~~&file_name=2021_1001+%2b+1002_18-2021-TT-NHNN.doc",
+      "path": "raw/congbao/34843/2021_1001---1002_18-2021-TT-NHNN.doc",
+      "sha256": "897f7b00085e5bcdf512e0c187e18b3ecb07fbd02dec3ee34286c9540d034cca",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

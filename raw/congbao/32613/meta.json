@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32613",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2020-tt-nhnn-32613.htm",
+  "fetched_at": "2026-12-14T06:54:01.721806543Z",
+  "page_sha256": "2cde443465531544dea36ff51ee0d7a0cd3dba717e0534f59daff6e54bb7ca79",
+  "attrs": {
+    "Công báo": "1167 + 1168",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2020",
+    "Ngày hiệu lực": "05/03/2021",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "16/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 23/2014/TT-NHNN ngày 19 tháng 8 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn việc mở và sử dụng tài khoản thanh toán tại tổ chức cung ứng dịch vụ thanh toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1167-1168-32611.htm",
+  "cong_bao_title": "Công báo số 1167 + 1168 ngày 2020-12-18",
+  "files": [
+    {
+      "name": "2020_1167 + 1168_16-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxfBLagJF6iPlRAu72VWbQC3X2R9x1Fx3Q_3_AftEjEfPZ79QhMn8_s-MvgRhh1h3yiVU3dE_KMgZHgnH_GjzpQ~~&file_name=2020_1167+%2b+1168_16-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_1167 + 1168_16-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxfBLagJF6iPlRAu72VWbQBeG_B3tiRtzErGKMb7QHdlNPH0ILgvfh_eu9aBhuKmJmS9dVl0L0csyBjbVbMJZXQ~~&file_name=2020_1167+%2b+1168_16-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32613/2020_1167---1168_16-2020-TT-NHNN.doc",
+      "sha256": "a4a87649c227befcc43d7bef337836ab3cc893f668271c5a2a95a0202ab18eae",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

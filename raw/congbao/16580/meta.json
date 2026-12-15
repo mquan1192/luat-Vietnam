@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16580",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-123-2015-tt-btc-16580.htm",
+  "fetched_at": "2026-12-14T11:58:21.506207393Z",
+  "page_sha256": "bfcef098c444f161359a4804da0d83453aefeaf9a3fb023797280685304acdf2",
+  "attrs": {
+    "Công báo": "979 + 980",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/08/2015",
+    "Ngày hiệu lực": "01/10/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "123/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn hoạt động đầu tư nước ngoài trên thị trường chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-16579.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2015-09-12",
+  "files": [
+    {
+      "name": "2015_979 + 980-123_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRERjqgeUHCj4Dw4zc2I0P6YK7cH9M9mnnLL1NPCFEMbLSFR9CybABs3FMRQZMSB9EYS_DvZmNZDKBcefnNj5GEA~~&file_name=2015_979+%2b+980-123_2015_TT-BTC.pdf",
+      "path": "raw/congbao/16580/2015_979---980-123_2015_TT-BTC.pdf",
+      "sha256": "e99c107d75fef3e93ed871f3d551f323cf724bedc52b679a9a04c51a54701b56",
+      "bytes": 1455035,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3762",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2010-tt-bca-3762.htm",
+  "fetched_at": "2026-12-14T12:36:12.164943585Z",
+  "page_sha256": "a405535d446882cc8128717c793f452f0988c37ac87cb8996dbfe12dd0391ff9",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/10/2010",
+    "Ngày hiệu lực": "25/11/2010",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "35/2010/TT-BCA",
+    "Trích yếu": "quy định về cấp giấy phép vận chuyển vật liệu nổ công nghiệp và hàng nguy hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-3754.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2010-10-24",
+  "files": [
+    {
+      "name": "2010_603 + 604-35_2010_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2_uoG877HSSStC4dqXMK-k1218cTuHgUZhGQCBg5vLWZZeV5JuKrdBIQGDHED1JZ&file_name=2010_603+%2b+604-35_2010_TT-BCA.pdf",
+      "path": "raw/congbao/3762/2010_603---604-35_2010_TT-BCA.pdf",
+      "sha256": "9adc49f1df55fe9974f45a2d82e0bf9e383557736088c362290dc6a01130e660",
+      "bytes": 1425250,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

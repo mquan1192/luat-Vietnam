@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4682",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2013-tt-bkhcn-4682.htm",
+  "fetched_at": "2026-12-14T12:26:47.467315488Z",
+  "page_sha256": "a5fe41e192614a3444f7f2b0332766f9ec7b3bfd905606bc2a3eab3dbe776272",
+  "attrs": {
+    "Công báo": "255 + 256",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/03/2013",
+    "Ngày hiệu lực": "29/04/2013",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "09/2013/TT-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý Chương trình đổi mới công nghệ quôc gia đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-256-4674.htm",
+  "cong_bao_title": "Công báo số 255 + 256 ngày 2013-05-11",
+  "files": [
+    {
+      "name": "2013_255 + 256-09_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgakUefuUP0ulZKK0QhifaQwQ5lZ5SqpDvx6YAFBcM07f7xtYLXzDqY8yYdoPZh-zrTkonuWAY685HXthOU1lUQ~~&file_name=2013_255+%2b+256-09_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/4682/2013_255---256-09_2013_TT-BKHCN.pdf",
+      "sha256": "38b4463bc4a885054b8add548913d1a01bc58c61f54511098e0e83ad2b89bdce",
+      "bytes": 341369,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

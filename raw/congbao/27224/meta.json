@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27224",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-76-2018-tt-btc-27224.htm",
+  "fetched_at": "2026-12-14T07:56:35.252498682Z",
+  "page_sha256": "874121004b8fef95a6be3bb86c7a16665c87756551638ac496fcce57cd5c0840",
+  "attrs": {
+    "Công báo": "905 + 906",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/08/2018",
+    "Ngày hiệu lực": "03/10/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "76/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn nội dung, mức chi xây dựng chương trình đào tạo, biên soạn giáo trình môn học đối với giáo dục đại học, giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/905-906-27221.htm",
+  "cong_bao_title": "Công báo số 905 + 906 ngày 2018-09-11",
+  "files": [
+    {
+      "name": "2018_905 + 906_76-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtlPELr3Pnn5r9OtiBtxVZyrgNZ26fK4DC2snCkox92YdvsaPqJwxBUlBUSY-daihAYV8oVeDNvbbF6lu-21veg~~&file_name=2018_905+%2b+906_76-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_905 + 906_76-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtlPELr3Pnn5r9OtiBtxVZz5JqB8C8NqWOrwi8WZpZHRjFDFFNy2WrPi2t9cp8Jb71pdjTA8cWetsmcz3E5GYCg~~&file_name=2018_905+%2b+906_76-2018-TT-BTC.doc",
+      "path": "raw/congbao/27224/2018_905---906_76-2018-TT-BTC.doc",
+      "sha256": "e1eabc1c9dea570d736b0b80bc58dc9fc6af8507d7c6c38b0b2c7e3a94895b2d",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

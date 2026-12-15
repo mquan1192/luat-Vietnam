@@ -179,5 +179,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "58/2017/NĐ-CP",
+      "id": "congbao-23792"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "70/2013/QĐ-TT"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

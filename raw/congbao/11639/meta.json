@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11639",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2011-tt-btp-11639.htm",
+  "fetched_at": "2026-12-14T12:04:38.687199322Z",
+  "page_sha256": "f0a138a9bee49f2a8844d903c6af27cf5b12c7ddf8762573aacbcd01939e1c5d",
+  "attrs": {
+    "Công báo": "423 + 424",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH",
+    "Số, ký hiệu": "11/2011/TT-BTP",
+    "Trích yếu": "hướng dẫn thực hiện một số nội dung về công chứng viên, tổ chức và hoạt động công chứng, quản lý nhà nước về công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-11632.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2011-07-27",
+  "files": [
+    {
+      "name": "2011_423 + 424-11_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyy7nn32Ek7IhTtiHH61A0GFmOk2gR-DggjJJq42lVgkvfgX0ly8Zxws8KF4hfqDi&file_name=2011_423+%2b+424-11_2011_TT-BTP.pdf",
+      "path": "raw/congbao/11639/2011_423---424-11_2011_TT-BTP.pdf",
+      "sha256": "07cc58b667c60fb7402c43894f29111fce485a11fbf1adb01a2beba338d2a9e4",
+      "bytes": 404714,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

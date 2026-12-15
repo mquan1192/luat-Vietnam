@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25675",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-117-2017-tt-btc-25675.htm",
+  "fetched_at": "2026-12-14T08:29:38.297565691Z",
+  "page_sha256": "b46a10a12b20f96f2e8a6d4824c54d7e811c4bff7683ee38d96d21f2bd1e2dbc",
+  "attrs": {
+    "Công báo": "259 + 260",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "117/2017/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng kinh phí thực hiện chế độ áp dụng biện pháp đưa vào cơ sở cai nghiện bắt buộc và tổ chức cai nghiện ma túy bắt buộc tại cộng đồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/259-260-25669.htm",
+  "cong_bao_title": "Công báo số 259 + 260 ngày 2018-02-01",
+  "files": [
+    {
+      "name": "2018_259 + 260_117-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC4tesW6ldnsJoNufUFkRxCNgBF7OeCvIzfB212my5l_1p9m1r_ZR3LeBWZOAp0qAVnuf3Ja3__f5KOoWX5FQRQ~~&file_name=2018_259+%2b+260_117-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_259 + 260_117-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC4tesW6ldnsJoNufUFkRxExFDyYmo0WnhItB1VUA-Ko2Slid9hq9A_j5mTgMDMx0YiD0Bpa8--OpsUGbfqOq0Q~~&file_name=2018_259+%2b+260_117-2017-TT-BTC.doc",
+      "path": "raw/congbao/25675/2018_259---260_117-2017-TT-BTC.doc",
+      "sha256": "0d0681f78693a7de21e91993f10b95ecbbc24f7f869f95d3bd2a31174cab8ea3",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

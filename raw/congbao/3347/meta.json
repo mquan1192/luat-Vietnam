@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3347",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2013-tt-bct-3347.htm",
+  "fetched_at": "2026-12-14T13:31:17.123983407Z",
+  "page_sha256": "fcb43d07ea95ff161e2ba51da6a1186af079c0e65d86e1788ecc2193efb43d97",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2013",
+    "Ngày hiệu lực": "01/05/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "06/2013/TT-BCT",
+    "Trích yếu": "quy định về nội dung, trình tự, thủ tục lập, thẩm định và phê duyệt quy hoạch phát triển điện gió."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-3340.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2013-03-19",
+  "files": [
+    {
+      "name": "2013_163 + 164-06_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqDiMZfHPK0CQcnd8bBJv5Y1bsnH5SmwWVuNrPzriQ56RnKUhG8EbrPomGceIorXG&file_name=2013_163+%2b+164-06_2013_TT-BCT.pdf",
+      "path": "raw/congbao/3347/2013_163---164-06_2013_TT-BCT.pdf",
+      "sha256": "87bf2ad9f8379ac8178d1b636e636167f7cde9f28f80def958d9347ed5e5c7fe",
+      "bytes": 272596,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

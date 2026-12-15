@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20653",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-105-2016-tt-btc-20653.htm",
+  "fetched_at": "2026-12-14T09:46:38.194357410Z",
+  "page_sha256": "589afa1b25f4f57eedb765bb51b34081062f7cb017e20622dc6c8caac0490ed0",
+  "attrs": {
+    "Công báo": "893 + 894",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "105/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn hoạt động đầu tư gián tiếp ra nước ngoài của tổ chức kinh doanh chứng khoán, quỹ đầu tư chứng khoán, công ty đầu tư chứng khoán và doanh nghiệp kinh doanh bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/893-894-20652.htm",
+  "cong_bao_title": "Công báo số 893 + 894 ngày 2016-08-30",
+  "files": [
+    {
+      "name": "105_2016_TT-BTC(15183).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoi067kMwQVs34kqEJN9ke4MqzZnnpTfmxch1vzqxk0x4FSfYZidGEPKyOPq-3ulM&file_name=105_2016_TT-BTC(15183).pdf",
+      "path": "raw/congbao/20653/105_2016_TT-BTC-15183-.pdf",
+      "sha256": "e6c3ed9a7ca27e6463212242894d94bc1bee8b468b1403acb317cd0791e429f0",
+      "bytes": 783639,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

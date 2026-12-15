@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "28275",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2018-tt-btnmt-28275.htm",
+  "fetched_at": "2026-12-14T07:42:44.944757438Z",
+  "page_sha256": "c32677974ed5c1f2d6ee1338b72ab3f422983a89b3e00383a1163e767f0fa97c",
+  "attrs": {
+    "Công báo": "147 + 148 , 149 + 150",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2018",
+    "Ngày hiệu lực": "01/03/2019",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "27/2018/TT-BTNMT",
+    "Trích yếu": "quy định về thống kê, kiểm kê đất đai và lập bản đồ hiện trạng sử dụng đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-28274.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2019-02-06",
+  "files": [
+    {
+      "name": "2019_147 + 148_27-2018-TT-BTNMT..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn2eTHbydQPj3hAeX4xZt7s8p4VpqQ62_PZ8JZcJriz1TBkbrUZzb-SrJJc1qLgZZgdxFLzRANn2k9NxcMkWf8A~~&file_name=2019_147+%2b+148_27-2018-TT-BTNMT..pdf"
+    },
+    {
+      "name": "2019_147 + 148_27-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn2eTHbydQPj3hAeX4xZt7tbDAkN8nyUrWqFHTiqFqClUG7TFA-Q8ibyKyQxEFiFg6e-SUTTjtl9Xp8ybRwHemg~~&file_name=2019_147+%2b+148_27-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28275/2019_147---148_27-2018-TT-BTNMT.doc",
+      "sha256": "cd7545c783913c0d35af9f74b2a0c2df6f80f263b44c1745f23064914bbc477f",
+      "bytes": 5193728,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_149 + 150_27-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn2eTHbydQPj3hAeX4xZt7njK3iV7DYPcd-xJ7uzlaFe02PpZoYR3shTyDIUKepX2W2O0Fk7kX6Y3S0fMRUA2LA~~&file_name=2019_149+%2b+150_27-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_149 + 150_27-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn2eTHbydQPj3hAeX4xZt7mA_5C9hVO0Er3C4-mSWhF61I448L1lbI89JIMyXw8LIFnDQycQ46OXlOjVi0_zaYw~~&file_name=2019_149+%2b+150_27-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28275/2019_149---150_27-2018-TT-BTNMT.doc",
+      "sha256": "afba50a467bab18f1bbc97c1e3f7edb2f0fd21623bdb74bda490588dcf2214cb",
+      "bytes": 5095424,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469598",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2026-tt-btc-469598.htm",
+  "fetched_at": "2026-12-14T04:29:48.237093566Z",
+  "page_sha256": "9b7f6c2d6a38c2112c143d4c585a735d867e0554229aa78ae61467bb4f8f7f72",
+  "attrs": {
+    "Công báo": "304",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/05/2026",
+    "Ngày hiệu lực": "13/05/2026",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "51/2026/TT-BTC",
+    "Trích yếu": "Hướng dẫn lập Báo cáo tài chính nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/304-47223.htm",
+  "cong_bao_title": "Công báo số 304 ngày 2026-06-03",
+  "files": [
+    {
+      "name": "2026_304_51/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwt-Ptuv2GD8FwHBmg_hkJuLH3OoBGO0qIC87mDRsurjZRrB_8GnO3GQj_hHyG0BfABnQD6HhstIiT4D24oA8EHg~~&file_name=2026_304_51%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/469598/2026_304_51-2026-TT-BTC.docx",
+      "sha256": "a1ecddd25218b08b9836b7e5a019df1a16c0581959d33c3eb0e39876424143a6",
+      "bytes": 372028,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_304_51/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwt-Ptuv2GD8FwHBmg_hkJuHsf9YJzB-7QWWMyKW_XGVaBQF-UPQaoLR9WCtNuA83tDC_QnbeQ_IMfPuXuHA3p9A~~&file_name=2026_304_51%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14176",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2011-tt-bkhcn-14176.htm",
+  "fetched_at": "2026-12-14T13:55:44.473085885Z",
+  "page_sha256": "6965da0afc6255f7218bb2ed83325bf0ef2a8dbd942fc4e136b9fb5e8d018b81",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "38/2011/TT-BKHCN",
+    "Trích yếu": "quy định các yêu cầu về bảo đảm an ninh vật liệu hạt nhân và cơ sở hạt nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-14171.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2012-01-27",
+  "files": [
+    {
+      "name": "2012_131 + 132-38_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2ugSI5eIhQYqNsoj9eDn69e-vu6JpDTdhnu7oIwT9uic4Q9QSLQWHPkghkI6m6clBbVvTzmGKyX4PHkYJ9Wmpw~~&file_name=2012_131+%2b+132-38_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/14176/2012_131---132-38_2011_TT-BKHCN.pdf",
+      "sha256": "90d37da73d3ff1941804effda878817b595382718ee8adf78ffce2a207dcb42b",
+      "bytes": 287671,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

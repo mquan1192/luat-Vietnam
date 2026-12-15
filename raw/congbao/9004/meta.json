@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9004",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2011-tt-bgddt-9004.htm",
+  "fetched_at": "2026-12-14T14:31:37.154752044Z",
+  "page_sha256": "bc940fb0b21b72811c714cba1ad336e221f27f063a8a8dd6f46ff1dd11f3d391",
+  "attrs": {
+    "Công báo": "195 + 196",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/03/2011",
+    "Ngày hiệu lực": "15/05/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "13/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của trường tiểu học, trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học loại hình tư thục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-196-9003.htm",
+  "cong_bao_title": "Công báo số 195 + 196 ngày 2011-04-14",
+  "files": [
+    {
+      "name": "2011_195 + 196-13_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDdPWto-jciBz7Irsi8T_iC0CPN53I79WkW674f8lK2HL5JKLnmcujBg5nE_4RmHgkDu3SfXHQb6UIKhLPhOO8A~~&file_name=2011_195+%2b+196-13_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/9004/2011_195---196-13_2011_TT-BGDĐT.pdf",
+      "sha256": "054a0f733e361c1122eee92855e6f02690675cb82d928864c3522c1f74e19f3d",
+      "bytes": 327680,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

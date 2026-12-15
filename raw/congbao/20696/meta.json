@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20696",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2016-tt-byt-20696.htm",
+  "fetched_at": "2026-12-14T09:43:46.762788351Z",
+  "page_sha256": "2da5129e60bdd0716b72b440ce354fc9a50e033fdee3596ad1251686427c9ebf",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "26/2016/TT-BYT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về vi khí hậu - Giá trị cho phép vi khí hậu tại nơi làm việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-20689.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2016-09-03",
+  "files": [
+    {
+      "name": "26_2016_TT-BYT(15220).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6YsrsnYKFMxf0HJaWgSTdwWeeZblXsyFSwXzHWQKlg5wPr_NVWePRhrPc4DaFng2&file_name=26_2016_TT-BYT(15220).pdf",
+      "path": "raw/congbao/20696/26_2016_TT-BYT-15220-.pdf",
+      "sha256": "787063fee3164bec01b7dc53952dc6313bacb4f721d0211ac1b36fc97630455d",
+      "bytes": 440431,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

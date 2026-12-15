@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40189",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2023-tt-btp-40189.htm",
+  "fetched_at": "2026-12-14T05:47:57.299931593Z",
+  "page_sha256": "9973fc04efd9ce5c07b80523210e7b6c86117189717b030c0c43bb499511c71b",
+  "attrs": {
+    "Công báo": "1057 + 1058 , 1059 + 1060",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/09/2023",
+    "Ngày hiệu lực": "20/11/2023",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "06/2023/TT-BTP",
+    "Trích yếu": "hướng dẫn về vị trí việc làm lãnh đạo, quản lý và chức danh nghề nghiệp chuyên ngành, cơ cấu viên chức theo chức danh nghề nghiệp trong đơn vị sự nghiệp công lập thuộc ngành, lĩnh vực tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1057-1058-40188.htm",
+  "cong_bao_title": "Công báo số 1057 + 1058 ngày 2023-10-13",
+  "files": [
+    {
+      "name": "2023_1057 + 1058_06-2023-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjZke8kdJhz9BuC9szD1i16qD5ihiEiVLoye1FrvN3DzV6f8rogT1TaLhcVLT7ZBJC2BMHxrWF-pU7jautlkkQA~~&file_name=2023_1057+%2b+1058_06-2023-TT-BTP.pdf"
+    },
+    {
+      "name": "2023_1057 + 1058_06-2023-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjZke8kdJhz9BuC9szD1i182IUCS8xeniAt91PKDYbAKuHEgpQndZdQD2zDj806tQFrmMgiw4j-Z-aundS1XByQ~~&file_name=2023_1057+%2b+1058_06-2023-TT-BTP.doc",
+      "path": "raw/congbao/40189/2023_1057---1058_06-2023-TT-BTP.doc",
+      "sha256": "79768a99e7ed13a92bdf7c8be128e1f1a3d3924dab23470cd917bb5bae3aa3f5",
+      "bytes": 1851392,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_1059 + 1060_06-2023-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjZke8kdJhz9BuC9szD1i112bFTttaqHivex-Li3DRKYhGPKD8nPMPiT_wN75URWh8IXJq2INTgVRyAHhE5hKmA~~&file_name=2023_1059+%2b+1060_06-2023-TT-BTP.pdf"
+    },
+    {
+      "name": "2023_1059 + 1060_06-2023-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjZke8kdJhz9BuC9szD1i1wwibHr3hYEh_nfdRznL9mNc3qmuNqkXJZqNVZHKLGkEf0PW95bI5ofFE-cd2Uarcg~~&file_name=2023_1059+%2b+1060_06-2023-TT-BTP.doc",
+      "path": "raw/congbao/40189/2023_1059---1060_06-2023-TT-BTP.doc",
+      "sha256": "127d31325e3a8e8273ff5eaa24e89fd0572e5b22fd14fb86942e14e945cd88d7",
+      "bytes": 1736704,
+      "content_type": "application/msword"
+    }
+  ]
+}

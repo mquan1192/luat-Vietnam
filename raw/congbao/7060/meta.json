@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7060",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2014-tt-btnmt-7060.htm",
+  "fetched_at": "2026-12-14T13:04:20.275854659Z",
+  "page_sha256": "0c84892318b25a95ceb88a56204bcc744e53709b1d741147fa3694c0fde3010f",
+  "attrs": {
+    "Công báo": "335 + 336",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/02/2014",
+    "Ngày hiệu lực": "07/04/2014",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "09/2014/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật lập bản đồ chất lượng nước dưới đất tỷ lệ 1:50.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/335-336-7054.htm",
+  "cong_bao_title": "Công báo số 335 + 336 ngày 2014-03-19",
+  "files": [
+    {
+      "name": "2014_335 + 336-09_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsdh5ta2ch8Yl6F43U5FPL0OLW044o-PHDlBdezR8MK3bFZ4z5-1fy3wG2kvAvqbSzVFaurbSGriE9J3sq63lag~~&file_name=2014_335+%2b+336-09_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/7060/2014_335---336-09_2014_TT-BTNMT.pdf",
+      "sha256": "0f7d3d889146468c2d683c62a3aa90fef11f252ec386c9586f214b2d628dfe02",
+      "bytes": 12829619,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

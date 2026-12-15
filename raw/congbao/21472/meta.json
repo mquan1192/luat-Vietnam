@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21472",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2016-tt-btttt-21472.htm",
+  "fetched_at": "2026-12-14T09:29:01.356330659Z",
+  "page_sha256": "a2414adfecf1441b1c2213357c2c261c3b5b52a640e9d6ddbf9f03305feb9a0f",
+  "attrs": {
+    "Công báo": "1231+1232",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "04/01/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "24/2016/TT-BTTTT",
+    "Trích yếu": "quy định về quản lý chất lượng dịch vụ phát thanh, truyền hình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12311232-21468.htm",
+  "cong_bao_title": "Công báo số 1231+1232 ngày 2016-12-12",
+  "files": [
+    {
+      "name": "24_2016_TT-BTTTT(15992).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoi6nMM0MUaQRFmlh1aulDego8W0WAVCd4gcNjjxsVQUGafYzC5jlq0op3CJWPiP9&file_name=24_2016_TT-BTTTT(15992).pdf",
+      "path": "raw/congbao/21472/24_2016_TT-BTTTT-15992-.pdf",
+      "sha256": "24296e22470de0fe6e48b4e357416bc929c1c12c00a6f0eaea3d8855d1da69ee",
+      "bytes": 463317,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

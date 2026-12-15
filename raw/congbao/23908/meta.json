@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23908",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2017-tt-btc-23908.htm",
+  "fetched_at": "2026-12-14T09:00:03.159140419Z",
+  "page_sha256": "dc46707cf8b0d6b33566a284abf91a743e7aa8dea9c4b3d8740eb43bb8212668",
+  "attrs": {
+    "Công báo": "421 + 422",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2017",
+    "Ngày hiệu lực": "10/07/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "52/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 120/2015/TT-BTC ngày 14 tháng 8 năm 2015 của Bộ trưởng Bộ Tài chính quy định về mẫu, chế độ in, phát hành, quản lý và sử dụng Tờ khai Hải quan dùng cho người xuất cảnh, nhập cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/421-422-23906.htm",
+  "cong_bao_title": "Công báo số 421 + 422 ngày 2017-06-07",
+  "files": [
+    {
+      "name": "2017_421 + 422_52-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRp8B8kyB2YMTmOqjnrUFdz_-uuS49N1UXvHH6LSQnfs7S9WoVB3YUZunBUotbmhFibOkBuk9t-fy6H2uwes53A~~&file_name=2017_421+%2b+422_52-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_421 + 422_52-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRp8B8kyB2YMTmOqjnrUFd90wVspFqlVJ343XcXUhahQoEegX1ZelGCj_X4NLsrEurDZa7mRouVcbY3snG0yx6Q~~&file_name=2017_421+%2b+422_52-2017-TT-BTC.doc",
+      "path": "raw/congbao/23908/2017_421---422_52-2017-TT-BTC.doc",
+      "sha256": "5f624c33487353c9151d5c3bd2eda677e6e377c97d66c0a22bfc8bb704ac28ab",
+      "bytes": 4784128,
+      "content_type": "application/msword"
+    }
+  ]
+}

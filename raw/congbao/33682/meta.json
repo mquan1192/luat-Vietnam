@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33682",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2021-tt-btc-33682.htm",
+  "fetched_at": "2026-12-14T06:41:24.497376757Z",
+  "page_sha256": "ca5d7eaa6a2c446f3d300d1c10ad89fefa9721d3181985a8357ccc3465a454f0",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/04/2021",
+    "Ngày hiệu lực": "02/06/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "27/2021/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều tại Thông tư số 19/2014/TT-BTC ngày 11 tháng 02 năm 2014 của Bộ trưởng Bộ Tài chính quy định thủ tục tạm nhập khẩu,."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-33680.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2021-05-08",
+  "files": [
+    {
+      "name": "2021_575 + 576_27-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7XhneUhN3LB8sxpcNgSisy-jfqbu6aUjV4BWsoyyBHHi61njeWE-fokwzLsq3PZsF2rs7bIUKSkI9LkD2KRXQg~~&file_name=2021_575+%2b+576_27-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_575 + 576_27-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7XhneUhN3LB8sxpcNgSis03sATGJpkoFpxJRVPu_rSAw_IYJ_8GFq4QSMM6S-T4ir28cEE83hfMBGZTu_SAvGA~~&file_name=2021_575+%2b+576_27-2021-TT-BTC.doc",
+      "path": "raw/congbao/33682/2021_575---576_27-2021-TT-BTC.doc",
+      "sha256": "a02a092b3eb1dd08e9f8a066ccc9ca0097388fcfa5a00675d57ffe317c2321df",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

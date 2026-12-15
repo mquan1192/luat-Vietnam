@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18661",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-71-2015-tt-btnmt-18661.htm",
+  "fetched_at": "2026-12-14T11:42:31.208133316Z",
+  "page_sha256": "33532744a482f0ad940b3c0c265b8affa1ff66baa5d4f43185516a154ce145f7",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "71/2015/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật đặt chụp ảnh viễn thám."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-18650.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2016-01-20",
+  "files": [
+    {
+      "name": "71_2015_TT-BTNMT(13279).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3CMgJVvHCm7JFFIUdRjvtH6t_paJlE-gCHZyp7fTyZhRoBbecnODy-z-mHQ8jQzQ&file_name=71_2015_TT-BTNMT(13279).pdf",
+      "path": "raw/congbao/18661/71_2015_TT-BTNMT-13279-.pdf",
+      "sha256": "5cc1c20cd3489e83f34bd9057fd9c7ac024b0e4601ee64db1b8f9b29f85f817d",
+      "bytes": 330534,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

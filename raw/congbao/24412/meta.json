@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24412",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2017-tt-bgtvt-24412.htm",
+  "fetched_at": "2026-12-14T08:40:22.840942296Z",
+  "page_sha256": "f08a13433a56b9695b34ef7f509bf3ef9dedf997b95269d8686d0af5ae2e6c15",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/08/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "26/2017/TT-BGTVT",
+    "Trích yếu": "quy định về trang phục, phù hiệu, cấp hiệu, biển hiệu của công chức, viên chức và nhân viên Cảng vụ đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-24411.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2017-08-16",
+  "files": [
+    {
+      "name": "2017_589 + 590_26-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZVwdy5F2bn7uomC7JtIlVAtix7NbYvns62p1Hi7uiEcj4GEZspFWK6zC7apWqjcaf21qa9dtDcWD5n3ZW1UBUA~~&file_name=2017_589+%2b+590_26-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_589 + 590_26-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZVwdy5F2bn7uomC7JtIlVF5d4Hq61FmBijAhFCH1Z4jkKztkN4eLI5gpJtiTtVohsPrRxHG4_rkn2krScT8vOA~~&file_name=2017_589+%2b+590_26-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/24412/2017_589---590_26-2017-TT-BGTVT.doc",
+      "sha256": "dfc43335d701b175055ffc2976061e2ce649dff11ffdb20d2da50d0f39dd96fb",
+      "bytes": 10665984,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26924",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2018-tt-btc-26924.htm",
+  "fetched_at": "2026-12-14T08:00:32.990989001Z",
+  "page_sha256": "79d93262a2a955ff9d7f1c2049262e1ba9380f373afeac16fbc3516f62e37769",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2018",
+    "Ngày hiệu lực": "10/08/2018",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "56/2018/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định báo cáo đánh giá tác động môi trường do cơ quan trung ương thực hiện thẩm định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-26918.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2018-07-17",
+  "files": [
+    {
+      "name": "2018_783 + 784_56-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU7DLBuei27V23tnEL8Sz9ZgpqmkDBhdjfjZdJnH_qKra9liCVpG9b9FwGgqrFE67wh-3wPGH2KWH2e6dSt8YZw~~&file_name=2018_783+%2b+784_56-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_783 + 784_56-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU7DLBuei27V23tnEL8Sz9Tc299Xt2zt_uuP6Wqgn8OFvPYiOtwWBRSRhvUUcxGn2HOybNs7T2G9TB-P7UJdVsw~~&file_name=2018_783+%2b+784_56-2018-TT-BTC.doc",
+      "path": "raw/congbao/26924/2018_783---784_56-2018-TT-BTC.doc",
+      "sha256": "708368d1d8e8615d7ec1ffb5e1a30bfee7acbe3e1667130bf3882c2b75d8da88",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

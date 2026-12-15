@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20002",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2016-tt-btnmt-20002.htm",
+  "fetched_at": "2026-12-14T11:28:30.553136326Z",
+  "page_sha256": "b7e29f7a5a730b88248aaeda946441adb645b5101030680c6754e8e5350681bd",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "09/2016/TT-BTNMT",
+    "Trích yếu": "quy định việc xây dựng, thẩm định kế hoạch tác động vào thời tiết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-20000.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2016-07-11",
+  "files": [
+    {
+      "name": "09_2016_TT-BTNMT(14479).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0mNaFFkqZMnJNODmWEJXBOBf8ackGtoCnLpzuCWF7JMTqL4gj6EcT8cb-rCrPr2N&file_name=09_2016_TT-BTNMT(14479).pdf",
+      "path": "raw/congbao/20002/09_2016_TT-BTNMT-14479-.pdf",
+      "sha256": "088807432f5d426732fd6b6b2daf6be1c3bdd1f300e3c014acf1ad1b96712725",
+      "bytes": 370616,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2862",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2010-tt-bct-2862.htm",
+  "fetched_at": "2026-12-14T13:32:29.575702184Z",
+  "page_sha256": "49db8f79697d574dd2e6a49891c0cab6b7bf4e31f5dd0f4c15fafeb9b3dd74b7",
+  "attrs": {
+    "Công báo": "566 + 567",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/09/2010",
+    "Ngày hiệu lực": "11/09/2010",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "33/2010/TT-BCT",
+    "Trích yếu": "quy định việc kinh doanh tạm nhập tái xuất, chuyển khẩu phủ tạng gia súc, phủ tạng gia cầm đông lạnh và không đông lạnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/566-567-3001.htm",
+  "cong_bao_title": "Công báo số 566 + 567 ngày 2010-09-27",
+  "files": [
+    {
+      "name": "2010_566 + 567-33_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9soZwIvysv0Ydm1-SRJ3eFNmiG7tknNXZKICX6PhNMvhkdykKDtPN4w2GGsJGuyn&file_name=2010_566+%2b+567-33_2010_TT-BCT.pdf",
+      "path": "raw/congbao/2862/2010_566---567-33_2010_TT-BCT.pdf",
+      "sha256": "62d9dd1e56a1866e9697a58c0f5b66097a0173fb496d55c5c4bd823b0417fcb2",
+      "bytes": 270881,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

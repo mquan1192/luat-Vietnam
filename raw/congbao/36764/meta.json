@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36764",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2021-tt-btttt-36764.htm",
+  "fetched_at": "2026-12-14T06:21:11.745178253Z",
+  "page_sha256": "f7fdaee5382cda335cd0c6ddf6244095771e990d051bd8aea4342db2bd5fc114",
+  "attrs": {
+    "Công báo": "219 + 220",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "30/2021/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 25/2015/TT-BTTTT ngày 09 tháng 9 năm 2015 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về quản lý và sử dụng kho số viễn thông"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/219-220-36763.htm",
+  "cong_bao_title": "Công báo số 219 + 220 ngày 2022-02-08",
+  "files": [
+    {
+      "name": "2022_219 + 220_30-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV9-ribBY2QnBie3hCLcvkplqicX7AhDJ890gev0TOqJY_kjz1nHl_Dq93qVex4ZIESGboxoSKk3RZ-ICzHFYJQ~~&file_name=2022_219+%2b+220_30-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_219 + 220_30-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV9-ribBY2QnBie3hCLcvkt_15ALUMT_zg5K3KqpfvN6tZXJ_T3FcISyV070cec_2hZAKQqzmHMpS96q5BqGnrQ~~&file_name=2022_219+%2b+220_30-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/36764/2022_219---220_30-2021-TT-BTTTT.doc",
+      "sha256": "141d2e66d9e09abd403fe933ff51647269b76ba98f4d6e47770e002bd6ee400d",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

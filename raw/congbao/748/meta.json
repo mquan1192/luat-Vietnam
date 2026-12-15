@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "748",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2012-tt-nhnn-748.htm",
+  "fetched_at": "2026-12-14T13:35:02.947452822Z",
+  "page_sha256": "2052493b11c746bc3876d7758c36f8067de377ce436c249f33daa8842718d4ea",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "35/2012/TT-NHNN",
+    "Trích yếu": "quy định về phí dịch vụ thẻ ghi nợ nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-740.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2013-01-15",
+  "files": [
+    {
+      "name": "2013_19 + 20-35_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqkAnMNyPuowxGHD45MhjQvCU3XikspLDyIs11ovgbrM239qLkBOCGCRDjinL_-gv&file_name=2013_19+%2b+20-35_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/748/2013_19---20-35_2012_TT-NHNN.pdf",
+      "sha256": "85247fe21d5e5a68346d0e46db58ef4f332399edb154061745380ecae21f45c6",
+      "bytes": 243032,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

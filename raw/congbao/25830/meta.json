@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25830",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2018-tt-btc-25830.htm",
+  "fetched_at": "2026-12-14T08:20:22.243508707Z",
+  "page_sha256": "a8fe8ac4ffc390e966971e4463c9bb3cf7892c2aabdb2089682b95f6974da06a",
+  "attrs": {
+    "Công báo": "359 + 360",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2018",
+    "Ngày hiệu lực": "10/03/2018",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "06/2018/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 30/2017/TT-BTC ngày 18 tháng 4 năm 2017 của Bộ Tài chính quy định tạm ứng ngân quỹ nhà nước cho ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/359-360-25829.htm",
+  "cong_bao_title": "Công báo số 359 + 360 ngày 2018-02-08",
+  "files": [
+    {
+      "name": "2018_359 + 360_06-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq0hhkDGTql66vZS8saJaVD8tC0piXXFPwzkrQzT9C0EGWrbEarkRZgAOL5kQJXAYYnuYZ1_Sybgpn7YF30CHRA~~&file_name=2018_359+%2b+360_06-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_359 + 360_06-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq0hhkDGTql66vZS8saJaVKbT8k-qPzphu-JcTxGVPoCjvr7KSsXRm8DxCFa9-KsowiaZwy468ilIRlXLK8Oz7A~~&file_name=2018_359+%2b+360_06-2018-TT-BTC.doc",
+      "path": "raw/congbao/25830/2018_359---360_06-2018-TT-BTC.doc",
+      "sha256": "820781848576be3a618510e3c4c2b0248e2bd2f182da2dd019d60fa7656a94b5",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

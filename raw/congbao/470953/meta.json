@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470953",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-183-2026-tt-bca-470953.htm",
+  "fetched_at": "2026-12-14T04:11:36.290342605Z",
+  "page_sha256": "3f2f95861fb0330d4da4131c0095ff523490c70bcb57a4a895c0edfe3324afc2",
+  "attrs": {
+    "Công báo": "584",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2026",
+    "Ngày hiệu lực": "30/04/2027",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "183/2026/TT-BCA",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về sinh trắc học ADN nhận dạng cá thể người"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/584-47610.htm",
+  "cong_bao_title": "Công báo số 584 ngày 2026-11-20",
+  "files": [
+    {
+      "name": "2026_584_183/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZEmjKUp_jkGkWEJ4-Emi1jN9pZJc419OYlSNTKgCQi-aFrqh-xe21zNPWsLNHaO152KVVxw3B5k5_kUFqV_Ayw~~&file_name=2026_584_183%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/470953/2026_584_183-2026-TT-BCA.docx",
+      "sha256": "9ca9e160a6bbeac4f40a3228574c3ffd68d1bbce72af9d12f1d686607005e16c",
+      "bytes": 377076,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_584_183/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZEmjKUp_jkGkWEJ4-Emi1vaoCvGsZednRLPVsWLi22wVBUyF3xc695Ug75aXL2Bfs4U1knz5COdRG9TI02J3Pw~~&file_name=2026_584_183%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

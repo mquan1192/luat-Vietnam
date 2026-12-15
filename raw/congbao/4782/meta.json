@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4782",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2013-tt-bct-4782.htm",
+  "fetched_at": "2026-12-14T13:04:38.616453043Z",
+  "page_sha256": "76fa15266c987a21c2ff6707839e08df6005f3f620fcfc525548facd77420aa4",
+  "attrs": {
+    "Công báo": "277 + 278",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "VŨ HUY HOÀNG",
+    "Số, ký hiệu": "09/2013/TT-BCT",
+    "Trích yếu": "quy định về hoạt động kiểm tra và xử phạt vi phạm hành chính của Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/277-278-4774.htm",
+  "cong_bao_title": "Công báo số 277 + 278 ngày 2013-05-19",
+  "files": [
+    {
+      "name": "2013_277 + 278-09_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGnxATXF1-hiL9tklPFNFdoeJ_Dzq_rfvSRXAhQkDDUHYD4zGDHmlvZP9b_HhXlQ9&file_name=2013_277+%2b+278-09_2013_TT-BCT.pdf",
+      "path": "raw/congbao/4782/2013_277---278-09_2013_TT-BCT.pdf",
+      "sha256": "a1112c4779961d1d2d193d35ab3b2a0acd311532c29c67f766142fb26a885c41",
+      "bytes": 337673,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

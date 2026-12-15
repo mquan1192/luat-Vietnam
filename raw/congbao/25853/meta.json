@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25853",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-122-2017-tt-btc-25853.htm",
+  "fetched_at": "2026-12-14T08:28:06.750363103Z",
+  "page_sha256": "8594555d273e98713ac34ecb815b649299065dc311f8bd596035e23d5addf85b",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "122/2017/TT-BTC",
+    "Trích yếu": "ban hành Tiêu chuẩn thẩm định giá Việt Nam số 12."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-25852.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2018-02-14",
+  "files": [
+    {
+      "name": "2018_369 + 370_122-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBg1Nf9MEyoRoWDQPkFs6VfX7jebObnkhcF69KqZ8hJArmiAx0Y1Ytmioa9FbOObGMC-AA23pbkwKQmU00a61jw~~&file_name=2018_369+%2b+370_122-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_369 + 370_122-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBg1Nf9MEyoRoWDQPkFs6VRoc8n7Yqv7Nwuw0k3dfWcCvK1lYFTIuA6MoG9kRyoqXPxoqykU5UjDCyTkzeONflA~~&file_name=2018_369+%2b+370_122-2017-TT-BTC.doc",
+      "path": "raw/congbao/25853/2018_369---370_122-2017-TT-BTC.doc",
+      "sha256": "b04f5217225193db59578aa93282be1ff2dc67313304552020e0acf53579700c",
+      "bytes": 12550144,
+      "content_type": "application/msword"
+    }
+  ]
+}

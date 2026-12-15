@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19588",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2016-tt-nhnn-19588.htm",
+  "fetched_at": "2026-12-14T11:30:50.121319218Z",
+  "page_sha256": "de98bac19379c14abde80473726f3b9104322f9d30d6bd2c7097f1ccf5a6f654",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/04/2016",
+    "Ngày hiệu lực": "15/04/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "05/2016/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 03/2016/TT-NHNN ngày 26 tháng 02 năm 2016 của Thống đốc Ngân hàng Nhà nước hướng dẫn một số nội dung về quản lý ngoại hối đối với việc vay, trả nợ nước ngoài của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-19581.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2016-05-15",
+  "files": [
+    {
+      "name": "05_2016_TT-NHNN(14100).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnePuNjfMPteiM9CIo9_kdCR1PAGiNu2DZAa33_nY6aAMQxYQrIfbQmQLUrxryiKi&file_name=05_2016_TT-NHNN(14100).pdf",
+      "path": "raw/congbao/19588/05_2016_TT-NHNN-14100-.pdf",
+      "sha256": "c610722c3d42bac9d52b2770d16aeb7721598cf79200b45800ba6f39b3504b75",
+      "bytes": 311721,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30480",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2019-tt-btp-30480.htm",
+  "fetched_at": "2026-12-14T07:14:21.823690301Z",
+  "page_sha256": "82957979f1cd1fde06ee57127c425e21a40e4c1b248c087af34eaaba53014fb3",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2019",
+    "Ngày hiệu lực": "12/02/2020",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "10/2019/TT-BTP",
+    "Trích yếu": "quy định về tiêu chuẩn chức danh Giám đốc, Phó Giám đốc Sở Tư pháp thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-30479.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2020-01-23",
+  "files": [
+    {
+      "name": "2020_83 + 84_10-2019-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyF0-dPAZWvdRnffv6smzmKgMMjBD4dqqPf_UTY4yqqWnNKaMx0F5dYnbqEUdcDW88RZ6G6106jdMw-lUyJRpcw~~&file_name=2020_83+%2b+84_10-2019-TT-BTP.pdf"
+    },
+    {
+      "name": "2020_83 + 84_10-2019-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyF0-dPAZWvdRnffv6smzmAgEsDDqreo3w7WZR0Q8gpFKq9lnHGOntljSV3YPekTWVbXtch7EWPcM8Rkbv9JEhQ~~&file_name=2020_83+%2b+84_10-2019-TT-BTP.doc",
+      "path": "raw/congbao/30480/2020_83---84_10-2019-TT-BTP.doc",
+      "sha256": "d9811449c6402f4ba7cb3f7a61ea64caa4fdce7d15b2f1ade4648d89d46ff89e",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

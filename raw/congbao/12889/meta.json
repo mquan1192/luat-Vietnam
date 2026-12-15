@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "12889",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2011-tt-byt-12889.htm",
+  "fetched_at": "2026-12-14T14:34:25.305060942Z",
+  "page_sha256": "7fa87fac233b5cb2a1475ef71223fe703a012aab32eec5349aec0740b8c3f1b6",
+  "attrs": {
+    "Công báo": "537 + 538 , 539 + 540",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "01/2011/TT-BYT",
+    "Trích yếu": "ban hành các Quy chuẩn kỹ thuật quốc gia đối với phụ gia thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/537-538-12888.htm",
+  "cong_bao_title": "Công báo số 537 + 538 ngày 2011-10-27",
+  "files": [
+    {
+      "name": "2011_537 + 538-01_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlYRhASwugD6rhKdbUGwKBCm5l4_xKeIs9NWImDaQgkdZ4-MLf3igPrljuE1nmXQw&file_name=2011_537+%2b+538-01_2011_TT-BYT.pdf",
+      "path": "raw/congbao/12889/2011_537---538-01_2011_TT-BYT.pdf",
+      "sha256": "31ce330ea68b030633c0ee50b9a863a215551009a46bebf6dc443c5b61d678ff",
+      "bytes": 1143363,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_539 + 540-01_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlYRhASwugD6rhKdbUGwKBPNr9a7xQmHUzplNULWbPrQPUx1JsaFv4EihjkUu-JnO&file_name=2011_539+%2b+540-01_2011_TT-BYT.pdf",
+      "path": "raw/congbao/12889/2011_539---540-01_2011_TT-BYT.pdf",
+      "sha256": "e3554514a81867e68a1b76e330a39a03f37f3cbf46c5a7184ff2cdcc1ec8fb28",
+      "bytes": 1303931,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

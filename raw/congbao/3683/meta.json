@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "3683",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-28-2013-ttlt-byt-bldtbxh-3683.htm",
+  "fetched_at": "2026-12-14T11:28:42.126916284Z",
+  "page_sha256": "b026162ae458274a18829e74642a6d1a143703594c431712afe7ba1b5abf4848",
+  "attrs": {
+    "Công báo": "697 + 698 , 699 + 700 , 701 + 702",
+    "Cơ quan ban hành": "BỘ Y TẾ - BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "27/09/2013",
+    "Ngày hiệu lực": "15/11/2013",
+    "Người ký": "BÙI HỒNG LĨNH - NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "28/2013/TTLT-BYT-BLĐTBXH",
+    "Trích yếu": "quy định tỷ lệ tổn thương cơ thể do thương tích, bệnh, tật và bệnh nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-8701.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2013-10-26",
+  "files": [
+    {
+      "name": "2013_697 + 698-28_2013_TTLT-BYT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6ef2CfUvOkf2NACSEgi8ljgZF245eOUpysrdNZtmYDP3VW5cLpzOH9DkltnorixR3TYYA5maVxnp-xWftSCQUg~~&file_name=2013_697+%2b+698-28_2013_TTLT-BYT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/3683/2013_697---698-28_2013_TTLT-BYT-BLĐTBXH.pdf",
+      "sha256": "fcef103ee6ee4c2455ca1410ff268cef64b1844adfd89d2f5aa1a4fe3ea1259a",
+      "bytes": 1243073,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_699 + 700-28_2013_TTLT-BYT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpFbbEv8cEmLbOihuBgC40htx-Ofhg3foDzaTozvi3wOBbawOAlJjaszq_qkrjHvBGq4HgOnbbe1v-ANn2htxAQ~~&file_name=2013_699+%2b+700-28_2013_TTLT-BYT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/3683/2013_699---700-28_2013_TTLT-BYT-BLĐTBXH.pdf",
+      "sha256": "e3ee51b9dffcb00a650fb4d091a08e0dc3cff5c22f121a1fbaffd7c4eddaa250",
+      "bytes": 1111106,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_701 + 702-28_2013_TTLT-BYT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpxYFY3kZDxCsmAB6tAAshUQA8U0RtQhSgrRL68nGmYv-j0pq4NtpIDRZVG8kIrLF3VyEnTeto9FpDNtfuWjkJQ~~&file_name=2013_701+%2b+702-28_2013_TTLT-BYT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/3683/2013_701---702-28_2013_TTLT-BYT-BLĐTBXH.pdf",
+      "sha256": "5ce1d70bb3de327995f7ea9aa9a2dadfe094007f86affd59fc4ae0ed768d69ea",
+      "bytes": 1020745,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

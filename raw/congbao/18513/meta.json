@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18513",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2015-tt-ttcp-18513.htm",
+  "fetched_at": "2026-12-14T11:44:16.328816256Z",
+  "page_sha256": "92610b61af135a9835208401099028e3cb6b6bf29367d1530f7f5f436dc2e85c",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "08/2015/TT-TTCP",
+    "Trích yếu": "quy định về Sổ nhật ký đoàn thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-18512.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2016-01-04",
+  "files": [
+    {
+      "name": "08_2015_TT-TTCP(13139).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCyFKmpoDnWsqeXVjmA6PgG6NQiOyVrX1dhyIFnDVWQlFJ17wGu94rGFPuKcuEKyZ&file_name=08_2015_TT-TTCP(13139).pdf",
+      "path": "raw/congbao/18513/08_2015_TT-TTCP-13139-.pdf",
+      "sha256": "15b3ba295ef77dd60761d4e603b2275f7df9ecd3717a7ed29622f53345e46275",
+      "bytes": 1956389,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

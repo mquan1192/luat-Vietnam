@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26335",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-bgtvt-26335.htm",
+  "fetched_at": "2026-12-14T08:05:13.071443235Z",
+  "page_sha256": "af7659f2225dd9ba5113729f2aaebd2a813cd0f55fffc1010d76f3ff9bb53f50",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/04/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "20/2018/TT-BGTVT",
+    "Trích yếu": "quy định về thông tin, chỉ dẫn, trang thiết bị phục vụ khách hàng, thiết bị an toàn trên phương tiện giao thông đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-26332.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2018-05-08",
+  "files": [
+    {
+      "name": "2018_551 + 552_20-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVFB6ALKiC13vX1C-gGOU-xlK1M3His_Db2mb2Xae5td-4jOavfmi7mtrDfLPQeYJjwBv89elWhs7fev6raloRw~~&file_name=2018_551+%2b+552_20-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_551 + 552_20-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVFB6ALKiC13vX1C-gGOU-zkYQNgaDUEZ4MI0fIZLxOnj9rlYIMBCPtU2Eba3RBmSGdskJPRVznRj8kyk2j81Pw~~&file_name=2018_551+%2b+552_20-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26335/2018_551---552_20-2018-TT-BGTVT.doc",
+      "sha256": "4970fffe8f2ed40543d7a1edc3588988926a495d9c760fe659d5462db0237f48",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

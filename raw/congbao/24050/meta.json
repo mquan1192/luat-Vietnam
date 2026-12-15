@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24050",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2017-tt-btnmt-24050.htm",
+  "fetched_at": "2026-12-14T08:56:13.887995603Z",
+  "page_sha256": "713aaa52d3dbdcc736799c25696c04338d7c77e6b7e61e271541e87cc605e719",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2017",
+    "Ngày hiệu lực": "24/07/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "08/2017/TT-BTNMT",
+    "Trích yếu": "quy định quy trình đo khống chế ảnh viễn thám."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-24049.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2017-07-03",
+  "files": [
+    {
+      "name": "2017_475 + 476_08-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRLkL_4a07SsTNSF2YXpBJevlox1vlHcvLIN3qtdf5nLJCJ2GIHV0GmGHn_NGdh998UJ7KHWiYTQO52AU4__l-w~~&file_name=2017_475+%2b+476_08-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_475 + 476_08-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRLkL_4a07SsTNSF2YXpBJbBz4Hiou3zATrijo10xJkh5DvZxORycnhW03XZg7WSuYGWpRmDnIgBNRr8byK8ErA~~&file_name=2017_475+%2b+476_08-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24050/2017_475---476_08-2017-TT-BTNMT.doc",
+      "sha256": "b086bc178d5d6fa87149892260dd27c7b50b9670e8bbe095c03941fee2bb364a",
+      "bytes": 1359872,
+      "content_type": "application/msword"
+    }
+  ]
+}

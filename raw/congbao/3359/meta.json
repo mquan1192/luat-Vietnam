@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3359",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2013-tt-btnmt-3359.htm",
+  "fetched_at": "2026-12-14T13:08:07.705975038Z",
+  "page_sha256": "36d93978559273164cc140e9104ec9664233111e2ffe8e2e23c032c06fb07155",
+  "attrs": {
+    "Công báo": "141 + 142",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2013",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "56/2013/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật đo từ biển theo tàu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/141-142-3356.htm",
+  "cong_bao_title": "Công báo số 141 + 142 ngày 2014-01-26",
+  "files": [
+    {
+      "name": "2014_141 + 142-56_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRms0fx_yi_Flsixa0FhHoPwpYjINrh5EPmlbtTJl-FSTBM3TKQpxStAfPhzaQ3E-fZz_b7b3HNZfG5CkjNfyruQ~~&file_name=2014_141+%2b+142-56_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/3359/2014_141---142-56_2013_TT-BTNMT.pdf",
+      "sha256": "ff678a7c9c938073b1d0d7712f15571f0186ade04e5b370d1213f119dd1c840a",
+      "bytes": 731928,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

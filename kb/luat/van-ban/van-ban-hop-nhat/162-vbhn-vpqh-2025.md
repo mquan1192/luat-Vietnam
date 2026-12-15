@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-11-21
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-162-vbhn-vpqh-46748.htm
 fetched_at: 2026-12-13T05:42:49.232529066+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 162/VBHN-VPQH: hợp nhất Nghị quyết liên tịch quy định chi tiết việc tổ chức tiếp xúc cử tri của đại biểu Quốc hội và đại biểu Hội đồng nhân dân các cấp.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:42:49.232529066+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Nghị quyết liên tịch quy định chi tiết việc tổ chức tiếp xúc cử tri của đại biểu Quốc hội và đại biểu Hội đồng nhân dân các cấp. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

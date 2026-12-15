@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46639",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2025-tt-bct-46639.htm",
+  "fetched_at": "2026-12-14T04:46:31.015307359Z",
+  "page_sha256": "d4a00bb08b3391fcf32ca50d927657afc573d59c7d897cb792ea302ef98c891c",
+  "attrs": {
+    "Công báo": "1635 + 1636",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Nguyễn Hoàng Long",
+    "Số, ký hiệu": "52/2025/TT-BCT",
+    "Trích yếu": "quy định danh mục phương tiện, thiết bị phải dán nhãn năng lượng thuộc phạm vi quản lý và lộ trình thực hiện của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1635-1636-46636.htm",
+  "cong_bao_title": "Công báo số 1635 + 1636 ngày 2025-11-30",
+  "files": [
+    {
+      "name": "2025_1635 + 1636_52-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoiHJC_J9x62je2v-d6MatCI_d0BPILpJSp52_5nGL4oU3WWQCEwzwQ7_PnK6LET5_znwEkyiVxT2ImrrHzzZIA~~&file_name=2025_1635+%2b+1636_52-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_1635 + 1636_52-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoiHJC_J9x62je2v-d6MatDHzFlQpTYB3972C3g22mJBVS-Sbe1zIVXvf3uApyU0n9ZfxsAsSs08gfAR0bpwHCw~~&file_name=2025_1635+%2b+1636_52-2025-TT-BCT.doc",
+      "path": "raw/congbao/46639/2025_1635---1636_52-2025-TT-BCT.doc",
+      "sha256": "f1b832d9198780071e0d68685fa8a83e719dd8ea9f9272ea495a00ddc41b49e8",
+      "bytes": 484864,
+      "content_type": "application/msword"
+    }
+  ]
+}

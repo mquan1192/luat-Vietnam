@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17183",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2012-tt-nhnn-17183.htm",
+  "fetched_at": "2026-12-14T13:41:25.461907677Z",
+  "page_sha256": "dfb107339110f1fc7ceb250c04149fca31e4b0ca748b68c1854d303d15bb3b2a",
+  "attrs": {
+    "Công báo": "663 + 664",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "30/2012/TT-NHNN",
+    "Trích yếu": "Quy định về việc thu, nộp phí lưu ký giây tờ có giá tại Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-17175.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2012-11-23",
+  "files": [
+    {
+      "name": "2012_663 + 664-30_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3swhknTFUFNbOCYv3VcqJwdtTnvGdbU-NvcHYrAwBRvWFlV07Q7pUIOliyWbjmMPxsaqW6oOcQXNwT4LOGP3BA~~&file_name=2012_663+%2b+664-30_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/17183/2012_663---664-30_2012_TT-NHNN.pdf",
+      "sha256": "98eef43d2d66d8faf2ef95a6f7b5dc22d9c8df29d2b31397d394b5abaf481537",
+      "bytes": 579350,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

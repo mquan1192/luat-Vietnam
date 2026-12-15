@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11668",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2011-tt-bgtvt-11668.htm",
+  "fetched_at": "2026-12-14T11:56:07.599708046Z",
+  "page_sha256": "5347005c0325d3c6034b3cafc95e8bd132af6fe275798300ae3c7bdb29e88cfb",
+  "attrs": {
+    "Công báo": "429 + 430",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "45/2011/TT-BGTVT",
+    "Trích yếu": "quy định về chi phí thẩm tra an toàn giao thông đối với công trình đường bộ xây dựng mới; công trình nâng cấp, cải tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/429-430-11667.htm",
+  "cong_bao_title": "Công báo số 429 + 430 ngày 2011-07-31",
+  "files": [
+    {
+      "name": "2011_429 + 430-45_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsOBHWXh6QKti6zLFJSzGELrq2UNB94gf02TlhiD9I6bVyY1vMlrfiXagi4LoC5VYQPGAxA3iO35nCoTst8X1JA~~&file_name=2011_429+%2b+430-45_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/11668/2011_429---430-45_2011_TT-BGTVT.pdf",
+      "sha256": "1da96e9cc31841910e277d38aface62984fdbd4d5c6e889e8dfcbb98d4078194",
+      "bytes": 355180,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

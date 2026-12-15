@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "3163",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2013-tt-bnnptnt-3163.htm",
+  "fetched_at": "2026-12-14T13:32:53.853281312Z",
+  "page_sha256": "bd02ad9b09c9439aa56a62836a19d267a0599247bab1aea60b87250c62a988ee",
+  "attrs": {
+    "Công báo": "149 + 150 , 151 + 152 , 153 + 154",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/01/2013",
+    "Ngày hiệu lực": "16/03/2013",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "08/2013/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục sửa đổi, bổ sung sản phẩm thức ăn thủy sản được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/149-150-3161.htm",
+  "cong_bao_title": "Công báo số 149 + 150 ngày 2013-03-13",
+  "files": [
+    {
+      "name": "2013_149 + 150-08_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoWtid1Jxs1JtI-mO2oWgLkZ5pURKK-KSC5QZHKsRVePXpvEPZQfFyYlHMM4tlBtJtmjpNnWCodqgc9U1DClIbQ~~&file_name=2013_149+%2b+150-08_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/3163/2013_149---150-08_2013_TT-BNNPTNT.pdf",
+      "sha256": "1f2f9e931f3a0d825e6922e6e78d343c0613d44765db98e673ea63781fbf6a06",
+      "bytes": 2027891,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_151 + 152-08_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLpF5ND4nQl-QbaCoKUBPNeQg0v8bdCUCf1_fnUlUa0XGtrTFrJSOGW_xcjo_LRD5hj_PebOeOxdURaQo8vxytA~~&file_name=2013_151+%2b+152-08_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/3163/2013_151---152-08_2013_TT-BNNPTNT.pdf",
+      "sha256": "08f2b1e3b8bb645f84b2ee31beaff40252b97e4d034d18df1ef4a392994f87a3",
+      "bytes": 1970849,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_153 + 154-08_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5MSMStQrhnPnRCySeeKA-RSA1G52xyOQ7gqFAY-lN7kvEPDsmyX5DiE7I6zG-2XqLxct_7P2-ZPJtEGqxHXtw~~&file_name=2013_153+%2b+154-08_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/3163/2013_153---154-08_2013_TT-BNNPTNT.pdf",
+      "sha256": "9973bf2a71ae453433ec9716de55a39dc45cb7428aa0e8a98c71a36a7e7de274",
+      "bytes": 1955711,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

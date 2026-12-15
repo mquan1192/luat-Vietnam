@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14838",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2014-tt-btttt-14838.htm",
+  "fetched_at": "2026-12-14T12:40:40.504778181Z",
+  "page_sha256": "f2f6f3b99985d60f0382f35cfe69eb97d1f0800b29b46ed649cafc8f51438810",
+  "attrs": {
+    "Công báo": "1017+1018",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2014",
+    "Ngày hiệu lực": "02/01/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "16/2014/TT-BTTTT",
+    "Trích yếu": "quy định việc xác định hoạt động sản xuất sản phẩm phần mềm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10171018-14829.htm",
+  "cong_bao_title": "Công báo số 1017+1018 ngày 2014-11-30",
+  "files": [
+    {
+      "name": "2014_1017+1018-16_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBw-WsGJYlTt9ff9SGt_UJtY4XZG7kJLFTEY5HuFTnaHShRTLrFDp98miDdi1i3jg7-9IS8ldx36DF50yLkI_WQ~~&file_name=2014_1017%2b1018-16_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/14838/2014_1017-1018-16_2014_TT-BTTTT.pdf",
+      "sha256": "13276ea8e1d57cf55fed757390720dd1e939d6aacd07708067684711c5bef4e5",
+      "bytes": 700370,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

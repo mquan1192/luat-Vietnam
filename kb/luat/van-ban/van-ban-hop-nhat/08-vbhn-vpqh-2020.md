@@ -7,6 +7,8 @@ ngay_ban_hanh: 2020-07-15
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-32376.htm
 fetched_at: 2026-12-13T05:58:38.312998795+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 08/VBHN-VPQH: hợp nhất Bộ Luật Tố tụng dân sự.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:58:38.312998795+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Bộ Luật Tố tụng dân sự. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

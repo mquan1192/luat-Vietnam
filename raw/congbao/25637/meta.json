@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25637",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2017-tt-bnnptnt-25637.htm",
+  "fetched_at": "2026-12-14T08:24:13.794021395Z",
+  "page_sha256": "48ba995ae03ed56cbf3c1fb461ca41fbdd6e7fbd4e6734c000a33ba58b778563",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2017",
+    "Ngày hiệu lực": "07/02/2018",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "28/2017/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-25635.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2018-01-30",
+  "files": [
+    {
+      "name": "2018_225 + 226_28-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO5zZKGFs3IUe9HKny4ROgNLUmPEYcSU2U2jtiNYvqWnioih8d70ll9rwQqBtQ9e7r7CiSEaYtMx4WA9V2NAz-g~~&file_name=2018_225+%2b+226_28-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2018_225 + 226_28-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO5zZKGFs3IUe9HKny4ROgDsiM9iAOCo-LxCk1jjedQGD4V0WcM7BFxk6l8WdhnFlSfdooQ09sVVj3isHMFvQKQ~~&file_name=2018_225+%2b+226_28-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/25637/2018_225---226_28-2017-TT-BNNPTNT.doc",
+      "sha256": "bdb79ad6f0139c2147bb136519e402ef6aa0aac62222d54db990ce4ff9b7a4bc",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

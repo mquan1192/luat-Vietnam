@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24094",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-142-2017-tt-bqp-24094.htm",
+  "fetched_at": "2026-12-14T08:58:10.600296904Z",
+  "page_sha256": "a76dc29e9f7bf4b5098c30c71940eea1ff74f481ff3182d0263f67d8f07773c3",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2017",
+    "Ngày hiệu lực": "15/07/2017",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "142/2017/TT-BQP",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn của cơ quan, đơn vị thực hiện công tác an toàn, vệ sinh lao động trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-24091.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2017-07-10",
+  "files": [
+    {
+      "name": "2017_485 + 486_142-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYj8DKH-mg85GwbS1EtgcfVAegAbyobreB6KVyHxTFFWaWLFvuCbON3Np4axMFZEha95QszLR_icvcd_vvizm5g~~&file_name=2017_485+%2b+486_142-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_485 + 486_142-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYj8DKH-mg85GwbS1EtgcfeNzV0Kt-2odWoWfPdFL_70G562kym8AkYiCLHDG1bn0ZsEJK-vdzlwGrpjeniegNQ~~&file_name=2017_485+%2b+486_142-2017-TT-BQP.doc",
+      "path": "raw/congbao/24094/2017_485---486_142-2017-TT-BQP.doc",
+      "sha256": "0bff501f889adf399c49adeb29b2df6753effc5b6c9c0d70bffca3bb8e2d4ecf",
+      "bytes": 57950208,
+      "content_type": "application/msword"
+    }
+  ]
+}

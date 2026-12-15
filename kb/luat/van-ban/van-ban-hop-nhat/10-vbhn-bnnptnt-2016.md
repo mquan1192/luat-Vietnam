@@ -6,6 +6,7 @@ co_quan: "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN"
 ngay_ban_hanh: 2016-05-27
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-10-vbhn-bnnptnt-19757.htm
 fetched_at: 2026-12-13T14:36:31.860597555+00:00
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 ---
 
 # Văn bản hợp nhất số 10/VBHN-BNNPTNT: hợp nhất Nghị định về một số chính sách phát triển thủy sản.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T14:36:31.860597555+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | CAO ĐỨC PHÁT |
 | Trích yếu | hợp nhất Nghị định về một số chính sách phát triển thủy sản. |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

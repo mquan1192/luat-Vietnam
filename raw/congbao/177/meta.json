@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "177",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-54-2012-tt-bgddt-177.htm",
+  "fetched_at": "2026-12-14T08:55:38.196813781Z",
+  "page_sha256": "51c5db872c8488892a20e78a88e0e0079061d479a01f104f4f5cc37d7c13c4b3",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2012",
+    "Ngày hiệu lực": "08/02/2013",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "54/2012/TT-BGDĐT",
+    "Trích yếu": "quy định về cộng tác viên thanh tra giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-162.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2013-01-06",
+  "files": [
+    {
+      "name": "2013_05 + 06-54_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfwUl44hmjs9OLulplE0s__PRjEJFEKBijng2Xn7DuaShDgPkZnQbJ9IaieLyK_KZ&file_name=2013_05+%2b+06-54_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/177/2013_05---06-54_2012_TT-BGDĐT.pdf",
+      "sha256": "9df9e2454db9dd1e340be4f403212bbba1db9f72647daf7f07c775f82247a76a",
+      "bytes": 238370,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

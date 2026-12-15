@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "646",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2012-tt-bgtvt-646.htm",
+  "fetched_at": "2026-12-14T09:27:27.297649561Z",
+  "page_sha256": "275ce8022884ce0016b7665b1ee2721d11f8d2d55ae415bb8d3b0e98a0d4e2e2",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/04/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "11/2012/TT-BGTVT",
+    "Trích yếu": "quy định về tiêu chuẩn chuyên môn, chứng chỉ chuyên môn của thuyền viên và định biên an toàn tối thiểu của tàu biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-15814.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2012-05-08",
+  "files": [
+    {
+      "name": "2012_361 + 362-11_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8mX7GtdIo-HOr_wrPCtv0yO6MzRwml783c7KKA5-Hb9uLZBczQoJzMSHPrgqlmWebZQE-wyJkBpjdIvzkRbcvw~~&file_name=2012_361+%2b+362-11_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/646/2012_361---362-11_2012_TT-BGTVT.pdf",
+      "sha256": "8dbed1b776f81438f5f9fbbcd0a1c50bdfc1e828078da542e82b61b059bf136a",
+      "bytes": 1151138,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

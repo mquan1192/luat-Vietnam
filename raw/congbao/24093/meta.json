@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24093",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2017-tt-bldtbxh-24093.htm",
+  "fetched_at": "2026-12-14T09:00:40.348636043Z",
+  "page_sha256": "cbf58fee70f9a85145d60c19b408808f7016a138702094e1b29a5b97e91c7848",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "DOÃN MẬU DIỆP",
+    "Số, ký hiệu": "13/2017/TT-BLĐTBXH",
+    "Trích yếu": "quy định về khai báo, điều tra, thống kê và báo cáo tai nạn lao động hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-24091.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2017-07-10",
+  "files": [
+    {
+      "name": "2017_485 + 486_13-2017-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR89fabY5o5mF9WxP8PyTRrjVrwMpURlEIRRoxCD-pbbWfQBsj8DvSnenOlATybH1IpQkhafRmp-eOxW_zIOKjlQ~~&file_name=2017_485+%2b+486_13-2017-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2017_485 + 486_13-2017-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR89fabY5o5mF9WxP8PyTRrjD92adzpPjiwm47ljzQ1BkAyCcrVAAcTqGZnsEOiYuael5KwOzEkm6eXlcY826Fzw~~&file_name=2017_485+%2b+486_13-2017-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/24093/2017_485---486_13-2017-TT-BLĐTBXH.doc",
+      "sha256": "a475522a6395bbd747ad7d5b0f288eab45c4ab4c20c5012b721f06252e3aad85",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

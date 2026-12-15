@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22142",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2016-tt-btttt-22142.htm",
+  "fetched_at": "2026-12-14T09:20:24.952869264Z",
+  "page_sha256": "fd70c2791dedc5de15d70a2344d803a1bfcce2832579fc3ffc8080a5a736fa48",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "14/02/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "46/2016/TT-BTTTT",
+    "Trích yếu": "quy định danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-22139.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2017-02-02",
+  "files": [
+    {
+      "name": "46_2016_TT-BTTTT(16683).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB0UfS6GZlpY6XBmbj9LyR8ZS11IjBlOBVMYat63RXyueu2lKKUeuzpThViE-Pneu&file_name=46_2016_TT-BTTTT(16683).pdf",
+      "path": "raw/congbao/22142/46_2016_TT-BTTTT-16683-.pdf",
+      "sha256": "e25084fbea2b6209ffa52201cf1e4617a4c5ea64949a8c4308c9bcac2d95c9ba",
+      "bytes": 950458,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

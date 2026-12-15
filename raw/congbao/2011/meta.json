@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2011",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-115-2010-tt-btc-2011.htm",
+  "fetched_at": "2026-12-14T14:43:04.164698809Z",
+  "page_sha256": "0f8c3ab061f1eafdb5d66c2b4d51a9faf265a2639874e2966d4a9e663a5c5d47",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/08/2010",
+    "Ngày hiệu lực": "18/09/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "115/2010/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi một số mặt hàng thuộc nhóm 7606 tại Danh mục mức thuế suất của Biểu thuế nhập khẩu ưu đãi theo danh mục mặt hàng chịu thuế ban hành kèm theo Thông tư số 216/2009/TT-BTC ngày 12/11/2009."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-2000.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2010-08-23",
+  "files": [
+    {
+      "name": "2010_501+ 502-115_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyMrYybKzHcID9akyvrPd9WWWjx4LCU1zpGKuSWZ_weKza04hU_LsnCOa5D2tCVC5&file_name=2010_501%2b+502-115_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2011/2010_501--502-115_2010_TT-BTC.pdf",
+      "sha256": "dc6f82c247fc6826f4fb26612f69504c754e61fb112e16c3240c5016b445cf9e",
+      "bytes": 333553,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

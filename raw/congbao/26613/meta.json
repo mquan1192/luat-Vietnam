@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26613",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2018-tt-bca-26613.htm",
+  "fetched_at": "2026-12-14T08:04:08.100821317Z",
+  "page_sha256": "51f9aa04f5feb3cea6af6a892d694b68e7cf86b88b0fa131c97939df0e62e0f0",
+  "attrs": {
+    "Công báo": "697 + 698",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "13/2018/TT-BCA",
+    "Trích yếu": "quy định về điều kiện cơ sở vật chất, trang thiết bị, phương tiện giám định tối thiểu cho tổ chức giám định tư pháp công lập trong lĩnh vực kỹ thuật hình sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-26611.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2018-06-12",
+  "files": [
+    {
+      "name": "2018_697 + 698_13-2018-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe4OXP0dSoAmXGMduOxmkDDQYsWumZl946JveOKP1Ii_lm381Ct2km_cnJBVk500RC1GKcfUOuIwqSys82TIKKQ~~&file_name=2018_697+%2b+698_13-2018-TT-BCA.pdf"
+    },
+    {
+      "name": "2018_697 + 698_13-2018-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe4OXP0dSoAmXGMduOxmkDHc_7NvN4X42AkFjuSK4J1DkKQVg-hhiGTIfti0UkiS0SSPyuKAfDYGBonrc_vINgA~~&file_name=2018_697+%2b+698_13-2018-TT-BCA.doc",
+      "path": "raw/congbao/26613/2018_697---698_13-2018-TT-BCA.doc",
+      "sha256": "39c53adad9f1c0ad0b05f8a923b884a04e4aac4e1453f3b23a2ed477d1ef0a2a",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

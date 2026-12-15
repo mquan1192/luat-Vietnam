@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37607",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2022-tt-bgtvt-37607.htm",
+  "fetched_at": "2026-12-14T06:13:59.104032822Z",
+  "page_sha256": "80cccd173f0c9ed035f0e5beec8c5bfa01df82f6af754e5a918f4b1d986e8065",
+  "attrs": {
+    "Công báo": "647 + 648",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "16/2022/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực đăng kiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/647-648-37606.htm",
+  "cong_bao_title": "Công báo số 647 + 648 ngày 2022-08-04",
+  "files": [
+    {
+      "name": "2022_647 + 648_16-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR44qvp-tRz94QCIhmddvXm5QzniiKqqDzWbRoRFdQ3c8__14jFzftWbERxI7urIomm863CJGj8yAbbw0Lmr21-g~~&file_name=2022_647+%2b+648_16-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_647 + 648_16-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR44qvp-tRz94QCIhmddvXm33rGqxivyEkIl5juXC3LJ_Lc5C9vaRRv1iu7h113P0s4uosWgTF5fGK6OcfoUIS2g~~&file_name=2022_647+%2b+648_16-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/37607/2022_647---648_16-2022-TT-BGTVT.doc",
+      "sha256": "3f4d114a239805ba1563a7abc1be814d98b8dc3abb0f1072932508977fd32eea",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

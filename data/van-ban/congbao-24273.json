@@ -539,5 +539,24 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "25/2005/PL-UBTVQH11"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "90/2018/NĐ-CP",
+      "id": "congbao-26847"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "40/2024/QH15",
+      "id": "congbao-42565"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25320",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2017-tt-bgtdt-25320.htm",
+  "fetched_at": "2026-12-14T08:26:35.754334807Z",
+  "page_sha256": "980d8dae18d5b202d5b6e51375715ed842d72c5c67bdd8ba80fddb8d696b6d08",
+  "attrs": {
+    "Công báo": "1059 + 1060",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2017",
+    "Ngày hiệu lực": "20/01/2018",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "30/2017/TT-BGTĐT",
+    "Trích yếu": "quy định tiêu chuẩn chức danh nghề nghiệp giáo viên dự bị đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1059-1060-25315.htm",
+  "cong_bao_title": "Công báo số 1059 + 1060 ngày 2017-12-28",
+  "files": [
+    {
+      "name": "2017_1059 + 1060_30-2017-TT-BGTĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-UXEFRTQ-APdznqa_UPjN_bvER9YsBDwK1hDpNokshE1vUz3JACO7CDLT3VxcTOlDcxkX-dP_eczUeXHq-ndoA~~&file_name=2017_1059+%2b+1060_30-2017-TT-BGT%c4%90T.pdf"
+    },
+    {
+      "name": "2017_1059 + 1060_30-2017-TT-BGTĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-UXEFRTQ-APdznqa_UPjN6QtFUhGJcFadJzAZ1S0j_9FiMm4jJds92-kSXrcEuowhnnYOdwCFjww_nkPcu2cgg~~&file_name=2017_1059+%2b+1060_30-2017-TT-BGT%c4%90T.doc",
+      "path": "raw/congbao/25320/2017_1059---1060_30-2017-TT-BGTĐT.doc",
+      "sha256": "526c06ab4a2bafd2886143e3df38e29fac19eb0d6f407307eb6e71db700c9053",
+      "bytes": 9306112,
+      "content_type": "application/msword"
+    }
+  ]
+}

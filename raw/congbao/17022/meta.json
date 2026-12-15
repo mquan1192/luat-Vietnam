@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17022",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2012-tt-bkhdt-17022.htm",
+  "fetched_at": "2026-12-14T11:55:37.558056723Z",
+  "page_sha256": "f00a551a6bd1dbcb44ed418241f600a72a94fa867863b8297b41b0ae4b2a7e44",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/10/2012",
+    "Ngày hiệu lực": "05/12/2012",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "05/2012/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn xét tặng Kỷ niệm chương \"Vì sự nghiệp ngành Kế hoạch và Đầu tư Việt Nam\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-17014.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2012-11-01",
+  "files": [
+    {
+      "name": "2012_643 + 644-05_2012_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyfLFc5npZDLuBo5-VhhcPAGbL1BVAoHzoD9gRrO9-Zg7tBJJRtfgD1xbcDkAbg9R_uaH8Wi01gLsW8YUfbae1A~~&file_name=2012_643+%2b+644-05_2012_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/17022/2012_643---644-05_2012_TT-BKHĐT.pdf",
+      "sha256": "9149054156092b25355c948295a4f5d034519aa5f367d27b9b7b8d3dd884e4b0",
+      "bytes": 311411,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

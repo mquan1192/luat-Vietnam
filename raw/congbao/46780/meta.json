@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46780",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2025-tt-bnnmt-46780.htm",
+  "fetched_at": "2026-12-14T04:44:57.232419885Z",
+  "page_sha256": "c51e449ad15d4b2717d790ad1223e4f5023a0466370186d3f2318e078a5f7b73",
+  "attrs": {
+    "Công báo": "1703 + 1704",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2025",
+    "Ngày hiệu lực": "15/01/2026",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "68/2025/TT-BNNMT",
+    "Trích yếu": "quy định kỹ thuật vận hành công trình hạ tầng thu nhận dữ liệu ảnh viễn thám."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1703-1704-46779.htm",
+  "cong_bao_title": "Công báo số 1703 + 1704 ngày 2025-12-21",
+  "files": [
+    {
+      "name": "2025_1703 + 1704_68-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6GSnF_q6w_s7d-bxP2Zw4NvRbnFRSGMNONd8Gs3dsbRMqRTcnwN-dDwUCBk46dBpIVyT_ycIehq4UMirb8Xwbg~~&file_name=2025_1703+%2b+1704_68-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1703 + 1704_68-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6GSnF_q6w_s7d-bxP2Zw4C9qZALp4FzZvouMRugOnKN7ArA8IAgIhY0Dj7Dhyh9HjxjicFTpPvtQS1IffNQ_fg~~&file_name=2025_1703+%2b+1704_68-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/46780/2025_1703---1704_68-2025-TT-BNNMT.doc",
+      "sha256": "45ae5b6b48f2cf31a0d197822a458c28cc42d461e2dd9a06166f5c18d23938b9",
+      "bytes": 740352,
+      "content_type": "application/msword"
+    }
+  ]
+}

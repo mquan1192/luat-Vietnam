@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12511",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-ttcp-12511.htm",
+  "fetched_at": "2026-12-14T14:03:42.908062444Z",
+  "page_sha256": "a52767cf9fc5a56aa5d1878d1f1a144ad25d268660e03eba907e0b12e7b19286",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2011",
+    "Ngày hiệu lực": "27/10/2011",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "08/2011/TT-TTCP",
+    "Trích yếu": "quy định tiêu chuẩn Chánh Thanh tra Bộ, cơ quan ngang Bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-12503.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2011-10-01",
+  "files": [
+    {
+      "name": "2011_515 + 516-08_2011_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb5lVDTzBW1CuyJRM_iWqHsR34bt_OhNoYgi35B9Aeau7oqp5sCEe9Ak40F6KfbIDOnetFrwH_Wxc1l0vz_Uywg~~&file_name=2011_515+%2b+516-08_2011_TT-TTCP.pdf",
+      "path": "raw/congbao/12511/2011_515---516-08_2011_TT-TTCP.pdf",
+      "sha256": "81efc0b213cd4cda00d402c7befe3a4c8e23fd44472970d9cc1f168eb881cd20",
+      "bytes": 226348,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

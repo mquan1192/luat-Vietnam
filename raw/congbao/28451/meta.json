@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28451",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2018-tt-btnmt-28451.htm",
+  "fetched_at": "2026-12-14T07:42:43.395361615Z",
+  "page_sha256": "2af0dd5b064be400b7e7d1aecb72cc3ca7ae1b239658cdbb82906aa55d8a192e",
+  "attrs": {
+    "Công báo": "229 + 230",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2018",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "26/2018/TT-BTNMT",
+    "Trích yếu": "quy định quản lý nhiệm vụ khoa học và công nghệ của Bộ Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/229-230-28450.htm",
+  "cong_bao_title": "Công báo số 229 + 230 ngày 2019-02-27",
+  "files": [
+    {
+      "name": "2019_229 + 230_26-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCMxKbK_stISeSCL89wutfZJpdt_LUxaGZGC4T8COgSPj_mWmIculNOWxyjv8Kcihej4ZOHcC5i5P2EEOGBt2Sw~~&file_name=2019_229+%2b+230_26-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_229 + 230_26-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCMxKbK_stISeSCL89wutfcY6rj_ocWCxCDrBlntFlwrFeq6IcV_r9GaUmVGjde1--t7CR3f18l5sFN27D93KyA~~&file_name=2019_229+%2b+230_26-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28451/2019_229---230_26-2018-TT-BTNMT.doc",
+      "sha256": "bde9817aa2ba795bc42b01d0f3eca2d58a8a95a3758ee2bc7fdfddee797b855e",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12351",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2011-tt-nhnn-12351.htm",
+  "fetched_at": "2026-12-14T09:44:40.241663101Z",
+  "page_sha256": "b5013c61a0c75227b31f2334c884179daf0f305d7053ba5a8356fd8a935a39c7",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/09/2011",
+    "Ngày hiệu lực": "20/10/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "28/2011/TT-NHNN",
+    "Trích yếu": "quy định việc tổ chức tín dụng, chi nhánh ngân hàng nước ngoài mua trái phiếu doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-12328.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2011-09-17",
+  "files": [
+    {
+      "name": "2011_503 + 504-28_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt2yKknKfly3CvNI_i1oUrVxJeeQVZZH0cjU-xaT4onomDgF_bKrNpS3BWhe8ZxdpawRS3cy4ZmISavDESOSs4Q~~&file_name=2011_503+%2b+504-28_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/12351/2011_503---504-28_2011_TT-NHNN.pdf",
+      "sha256": "9c4f9bafed1f4940f993d81c4cc4ab46796955fe9d9892980508c05f7af08b30",
+      "bytes": 346804,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

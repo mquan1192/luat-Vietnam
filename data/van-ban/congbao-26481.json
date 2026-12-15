@@ -746,5 +746,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "08/2017/QH14",
+      "id": "congbao-24250"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "114/2018/NĐ-CP",
+      "id": "congbao-27223"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "40/2023/NĐ-CP",
+      "id": "congbao-39688"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

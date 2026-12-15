@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31259",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2020-tt-btttt-31259.htm",
+  "fetched_at": "2026-12-14T07:08:49.621570208Z",
+  "page_sha256": "cd249480b63f573d71cb5cea94456f2990908d6e61dc02bda97900c7444cd5e2",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/04/2020",
+    "Ngày hiệu lực": "16/05/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "06/2020/TT-BTTTT",
+    "Trích yếu": "ban hành Định mức đọc, nghe, xem để kiểm tra báo chí lưu chiểu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-31256.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2020-04-27",
+  "files": [
+    {
+      "name": "2020_563 + 564_06-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVSRP6TD5yeNWOk_XdXJ4ouhcvdJxsgecagRG0Ao1Un6WeORZjYqmdWw0CUPko7ZrfK0eiNC7Sj9DA4dyafsZpA~~&file_name=2020_563+%2b+564_06-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_563 + 564_06-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVSRP6TD5yeNWOk_XdXJ4oo8kCOpNLU9bonCPJTfouHVHqld-RGjTUhFa3UeyxaP__zlbkwEmLV5y0jtCMtj6FA~~&file_name=2020_563+%2b+564_06-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31259/2020_563---564_06-2020-TT-BTTTT.doc",
+      "sha256": "f75e5c088c9a185d768c5762e2938d489b8b64e39f3999a6aebf11705518f9b8",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20321",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2016-tt-bct-20321.htm",
+  "fetched_at": "2026-12-14T09:42:12.138905316Z",
+  "page_sha256": "4fc6dbaae9816868f2307f88f3926582d0dd29f0ca764fe48550c5ca9a396c79",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2016",
+    "Ngày hiệu lực": "25/08/2016",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "13/2016/TT-BCT",
+    "Trích yếu": "quy định quản lý than trôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-20316.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2016-07-28",
+  "files": [
+    {
+      "name": "13_2016_TT-BCT(14874).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8TAXh0PyIQc3s6L0GBB9a-jdyNbntQd5ok-gn_opXGaiom8AcJ-JgtMfjIBAbmFn&file_name=13_2016_TT-BCT(14874).pdf",
+      "path": "raw/congbao/20321/13_2016_TT-BCT-14874-.pdf",
+      "sha256": "f0701793a563082ae8dc70ad3361673bf379350e1119f13c653cd3354d37ff12",
+      "bytes": 296767,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46547",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2025-tt-bkhcn-46547.htm",
+  "fetched_at": "2026-12-14T04:47:45.259705387Z",
+  "page_sha256": "b98430150fb41665d69f210963f0c0d30ceeaa62e39eef23eb975ab5b0d7a889",
+  "attrs": {
+    "Công báo": "1585 + 1586",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "27/2025/TT-BKHCN",
+    "Trích yếu": "quy định về bài báo khoa học và đánh giá, xếp loại tạp chí khoa học Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1585-1586-46544.htm",
+  "cong_bao_title": "Công báo số 1585 + 1586 ngày 2025-11-17",
+  "files": [
+    {
+      "name": "2025_1585 + 1586_27-2025-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMOLWofy4d4kC7Fc-5Kol7wN7ogoaEJN1Y6duDcdIcgxJ044-6CXt-e_JTy_PlWf_VQaiOZI_i5f4Tbini42hOg~~&file_name=2025_1585+%2b+1586_27-2025-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2025_1585 + 1586_27-2025-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMOLWofy4d4kC7Fc-5Kol79Bo2vMESexAS-iGSZp9ws6Pnm8Sd35yegPMsTw-58NZKKAKhKQAOkJVRYLvDTviMA~~&file_name=2025_1585+%2b+1586_27-2025-TT-BKHCN.doc",
+      "path": "raw/congbao/46547/2025_1585---1586_27-2025-TT-BKHCN.doc",
+      "sha256": "41309b22c93118759e326674f22b72ec5fa3f5c65e0dac8eaa9f36ccbc7fb386",
+      "bytes": 559616,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5605",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2014-tt-bgddt-5605.htm",
+  "fetched_at": "2026-12-14T13:05:45.254862868Z",
+  "page_sha256": "4c114293be5d420e904ccaa7f3df55d849239f0a8e033ae0698f14d9ac3e2893",
+  "attrs": {
+    "Công báo": "235 + 236",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2014",
+    "Ngày hiệu lực": "25/03/2014",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "02/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế công nhận trường mầm non đạt chuẩn quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/235-236-5593.htm",
+  "cong_bao_title": "Công báo số 235 + 236 ngày 2014-02-28",
+  "files": [
+    {
+      "name": "2014_235 + 236-02_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD1jV_A7PbiTcguhWOAjtXIJjd8WNJRBGO4vnDJm2qoq814jiFeCaWVoyIHe_CybMzn5I5ySMepN15kdO-TXi4A~~&file_name=2014_235+%2b+236-02_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5605/2014_235---236-02_2014_TT-BGDĐT.pdf",
+      "sha256": "653cbf4f87fd4aa16d7349b76b13ede0591a5d14847fadb395724cbb5848f557",
+      "bytes": 462687,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

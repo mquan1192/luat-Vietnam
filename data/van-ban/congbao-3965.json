@@ -147,5 +147,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "57/2010/QH12",
+      "id": "congbao-3964"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2009/QĐ-TT"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "78/2000/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "69/2012/NĐ-CP",
+      "id": "congbao-1091"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

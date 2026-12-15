@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15424",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2014-tt-bgddt-15424.htm",
+  "fetched_at": "2026-12-14T12:37:48.110949476Z",
+  "page_sha256": "db40ecb75429771ab7de746ba0eed5d7960dfa7c244e80b7d5a0805e58cb0221",
+  "attrs": {
+    "Công báo": "1151+1152",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2014",
+    "Ngày hiệu lực": "20/01/2015",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "41/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình khung trung cấp chuyên nghiệp các nhóm ngành: Công nghệ kỹ thuật kiến trúc và công trình xây dựng; Công nghệ kỹ thuật mỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11511152-15421.htm",
+  "cong_bao_title": "Công báo số 1151+1152 ngày 2014-12-26",
+  "files": [
+    {
+      "name": "2014_1151+1152-41_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVtJnHgKlXBoz1PK_a_ankCbVjdXSVtMpb_5nWbpeK9upb7u3JEXvlTc9N3VOe8IaA6UK0PR4Znxr2A2ugCZIww~~&file_name=2014_1151%2b1152-41_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15424/2014_1151-1152-41_2014_TT-BGDĐT.pdf",
+      "sha256": "532052c301cdd9cee727ab8a1ec9b4f54a80dd56638755c9828cec776900e541",
+      "bytes": 621865,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

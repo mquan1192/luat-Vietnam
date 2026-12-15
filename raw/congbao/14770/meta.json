@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14770",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2014-tt-bnnptnt-14770.htm",
+  "fetched_at": "2026-12-14T12:43:24.920632246Z",
+  "page_sha256": "241092da1ecc2f88befff009daf8a592c03201f6ca93dbb350702d01f6606e4f",
+  "attrs": {
+    "Công báo": "1009+1010",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/11/2014",
+    "Ngày hiệu lực": "29/12/2014",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "40/2014/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn trình tự, thủ tục, hồ sơ xét công nhận và công bố xã, huyện, tỉnh đạt chuẩn nông thôn mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10091010-14769.htm",
+  "cong_bao_title": "Công báo số 1009+1010 ngày 2014-11-28",
+  "files": [
+    {
+      "name": "2014_1009+1010-40_2014_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAIwL9EdF9RJRmr8ZedB1TiTsYME2Sf2Y47dX2daz5ZD5n8NzZvVuoMSOOF2Woq9ikrobexxOpH8s4ccZJeNNlA~~&file_name=2014_1009%2b1010-40_2014_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/14770/2014_1009-1010-40_2014_TT-BNNPTNT.pdf",
+      "sha256": "bacd1bbb3eec8f82a2797e6a8b5e9a33a352e53fe8c93e09c5ffcffa8c710276",
+      "bytes": 695365,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

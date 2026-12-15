@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "8241",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2014-tt-bvhttdl-8241.htm",
+  "fetched_at": "2026-12-14T12:31:47.556688514Z",
+  "page_sha256": "51d7da4970d23a2ec7d07b2f687eb99dc7e137105162eaeae0863fe309db9b29",
+  "attrs": {
+    "Công báo": "381 + 382 , 383 + 384",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "16/02/2015",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "25/2014/TT-BVHTTDL",
+    "Trích yếu": "quy định Chế độ báo cáo thống kê tổng hợp áp dụng đối với các đơn vị trực thuộc Bộ Văn hóa, Thể thao và Du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-8239.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2015-03-28",
+  "files": [
+    {
+      "name": "2015_381 + 382-25_2014_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnFJ3IVTl4thL1P1OUo445-j2SsXGIpGHFs1a0yjwH22y6b_UzhayM0LNSFee4H7VnLjCwP6X2XC7obWdpbpkAg~~&file_name=2015_381+%2b+382-25_2014_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/8241/2015_381---382-25_2014_TT-BVHTTDL.pdf",
+      "sha256": "0e29d677d1c2b55ff2defa0361bc50607b611b7379b989d89f4f764309ebebbb",
+      "bytes": 1964985,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_383 + 384-25_2014_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnFJ3IVTl4thL1P1OUo445-CDc-POQ_zMAFb7a189SvXzFltLe_Yc7Q5P4UswCpfse24qymp6IAEvSO4R_qtipQ~~&file_name=2015_383+%2b+384-25_2014_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/8241/2015_383---384-25_2014_TT-BVHTTDL.pdf",
+      "sha256": "1e89ec8229ee28ff95ed3ad97bab186f12201281c5022ab138cb98b09559bccd",
+      "bytes": 822183,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

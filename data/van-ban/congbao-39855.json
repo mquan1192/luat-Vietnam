@@ -1958,5 +1958,68 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "43/2013/QH13",
+      "id": "congbao-3699"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "115/2024/NĐ-CP",
+      "id": "congbao-42763"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "214/2025/NĐ-CP",
+      "id": "congbao-45774"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "23/2024/NĐ-CP",
+      "id": "congbao-41429"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "24/2024/NĐ-CP",
+      "id": "congbao-41437"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "274/2026/NĐ-CP",
+      "id": "congbao-470040"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "17/2025/NĐ-CP",
+      "id": "congbao-44125"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "225/2025/NĐ-CP",
+      "id": "congbao-45838"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "349/2026/NĐ-CP",
+      "id": "congbao-470424"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "57/2024/QH15",
+      "id": "congbao-43569"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "90/2025/QH15",
+      "id": "congbao-45389"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

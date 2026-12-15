@@ -7,6 +7,8 @@ ngay_ban_hanh: 2019-06-25
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-29466.htm
 fetched_at: 2026-12-13T06:00:52.018261872+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 06/VBHN-VPQH: hợp nhất Luật Kinh doanh bảo hiểm.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:00:52.018261872+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Kinh doanh bảo hiểm. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

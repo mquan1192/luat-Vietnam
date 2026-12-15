@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29289",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2019-tt-bgtvt-29289.htm",
+  "fetched_at": "2026-12-14T07:29:53.427443803Z",
+  "page_sha256": "a2fc0ff8ef7c2ede8cd63c7365e2ea513cf9448dc9d7fcb0ef802634722bbefc",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "25/08/2019",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "25/2019/TT-BGTVT",
+    "Trích yếu": "quy định về kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường trong sản xuất, lắp ráp ô tô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-29286.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2019-07-23",
+  "files": [
+    {
+      "name": "2019_585 + 586_25-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZfZhUUTRf0M25v3SHxRjZ6e41SkfFxELf77xprDMHdNn6lZ3E6qjJZWxF8n058vzBkNHrZ18jBPK9KQo7kTtxA~~&file_name=2019_585+%2b+586_25-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_585 + 586_25-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZfZhUUTRf0M25v3SHxRjZ7A5tBYJRiOEChN6jtirPui_s6h8ekiYITUFFRkyLkatRU5qQ_j2zCekM25C_o0Dog~~&file_name=2019_585+%2b+586_25-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/29289/2019_585---586_25-2019-TT-BGTVT.doc",
+      "sha256": "3e4a52e65bf0d956283ce788fd00cca070cd2f3503ec9b3b980589f6173ac677",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    }
+  ]
+}

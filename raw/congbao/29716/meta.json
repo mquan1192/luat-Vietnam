@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29716",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2019-tt-btc-29716.htm",
+  "fetched_at": "2026-12-14T07:25:49.160856142Z",
+  "page_sha256": "1fa598b34ac2a331141fbfc1f4eadd5837c04e8452191bb530ba3b8b13af9ad4",
+  "attrs": {
+    "Công báo": "787 + 788",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/09/2019",
+    "Ngày hiệu lực": "21/10/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "62/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 38/2018/TT-BTC ngày 20/4/2018 của Bộ trưởng Bộ Tài chính quy định về xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/787-788-29714.htm",
+  "cong_bao_title": "Công báo số 787 + 788 ngày 2019-10-01",
+  "files": [
+    {
+      "name": "2019_787 + 788_62-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBa8AfWxgSugCsiU7qxKpsfOHPcv3QCxaoGZ4NXDCOpwoBKuTPlX-xkkyi-b9v4qS3i2-_9ddRIqK8GNosvIe5w~~&file_name=2019_787+%2b+788_62-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_787 + 788_62-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBa8AfWxgSugCsiU7qxKpsXojIKtvu8KFCf2yfR6TYbq5qLexSXd-v5uKYltwQfT-aYZ3DdLNrnFxxWVT_tuOvA~~&file_name=2019_787+%2b+788_62-2019-TT-BTC.doc",
+      "path": "raw/congbao/29716/2019_787---788_62-2019-TT-BTC.doc",
+      "sha256": "65b7a632cc1fd8aa2fb71a6ea674598a0e1a6477e10890b07236eb86382e65d5",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

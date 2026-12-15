@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37543",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2022-tt-bldtbxh-37543.htm",
+  "fetched_at": "2026-12-14T06:14:12.631157546Z",
+  "page_sha256": "52cc6d2c865a0f8292ce4c5d4bdfa48c6d74c8b301974f58c6da39ba3f51eaf6",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "LÊ VĂN THANH",
+    "Số, ký hiệu": "13/2022/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn thực hiện quản lý lao động, tiền lương, thù lao, tiền thưởng đối với Quỹ hỗ trợ phát triển hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-37542.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2022-07-21",
+  "files": [
+    {
+      "name": "2022_609 + 610_13-2022-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT1i6_RUovzCpkWAfdklS7s248p2AOW1aeGXlwQUEK_OiFcHkvsEisUIjR-3vaBDOWZMsMGal4wvN3d_tQNNzHQ~~&file_name=2022_609+%2b+610_13-2022-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2022_609 + 610_13-2022-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT1i6_RUovzCpkWAfdklS7uklYYHRGTl0gNfXg-FaNmaRP1HBZrMSSiLBBHusStSA0gUPe1To8mL5b1rXDAPIZQ~~&file_name=2022_609+%2b+610_13-2022-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/37543/2022_609---610_13-2022-TT-BLĐTBXH.doc",
+      "sha256": "141803bb9dbf583863014ceb813357845017d53a9122ca89bd9f39a6ffb7f5ef",
+      "bytes": 635392,
+      "content_type": "application/msword"
+    }
+  ]
+}

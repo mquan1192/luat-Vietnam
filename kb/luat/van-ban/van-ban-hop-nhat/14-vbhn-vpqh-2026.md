@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-02-06
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-vpqh-468958.htm
 fetched_at: 2026-12-13T05:42:11.224025391+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
 ---
 
 # Văn bản hợp nhất số 14/VBHN-VPQH: hợp nhất Luật Tổ chức Viện kiểm sát nhân dân
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:42:11.224025391+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Tổ chức Viện kiểm sát nhân dân |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

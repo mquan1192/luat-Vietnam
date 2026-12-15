@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2131",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2013-tt-btc-2131.htm",
+  "fetched_at": "2026-12-14T13:33:14.116431728Z",
+  "page_sha256": "ac20321bbde2dd61114487b7ca33f712ed91f7dff64f9f99287dae0cb705e729",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/01/2013",
+    "Ngày hiệu lực": "08/03/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "13/2013/TT-BTC",
+    "Trích yếu": "giám sát giao dịch chứng khoán trên thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-2123.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2013-02-17",
+  "files": [
+    {
+      "name": "2013_109 + 110-13_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR303b85RMyOSO0Q-DCyj5jLGM-T0Bbfhw-wV7QqYReOKzdfJMghBG4LOfZwkiVAz2&file_name=2013_109+%2b+110-13_2013_TT-BTC.pdf",
+      "path": "raw/congbao/2131/2013_109---110-13_2013_TT-BTC.pdf",
+      "sha256": "16bfe536931e002ffc9a5df33943f30b11e6959daaf81989a412768603198667",
+      "bytes": 630916,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

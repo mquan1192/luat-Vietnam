@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11325",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-10-2011-ttlt-btp-ttcp-11325.htm",
+  "fetched_at": "2026-12-14T15:03:36.788970199Z",
+  "page_sha256": "51d39b03479cf6debb6643c1d90ee8df82d436d7d99c00f6a2dcc9b080fd7224",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ - BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "06/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "TRẦN ĐỨC LƯỢNG - ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "10/2011/TTLT-BTP-TTCP",
+    "Trích yếu": "hướng dẫn thực hiện trợ giúp pháp lý trong việc khiếu nại quyết định hành chính, hành vi hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-11322.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2011-07-10",
+  "files": [
+    {
+      "name": "2011_399 + 400-10_2011_TTLT-BTP-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg6rcK4O7agPiH71Ht_vIwj6yGLwOyzn4lUFT8eIdeBN8LuPPuJdSBeVWoVU3FKQgJROnDknKoLmzL1U6GgbzyQ~~&file_name=2011_399+%2b+400-10_2011_TTLT-BTP-TTCP.pdf",
+      "path": "raw/congbao/11325/2011_399---400-10_2011_TTLT-BTP-TTCP.pdf",
+      "sha256": "b9a09a6a7c1ea3fe6795fc14b8cfb304bc950574509ec4592a3221ae6fb81702",
+      "bytes": 376989,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

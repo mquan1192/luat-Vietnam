@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "897",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-61-2012-tt-bgddt-897.htm",
+  "fetched_at": "2026-12-14T13:34:42.020481109Z",
+  "page_sha256": "441701c8d56676a7b117b735531fd5be10cacbd32b68d8356fec8f1a17921bd4",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "15/02/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "61/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định điều kiện thành lập và giải thể, nhiệm vụ, quyền hạn của tổ chức kiểm định chất lượng giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-895.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2013-01-22",
+  "files": [
+    {
+      "name": "2013_37 + 38-61_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0rn6vWTpVfL1rh0V7dc_X5ixNFxhWJUvf9q3OIrzGUt__Nry4jR9DZ1ILPFqeHdd&file_name=2013_37+%2b+38-61_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/897/2013_37---38-61_2012_TT-BGDĐT.pdf",
+      "sha256": "ab112a145c2ea08584b9aacb1d4417e3108e4c5f566c60752327f5d7dfb759a7",
+      "bytes": 312577,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -645,5 +645,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "13/2014/NĐ-CP",
+      "id": "congbao-6302"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "139/2020/NĐ-CP",
+      "id": "congbao-32577"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

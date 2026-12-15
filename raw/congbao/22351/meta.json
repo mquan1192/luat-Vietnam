@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22351",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2016-tt-byt-22351.htm",
+  "fetched_at": "2026-12-14T09:13:22.287415431Z",
+  "page_sha256": "8738ee472201b516ef68f3ffce26a75f02335c7c4278f8f4e79c41e09b9bdf02",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "52/2016/TT-BYT",
+    "Trích yếu": "quy định về nhiệm vụ, quyền hạn, mối quan hệ công tác và hoạt động của Hội đồng Giám định y khoa các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-22335.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2017-03-01",
+  "files": [
+    {
+      "name": "52_2016_TT-BYT(16869).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfbZJWdrc7V0-Kn70xY0Nb62BwpEdSqvAnyEhB4MP45DeveXFxJIQG_99P7J7-_pB&file_name=52_2016_TT-BYT(16869).pdf",
+      "path": "raw/congbao/22351/52_2016_TT-BYT-16869-.pdf",
+      "sha256": "4b2e4c73a042507bfd0d4f89eb8187ff321d80ad5154d6239421e0309396fec6",
+      "bytes": 20217571,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

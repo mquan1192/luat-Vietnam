@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9128",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2014-tt-bct-9128.htm",
+  "fetched_at": "2026-12-14T09:38:47.600651327Z",
+  "page_sha256": "08894363c04bef18b12267e45917bacdb55e00e9658bf1e7e8b70b83c3423f00",
+  "attrs": {
+    "Công báo": "451 + 452",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2014",
+    "Ngày hiệu lực": "01/04/2014",
+    "Người ký": "NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "07/2014/TT-BCT",
+    "Trích yếu": "quy định về quản lý, sử dụng trang phục, phù hiệu, cờ hiệu, cấp hiệu, biển hiệu và Thẻ kiểm tra thị trường của Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-9123.htm",
+  "cong_bao_title": "Công báo số 451 + 452 ngày 2014-04-19",
+  "files": [
+    {
+      "name": "2014_451 + 452-07_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuzLU4iiTH9wZv8cYkWcIP23C8-AB5V4Sin9JygTdOSYQdylzCfpb6wd0ezclNrh6&file_name=2014_451+%2b+452-07_2014_TT-BCT.pdf",
+      "path": "raw/congbao/9128/2014_451---452-07_2014_TT-BCT.pdf",
+      "sha256": "3182a2d363a7e690d86921c6c00c076f3ad5780ff730e203bb2a5efce5a80353",
+      "bytes": 473751,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

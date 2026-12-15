@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14210",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-bgddt-14210.htm",
+  "fetched_at": "2026-12-14T13:55:04.792196835Z",
+  "page_sha256": "4ad120d2ab339c023ffbf13c4191abbcd04eac77dc535623bea2fdf3e4a6e010",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2012",
+    "Ngày hiệu lực": "27/01/2012",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "02/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình khung giáo dục đại học ngành Sư phạm Giáo dục quốc phòng - an ninh, trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-14207.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2012-01-29",
+  "files": [
+    {
+      "name": "2012_135 + 136-02_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh9IFRePVUDhO01SE1aq7k-qRr4QZkQgG32I11Xd6WNBBlLT4dqVGS3oWn_ieT7NhXxKC9ZCrqwEv7CFc0oAOhA~~&file_name=2012_135+%2b+136-02_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/14210/2012_135---136-02_2012_TT-BGDĐT.pdf",
+      "sha256": "4ab5cb5a28e01c3bd5ab2d905b65a930b11990b6505107a54bb61f7f0fc008d3",
+      "bytes": 317288,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

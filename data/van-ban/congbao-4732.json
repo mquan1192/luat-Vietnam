@@ -264,5 +264,31 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "130/2006/NĐ"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "27/2001/QH10",
+      "id": "vanban-80179"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "5/2003/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2018/NĐ-CP",
+      "id": "congbao-25977"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

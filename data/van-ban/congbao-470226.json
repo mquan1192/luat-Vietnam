@@ -271,5 +271,32 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "118/2025/NĐ-CP",
+      "id": "congbao-45037"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "45/2020/NĐ-CP",
+      "id": "congbao-31111"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "68/2024/NĐ-CP",
+      "id": "congbao-42135"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "69/2024/NĐ-CP",
+      "id": "congbao-42118"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17852",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2015-tt-byt-17852.htm",
+  "fetched_at": "2026-12-14T11:55:07.796085655Z",
+  "page_sha256": "706e32ea8c2795e241748347cce17f4c25ee3f3518427507d14194805a49c808",
+  "attrs": {
+    "Công báo": "1077+1078",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2015",
+    "Ngày hiệu lực": "01/12/2015",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "25/2015/TT-BYT",
+    "Trích yếu": "quy định về hòm thư góp ý tại các cơ sở y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10771078-17848.htm",
+  "cong_bao_title": "Công báo số 1077+1078 ngày 2015-10-31",
+  "files": [
+    {
+      "name": "2015_1077+1078-25_2015_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPJu4ocDHbGlT6mm6YQC_2izmziHigA09PSIiAFATFx1vB0sLkXAOg2cLqIhdpJXlcyW9dzh5yQ29WQfgJmEpBw~~&file_name=2015_1077%2b1078-25_2015_TT-BYT.pdf",
+      "path": "raw/congbao/17852/2015_1077-1078-25_2015_TT-BYT.pdf",
+      "sha256": "8eb1828d6c005cd86208357d8edf669a02f4ed6cdd54653d23f06b0673231284",
+      "bytes": 394747,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

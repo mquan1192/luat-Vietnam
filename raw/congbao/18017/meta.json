@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18017",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-160-2015-tt-btc-18017.htm",
+  "fetched_at": "2026-12-14T11:53:42.898624011Z",
+  "page_sha256": "2ffb9c99807bedf531a2c77858bf8f06d1712599d3431efd55baa490f984481a",
+  "attrs": {
+    "Công báo": "1139+1140",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2015",
+    "Ngày hiệu lực": "01/12/2015",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "160/2015/TT-BTC",
+    "Trích yếu": "quy định về định mức chi phí nhập, chi phí xuất hàng dự trữ quốc gia do Tổng cục Dự trữ Nhà nước trực tiếp quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11391140-18016.htm",
+  "cong_bao_title": "Công báo số 1139+1140 ngày 2015-11-23",
+  "files": [
+    {
+      "name": "160_2015_TT-BTC(12644).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUMK77hnYcm1yoQwrm5l054FEvvS8-LY_13XH9psqMMQoX5iNb0RR0KpHveEqBZvG&file_name=160_2015_TT-BTC(12644).pdf",
+      "path": "raw/congbao/18017/160_2015_TT-BTC-12644-.pdf",
+      "sha256": "0df95673c2c4b61524ce4c9e6456cd27047dd445b983224e50e8688ff50937a3",
+      "bytes": 804514,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

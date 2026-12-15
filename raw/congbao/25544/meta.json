@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25544",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2017-tt-btp-25544.htm",
+  "fetched_at": "2026-12-14T08:23:54.177355338Z",
+  "page_sha256": "5a8c2f1f7e43be9a35332e101def3ae08ce7353a86d0358b3b8d1ad73c495cbd",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2017",
+    "Ngày hiệu lực": "15/02/2018",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "10/2017/TT-BTP",
+    "Trích yếu": "quy định Hệ thống chỉ tiêu thống kê Ngành Tư pháp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-25543.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2018-01-23",
+  "files": [
+    {
+      "name": "2018_153 + 154_10-2017-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRipk1QDNQQaNxqq-CYhmI3bnuMhVTGxz7pse460Fif0y5mnW03mLYdARLOdcXv-Zigzu-PEJJ0A39FWhrG-7EQA~~&file_name=2018_153+%2b+154_10-2017-TT-BTP.pdf"
+    },
+    {
+      "name": "2018_153 + 154_10-2017-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRipk1QDNQQaNxqq-CYhmI3esA81lBVBpP6bchUMCU48oDvslXyf_NmyYFY6sTPS-3rjZ7QiaC6RqmmYPNEbdUhQ~~&file_name=2018_153+%2b+154_10-2017-TT-BTP.doc",
+      "path": "raw/congbao/25544/2018_153---154_10-2017-TT-BTP.doc",
+      "sha256": "8d6d61b312135e088ce715e24f1b48cb68f260f5c5cb7e01188a76f4a939ba45",
+      "bytes": 1212416,
+      "content_type": "application/msword"
+    }
+  ]
+}

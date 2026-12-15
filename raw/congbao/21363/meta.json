@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21363",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-bnnptnt-21363.htm",
+  "fetched_at": "2026-12-14T11:19:51.432150003Z",
+  "page_sha256": "2dbef97575e1e330afbbe75c3c525378090cd4b9f3222f9c3150512d96c2c909",
+  "attrs": {
+    "Công báo": "1205+1206",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/10/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "12/VBHN-BNNPTNT",
+    "Trích yếu": "hợp nhất Thông tư quy định biểu trưng, cờ hiệu, cờ truyền thống, trang phục, mẫu thẻ Kiểm ngư và màu sơn tàu, xuồng Kiểm ngư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12051206-21360.htm",
+  "cong_bao_title": "Công báo số 1205+1206 ngày 2016-11-25",
+  "files": [
+    {
+      "name": "12_VBHN-BNNPTNT(15874).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCxAPxIclK2mMDBlthWJ0XqUQ6vkQ7-ZujL04rjb5j6-YkSP0Zk68rY4-VDauU3c9&file_name=12_VBHN-BNNPTNT(15874).pdf",
+      "path": "raw/congbao/21363/12_VBHN-BNNPTNT-15874-.pdf",
+      "sha256": "a79b4b1fc9d463ac9482f74fd0a0fbde6af6864a49d04a781f62d7ae9813f4c7",
+      "bytes": 1781426,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

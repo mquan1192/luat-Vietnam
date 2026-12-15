@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6744",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2010-tt-bgddt-6744.htm",
+  "fetched_at": "2026-12-14T14:36:45.856566956Z",
+  "page_sha256": "a8538bf560770cec72a8bdb8bd3255528338fd151e544cb6ed0a1b2ec2a09de1",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2010",
+    "Ngày hiệu lực": "07/02/2011",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "37/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Bộ Chương trình khung giáo dục đại học khối ngành Sư phạm, trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-6742.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2011-01-09",
+  "files": [
+    {
+      "name": "2011_29 + 30-37_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt-UYla5Alkt_y-mBMwfANJ7FYdU7z55CTIOY3uuB16R1Va74CKZ6X86lxMWl0-8h&file_name=2011_29+%2b+30-37_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/6744/2011_29---30-37_2010_TT-BGDĐT.pdf",
+      "sha256": "9571ff7fb6329e4dfc2e50d7c23afa63b1cf1033822dd98cbaa84dea2b91c90e",
+      "bytes": 443039,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

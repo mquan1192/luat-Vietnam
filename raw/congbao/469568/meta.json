@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469568",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2026-tt-bca-469568.htm",
+  "fetched_at": "2026-12-14T04:29:52.638764593Z",
+  "page_sha256": "7274b3755b9df0430c237e911cf405cdad224ed3a2c284582ea38ae4365d0c9b",
+  "attrs": {
+    "Công báo": "295",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "49/2026/TT-BCA",
+    "Trích yếu": "Quy định chi tiết một số điều của Luật Dẫn độ trong Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-47214.htm",
+  "cong_bao_title": "Công báo số 295 ngày 2026-05-31",
+  "files": [
+    {
+      "name": "2026_295_49/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwBx7XWa7y_nOIC0hZ6SXWsyAApJJpGnE7uczEJBJljjvmgd9NMcBLikCDa4Gf-BiBLN62qcE1FPJ0_lhxjRh9zg~~&file_name=2026_295_49%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/469568/2026_295_49-2026-TT-BCA.docx",
+      "sha256": "0fdfb5d82bce4a00f977ad6c30bcff5f20b240bd6acce1b5e9863085b00926d9",
+      "bytes": 59246,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_295_49/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwBx7XWa7y_nOIC0hZ6SXWs-YBLvDFJS1vOWf9x2xz5W4C788WB2YmCHa6SAVoAMblf892Dnwa32sW49AUeF63sA~~&file_name=2026_295_49%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

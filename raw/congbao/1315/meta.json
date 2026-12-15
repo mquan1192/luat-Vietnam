@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1315",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2011-tt-btc-1315.htm",
+  "fetched_at": "2026-12-14T09:29:42.687817883Z",
+  "page_sha256": "984bddd5d1fb1015e57c2105f6d3f320e6762588eb5552e7fff86c6530e5a12c",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/05/2011",
+    "Ngày hiệu lực": "30/06/2011",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "58/2011/TT-BTC",
+    "Trích yếu": "quy định quản lý, sử dụng và quyết toán kinh phí thực hiện các cuộc điều tra thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-10781.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2011-06-03",
+  "files": [
+    {
+      "name": "2011_349 + 350-58_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXG_mF0ZPlYePxOxPdvZRj0uaa5XNrAHnqPY84riXqfV3kmeO9k-bwaGTAWGNnuBi&file_name=2011_349+%2b+350-58_2011_TT-BTC.pdf",
+      "path": "raw/congbao/1315/2011_349---350-58_2011_TT-BTC.pdf",
+      "sha256": "53ea82a36218f95425fb14ba7d957c344527adec1fe101aaf4ebfc371321de17",
+      "bytes": 333910,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

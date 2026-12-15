@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14128",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2012-qd-ttg-14128.htm",
+  "fetched_at": "2026-12-14T09:20:59.895776581Z",
+  "page_sha256": "1106189373c8dec3d89c10120a92ea191fea197cc707d0ea0eef78d7713e07df",
+  "attrs": {
+    "Công báo": "113 + 114",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/01/2012",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "02/2012/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Danh mục hàng hóa, dịch vụ thiết yếu phải đăng ký hợp đồng theo mẫu, điều kiện giao dịch chung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/113-114-14124.htm",
+  "cong_bao_title": "Công báo số 113 + 114 ngày 2012-01-24",
+  "files": [
+    {
+      "name": "2012_113 + 114-02_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTCoI1E6lZm6hZRQXldom9kAraTm-Lp1296AOiAouYQYTwpV6mdThZZ1tIaALer3d&file_name=2012_113+%2b+114-02_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/14128/2012_113---114-02_2012_QĐ-TTg.pdf",
+      "sha256": "0d31078e82c052423a8ab34555fa0b4f88d09a4f4ed5d42a5f58cdd9634ce780",
+      "bytes": 221174,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

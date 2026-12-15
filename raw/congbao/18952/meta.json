@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18952",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2016-qd-ttg-18952.htm",
+  "fetched_at": "2026-12-14T09:43:07.918102297Z",
+  "page_sha256": "f02f59ecdbdffb1dc57ee354cadca0480dd52c98b06dcb3877e17563f1fb42e4",
+  "attrs": {
+    "Công báo": "167 + 168",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/01/2016",
+    "Ngày hiệu lực": "05/03/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/2016/QĐ-TTg",
+    "Trích yếu": "về cơ chế, quy trình hỗ trợ kinh phí cho các địa phương để khắc phục hậu quả thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-18951.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2016-02-07",
+  "files": [
+    {
+      "name": "01_2016_QĐ-TTg(13567).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwJtbxVdqeanfLZIhdGmV-VS4H08z6395HUS3jo7kGQPasL9tfdk3ipGv3Yiq2gqY&file_name=01_2016_Q%c4%90-TTg(13567).pdf",
+      "path": "raw/congbao/18952/01_2016_QĐ-TTg-13567-.pdf",
+      "sha256": "14ff5e58f67574c1052b5ef645d1218d738c9f65f83c5434972f309b158ed4cf",
+      "bytes": 307890,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

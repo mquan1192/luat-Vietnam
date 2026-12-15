@@ -184,5 +184,20 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "63/2017/NĐ-CP",
+      "id": "congbao-23871"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "112/2015/NĐ-CP",
+      "id": "congbao-17950"
+    }
+  ]
 }

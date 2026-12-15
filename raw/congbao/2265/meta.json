@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2265",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-73-2010-qd-ttg-2265.htm",
+  "fetched_at": "2026-12-14T09:43:12.318825853Z",
+  "page_sha256": "36b0e213cce99afc0502a836b196eba3824aff7fa5ba8fb6d4e405e5499d087c",
+  "attrs": {
+    "Công báo": "702 + 703",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/11/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "73/2010/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế quản lý đầu tư xây dựng công trình lâm sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/702-703-5289.htm",
+  "cong_bao_title": "Công báo số 702 + 703 ngày 2010-11-29",
+  "files": [
+    {
+      "name": "2010_702 + 703-73_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjo4DYSKcYIqlhUMlvFTqeujMXSsiDB55GDD2zBn2LqZji3JCAJuCQuvPu4Q4Pxu1&file_name=2010_702+%2b+703-73_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2265/2010_702---703-73_2010_QĐ-TTg.pdf",
+      "sha256": "5d493f0ff5008873b4748563828497f97b3504b612c92eaefa87be518e12d84a",
+      "bytes": 358592,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

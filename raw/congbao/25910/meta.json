@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25910",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2018-tt-bxd-25910.htm",
+  "fetched_at": "2026-12-14T08:19:33.042295728Z",
+  "page_sha256": "bf0749552e41f6dad116bc947f89a8b182ecb1372b0304290cc93e15df5ac0e6",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/02/2018",
+    "Ngày hiệu lực": "01/04/2018",
+    "Người ký": "PHAN THỊ MỸ LINH",
+    "Số, ký hiệu": "02/2018/TT-BXD",
+    "Trích yếu": "quy định về bảo vệ môi trường trong thi công xây dựng công trình và chế độ báo cáo công tác bảo vệ môi trường ngành Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-25909.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2018-02-25",
+  "files": [
+    {
+      "name": "2018_407 + 408_02-2018-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDWKY2LwFMsVc87Puo3lqJChki23nfs52344KDeeFlS_mUvfcbnNIOocvLVGx4rh3TG95neUXsGchA7sN4f5TZg~~&file_name=2018_407+%2b+408_02-2018-TT-BXD.pdf"
+    },
+    {
+      "name": "2018_407 + 408_02-2018-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDWKY2LwFMsVc87Puo3lqJMqDSUP3CJn_BS1wcemmVQGXbEa40tZHwTztmn17-3gNpCSB6tDckrXNO3Eq0ThURQ~~&file_name=2018_407+%2b+408_02-2018-TT-BXD.doc",
+      "path": "raw/congbao/25910/2018_407---408_02-2018-TT-BXD.doc",
+      "sha256": "d1ca69f71a47c9a97238f1cbbb56f4445d119868716fdb27e4fc78ae47fb207f",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

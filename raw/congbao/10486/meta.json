@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10486",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-06-2015-ttlt-bgddt-bnv-10486.htm",
+  "fetched_at": "2026-12-14T14:55:02.437292238Z",
+  "page_sha256": "20ef854b110b67b18d3045a6300369cf1734f912eb00411b00777c20406fb26f",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "16/03/2015",
+    "Ngày hiệu lực": "01/05/2015",
+    "Người ký": "TRẦN ANH TUẤN - NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "06/2015/TTLT-BGDĐT-BNV",
+    "Trích yếu": "quy định về danh mục khung vị trí việc làm và định mức số lượng người làm việc trong các cơ sở giáo dục mầm non công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-10484.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2015-04-23",
+  "files": [
+    {
+      "name": "2015_521 + 522-06_2015_TTLT-BGDĐT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7FJs5cAdRRqbXYxiSCsnZDPNmqm7A5tr63Arjv-cU07emElPuqNFoft2twaD7lllKk5LGiJTz8zNI7XM0UYg6w~~&file_name=2015_521+%2b+522-06_2015_TTLT-BGD%c4%90T-BNV.pdf",
+      "path": "raw/congbao/10486/2015_521---522-06_2015_TTLT-BGDĐT-BNV.pdf",
+      "sha256": "25255be8d8b0bd8296951b48d8760af9b776ba283deee2a4f2bc07fd7b5ada21",
+      "bytes": 327088,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

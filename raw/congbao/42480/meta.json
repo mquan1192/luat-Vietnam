@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "42480",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2024-tt-bxd-42480.htm",
+  "fetched_at": "2026-12-14T05:26:59.339858676Z",
+  "page_sha256": "6ef26b0aab9bbef91044a8b598b0588cc9cf7d7046b872298657ac0875fbf9c9",
+  "attrs": {
+    "Công báo": "927 + 928 , 929 + 930",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2024",
+    "Ngày hiệu lực": "01/08/2024",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "05/2024/TT-BXD",
+    "Trích yếu": "quy định chi tiết một số điều của Luật Nhà ở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/927-928-42478.htm",
+  "cong_bao_title": "Công báo số 927 + 928 ngày 2024-08-14",
+  "files": [
+    {
+      "name": "2024_927 + 928_05-2024-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC6lDXGn2JhlwR8W8mn7PUy2Eqsb-EASeMW-lqVJNXM3kTGohjADIwBsIq41EFW4SdOqqf82AchR5lBinzSEl8A~~&file_name=2024_927+%2b+928_05-2024-TT-BXD.pdf"
+    },
+    {
+      "name": "2024_927 + 928_05-2024-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC6lDXGn2JhlwR8W8mn7PU3kPzk5QNWXMRc6Evmj_KigDgAuaVOxMwrhBstLKJNVirp8tMRELSteoHNeaIX9_Zg~~&file_name=2024_927+%2b+928_05-2024-TT-BXD.doc",
+      "path": "raw/congbao/42480/2024_927---928_05-2024-TT-BXD.doc",
+      "sha256": "0ecaec20a7ceca521771b327d1ea546460d06338a07c84a3ee606d5f885da8fe",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_929 + 930_05-2024-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC6lDXGn2JhlwR8W8mn7PUxEuy_QL0zY8EpE7i1Meyi5k6M_GbCRAhLP6YnmrmxOvWl-2wf4FTPj2XwPQjBZSbA~~&file_name=2024_929+%2b+930_05-2024-TT-BXD.pdf"
+    },
+    {
+      "name": "2024_929 + 930_05-2024-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC6lDXGn2JhlwR8W8mn7PU-e8BiZezIl5jAi7XQ1T3kZ7tfTjX4sXQxWIPuv9YDmlyNAefXsF4SECbMx9jLOEdA~~&file_name=2024_929+%2b+930_05-2024-TT-BXD.doc",
+      "path": "raw/congbao/42480/2024_929---930_05-2024-TT-BXD.doc",
+      "sha256": "2d831cc24eb9d77c0fa47e42d586ddb82f8e764e849b083c930ba008fccdb821",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

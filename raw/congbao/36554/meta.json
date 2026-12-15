@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36554",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2021-tt-byt-36554.htm",
+  "fetched_at": "2026-12-14T06:22:22.289574725Z",
+  "page_sha256": "6b66624c7917306165dc40491a32001dbfcdb7cd0dd15502c6e4496f844854e9",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "36/2021/TT-BYT",
+    "Trích yếu": "quy định khám bệnh, chữa bệnh và thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế liên quan đến khám bệnh, chữa bệnh lao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-36550.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2022-01-23",
+  "files": [
+    {
+      "name": "2022_127 + 128_36-2021-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6Nxl74VNB9SSC1hAwBJW2aMTSChzrazlpwcYdNRGe3-c5AYiUhctzkAmQExA1EgUDp4NgH7YeV6Pg9L7fCoycg~~&file_name=2022_127+%2b+128_36-2021-TT-BYT.pdf"
+    },
+    {
+      "name": "2022_127 + 128_36-2021-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6Nxl74VNB9SSC1hAwBJW2REu6rzIZ8r9rwiWB9qtF0SYvpTqrZkNpWYwcVlqg_-W1we0w0sTLrlufmuPrcRYhQ~~&file_name=2022_127+%2b+128_36-2021-TT-BYT.doc",
+      "path": "raw/congbao/36554/2022_127---128_36-2021-TT-BYT.doc",
+      "sha256": "6e9def41bcf89b0da7131c1c76a2ba01d5586d80240e08ae95c3c014276cde16",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "481",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2010-tt-nhnn-481.htm",
+  "fetched_at": "2026-12-14T09:44:33.447414172Z",
+  "page_sha256": "2a3163a8a1a26fbefdf88b6ef262c70660254fcb456e732d7e1929520631dc23",
+  "attrs": {
+    "Công báo": "390 + 391",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2010",
+    "Ngày hiệu lực": "09/08/2010",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "16/2010/TT-NHNN",
+    "Trích yếu": "hướng dẫn thi hành Nghị định số 10/2010/NĐ-CP ngày 12/02/2010 của Chính phủ về hoạt động thông tin tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/390-391-458.htm",
+  "cong_bao_title": "Công báo số 390 + 391 ngày 2010-07-12",
+  "files": [
+    {
+      "name": "2010_390 + 391-16_2010_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKNu7h0uSK7wcHLDYu_2Noov_um-WAomSoARK9vra0_3urQranikR7k-NU3Ir1k_i&file_name=2010_390+%2b+391-16_2010_TT-NHNN.pdf",
+      "path": "raw/congbao/481/2010_390---391-16_2010_TT-NHNN.pdf",
+      "sha256": "f053819f8170eaae63b2165540562bf71723fc7e38822e73ed9764a994648bc1",
+      "bytes": 383337,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

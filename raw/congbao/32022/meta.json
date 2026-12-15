@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32022",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-85-2020-tt-bca-32022.htm",
+  "fetched_at": "2026-12-14T07:02:50.686482548Z",
+  "page_sha256": "844ac4024ac296ce4bbd512a35709da2aa40aa6c56ab61ba5fed0984459b6cc8",
+  "attrs": {
+    "Công báo": "877 + 878",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/08/2020",
+    "Ngày hiệu lực": "19/09/2020",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "85/2020/TT-BCA",
+    "Trích yếu": "quy định việc tiếp nhận, xử lý, giải quyết tố cáo và quản lý công tác giải quyết tố cáo trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-32018.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2020-09-16",
+  "files": [
+    {
+      "name": "2020_877 + 878_85-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAZ8E_xIDdvq2zrnqKi_eF8Ry6gd_fT36psLzkYtgm62mbHFagk7ZKGALQO2z_79aqXvoaW6Zl1SJ1pquY2gOqg~~&file_name=2020_877+%2b+878_85-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2020_877 + 878_85-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAZ8E_xIDdvq2zrnqKi_eF_8-Vu06PIijlzWXpSku3oKSESO-P8nOakwXHb0Bwoq-M-Qk0SWpN-gIsT0dV_ii6A~~&file_name=2020_877+%2b+878_85-2020-TT-BCA.doc",
+      "path": "raw/congbao/32022/2020_877---878_85-2020-TT-BCA.doc",
+      "sha256": "0dedc9c0ab1c06741a8b872f7cebc79d77a8e3bc6f13cce9e6fc370e2784faa9",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

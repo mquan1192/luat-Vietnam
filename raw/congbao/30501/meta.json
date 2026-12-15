@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "30501",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2019-tt-bxd-30501.htm",
+  "fetched_at": "2026-12-14T07:15:56.923798374Z",
+  "page_sha256": "a44d231e4c70c1b06e15332ce1e1781a7ee4419a0b35243ffe4979d2315707ea",
+  "attrs": {
+    "Công báo": "95 + 96 , 97 + 98",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "09/2019/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định và quản lý chi phí đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-30499.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2020-01-25",
+  "files": [
+    {
+      "name": "2020_95 + 96_09-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPlyWoLYhH2xvSsH4szkAbmGDNFUw-x-psEaGE-KAQh2K9aFictsgMQWx66WRM-e4A-HUbQa-Il7kyDkBvKfXRw~~&file_name=2020_95+%2b+96_09-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_95 + 96_09-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPlyWoLYhH2xvSsH4szkAbv-OWLOXzS2eoV50yO34cUWt9z1A0U_w4QIdIjMMyD9hKQcADUYVimn4JZwHeOP0BA~~&file_name=2020_95+%2b+96_09-2019-TT-BXD.doc",
+      "path": "raw/congbao/30501/2020_95---96_09-2019-TT-BXD.doc",
+      "sha256": "4b23c27a7c55df9337963955dc6b67e7bf8629470f00a61beeb8039336e9e978",
+      "bytes": 2555904,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_97 + 98_09-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPlyWoLYhH2xvSsH4szkAbjBjwdQzeZiJ8Mmjb3KlXN-eB5AMEjn5eeBzswAoP7SsWy0xEIuEbR7cRW2xCrh0bA~~&file_name=2020_97+%2b+98_09-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_97 + 98_09-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPlyWoLYhH2xvSsH4szkAbsGlxa8AiAvUdcZe8BdMno3KeH9j_vjqVPjvEDmMg-g3C42dcJMraYitJOjrEeJOTQ~~&file_name=2020_97+%2b+98_09-2019-TT-BXD.doc",
+      "path": "raw/congbao/30501/2020_97---98_09-2019-TT-BXD.doc",
+      "sha256": "132b07586b77975b1fffa3b426a6dada0b471cc9e8239fcb053bab2a407203a5",
+      "bytes": 2293760,
+      "content_type": "application/msword"
+    }
+  ]
+}

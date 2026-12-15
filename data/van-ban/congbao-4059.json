@@ -771,5 +771,17 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "162/2017/NĐ-CP",
+      "id": "congbao-25483"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

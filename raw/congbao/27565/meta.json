@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27565",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2018-tt-bct-27565.htm",
+  "fetched_at": "2026-12-14T07:50:55.916347469Z",
+  "page_sha256": "de2deb8fe5e7aebcb7395714163c3d1b76f4615cb697dd6abc839b5d5df6c852",
+  "attrs": {
+    "Công báo": "1027 + 1028",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/10/2018",
+    "Ngày hiệu lực": "06/12/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "36/2018/TT-BCT",
+    "Trích yếu": "quy định về trình tự, thủ tục cấp, thu hồi giấy phép hoạt động điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1027-1028-27564.htm",
+  "cong_bao_title": "Công báo số 1027 + 1028 ngày 2018-11-08",
+  "files": [
+    {
+      "name": "2018_1027 + 1028_36-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSJLC3XxfhL6KcBj0NOY30We6vBcq-W955OQSog-g-PoQKSsJ3NHT4XuTqmVe_SuYCdQXsKJw9tERyxlKbTiacw~~&file_name=2018_1027+%2b+1028_36-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_1027 + 1028_36-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSJLC3XxfhL6KcBj0NOY30QAUhSAK1CU7lx-atS5-wLUVqmXpfiwFiomStHqkMqp5Hs06O2VSokooolKia97GTA~~&file_name=2018_1027+%2b+1028_36-2018-TT-BCT.doc",
+      "path": "raw/congbao/27565/2018_1027---1028_36-2018-TT-BCT.doc",
+      "sha256": "f70d495a4042dcc91b19157232ec239e309cf1c18f285c3cfd79d86d7b6c9f34",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

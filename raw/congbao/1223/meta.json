@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1223",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2010-tt-bkhcn-1223.htm",
+  "fetched_at": "2026-12-14T11:47:04.942899554Z",
+  "page_sha256": "894ef675562942c5bebf87666a7d947bb4bfddf45d6654a14b8b82c9293f8b2e",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/07/2010",
+    "Ngày hiệu lực": "16/08/2010",
+    "Người ký": "NGUYỄN VĂN LẠNG",
+    "Số, ký hiệu": "05/2010/TT-BKHCN",
+    "Trích yếu": "quy định chế độ báo cáo thống kê cơ sở về khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-1210.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2010-08-05",
+  "files": [
+    {
+      "name": "2010_443 + 444-05_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoloIiRG_M9d6j-4-cdtiTr3hEnsLxpicE7-ryFtkKbpVnz2pA_24wZvF0ROODgdC&file_name=2010_443+%2b+444-05_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/1223/2010_443---444-05_2010_TT-BKHCN.pdf",
+      "sha256": "699de1225275a4cbb2e93c286d27f3722acef900ce1e2ac1a72e90af00e770bc",
+      "bytes": 1705117,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

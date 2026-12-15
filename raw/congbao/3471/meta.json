@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3471",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2010-tt-bnnptnt-3471.htm",
+  "fetched_at": "2026-12-14T14:40:32.980037649Z",
+  "page_sha256": "b2d609c24bfe122855770dc0e481461cbf2de70e027a0ba6d8733259983f54f0",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2010",
+    "Ngày hiệu lực": "12/11/2010",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "55/2010/TT-BNNPTNT",
+    "Trích yếu": "ban hành \"Danh mục bổ sung giống cây trồng được phép sản xuất, kinh doanh ở Việt Nam\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-3459.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2010-10-14",
+  "files": [
+    {
+      "name": "2010_589 + 590-55_2010_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4gvFBq1N0CEXhmwiK87ybGSgTP2qER-PjFrn5rkOqP7dOhyCQpMnCvg5akBqFf4yuWNCS6jtXPmpYvWw1eyBRg~~&file_name=2010_589+%2b+590-55_2010_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/3471/2010_589---590-55_2010_TT-BNNPTNT.pdf",
+      "sha256": "e34f60fcd1e3223237194e807fb7df57772af0a12001c5335ddafb279c944b73",
+      "bytes": 267631,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

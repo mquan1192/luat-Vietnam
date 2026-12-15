@@ -294,5 +294,91 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "209/2013/NĐ-CP",
+      "id": "congbao-601"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "07/2003/QH11",
+      "id": "vanban-93623"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "10/2017/NĐ-CP",
+      "id": "congbao-22264"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "100/2016/NĐ-CP",
+      "id": "congbao-20531"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "106/2016/QH13",
+      "id": "congbao-19620"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "121/2011/NĐ-CP",
+      "id": "congbao-598"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "148/2004/NĐ-CP",
+      "id": "vanban-13150"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "156/2005/NĐ-CP",
+      "id": "vanban-15064"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "158/2003/NĐ-CP",
+      "id": "vanban-12395"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "31/2013/QH13",
+      "id": "congbao-600"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "49/2022/NĐ-CP",
+      "id": "congbao-37621"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "57/2005/QH11",
+      "id": "vanban-55855"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "76/2002/NĐ-CP",
+      "id": "vanban-14118"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "92/2013/NĐ-CP",
+      "id": "congbao-599"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "95/2002/NĐ-CP",
+      "id": "vanban-11197"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2024/QH15",
+      "id": "congbao-43576"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

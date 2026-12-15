@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "5924",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2014-tt-btnmt-5924.htm",
+  "fetched_at": "2026-12-14T13:05:00.772116133Z",
+  "page_sha256": "f2d79da28b22ddaf9bfe2800fd349489bc0f6b0ec744da8907a70f9ffee0478b",
+  "attrs": {
+    "Công báo": "267 + 268 , 269 + 270",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2014",
+    "Ngày hiệu lực": "31/03/2014",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "04/2014/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ phần đất liền tỉnh Quảng Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/267-268-5923.htm",
+  "cong_bao_title": "Công báo số 267 + 268 ngày 2014-03-06",
+  "files": [
+    {
+      "name": "2014_267 + 268-04_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7cBnPacqec36CfsSCWszwsli41S8HeyF9FhIGlSL0js1oys0WI59Avcc63IH-jFLM0kmTl1FRFLIbedFAKbvYg~~&file_name=2014_267+%2b+268-04_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5924/2014_267---268-04_2014_TT-BTNMT.pdf",
+      "sha256": "27a9d3e7e08380aedaa95450eb583f09a49863843b9f13ade16818910d9a12cd",
+      "bytes": 2984280,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_269 + 270-04_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMU_gAkoYOGydqWzJ9goOKjtIKvwyqQXUHCknJ6s1p_TzexgF4o-Z7b0kV0STUN0XebUIQTv-JcBR8EtpMvx3DQ~~&file_name=2014_269+%2b+270-04_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5924/2014_269---270-04_2014_TT-BTNMT.pdf",
+      "sha256": "8107a3178eb679c6d6a71b633d8c15248721ccff1fa3e3b9a44b9c5822bf9239",
+      "bytes": 1721047,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

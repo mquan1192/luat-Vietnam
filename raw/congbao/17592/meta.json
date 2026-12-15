@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17592",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-54-qd-btc-17592.htm",
+  "fetched_at": "2026-12-14T14:37:27.009480740Z",
+  "page_sha256": "c87e49bee6d1f3031332e7e8fca5a8809c911561c446e71b720c4de8557dd960",
+  "attrs": {
+    "Công báo": "79 + 80",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/01/2011",
+    "Ngày hiệu lực": "12/01/2011",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "54/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 198/2010/TT-BTC ngày 08/12/2010 của Bộ Tài chính quy định sửa đổi, bổ sung Mục lục ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/79-80-7360.htm",
+  "cong_bao_title": "Công báo số 79 + 80 ngày 2011-01-31",
+  "files": [
+    {
+      "name": "2011_79 + 80-54_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrde2T1QeOb3LA9fTDUriv26ED9ajS0Dy9oDLslhQuHsySor6JIN5fi7LBe-Mokuf&file_name=2011_79+%2b+80-54_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/17592/2011_79---80-54_QĐ-BTC.pdf",
+      "sha256": "6c8ae60f3d78f3eaaac1e42359b07e9c50f43d8fe7c2c870f25e179eac5bed99",
+      "bytes": 1548500,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

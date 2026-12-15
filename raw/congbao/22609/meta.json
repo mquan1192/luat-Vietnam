@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22609",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-631-qd-nhnn-22609.htm",
+  "fetched_at": "2026-12-14T09:16:32.914619225Z",
+  "page_sha256": "13605e179d833a73c05f3e95bde6546d00ba79704558e603065ce053dc9f66f5",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/03/2017",
+    "Ngày hiệu lực": "31/03/2017",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "631/QĐ-NHNN",
+    "Trích yếu": "về việc đính chính Thông tư số 35/2016/TT-NHNN ngày 29/12/2016 của Ngân hàng Nhà nước quy định an toàn, bảo mật cho việc cung cấp dịch vụ ngân hàng trên Internet."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-22600.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2017-04-10",
+  "files": [
+    {
+      "name": "631_QĐ-NHNN(17127).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqVVwOvgQUrVImTarvxlbM3ib0dfhAGloLlCUhcSkLXATXACZszw2JUg7rgXZbGY6&file_name=631_Q%c4%90-NHNN(17127).pdf",
+      "path": "raw/congbao/22609/631_QĐ-NHNN-17127-.pdf",
+      "sha256": "77eeef2df90f673d7185213dda3f64842e68a3284ac8e46e8465809f48afee66",
+      "bytes": 635248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

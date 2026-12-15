@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6702",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-45-2013-qd-ttg-6702.htm",
+  "fetched_at": "2026-12-14T12:55:35.456865978Z",
+  "page_sha256": "ca61b52a054b82dce5e42b5f24da11b18d65a501b21fbac3016565d06477a58b",
+  "attrs": {
+    "Công báo": "461 + 462",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/07/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "45/2013/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế điều hành hoạt động tại các cửa khẩu biên giới đất liền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/461-462-7095.htm",
+  "cong_bao_title": "Công báo số 461 + 462 ngày 2013-08-07",
+  "files": [
+    {
+      "name": "2013_461 + 462-45_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNosafuG6rXdsdYXvhxqsMqWkKljDdm-wRergRFPM2mn9Sr59ZFGhywvUJJZso8bv&file_name=2013_461+%2b+462-45_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6702/2013_461---462-45_2013_QĐ-TTg.pdf",
+      "sha256": "22aa30de842c2f8aa8cf10a8649fb83d421081ba15fb20b2dde210cf2c0403ff",
+      "bytes": 382039,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -33,5 +33,16 @@
   "kb_path": "kb/luat/van-ban/nghi-dinh/21-2002-nd-cp.md",
   "so_dieu": 0,
   "cau_truc": [],
-  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Đối ngoại, hội nhập"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "53/2002/NĐ-CP",
+      "id": "vanban-10567"
+    }
+  ]
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34142",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2021-tt-bxd-34142.htm",
+  "fetched_at": "2026-12-14T06:36:01.761607011Z",
+  "page_sha256": "12886dbe36546d9629f7e2fc8e044d5ddc1e4f33695160aca250564c4562328e",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/08/2021",
+    "Ngày hiệu lực": "17/09/2021",
+    "Người ký": "Bùi Hồng Minh",
+    "Số, ký hiệu": "08/2021/TT-BXD",
+    "Trích yếu": "hướng dẫn phương pháp xác định chi phí lập và tổ chức thực hiện quy chế quản lý kiến trúc"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-34141.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2021-08-16",
+  "files": [
+    {
+      "name": "2021_713 + 714_08-2021-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfa7pnnC9v1ZHfSJQxSbMjcXqzeZhnLMpLq1NXYAZdwug2xTdGH4FrEMSJRqEWKTBHzBrDpwq_BvLD-3u3GtFaw~~&file_name=2021_713+%2b+714_08-2021-TT-BXD.pdf"
+    },
+    {
+      "name": "2021_713 + 714_08-2021-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfa7pnnC9v1ZHfSJQxSbMjceHtY4p1-HAxU6cgSf1q5nC1T1vbVO9EQwyY_lVYvH5DI2zZoyVUMx2mrvZ81Y_NA~~&file_name=2021_713+%2b+714_08-2021-TT-BXD.doc",
+      "path": "raw/congbao/34142/2021_713---714_08-2021-TT-BXD.doc",
+      "sha256": "d0ae2ae0b6aec09ede498fa0247d60d1f272b9dd40dd4f6ff055b44db556b304",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

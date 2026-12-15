@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3285",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-141-2010-tt-btc-3285.htm",
+  "fetched_at": "2026-12-14T14:40:56.577901880Z",
+  "page_sha256": "68365496464ad5f9e777bac1a79fb68cd6d329b1f808e9ffd97c80e3d3963525",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/09/2010",
+    "Ngày hiệu lực": "06/11/2010",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "141/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn việc cho vay lại và trả nợ vốn vay do Bộ Tài chính huy động cho dự án Nhà máy lọc dầu số 1 Dung Quất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-3267.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2010-10-08",
+  "files": [
+    {
+      "name": "2010_583 + 584-141_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4pIse9QwL-IRtF-AEzIT_fWZyzLD0qw-zTjRIz-R3_KPa51yNbr9xnhnyJIWC7Zc&file_name=2010_583+%2b+584-141_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3285/2010_583---584-141_2010_TT-BTC.pdf",
+      "sha256": "3913e6512c980aa9b22e2e819a7c53f5cdff1699fd379df61e6db53d7b348877",
+      "bytes": 291698,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

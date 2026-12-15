@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34756",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2021-tt-bnv-34756.htm",
+  "fetched_at": "2026-12-14T06:30:19.956212250Z",
+  "page_sha256": "2534df7325e1595621b396cc4cdc8bb6ed5306be21636aa35e86865e89ec69d8",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2021",
+    "Ngày hiệu lực": "20/12/2021",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "06/2021/TT-BNV",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nội vụ ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-34754.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2021-11-15",
+  "files": [
+    {
+      "name": "2021_949 + 950_06-2021-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoHmFJB64hbOH3mYkfkk0Q8nK0xES0qThXc_xAu1VKwqjcuadCo47c93gohcgy9otQYqQBbuIsUNmehlP5tx-aA~~&file_name=2021_949+%2b+950_06-2021-TT-BNV.pdf"
+    },
+    {
+      "name": "2021_949 + 950_06-2021-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoHmFJB64hbOH3mYkfkk0QxHP-gjy3BFPsH_4PgL41V6UVtLruC-9jtqbFt2ffkFQKY4c48Z1uCrJjSJMRaLkgA~~&file_name=2021_949+%2b+950_06-2021-TT-BNV.doc",
+      "path": "raw/congbao/34756/2021_949---950_06-2021-TT-BNV.doc",
+      "sha256": "3b7236250d0e30701ce1385c7f0e72900688d32411772de1576f0fc2029d2a59",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

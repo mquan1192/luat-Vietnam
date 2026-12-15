@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25017",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2017-tt-btnmt-25017.htm",
+  "fetched_at": "2026-12-14T08:32:40.995487842Z",
+  "page_sha256": "ec2b726e497dced2972d63eb178eff95cb85e9be33d78abcc85bca1b98e6be0a",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2017",
+    "Ngày hiệu lực": "14/11/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "32/2017/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật thu nhận, bảo quản, lưu trữ và khai thác tài liệu khí tượng thủy văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-25013.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2017-11-18",
+  "files": [
+    {
+      "name": "2017_831 + 832_32-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhC6p1P_s5jrkHv_pTzfu2nM2nid7jV4Hh60BRb7FMuts7deL_5jum-vaXrTHildwg9mL7oWIQ3uDXvOm4GKmXg~~&file_name=2017_831+%2b+832_32-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_831 + 832_32-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhC6p1P_s5jrkHv_pTzfu2o9ol4eJQ92n9B2fZO0tm6pSxPqWulTsdfRu0UMfceLNFCFcyu7u-YRygbF9fy7Jbg~~&file_name=2017_831+%2b+832_32-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25017/2017_831---832_32-2017-TT-BTNMT.doc",
+      "sha256": "c7699763e21c236046f3f51af9a41d664c85961445e28c8685834cea111d0d92",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

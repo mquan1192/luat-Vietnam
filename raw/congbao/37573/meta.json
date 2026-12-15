@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "37573",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2022-tt-btttt-37573.htm",
+  "fetched_at": "2026-12-14T06:14:07.902902065Z",
+  "page_sha256": "54b382e78eb63f179b9dc9dc912ef2e609f9009bea6b5556c836b8d5fb6bd045",
+  "attrs": {
+    "Công báo": "625 + 626 , 627 + 628",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "30/06/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "09/2022/TT-BTTTT",
+    "Trích yếu": "hướng dẫn thực hiện hỗ trợ máy tính bảng và dịch vụ viễn thông công ích để sử dụng máy tính bảng thuộc Chương trình cung cấp dịch vụ viễn thông công ích đến năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/625-626-37571.htm",
+  "cong_bao_title": "Công báo số 625 + 626 ngày 2022-07-27",
+  "files": [
+    {
+      "name": "2022_625 + 626_09-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxSbTskPOn2kdzDdHAQ5DdPh5CuKuVnE62X5YvbdVKl0K_ilbd9H4jYJJA02AFUxn7_jeRAqyQaaIu2uQyGFj6Q~~&file_name=2022_625+%2b+626_09-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_625 + 626_09-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxSbTskPOn2kdzDdHAQ5DdJ2kZaixgdAAwN5OZ1xp4nhHQ8Ljxd8U5iyNlsy1CFZBk_5qWs6WBJpDH9d-EFVCNg~~&file_name=2022_625+%2b+626_09-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/37573/2022_625---626_09-2022-TT-BTTTT.doc",
+      "sha256": "1b6073816c9a7bbbe5492401a43f099d630469f9d7558724afe14bbf69e89351",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_627 + 628_09-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxSbTskPOn2kdzDdHAQ5DdAbjOOTa8aAk6InVwCsbLxM9Ptv-HbxBwc7v-UMIB84FzwGlwGsoSF2TEKilaKJDtQ~~&file_name=2022_627+%2b+628_09-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_627 + 628_09-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxSbTskPOn2kdzDdHAQ5DdLKmA_-HlJXNb_rxnRqRE7C00H71gtIRAkC-WFGoKP0oEUyx600sr3UmdMmoeFzakg~~&file_name=2022_627+%2b+628_09-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/37573/2022_627---628_09-2022-TT-BTTTT.doc",
+      "sha256": "219d77844fc96eb42c41debe4b91cf2d48d8d2672d9e40d36c90d07936e8206b",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

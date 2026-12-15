@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40680",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2023-tt-bgddt-40680.htm",
+  "fetched_at": "2026-12-14T05:43:10.189629832Z",
+  "page_sha256": "f022a720fdd414a3bff64ed2b14991d953b5ec611bc7bcd631570e43fd838137",
+  "attrs": {
+    "Công báo": "1325 + 1326",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/12/2023",
+    "Ngày hiệu lực": "26/01/2024",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "24/2023/TT-BGDĐT",
+    "Trích yếu": "quy định về đánh giá, công nhận “Đơn vị học tập” cấp huyện, tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1325-1326-40678.htm",
+  "cong_bao_title": "Công báo số 1325 + 1326 ngày 2023-12-21",
+  "files": [
+    {
+      "name": "2023_1325 + 1326_24-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU4S7OOJ0YCFIWgKmIoeJ4KnksauqOfd0HqDoGfN9-XSkdilAvYe_NPW4O0MQ1I1q7M3lc_OjqE1lYxAc5r8rkg~~&file_name=2023_1325+%2b+1326_24-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_1325 + 1326_24-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU4S7OOJ0YCFIWgKmIoeJ4HCx0n4wZyxAv4BtJJtTWFeIwF-wyq6AJSGuWwouHQZ94ZFVn78duxmKGw8hwThEAw~~&file_name=2023_1325+%2b+1326_24-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/40680/2023_1325---1326_24-2023-TT-BGDĐT.doc",
+      "sha256": "ab07c9f3c379404e18176b93f7ecee4af4333a9c746ee4789e2fe4734f7d64e3",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

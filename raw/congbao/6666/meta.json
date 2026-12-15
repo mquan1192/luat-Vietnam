@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6666",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2014-tt-nhnn-6666.htm",
+  "fetched_at": "2026-12-14T13:04:02.251500982Z",
+  "page_sha256": "e8dc52fc96051c51b02a0d89b69b6f9e756cf14bf0205739f122b5c0e7a55f07",
+  "attrs": {
+    "Công báo": "319 + 320",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/02/2014",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "04/2014/TT-NHNN",
+    "Trích yếu": "quy định báo cáo thống kê và công khai, minh bạch thông tin về hoạt động của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/319-320-6659.htm",
+  "cong_bao_title": "Công báo số 319 + 320 ngày 2014-03-15",
+  "files": [
+    {
+      "name": "2014_319 + 320-04_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkpwFLvFW-EROTl-dlVw_xqfJER4pGoRxdeziha-UePyppXOAViHK-Q7AGnS-pGPl&file_name=2014_319+%2b+320-04_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/6666/2014_319---320-04_2014_TT-NHNN.pdf",
+      "sha256": "67c6f1083dddc9a1662684e641eda7c383da4c9d2edc72ef653ec8a3f2fdc505",
+      "bytes": 465397,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

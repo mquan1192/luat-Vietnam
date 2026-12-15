@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33005",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-bnv-33005.htm",
+  "fetched_at": "2026-12-14T06:43:54.326727195Z",
+  "page_sha256": "c033edee66e4b077d03e0b31c28dabc019063b268420d93bf3abe453877a2f92",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/01/2021",
+    "Ngày hiệu lực": "11/01/2021",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "01/2021/TT-BNV",
+    "Trích yếu": "hướng dẫn nghiệp vụ công tác tổ chức bầu cử đại biểu Quốc hội khóa XV và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2021 - 2026."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-32999.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2021-01-27",
+  "files": [
+    {
+      "name": "2021_121 + 122_01-2021-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr4C51XH1Yc1H_8MklgT6vB8XW-2Sj2b19voqkGSSjBX9HN_Mo_aUG1ub9w7QNxuHHtLs43cttwewj56rvwJw6Q~~&file_name=2021_121+%2b+122_01-2021-TT-BNV.pdf"
+    },
+    {
+      "name": "2021_121 + 122_01-2021-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr4C51XH1Yc1H_8MklgT6vFkHYTjMkQuOorG6Ltsv8ADlLaa2mh6D7Rbymzvv6wCm_LC9x06ZNbttH0sGA7KJRA~~&file_name=2021_121+%2b+122_01-2021-TT-BNV.doc",
+      "path": "raw/congbao/33005/2021_121---122_01-2021-TT-BNV.doc",
+      "sha256": "cfe5b6530aee40f5ec99029fa8ffbd1dd898b29f106ea1f10d55c93696a46ebe",
+      "bytes": 2752512,
+      "content_type": "application/msword"
+    }
+  ]
+}

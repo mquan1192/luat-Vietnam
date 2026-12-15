@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27982",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2018-tt-bgddt-27982.htm",
+  "fetched_at": "2026-12-14T07:41:57.006453809Z",
+  "page_sha256": "8e20a4b3f82d4396f9cf4ebede26dcb17d211ad5365626f06bd18ebfa0d03101",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "31/2018/TT-BGDĐT",
+    "Trích yếu": "quy định thời gian tập sự theo chức danh nghề nghiệp giáo viên, giảng viên trong các cơ sở giáo dục công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-27977.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2019-01-08",
+  "files": [
+    {
+      "name": "2019_29 + 30_31-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9VBuQgBnbJoHLXudGE0BbjiN0md608xRbDM6pcwplMwk04PzOOB4XeMwYG5MZV-irmcWW-0VYLvSAekh40XFwQ~~&file_name=2019_29+%2b+30_31-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_29 + 30_31-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9VBuQgBnbJoHLXudGE0BbqgQPPlyB3cDy3f1kNyF_DOO-Ex83JUUzKmp7dPUNlcC-alPaY3NWCdBWUvEmFnPsw~~&file_name=2019_29+%2b+30_31-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27982/2019_29---30_31-2018-TT-BGDĐT.doc",
+      "sha256": "9cc6f4a22e8543df25afe9dd85854e23e84ef7099c5642a132006c0fb3e9228b",
+      "bytes": 5718016,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1641",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2010-tt-bgddt-1641.htm",
+  "fetched_at": "2026-12-14T14:43:52.114392820Z",
+  "page_sha256": "a15684f44158c513c241ffb5b2636a5a63a77f0c114f6de9e8ee44edaf1608dd",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/07/2010",
+    "Ngày hiệu lực": "06/09/2010",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "23/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định về Bộ chuẩn phát triển trẻ em năm tuổi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-1633.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2010-08-12",
+  "files": [
+    {
+      "name": "2010_487 + 488-23_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqhc9Ank_3-OAZ1Jwjopegx6z0JLkez-x-C96SQDe1JIMF2Goum8DZQouDaGek6Ns&file_name=2010_487+%2b+488-23_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/1641/2010_487---488-23_2010_TT-BGDĐT.pdf",
+      "sha256": "1eb3a70790a57948ee32c8b6d9254e0b339928ed3030b824ed76cceee1d41de0",
+      "bytes": 295788,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

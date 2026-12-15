@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4927",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-80-2010-qd-ttg-4927.htm",
+  "fetched_at": "2026-12-14T13:07:20.456519428Z",
+  "page_sha256": "c95a957bdf5431f5aba68c4e22760a31a26b1efc89187e6749767ea6fdb7e898",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/12/2010",
+    "Ngày hiệu lực": "01/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "80/2010/QĐ-TTg",
+    "Trích yếu": "về miễn phí xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-6079.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2010-12-22",
+  "files": [
+    {
+      "name": "2010_725 + 726-80_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfaQmTSDlQBXFXxqYB8t1xKWLPYa0x96WsLZ5jVD2WqaOA-SwkIjpnakR9fiiufUn&file_name=2010_725+%2b+726-80_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4927/2010_725---726-80_2010_QĐ-TTg.pdf",
+      "sha256": "6cae13da4878bb3762eea989b7cde708a4507f0f820d1f67c3ff7e96bc9c30dc",
+      "bytes": 267502,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

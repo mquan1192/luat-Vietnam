@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18264",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2015-tt-byt-18264.htm",
+  "fetched_at": "2026-12-14T11:51:57.093510203Z",
+  "page_sha256": "9c795c50c357773a1ffcbd50f1f6e55b00eaa7643dfdd123eba7a3bfe1d51577",
+  "attrs": {
+    "Công báo": "1211+1212",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2015",
+    "Ngày hiệu lực": "14/12/2015",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "34/2015/TT-BYT",
+    "Trích yếu": "sửa đổi, bổ sung Điều 2 Thông tư số 17/2012/TT-BYT ngày 24 tháng 10 năm 2012 của Bộ trưởng Bộ Y tế quy định cấp và sử dụng Giấy chứng sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12111212-18253.htm",
+  "cong_bao_title": "Công báo số 1211+1212 ngày 2015-12-20",
+  "files": [
+    {
+      "name": "34_2015_TT-BYT(12857).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4rmbxvBbQZ0pvTzUf-7yLEQ13-8PWkKIWp4z20sk1RWDtTVqkLDl70LTR9vUFB1d&file_name=34_2015_TT-BYT(12857).pdf",
+      "path": "raw/congbao/18264/34_2015_TT-BYT-12857-.pdf",
+      "sha256": "65e5f1f725a6b077dbf8b677829a3f79a2542ca6602d741921638b1dd75eaaa1",
+      "bytes": 281121,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

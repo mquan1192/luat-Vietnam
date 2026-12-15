@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9907",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2013-tt-bct-9907.htm",
+  "fetched_at": "2026-12-14T13:14:44.363599871Z",
+  "page_sha256": "a3697c67a5bb5b836a0e3388677c3d42926c30aebabebf95a77ba998475b6cdc",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/11/2013",
+    "Ngày hiệu lực": "20/12/2013",
+    "Người ký": "NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "28/2013/TT-BCT",
+    "Trích yếu": "quy định kiểm tra nhà nước về an toàn thực phẩm đối với thực phẩm nhập khẩu thuộc trách nhiệm quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-9904.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2013-12-02",
+  "files": [
+    {
+      "name": "2013_849 + 850-28_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5aN2wy6lrCBDQ_6LvlIO8kxJ5e96ev05suX0z9BW0NcMJj0CJLyzI3Ym5rjNwlQ9&file_name=2013_849+%2b+850-28_2013_TT-BCT.pdf",
+      "path": "raw/congbao/9907/2013_849---850-28_2013_TT-BCT.pdf",
+      "sha256": "9ea9a6aded5a89121d05e927c3e74d9cd5e40b1818f7c4e1c74e33409843d3aa",
+      "bytes": 488715,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22075",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2016-tt-nhnn-22075.htm",
+  "fetched_at": "2026-12-14T09:15:54.715171312Z",
+  "page_sha256": "66b80e75378b0b112acb608b8069f1d627c1c9729e2705631e205f29cd36f96c",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "40/2016/TT-NHNN",
+    "Trích yếu": "quy định hoạt động cung ứng sản phẩm phái sinh giá cả hàng hóa của ngân hàng thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-22072.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2017-01-27",
+  "files": [
+    {
+      "name": "40_2016_TT-NHNN(16593).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtq_rL1njW6lrSGxHVpZsOsObi_y55xTtIOy2hdlIlf8syCvtabg8TtGsWigslP_o&file_name=40_2016_TT-NHNN(16593).pdf",
+      "path": "raw/congbao/22075/40_2016_TT-NHNN-16593-.pdf",
+      "sha256": "6dee9ab2848f286068f074c9719c3e82f765a041d7d48a992d2c2545d67bfaf7",
+      "bytes": 385215,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

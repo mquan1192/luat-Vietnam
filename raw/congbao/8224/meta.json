@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8224",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2014-tt-bca-a81-8224.htm",
+  "fetched_at": "2026-12-14T13:02:32.257691056Z",
+  "page_sha256": "bd6f4e3ffb5bb71d90caf550f270a07065b64210bccd257d8884e98bbc217922",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/03/2014",
+    "Ngày hiệu lực": "03/05/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "12/2014/TT-BCA-A81",
+    "Trích yếu": "quy định danh mục bí mật nhà nước độ Mật của ngành Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-8219.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2014-04-04",
+  "files": [
+    {
+      "name": "2014_415 + 416-12_2014_TT-BCA-A81.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiFjy7LyGQp2ZAQWp9agOD8jhzgWFPhyW20TnJG53jd-ZrtXS0FlFnDQfG0xo69yyXc6MQ6iS7rVV3vYrUWHBxA~~&file_name=2014_415+%2b+416-12_2014_TT-BCA-A81.pdf",
+      "path": "raw/congbao/8224/2014_415---416-12_2014_TT-BCA-A81.pdf",
+      "sha256": "63ae9ff6304cc56c09890e10f77e16c414ace3c04b2d7bf68a10a055feedaff6",
+      "bytes": 293564,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2890",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2012-tt-bgddt-2890.htm",
+  "fetched_at": "2026-12-14T12:28:16.426585474Z",
+  "page_sha256": "eb808cfb02d56bb0e02cc235cec3bbc55acf212896b90c80615b29e731676faf",
+  "attrs": {
+    "Công báo": "263 + 264",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/03/2012",
+    "Ngày hiệu lực": "20/04/2012",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "09/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tuyển sinh đại học, cao đẳng hệ chính quy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/263-264-15076.htm",
+  "cong_bao_title": "Công báo số 263 + 264 ngày 2012-03-18",
+  "files": [
+    {
+      "name": "2012_263 + 264-09_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFQ3spkfLwJfwPitWQP--1apVFhD0_tvKEFfJATtJ4oflFoehOiaU6fASuyPO5iXGRe5whauE737z6ZGZjCgNdA~~&file_name=2012_263+%2b+264-09_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/2890/2012_263---264-09_2012_TT-BGDĐT.pdf",
+      "sha256": "4b10d2c3032b568e5046abe41001cd6e4c04ecfe4ae177d598f0474c60eae185",
+      "bytes": 575981,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

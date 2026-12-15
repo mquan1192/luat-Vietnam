@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3939",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2010-tt-btttt-3939.htm",
+  "fetched_at": "2026-12-14T12:27:30.238308591Z",
+  "page_sha256": "4b377b3d976ff3fe2222a4d4337686473f14d221ad7340628e13c912dfe9cd64",
+  "attrs": {
+    "Công báo": "622 + 623",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/10/2010",
+    "Ngày hiệu lực": "20/11/2010",
+    "Người ký": "ĐỖ QUÝ DOÃN",
+    "Số, ký hiệu": "22/2010/TT-BTTTT",
+    "Trích yếu": "quy định về tổ chức và hoạt động in; sửa đổi, bổ sung một số quy định của Thông tư số 04/2008/TT-BTTTT ngày 09 tháng 7 năm 2008 và Thông tư số 02/2010/TT-BTTTT ngày 11 tháng 01 năm 2010 của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/622-623-3926.htm",
+  "cong_bao_title": "Công báo số 622 + 623 ngày 2010-11-08",
+  "files": [
+    {
+      "name": "2010_622 + 623-22_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxhQKYg8iqGlMw1veD60MpwOceKIVBnjj6XVp39txgb1ZNTsq2vCiYlr2qOSOVrwZzHCx4AjdEPyBhJJ7yEv7GA~~&file_name=2010_622+%2b+623-22_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/3939/2010_622---623-22_2010_TT-BTTTT.pdf",
+      "sha256": "126d165d80262b4afa17610b178b0104553c4805174bd2939612ba9582e02e53",
+      "bytes": 379349,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

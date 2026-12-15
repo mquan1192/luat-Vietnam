@@ -63,5 +63,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "02/2011/NQ-HĐTP",
+      "id": "congbao-4343"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "64/2010/QH12",
+      "id": "congbao-6435"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

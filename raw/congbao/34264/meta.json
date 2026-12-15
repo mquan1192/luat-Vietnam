@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34264",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2021-tt-bgtvt-34264.htm",
+  "fetched_at": "2026-12-14T06:35:05.044573551Z",
+  "page_sha256": "2c29e48b54bc170a65dea36690a60aa8290b61349a8137620ba7de796a775cdd",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/08/2021",
+    "Ngày hiệu lực": "21/03/2017",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "17/2021/TT-BGTVT",
+    "Trích yếu": "quy định về phòng, chống, khắc phục hậu quả thiên tai; ứng phó sự cố và cứu nạn trong lĩnh vực đường sắt"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-34263.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2021-09-11",
+  "files": [
+    {
+      "name": "2021_755 + 756_17-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0l1Npq6Qu38C7FIrceabAr8b3CbP-jrYYDds7Cml0DvbAIFLliVSxwDV46Ro_1SVWZYha2W1PhzGOkGyg9LlXQ~~&file_name=2021_755+%2b+756_17-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_755 + 756_17-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0l1Npq6Qu38C7FIrceabAg3QJWa4OqmWZzq2nI2VOetCuTAoQ5r3oJ_LRfc_uPhg8Q_33hWmu4cPjSEafAjGBg~~&file_name=2021_755+%2b+756_17-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34264/2021_755---756_17-2021-TT-BGTVT.doc",
+      "sha256": "f0b4899ce82dadbd3ff7d4693de733d4c2c71a21aec2441ff15800efd66e2d8c",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36419",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-120-2021-tt-btc-36419.htm",
+  "fetched_at": "2026-12-14T06:24:49.534989080Z",
+  "page_sha256": "d1207cf1dbea294d47184962d77bed033dc4b95c79700275b726789edf5bbd04",
+  "attrs": {
+    "Công báo": "49 + 50",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "120/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu một số khoản phí, lệ phí nhằm hỗ trợ, tháo gỡ khó khăn cho đối tượng chịu ảnh hưởng bởi dịch Covid-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-36417.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2022-01-11",
+  "files": [
+    {
+      "name": "2022_49 + 50_120-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh1o1hrvZG6KRyqz1Ik2SrRKkd9IdtLHb0G185HocR1mXxkijqSVwPMca01LN5zjBgvFno4DyfV83dLlJVFOcQQ~~&file_name=2022_49+%2b+50_120-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_49 + 50_120-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh1o1hrvZG6KRyqz1Ik2SrWi7rC4EgmTsAdiwuDh4DatR4PX2Jp2Tv2mCA78VnUyZUaCevMz5xjlsZEkD73zk8Q~~&file_name=2022_49+%2b+50_120-2021-TT-BTC.doc",
+      "path": "raw/congbao/36419/2022_49---50_120-2021-TT-BTC.doc",
+      "sha256": "301acba5bce983b55b4af083bba76e319f2510a0ed6636ce70b33e0c26214ba1",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

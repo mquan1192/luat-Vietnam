@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15407",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2014-tt-ubdt-15407.htm",
+  "fetched_at": "2026-12-14T12:39:30.271506017Z",
+  "page_sha256": "a5ef49aa707ebd882333019baa7fda351593c28bfae769b2705b7ae80e29e727",
+  "attrs": {
+    "Công báo": "1147+1148",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/12/2014",
+    "Ngày hiệu lực": "14/01/2015",
+    "Người ký": "GIÀNG SEO PHỬ",
+    "Số, ký hiệu": "04/2014/TT-UBDT",
+    "Trích yếu": "quy định chế độ thông tin, báo cáo về công tác dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11471148-15402.htm",
+  "cong_bao_title": "Công báo số 1147+1148 ngày 2014-12-25",
+  "files": [
+    {
+      "name": "2014_1147+1148-04_2014_TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRssZCt10imAhdXH5pQy_ggRLcJUcjOQZSIVS6Pul_pcDWz4nhKTeeurki2RYE-q8fSA3hOw9x1yHHo7u3eKvfpA~~&file_name=2014_1147%2b1148-04_2014_TT-UBDT.pdf",
+      "path": "raw/congbao/15407/2014_1147-1148-04_2014_TT-UBDT.pdf",
+      "sha256": "dc83c3f9338be2d37e48e995666d6306ae0bccfa66ce329340b760d3b6d5291a",
+      "bytes": 497262,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

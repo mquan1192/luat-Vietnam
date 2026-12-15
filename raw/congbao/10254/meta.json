@@ -1,0 +1,61 @@
+{
+  "source": "congbao",
+  "id": "10254",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2014-tt-btnmt-10254.htm",
+  "fetched_at": "2026-12-14T13:00:10.220494307Z",
+  "page_sha256": "c1fd1deb7731669563f8ca291e8d891bb6c12568feab017f74424af395f66ded",
+  "attrs": {
+    "Công báo": "535 + 536 , 537 + 538 , 539 + 540 , 541 + 542 , 543 + 544",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2014",
+    "Ngày hiệu lực": "09/06/2014",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "20/2014/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về mô hình cấu trúc, nội dung cơ sở dữ liệu nền địa lý tỷ lệ 1:50.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-10250.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2014-05-29",
+  "files": [
+    {
+      "name": "2014_535 + 536-20_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpADuDIBI_D699JF7plQsGnIWP6A4SfGMsCehFkmZcswTP2R1YjxOcbk2ANvl-g6imff6lU54S6UyWlMhNeU4IA~~&file_name=2014_535+%2b+536-20_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10254/2014_535---536-20_2014_TT-BTNMT.pdf",
+      "sha256": "ed3782d39d39ebc2ed3e130aaf092d3bef57079c99cf87b04ea771a1f1260c34",
+      "bytes": 13983736,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_537 + 538-20_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Cze1rysKGWz6O6mcyLVShhiZFRZKtKyZLZHK8aBx23qNPAZalh7KKzqDo043SFCng6FKgTpKBn6Clv_JLzTUw~~&file_name=2014_537+%2b+538-20_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10254/2014_537---538-20_2014_TT-BTNMT.pdf",
+      "sha256": "43d274ba6c7f732e8b676df616b8587d7849b1e6203d4f87acc679b97f3858fc",
+      "bytes": 20026500,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_539 + 540-20_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Cze1rysKGWz6O6mcyLVStRSzjZFMRi8r4XZBol4OP7FZ_aQXwNA4-Rb3h--HOZQsjI24ZR4iUrtlQtECsutSA~~&file_name=2014_539+%2b+540-20_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10254/2014_539---540-20_2014_TT-BTNMT.pdf",
+      "sha256": "051372d9b0be31520b9116bf22e24628bf25c10d4a9c69fdb730814cb369bf4d",
+      "bytes": 12388869,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_541 + 542-20_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Cze1rysKGWz6O6mcyLVSm4picjAQyMjZgb4QNPYe-BaEVTwU6Yafn_k2guCJQ-iXos1XKIG9xO_peioVLS7GA~~&file_name=2014_541+%2b+542-20_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10254/2014_541---542-20_2014_TT-BTNMT.pdf",
+      "sha256": "3a44304de0a757217e83f4322fbc2b2724097da528b79c0bbd5d2bf20c92df4a",
+      "bytes": 2572385,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_543 + 544-20_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Cze1rysKGWz6O6mcyLVSrljbKjENRHL11hC9bfdnyR_R9mEN43z00Izmnw5929uHvKj_41et6Yt6qrR-YtQZQ~~&file_name=2014_543+%2b+544-20_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10254/2014_543---544-20_2014_TT-BTNMT.pdf",
+      "sha256": "7cd645029fc56504d919b8fced038a6da07c01deec2b325af2cbd7ebb3a9a623",
+      "bytes": 2374509,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

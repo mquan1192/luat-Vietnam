@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40101",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2023-tt-btc-40101.htm",
+  "fetched_at": "2026-12-14T05:48:45.854486636Z",
+  "page_sha256": "5e053e83caf21a57ca882562a4ea691406470df1ad784e41c87286403db36622",
+  "attrs": {
+    "Công báo": "1021 + 1022 , 1023 + 1024",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2023",
+    "Ngày hiệu lực": "15/08/2023",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "55/2023/TT-BTC",
+    "Trích yếu": "quy định quản lý, sử dụng và quyết toán kinh phí sự nghiệp từ nguồn ngân sách nhà nước thực hiện các chương trình mục tiêu quốc gia giai đoạn 2021 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-40100.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2023-09-22",
+  "files": [
+    {
+      "name": "2023_1021 + 1022_55-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqIhW6oOeKu_bC7g2lAG0RUvy59WIxEl_lu6PNjJfE9K_iCHyjVixhmF5_g6TlHI3-ZBN9q6zy7NoAgOuvtujcw~~&file_name=2023_1021+%2b+1022_55-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_1021 + 1022_55-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqIhW6oOeKu_bC7g2lAG0RQCmmYpKT5yBXMrIeF3ND7b_8T4WNwWeNC3zUw7LGZvW-A3btos3xCni0Li_ZPPluw~~&file_name=2023_1021+%2b+1022_55-2023-TT-BTC.doc",
+      "path": "raw/congbao/40101/2023_1021---1022_55-2023-TT-BTC.doc",
+      "sha256": "4e18456de589e1d8fc3eaedbed22a79f73c028501ec9c67ad5ad72d54c096382",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_1023 + 1024_55-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqIhW6oOeKu_bC7g2lAG0RWyp33ReLGygasU-a-OAsFPEKdbFJ9Ma9kLV0RQge49hY6ZfN-7qipQOaV97mwEYJw~~&file_name=2023_1023+%2b+1024_55-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_1023 + 1024_55-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqIhW6oOeKu_bC7g2lAG0RXXYc_tgc-Ao-DklzDcPDKvXJoswpWE3qhMh2k0q-PXSx1mqm07_egkCYBykKo7VXw~~&file_name=2023_1023+%2b+1024_55-2023-TT-BTC.doc",
+      "path": "raw/congbao/40101/2023_1023---1024_55-2023-TT-BTC.doc",
+      "sha256": "2ea098863a3eef0e09b141faed4e14a7bf47ba42b2241b42d7e4d08d61d185a0",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

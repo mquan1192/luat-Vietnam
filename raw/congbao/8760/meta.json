@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8760",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2015-tt-bnnptnt-8760.htm",
+  "fetched_at": "2026-12-14T12:26:30.376292689Z",
+  "page_sha256": "53d1523aa77b031894f672a3d252b61e078edfc5ebcea6c0af99ed01631135b5",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2015",
+    "Ngày hiệu lực": "05/05/2015",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "12/2015/TT-BNNPTNT",
+    "Trích yếu": "hưởng dẫn kiểm tra an toàn thực phẩm hàng hóa có nguồn gốc thực vật nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-8750.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2015-04-01",
+  "files": [
+    {
+      "name": "2015_397 + 398-12_2015_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU3-aTA3foWIIxhT9XEbmpzIcSAzUaUNINlgli0Ruz7-0yFSI1iuZtbXqTBJLzW2MwWu-eK9J4cIZZB2VowbLyQ~~&file_name=2015_397+%2b+398-12_2015_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/8760/2015_397---398-12_2015_TT-BNNPTNT.pdf",
+      "sha256": "1085fdc971eb4326b4baf4737f08ab46f9b2aeb8fdaf1a1e00a54e6b59a9564d",
+      "bytes": 473441,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

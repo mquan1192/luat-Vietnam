@@ -851,5 +851,20 @@
         "| Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, Kỳ họp thứ 10 thông qua ngày 10 tháng 12 năm 2025. CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2007/QH12",
+      "id": "vanban-51257"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "165/2026/NĐ-CP",
+      "id": "congbao-469583"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

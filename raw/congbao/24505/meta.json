@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24505",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2017-tt-btttt-24505.htm",
+  "fetched_at": "2026-12-14T08:53:44.617104838Z",
+  "page_sha256": "91d7bb402be9e2cd3f6dc546b5539f677b1d0bcf74c7032de1213029251d809a",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "01/10/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "09/2017/TT-BTTTT",
+    "Trích yếu": "quy định về tỷ lệ nội dung, thời điểm, thời lượng dành cho trẻ em và cảnh báo nội dung không phù hợp với trẻ em trên báo nói, báo hình, báo in, báo điện tử và xuất bản phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-24500.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2017-09-02",
+  "files": [
+    {
+      "name": "2017_649 + 650_09-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIAqCKNMOYtLb4rM5c__APIxBiYdYhu7FJA0K7H3Igthleg3QuTH6-WOzH_HVPEiAuYWQfmshu9RisobfYkYF_Q~~&file_name=2017_649+%2b+650_09-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_649 + 650_09-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIAqCKNMOYtLb4rM5c__APPS3AWFlcRwCA3RTfKkKBbkipXKf42l88W4LEp2YeNVzsgK_ivoPrYXeo9kM9hkS7Q~~&file_name=2017_649+%2b+650_09-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24505/2017_649---650_09-2017-TT-BTTTT.doc",
+      "sha256": "6d01f7b49012f7d047858c46a3a419453a298d9ad554413bce0ec4f9b0662428",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

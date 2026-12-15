@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2378",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-124-2010-tt-btc-2378.htm",
+  "fetched_at": "2026-12-14T14:42:19.195298930Z",
+  "page_sha256": "fdb65e2b2045b2ffee39567da36a0f4b150df264372e57f99f0617e51e3f6770",
+  "attrs": {
+    "Công báo": "536 + 537",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/08/2010",
+    "Ngày hiệu lực": "08/10/2010",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "124/2010/TT-BTC",
+    "Trích yếu": "quy định chế độ chi tiêu tổ chức Đại hội Thi đua toàn quốc lần thứ VIII năm 2010."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/536-537-2357.htm",
+  "cong_bao_title": "Công báo số 536 + 537 ngày 2010-09-08",
+  "files": [
+    {
+      "name": "2010_536 + 537-124_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiCly5mNdU4-eNv-UBu5X6cQ39G8PNjLC953TjHzP-GUX5UqA9R1JquX_EkZL1QrU&file_name=2010_536+%2b+537-124_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2378/2010_536---537-124_2010_TT-BTC.pdf",
+      "sha256": "d8e448b3580ebc96ce00b84a7480c8daf87bfeecfa85caa4f6bdf4a21c6af2e3",
+      "bytes": 309691,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

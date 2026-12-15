@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32595",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-100-2020-tt-btc-32595.htm",
+  "fetched_at": "2026-12-14T06:55:48.440940969Z",
+  "page_sha256": "06d9779dd2e7262de1d219602c48d6a25c8c896d7cfb5faecb1c9fc6b49c79af",
+  "attrs": {
+    "Công báo": "1157 + 1158",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/11/2020",
+    "Ngày hiệu lực": "02/01/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "100/2020/TT-BTC",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tài chính ban hành và liên tịch ban hành trong các lĩnh vực: hải quan; thuế xuất khẩu, thuế nhập khẩu; phí, lệ phí và hướng dẫn về chế độ tài chính, thủ tục hải quan áp dụng tại các khu kinh tế, khu thương mại và công nghiệp thuộc Khu kinh tế cửa khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1157-1158-32594.htm",
+  "cong_bao_title": "Công báo số 1157 + 1158 ngày 2020-12-16",
+  "files": [
+    {
+      "name": "2020_1157 + 1158_100-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_5hIXobaf1XFwbP06NjtVxbC9BO5i0MfFp3C5X6sOn4a8TcCJJBRaub8MpTda-OxPTTCp6v2HJIVGiIf7kNJWg~~&file_name=2020_1157+%2b+1158_100-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1157 + 1158_100-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_5hIXobaf1XFwbP06NjtV_ixnLbroAtZs7AkOrbKsUuhoUsUqKUz14ccenUaAjo8HaojX8GHlevBhZ-AyC9HOQ~~&file_name=2020_1157+%2b+1158_100-2020-TT-BTC.doc",
+      "path": "raw/congbao/32595/2020_1157---1158_100-2020-TT-BTC.doc",
+      "sha256": "7e1ca6432478d6a88146c03f6c4b2cf5a56bce220fbb59775d35bd7913485d28",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2014-12-11
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-2978.htm
 fetched_at: 2026-12-13T06:05:45.411223798+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
 ---
 
 # Văn bản hợp nhất số 09/VBHN-VPQH: hợp nhất Luật hàng không dân dụng Việt Nam.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:05:45.411223798+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật hàng không dân dụng Việt Nam. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

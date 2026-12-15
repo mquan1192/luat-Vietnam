@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29984",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2019-tt-nhnn-29984.htm",
+  "fetched_at": "2026-12-14T07:22:02.366672994Z",
+  "page_sha256": "95c1f0ed34c60b63b96a92ff9f80b89a2ca24a48b50085fe296174f9dd10b204",
+  "attrs": {
+    "Công báo": "915 + 916",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "21/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư quy định về ngân hàng hợp tác xã, quỹ tín dụng nhân dân và quỹ bảo đảm an toàn hệ thống quỹ tín dụng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/915-916-29982.htm",
+  "cong_bao_title": "Công báo số 915 + 916 ngày 2019-11-29",
+  "files": [
+    {
+      "name": "2019_915 + 916_21-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIJ3NwNcshMoAZkONev7GW6_CFQapLeNRRghZQGC13UU6g66T7UbokeF74i-okTC5OjkM7cP5DEDcAjxAZStbzA~~&file_name=2019_915+%2b+916_21-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_915 + 916_21-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIJ3NwNcshMoAZkONev7GW8R0c7bZ_zE_Yp60G0jqFtwHTXdC9Bj4Pk__Ynz9qlbRd19O132ASWVlKHvnMWy4bg~~&file_name=2019_915+%2b+916_21-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29984/2019_915---916_21-2019-TT-NHNN.doc",
+      "sha256": "cebd66d37186a6e95ebe97727b74160c03dfe19e5ec3209f5a02482905d290c4",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18015",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2015-tt-bgtvt-18015.htm",
+  "fetched_at": "2026-12-14T11:50:14.941710204Z",
+  "page_sha256": "0b6091ed352a86e92f08b16ed142e0f36ae7aebbfc456065225716d6c2112623",
+  "attrs": {
+    "Công báo": "1137+1138",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2015",
+    "Ngày hiệu lực": "28/05/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "72/2015/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về phân cấp và đóng sàn nâng tàu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11371138-18008.htm",
+  "cong_bao_title": "Công báo số 1137+1138 ngày 2015-11-22",
+  "files": [
+    {
+      "name": "72_2015_TT-BGTVT(12640).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkT3zG5YhOKMHBxpHJWayW5daWXwk20H0N5hPNmfnhXS0cRJBuYCmxZRfdByRRXZw&file_name=72_2015_TT-BGTVT(12640).pdf",
+      "path": "raw/congbao/18015/72_2015_TT-BGTVT-12640-.pdf",
+      "sha256": "5ba8d0372ce2f280d9ea6979c02b6b6b2ac0f2d8da98f6e412851bb3d7e53665",
+      "bytes": 894102,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

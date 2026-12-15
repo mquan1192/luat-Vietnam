@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30267",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2019-tt-bkhcn-30267.htm",
+  "fetched_at": "2026-12-14T07:21:10.413441798Z",
+  "page_sha256": "914e9d5dca91cc00fa72b632eb999a9bd851782b04ce934431d26c0d23b989e5",
+  "attrs": {
+    "Công báo": "1005 + 1006",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "12/2019/TT-BKHCN",
+    "Trích yếu": "quy định tiêu chí xác định sản phẩm, thiết bị sử dụng nước tiết kiệm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1005-1006-30265.htm",
+  "cong_bao_title": "Công báo số 1005 + 1006 ngày 2019-12-30",
+  "files": [
+    {
+      "name": "2019_1005 + 1006_12-2019-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJnYgRrAd9QjLBKsp7f3mTYLOz1GuqyGVCRLvKpxf--Mmk40KQcHLdAwXruPqIjptL8AqG66d2iqSycezNqU_xg~~&file_name=2019_1005+%2b+1006_12-2019-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2019_1005 + 1006_12-2019-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJnYgRrAd9QjLBKsp7f3mTY3yitAnKuqyD8-Twgo3PUXse1ClaWxOeeyOAfXt7dZoLF3WcIAHKcTZGwbwm5likA~~&file_name=2019_1005+%2b+1006_12-2019-TT-BKHCN.doc",
+      "path": "raw/congbao/30267/2019_1005---1006_12-2019-TT-BKHCN.doc",
+      "sha256": "97640311f3f449bfd3a4a7f5e1d74f82968be85085f8e3b026554596cb0cff2b",
+      "bytes": 1212416,
+      "content_type": "application/msword"
+    }
+  ]
+}

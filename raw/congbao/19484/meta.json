@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19484",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2016-ttlt-bgtvt-bvhttdl-19484.htm",
+  "fetched_at": "2026-12-14T14:51:07.727705774Z",
+  "page_sha256": "f446955cc05afe8c9d31d5bb75d15f94e85106964b6bb386374dfe329c0af971",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI - BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "23/03/2016",
+    "Ngày hiệu lực": "15/05/2016",
+    "Người ký": "NGUYỄN NHẬT - NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "02/2016/TTLT-BGTVT-BVHTTDL",
+    "Trích yếu": "hướng dẫn về cấp biển hiệu phương tiện thủy nội địa vận chuyển khách du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-19483.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2016-04-25",
+  "files": [
+    {
+      "name": "02_2016_TTLT-BGTVT-BVHTTDL(14006).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUNSuZ2batmotp6RUcJV92m5hMKp6lKiH5ou0vy4v7TOZ3SJOMnZIn_HIWkrYcm-S9t_jRZ4FuuOHXxb1IxhcBg~~&file_name=02_2016_TTLT-BGTVT-BVHTTDL(14006).pdf",
+      "path": "raw/congbao/19484/02_2016_TTLT-BGTVT-BVHTTDL-14006-.pdf",
+      "sha256": "c8d6f970bd4c18750dcab4f52e8961d5bfe006431c7a0eef77494e77a0cdfa1d",
+      "bytes": 414833,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

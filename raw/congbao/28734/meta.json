@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28734",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2018-tt-byt-28734.htm",
+  "fetched_at": "2026-12-14T07:38:34.952453242Z",
+  "page_sha256": "18f9c37a1a19484aac8bc768be34d81acbc5adcf4c0f12dc065ed04ec39dfbbc",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "01/03/2019",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "47/2018/TT-BYT",
+    "Trích yếu": "quy định việc áp dụng điều kiện về văn bằng, chứng chỉ, giấy chứng nhận và thực hành chuyên môn để cấp chứng chỉ hành nghề dược cổ truyền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-28732.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2019-03-29",
+  "files": [
+    {
+      "name": "2019_365 + 366_47-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzUt2RKMwacksJe6dKIp52Ot5gftz1LJ7m4ff70GcXkAx6gWikoV6yY8UVfQl3trOcOauZFHtwZqEh6KZ-yFX8A~~&file_name=2019_365+%2b+366_47-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2019_365 + 366_47-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzUt2RKMwacksJe6dKIp52Km5a5sXii0mQOshGHd6puZKp5iQSgSO7clTJE8CpNjQm9QqagcqyBIqJvcnyJHf2A~~&file_name=2019_365+%2b+366_47-2018-TT-BYT.doc",
+      "path": "raw/congbao/28734/2019_365---366_47-2018-TT-BYT.doc",
+      "sha256": "fcc74f50ddd6a0a12f993f03db3ac4cb90104dd1131d36b6910fa76861405e17",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

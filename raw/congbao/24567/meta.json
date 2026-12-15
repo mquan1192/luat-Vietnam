@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24567",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-207-2017-tt-bqp-24567.htm",
+  "fetched_at": "2026-12-14T08:36:22.211307225Z",
+  "page_sha256": "0c51fb58988d8f2846263c811541c03601e8650a14de093e685c497da629a0dc",
+  "attrs": {
+    "Công báo": "673 + 674",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/08/2017",
+    "Ngày hiệu lực": "10/10/2017",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "207/2017/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện chuyển xếp lương đối với công nhân quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/673-674-24563.htm",
+  "cong_bao_title": "Công báo số 673 + 674 ngày 2017-09-09",
+  "files": [
+    {
+      "name": "2017_673 + 674_207-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHID0Kh1kwi_lo7EcBrL0WiG7JsYjTaTBiNpivcm74NdpivrNH4OLjIeFuL3tMqV5NCN14D8p4M97GSuC-xRFug~~&file_name=2017_673+%2b+674_207-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_673 + 674_207-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHID0Kh1kwi_lo7EcBrL0WoUdND7f74f5wRUXvDx-2earUikiXqJy3M_1Bzp1EoxO0EJS0KH9AooBXr8ojzJ-Pg~~&file_name=2017_673+%2b+674_207-2017-TT-BQP.doc",
+      "path": "raw/congbao/24567/2017_673---674_207-2017-TT-BQP.doc",
+      "sha256": "b9d0040bd30d087ff420f486a6b5271efbd66d782d3da4833139f7288da190b8",
+      "bytes": 23789568,
+      "content_type": "application/msword"
+    }
+  ]
+}

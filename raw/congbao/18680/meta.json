@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18680",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-204-2015-tt-btc-18680.htm",
+  "fetched_at": "2026-12-14T09:47:12.776910069Z",
+  "page_sha256": "670c595507334ff53acaa6d5ad9e7d740c76fe5141475098155d995e087c594c",
+  "attrs": {
+    "Công báo": "87 + 88",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2015",
+    "Ngày hiệu lực": "04/02/2016",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "204/2015/TT-BTC",
+    "Trích yếu": "quy định về áp dụng quản lý rủi ro trong quản lý thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-88-18677.htm",
+  "cong_bao_title": "Công báo số 87 + 88 ngày 2016-01-21",
+  "files": [
+    {
+      "name": "204_2015_TT-BTC(13299).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYZmZXRqwz3S8u9gnqH8qeUQJL93doShOLESs9HIovjQDw7NUl-99PJ4F8NlDc5Rc&file_name=204_2015_TT-BTC(13299).pdf",
+      "path": "raw/congbao/18680/204_2015_TT-BTC-13299-.pdf",
+      "sha256": "eb0d61be8d2fc6212dcd7511af3b8ea8ceaaaac608ca3a399e137ba8609991e0",
+      "bytes": 21642040,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

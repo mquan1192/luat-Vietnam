@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1981",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-109-2010-tt-btc-1981.htm",
+  "fetched_at": "2026-12-14T13:32:27.361141043Z",
+  "page_sha256": "b792e54ae2e667ed4ff80176242331ce19c14d6cb75f08bf9b3b828fdb38d156",
+  "attrs": {
+    "Công báo": "491+ 492",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/07/2010",
+    "Ngày hiệu lực": "10/09/2010",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "109/2010/TT-BTC",
+    "Trích yếu": "về việc sửa đổi, bổ sung một số quy định về mẫu thẻ thanh tra và việc quản lý, sử dụng thẻ thanh tra thuộc Bộ Tài chính ban hành kèm theo Quyết định số 41/2008/QĐ-BTC ngày 24/6/2008 của Bộ trưởng Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/491-492-1953.htm",
+  "cong_bao_title": "Công báo số 491+ 492 ngày 2010-08-16",
+  "files": [
+    {
+      "name": "2010_491+ 492-109_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBfzaFagpecY6U9YsGqBpaWr4exshH-9uzregeva-epHeaAqHq52N5xB79ul5CuLg&file_name=2010_491%2b+492-109_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1981/2010_491--492-109_2010_TT-BTC.pdf",
+      "sha256": "deae9e49b5128c0e68f0b4b488a6ba2a4356d33e577e3b6abd38a503d939ee4f",
+      "bytes": 295143,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -991,5 +991,36 @@
         "Ghi chú: (1) Tên tổ chức, cá nhân đăng ký chứng nhận Nhãn sinh thái Việt Nam; (2) Tên sản phẩm, dịch vụ đề nghị chứng nhận Nhãn sinh thái Việt Nam."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "131/2025/NĐ-CP",
+      "id": "congbao-45085"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/2025/NĐ-CP",
+      "id": "congbao-45098"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "05/2025/NĐ-CP",
+      "id": "congbao-43838"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "08/2022/NĐ-CP",
+      "id": "congbao-36666"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "72/2020/QH14",
+      "id": "congbao-32703"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

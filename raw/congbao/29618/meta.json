@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29618",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2019-tt-btc-29618.htm",
+  "fetched_at": "2026-12-14T07:27:00.695550188Z",
+  "page_sha256": "3415ecc3c76788595f7e1603e83bc3dfa9d961fc6f74b0c6e9093fe9c519fd0e",
+  "attrs": {
+    "Công báo": "747 + 748",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/08/2019",
+    "Ngày hiệu lực": "10/10/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "55/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn bàn giao, tiếp nhận, xử lý các khoản nợ và tài sản loại trừ khi chuyển đổi sở hữu doanh nghiệp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/747-748-29617.htm",
+  "cong_bao_title": "Công báo số 747 + 748 ngày 2019-09-09",
+  "files": [
+    {
+      "name": "2019_747 + 748_55-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7-oL9eL7aZpzPmEkjUbZpa2S11S769o72c0NHPCX86gZ2mjXJyN5K-xVgqs2tQ7U2d3MrBBTTyJh8brvrNHH9Q~~&file_name=2019_747+%2b+748_55-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_747 + 748_55-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7-oL9eL7aZpzPmEkjUbZpUS32tcesed7m6mYfQI1RAlLqvCcnV00D5TTJLSJNMtlY4YeBogtE_lfb3T7EsCUVw~~&file_name=2019_747+%2b+748_55-2019-TT-BTC.doc",
+      "path": "raw/congbao/29618/2019_747---748_55-2019-TT-BTC.doc",
+      "sha256": "8c0b39c3204cf3b0629eb4cea7491e5b55afdc7b18d80477f95456fb2eabe605",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21509",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-180-2016-tt-btc-21509.htm",
+  "fetched_at": "2026-12-14T09:32:38.387361885Z",
+  "page_sha256": "431f7ea4273b13acf3980a651e60021465f613a4166345503b8c906d7845e758",
+  "attrs": {
+    "Công báo": "1237+1238",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/11/2016",
+    "Ngày hiệu lực": "16/12/2016",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "180/2016/TT-BTC",
+    "Trích yếu": "quy định cơ chế tài chính để đảm bảo hoạt động thường xuyên và chi đầu tư cơ sở vật chất của Quỹ Dịch vụ viễn thông công ích Việt Nam, Ban Quản lý Chương trình cung cấp dịch vụ viễn thông công ích và chi cho hoạt động quản lý Chương trình viễn thông công ích."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12371238-21508.htm",
+  "cong_bao_title": "Công báo số 1237+1238 ngày 2016-12-17",
+  "files": [
+    {
+      "name": "180_2016_TT-BTC(16028).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRega1RHfunJAZrm_2PWmis6fp59hmkyXHFZg0nEekGROe5mcAqlf8c-EF7bmwmSnh&file_name=180_2016_TT-BTC(16028).pdf",
+      "path": "raw/congbao/21509/180_2016_TT-BTC-16028-.pdf",
+      "sha256": "c6ef016cc5f682e8f61631f3df6953c9d68e11f4f37f7d959dd9f44be6828d40",
+      "bytes": 6355270,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

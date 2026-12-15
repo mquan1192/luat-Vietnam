@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36687",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-127-2021-tt-btc-36687.htm",
+  "fetched_at": "2026-12-14T06:21:27.091681011Z",
+  "page_sha256": "4ac64f32e57e5c51b43682ae883add33d26ffe9e41dc0c897ab44b6e37538b58",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "127/2021/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung khoản 1, khoản 2 Điều 1 Thông tư số 94/2020/TT-BTC ngày 16."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-36684.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2022-02-01",
+  "files": [
+    {
+      "name": "2022_183 + 184_127-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6CER3Gv9Y7zJ8Q3MbRgb2G6HUSAC4fxD33o-4vljMmoWWKoASrd9kj1t_YSK17PsYnmHt_xuOuJqnobZsOeleg~~&file_name=2022_183+%2b+184_127-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_183 + 184_127-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6CER3Gv9Y7zJ8Q3MbRgb2DdHClsFkZbm_3Js5qQUSobY64mygyarEY8pAFH_gsBAyPCBaARz02_-7S4_unvqkA~~&file_name=2022_183+%2b+184_127-2021-TT-BTC.doc",
+      "path": "raw/congbao/36687/2022_183---184_127-2021-TT-BTC.doc",
+      "sha256": "31a32e1dfe1065306759fdd100008fa6ff01ecd932ea59f0ce2185783e6d09ab",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10729",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2015-tt-bgtvt-10729.htm",
+  "fetched_at": "2026-12-14T12:23:46.938821752Z",
+  "page_sha256": "68dd9d84f81fc2a1dbcba939a72dc9084ee0cd4339dde1d642071e8cdabf46f4",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/04/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "07/2015/TT-BGTVT",
+    "Trích yếu": "quy định về báo hiệu hàng hải và thông báo hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-10727.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2015-05-03",
+  "files": [
+    {
+      "name": "2015_535 + 536-07_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF18VclPhhCq4HS7irqWItzpHUgBmvBGjUv7x_F1n83y4OD_grEFt2dyoJzOTrsNm5qqxWHdSpaY608D59_pGtA~~&file_name=2015_535+%2b+536-07_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/10729/2015_535---536-07_2015_TT-BGTVT.pdf",
+      "sha256": "dc289684366fd52163a690897bde4e74f944d4376106d819b51f658bbd352bde",
+      "bytes": 539555,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

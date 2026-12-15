@@ -466,5 +466,21 @@
         "| 2 | Nhóm II | 12 | 8 | 5 | +5 |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "36/2019/NĐ-CP",
+      "id": "congbao-28917"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "152/2018/NĐ-CP",
+      "id": "congbao-27597"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

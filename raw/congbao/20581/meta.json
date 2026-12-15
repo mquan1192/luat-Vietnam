@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20581",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-13-vbhn-bct-20581.htm",
+  "fetched_at": "2026-12-14T11:19:38.075081325Z",
+  "page_sha256": "db8e500901929219ccd0ceb524468225143758db9eac01986153a162d0172a52",
+  "attrs": {
+    "Công báo": "865 + 866",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "26/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "13/VBHN-BCT",
+    "Trích yếu": "hợp nhất Thông tư quy định về trình tự xây dựng, áp dụng Biểu giá chi phí tránh được và ban hành Hợp đồng mua bán điện mẫu cho các nhà máy thủy điện nhỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/865-866-20580.htm",
+  "cong_bao_title": "Công báo số 865 + 866 ngày 2016-08-17",
+  "files": [
+    {
+      "name": "13_VBHN-BCT(15105).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAtmQseRFDCvrZs8OP7j0LnZ7X4NXDcEE9yXsJGn9tc0UysuyxswO_8zD7QiF2SLN&file_name=13_VBHN-BCT(15105).pdf",
+      "path": "raw/congbao/20581/13_VBHN-BCT-15105-.pdf",
+      "sha256": "ed6aef955748c9d596fd46e6f39dbacbd64232d12cfcf75bdb09ba27dfe128bf",
+      "bytes": 960811,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

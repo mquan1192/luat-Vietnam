@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33004",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-149-2020-tt-bca-33004.htm",
+  "fetched_at": "2026-12-14T06:44:58.387056517Z",
+  "page_sha256": "251152a2380e201082b754f1472913e87423611c78ba5138f9d8e380753b6be3",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "20/02/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "149/2020/TT-BCA",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy và Luật sửa đổi, bổ sung một số điều của Luật Phòng cháy và chữa cháy và Nghị định số 136/2020/NĐ-CP ngày 24 tháng 11 năm 2020 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy và chữa cháy và Luật sửa đổi, bổ sung một số điều của Luật Phòng cháy và chữa cháy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-32999.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2021-01-27",
+  "files": [
+    {
+      "name": "2021_121 + 122_149-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVNN17Uiv5wVM_4ZQuCmxRB7ESd3wxcGqb5T80uepMaNEgu7OBfasTc_bWNbC58TkQCP4fIXS77FK2YcE3kuzzg~~&file_name=2021_121+%2b+122_149-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_121 + 122_149-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVNN17Uiv5wVM_4ZQuCmxRF92lmnfpHw4ZTQzTNGSM_z3q9moWN3ubFq6r4hP7WRTbTHFtk_AuwP8JxXhjJIubA~~&file_name=2021_121+%2b+122_149-2020-TT-BCA.doc",
+      "path": "raw/congbao/33004/2021_121---122_149-2020-TT-BCA.doc",
+      "sha256": "9fc3608beec96893cb2133f6cc2a9d828ea33d129299a8b3cfc094523ecb3991",
+      "bytes": 5128192,
+      "content_type": "application/msword"
+    }
+  ]
+}

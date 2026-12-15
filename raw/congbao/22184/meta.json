@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22184",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-bgddt-22184.htm",
+  "fetched_at": "2026-12-14T09:11:33.279079916Z",
+  "page_sha256": "514db9d52db9fe9cc137538b59994198ad4dfcd2fce6d486db0091dee0e8a5af",
+  "attrs": {
+    "Công báo": "125 + 126",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2017",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "01/2017/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn giáo dục quốc phòng và an ninh trong trường tiểu học, trung học cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/125-126-22183.htm",
+  "cong_bao_title": "Công báo số 125 + 126 ngày 2017-02-07",
+  "files": [
+    {
+      "name": "01_2017_TT-BGDĐT(16725).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROUmpj8nHZXvKpl0vzQX8RCtcE6ZmFlODiouH0l3mphfKK42Tw8Owx4uBarBCZtu2&file_name=01_2017_TT-BGD%c4%90T(16725).pdf",
+      "path": "raw/congbao/22184/01_2017_TT-BGDĐT-16725-.pdf",
+      "sha256": "d0bc08bef637c1c325f4937881cfc034aee26f73f342256cf949a948fd341a8d",
+      "bytes": 423933,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

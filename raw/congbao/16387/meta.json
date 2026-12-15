@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16387",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2012-tt-byt-16387.htm",
+  "fetched_at": "2026-12-14T13:47:10.253628669Z",
+  "page_sha256": "8ca4ec7c6c2b5f2012395978dd29f642c45fe9c1e88949b61e5bd7b75156b8de",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2012",
+    "Ngày hiệu lực": "20/08/2012",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "12/2012/TT-BYT",
+    "Trích yếu": "ban hành Quy trình kỹ thuật thụ tinh nhân tạo và thụ tinh trong ống nghiệm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-16383.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2012-07-25",
+  "files": [
+    {
+      "name": "2012_459 + 460-12_2012_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiSM_e08-jdJrbINfh5vCK6_C1F1zn8IflorvQW9hH6ZBUqOtkZ--3mh8bIVZJBFliMON5srLlOVmGQCx2AFA_g~~&file_name=2012_459+%2b+460-12_2012_TT-BYT.pdf",
+      "path": "raw/congbao/16387/2012_459---460-12_2012_TT-BYT.pdf",
+      "sha256": "de58e02fdc10cfb48fcf6a51db29232b5ee1948dcad7616a966321f9dfff8fb4",
+      "bytes": 362480,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

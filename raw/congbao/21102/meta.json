@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21102",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2016-tt-btnmt-21102.htm",
+  "fetched_at": "2026-12-14T09:37:18.786294519Z",
+  "page_sha256": "8b5ef1042d078e1227d49690c8a476d1e04a4182a18b1fbf681cc2671bef73cc",
+  "attrs": {
+    "Công báo": "1131+1132",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/09/2016",
+    "Ngày hiệu lực": "08/11/2016",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "25/2016/TT-BTNMT",
+    "Trích yếu": "hướng dẫn mẫu đơn đăng ký, giấy chứng nhận cơ sở bảo tồn đa dạng sinh học và mẫu báo cáo tình trạng bảo tồn loài thuộc Danh mục loài nguy cấp, quý, hiếm được ưu tiên bảo vệ của cơ sở bảo tồn đa dạng sinh học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11311132-21085.htm",
+  "cong_bao_title": "Công báo số 1131+1132 ngày 2016-10-18",
+  "files": [
+    {
+      "name": "25_2016_TT-BTNMT(15634).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAy0a5sP51qnA9POJ4NgAGh_kXm4y9dafUU8PXuy9Ys2a2D9PB641XsLVHbFGLCV1&file_name=25_2016_TT-BTNMT(15634).pdf",
+      "path": "raw/congbao/21102/25_2016_TT-BTNMT-15634-.pdf",
+      "sha256": "1f31e7bc5361067a38eaa5933df6aa21bafd680ece99100a88df1a0d9269d81f",
+      "bytes": 530960,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

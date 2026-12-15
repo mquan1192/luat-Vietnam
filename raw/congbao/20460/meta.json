@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20460",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-89-2016-ttlt-btc-bct-20460.htm",
+  "fetched_at": "2026-12-14T14:50:11.804560878Z",
+  "page_sha256": "6ea45c3c3a6cb75d11f2b2eaa5af783a89cde060b1915b2c32c161165bde2913",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "23/06/2016",
+    "Ngày hiệu lực": "20/08/2016",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN - NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "89/2016/TTLT-BTC-BCT",
+    "Trích yếu": "hướng dẫn thực hiện Cơ chế một cửa quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-20449.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2016-08-03",
+  "files": [
+    {
+      "name": "89_2016_TTLT-BTC-BCT(15001).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUWtQORPToIswZy5Gyf7MwrcUS2nTplp-_tedJlV4tndIocRt0A1UOIl1dYm_Ukh3&file_name=89_2016_TTLT-BTC-BCT(15001).pdf",
+      "path": "raw/congbao/20460/89_2016_TTLT-BTC-BCT-15001-.pdf",
+      "sha256": "3f52389934d2522cf4ba519400573144614a59a329a120ecd2e7596b5f106fb5",
+      "bytes": 470540,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

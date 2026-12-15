@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13102",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-130-2014-tt-btc-13102.htm",
+  "fetched_at": "2026-12-14T12:49:22.156995191Z",
+  "page_sha256": "76cd9c88962018781952427b329e66df2ec175c2fb8dbc29eac85589a6b8d8c2",
+  "attrs": {
+    "Công báo": "879 + 880",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2014",
+    "Ngày hiệu lực": "01/11/2014",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "130/2014/TT-BTC",
+    "Trích yếu": "quy định về quản lý chất lượng hàng dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/879-880-13101.htm",
+  "cong_bao_title": "Công báo số 879 + 880 ngày 2014-09-27",
+  "files": [
+    {
+      "name": "2014_879 + 880-130_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsxf9Qdej-mTK-c_DFOVHAbkLskkMa96tHQjxK9tWdZmbghL3l5-yscFSAq977WDephJjqrh6hNVMm47an27x8w~~&file_name=2014_879+%2b+880-130_2014_TT-BTC.pdf",
+      "path": "raw/congbao/13102/2014_879---880-130_2014_TT-BTC.pdf",
+      "sha256": "5020a801b18ce551cb1fc1e0f5c7d55d06908a4189ea4d52fc965b50bcc38b64",
+      "bytes": 373231,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

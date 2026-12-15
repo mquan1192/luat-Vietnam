@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22098",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-bqp-22098.htm",
+  "fetched_at": "2026-12-14T09:12:13.661080378Z",
+  "page_sha256": "a5013a337adc153ebe8b29e1d4a75fc063498f8fbedf975f56aede90a80f27bc",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/01/2017",
+    "Ngày hiệu lực": "20/02/2017",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "01/2017/TT-BQP",
+    "Trích yếu": "quy định việc khai báo, điều tra, thống kê và báo cáo tai nạn lao động trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-22095.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2017-01-29",
+  "files": [
+    {
+      "name": "01_2017_TT-BQP(16642).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVi60bUrI_GwSw5OXXL1hYsWLLwkk1OLamFLtGCgylbmd5zKoa05xgUfYMAY7BHOe&file_name=01_2017_TT-BQP(16642).pdf",
+      "path": "raw/congbao/22098/01_2017_TT-BQP-16642-.pdf",
+      "sha256": "d37fabcb91359eb7017a5c128922f485799c0db7ba48a1dea442f6b847293dff",
+      "bytes": 25625895,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

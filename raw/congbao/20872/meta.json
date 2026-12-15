@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20872",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2016-tt-bqp-20872.htm",
+  "fetched_at": "2026-12-14T09:39:26.336810263Z",
+  "page_sha256": "1151c9f77f664617374bfa2633b6596230e79370859b8c53598afc8ed5c82d4d",
+  "attrs": {
+    "Công báo": "989 + 990",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "121/2016/TT-BQP",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn đối với thiết bị kẹp đạn bằng khí nén sử dụng trong Bộ Quốc phòng (QTKĐ 05:2016/BQP)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/989-990-20871.htm",
+  "cong_bao_title": "Công báo số 989 + 990 ngày 2016-09-25",
+  "files": [
+    {
+      "name": "121_2016_TT-BQP(15394).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6OAdIcMEGgJkgthve2u9P8tx-T4T-E7aFlyhiGljZs15ncUFE9b699I3_9hqnYGJ&file_name=121_2016_TT-BQP(15394).pdf",
+      "path": "raw/congbao/20872/121_2016_TT-BQP-15394-.pdf",
+      "sha256": "6010ec9463270831311d04b1ab1cdea677d31f114c0facd161325c3ba8743d7f",
+      "bytes": 10555056,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

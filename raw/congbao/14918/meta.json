@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "14918",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-142-2014-tt-btc-14918.htm",
+  "fetched_at": "2026-12-14T12:47:31.408321749Z",
+  "page_sha256": "1cd1ab62e5c0cadd2479f6b4fb33d879b94aa2c79d88ae6d9cb124791efac12d",
+  "attrs": {
+    "Công báo": "1035+1036 , 1037+1038",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/09/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "142/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10351036-14908.htm",
+  "cong_bao_title": "Công báo số 1035+1036 ngày 2014-12-08",
+  "files": [
+    {
+      "name": "2014_1035+1036-142_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMJFJh4KuFD_JhFFF93yHzyP8aKteF1QV9S3Rou7uZOuIvJ37W7BEM86IRcdclYI-bemExQHkhQddd5DvdWqkJw~~&file_name=2014_1035%2b1036-142_2014_TT-BTC.pdf",
+      "path": "raw/congbao/14918/2014_1035-1036-142_2014_TT-BTC.pdf",
+      "sha256": "75abf00c35ca9093f18c090620a968f0400bb244a23187040e6744f97393f95f",
+      "bytes": 856085,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_1037+1038-142_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMJFJh4KuFD_JhFFF93yHz0O44bonYaXihpIMcpOKBS_7VMmQ1iWMXkizo932MzyfRdSCClb-uve0ciN-509zaA~~&file_name=2014_1037%2b1038-142_2014_TT-BTC.pdf",
+      "path": "raw/congbao/14918/2014_1037-1038-142_2014_TT-BTC.pdf",
+      "sha256": "3033b8ce260e6bc5819012ca4be514034987f7ea51ea1669ad3eae9c8491a00d",
+      "bytes": 817125,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30131",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-177-2019-tt-bqp-30131.htm",
+  "fetched_at": "2026-12-14T07:20:07.455369642Z",
+  "page_sha256": "741c13f82b749600f40963778f58f2e5aa7c695759c35ed9b90404368bfbebd9",
+  "attrs": {
+    "Công báo": "955 + 956",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2019",
+    "Ngày hiệu lực": "16/01/2020",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "177/2019/TT-BQP",
+    "Trích yếu": "quy định tiêu chuẩn, điều kiện, trình tự, thủ tục bổ nhiệm, miễn nhiệm, cách chức và mẫu Giấy chứng nhận Cảnh sát viên, Trinh sát viên của Cảnh sát biển Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/955-956-30126.htm",
+  "cong_bao_title": "Công báo số 955 + 956 ngày 2019-12-15",
+  "files": [
+    {
+      "name": "2019_955 + 956_177-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPY83hTikgpq4uhSmRMKNWCOuzlHTrSAQdoajZBwIsA1piTNTAXTiJTm6uwW4tX9S1K71fPxpByie26t_wLZ8SQ~~&file_name=2019_955+%2b+956_177-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_955 + 956_177-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPY83hTikgpq4uhSmRMKNWK0C4CiYZ39DsPFQs6O4LEu1ImsyjAI8_U6-vlGhDiLTFC6Mh-YvWpGQpsRoC7qNeg~~&file_name=2019_955+%2b+956_177-2019-TT-BQP.doc",
+      "path": "raw/congbao/30131/2019_955---956_177-2019-TT-BQP.doc",
+      "sha256": "61722f0200d993613cfba30eca271a1005db45226578298c14b02cf251a7ff3e",
+      "bytes": 1998848,
+      "content_type": "application/msword"
+    }
+  ]
+}

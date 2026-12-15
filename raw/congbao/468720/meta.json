@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468720",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-54-2025-tt-bkhcn-468720.htm",
+  "fetched_at": "2026-12-14T04:39:12.564004165Z",
+  "page_sha256": "13bbd554dd18ed44901657a4f2b1dc73e0387e5692c5b3aa9bd766b3c247a702",
+  "attrs": {
+    "Công báo": "50",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "15/02/2026",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "54/2025/TT-BKHCN",
+    "Trích yếu": "Quy định về hoạt động kiểm định, tiêu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/50-46948.htm",
+  "cong_bao_title": "Công báo số 50 ngày 2026-01-23",
+  "files": [
+    {
+      "name": "2026_50_54/2025/TT-BKHCN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwq_Vex_PDbFh1jT4RGP49bcGEhqaMimqJbutDZ7mqGln0klPA_NT0fd-UxeqaQq9N&file_name=2026_50_54%2f2025%2fTT-BKHCN.docx",
+      "path": "raw/congbao/468720/2026_50_54-2025-TT-BKHCN.docx",
+      "sha256": "761b343c260861e3c0052edda57d44145e6b1217cf9097275d9b5db9b9efa652",
+      "bytes": 704862,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_50_54/2025/TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwiw2yOeDAwRt6VU5NVsGxvIXviSbyLKRgT95H7Hd3WouqK_rl3eJQAvzo6gjyBvqU&file_name=2026_50_54%2f2025%2fTT-BKHCN.pdf"
+    }
+  ]
+}

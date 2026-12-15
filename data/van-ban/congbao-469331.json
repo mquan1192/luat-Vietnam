@@ -847,5 +847,21 @@
         "b) Xác định số ngày trộm cắp điện của chu kỳ hóa đơn i (ni) bằng cách so sánh thời gian của chu kỳ hóa đơn i với thời gian trộm cắp điện đã xác định tại điểm a khoản này và đảm bảo theo công thức sau: ."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "134/2013/NĐ-CP",
+      "id": "congbao-8829"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "68/2010/NĐ-CP",
+      "id": "congbao-253"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

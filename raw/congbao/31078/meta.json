@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31078",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2020-tt-bnnptnt-31078.htm",
+  "fetched_at": "2026-12-14T07:09:41.729656954Z",
+  "page_sha256": "2f66160e426f6161723b22dcfa2fc6d84c6b05f432012cf832435be47385b2d8",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2020",
+    "Ngày hiệu lực": "18/09/2020",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "05/2020/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật Quốc gia về giống thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-31077.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2020-04-15",
+  "files": [
+    {
+      "name": "2020_361 + 362_05-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5LmAan1OEhcaarkWG1n3LsgKZY2ZJA2skXQVe2-fY2XqkmnuFjGCc2cEiMbhApnoBjtqRltg9MFxXoFazPleaA~~&file_name=2020_361+%2b+362_05-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2020_361 + 362_05-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5LmAan1OEhcaarkWG1n3Ll1QhfpYtGd_MPFpLK5tFFvWhOktWIoI7elJanw3rOmvejYgsq30wzIvcY6NITh-3A~~&file_name=2020_361+%2b+362_05-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/31078/2020_361---362_05-2020-TT-BNNPTNT.doc",
+      "sha256": "60c18fee0cd6f067036e72aa25fdc2e4629cbdd606e8dc555078b0cc8adbcfdd",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

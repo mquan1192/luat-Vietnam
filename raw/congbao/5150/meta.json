@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5150",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2014-tt-btp-5150.htm",
+  "fetched_at": "2026-12-14T12:33:53.607174106Z",
+  "page_sha256": "409401f97372ab35d3d538bec41238c0a756b66156420a2ef48c17c79b686ea1",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2014",
+    "Ngày hiệu lực": "11/02/2015",
+    "Người ký": "NGUYỄN KHÁNH NGỌC",
+    "Số, ký hiệu": "24/2014/TT-BTP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 12/2011/TT-BTP ngày 27 tháng 6 năm 2011 của Bộ Tư pháp về việc ban hành và hướng dẫn việc ghi chép, lưu trữ, sử dụng biểu mẫu nuôi con nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-5140.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2015-01-26",
+  "files": [
+    {
+      "name": "2015_155 + 156-24_2014_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfudwESd4O6eRafZgbL_3qVUS0za9IxltcRHCu5IsDSie7z9Yt4jcRE_S5xgkHt0G&file_name=2015_155+%2b+156-24_2014_TT-BTP.pdf",
+      "path": "raw/congbao/5150/2015_155---156-24_2014_TT-BTP.pdf",
+      "sha256": "2bd7ef11b25ecea517f7b4f53ce507fc7d8f1e6999e3b5d80e8d2ec1ebdcf687",
+      "bytes": 1115254,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

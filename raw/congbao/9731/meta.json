@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "9731",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2014-tt-btnmt-9731.htm",
+  "fetched_at": "2026-12-14T08:39:34.964919511Z",
+  "page_sha256": "f48ff9bdc86e23c35a8c70b4946c215bf1c5c06b493599e7fceb4d5cb43b664d",
+  "attrs": {
+    "Công báo": "499 + 500 , 501 + 502 , 503 + 504",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/04/2014",
+    "Ngày hiệu lực": "06/06/2014",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "18/2014/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật hoạt động quan trắc môi trường không khí xung quanh, nước mặt lục địa, đất, nước dưới đất, nước mưa axit, nước biển, khí thải công nghiệp và phóng xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-9726.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2014-05-17",
+  "files": [
+    {
+      "name": "2014_499 + 500-18_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE_Daim33pkFqSPcsOz1uwrH8Rj1vPntFE3n43tPeMdtDlmARIGZQ8iW5KlV5VkCtxry-tfVCYhl7yWiDC1O_2g~~&file_name=2014_499+%2b+500-18_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/9731/2014_499---500-18_2014_TT-BTNMT.pdf",
+      "sha256": "8e38e55834c34166f950ec5234ff394d5709bb3657fcc9dc008a2136fbc91ea4",
+      "bytes": 2790795,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_501 + 502-18_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmrjWqbcCDa8YKQz0ZKUnDu4T8eEzM0Ewq8PVcky5wLB7L2dEU20sHweIqFG70bRtH6pKUxv1VUwmLQOJtePtNg~~&file_name=2014_501+%2b+502-18_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/9731/2014_501---502-18_2014_TT-BTNMT.pdf",
+      "sha256": "ab1391c481f8a95843bb89d689a24036916c094b7953d1e15ae31b4de44a8c09",
+      "bytes": 2531990,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_503 + 504-18_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNd1WvaO3ydWRmXg2iAjCDH9F6ww_rYu3-iba3cNidnmZNQq1R-9E4mPGxEL4mxnoHMvmO3luXonfgVp4BZ1CPQ~~&file_name=2014_503+%2b+504-18_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/9731/2014_503---504-18_2014_TT-BTNMT.pdf",
+      "sha256": "713f1597693c7935a2f5f47498befab7b16a2423ec2eea3969f17aa9428479ed",
+      "bytes": 3189418,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

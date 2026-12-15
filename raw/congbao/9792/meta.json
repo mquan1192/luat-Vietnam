@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9792",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2015-tt-btttt-9792.htm",
+  "fetched_at": "2026-12-14T11:27:57.949584358Z",
+  "page_sha256": "c8f035b94acfb9838217ed396a43706d10efb592c8ba432a038854862fb83b94",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/03/2015",
+    "Ngày hiệu lực": "10/05/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "07/2015/TT-BTTTT",
+    "Trích yếu": "quy định về kết nối viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-9788.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2015-04-11",
+  "files": [
+    {
+      "name": "2015_473 + 474-07_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_mSnC5Ft1ceDIk-T0MCZvTpIb4dgWFBi3L4A5_LqtUv7yv1oDA1T5F3SeVun-iKk81L3BPNbzdiwtDZ0j_usxw~~&file_name=2015_473+%2b+474-07_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/9792/2015_473---474-07_2015_TT-BTTTT.pdf",
+      "sha256": "d309c390e4117d83c26d3ff395150cd3e2895c57f322f8fd6a89138ecce973f7",
+      "bytes": 452477,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-03-25
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-47-vbhn-vpqh-44621.htm
 fetched_at: 2026-12-13T05:47:56.697333168+00:00
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 47/VBHN-VPQH: hợp nhất Luật Biển Việt Nam.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:47:56.697333168+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Biển Việt Nam. |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

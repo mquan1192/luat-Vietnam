@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28360",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2019-tt-bnv-28360.htm",
+  "fetched_at": "2026-12-14T07:36:11.178648864Z",
+  "page_sha256": "ade5ce5c45b40e0252b9f32022c7545684ad4862b578b10e63a88933481a4020",
+  "attrs": {
+    "Công báo": "181 + 182",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2019",
+    "Ngày hiệu lực": "10/03/2019",
+    "Người ký": "NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "01/2019/TT-BNV",
+    "Trích yếu": "quy định quy trình trao đổi, lưu trữ, xử lý tài liệu điện tử trong công tác văn thư, các chức năng cơ bản của Hệ thống quản lý tài liệu điện tử trong quá trình xử lý công việc của các cơ quan, tổ chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/181-182-28356.htm",
+  "cong_bao_title": "Công báo số 181 + 182 ngày 2019-02-13",
+  "files": [
+    {
+      "name": "2019_181 + 182_01-2019-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkTlFEl9tpFno1OoreoRg7-tF1aWCCJMpwlBG716P9s7N3PU-G7LuX9j9pd3HiOxX3HLA5SEUhvSB11BiGj4SkQ~~&file_name=2019_181+%2b+182_01-2019-TT-BNV.pdf"
+    },
+    {
+      "name": "2019_181 + 182_01-2019-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkTlFEl9tpFno1OoreoRg7_oYIXX1Y8DRLzlrlbW3nTv4dGGAFZt6KbAOWE5BJXEO57I_r-R9A8whwf0epuCKVg~~&file_name=2019_181+%2b+182_01-2019-TT-BNV.doc",
+      "path": "raw/congbao/28360/2019_181---182_01-2019-TT-BNV.doc",
+      "sha256": "bf8a7bc1932764f1b9332cc975dfac22837c66123d86145042f6740a0b8e9bf9",
+      "bytes": 2621440,
+      "content_type": "application/msword"
+    }
+  ]
+}

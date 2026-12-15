@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3094",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-bkhcn-3094.htm",
+  "fetched_at": "2026-12-14T12:27:00.841964472Z",
+  "page_sha256": "4bda2e1902dea12a2f59a4ffd602736a0e85bd533cdc845e03c794b9eaf7fe4e",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/01/2012",
+    "Ngày hiệu lực": "03/03/2012",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "02/2012/TT-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý Chương trình quốc gia phát triển công nghệ cao đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-14782.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2012-03-05",
+  "files": [
+    {
+      "name": "2012_241 + 242-02_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtRESVEFtPk2jSakxp535nNl2d7K5FJY8hfkPkRhUKDP68h7rcm4vitVvsO6epA14mWYokXyBTlvlA6VvaioLHw~~&file_name=2012_241+%2b+242-02_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/3094/2012_241---242-02_2012_TT-BKHCN.pdf",
+      "sha256": "f8f87cba82cbaca55f9e2da2add150264864f4d08b816fee83ccce5970246095",
+      "bytes": 350509,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

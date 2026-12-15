@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24891",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2017-tt-btttt-24891.htm",
+  "fetched_at": "2026-12-14T08:32:55.433245627Z",
+  "page_sha256": "cdf00f3691dff5a95c24149de5c82f2e7b1dc38cb5138e4f8bb4f07d30c8b845",
+  "attrs": {
+    "Công báo": "787 + 788",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "22/2017/TT-BTTTT",
+    "Trích yếu": "quy định mức giá cước tối đa và chính sách miễn, giảm giá cước dịch vụ nhận gửi hồ sơ giải quyết thủ tục hành chính và dịch vụ chuyển trả kết quả giải quyết thủ tục hành chính qua dịch vụ bưu chính công ích."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/787-788-24886.htm",
+  "cong_bao_title": "Công báo số 787 + 788 ngày 2017-10-20",
+  "files": [
+    {
+      "name": "2017_787 + 788_22-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlIl9ffXpuLGaFupUBSHEtFUtNL4g_Q124qd6pePHxum43yzvJkv7ait2qmaPjx7eKxCC2upLm_eb0d_W6xrHPg~~&file_name=2017_787+%2b+788_22-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_787 + 788_22-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlIl9ffXpuLGaFupUBSHEtBkLjaAtoXunHNaYAvPbKmfE4uynK8U6Pzhl3S3LBZ7Mpn3VOwcC-K_lnZIhg3xOjA~~&file_name=2017_787+%2b+788_22-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24891/2017_787---788_22-2017-TT-BTTTT.doc",
+      "sha256": "9e457e5b9ea5c8e38858ed310775b16443a3896a9975b7ba74ea6d33bcc68124",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

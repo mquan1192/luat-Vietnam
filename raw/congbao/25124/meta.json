@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25124",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2017-tt-bnnptnt-25124.htm",
+  "fetched_at": "2026-12-14T08:29:06.437383116Z",
+  "page_sha256": "368ca8172081ea03451e637845e1a1e4211cd4403fe9bc9f6d1c5765570eb360",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "23/2017/TT-BNNPTNT",
+    "Trích yếu": "quy định về trồng rừng thay thế khi chuyển mục đích sử dụng rừng sang mục đích khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-25123.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2017-12-07",
+  "files": [
+    {
+      "name": "2017_881 + 882_23-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtrfKerRmamMSANI2KoTkL4jU9eWSIrZCI0e4SK9migS_fqgwBXOrzesJym7sQIWe5qEVqTIHt3f8sCyn4daalQ~~&file_name=2017_881+%2b+882_23-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2017_881 + 882_23-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtrfKerRmamMSANI2KoTkL9xPJOVoYhgfOLBy6S846WwQ28zdnF0geiL3U1za4lM5tuZVkEzIdq3bXqRITKNfbA~~&file_name=2017_881+%2b+882_23-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/25124/2017_881---882_23-2017-TT-BNNPTNT.doc",
+      "sha256": "da6614c9aa2243cc0434af39eb83852cb52e664884a13a8be530c3a3ae4b687b",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

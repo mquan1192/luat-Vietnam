@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34221",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2021-tt-bxd-34221.htm",
+  "fetched_at": "2026-12-14T06:35:07.114537485Z",
+  "page_sha256": "5073fd55e1115a8267e391d4de1bdf6d57408ba843eb785c3f303fa875ca6ace",
+  "attrs": {
+    "Công báo": "747 + 748",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/08/2021",
+    "Ngày hiệu lực": "15/10/2021",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "10/2021/TT-BXD",
+    "Trích yếu": "hướng dẫn một số điều và biện pháp thi hành Nghị định số 06/2021/NĐ-CP ngày 26 tháng 01 năm 2021 và Nghị định số 44/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/747-748-34218.htm",
+  "cong_bao_title": "Công báo số 747 + 748 ngày 2021-09-06",
+  "files": [
+    {
+      "name": "2021_747 + 748_10-2021-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtr3Nr2E_J0Bswen9xZ9nAt5pYntGxeQZtu96mjWRwAkp7w5WYCrhR9qIYXWmTtHyEoiXErmXxIWvMUVasnNX-A~~&file_name=2021_747+%2b+748_10-2021-TT-BXD.pdf"
+    },
+    {
+      "name": "2021_747 + 748_10-2021-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtr3Nr2E_J0Bswen9xZ9nAgTAX4OYJABPDKrZ-EaaGpxBXetZ0e4aiy7sce6OJa9SnQmi_hAh2vbH8I3QH3YznA~~&file_name=2021_747+%2b+748_10-2021-TT-BXD.doc",
+      "path": "raw/congbao/34221/2021_747---748_10-2021-TT-BXD.doc",
+      "sha256": "70b7e4a7558e999a5b95b0cebf589272c07cff717ecaa5ad1c0f778f4c816d8e",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

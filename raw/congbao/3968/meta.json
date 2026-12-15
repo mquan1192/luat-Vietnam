@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3968",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2013-tt-btc-3968.htm",
+  "fetched_at": "2026-12-14T13:30:40.169484866Z",
+  "page_sha256": "b378d6851a56cf59d561846e7434e3c54afadb17bcbe9b00dda10e140a3e1316",
+  "attrs": {
+    "Công báo": "181+ 182",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/03/2013",
+    "Ngày hiệu lực": "05/05/2013",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "31/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính Chương trình xúc tiến đầu tư quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/181-182-3947.htm",
+  "cong_bao_title": "Công báo số 181+ 182 ngày 2013-04-01",
+  "files": [
+    {
+      "name": "2013_181+ 182-31_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJBnL09Ot6FKy-Lw-K1wP7HBhzvHiOH89Yrk80EgjyrE9fL1ebVWoHwqiDP9dI11t&file_name=2013_181%2b+182-31_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3968/2013_181--182-31_2013_TT-BTC.pdf",
+      "sha256": "79f864bbe226e708ab37bdb50c0c004eaab39e5c6202360d15a538d39bc25afa",
+      "bytes": 263164,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

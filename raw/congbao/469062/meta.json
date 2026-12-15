@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469062",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2026-tt-bct-469062.htm",
+  "fetched_at": "2026-12-14T04:35:07.687982419Z",
+  "page_sha256": "e96908468bbe011729390a3e8cef78cf9ddb19833f1ca3770919a4f006939ed4",
+  "attrs": {
+    "Công báo": "155",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/02/2026",
+    "Ngày hiệu lực": "16/04/2026",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "11/2026/TT-BCT",
+    "Trích yếu": "Quy định về truy xuất nguồn gốc thực phẩm thuộc phạm vi quản lý của Bộ Công Thương"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-47068.htm",
+  "cong_bao_title": "Công báo số 155 ngày 2026-03-22",
+  "files": [
+    {
+      "name": "2026_155_11/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTpBiwr4_9cHQibYj3knrDNuAffJY_6qR4sdFe6AVoIHtMZ08iMbhAIGJee_718YTt6AzpjOs-xO-sUB3rfrYFA~~&file_name=2026_155_11%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/469062/2026_155_11-2026-TT-BCT.docx",
+      "sha256": "0ab3ff57b6b2f0a9e79c749db23434a284e8f292706521851e3b2a5bdb38e136",
+      "bytes": 77112,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_155_11/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTpBiwr4_9cHQibYj3knrDCucjZiYGt1uyxwFyIuBNW0dOsajtGN9wAONnSwMbxxgOjl6E-crZQOFuIq2ol_M-Q~~&file_name=2026_155_11%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

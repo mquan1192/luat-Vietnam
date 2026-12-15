@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468271",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2025-tt-nhnn-468271.htm",
+  "fetched_at": "2026-12-14T04:41:20.469214186Z",
+  "page_sha256": "bc7855f5f38b041554d0f4867c2468fe84f83f9c52ceb113e360afb75410f8a4",
+  "attrs": {
+    "Công báo": "16",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2025",
+    "Ngày hiệu lực": "03/01/2026",
+    "Người ký": "Phạm Tiến Dũng",
+    "Số, ký hiệu": "59/2025/TT-NHNN",
+    "Trích yếu": "Quy định về việc cung cấp và sử dụng chữ ký điện tử chuyên dùng, chứng thư chữ ký điện tử chuyên dùng Ngân hàng Nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/16-46909.htm",
+  "cong_bao_title": "Công báo số 16 ngày 2026-01-14",
+  "files": [
+    {
+      "name": "2026_16_59/2025/TT-NHNN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwQvAkoWQ0wsznZ1RkFdxN1jf9iFw_sTfgVRfINbe6pdTc1jazJSTjJmaeoiA2z7AU&file_name=2026_16_59%2f2025%2fTT-NHNN.docx",
+      "path": "raw/congbao/468271/2026_16_59-2025-TT-NHNN.docx",
+      "sha256": "7391326d4ce5a4ac3004eac3f45cbd7de0851f02f42b60c870dc01e49e8906b9",
+      "bytes": 140584,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_16_59/2025/TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwfAu3tHjgKTa5sZq3hq6syhQp4HZoVOCoZ0VccCiQgXdGO7eLDrlILw99gl6roiqB&file_name=2026_16_59%2f2025%2fTT-NHNN.pdf"
+    }
+  ]
+}

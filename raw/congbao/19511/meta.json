@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "19511",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2016-tt-bgtvt-19511.htm",
+  "fetched_at": "2026-12-14T11:32:31.726729756Z",
+  "page_sha256": "b20ddf92193dcc3395c011ce5433b16b2b4993f1d6c133fec0a90ecee0ebc716",
+  "attrs": {
+    "Công báo": "303 + 304 , 305 + 306 , 307 + 308 , 309 + 310",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2016",
+    "Ngày hiệu lực": "15/05/2016",
+    "Người ký": "NGUYỄN HỒNG TRƯỜNG",
+    "Số, ký hiệu": "03/2016/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 01/2011/TT-BGTVT ngày 27 tháng 01 năm 2011 của Bộ trưởng Bộ Giao thông vận tải ban hành Bộ Quy chế An toàn hàng không dân dụng lĩnh vực tàu bay và khai thác tàu bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/303-304-19510.htm",
+  "cong_bao_title": "Công báo số 303 + 304 ngày 2016-04-30",
+  "files": [
+    {
+      "name": "03_2016_TT-BGTVT(14024).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjJSBrQgT-ZEGHZthyb4wyq5tRmhQS5O1w5qpzEp2LibQqfWp7-JNECc6X5C0xjQ&file_name=03_2016_TT-BGTVT(14024).pdf",
+      "path": "raw/congbao/19511/03_2016_TT-BGTVT-14024-.pdf",
+      "sha256": "e83c61c6b303c3153e40dba8b79ad547773aeea7c46db36cb61d99c44a9dfd08",
+      "bytes": 1161406,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "03_2016_TT-BGTVT(14026).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjJSBrQgT-ZEGHZthyb4wwFEAgYHhpwi7YMdA-bTSF-SxQus7azBqyssmk3338Uv&file_name=03_2016_TT-BGTVT(14026).pdf",
+      "path": "raw/congbao/19511/03_2016_TT-BGTVT-14026-.pdf",
+      "sha256": "01f6d84c345647d098679d5e17879b5bab0a5d859ab1d31aefd751d12ae41221",
+      "bytes": 1431001,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "03_2016_TT-BGTVT(14030).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjJSBrQgT-ZEGHZthyb4wzd_NoqjoMzjfIMi9aJ8e-i0E4pRGhgpC0dY-OlnveAl&file_name=03_2016_TT-BGTVT(14030).pdf",
+      "path": "raw/congbao/19511/03_2016_TT-BGTVT-14030-.pdf",
+      "sha256": "787177d242e8317c2cff1891ce3d95fe4af5a61308d7e22dd30f9b322e36909a",
+      "bytes": 1493188,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "03_2016_TT-BGTVT(14032).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRjJSBrQgT-ZEGHZthyb4w41Lir5wcE3slXYM4NiPtPZFEv6tRSpqNlvW5lv0_Wz1&file_name=03_2016_TT-BGTVT(14032).pdf",
+      "path": "raw/congbao/19511/03_2016_TT-BGTVT-14032-.pdf",
+      "sha256": "937a9700cc234046534e4fc7cfc3f9bf473be4d40e4848ae4d6b89b16674b15d",
+      "bytes": 891827,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

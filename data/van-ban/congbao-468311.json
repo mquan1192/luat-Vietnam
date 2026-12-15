@@ -1288,5 +1288,21 @@
         "Trường hợp là mẫu biểu điện tử thì thực hiện theo quy định của pháp luật về giao dịch điện tử và các quy định của pháp luật khác có liên quan."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "186/2025/NĐ-CP",
+      "id": "congbao-45548"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "238/2025/NĐ-CP",
+      "id": "congbao-46152"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

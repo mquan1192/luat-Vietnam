@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5714",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2013-tt-btc-5714.htm",
+  "fetched_at": "2026-12-14T13:26:08.229159180Z",
+  "page_sha256": "039000270b9e50ed491a10752df28f2011c60b41687b199576301403fa7c60b9",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/05/2013",
+    "Ngày hiệu lực": "15/07/2013",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "72/2013/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 119/2007/TT-BTC ngày 09/10/2007 của Bộ Tài chính hướng dân công tác quản lý tài chính, giao kế hoạch cung ứng dịch vụ công ích bảo đảm hoạt động bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-5701.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2013-06-16",
+  "files": [
+    {
+      "name": "2013_333 + 334-72_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-hhA2J6DaCmZoVG058ZWH4lOPjVRl-Tfe4HzeGs3I2x4hxGYAVPKjDrWqID9Z48b&file_name=2013_333+%2b+334-72_2013_TT-BTC.pdf",
+      "path": "raw/congbao/5714/2013_333---334-72_2013_TT-BTC.pdf",
+      "sha256": "6f601a056c1c2a4e69e5d70d2cd724c7d19f2adae5e9527e199b7a962c156f32",
+      "bytes": 324371,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

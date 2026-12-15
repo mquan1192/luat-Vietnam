@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30710",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2020-tt-btc-30710.htm",
+  "fetched_at": "2026-12-14T07:10:59.486219376Z",
+  "page_sha256": "4f5fc05dba7fc250eb657038575e1d440d1a5aebdc341bbd9a4bdd6e7e482d1b",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/01/2020",
+    "Ngày hiệu lực": "18/03/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "06/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 205/2016/TT-BTC ngày 09 tháng 11 năm 2016 quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thăm quan Bảo tàng Phụ nữ Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-30707.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2020-02-21",
+  "files": [
+    {
+      "name": "2020_231 + 232_06-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFYop-a0jHiieZnAIl3fj4GhUn_emH6AS6QMxfL6vKaVRcjIB0y20C-yZ0BwRe-pKG-_6NozxtHdBxBefmUlRDg~~&file_name=2020_231+%2b+232_06-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_231 + 232_06-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFYop-a0jHiieZnAIl3fj4JGUQDzfNFubwTGfDfXg_fLmTj0zUZrYadpVI12qtKbDjASSPFh3-0i-Q6YOvcpMog~~&file_name=2020_231+%2b+232_06-2020-TT-BTC.doc",
+      "path": "raw/congbao/30710/2020_231---232_06-2020-TT-BTC.doc",
+      "sha256": "9a7ee8a99ffa8e7cedb2bd658dcdd6a1f6050f2d59e38d679300f96241ef7c7c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

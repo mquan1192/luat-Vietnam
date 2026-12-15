@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42210",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2024-tt-nhnn-42210.htm",
+  "fetched_at": "2026-12-14T05:29:15.521729946Z",
+  "page_sha256": "9be042ce31f38bf265a34d8b73a6c5a791b89c1f473cae1223e8c671286eb5c7",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "25/2024/TT-NHNN",
+    "Trích yếu": "quy định điều kiện, hồ sơ, trình tự và thủ tục chấp thuận việc góp vốn, mua cổ phần của tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-42209.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2024-07-17",
+  "files": [
+    {
+      "name": "2024_801 + 802_25-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHYPBIeRygL_IA_Xi8fPlDY-LCJOX1gZ_WvXmNlH-c9xe7So_1cCTOgtTgAXnRhj_4no5ez4wBr-2xXGI8tXpQg~~&file_name=2024_801+%2b+802_25-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_801 + 802_25-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHYPBIeRygL_IA_Xi8fPlDQrWIwx0LH9N9icmtHJBY8fG3Ps-2Ymtto7CEuTqCq0AoqFIVChbLwK7KwOXIkXzyQ~~&file_name=2024_801+%2b+802_25-2024-TT-NHNN.doc",
+      "path": "raw/congbao/42210/2024_801---802_25-2024-TT-NHNN.doc",
+      "sha256": "11cea218f9e2ceb0c6766d89ab6064769382202c682a0b9e5dd51b70c0b118ee",
+      "bytes": 212992,
+      "content_type": "application/msword"
+    }
+  ]
+}

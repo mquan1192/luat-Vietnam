@@ -471,5 +471,17 @@
         "| CHỦ XE Ô TÔ (Ký và ghi rõ họ tên) | NHÂN VIÊN CƠ SỞ ĐĂNG KIỂM (Ký và ghi rõ họ tên) | THỦ TRƯỞNG CƠ SỞ ĐĂNG KIỂM (Ký, ghi rõ họ tên, chức vụ và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "90/2023/NĐ-CP",
+      "id": "congbao-40718"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

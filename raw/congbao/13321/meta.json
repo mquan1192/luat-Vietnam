@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13321",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2012-tt-bgtvt-13321.htm",
+  "fetched_at": "2026-12-14T12:49:42.147362238Z",
+  "page_sha256": "4abbf4bd20da31ea6e938880dd980b3ca7435696672bf987629ab334bac64e15",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/01/2012",
+    "Ngày hiệu lực": "23/02/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "01/2012/TT-BGTVT",
+    "Trích yếu": "quy định về việc bảo đảm kỹ thuật nhiên liệu hàng không tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-14597.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2012-02-24",
+  "files": [
+    {
+      "name": "2012_171 + 172-01_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxxIyyhKASLupjyQ_k4u2H1BnzC2aGDCTUxaN-jek8zLflfElYrWEw0LDnJ3JmRDGCvKYIls2MQQYUt-9PjT7qw~~&file_name=2012_171+%2b+172-01_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/13321/2012_171---172-01_2012_TT-BGTVT.pdf",
+      "sha256": "5731b8d266553b65a18afc16495eac1598fe288b810f8659e3fd28260fca405c",
+      "bytes": 951892,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

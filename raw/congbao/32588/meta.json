@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32588",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-142-2020-tt-bqp-32588.htm",
+  "fetched_at": "2026-12-14T06:55:44.165355231Z",
+  "page_sha256": "a41c705c5dc60826059bb72411671b2edecb8099f084566add1124be3fa3f4d9",
+  "attrs": {
+    "Công báo": "1153 + 1154",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2020",
+    "Ngày hiệu lực": "05/01/2021",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "142/2020/TT-BQP",
+    "Trích yếu": "quy định nội dung và phương pháp tổ chức kiểm tra đánh giá nâng bậc trình độ kỹ năng nghề; cấp chứng chỉ kỹ năng nghề, điều kiện miễn kiểm tra đánh giá trình độ kỹ năng nghề đối với công nhân quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1153-1154-32586.htm",
+  "cong_bao_title": "Công báo số 1153 + 1154 ngày 2020-12-14",
+  "files": [
+    {
+      "name": "2020_1153 + 1154_142-2020-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRefXtP0VRyZtK5ThBJXx2NSYmPBTlegsZ840IhlZJKw_7RYcK3qLq6EJpaHE6thbCFbdIJQZd4JotufmMRrw_Vw~~&file_name=2020_1153+%2b+1154_142-2020-TT-BQP.pdf"
+    },
+    {
+      "name": "2020_1153 + 1154_142-2020-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRefXtP0VRyZtK5ThBJXx2NYFRAZNwuUMUQOMl9qpuwD9K-lPEIUG9t2GjJhDXlDsJN6nM8Y2YxUmDUF1qvYWx5w~~&file_name=2020_1153+%2b+1154_142-2020-TT-BQP.doc",
+      "path": "raw/congbao/32588/2020_1153---1154_142-2020-TT-BQP.doc",
+      "sha256": "bd875ffaa1f68dff97279500515b2bc3fb9dc6f86a2804d8e226e1d7e4ad7bdb",
+      "bytes": 3244032,
+      "content_type": "application/msword"
+    }
+  ]
+}

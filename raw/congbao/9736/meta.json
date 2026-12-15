@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9736",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-22-2011-qd-ttg-9736.htm",
+  "fetched_at": "2026-12-14T14:00:42.030353439Z",
+  "page_sha256": "b34c7eb4b2caf560f840e4d4786d090713615c17a7774e3cb550a85b9fd3677d",
+  "attrs": {
+    "Công báo": "237 + 238",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/04/2011",
+    "Ngày hiệu lực": "09/06/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "22/2011/QĐ-TTg",
+    "Trích yếu": "về việc thực hiện thí điểm thủ tục biên phòng điện tử cảng biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/237-238-9734.htm",
+  "cong_bao_title": "Công báo số 237 + 238 ngày 2011-05-03",
+  "files": [
+    {
+      "name": "2011_237 + 238-22_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRETEh8fcoGay86MHWwxPQpQaLCmlsFGKDi5bCBJd2gS52g3kOplyJOA_x6l2nT2mj&file_name=2011_237+%2b+238-22_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9736/2011_237---238-22_2011_QĐ-TTg.pdf",
+      "sha256": "57f6a98b7dc617d77af5da6587a0761f9d41eedc28e3043b2fd3b52660af3cec",
+      "bytes": 326241,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

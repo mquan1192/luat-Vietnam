@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46250",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2025-tt-bca-46250.htm",
+  "fetched_at": "2026-12-14T04:51:37.996814923Z",
+  "page_sha256": "e2b612760dab0fa5a388574d125e4be013c13b8dfa3409682b65b8a038148c3b",
+  "attrs": {
+    "Công báo": "1407 + 1408",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/08/2025",
+    "Ngày hiệu lực": "15/10/2025",
+    "Người ký": "Nguyễn Văn Cường - Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "79/2025/TT-BCA",
+    "Trích yếu": "quy định quản lý, sử dụng nhà nghỉ dưỡng trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1407-1408-46249.htm",
+  "cong_bao_title": "Công báo số 1407 + 1408 ngày 2025-09-27",
+  "files": [
+    {
+      "name": "2025_1407 + 1408_79-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROlNscYcYoi1eoSoUfWC1lv_acV4t9V-SEIei8b93_2B7_jMwPZUWqh96zfmm1jOU7p2hKwiWH_pyIzIQTBIAMg~~&file_name=2025_1407+%2b+1408_79-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_1407 + 1408_79-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROlNscYcYoi1eoSoUfWC1lsykvlOZnMLe5cCpaW9aUJ164URuWP1u9cFEPOdDtcFnr-X5vp2kOMJ2fZ2SRBYjOw~~&file_name=2025_1407+%2b+1408_79-2025-TT-BCA.doc",
+      "path": "raw/congbao/46250/2025_1407---1408_79-2025-TT-BCA.doc",
+      "sha256": "1362a98c109463c176c45501edeb4ead09a535334519f648cd2b1baa426f4a61",
+      "bytes": 614912,
+      "content_type": "application/msword"
+    }
+  ]
+}

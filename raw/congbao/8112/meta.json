@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8112",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2013-tt-bldtbxh-8112.htm",
+  "fetched_at": "2026-12-14T13:20:21.568887900Z",
+  "page_sha256": "660633c29371c9ecebd8db5d4dd57c174a3d398a756f998f8f43f8c0cbc5a104",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2013",
+    "Ngày hiệu lực": "12/10/2013",
+    "Người ký": "NGUYỄN NGỌC PHI",
+    "Số, ký hiệu": "16/2013/TT-BLĐTBXH",
+    "Trích yếu": "quy định về tổ chức hoạt động văn hóa, văn nghệ cho học sinh, sinh viên trong các cơ sở dạy nghề"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-8110.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2013-09-18",
+  "files": [
+    {
+      "name": "2013_573 + 574-16_2013_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVmokemzuaFOtCPwssBF9zfelHhvcOS0RH_yQosjq_9LJ31qPAgop1bfcP_21sbMPNR-y35SK9YLuxiMI2vhCPw~~&file_name=2013_573+%2b+574-16_2013_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/8112/2013_573---574-16_2013_TT-BLĐTBXH.pdf",
+      "sha256": "c5daef3a0b42b85bc06a9313570a191048deef9df78c3ec38379029820173135",
+      "bytes": 370425,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

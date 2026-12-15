@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15644",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-81-2012-tt-btc-15644.htm",
+  "fetched_at": "2026-12-14T12:02:47.902760125Z",
+  "page_sha256": "21b4719168ad418574eb68e083d816150694d6de9973a8edf3adc3559304e3bc",
+  "attrs": {
+    "Công báo": "385 + 386",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2012",
+    "Ngày hiệu lực": "10/07/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "81/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn về phát hành trái phiếu chính quyền địa phương tại thị trường trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/385-386-16023.htm",
+  "cong_bao_title": "Công báo số 385 + 386 ngày 2012-06-08",
+  "files": [
+    {
+      "name": "2012_385 + 386-81_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKpm6dczQjk3cqTagJvRV4Y-XwyMUn10r60QN2cWEKoQhD3mNUc0x2ZdXkBgT7xux85A9kpd6gEJzMg1x61qj1w~~&file_name=2012_385+%2b+386-81_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15644/2012_385---386-81_2012_TT-BTC.pdf",
+      "sha256": "2883a011ebf1498ef51efacf6c6b9180dbbe2e19db410a347091d6c0f0d4140a",
+      "bytes": 383810,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

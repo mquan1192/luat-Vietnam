@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34129",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2021-tt-btc-34129.htm",
+  "fetched_at": "2026-12-14T06:36:26.015643862Z",
+  "page_sha256": "3b789ba4e9835b1962868e8c98a9061b7d1d1ee12d04c50e343a82c2cfbf4290",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2021",
+    "Ngày hiệu lực": "15/09/2021",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "62/2021/TT-BTC",
+    "Trích yếu": "ban hành Quy chế tài chính của Công ty trách nhiệm hữu hạn một thành viên Mua bán nợ Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-34126.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2021-08-14",
+  "files": [
+    {
+      "name": "2021_709 + 710_62-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROErRjkCCsAxgU-284R1wtotfcJais_4XVmuo6SyJBw_Jcy6Nxv9LJc1Y_QIC10HCe9I-GX_QcXjdvRt947ghuA~~&file_name=2021_709+%2b+710_62-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_709 + 710_62-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROErRjkCCsAxgU-284R1wtuj6Q9d8rQJ1gLDjgwDz-GtmX0nrW0jiInxsxS9ec6nUYuqAB78U6fvbGuR-uIstxw~~&file_name=2021_709+%2b+710_62-2021-TT-BTC.doc",
+      "path": "raw/congbao/34129/2021_709---710_62-2021-TT-BTC.doc",
+      "sha256": "804be3983348f126e8fb726b6d685d6e9bc6f1a9886903a97831e1a60504a3e3",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

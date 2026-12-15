@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25586",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2017-tt-bnv-25586.htm",
+  "fetched_at": "2026-12-14T08:22:51.965401539Z",
+  "page_sha256": "de4ff0561cbcd1c601ab7b8e7fe6437ce81a007675a1835f25986f9365965115",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "10/2017/TT-BNV",
+    "Trích yếu": "quy định về đánh giá chất lượng bồi dưỡng cán bộ, công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-25584.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_203 + 204_10-2017-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJAQ-ElEWBtkPxDJlWG0G0ozTkjJxl1sJk7YQb_L2dssUmKC_gFCDpHpIG85cNfeO1CBGX9dZvSTuscXhZ3eBNg~~&file_name=2018_203+%2b+204_10-2017-TT-BNV.pdf"
+    },
+    {
+      "name": "2018_203 + 204_10-2017-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJAQ-ElEWBtkPxDJlWG0G0ozSG-gyOpYFlBuVSTVtDg88rGOCx8D-f_UTnZRfmnpMp3Xr8aF9DtZU06MInathUA~~&file_name=2018_203+%2b+204_10-2017-TT-BNV.doc",
+      "path": "raw/congbao/25586/2018_203---204_10-2017-TT-BNV.doc",
+      "sha256": "c09fae107790bd724b1fb49665d5d4b326c0a58a5cfe98415bb3fe675586e35d",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

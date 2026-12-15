@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33752",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2021-tt-bxd-33752.htm",
+  "fetched_at": "2026-12-14T06:40:37.985960345Z",
+  "page_sha256": "1b243c2683a917b8f6214738198b2e63da15e9e45ea3dea47b5c98bf85a71234",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2021",
+    "Ngày hiệu lực": "05/07/2021",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "03/2021/TT-BXD",
+    "Trích yếu": "ban hành QCVN 04:2021/BXD quy chuẩn kỹ thuật quốc gia về Nhà chung cư"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-33749.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2021-05-31",
+  "files": [
+    {
+      "name": "2021_599 + 600_03-2021-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1Lre_7STMwGudFZqbjxXMGHMmiPaZH8i36trIZcB_7D6oMO9sl_Tx4VhQiHjI8fJNFh-lLGjkfIuQGyOwMoulQ~~&file_name=2021_599+%2b+600_03-2021-TT-BXD.pdf"
+    },
+    {
+      "name": "2021_599 + 600_03-2021-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1Lre_7STMwGudFZqbjxXMH8Efz032_cMrOm0sDDjLXa2O36OhO8yi3I1S6AWrsG8aO33V_2oHRFcwPzSTV0Kcw~~&file_name=2021_599+%2b+600_03-2021-TT-BXD.doc",
+      "path": "raw/congbao/33752/2021_599---600_03-2021-TT-BXD.doc",
+      "sha256": "8511112046c00c7bcfd9765d78e42b049a990ab15e007b38a8ea0e6c01383a81",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

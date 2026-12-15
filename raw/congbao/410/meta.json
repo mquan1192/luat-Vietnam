@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "410",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-91-2010-tt-btc-410.htm",
+  "fetched_at": "2026-12-14T09:31:28.822553304Z",
+  "page_sha256": "caf53b79f6805364a1d1be382c44cc36dd6fe41d5302e0908f06c374b3e41f4a",
+  "attrs": {
+    "Công báo": "386 + 387 , 388 + 389",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/06/2010",
+    "Ngày hiệu lực": "01/10/2010",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "91/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán nghiệp vụ thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/386-387-393.htm",
+  "cong_bao_title": "Công báo số 386 + 387 ngày 2010-07-11",
+  "files": [
+    {
+      "name": "2010_386 + 387-91_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuKA5Q8QyGpSnf7e8e6twalMxiLZC4UNAOIOfvKdRNA-yyBYDtK8NLosdzQE62WEc&file_name=2010_386+%2b+387-91_2010_TT-BTC.pdf",
+      "path": "raw/congbao/410/2010_386---387-91_2010_TT-BTC.pdf",
+      "sha256": "92c5dc3288c8adb04e3a725a5fc9cfc062479b38e5364bccb26deeef37d5680f",
+      "bytes": 1775232,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_388 + 389-91_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTwOAOjTZXfEwke8JEoGHK4ewiujU6AKIuPFsRAM9OCOhI_3rK4gEDJsN8iXtJ7NL&file_name=2010_388+%2b+389-91_2010_TT-BTC.pdf",
+      "path": "raw/congbao/410/2010_388---389-91_2010_TT-BTC.pdf",
+      "sha256": "f03ffda37530d38c48b933d6b7ea66d76a570f3b319697b96113517bc970dcaf",
+      "bytes": 2021247,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

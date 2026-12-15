@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11035",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2014-tt-bgtvt-11035.htm",
+  "fetched_at": "2026-12-14T12:57:07.789198776Z",
+  "page_sha256": "69c3f0b1c2555f59a15760b41c8f1763be1a6c9bb39db274971a5da52b3f66b9",
+  "attrs": {
+    "Công báo": "621 + 622",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/06/2014",
+    "Ngày hiệu lực": "01/08/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "21/2014/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước các cảng biển thuộc địa phận tỉnh Khánh Hòa, tỉnh Ninh Thuận và khu vực quản lý của Cảng vụ Hàng hải Nha Trang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-11031.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2014-06-26",
+  "files": [
+    {
+      "name": "2014_621 + 622-21_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNfv7gBI1AVhQV6nAQDfxtxoiw88SbHqzLyz8nWy6ovswAfVNo2N2fGoZKko3jbunLHN79uv4bBIO3D6c52YlBQ~~&file_name=2014_621+%2b+622-21_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/11035/2014_621---622-21_2014_TT-BGTVT.pdf",
+      "sha256": "2518c11bcd30d4bb3d9abaeca484b9c50f803a3e03c80383c531f83d7525b8f4",
+      "bytes": 337675,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31931",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2020-tt-bgtvt-31931.htm",
+  "fetched_at": "2026-12-14T07:02:29.835738369Z",
+  "page_sha256": "04f4fca0afdb2f6ba96c14ea7523a11b72f541e151ffa0d84c903d7dfd4b6800",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/08/2020",
+    "Ngày hiệu lực": "01/10/2020",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "17/2020/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận các tỉnh Kiên Giang, Cà Mau và khu vực quản lý của Cảng vụ hàng hải Kiên Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-31928.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2020-08-29",
+  "files": [
+    {
+      "name": "2020_841 + 842_17-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7CtRdZQPjdvXaJRBxcbRXPz7jWK9n46Kx8FHOjlUDIOXaeTwSd1tGyFVR4Yu8IFcUK7VUi8ng8jEl1EgUXXZrw~~&file_name=2020_841+%2b+842_17-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_841 + 842_17-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7CtRdZQPjdvXaJRBxcbRXLd2cHraqaX-eFJq7Z2Z-1xFSIeuCUBFYeNFk93u4djCALgn_bOOFDtHNZcNDtlcUg~~&file_name=2020_841+%2b+842_17-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/31931/2020_841---842_17-2020-TT-BGTVT.doc",
+      "sha256": "c77cd910852ce2966c9d14d5c3b3dffb8af53659fa3b23eb1b903a0a07bae54f",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

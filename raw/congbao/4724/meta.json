@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4724",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2014-tt-btc-4724.htm",
+  "fetched_at": "2026-12-14T09:32:56.757385596Z",
+  "page_sha256": "bdf00f16244c4d62bb077119be6cb57d80165ef7543a725e7672e48cd4bdcd0d",
+  "attrs": {
+    "Công báo": "201 + 202",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/01/2014",
+    "Ngày hiệu lực": "02/03/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "10/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn xử phạt vi phạm hành chính về hóa đơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/201-202-4714.htm",
+  "cong_bao_title": "Công báo số 201 + 202 ngày 2014-02-11",
+  "files": [
+    {
+      "name": "2014_201 + 202-10_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSogDJF0EdgDODbxCyC0CgDK9RIYLu8yszsv0wkGuhGL3pVgk9QTWLIqtcsUVYLL8&file_name=2014_201+%2b+202-10_2014_TT-BTC.pdf",
+      "path": "raw/congbao/4724/2014_201---202-10_2014_TT-BTC.pdf",
+      "sha256": "9c0e39d76a6bc4d8452d246ab29c504d70ac6aa6b0bcacbd98f9aae48e488fc7",
+      "bytes": 498253,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

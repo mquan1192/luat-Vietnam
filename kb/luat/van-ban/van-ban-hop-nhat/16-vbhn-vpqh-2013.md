@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2013-12-13
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-vpqh-1032.htm
 fetched_at: 2026-12-13T06:06:34.400890467+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
 ---
 
 # Văn bản hợp nhất số 16/VBHN-VPQH: hợp nhất Luật thi đua, khen thưởng.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:06:34.400890467+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật thi đua, khen thưởng. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3281",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-138-2010-tt-btc-3281.htm",
+  "fetched_at": "2026-12-14T12:43:44.029601082Z",
+  "page_sha256": "b19508001f812d2a3e64aed31d4682a448c76928d325c8768e98e422afba09b2",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/09/2010",
+    "Ngày hiệu lực": "05/11/2010",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "138/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ phân phối lợi nhuận đối với công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-3267.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2010-10-08",
+  "files": [
+    {
+      "name": "2010_583 + 584-138_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3bSEjFY20TjpyKgvce8A4ecloU6E9bknykhtSuSTn3_qbMRJRyFKqGsfHVFTDmSR&file_name=2010_583+%2b+584-138_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3281/2010_583---584-138_2010_TT-BTC.pdf",
+      "sha256": "b7df7d4c47e2fecb7a3341b8b2c914063c4464065f28f4d0b4edec10401bc52f",
+      "bytes": 294633,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

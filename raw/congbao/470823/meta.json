@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470823",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-172-2026-tt-bca-470823.htm",
+  "fetched_at": "2026-12-14T04:13:10.241941359Z",
+  "page_sha256": "c3cd20f04dbff28ac2f3239881cd353e22a4004ed686bed465f83a1b9ab2a3f6",
+  "attrs": {
+    "Công báo": "563",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/10/2026",
+    "Ngày hiệu lực": "21/11/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "172/2026/TT-BCA",
+    "Trích yếu": "Quy định thẩm quyền, trình tự, thủ tục giải quyết khiếu nại trong Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-47570.htm",
+  "cong_bao_title": "Công báo số 563 ngày 2026-10-26",
+  "files": [
+    {
+      "name": "2026_563_172/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDw9ZoZ8N4w24g-bGmjHuHcOGg5OJ5g3hEU2snwZB4mhqxQhImumG5xvT51TVMYhEV7c-Op0sdtr75JNArTrwRA~~&file_name=2026_563_172%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/470823/2026_563_172-2026-TT-BCA.docx",
+      "sha256": "5abc91856841fe08948387b11c0245194223b45eb3660ddbd553979782edb09d",
+      "bytes": 72573,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_563_172/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDw9ZoZ8N4w24g-bGmjHuHVZ61XCJVN8V3fHgfVGp5gPj16iSG-6Z1X7aHI5LfKsMi08BhKjrvF7OI3Bl9n4s-g~~&file_name=2026_563_172%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

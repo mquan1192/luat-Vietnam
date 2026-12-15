@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "420",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2010-tt-bldtbxh-420.htm",
+  "fetched_at": "2026-12-14T12:50:36.570229781Z",
+  "page_sha256": "31d1a75ae4c89005ac3a7b0fe7922f2fe13b8e4af4f241b34f1ddcfe173da01c",
+  "attrs": {
+    "Công báo": "384 + 385",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/06/2010",
+    "Ngày hiệu lực": "19/07/2010",
+    "Người ký": "ĐÀM HỮU ĐẮC",
+    "Số, ký hiệu": "17/2010/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Bảng danh mục nghề đào tạo trình độ trung cấp nghề, trình độ cao đẳng nghề."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/384-385-411.htm",
+  "cong_bao_title": "Công báo số 384 + 385 ngày 2010-07-09",
+  "files": [
+    {
+      "name": "2010_384 + 385-17_2010_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNniuvMp7P3ZAb23Ivztqr8n3S1z0t-rBYswDHJcHZDg_ezWj5uq5MBrrUZZLARdW&file_name=2010_384+%2b+385-17_2010_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/420/2010_384---385-17_2010_TT-BLĐTBXH.pdf",
+      "sha256": "adce3d01c3962cee363d8bee1a0fed82973dc3f042e53689f6e5ec90d1f68b64",
+      "bytes": 1067254,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

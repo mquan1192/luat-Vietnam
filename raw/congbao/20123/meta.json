@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20123",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-17-2016-ttlt-bgddt-btttt-20123.htm",
+  "fetched_at": "2026-12-14T13:03:02.098559817Z",
+  "page_sha256": "2e1e44c562364240bd9c7516f2a8072aedb586380e91b17c7d8a6f068446ca5b",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO - BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "21/06/2016",
+    "Ngày hiệu lực": "10/08/2016",
+    "Người ký": "NGUYỄN VINH HIỂN - NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "17/2016/TTLT-BGDĐT-BTTTT",
+    "Trích yếu": "quy định tổ chức thi và cấp chứng chỉ ứng dụng công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-20119.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2016-07-17",
+  "files": [
+    {
+      "name": "17_2016_TTLT-BGDĐT-BTTTT(14617).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR__yzcvx6Oc1ctgT1H0OLG3wAhvz7d7PFCHPVjtMfroa0XL6lGWEVf_1KqtnmCb1wR0EolBUYe12_kpcKqheWgQ~~&file_name=17_2016_TTLT-BGD%c4%90T-BTTTT(14617).pdf",
+      "path": "raw/congbao/20123/17_2016_TTLT-BGDĐT-BTTTT-14617-.pdf",
+      "sha256": "111067cabecfe6a1f40c25597c0b1923973732ecfbcfec1484b6041bee65eaae",
+      "bytes": 401419,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

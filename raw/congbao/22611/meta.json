@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22611",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2016-tt-bkhcn-22611.htm",
+  "fetched_at": "2026-12-14T09:17:29.078702398Z",
+  "page_sha256": "6ecb34b77b4b6be989fe1f687e2dfb4f6a66436f5c93a0fedb9241ae637ef31d",
+  "attrs": {
+    "Công báo": "255 + 256",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2016",
+    "Ngày hiệu lực": "30/03/2017",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "22/2016/TT-BKHCN",
+    "Trích yếu": "quy định mẫu văn bản sử dụng trong hoạt động thanh tra, xử phạt vi phạm hành chính và giải quyết khiếu nại trong lĩnh vực khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-256-22610.htm",
+  "cong_bao_title": "Công báo số 255 + 256 ngày 2017-04-11",
+  "files": [
+    {
+      "name": "22_2016_TT-BKHCN(17129).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ10LpB9YS9BGIVu4yJ8lW3tu_F1TnhO0FsdnWLb9KtsvlhL9ET4ea6oGNmgZJR7S&file_name=22_2016_TT-BKHCN(17129).pdf",
+      "path": "raw/congbao/22611/22_2016_TT-BKHCN-17129-.pdf",
+      "sha256": "beff039823c83f00519dd8d4877ef9619dbcbde86f610db61378b9a0c8577aff",
+      "bytes": 1035024,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

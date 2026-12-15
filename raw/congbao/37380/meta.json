@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "37380",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-ubdt-37380.htm",
+  "fetched_at": "2026-12-14T06:17:24.717635553Z",
+  "page_sha256": "38abfe0e10957f8df01e0418e365e565bbb8b132223ce210360b9d9d0687658f",
+  "attrs": {
+    "Công báo": "481 + 482 , 483 + 484",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/05/2022",
+    "Ngày hiệu lực": "15/07/2022",
+    "Người ký": "Hầu A Lềnh",
+    "Số, ký hiệu": "01/2022/TT-UBDT",
+    "Trích yếu": "quy định quy trình giám sát, đánh giá thực hiện Chương trình mục tiêu quốc gia phát triển kinh tế - xã hội vùng đồng bào dân tộc thiểu số và miền núi giai đoạn 2021 - 2030; giai đoạn I: từ năm 2021 đến năm 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/481-482-37377.htm",
+  "cong_bao_title": "Công báo số 481 + 482 ngày 2022-06-27",
+  "files": [
+    {
+      "name": "2022_481 + 482_01-2022-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC9niOpl1myAoVCr2c4Esen9CT-z-mo7ZtjewCrUtZ3dsFQSRs2O18FBNhdxzByySipsJyxsBHC4DzOdy7QIxIw~~&file_name=2022_481+%2b+482_01-2022-TT-UBDT.pdf"
+    },
+    {
+      "name": "2022_481 + 482_01-2022-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC9niOpl1myAoVCr2c4EsenQ5NrI34zKa9lg03uESvBhtaCl7pPwUi8I8Fu3SFrABR1Pm75ku2xhbbJtjAMphEQ~~&file_name=2022_481+%2b+482_01-2022-TT-UBDT.doc",
+      "path": "raw/congbao/37380/2022_481---482_01-2022-TT-UBDT.doc",
+      "sha256": "118207908f699e82e2299cb86c43b2c97660ff0738576bf050da9e2dbef3713b",
+      "bytes": 1228800,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_483 + 484_01-2022-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC9niOpl1myAoVCr2c4EseokbDl4KaYW8jJ9y5stfYaV3da6DN07ybYxDGfP7ydQM3AVnvJEvC_wlymi1JC3SaA~~&file_name=2022_483+%2b+484_01-2022-TT-UBDT.pdf"
+    },
+    {
+      "name": "2022_483 + 484_01-2022-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC9niOpl1myAoVCr2c4Esem9va_qAzCQocwftaRwUmgRgvZqb8Lg61-JKKw-ktLvLDm6OYoFlbRsN8nkCNCTYbg~~&file_name=2022_483+%2b+484_01-2022-TT-UBDT.doc",
+      "path": "raw/congbao/37380/2022_483---484_01-2022-TT-UBDT.doc",
+      "sha256": "c8dd09e227d3e4fb514aba53fa2a5da356ac2129f6ae4361337b824029291d12",
+      "bytes": 2998272,
+      "content_type": "application/msword"
+    }
+  ]
+}

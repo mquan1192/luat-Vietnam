@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30026",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2019-tt-bca-30026.htm",
+  "fetched_at": "2026-12-14T07:24:39.643424065Z",
+  "page_sha256": "847b8dde06c6a2952e261bfb35f80f25b4a7b09e84d06e6d4fcba89aa6c1a913",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2019",
+    "Ngày hiệu lực": "18/11/2019",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "39/2019/TT-BCA",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 10/2016/TT-BCA ngày 03 tháng 3 năm 2016 quy định về công tác tàng thư căn cước công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-30025.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2019-12-06",
+  "files": [
+    {
+      "name": "2019_929 + 930_39-2019-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF89MjI48ZC_IKu0bUbRzMhHiRlgfkh7Qbe11TvP2RCCIVBQ1buh4BkGJtgS7u52SJd7EXM-1gEbb_DmtpJYKMA~~&file_name=2019_929+%2b+930_39-2019-TT-BCA.pdf"
+    },
+    {
+      "name": "2019_929 + 930_39-2019-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF89MjI48ZC_IKu0bUbRzMo5Mbgksjf7IPRAembxhqcnKYXaT6Mins2qCiL4lyua8EP57i1LW9ducmuIrmee2-w~~&file_name=2019_929+%2b+930_39-2019-TT-BCA.doc",
+      "path": "raw/congbao/30026/2019_929---930_39-2019-TT-BCA.doc",
+      "sha256": "70311e1605c309d93bcbb7f6ee6bca476a89b3535f47bbac1cb851140ad477ee",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

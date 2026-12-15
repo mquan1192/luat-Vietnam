@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1965",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-70-2013-tt-btc-1965.htm",
+  "fetched_at": "2026-12-14T13:13:41.153670703Z",
+  "page_sha256": "32d7071d4bebc6556c638a31a7cd80be9d971e6e94dd33862d8bba038df536ec",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2013",
+    "Ngày hiệu lực": "23/05/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "70/2013/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc nhóm 2710 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-5526.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2013-06-06",
+  "files": [
+    {
+      "name": "2013_299 + 300-70_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrrQc8xZQ_FSA8NH0_icyN1iOtCGyM8vpFW9UgY0kKZLbKK52FtdtcC7-tmBlQeFY&file_name=2013_299+%2b+300-70_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1965/2013_299---300-70_2013_TT-BTC.pdf",
+      "sha256": "2fd70df6adad62890b2ce1cdf092d6f8f81e267bb2d6c31e6bbfe59747000e03",
+      "bytes": 204390,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

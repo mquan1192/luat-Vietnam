@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36849",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2022-tt-bgtvt-36849.htm",
+  "fetched_at": "2026-12-14T06:19:27.203732073Z",
+  "page_sha256": "d8d76134aeee23f31c890db455b33a6c5293908f040427df37e5515669bd715c",
+  "attrs": {
+    "Công báo": "263 + 264",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/02/2022",
+    "Ngày hiệu lực": "15/04/2022",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "03/2022/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Đồng Tháp, tỉnh Vĩnh Long, tỉnh Bến Tre và khu vực quản lý của Cảng vụ Hàng hải Đồng Tháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/263-264-36847.htm",
+  "cong_bao_title": "Công báo số 263 + 264 ngày 2022-03-08",
+  "files": [
+    {
+      "name": "2022_263 + 264_03-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt_XH1uIEtbz52PCrn7xkHOHuThKG7GN1QmgmOQjA3YUbO5gA-hiNYOCM4KmqNvTVuatGT5K-dMgtsJ4bu-G45Q~~&file_name=2022_263+%2b+264_03-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_263 + 264_03-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt_XH1uIEtbz52PCrn7xkHBJLb0mzedKhpVCsDN0VT1eji6DE-Yd5cpJ5q9EynELKMRhhNxqA6MlfIuhgS3CYyw~~&file_name=2022_263+%2b+264_03-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/36849/2022_263---264_03-2022-TT-BGTVT.doc",
+      "sha256": "8ac16f027267435f55f6c44bf8d78b732fffa164c36a8ce564defd72ea454531",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

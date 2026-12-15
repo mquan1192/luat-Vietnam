@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34735",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2021-tt-bct-34735.htm",
+  "fetched_at": "2026-12-14T06:30:59.464992041Z",
+  "page_sha256": "10f377e8ee5837095231ccadc7d5d1eb3da56ca3413c8f263d06a8100bca8c84",
+  "attrs": {
+    "Công báo": "939 + 940",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2021",
+    "Ngày hiệu lực": "01/06/2022",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "13/2021/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về kiểm định trên cơ sở rủi ro đối với các bình chịu áp lực nhà máy lọc hóa dầu, nhà máy chế biến khí và nhà máy đạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/939-940-34733.htm",
+  "cong_bao_title": "Công báo số 939 + 940 ngày 2021-11-11",
+  "files": [
+    {
+      "name": "2021_939 + 940_13-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROGKzYgi9XOxtym_RHrifszRYJrhWEVjYaD_NdpdiR9PrT-4Dxw0-sGtyKVZsapRwo-RsbXKYL0Djz1ISGr8pqQ~~&file_name=2021_939+%2b+940_13-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_939 + 940_13-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROGKzYgi9XOxtym_RHrifs5T1bTV5b4rS69e7RQzFgk_PYO49nzRbq1JvBWdrVAs2zOc40EHAEnIbiE5o-eHMzQ~~&file_name=2021_939+%2b+940_13-2021-TT-BCT.doc",
+      "path": "raw/congbao/34735/2021_939---940_13-2021-TT-BCT.doc",
+      "sha256": "23180e132db1e1656418e517727bc01f2c11066e12b955633a60853f6cda2381",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

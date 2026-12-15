@@ -548,5 +548,16 @@
         "| 140 | Ngân hàng Nhà nước Việt Nam | Hoạt động thông tin tín dụng | Giấy chứng nhận đủ điều kiện hoạt động cung ứng dịch vụ thông tin tín dụng của Công ty thông tin tín dụng | Giấy chứng nhận |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "69/2024/NĐ-CP",
+      "id": "congbao-42118"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

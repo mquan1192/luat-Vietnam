@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18826",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-91-2015-tt-bgtvt-18826.htm",
+  "fetched_at": "2026-12-14T11:39:54.017900838Z",
+  "page_sha256": "5c3a5bccdb03221c4e490cf2bb45c2a2c1ba076033b4787c505bde471e9d2db1",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "91/2015/TT-BGTVT",
+    "Trích yếu": "quy định về tốc độ và khoảng cách an toàn của xe cơ giới, xe máy chuyên dùng tham gia giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-18820.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2016-01-28",
+  "files": [
+    {
+      "name": "91_2015_TT-BGTVT(13415).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWLTnuAasoLPOpRkanv0Ach2ZPPTJ7IXddVZ8pripABYtRrSMqzhgbV9AKF8Ec51t&file_name=91_2015_TT-BGTVT(13415).pdf",
+      "path": "raw/congbao/18826/91_2015_TT-BGTVT-13415-.pdf",
+      "sha256": "6db5eaa8b6b868e2d0e57f8738193ab1618f74653793c92a86ec832ae3c04d50",
+      "bytes": 328965,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

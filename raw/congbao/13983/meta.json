@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13983",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2011-tt-bgtvt-13983.htm",
+  "fetched_at": "2026-12-14T13:57:09.797403433Z",
+  "page_sha256": "b89beeb9ccba1145bc1a6050dae24476b27a6334b3d23b700e9c90bbd52458f7",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2011",
+    "Ngày hiệu lực": "04/02/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "62/2011/TT-BGTVT",
+    "Trích yếu": "quy định việc cấp phép bay cho các chuyến bay thực hiện hoạt động bay dân dụng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-13981.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2012-01-11",
+  "files": [
+    {
+      "name": "2012_83 + 84-62_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHSV8zvDRKv4aTY9fU-N6JW0Z7SOMxk4biRGvNMcL8OnjPgOU2OWYkDHKM-WCV9bCdYGKLRT12iD41SMaoLd9RQ~~&file_name=2012_83+%2b+84-62_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/13983/2012_83---84-62_2011_TT-BGTVT.pdf",
+      "sha256": "0dcd1ad0909b34f8ffa83d8ae3c46c1cb3da2c5c473e40b39000ca087bbd6df9",
+      "bytes": 201187,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

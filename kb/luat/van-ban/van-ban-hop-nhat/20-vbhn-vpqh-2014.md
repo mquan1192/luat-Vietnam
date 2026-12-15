@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2014-12-11
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-20-vbhn-vpqh-3040.htm
 fetched_at: 2026-12-13T06:05:35.371995527+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
 ---
 
 # Văn bản hợp nhất số 20/VBHN-VPQH: hợp nhất Luật sĩ quan Quân đội nhân dân Việt Nam.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:05:35.371995527+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật sĩ quan Quân đội nhân dân Việt Nam. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

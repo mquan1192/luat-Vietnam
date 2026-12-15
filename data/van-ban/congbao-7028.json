@@ -950,5 +950,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/1999/PL-UBTVQH10"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "86/2012/NĐ-CP",
+      "id": "congbao-7027"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "13/2022/NĐ-CP",
+      "id": "congbao-36738"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

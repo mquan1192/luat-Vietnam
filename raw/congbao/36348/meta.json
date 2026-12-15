@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36348",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2021-tt-bct-36348.htm",
+  "fetched_at": "2026-12-14T06:25:35.012688614Z",
+  "page_sha256": "9223d5aa392cc2b04272f14bac81b2b786e9fffab2e6b5bb43aea9f17e773e0d",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2021",
+    "Ngày hiệu lực": "01/02/2022",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "24/2021/TT-BCT",
+    "Trích yếu": "quy định về nguyên tắc điều hành nhập khẩu theo hạn ngạch thuế quan đối với mặt hàng muối, trứng gia cầm và thuốc lá nguyên liệu năm 2022."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-36346.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2022-01-03",
+  "files": [
+    {
+      "name": "2022_07 + 08_24-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR32RsxH7wrYV_S0-fNDhZMs55d1Rk52sKTBXMb6rtxlAiMiyI8zhXI3UrUGVRpatEwZJUISWrDJHXIGuL0iScfQ~~&file_name=2022_07+%2b+08_24-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_07 + 08_24-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR32RsxH7wrYV_S0-fNDhZMjRH8Cfg09VuzdsLJTT4DZHJ9aiXPJDmOFIO-zFn5gCD3S4GbzgbEV7G5FDkeaDpiA~~&file_name=2022_07+%2b+08_24-2021-TT-BCT.doc",
+      "path": "raw/congbao/36348/2022_07---08_24-2021-TT-BCT.doc",
+      "sha256": "2e85588c7b26aaa9c288550b8d5823ab6f28aefddebec964125a3ef700754b9e",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -306,5 +306,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "31/2016/NĐ-CP",
+      "id": "congbao-19596"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "90/2017/NĐ-CP",
+      "id": "congbao-24392"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

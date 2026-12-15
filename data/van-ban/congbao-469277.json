@@ -1202,5 +1202,20 @@
         "| Nơi nhận: - Như trên; - UBND tỉnh/thành phố; - Nơi nhận khác (nếu có); - Lưu:... | (Địa danh), ngày…tháng…năm ….. TM. CƠ QUAN/TỔ CHỨC (Ký tên, ghi rõ họ tên và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "06/2022/NĐ-CP",
+      "id": "congbao-36560"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "396/2026/NĐ-CP",
+      "id": "congbao-470874"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36740",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-169-2021-tt-bqp-36740.htm",
+  "fetched_at": "2026-12-14T06:24:53.643077097Z",
+  "page_sha256": "1b8cfd83c8b896d54d3b59e01d7d1ece392a7220154dd8669fbbfe1267966cb3",
+  "attrs": {
+    "Công báo": "207 + 208",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2021",
+    "Ngày hiệu lực": "08/02/2022",
+    "Người ký": "THƯỢNG TƯỚNG LÊ HUY VỊNH",
+    "Số, ký hiệu": "169/2021/TT-BQP",
+    "Trích yếu": "quy định về đăng ký, quản lý, sử dụng xe cơ giới, xe máy chuyên dùng trong Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/207-208-36737.htm",
+  "cong_bao_title": "Công báo số 207 + 208 ngày 2022-02-04",
+  "files": [
+    {
+      "name": "2022_207 + 208_169-2021-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQpHJwEkQPjtBK29-B7Hx46NQUV-LYSgY5R9orlIzFEMKzYcTgbx5aCO3_8rZaEQ1L9ctgOUJM0OUQXxnUckj0Q~~&file_name=2022_207+%2b+208_169-2021-TT-BQP.pdf"
+    },
+    {
+      "name": "2022_207 + 208_169-2021-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQpHJwEkQPjtBK29-B7Hx46MUHMI6pyBw8EGWARdv5iwAnsl6fNAlbgZGBpHSmV21YfpXl8uOEwYTNOpAe-ForA~~&file_name=2022_207+%2b+208_169-2021-TT-BQP.doc",
+      "path": "raw/congbao/36740/2022_207---208_169-2021-TT-BQP.doc",
+      "sha256": "886424672fb4f9371001e455fd3395055c16993977ddccf79f7e794fc6b1b825",
+      "bytes": 3489792,
+      "content_type": "application/msword"
+    }
+  ]
+}

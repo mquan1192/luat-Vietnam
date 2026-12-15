@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46539",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2025-tt-btc-46539.htm",
+  "fetched_at": "2026-12-14T04:47:53.584242226Z",
+  "page_sha256": "2e2ec2f745a314405a439344ff22d780f122dd18647b4e95f7a1add2370462ad",
+  "attrs": {
+    "Công báo": "1581 + 1582",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "103/2025/TT-BTC",
+    "Trích yếu": "hướng dẫn nghiệp vụ sử dụng ngân quỹ nhà nước tạm thời nhàn rỗi và xử lý ngân quỹ nhà nước tạm thời thiếu hụt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1581-1582-46538.htm",
+  "cong_bao_title": "Công báo số 1581 + 1582 ngày 2025-11-16",
+  "files": [
+    {
+      "name": "2025_1581 + 1582_103-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvTlcO-lzF3as6I2o8EtYZFUXXcKdog7v1j_cUAMacdmvwZ2I-35dZv78r95C_eLXB8V7TkXPfBbdggREVQAYUA~~&file_name=2025_1581+%2b+1582_103-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_1581 + 1582_103-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvTlcO-lzF3as6I2o8EtYZO35UT9EPvd3uLMLhgEVDlFDf8Y7bzpIborVqNnd9n6ZkJY43jux8mCiBh-pJbUsZQ~~&file_name=2025_1581+%2b+1582_103-2025-TT-BTC.doc",
+      "path": "raw/congbao/46539/2025_1581---1582_103-2025-TT-BTC.doc",
+      "sha256": "68f3fbac545db475b39f5fd5063c159620716ad0d4f0309a6a9a566fcc69af89",
+      "bytes": 555520,
+      "content_type": "application/msword"
+    }
+  ]
+}

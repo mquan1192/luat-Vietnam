@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7470",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-bldtbxh-7470.htm",
+  "fetched_at": "2026-12-14T14:34:13.202639942Z",
+  "page_sha256": "af1d7d60083c41a7ddfd8614db557de03b048ed3da05e2cf30c0f52ee7437de8",
+  "attrs": {
+    "Công báo": "87 + 88",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/01/2011",
+    "Ngày hiệu lực": "06/03/2011",
+    "Người ký": "PHẠM MINH HUÂN",
+    "Số, ký hiệu": "02/2011/TT-BLĐTBXH",
+    "Trích yếu": "quy định mức điều chỉnh tiền lương, tiền công và thu nhập tháng đã đóng bảo hiểm xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/87-88-7465.htm",
+  "cong_bao_title": "Công báo số 87 + 88 ngày 2011-02-07",
+  "files": [
+    {
+      "name": "2011_87 + 88-02_2011_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS6Oo2y1U87ccON-X1v0u8ZComZuhPJLSbuDUXC4bk8dm5trhtEF49RjmNOGs37mnIRRgUBMWRguAEDEw0G9kLQ~~&file_name=2011_87+%2b+88-02_2011_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/7470/2011_87---88-02_2011_TT-BLĐTBXH.pdf",
+      "sha256": "fcec666f68da3378753b8db0cda31a69be651a41ebdc73113d2be23ccf3bbdcd",
+      "bytes": 288532,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

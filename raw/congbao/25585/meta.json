@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25585",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2017-tt-bkhcn-25585.htm",
+  "fetched_at": "2026-12-14T08:29:40.500908995Z",
+  "page_sha256": "260970887df17ecd9652c81626c526c6ad6e264703c2bb93e40c806b9932007e",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/11/2017",
+    "Ngày hiệu lực": "21/12/2017",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "13/2017/TT-BKHCN",
+    "Trích yếu": "hướng dẫn về thành lập, tổ chức và hoạt động của Hội đồng quản lý trong tổ chức khoa học và công nghệ công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-25584.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_203 + 204_13-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv23u-_muPYEjaAVYE4HIBgnX0Y7I2CV_52dUh4IwVQSGGFcBD5XfrnM99sIQoq68zPdnK9ERo5YnXKyqGVJ05w~~&file_name=2018_203+%2b+204_13-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2018_203 + 204_13-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv23u-_muPYEjaAVYE4HIBps1W7XoakvyypTSWqqAPhC1N30bvOE1rxIW6VWqyqOnBTTbp_o6MtZKLBuxSlbnSQ~~&file_name=2018_203+%2b+204_13-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/25585/2018_203---204_13-2017-TT-BKHCN.doc",
+      "sha256": "8a02da5450bad3f5a74792359e07879c8f7ae3edf46329a731c8783a6210b948",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

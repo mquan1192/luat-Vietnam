@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15058",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2014-tt-bca-15058.htm",
+  "fetched_at": "2026-12-14T12:40:35.095995766Z",
+  "page_sha256": "b6ba3fcb6371427aa5c7f6b2dfbe16d7e662f38bd5da462313e6641a79e9d4b8",
+  "attrs": {
+    "Công báo": "1057+1058",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2014",
+    "Ngày hiệu lực": "12/01/2015",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "60/2014/TT-BCA",
+    "Trích yếu": "quy định biểu mẫu sử dụng trong hoạt động thanh tra, giải quyết khiếu nại, tố cáo và tiếp công dân của Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10571058-15055.htm",
+  "cong_bao_title": "Công báo số 1057+1058 ngày 2014-12-16",
+  "files": [
+    {
+      "name": "2014_1057+1058-60_2014_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ-aXr8dLQljOBnwJthqsSCIJNL6YB2Be29-UGz_gQJlxuyNERHska8JJUiTJB2YUXUpNoFqAbeHFr52e1hCx1g~~&file_name=2014_1057%2b1058-60_2014_TT-BCA.pdf",
+      "path": "raw/congbao/15058/2014_1057-1058-60_2014_TT-BCA.pdf",
+      "sha256": "3b9acd45e80fec17215a236bf69fe8705128e806eef5222466801bfce9bc1ef1",
+      "bytes": 1085199,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

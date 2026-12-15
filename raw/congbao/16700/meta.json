@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16700",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-739-qd-bxd-16700.htm",
+  "fetched_at": "2026-12-14T14:05:04.952907407Z",
+  "page_sha256": "d9c5ad43004a435867ce29bb19a795f61f5fbb3b9ffd4dbeee253c515d8394ca",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/08/2012",
+    "Ngày hiệu lực": "15/08/2012",
+    "Người ký": "NGUYỄN ĐÌNH TOÀN",
+    "Số, ký hiệu": "739/QĐ-BXD",
+    "Trích yếu": "về việc đính chính Thông tư số 04/2011/TT-BXD ngày 05/5/2011; Thông tư số 10/2011/TT- BXD ngày 10/8/2011 của Bộ trưởng Bộ Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-16682.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2012-09-12",
+  "files": [
+    {
+      "name": "2012_591 + 592-739_QĐ-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDbf44iOBLZSJUxUho1uVJxE6P1rURiM3EeEFVDBdQNDT6twtaTupPIXc-sqR0UaU&file_name=2012_591+%2b+592-739_Q%c4%90-BXD.pdf",
+      "path": "raw/congbao/16700/2012_591---592-739_QĐ-BXD.pdf",
+      "sha256": "37dd0a84b86fa2d7ed38cc55efc1a5a6177b36e8658839a82824bc36922f980c",
+      "bytes": 248096,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

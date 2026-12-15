@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-02-21
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-44392.htm
 fetched_at: 2026-12-13T05:50:18.595368789+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 05/VBHN-VPQH: hợp nhất Luật Trợ giúp pháp lý.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:50:18.595368789+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Trợ giúp pháp lý. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

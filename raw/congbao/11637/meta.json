@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11637",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2011-tt-bca-11637.htm",
+  "fetched_at": "2026-12-14T14:07:00.452805008Z",
+  "page_sha256": "5542eaaf98e9bb5ec55ffa9c386577928eff2d5add483f851dfb4c5dc242ab9e",
+  "attrs": {
+    "Công báo": "423 + 424",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2011",
+    "Ngày hiệu lực": "14/08/2011",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "42/2011/TT-BCA",
+    "Trích yếu": "hướng dẫn việc cấp giấy thông hành biên giới Việt Nam - Cămpuchia cho cán bộ, viên chức, công nhân Việt Nam sang Cămpuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-11632.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2011-07-27",
+  "files": [
+    {
+      "name": "2011_423 + 424-42_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi55j-MDy2uCBLG6b2oyAe0Gk862IvFI2Ej5mcctgh_Rq2Zeb2bxKMb1oj7c_cXuE&file_name=2011_423+%2b+424-42_2011_TT-BCA.pdf",
+      "path": "raw/congbao/11637/2011_423---424-42_2011_TT-BCA.pdf",
+      "sha256": "31ac2df853b98fabe376a1e11bca31c5f4e77d51adda93a13879413f3e101dd6",
+      "bytes": 317038,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

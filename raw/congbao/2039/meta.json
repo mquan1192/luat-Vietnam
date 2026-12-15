@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2039",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2010-tt-btnmt-2039.htm",
+  "fetched_at": "2026-12-14T09:22:01.886604677Z",
+  "page_sha256": "38df802eaadc7e9017c5adced0206bd381d400921c0504108827d6597cd8cdad",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2010",
+    "Ngày hiệu lực": "15/09/2010",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "15/2010/TT-BTNMT",
+    "Trích yếu": "quy định về quy trình dự báo áp thấp nhiệt đới, bão."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-2032.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2010-08-25",
+  "files": [
+    {
+      "name": "2010_503 + 504-15_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV0cO7YPULShmkjFiSvnOjqRc2enu9Zy_luma4tYRO339cg6rR5ublfdmzxoT-Jjs&file_name=2010_503+%2b+504-15_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/2039/2010_503---504-15_2010_TT-BTNMT.pdf",
+      "sha256": "d05eb7639bdf2786bc8f2687a91f57bc7b18155b21ba646ddc35339b72e127da",
+      "bytes": 483589,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

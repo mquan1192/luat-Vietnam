@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17088",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2012-tt-btp-17088.htm",
+  "fetched_at": "2026-12-14T13:42:38.984245472Z",
+  "page_sha256": "b8046ad92cbd9ef5847099befca96d01f27efed61445193bde7d10296b5303bb",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2012",
+    "Ngày hiệu lực": "01/12/2012",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "10/2012/TT-BTP",
+    "Trích yếu": "quy định tổ chức thi tuyển vào ngạch Chấp hành viên sơ cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-17080.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2012-11-09",
+  "files": [
+    {
+      "name": "2012_649 + 650-10_2012_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9AQxOXANgQQPM-7UnNetlcOgkqLbqoIWuJr-zshQ-bJyDzVrj6PoP7izriRwPHMPUr-GNJhIv9U02uMcyXVJdA~~&file_name=2012_649+%2b+650-10_2012_TT-BTP.pdf",
+      "path": "raw/congbao/17088/2012_649---650-10_2012_TT-BTP.pdf",
+      "sha256": "a13bf6749d043ba7d7d3c43fa2ba8fb6165f2afca19790f17abda8bf3b5ab928",
+      "bytes": 258602,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

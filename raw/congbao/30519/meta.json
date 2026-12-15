@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30519",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2019-tt-bxd-30519.htm",
+  "fetched_at": "2026-12-14T07:15:33.252111865Z",
+  "page_sha256": "9b8e34a4a3da0d55361a8dfa4610e3fbddba915cefd26acbe7d05043d624f998",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "16/2019/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định chi phí quản lý dự án và tư vấn đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-30517.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2020-01-27",
+  "files": [
+    {
+      "name": "2020_107 + 108_16-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd28IMHV6jUwx7Af1gHBHAYGL5ZG7NAiqcGgLCg1H1t9Jt4bKnmCTzRvHK4udjAfvs7TIyNP6EMVqS5QqS2yHGA~~&file_name=2020_107+%2b+108_16-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_107 + 108_16-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd28IMHV6jUwx7Af1gHBHAaDsaWtNDRqTHWQSiJcL21Y-CcdtDaioXfdYugSgciYnrqHrPr0MiWD91O2YD6s1Rw~~&file_name=2020_107+%2b+108_16-2019-TT-BXD.doc",
+      "path": "raw/congbao/30519/2020_107---108_16-2019-TT-BXD.doc",
+      "sha256": "5fcf1784290e8e3c7107c1fea085caa3b65d9caee37258783568cb5773d7d2f7",
+      "bytes": 1343488,
+      "content_type": "application/msword"
+    }
+  ]
+}

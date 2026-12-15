@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "140",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2012-tt-btc-140.htm",
+  "fetched_at": "2026-12-14T09:00:38.218559290Z",
+  "page_sha256": "193e68b18cf942e17a3ddb2016d76cbc9ed53feb14752ace150490ba76a9e62f",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2012",
+    "Ngày hiệu lực": "01/05/2012",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "48/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn việc xác định giá khởi điểm và chế độ tài chính trong hoạt động đấu giá quyền sử dụng đất để giao đất có thu tiền sử dụng đất hoặc cho thuê đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-15486.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2012-04-10",
+  "files": [
+    {
+      "name": "2012_307 + 308-48_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrsS9ZFm7AlUMbeDyBA4Mbg0NQ2T26B9ZEAhe8dTVLgVba4g-f8WOXhWiWqEpWWtL&file_name=2012_307+%2b+308-48_2012_TT-BTC.pdf",
+      "path": "raw/congbao/140/2012_307---308-48_2012_TT-BTC.pdf",
+      "sha256": "e4cd1b7a5130312588168ee675918ee20cee95cdaedebfac4b6695af77804505",
+      "bytes": 285432,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

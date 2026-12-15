@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5854",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2013-tt-bnnptnt-5854.htm",
+  "fetched_at": "2026-12-14T13:25:24.672453230Z",
+  "page_sha256": "d257a82a0d05f3144471da40d6e80a0bf5bcecb94e6b807910abcc8ce129fe2d",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/06/2013",
+    "Ngày hiệu lực": "12/06/2014",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "31/2013/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về khảo nghiệm, kiểm định lợn giống."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-5847.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2013-06-27",
+  "files": [
+    {
+      "name": "2013_363 + 364-31_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6kDMsP7JASVoBg5YQ78an6mek41YbwjLjQd_hyLRgTQoyFaSZQltR4gmheuY7-hL5Spq3WO4r1iDjtf5m7b3gQ~~&file_name=2013_363+%2b+364-31_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5854/2013_363---364-31_2013_TT-BNNPTNT.pdf",
+      "sha256": "15265ea0bfd847939acfdbe7c58be51be48c8fe11cda7b442adf74e51a4bd87b",
+      "bytes": 415746,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

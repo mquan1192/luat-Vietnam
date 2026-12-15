@@ -282,5 +282,13 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "11/2008/QH12",
+      "id": "vanban-70858"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

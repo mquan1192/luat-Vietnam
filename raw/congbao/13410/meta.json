@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13410",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2011-tt-bldtbxh-13410.htm",
+  "fetched_at": "2026-12-14T14:01:21.349219282Z",
+  "page_sha256": "8faa471b6cc5172aea23e4b4ac09d7822d7fd93f00ac38dc4411e63ca890ef99",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2011",
+    "Ngày hiệu lực": "08/12/2011",
+    "Người ký": "NGUYỄN THANH HÒA",
+    "Số, ký hiệu": "30/2011/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê ngành Lao động - Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-13398.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2011-12-01",
+  "files": [
+    {
+      "name": "2011_609 + 610-30_2011_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo9Se-Bz1k6ot8MyoZu-oeRIo5tWFKXVIvgy8P0GQqVdmzJNy0imGkkvWL_oX5cTEB6vRyGfT7n3JZdjgJHdQaw~~&file_name=2011_609+%2b+610-30_2011_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/13410/2011_609---610-30_2011_TT-BLĐTBXH.pdf",
+      "sha256": "243e1c99090d832a725dfb3325e8bd36ba9657d148bbc70b6fc8517d02706d6c",
+      "bytes": 504847,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

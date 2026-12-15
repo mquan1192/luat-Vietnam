@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "3744",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2014-tt-ubdt-3744.htm",
+  "fetched_at": "2026-12-14T11:44:07.123053457Z",
+  "page_sha256": "1dfef149b9cf6cdbd194332cad0d928b063d0d52d57f1c564452a1fee7bb12fb",
+  "attrs": {
+    "Công báo": "49 + 50 , 51 + 52",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "GIÀNG SEO PHỬ",
+    "Số, ký hiệu": "06/2014/TT-UBDT",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê công tác dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-3727.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2015-01-13",
+  "files": [
+    {
+      "name": "2015_49 + 50-06_2014_TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1Mu5SEtC10rz4du3ZrKqtM5_idvb_rFvsyY7p4ZcXlhtU2PYcu8dUFIWmCTkt3jl&file_name=2015_49+%2b+50-06_2014_TT-UBDT.pdf",
+      "path": "raw/congbao/3744/2015_49---50-06_2014_TT-UBDT.pdf",
+      "sha256": "d403569b72949dc6d313465d9e7fadf9f226c5f9fd0f47ddd3e8ec0e30c488d9",
+      "bytes": 1002952,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_51 + 52-06_2014_TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2qqxrMyWcV4DQedLlwjT-HQI0TruN_r8e7678weVy_foErI0vreSHR2OZyQJXyLl&file_name=2015_51+%2b+52-06_2014_TT-UBDT.pdf",
+      "path": "raw/congbao/3744/2015_51---52-06_2014_TT-UBDT.pdf",
+      "sha256": "df742abcf46922113def6a74bc68be55cf82ea31396a0ff67052f3e3261e5d37",
+      "bytes": 715706,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13828",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2015-tt-bgtvt-13828.htm",
+  "fetched_at": "2026-12-14T11:57:46.605050691Z",
+  "page_sha256": "9e729ee0153752c2c138de380f541b588a9c1dda1d645384b87c86ed1118203f",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/06/2015",
+    "Ngày hiệu lực": "01/09/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "25/2015/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận thành phố Đà Nẵng và khu vực quản lý của Cảng vụ Hàng hải Đà Nẵng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-13827.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2015-07-04",
+  "files": [
+    {
+      "name": "2015_651 + 652-25_2015_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRft1RqrLzNdCDCe3Xt1Ck0Ok5OoqzoeTGeR4tcNgENIdLEiuNROVy19lxDn9OBMdcMEA1csFf03SOx6lHo9rV-Q~~&file_name=2015_651+%2b+652-25_2015_TT-BGTVT.pdf",
+      "path": "raw/congbao/13828/2015_651---652-25_2015_TT-BGTVT.pdf",
+      "sha256": "bc57e62c5dac9cabb3ad2cf894d2a72d3ba489634d5a025535fb3dc54bc73426",
+      "bytes": 301654,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

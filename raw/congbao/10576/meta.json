@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10576",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2011-tt-bnnptnt-10576.htm",
+  "fetched_at": "2026-12-14T14:09:28.678633254Z",
+  "page_sha256": "609f4dd06fdc05f8311a597cda253baf22bd77a5b87f90b73593f916ddc4581e",
+  "attrs": {
+    "Công báo": "345 + 346",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/05/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "HỒ XUÂN HÙNG",
+    "Số, ký hiệu": "34/2011/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn lập, thẩm định, phê duyệt Quy hoạch chi tiết khu, điểm tái định cư Dự án thủy điện Lai Châu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-346-10572.htm",
+  "cong_bao_title": "Công báo số 345 + 346 ngày 2011-05-31",
+  "files": [
+    {
+      "name": "2011_345 + 346-34_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4BfDWLP-038FCutK7AFpU-W76vjhOFU6qZyh_FSdvElJrnbnAoKuEim6sBi09niYVlCk-uUaFn2H_D6Su5RQAg~~&file_name=2011_345+%2b+346-34_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10576/2011_345---346-34_2011_TT-BNNPTNT.pdf",
+      "sha256": "82096b6b5f0b5c4e25e3e5f9cee42e0c260dd2f27a7c73ec0d3f9269aa2459a6",
+      "bytes": 299492,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

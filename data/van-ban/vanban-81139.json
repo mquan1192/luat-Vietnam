@@ -1223,5 +1223,20 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "52/2019/QH14",
+      "id": "congbao-30245"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "71/2023/NĐ-CP",
+      "id": "congbao-40132"
+    }
+  ]
 }

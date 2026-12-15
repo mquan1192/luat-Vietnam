@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19150",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2016-tt-bnnptnt-19150.htm",
+  "fetched_at": "2026-12-14T11:35:50.301170905Z",
+  "page_sha256": "80ff8040b5d705c3982ec3902fca0500d22bd52af631051ce4f5ca07432b4ef7",
+  "attrs": {
+    "Công báo": "211 + 212",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/02/2016",
+    "Ngày hiệu lực": "22/04/2016",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "02/2016/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung Danh mục chủng loại máy, thiết bị được hưởng chính sách hỗ trợ nhằm giảm tổn thất trong nông nghiệp ban hành kèm theo Thông tư số 08/2014/TT-BNNPTNT ngày 20/3/2014 của Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/211-212-19149.htm",
+  "cong_bao_title": "Công báo số 211 + 212 ngày 2016-03-05",
+  "files": [
+    {
+      "name": "02_2016_TT-BNNPTNT(13700).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvLjJDqNrPZ2WOy8USUHLkk85q684tr_sW7JvlwEr2BU6aV6O4J9UH2sNLbzy3fv3&file_name=02_2016_TT-BNNPTNT(13700).pdf",
+      "path": "raw/congbao/19150/02_2016_TT-BNNPTNT-13700-.pdf",
+      "sha256": "d51e413e29e7785af896d04cd82eeff1bfe2e22e530c417e1cab6cba25d998dc",
+      "bytes": 292340,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

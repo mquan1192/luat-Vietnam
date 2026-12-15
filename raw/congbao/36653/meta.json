@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "36653",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2021-tt-bgddt-36653.htm",
+  "fetched_at": "2026-12-14T06:23:11.982326839Z",
+  "page_sha256": "40fe50fe4e5055a630ff620192859c6c575ea9c81a24249c8c64887e92d9618d",
+  "attrs": {
+    "Công báo": "159 + 160 , 161 + 162",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "14/02/2022",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "37/2021/TT-BGDĐT",
+    "Trích yếu": "ban hành Danh mục thiết bị dạy học tối thiểu cấp Tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-36652.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2022-01-27",
+  "files": [
+    {
+      "name": "2022_159 + 160_37-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo-HQuokZqBF9zT5xf-3NWFJQS57Wzjc09fMv0y6ACVHpSpeXCLy5HMFZoUL0XdXeiFf1QHjTiFpHL6pYNefOJQ~~&file_name=2022_159+%2b+160_37-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_159 + 160_37-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo-HQuokZqBF9zT5xf-3NWGlc27aRAPiP4qTwClV0mNE8boagRQK-Ar_PXjKAW2GBU1mJFIukduaksmOQ3jnamA~~&file_name=2022_159+%2b+160_37-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/36653/2022_159---160_37-2021-TT-BGDĐT.doc",
+      "sha256": "c2b919d2d29d5ec4f038d31d9853e5a5305b4e05059d65bd9973fb5065111909",
+      "bytes": 1772544,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_161 + 162_37-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo-HQuokZqBF9zT5xf-3NWP8VsrJKtSl6BVVbpKlijIZRizUPbfpzi4tBeXt676VhIS50bxdGEWwn993jYdx7cg~~&file_name=2022_161+%2b+162_37-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_161 + 162_37-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo-HQuokZqBF9zT5xf-3NWIY-mnt3UyfpTLoFU8UIs5AgT7orYhosZ-JL9p7uqvSM0MIyoHxtMmNs5nFJTDKxAA~~&file_name=2022_161+%2b+162_37-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/36653/2022_161---162_37-2021-TT-BGDĐT.doc",
+      "sha256": "1c3f9d8f21e1729bd1ae8953134d1cebf0c2a4df3618363c5f3d9ea9f3182bca",
+      "bytes": 1069056,
+      "content_type": "application/msword"
+    }
+  ]
+}

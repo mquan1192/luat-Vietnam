@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34353",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2021-tt-bgddt-34353.htm",
+  "fetched_at": "2026-12-14T06:34:56.889587505Z",
+  "page_sha256": "292fecb6b9d911cd19434225bd70104be452e2618b71d12856dad2ce75e466bd",
+  "attrs": {
+    "Công báo": "809 + 810",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2021",
+    "Ngày hiệu lực": "15/10/2021",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "23/2021/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tuyển sinh và đào tạo trình độ thạc sĩ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/809-810-34351.htm",
+  "cong_bao_title": "Công báo số 809 + 810 ngày 2021-09-19",
+  "files": [
+    {
+      "name": "2021_809 + 810_23-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqUYO52abdzwcF3mmPDqY-r0prcL-pJdmyEh0ffbYMIVJr1V9rOnMYLkTV3tDH2KzfNDtmrxwXePuosBHoqHH-w~~&file_name=2021_809+%2b+810_23-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_809 + 810_23-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqUYO52abdzwcF3mmPDqY-hyksutJMXoJu7lfhLfZ_bLrmmrXQ0x3qPMp395dwP2FJxCdYtBuqowTQ56GhIsxSg~~&file_name=2021_809+%2b+810_23-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/34353/2021_809---810_23-2021-TT-BGDĐT.doc",
+      "sha256": "b7a9c43658387ad2dde034ff22c1d3861613aafa270c6d204d500948de863302",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

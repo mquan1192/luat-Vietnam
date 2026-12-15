@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18301",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-196-2015-tt-btc-18301.htm",
+  "fetched_at": "2026-12-14T09:36:02.648176019Z",
+  "page_sha256": "3d06bc1f3c4e8979a1bcd5615567fc5d2624304379ff6bd577fe1165ac26406a",
+  "attrs": {
+    "Công báo": "1217+1218",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/12/2015",
+    "Ngày hiệu lực": "16/01/2016",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "196/2015/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí bay qua vùng trời Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12171218-18297.htm",
+  "cong_bao_title": "Công báo số 1217+1218 ngày 2015-12-23",
+  "files": [
+    {
+      "name": "196_2015_TT-BTC(12878).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7XDZjGVOs3LSRvP49MA51EYoT61uKDsxZGnusoh45VPRb6R6jxbWTczy4KU0J1b8&file_name=196_2015_TT-BTC(12878).pdf",
+      "path": "raw/congbao/18301/196_2015_TT-BTC-12878-.pdf",
+      "sha256": "ff6118409418b80e82dfa401e289018945ebe47a86474af526bef35d9d61eda7",
+      "bytes": 3026592,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

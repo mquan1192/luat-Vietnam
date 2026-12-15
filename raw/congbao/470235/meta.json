@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470235",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2026-tt-bkhcn-470235.htm",
+  "fetched_at": "2026-12-14T04:19:21.113087674Z",
+  "page_sha256": "b3b5e50ea7ef0ea23d96eea03702d804e67168f3099691bf5e40d1af5616780b",
+  "attrs": {
+    "Công báo": "473",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2026",
+    "Ngày hiệu lực": "15/09/2026",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "44/2026/TT-BKHCN",
+    "Trích yếu": "Quy định kiểm tra tần số vô tuyến điện"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-47410.htm",
+  "cong_bao_title": "Công báo số 473 ngày 2026-08-18",
+  "files": [
+    {
+      "name": "2026_473_44/2026/TT-BKHCN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvmrZakMYxvttX1mzwTOg8hSviVkMh9Py-iqIZLTjrl-H_TMKzG0_Is1IA0ZmXOMbP0HD6U1GxEnp_Pg3PM9mnA~~&file_name=2026_473_44%2f2026%2fTT-BKHCN.docx",
+      "path": "raw/congbao/470235/2026_473_44-2026-TT-BKHCN.docx",
+      "sha256": "9178fc03dfcc83450fc75015ff91d3309af7aa305b71c5b839532016b34c2006",
+      "bytes": 271727,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_473_44/2026/TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwvmrZakMYxvttX1mzwTOg8vakob40OmrjfnPq-EwAQA-kQV-CO7wi3232J5WWIQxnsNhnE0TL-xRJaNSZzrIBFg~~&file_name=2026_473_44%2f2026%2fTT-BKHCN.pdf"
+    }
+  ]
+}

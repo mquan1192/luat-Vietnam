@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26038",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-bldtbxh-26038.htm",
+  "fetched_at": "2026-12-14T08:18:16.274619365Z",
+  "page_sha256": "a1d4ab1dd4128381b1bc7e45b9d4e0f1883ea4722eb90ee8fdc55e8b2f0cec5c",
+  "attrs": {
+    "Công báo": "433 + 434",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/02/2018",
+    "Ngày hiệu lực": "12/04/2018",
+    "Người ký": "DOÃN MẬU DIỆP",
+    "Số, ký hiệu": "01/2018/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê ngành Lao động - Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/433-434-26036.htm",
+  "cong_bao_title": "Công báo số 433 + 434 ngày 2018-03-12",
+  "files": [
+    {
+      "name": "2018_433 + 434_01-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXO0aaYTuowmBcPMBXLT2jY-Pn_x1-oRqYSJKoKbaBOVdevQuBNIrHraEzFj1YouwaIHa-cg_R-2-tO1310kztg~~&file_name=2018_433+%2b+434_01-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2018_433 + 434_01-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXO0aaYTuowmBcPMBXLT2jYcAQ4ixl3U7vsaSZLVFiwmNMmhpZI2lMB_3obc0rfxiqauvd8cKKuV6t3s6mfGVEQ~~&file_name=2018_433+%2b+434_01-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/26038/2018_433---434_01-2018-TT-BLĐTBXH.doc",
+      "sha256": "d26f79e073e3025ad92d6a4074a48079f8f331bc0a8e6bea0d5cebfdb6a1ab75",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

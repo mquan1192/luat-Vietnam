@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15874",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2012-tt-nhnn-15874.htm",
+  "fetched_at": "2026-12-14T13:50:55.599841078Z",
+  "page_sha256": "2bfcc4970a15ba2c459b8b2e48145d69aacc492c31be51a65124b9e80ac35dd4",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/05/2012",
+    "Ngày hiệu lực": "16/05/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "15/2012/TT-NHNN",
+    "Trích yếu": "quy định về việc Ngân hàng Nhà nước Việt Nam tái cấp vốn dưới hình thức cho vay lại theo hồ sơ tín dụng đối với các tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-15862.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2012-05-19",
+  "files": [
+    {
+      "name": "2012_369 + 370-15_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd6RuDhLHFtCK-b8qLN1Y5pRdz2i8WWR1B7tlCd0E61N6a5o0nYhMS_KyWN1BzYg2AlfvCR80e6g79Sjo-k9rfQ~~&file_name=2012_369+%2b+370-15_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/15874/2012_369---370-15_2012_TT-NHNN.pdf",
+      "sha256": "eb8750dcec297b535533b6f8eb99e387ea1d04bab5363b6e82926c4334e8f843",
+      "bytes": 651135,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

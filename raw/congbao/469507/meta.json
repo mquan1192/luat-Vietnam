@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469507",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2026-tt-bgddt-469507.htm",
+  "fetched_at": "2026-12-14T04:30:30.564511989Z",
+  "page_sha256": "dea4450ae980bbfe2db320e17ccfe545b17e0147b06463371783ac0f1622068b",
+  "attrs": {
+    "Công báo": "283",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/04/2026",
+    "Ngày hiệu lực": "29/04/2026",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "38/2026/TT-BGDĐT",
+    "Trích yếu": "Ban hành chuẩn cơ sở giáo dục nghề nghiệp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-47201.htm",
+  "cong_bao_title": "Công báo số 283 ngày 2026-05-25",
+  "files": [
+    {
+      "name": "2026_283_38/2026/TT-BGDĐT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWccqcGTBk95N859VNH9jorJIzX24uqnRVOiYPjQ6teQ4Bbto551ZXv959QlgYQZAwikEYL1z7iH_6bOSX9QkdA~~&file_name=2026_283_38%2f2026%2fTT-BGD%c4%90T.docx",
+      "path": "raw/congbao/469507/2026_283_38-2026-TT-BGDĐT.docx",
+      "sha256": "7932ad6b4e0d7d323f2f792903f0753d84c9606edb55c2dfbd478f4c277c3315",
+      "bytes": 88988,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_283_38/2026/TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWccqcGTBk95N859VNH9joo3yDA0rssKI7S4r8SepjbyiL_K5_Amj1Eif_MVBBfjukggpmEcL8Y0FFnfs0EJ-vg~~&file_name=2026_283_38%2f2026%2fTT-BGD%c4%90T.pdf"
+    }
+  ]
+}

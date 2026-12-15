@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42250",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2024-tt-btttt-42250.htm",
+  "fetched_at": "2026-12-14T05:28:18.146022072Z",
+  "page_sha256": "eeb4fb4ef2f71a7057dea21a8f4014c486d50e9a607914d489674e0c71109990",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2024",
+    "Ngày hiệu lực": "15/08/2024",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "06/2024/TT-BTTTT",
+    "Trích yếu": "quy định công nhận tổ chức cung cấp dịch vụ chứng thực chữ ký điện tử nước ngoài tại Việt Nam; công nhận chữ ký điện tử, chứng thư chữ ký điện tử nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-42248.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2024-07-20",
+  "files": [
+    {
+      "name": "2024_819 + 820_06-2024-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_tgJvX1FlT54oxs9Kb2532faODWBU-cpfFlGPU4U7Ugluz8t5Na9TKYVbWS5aKm2gO_VBZ5TTbsGqHHrfY0_og~~&file_name=2024_819+%2b+820_06-2024-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2024_819 + 820_06-2024-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_tgJvX1FlT54oxs9Kb2534gmDksn1-P8ouRReBBlIJ96zee-bIcECiPLmEeaVVyP3YwiAOtUJQ18qzQC2vNO1g~~&file_name=2024_819+%2b+820_06-2024-TT-BTTTT.doc",
+      "path": "raw/congbao/42250/2024_819---820_06-2024-TT-BTTTT.doc",
+      "sha256": "98b47d126ca1deb2ebeb7856c1df7878d379930ce3fe80965b5c829bc634110f",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

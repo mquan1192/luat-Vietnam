@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11615",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-38-2014-qd-ttg-11615.htm",
+  "fetched_at": "2026-12-14T09:49:39.305072543Z",
+  "page_sha256": "a8fe7023b12b65bcd6c263367de199bed7d7c90872226ab7c99d56bf1ba6b8e4",
+  "attrs": {
+    "Công báo": "675 + 676",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/07/2014",
+    "Ngày hiệu lực": "01/09/2014",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "38/2014/QĐ-TTg",
+    "Trích yếu": "quy định về đấu giá, chuyển nhượng quyền sử dụng kho số viễn thông, tên miền Internet."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/675-676-11614.htm",
+  "cong_bao_title": "Công báo số 675 + 676 ngày 2014-07-15",
+  "files": [
+    {
+      "name": "2014_675 + 676-38_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz-yXwxOda2xIaRZc_uhC8TCz2yRMURyV7Tut8w0vvF__ugYVuMHdzXGROOoluG8d&file_name=2014_675+%2b+676-38_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11615/2014_675---676-38_2014_QĐ-TTg.pdf",
+      "sha256": "d58d163ca621af6b24ad8dc2292b7ae987be250a1bcf2305880a6cb7c90c176f",
+      "bytes": 384471,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

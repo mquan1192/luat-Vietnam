@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "19207",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2016-tt-btc-19207.htm",
+  "fetched_at": "2026-12-14T11:37:37.972151013Z",
+  "page_sha256": "9f791fedc839d2c84db69bebd1d01233bc7a853c287f7088e74221c20b13b5af",
+  "attrs": {
+    "Công báo": "229 + 230 , 231 + 232",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/01/2016",
+    "Ngày hiệu lực": "15/03/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "07/2016/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 210/2012/TT-BTC ngày 30 tháng 11 năm 2012 hướng dẫn về thành lập và hoạt động công ty chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/229-230-19206.htm",
+  "cong_bao_title": "Công báo số 229 + 230 ngày 2016-03-17",
+  "files": [
+    {
+      "name": "07_2016_TT-BTC(13751).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs5cN_wRMw0DesmoecrOP7FYLgFtYQwOLHA7nxy_SGregkF2CMgZmhx_NQ6264Z1L&file_name=07_2016_TT-BTC(13751).pdf",
+      "path": "raw/congbao/19207/07_2016_TT-BTC-13751-.pdf",
+      "sha256": "76745a0219fbc5f35a5b0ce5681d4c626fb529eb8e898806a6058db95f68f2ed",
+      "bytes": 989805,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "07_2016_TT-BTC(13753).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs5cN_wRMw0DesmoecrOP7PyFWqRci2cQ5lCXouiExIjICic57vFM8wdpSgpiYwhT&file_name=07_2016_TT-BTC(13753).pdf",
+      "path": "raw/congbao/19207/07_2016_TT-BTC-13753-.pdf",
+      "sha256": "e8f8f4467ba69bb2f6f1bf8b42214a20ed0d44168ce6384bf898b826aa55702f",
+      "bytes": 927172,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

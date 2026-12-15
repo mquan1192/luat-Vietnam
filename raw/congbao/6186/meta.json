@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6186",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2015-tt-bca-6186.htm",
+  "fetched_at": "2026-12-14T09:18:59.592575155Z",
+  "page_sha256": "a43e8e330497714c1435cb51729bbd25cce2b02274eacc0e3b1c9e3231cb4259",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2015",
+    "Ngày hiệu lực": "25/02/2015",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "04/2015/TT-BCA",
+    "Trích yếu": "quy định mẫu giấy tờ liên quan đến việc nhập cảnh, xuất cảnh, cư trú của người nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-6180.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2015-02-15",
+  "files": [
+    {
+      "name": "2015_241 + 242-04_2015_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRowzlmqCzEtCzFck5PaYhDatFt1gyUmoUFHsyINCa0ANc3clh57SiSsmaPvNE_PFy&file_name=2015_241+%2b+242-04_2015_TT-BCA.pdf",
+      "path": "raw/congbao/6186/2015_241---242-04_2015_TT-BCA.pdf",
+      "sha256": "a7c442c7b00a7d9b62b50bbb9039d150787293488da20632fcf18063cf5ee9f3",
+      "bytes": 609796,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

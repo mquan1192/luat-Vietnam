@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32851",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-110-2020-tt-btc-32851.htm",
+  "fetched_at": "2026-12-14T06:52:48.813360161Z",
+  "page_sha256": "1492325fa1614c41494c712fbaa85594b0843d481211b8a5f2107c75a44802bc",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "110/2020/TT-BTC",
+    "Trích yếu": "bãi bỏ Thông tư số 18/2013/TT-BTC ngày 20/02/2013 của Bộ Tài chính hướng dẫn trình tự, thủ tục thanh lý rừng trồng và quản lý, sử dụng số tiền thu được từ thanh lý rừng trồng không thành rừng, rừng trồng không có khả năng thành rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-32846.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2021-01-10",
+  "files": [
+    {
+      "name": "2021_33 + 34_110-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFDa93XfYKxYgVIzQWEIOUX1bANon8M_OPrJIjz2z28qzTVa9oANgzBWU6dNF4asSqqkGFLZeU00Rd1ZaVPAHOA~~&file_name=2021_33+%2b+34_110-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_33 + 34_110-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFDa93XfYKxYgVIzQWEIOUSW74plrEArhLYhH_EuQBd-OG_bTzcv5AFgYbSXv4ICeN9nZinUFOcWvGDnerNpVRg~~&file_name=2021_33+%2b+34_110-2020-TT-BTC.doc",
+      "path": "raw/congbao/32851/2021_33---34_110-2020-TT-BTC.doc",
+      "sha256": "3e17170ba06e4ac33c51827090a99d05b78d5df0576f29b9a0b985021a026e1c",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

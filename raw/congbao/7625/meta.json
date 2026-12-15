@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7625",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-bkhdt-7625.htm",
+  "fetched_at": "2026-12-14T09:36:48.226020509Z",
+  "page_sha256": "8ee1055630eb621ce04b6afc8b8bf87bfef3c499d867d830faa91ff76b3056c3",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/01/2011",
+    "Ngày hiệu lực": "01/04/2011",
+    "Người ký": "VÕ HỒNG PHÚC",
+    "Số, ký hiệu": "03/2011/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn thực hiện một số quy định của Nghị định số 108/2009/NĐ-CP ngày 27 tháng 11 năm 2009 của Chính phủ về đầu tư theo hình thức Hợp đồng BOT, Hợp đồng BTO và Hợp đồng BT."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-7621.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2011-02-12",
+  "files": [
+    {
+      "name": "2011_95 + 96-03_2011_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-q0vHAg-vqlr9K-pz_0jeMAboykqhJAgy_04k76QXFcY9D0H59wCJxhBI0wkcmun&file_name=2011_95+%2b+96-03_2011_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/7625/2011_95---96-03_2011_TT-BKHĐT.pdf",
+      "sha256": "e2cfdbb049a15becd93290fa0cf0af9d0c7f3befc1d39948bb0ecacaf835d56b",
+      "bytes": 588403,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

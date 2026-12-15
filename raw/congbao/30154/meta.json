@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30154",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2019-tt-bct-30154.htm",
+  "fetched_at": "2026-12-14T07:20:27.591575482Z",
+  "page_sha256": "66a577137bec3660ae351f9b39a5ca42d0bfc807773fbdd8d8f3f06d31f078b4",
+  "attrs": {
+    "Công báo": "969 + 970",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2019",
+    "Ngày hiệu lực": "01/04/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "34/2019/TT-BCT",
+    "Trích yếu": "quy định về hệ thống thông tin năng lượng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/969-970-30153.htm",
+  "cong_bao_title": "Công báo số 969 + 970 ngày 2019-12-18",
+  "files": [
+    {
+      "name": "2019_969 + 970_34-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9Vp4O9B_YE-xgOdHYiyyV0itkZYHZgKZMIvxM2fiodIhYdzk4AzZYlDWfxR4lbSCWRVzpNLA0Icbkt0aDawnow~~&file_name=2019_969+%2b+970_34-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_969 + 970_34-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9Vp4O9B_YE-xgOdHYiyyV6u16NNBvwKxgRz5pUs9eTUN0WYrLkV7BYoWCvxepLLApBdP_vjNCNgnkTP_y6QM2w~~&file_name=2019_969+%2b+970_34-2019-TT-BCT.doc",
+      "path": "raw/congbao/30154/2019_969---970_34-2019-TT-BCT.doc",
+      "sha256": "8cbabebef42ab61da1bcd2f01c5fdaf24d28440e342ffbec23b1b206feb6f65e",
+      "bytes": 1769472,
+      "content_type": "application/msword"
+    }
+  ]
+}

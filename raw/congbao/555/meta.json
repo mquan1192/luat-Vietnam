@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "555",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2012-tt-bnnptnt-555.htm",
+  "fetched_at": "2026-12-14T13:36:30.355248190Z",
+  "page_sha256": "a0f7f7926b6faa892d71fa00c0be1a8d23580d6dd6a70c25399999eadf657cbb",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2012",
+    "Ngày hiệu lực": "07/02/2013",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "64/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung phân bón được phép sản xuất, kinh doanh và sử dụng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-554.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2013-01-14",
+  "files": [
+    {
+      "name": "2013_17 + 18-64_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDXclrTJevIcdhXUr0YWbOgfhhKU-KL4pn4jPOJfm0ESmyL4lEfLGfMtOxoRgU-YO&file_name=2013_17+%2b+18-64_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/555/2013_17---18-64_2012_TT-BNNPTNT.pdf",
+      "sha256": "9bc365fd816c4eefed4f2aca15db8d60d6d233c2a8a320eaa22ab015949f94ac",
+      "bytes": 1241845,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

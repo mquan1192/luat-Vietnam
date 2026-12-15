@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "25022",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2016-tt-bkhcn-25022.htm",
+  "fetched_at": "2026-12-14T09:42:58.012298851Z",
+  "page_sha256": "f29311e928a988e2046bd160846434484217e5db7b9863e41bc4f722667ed82c",
+  "attrs": {
+    "Công báo": "833 + 834 , 835 + 836",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "PHẠM CÔNG TẠC",
+    "Số, ký hiệu": "16/2016/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 01/2007/TT-BKHCN ngày 14 tháng 02 năm 2007 hướng dẫn thi hành Nghị định số 103/2006/NĐ-CP ngày 22 tháng 9 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về sở hữu công nghiệp, được sửa đổi, bổ sung theo Thông tư số 13/2010/TT-BKHCN ngày 30 tháng 7 năm 2010, Thông tư số 18/2011/TT-BKHCN ngày 22 tháng 7 năm 2011 và Thông tư số 05/2013/TT-BKHCN ngày 20 tháng 02 năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/833-834-25020.htm",
+  "cong_bao_title": "Công báo số 833 + 834 ngày 2017-11-19",
+  "files": [
+    {
+      "name": "2017_833 + 834_16-2016-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNqjFXCUxHLQzjDLmRanIRR4imVbjl2UnlKnmhxbkFh6WPSZkgczvCYSAomff74N1i25gT93mmoeqK0pBFl_YtA~~&file_name=2017_833+%2b+834_16-2016-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2017_833 + 834_16-2016-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNqjFXCUxHLQzjDLmRanIRYit9LVOQKLXS2T04pghgJERLL2FZqk0XzYoDHOcJuAMMHC_02LcKdPg8xKjpGhJtQ~~&file_name=2017_833+%2b+834_16-2016-TT-BKHCN.doc",
+      "path": "raw/congbao/25022/2017_833---834_16-2016-TT-BKHCN.doc",
+      "sha256": "2d11ec9fe09d391118fd353c55b72daaa0654cf2f285ff230aa27617324e002c",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_835 + 836_16-2016-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNqjFXCUxHLQzjDLmRanIRV5DVsws3sqsWhsY5zsU8yKHNWihtBV2xHLDdLPGE-RM0LDTDc1M9qg5_08A2GfQ8Q~~&file_name=2017_835+%2b+836_16-2016-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2017_835 + 836_16-2016-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNqjFXCUxHLQzjDLmRanIRR9C91ym3rT5CwmKsXgfOIPWupD3V3M687wlMNPTObnkpC-pgVWYnndtr52FT5SmFw~~&file_name=2017_835+%2b+836_16-2016-TT-BKHCN.doc",
+      "path": "raw/congbao/25022/2017_835---836_16-2016-TT-BKHCN.doc",
+      "sha256": "0b8ced96930ccbec05ca3c63b95ca73ea32f78944db934d5805145553536e394",
+      "bytes": 1654784,
+      "content_type": "application/msword"
+    }
+  ]
+}

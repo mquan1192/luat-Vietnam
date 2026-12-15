@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8746",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2014-tt-bnv-8746.htm",
+  "fetched_at": "2026-12-14T12:40:15.211707778Z",
+  "page_sha256": "791ac837c3e5dfb2235fd377c343b1392740c2a3a2aab5da1ff3da7f042fee87",
+  "attrs": {
+    "Công báo": "1081+1082",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "17/2014/TT-BNV",
+    "Trích yếu": "hướng dẫn xác định cơ quan, tổ chức thuộc nguồn nộp lưu tài liệu vào Lưu trữ lịch sử các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10811082-15279.htm",
+  "cong_bao_title": "Công báo số 1081+1082 ngày 2014-12-23",
+  "files": [
+    {
+      "name": "2014_1081+1082-17_2014_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAEyGE4ygudVyAk3jVEM-dvVX6wYyRGWLWRhYFGe7kiHj4Y6f1-NepwDv8ZXFyKS4NII83IyzzO5e9rW7eRq1nQ~~&file_name=2014_1081%2b1082-17_2014_TT-BNV.pdf",
+      "path": "raw/congbao/8746/2014_1081-1082-17_2014_TT-BNV.pdf",
+      "sha256": "0593bc6ee189b559529d204c4a2c99aca94c0e4ddf0759b53445436eff1460ec",
+      "bytes": 302448,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

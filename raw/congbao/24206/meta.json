@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24206",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2017-tt-byt-24206.htm",
+  "fetched_at": "2026-12-14T08:53:37.708337924Z",
+  "page_sha256": "5e336b96eaacbe0eb18a56446d6bfe4ed202ad238b0fc7146982bcb92e4f361b",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/06/2017",
+    "Ngày hiệu lực": "10/08/2017",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "26/2017/TT-BYT",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Trung tâm Kiểm soát bệnh tật tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-24202.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2017-07-23",
+  "files": [
+    {
+      "name": "2017_509 + 510_26-2017-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa-6-BS5l9Txdi7wIvvz-PV6ozcsaxlqkJHdvmqKKjreeP9Zfz3wkSozojziiseweASC1aVA8HheNMMF2JKe3HQ~~&file_name=2017_509+%2b+510_26-2017-TT-BYT.pdf"
+    },
+    {
+      "name": "2017_509 + 510_26-2017-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa-6-BS5l9Txdi7wIvvz-Pcqdio1HK0IR1VZ1ffHx9GWRp3I952O0nXbPlvWHEL2nQNDrNAB9XIkjwOz25qxTdA~~&file_name=2017_509+%2b+510_26-2017-TT-BYT.doc",
+      "path": "raw/congbao/24206/2017_509---510_26-2017-TT-BYT.doc",
+      "sha256": "338d3274965e774e269e4feaa1603170de14b2fedc0a21456c7a4e0a05ee3f9e",
+      "bytes": 11517952,
+      "content_type": "application/msword"
+    }
+  ]
+}

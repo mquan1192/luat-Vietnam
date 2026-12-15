@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20873",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-122-2016-tt-bqp-20873.htm",
+  "fetched_at": "2026-12-14T09:39:21.932366623Z",
+  "page_sha256": "14dfcb1ed30ed656865e03b7fec57f7fc18ce862509bec48df42ac8baf81e2dd",
+  "attrs": {
+    "Công báo": "989 + 990",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "122/2016/TT-BQP",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn đối với trạm khí nén YKC, VZ20/350 sử dụng trong Bộ Quốc phòng (QTKĐ 06:2016/BQP)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/989-990-20871.htm",
+  "cong_bao_title": "Công báo số 989 + 990 ngày 2016-09-25",
+  "files": [
+    {
+      "name": "122_2016_TT-BQP(15395).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMmA1L_9AXIYDwAMbva-YoeuVcmU07v3Z3MEhn-i2VJcMTuuV0-aK3-Mw4sbjPRZ4&file_name=122_2016_TT-BQP(15395).pdf",
+      "path": "raw/congbao/20873/122_2016_TT-BQP-15395-.pdf",
+      "sha256": "b0b93d1d06a9777ea2b52022e71244d6c47a9718c88841f76e81e846342c6611",
+      "bytes": 11294821,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

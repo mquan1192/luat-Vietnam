@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6834",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-213-2010-tt-btc-6834.htm",
+  "fetched_at": "2026-12-14T14:34:23.311776451Z",
+  "page_sha256": "0cba3f0a353afb44f8900fa32e50c69a341135c41e5e973c38f9c11b5261ad78",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2010",
+    "Ngày hiệu lực": "22/12/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "213/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc nhóm 2710 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-6833.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2011-01-11",
+  "files": [
+    {
+      "name": "2011_33 + 34-213_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRI7G9kZe13MorbXW6KmCqGKz10mR1HAowrmAWNO1vLayvbVWnXbbSCAvKgIfKXRgB&file_name=2011_33+%2b+34-213_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6834/2011_33---34-213_2010_TT-BTC.pdf",
+      "sha256": "91d6efbd2af10c005e8fa97a7f0fc4e5ce276aefb4af0f2cf4bb5a5610ce3ac2",
+      "bytes": 318545,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

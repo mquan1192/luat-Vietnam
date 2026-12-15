@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1813",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2011-tt-btttt-1813.htm",
+  "fetched_at": "2026-12-14T13:10:01.446814110Z",
+  "page_sha256": "8990a19e964901cbc7896407c91e461211fd4984249beb5c63b620e4b82e9765",
+  "attrs": {
+    "Công báo": "61 + 62",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/01/2011",
+    "Ngày hiệu lực": "25/02/2011",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "01/2011/TT-BTTTT",
+    "Trích yếu": "công bố Danh mục tiêu chuẩn kỹ thuật về ứng dụng công nghệ thông tin trong cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/61-62-7018.htm",
+  "cong_bao_title": "Công báo số 61 + 62 ngày 2011-01-19",
+  "files": [
+    {
+      "name": "2011_61 + 62-01_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnx6rEOhACAfOVrDAOp2mOjAGLobZxOowDLtpbhKE0htuHeXOnmIA18lShWk5rF6Q&file_name=2011_61+%2b+62-01_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/1813/2011_61---62-01_2011_TT-BTTTT.pdf",
+      "sha256": "c70d323ac40e4b26988bcd974a743e0cc0adcf54590720a42b2bebdf29e3498d",
+      "bytes": 329591,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

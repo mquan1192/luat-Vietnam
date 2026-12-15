@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17010",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2015-tt-btttt-17010.htm",
+  "fetched_at": "2026-12-14T11:56:38.533956363Z",
+  "page_sha256": "9f863723a313a904055553f4e9e830ac59e59fd99bad2101e447ea4cb407819f",
+  "attrs": {
+    "Công báo": "1003+1004",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "25/2015/TT-BTTTT",
+    "Trích yếu": "quy định về quản lý và sử dụng kho số viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10031004-17006.htm",
+  "cong_bao_title": "Công báo số 1003+1004 ngày 2015-09-25",
+  "files": [
+    {
+      "name": "2015_1003 +1004-25_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmI5ksx8N6iSW3BucocRw8jZglSGc5FX8WhR6PCZDLiK0st76RDhaDuLoKIi8WiWZ-9OyeCunyMvQNpyaTes18Q~~&file_name=2015_1003+%2b1004-25_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/17010/2015_1003--1004-25_2015_TT-BTTTT.pdf",
+      "sha256": "7b7611cd84743e6b4bb5fa59d02569c657e553ab6e53dc7aa74708b2f9198b60",
+      "bytes": 489472,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

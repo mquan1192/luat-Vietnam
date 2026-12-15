@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12783",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2011-tt-btp-12783.htm",
+  "fetched_at": "2026-12-14T14:03:00.482657743Z",
+  "page_sha256": "818494f672fe4717395307abbc95fff1abafe161e36632301159b58949ae62f0",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2011",
+    "Ngày hiệu lực": "15/11/2011",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "16/2011/TT-BTP",
+    "Trích yếu": "quy định về phân cấp và ủy quyền thực hiện nhiệm vụ quản lý tài chính, tài sản nhà nước trong các cơ quan hành chính, đơn vị sự nghiệp thuộc Bộ Tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-12775.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2011-10-16",
+  "files": [
+    {
+      "name": "2011_527 + 528-16_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRupc5JG8XyRuiZrLwrclkKfmLqTaCZ9CTvvPbVRt7aeJQ9MTxI54twua_sHLcO4p0&file_name=2011_527+%2b+528-16_2011_TT-BTP.pdf",
+      "path": "raw/congbao/12783/2011_527---528-16_2011_TT-BTP.pdf",
+      "sha256": "72954db80047ae6e9425140c46c49a01cdfab437c037af3ad042b5f109f87c6e",
+      "bytes": 260936,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3843",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2014-tt-nhnn-3843.htm",
+  "fetched_at": "2026-12-14T12:34:21.879965566Z",
+  "page_sha256": "24292489018108929ff68e463bfc0936e63bd254f5910af9a3f84255d41da434",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2014",
+    "Ngày hiệu lực": "12/02/2015",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "44/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn một số nội dung về giám định tư pháp trong lĩnh vực tiền tệ và ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-3842.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2015-01-15",
+  "files": [
+    {
+      "name": "2015_55 + 56-44_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlZWDkSmhsM5YpGzTX48fIz3fHy52ON_4SX56-fQh-F-yjVNYvL8Kb3Dgz1DwJPYS&file_name=2015_55+%2b+56-44_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/3843/2015_55---56-44_2014_TT-NHNN.pdf",
+      "sha256": "be7eb7cf9566d4446929df9c6c1e02923673b9c211f72147766e2d102cd4fe0e",
+      "bytes": 331795,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

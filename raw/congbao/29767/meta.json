@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29767",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2019-tt-btnmt-29767.htm",
+  "fetched_at": "2026-12-14T07:24:53.911219897Z",
+  "page_sha256": "859ac0a195dbf5537f461bcf6a5988c749386b6890589b3144829e864556cbe5",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2019",
+    "Ngày hiệu lực": "15/11/2019",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "16/2019/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật đánh giá chất lượng dự báo, cảnh báo hải văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-29763.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2019-10-12",
+  "files": [
+    {
+      "name": "2019_819 + 820_16-2019-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK-C1gdvHrLGHfn_XM2DX20dBdKunDmDZQUZvWp9TpgOzr20IAuTZGSMD8T_cRgfb29vBqbnLlvU82QXyWp_VeQ~~&file_name=2019_819+%2b+820_16-2019-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_819 + 820_16-2019-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK-C1gdvHrLGHfn_XM2DX25qERvQljJ92DC0jIh9_Tr_PUB_sjja7sVp7nGOVWHz520z8NwzlmNGfNoZtnmM0Vg~~&file_name=2019_819+%2b+820_16-2019-TT-BTNMT.doc",
+      "path": "raw/congbao/29767/2019_819---820_16-2019-TT-BTNMT.doc",
+      "sha256": "6bef771aba8ba95b086eba409aaed422b599c4108e75469d60a813aa820abd41",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

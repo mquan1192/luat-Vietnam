@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21361",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-bnnptnt-21361.htm",
+  "fetched_at": "2026-12-14T11:36:17.604422026Z",
+  "page_sha256": "000e2d3c9b4033e028e7cfb44d82346f3293d1c06da5314bd2b71188e021f8bb",
+  "attrs": {
+    "Công báo": "1205+1206",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "20/10/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "11/VBHN-BNNPTNT",
+    "Trích yếu": "hợp nhất Thông tư quy định việc kiểm tra, giám sát và xử lý vi phạm các chất cấm thuộc nhóm Beta-agonist trong chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12051206-21360.htm",
+  "cong_bao_title": "Công báo số 1205+1206 ngày 2016-11-25",
+  "files": [
+    {
+      "name": "11_VBHN-BNNPTNT(15873).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsL_koALyRFyDqrc8_GU28uwW3dCojyH2zGYDo28GCaDs_Xef91lvAuP_MzuFU518&file_name=11_VBHN-BNNPTNT(15873).pdf",
+      "path": "raw/congbao/21361/11_VBHN-BNNPTNT-15873-.pdf",
+      "sha256": "2e75eccb3bf53e4ca5f0c41b32ae86e4457859a66eb7734ee9723520ecd9c3fb",
+      "bytes": 423844,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1608",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2012-tt-bgtvt-1608.htm",
+  "fetched_at": "2026-12-14T11:49:59.834577680Z",
+  "page_sha256": "e1933cf1081c6d23f4858f61335aaad8191ef3b824e3a5e7472fdbd57c761b76",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2012",
+    "Ngày hiệu lực": "01/04/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "56/2012/TT-BGTVT",
+    "Trích yếu": "quy đinh về kiểm định an toàn kỹ thuật và bảo vệ môi trường phương tiện giao thông cơ giới đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1591.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2013-02-01",
+  "files": [
+    {
+      "name": "2013_71 + 72-56_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcUxhM-uN-Ctm08YifDME-tYVTRKBz26k51YtiRWypxV3Zh1794_WRmhdsW4X-cxK&file_name=2013_71+%2b+72-56_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/1608/2013_71---72-56_2012_TT-BGTVT.pdf",
+      "sha256": "c77c5d0fcf34c719b28eecd56b47e06d0e8b4c2bc476da10988cca514e78e63e",
+      "bytes": 530538,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-02-24
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-15-vbhn-vpqh-44444.htm
 fetched_at: 2026-12-13T05:49:36.889369596+00:00
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 15/VBHN-VPQH: hợp nhất Luật Bảo vệ môi trường.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:49:36.889369596+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Bảo vệ môi trường. |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

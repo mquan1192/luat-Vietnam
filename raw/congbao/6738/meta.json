@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6738",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2013-tt-btnmt-6738.htm",
+  "fetched_at": "2026-12-14T13:24:51.792937423Z",
+  "page_sha256": "da984917c204be41c7434b235726210d49ce97f3356d07604d2159253545001b",
+  "attrs": {
+    "Công báo": "433 + 434",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/06/2013",
+    "Ngày hiệu lực": "05/08/2013",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "17/2013/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật lập bản đồ tài nguyên nước dưới đất tỷ lệ 1:200.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/433-434-6736.htm",
+  "cong_bao_title": "Công báo số 433 + 434 ngày 2013-07-23",
+  "files": [
+    {
+      "name": "2013_433 + 434-17_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM5PbwHIfmQUcMpl1DtBoLDHHA8Y5U9WJGoauzce6vWlopUXDZkVpqAOQBes-GBe0kVGkaNn_sKikhXs-r4NxEg~~&file_name=2013_433+%2b+434-17_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/6738/2013_433---434-17_2013_TT-BTNMT.pdf",
+      "sha256": "8391f2551b5ae3d718cebc53910af044cf03b2b88b0432261b17aad4030677d5",
+      "bytes": 2897607,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

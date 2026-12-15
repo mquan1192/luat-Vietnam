@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27408",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2018-tt-btnmt-27408.htm",
+  "fetched_at": "2026-12-14T07:55:08.521292674Z",
+  "page_sha256": "fac061b12648b2a6b7a4f7cc87f308a5060b378c8b7cf32c8c3db9d634a92a14",
+  "attrs": {
+    "Công báo": "975 + 976 , 977 + 978",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2018",
+    "Ngày hiệu lực": "22/10/2018",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "04/2018/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ thành phố Cần Thơ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/975-976-27405.htm",
+  "cong_bao_title": "Công báo số 975 + 976 ngày 2018-10-15",
+  "files": [
+    {
+      "name": "2018_975 + 976_04-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfQrIsUkZDOHjlxU1-CQAm3mllUOwC6GanQ4udzGtWUbYUDsyMzdE4kl33BQ8v1ryIlZ-Zz-wO4Lya_-rcjh5yw~~&file_name=2018_975+%2b+976_04-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_975 + 976_04-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfQrIsUkZDOHjlxU1-CQAm-AKMXWYPUYjIc0p_eRyMjXiPFl3yVFfOMmF0-wExcFMdi8nncXWEEcvTPoiBxDBRg~~&file_name=2018_975+%2b+976_04-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27408/2018_975---976_04-2018-TT-BTNMT.doc",
+      "sha256": "2005f15d2b7f6bc571c19657dbd61dcefbe858ad9efc189783195073ef45f046",
+      "bytes": 2621440,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_977 + 978_04-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfQrIsUkZDOHjlxU1-CQAm2SIUcerDwmMk99uvdKK12MzCj8RGhaZzFZ8cXcSrds0K69ENQVZrTnQH4wqaxiDUA~~&file_name=2018_977+%2b+978_04-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_977 + 978_04-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-L13bN9H0h0xJBx0Q0ukSsynVF0_CsnrX9fcHGX3HVVQHHlDlGu1Fy0Mv7u5joCpC737g6UmBj1g3xuIbwPcTg~~&file_name=2018_977+%2b+978_04-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27408/2018_977---978_04-2018-TT-BTNMT.doc",
+      "sha256": "6deb7bcbe5131c4f025214b1b1c2eb4e5d465e7781fd2c9ebf873782929fd302",
+      "bytes": 4243456,
+      "content_type": "application/msword"
+    }
+  ]
+}

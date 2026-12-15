@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19287",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2016-tt-byt-19287.htm",
+  "fetched_at": "2026-12-14T11:35:33.102886603Z",
+  "page_sha256": "51273021bd4b0758f38aa4a665acd6fa78a6b8258cc49c636daf49369b413f1a",
+  "attrs": {
+    "Công báo": "253 + 254",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/02/2016",
+    "Ngày hiệu lực": "01/05/2016",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "04/2016/TT-BYT",
+    "Trích yếu": "quy định về khám bệnh, chữa bệnh và thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế liên quan đến khám bệnh, chữa bệnh lao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/253-254-19284.htm",
+  "cong_bao_title": "Công báo số 253 + 254 ngày 2016-03-29",
+  "files": [
+    {
+      "name": "04_2016_TT-BYT(13837).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzSvy5dNTWQkFauOFb6-VA5NRH2OqsuiTKsw22yADzE3RS-XmSLTC18yidMmUU4fd&file_name=04_2016_TT-BYT(13837).pdf",
+      "path": "raw/congbao/19287/04_2016_TT-BYT-13837-.pdf",
+      "sha256": "7b32b455c386144e64f84a17e6887dff284aad3f1f21a6273fcf31864bd73653",
+      "bytes": 308649,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

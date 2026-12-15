@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4896",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-nhnn-4896.htm",
+  "fetched_at": "2026-12-14T12:34:01.850536210Z",
+  "page_sha256": "31d0acb2396cf9b325cd290c26cf8d7633517374cd4abb62eb7fd81b06f837e9",
+  "attrs": {
+    "Công báo": "249 + 250",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/02/2012",
+    "Ngày hiệu lực": "12/04/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "02/2012/TT-NHNN",
+    "Trích yếu": "hướng dẫn giao dịch hối đoái giữa Ngân hàng Nhà nước Việt Nam và các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-250-14998.htm",
+  "cong_bao_title": "Công báo số 249 + 250 ngày 2012-03-11",
+  "files": [
+    {
+      "name": "2012_249 + 250-02_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRluRJ__BazfD8FrkcPl-o0poH7Vlkqu7Y0g7_Jjadvr72ASGIcz4KnfQGGLnYHOero1u86UGKrwkeGP4VOSbvPA~~&file_name=2012_249+%2b+250-02_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/4896/2012_249---250-02_2012_TT-NHNN.pdf",
+      "sha256": "c521ae63a110fe259fa705168d946b8223d38405caa3c1bc68df3f0103e64413",
+      "bytes": 472282,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

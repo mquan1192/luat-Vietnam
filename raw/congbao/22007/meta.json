@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22007",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2016-tt-btttt-22007.htm",
+  "fetched_at": "2026-12-14T09:20:57.527115770Z",
+  "page_sha256": "42cea8ec37db4a1162ae32a0898020369819e8daf763724ab4244e74d3fcb0e9",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "39/2016/TT-BTTTT",
+    "Trích yếu": "quy định về hợp đồng theo mẫu và điều kiện giao dịch chung trong lĩnh vực viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-22005.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2017-01-23",
+  "files": [
+    {
+      "name": "39_2016_TT-BTTTT(16534).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM9igXCNeub3wtmt497xph2UQGyGnRN4ETRLAxWw79qlpUioZ-NpINAmb405KQ1YS&file_name=39_2016_TT-BTTTT(16534).pdf",
+      "path": "raw/congbao/22007/39_2016_TT-BTTTT-16534-.pdf",
+      "sha256": "213bc56ad86948306adf13af9e7374f09bcf421346d2d647768b916822cd60e7",
+      "bytes": 328850,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

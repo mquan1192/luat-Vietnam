@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7576",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2012-tt-bnv-7576.htm",
+  "fetched_at": "2026-12-14T13:44:31.561610700Z",
+  "page_sha256": "aa4c42afdc1685c73bdb69406d9a1d2250ed50b08378a976bb357d940d7568c1",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2012",
+    "Ngày hiệu lực": "15/10/2012",
+    "Người ký": "NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "04/2012/TT-BNV",
+    "Trích yếu": "hướng dẫn về tổ chức và hoạt động của thôn, tổ dân phố."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-16795.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2012-09-26",
+  "files": [
+    {
+      "name": "2012_603 + 604-04_2012_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyN_5Ng9sM25seam_FVidXp6TLdS1LlN_P232cJiLDh4fFxlPKJa5YJSAiyo4h-mw&file_name=2012_603+%2b+604-04_2012_TT-BNV.pdf",
+      "path": "raw/congbao/7576/2012_603---604-04_2012_TT-BNV.pdf",
+      "sha256": "de675ae6fb6bd5a09b1b1f3923ed5591fcef5d0c5b7462b810dc99c3f37201f2",
+      "bytes": 281608,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1234,5 +1234,62 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "12/2003/PL-UBTVQH11"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "09/2026/NQ-CP",
+      "id": "congbao-468928"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "15/2018/NĐ-CP",
+      "id": "congbao-25858"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "20/2011/NĐ-CP",
+      "id": "congbao-8924"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "38/2012/NĐ-CP",
+      "id": "congbao-791"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "46/2026/NĐ-CP",
+      "id": "congbao-468886"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "107/2020/QH14",
+      "id": "congbao-31574"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "146/2020/NĐ-CP",
+      "id": "congbao-32736"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "21/2017/NĐ-CP",
+      "id": "congbao-22420"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "28/2016/QH14",
+      "id": "congbao-21522"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38533",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2022-tt-nhnn-38533.htm",
+  "fetched_at": "2026-12-14T05:58:59.701022695Z",
+  "page_sha256": "c55221b9b46f7981be6462838256af05b210a5188187efa7f96f031660fa9032",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "24/2022/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các thông tư quy định về thủ tục hành chính trong lĩnh vực quản lý ngoại hối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-38529.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2023-01-23",
+  "files": [
+    {
+      "name": "2023_53 + 54_24-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhufsGZJF-HRcBZTZROtLHxlsAL4oxspjhV5iQL8nZiT017AdrRBcGlSakFYmZumpBTkAgZhEHs7ep4W4-DBRlg~~&file_name=2023_53+%2b+54_24-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_53 + 54_24-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhufsGZJF-HRcBZTZROtLH0YpNWBN3EW-KMcR4t5O9276j4WPiNcvhp_Hk2fIXtpniixWCCVtDXHqQJoZanAiZA~~&file_name=2023_53+%2b+54_24-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38533/2023_53---54_24-2022-TT-NHNN.doc",
+      "sha256": "4034a9824c10f3ff805d91181b238863323c155b63ee6c0ce88d48c050541477",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

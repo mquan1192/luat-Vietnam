@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1684",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-bca-1684.htm",
+  "fetched_at": "2026-12-14T13:34:24.938307828Z",
+  "page_sha256": "37f25b29ccde47d05e9f8b284509924301f4b811dd021834e769917e0e073e91",
+  "attrs": {
+    "Công báo": "77 + 78",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2013",
+    "Ngày hiệu lực": "20/03/2013",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "02/2013/TT-BCA",
+    "Trích yếu": "về việc ban hành, hướng dẫn sử dụng và quản lý các loại mẫu giấy tờ liên quan đến công tác quản lý xuất nhập cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-78-1677.htm",
+  "cong_bao_title": "Công báo số 77 + 78 ngày 2013-02-05",
+  "files": [
+    {
+      "name": "2013_77 + 78-02_2013_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRodqe2LQaA5_Rko1AY0XeAB9fSEIV1g_gDXX2MzitmJo6IOhmCoXGH0ahttws1AYL&file_name=2013_77+%2b+78-02_2013_TT-BCA.pdf",
+      "path": "raw/congbao/1684/2013_77---78-02_2013_TT-BCA.pdf",
+      "sha256": "5be2530ce1e53995bb444ee3825d2d1555da67cfe170b1e20ef2241b616354ce",
+      "bytes": 972820,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

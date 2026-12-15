@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30385",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2019-tt-nhnn-30385.htm",
+  "fetched_at": "2026-12-14T07:13:27.663594914Z",
+  "page_sha256": "518dff8dbc42ffbe6ba9dfe9dbb2b75415032560ca3a499d49ed4630edd58e4a",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "19/02/2020",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "38/2019/TT-NHNN",
+    "Trích yếu": "quy định về việc cung ứng dịch vụ thanh toán không qua tài khoản thanh toán của khách hàng tại Doanh nghiệp cung ứng dịch vụ bưu chính công ích."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-30378.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2020-01-14",
+  "files": [
+    {
+      "name": "2020_35 + 36_38-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRci8l8EjdwoS-KzazBLMlzdhoHT0FxRcFS5G22aYDGDG1wK1zSeTIpSQNMPDY4JpoOOhDusx6Phz8pCdMChuoMw~~&file_name=2020_35+%2b+36_38-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_35 + 36_38-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRci8l8EjdwoS-KzazBLMlzfwqiWMRZZP4g5Be0OeHfNQ0Nil3J9_aCCGxJ3hkzReT7dyVytIYH-kVD4qRLgxfwg~~&file_name=2020_35+%2b+36_38-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30385/2020_35---36_38-2019-TT-NHNN.doc",
+      "sha256": "97565d6b889dcd09593fdfff91e35afc846fce0bbac38c6dd85c0aa588707645",
+      "bytes": 1900544,
+      "content_type": "application/msword"
+    }
+  ]
+}

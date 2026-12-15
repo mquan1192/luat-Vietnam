@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10013",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-126-2014-tt-btc-10013.htm",
+  "fetched_at": "2026-12-14T11:39:14.686489796Z",
+  "page_sha256": "7b06b426b30cfbefdfa54293d8a59f18a3c89f9472a6675a40e5ffeab7551e22",
+  "attrs": {
+    "Công báo": "883 + 884",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2014",
+    "Ngày hiệu lực": "01/10/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "126/2014/TT-BTC",
+    "Trích yếu": "quy định một số thủ tục về kê khai, thu nộp thuế, tiền chậm nộp, tiền phạt và các khoản thu khác đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/883-884-13112.htm",
+  "cong_bao_title": "Công báo số 883 + 884 ngày 2014-09-29",
+  "files": [
+    {
+      "name": "2014_883 + 884-126_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzhqhHRoiKB1b_fNICBovc0dGpzZyHtk1JYoBqLxNkLDFWsGrE9aygUHT-ZFci2KYmR-hNBv9w_-eLo-IHx2oBA~~&file_name=2014_883+%2b+884-126_2014_TT-BTC.pdf",
+      "path": "raw/congbao/10013/2014_883---884-126_2014_TT-BTC.pdf",
+      "sha256": "498dd9bbf0d995e2f7a559ed7c257747f28006fc410bc106593afda2088545bd",
+      "bytes": 490306,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

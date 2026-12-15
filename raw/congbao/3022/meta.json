@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3022",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2014-tt-btc-3022.htm",
+  "fetched_at": "2026-12-14T12:36:54.796030928Z",
+  "page_sha256": "304b2d2820dd50a80d86f57e67c52cebd665dfe313e935c9b817580a52494acc",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/08/2014",
+    "Ngày hiệu lực": "11/08/2014",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "108/2014/TT-BTC",
+    "Trích yếu": "quy định lãi suất cho vay tín dụng đầu tư, tín dụng xuất khẩu của Nhà nước và mức chênh lệch lãi suất được tính hỗ trợ sau đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-12557.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2014-09-03",
+  "files": [
+    {
+      "name": "2014_799 + 800-108_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH_P357APiQgrl9fJ7uiu71VDzhtopeudeTlvEUpa1sH7A0wboG734E97in5gHu-1&file_name=2014_799+%2b+800-108_2014_TT-BTC.pdf",
+      "path": "raw/congbao/3022/2014_799---800-108_2014_TT-BTC.pdf",
+      "sha256": "901684b6c94293653af325ddd348974c3f574b6abcd63095e8c5a562f737d573",
+      "bytes": 320838,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

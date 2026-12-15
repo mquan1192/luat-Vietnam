@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27004",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2018-tt-bct-27004.htm",
+  "fetched_at": "2026-12-14T07:59:41.966295071Z",
+  "page_sha256": "88e240dbc4102866a029d9e8de45de06d0923d41e2df5b14a2d073f78f6c50e2",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/07/2018",
+    "Ngày hiệu lực": "23/08/2018",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "17/2018/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 36/2013/TT-BCT ngày 27 tháng 12 năm 2013 của Bộ trưởng Bộ Công Thương quy định về việc xây dựng kế hoạch, tổ chức thực hiện và quản lý kinh phí khuyến công quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-27003.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2018-08-04",
+  "files": [
+    {
+      "name": "2018_829 + 830_17-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpvwi3CeKqk3VHPWOjA0_1W5Sk3Zg-FLMvn1YladrHo5H2OoPAOrDeiM_lnI5CvwkqEMrdB1TfGASsi6RxxVKtw~~&file_name=2018_829+%2b+830_17-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_829 + 830_17-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpvwi3CeKqk3VHPWOjA0_1ROBmaZLRwABhd0XVlNlL6CVDSDi5ugTd9HIEg3ORRkZxfDs_VaQZhs0LHRFb1EZtQ~~&file_name=2018_829+%2b+830_17-2018-TT-BCT.doc",
+      "path": "raw/congbao/27004/2018_829---830_17-2018-TT-BCT.doc",
+      "sha256": "ee40483d8cfa33877b73bc2c6442574ac8fc25170f635aa1b7eee22280bc9421",
+      "bytes": 986112,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29558",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2019-tt-btttt-29558.htm",
+  "fetched_at": "2026-12-14T07:27:21.150163129Z",
+  "page_sha256": "7ade01ecb36afd00d053242971d2f5d9fe421bdcd742626b6306c3042693b48f",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/08/2019",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "09/2019/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về chất lượng dịch vụ truy nhập Internet trên mạng viễn thông di động mặt đất”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-29557.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2019-09-03",
+  "files": [
+    {
+      "name": "2019_717 + 718_09-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVv7tDePijutPdmhzLj4PDeIO8EROG2J_C5Itye3lP64iQnfRiWmjKhNGSlkgPGblDceSTyvlZpvWzGfEbh6UBQ~~&file_name=2019_717+%2b+718_09-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_717 + 718_09-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVv7tDePijutPdmhzLj4PDRGJWEuJ0Fyr6Rg0BeykicL9Yx0IovZ-W9DiTWKmGP_Vayg3DIRdBiPcpx6w896X_w~~&file_name=2019_717+%2b+718_09-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/29558/2019_717---718_09-2019-TT-BTTTT.doc",
+      "sha256": "a85559800ff2755855fef44296bc6888ee92269f230871a9fc526d92886317bc",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

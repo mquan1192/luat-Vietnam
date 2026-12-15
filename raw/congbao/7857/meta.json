@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7857",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2011-tt-bvhttdl-7857.htm",
+  "fetched_at": "2026-12-14T14:34:00.845178035Z",
+  "page_sha256": "f4bb506d4e74c088cd10b8d42c7b031ae6cb27b23d388a79ca495f9534aa1677",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "04/2011/TT-BVHTTDL",
+    "Trích yếu": "quy định về việc thực hiện nếp sống văn minh trong việc cưới, việc tang và lễ hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-7836.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2011-02-28",
+  "files": [
+    {
+      "name": "2011_109 + 110-04_2011_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9k017wLOOLTERJNFuv40ED1UAPt8V1IfU3z1NKJLTsB6lrDVWJsSxDPmYUJAADuSBtG4DLTv9MsThfKSbaIMhg~~&file_name=2011_109+%2b+110-04_2011_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/7857/2011_109---110-04_2011_TT-BVHTTDL.pdf",
+      "sha256": "6ad2fa3d88ca5b81abc0aaa7d28800af2eff03d1a4c5bad303bf5a27d9b1ca9f",
+      "bytes": 295191,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

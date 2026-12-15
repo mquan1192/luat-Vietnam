@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10882",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2011-tt-btc-10882.htm",
+  "fetched_at": "2026-12-14T13:50:07.537756857Z",
+  "page_sha256": "34bc3d14f4f38343bc5ed3417fd207750d9126ccd93c03403b7edf3da90dd8c7",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/05/2011",
+    "Ngày hiệu lực": "01/11/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "68/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thuế nhập khẩu ưu đãi đặc biệt đối với hàng hóa nhập khẩu có xuất xứ từ Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-10868.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2011-06-09",
+  "files": [
+    {
+      "name": "2011_361 + 362-68_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5PuqmzF2KQCOLG4OfZCs0pN0LDQqBmtu7S2QnSUSLW2EN5NEf9NnMAxSTL0DCOa0&file_name=2011_361+%2b+362-68_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10882/2011_361---362-68_2011_TT-BTC.pdf",
+      "sha256": "9f5c14c57b1e4458f118e1dbf604303c980f0d6adb5b6466ced3539c38935e8f",
+      "bytes": 306316,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16434",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-ttcp-16434.htm",
+  "fetched_at": "2026-12-14T13:46:53.770604599Z",
+  "page_sha256": "0b30c75d07b4afe64dbbbf5fb1d19679613ee8f8ba77cf0a003dfcd1b35d0b71",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/07/2012",
+    "Ngày hiệu lực": "03/09/2012",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "02/2012/TT-TTCP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thẩm quyền, nội dung thanh tra trách nhiệm thực hiện các quy định của pháp luật về phòng, chống tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-16427.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2012-07-31",
+  "files": [
+    {
+      "name": "2012_467 + 468-02_2012_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjht-f4bgCcAKpAwZGpq0XOQXU8LlJDJkM00pfEb3UtSul7PGharsMvwLctrmydzlNLezwggcqFQh3T5S4wMCjw~~&file_name=2012_467+%2b+468-02_2012_TT-TTCP.pdf",
+      "path": "raw/congbao/16434/2012_467---468-02_2012_TT-TTCP.pdf",
+      "sha256": "f7eb728f700cc54994ca3935ccb270413f028c3531e7a379a9cb49a53841105f",
+      "bytes": 287552,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45500",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2025-tt-bxd-45500.htm",
+  "fetched_at": "2026-12-14T04:56:51.587308712Z",
+  "page_sha256": "1afe66e80ed10cc5a963639037951ddf1d520165cb70d9ed1f60904edd13cb9d",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Nguyễn Tường Văn",
+    "Số, ký hiệu": "17/2025/TT-BXD",
+    "Trích yếu": "ban hành định mức, phương pháp lập và quản lý chi phí cho hoạt động quy hoạch đô thị và nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-45497.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2025-07-21",
+  "files": [
+    {
+      "name": "2025_949 + 950_17-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnx8YnqtG9Zzjv_L44VtsGmdBRmDU18OvCODiexwzH9_QyDn_-UmGX-_kfaIZN9-y-IraK84aAGF-t05pHr6Vnw~~&file_name=2025_949+%2b+950_17-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_949 + 950_17-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnx8YnqtG9Zzjv_L44VtsGkEyA_ZHuBviZC0OHSlp7ZpU8zleCI-zkK2HZxuTq_LxxNJUsY23l2RdEJSlUTEBtw~~&file_name=2025_949+%2b+950_17-2025-TT-BXD.doc",
+      "path": "raw/congbao/45500/2025_949---950_17-2025-TT-BXD.doc",
+      "sha256": "568bc239be0b4f924bf44d7ce2b160b2c7bc66ead5d02438f950e0dc6f75b19d",
+      "bytes": 279552,
+      "content_type": "application/msword"
+    }
+  ]
+}

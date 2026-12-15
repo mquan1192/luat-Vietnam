@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "11219",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-btp-11219.htm",
+  "fetched_at": "2026-12-14T11:37:06.893769837Z",
+  "page_sha256": "664e2e12a55b49f00532eb886f5fa36bbb509c9755adbe597dd63514125e6664",
+  "attrs": {
+    "Công báo": "385 + 386 , 387 + 388",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/05/2011",
+    "Ngày hiệu lực": "15/07/2011",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH",
+    "Số, ký hiệu": "09/2011/TT-BTP",
+    "Trích yếu": "về việc ban hành và hướng dẫn việc quản lý, sử dụng các loại biểu mẫu nghiệp vụ thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/385-386-11216.htm",
+  "cong_bao_title": "Công báo số 385 + 386 ngày 2011-06-29",
+  "files": [
+    {
+      "name": "2011_385 + 386-09_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcUtMmA7-MMhRCdnJdsFN9EO2FPghGxbQN5T5lvXoPGKhPFufLPipwje0ulZyBtOt&file_name=2011_385+%2b+386-09_2011_TT-BTP.pdf",
+      "path": "raw/congbao/11219/2011_385---386-09_2011_TT-BTP.pdf",
+      "sha256": "224747592efbf7acde1259751a6cc5da490c47cbd9d22586d2d31f2ff1b4a2b8",
+      "bytes": 977678,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_387 + 388-09_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcUtMmA7-MMhRCdnJdsFN9DU3jUIFa2TkGo6ZcSZrOE6-bvWpJnfZZ0qeAoM1e0rY&file_name=2011_387+%2b+388-09_2011_TT-BTP.pdf",
+      "path": "raw/congbao/11219/2011_387---388-09_2011_TT-BTP.pdf",
+      "sha256": "8e99b77b8e5ace8589fe57f1db596293a37f93c67337e0d486370421345eae2b",
+      "bytes": 947068,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

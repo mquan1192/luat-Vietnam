@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20882",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-123-2016-tt-bqp-20882.htm",
+  "fetched_at": "2026-12-14T09:39:19.837087829Z",
+  "page_sha256": "bfd1b114205989cb2070f7249a2d468030d2a56687b4929b1cbf71ced62c928d",
+  "attrs": {
+    "Công báo": "991 + 992",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "123/2016/TT-BQP",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn đối với trạm Azốt UGZCIA dùng để nạp cho tên lửa sử dụng trong Bộ Quốc phòng (QTKĐ 07:2016/BQP)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/991-992-20879.htm",
+  "cong_bao_title": "Công báo số 991 + 992 ngày 2016-09-25",
+  "files": [
+    {
+      "name": "123_2016_TT-BQP(15388).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhJYl6yInx_y79lRurhZ_TPuBx-WmQUIG4SobF7OEul9KONMl-otlqvAEAb5vWZ4X&file_name=123_2016_TT-BQP(15388).pdf",
+      "path": "raw/congbao/20882/123_2016_TT-BQP-15388-.pdf",
+      "sha256": "74594335a5169a6ad704bb170d351ef83dbf6d8a36220c6cf78924853d9dcb01",
+      "bytes": 11876787,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

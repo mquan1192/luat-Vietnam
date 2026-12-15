@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46326",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2025-tt-ttcp-46326.htm",
+  "fetched_at": "2026-12-14T04:50:19.100970222Z",
+  "page_sha256": "4ee476ccc1612725776084dc6508fe9d1ca41779f6def0be49236ca9930e5b1b",
+  "attrs": {
+    "Công báo": "1451 + 1452",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2025",
+    "Ngày hiệu lực": "16/03/2015",
+    "Người ký": "NGUYỄN MẠNH HÙNG - Dương Quốc Huy",
+    "Số, ký hiệu": "05/2025/TT-TTCP",
+    "Trích yếu": "quy định về trang phục thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1451-1452-46322.htm",
+  "cong_bao_title": "Công báo số 1451 + 1452 ngày 2025-10-14",
+  "files": [
+    {
+      "name": "2025_1451 + 1452_05-2025-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp5U1-Rra6IekrXthUx2oWrwpm2jLjCXVF-SVawzYY0JdVOIFGup4s_y1OmB2zkkAdS91Kskdoyi_2ce_Rbuvqg~~&file_name=2025_1451+%2b+1452_05-2025-TT-TTCP.pdf"
+    },
+    {
+      "name": "2025_1451 + 1452_05-2025-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp5U1-Rra6IekrXthUx2oWl8cGBsuUmqnM6oybiSloH2bhQuT7k7uSFPbvdchRjESUHVFk-9w6oJiZsdEsuZpsg~~&file_name=2025_1451+%2b+1452_05-2025-TT-TTCP.doc",
+      "path": "raw/congbao/46326/2025_1451---1452_05-2025-TT-TTCP.doc",
+      "sha256": "fcdc00b36b9e21487da1725d0be59e8e90a269de080f09f2f1c3cad819898de3",
+      "bytes": 32164352,
+      "content_type": "application/msword"
+    }
+  ]
+}

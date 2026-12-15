@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30054",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2019-tt-bct-30054.htm",
+  "fetched_at": "2026-12-14T07:22:06.764710262Z",
+  "page_sha256": "c90349b97be511cf4656e2598e47cf21178b08ead98ca6aeee95b58f7d29e962",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "23/2019/TT-BCT",
+    "Trích yếu": "quy định việc không áp dụng hạn ngạch thuế quan nhập khẩu đường có xuất xứ từ các nước ASEAN."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-30052.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2019-12-09",
+  "files": [
+    {
+      "name": "2019_935 + 936_23-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROzQJdI-KOWaHl0GhKuP6MxcIWi7tgv659p_Rg9fVuet-iaJMKd2k83tfGJMNfd8Lv8vLeJ7sSCvV4RS0VixlSQ~~&file_name=2019_935+%2b+936_23-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_935 + 936_23-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROzQJdI-KOWaHl0GhKuP6M-nEt8P5IpMo-nSvOY7xKRc6nL4wkw2QBtyJKRAHVCcBLZap9NtWxGH2GNS0BqOOxg~~&file_name=2019_935+%2b+936_23-2019-TT-BCT.doc",
+      "path": "raw/congbao/30054/2019_935---936_23-2019-TT-BCT.doc",
+      "sha256": "f26118dfbe87fdecf7fb7641dc4f43cfd6ac8d7b0edbb7572c686bbc300f6695",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

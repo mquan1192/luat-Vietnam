@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15405",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2014-tt-bnv-15405.htm",
+  "fetched_at": "2026-12-14T08:59:28.873568935Z",
+  "page_sha256": "327880e1ff7c060e32260f24638207ae4db5f5aa31ee66ee8a95135af8502e0d",
+  "attrs": {
+    "Công báo": "1147+1148",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2014",
+    "Ngày hiệu lực": "02/02/2015",
+    "Người ký": "TRẦN ANH TUẤN",
+    "Số, ký hiệu": "19/2014/TT-BNV",
+    "Trích yếu": "quy định, hướng dẫn công tác đào tạo, bồi dưỡng viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11471148-15402.htm",
+  "cong_bao_title": "Công báo số 1147+1148 ngày 2014-12-25",
+  "files": [
+    {
+      "name": "2014_1147+1148-19_2014_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRybXFRoZmkpD_4GoVhPNFGiBWoonId4JwYJ2ALhKxfo9YziqZ__07LHAbd97wbGXKgh7xpAjBvp3DGUNC3rSwRw~~&file_name=2014_1147%2b1148-19_2014_TT-BNV.pdf",
+      "path": "raw/congbao/15405/2014_1147-1148-19_2014_TT-BNV.pdf",
+      "sha256": "4f903eabe9b24952654d163f13df06d23446e96d8f99c3b58d8ef6c43a9ce5e3",
+      "bytes": 379123,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

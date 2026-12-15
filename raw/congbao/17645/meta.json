@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17645",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-21-2015-ttlt-bgddt-bnv-17645.htm",
+  "fetched_at": "2026-12-14T08:37:43.825026636Z",
+  "page_sha256": "d159f88c17f25682905dbbfe699fcd6116e3d6bf3f49ea25a08c7cdacd69cbfa",
+  "attrs": {
+    "Công báo": "1051+1052",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "16/09/2015",
+    "Ngày hiệu lực": "03/11/2015",
+    "Người ký": "TRẦN ANH TUẤN - NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "21/2015/TTLT-BGDĐT-BNV",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp giáo viên tiểu học công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10511052-17641.htm",
+  "cong_bao_title": "Công báo số 1051+1052 ngày 2015-10-18",
+  "files": [
+    {
+      "name": "2015_1051+1052-21_2015_TTLT-BGDĐT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR-XRzZc1Kd8VYjVElgiFoC4SfYdfuXCSwlfUt_Ei0Ku_PCnh6LFRq-YWpYUOTE8u4kql9ND9YsuoUd77Hyojeg~~&file_name=2015_1051%2b1052-21_2015_TTLT-BGD%c4%90T-BNV.pdf",
+      "path": "raw/congbao/17645/2015_1051-1052-21_2015_TTLT-BGDĐT-BNV.pdf",
+      "sha256": "f50423cf4796b4ceb2c06dced82c5104939662a46888752a876ed74e146356c6",
+      "bytes": 340299,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

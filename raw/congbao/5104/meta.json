@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5104",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-205-2014-tt-btc-5104.htm",
+  "fetched_at": "2026-12-14T12:34:54.316995869Z",
+  "page_sha256": "4fce007e2a62ffa2f53dbb1147b1c6fe0acd0f852c6040577677b43af4a8e658",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2014",
+    "Ngày hiệu lực": "09/02/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "205/2014/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 127/2012/TT-BTC ngày 08 tháng 8 năm 2012 của Bộ Tài chính hướng dẫn về tiêu chuẩn, điều kiện và quy trình thủ tục công nhận tổ chức cung cấp dịch vụ xác định giá trị doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-5098.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2015-01-24",
+  "files": [
+    {
+      "name": "2015_151 + 152-205_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1CNBBtLRokIyAX7qB8OZYYsxNTdr7rDcgSFdCvOG-L-GO5A157cEId1bxSZyeF7S8e-RmC8RBxiPUck52xJVGA~~&file_name=2015_151+%2b+152-205_2014_TT-BTC.pdf",
+      "path": "raw/congbao/5104/2015_151---152-205_2014_TT-BTC.pdf",
+      "sha256": "41cf799d4430dccd45b754c6118e70e806213b72b21f4bf98a4acb5513444241",
+      "bytes": 365830,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

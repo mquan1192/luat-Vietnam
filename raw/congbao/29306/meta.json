@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29306",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2019-tt-bxd-29306.htm",
+  "fetched_at": "2026-12-14T07:30:16.036457726Z",
+  "page_sha256": "d562e07d82c1bb7d60510388d854ae77d75e9ad8fb530708771404174f2b4f5d",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2019",
+    "Ngày hiệu lực": "15/08/2019",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "01/2019/TT-BXD",
+    "Trích yếu": "bãi bỏ toàn bộ hoặc một phần một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Xây dựng ban hành hoặc liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-29304.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2019-07-28",
+  "files": [
+    {
+      "name": "2019_603 + 604_01-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO5zvg95aelyX7IRFDZKEytxZ52LRQ0blFcoDfcjeZr1lxLlZaPWhf_vZOd29yr6JtGnwtwJ23MY0WfV7kyOOxA~~&file_name=2019_603+%2b+604_01-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2019_603 + 604_01-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO5zvg95aelyX7IRFDZKEyotwDKDDYwsqYik4WIUESLW8c6VEDIh_6qlZOzDfZNZPzgDMWxtAewASMNbgM6BUfg~~&file_name=2019_603+%2b+604_01-2019-TT-BXD.doc",
+      "path": "raw/congbao/29306/2019_603---604_01-2019-TT-BXD.doc",
+      "sha256": "1d9b3311302d6dfdf49e13d5e7c780a8d4a14006cba9aff03e9808c2c59d85c7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

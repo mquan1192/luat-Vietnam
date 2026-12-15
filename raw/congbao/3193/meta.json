@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2010-tt-nhnn-3193.htm",
+  "fetched_at": "2026-12-14T14:41:28.394578687Z",
+  "page_sha256": "fac6babaf39e13a7c00e00a0fa873ca6559d384d4c5f935951e5ab29cb298c7c",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/09/2010",
+    "Ngày hiệu lực": "16/09/2010",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "18/2010/TT-NHNN",
+    "Trích yếu": "quy định chi tiết thi hành việc hỗ trợ lãi suất đối với các tổ chức, cá nhân vay vốn trung, dài hạn tại Ngân hàng Phát triển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-3169.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2010-10-04",
+  "files": [
+    {
+      "name": "2010_577 + 578-18_2010_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREXXOkGbZD24otpF7NQ1BOvBTZQeDNPgMdciF1QTrlJ-yAxpRlw20Hh9Zqj1UYFWY&file_name=2010_577+%2b+578-18_2010_TT-NHNN.pdf",
+      "path": "raw/congbao/3193/2010_577---578-18_2010_TT-NHNN.pdf",
+      "sha256": "8290c5b9e3f905085df9d7b6d8ad38bde6be908c9f0562102592e7df81253fa6",
+      "bytes": 370481,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

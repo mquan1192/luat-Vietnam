@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31631",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2020-tt-bca-31631.htm",
+  "fetched_at": "2026-12-14T07:05:36.316550730Z",
+  "page_sha256": "76eaa86de6504602d22c47b86bf0465546a4c3d260007cc25be352843278214d",
+  "attrs": {
+    "Công báo": "703 + 704",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2020",
+    "Ngày hiệu lực": "01/08/2020",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "58/2020/TT-BCA",
+    "Trích yếu": "quy định quy trình cấp, thu hồi đăng ký, biển số phương tiện giao thông cơ giới đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/703-704-31630.htm",
+  "cong_bao_title": "Công báo số 703 + 704 ngày 2020-07-18",
+  "files": [
+    {
+      "name": "2020_703 + 704_58-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvkGiA59eksXRV06-zxHdeJhDvK76F78hpsp9yIkPGrRERwXL5Ytz-sFVFGzKnRj42W0HKXOB9pigsaLG5nqiAw~~&file_name=2020_703+%2b+704_58-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2020_703 + 704_58-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvkGiA59eksXRV06-zxHdeD4lf8ZBoMeWWGw3x4I0PZOhWRL9Mnbwh8E-rQXfRVv4JzV2bL5hiNy3AL_T09o_nw~~&file_name=2020_703+%2b+704_58-2020-TT-BCA.doc",
+      "path": "raw/congbao/31631/2020_703---704_58-2020-TT-BCA.doc",
+      "sha256": "32443f1ffeddb473ec1675e41a76d064d7d3c2fff192f80e60753c9d21529158",
+      "bytes": 26820608,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -412,5 +412,37 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "1121/1997/QĐ-TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "152/2007/QĐ-TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "194/2001/QĐ-TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "239/1999/QĐ-TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "82/2006/QĐ-TT"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "43/2019/QH14",
+      "id": "congbao-29267"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

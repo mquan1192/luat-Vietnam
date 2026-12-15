@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-15
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-61-vbhn-vpqh-45855.htm
 fetched_at: 2026-12-13T05:47:13.592856969+00:00
+linh_vuc: ["Y tế, dược, thực phẩm"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 61/VBHN-VPQH: hợp nhất Luật An toàn thực phẩm.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:47:13.592856969+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật An toàn thực phẩm. |
+| Lĩnh vực (tự phân loại) | Y tế, dược, thực phẩm |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

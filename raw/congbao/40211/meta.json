@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40211",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-61-2023-tt-btc-40211.htm",
+  "fetched_at": "2026-12-14T05:47:52.938424514Z",
+  "page_sha256": "2a2b97f176c4b8d7a2f1024f6c0b901ef7b67f4c0c97662ac6ddc695c6356bd1",
+  "attrs": {
+    "Công báo": "1065 + 1066",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2023",
+    "Ngày hiệu lực": "15/11/2023",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "61/2023/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực đăng ký giao dịch bảo đảm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1065-1066-40210.htm",
+  "cong_bao_title": "Công báo số 1065 + 1066 ngày 2023-10-19",
+  "files": [
+    {
+      "name": "2023_1065 + 1066_61-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNWgl7lwscYuLpE26OnJ3_JtmUcX1wVjoveWQPR17EZ8hLshTqc9phhrGdk_duwCexxAW5B58IEbr5npX_1D2ew~~&file_name=2023_1065+%2b+1066_61-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_1065 + 1066_61-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNWgl7lwscYuLpE26OnJ3_LSSoHxW0gDqqIIdaasjDTMVcw_BOIP4oIf-V3nG21ggPN17LyykkeIZyIGQLKBvlQ~~&file_name=2023_1065+%2b+1066_61-2023-TT-BTC.doc",
+      "path": "raw/congbao/40211/2023_1065---1066_61-2023-TT-BTC.doc",
+      "sha256": "21fe725b767c522505789baa1dd2cb2eae6f516ab68449e5653f1cfd3171a0b9",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

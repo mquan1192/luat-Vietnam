@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12094",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2012-tt-btttt-12094.htm",
+  "fetched_at": "2026-12-14T11:51:45.988428089Z",
+  "page_sha256": "17b69354959cd0877345f2d213b64cf3fcf85f5e22061e87d7db4a630fa3dccd",
+  "attrs": {
+    "Công báo": "467 + 468",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/07/2012",
+    "Ngày hiệu lực": "01/09/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "11/2012/TT-BTTTT",
+    "Trích yếu": "quy định Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/467-468-16427.htm",
+  "cong_bao_title": "Công báo số 467 + 468 ngày 2012-07-31",
+  "files": [
+    {
+      "name": "2012_467 + 468-11_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBe51KBIsZlDmAJKV6xC2X04PKbMDsSlqMaUGhgDKUiGogwhJ6kL_8qVUAg6zdj8SVwJcMyLTnGocAJY8hsJJxQ~~&file_name=2012_467+%2b+468-11_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/12094/2012_467---468-11_2012_TT-BTTTT.pdf",
+      "sha256": "2a74de96d284b4eaa5cb5a8fa8a764d2f8e6b51d45cae802a2c9d3728cb9ca1f",
+      "bytes": 554340,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

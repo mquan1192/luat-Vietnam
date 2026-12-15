@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3788",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-158-2010-tt-btc-3788.htm",
+  "fetched_at": "2026-12-14T09:29:51.051355120Z",
+  "page_sha256": "b8e86e84de9689a8a4d1a90137fa228149bacdbe615e5af1365f09eff87bd938",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/10/2010",
+    "Ngày hiệu lực": "26/11/2010",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "158/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ tài chính đối với Cục Sở hữu trí tuệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-3779.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2010-10-26",
+  "files": [
+    {
+      "name": "2010_605 + 606-158_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzh8tzs2A50xwJFcx5ttMjh5o80vKM9C6QY7zzj_QN477EWdE5WxhoIRsMOXUtz4OtubUIvl-EBXLE4an10YJyw~~&file_name=2010_605+%2b+606-158_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3788/2010_605---606-158_2010_TT-BTC.pdf",
+      "sha256": "59516aa420334e301976697c0668481ac09da140c55aa00634824f92306326b1",
+      "bytes": 308005,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

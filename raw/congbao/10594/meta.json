@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10594",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2014-tt-btc-10594.htm",
+  "fetched_at": "2026-12-14T13:01:10.695808408Z",
+  "page_sha256": "0767c0f72ecba63c7b87f456696d8a3eb6ba99c93652510f63be6442dd09c991",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/04/2014",
+    "Ngày hiệu lực": "31/05/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "45/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn về thu, nộp khoản đóng góp bắt buộc, chế độ quản lý tài chính và chế độ hạch toán, kế toán đối với Quỹ phòng, chống tác hại của thuốc lá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-10582.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2014-06-11",
+  "files": [
+    {
+      "name": "2014_577 + 578-45_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmQz2REEPu7BfMuSZ0kghifV4BBrjb7jcHNQjflKjecYkNvoyIPRKV7w8KdWVeDiY&file_name=2014_577+%2b+578-45_2014_TT-BTC.pdf",
+      "path": "raw/congbao/10594/2014_577---578-45_2014_TT-BTC.pdf",
+      "sha256": "12e293723430096c43dfbf6d82a74255acbdaac0fdc1a18d108658620d1eaffe",
+      "bytes": 492272,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

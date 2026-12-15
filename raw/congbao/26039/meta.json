@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26039",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-btc-26039.htm",
+  "fetched_at": "2026-12-14T08:21:04.238716719Z",
+  "page_sha256": "835fbf36626baa8b9976007bf5bf73d2e988bbd5fca6e97fc3942069c0a13263",
+  "attrs": {
+    "Công báo": "433 + 434",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/01/2018",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "01/2018/TT-BTC",
+    "Trích yếu": "quy định việc quản lý và sử dụng kinh phí bảo đảm trật tự an toàn giao thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/433-434-26036.htm",
+  "cong_bao_title": "Công báo số 433 + 434 ngày 2018-03-12",
+  "files": [
+    {
+      "name": "2018_433 + 434_01-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDdB-g2m47JZntGLJbcr1pj8aua3Ui1rB8HnP553ArhB0zQXAqBBUPC0tRbsR7YcTenW8_1eJ-K0NIfQHQNUNag~~&file_name=2018_433+%2b+434_01-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_433 + 434_01-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDdB-g2m47JZntGLJbcr1pvTXf9gvcI_dg4scAuitagIwKWv8jf23pIH37UzSBpLm6wtzowBUReyutDxOjXgV3w~~&file_name=2018_433+%2b+434_01-2018-TT-BTC.doc",
+      "path": "raw/congbao/26039/2018_433---434_01-2018-TT-BTC.doc",
+      "sha256": "72fd01982a7f6c1bc430addc5cb5d3ed84d224510a4a909f63e129e7bacd5910",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

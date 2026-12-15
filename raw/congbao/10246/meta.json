@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10246",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-172-2013-tt-btc-10246.htm",
+  "fetched_at": "2026-12-14T13:13:03.821724874Z",
+  "page_sha256": "7f42df7c6940bfca4102b5bf38df60bd5043a4375c27e90a3a7a88c11192df26",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/11/2013",
+    "Ngày hiệu lực": "05/01/2014",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "172/2013/TT-BTC",
+    "Trích yếu": "quy định về thuê bảo quản hàng dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-10234.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2013-12-07",
+  "files": [
+    {
+      "name": "2013_881 + 882-172_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVEdPS1ITT1blLyIXSi3ed0snY0NnBURaLCXWLwKGbdjea7DM7omQqlMXlqMuAEzyjShMMXj8bgsY_AqQeRI1gQ~~&file_name=2013_881+%2b+882-172_2013_TT-BTC.pdf",
+      "path": "raw/congbao/10246/2013_881---882-172_2013_TT-BTC.pdf",
+      "sha256": "778d65a834b5a139900f47873c38f2d83b0229f15a21757d2905c550c7ffbb98",
+      "bytes": 373532,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

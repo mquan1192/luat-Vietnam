@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27920",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2018-tt-btc-27920.htm",
+  "fetched_at": "2026-12-14T07:48:46.067329910Z",
+  "page_sha256": "272f5029920aae09aeb49c3411695513294d6c82b3297bd9f989411880432f05",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "103/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng cho Quỹ “Vì người nghèo”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-27919.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2019-01-02",
+  "files": [
+    {
+      "name": "2019_07 + 08_103-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTRx6J8KRI57gbhAw4ycLzxfoiGAFSshOs3fsy2nm10DCeEuXVqlAwIVDunKND2Uv02Gz5HKvNmG-vkJP9xLC1A~~&file_name=2019_07+%2b+08_103-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_07 + 08_103-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTRx6J8KRI57gbhAw4ycLz-xrAQUE-rWZlksQ2-FmHjfWT133rXOSWY7NIORDTIBG9TBelIFeDMxyI93JVln62g~~&file_name=2019_07+%2b+08_103-2018-TT-BTC.doc",
+      "path": "raw/congbao/27920/2019_07---08_103-2018-TT-BTC.doc",
+      "sha256": "d95e24ed16577d6867dfc5f0c8fa9a209432bdf393e9c9a0ee665e0102cd74da",
+      "bytes": 1835008,
+      "content_type": "application/msword"
+    }
+  ]
+}

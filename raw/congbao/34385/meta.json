@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34385",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2021-tt-bgddt-34385.htm",
+  "fetched_at": "2026-12-14T06:34:00.550983669Z",
+  "page_sha256": "6aa2b3836993eb76ff90cf37052924e1b1016a91768bcb28cc7f514fa53ef9c3",
+  "attrs": {
+    "Công báo": "825 + 826",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/09/2021",
+    "Ngày hiệu lực": "24/10/2021",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "24/2021/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế thi đánh giá năng lực ngoại ngữ theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam ban hành kèm theo Thông tư số 23/2017/TT-BGDĐT ngày 29 tháng 9 năm 2017 của Bộ trưởng Bộ Giáo dục và Đào tạo"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/825-826-34384.htm",
+  "cong_bao_title": "Công báo số 825 + 826 ngày 2021-09-25",
+  "files": [
+    {
+      "name": "2021_825 + 826_24-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKq6FNYj0Z58biXLqs4kNiLyi1lMn0Xmn9fEt0NAF12j4e42_qCT6GHzn_xnhK5EinzPBcTqK84nFIewXbNQZlw~~&file_name=2021_825+%2b+826_24-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_825 + 826_24-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKq6FNYj0Z58biXLqs4kNiDWM72F3X9Fj4OSsSPeyZFnMxs2oBG7GuWS1w9mQCW-KQwzAgIaHy1ZvTJ7ct8LRkA~~&file_name=2021_825+%2b+826_24-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/34385/2021_825---826_24-2021-TT-BGDĐT.doc",
+      "sha256": "c7cc1674cd11a8a70200b484719cab0f9a8e81a523dfa23bc509321835999a23",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

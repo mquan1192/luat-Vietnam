@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32011",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2020-tt-bgtvt-32011.htm",
+  "fetched_at": "2026-12-14T07:01:42.175029695Z",
+  "page_sha256": "24681aa9f7d49e595a7884db42663d84d5aa9c1d9a6946d59e3c1a556115d9a7",
+  "attrs": {
+    "Công báo": "873 + 874",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/09/2020",
+    "Ngày hiệu lực": "20/10/2020",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "19/2020/TT-BGTVT",
+    "Trích yếu": "quy định mức giá, khung giá một số dịch vụ chuyên ngành hàng không tại cảng hàng không, sân bay Việt Nam từ ngày 01 tháng 3 năm 2020 đến hết ngày 30 tháng 9 năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/873-874-32009.htm",
+  "cong_bao_title": "Công báo số 873 + 874 ngày 2020-09-15",
+  "files": [
+    {
+      "name": "2020_873 + 874_19-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkxWoeckxQLhevjQZeMyWo6JBFVzoMOYAe5slvlNOb_QkaauPl8t-p9aCorxwCHuVsanoKh233TyJXsMuhwNNRQ~~&file_name=2020_873+%2b+874_19-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_873 + 874_19-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkxWoeckxQLhevjQZeMyWo-kWHJMSvqbjRQ9wFXjkDnydUHTAkMv1mrmDJfIvRMIl0AuUrp7bPs2TSrLVIhLsYA~~&file_name=2020_873+%2b+874_19-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/32011/2020_873---874_19-2020-TT-BGTVT.doc",
+      "sha256": "35df18f2244d6daf6f65dbb08c346f7d2bff2b4250dc12e7313ebb850b69d925",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25550",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2017-tt-bldtbxh-25550.htm",
+  "fetched_at": "2026-12-14T08:23:43.856056107Z",
+  "page_sha256": "3a90a22de634f8230d1ef0075a8af85e288bb817292a233f45d66a1baa43403e",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "31/2017/TT-BLĐTBXH",
+    "Trích yếu": "quy định về đào tạo trình độ cao đẳng, trung cấp, sơ cấp theo hình thức đào tạo vừa làm vừa học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-25545.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2018-01-23",
+  "files": [
+    {
+      "name": "2018_155 + 156_31-2017-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDpLdSxlnKahcgSDxTJYwKnHQKMU_5zFOgti6xuxuaF3bPM-XmcrG0gBpn1S5bXrLIrG2lD4jWvGm5oMQ-Xqnuw~~&file_name=2018_155+%2b+156_31-2017-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2018_155 + 156_31-2017-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDpLdSxlnKahcgSDxTJYwKonsfp6RuGd-YSXlqm4zZb_NY2l3ZOTC_bL91zXOZRfVyENgukAfvDLU7dYlIWwFoQ~~&file_name=2018_155+%2b+156_31-2017-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/25550/2018_155---156_31-2017-TT-BLĐTBXH.doc",
+      "sha256": "5924ee3ea0ff6db5912f6ed6d3128f3c3714a7fbe9bb39874f24ac6865c6fb70",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

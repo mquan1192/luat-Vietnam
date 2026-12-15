@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27318",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-bnv-27318.htm",
+  "fetched_at": "2026-12-14T07:54:43.427075579Z",
+  "page_sha256": "2b0d2252ba02f9c42635a8bb7f311a96924100bd30a01679888963f8939f5dfd",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/09/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "09/2018/TT-BNV",
+    "Trích yếu": "quy định mã số ngạch công chức quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-27316.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2018-09-30",
+  "files": [
+    {
+      "name": "2018_943 + 944_09-2018-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAMNOhecLTsXQXLBb_HVlt3pBjgZIRDjG0SaDdLvDZ8bEdLPtWnp1x4sNbkif-1kEtJ4eaqKwQ4ovEKZw7MT2ig~~&file_name=2018_943+%2b+944_09-2018-TT-BNV.pdf"
+    },
+    {
+      "name": "2018_943 + 944_09-2018-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAMNOhecLTsXQXLBb_HVlt8dCz6NNVR6WscHwD1YSItgJRM9v3CIwXkeC52j9LiDzNIJbspcsIkmlfXykq-wFLg~~&file_name=2018_943+%2b+944_09-2018-TT-BNV.doc",
+      "path": "raw/congbao/27318/2018_943---944_09-2018-TT-BNV.doc",
+      "sha256": "6fab6675ef7c3dcc79c3d858032bccef9b80528822b04c0a9ff2156b178f367a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

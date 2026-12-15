@@ -262,5 +262,17 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "43/2019/QH14",
+      "id": "congbao-29267"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4268",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2014-tt-btttt-4268.htm",
+  "fetched_at": "2026-12-14T09:49:43.653356826Z",
+  "page_sha256": "c6320508d20f5b578e677c9d3a99c19f7ec925bec673469d782eeadcef2271c7",
+  "attrs": {
+    "Công báo": "81 + 82",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2014",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "22/2014/TT-BTTTT",
+    "Trích yếu": "ban hành Quy hoạch kho số viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/81-82-4264.htm",
+  "cong_bao_title": "Công báo số 81 + 82 ngày 2015-01-19",
+  "files": [
+    {
+      "name": "2015_81 + 82-22_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_tiYjKYVw_LFHdRpdUVsV9U-2P1LRENkpCYsT4Ki56Kuk6Kb5nmLMZpGaxrh7Dkw&file_name=2015_81+%2b+82-22_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/4268/2015_81---82-22_2014_TT-BTTTT.pdf",
+      "sha256": "8e2934dce6becbe5ba37ef230dd892ab2cb4b5aac3842adb7b89d32def4f5849",
+      "bytes": 516532,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7362",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-223-2010-tt-btc-7362.htm",
+  "fetched_at": "2026-12-14T14:35:14.066693690Z",
+  "page_sha256": "eb76a116d715e7a201cd800e77029f7123ac46885a85265f111454aaf0a59f64",
+  "attrs": {
+    "Công báo": "79 + 80",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "14/02/2011",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "223/2010/TT-BTC",
+    "Trích yếu": "quy định việc lập dự toán, quản lý sử dụng và quyết toán kinh phí thực hiện Đề án đổi mới đồng bộ các hệ thống chỉ tiêu thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/79-80-7360.htm",
+  "cong_bao_title": "Công báo số 79 + 80 ngày 2011-01-31",
+  "files": [
+    {
+      "name": "2011_79 + 80-223_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8P-b4aGC3BAH-uIHBvJ6N1q175XXstmL2TSytOVLBnau9uaSCVfgP4-DCRzpTabK&file_name=2011_79+%2b+80-223_2010_TT-BTC.pdf",
+      "path": "raw/congbao/7362/2011_79---80-223_2010_TT-BTC.pdf",
+      "sha256": "938bea756b7c4eefeb273ad3e3568229830767c34cd11f50558c6bb1ebd8e3a3",
+      "bytes": 350128,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

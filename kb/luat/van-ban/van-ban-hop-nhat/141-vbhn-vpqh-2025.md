@@ -7,6 +7,7 @@ ngay_ban_hanh: 2025-09-05
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-141-vbhn-vpqh-46179.htm
 fetched_at: 2026-12-13T05:43:53.552286515+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 141/VBHN-VPQH: hợp nhất Luật Dân quân tự vệ.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T05:43:53.552286515+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Vũ Mạnh Hà - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Dân quân tự vệ. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

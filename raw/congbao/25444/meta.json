@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25444",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2017-tt-btttt-25444.htm",
+  "fetched_at": "2026-12-14T08:25:01.749006686Z",
+  "page_sha256": "b12b5f7aeefd5eed86b04de2c714700a2823b48d3075291373281894f6a3a990",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2017",
+    "Ngày hiệu lực": "05/02/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "41/2017/TT-BTTTT",
+    "Trích yếu": "quy định sử dụng chữ ký số cho văn bản điện tử trong cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-25443.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2018-01-15",
+  "files": [
+    {
+      "name": "2018_43 + 44_41-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDzW-UwgxtrthKJSQBSSoGxapiymzr1ODbzP-nIACHIAPKssrVhBxWdy5M0lFaYaYUv7_bQveN0E9sWqKtdZN3g~~&file_name=2018_43+%2b+44_41-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_43 + 44_41-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDzW-UwgxtrthKJSQBSSoGyP9Dnc1p0Z1xjrie5oQDPhBns0J40LiFMfYictSUNG1MLmxIyUv2hjltlTIIJguPQ~~&file_name=2018_43+%2b+44_41-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25444/2018_43---44_41-2017-TT-BTTTT.doc",
+      "sha256": "adbfb1427f2dad5fb65c10d373502b9a1899991d375de6d62c48fa7f30e53e17",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

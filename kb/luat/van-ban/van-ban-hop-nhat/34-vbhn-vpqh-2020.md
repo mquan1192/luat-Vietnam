@@ -7,6 +7,8 @@ ngay_ban_hanh: 2020-12-07
 ngay_hieu_luc: 2019-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-34-vbhn-vpqh-33463.htm
 fetched_at: 2026-12-13T05:57:27.966026870+00:00
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 34/VBHN-VPQH: hợp nhất Luật Tài nguyên nước.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:57:27.966026870+00:00
 | Ngày hiệu lực | 01/01/2019 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Tài nguyên nước. |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

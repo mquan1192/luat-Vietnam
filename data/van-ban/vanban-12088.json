@@ -178,5 +178,62 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "13/CP",
+      "id": "vanban-3149"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "346/TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "347/TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "348/TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "349/TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "350/TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "352/TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "353/TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "354/TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "355/TT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "39/CP",
+      "id": "vanban-2352"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "73/CP",
+      "id": "vanban-3228"
+    }
+  ]
 }

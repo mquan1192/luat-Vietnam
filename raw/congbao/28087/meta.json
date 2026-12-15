@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28087",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-110-2018-tt-btc-28087.htm",
+  "fetched_at": "2026-12-14T07:47:33.711690156Z",
+  "page_sha256": "ed7ec7f77564afbdfc88981b69cd842bdac391bb88a44a73d185f88fee93d2a9",
+  "attrs": {
+    "Công báo": "67 + 68",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "110/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn mua lại, hoán đổi công cụ nợ của Chính phủ, trái phiếu được Chính phủ bảo lãnh và trái phiếu chính quyền địa phương tại thị trường trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/67-68-28086.htm",
+  "cong_bao_title": "Công báo số 67 + 68 ngày 2019-01-19",
+  "files": [
+    {
+      "name": "2019_67 + 68_110-2018-TT-BTC..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLjUdO-oP1OjpaAfYWrRBKZXyLA2Ev1_jUx2cCPFjrED9fbS62sbly44vxVLogq6dXX3M7hbyfEczmGN_zJ2Gzg~~&file_name=2019_67+%2b+68_110-2018-TT-BTC..pdf"
+    },
+    {
+      "name": "2019_67 + 68_110-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLjUdO-oP1OjpaAfYWrRBKX0aBVbDy5sf7_s4fEpEANXhFT7qdZLN-YLu1YeyU2YfvQ6pNJkT_mc99ogcAbVHPg~~&file_name=2019_67+%2b+68_110-2018-TT-BTC.doc",
+      "path": "raw/congbao/28087/2019_67---68_110-2018-TT-BTC.doc",
+      "sha256": "c576a66c8293e35ac60fa69a095d5da6c75300b56425fa454d7d2a87f9a816cb",
+      "bytes": 3473408,
+      "content_type": "application/msword"
+    }
+  ]
+}

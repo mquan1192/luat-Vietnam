@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29120",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2019-tt-btc-29120.htm",
+  "fetched_at": "2026-12-14T07:32:30.208237142Z",
+  "page_sha256": "3c6d48cca6641747715c22bb3e581ac60634eed03cd7273dfbbfbce526a3eb91",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/05/2019",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "26/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí bảo đảm công tác cải cách hành chính nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-29117.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2019-06-27",
+  "files": [
+    {
+      "name": "2019_511 + 512_26-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKKPAuUyL15ndUasnxUp7-FfpjR-o9VVSaONGxm4LOG5lP5THZ0x1mKEqc6P-jh1g3OgP4KxwWukMPIK5AzdG_w~~&file_name=2019_511+%2b+512_26-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_511 + 512_26-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKKPAuUyL15ndUasnxUp7-MUKkXwmFJTDrlWX0ANqqVXwOPPAsrdbmNUf6_0zwEEFRgtMKv3NRQPGYPozKrjEYA~~&file_name=2019_511+%2b+512_26-2019-TT-BTC.doc",
+      "path": "raw/congbao/29120/2019_511---512_26-2019-TT-BTC.doc",
+      "sha256": "9649f498ae6f798d73c3a132b4ad31a73496f3e00eab9da6b21c3508084bdaa9",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10410",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2013-tt-byt-10410.htm",
+  "fetched_at": "2026-12-14T13:13:12.230312859Z",
+  "page_sha256": "836aeadcfb4819597d61b65c7ee576ff70927672c52ac71d0bdf3aa8b19a767a",
+  "attrs": {
+    "Công báo": "895 + 896",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "40/2013/TT-BYT",
+    "Trích yếu": "ban hành Danh mục thuốc thiết yếu thuốc đông y và thuốc từ dược liệu lần VI."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/895-896-10405.htm",
+  "cong_bao_title": "Công báo số 895 + 896 ngày 2013-12-12",
+  "files": [
+    {
+      "name": "2013_895 + 896-40_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3SizXEBna9lt3tCrvD0OWG3DWxlGeZ4brxvRvZrhZ7ic-GBwKXkiNF6ZVI_C-746vH35p-j-LdL376Ler8Ts-g~~&file_name=2013_895+%2b+896-40_2013_TT-BYT.pdf",
+      "path": "raw/congbao/10410/2013_895---896-40_2013_TT-BYT.pdf",
+      "sha256": "cfb362e2f525f45cb2bcd153a272fabcc1aabb7b6e4832491bbddf87fa39a69c",
+      "bytes": 915446,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

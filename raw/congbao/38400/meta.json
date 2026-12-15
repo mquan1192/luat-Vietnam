@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38400",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2022-tt-bldtbxh-38400.htm",
+  "fetched_at": "2026-12-14T06:03:25.270656918Z",
+  "page_sha256": "97c153080ee0a16e5cef5f993b2f1340c003ad2350336f958f188033e1a96da7",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/11/2022",
+    "Ngày hiệu lực": "10/01/2023",
+    "Người ký": "NGUYỄN BÁ HOAN",
+    "Số, ký hiệu": "23/2022/TT-BLĐTBXH",
+    "Trích yếu": "quy định về giám định tư pháp theo vụ việc trong lĩnh vực bảo hiểm xã hội, bảo hiểm thất nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-38397.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2023-01-03",
+  "files": [
+    {
+      "name": "2023_01 + 02_23-2022-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvDaKgbLagPKRfzkg5YC1y50-SkBCszNNqVTrK77xDDp2cJZO6jfLBzdMZKZqttjaocuuCBcd6Djvwoi9AJpQxQ~~&file_name=2023_01+%2b+02_23-2022-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2023_01 + 02_23-2022-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvDaKgbLagPKRfzkg5YC1y15nBs4llIlUbMsCdwMT6OfX3zdSFoVjwj6bNyaRjr_GUDSp_uinYWTi8gJjNbD-pQ~~&file_name=2023_01+%2b+02_23-2022-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/38400/2023_01---02_23-2022-TT-BLĐTBXH.doc",
+      "sha256": "4d56e19dd7a6d939209175237e99c3b15d5272c6feb1207774be33ffafb7bdd9",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

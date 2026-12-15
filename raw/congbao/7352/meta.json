@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7352",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-219-2010-tt-btc-7352.htm",
+  "fetched_at": "2026-12-14T14:35:37.071387367Z",
+  "page_sha256": "8538c15d3a1ea4715d5c2735dcb535998e605df9aaf388451abce5e629c1e287",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "219/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn tiêu chí xác định tổ chức bảo hiểm có uy tín trong lĩnh vực hàng hải theo quy định tại Pháp lệnh Thủ tục bắt giữ tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-7348.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2011-01-30",
+  "files": [
+    {
+      "name": "2011_75 + 76-219_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf5Caa82Vbn54kh3E9gbQu1FvshHEpON8rrEjLSy9aShlU6P18LPezSukvhNe2BQj&file_name=2011_75+%2b+76-219_2010_TT-BTC.pdf",
+      "path": "raw/congbao/7352/2011_75---76-219_2010_TT-BTC.pdf",
+      "sha256": "bbbfab25df60ecf07c5e2dd5524e8766453e2b507dcce66e2fdc7f8509f9ba15",
+      "bytes": 300750,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

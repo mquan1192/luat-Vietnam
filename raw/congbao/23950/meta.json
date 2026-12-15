@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23950",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2017-tt-byt-23950.htm",
+  "fetched_at": "2026-12-14T09:00:10.113370004Z",
+  "page_sha256": "100fc94bfc60dfa82ce04dbae4b8f9c9e1d2556d3c6e6d67cd15589cae71188d",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/05/2017",
+    "Ngày hiệu lực": "07/07/2017",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "24/2017/TT-BYT",
+    "Trích yếu": "quy định quy trình tiếp nhận, chăm sóc y tế và thống kê, báo cáo đối với người bệnh là nạn nhân bạo lực gia đình tại cơ sở khám bệnh, chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-23944.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2017-06-14",
+  "files": [
+    {
+      "name": "2017_441 + 442_24-2017-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa5H8Di_8HOiaBtCVRHCPLbWIdwIr3bwIxcjbBWDxRHAm8Iinh2BLyZ5E1U98nJsL2Ab5D0mJaJxhH-8u80Xmrw~~&file_name=2017_441+%2b+442_24-2017-TT-BYT.pdf"
+    },
+    {
+      "name": "2017_441 + 442_24-2017-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa5H8Di_8HOiaBtCVRHCPLetsNQUTCBDQvSVVpbKDF8yRYzgSlmM7e0h63Fr_MQNlyFAM60nMkTIKl5zDRf5-2w~~&file_name=2017_441+%2b+442_24-2017-TT-BYT.doc",
+      "path": "raw/congbao/23950/2017_441---442_24-2017-TT-BYT.doc",
+      "sha256": "571713b0d34b33842b44d79e5b3883614e225510148a89d501987b566ca594d0",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

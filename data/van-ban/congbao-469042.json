@@ -83,5 +83,29 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Hồ Đức Phớc |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "08/2022/QH15",
+      "id": "congbao-37510"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "04/NQ-CP",
+      "id": "congbao-32988"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "128/NQ-CP",
+      "id": "congbao-40004"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

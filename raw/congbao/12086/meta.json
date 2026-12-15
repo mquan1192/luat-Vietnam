@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12086",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2015-tt-btc-12086.htm",
+  "fetched_at": "2026-12-14T12:08:39.437747503Z",
+  "page_sha256": "24f66d38eb47d9123f7468e66ef20f996ecc9dd4b18276382787093b4460095a",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/05/2015",
+    "Ngày hiệu lực": "14/07/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "75/2015/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Ðiều 128 Thông tư số 200/2014/TT-BTC ngày 22/12/2014 hướng dẫn Chế độ kế toán Doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-12079.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2015-06-05",
+  "files": [
+    {
+      "name": "2015_585 + 586-75_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdKrxkdxl7Z6c-_Ud_BxfVfGjMmIlmh7-fIIHVA6IPyzYw5bDJ4dWRAO4pg0SrHVF&file_name=2015_585+%2b+586-75_2015_TT-BTC.pdf",
+      "path": "raw/congbao/12086/2015_585---586-75_2015_TT-BTC.pdf",
+      "sha256": "6daa994ff59fcf3372076a172c1bb693502546a0af8eac9ac6781e466f8890fc",
+      "bytes": 281174,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

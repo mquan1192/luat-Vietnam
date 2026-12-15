@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15645",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-100-2015-tt-btc-15645.htm",
+  "fetched_at": "2026-12-14T12:02:45.004117955Z",
+  "page_sha256": "9d6b52fc485dda23c54dd3ee6871fd96b19e8b34bf249b70894e170aa74771fb",
+  "attrs": {
+    "Công báo": "915 + 916",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2015",
+    "Ngày hiệu lực": "01/08/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "100/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn về phát hành trái phiếu chính quyền địa phương tại thị trường trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/915-916-15641.htm",
+  "cong_bao_title": "Công báo số 915 + 916 ngày 2015-08-08",
+  "files": [
+    {
+      "name": "2015_915 + 916-100_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtMTyCt7IlIwIyoCnWO5wQFdVt_lqjGGAbhwWFwArdjGfB54ERXNOzAxBujPGkBAyOu2HrZtq26Bqorw_1onNlA~~&file_name=2015_915+%2b+916-100_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15645/2015_915---916-100_2015_TT-BTC.pdf",
+      "sha256": "ce05fd753550a86627ccaa1e01dd9bf1b822bd28cf6af92301187ac022f31247",
+      "bytes": 435608,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

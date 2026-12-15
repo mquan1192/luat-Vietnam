@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11215",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1413-qd-btc-11215.htm",
+  "fetched_at": "2026-12-14T14:28:20.854737703Z",
+  "page_sha256": "16e6119d2dbcff514345b50752fb3611d6267e2e6861e7fc3e5dd9a4fd8b101b",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/06/2011",
+    "Ngày hiệu lực": "09/06/2011",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "1413/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 61/2011/TT-BTC ngày 12/5/2011 của Bộ Tài chính về sửa đổi, bổ sung Thông tư số 41/2005/TT-BTC ngày 26/5/2005 của Bộ Tài chính hướng dẫn một số điều của Nghị định số 10/2005/NĐ-CP ngày 31/01/2005 của Chính phủ quy định về cờ truyền thống, cờ hiệu, biểu tượng, hải quan hiệu, phù hiệu, cấp hiệu, trang phục, giấy chứng minh hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-11202.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2011-06-28",
+  "files": [
+    {
+      "name": "2011_383 + 384-1413_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyx8Q4B49whIDWGY_Cz3F0LjQaiEupJ5BPjTTn7rxUjaASZ5GMkYrzHNbjVZ7p72t&file_name=2011_383+%2b+384-1413_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/11215/2011_383---384-1413_QĐ-BTC.pdf",
+      "sha256": "a4116b99845e29f26d2986735821e4b823a0238de9d84f11341ad13f1460ab22",
+      "bytes": 478278,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

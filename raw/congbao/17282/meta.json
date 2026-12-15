@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17282",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-24-2015-ttlt-byt-bgtvt-17282.htm",
+  "fetched_at": "2026-12-14T13:28:10.147569773Z",
+  "page_sha256": "42c3b2f9d9c0c6ec8e52d6d883af5b1d47929457a7414824e7763f896c5cc40d",
+  "attrs": {
+    "Công báo": "1011+1012",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "21/08/2015",
+    "Ngày hiệu lực": "10/10/2015",
+    "Người ký": "NGUYỄN VĂN THỂ - NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "24/2015/TTLT-BYT-BGTVT",
+    "Trích yếu": "quy định về tiêu chuẩn sức khỏe của người lái xe, việc khám sức khỏe định kỳ đối với người lái xe ô tô và quy định về cơ sở y tế khám sức khỏe cho người lái xe."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10111012-17279.htm",
+  "cong_bao_title": "Công báo số 1011+1012 ngày 2015-09-28",
+  "files": [
+    {
+      "name": "2015_1011+1012-24_2015_TTLT-BYT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfMsnRjDNj1KLQv7xfFb7Ul7n3HNceh05G5qAOqK76UxrdJP3O_bHBIMTnimy4nzJ_zRSarUBxkTHvkUxAJoEyQ~~&file_name=2015_1011%2b1012-24_2015_TTLT-BYT-BGTVT.pdf",
+      "path": "raw/congbao/17282/2015_1011-1012-24_2015_TTLT-BYT-BGTVT.pdf",
+      "sha256": "2094b92a22dbf75609e2b4a54e4f1733afca649c04c16d88ff172ab2d7788a4b",
+      "bytes": 10293302,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

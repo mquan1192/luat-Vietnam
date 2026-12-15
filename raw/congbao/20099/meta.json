@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20099",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2016-tt-bct-20099.htm",
+  "fetched_at": "2026-12-14T09:42:47.189894372Z",
+  "page_sha256": "076ce6f81d26e5a64f98e1b44f361869c2ea2946a184889eca5b24df903c2464",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "10/2016/TT-BCT",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Hiệp định Thương mại biên giới giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa Dân chủ Nhân dân Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-20097.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2016-07-16",
+  "files": [
+    {
+      "name": "10_2016_TT-BCT(14599).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReXrfnIFCuj39FPB48uywAaeJ7tYnwYZCqJ0k7p-80uJBP6ISgRywJBES-yPoPCeg&file_name=10_2016_TT-BCT(14599).pdf",
+      "path": "raw/congbao/20099/10_2016_TT-BCT-14599-.pdf",
+      "sha256": "cf7329b318898f5f0a35c9e326668a2cf8823bd80ec7b1c0ce6142efb7c84296",
+      "bytes": 293480,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

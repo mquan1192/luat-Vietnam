@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27535",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-151-2018-tt-bqp-27535.htm",
+  "fetched_at": "2026-12-14T07:51:23.620704572Z",
+  "page_sha256": "0fe0bb45f1c4893c76f05aa4440573e27e8443d354447728ab4c650b3c8e0c68",
+  "attrs": {
+    "Công báo": "1021 + 1022",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/10/2018",
+    "Ngày hiệu lực": "25/11/2018",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "151/2018/TT-BQP",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi đua, khen thưởng trong Quân đội nhân dân Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-27532.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2018-11-03",
+  "files": [
+    {
+      "name": "2018_1021 + 1022_151-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG33gPQBYp_2ArypdCaBp_3vGu8dyC5YRvZngA40EiogHCUOyPzHjY-nKDX5XmKb1ua7fd51PKpNjgMv6sHuZ8g~~&file_name=2018_1021+%2b+1022_151-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2018_1021 + 1022_151-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG33gPQBYp_2ArypdCaBp_66s_1fpgKZRv6h2E4c-4v8vxWn02eN3m-pLWHp7NoxwOm_NmlxjykL31MCk3BaZPw~~&file_name=2018_1021+%2b+1022_151-2018-TT-BQP.doc",
+      "path": "raw/congbao/27535/2018_1021---1022_151-2018-TT-BQP.doc",
+      "sha256": "3efb76fbe1834a0cf401686014c994c614e9399242add5c9e7db76e0eca13ddf",
+      "bytes": 120258560,
+      "content_type": "application/msword"
+    }
+  ]
+}

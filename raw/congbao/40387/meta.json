@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40387",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2023-tt-btc-40387.htm",
+  "fetched_at": "2026-12-14T05:45:50.959856727Z",
+  "page_sha256": "83452f482a6bf3e86a25a615b4f2e79c8eaeee34b0b7175ee4cb22b3a6581bc4",
+  "attrs": {
+    "Công báo": "1173 + 1174",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2023",
+    "Ngày hiệu lực": "15/12/2023",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "65/2023/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí khai thác và sử dụng dữ liệu về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1173-1174-40385.htm",
+  "cong_bao_title": "Công báo số 1173 + 1174 ngày 2023-11-21",
+  "files": [
+    {
+      "name": "2023_1173 + 1174_65-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlL3A57PBZ1YVBxd2gHMG6DoINXKz2BKsNf8NO9J7wWSKVk26YvAzMvr6xorcyht6HnA6OfTFFegDpksJe8tKlw~~&file_name=2023_1173+%2b+1174_65-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_1173 + 1174_65-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlL3A57PBZ1YVBxd2gHMG6B4alFNX-o57xxerYo2GFOb_8TzdVSoT739lM1UHgevA4OrR-DmJcr0hLU4QZCzLSw~~&file_name=2023_1173+%2b+1174_65-2023-TT-BTC.doc",
+      "path": "raw/congbao/40387/2023_1173---1174_65-2023-TT-BTC.doc",
+      "sha256": "00f244717019cf0207b7ebd41b5afc05b1a247233609cfc30a070b9d41a31ca0",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

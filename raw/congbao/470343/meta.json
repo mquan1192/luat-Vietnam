@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470343",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2026-tt-ttcp-470343.htm",
+  "fetched_at": "2026-12-14T04:17:45.626569359Z",
+  "page_sha256": "c29ee553464fb36816617abc5b4a257eac0431373db133b78a0e9038d2c10157",
+  "attrs": {
+    "Công báo": "501",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2026",
+    "Ngày hiệu lực": "01/10/2026",
+    "Người ký": "Lê Tiến Đạt",
+    "Số, ký hiệu": "03/2026/TT-TTCP",
+    "Trích yếu": "Bãi bỏ một số thông tư của Tổng Thanh tra Chính phủ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-47440.htm",
+  "cong_bao_title": "Công báo số 501 ngày 2026-09-07",
+  "files": [
+    {
+      "name": "2026_501_03/2026/TT-TTCP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwjfCgwzI6uckL1R9j7EB-bARSXRE2ALejSf0xRcbciHF4KcdQSw2Dd2ddKW7i_WDkEIBRzqdsQ2mDoot5h6n1Rw~~&file_name=2026_501_03%2f2026%2fTT-TTCP.docx",
+      "path": "raw/congbao/470343/2026_501_03-2026-TT-TTCP.docx",
+      "sha256": "866d813b782075e786bf2a90b2a71a374df5a612fcce5d2040685b6bf984ef82",
+      "bytes": 47700,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_501_03/2026/TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwjfCgwzI6uckL1R9j7EB-bDJXImjfKy3mgCODo-YXEHSOCpI3qdWavlUn8ZrbT9oU2BHKrmOMRNYVydRsvuV_TjUnigBWtT7YRHFdlQBoOGk~&file_name=2026_501_03%2f2026%2fTT-TTCP.pdf"
+    }
+  ]
+}

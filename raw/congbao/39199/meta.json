@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "39199",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2023-tt-bct-39199.htm",
+  "fetched_at": "2026-12-14T05:56:00.873486042Z",
+  "page_sha256": "a523ac6830d069b8d36b9b9f6b249507211acdedb0b52800d8bc947e80f11cc2",
+  "attrs": {
+    "Công báo": "673 + 674 , 675 + 676",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/03/2023",
+    "Ngày hiệu lực": "10/05/2023",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "06/2023/TT-BCT",
+    "Trích yếu": "hướng dẫn về vị trí việc làm công chức nghiệp vụ chuyên ngành công thương trong các cơ quan, tổ chức thuộc ngành, lĩnh vực công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/673-674-39197.htm",
+  "cong_bao_title": "Công báo số 673 + 674 ngày 2023-04-22",
+  "files": [
+    {
+      "name": "2023_673 + 674_06-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuD51Pa6QWKx2U9laP885Xtw9YfmmSWcNSckj4Nm9qohzOyBNe8f8Mv0OxWQaAq6tjfLodHP9IJaIL0VZULGQxA~~&file_name=2023_673+%2b+674_06-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_673 + 674_06-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuD51Pa6QWKx2U9laP885XotjJjnnp1UJrNsUAEL1f45NguBAraRV5WleNF_Z12nGZThvhnpl4PrOmkCRXEcuhw~~&file_name=2023_673+%2b+674_06-2023-TT-BCT.doc",
+      "path": "raw/congbao/39199/2023_673---674_06-2023-TT-BCT.doc",
+      "sha256": "48df7bc8fb59cd972f124a5363fe3b75a2314d66a012df19853d282a3644e43b",
+      "bytes": 1835008,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_675 + 676_06-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuD51Pa6QWKx2U9laP885Xhx2NV8Ws2iO4395xlhD03mE0_ZDYW5PlIrdo4_FDnOAH1MD111UcPQYcsJHHiWxPQ~~&file_name=2023_675+%2b+676_06-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_675 + 676_06-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuD51Pa6QWKx2U9laP885XpBG0HgdxACqrhfoePnHIR8o31rVn-cym0y6nNFvBEGaFm8nXiTdRVyQiUhSgsOFBQ~~&file_name=2023_675+%2b+676_06-2023-TT-BCT.doc",
+      "path": "raw/congbao/39199/2023_675---676_06-2023-TT-BCT.doc",
+      "sha256": "6bf6f0ab7fa7aa86755263d9b103dd09017f7b723e089be596275f7171137df2",
+      "bytes": 1736704,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20361",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-34-vbhn-nhnn-20361.htm",
+  "fetched_at": "2026-12-14T09:45:27.116853564Z",
+  "page_sha256": "75248b0298ad52167d68f456f68f2d63a6a60dc07bed8868cc14f2d354a958a9",
+  "attrs": {
+    "Công báo": "793 + 794",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "08/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "34/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Thông tư quy định về phát hành kỳ phiếu, tín phiếu, chứng chỉ tiền gửi, trái phiếu trong nước của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/793-794-20355.htm",
+  "cong_bao_title": "Công báo số 793 + 794 ngày 2016-07-31",
+  "files": [
+    {
+      "name": "34_VBHN-NHNN(14907).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-PsIJwMGqTmkOBjgY7rZu5Jrjh5hS1r1spqGJXoqDdcOpHn7PQAZyRhYuVuFBf0L&file_name=34_VBHN-NHNN(14907).pdf",
+      "path": "raw/congbao/20361/34_VBHN-NHNN-14907-.pdf",
+      "sha256": "7af154171e0e745240ccd70526f336f8761f9fc3a83ec100b81a78182e41e3f8",
+      "bytes": 435377,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

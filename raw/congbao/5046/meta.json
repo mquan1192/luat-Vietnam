@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5046",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2014-tt-nhnn-5046.htm",
+  "fetched_at": "2026-12-14T09:21:10.615178583Z",
+  "page_sha256": "743cd93747dc46092bef173983e34277dfc0140a2b5d02feead1a4a0c09e4aa3",
+  "attrs": {
+    "Công báo": "145 + 146",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "46/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn về dịch vụ thanh toán không dùng tiền mặt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/145-146-5037.htm",
+  "cong_bao_title": "Công báo số 145 + 146 ngày 2015-01-23",
+  "files": [
+    {
+      "name": "2015_145 + 146-46_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZc4dcPgL0xz5r5paVIGiHSG4CBeYH9AOt-PTNoQjHE1u9m880fR64BZmIqA-ZV903_iRmhpt4FBjgUBjNfHIhA~~&file_name=2015_145+%2b+146-46_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/5046/2015_145---146-46_2014_TT-NHNN.pdf",
+      "sha256": "cf806c1c501eb4bdda99ca0669822d51a83775ab258caf5bd6d5e8752010e5d2",
+      "bytes": 738093,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

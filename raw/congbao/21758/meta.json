@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21758",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2016-tt-bgtvt-21758.htm",
+  "fetched_at": "2026-12-14T09:26:44.838832663Z",
+  "page_sha256": "f654e22434f93186c633e09e3871d6ebd96cf48b7d7f681d91c8e44cfaf770d2",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2016",
+    "Ngày hiệu lực": "01/02/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "38/2016/TT-BGTVT",
+    "Trích yếu": "quy định về giải quyết sự cố, tai nạn giao thông đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-21755.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2017-01-08",
+  "files": [
+    {
+      "name": "38_2016_TT-BGTVT(16242).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpOXmi3s-05ceFDLESXjDUnebJqYstQKUta1tjCjkPqWB963jS5l9MHKOqpTIls6r&file_name=38_2016_TT-BGTVT(16242).pdf",
+      "path": "raw/congbao/21758/38_2016_TT-BGTVT-16242-.pdf",
+      "sha256": "620c72fae3a7fa1ae98e21ce6e20b7c6e601e1af6d642a5a2a4f4b206ee4c638",
+      "bytes": 456041,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

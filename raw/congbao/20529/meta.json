@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20529",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-87-2016-ttlt-btc-btnmt-20529.htm",
+  "fetched_at": "2026-12-14T09:20:09.029919915Z",
+  "page_sha256": "31fba91c8dfa1a9e308cbfeed9da02c9d55695266360bd3d35bb59ca3da3b7b2",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "22/06/2016",
+    "Ngày hiệu lực": "08/08/2016",
+    "Người ký": "TRẦN VĂN HIẾU - NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "87/2016/TTLT-BTC-BTNMT",
+    "Trích yếu": "hướng dẫn việc thẩm định dự thảo bảng giá đất của Hội đồng thẩm định bảng giá đất, thẩm định phương án giá đất của Hội đồng thẩm định giá đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-20521.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2016-08-06",
+  "files": [
+    {
+      "name": "87_2016_TTLT-BTC-BTNMT(15067).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROECUGnC8oXgBhdQf-pJDkRdxG1b2ScasTYcWQ-y6r-J_khqAaKZ0wVF7tCQlw3cdBaCY9ErHmdhmpjju2BBpIw~~&file_name=87_2016_TTLT-BTC-BTNMT(15067).pdf",
+      "path": "raw/congbao/20529/87_2016_TTLT-BTC-BTNMT-15067-.pdf",
+      "sha256": "f717d2e9aed9475d2b359867fe9e61705a127b5ea6082c8e9ca8451efaef83aa",
+      "bytes": 4695026,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

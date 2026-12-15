@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42189",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2024-tt-nhnn-42189.htm",
+  "fetched_at": "2026-12-14T05:29:33.515438480Z",
+  "page_sha256": "1b03e922a5cafbff3b45a8f8c5c6336d235e5fccead1a8e37903b4b3d904b8c8",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "Phạm Tiến Dũng",
+    "Số, ký hiệu": "17/2024/TT-NHNN",
+    "Trích yếu": "quy định việc mở và sử dụng tài khoản thanh toán tại tổ chức cung ứng dịch vụ thanh toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-42188.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2024-07-15",
+  "files": [
+    {
+      "name": "2024_791 + 792_17-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4uXqS0Yt-M2Ph9zaeaqTOX5YLN_6mjz9x8AFfGZuss0vWckmjPkfGkQZg5so5mDrN8t0DUve6UQUMSOpm0aNYg~~&file_name=2024_791+%2b+792_17-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_791 + 792_17-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4uXqS0Yt-M2Ph9zaeaqTORZ3HfWA_yJwhxytppyaNMBIBmGYbb-leb2Hb__BARJ4qWwmILzilFZvYoHIYXo3tg~~&file_name=2024_791+%2b+792_17-2024-TT-NHNN.doc",
+      "path": "raw/congbao/42189/2024_791---792_17-2024-TT-NHNN.doc",
+      "sha256": "2c2151970d535250df9226d3b3049256b4a10fb562e9505d585e6cc404eb9f67",
+      "bytes": 507904,
+      "content_type": "application/msword"
+    }
+  ]
+}

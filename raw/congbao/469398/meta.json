@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469398",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-5-2026-tt-bnv-469398.htm",
+  "fetched_at": "2026-12-14T04:32:20.180920734Z",
+  "page_sha256": "ffaeb899eab53bb2d45b3bc28046b087ce4e223efa914310487eafbda00d64c7",
+  "attrs": {
+    "Công báo": "259",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Cao Huy",
+    "Số, ký hiệu": "5/2026/TT-BNV",
+    "Trích yếu": "Quy định giám định tư pháp trong lĩnh vực nội vụ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/259-47177.htm",
+  "cong_bao_title": "Công báo số 259 ngày 2026-04-30",
+  "files": [
+    {
+      "name": "2026_259_5/2026/TT-BNV.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwh7M9aIa0H3JpkJYPOA9oVWcb2jNA2VbmJ4xVeGhzonWfNVj_J_yscXDfeaQwNFkxKDaLgd0s3TE7KarK6Hm_Iw~~&file_name=2026_259_5%2f2026%2fTT-BNV.docx",
+      "path": "raw/congbao/469398/2026_259_5-2026-TT-BNV.docx",
+      "sha256": "0cc71ee3e1fc759712f8eb6c3ce8d1c88214c972951256f816894ea0f54a498f",
+      "bytes": 7901412,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_259_5/2026/TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwh7M9aIa0H3JpkJYPOA9oVTIzxe8YK5EVq7YA48NfszTstUc1zyQkJnuFjuHWlo0TKMQ3Ms-KyipTO5AEpbAU7w~~&file_name=2026_259_5%2f2026%2fTT-BNV.pdf"
+    }
+  ]
+}

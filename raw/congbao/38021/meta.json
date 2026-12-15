@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38021",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2022-tt-bct-38021.htm",
+  "fetched_at": "2026-12-14T06:05:56.068454975Z",
+  "page_sha256": "d02dc580b5306975112144050f0c71a0286e56044c0b57bcdc0ea111e1ef0fff",
+  "attrs": {
+    "Công báo": "777 + 778",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/10/2022",
+    "Ngày hiệu lực": "25/11/2022",
+    "Người ký": "ĐẶNG HOÀNG AN",
+    "Số, ký hiệu": "15/2022/TT-BCT",
+    "Trích yếu": "quy định phương pháp xây dựng khung giá phát điện nhà máy điện mặt trời, điện gió chuyển tiếp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/777-778-38020.htm",
+  "cong_bao_title": "Công báo số 777 + 778 ngày 2022-10-17",
+  "files": [
+    {
+      "name": "2022_777 + 778_15-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoM8C7S6IL4uIlplF_38yC8hRbRZ93q0cWvEDr2QLy_kNjAAp7qSp2d_McTO3wzUGA5sc_eb7s9tqF7WULlDWPA~~&file_name=2022_777+%2b+778_15-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_777 + 778_15-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoM8C7S6IL4uIlplF_38yC9vPqtjWu-krs56BnQt6gKPOn53nyhMp2fPxhQzetOHaETvat6xAumWR9wBD6NtwKQ~~&file_name=2022_777+%2b+778_15-2022-TT-BCT.doc",
+      "path": "raw/congbao/38021/2022_777---778_15-2022-TT-BCT.doc",
+      "sha256": "989a77599ee8ab4cf75dc9f614f5c1b5d7ddbcaf62c6eb2d6a022365aa6ca539",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

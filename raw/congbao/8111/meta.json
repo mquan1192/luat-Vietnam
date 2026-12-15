@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2013-tt-bldtbxh-8111.htm",
+  "fetched_at": "2026-12-14T13:20:25.568848092Z",
+  "page_sha256": "692d17e819c156a5fc5226372e3688afef80219e218233c2cb06bcdc0e3dac2c",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2013",
+    "Ngày hiệu lực": "12/10/2013",
+    "Người ký": "NGUYỄN NGỌC PHI",
+    "Số, ký hiệu": "15/2013/TT-BLĐTBXH",
+    "Trích yếu": "quy định về tổ chức hoạt động thể dục, thể thao cho học sinh, sinh viên trong các cơ sở dạy nghề."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-8110.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2013-09-18",
+  "files": [
+    {
+      "name": "2013_573 + 574-15_2013_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5uJSWNnlPDP5qIo0TfE-YP4ylxrzJgYoe1M32Qp916wXyAxlPpJ6w7P8sTkl6y131zgsiiXjtdhvfWlq1dAVYQ~~&file_name=2013_573+%2b+574-15_2013_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/8111/2013_573---574-15_2013_TT-BLĐTBXH.pdf",
+      "sha256": "28eb8faac817e8ef4da8a04a2e74c495f5fdf6953a6275f2ff7b15dfd671bf11",
+      "bytes": 373464,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

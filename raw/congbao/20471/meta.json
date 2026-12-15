@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20471",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2016-tt-btttt-20471.htm",
+  "fetched_at": "2026-12-14T09:20:53.132461308Z",
+  "page_sha256": "c21f1ce91a892c6a0f8a9a2084f795ada01cc9ac19707beb975bdfeb89fc8048",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2016",
+    "Ngày hiệu lực": "12/08/2016",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "18/2016/TT-BTTTT",
+    "Trích yếu": "quy định về danh mục kênh chương trình truyền hình phục vụ nhiệm vụ chính trị, thông tin tuyên truyền thiết yếu của quốc gia và của địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-20465.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2016-08-04",
+  "files": [
+    {
+      "name": "18_2016_TT-BTTTT(15020).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYTA6uOaPqDopO7wMhyY2_7OZgv0FWF6LCBOOcrun3anzB-k8Tnb2qOsSAqfx_k-r&file_name=18_2016_TT-BTTTT(15020).pdf",
+      "path": "raw/congbao/20471/18_2016_TT-BTTTT-15020-.pdf",
+      "sha256": "9064cfc618eaa307b97cfbd3ad4148903b32b42bbcdb20cf90f50108983c70a9",
+      "bytes": 346773,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

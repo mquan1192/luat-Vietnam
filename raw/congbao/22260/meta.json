@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22260",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2016-tt-nhnn-22260.htm",
+  "fetched_at": "2026-12-14T09:14:03.617908048Z",
+  "page_sha256": "34dd6eeb7451c6852e16730b010aaec922e875f35148551315291b7e86b69627",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "15/03/2017",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "39/2016/TT-NHNN",
+    "Trích yếu": "quy định về hoạt động cho vay của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-22246.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2017-02-19",
+  "files": [
+    {
+      "name": "39_2016_TT-NHNN(16784).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcx3APSz3dEDyLmdzW4cvQoSeuNo3TKIo1fwBEojanm9be0K4ZEa2wHvvcrso0CVF&file_name=39_2016_TT-NHNN(16784).pdf",
+      "path": "raw/congbao/22260/39_2016_TT-NHNN-16784-.pdf",
+      "sha256": "19a3c252a42af963b49623262c7390b4ff7ad906210b44aa4e3a5c940b2e3776",
+      "bytes": 405894,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12367",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2011-tt-bnnptnt-12367.htm",
+  "fetched_at": "2026-12-14T12:44:50.703218627Z",
+  "page_sha256": "cf4b1ea9bc7254f2180cb0717c4e0f6857d3099f111b89d678ecea914dd0aaca",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2011",
+    "Ngày hiệu lực": "24/10/2011",
+    "Người ký": "HỒ XUÂN HÙNG",
+    "Số, ký hiệu": "60/2011/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn kiểm tra về chất lượng muối nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-12365.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2011-09-21",
+  "files": [
+    {
+      "name": "2011_507 + 508-60_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1eQEtlGUFwPhclA7sB5PJNrcLiJ6Bn4vWVizlX4JGcE29qPw_b8R0sseFCWPBLBD6l2Ck6X0xZsR8WnjiCY0QA~~&file_name=2011_507+%2b+508-60_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/12367/2011_507---508-60_2011_TT-BNNPTNT.pdf",
+      "sha256": "f3caa4d7accb445ae3de2977d7d2621e3acf7fa7eaa744f533fdbb15bd2e4109",
+      "bytes": 379217,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

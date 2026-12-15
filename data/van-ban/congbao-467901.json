@@ -5265,5 +5265,31 @@
         "* Chu kỳ bán rã nhỏ hơn 01 ngày."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "133/2025/NĐ-CP",
+      "id": "congbao-45182"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "94/2025/QH15",
+      "id": "congbao-45598"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "07/2010/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "142/2020/NĐ-CP",
+      "id": "congbao-32708"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -9107,5 +9107,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "85/2011/NĐ-CP",
+      "id": "congbao-2298"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "91/2015/QH13",
+      "id": "congbao-18397"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

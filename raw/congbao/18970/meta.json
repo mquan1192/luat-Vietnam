@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18970",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2016-tt-btnmt-18970.htm",
+  "fetched_at": "2026-12-14T11:37:53.706664602Z",
+  "page_sha256": "a1845c46575089561277678fb864c8a92b6e529a12ba44961fdbcb513e9236d3",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2016",
+    "Ngày hiệu lực": "01/03/2016",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "01/2016/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về công tác thăm dò cát, sỏi lòng sông và đất, đá làm vật liệu san lấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-18968.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2016-02-09",
+  "files": [
+    {
+      "name": "01_2016_TT-BTNMT(13550).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyJL-lN-7H1Q58ikIxKonhiNrOYCQWFw5H4FV2EkyZgHHz2H4kmJqXmTklBwDCw9M&file_name=01_2016_TT-BTNMT(13550).pdf",
+      "path": "raw/congbao/18970/01_2016_TT-BTNMT-13550-.pdf",
+      "sha256": "c73d97691d7e589a54efe5e1deb561e899de1dc0c68f748e55dcda3bd1c50fb9",
+      "bytes": 306264,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

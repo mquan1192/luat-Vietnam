@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32705",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-129-2020-tt-bca-32705.htm",
+  "fetched_at": "2026-12-14T06:53:50.048388286Z",
+  "page_sha256": "8a9321d031bbc92f119d7d064d4b90e0c9c5f654c4449ce9ab799c39b182c080",
+  "attrs": {
+    "Công báo": "1187 + 1188",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2020",
+    "Ngày hiệu lực": "22/01/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "129/2020/TT-BCA",
+    "Trích yếu": "quy định quy trình giải quyết tố cáo trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1187-1188-32704.htm",
+  "cong_bao_title": "Công báo số 1187 + 1188 ngày 2020-12-25",
+  "files": [
+    {
+      "name": "2020_1187 + 1188_129-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq7sWlz5q6NtQ3cJf4g3Ggunlm52WigG6jGg8FjtbKiKShHZ8OacPNehgtdYbd05085Vgf6_iR6xms6BcD_0AKQ~~&file_name=2020_1187+%2b+1188_129-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2020_1187 + 1188_129-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq7sWlz5q6NtQ3cJf4g3GgoRzUl-VlyvLycZra8TmAmI8FI5R_atZx2HE4a18Hz4PUWGFFv7_2d7F5dMNeYNrrQ~~&file_name=2020_1187+%2b+1188_129-2020-TT-BCA.doc",
+      "path": "raw/congbao/32705/2020_1187---1188_129-2020-TT-BCA.doc",
+      "sha256": "87a0307e875a36e86e6ecaba9f11573c3ca0dea84f90ab331f50cc46d6ac0707",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

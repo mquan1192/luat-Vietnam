@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2321",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-52-2010-qd-ttg-2321.htm",
+  "fetched_at": "2026-12-14T13:42:31.348782301Z",
+  "page_sha256": "5b15371a6f80a67c276bea7073bc488d3925e61a364eeb56525f9f2a2827ba26",
+  "attrs": {
+    "Công báo": "526 + 527",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "18/08/2010",
+    "Ngày hiệu lực": "02/10/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "52/2010/QĐ-TTg",
+    "Trích yếu": "về chính sách hỗ trợ pháp lý nhằm nâng cao nhận thức, hiểu biết pháp luật cho người nghèo, đồng bào dân tộc thiểu số tại các huyện nghèo giai đoạn 2011 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/526-527-2307.htm",
+  "cong_bao_title": "Công báo số 526 + 527 ngày 2010-09-03",
+  "files": [
+    {
+      "name": "2010_526 + 527-52_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRudfvbWaDzRSitmrbYllmJbiaN8gBzvZql6ENVukqAN4bNLHxegGJvaW7MAcpO1V5&file_name=2010_526+%2b+527-52_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2321/2010_526---527-52_2010_QĐ-TTg.pdf",
+      "sha256": "eadb52782c26e4bd330fc6b197ea1a8d9ab891d6dc8e2e0b35a04538c3256715",
+      "bytes": 297681,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

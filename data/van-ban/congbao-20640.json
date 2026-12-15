@@ -587,5 +587,13 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2010/NĐ-CP",
+      "id": "congbao-2487"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

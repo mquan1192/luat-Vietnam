@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16718",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2015-tt-byt-16718.htm",
+  "fetched_at": "2026-12-14T11:58:04.142588719Z",
+  "page_sha256": "8b1b9fcf2a6bbf60638ec3ad6b8bfa8589c95fc1e3a4307baa562062adc6dd73",
+  "attrs": {
+    "Công báo": "981 + 982",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "23/2015/TT-BYT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia đối với thuốc lá điếu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/981-982-16712.htm",
+  "cong_bao_title": "Công báo số 981 + 982 ngày 2015-09-14",
+  "files": [
+    {
+      "name": "2015_981 + 982-23_2015_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROqAk6bRtla6BMcmyC6JKnYuwc6X9KEOQ_QqTpew7yQVe-TMujRv1RHhTWZXRB_ggE3mFjV7D3OdzqqtiUf4mgQ~~&file_name=2015_981+%2b+982-23_2015_TT-BYT.pdf",
+      "path": "raw/congbao/16718/2015_981---982-23_2015_TT-BYT.pdf",
+      "sha256": "8bb89d84bb8b4a57e9319fe69e61b9bded8a43b49b5a21ce5f7c19872eb1259f",
+      "bytes": 520159,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

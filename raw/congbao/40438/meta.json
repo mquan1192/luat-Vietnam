@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40438",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2023-tt-bct-40438.htm",
+  "fetched_at": "2026-12-14T05:45:17.138814457Z",
+  "page_sha256": "f8b518d1e5b4eaac503233763cbab5854d7704e9e5cc829eef337a7ac9c4af81",
+  "attrs": {
+    "Công báo": "1207 + 1208",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2023",
+    "Ngày hiệu lực": "25/12/2023",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "20/2023/TT-BCT",
+    "Trích yếu": "quy định về thời giờ làm việc, thời giờ nghỉ ngơi đối với người lao động làm các công việc có tính chất đặc biệt trong lĩnh vực thăm dò, khai thác dầu khí trên biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1207-1208-40437.htm",
+  "cong_bao_title": "Công báo số 1207 + 1208 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1207 + 1208_20-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfn134yKGiOWnsFI_atXZfrA3s8UNQxsgTa7Z2EXQYOBQa6UfDB8yXtLk3-ME3kvLgAbBRnVcW66yj545bfUOIQ~~&file_name=2023_1207+%2b+1208_20-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_1207 + 1208_20-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfn134yKGiOWnsFI_atXZfuozdmgpJR6PcqMzwrgmrO7E1LYNInag6Lg1exQvVMVp2ikkiuWpcy76WqY4ufKV-A~~&file_name=2023_1207+%2b+1208_20-2023-TT-BCT.doc",
+      "path": "raw/congbao/40438/2023_1207---1208_20-2023-TT-BCT.doc",
+      "sha256": "3176cd9f7b87b568e429aa5247832065bc4e2377029005b6ec45e1d03934e53d",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

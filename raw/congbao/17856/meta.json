@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17856",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-138-2015-ttlt-btc-bqp-17856.htm",
+  "fetched_at": "2026-12-14T11:47:45.027662751Z",
+  "page_sha256": "de654a1ba27cbd7a2e997d5a5fa4247512ede9ef86af2cda7caed886491fcb0a",
+  "attrs": {
+    "Công báo": "1079+1080",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "01/09/2015",
+    "Ngày hiệu lực": "16/10/2015",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH - ĐINH TIẾN DŨNG",
+    "Số, ký hiệu": "138/2015/TTLT-BTC-BQP",
+    "Trích yếu": "hướng dẫn việc sắp xếp nhà, đất và quản lý, sử dụng số tiền thu được từ sắp xếp nhà, đất tại các đơn vị thuộc Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10791080-17854.htm",
+  "cong_bao_title": "Công báo số 1079+1080 ngày 2015-11-01",
+  "files": [
+    {
+      "name": "2015_1079+1080-138_2015_TTLT-BTC-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvvUFCxdrTLCjwK1pO0U5fnV3qYagbL7KOcChn9TBKVGqRVUTfWH5bjcFVvtXJ2V3NnueShYBuxmJFmswW2wcGg~~&file_name=2015_1079%2b1080-138_2015_TTLT-BTC-BQP.pdf",
+      "path": "raw/congbao/17856/2015_1079-1080-138_2015_TTLT-BTC-BQP.pdf",
+      "sha256": "3f330aefe8027b46ca8005a49e08fcda230ad13d921072279ad1bb141e871a11",
+      "bytes": 515207,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

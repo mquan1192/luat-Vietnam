@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "76",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1776-qd-ttg-76.htm",
+  "fetched_at": "2026-12-14T12:22:20.532476070Z",
+  "page_sha256": "86b389ee530b7ec86bc9c9bbd3562d7a5d70df86924d6444f33f4450ea337175",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/11/2012",
+    "Ngày hiệu lực": "21/11/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1776/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chương trình Bố trí dân cư các vùng: Thiên tai, đặc biệt khó khăn, biên giới, hải đảo, di cư tự do, khu rừng đặc dụng giai đoạn 2013 - 2015 và định hướng đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-17296.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2012-12-05",
+  "files": [
+    {
+      "name": "2012_725 + 726-1776_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRerdkv-l1s1lLUS_ClCK-V7FHoUxfSLTLOpe5M9Hs8NYaAhAS3E4o61UlTyBcTTeR&file_name=2012_725+%2b+726-1776_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/76/2012_725---726-1776_QĐ-TTg.pdf",
+      "sha256": "db5ef6cf6969b010763fb86bf8d18182953ef6f0e8568a8c851774db0eb38221",
+      "bytes": 268845,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

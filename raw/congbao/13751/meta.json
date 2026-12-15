@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13751",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2011-tt-btttt-13751.htm",
+  "fetched_at": "2026-12-14T13:58:24.680266713Z",
+  "page_sha256": "4234f572d6d7ba0a48fd9b2af996e57932efd7130cf15d012283aa33e66ea8e6",
+  "attrs": {
+    "Công báo": "651+ 652",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "35/2011/TT-BTTTT",
+    "Trích yếu": "hủy bỏ tiêu chuẩn ngành về điện tử, viễn thông và công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-13747.htm",
+  "cong_bao_title": "Công báo số 651+ 652 ngày 2011-12-28",
+  "files": [
+    {
+      "name": "2011_651+ 652-35_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdq-pvv20xzN0FLhRvJjJhgXbdI4lgTsJ8xckAbrC2RI2OCAlgXB61tTcpRLPLvdAERlh6ILTDybtlsYN1cP1cw~~&file_name=2011_651%2b+652-35_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/13751/2011_651--652-35_2011_TT-BTTTT.pdf",
+      "sha256": "507b134e2bacbc1d664d7e6c517853ee03926c608f3429e03448cdfb9db57c01",
+      "bytes": 284035,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

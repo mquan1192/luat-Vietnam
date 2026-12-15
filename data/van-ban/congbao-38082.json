@@ -1245,5 +1245,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2007/QH12",
+      "id": "vanban-51260"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "113/2017/NĐ-CP",
+      "id": "congbao-24884"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "26/2026/NĐ-CP",
+      "id": "congbao-468804"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

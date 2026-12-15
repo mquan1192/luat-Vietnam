@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8375",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-bgtvt-8375.htm",
+  "fetched_at": "2026-12-14T14:33:01.045170817Z",
+  "page_sha256": "cc4ec17a77e1d436b6b477e2e8574bcbbf9f63bf6a6640e8ebc80489f203edf8",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/02/2011",
+    "Ngày hiệu lực": "08/04/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "05/2011/TT-BGTVT",
+    "Trích yếu": "hướng dẫn về việc kết nối các tuyến đường sắt đô thị, đường sắt chuyên dùng vào đường sắt quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-8370.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2011-03-19",
+  "files": [
+    {
+      "name": "2011_135 + 136-05_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyaImHj0gSWxDx0_D2mg1GxxoRjNOAniRq_OqQRGg2kqaeFruok_-bI_mKqdFCzT83ziKMsgJBxKUzFe5uQu8lg~~&file_name=2011_135+%2b+136-05_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/8375/2011_135---136-05_2011_TT-BGTVT.pdf",
+      "sha256": "6d41267f3db495f47af2bad777c91cc7bbca98cb88dd1107db9bc3b7abbe1ec1",
+      "bytes": 368291,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

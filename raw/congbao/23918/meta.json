@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23918",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2017-tt-bkhcn-23918.htm",
+  "fetched_at": "2026-12-14T09:05:21.526099812Z",
+  "page_sha256": "b64e710ec44100ef272260554535507d7ff7cd47d59e80b11d0e80ef8662de7f",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2017",
+    "Ngày hiệu lực": "15/05/2017",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "02/2017/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 28/2012/TT-BKHCN ngày 12 tháng 12 năm 2012 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-23916.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2017-06-09",
+  "files": [
+    {
+      "name": "2017_425 + 426_02-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv8-4tGsStYmhlYorgzzGNOS4FIxOiDIJhKAMHSj3sSWPi_dbuZaP-AaIaK5Ns3zSFUS6oXo_4X7zV-OrH9fv_w~~&file_name=2017_425+%2b+426_02-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2017_425 + 426_02-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv8-4tGsStYmhlYorgzzGNM8HS5jzkuJh08gHZBhpLuDNqE1FRkNSAunhFxgZnMGhBqafaxYHj75ErnyJFWRd5A~~&file_name=2017_425+%2b+426_02-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/23918/2017_425---426_02-2017-TT-BKHCN.doc",
+      "sha256": "433a3a995e250f31487f7abd8230dbf3485af31d53351ca01054b428d60c1be9",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

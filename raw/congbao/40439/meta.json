@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40439",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2023-tt-bvhttdl-40439.htm",
+  "fetched_at": "2026-12-14T05:46:15.456781076Z",
+  "page_sha256": "1ef586251cc6ff87f3327e230f8cf8429207fd6524755faec3a67846325ce9d2",
+  "attrs": {
+    "Công báo": "1207 + 1208",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2023",
+    "Ngày hiệu lực": "15/12/2023",
+    "Người ký": "Nguyễn Văn Hùng",
+    "Số, ký hiệu": "12/2023/TT-BVHTTDL",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Văn hóa, Thể thao và Du lịch ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1207-1208-40437.htm",
+  "cong_bao_title": "Công báo số 1207 + 1208 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1207 + 1208_12-2023-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpgduTamqYnDPZQMjE9PvN0E6z2A9OpUhJfR7nVdSLotSTsz4d6HotPQg8uLE9oM0ShpzPhM445w6OYpPxy4x7w~~&file_name=2023_1207+%2b+1208_12-2023-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2023_1207 + 1208_12-2023-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpgduTamqYnDPZQMjE9PvNziAoISDBkycsih_VUWENv5U3yXvp3evEJpFywvFszcRsoTVKP1DHW5t-bAK0ukYjA~~&file_name=2023_1207+%2b+1208_12-2023-TT-BVHTTDL.doc",
+      "path": "raw/congbao/40439/2023_1207---1208_12-2023-TT-BVHTTDL.doc",
+      "sha256": "c86a93ae0fff2a1baacf67f36a4d51de3438f55c475e41e066ab50a2188055bb",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

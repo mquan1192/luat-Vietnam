@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19152",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2016-qd-ttg-19152.htm",
+  "fetched_at": "2026-12-14T09:48:37.376663697Z",
+  "page_sha256": "aade614c591d01e01376e1453c03fc119a5972523aaef6a5be807945fcd606e2",
+  "attrs": {
+    "Công báo": "211 + 212",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/02/2016",
+    "Ngày hiệu lực": "01/05/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/2016/QĐ-TTg",
+    "Trích yếu": "về việc miễn thuế thu nhập cá nhân đối với cá nhân là người Việt Nam làm việc tại cơ quan đại diện của tổ chức quốc tế thuộc hệ thống Liên hợp quốc tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/211-212-19149.htm",
+  "cong_bao_title": "Công báo số 211 + 212 ngày 2016-03-05",
+  "files": [
+    {
+      "name": "07_2016_QĐ-TTg(13699).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLZ9EDfhPBMzMBjZiMR4iWIHUUf3jHZG25j-59tesM1AbWn5_QNQsJyf4HFQZKl3e&file_name=07_2016_Q%c4%90-TTg(13699).pdf",
+      "path": "raw/congbao/19152/07_2016_QĐ-TTg-13699-.pdf",
+      "sha256": "9edc08cd198772591133f9b1bf003244a02472135ca38b75bf52d4d70cca9ef2",
+      "bytes": 286615,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

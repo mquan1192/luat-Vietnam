@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5314",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-73-2014-tt-bgtvt-5314.htm",
+  "fetched_at": "2026-12-14T12:36:24.999336791Z",
+  "page_sha256": "568e56c079a75ef2e743d83aefd7ff2ff6351417d631f8f19cad6eca38f7f357",
+  "attrs": {
+    "Công báo": "181 + 182",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2014",
+    "Ngày hiệu lực": "15/04/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "73/2014/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về thiết bị giám sát hành trình của xe ô tô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/181-182-5311.htm",
+  "cong_bao_title": "Công báo số 181 + 182 ngày 2015-02-03",
+  "files": [
+    {
+      "name": "2015_181 + 182-73_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRorQem2DCH4jmvpST7ETb1a1V7K_YMVz7vFTG-xugLJG3GpCSKaYJja_gNgMFwrDJlh0yEkF46XIzxzADzkNIYQ~~&file_name=2015_181+%2b+182-73_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/5314/2015_181---182-73_2014_TT-BGTVT.pdf",
+      "sha256": "1cc507538c155dd1959296b04bea6fc5f046fc4b4e83d46943651464c6fb19bd",
+      "bytes": 808019,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

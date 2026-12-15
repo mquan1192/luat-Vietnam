@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6699",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2014-tt-btc-6699.htm",
+  "fetched_at": "2026-12-14T11:48:43.392005408Z",
+  "page_sha256": "535416381a545746a2b16a210f412fb643de5b1bb2dfa23c98b0ae879c0d4ef1",
+  "attrs": {
+    "Công báo": "323 + 324",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2014",
+    "Ngày hiệu lực": "25/03/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "17/2014/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu đối với mặt hàng sắn thuộc nhóm 07.14 tại Biểu thuế nhập khẩu ưu đãi ban hành kèm theo Thông tư số 164/2013/TT-BTC ngày 15/11/2013 của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/323-324-6698.htm",
+  "cong_bao_title": "Công báo số 323 + 324 ngày 2014-03-15",
+  "files": [
+    {
+      "name": "2014_323 + 324-17_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtst7MTEcRG-MW86Kre9-ITZAItkkRxBSZFZQxJoE3oLCn_lApdH0BnN4BDRW8ruS&file_name=2014_323+%2b+324-17_2014_TT-BTC.pdf",
+      "path": "raw/congbao/6699/2014_323---324-17_2014_TT-BTC.pdf",
+      "sha256": "77a1d4d02e6b8baa135d3c1c3ad4aa3d30aa185d1ec8e4a27cb8061439b09763",
+      "bytes": 299377,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

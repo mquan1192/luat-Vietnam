@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38000",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2022-tt-bct-38000.htm",
+  "fetched_at": "2026-12-14T06:06:21.203851427Z",
+  "page_sha256": "4f51846aa69f7ea205f4a3e8cdd10098e055f8d4dd4cef82cb349080ca9b2289",
+  "attrs": {
+    "Công báo": "757 + 758",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2022",
+    "Ngày hiệu lực": "22/11/2022",
+    "Người ký": "ĐẶNG HOÀNG AN",
+    "Số, ký hiệu": "14/2022/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 02/2017/TT-BCT ngày 10 tháng 02 năm 2017 của Bộ trưởng Bộ Công Thương quy định phương pháp, trình tự lập, thẩm định và phê duyệt giá truyền tải điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/757-758-37997.htm",
+  "cong_bao_title": "Công báo số 757 + 758 ngày 2022-10-15",
+  "files": [
+    {
+      "name": "2022_757 + 758_14-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjcrevd5OCyDvNiG-Y0mHnn4xC6TSQ8KDkcKVa9c8sfxrglGNpDn3LxVuFw7BePdaXhYzVLBhKcQ1GLUr6mjuPQ~~&file_name=2022_757+%2b+758_14-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_757 + 758_14-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjcrevd5OCyDvNiG-Y0mHnsIn8xQmdvoKJ9kq8f3Kz5V_oYJj4H1zSXVYVwpCgW9rKx0LphJzjb0N0De7qPRnLg~~&file_name=2022_757+%2b+758_14-2022-TT-BCT.doc",
+      "path": "raw/congbao/38000/2022_757---758_14-2022-TT-BCT.doc",
+      "sha256": "6f00747c22fe02b7547ec62cec6670a592b6aacb86882bdb89d054cab8c9722b",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

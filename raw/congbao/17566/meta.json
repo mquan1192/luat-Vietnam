@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17566",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2012-tt-bgddt-17566.htm",
+  "fetched_at": "2026-12-14T13:38:16.603572484Z",
+  "page_sha256": "c99ea4b6704d49c4b837511c8ce7630a46f78d85643dfd93c93c44317be44499",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2012",
+    "Ngày hiệu lực": "20/01/2013",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "46/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng nghiệp vụ sư phạm cho người tốt nghiệp đại học muốn trở thành giáo viên trung học phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-17565.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2012-12-31",
+  "files": [
+    {
+      "name": "2012_801 + 802-46_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsEJGGGWHWR12rfCAEpCsbLGMe4RlG8QqKwJy9plUTbPFVNGiBqXhE6eZRFq7YEv4CRT42_aAw3fSiYWkv4Qfxg~~&file_name=2012_801+%2b+802-46_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/17566/2012_801---802-46_2012_TT-BGDĐT.pdf",
+      "sha256": "debc017aeaf0720a0f5e6120eefc32e4923867032b27e134bd6198473efda344",
+      "bytes": 320146,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

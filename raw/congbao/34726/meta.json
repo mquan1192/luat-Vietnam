@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34726",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2021-tt-bct-34726.htm",
+  "fetched_at": "2026-12-14T06:31:09.593773324Z",
+  "page_sha256": "81de7c1ff567b58190619d8bc1ba564a8951021c1623092b629b55487d3102f7",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2021",
+    "Ngày hiệu lực": "01/07/2022",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "09/2021/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ TNP1."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-34725.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2021-11-10",
+  "files": [
+    {
+      "name": "2021_935 + 936_09-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE8RHzdFzwoBJc2m_FL83O58cexgO6gJBgvOvjlayE4ZwArrVV0Nli_BH5Vbbl4K-kjHQSO8iFbUdZhVMAruXTg~~&file_name=2021_935+%2b+936_09-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_935 + 936_09-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE8RHzdFzwoBJc2m_FL83OyEiVE-NtD7iQo9obSMx1npdo2t7t9z1GfexqsdDVzBWRafwFwz_i4eh6U5_wpY5Vg~~&file_name=2021_935+%2b+936_09-2021-TT-BCT.doc",
+      "path": "raw/congbao/34726/2021_935---936_09-2021-TT-BCT.doc",
+      "sha256": "9ff6970ae394eb9af173212728f138878673a03d0a3f0f36e652d62480858586",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1886",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2010-tt-bnv-1886.htm",
+  "fetched_at": "2026-12-14T14:43:32.998518081Z",
+  "page_sha256": "1e21fa3c61d522d51f52b6d088b6fb72e9b317092772b1bb0f2e486fafdebebc",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2010",
+    "Ngày hiệu lực": "15/09/2010",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "07/2010/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện một số điều quy định tại Nghị định số 21/2010/NĐ-CP ngày 08 tháng 3 năm 2010 của Chính phủ về quản lý biên chế công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-1878.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2010-08-19",
+  "files": [
+    {
+      "name": "2010_497 + 498-07_2010_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBxx65nHbYevFQ5FarV8Nf1X1510bMChUbNb1ByF0-FeXuunsrYDyrU2kUbW930r1&file_name=2010_497+%2b+498-07_2010_TT-BNV.pdf",
+      "path": "raw/congbao/1886/2010_497---498-07_2010_TT-BNV.pdf",
+      "sha256": "a46e3ee6be1a32b311373384c52bb219ba304ce8a1cd5976f8ce6437527bfe9d",
+      "bytes": 1351423,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

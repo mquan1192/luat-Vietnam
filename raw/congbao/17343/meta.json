@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17343",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2015-tt-bct-17343.htm",
+  "fetched_at": "2026-12-14T11:56:18.760213595Z",
+  "page_sha256": "c379dfe439ec563ec9af190fc73ba3fbfe2e8f8e5f3bd6e780c625b01c263d56",
+  "attrs": {
+    "Công báo": "1019+1020",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/09/2015",
+    "Ngày hiệu lực": "02/11/2015",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "30/2015/TT-BCT",
+    "Trích yếu": "quy định phương pháp xác định mức chi phí lập, thẩm định, công bố, điều chỉnh và quản lý Quy hoạch phát triển điện lực tỉnh, thành phố trực thuộc Trung ương và Quy hoạch phát triển thủy điện vừa và nhỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10191020-17340.htm",
+  "cong_bao_title": "Công báo số 1019+1020 ngày 2015-09-30",
+  "files": [
+    {
+      "name": "2015_1019+1020-30_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsAqLovDorHMayHAa5c6fqOHtcRV9U5tMYJBzVk_b3XRofyf6rQ1Lp_pS2zoNn01MJlKfjWEzm87Awcu9rilh4Q~~&file_name=2015_1019%2b1020-30_2015_TT-BCT.pdf",
+      "path": "raw/congbao/17343/2015_1019-1020-30_2015_TT-BCT.pdf",
+      "sha256": "e2f6825d2a3880462b0db6d622451b238216566f72d1e3a8c2bad2881c43a3e8",
+      "bytes": 366056,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

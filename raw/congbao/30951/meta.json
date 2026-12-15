@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30951",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2020-tt-btc-30951.htm",
+  "fetched_at": "2026-12-14T07:10:34.129964103Z",
+  "page_sha256": "c31e0bc12658a91fc1ab28d00b281f863d2bc1cdd9738ecdaf0cadb842d26045",
+  "attrs": {
+    "Công báo": "323 + 324",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/02/2020",
+    "Ngày hiệu lực": "10/04/2020",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "10/2020/TT-BTC",
+    "Trích yếu": "quy định về quyết toán dự án hoàn thành sử dụng nguồn vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/323-324-30949.htm",
+  "cong_bao_title": "Công báo số 323 + 324 ngày 2020-03-31",
+  "files": [
+    {
+      "name": "2020_323 + 324_10-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfUVAjEHvBAOpUoIpEvvR35K59k_uY932Ez64gLvI84CqcKGebCcZlAVwM6MDrD7qyTW115PV_SS1jB_B5vjgbg~~&file_name=2020_323+%2b+324_10-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_323 + 324_10-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfUVAjEHvBAOpUoIpEvvR38UJdtbcUR2_p7fSmdHqXj9wPk3ojDhlZZw3NTSgixWpXjANSLWnEq-ELOPCKQI5hQ~~&file_name=2020_323+%2b+324_10-2020-TT-BTC.doc",
+      "path": "raw/congbao/30951/2020_323---324_10-2020-TT-BTC.doc",
+      "sha256": "e1b33ef1ffaa7e22312bcd02a31c4c074ba70a7b54abd0c18b658a7c8c989951",
+      "bytes": 1556480,
+      "content_type": "application/msword"
+    }
+  ]
+}

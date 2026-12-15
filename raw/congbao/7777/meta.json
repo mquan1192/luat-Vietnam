@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7777",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-btttt-7777.htm",
+  "fetched_at": "2026-12-14T14:33:45.321596943Z",
+  "page_sha256": "21397c8aa9062f1c4628fef9fb3cf2a0f4f17285679ec4b815f7a1b47e0c722c",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "LÊ DOÃN HỢP",
+    "Số, ký hiệu": "05/2011/TT-BTTTT",
+    "Trích yếu": "quy định về giải quyết khiếu nại của người sử dụng dịch vụ trong lĩnh vực thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-7770.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2011-02-24",
+  "files": [
+    {
+      "name": "2011_103 + 104-05_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrYK6TT61IvxVYSq2WGVZ7QExhxxyBtgQCYo_0PxIKEPiJkVx0XvErb29ZfMWUlxg5eTDcrWf0t7mXQZRox_D9Q~~&file_name=2011_103+%2b+104-05_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/7777/2011_103---104-05_2011_TT-BTTTT.pdf",
+      "sha256": "9600d13bde918abf0d930c7953584f69c5eeb893f61630b3386615526efc2a80",
+      "bytes": 314607,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

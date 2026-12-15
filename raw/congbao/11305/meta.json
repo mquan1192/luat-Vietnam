@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11305",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-81-2011-tt-btc-11305.htm",
+  "fetched_at": "2026-12-14T14:08:02.049511061Z",
+  "page_sha256": "1364bde62db66213d0c9e737e3dd3611c191c75bdb6065f3b2f2c62cd6c4ffb4",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "81/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số quy định của Quy chế tài chính phục vụ di dời các cơ sở gây ô nhiễm môi trường và các cơ sở phải di dời theo quy hoạch xây dựng đô thị ban hành kèm theo Quyết định số 86/2010/QĐ-TTg ngày 22 tháng 12 năm 2010 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-11303.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2011-07-06",
+  "files": [
+    {
+      "name": "2011_395 + 396-81_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRloBm-75lPnC-p8V6nM8DDJtSi2iX1JRpmXprbWppyyFVJwma4LGeHfBGH3MtwD-L&file_name=2011_395+%2b+396-81_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11305/2011_395---396-81_2011_TT-BTC.pdf",
+      "sha256": "f7b7fe81461e4212e4ec2b28193af9ebf18680e723115b3ffe535fb30d72745c",
+      "bytes": 416980,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31522",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2020-tt-tandtc-31522.htm",
+  "fetched_at": "2026-12-14T07:05:34.115026615Z",
+  "page_sha256": "3df79b8a26bfc10cad4671f07dd1e3e702a53d6fbfa5776f07e12dd3b471e07c",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/06/2020",
+    "Ngày hiệu lực": "10/08/2020",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "01/2020/TT-TANDTC",
+    "Trích yếu": "quy định về giải quyết khiếu nại, tố cáo trong Tòa án nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-31518.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2020-06-28",
+  "files": [
+    {
+      "name": "2020_655 + 656_01-2020-TT-TANDTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWT3ASyN9fkE4lgCTg953aTXuxsjoHQlxb1A0WceMHSUs3Da-_XkRYB6_0erJQ4ttS1-_SzLcNhRMXbXj_TR4mw~~&file_name=2020_655+%2b+656_01-2020-TT-TANDTC.pdf"
+    },
+    {
+      "name": "2020_655 + 656_01-2020-TT-TANDTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWT3ASyN9fkE4lgCTg953aYksADNq5w7xLQgzgB6m_haW-BP4D5HW8MA135NPvmBtoh-ln_J-VzY0RPHOe7aXRg~~&file_name=2020_655+%2b+656_01-2020-TT-TANDTC.doc",
+      "path": "raw/congbao/31522/2020_655---656_01-2020-TT-TANDTC.doc",
+      "sha256": "70174079ef682782a0fd6e10695363ef160973acb5d2eec26eb0ddebe8b00889",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

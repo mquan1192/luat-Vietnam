@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20694",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2016-tt-byt-20694.htm",
+  "fetched_at": "2026-12-14T09:43:51.302846707Z",
+  "page_sha256": "450bad4965c3c021935ec02281bf704ce8db299027c4e42e14a2e8928c47c07b",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "24/2016/TT-BYT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về tiếng ồn - Mức tiếp xúc cho phép tiếng ồn tại nơi làm việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-20689.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2016-09-03",
+  "files": [
+    {
+      "name": "24_2016_TT-BYT(15218).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3DQyiroulgq1wu7UDYOCUpczx6hNOhg3cN6NljA8AIYKn9pC49CkbdDKbxfVQQcA&file_name=24_2016_TT-BYT(15218).pdf",
+      "path": "raw/congbao/20694/24_2016_TT-BYT-15218-.pdf",
+      "sha256": "fa7b69915f5484ca73dc663f40f6afa0176f03f042cb81516a9e1d11063161c2",
+      "bytes": 433723,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

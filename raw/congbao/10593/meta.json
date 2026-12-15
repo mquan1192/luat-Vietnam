@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10593",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2014-tt-btc-10593.htm",
+  "fetched_at": "2026-12-14T09:27:33.620183257Z",
+  "page_sha256": "0d04e125e6df3ed3e9e01a6787c2f7992639f9e89c33afc90abc787d9db1a452",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2014",
+    "Ngày hiệu lực": "25/05/2014",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "41/2014/TT-BTC",
+    "Trích yếu": "quy định chế độ tài chính đối với Bảo hiểm tiền gửi Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-10582.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2014-06-11",
+  "files": [
+    {
+      "name": "2014_577 + 578-41_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHuBaqpwdsnVhZ6c50oZ5SxviBFtYTS8603EeSFPCHEOKxZ2GnIrEmE3Mef2ulK9-&file_name=2014_577+%2b+578-41_2014_TT-BTC.pdf",
+      "path": "raw/congbao/10593/2014_577---578-41_2014_TT-BTC.pdf",
+      "sha256": "a74725e9490390b77683bb37f860286ce052dd110513669f66e17fe645821b63",
+      "bytes": 494782,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

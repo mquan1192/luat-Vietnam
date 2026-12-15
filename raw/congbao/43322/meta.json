@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43322",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2024-tt-bca-43322.htm",
+  "fetched_at": "2026-12-14T05:21:51.544021900Z",
+  "page_sha256": "b7cf190dd27b45667c471158c25badf4e67d5a4ef7435884910da0ab69ac9c74",
+  "attrs": {
+    "Công báo": "1337 + 1338",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "67/2024/TT-BCA",
+    "Trích yếu": "quy định quy trình quản lý, sử dụng phương tiện, thiết bị kỹ thuật nghiệp vụ trong Công an nhân dân và dữ liệu thu được từ phương tiện, thiết bị kỹ thuật do cá nhân, tổ chức cung cấp để phát hiện vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1337-1338-43321.htm",
+  "cong_bao_title": "Công báo số 1337 + 1338 ngày 2024-12-14",
+  "files": [
+    {
+      "name": "2024_1337 + 1338_67-2024-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ0lp_WIEhJzejmIpRY08nF9kMyhWWCCFby98mr80veNvYC3Bo7d6Fzv8hzTcH9Z9pLd8qsvIPbANyDDz4261PA~~&file_name=2024_1337+%2b+1338_67-2024-TT-BCA.pdf"
+    },
+    {
+      "name": "2024_1337 + 1338_67-2024-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ0lp_WIEhJzejmIpRY08nOoSMZhc3whHerRi6NE3J_kEW7CqX7745JDssUwdXv10abyq790rw0DOBIOnlpqxeQ~~&file_name=2024_1337+%2b+1338_67-2024-TT-BCA.doc",
+      "path": "raw/congbao/43322/2024_1337---1338_67-2024-TT-BCA.doc",
+      "sha256": "61ecb64d075981cf0394c3158c55bcfb5bc99f32c12664501ebfd2279a22bc33",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

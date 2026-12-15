@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28986",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2019-tt-bgtvt-28986.htm",
+  "fetched_at": "2026-12-14T07:32:57.781266483Z",
+  "page_sha256": "04890df38023d8c1c47bbf17e4a2398577c7f7c6653bd92fdcc790f601d04473",
+  "attrs": {
+    "Công báo": "431 + 432",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2019",
+    "Ngày hiệu lực": "15/06/2019",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "14/2019/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước các cảng biển thuộc địa phận tỉnh Đồng Nai, tỉnh Bình Dương và khu vực quản lý của Cảng vụ Hàng hải Đồng Nai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/431-432-28985.htm",
+  "cong_bao_title": "Công báo số 431 + 432 ngày 2019-05-12",
+  "files": [
+    {
+      "name": "2019_431 + 432_14-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSJjWcwrZ0Rp8R85bZcg8LsbFVJYknmpAbmwvOFBP3DAgnS6oUBrKjO2ITi-chPhWU7rc2moUxIZYagx-C4pBEg~~&file_name=2019_431+%2b+432_14-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_431 + 432_14-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSJjWcwrZ0Rp8R85bZcg8LsnDMeWdispCRsNjQl-RjRdOzk7fwHR9CWHVb_G0CUTiEUXy3ZIpMef0tRuCHvre5w~~&file_name=2019_431+%2b+432_14-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/28986/2019_431---432_14-2019-TT-BGTVT.doc",
+      "sha256": "bcd0d5bd5056001846988a4119bc14e127a5b293763163a9bb1f616009218027",
+      "bytes": 589312,
+      "content_type": "application/msword"
+    }
+  ]
+}

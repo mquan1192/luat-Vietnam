@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19173",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2016-qd-ttg-19173.htm",
+  "fetched_at": "2026-12-14T09:12:42.264306037Z",
+  "page_sha256": "464a62cdb16b66b70e019c269c7a3d95f5a5a5c04755dd5d2e2a4d085b28914b",
+  "attrs": {
+    "Công báo": "219 + 220",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/02/2016",
+    "Ngày hiệu lực": "10/04/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/2016/QĐ-TTg",
+    "Trích yếu": "quy định việc mua sắm tài sản nhà nước theo phương thức tập trung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/219-220-19170.htm",
+  "cong_bao_title": "Công báo số 219 + 220 ngày 2016-03-10",
+  "files": [
+    {
+      "name": "08_2016_QĐ-TTg(13719).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ_isy70KEX4WZi5Fx4NKBsMQca3MAe1D3oE9NX4t-GCNQO6UIRgpBnUqtQtVFLqg&file_name=08_2016_Q%c4%90-TTg(13719).pdf",
+      "path": "raw/congbao/19173/08_2016_QĐ-TTg-13719-.pdf",
+      "sha256": "2e97a75a1ef92d0ac8bf6a90e156d33667fd543ed55397cb33df6eb236b469e2",
+      "bytes": 316806,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

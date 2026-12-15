@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32783",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-101-2020-tt-btc-32783.htm",
+  "fetched_at": "2026-12-14T06:55:39.654917440Z",
+  "page_sha256": "8f1c9766606edfbdace48507b17a1e6a68a226ceef3ca12464d47ae091eddba4",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/11/2020",
+    "Ngày hiệu lực": "11/01/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "101/2020/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý phí, lệ phí trong công tác thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-32782.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2021-01-03",
+  "files": [
+    {
+      "name": "2021_11 + 12_101-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDrMLoT3obHNyLwRmzAYV_d_idnMU0ViTEUC5uBOJVP_LErwyr3MdhYOxeoY1RZg7pjYz-CD9O5l79dOBS9eQ-g~~&file_name=2021_11+%2b+12_101-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_11 + 12_101-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDrMLoT3obHNyLwRmzAYV_SjkYWFzcnKmS3dYBiAXfTIvsXaoJ4gLdPOEyFd3aE0zGKwJXLo8H_XzRUoW_46Upw~~&file_name=2021_11+%2b+12_101-2020-TT-BTC.doc",
+      "path": "raw/congbao/32783/2021_11---12_101-2020-TT-BTC.doc",
+      "sha256": "d2e26ab59aaa12b98eeaaef1b54801a70d368f66426148646886d72a5040d95b",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

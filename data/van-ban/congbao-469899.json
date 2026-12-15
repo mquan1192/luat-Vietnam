@@ -598,5 +598,27 @@
         "(3) Các đơn vị chức năng thuộc Bộ Văn hóa, Thể thao và Du lịch, Bộ Ngoại giao, Bộ Xây dựng, Bộ Quốc phòng, Bộ Tài chính và Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương có liên quan."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "151/2024/NĐ-CP",
+      "id": "congbao-43411"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "184/2025/NĐ-CP",
+      "id": "congbao-45448"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "36/2024/QH15",
+      "id": "congbao-42555"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

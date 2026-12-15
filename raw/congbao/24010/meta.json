@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24010",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2017-tt-bgtvt-24010.htm",
+  "fetched_at": "2026-12-14T08:57:54.044506753Z",
+  "page_sha256": "ef7260be34a4850821272fa9664ae7757285b65a50ce611db343ca980a094973",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/06/2017",
+    "Ngày hiệu lực": "30/07/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "18/2017/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật khảo sát đo sâu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-24008.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2017-06-22",
+  "files": [
+    {
+      "name": "2017_459 + 460_18-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrYh6a0qXJHx0cnJAhtM-SwqopRC4uWgA4qoiRGpgRUh3wTlJuk7m0UNo4SEJLXzYW_hTcWCYdQNfdY00B8jA7g~~&file_name=2017_459+%2b+460_18-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_459 + 460_18-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrYh6a0qXJHx0cnJAhtM-SwJhLQFjxMAdAfKPbASaeKdnJQTr8aCE6eqRjjgV3xnaUF4uVmB9XTGFWbJ_9y_wsg~~&file_name=2017_459+%2b+460_18-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/24010/2017_459---460_18-2017-TT-BGTVT.doc",
+      "sha256": "b265e5cf5f15506fdf6a8ed018e09fc6cabf61f32eb29ee07f1913b3e24978ee",
+      "bytes": 2965504,
+      "content_type": "application/msword"
+    }
+  ]
+}

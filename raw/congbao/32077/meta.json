@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32077",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2020-tt-bct-32077.htm",
+  "fetched_at": "2026-12-14T07:01:14.323069991Z",
+  "page_sha256": "e8094442379bac346ea449e668e79e440f3bb0ef6627a7a77f19fc61d85d1215",
+  "attrs": {
+    "Công báo": "897 + 898",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2020",
+    "Ngày hiệu lực": "30/10/2020",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "22/2020/TT-BCT",
+    "Trích yếu": "quy định điều kiện, trình tự ngừng, giảm mức cung cấp điện. BỘ THÔNG TIN VÀ TRUYỀN THÔNG."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/897-898-32075.htm",
+  "cong_bao_title": "Công báo số 897 + 898 ngày 2020-09-26",
+  "files": [
+    {
+      "name": "2020_897 + 898_22-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpUIuvwQGYhvYgCGSOwA2mLHWsh-fHgPF_wutoMSovKCn0EvThZ1sNSerfW5yxylLxoluW9vcztFTrEK-jyOWIw~~&file_name=2020_897+%2b+898_22-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_897 + 898_22-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpUIuvwQGYhvYgCGSOwA2mITzvpdZDDNM6W_uWjh9hEL0CPIsooDmn8vcP-5j42sjisnKuoHV6BNLpwIb6BqsXw~~&file_name=2020_897+%2b+898_22-2020-TT-BCT.doc",
+      "path": "raw/congbao/32077/2020_897---898_22-2020-TT-BCT.doc",
+      "sha256": "5e977eb25e62c20f4ad03e57a8e16b72e140171fd64d2525df8adc752505503c",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

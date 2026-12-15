@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2703",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2012-tt-byt-2703.htm",
+  "fetched_at": "2026-12-14T11:46:40.294893038Z",
+  "page_sha256": "cf82bd22124244507477e0f844bc0b8ee46ec888a182cb69dc2f44a606d773ab",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/10/2012",
+    "Ngày hiệu lực": "05/12/2012",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "16/2012/TT-BYT",
+    "Trích yếu": "quy định về điều kiện an toàn thực phẩm đối với cơ sở sản xuất, kinh doanh thực phẩm, dụng cụ, vật liệu bao gói, chứa đựng thực phẩm thuộc phạm vi quản lý của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-17014.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2012-11-01",
+  "files": [
+    {
+      "name": "2012_643 + 644-16_2012_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzhh7vf158UFGBZsAuiXBAUVtkY-bzaVzS-vnzcj2j9Er1D9AAq4lc-BT898F6WsKsDHd_571T-DmTM9aHwQJxQ~~&file_name=2012_643+%2b+644-16_2012_TT-BYT.pdf",
+      "path": "raw/congbao/2703/2012_643---644-16_2012_TT-BYT.pdf",
+      "sha256": "ba0d20a2240fa9826c3055555271318e381f0738e4ed18b01152681658507bd4",
+      "bytes": 278602,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

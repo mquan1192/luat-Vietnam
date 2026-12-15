@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "13823",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2011-tt-bgddt-13823.htm",
+  "fetched_at": "2026-12-14T13:57:54.944466816Z",
+  "page_sha256": "f8bac2c2c651fb09c5e1585422cf32fe586e7bac5553f5a4c24ab0484e2961ff",
+  "attrs": {
+    "Công báo": "661 + 662 , 663 + 664",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "59/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình khung trung cấp chuyên nghiệp các nhóm ngành: Công nghệ hóa học, vật liệu, luyện kim và môi trường; Công nghệ kỹ thuật địa chất, địa vật lý và trắc địa; Công nghệ kỹ thuật điện, điện tô và viễn thông; Công nghệ kỹ thuật cơ khí; Công nghệ kỹ thuật kiến trúc và công tình xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/661-662-13822.htm",
+  "cong_bao_title": "Công báo số 661 + 662 ngày 2011-12-31",
+  "files": [
+    {
+      "name": "2011_661 + 662-59_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6Cn5e4ug1QQJUATkwwv3h9AVnjhJNYRvRxRvXV6sa4HUS73aBlM3Gwc96AU8HW9ujHXY5LKByRH5JDrZ3t1Ig~~&file_name=2011_661+%2b+662-59_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/13823/2011_661---662-59_2011_TT-BGDĐT.pdf",
+      "sha256": "2fb93515e7341fa1335f3530b365314ccf7198ad41e3fe98784a2a84e1ce9d3c",
+      "bytes": 1220118,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_663 + 664-59_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6Cn5e4ug1QQJUATkwwv3p1Q2xA89nD0sS4o-MKsrvLd6rONTGCkxzUP6iGHiF45oOMmQL_86JsYTeyqRouqTA~~&file_name=2011_663+%2b+664-59_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/13823/2011_663---664-59_2011_TT-BGDĐT.pdf",
+      "sha256": "8ccbfbf10e26cb883133366cc35a91a9e4defdbf92eb5a4270a90067e71b3362",
+      "bytes": 1005643,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

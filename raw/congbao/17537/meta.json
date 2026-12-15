@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17537",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2012-tt-bgddt-17537.htm",
+  "fetched_at": "2026-12-14T13:38:29.455871962Z",
+  "page_sha256": "87cd18dcdb51b0381dd5439df6b5e50f80d9a0b36a57c4e69dbc810c5936753b",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2012",
+    "Ngày hiệu lực": "16/01/2013",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "44/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành mẫu bằng tốt nghiệp trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-17535.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2012-12-30",
+  "files": [
+    {
+      "name": "2012_779 + 780-44_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSeSqt2RSKaVo0sB-VRUyh7F183-fZ6acou1Aawbngl3xjjQKUiAk9fPHT_3WTp8FKckJfqLMBDURqehWxxvTJg~~&file_name=2012_779+%2b+780-44_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/17537/2012_779---780-44_2012_TT-BGDĐT.pdf",
+      "sha256": "56a895b4ce756aa1a2a66772dfef74b8a5a0257653ab5b1d12004b1469968f07",
+      "bytes": 386603,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

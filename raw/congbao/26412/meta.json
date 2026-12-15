@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26412",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-bvhttdl-26412.htm",
+  "fetched_at": "2026-12-14T08:06:57.044851766Z",
+  "page_sha256": "fd52a166fb3e7e7d6dac43947669763bde7e7c7258171fd20d9dc1766dae5c9c",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/04/2018",
+    "Ngày hiệu lực": "15/05/2018",
+    "Người ký": "NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "20/2018/TT-BVHTTDL",
+    "Trích yếu": "quy định về cơ sở vật chất, trang thiết bị và tập huấn nhân viên chuyên môn đối với môn Patin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-26410.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2018-05-22",
+  "files": [
+    {
+      "name": "2018_607 + 608_20-2018-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkthf6B8Jmdh2xjc4yxq-FBv9837MzXf55IXxvNQCoJDfW3NPWvVM6mqvVXsgEMnADrxUgrQn10PZTcb1CU761w~~&file_name=2018_607+%2b+608_20-2018-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2018_607 + 608_20-2018-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkthf6B8Jmdh2xjc4yxq-FNtjJMERQwcLKKU96CZ_BN3J9AABFoXadvWnd14iJCpH-W1Y1_V6XaiRgdcSdV8eVQ~~&file_name=2018_607+%2b+608_20-2018-TT-BVHTTDL.doc",
+      "path": "raw/congbao/26412/2018_607---608_20-2018-TT-BVHTTDL.doc",
+      "sha256": "89050fc3afc52cee1aebec49d877f927787878b8687692ea58a2bf772009e1cf",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

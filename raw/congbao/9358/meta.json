@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9358",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-bct-9358.htm",
+  "fetched_at": "2026-12-14T11:20:36.458163922Z",
+  "page_sha256": "c55ad01322d53a850a98075e091dd0be2d7d91439259fac3df45ea81b5a99350",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2011",
+    "Ngày hiệu lực": "15/05/2011",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "09/2011/TT-BCT",
+    "Trích yếu": "quy định về việc quản lý, sử dụng chữ ký số, chứng thư số và dịch vụ chứng thực chữ ký số của Bộ Công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-9353.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2011-04-25",
+  "files": [
+    {
+      "name": "2011_223 + 224-09_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6BxaaxJ-kB60ZIqDzaD8RuPHcsIK3PuaOR9zhhY9pb8xC5f8ubOFZzu8qUwrNRpJ&file_name=2011_223+%2b+224-09_2011_TT-BCT.pdf",
+      "path": "raw/congbao/9358/2011_223---224-09_2011_TT-BCT.pdf",
+      "sha256": "aa4bc7df776940d983d9180c956e8152c8062f6815df65d8150da8f497357a0c",
+      "bytes": 375059,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

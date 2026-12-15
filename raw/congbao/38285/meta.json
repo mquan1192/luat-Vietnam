@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38285",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2022-tt-nhnn-38285.htm",
+  "fetched_at": "2026-12-14T06:02:54.517933573Z",
+  "page_sha256": "9f51ccb27cd7adbc1672da94a8c2f6209f5369a43224d4e1dad163c81ca5efc5",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2022",
+    "Ngày hiệu lực": "17/01/2023",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "16/2022/TT-NHNN",
+    "Trích yếu": "quy định về việc lưu ký và sử dụng giấy tờ có giá tại Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-38282.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2022-12-13",
+  "files": [
+    {
+      "name": "2022_903 + 904_16-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZz3-poALxVWLZgfAZ4f6wvV7j0jnNPeswCv9xf9DS-fY0BXZaI5RsCz1qbT7m9RhXDoPgXTfdoRAiqswDPhHaA~~&file_name=2022_903+%2b+904_16-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_903 + 904_16-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZz3-poALxVWLZgfAZ4f6wj-GYcpXV1gPRTIp0WRqZMBKz4jlTxl9WkY0QsF9Hy1m3u248M7tqkhqP_7Adygc2w~~&file_name=2022_903+%2b+904_16-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38285/2022_903---904_16-2022-TT-NHNN.doc",
+      "sha256": "eef14a5073bcbf9ea6647923d1a4a749dd5b47d1d8027df21dbe14833c2b7778",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

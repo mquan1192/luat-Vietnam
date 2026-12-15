@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40152",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2023-tt-byt-40152.htm",
+  "fetched_at": "2026-12-14T05:47:55.096864500Z",
+  "page_sha256": "17bc10e2574ac9a8faf967ce98528bbed9af9d8764f829986425ffad5e3c294b",
+  "attrs": {
+    "Công báo": "1047 + 1048",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/09/2023",
+    "Ngày hiệu lực": "09/11/2023",
+    "Người ký": "ĐỖ XUÂN TUYÊN",
+    "Số, ký hiệu": "17/2023/TT-BYT",
+    "Trích yếu": "sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật về an toàn thực phẩm do Bộ trưởng Bộ Y tế ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1047-1048-40151.htm",
+  "cong_bao_title": "Công báo số 1047 + 1048 ngày 2023-10-06",
+  "files": [
+    {
+      "name": "2023_1047 + 1048_17-2023-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAN4MhNxpzKF_0FABWgr4zzVh-kmq-6-nnTWZujzvGIuFTAeCHBQhI5fj09xlNVTlc2K7sEbaPIP8d9OncaqhlA~~&file_name=2023_1047+%2b+1048_17-2023-TT-BYT.pdf"
+    },
+    {
+      "name": "2023_1047 + 1048_17-2023-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAN4MhNxpzKF_0FABWgr4zyFgs4XY8YpI00qWHx2hpRGvba2rOkFIXSwHESo6NCDim6FaKBd4G3qtRJU3xTXrzw~~&file_name=2023_1047+%2b+1048_17-2023-TT-BYT.doc",
+      "path": "raw/congbao/40152/2023_1047---1048_17-2023-TT-BYT.doc",
+      "sha256": "85da5a9b4cb1f7f40846e5a592a685c2562604ff82ac07925c1764e17bd211d1",
+      "bytes": 1458176,
+      "content_type": "application/msword"
+    }
+  ]
+}

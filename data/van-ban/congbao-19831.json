@@ -1731,5 +1731,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "45/2013/NĐ-CP",
+      "id": "congbao-3796"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "59/2015/NĐ-CP",
+      "id": "congbao-13646"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "84/2015/QH13",
+      "id": "congbao-15356"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

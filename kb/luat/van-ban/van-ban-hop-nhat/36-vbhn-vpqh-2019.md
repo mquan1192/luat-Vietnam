@@ -7,6 +7,8 @@ ngay_ban_hanh: 2019-12-16
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-36-vbhn-vpqh-31027.htm
 fetched_at: 2026-12-13T05:59:13.795036207+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 36/VBHN-VPQH: hợp nhất Luật Hàng không dân dụng Việt Nam.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:59:13.795036207+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Hàng không dân dụng Việt Nam. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

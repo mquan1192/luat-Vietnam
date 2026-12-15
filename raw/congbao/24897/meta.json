@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24897",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2017-tt-btnmt-24897.htm",
+  "fetched_at": "2026-12-14T08:33:25.397164010Z",
+  "page_sha256": "5a0c3e6bd42d422198f1d397b65818b8b46dc6e092e64348d472abd9fd024794",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/09/2017",
+    "Ngày hiệu lực": "01/12/2017",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "31/2017/TT-BTNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-24895.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2017-10-21",
+  "files": [
+    {
+      "name": "2017_791 + 792_31-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNYK9Nf_p4YzJHeMe5FhIdL5GkAqEvr0J4cyG7d_zxwMOqU3J-jRdT6prh4SRxhOlY9YPbJQkX2mQiw2Ds6logw~~&file_name=2017_791+%2b+792_31-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_791 + 792_31-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNYK9Nf_p4YzJHeMe5FhIdKv0KJQAE7oTKEOuuJ1BdqFOJugs7FIfzXR4IgOHuLdwic7wRHpe3ZzwTXOhwSeKqA~~&file_name=2017_791+%2b+792_31-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24897/2017_791---792_31-2017-TT-BTNMT.doc",
+      "sha256": "41324e7d937a2dda2f6e5f62934bb7c04a3d9356e096d80345de61548c2f10f8",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

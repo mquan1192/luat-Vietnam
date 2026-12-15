@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46634",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2025-tt-nhnn-46634.htm",
+  "fetched_at": "2026-12-14T04:47:27.428182454Z",
+  "page_sha256": "c85387f9d7f3239b41a36d2c8f7199ebcffa5e55a7a88f8ea4fb0822a7d99886",
+  "attrs": {
+    "Công báo": "1633 + 1634",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "Phạm Quang Dũng",
+    "Số, ký hiệu": "38/2025/TT-NHNN",
+    "Trích yếu": "ban hành Quy chế kiểm soát nội bộ, kiểm toán nội bộ Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1633-1634-46627.htm",
+  "cong_bao_title": "Công báo số 1633 + 1634 ngày 2025-11-30",
+  "files": [
+    {
+      "name": "2025_1633 + 1634_38-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-h_04RTKEvZT7NXgea_aPvnRFyU0YVNkC38KdKS0HUVVWlKgGIjY-P3JeCQBt3a1xH14cTrx271RtsfHJN_OZg~~&file_name=2025_1633+%2b+1634_38-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1633 + 1634_38-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-h_04RTKEvZT7NXgea_aPn8Fc9-GhT_tCxEg4sAFy31C7GEj5MndRYLens_XAE9zkmDhLnubE_MuK2M7lsPCTg~~&file_name=2025_1633+%2b+1634_38-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46634/2025_1633---1634_38-2025-TT-NHNN.doc",
+      "sha256": "d5c97e5dd2e50fb297a4bb7ae1c1981b90d168f2f005c1b35a2dff7604e91a3c",
+      "bytes": 582144,
+      "content_type": "application/msword"
+    }
+  ]
+}

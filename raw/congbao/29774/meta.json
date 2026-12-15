@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "29774",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2019-tt-bldtbxh-29774.htm",
+  "fetched_at": "2026-12-14T07:25:13.067374120Z",
+  "page_sha256": "071430ef1ea64123689cabfcfa7537f488da8c6c4700c77aeb7afe33e6f41ba6",
+  "attrs": {
+    "Công báo": "821 + 822 , 823 + 824",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/09/2019",
+    "Ngày hiệu lực": "02/11/2019",
+    "Người ký": "ĐÀO NGỌC DUNG",
+    "Số, ký hiệu": "15/2019/TT-BLĐTBXH",
+    "Trích yếu": "quy định Chế độ báo cáo thống kê Ngành Lao động - Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-29772.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2019-10-14",
+  "files": [
+    {
+      "name": "2019_821 + 822_15-2019-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwFbzDKR8Lzy9gQXvE7OlpOZ-WyVg_TQVa9kIytWzyNBwa5SdcW6VlhLixOBWgQ4fTEXO5IlZtKaPhXnyKBp7-Q~~&file_name=2019_821+%2b+822_15-2019-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_821 + 822_15-2019-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwFbzDKR8Lzy9gQXvE7OlpAQV7-CKowajmo-bwu0mJBZzTq7KlZIeFVINLD88D49wsmYXrVqFiSGXXK86kFP7uw~~&file_name=2019_821+%2b+822_15-2019-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/29774/2019_821---822_15-2019-TT-BLĐTBXH.doc",
+      "sha256": "2fa2716442f4069be862dee3d3e31dbab0e09d2b889839ca7049b95c6f46c39e",
+      "bytes": 2015232,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_823 + 824_15-2019-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwFbzDKR8Lzy9gQXvE7OlpIm_yHcTeqEYm6dixRS1IhJO53sh3wUEXTzX0GFqRh3vopVgU21N470UWfMTXlTwaQ~~&file_name=2019_823+%2b+824_15-2019-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_823 + 824_15-2019-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwFbzDKR8Lzy9gQXvE7OlpGr5U6dWdFcmdYq25irdt_Kc8gohvp24pT4ALzoV1OHP_PzbHpGNN1bbq5Bc6vy07w~~&file_name=2019_823+%2b+824_15-2019-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/29774/2019_823---824_15-2019-TT-BLĐTBXH.doc",
+      "sha256": "4a0ccdf9835409e13c25ae5a3d718b20bdcdd1da8ec2a6ee7c99e78cd80f7d1c",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

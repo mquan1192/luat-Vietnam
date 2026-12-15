@@ -420,5 +420,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "10/2012/QH13",
+      "id": "congbao-2771"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "34/2008/NĐ-CP"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "46/2011/NĐ-CP",
+      "id": "congbao-4990"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "11/2016/NĐ-CP",
+      "id": "congbao-19031"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

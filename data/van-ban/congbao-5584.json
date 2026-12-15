@@ -691,5 +691,20 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2008/QĐ-BCT"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "31/2006/QĐ-BCN"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "32/2006/QĐ-BCN"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

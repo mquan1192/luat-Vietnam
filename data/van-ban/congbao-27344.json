@@ -319,5 +319,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "99/2019/NĐ-CP",
+      "id": "congbao-30348"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "142/2025/NĐ-CP",
+      "id": "congbao-45154"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9325",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2013-tt-btnmt-9325.htm",
+  "fetched_at": "2026-12-14T13:15:42.763313646Z",
+  "page_sha256": "0526b8f2d311e89c2289045bd3b02c2afdc01179d0c84acb25b911a8f52beeab",
+  "attrs": {
+    "Công báo": "805 + 806",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "36/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Lào Cai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/805-806-9324.htm",
+  "cong_bao_title": "Công báo số 805 + 806 ngày 2013-11-21",
+  "files": [
+    {
+      "name": "2013_805 + 806-36_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpA3ZNKC7fTMHtkpPm6U3fluLdfrZh2PlHr7jqDJFKc525mYi09AO3pcJ1XRu2aRuO7fPHgY58nmmi6xFSi73ug~~&file_name=2013_805+%2b+806-36_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/9325/2013_805---806-36_2013_TT-BTNMT.pdf",
+      "sha256": "3b751b54b8cd18ea45edb470b44fa2db7f7323a51c2b58b68d2e9365bbe77fbc",
+      "bytes": 2611454,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

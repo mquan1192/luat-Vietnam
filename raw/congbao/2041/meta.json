@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2041",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2010-tt-bxd-2041.htm",
+  "fetched_at": "2026-12-14T11:34:30.338311624Z",
+  "page_sha256": "6f66a9dba42677a2b04acf5d968affc3485438eb653d5153d194b7b3153051e1",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2010",
+    "Ngày hiệu lực": "15/09/2010",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "08/2010/TT-BXD",
+    "Trích yếu": "hướng dẫn phương pháp điều chỉnh giá hợp đồng xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-2032.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2010-08-25",
+  "files": [
+    {
+      "name": "2010_503 + 504-08_2010_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsAsY44ltFMj4Wj_DYS5z9iRMU81IGDIXhUOWuW7fJSR4pHW0n5O38AsLtp8OAs22&file_name=2010_503+%2b+504-08_2010_TT-BXD.pdf",
+      "path": "raw/congbao/2041/2010_503---504-08_2010_TT-BXD.pdf",
+      "sha256": "fb6957def1171a24bc3ecb4a29f1020c61460fef30bbf276253b675315c97420",
+      "bytes": 325256,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

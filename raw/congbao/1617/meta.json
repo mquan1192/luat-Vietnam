@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1617",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-73-2011-qd-ttg-1617.htm",
+  "fetched_at": "2026-12-14T09:13:44.530334911Z",
+  "page_sha256": "4bb15128d5f0a1bef5d789646ad9a95121a58f60e77e5ce35475fc5a64cf143b",
+  "attrs": {
+    "Công báo": "85 + 86",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "73/2011/QĐ-TTg",
+    "Trích yếu": "về việc quy định một số chế độ phụ cấp đặc thù đối với công chức, viên chức, người lao động trong các cơ sở y tế công lập và chế độ phụ cấp chống dịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/85-86-13990.htm",
+  "cong_bao_title": "Công báo số 85 + 86 ngày 2012-01-12",
+  "files": [
+    {
+      "name": "2012_85 + 86-73_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR21Qhn7E8do-DlBU_Fv5ZfPPvLEV8YQE6Fj8WrUYDy2DPVpAXHlga0mnQrlZK6Qlg&file_name=2012_85+%2b+86-73_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1617/2012_85---86-73_2011_QĐ-TTg.pdf",
+      "sha256": "64a5d3e928e1a5c5834a13714de38cf424c2f8873d92b2c73f555dd0992d8888",
+      "bytes": 261302,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

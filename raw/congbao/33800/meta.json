@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33800",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2021-tt-btc-33800.htm",
+  "fetched_at": "2026-12-14T06:40:42.064697350Z",
+  "page_sha256": "de9e9c538649614b5b7428c534e2cb278adfb3029e34fe5e1200f7447a9ad98b",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/05/2021",
+    "Ngày hiệu lực": "05/07/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "33/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong hoạt động kiểm dịch và bảo vệ thực vật thuộc lĩnh vực nông nghiệp"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-33798.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2021-06-12",
+  "files": [
+    {
+      "name": "2021_635 + 636_33-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzvXMhMTe4jOjXMXJpE1xVjYcPvX0xprNk-CHv-_AIcydfL8ArGu0E2GwOkcp7_ujcmdV_HF8AdBuPfxO69V6Mw~~&file_name=2021_635+%2b+636_33-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_635 + 636_33-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzvXMhMTe4jOjXMXJpE1xVkAyLN7b3Ji44q13sZ-JJocBmAiIn4chhMHooU9taikafhPcrol8iajjDNYX2mRFeA~~&file_name=2021_635+%2b+636_33-2021-TT-BTC.doc",
+      "path": "raw/congbao/33800/2021_635---636_33-2021-TT-BTC.doc",
+      "sha256": "8fdbae33dbf16b7b32c8f225b185716d5b197edaac68955d038bd649995ad92b",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

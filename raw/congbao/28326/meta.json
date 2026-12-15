@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28326",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2019-tt-bvhttdl-28326.htm",
+  "fetched_at": "2026-12-14T07:36:38.873746972Z",
+  "page_sha256": "5341a1233bd0caf0065551306bbd75859412e432a6d03a43841d03d2fabfa45e",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/01/2019",
+    "Ngày hiệu lực": "05/03/2019",
+    "Người ký": "NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "01/2019/TT-BVHTTDL",
+    "Trích yếu": "quy định về đánh giá phong trào thể dục, thể thao quần chúng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-28323.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2019-02-08",
+  "files": [
+    {
+      "name": "2019_161 + 162_01-2019-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_FNa7bNtHiPRU-EmYQQ8oNJvY09-EzaZL8kuEVO8AjXGlxD43QdVhrxMUD_2Bhwn25k_eAKbBADaDjQc8mS2Yw~~&file_name=2019_161+%2b+162_01-2019-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2019_161 + 162_01-2019-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_FNa7bNtHiPRU-EmYQQ8oFmuRiaPJh_kgWpUqh5EQBD31ZqA6yWylCh8i9OmlRm-bD4hbHd8KD7ik8Ga-UQJEw~~&file_name=2019_161+%2b+162_01-2019-TT-BVHTTDL.doc",
+      "path": "raw/congbao/28326/2019_161---162_01-2019-TT-BVHTTDL.doc",
+      "sha256": "d43f7d3079127fa93d329cc04b302d32d10e4f8ab2fa940c7046aa4ea4e74194",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

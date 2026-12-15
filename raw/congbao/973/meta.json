@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "973",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-89-2010-tt-bqp-973.htm",
+  "fetched_at": "2026-12-14T14:44:48.863193761Z",
+  "page_sha256": "0ecd3607fdcac5e3eeef3495dcf4187683e53373fea21b9c3466238a563d8706",
+  "attrs": {
+    "Công báo": "430 + 431",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/07/2010",
+    "Ngày hiệu lực": "16/08/2010",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "89/2010/TT-BQP",
+    "Trích yếu": "quy định việc áp dụng các hình thức kỷ luật, thời hạn, trình tự và thẩm quyền xử lý kỷ luật đối với cán bộ, chiến sĩ và tổ chức dân quân tự vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/430-431-964.htm",
+  "cong_bao_title": "Công báo số 430 + 431 ngày 2010-07-25",
+  "files": [
+    {
+      "name": "2010_430 + 431-89_2010_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ27cQ7FI5qILvjtzKlHGZHzJ7VSCDQFRyjmq3kqDSA_ULg_CjP08iQW63wmL2ALP&file_name=2010_430+%2b+431-89_2010_TT-BQP.pdf",
+      "path": "raw/congbao/973/2010_430---431-89_2010_TT-BQP.pdf",
+      "sha256": "96acd724c44766b89cae805473ea6a8c35f8195dedd323b3b88e0e9dae0a5641",
+      "bytes": 290335,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

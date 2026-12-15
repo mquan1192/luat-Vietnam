@@ -6,6 +6,7 @@ co_quan: "BỘ TÀI CHÍNH"
 ngay_ban_hanh: 2016-07-20
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-btc-20525.htm
 fetched_at: 2026-12-13T14:27:59.838116375+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
 ---
 
 # Văn bản hợp nhất số 11/VBHN-BTC: hợp nhất Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý giá, phí, lệ phí, hóa đơn.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T14:27:59.838116375+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | ĐỖ HOÀNG ANH TUẤN |
 | Trích yếu | hợp nhất Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực quản lý giá, phí, lệ phí, hóa đơn. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

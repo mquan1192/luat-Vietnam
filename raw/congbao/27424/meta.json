@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27424",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2018-tt-btnmt-27424.htm",
+  "fetched_at": "2026-12-14T07:54:55.456594956Z",
+  "page_sha256": "3bc1dc579e6d629159a29d7d3dad6ee853484beafcc5000fe3e3eedb79809421",
+  "attrs": {
+    "Công báo": "987 + 988",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2018",
+    "Ngày hiệu lực": "22/10/2018",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "07/2018/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Hậu Giang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/987-988-27423.htm",
+  "cong_bao_title": "Công báo số 987 + 988 ngày 2018-10-18",
+  "files": [
+    {
+      "name": "2018_987 + 988_07-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDfWNwmWgusaj5Nd0RGSpEOtiiDb3cH8eUWki8xKD6D__dXXjS9nw5sqz_sb9uwDpIePAE0ac-Wwo9QkPic65rg~~&file_name=2018_987+%2b+988_07-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_987 + 988_07-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDfWNwmWgusaj5Nd0RGSpEAqwalZi_227cNagaA4zYS9ybYxIYY2-_nrhbRSDCEWgcUwljWBl9ZLZhHbgi77ofg~~&file_name=2018_987+%2b+988_07-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27424/2018_987---988_07-2018-TT-BTNMT.doc",
+      "sha256": "47ea10ca2751fda8621d46fa3cf4cfdf118e1348f07bf7a0dfc02d8cc4a8c2c0",
+      "bytes": 5931008,
+      "content_type": "application/msword"
+    }
+  ]
+}

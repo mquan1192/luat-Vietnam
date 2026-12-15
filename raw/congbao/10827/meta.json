@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "10827",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2014-tt-btnmt-10827.htm",
+  "fetched_at": "2026-12-14T09:39:53.375001525Z",
+  "page_sha256": "da2cf015e75fdef6c61f7906df51e4dca011c53fac31fe95b5916f7bca63500b",
+  "attrs": {
+    "Công báo": "601 + 602 , 603 + 604",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/05/2014",
+    "Ngày hiệu lực": "15/07/2014",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "26/2014/TT-BTNMT",
+    "Trích yếu": "ban hành Quy trình và Định mức kinh tế - kỹ thuật xây dựng cơ sở dữ liệu tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-10813.htm",
+  "cong_bao_title": "Công báo số 601 + 602 ngày 2014-06-20",
+  "files": [
+    {
+      "name": "2014_601 + 602-26_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzX51zOZUxgHsJDAqA_vC-t5RsJ2_8GQvzNfHmyGbjhioIo9h-UOv4jfVSfmWr5Y_bnDnyrWAgC8kcbG9fZm9BQ~~&file_name=2014_601+%2b+602-26_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10827/2014_601---602-26_2014_TT-BTNMT.pdf",
+      "sha256": "5465c63092d02f3c15d61940db1c89872cb3c315fd2226a34bd4d59929259b07",
+      "bytes": 1726971,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_603 + 604-26_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsTbNWXY0mRs9urwcz9ykIfO5-eRd45UD40t9Mzps1iqu2BQJLNWxPvVSNTjMO7djf-j8dzpYvo5nE24Nrq79ZQ~~&file_name=2014_603+%2b+604-26_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/10827/2014_603---604-26_2014_TT-BTNMT.pdf",
+      "sha256": "bf22f6478c7556a673d9071fa67d83d48d904d7fa7b0f5c7353735b23b174ce1",
+      "bytes": 1726612,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

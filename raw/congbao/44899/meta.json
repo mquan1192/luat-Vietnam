@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44899",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2025-tt-bnnmt-44899.htm",
+  "fetched_at": "2026-12-14T05:02:44.084210261Z",
+  "page_sha256": "ad95b6724602add6a261b50a36270ef99bf81f202ae866e542feffb42add898b",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2025",
+    "Ngày hiệu lực": "14/11/2025",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "01/2025/TT-BNNMT",
+    "Trích yếu": "ban hành 03 quy chuẩn kỹ thuật quốc gia về chất lượng môi trường xung quanh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-44895.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2025-05-29",
+  "files": [
+    {
+      "name": "2025_713 + 714_01-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpZv6fNwBrvzdeIm9KjsgdV4YcmY24ArnI5aDLnVpTYR_k4ZdZA4Gry3NZ8Ew4daeluMiSg5BwyjLruccO_J8bA~~&file_name=2025_713+%2b+714_01-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_713 + 714_01-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpZv6fNwBrvzdeIm9KjsgdYK0ERvdqOgJSLqKrLLbjghvaUYPT6BN-yU_-7iojkFsURxuqGSUwADWAe13WRI_bQ~~&file_name=2025_713+%2b+714_01-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/44899/2025_713---714_01-2025-TT-BNNMT.doc",
+      "sha256": "ec060c77a3c81a06e590a2701c665608bfc9f83a566a3dc4a0c55729f03b448d",
+      "bytes": 1179648,
+      "content_type": "application/msword"
+    }
+  ]
+}

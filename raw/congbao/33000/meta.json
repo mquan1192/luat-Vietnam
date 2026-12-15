@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33000",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-140-2020-tt-bca-33000.htm",
+  "fetched_at": "2026-12-14T06:53:15.706935485Z",
+  "page_sha256": "29dea1901ae397b554b6460b4643f06bf64554f97cf921ebee3f694fcd9c6750",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2020",
+    "Ngày hiệu lực": "08/02/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "140/2020/TT-BCA",
+    "Trích yếu": "quy định về triển khai các hoạt động chữa cháy và cứu nạn, cứu hộ của lực lượng Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-32999.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2021-01-27",
+  "files": [
+    {
+      "name": "2021_121 + 122_140-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL5S77u4F5zT5HQ0UYSLMwJOJTNSuJpQHn6Y2UFKeLYODjQl2WynX_RC4QZXPZg5ppsuANFieZxjD6eziAt5NCA~~&file_name=2021_121+%2b+122_140-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_121 + 122_140-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL5S77u4F5zT5HQ0UYSLMwA9aFlZ4adJxiOMtKlzP7fpD95IdDyYRzHwrScflaaHVOBsT0CXdeWA_BPDI-syHbw~~&file_name=2021_121+%2b+122_140-2020-TT-BCA.doc",
+      "path": "raw/congbao/33000/2021_121---122_140-2020-TT-BCA.doc",
+      "sha256": "a3db93df0dfe4e4355cc05715a409eb59d014b4fa1007584d61d2c656da4c37e",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

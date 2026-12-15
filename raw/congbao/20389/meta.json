@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20389",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2016-tt-bldtbxh-20389.htm",
+  "fetched_at": "2026-12-14T09:50:46.312596843Z",
+  "page_sha256": "712879a547cd1bd8cf7446621190111a3f0b813654f22d4a8cf5e9d7e0f99d54",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2016",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "DOÃN MẬU DIỆP",
+    "Số, ký hiệu": "13/2016/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Danh mục công việc có yêu cầu nghiêm ngặt về an toàn, vệ sinh lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-20382.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2016-08-01",
+  "files": [
+    {
+      "name": "13_2016_TT-BLĐTBXH(14931).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_pJjzO4AucJg73FjlmpDc-yb7dEuA1Bsqlq6g5QF7_aSKQZ5qGFtb3LJ7n8KPSnn&file_name=13_2016_TT-BL%c4%90TBXH(14931).pdf",
+      "path": "raw/congbao/20389/13_2016_TT-BLĐTBXH-14931-.pdf",
+      "sha256": "b27bdf2766025b419c547e70100b5148ee0d009e89fb82cfecf74d4af46c3197",
+      "bytes": 291407,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

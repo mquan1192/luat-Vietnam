@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4345",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2013-tt-bca-4345.htm",
+  "fetched_at": "2026-12-14T13:11:08.974541355Z",
+  "page_sha256": "0c53870049ca2c7b0079df37ae581c38578ad1f06ca68cdbef7d0db15527c31e",
+  "attrs": {
+    "Công báo": "179 + 180",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/12/2013",
+    "Ngày hiệu lực": "01/02/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "67/2013/TT-BCA",
+    "Trích yếu": "quy định việc cấp giấy thông hành xuất, nhập cảnh vùng biên giới cho công dân Việt Nam qua lại biên giới Việt Nam - Trung Quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/179-180-4342.htm",
+  "cong_bao_title": "Công báo số 179 + 180 ngày 2014-02-08",
+  "files": [
+    {
+      "name": "2014_179 + 180-67_2013_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDtBVwLtXIZ_h1_hIYau9rSnNSgawu7sPiDls5qYRxy2Z51CLH4HvneMnnA7uZkk&file_name=2014_179+%2b+180-67_2013_TT-BCA.pdf",
+      "path": "raw/congbao/4345/2014_179---180-67_2013_TT-BCA.pdf",
+      "sha256": "762395b3d2cbcea602a1c5f6b7db62ef785f0920548d0d31691e7fccbecf19d3",
+      "bytes": 314022,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

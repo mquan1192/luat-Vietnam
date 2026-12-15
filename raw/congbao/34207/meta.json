@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34207",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2021-tt-bgtvt-34207.htm",
+  "fetched_at": "2026-12-14T06:35:35.662106775Z",
+  "page_sha256": "4f878697c52efd1e7454ef05477caa153e905c9b99c23cb75a5679f7a9d2a51e",
+  "attrs": {
+    "Công báo": "737 + 738 , 739 + 740",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/08/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "16/2021/TT-BGTVT",
+    "Trích yếu": "quy định về kiểm định an toàn kỹ thuật và bảo vệ môi trường phương tiện giao thông cơ giới đường bộ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/737-738-34206.htm",
+  "cong_bao_title": "Công báo số 737 + 738 ngày 2021-08-31",
+  "files": [
+    {
+      "name": "2021_737 + 738_16-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0gL-2ho5f6z2rgdFDRuMoo9_VytBLt7ZpIGjmIXTmf_q8htd9do4N8GXmD-l6ADEJVowwX1IUP9slB7OCyCSpw~~&file_name=2021_737+%2b+738_16-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_737 + 738_16-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0gL-2ho5f6z2rgdFDRuMot4cyBOI33SOwrKGX8cBqFV82KhK79T-a6I_aTClmln8gSa2UIhLwbVq-YBuE6d4fw~~&file_name=2021_737+%2b+738_16-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34207/2021_737---738_16-2021-TT-BGTVT.doc",
+      "sha256": "63c10895a4960545a3c005a159c6a8e7c899428485081dd5b7bed278556e2d61",
+      "bytes": 1720320,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_739 + 740_16-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0gL-2ho5f6z2rgdFDRuMokFu7RVJ5Lv18TQ9DWwAjmu40HKd7yzIeGdn50Tvw-2WyymL_h_2tUcUJvy3Hy4EjA~~&file_name=2021_739+%2b+740_16-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_739 + 740_16-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0gL-2ho5f6z2rgdFDRuMoupXKWAvk9-_PLnCnIPKTBGY6aYvo5kwitRlK0RVVAA49poYUC-5DArUKxvj6S_TDA~~&file_name=2021_739+%2b+740_16-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34207/2021_739---740_16-2021-TT-BGTVT.doc",
+      "sha256": "ef44d8b03f9498d24a93183a668a9c72825d64c82af098c692c7f002f7430526",
+      "bytes": 1572864,
+      "content_type": "application/msword"
+    }
+  ]
+}

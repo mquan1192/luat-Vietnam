@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468952",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2026-tt-bgddt-468952.htm",
+  "fetched_at": "2026-12-14T04:36:01.728123859Z",
+  "page_sha256": "ad06ec8f8fd8456638caff37b74b57fdc2b663429a1436cb4ae6ea66705c76c7",
+  "attrs": {
+    "Công báo": "128",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/02/2026",
+    "Ngày hiệu lực": "10/02/2026",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "04/2026/TT-BGDĐT",
+    "Trích yếu": "Quy định về bảo trì công trình hàng hải và tần suất khảo sát thông báo hàng hải"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/128-47027.htm",
+  "cong_bao_title": "Công báo số 128 ngày 2026-02-27",
+  "files": [
+    {
+      "name": "2026_128_04/2026/TT-BGDĐT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw1jTugR9vJRrXBmpgHvKpe41G3dJubUvvaVYaMp-QT3faAIrhkyOyV0rD1vQCyukz&file_name=2026_128_04%2f2026%2fTT-BGD%c4%90T.docx",
+      "path": "raw/congbao/468952/2026_128_04-2026-TT-BGDĐT.docx",
+      "sha256": "bf21e98af2191e203ff3500618b9260ac81201b89d319bfb645fcdc67c9871fb",
+      "bytes": 59059,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_128_04/2026/TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwXh9pKex0e6PK3pc0J_nKot9TM4rbWiwybaZfngdS_waCO2vO2VoSWVvqHuEIMVNa&file_name=2026_128_04%2f2026%2fTT-BGD%c4%90T.pdf"
+    }
+  ]
+}

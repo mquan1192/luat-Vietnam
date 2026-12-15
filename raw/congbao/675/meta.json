@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "675",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2010-tt-bnv-675.htm",
+  "fetched_at": "2026-12-14T12:39:35.729308926Z",
+  "page_sha256": "e5139d0be2c12cc1ed1638494d376a60c5386f5fc736860b5b2d217f36052816",
+  "attrs": {
+    "Công báo": "404 + 405",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2010",
+    "Ngày hiệu lực": "15/08/2010",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "05/2010/TT-BNV",
+    "Trích yếu": "hướng dẫn về cung cấp, quản lý và sử dụng dịch vụ chứng thực chữ ký số chuyên dùng phục vụ các cơ quan thuộc hệ thống chính trị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/404-405-673.htm",
+  "cong_bao_title": "Công báo số 404 + 405 ngày 2010-07-19",
+  "files": [
+    {
+      "name": "2010_404 + 405-05_2010_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIEhcTbDDOQpHLIr5b7kH7vD1sPEub8V9GVbW0H0PpFgmcfk9p46P3MJ0a6CqMk5i&file_name=2010_404+%2b+405-05_2010_TT-BNV.pdf",
+      "path": "raw/congbao/675/2010_404---405-05_2010_TT-BNV.pdf",
+      "sha256": "271ce90b622d891fe5fce578553bfa5c631ebb0b6f2a4b1075a2656476fccc76",
+      "bytes": 353701,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

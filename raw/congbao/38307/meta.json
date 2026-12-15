@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38307",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2022-tt-bgtvt-38307.htm",
+  "fetched_at": "2026-12-14T06:02:18.216347405Z",
+  "page_sha256": "5b0be3b7386ebeccd0a35ce209ff19ac47c3e14e4bc5829ab67fa2ae5c7838e0",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/12/2022",
+    "Ngày hiệu lực": "01/02/2023",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "30/2022/TT-BGTVT",
+    "Trích yếu": "quy định biểu mẫu và việc quản lý, sử dụng biểu mẫu xử phạt vi phạm hành chính trong ngành Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-38305.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2022-12-17",
+  "files": [
+    {
+      "name": "2022_911 + 912_30-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe3Y_LteIZxhq6UL7rj2_EHTkQKcGgCq7VkZLewtloP6p-P0GIpwVen5amVCrc1u8bOlS7BWL1Zw25eC8jqe76Q~~&file_name=2022_911+%2b+912_30-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_911 + 912_30-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe3Y_LteIZxhq6UL7rj2_EE7bVYyXi60qU2gcJdjEHqdhyUZ1d1obDNuLxbIjvgm3Nkz46wOpIcKAupCNZy0A2g~~&file_name=2022_911+%2b+912_30-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/38307/2022_911---912_30-2022-TT-BGTVT.doc",
+      "sha256": "1505f2e4e03b291e00698ca340bf5031f7cc73b53884bb97ed278fb203535172",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

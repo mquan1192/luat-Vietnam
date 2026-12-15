@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3891",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2010-tt-bgddt-3891.htm",
+  "fetched_at": "2026-12-14T14:39:38.987049029Z",
+  "page_sha256": "f17758112a1eb695a59a2ca9bc626e31582da72ea41b16a766767a5f5ba68ce6",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/10/2010",
+    "Ngày hiệu lực": "27/11/2010",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "25/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tuyển chọn, tổ chức bồi dưỡng và xét tuyển vào học trình độ đại học, cao đẳng, trung cấp chuyên nghiệp đối với học sinh hệ dự bị đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-3879.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2010-10-28",
+  "files": [
+    {
+      "name": "2010_609 + 610-25_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk8JRmA-yeoXocGawNZP5FRtpkhobcf32dbnmOM5wh_qORn4iYn7EhC50f5OrISqHPGRju9kGxIxWOl_TqfiHWg~~&file_name=2010_609+%2b+610-25_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/3891/2010_609---610-25_2010_TT-BGDĐT.pdf",
+      "sha256": "0fbcb2a8b22e325e7d966fd06dfce9a324c418d35bc353069e40ec3c7664dfe7",
+      "bytes": 325632,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

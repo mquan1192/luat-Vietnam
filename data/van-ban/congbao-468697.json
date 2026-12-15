@@ -187,5 +187,16 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "108/2016/QH13",
+      "id": "congbao-19640"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

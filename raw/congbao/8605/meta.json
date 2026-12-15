@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8605",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2011-tt-btnmt-8605.htm",
+  "fetched_at": "2026-12-14T09:34:39.027206995Z",
+  "page_sha256": "26eb5784e38fd8d793c86dcb310a4c8fb46e27fb3daf9c6805bcc904eb8ea47e",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2011",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "46/2011/TT-BTNMT",
+    "Trích yếu": "quy định về bảo vệ môi trường làng nghề."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-14010.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2012-01-17",
+  "files": [
+    {
+      "name": "2012_101 + 102-46_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROjQb0nK6uWDPS2AB4dqDQbFLsFwRu292FEvXMO8OC6vhGNRCxCus0ALtm9iEzOZsxuj09j3yLQLhRacEgdUlSg~~&file_name=2012_101+%2b+102-46_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/8605/2012_101---102-46_2011_TT-BTNMT.pdf",
+      "sha256": "689b3f2c32712eb0e8be17b1cd5238e740825e2ae2e2a8ae24afe359e829478e",
+      "bytes": 491831,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

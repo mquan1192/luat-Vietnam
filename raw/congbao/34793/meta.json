@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34793",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-ubdt-34793.htm",
+  "fetched_at": "2026-12-14T06:30:04.942852635Z",
+  "page_sha256": "fc39bc57b0a82447e86017620c30ea1297b69b673aba92f5279a8d6677e2a5fd",
+  "attrs": {
+    "Công báo": "977 + 978 , 979 + 980",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2021",
+    "Ngày hiệu lực": "16/12/2021",
+    "Người ký": "Hầu A Lềnh",
+    "Số, ký hiệu": "01/2021/TT-UBDT",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn của cơ quan chuyên môn về công tác dân tộc thuộc Ủy ban nhân dân cấp tỉnh, cấp huyện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/977-978-34789.htm",
+  "cong_bao_title": "Công báo số 977 + 978 ngày 2021-11-20",
+  "files": [
+    {
+      "name": "2021_977 + 978_01-2021-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRitL_NxwY0pDBaCduQep8ZA48erAMrZjISBFqdVETEXz-5yqV9oolLDmLvf-Jg1XcMt90jKEFduBTtt9pjaHVhA~~&file_name=2021_977+%2b+978_01-2021-TT-UBDT.pdf"
+    },
+    {
+      "name": "2021_977 + 978_01-2021-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRitL_NxwY0pDBaCduQep8ZAoQ8pYVfoF6nIfGYEun89DECMGk6YKUxxFgnEcGvmyXoFsOn8Hk12rSIX0iE8miTg~~&file_name=2021_977+%2b+978_01-2021-TT-UBDT.doc",
+      "path": "raw/congbao/34793/2021_977---978_01-2021-TT-UBDT.doc",
+      "sha256": "656f7a0ac2f2da79304f0a4ccb8419ef78c106c11ad97e83ec3ae468379f82ce",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_979 + 980_01-2021-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRitL_NxwY0pDBaCduQep8ZMt7X8aeQfZdjlo85WKzdN1LZJ1SAk__PgmK5Uu7_Nm8mhl0wLVlia-_otahQ--gPw~~&file_name=2021_979+%2b+980_01-2021-TT-UBDT.pdf"
+    },
+    {
+      "name": "2021_979 + 980_01-2021-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRitL_NxwY0pDBaCduQep8ZOZ2M53f77UDrccRQJ5_nFWMLLYDZtORhCPUZI8lVrQaL-IS8jVXXGxs4ubW7sceyA~~&file_name=2021_979+%2b+980_01-2021-TT-UBDT.doc",
+      "path": "raw/congbao/34793/2021_979---980_01-2021-TT-UBDT.doc",
+      "sha256": "0620cb91d408ab4a9a93d303cd5e43e0ed3d21f9247ebe6457779399e18f7210",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

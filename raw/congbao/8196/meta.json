@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8196",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-147-2013-tt-btc-8196.htm",
+  "fetched_at": "2026-12-14T09:13:27.504819830Z",
+  "page_sha256": "f1d52874bf536dbe8e28d524c58e63dd825a105c7feba7872a5fd1580982917e",
+  "attrs": {
+    "Công báo": "777 + 778",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/10/2013",
+    "Ngày hiệu lực": "05/12/2013",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "147/2013/TT-BTC",
+    "Trích yếu": "quy định sửa đổi, bổ sung hệ thống mục lục ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/777-778-9157.htm",
+  "cong_bao_title": "Công báo số 777 + 778 ngày 2013-11-11",
+  "files": [
+    {
+      "name": "2013_777 + 778-147_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoHwjZxzdUkIbVbJPFUvtaS4VsoKc5TqmrbH9xAgo1BF_8VeS9Dd8y1XGljoVXj4t_GjnGplBJ4P3UMxH0L2dHg~~&file_name=2013_777+%2b+778-147_2013_TT-BTC.pdf",
+      "path": "raw/congbao/8196/2013_777---778-147_2013_TT-BTC.pdf",
+      "sha256": "affc0886c03ab274c441b26522f6b8a764286215e9720d2fb277a42440353c48",
+      "bytes": 336800,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12172",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2014-tt-btnmt-12172.htm",
+  "fetched_at": "2026-12-14T12:54:29.817974807Z",
+  "page_sha256": "6a4b5bca7de4095fe2d68d23663c3102711355150d7b2848d2218528e1e27b5f",
+  "attrs": {
+    "Công báo": "739 + 740",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2014",
+    "Ngày hiệu lực": "26/08/2014",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "40/2014/TT-BTNMT",
+    "Trích yếu": "quy định việc hành nghề khoan nước dưới đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/739-740-12169.htm",
+  "cong_bao_title": "Công báo số 739 + 740 ngày 2014-08-07",
+  "files": [
+    {
+      "name": "2014_739 + 740-40_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtSAwD0ORqjEn2fLjgXkOAWIHhN7FjP5HLwJoftT00LiboOmRBIn-0D7jSJu6E-nBWwrnAnZ-GSWshh3q2l5wFg~~&file_name=2014_739+%2b+740-40_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/12172/2014_739---740-40_2014_TT-BTNMT.pdf",
+      "sha256": "12b10c96b2cf8179d0f151d54f909a4749d446a789d1a91d3b95e7da9bda301c",
+      "bytes": 534204,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

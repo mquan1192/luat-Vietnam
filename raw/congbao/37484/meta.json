@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37484",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2022-tt-bct-37484.htm",
+  "fetched_at": "2026-12-14T06:15:04.402308585Z",
+  "page_sha256": "33d4387789c75f4ae19945445a08f996e946b5b35cf6bed0fec7be9e712bdd37",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2022",
+    "Ngày hiệu lực": "12/08/2022",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "11/2022/TT-BCT",
+    "Trích yếu": "quy định về việc phân giao hạn ngạch thuế quan nhập khẩu đối với mặt hàng đường theo phương thức đấu giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-37483.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2022-07-13",
+  "files": [
+    {
+      "name": "2022_567 + 568_11-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjoeYFTibR6TpbS92hXFwLIrLRDsBiM45z0sP8pK6duUJfTrTkAi1CeZz9ZGzALcB0qo8qQtNRDcBLpbC9VbMVw~~&file_name=2022_567+%2b+568_11-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_567 + 568_11-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjoeYFTibR6TpbS92hXFwLA6BlcAYddjKq6jNPRNd6fsiGtdUFqt3KCjR5elNMX77gMBfh9vtFEHSMTmd3jl_1g~~&file_name=2022_567+%2b+568_11-2022-TT-BCT.doc",
+      "path": "raw/congbao/37484/2022_567---568_11-2022-TT-BCT.doc",
+      "sha256": "26c1d874d2af22e5f8c2acc7d950966da129cb9fbb44e4bda3197f4c312f7113",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

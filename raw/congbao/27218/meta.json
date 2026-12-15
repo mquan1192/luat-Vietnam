@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27218",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-138-2018-tt-bqp-27218.htm",
+  "fetched_at": "2026-12-14T07:55:55.894074480Z",
+  "page_sha256": "64371d6824ee3d5ae4811706154d58bfae81541c10b897ab0989462fbb755e77",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2018",
+    "Ngày hiệu lực": "14/10/2018",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "138/2018/TT-BQP",
+    "Trích yếu": "hướng dẫn điều chỉnh trợ cấp hàng tháng đối với quân nhân, người làm công tác cơ yếu hưởng lương như đối với quân nhân đã phục viên, xuất ngũ, thôi việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-27214.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2018-09-09",
+  "files": [
+    {
+      "name": "2018_903 + 904_138-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAbPlz9ePp4WpkioN5clXg58YAXk5jtyiSCbiVGWcufdi_FDzgPQz7Tw6DRAJZ72nImAOHObDdOf-bUpdb3uZQ~~&file_name=2018_903+%2b+904_138-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2018_903 + 904_138-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuAbPlz9ePp4WpkioN5clXoUZYO6vBA5TogBH7XoUmaqLq-IdIpTxZ6kXk3Ix6cVjpaBOrBrFaRVGGWVBBpi8ZQ~~&file_name=2018_903+%2b+904_138-2018-TT-BQP.doc",
+      "path": "raw/congbao/27218/2018_903---904_138-2018-TT-BQP.doc",
+      "sha256": "7c2f7b7f251e79c5d4d610c747944c4f2966618b311410a6697fa8a1ae546f34",
+      "bytes": 4210688,
+      "content_type": "application/msword"
+    }
+  ]
+}

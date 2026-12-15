@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-17
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-46-vbhn-vpqh-469131.htm
 fetched_at: 2026-12-13T05:41:03.213256767+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng", "Doanh nghiệp, đầu tư, thương mại"]
 ---
 
 # Văn bản hợp nhất số 46/VBHN-VPQH: hợp nhất Luật Công nghiệp quốc phòng, an ninh và động viên công nghiệp
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:41:03.213256767+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Công nghiệp quốc phòng, an ninh và động viên công nghiệp |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng; Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -5242,5 +5242,51 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "02/2012/NQ-HĐTP",
+      "id": "congbao-5726"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "03/2012/NQ-HĐTP",
+      "id": "congbao-5730"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "04/2012/NQ-HĐTP",
+      "id": "congbao-5737"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "05/2012/NQ-HĐTP",
+      "id": "congbao-5740"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2012/NQ-HĐTP",
+      "id": "congbao-5750"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "60/2011/QH12",
+      "id": "congbao-5725"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2011/QH12",
+      "id": "congbao-6434"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "92/2015/QH13",
+      "id": "congbao-18411"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34214",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2021-tt-nhnn-34214.htm",
+  "fetched_at": "2026-12-14T06:35:10.409416203Z",
+  "page_sha256": "025940d29f60feb4d0dc42c08acd0ffc95bcc2061fc4cc7c707233409dd3a31f",
+  "attrs": {
+    "Công báo": "745 + 746",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/08/2021",
+    "Ngày hiệu lực": "01/09/2021",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "13/2021/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 26/2013/TT-NHNN ngày 05 tháng 12 năm 2013 của Ngân hàng Nhà nước Việt Nam ban hành Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/745-746-34213.htm",
+  "cong_bao_title": "Công báo số 745 + 746 ngày 2021-09-03",
+  "files": [
+    {
+      "name": "2021_745 + 746_13-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaXpp6gJaV0EQGumlrgTYvGYJREkUUwrlGuRbN3wkzb8Qg5kUAl2FNgRzkEepQDewejJZokHYcO8VwVlqBmNMgw~~&file_name=2021_745+%2b+746_13-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_745 + 746_13-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaXpp6gJaV0EQGumlrgTYvNCyPewK5SkV1qrJlkWWADPR22wBWbC-c2UQBXF3hFcm9iL39fCI57Iwj7mWyD3Cfg~~&file_name=2021_745+%2b+746_13-2021-TT-NHNN.doc",
+      "path": "raw/congbao/34214/2021_745---746_13-2021-TT-NHNN.doc",
+      "sha256": "ff0c2d31aa62d4176e6fd3978c289b3fa034e55d46799fa68374f2ad4456f725",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

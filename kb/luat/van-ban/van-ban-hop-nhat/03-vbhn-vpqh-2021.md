@@ -7,6 +7,7 @@ ngay_ban_hanh: 2021-08-06
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-vpqh-37552.htm
 fetched_at: 2026-12-13T05:57:04.797866179+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 03/VBHN-VPQH: hợp nhất Luật khiếu nại.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T05:57:04.797866179+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật khiếu nại. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

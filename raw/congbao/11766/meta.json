@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11766",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1241-qd-ttg-11766.htm",
+  "fetched_at": "2026-12-14T15:02:06.181322478Z",
+  "page_sha256": "7bc2a14ba19cd7e4d63c273d77a4773b93151019306152170467ba2e09d23293",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/07/2011",
+    "Ngày hiệu lực": "22/07/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "1241/QĐ-TTg",
+    "Trích yếu": "Phê duyệt Chương trình quốc gia về bình đẳng giới giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-11756.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2011-08-08",
+  "files": [
+    {
+      "name": "2011_443 + 444-1241_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_v2EatNsl_dTyJaJs4HUgt9SCnU5AqgA7OlN03lJx6wob-3Nioht8YKoNnXNzQDm&file_name=2011_443+%2b+444-1241_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11766/2011_443---444-1241_QĐ-TTg.pdf",
+      "sha256": "8a5b548f5dab12165c190c7397d0bc29f07c1b80f4523aa64dc07f8ca7e6858a",
+      "bytes": 354719,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

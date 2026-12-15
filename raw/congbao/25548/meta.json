@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25548",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2017-tt-bgddt-25548.htm",
+  "fetched_at": "2026-12-14T08:23:45.265921427Z",
+  "page_sha256": "f0a463d5e45704028bfe990cfb9130af0896e641fcc75c14df35012f5b0810df",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2017",
+    "Ngày hiệu lực": "13/02/2018",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "35/2017/TT-BGDĐT",
+    "Trích yếu": "quy định về quản lý, vận hành và sử dụng hệ thống thông tin quản lý phổ cập giáo dục, xóa mù chữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-25545.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2018-01-23",
+  "files": [
+    {
+      "name": "2018_155 + 156_35-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCkxajZMaRawRETZ8S0zmz0_iaNWjNqIY5YIwxj5HJfUhzS6IH42koZ8aVIgO5WTHc2iSHUv0lBa5SZmCK9Ln9A~~&file_name=2018_155+%2b+156_35-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_155 + 156_35-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCkxajZMaRawRETZ8S0zmzwTNflIw6Nu61aqo3uKVewaaPGM43lW4q09Fs7Z73mNZ-ZN4P4PioDZ4ap9ek-FAwA~~&file_name=2018_155+%2b+156_35-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/25548/2018_155---156_35-2017-TT-BGDĐT.doc",
+      "sha256": "1370b07505c919cdca8a530d7a4e9b362c3f67101cd8e33d1cf5d6f696c22234",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

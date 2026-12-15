@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32585",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2020-tt-bct-32585.htm",
+  "fetched_at": "2026-12-14T06:55:32.254675212Z",
+  "page_sha256": "24249dccd95a2594ad433639385fe944c54bfa2261837c1219e6639bfb5e2b29",
+  "attrs": {
+    "Công báo": "1151 + 1152",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2020",
+    "Ngày hiệu lực": "11/01/2021",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "30/2020/TT-BCT",
+    "Trích yếu": "hướng dẫn thực hiện Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh châu Âu về phòng vệ thương mại"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1151-1152-32583.htm",
+  "cong_bao_title": "Công báo số 1151 + 1152 ngày 2020-12-12",
+  "files": [
+    {
+      "name": "2020_1151 + 1152_30-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV9_2DtavQuYEmZmB_lP2mpSzZzOHg2FuT_H6DXSNzzhv0szUaj807t_ivNyT-Pa3X97B33v_Z_39p8EfKgdBeQ~~&file_name=2020_1151+%2b+1152_30-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_1151 + 1152_30-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV9_2DtavQuYEmZmB_lP2ms7gX0Tdj5CucdAEtaKRR0G0LaXspnRxWhkxl7tqWTchze7nwsUWU6J8WoE9ZWOCZw~~&file_name=2020_1151+%2b+1152_30-2020-TT-BCT.doc",
+      "path": "raw/congbao/32585/2020_1151---1152_30-2020-TT-BCT.doc",
+      "sha256": "4cf85f6185b7192431f4f865e5b206e23cc1353afba26626120ff92f4a395fe9",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

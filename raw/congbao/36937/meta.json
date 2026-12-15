@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36937",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2022-tt-bct-36937.htm",
+  "fetched_at": "2026-12-14T06:18:57.544694694Z",
+  "page_sha256": "2db92138f97debb45f88a4cba0dabb1f1020de7cc6aa505cfa499e5c5d12b75a",
+  "attrs": {
+    "Công báo": "283 + 284",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/03/2022",
+    "Ngày hiệu lực": "08/05/2022",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "07/2022/TT-BCT",
+    "Trích yếu": "hướng dẫn thực hiện các biện pháp phòng vệ thương mại trong Hiệp định Đối tác Kinh tế Toàn diện Khu vực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-284-36935.htm",
+  "cong_bao_title": "Công báo số 283 + 284 ngày 2022-04-01",
+  "files": [
+    {
+      "name": "2022_283 + 284_07-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwKk4HGssAl--RxS7V85Bsf0VwJQqU8Y_5Tr_TB77qzwY6kgUKaYymzpOVfj-vHNJg_KrS9Gi0ln7kNyd1cExdg~~&file_name=2022_283+%2b+284_07-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_283 + 284_07-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwKk4HGssAl--RxS7V85BsWx7Ecj7p-c99PkDm2CrtjUoXG1POThuOdu78b9OSHOQSKAg1WbwGJNVYwMvvqGcdg~~&file_name=2022_283+%2b+284_07-2022-TT-BCT.doc",
+      "path": "raw/congbao/36937/2022_283---284_07-2022-TT-BCT.doc",
+      "sha256": "f9df291ed74a6125202fab199b1f3c05a8c163385a4544f35faf33e589be2fa7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

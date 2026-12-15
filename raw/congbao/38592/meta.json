@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38592",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2022-tt-bgddt-38592.htm",
+  "fetched_at": "2026-12-14T05:58:49.446217108Z",
+  "page_sha256": "cdcc56400529a8fdc1a843d0c92af4a130c3f4dcc8d3c3f4e0c3c2a60d9a639c",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "14/02/2023",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "23/2022/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ trường cao đẳng sư phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-38591.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2023-01-26",
+  "files": [
+    {
+      "name": "2023_107 + 108_23-2022-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2Nl6i6gc4FPR4CoN_oRbvO-GH9QAGF6tznjP1CxdlKZ9j7rnvrajSBJjVi_8f_lmsu4WEW0KCcPVsPoMCggXXw~~&file_name=2023_107+%2b+108_23-2022-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_107 + 108_23-2022-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2Nl6i6gc4FPR4CoN_oRbvEbfV60L-pqJrYfJOff9QRoEzo-x6oqCDnsnY0EH91Puhg-D64BlliHmGMHS6vXVFQ~~&file_name=2023_107+%2b+108_23-2022-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/38592/2023_107---108_23-2022-TT-BGDĐT.doc",
+      "sha256": "af03497582ef346be6fc2f92b95984f7e521e711084f627b893449eff53e0657",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

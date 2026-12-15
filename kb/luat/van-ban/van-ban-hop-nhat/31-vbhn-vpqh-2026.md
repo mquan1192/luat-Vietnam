@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-13
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-31-vbhn-vpqh-469116.htm
 fetched_at: 2026-12-13T05:41:34.219234045+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài chính, thuế, ngân hàng"]
 ---
 
 # Văn bản hợp nhất số 31/VBHN-VPQH: hợp nhất Luật Kinh doanh bảo hiểm
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:41:34.219234045+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Kinh doanh bảo hiểm |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

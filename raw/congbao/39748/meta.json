@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39748",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2023-tt-bkhcn-39748.htm",
+  "fetched_at": "2026-12-14T05:52:05.018306710Z",
+  "page_sha256": "ff5861bc3348990516da1acbec49c4f1f67f02b4c6d0f934cd455452fea7ab61",
+  "attrs": {
+    "Công báo": "833 + 834",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2023",
+    "Ngày hiệu lực": "30/06/2023",
+    "Người ký": "Nguyễn Hoàng Giang",
+    "Số, ký hiệu": "13/2023/TT-BKHCN",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Khoa học và Công nghệ ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/833-834-39746.htm",
+  "cong_bao_title": "Công báo số 833 + 834 ngày 2023-07-18",
+  "files": [
+    {
+      "name": "2023_833 + 834_13-2023-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbIfdt8ovwVJgAgDOf4uFu-XjFlpj0jMWg02pSluSSKlJ8yFt_iih7D3kdJHk8CRANFGSghMLQVhRguxpIGVOzw~~&file_name=2023_833+%2b+834_13-2023-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2023_833 + 834_13-2023-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbIfdt8ovwVJgAgDOf4uFu63EK1GVvYhnSEFfC97WKxULX4V6c4AR6DVsRDHNbopfVW3exi3EcMKp8fuN1UNbmA~~&file_name=2023_833+%2b+834_13-2023-TT-BKHCN.doc",
+      "path": "raw/congbao/39748/2023_833---834_13-2023-TT-BKHCN.doc",
+      "sha256": "568b9188e4c883984c58bae351d312fa2a7aef395f8e3d86f45f1052dab14f0d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

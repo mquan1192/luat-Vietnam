@@ -598,5 +598,23 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2018/QH14",
+      "id": "congbao-27789"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "63/2026/NĐ-CP",
+      "id": "congbao-469037"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

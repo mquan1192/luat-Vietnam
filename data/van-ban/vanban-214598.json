@@ -288,5 +288,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "360/2025/NĐ-CP",
+      "id": "congbao-468587"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "09/2026/QH16",
+      "id": "congbao-469536"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

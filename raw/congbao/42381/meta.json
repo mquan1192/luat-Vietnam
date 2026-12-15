@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42381",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2024-tt-btnmt-42381.htm",
+  "fetched_at": "2026-12-14T05:31:35.109020795Z",
+  "page_sha256": "80465720a44c9415d01dd8b52e88a8bf463817ef14f05f628ee27f9d61a86918",
+  "attrs": {
+    "Công báo": "891 + 892",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "03/2024/TT-BTNMT",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/891-892-42380.htm",
+  "cong_bao_title": "Công báo số 891 + 892 ngày 2024-08-03",
+  "files": [
+    {
+      "name": "2024_891 + 892_03-2024-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiHOOp7Wk0cyB9HPib_V0b0qRWiMDjEC0wp00XqWaHt0ZGMEsmoBhYd9pp5RWLlfru600sOMC_CTOOxhPECrxag~~&file_name=2024_891+%2b+892_03-2024-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2024_891 + 892_03-2024-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiHOOp7Wk0cyB9HPib_V0b13Tj8k4BMeNB1JzvhGsnH84SoCg4zzOmDYfSYu2RaOB5m3yNwISBdlFhLv2c9vXyQ~~&file_name=2024_891+%2b+892_03-2024-TT-BTNMT.doc",
+      "path": "raw/congbao/42381/2024_891---892_03-2024-TT-BTNMT.doc",
+      "sha256": "5999805c64feeea17ee34ca220f854e0096e2eaf4891e66c3398dd42778f0a8f",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

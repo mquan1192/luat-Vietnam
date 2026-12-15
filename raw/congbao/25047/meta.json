@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25047",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2017-tt-btnmt-25047.htm",
+  "fetched_at": "2026-12-14T08:29:33.895835730Z",
+  "page_sha256": "05015709aeafee1e4b8d819367ca080243f84f8e3e0f8a69a3dc563d87a60b55",
+  "attrs": {
+    "Công báo": "847 + 848",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2017",
+    "Ngày hiệu lực": "22/12/2017",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "47/2017/TT-BTNMT",
+    "Trích yếu": "quy định về giám sát khai thác, sử dụng tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-25045.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2017-11-27",
+  "files": [
+    {
+      "name": "2017_847 + 848_47-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_zhtVen9wPgogmqHS8TWobi9caGPYlJLC2WclNtIXuhuD-art2hvr-YNhKt0NVghycM203MdRQV1V6_LlgVAYg~~&file_name=2017_847+%2b+848_47-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_847 + 848_47-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_zhtVen9wPgogmqHS8TWodvq_FIcRHRS6i2MefMFqolAF4aUkptOl3O9sN9kLmtkAwdl9mGjp6DfqwepfuQ28A~~&file_name=2017_847+%2b+848_47-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25047/2017_847---848_47-2017-TT-BTNMT.doc",
+      "sha256": "3bb9476e5b34c53e40f7c7277f1321cc3e9400425d48c8216b9519aff218ec9c",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

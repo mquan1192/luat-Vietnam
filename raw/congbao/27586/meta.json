@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27586",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-95-2018-tt-btc-27586.htm",
+  "fetched_at": "2026-12-14T07:50:45.681456392Z",
+  "page_sha256": "ff7103a8940e5a88afbec9dc413f234e2c5c9ed3e198798175b1e09c6a462b2d",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/10/2018",
+    "Ngày hiệu lực": "01/12/2018",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "95/2018/TT-BTC",
+    "Trích yếu": "bãi bỏ một số Thông tư của Bộ trưởng Bộ Tài chính trong lĩnh vực thuế xuất khẩu, thuế nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-27583.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2018-11-12",
+  "files": [
+    {
+      "name": "2018_1033 + 1034_95-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaQhGjR_hT7PVY6xEw3OXiYFw8VLnC5ecWjVb353WOtG5gGumZAGy2JaFXMqkraXlX_-FOz9D5Ql7eQycmMkCEA~~&file_name=2018_1033+%2b+1034_95-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1033 + 1034_95-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaQhGjR_hT7PVY6xEw3OXiZUxeRVqZPSc8zbrWpFHu7Jg4AVG-BUz2dzTIo472mHZeT-eW1kE72KFG8ocwby7WQ~~&file_name=2018_1033+%2b+1034_95-2018-TT-BTC.doc",
+      "path": "raw/congbao/27586/2018_1033---1034_95-2018-TT-BTC.doc",
+      "sha256": "6550f65ce9fcc660bf07f0c5b62682edbf66fdd8da693e4210af1d096d1cfa9b",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

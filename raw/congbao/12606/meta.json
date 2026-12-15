@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12606",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-112-2011-ttlt-btc-bkhcn-12606.htm",
+  "fetched_at": "2026-12-14T14:30:00.754518273Z",
+  "page_sha256": "5cd7da99cccbfc74dd111bc634831e1f1a076f3fc59d5246ace824519cf221ff",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "02/08/2011",
+    "Ngày hiệu lực": "18/09/2011",
+    "Người ký": "NGUYỄN QUÂN - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "112/2011/TTLT-BTC-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý tài chính đối với Chương trình hỗ trợ phát triển tài sản trí tuệ giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-12600.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2011-09-26",
+  "files": [
+    {
+      "name": "2011_511 + 512-112_2011_TTLT-BTC-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREpt3g266qh1yqxxVtJd-4EFjvUjlrnMO_gR1708a8JnQXTu70TYPTL1iEUB5BXNHBXhQnARc8mvYhC0Hf7CUBA~~&file_name=2011_511+%2b+512-112_2011_TTLT-BTC-BKHCN.pdf",
+      "path": "raw/congbao/12606/2011_511---512-112_2011_TTLT-BTC-BKHCN.pdf",
+      "sha256": "e6871011a9360fce92f61842d5b6a8dad17cd2baffad578bf3f8f2663fdc8d2a",
+      "bytes": 363678,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

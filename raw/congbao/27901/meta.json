@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27901",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2018-tt-bgtvt-27901.htm",
+  "fetched_at": "2026-12-14T07:43:15.206729837Z",
+  "page_sha256": "1819c3a78951f25c613b60778ed009b3cc6ccd94069ecfe1f2ef6de976793924",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2018",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "57/2018/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Quảng Trị và khu vực quản lý của Cảng vụ Hàng hải Quảng Trị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-27899.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2019-01-01",
+  "files": [
+    {
+      "name": "2019_01 + 02_57-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWLPcVgEq0T7nAAjpzb7S08EIN2FItQk4_jzvmjOBxjh84YUp8cb6L2f2G499nt6DU1lqPcOVDSmgXk40wBTnMQ~~&file_name=2019_01+%2b+02_57-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_01 + 02_57-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWLPcVgEq0T7nAAjpzb7S04BOHbIY28Y9wvyXJ_uNdhEDXmbdzLc7R0yf1uWF9QrFCM6DevC2V3pbSrDEoCNa_A~~&file_name=2019_01+%2b+02_57-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/27901/2019_01---02_57-2018-TT-BGTVT.doc",
+      "sha256": "523a6b06ca4cf87f6dde0f89239a1699358d3717a1f725556110c3ff5a977d75",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

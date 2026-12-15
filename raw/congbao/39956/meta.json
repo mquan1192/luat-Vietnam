@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "39956",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2023-tt-nhnn-39956.htm",
+  "fetched_at": "2026-12-14T05:49:38.724362746Z",
+  "page_sha256": "71d4ec4257ad62a6a0a6e77d0efb7f0a1f4829eb93d189c84d0bfd90af7d59f6",
+  "attrs": {
+    "Công báo": "929 + 930 , 931 + 932",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2023",
+    "Ngày hiệu lực": "28/07/2023",
+    "Người ký": "Phạm Tiến Dũng",
+    "Số, ký hiệu": "09/2023/TT-NHNN",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Luật Phòng, chống rửa tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-39950.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2023-08-14",
+  "files": [
+    {
+      "name": "2023_929 + 930_09-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRstDdKh8vkuVr5teYOZM0OlC1Hy9ZjJAmalV09i2e3GhPTzeh57sOfWo3bZLDRR_-lwforvhmQd8vf9Ch7uzrPA~~&file_name=2023_929+%2b+930_09-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_929 + 930_09-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRstDdKh8vkuVr5teYOZM0OruZwejQoEMF9l1mniD6rNFGSr2q-PCzWcR9ED4PMjXdS4wSitVVtXQOdiwtlF3kog~~&file_name=2023_929+%2b+930_09-2023-TT-NHNN.doc",
+      "path": "raw/congbao/39956/2023_929---930_09-2023-TT-NHNN.doc",
+      "sha256": "88cbbd00184d567c9631b471a81a7ab109326f85d2e7efd863aef09a8f63873b",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_931 + 932_09-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRstDdKh8vkuVr5teYOZM0OnnpbzetKfrfEe-AVNpHy-RuW3WMcKrRFNX3-OKiiODzctG6FQAEg_k1JL8lgvrE6A~~&file_name=2023_931+%2b+932_09-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_931 + 932_09-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRstDdKh8vkuVr5teYOZM0OhTltJXS5g_uVTpF8IgPhJt82QlBgLVa_0hGyz_telM7AG7lQCAfdoMZPYxKrl_0pA~~&file_name=2023_931+%2b+932_09-2023-TT-NHNN.doc",
+      "path": "raw/congbao/39956/2023_931---932_09-2023-TT-NHNN.doc",
+      "sha256": "2bff63a057124f212961569b4958c8926c907e909e71692098daa3d5f3b2dfc7",
+      "bytes": 2064384,
+      "content_type": "application/msword"
+    }
+  ]
+}

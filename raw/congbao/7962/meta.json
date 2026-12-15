@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7962",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2014-tt-btnmt-7962.htm",
+  "fetched_at": "2026-12-14T12:28:34.938163644Z",
+  "page_sha256": "89fd044933e067b560f61635e4a827795453db6efdfe79f07949cf5eca648735",
+  "attrs": {
+    "Công báo": "647 + 648",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2014",
+    "Ngày hiệu lực": "05/07/2014",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "25/2014/TT-BTNMT",
+    "Trích yếu": "quy định về bản đồ địa chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/647-648-11376.htm",
+  "cong_bao_title": "Công báo số 647 + 648 ngày 2014-07-06",
+  "files": [
+    {
+      "name": "2014_647 + 648-25_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFkzyVTtTKMEoNmhThNAYDYFs9vu6Vv1XLWzrz155bsvaw5Mb5qpTr4_uYhpIWkyyJ5IUUH41d0S5kZ6yC0FN6g~~&file_name=2014_647+%2b+648-25_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/7962/2014_647---648-25_2014_TT-BTNMT.pdf",
+      "sha256": "48679a60f92d1680c4fcf5d264a598a6cc3b916b805048df14b1daec3a6bfffe",
+      "bytes": 2510772,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

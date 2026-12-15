@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10016",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-190-2011-tt-btc-10016.htm",
+  "fetched_at": "2026-12-14T12:25:03.691073019Z",
+  "page_sha256": "8570b86ebe28bf9fb25ea6c059dcf31a5da91ecf789f7f7814ef38fedfa2ed21",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2011",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "190/2011/TT-BTC",
+    "Trích yếu": "quy định mẫu tờ khai, phụ lục tờ khai hàng hóa xuất khẩu, nhập khẩu phi mậu dịch và chế độ in, phát hành, quản lý, sử dụng tờ khai, phụ lục tờ khai hàng hóa xuất khẩu, nhập khẩu phi mậu dịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-14171.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2012-01-27",
+  "files": [
+    {
+      "name": "2012_131 + 132-190_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYvvCm-7DN1AM4U1tb21e5yDZFLEoNWSvLpzbWZ5L9J6hNUxDZe1iUA--H2woIeYub2cSiN2WTc7dWFMrf8IYnw~~&file_name=2012_131+%2b+132-190_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10016/2012_131---132-190_2011_TT-BTC.pdf",
+      "sha256": "8efe58082774293231873ad065540b4896bb761b9ce2c0fa4ebebdd94b9ca54d",
+      "bytes": 369330,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37702",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2022-tt-btc-37702.htm",
+  "fetched_at": "2026-12-14T06:08:12.697418800Z",
+  "page_sha256": "063f1397260200b7a34c05198ae5069a84ae544fe13618bd972ddc444a077f9b",
+  "attrs": {
+    "Công báo": "699 + 700",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/08/2022",
+    "Ngày hiệu lực": "17/09/2022",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "48/2022/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí khai thác và sử dụng thông tin trong Cơ sở dữ liệu quốc gia về dân cư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/699-700-37700.htm",
+  "cong_bao_title": "Công báo số 699 + 700 ngày 2022-08-24",
+  "files": [
+    {
+      "name": "2022_699 + 700_48-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ESq1NdrWSmlv4OAJdt_ap48K0b66aF9kVn8alg8avMlcqvWOlw1-bt2wWAttjoLI1t0BBIWmZnWTH865eEFjA~~&file_name=2022_699+%2b+700_48-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_699 + 700_48-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9ESq1NdrWSmlv4OAJdt_at-yXTXtRGifdYZsxjfMayXMvTXrJ1MbBQaC9hhI_2obutW-iNZ_sHNce0HGnHylVw~~&file_name=2022_699+%2b+700_48-2022-TT-BTC.doc",
+      "path": "raw/congbao/37702/2022_699---700_48-2022-TT-BTC.doc",
+      "sha256": "ca6a9108163ad64befbe75cd1bafc5ab4471fb38c3043abaa1bec1892fad6583",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

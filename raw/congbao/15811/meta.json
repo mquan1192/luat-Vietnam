@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15811",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2012-tt-nhnn-15811.htm",
+  "fetched_at": "2026-12-14T13:51:14.689152366Z",
+  "page_sha256": "749902da205657634d4bc78c5e7cb4aaa86609cd3272d3b6b0f2dfe1a47b6d0c",
+  "attrs": {
+    "Công báo": "359 + 360",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/04/2012",
+    "Ngày hiệu lực": "11/06/2012",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "11/2012/TT-NHNN",
+    "Trích yếu": "quy định quản lý và sử dụng mạng máy tính của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/359-360-15806.htm",
+  "cong_bao_title": "Công báo số 359 + 360 ngày 2012-05-04",
+  "files": [
+    {
+      "name": "2012_359 + 360-11_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRas8yoeh1zuRR1_RArX3wGBw3YlD_osjWb-vf0FjHSxc19ZIiwDDsn3fc74PV8aHjc5yJFCsWmuwV4lW7UWO9AA~~&file_name=2012_359+%2b+360-11_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/15811/2012_359---360-11_2012_TT-NHNN.pdf",
+      "sha256": "ebf963ab08fd6a8833daaac8278e022b1ff9ac6c353bd2b879e98686800b1a4b",
+      "bytes": 340551,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

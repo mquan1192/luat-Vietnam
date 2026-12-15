@@ -186,5 +186,16 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [daky] Hồ Quốc Dũng |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "383/2026/NĐ-CP",
+      "id": "congbao-470783"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

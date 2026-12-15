@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6165",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2013-tt-bct-6165.htm",
+  "fetched_at": "2026-12-14T12:37:58.091905714Z",
+  "page_sha256": "df4334e77dd6ea4ae1886416663fd49b80515c1de41f96b97ab9c958f1ce897d",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/06/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "12/2013/TT-BCT",
+    "Trích yếu": "quy định thủ tục thông báo, đăng ký và công bố thông tin liên quan đến website thương mại điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-6155.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2013-07-10",
+  "files": [
+    {
+      "name": "2013_399 + 400-12_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3DnVfGtpngsUI4MhtiosqUfRYa9-gg1iBxpqChyqZndi3eahZ4LmZFShr-1zsRWf&file_name=2013_399+%2b+400-12_2013_TT-BCT.pdf",
+      "path": "raw/congbao/6165/2013_399---400-12_2013_TT-BCT.pdf",
+      "sha256": "1507dde74dd4ba32cac262fa18bf9d2739e2f5ea009f23730b73d869e087912e",
+      "bytes": 480306,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

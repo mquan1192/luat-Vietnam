@@ -238,5 +238,23 @@
         "|  |  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "02/2011/QH13",
+      "id": "congbao-1007"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "25/2018/QH14",
+      "id": "congbao-26892"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "42/2013/QH13",
+      "id": "congbao-4233"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

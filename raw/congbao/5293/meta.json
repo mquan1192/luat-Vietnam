@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5293",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-182-2010-tt-btc-5293.htm",
+  "fetched_at": "2026-12-14T14:38:21.045793544Z",
+  "page_sha256": "940c9978aabfa26717a707c11af2a358555260feac211515c22f139406266327",
+  "attrs": {
+    "Công báo": "702 + 703",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2010",
+    "Ngày hiệu lực": "12/11/2010",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "182/2010/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi mặt hàng vàng trong Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/702-703-5289.htm",
+  "cong_bao_title": "Công báo số 702 + 703 ngày 2010-11-29",
+  "files": [
+    {
+      "name": "2010_702 + 703-182_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNqnmkQQjwIo2YGHMTTzxb7-5dpEo0r0KHX4eNqGO-yMViKMT16EKO6a_i7fKvJOSnkapk_TSPChYMPgcFWR9gQ~~&file_name=2010_702+%2b+703-182_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5293/2010_702---703-182_2010_TT-BTC.pdf",
+      "sha256": "6989f0c5c7fec9630d8380ede8a0484893c6a61033a3ba1a473626cde03805eb",
+      "bytes": 294045,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25290",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2017-tt-bnnptnt-25290.htm",
+  "fetched_at": "2026-12-14T08:28:39.522237243Z",
+  "page_sha256": "25b3051f3f26bb371348d3ead868615aac56f5c5e7e963af22555933f68ce6f8",
+  "attrs": {
+    "Công báo": "1041 + 1042",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "22/2017/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn một số nội dung thực hiện chính sách chi trả dịch vụ môi trường rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1041-1042-25289.htm",
+  "cong_bao_title": "Công báo số 1041 + 1042 ngày 2017-12-22",
+  "files": [
+    {
+      "name": "2017_1041 + 1042_22-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDkEeUGfl0YslbVJ5mUXw_HZIDSmsZOxXNELG-j5howGls1Ldd1I6ceRXsSKoPZO_86TVBnxRcMn1D7UNVfrkEg~~&file_name=2017_1041+%2b+1042_22-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2017_1041 + 1042_22-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDkEeUGfl0YslbVJ5mUXw_EJsND2rfTCKzGnUZoUM2JZGPE1M6smdagSc8Yvk-PyFdlr4DiRnKxwTe8kv3v-KeQ~~&file_name=2017_1041+%2b+1042_22-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/25290/2017_1041---1042_22-2017-TT-BNNPTNT.doc",
+      "sha256": "b3aa1e7b828a8cb8ebd9843bb92425e2711a252d18edb0a79be159b3dde40496",
+      "bytes": 1310720,
+      "content_type": "application/msword"
+    }
+  ]
+}

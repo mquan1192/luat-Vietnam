@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3795",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2014-tt-btp-3795.htm",
+  "fetched_at": "2026-12-14T12:23:22.497079483Z",
+  "page_sha256": "313ef2049f6e6b574075983be9ff3c1f379c3e6211bfcf7a6d77136daaaa8c27",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/01/2014",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "LÊ HỒNG SƠN",
+    "Số, ký hiệu": "01/2014/TT-BTP",
+    "Trích yếu": "hướng dẫn tập sự hành nghề công chứng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-3792.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2014-01-29",
+  "files": [
+    {
+      "name": "2014_157 + 158-01_2014_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVAKtEt9XOvA0o7e2_oNHjyEhUdSeNbeurBTEBZ2Ey0Kh4KRX3YLcotMY_LSeIyMj&file_name=2014_157+%2b+158-01_2014_TT-BTP.pdf",
+      "path": "raw/congbao/3795/2014_157---158-01_2014_TT-BTP.pdf",
+      "sha256": "6c6d0f589d631c16acc917bcbfba1382e0cfe93a1f37b8f5c5b49ab86ce3a1a7",
+      "bytes": 467615,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

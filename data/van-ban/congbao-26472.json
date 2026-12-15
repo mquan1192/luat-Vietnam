@@ -555,5 +555,48 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/2018/NĐ-CP",
+      "id": "congbao-25546"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "39/2009/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "54/2012/NĐ-CP",
+      "id": "congbao-3978"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "76/2014/NĐ-CP",
+      "id": "congbao-3730"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "77/2016/NĐ-CP",
+      "id": "congbao-20305"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "14/2017/QH14",
+      "id": "congbao-24284"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "181/2024/NĐ-CP",
+      "id": "congbao-43763"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

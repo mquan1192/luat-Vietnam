@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19378",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2016-tt-btc-19378.htm",
+  "fetched_at": "2026-12-14T11:33:40.617630146Z",
+  "page_sha256": "d8ea58ff9f7117340e46c1224639b801995ee268364b3fca6d4f29718e08a38f",
+  "attrs": {
+    "Công báo": "279 + 280",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/03/2016",
+    "Ngày hiệu lực": "01/06/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "52/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn triển khai sản phẩm bảo hiểm liên kết chung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/279-280-19373.htm",
+  "cong_bao_title": "Công báo số 279 + 280 ngày 2016-04-09",
+  "files": [
+    {
+      "name": "52_2016_TT-BTC(13913).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRPEUYqrLayVMu4esTuAefD071WS_ckCkpCT2vwl-G5jrzg7Ui19nK6YGvTy2z2lK&file_name=52_2016_TT-BTC(13913).pdf",
+      "path": "raw/congbao/19378/52_2016_TT-BTC-13913-.pdf",
+      "sha256": "d15bacf595e92d15d02dea065f8e1a81b53dcf4fde5d964a656f384be5520105",
+      "bytes": 391541,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

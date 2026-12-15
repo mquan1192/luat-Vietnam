@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9501",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-40-2011-ttlt-bldtbxh-byt-9501.htm",
+  "fetched_at": "2026-12-14T13:16:45.142118809Z",
+  "page_sha256": "abb8e5bd558bdf3db01650b0f300760cf08804b9b6ae7e9d8d738c44e78ffdf5",
+  "attrs": {
+    "Công báo": "263 + 264",
+    "Cơ quan ban hành": "BỘ Y TẾ - BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "28/12/2011",
+    "Ngày hiệu lực": "20/02/2012",
+    "Người ký": "NGUYỄN VIẾT TIẾN - BÙI HỒNG LĨNH",
+    "Số, ký hiệu": "40/2011/TTLT-BLĐTBXH-BYT",
+    "Trích yếu": "quy định các điều kiện lao động có hại và các công việc không được sử dụng lao động nữ, lao động nữ có thai hoặc đang nuôi con dưới 12 tháng tuổi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/263-264-15076.htm",
+  "cong_bao_title": "Công báo số 263 + 264 ngày 2012-03-18",
+  "files": [
+    {
+      "name": "2012_263 + 264-40_2011_TTLT-BLĐTBXH-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6BhPYBZqG0r4oWiW8wuGsG9RbuTchiho9d0yKnwU47o_4l08wvEwuhxqYOYLAkKJ67maasbueNmkdaM-nEz4aw~~&file_name=2012_263+%2b+264-40_2011_TTLT-BL%c4%90TBXH-BYT.pdf",
+      "path": "raw/congbao/9501/2012_263---264-40_2011_TTLT-BLĐTBXH-BYT.pdf",
+      "sha256": "f1e45026e876a00715000b88b260177d2401afa19e93fa822fd6963432154f61",
+      "bytes": 273633,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5415",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2014-tt-bgtvt-5415.htm",
+  "fetched_at": "2026-12-14T11:51:26.411524007Z",
+  "page_sha256": "321d876a4faf4d6b22cc44c0d71b1ba018e24186115b1783187c9dbdd230436d",
+  "attrs": {
+    "Công báo": "193 + 194",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "80/2014/TT-BGTVT",
+    "Trích yếu": "quy định về vận tải hành khách, hành lý, bao gửi trên đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/193-194-5410.htm",
+  "cong_bao_title": "Công báo số 193 + 194 ngày 2015-02-07",
+  "files": [
+    {
+      "name": "2015_193 + 194-80_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReaipDXPZMCwrTKhlb48_hmISuVScu-ZGLTkU384QxtAECXzgqOh0bF71AMAc5GHoqfRWajd-sOjVimOxpVkaVA~~&file_name=2015_193+%2b+194-80_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/5415/2015_193---194-80_2014_TT-BGTVT.pdf",
+      "sha256": "a7b058d42c546261593bfdecdebfd9cf5a3ed2b2afe0bc5d1bad863a815bc882",
+      "bytes": 445088,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

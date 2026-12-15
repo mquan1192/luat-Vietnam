@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20409",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2016-tt-nhnn-20409.htm",
+  "fetched_at": "2026-12-14T09:34:52.632430518Z",
+  "page_sha256": "7ee99da7d0af0210bd12d9bf5093743a78c06b7155fb64767565f4a335b33d77",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "19/2016/TT-NHNN",
+    "Trích yếu": "quy định về hoạt động thẻ ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-20407.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2016-08-02",
+  "files": [
+    {
+      "name": "19_2016_TT-NHNN(14969).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAyXxG5yYcQYWtSnQIfG7c7JMiVvdROeNvgZLa5qEWmexwveaveN2GZs5wW-aYfQ1&file_name=19_2016_TT-NHNN(14969).pdf",
+      "path": "raw/congbao/20409/19_2016_TT-NHNN-14969-.pdf",
+      "sha256": "d849c1b4d482de62bad23f808171eb9e197605d06495da65f219ab3e6f265376",
+      "bytes": 432876,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

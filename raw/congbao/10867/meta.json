@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "10867",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2011-tt-bnnptnt-10867.htm",
+  "fetched_at": "2026-12-14T14:01:08.062648629Z",
+  "page_sha256": "9737714e26a1c647f1ba23b3f53e6d871f3fbd8646058277f930a029d9a8430c",
+  "attrs": {
+    "Công báo": "353 + 354 , 355 + 356 , 357 + 358 , 359 + 360",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2011",
+    "Ngày hiệu lực": "04/07/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "36/2011/TT-BNNPTNT",
+    "Trích yếu": "về việc ban hành Danh mục thuốc bảo vệ thực vật được phép sử dụng, hạn chế sử dụng, cấm sử dụng ở Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-10858.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2011-06-07",
+  "files": [
+    {
+      "name": "2011_353 + 354-36_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCh5jJ2q-JK4OyhIDrEYjxlOU6vTkZPtNdyaP8RO9widAN6fpyGgOlu_uvJUXzw6J9ZMHlHRbtd2NqXhchWh9Mg~~&file_name=2011_353+%2b+354-36_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10867/2011_353---354-36_2011_TT-BNNPTNT.pdf",
+      "sha256": "9c8d39d784864082ef7eb3b88b4cfba03d4d20fe439b782bab5c01182bc06539",
+      "bytes": 2289128,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_355 + 356-36_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXgNmknG2-W9I5pyYKtbFbZZOfnWGLEjjMfg1342y0JVGCWMhDx5k-te4aPCkcVKfKM466kJ_sjRsPpNdFjIfOg~~&file_name=2011_355+%2b+356-36_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10867/2011_355---356-36_2011_TT-BNNPTNT.pdf",
+      "sha256": "104c43deb0a5ee2434800cc1ba01f60430530a12f7ac10a40bd6fdb8f0f0e882",
+      "bytes": 2476242,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_357 + 358-36_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFYPfGNH2iKFHelldgcykXslInPdT-q4yYbpS2_Tz_OdxG6TOewyB_QNi20KXyUHEIJka08jKwzRnc06oFDZygg~~&file_name=2011_357+%2b+358-36_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10867/2011_357---358-36_2011_TT-BNNPTNT.pdf",
+      "sha256": "68908ce84508d2e5ee8a4247a00ab9c5660108627e3ddd62140c1c427e763d13",
+      "bytes": 2503050,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_359 + 360-36_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREnPicdmyPQ7Zqp5oukvhq4AFjru76vVhv8AFVrsr7hJ6M5nlwg4UBUtCl_XuF6_xnLzlPFIqQW58UvlyBvya0w~~&file_name=2011_359+%2b+360-36_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10867/2011_359---360-36_2011_TT-BNNPTNT.pdf",
+      "sha256": "57255bd31afd1a01d9d8e6a3d5ffb68d9ee23d7c309e115d7ad25898e89b6d58",
+      "bytes": 1154810,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

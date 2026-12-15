@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "518",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2010-tt-bgtvt-518.htm",
+  "fetched_at": "2026-12-14T13:21:37.193207644Z",
+  "page_sha256": "710ed5eaab27ef501ea61041ae077e8c96d2ec3b2bda4ec60e17b2b1ad571df8",
+  "attrs": {
+    "Công báo": "394 + 395",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/06/2010",
+    "Ngày hiệu lực": "08/08/2010",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "14/2010/TT-BGTVT",
+    "Trích yếu": "quy định về tổ chức và quản lý hoạt động vận tải bằng xe ôtô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/394-395-510.htm",
+  "cong_bao_title": "Công báo số 394 + 395 ngày 2010-07-14",
+  "files": [
+    {
+      "name": "2010_394 + 395-14_2010_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2e523a29VVdLUQbVrl2T7KmwmBw3YzbFKSB19DFrAQ3dcdqE8zkUe3QzzdmBWkxU&file_name=2010_394+%2b+395-14_2010_TT-BGTVT.pdf",
+      "path": "raw/congbao/518/2010_394---395-14_2010_TT-BGTVT.pdf",
+      "sha256": "1fe1579b9828c8e822a54aca405a7b2b65dae0ecc7823406c5864f22dd48a010",
+      "bytes": 614220,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

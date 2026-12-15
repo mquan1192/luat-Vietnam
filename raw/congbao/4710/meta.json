@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4710",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-57-2014-tt-bct-4710.htm",
+  "fetched_at": "2026-12-14T12:35:37.631374214Z",
+  "page_sha256": "be04d4e63271e820794a9c4c8b4b9d8257ea661dbf5c82586679e05fd079da23",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2014",
+    "Ngày hiệu lực": "03/02/2015",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "57/2014/TT-BCT",
+    "Trích yếu": "quy định phương pháp, trình tự xây dựng và ban hành khung giá phát điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-4705.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2015-01-22",
+  "files": [
+    {
+      "name": "2015_131 + 132-57_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHW4r4cse0MHdjpt75-s1_hELjUG92dDsZNs5vao-uosRiym6Q8MhoYKooI21LMPf&file_name=2015_131+%2b+132-57_2014_TT-BCT.pdf",
+      "path": "raw/congbao/4710/2015_131---132-57_2014_TT-BCT.pdf",
+      "sha256": "21d4f93fcb1cc96b4bae2284c8c81455426d65d5eafbb70e0cfaf8f8484a0cec",
+      "bytes": 398987,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

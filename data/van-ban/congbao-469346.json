@@ -553,5 +553,17 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Bùi Thanh Sơn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đối ngoại, hội nhập",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "242/2025/NĐ-CP",
+      "id": "congbao-46218"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

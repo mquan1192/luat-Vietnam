@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37493",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-bxd-37493.htm",
+  "fetched_at": "2026-12-14T06:14:44.605734374Z",
+  "page_sha256": "055027f11c85916ee216f73b6192bd83ad2fdd8cb90745066f309982a0ef8258",
+  "attrs": {
+    "Công báo": "569 + 570",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "15/08/2022",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "01/2022/TT-BXD",
+    "Trích yếu": "hướng dẫn thực hiện hỗ trợ nhà ở cho hộ nghèo, hộ cận nghèo trên địa bàn các huyện nghèo thuộc Chương trình mục tiêu quốc gia giảm nghèo bền vững giai đoạn 2021 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/569-570-37489.htm",
+  "cong_bao_title": "Công báo số 569 + 570 ngày 2022-07-14",
+  "files": [
+    {
+      "name": "2022_569 + 570_01-2022-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC2uIRVTcZYbZm_vNunMf1qQEee_MraOvMqcvaguuB8whTTD02wyU0uCGAylCfms1F6r-DQBuT5CAMMWbY597Qg~~&file_name=2022_569+%2b+570_01-2022-TT-BXD.pdf"
+    },
+    {
+      "name": "2022_569 + 570_01-2022-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC2uIRVTcZYbZm_vNunMf1ge2MyPNH5d2OmVBQtrnc4bLeg52oNbQlnwGjimA682orwhDm5ekmISklL3QW6biAw~~&file_name=2022_569+%2b+570_01-2022-TT-BXD.doc",
+      "path": "raw/congbao/37493/2022_569---570_01-2022-TT-BXD.doc",
+      "sha256": "e1951df7680bd838e6df4f759b3555817eeee90c5746a9ff3a03bc1a7450073e",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

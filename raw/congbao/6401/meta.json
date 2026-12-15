@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6401",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2013-tt-nhnn-6401.htm",
+  "fetched_at": "2026-12-14T13:02:39.890810891Z",
+  "page_sha256": "444465ffeb3f83bf80aa658fbd9fed084929e09e3359ce514248e71c16daa54f",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2013",
+    "Ngày hiệu lực": "28/06/2013",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "16/2013/TT-NHNN",
+    "Trích yếu": "quy định lãi suất cho vay ngắn hạn tối đa bằng đồng Việt Nam của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng vay để đáp ứng nhu cầu vốn phục vụ một số lĩnh vực, ngành kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-6392.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2013-07-13",
+  "files": [
+    {
+      "name": "2013_407 + 408-16_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5_62HwSyq4-O94p1QYugtqnD2PfGDhas6xj7Nyr2VDpy-6rCjB4AmhWU5H00GO0A&file_name=2013_407+%2b+408-16_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/6401/2013_407---408-16_2013_TT-NHNN.pdf",
+      "sha256": "b373447982d47749ad98ebe5a4d70679a5987989195bde5f013718dcf356ebcb",
+      "bytes": 368945,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

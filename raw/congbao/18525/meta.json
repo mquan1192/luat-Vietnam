@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "18525",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2015-tt-bkhdt-18525.htm",
+  "fetched_at": "2026-12-14T09:12:44.498788645Z",
+  "page_sha256": "cb6155eb4b04cd335e756e858199dfb71bffa67e316b07c482100fa11b0d93be",
+  "attrs": {
+    "Công báo": "13 + 14 , 15 + 16",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "23/2015/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết lập báo cáo đánh giá hồ sơ dự thầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-18522.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2016-01-06",
+  "files": [
+    {
+      "name": "23_2015_TT-BKHĐT(13147).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-WsmpOmbyL2v2hfOkOlfQjPx3CwuzHcCxc2b8iE1zz6GcC6wI2nEssUfUweVk9nq&file_name=23_2015_TT-BKH%c4%90T(13147).pdf",
+      "path": "raw/congbao/18525/23_2015_TT-BKHĐT-13147-.pdf",
+      "sha256": "73e90b947a7d6e6a010cf961f8ac81480362401d24f25acbee2f67fc2c73d295",
+      "bytes": 981834,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "23_2015_TT-BKHĐT(13149).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-WsmpOmbyL2v2hfOkOlfQrSvtaH_jyvO3I8lJAdfI4hELVLtAuQTNJK-F6jYSIP1&file_name=23_2015_TT-BKH%c4%90T(13149).pdf",
+      "path": "raw/congbao/18525/23_2015_TT-BKHĐT-13149-.pdf",
+      "sha256": "d440fad404679eb193bac4a75d8cb670f87a0e94db6ef19e79b37b2f2cd4a61c",
+      "bytes": 669320,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

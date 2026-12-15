@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "39210",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2023-tt-bgtvt-39210.htm",
+  "fetched_at": "2026-12-14T05:56:21.210088110Z",
+  "page_sha256": "234a7ef4be691443f180d91a2ec1983710f6655e8d94757bc606835bffc659e2",
+  "attrs": {
+    "Công báo": "621 + 622 , 623 + 624",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/03/2023",
+    "Ngày hiệu lực": "01/05/2023",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "01/2023/TT-BGTVT",
+    "Trích yếu": "hướng dẫn về lập, phê duyệt và công bố danh mục dự án; phương pháp và tiêu chuẩn đánh giá hồ sơ dự thầu, hồ sơ đề xuất trong đấu thầu lựa chọn nhà đầu tư công trình dịch vụ chuyên ngành giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-39209.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2023-03-20",
+  "files": [
+    {
+      "name": "2023_621 + 622_01-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8RBU5ayuoSrSfjH9b07SJ3JMl_S_CXRpSDoOjQaprYlH9oliUVQm8frAAkSRFfOOaQrsS6tAQP0m4CtJy_9UgA~~&file_name=2023_621+%2b+622_01-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_621 + 622_01-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8RBU5ayuoSrSfjH9b07SJ52cuBQP1Gth_KtyoeurTF-yLcR1-KdSp-H2JTqrGmA3R4FNTuQedC9Fu4bkiMKMfA~~&file_name=2023_621+%2b+622_01-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/39210/2023_621---622_01-2023-TT-BGTVT.doc",
+      "sha256": "de16da5ce9e5dc314f14726c133b52479e9fbfc4eac82822975b5f1e3b0ff026",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_623 + 624_01-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8RBU5ayuoSrSfjH9b07SJw80Q8O_2-HPRDkSHO5gGhWdbFNT3rW1uhnw7J7C_xT6T57T4w1Zdd7bO04ttuhMAA~~&file_name=2023_623+%2b+624_01-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_623 + 624_01-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8RBU5ayuoSrSfjH9b07SJ16BJCrYKevtoiMXNNePmWZAdK_FmZdGHsQeTZfb-W3Ac_l59onMpv8lA5EccYP4Fg~~&file_name=2023_623+%2b+624_01-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/39210/2023_623---624_01-2023-TT-BGTVT.doc",
+      "sha256": "87b79abd77955ece75d24dbca8fbfb6d3f63ea14c3f3942f1c07b92122deb35e",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    }
+  ]
+}

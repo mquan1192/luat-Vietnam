@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30160",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-81-2019-tt-btc-30160.htm",
+  "fetched_at": "2026-12-14T07:21:24.601540680Z",
+  "page_sha256": "4e8ccaaaa3cd2727414fdce01add7a4946e238e8d596f4d6317e563613d04fc5",
+  "attrs": {
+    "Công báo": "971 + 972",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "81/2019/TT-BTC",
+    "Trích yếu": "quy định quản lý rủi ro trong hoạt động nghiệp vụ hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/971-972-30157.htm",
+  "cong_bao_title": "Công báo số 971 + 972 ngày 2019-12-18",
+  "files": [
+    {
+      "name": "2019_971 + 972_81-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbbq-6wrPgNDyiObhchkHgcgAZIUSak9iSpbnaTIgNvVsJbZRYO6cUCptHD6dNYQvyuWk69hM1KAprgE2w2q9WQ~~&file_name=2019_971+%2b+972_81-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_971 + 972_81-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbbq-6wrPgNDyiObhchkHgYIQVBm4X18yDhb9Ek19NuJgOHo3vlfrmRJmVZfsMWy6VJsNnYcoFbc2gH-9ZuFpAg~~&file_name=2019_971+%2b+972_81-2019-TT-BTC.doc",
+      "path": "raw/congbao/30160/2019_971---972_81-2019-TT-BTC.doc",
+      "sha256": "8e5075acaba30a007db42e2d6824506da682b253e72aae85b8e233a967c6ae4a",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    }
+  ]
+}

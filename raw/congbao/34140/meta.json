@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "34140",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2021-tt-bkhcn-34140.htm",
+  "fetched_at": "2026-12-14T06:39:17.433170084Z",
+  "page_sha256": "d5d6b725b6dc660cd52485ad233f6d17faa08490432c7ce785ecaa168f32d5c4",
+  "attrs": {
+    "Công báo": "711 + 712 , 713 + 714",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/06/2021",
+    "Ngày hiệu lực": "30/05/2014",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "06/2021/TT-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý Chương trình đổi mới công nghệ quốc gia đến năm 2030"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-34138.htm",
+  "cong_bao_title": "Công báo số 711 + 712 ngày 2021-08-16",
+  "files": [
+    {
+      "name": "2021_711 + 712_06-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREE_ZJEIP9ErdhV966FUwxv2OiuoCntya8rjpy8faLgXyvttXwCqaQAkGm-lA_klZkLLWDYhvkFXGo7xG_ymyGQ~~&file_name=2021_711+%2b+712_06-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2021_711 + 712_06-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREE_ZJEIP9ErdhV966FUwxp4xZuc_rSyRTjUgstGW64mJAcL4xIl09CnIrQMFvVkI3w14PhJJAeIOb4OgHWrKXA~~&file_name=2021_711+%2b+712_06-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/34140/2021_711---712_06-2021-TT-BKHCN.doc",
+      "sha256": "7fce81f3afab0c47b3a9e03b9d1a2f6cbedb1adecf3ad4c61ab3ccc7e67c6631",
+      "bytes": 2293760,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_713 + 714_06-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREE_ZJEIP9ErdhV966FUwxmSw6sZt01iAFfRLMSIUhutC2CVkvVtyhPYFZTtjSR5iICXibYwSSaCkmvbpPcZtbw~~&file_name=2021_713+%2b+714_06-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2021_713 + 714_06-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREE_ZJEIP9ErdhV966FUwxlHgyOmV1C5N7tW5v-NWb85LgCf9Hq2LLrPZxgqmRiARcQwfjdDfk7RgOQZ5_YNytg~~&file_name=2021_713+%2b+714_06-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/34140/2021_713---714_06-2021-TT-BKHCN.doc",
+      "sha256": "3220269758cf9d25a647076ea1e3dc418fcb8ed1aa7dfb42189f4857356c0222",
+      "bytes": 1720320,
+      "content_type": "application/msword"
+    }
+  ]
+}

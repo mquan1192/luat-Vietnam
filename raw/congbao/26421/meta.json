@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26421",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2018-tt-nhnn-26421.htm",
+  "fetched_at": "2026-12-14T08:04:57.810678411Z",
+  "page_sha256": "adb72abd8c9bc4ecf666a8ee10176e172d6c8a773b17480cdc9357fd56ba587d",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/04/2018",
+    "Ngày hiệu lực": "27/04/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "12/2018/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 22/2014/TT-NHNN ngày 15 tháng 8 năm 2014 của Ngân hàng Nhà nước Việt Nam hướng dẫn thực hiện chính sách tín dụng theo Nghị định số 67/2014/NĐ-CP ngày 07 tháng 7 năm 2014 của Chính phủ về một số chính sách phát triển thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-26420.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2018-05-23",
+  "files": [
+    {
+      "name": "2018_611 + 612_12-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1-9g_Qrg8qw-sgxRj0_EzPVE_sGuPoi_bmS9_cMj0F95tQ2GSjGdAo1cdgXZMG5az-_cqnmIzC0t45O5FWd0rw~~&file_name=2018_611+%2b+612_12-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_611 + 612_12-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1-9g_Qrg8qw-sgxRj0_EzB0Xjzw60m3f63eA3FObBzF0SjCDy0ADGxJO5XDCRGH3Iwxyz3Cw2eiQzAMhIEupVQ~~&file_name=2018_611+%2b+612_12-2018-TT-NHNN.doc",
+      "path": "raw/congbao/26421/2018_611---612_12-2018-TT-NHNN.doc",
+      "sha256": "2b2f172ff3c8c474a3b78da9bdf6369f3b25e575361bcebaebfc9fbea70123da",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

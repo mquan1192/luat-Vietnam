@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21514",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-214-2016-tt-btc-21514.htm",
+  "fetched_at": "2026-12-14T09:31:22.499296478Z",
+  "page_sha256": "0113a00b2e658cfcf8bc1412c6705cca38bf1e50a88fa9278819ba80c194bd9a",
+  "attrs": {
+    "Công báo": "1237+1238",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "214/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định nội dung tài liệu không kinh doanh để cấp giấy phép xuất bản, lệ phí cấp giấy phép nhập khẩu xuất bản phẩm không kinh doanh và lệ phí đăng ký nhập khẩu xuất bản phẩm để kinh doanh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12371238-21508.htm",
+  "cong_bao_title": "Công báo số 1237+1238 ngày 2016-12-17",
+  "files": [
+    {
+      "name": "214_2016_TT-BTC(16032).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJkgcHYlqpHwim9erxReulv1CZ2KAxMudU01Lc5EiwmHV0h9gcmRfoMoszBNfhct9&file_name=214_2016_TT-BTC(16032).pdf",
+      "path": "raw/congbao/21514/214_2016_TT-BTC-16032-.pdf",
+      "sha256": "332625b57c5ba15ae5b2175d64e70c84738d9f4c6520e81e6ce384ae9ec27aca",
+      "bytes": 2593000,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

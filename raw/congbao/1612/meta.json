@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1612",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2013-tt-btc-1612.htm",
+  "fetched_at": "2026-12-14T13:34:14.545566058Z",
+  "page_sha256": "933f8f8c6d5d552a9a8679849cb4548fa4e4c65a665f3cff36a4957abca048c4",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/01/2013",
+    "Ngày hiệu lực": "25/02/2013",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "07/2013/TT-BTC",
+    "Trích yếu": "bãi bỏ các văn bản quy phạm pháp luật thuộc phạm vi quản lý Nhà nước của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-1591.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2013-02-01",
+  "files": [
+    {
+      "name": "2013_71 + 72-07_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwD4YZXhGXEYrB5MD4SFZtpG1DGYFnziPrHp5moG0Sic3DsGYnORyuafeyet6NLE4&file_name=2013_71+%2b+72-07_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1612/2013_71---72-07_2013_TT-BTC.pdf",
+      "sha256": "1ada18dfab43c8a9146f220b8569acc0a4c94b147f39ae89d312b5471a5f5fc0",
+      "bytes": 219902,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

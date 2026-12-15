@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25429",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2017-tt-bgddt-25429.htm",
+  "fetched_at": "2026-12-14T08:25:06.148703670Z",
+  "page_sha256": "1de10930e20f8d689d18fd84ea843a9d211237a16bf3e344e47eb631b3564270",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2017",
+    "Ngày hiệu lực": "02/02/2018",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "31/2017/TT-BGDĐT",
+    "Trích yếu": "18-12-2017 - Thông tư số hướng dẫn thực hiện công tác tư vấn tâm lý cho học sinh trong trường phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-25427.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2018-01-14",
+  "files": [
+    {
+      "name": "2018_37 + 38_31-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiLwPjjcCun_COBhSOyRrvJZmr2uqNve6Yyl0U5e5sIYoO1OhhOI21BgrzSqEDw1uTSQelq3rgcC2QE9yq66Czg~~&file_name=2018_37+%2b+38_31-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_37 + 38_31-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiLwPjjcCun_COBhSOyRrvEg0Rn8ylJBx5bbRgue8Mvmm9KWmTG8730pRVzNI8bTK8NDX3ERQXiBRhVz2Kzhf0Q~~&file_name=2018_37+%2b+38_31-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/25429/2018_37---38_31-2017-TT-BGDĐT.doc",
+      "sha256": "56bd72c5796a64a360c3c4c90fb59c9a62334fd699b1ead11fb9a549d96b7e7c",
+      "bytes": 5881856,
+      "content_type": "application/msword"
+    }
+  ]
+}

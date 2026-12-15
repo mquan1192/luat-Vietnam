@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22505",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2017-tt-bldtbxh-22505.htm",
+  "fetched_at": "2026-12-14T09:06:38.157248255Z",
+  "page_sha256": "c4b69e4c29e2112c891dcc410e2e3162d6b4d4f6cd0464a1f45e36391e3cbe0e",
+  "attrs": {
+    "Công báo": "211 + 212",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2017",
+    "Ngày hiệu lực": "01/05/2017",
+    "Người ký": "DOÃN MẬU DIỆP",
+    "Số, ký hiệu": "08/2017/TT-BLĐTBXH",
+    "Trích yếu": "quy định chuẩn về chuyên môn, nghiệp vụ của nhà giáo giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/211-212-22503.htm",
+  "cong_bao_title": "Công báo số 211 + 212 ngày 2017-03-28",
+  "files": [
+    {
+      "name": "08_2017_TT-BLĐTBXH(17020).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWKn3m6UjW-Nkynocg9vQ_6D2-K9MkLKb1mkb3wb8XBwv7f9wMxzmhpnsW3nW4wu3&file_name=08_2017_TT-BL%c4%90TBXH(17020).pdf",
+      "path": "raw/congbao/22505/08_2017_TT-BLĐTBXH-17020-.pdf",
+      "sha256": "a3ec3d28aa4417fb949ae5667948968314d9bfffc8fa43de54c1e920ab01905d",
+      "bytes": 562947,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

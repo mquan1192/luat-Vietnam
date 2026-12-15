@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9857",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2015-tt-byt-9857.htm",
+  "fetched_at": "2026-12-14T12:25:36.654708673Z",
+  "page_sha256": "a90c3198693e9195cb41839f13172f99e78f219dbc4c0f8810ea3a087e96adaa",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/03/2015",
+    "Ngày hiệu lực": "01/05/2015",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "05/2015/TT-BYT",
+    "Trích yếu": "ban hành Danh mục thuốc đông y, thuốc từ dược liệu và vị thuốc y học cổ truyền thuộc phạm vi thanh toán của quỹ bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-9855.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2015-04-12",
+  "files": [
+    {
+      "name": "2015_475 + 476-05_2015_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfOAs8W8hMQITKALFCIFiLTucosl6JZ5Ej-hKnvMc8d3p9X023YABrYGwcaF0ne3i&file_name=2015_475+%2b+476-05_2015_TT-BYT.pdf",
+      "path": "raw/congbao/9857/2015_475---476-05_2015_TT-BYT.pdf",
+      "sha256": "a84f1f14012002995c857cb7ea419f2a7d875edf3d99c2d6014e87b994fe9334",
+      "bytes": 1087873,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

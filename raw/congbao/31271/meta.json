@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31271",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2020-tt-btttt-31271.htm",
+  "fetched_at": "2026-12-14T07:08:31.138801058Z",
+  "page_sha256": "7e33908bd5e9fca23e2e0399a5590ed8daf2b21b285e2a2c68cbdaf092f9d055",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/04/2020",
+    "Ngày hiệu lực": "01/06/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "08/2020/TT-BTTTT",
+    "Trích yếu": "ban hành Danh mục và Quy trình kiểm định thiết bị viễn thông, đài vô tuyến điện bắt buộc kiểm định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-31268.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2020-04-29",
+  "files": [
+    {
+      "name": "2020_567 + 568_08-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlcCglWyN9ZKLI8y8PVqcLv6SB9_rB350VQKn3cLsSGeqPp18deYmTXz8S5X1xDNV-LjHHNtzoNoMRj4GK9xGWg~~&file_name=2020_567+%2b+568_08-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_567 + 568_08-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlcCglWyN9ZKLI8y8PVqcLiN-YUaj1UxoQVuPFY6jC5Sj-pIw0i6cfT-6UBmlFjHh3trkCXvnrw2ua7QG5jM3kQ~~&file_name=2020_567+%2b+568_08-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31271/2020_567---568_08-2020-TT-BTTTT.doc",
+      "sha256": "7f8a873efed704f662a0af75949daf0948a1deb67d3a4f68af084d7f2c94f015",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33673",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2021-tt-bgddt-33673.htm",
+  "fetched_at": "2026-12-14T06:42:25.348360770Z",
+  "page_sha256": "800459498c04ae79be38bf2f14a5b812ea1be954413093d70d0fb048a0d7690c",
+  "attrs": {
+    "Công báo": "569 + 570",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/03/2021",
+    "Ngày hiệu lực": "03/05/2021",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "08/2021/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế đào tạo trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/569-570-33670.htm",
+  "cong_bao_title": "Công báo số 569 + 570 ngày 2021-05-04",
+  "files": [
+    {
+      "name": "2021_569 + 570_08-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUnpMtLmtyxqOkSojhuFK-fgjQgWm91Rt2D_AR1zjNhzjSvlvs7zGlnoQLEjKyJ25K2WN-o70oZa0NIDsA42ovw~~&file_name=2021_569+%2b+570_08-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_569 + 570_08-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUnpMtLmtyxqOkSojhuFK-ZJA9xkZlEA71cM5lq1Px6hs4dzjPI3tbrJ92V7sDJDUgBZw5XVmnIpoAzi4sJGhbg~~&file_name=2021_569+%2b+570_08-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33673/2021_569---570_08-2021-TT-BGDĐT.doc",
+      "sha256": "a19481f5fb8b3ca36ed259550bb984d1d01b5ce350862cdf63e013308cd89eef",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

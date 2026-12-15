@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10318",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2014-tt-btc-10318.htm",
+  "fetched_at": "2026-12-14T12:58:58.376778036Z",
+  "page_sha256": "79248f583dddbd57b35c9dda88ff586b64bbe04085bd379c7ae62160d1b1a0df",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2014",
+    "Ngày hiệu lực": "19/05/2014",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "65/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn hỗ trợ lãi suất tiền vay ngân hàng để mua tạm trữ thóc, gạo vụ Đông Xuân 2013 - 2014."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-10311.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2014-06-03",
+  "files": [
+    {
+      "name": "2014_559 + 560-65_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgSuartPHdUKgqUf9IdszChqfAfa40syvV_GiHDAHITHbpqVjCFMZ7dzFy09Umc3B&file_name=2014_559+%2b+560-65_2014_TT-BTC.pdf",
+      "path": "raw/congbao/10318/2014_559---560-65_2014_TT-BTC.pdf",
+      "sha256": "26b889d55c2081c0b79ea93193af5d5b533a6e97c6b8e9794f40628a522e935a",
+      "bytes": 427956,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3548",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2013-tt-bgddt-3548.htm",
+  "fetched_at": "2026-12-14T13:31:13.339908368Z",
+  "page_sha256": "2719f8b5e1d95bb57c80b02d9b581cebbf20637aae68faeb7db32beba7db0c3d",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2013",
+    "Ngày hiệu lực": "22/04/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "08/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình môn Triết học khối không chuyên ngành Triết học trình độ đào tạo thạc sĩ, tiến sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-3546.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2013-03-27",
+  "files": [
+    {
+      "name": "2013_173 + 174-08_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZfERqRVYAHVfvngSHp9Cgstc3GS1atynxnB0tKpDFLMYIoESktmz2fQL1RSHClpA3fuW5Um2VwLQYej0aKnICQ~~&file_name=2013_173+%2b+174-08_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/3548/2013_173---174-08_2013_TT-BGDĐT.pdf",
+      "sha256": "bdbb460f18a34eddc52662ec06a9fb725e8ef3371829fed834524f5f6b847748",
+      "bytes": 388854,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

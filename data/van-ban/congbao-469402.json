@@ -714,5 +714,16 @@
         "2. Thông tin thuyết minh khác bao gồm thông tin thuyết minh khác về tình hình tài chính nhà nước, kết quả hoạt động tài chính nhà nước và thông tin thuyết minh về lưu chuyển tiền tệ nhà nước (nếu có)."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "25/2017/NĐ-CP",
+      "id": "congbao-22480"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

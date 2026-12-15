@@ -709,5 +709,37 @@
         "|  | ………, ngày …… tháng …… năm …… ĐẠI DIỆN CƠ QUAN/TỔ CHỨC/CÁ NHÂN KÊ KHAI (Ký, ghi rõ họ tên, chức vụ và đóng dấu/ký số nếu có) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "105/2025/NĐ-CP",
+      "id": "congbao-44912"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "106/2025/NĐ-CP",
+      "id": "congbao-44893"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "169/2025/NĐ-CP",
+      "id": "congbao-45359"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "282/2025/NĐ-CP",
+      "id": "congbao-46543"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "55/2024/QH15",
+      "id": "congbao-43594"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

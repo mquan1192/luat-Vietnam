@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16905",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2012-tt-bgtvt-16905.htm",
+  "fetched_at": "2026-12-14T13:43:34.251789717Z",
+  "page_sha256": "ac72e45b2e6a2b2da27896cee163b5636d88c3708d38f8b84bf67304baa1e45e",
+  "attrs": {
+    "Công báo": "625 + 626",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/09/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "38/2012/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý, khai thác cầu chung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/625-626-16896.htm",
+  "cong_bao_title": "Công báo số 625 + 626 ngày 2012-10-14",
+  "files": [
+    {
+      "name": "2012_625 + 626-38_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUzp8_YI8SoN3YYSr0WlwiFpfxM-oMp6FHYZFLwLwf7HsnzmaB0MtK6yD8EQtcyEwtv2rLDMKjoUpzstXRbJ_aw~~&file_name=2012_625+%2b+626-38_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/16905/2012_625---626-38_2012_TT-BGTVT.pdf",
+      "sha256": "70cec860eabace474077a81c92c6739d217a01131a94b8fa597471618a83c91e",
+      "bytes": 245527,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

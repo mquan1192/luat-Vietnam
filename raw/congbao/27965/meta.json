@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27965",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2018-tt-bldtbxh-27965.htm",
+  "fetched_at": "2026-12-14T07:53:26.934310225Z",
+  "page_sha256": "4ea2d71a3c76a6c1eb4d5143c38d50c5b5bf9baccfb6c7b040fd3ec6bc6c3a91",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "13/2018/TT-BLĐTBXH",
+    "Trích yếu": "ban hành chương trình môn học Pháp luật thuộc khối các môn học chung trong chương trình đào tạo trình độ trung cấp, trình độ cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-27963.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2019-01-05",
+  "files": [
+    {
+      "name": "2019_17 + 18_13-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoud6ojOzIOrGp6WTlGHdka8YSXCKhhCqL2Ss_Hj_wweb5Gaj4-jF_G0wWVTXRnqCrUlFxk7oVenBmNm3IZHhug~~&file_name=2019_17+%2b+18_13-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_17 + 18_13-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoud6ojOzIOrGp6WTlGHdkf2B79ptfcGjT4wrqEO8gwKAG70bjpppBfaVu5laHcScdjUdT8-7LC4xT15XQISfoA~~&file_name=2019_17+%2b+18_13-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/27965/2019_17---18_13-2018-TT-BLĐTBXH.doc",
+      "sha256": "f0f84edca94e0c47a7fdd0a2299d78f86f634fd30ee29c0ad9c9a381477ae54a",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

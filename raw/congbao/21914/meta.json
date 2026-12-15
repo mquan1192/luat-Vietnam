@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21914",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2016-tt-bct-21914.htm",
+  "fetched_at": "2026-12-14T09:25:01.008837391Z",
+  "page_sha256": "5dcd343751451cea6281bbaf95263b967a365ca900490ad7f4a6282da73b9d04",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2016",
+    "Ngày hiệu lực": "03/02/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "30/2016/TT-BCT",
+    "Trích yếu": "quy định về giám định tư pháp trong lĩnh vực công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-21913.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2017-01-17",
+  "files": [
+    {
+      "name": "30_2016_TT-BCT(16429).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPM_AcpPD_3hYE5k63ZIuK9-xYe6UakCvLedtXILcrZ92W4_9T1aBCuWG5hG1AfcC&file_name=30_2016_TT-BCT(16429).pdf",
+      "path": "raw/congbao/21914/30_2016_TT-BCT-16429-.pdf",
+      "sha256": "d1af315e6b7f3a1a6d5840d61be17f3612415cb271a8a1577bccc1b8ee1a4154",
+      "bytes": 348165,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

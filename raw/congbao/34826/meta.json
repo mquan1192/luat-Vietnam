@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34826",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-92-2021-tt-btc-34826.htm",
+  "fetched_at": "2026-12-14T06:30:41.949390360Z",
+  "page_sha256": "b6165ee6c6654ce82a2d4ecb9eff3e2ba307809942930837973352b552099083",
+  "attrs": {
+    "Công báo": "999 + 1000",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/10/2021",
+    "Ngày hiệu lực": "15/12/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "92/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí tuyển dụng, dự thi nâng ngạch, thăng hạng công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/999-1000-34822.htm",
+  "cong_bao_title": "Công báo số 999 + 1000 ngày 2021-11-28",
+  "files": [
+    {
+      "name": "2021_999 + 1000_92-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBJanJPQcWyIDWV9m7zpMdS9ogfAFR5FxOb2j5fPu8S0I2kJW1UdKxqAijjrIPUvKewhremQduKNUUA534rKrZw~~&file_name=2021_999+%2b+1000_92-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_999 + 1000_92-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBJanJPQcWyIDWV9m7zpMdaFmVEovWsL2u2P6NlwgQ66F33ojo-hhcbSnwmfDDDT8G6cs0yWdmfwQ03IiNsSUiw~~&file_name=2021_999+%2b+1000_92-2021-TT-BTC.doc",
+      "path": "raw/congbao/34826/2021_999---1000_92-2021-TT-BTC.doc",
+      "sha256": "1a28acac6feedd4af335a2b0467541e67f15d24ea959fabfaf12e2ef8aff825d",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

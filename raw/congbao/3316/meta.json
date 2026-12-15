@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3316",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-btc-3316.htm",
+  "fetched_at": "2026-12-14T13:32:12.032952505Z",
+  "page_sha256": "da140fb89b8fefa52e3c6dc382ba86b535c2e439e2dbf561e06b4b808a032f96",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/02/2013",
+    "Ngày hiệu lực": "11/04/2013",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "22/2013/TT-BTC",
+    "Trích yếu": "quy định về định mức phí nhập, xuất và bảo quản thuốc bảo vệ thực vật dự trữ quốc gia do Bộ Nông nghiệp và Phát triển nông thôn quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-3309.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2013-03-17",
+  "files": [
+    {
+      "name": "2013_161 + 162-22_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnj5klaJyP2I0AwL0XIh4LXrfnD_aRd-I7i2IzbpWAkPG-zeUytJ9s2pjBJoBaIAe&file_name=2013_161+%2b+162-22_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3316/2013_161---162-22_2013_TT-BTC.pdf",
+      "sha256": "56376cc718b7085615a737b0a68bee74942eb8687b36a58128a9dc8b9104bde6",
+      "bytes": 212988,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

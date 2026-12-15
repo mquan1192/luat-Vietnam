@@ -7,6 +7,8 @@ ngay_ban_hanh: 2018-06-29
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-27006.htm
 fetched_at: 2026-12-13T06:03:15.707434488+00:00
+linh_vuc: ["Y tế, dược, thực phẩm"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 08/VBHN-VPQH: hợp nhất Luật Phòng, chống tác hại của thuốc lá.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:03:15.707434488+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Phòng, chống tác hại của thuốc lá. |
+| Lĩnh vực (tự phân loại) | Y tế, dược, thực phẩm |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4491",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2011-tt-byt-4491.htm",
+  "fetched_at": "2026-12-14T13:30:04.787514623Z",
+  "page_sha256": "b722da68318100a203318505726f39279b388cf0897313fd4d2e63050a7f7493",
+  "attrs": {
+    "Công báo": "347 + 348",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/04/2011",
+    "Ngày hiệu lực": "08/06/2011",
+    "Người ký": "CAO MINH QUANG",
+    "Số, ký hiệu": "16/2011/TT-BYT",
+    "Trích yếu": "quy định nguyên tắc sản xuất thuốc từ dược liệu và lộ trình áp dụng nguyên tắc, tiêu chuẩn Thực hành tốt sản xuất thuốc (GMP) đối với cơ sở sản xuất thuốc từ dược liệu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/347-348-10703.htm",
+  "cong_bao_title": "Công báo số 347 + 348 ngày 2011-06-01",
+  "files": [
+    {
+      "name": "2011_347 + 348-16_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_SdNU3ZIKPNAckfKG5SBeJQpUwEPAJ_8IXIvCb4ys5wYgm_KXEexP8v33qDwFudI&file_name=2011_347+%2b+348-16_2011_TT-BYT.pdf",
+      "path": "raw/congbao/4491/2011_347---348-16_2011_TT-BYT.pdf",
+      "sha256": "60cb4f7f7196518fac0887fe234db5e6a1c4ea70e47fb8822661139cf024a27b",
+      "bytes": 461383,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

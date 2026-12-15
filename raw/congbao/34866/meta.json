@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34866",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2021-tt-bgddt-34866.htm",
+  "fetched_at": "2026-12-14T06:27:30.837663433Z",
+  "page_sha256": "42f97ea86961e0544ce7e30ed25d27c65af51d54941d283df59c29e0a199bda1",
+  "attrs": {
+    "Công báo": "1021 + 1022",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2021",
+    "Ngày hiệu lực": "07/01/2022",
+    "Người ký": "NGÔ THỊ MINH",
+    "Số, ký hiệu": "32/2021/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn thực hiện một số điều Nghị định số 82/2010/NĐ-CP ngày 15 tháng 7 năm 2010 của Chính phủ quy định việc dạy và học tiếng nói, chữ viết của dân tộc thiểu số trong các cơ sở giáo dục phổ thông và trung tâm giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-34861.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2021-12-06",
+  "files": [
+    {
+      "name": "2021_1021 + 1022_32-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkrGUOIdxnClXOS6rYbDvO44RuMPHAmqypzGZZgTrFmewvGjQoeZrBYs9I6l20OE1tVYQCycX0RcTrcfChuElSA~~&file_name=2021_1021+%2b+1022_32-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_1021 + 1022_32-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkrGUOIdxnClXOS6rYbDvOxSmYTmAdmHybLv1Y89EhL8R9Z9kG0Helzw0pe4Rn4Ka8auy6ecZuCQKiMIFkrc88g~~&file_name=2021_1021+%2b+1022_32-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/34866/2021_1021---1022_32-2021-TT-BGDĐT.doc",
+      "sha256": "8fcf16235469ce7c72c4d7199ce16da5e19fa157ed28cf3e7c8d612669b7eb01",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

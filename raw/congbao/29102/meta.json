@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29102",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2019-tt-bkhcn-29102.htm",
+  "fetched_at": "2026-12-14T07:31:58.056007589Z",
+  "page_sha256": "ee51582c5cee80a15c91740f7fec8541d61ccf33ec17f716d315270ead51b97f",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/05/2019",
+    "Ngày hiệu lực": "15/07/2019",
+    "Người ký": "PHẠM CÔNG TẠC",
+    "Số, ký hiệu": "01/2019/TT-BKHCN",
+    "Trích yếu": "quy định về bảo đảm an ninh nguồn phóng xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-29101.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2019-06-23",
+  "files": [
+    {
+      "name": "2019_503 + 504_01-2019-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDE7uB8wMKActou2_C9WclgP9Kb_TylNELYbI0u6chCNPXKzsq5-nX_nM6yQKN17z80m1egHkaS5qnfNah6uLbA~~&file_name=2019_503+%2b+504_01-2019-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2019_503 + 504_01-2019-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDE7uB8wMKActou2_C9WclkSihtUXVV8ehu_9Hq5bAWOE7T3wZjblwpY-DvKF5kKkKHVy4GXJiK3YI-pF9p2DCw~~&file_name=2019_503+%2b+504_01-2019-TT-BKHCN.doc",
+      "path": "raw/congbao/29102/2019_503---504_01-2019-TT-BKHCN.doc",
+      "sha256": "e2eb543b91831177a6e319f8b1019a85b8a6689fcf2206c320de8c472d9b96c9",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

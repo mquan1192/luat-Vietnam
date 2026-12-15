@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24290",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2017-tt-btttt-24290.htm",
+  "fetched_at": "2026-12-14T08:54:15.026075425Z",
+  "page_sha256": "f8c18aeb30fe53ad224965d28d3895a621ec3ba67a9a549f7b17d26cb7983547",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "15/08/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "10/2017/TT-BTTTT",
+    "Trích yếu": "quy định về đề tài, thời gian phát hành tem bưu chính kỷ niệm và ấn phẩm tem bưu chính kỷ niệm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-24287.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2017-07-27",
+  "files": [
+    {
+      "name": "2017_523 + 524_10-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhT8HmIT2TiXUEmwa2hLsnUtB4CRCXQhT5tqEsRHKqZ1xYwipvFZqL91KgENgb4JQ1YPex_V653NrLuSryYnEOw~~&file_name=2017_523+%2b+524_10-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_523 + 524_10-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhT8HmIT2TiXUEmwa2hLsnYkos0T3F6goDAGKThJL88Pk8ItEerxGuSwNLBG5e7Lxi0DzwDo4lIQy2BSvSYil-w~~&file_name=2017_523+%2b+524_10-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24290/2017_523---524_10-2017-TT-BTTTT.doc",
+      "sha256": "23b8d90f7e4ea4630af92a50c3e194b8308fe3add834bb84efa93f3e2f057a11",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

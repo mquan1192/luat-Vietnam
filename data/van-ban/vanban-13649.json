@@ -89,5 +89,13 @@
   "kb_path": "kb/luat/van-ban/nghi-dinh/205-2004-nd-cp.md",
   "so_dieu": 0,
   "cau_truc": [],
-  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice)."
+  "ghi_chu": "Nguồn chỉ có bản .doc/.rtf, chưa chuyển đổi được; chạy `luat chuyen-doc` (cần LibreOffice).",
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "49/2013/NĐ-CP",
+      "id": "congbao-4721"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

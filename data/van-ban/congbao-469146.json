@@ -852,5 +852,16 @@
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/2020/NĐ-CP",
+      "id": "congbao-31942"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

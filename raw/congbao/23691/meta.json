@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23691",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-579-qd-ttg-23691.htm",
+  "fetched_at": "2026-12-14T08:44:13.905608459Z",
+  "page_sha256": "605c2df7011362e987b0c7a6ba73696761898a4fb2b595ea3669729d7c772852",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/04/2017",
+    "Ngày hiệu lực": "28/04/2017",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "579/QĐ-TTg",
+    "Trích yếu": "về nguyên tắc hỗ trợ có mục tiêu từ ngân sách trung ương cho ngân sách địa phương thực hiện các chính sách an sinh xã hội giai đoạn 2017 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-23715.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2017-05-17",
+  "files": [
+    {
+      "name": "2017_357 + 358_579-QĐ-TTg.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHEgWuOEokm7w1TeJpKci0oMhg-x9vG0wLmYm_2PdrtinyxF0XFo_wAxrFSV71vaM&file_name=2017_357+%2b+358_579-Q%c4%90-TTg.doc",
+      "path": "raw/congbao/23691/2017_357---358_579-QĐ-TTg.doc",
+      "sha256": "0f690a2ced5720c1405d2697afb34e3d43dcd2e2f26ebceba1935b57e523c16a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_357 + 358_579-QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHEgWuOEokm7w1TeJpKci0g5ULZCT_3-NPzDQSfYXdqpxgfGKmeAPEaac2_PvFrgw&file_name=2017_357+%2b+358_579-Q%c4%90-TTg.pdf"
+    }
+  ]
+}

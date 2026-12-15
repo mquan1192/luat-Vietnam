@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10750",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-180-2013-tt-btc-10750.htm",
+  "fetched_at": "2026-12-14T13:12:21.419365408Z",
+  "page_sha256": "abb2d5607ae60dd4741271adc7a946c11338cb0f97b7a51b93cb6dae2230bf2a",
+  "attrs": {
+    "Công báo": "931 + 932",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2013",
+    "Ngày hiệu lực": "16/01/2014",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "180/2013/TT-BTC",
+    "Trích yếu": "quy định thực hiện cơ chế quản lý tài chính và biên chế của Kho bạc Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/931-932-10739.htm",
+  "cong_bao_title": "Công báo số 931 + 932 ngày 2013-12-24",
+  "files": [
+    {
+      "name": "2013_931 + 932-180_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSYtwjkSbgF1kffeZZKhqq44O7bhabt8VdL0C1e1wsSkhz05dadG3oTJPg5stJ-fp7AP_v0oZY95-vBBMlTrX-A~~&file_name=2013_931+%2b+932-180_2013_TT-BTC.pdf",
+      "path": "raw/congbao/10750/2013_931---932-180_2013_TT-BTC.pdf",
+      "sha256": "c2af4ace6818cd563d5dca583ff37b40e93ea2a42ae44cbde6426cbf6766f6d2",
+      "bytes": 352242,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

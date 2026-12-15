@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "8768",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2014-tt-bct-8768.htm",
+  "fetched_at": "2026-12-14T12:26:25.916891723Z",
+  "page_sha256": "d6410c498dea3da41086a44d441af9bf29a5d65f5534422ac6845d3ce6f1ae6c",
+  "attrs": {
+    "Công báo": "691 + 692 , 693 + 694",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "20/2014/TT-BCT",
+    "Trích yếu": "quy định thực hiện Quy tắc xuất xứ trong Hiệp định khu vực thương mại tự do ASEAN Hàn Quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/691-692-11723.htm",
+  "cong_bao_title": "Công báo số 691 + 692 ngày 2014-07-19",
+  "files": [
+    {
+      "name": "2014_691 + 692-20_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3iEi1i-_akXajjJ9wm7tVFemgH1LuBCnmo9VzDW8ha4n9nQR77ITBO-m31q3jQGO&file_name=2014_691+%2b+692-20_2014_TT-BCT.pdf",
+      "path": "raw/congbao/8768/2014_691---692-20_2014_TT-BCT.pdf",
+      "sha256": "1e3eb0c4495160500e8b83de23388d946aff26f1375fa06a0556d1ac3b792846",
+      "bytes": 1547924,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_693 + 694-20_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2YhqKJ-pj6mqbxpw97aEhbEdSBuh7cgvL_lvuDFzOC_DT7kddDDDdjDR97GFL1To&file_name=2014_693+%2b+694-20_2014_TT-BCT.pdf",
+      "path": "raw/congbao/8768/2014_693---694-20_2014_TT-BCT.pdf",
+      "sha256": "2b7cdcf8bff9769b3c9858f5346762c2cf161bcb4d6ab16d7674692ae217e096",
+      "bytes": 588621,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

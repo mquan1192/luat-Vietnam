@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36501",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2021-tt-btp-36501.htm",
+  "fetched_at": "2026-12-14T06:23:33.580237624Z",
+  "page_sha256": "14d514171bd4b8fb618c4bcd32fac30840647ee69c45a3fa0e89a4c525b413a2",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "14/02/2022",
+    "Người ký": "ĐẶNG HOÀNG OANH",
+    "Số, ký hiệu": "14/2021/TT-BTP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Nghị định số 19/2020/NĐ-CP ngày 12 tháng 02 năm 2020 của Chính phủ kiểm tra, xử lý kỷ luật trong thi hành pháp luật về xử lý vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-36498.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2022-01-19",
+  "files": [
+    {
+      "name": "2022_97 + 98_14-2021-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5IR1Ue0WhmeAankg2_refgOoMfMkoiiYqOG6WRmMP8KiTXJoCsrVeG8NTeuYAFP_xK99ApuHqP7xbkWqMYIbw~~&file_name=2022_97+%2b+98_14-2021-TT-BTP.pdf"
+    },
+    {
+      "name": "2022_97 + 98_14-2021-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5IR1Ue0WhmeAankg2_reQoDZfn6b1shViIMcBB-0Yq2-QrXNaH8F4Ycp8K0jgdyfnebDb0xYXLNSmMGXJ3IUQ~~&file_name=2022_97+%2b+98_14-2021-TT-BTP.doc",
+      "path": "raw/congbao/36501/2022_97---98_14-2021-TT-BTP.doc",
+      "sha256": "9005ceaa166ce7d2ff8e32b0b9366462172532909a1b17e6b653f649642c1678",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

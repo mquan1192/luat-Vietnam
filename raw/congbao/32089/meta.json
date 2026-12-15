@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32089",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2020-tt-bgddt-32089.htm",
+  "fetched_at": "2026-12-14T07:01:03.356705319Z",
+  "page_sha256": "9a56560f4f78a3cba9ee26c1cacca7cb6f745400a1e26853b40c0dfe1dfdf406",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2020",
+    "Ngày hiệu lực": "01/11/2020",
+    "Người ký": "PHÙNG XUÂN NHẠ",
+    "Số, ký hiệu": "31/2020/TT-BGDĐT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành về bảo đảm chất lượng, kiểm định chất lượng giáo dục và hợp tác quốc tế trong lĩnh vực giáo dục"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-32084.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2020-09-29",
+  "files": [
+    {
+      "name": "2020_901 + 902_31-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnIGr8EMEjTH0wTFLJLUPH6Nykp4BIr92gZ5K210ZVlpPmMAabOxIxkuyXFzKjxyIdwQvfLm1mLmfHL0oDxB-MA~~&file_name=2020_901+%2b+902_31-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_901 + 902_31-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnIGr8EMEjTH0wTFLJLUPH9NgP009gGbf_CzorzVCnmtw1JqcQpNrZX5xdS1-Wl7x_nGJkrtFs8nLFT9lmmtjNg~~&file_name=2020_901+%2b+902_31-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32089/2020_901---902_31-2020-TT-BGDĐT.doc",
+      "sha256": "aad77c8fa8ac72d4d0161394bc40a05f868c7ffa68bfdb9346526b590cf420db",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

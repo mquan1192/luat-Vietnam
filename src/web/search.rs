@@ -334,8 +334,16 @@ pub fn anchor_of(so: &str) -> String {
 }
 
 fn fingerprint(data_root: &Path) -> Result<String> {
-    let cat = fs::read(data_root.join("data/catalog.json"))
+    let mut cat = fs::read(data_root.join("data/catalog.json"))
         .context("thiếu data/catalog.json (chạy luat build)")?;
+    // Gói goi/ đổi (tải bản mới) thì cũng dựng lại chỉ mục.
+    if let Ok(g) = fs::read(
+        data_root
+            .join(crate::build::GOI_DIR)
+            .join("data/catalog.json"),
+    ) {
+        cat.extend_from_slice(&g);
+    }
     Ok(format!(
         "{SCHEMA_VERSION}:{}",
         crate::store::sha256_hex(&cat)
@@ -743,7 +751,13 @@ fn meta_fp(meta: &[DocMeta]) -> String {
 }
 
 pub fn load_doc(data_root: &Path, id: &str) -> Result<VanBan> {
-    let p = data_root.join("data/van-ban").join(format!("{id}.json"));
+    let mut p = data_root.join("data/van-ban").join(format!("{id}.json"));
+    if !p.exists() {
+        p = data_root
+            .join(crate::build::GOI_DIR)
+            .join("data/van-ban")
+            .join(format!("{id}.json"));
+    }
     let bytes = fs::read(&p).with_context(|| format!("đọc {}", p.display()))?;
     Ok(serde_json::from_slice(&bytes)?)
 }

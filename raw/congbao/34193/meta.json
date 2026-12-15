@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-105-2021-tt-bqp-34193.htm",
+  "fetched_at": "2026-12-14T06:35:55.143492558Z",
+  "page_sha256": "e6137ef235ebd37c5e02628d59ee6a9bbc0dd7265e1b23560309771aaf06a843",
+  "attrs": {
+    "Công báo": "727 + 728",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/08/2021",
+    "Ngày hiệu lực": "19/09/2021",
+    "Người ký": "Đại tướng Phan Văn Giang",
+    "Số, ký hiệu": "105/2021/TT-BQP",
+    "Trích yếu": "quy định việc xây dựng, ký kết và thực hiện thỏa thuận quốc tế trong Quân đội nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/727-728-34191.htm",
+  "cong_bao_title": "Công báo số 727 + 728 ngày 2021-08-27",
+  "files": [
+    {
+      "name": "2021_727 + 728_105-2021-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMyDxQRiePclRUntWZlRn0yAJg6KaJxLmJ6NsZIKUwtQdMN1_SD2akgoKhmvorUh0p-pWiMRO9mv8_11E55w7Ig~~&file_name=2021_727+%2b+728_105-2021-TT-BQP.pdf"
+    },
+    {
+      "name": "2021_727 + 728_105-2021-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMyDxQRiePclRUntWZlRn03bkTZlpJYKhZirZFAJ84TmW2Uk40LGziKRJxwZa8OXPAXFt6-8MDXqUjVZYsaFghQ~~&file_name=2021_727+%2b+728_105-2021-TT-BQP.doc",
+      "path": "raw/congbao/34193/2021_727---728_105-2021-TT-BQP.doc",
+      "sha256": "45bdee39348e421339ecbf1647fe8be453cd9ea1e7e3b7fabc8587dd8fb90b2a",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

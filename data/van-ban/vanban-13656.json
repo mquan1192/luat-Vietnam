@@ -1722,5 +1722,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "71/2014/NĐ-CP",
+      "id": "congbao-12118"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "119/2011/NĐ-CP",
+      "id": "congbao-13914"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "23/2018/QH14",
+      "id": "congbao-26888"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

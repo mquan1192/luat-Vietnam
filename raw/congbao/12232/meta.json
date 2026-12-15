@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "12232",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2014-tt-byt-12232.htm",
+  "fetched_at": "2026-12-14T12:56:41.905068198Z",
+  "page_sha256": "eba288e5fc7e72de95b789b42ef9e8a0969908fef964c08171ae2615c471ce6a",
+  "attrs": {
+    "Công báo": "747 + 748 , 749 + 750",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/06/2014",
+    "Ngày hiệu lực": "12/06/2014",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "20/2014/TT-BYT",
+    "Trích yếu": "quy định tỷ lệ tổn thương cơ thể sử dụng trong giám định pháp y, giám định pháp y tâm thần."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/747-748-12230.htm",
+  "cong_bao_title": "Công báo số 747 + 748 ngày 2014-08-11",
+  "files": [
+    {
+      "name": "2014_747 + 748-20_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXIScjcTONZ6SIlsAi5agJMEn9-DvHgx3zCrkxQQT5qrnCGqScRhxX28lDOtqnwuJ&file_name=2014_747+%2b+748-20_2014_TT-BYT.pdf",
+      "path": "raw/congbao/12232/2014_747---748-20_2014_TT-BYT.pdf",
+      "sha256": "cfc521f628f80d3eb03fada49df2c275ecd68e2b0e3dd5e182aad26c4f6a0986",
+      "bytes": 1405631,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_749 + 750-20_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRss1vnFC72g4qMXbfHJ3h3t1doIrJiObJdJsFBlUYtOpaV_Kd-cG4gnTKzN1t3cy6&file_name=2014_749+%2b+750-20_2014_TT-BYT.pdf",
+      "path": "raw/congbao/12232/2014_749---750-20_2014_TT-BYT.pdf",
+      "sha256": "8584dc6a90fa908306fab01206a784c96f89d35c974f688cf7703c0f91ca6ce1",
+      "bytes": 1584067,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

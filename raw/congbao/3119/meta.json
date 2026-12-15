@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3119",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2013-tt-btnmt-3119.htm",
+  "fetched_at": "2026-12-14T13:09:24.900394159Z",
+  "page_sha256": "e14a67d9b3eb0b638b97ca325ee5db0d6088f084c9273f90b0e721253cb1f933",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2013",
+    "Ngày hiệu lực": "11/02/2014",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "46/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Hòa Bình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-3118.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2014-01-24",
+  "files": [
+    {
+      "name": "2014_135  + 136-46_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd7XquPW-VlzF-mHwhpAngSig0UNKcDjcm0RKFjlOEU6Dm8QW7_l-sOMFCLKvDDbb5_CGv67Wvsc4hjURw807wg~~&file_name=2014_135++%2b+136-46_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/3119/2014_135----136-46_2013_TT-BTNMT.pdf",
+      "sha256": "45a95f4c732f2b7ec945803fb53f0981042270e0a6a40441ac82d6517334ed16",
+      "bytes": 3925762,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ ngay_ban_hanh: 2010-10-27
 ngay_hieu_luc: 2010-10-27
 nguon: https://congbao.chinhphu.vn/van-ban/chi-thi-so-1971-ct-ttg-3946.htm
 fetched_at: 2026-12-14T00:27:41.773810773+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
+tinh_trang: con_hieu_luc
 ---
 
 # Chỉ thị số 1971/CT-TTg: về tăng cường công tác dân tộc thời kỳ công nghiệp hóa, hiện đại hóa đất nước.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-14T00:27:41.773810773+00:00
 | Ngày hiệu lực | 27/10/2010 |
 | Người ký | NGUYỄN TẤN DŨNG |
 | Trích yếu | về tăng cường công tác dân tộc thời kỳ công nghiệp hóa, hiện đại hóa đất nước. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

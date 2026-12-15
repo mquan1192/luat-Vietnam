@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40308",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2023-tt-bxd-40308.htm",
+  "fetched_at": "2026-12-14T05:46:29.768497196Z",
+  "page_sha256": "8bf3f2867cad96beb4a40d585d98e38bf4f138ac4688f307eec91ad3a8a13b14",
+  "attrs": {
+    "Công báo": "1109 + 1110 , 1111 + 1112",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2023",
+    "Ngày hiệu lực": "05/12/2023",
+    "Người ký": "NGUYỄN THANH NGHỊ",
+    "Số, ký hiệu": "10/2023/TT-BXD",
+    "Trích yếu": "hướng dẫn về vị trí việc làm lãnh đạo, quản lý và chức danh nghề nghiệp chuyên ngành, cơ cấu viên chức theo chức danh nghề nghiệp trong đơn vị sự nghiệp công lập thuộc ngành, lĩnh vực xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1109-1110-40304.htm",
+  "cong_bao_title": "Công báo số 1109 + 1110 ngày 2023-11-09",
+  "files": [
+    {
+      "name": "2023_1109 + 1110_10-2023-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiAjR9w0_vHm9pfBi3iPYmFnllr2wzHyX16bQ4II-rtZdeVRytaPdIDSarmFi-VLyktzpEBh_ISzj4-yR0vvW8g~~&file_name=2023_1109+%2b+1110_10-2023-TT-BXD.pdf"
+    },
+    {
+      "name": "2023_1109 + 1110_10-2023-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiAjR9w0_vHm9pfBi3iPYmAKJCY986XPsAkGLZGIj7_VbNnH2KyMxWzaGUmF_T7Tn7sfCy_LBnQq7I2Is6E31fg~~&file_name=2023_1109+%2b+1110_10-2023-TT-BXD.doc",
+      "path": "raw/congbao/40308/2023_1109---1110_10-2023-TT-BXD.doc",
+      "sha256": "dce13bbe67e7dcea9aba613f8faa3a99bb5f10b853e3eeab568cbc692f5aa3b8",
+      "bytes": 1146880,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_1111 + 1112_10-2023-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiAjR9w0_vHm9pfBi3iPYmDAD2He5dEPSC4bRPoQ3_jEN5revY-GvdYTaiRuf-G3dFKy7lw3b0Q2YT2ESkyBDZg~~&file_name=2023_1111+%2b+1112_10-2023-TT-BXD.pdf"
+    },
+    {
+      "name": "2023_1111 + 1112_10-2023-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiAjR9w0_vHm9pfBi3iPYmPzsBDske9DAiz3PlL2ZPWuP9BNFyAM_DrLaHOsa0LfmI4V8uEmki6eA7Wl4TeIhEQ~~&file_name=2023_1111+%2b+1112_10-2023-TT-BXD.doc",
+      "path": "raw/congbao/40308/2023_1111---1112_10-2023-TT-BXD.doc",
+      "sha256": "a3b46dba92378eda5030ab5516055cce63890a141f5b876461df1606e9732e08",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

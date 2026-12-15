@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33008",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-150-2020-tt-bca-33008.htm",
+  "fetched_at": "2026-12-14T06:44:56.225027364Z",
+  "page_sha256": "1b892afc908cd8c41db2fdae32d380307d0680deff556d3698fc778029dd67c2",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "20/02/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "150/2020/TT-BCA",
+    "Trích yếu": "quy định về trang bị phương tiện phòng cháy, chữa cháy và cứu nạn, cứu hộ cho lực lượng dân phòng, lực lượng phòng cháy và chữa cháy cơ sở, lực lượng phòng cháy và chữa cháy chuyên ngành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-33006.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2021-01-28",
+  "files": [
+    {
+      "name": "2021_123 + 124_150-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFieFL32GqNTIOZJNHJIJl3SUf8EUCatYVK4jlbVJavqrsPX0q3X7zCs29zlwJPv0lO0FA8WngcfT_SAF_8HKOQ~~&file_name=2021_123+%2b+124_150-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_123 + 124_150-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFieFL32GqNTIOZJNHJIJl29ZcLyRzBRFCmZMGDJrWaNm6VmyEVXetjZSRv7tS9XNbYlV_R31tP15WO5Ycwgcrw~~&file_name=2021_123+%2b+124_150-2020-TT-BCA.doc",
+      "path": "raw/congbao/33008/2021_123---124_150-2020-TT-BCA.doc",
+      "sha256": "1a25990fe3a107c9326f11851ff7c060f4db095ba15340dc8feb67b850530d2a",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

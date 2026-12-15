@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27714",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2018-tt-bct-27714.htm",
+  "fetched_at": "2026-12-14T07:48:18.069736514Z",
+  "page_sha256": "5b7f600595d0221fafd012f0aa8fbb1397b7d146abb9a4a10f42299a1f46ff72",
+  "attrs": {
+    "Công báo": "1095 + 1096",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "43/2018/TT-BCT",
+    "Trích yếu": "quy định về quản lý an toàn thực phẩm thuộc trách nhiệm của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1095-1096-27712.htm",
+  "cong_bao_title": "Công báo số 1095 + 1096 ngày 2018-12-09",
+  "files": [
+    {
+      "name": "2018_1095 + 1096_43-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwBOZW6k12Bl1TmM9Rqm2ymhsLGaLmFUaVkLV2WiY8Kl2ikHtKuXS6QdEydcc4XdmBZppyI59iwYuH8SpHPl0_g~~&file_name=2018_1095+%2b+1096_43-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_1095 + 1096_43-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwBOZW6k12Bl1TmM9Rqm2ys9Tf1TOrdRZ2cYjGfei22L5BjnMX4VU2Ao03tZia8ZscKOfavs2oQ5YTECRJxY8Xw~~&file_name=2018_1095+%2b+1096_43-2018-TT-BCT.doc",
+      "path": "raw/congbao/27714/2018_1095---1096_43-2018-TT-BCT.doc",
+      "sha256": "a5c02b9249ba74749e1173532b084090b7780b4894c781f1d97f1bd267a3ff24",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

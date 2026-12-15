@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16496",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2012-tt-btttt-16496.htm",
+  "fetched_at": "2026-12-14T13:46:19.712472062Z",
+  "page_sha256": "d155c225c4a8c993e1f273e42b35c5f98f7d439c667d1d86c41b975be9d00572",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2012",
+    "Ngày hiệu lực": "15/09/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "13/2012/TT-BTTTT",
+    "Trích yếu": "ban hành Quy định kiểm tra và xử lý văn bản quy phạm pháp luật trong lĩnh vực thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-16490.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2012-08-12",
+  "files": [
+    {
+      "name": "2012_489 + 490-13_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-Bin0KF-h1JGDLj2Lgp6UzPl6R3L_R69twGlXrIqEs5B2RBoGC1NUrkO_41DvGCz4-A8xD4bKJEh4hUO2pAxtg~~&file_name=2012_489+%2b+490-13_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/16496/2012_489---490-13_2012_TT-BTTTT.pdf",
+      "sha256": "b1aed0e59b6b7f7a6787e8f20174f1c9f7599d100daf6eb1d74db2148ab174aa",
+      "bytes": 367340,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

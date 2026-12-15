@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12467",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2014-tt-bgddt-12467.htm",
+  "fetched_at": "2026-12-14T12:52:39.578234869Z",
+  "page_sha256": "3ea8d29adab24c7ceea323ed29218f38de1f8389939ecd7a200eb2206d0c743b",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/08/2014",
+    "Ngày hiệu lực": "22/09/2014",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "25/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về tiêu chuẩn đánh giá chất lượng giáo dục, quy trình, chu kỳ kiểm định chất lượng giáo dục trường mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-12464.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2014-08-25",
+  "files": [
+    {
+      "name": "2014_783 + 784-25_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhTlmGXFipGVibHlO8u5tLRAIxzfCzEwXhNJ8SWGdKx2M_SngPDo6xeCD2BC1aHD4Dds1XdmjCX06DI8zF-4vdQ~~&file_name=2014_783+%2b+784-25_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12467/2014_783---784-25_2014_TT-BGDĐT.pdf",
+      "sha256": "cd485e711a5e6f6ec91dcfc0876c4f07a096a31397445a7b364b624e0788b7ab",
+      "bytes": 386933,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

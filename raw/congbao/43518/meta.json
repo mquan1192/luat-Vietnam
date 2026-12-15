@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43518",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-88-2024-tt-bca-43518.htm",
+  "fetched_at": "2026-12-14T05:17:20.994243563Z",
+  "page_sha256": "72658b73035bbf6db123ec9bc69b50e92b2196d013951dcb355c04dc03cd568b",
+  "attrs": {
+    "Công báo": "1507 + 1508",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/11/2024",
+    "Ngày hiệu lực": "15/01/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "88/2024/TT-BCA",
+    "Trích yếu": "quy định về phân công trách nhiệm, quan hệ phối hợp, quy trình xác minh, giải quyết vụ cháy trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1507-1508-43516.htm",
+  "cong_bao_title": "Công báo số 1507 + 1508 ngày 2024-12-28",
+  "files": [
+    {
+      "name": "2024_1507 + 1508_88-2024-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiCXXk3gh4kE2otLjCF-iFbJtY_6LQOFkL-5KNSQffhlzjk_RHcM9TIWMfEub1t1BK3J60RMtg00SewAmxNKKLA~~&file_name=2024_1507+%2b+1508_88-2024-TT-BCA.pdf"
+    },
+    {
+      "name": "2024_1507 + 1508_88-2024-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiCXXk3gh4kE2otLjCF-iFXe12J93JANuTQO1N_dvBLL8Bh0gillwbJiezUmU4e-ICCIJUDD79883FVx_OPyJFg~~&file_name=2024_1507+%2b+1508_88-2024-TT-BCA.doc",
+      "path": "raw/congbao/43518/2024_1507---1508_88-2024-TT-BCA.doc",
+      "sha256": "229939400ce42f07dbd43eb5cf76b35bf08e3d47600dcc666fbe0616a2a29f28",
+      "bytes": 1376256,
+      "content_type": "application/msword"
+    }
+  ]
+}

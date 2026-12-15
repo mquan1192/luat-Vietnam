@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "43713",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2024-tt-bct-43713.htm",
+  "fetched_at": "2026-12-14T05:13:56.347802099Z",
+  "page_sha256": "7414e8fef5c60b57d769f7efa5b061785ce57c3c9ef3923269f4890afd0e5f48",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2024",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "40/2024/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn đối với khởi động mềm phòng nổ điện áp đến 6 kV sử dụng trong mỏ hầm lò."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-43709.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2025-01-14",
+  "files": [
+    {
+      "name": "2025_63 + 64_40-2024-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcGBEuVD2yX6N0txH-28D7KpmaKk7JpoA-k16XPVJOmozR2hreZefyZgTyh-LBXrozdbh8mfOEs09uEe2DzRfYg~~&file_name=2025_63+%2b+64_40-2024-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_63 + 64_40-2024-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcGBEuVD2yX6N0txH-28D7FVGX3wq-4vFyEvHmQ84UO2Jdd6gn0dPC0HaWAaI7H-C72aACP6vRByxK2EqkjJiBA~~&file_name=2025_63+%2b+64_40-2024-TT-BCT.doc",
+      "path": "raw/congbao/43713/2025_63---64_40-2024-TT-BCT.doc",
+      "sha256": "1363e39752195d0fc2dc436fbebc0e3ed3aa0d44c37a656afa3a90f0869b4679",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

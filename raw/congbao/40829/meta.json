@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40829",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2023-tt-bnnptnt-40829.htm",
+  "fetched_at": "2026-12-14T05:41:52.260347763Z",
+  "page_sha256": "590e0059589bca6d1402bda8cfb23b0d7462effe7ccb5b58e9bbcc087d644ba2",
+  "attrs": {
+    "Công báo": "25 + 26 , 27 + 28",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2023",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "26/2023/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn một số nội dung trong hoạt động đầu tư theo phương thức đối tác công tư lĩnh vực thủy lợi, cung cấp nước sạch nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/25-26-40825.htm",
+  "cong_bao_title": "Công báo số 25 + 26 ngày 2024-01-04",
+  "files": [
+    {
+      "name": "2024_25 + 26_26-2023-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYdBQj0taokjsZhQ2KNqvCLFud1mxw3Q6roWsYCjsP3vb_SeQQjnqkHL6eosFtcja7VzD-7BtzGmLFhfAE0yabA~~&file_name=2024_25+%2b+26_26-2023-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2024_25 + 26_26-2023-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYdBQj0taokjsZhQ2KNqvCCIZvyYs2LkNIcFq-aQIbSvUPyF6WA8menX0c9TbWpwpsA9giaVQllREt6M-pZ-Q4g~~&file_name=2024_25+%2b+26_26-2023-TT-BNNPTNT.doc",
+      "path": "raw/congbao/40829/2024_25---26_26-2023-TT-BNNPTNT.doc",
+      "sha256": "19d264b7cfde0204a271e893fd6e86619c34d1a60ad45c9bc8c44af325490341",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_27 + 28_26-2023-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYdBQj0taokjsZhQ2KNqvCH7hd2OpE9HZPDMq2Tv5JewNdBgHxzVG_pG5WBg9xxuh9pJWpqAIgevVPv3LjnB8Sg~~&file_name=2024_27+%2b+28_26-2023-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2024_27 + 28_26-2023-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYdBQj0taokjsZhQ2KNqvCLKhXLD7uNw_LlBXrj_P7P687oMrug5nR12Hmi_1-B1PEnFDThZYFhqxwJvx1wwBLQ~~&file_name=2024_27+%2b+28_26-2023-TT-BNNPTNT.doc",
+      "path": "raw/congbao/40829/2024_27---28_26-2023-TT-BNNPTNT.doc",
+      "sha256": "9b1b4a3c87f93a0533cd64d5aec23351ff41b9ae4f8c786e3f3a6191a58f9f08",
+      "bytes": 1441792,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37531",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2022-tt-bgtvt-37531.htm",
+  "fetched_at": "2026-12-14T06:14:28.316753778Z",
+  "page_sha256": "a682da434976dccfe26fb3d6f5515cafa0ae5c111a31d95f3b92f238967e5878",
+  "attrs": {
+    "Công báo": "595 + 596",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "17/01/2023",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "15/2022/TT-BGTVT",
+    "Trích yếu": "sửa đổi 1:2022 QCVN 89:2015/BGTVT Quy chuẩn kỹ thuật quốc gia về cơ sở đóng mới, hoán cải, sửa chữa phục hồi phương tiện thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/595-596-37530.htm",
+  "cong_bao_title": "Công báo số 595 + 596 ngày 2022-07-20",
+  "files": [
+    {
+      "name": "2022_595 + 596_15-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPAyGlF8hmgwvCvtfebjhKG6hkNqAvcyWYk8XdhMcOx5SzvkTQSpmn55s09-hzZQr6j3an47DBdHDdc6O1AeVVw~~&file_name=2022_595+%2b+596_15-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_595 + 596_15-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPAyGlF8hmgwvCvtfebjhKCEftE3dfpoQ05ldxhLIZkTmOrKhiU_cDUqhQjUrq1CrXHRNCZJau5cCGvvjUerayA~~&file_name=2022_595+%2b+596_15-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/37531/2022_595---596_15-2022-TT-BGTVT.doc",
+      "sha256": "4c5eac0c691522cb499480ea2d5b5813338268957a7855d9a1439246e9546d2e",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21166",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2016-tt-nhnn-21166.htm",
+  "fetched_at": "2026-12-14T09:35:44.483137764Z",
+  "page_sha256": "0b5d8d2699a094c05944482728666bd91f33931ead429245de597a7ddd24dbb8",
+  "attrs": {
+    "Công báo": "1143+1144",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/10/2016",
+    "Ngày hiệu lực": "25/03/2017",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "29/2016/TT-NHNN",
+    "Trích yếu": "quy định về việc thấu chi và cho vay qua đêm trong thanh toán điện tử liên ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11431144-21160.htm",
+  "cong_bao_title": "Công báo số 1143+1144 ngày 2016-10-31",
+  "files": [
+    {
+      "name": "29_2016_TT-NHNN(15692).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHI0xespKiwpnQJ2uLz0YNt-mCTwLgMgUtWa0XgsL30Ps0-AO0Kjv5Nblg8W_OIyl&file_name=29_2016_TT-NHNN(15692).pdf",
+      "path": "raw/congbao/21166/29_2016_TT-NHNN-15692-.pdf",
+      "sha256": "f280872079e2b889a72cfe2dbf78d54447d88a507ee560fae5827e4266b893da",
+      "bytes": 331560,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

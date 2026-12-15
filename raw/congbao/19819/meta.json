@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19819",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2016-tt-bnnptnt-19819.htm",
+  "fetched_at": "2026-12-14T11:27:35.501622920Z",
+  "page_sha256": "f35f3337c99aa8abe8ba00f40143d5f3472afea3eeba64f3eea4699a43982c61",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/06/2016",
+    "Ngày hiệu lực": "15/07/2016",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "08/2016/TT-BNNPTNT",
+    "Trích yếu": "quy định giám sát an toàn thực phẩm nông lâm thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-19814.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2016-06-20",
+  "files": [
+    {
+      "name": "08_2016_TT-BNNPTNT(14296).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw06LgLYf03VglWoVmAPL73GNUPezEuZ2GrYtqvmvnVsVK-GVt77skbiCT-LvcIQG&file_name=08_2016_TT-BNNPTNT(14296).pdf",
+      "path": "raw/congbao/19819/08_2016_TT-BNNPTNT-14296-.pdf",
+      "sha256": "11f368a4dd7ebcfa282d21c0712c49152f16c73712bb9b44400ce018399e1431",
+      "bytes": 510616,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

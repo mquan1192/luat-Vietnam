@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6089",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-191-2010-tt-btc-6089.htm",
+  "fetched_at": "2026-12-14T14:37:45.797484070Z",
+  "page_sha256": "e49b75a60e431d63c94d56dc60929580d5d9355f0cbd1200486b7a327079eefe",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/12/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "191/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý, sử dụng hóa đơn vận tải hành khách bằng xe ôtô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-6079.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2010-12-22",
+  "files": [
+    {
+      "name": "2010_725 + 726-191_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsjIuYd0bEtFbVQNMvTk8n_qm9xtrewUREYAMfxqDOS3Kry-KaPYDDf1BgWJnt4D2bCsSlTNgg9JebI6amc0eMA~~&file_name=2010_725+%2b+726-191_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6089/2010_725---726-191_2010_TT-BTC.pdf",
+      "sha256": "2b9fc276cd4004004e05305b06a54ce6f157ffb7a616c47dc902eaeaa067c888",
+      "bytes": 351272,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

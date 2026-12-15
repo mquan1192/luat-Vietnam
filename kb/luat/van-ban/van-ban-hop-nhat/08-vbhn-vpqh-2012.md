@@ -7,6 +7,8 @@ ngay_ban_hanh: 2012-12-12
 ngay_hieu_luc: 2012-12-12
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-17546.htm
 fetched_at: 2026-12-13T06:07:06.407665340+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 08/VBHN-VPQH: hợp nhất Luật Thuế thu nhập cá nhân.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:07:06.407665340+00:00
 | Ngày hiệu lực | 12/12/2012 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Thuế thu nhập cá nhân. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "144",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-75-2010-qd-ttg-144.htm",
+  "fetched_at": "2026-12-14T13:28:17.059164199Z",
+  "page_sha256": "5bbe9fca7bd71989daa0d9b80fc9f4a45ee091f8053cedc752c2bd8296c054b5",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/11/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "75/2010/QĐ-TTg",
+    "Trích yếu": "về việc hỗ trợ tổ chức, đơn vị sử dụng lao động là người dân tộc thiểu số cư trú hợp pháp tại các tỉnh Tây Nguyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-5440.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2010-12-08",
+  "files": [
+    {
+      "name": "2010_715 + 716-75_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBCVnVtaiLBssyOJWov2myOEeYZvAyyRANKuyQdSOFLkf9w_2ZtQnFwggTuMMQX5L&file_name=2010_715+%2b+716-75_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/144/2010_715---716-75_2010_QĐ-TTg.pdf",
+      "sha256": "3847c65fd31b217e2c67466dbade2d378073258387b9b285f8470b91b74f8a6a",
+      "bytes": 277929,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

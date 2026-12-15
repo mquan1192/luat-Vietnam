@@ -362,5 +362,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "30/2013/NĐ-CP",
+      "id": "congbao-4071"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "92/2016/NĐ-CP",
+      "id": "congbao-20503"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/2013/NĐ-CP",
+      "id": "congbao-4071"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "92/2016/NĐ-CP",
+      "id": "congbao-20503"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

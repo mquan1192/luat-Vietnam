@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25492",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2017-tt-bgddt-25492.htm",
+  "fetched_at": "2026-12-14T08:27:00.974853897Z",
+  "page_sha256": "4911d5b1c1f1f3018722f6bcc9a53220137629613dc7362de2b8d815cf8a756d",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "28/2017/TT-BGDĐT",
+    "Trích yếu": "quy định tiêu chuẩn, điều kiện, nội dung, hình thức xét thăng hạng chức danh nghề nghiệp giáo viên mầm non, phổ thông công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-25489.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2018-01-20",
+  "files": [
+    {
+      "name": "2018_91 + 92_28-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYqTdvlQfv-otPMO5cAdNMm5Nu6MjAgvGzMagbVfUhClKyMFQT7ki5OrnlopeKs-PD_7FPUa3Cvf7ltZBtNbUeA~~&file_name=2018_91+%2b+92_28-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_91 + 92_28-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYqTdvlQfv-otPMO5cAdNMlrPe4r6sTd4OkN_Mzo0-8POzIqcCF4ZafvgKTlovMnqruW5l9dyF8qo6urDOTV96Q~~&file_name=2018_91+%2b+92_28-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/25492/2018_91---92_28-2017-TT-BGDĐT.doc",
+      "sha256": "c17baf56eed797a27da5b54264e71fa8d012c05521b68d8d5c6c16dcb1bd1b6d",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

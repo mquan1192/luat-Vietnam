@@ -72,5 +72,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "32/2018/NĐ-CP",
+      "id": "congbao-26099"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "91/2015/NĐ-CP",
+      "id": "congbao-17747"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -80,5 +80,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "164/2013/NĐ-CP",
+      "id": "congbao-5270"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "29/2008/NĐ-CP"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

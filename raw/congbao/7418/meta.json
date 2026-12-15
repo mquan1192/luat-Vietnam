@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7418",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2011-tt-btc-7418.htm",
+  "fetched_at": "2026-12-14T14:34:46.908742603Z",
+  "page_sha256": "fd73a6b044994e6eb13fcb94413da8430e807e5d609dc1fefc0187fa67812987",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/01/2011",
+    "Ngày hiệu lực": "07/07/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "04/2011/TT-BTC",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về dự trữ nhà nước đối với nhà bạt cứu sinh loại nhẹ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-7411.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2011-02-02",
+  "files": [
+    {
+      "name": "2011_83 + 84-04_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQZ8Nh6h0QfeYJhY7xA1Q1jJmmTGpVkY-uQQDxbqTSWMGH9ok-fKjnG_g94OdS1Yq&file_name=2011_83+%2b+84-04_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7418/2011_83---84-04_2011_TT-BTC.pdf",
+      "sha256": "a27c6b543fb122cc6e4f7c3ed327f430b1a5d12c35a2b160f69729e56e2b9150",
+      "bytes": 352919,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

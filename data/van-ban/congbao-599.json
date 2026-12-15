@@ -114,5 +114,34 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "13/2008/QH12",
+      "id": "vanban-70797"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "14/2008/QH12",
+      "id": "vanban-70678"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "209/2013/NĐ-CP",
+      "id": "congbao-601"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "218/2013/NĐ-CP",
+      "id": "congbao-1737"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

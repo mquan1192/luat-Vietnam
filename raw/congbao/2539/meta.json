@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2539",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-193-2013-tt-btc-2539.htm",
+  "fetched_at": "2026-12-14T13:10:48.533366594Z",
+  "page_sha256": "3ec88bd61ba6d3c5ddd49e8eb2035e3899fe24352868389deba2f6c3e8c1aff8",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2013",
+    "Ngày hiệu lực": "16/02/2014",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "193/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn công tác giám sát tuân thủ của ủy ban chứng khoán Nhà nước đối với hoạt động trong lĩnh vực chứng khoán của Sở giao dịch chứng khoán, Trung tâm lưu ký chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-2537.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2014-01-16",
+  "files": [
+    {
+      "name": "2014_109 + 110-193_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwbJwyyb0-Uxr54ihpdLaOVl9CbOvL6rTDXrdjOHKgrgsbe93bEkg3D2BNQluX7Y3&file_name=2014_109+%2b+110-193_2013_TT-BTC.pdf",
+      "path": "raw/congbao/2539/2014_109---110-193_2013_TT-BTC.pdf",
+      "sha256": "e77670e9abf5919810842c12f547330aaa69f3b14159b523fea305c53279758c",
+      "bytes": 624542,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

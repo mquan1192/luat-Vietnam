@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17400",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2012-tt-bkhcn-17400.htm",
+  "fetched_at": "2026-12-14T13:39:03.142587941Z",
+  "page_sha256": "c8048fdbf319e6e145a02aeefb4c5b422fb951ae6956c9a580317b24830b5ee9",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2012",
+    "Ngày hiệu lực": "06/01/2013",
+    "Người ký": "NGHIÊM VŨ KHẢI",
+    "Số, ký hiệu": "22/2012/TT-BKHCN",
+    "Trích yếu": "hướng dẫn xây dựng và tổ chức thực hiện Đề án nâng cao năng lực của trung tâm ứng dụng tiến bộ khoa học và công nghệ, trung tâm kỹ thuật tiêu chuẩn đo lường chất lượng thuộc các tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-17383.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2012-12-19",
+  "files": [
+    {
+      "name": "2012_753 + 754-22_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxJ45_HTMUKhxvPFuxY5aJzR0XB6CVBJTdwLBCTfzpT6FNzcraqvRoHr2qxk1jibGosJwBnvUrhnoInxgZTLaog~~&file_name=2012_753+%2b+754-22_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/17400/2012_753---754-22_2012_TT-BKHCN.pdf",
+      "sha256": "f06f34c2260b1f320955a8e12c3c65ab3b2e860498b15fe7446a12e9ab5fdcd6",
+      "bytes": 277302,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

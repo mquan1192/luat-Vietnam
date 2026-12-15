@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "246",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2010-tt-btnmt-246.htm",
+  "fetched_at": "2026-12-14T13:37:08.004572460Z",
+  "page_sha256": "df3384525777409ad259d12950ed7d64f9909c5cbea85182ebfe3733c038327a",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "35/2010/TT-BTNMT",
+    "Trích yếu": "quy định về Định mức kinh tế - kỹ thuật đo đạc, thành lập bản đồ địa hình đáy biển bằng máy đo sâu hồi âm đa tia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-6444.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2011-01-03",
+  "files": [
+    {
+      "name": "2011_05 + 06-35_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRocGbQ1Yvzmh-WcuAv5Sgi0WSFxyaFxxu9qA5KFuc70GWmJpwBdm9pB94nR4yQfGh&file_name=2011_05+%2b+06-35_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/246/2011_05---06-35_2010_TT-BTNMT.pdf",
+      "sha256": "acc103fc3e98db44ae2294fed8dfbfa7a87ebe439a30eba7232b0b9cf5606f28",
+      "bytes": 436866,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

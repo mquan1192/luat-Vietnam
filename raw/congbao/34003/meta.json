@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34003",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2021-tt-nhnn-34003.htm",
+  "fetched_at": "2026-12-14T06:37:21.063332982Z",
+  "page_sha256": "034e842dd3b890c8ce5d121f9ed69dbd491d079c2189b743ac94a7533e005ca5",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/07/2021",
+    "Ngày hiệu lực": "25/08/2021",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "09/2021/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 42/2015/TT-NHNN ngày 31 tháng 12 năm 2015 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về nghiệp vụ thị trường mở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-34000.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2021-07-19",
+  "files": [
+    {
+      "name": "2021_671 + 672_09-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRndgs40E99MElm8JXB8sJwXexFOWIIu7pb1-g0MJHi7xiyY-KWfapzNcbP0s5iCB9g64x-9itox_Z8xkRBJUgbA~~&file_name=2021_671+%2b+672_09-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_671 + 672_09-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRndgs40E99MElm8JXB8sJwTDrwxxSqHsM3niVGSpTWjrp-mrQJXLIVXCKcuUqcJ8Xc_V6xFDMz7qtSlpelQKujQ~~&file_name=2021_671+%2b+672_09-2021-TT-NHNN.doc",
+      "path": "raw/congbao/34003/2021_671---672_09-2021-TT-NHNN.doc",
+      "sha256": "145c7e185712f5224ce01008f934b4e5863dd5b90ef6bf0019659e4a9b15ed60",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

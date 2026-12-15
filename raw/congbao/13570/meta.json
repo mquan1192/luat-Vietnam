@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "13570",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2015-tt-btnmt-13570.htm",
+  "fetched_at": "2026-12-14T12:05:33.342729708Z",
+  "page_sha256": "bd3af3a87731043c2e68a0e3845f5b5523ff82dc228510bfc08e090e06ce4500",
+  "attrs": {
+    "Công báo": "627 + 628 , 629 + 630",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2015",
+    "Ngày hiệu lực": "20/07/2015",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "29/2015/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ phần đất liền tỉnh Quảng Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-13562.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2015-06-27",
+  "files": [
+    {
+      "name": "2015_627 + 628-29_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRFgDMMD2DwCyZHGYbO3Sf_aehZoSZcMTqI-iFemrAEXxmDw24CCJ0Vos92CcNn5nZ0n4cIPFhKmDDY0Snk9Dtw~~&file_name=2015_627+%2b+628-29_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/13570/2015_627---628-29_2015_TT-BTNMT.pdf",
+      "sha256": "ee6045dd2ca100b25057c8a9c04211e03f913fed9dffcf54c0159c87c70a3fe7",
+      "bytes": 77310276,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_629 + 630-29_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRFgDMMD2DwCyZHGYbO3Sf4TePLSEnJD2U4VhTqPPi7f8EmYe2RCdVeuH9XWDEWuJWpFYZxvch62LEYCPJdd1RQ~~&file_name=2015_629+%2b+630-29_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/13570/2015_629---630-29_2015_TT-BTNMT.pdf",
+      "sha256": "068c7207a3ee9e9989282b2a267d4b77aa61566f484c1541e55c83c2f35679c6",
+      "bytes": 88270230,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

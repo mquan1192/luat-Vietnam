@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7417",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-04-2011-ttlt-btttt-btc-7417.htm",
+  "fetched_at": "2026-12-14T15:04:06.733216166Z",
+  "page_sha256": "c1a1aa6cb559adbdf77e2ff301cdbeabcc4de3f98873a5690765b6f688a9889a",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "10/01/2011",
+    "Ngày hiệu lực": "24/02/2011",
+    "Người ký": "ĐỖ QUÝ DOÃN - TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "04/2011/TTLT-BTTTT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện đặt hàng xuất bản phẩm sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-7411.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2011-02-02",
+  "files": [
+    {
+      "name": "2011_83 + 84-04_2011_TTLT-BTTTT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjxHeCRvXXFJbeiQ77mxcZ_VgvDTeZryqgL7hpc8-J6AGS3f2LuG-WNKBLQ_2e0OR3JNuoQjxJ_TthCxVexxykQ~~&file_name=2011_83+%2b+84-04_2011_TTLT-BTTTT-BTC.pdf",
+      "path": "raw/congbao/7417/2011_83---84-04_2011_TTLT-BTTTT-BTC.pdf",
+      "sha256": "40e800ec0e22612bf751f8141090278c2a2b9580912ff4da9848399d81cf9db7",
+      "bytes": 335419,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

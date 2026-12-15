@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46324",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2025-tt-nhnn-46324.htm",
+  "fetched_at": "2026-12-14T04:49:59.961162028Z",
+  "page_sha256": "e9391d29f69b4dbe59533eba6ecb4f486d2d7404e10e7a64ab707462740b83c9",
+  "attrs": {
+    "Công báo": "1451 + 1452",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2025",
+    "Ngày hiệu lực": "15/11/2025",
+    "Người ký": "Trần Quốc Phương - Nguyễn Ngọc Cảnh",
+    "Số, ký hiệu": "29/2025/TT-NHNN",
+    "Trích yếu": "hướng dẫn tổ chức tín dụng, chi nhánh ngân hàng nước ngoài cho vay đối với lĩnh vực nông nghiệp, nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1451-1452-46322.htm",
+  "cong_bao_title": "Công báo số 1451 + 1452 ngày 2025-10-14",
+  "files": [
+    {
+      "name": "2025_1451 + 1452_29-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCpjr2jJR50EdGGLGjcNu8a4pZg-s5rlluH2_AMkV1cS3owjPrx8Wetr1Wnz_ER6qwJKs4oP18cyBQEZTvIUYUQ~~&file_name=2025_1451+%2b+1452_29-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1451 + 1452_29-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCpjr2jJR50EdGGLGjcNu8QDbcq9sIPXdQrOUhVPYbSUIIT7og22wQAlpFH7gbcQQDla5ERQRzS9IrpEnWVZlig~~&file_name=2025_1451+%2b+1452_29-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46324/2025_1451---1452_29-2025-TT-NHNN.doc",
+      "sha256": "3b77be58316e8f60133c0153f9c6544dce2dfe340368e6e37280c7d2804deb8c",
+      "bytes": 522240,
+      "content_type": "application/msword"
+    }
+  ]
+}

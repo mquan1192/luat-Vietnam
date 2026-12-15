@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32913",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2020-tt-bnnptnt-32913.htm",
+  "fetched_at": "2026-12-14T06:50:54.075782846Z",
+  "page_sha256": "ddd5d91e1bd42ee0336df9d059f4b61afa78a26937ab9ded55bacc50d835a24d",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "16/02/2021",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "19/2020/TT-BNNPTNT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-32912.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2021-01-17",
+  "files": [
+    {
+      "name": "2021_63 + 64_19-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnMU4ugU0quH3hLB9GkDVOFWA97cjzWFygK5NLXBKKiOUylMrGzdWHgzN1GjX0Qs7PbC9m6urRzxQexPI0PTXkQ~~&file_name=2021_63+%2b+64_19-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2021_63 + 64_19-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnMU4ugU0quH3hLB9GkDVOBvbK2hrTBH8ASGKLRpGe1ujFNjPJ1S8cgTlbgNsn46D1lqkhXdJjZnnC4WIh2XYVw~~&file_name=2021_63+%2b+64_19-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/32913/2021_63---64_19-2020-TT-BNNPTNT.doc",
+      "sha256": "e45367f0c23f9f7ffee8f00cf4093bf647e8c842eec008d57ff77cb1fd30cca1",
+      "bytes": 442368,
+      "content_type": "application/msword"
+    }
+  ]
+}

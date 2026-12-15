@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28248",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-135-2018-tt-btc-28248.htm",
+  "fetched_at": "2026-12-14T07:39:24.212145478Z",
+  "page_sha256": "efd2f4a4fbf8fa0d50e7b2bc0108be3c72cc8aec29c428ed082e2e1ad8f2e0c9",
+  "attrs": {
+    "Công báo": "137 + 138",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "135/2018/TT-BTC",
+    "Trích yếu": "quy định việc quản lý đối với tiền mặt, giấy tờ có giá, tài sản quý tạm gửi, tạm giữ do Kho bạc Nhà nước nhận bảo quản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/137-138-28247.htm",
+  "cong_bao_title": "Công báo số 137 + 138 ngày 2019-02-04",
+  "files": [
+    {
+      "name": "2019_137 + 138_135-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4EfQYq9TkmYOZM01LWdVlNRjjU70Euf9nHy7WYUvnkuTRYwDI1AXLDafwFZGAeYFaaJ7zHCznEBjnSSCudPJnA~~&file_name=2019_137+%2b+138_135-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_137 + 138_135-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4EfQYq9TkmYOZM01LWdVlEyQHfzOyRdidQnjWZNr8vUzBGuHOVtpUYH61JUp8g2yWt0mTMYrCmaJ_sXmF2zE7g~~&file_name=2019_137+%2b+138_135-2018-TT-BTC.doc",
+      "path": "raw/congbao/28248/2019_137---138_135-2018-TT-BTC.doc",
+      "sha256": "d137ae2312d9f79edb1865f3edd20702a78593c5c3ca55e39491b45f6b3d8dd6",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14881",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-66-2014-tt-bgtvt-14881.htm",
+  "fetched_at": "2026-12-14T09:41:38.194736668Z",
+  "page_sha256": "4f642166896961cb959d4bc131ecfa43a67458eb3929aba9b63f06d2d07f49b6",
+  "attrs": {
+    "Công báo": "1025+1026",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "66/2014/TT-BGTVT",
+    "Trích yếu": "quy định về vận tải hành khách, hành lý, bao gửi bằng tàu khách cao tốc giữa các cảng, bến, vùng nước thuộc nội thủy Việt Nam và qua biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10251026-14878.htm",
+  "cong_bao_title": "Công báo số 1025+1026 ngày 2014-12-01",
+  "files": [
+    {
+      "name": "2014_1025+1026-66_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_YcCzTHKLf0-L4toPw4SW3CTaXdG0fJiHkQvTwaYWPVEv1lwITtDHM4Tz9M9hFWTc11xLwmiicEadc6XwEb4Pg~~&file_name=2014_1025%2b1026-66_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/14881/2014_1025-1026-66_2014_TT-BGTVT.pdf",
+      "sha256": "939c6fe79883f8a02a17f282954c7abc2286a87e0126cc7c0625cc80bb174d66",
+      "bytes": 380524,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

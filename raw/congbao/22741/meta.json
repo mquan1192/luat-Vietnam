@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22741",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2017-tt-btc-22741.htm",
+  "fetched_at": "2026-12-14T09:06:04.225022110Z",
+  "page_sha256": "4f60266ddfc68acc81f4387b7bab0ddf8d8f591ebec183d6add4cd0e0707778f",
+  "attrs": {
+    "Công báo": "301 + 302",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/03/2017",
+    "Ngày hiệu lực": "01/05/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "22/2017/TT-BTC",
+    "Trích yếu": "quy định mua lại trái phiếu Chính phủ tại thị trường trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-22738.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2017-04-30",
+  "files": [
+    {
+      "name": "22_2017_TT-BTC(17317).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReoiVDf6wKjxX5BXzsaONsBiRFDRElHV7QZlyAtHCx5UsMVKQ0MF83wVXD1DDDs4x&file_name=22_2017_TT-BTC(17317).pdf",
+      "path": "raw/congbao/22741/22_2017_TT-BTC-17317-.pdf",
+      "sha256": "061e76089d1422303e4ed913a90ea5ff779446f0ed9fe161f913eb6f171310b8",
+      "bytes": 492806,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

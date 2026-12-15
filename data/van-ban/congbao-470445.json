@@ -1087,5 +1087,18 @@
         "Trần Thanh Mẫn"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "12/2022/QH15",
+      "id": "congbao-38299"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "12/2022/QH15",
+      "id": "congbao-38299"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

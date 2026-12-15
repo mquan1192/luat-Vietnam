@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468401",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2025-tt-nhnn-468401.htm",
+  "fetched_at": "2026-12-14T04:40:39.270057939Z",
+  "page_sha256": "b1a577da9602af14d4501c2581152ba4ca6d1005dbb29ff0ad0229637e7c2671",
+  "attrs": {
+    "Công báo": "19",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "15/02/2026",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "65/2025/TT-NHNN",
+    "Trích yếu": "Quy định xếp hạng tổ chức tài chính vi mô"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-46913.htm",
+  "cong_bao_title": "Công báo số 19 ngày 2026-01-19",
+  "files": [
+    {
+      "name": "2026_19_65/2025/TT-NHNN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwK6oLiVlFSK4ZVnFvvGRk4RtOR5wispqWSk22DzI8M-wHgV70oSp2u38jctr-MSTz&file_name=2026_19_65%2f2025%2fTT-NHNN.docx",
+      "path": "raw/congbao/468401/2026_19_65-2025-TT-NHNN.docx",
+      "sha256": "af10c5b5ef7d87f52dc573eb19c4ec3572545ae1005399be6bc7219b5fc823ba",
+      "bytes": 58258,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_19_65/2025/TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw3oY2Cz7Oqw71qst-6q-58VISaW1SCjTpsKZTlh-mlsCTzMOZQz0MntvL7z9MDw9P&file_name=2026_19_65%2f2025%2fTT-NHNN.pdf"
+    }
+  ]
+}

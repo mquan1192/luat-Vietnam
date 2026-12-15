@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1008",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-218-2013-tt-bqp-1008.htm",
+  "fetched_at": "2026-12-14T11:30:43.418797878Z",
+  "page_sha256": "b5bb38ca5a696bce1c4040a7c65f18a7b3107c4c1719fb405a480a0572a0f323",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2013",
+    "Ngày hiệu lực": "02/02/2014",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN THÀNH CUNG",
+    "Số, ký hiệu": "218/2013/TT-BQP",
+    "Trích yếu": "hướng dẫn khiếu nại và giải quyết khiếu nại trong Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-998.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2014-01-06",
+  "files": [
+    {
+      "name": "2014_27 + 28-218_2013_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-vlHz3vs7QG4LChl2Hk2gSiuh7oPH_iWQKmHQ85Rmohhvpo3aCdeERRZyQBSEQbC&file_name=2014_27+%2b+28-218_2013_TT-BQP.pdf",
+      "path": "raw/congbao/1008/2014_27---28-218_2013_TT-BQP.pdf",
+      "sha256": "b36121f3c6670eff57eeb596ca6d5d6b524ac2c8e1cef2dd6a66d2cc5da33d66",
+      "bytes": 385077,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31343",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2020-tt-bca-31343.htm",
+  "fetched_at": "2026-12-14T07:07:41.378007895Z",
+  "page_sha256": "dfa5367982bab78a80610bcc7182061e076f3be116240851581b23d5371fbab2",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/05/2020",
+    "Ngày hiệu lực": "24/06/2020",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "41/2020/TT-BCA",
+    "Trích yếu": "quy định kiểm định nước thải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-31342.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2020-05-22",
+  "files": [
+    {
+      "name": "2020_591 + 592_41-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4O1qJYC6wlgXPhAQIFy_nDfa1II3IhCynJFEguN8uj0-YEoTS14-Yppwj-1LXT4IIcmVO5QuBgn_WdPG6qw8FA~~&file_name=2020_591+%2b+592_41-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2020_591 + 592_41-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4O1qJYC6wlgXPhAQIFy_nMYDn-biFudJYKibtkrqMZ-bWn64hp5Z8rvJPEi1nPZyb04jYdwAzopVuc1iVMeVug~~&file_name=2020_591+%2b+592_41-2020-TT-BCA.doc",
+      "path": "raw/congbao/31343/2020_591---592_41-2020-TT-BCA.doc",
+      "sha256": "6065e6cb39ca6d6f39073fa940e1b8e2ecefaa4dca795c93b4597c9c09dcb829",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

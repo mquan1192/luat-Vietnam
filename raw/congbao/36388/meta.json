@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36388",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2021-tt-btttt-36388.htm",
+  "fetched_at": "2026-12-14T06:26:53.738516765Z",
+  "page_sha256": "71e914bb09ae34c895ef596fe3989f9eef459a3ac277c1a28303e53b52427720",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2021",
+    "Ngày hiệu lực": "20/01/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "18/2021/TT-BTTTT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật hoạt động báo in, báo điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-36386.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2022-01-03",
+  "files": [
+    {
+      "name": "2022_09 + 10_18-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaRS-qotwaQAWrt1kdhaVDKofE1z5PGPXvYK7CBPqoVxF3SP2DKWNR20MghvTKZTSxSG3613cnexEUxOjYpoc3Q~~&file_name=2022_09+%2b+10_18-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_09 + 10_18-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaRS-qotwaQAWrt1kdhaVDFGkR1zL8HT0N0m2awJQSnEIwPVhba1uTKsiyrBPN4k91jeWySrEvTJmIq4jgsM3Mg~~&file_name=2022_09+%2b+10_18-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/36388/2022_09---10_18-2021-TT-BTTTT.doc",
+      "sha256": "26dd4974e7b74767a863311d9119df4883707d4eefaa2e25979cf08fed8d8f53",
+      "bytes": 3244032,
+      "content_type": "application/msword"
+    }
+  ]
+}

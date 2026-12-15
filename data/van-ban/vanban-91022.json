@@ -81,5 +81,20 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "13/2003/QH11",
+      "id": "vanban-32479"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "56/2005/QH11",
+      "id": "vanban-29935"
+    }
+  ]
 }

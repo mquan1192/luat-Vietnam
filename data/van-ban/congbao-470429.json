@@ -1500,5 +1500,16 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "378/2026/NĐ-CP",
+      "id": "congbao-470690"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

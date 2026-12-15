@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29698",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2019-tt-byt-29698.htm",
+  "fetched_at": "2026-12-14T07:26:15.272344241Z",
+  "page_sha256": "49ad10339c29baf2d5044e5a2c22848ee1ade73f23cdd63dc8cd3a6c9b6dd28b",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2019",
+    "Ngày hiệu lực": "15/10/2019",
+    "Người ký": "TRƯƠNG QUỐC CƯỜNG",
+    "Số, ký hiệu": "26/2019/TT-BYT",
+    "Trích yếu": "quy định về Danh mục thuốc hiếm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-29695.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2019-09-28",
+  "files": [
+    {
+      "name": "2019_781 + 782_26-2019-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjiG-jDmYfN3wl67ysD0TmlZHyT2F6PY_VnYof1KSPPjw9LnAe2d8FE68husjnrLYf4ZKwxxI1rxtGuvBHk2iHw~~&file_name=2019_781+%2b+782_26-2019-TT-BYT.pdf"
+    },
+    {
+      "name": "2019_781 + 782_26-2019-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjiG-jDmYfN3wl67ysD0Tmumwych8DnEwsfXIZHvVNaVm7WON5b5MJOqYZlF1ickAboZWleeGGnQ6lPWdBKuX5Q~~&file_name=2019_781+%2b+782_26-2019-TT-BYT.doc",
+      "path": "raw/congbao/29698/2019_781---782_26-2019-TT-BYT.doc",
+      "sha256": "880dd025f118fb1338f2f5530573423cece2108191bc6a2ffeff4b0297195ecc",
+      "bytes": 1343488,
+      "content_type": "application/msword"
+    }
+  ]
+}

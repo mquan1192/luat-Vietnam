@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "46880",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-71-2025-tt-bnnmt-46880.htm",
+  "fetched_at": "2026-12-14T04:42:45.603612262Z",
+  "page_sha256": "6c64c64c8ee0d90d3db2dcdced50e2fcc02bad8eca32feaa4031acb3e393a959",
+  "attrs": {
+    "Công báo": "1751 + 1752 , 1753 + 1754",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2025",
+    "Ngày hiệu lực": "03/02/2026",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "71/2025/TT-BNNMT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật đối với giống gốc vật nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1751-1752-46876.htm",
+  "cong_bao_title": "Công báo số 1751 + 1752 ngày 2025-12-31",
+  "files": [
+    {
+      "name": "2025_1751 + 1752_71-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_2cMbxXrRHMuRh1ZBIcl9vKNWPz7zRPfSn3xv5BRr68f6PXcfCpC9juJp-a7Sl3EWYJvV4TAiExqXiJMZ7CJ1A~~&file_name=2025_1751+%2b+1752_71-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1751 + 1752_71-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_2cMbxXrRHMuRh1ZBIcl9lQUjkCRwnvurd0ALCTxz2v5S1yN3ZaYkzFFSgNWcOPoSMWdJ1hzpnH394mzfH5sKA~~&file_name=2025_1751+%2b+1752_71-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/46880/2025_1751---1752_71-2025-TT-BNNMT.doc",
+      "sha256": "e15c4e68b0dd3f0ddc4493f3a7312853f9b7635c51c3c2b4f6ed54f48ee00506",
+      "bytes": 1437184,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1753 + 1754_71-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_2cMbxXrRHMuRh1ZBIcl9mbPkH2Z7MKw4sxxKNvZ55zPxNZFYLakvacybwim31e5nxN063VY2iu29Pt8sGl7ww~~&file_name=2025_1753+%2b+1754_71-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1753 + 1754_71-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_2cMbxXrRHMuRh1ZBIcl9ltMopg0YHEmHzdJ1wVmFClWAtJC5TWe7QcZFjwQ-kCMQfnXSoG8rODw5068sC6cKA~~&file_name=2025_1753+%2b+1754_71-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/46880/2025_1753---1754_71-2025-TT-BNNMT.doc",
+      "sha256": "041c0593279612195fe075442dce6b53edc606150ef44f59af6180a2639f3007",
+      "bytes": 1317888,
+      "content_type": "application/msword"
+    }
+  ]
+}

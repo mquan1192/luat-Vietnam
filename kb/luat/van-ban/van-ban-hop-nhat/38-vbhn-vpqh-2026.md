@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-13
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-38-vbhn-vpqh-469123.htm
 fetched_at: 2026-12-13T05:41:19.215179098+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 ---
 
 # Văn bản hợp nhất số 38/VBHN-VPQH: hợp nhất Luật Sử dụng năng lượng tiết kiệm và hiệu quả
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:41:19.215179098+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Sử dụng năng lượng tiết kiệm và hiệu quả |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

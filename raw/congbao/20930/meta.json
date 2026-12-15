@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20930",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-bgtvt-20930.htm",
+  "fetched_at": "2026-12-14T12:57:44.268475728Z",
+  "page_sha256": "de8d9f37c88668e4b41502c500ac46e3d09b1286f262c062021abcaedd5e15e7",
+  "attrs": {
+    "Công báo": "1011+1012",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "30/08/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "06/VBHN-BGTVT",
+    "Trích yếu": "hợp nhất Thông tư quy định về kiểm tra chất lượng an toàn kỹ thuật xe đạp điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10111012-20928.htm",
+  "cong_bao_title": "Công báo số 1011+1012 ngày 2016-09-28",
+  "files": [
+    {
+      "name": "06_VBHN-BGTVT(15448).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ0JaNFniv39ZdxZAVTCn2hTp8jV6YEYHWitFIC14XzSJ6RWKKXDdPBOH1ZO4RJdx&file_name=06_VBHN-BGTVT(15448).pdf",
+      "path": "raw/congbao/20930/06_VBHN-BGTVT-15448-.pdf",
+      "sha256": "84750f1730edf03639d93c0d77e4e6b6b7b52199e9b01fb3460c7dc9028b9c66",
+      "bytes": 814552,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

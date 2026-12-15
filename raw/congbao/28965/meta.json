@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28965",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2019-tt-bgtvt-28965.htm",
+  "fetched_at": "2026-12-14T07:32:42.259525442Z",
+  "page_sha256": "b69b22d6daef7039428aa6691b22a838cc52f94083530fa683e8858f85bd27b2",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/05/2019",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "16/2019/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Quảng Nam và khu vực quản lý của Cảng vụ Hàng hải Quảng Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-28963.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2019-05-22",
+  "files": [
+    {
+      "name": "2019_447 + 448_16-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDvEokU507UXR1gCGJxaUxIyrybWiK1hSS40_gP0O5mke4qKjP9nNIUPvg3tPHbCd21_KsW27xoH2asfm5iQiQ~~&file_name=2019_447+%2b+448_16-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_447 + 448_16-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTDvEokU507UXR1gCGJxaU5L0Oas59EHU23XYJJ98Pv191ax-u0ATvS2d5ybIGfRw2_gFELwAPxmy5ox_x6ymBA~~&file_name=2019_447+%2b+448_16-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/28965/2019_447---448_16-2019-TT-BGTVT.doc",
+      "sha256": "49982b4713982298c2d9fdeb1ec4f867fad6be09726cb4fe748fd2ee368a0274",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

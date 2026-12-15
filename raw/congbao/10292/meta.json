@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10292",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2014-tt-bgtvt-10292.htm",
+  "fetched_at": "2026-12-14T11:59:16.635840283Z",
+  "page_sha256": "0bba332b65478b2504d227f2e917cc749b1184f2a50802fec67dd3c4b69633ce",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/04/2014",
+    "Ngày hiệu lực": "15/06/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "11/2014/TT-BGTVT",
+    "Trích yếu": "hướng dẫn công tác thiết kế, thi công và nghiệm thu cầu treo dân sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-10287.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2014-06-01",
+  "files": [
+    {
+      "name": "2014_555 + 556-11_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA8tLr-WfW1UOurr2sciYaz54Ll2zTbnaHPlTIJFrTnOzqV4zhhLt4CdJtALJWyynjkQPb2CFEwF1d4fOtXTH9A~~&file_name=2014_555+%2b+556-11_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/10292/2014_555---556-11_2014_TT-BGTVT.pdf",
+      "sha256": "86e858b668995cf99fa9b0c2c25ebab28c379298f9f89274e034a861c528f950",
+      "bytes": 795876,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

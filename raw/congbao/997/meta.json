@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "997",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1073-qd-ttg-997.htm",
+  "fetched_at": "2026-12-14T14:35:22.645006610Z",
+  "page_sha256": "a1e73c00015c711c0594c79b97e05883deda1bd9888e08fa0510ee0823bb95cc",
+  "attrs": {
+    "Công báo": "430 + 431",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/07/2010",
+    "Ngày hiệu lực": "12/07/2010",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "1073/QĐ-TTg",
+    "Trích yếu": "phê duyệt Kế hoạch tổng thể phát triển thương mại điện tử giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/430-431-964.htm",
+  "cong_bao_title": "Công báo số 430 + 431 ngày 2010-07-25",
+  "files": [
+    {
+      "name": "2010_430 + 431-1073_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDwC68xeCoMeF4cxCr76qujKi0w1JuozkYs_xk9CtO2qdy_CJ4iJqqgLXgf8sHfyo&file_name=2010_430+%2b+431-1073_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/997/2010_430---431-1073_QĐ-TTg.pdf",
+      "sha256": "f6319db93388e54906ac1bea61910bde27798a17d44d1c6ebc8d7983d312df0b",
+      "bytes": 1576307,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2014-12-11
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-vpqh-3038.htm
 fetched_at: 2026-12-13T06:05:37.407427774+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng", "Tài nguyên, môi trường, nông nghiệp"]
 ---
 
 # Văn bản hợp nhất số 18/VBHN-VPQH: hợp nhất Luật thuế tài nguyên.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:05:37.407427774+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật thuế tài nguyên. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

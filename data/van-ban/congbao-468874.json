@@ -630,5 +630,31 @@
         "| 17 | Hưng Yên | HYE | 34 | Vĩnh Long | VLO |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "136/2021/NĐ-CP",
+      "id": "congbao-36436"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2023/NĐ-CP",
+      "id": "congbao-39311"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "27/2018/QH14",
+      "id": "congbao-26901"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "27/2019/NĐ-CP",
+      "id": "congbao-28662"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

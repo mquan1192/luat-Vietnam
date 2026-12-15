@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1583",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-byt-1583.htm",
+  "fetched_at": "2026-12-14T13:33:51.713013104Z",
+  "page_sha256": "ac0970618d83e5d1e52eded15b87439efe4edfd25652b3d0017316625f37028e",
+  "attrs": {
+    "Công báo": "69 + 70",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "01/2013/TT-BYT",
+    "Trích yếu": "hướng dẫn thực hiện quản lý chất lượng xét nghiệm tại cơ sở khám bệnh, chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-1570.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2013-01-31",
+  "files": [
+    {
+      "name": "2013_69 + 70-01_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaXselLTZyXnU7VJdtp05seUfdllAfOEedhmkV5RHF1S_1sEMSzmkIW1Xiup7IZot&file_name=2013_69+%2b+70-01_2013_TT-BYT.pdf",
+      "path": "raw/congbao/1583/2013_69---70-01_2013_TT-BYT.pdf",
+      "sha256": "39ed955ec29eb7a04362f63d7803f7a39c0ab720131abd5a4c34638df4eda576",
+      "bytes": 294148,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

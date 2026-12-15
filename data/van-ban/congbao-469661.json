@@ -209,5 +209,17 @@
         "|  | NGƯỜI ĐỀ NGHỊ (Ký và ghi họ tên) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "142/2025/QH15",
+      "id": "congbao-468702"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

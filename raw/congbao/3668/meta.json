@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3668",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2014-tt-bkhcn-3668.htm",
+  "fetched_at": "2026-12-14T09:01:28.291704527Z",
+  "page_sha256": "ce103ae911b756956ad381bdaecfb69d297e5b220f6ff1d25b625b242e52d6bd",
+  "attrs": {
+    "Công báo": "587 + 588",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/05/2014",
+    "Ngày hiệu lực": "28/07/2014",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "07/2014/TT-BKHCN",
+    "Trích yếu": "quy định trình tự, thủ tục xác định nhiệm vụ khoa học và công nghệ cấp quốc gia sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/587-588-10642.htm",
+  "cong_bao_title": "Công báo số 587 + 588 ngày 2014-06-16",
+  "files": [
+    {
+      "name": "2014_587 + 588-07_2014_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn0khY2ViMvY3p3t-Ctj_TlY7odT_jmxHu4YPq4JhdRA1ZvI3Cek8Xbw9zQt9spg9vu-X98lHU8H6ogjW2Yj8Ig~~&file_name=2014_587+%2b+588-07_2014_TT-BKHCN.pdf",
+      "path": "raw/congbao/3668/2014_587---588-07_2014_TT-BKHCN.pdf",
+      "sha256": "8b892f879276051f325913e95418a2189f94c896ea34fec9413ffe2b992ceb55",
+      "bytes": 601984,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

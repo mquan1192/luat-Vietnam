@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22283",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-bct-22283.htm",
+  "fetched_at": "2026-12-14T09:10:42.304084504Z",
+  "page_sha256": "32248e6db5a315d1b437a362e2dba459346892c5966d00ab85395b518ef7ceec",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/01/2017",
+    "Ngày hiệu lực": "14/03/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "01/2017/TT-BCT",
+    "Trích yếu": "quy định việc áp dụng hạn ngạch thuế quan nhập khẩu thuốc lá nguyên liệu và trứng gia cầm có xuất xứ từ các nước thành viên của Liên minh Kinh tế Á - Âu năm 2017, 2018 và 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-22282.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2017-02-26",
+  "files": [
+    {
+      "name": "01_2017_TT-BCT(16810).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-XfFlrNFs5-cnMSX7p7fQM1OsRhZhzmbp4yMQc8lEMvpd0o4dulw4RS0Nr4sgX0S&file_name=01_2017_TT-BCT(16810).pdf",
+      "path": "raw/congbao/22283/01_2017_TT-BCT-16810-.pdf",
+      "sha256": "017781ad91fca4fb149ab5cf6dfba175346ba6d2e6b13a476a881c95fab2cc4e",
+      "bytes": 308677,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

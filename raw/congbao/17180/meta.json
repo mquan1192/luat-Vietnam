@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17180",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2012-tt-byt-17180.htm",
+  "fetched_at": "2026-12-14T11:51:59.157233328Z",
+  "page_sha256": "aa8ec44ec2a8948e07e1f39d0fe798d8586cb885d33631c9ff41afbf2577c5a8",
+  "attrs": {
+    "Công báo": "663 + 664",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "17/2012/TT-BYT",
+    "Trích yếu": "Quy định cấp và sử dụng Giấy chứng sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-17175.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2012-11-23",
+  "files": [
+    {
+      "name": "2012_663 + 664-17_2012_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf7aMGqRjxs8DoDQUbgtYOJJjH5DaAy43M0GeNUzfGtnWHz5nqRQMwFDT9vlbk-2m-4Jr2ywNZy9qhlLnRvOZBw~~&file_name=2012_663+%2b+664-17_2012_TT-BYT.pdf",
+      "path": "raw/congbao/17180/2012_663---664-17_2012_TT-BYT.pdf",
+      "sha256": "d532cb1ca952e00772dd5b7e7923bbcc10957a5bc64fb02be6398bfab8d0f0f7",
+      "bytes": 427653,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24970",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-278-2017-tt-bqp-24970.htm",
+  "fetched_at": "2026-12-14T08:29:56.293169889Z",
+  "page_sha256": "1cbb0af45e2c606e3aa63211fd112b300a497f6055193da797ca7c6b8c5db470",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2017",
+    "Ngày hiệu lực": "15/12/2017",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "278/2017/TT-BQP",
+    "Trích yếu": "ban hành Quy chuẩn QCVN 03:2017/BQP, Quy chuẩn kỹ thuật quốc gia về hủy đốt đạn súng, ngòi đạn và hỏa cụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-24968.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2017-11-09",
+  "files": [
+    {
+      "name": "2017_817 + 818_278-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgq6g1qHWdkaH0oKGrI5U048U-DTsBccXQrXWB2lsjjiCW6-JIcqRy8kMghqE5tDucMbGJXigzZjhzb7_occ07w~~&file_name=2017_817+%2b+818_278-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_817 + 818_278-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgq6g1qHWdkaH0oKGrI5U08VRZoM9al4cPZHERhIySCbJGowx6GzQZd8nGC7a0M8Rc-A8LQBxAG6956n7qVBMYQ~~&file_name=2017_817+%2b+818_278-2017-TT-BQP.doc",
+      "path": "raw/congbao/24970/2017_817---818_278-2017-TT-BQP.doc",
+      "sha256": "f38a82e0020d964790427b87163445ab964d252dc5a98b39a0822714387f9bfb",
+      "bytes": 60702720,
+      "content_type": "application/msword"
+    }
+  ]
+}

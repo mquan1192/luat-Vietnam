@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3350",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2013-tt-nhnn-3350.htm",
+  "fetched_at": "2026-12-14T12:53:23.977168150Z",
+  "page_sha256": "cd840bced4572801ff24889229a4e4daf4bb47ef4969a710922d740720efa6c4",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2013",
+    "Ngày hiệu lực": "08/03/2013",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "05/2013/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế phân loại, kiểm định, đóng gói, giao nhận kim khí quý, đá quý trong ngành Ngân hàng ban hành theo Quyết định số 78/2000/QĐ-NHNN ngày 06 tháng 3 năm 2000 của Thống đốc Ngân hàng Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-3340.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2013-03-19",
+  "files": [
+    {
+      "name": "2013_163 + 164-05_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ_bXClA1rMCbyUKr4Ei-QWAH8NJ99gVsuHV9UOXDmt4eyNWu9HBjZlsmKT6BevrN&file_name=2013_163+%2b+164-05_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/3350/2013_163---164-05_2013_TT-NHNN.pdf",
+      "sha256": "edf490e509bec406b03a8b7ea23262e88bf21885d025492a3ef08b83e0605fea",
+      "bytes": 225341,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

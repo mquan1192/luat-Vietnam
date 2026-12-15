@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13233",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2011-tt-bnnptnt-13233.htm",
+  "fetched_at": "2026-12-14T14:00:55.501828609Z",
+  "page_sha256": "b313a2d52f07451e19ece5983be160253904197579c8b63cd141eb824feb1305",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2011",
+    "Ngày hiệu lực": "15/12/2011",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "75/2011/TT-BNNPTNT",
+    "Trích yếu": "quy định về đăng ký và xác nhận nội dung quảng cáo thực phẩm thuộc lĩnh vực quản lý của Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-13227.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2011-11-17",
+  "files": [
+    {
+      "name": "2011_589 + 590-75_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUdFUMYLUvSThgkS1i8PhKUQsBtc7Wyk6hy9LB8IJJHUH_YWmRghTXEXVBEp86hvvIwBNtB_TbvfjF5ozMCPKgw~~&file_name=2011_589+%2b+590-75_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/13233/2011_589---590-75_2011_TT-BNNPTNT.pdf",
+      "sha256": "56973bd44844c56277206b53f7a5496fd6c911997ff61f8d17651dadbb887c06",
+      "bytes": 299092,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

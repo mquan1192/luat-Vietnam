@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469953",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2026-tt-bnnmt-469953.htm",
+  "fetched_at": "2026-12-14T04:22:53.898009950Z",
+  "page_sha256": "47aff581a4292bdb466e633bb35241ac0ff98789f8116a9849e8023608ff0214",
+  "attrs": {
+    "Công báo": "400",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "15/08/2026",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "28/2026/TT-BNNMT",
+    "Trích yếu": "Sửa đổi, bổ sung Thông tư số 75/2025/TT-BNNMT ngày 26/12/2025 của Bộ trưởng Bộ Nông nghiệp và Môi trường về ban hành Danh mục thuốc bảo vệ thực vật được phép sử dụng tại Việt Nam và Danh mục thuốc bảo vệ thực vật cấm sử dụng tại Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/400-47321.htm",
+  "cong_bao_title": "Công báo số 400 ngày 2026-07-16",
+  "files": [
+    {
+      "name": "2026_400_28/2026/TT-BNNMT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwaJVtTUJPtqt6_lxqg89MBDGQ0irDN5EhpHwHbSiixiSrbCgzWvTqhfu0QYk3Ka137bAZ9rrxKN8GBN7UUm4qkg~~&file_name=2026_400_28%2f2026%2fTT-BNNMT.docx",
+      "path": "raw/congbao/469953/2026_400_28-2026-TT-BNNMT.docx",
+      "sha256": "62dadf097d676f99b106969c3915d736915c0161c185d25a6d5debcddc75019e",
+      "bytes": 129563,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_400_28/2026/TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwaJVtTUJPtqt6_lxqg89MBBtCR8Zh7a9isKOncba52qeV4QS9YCMcCJNMblGc9Ng7ZYAaOe4cwTLfhWBY0O_6Dg~~&file_name=2026_400_28%2f2026%2fTT-BNNMT.pdf"
+    }
+  ]
+}

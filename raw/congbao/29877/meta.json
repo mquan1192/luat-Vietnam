@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29877",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2019-tt-bxd-29877.htm",
+  "fetched_at": "2026-12-14T07:24:10.202144110Z",
+  "page_sha256": "a2eb38c018a90e2b8cd04ee83e5d6418dd226b9852b8cf73ab4fbe5add84bde1",
+  "attrs": {
+    "Công báo": "861 + 862",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/10/2019",
+    "Ngày hiệu lực": "01/12/2019",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "05/2019/TT-BXD",
+    "Trích yếu": "sửa đổi, bổ sung Phụ lục của Thông tư số 05/2018/TT-BXD ngày 29 tháng 6 năm 2018 của Bộ Xây dựng về hướng dẫn xuất khẩu khoáng sản làm vật liệu xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/861-862-29876.htm",
+  "cong_bao_title": "Công báo số 861 + 862 ngày 2019-11-03",
+  "files": [
+    {
+      "name": "2019_861 + 862_05-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYpt-7PSp37994NzisD_KeH5JzWWrqrRhbvvUWHZ_6jk0FmqQl-nRPyZy15NcmFw7Pj_wENl1sNyhL5kWtL1zhg~~&file_name=2019_861+%2b+862_05-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2019_861 + 862_05-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYpt-7PSp37994NzisD_KePI5WZ0aLx2zAgNT-hwXdDneVgeMyGBkknMbRViQDBC3_SQBwLrYqzuvS0Cd5vbXrA~~&file_name=2019_861+%2b+862_05-2019-TT-BXD.doc",
+      "path": "raw/congbao/29877/2019_861---862_05-2019-TT-BXD.doc",
+      "sha256": "da9036b7115fda5a964160b67dc83d11e386bbf0e887c46996b6f53506c90284",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

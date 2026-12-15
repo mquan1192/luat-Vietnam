@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "5649",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2013-tt-bgddt-5649.htm",
+  "fetched_at": "2026-12-14T13:27:14.028127037Z",
+  "page_sha256": "5331a3e27ba736969bba4d52746bb635506e90f0e5a3b33f33acd2f8ee1544a3",
+  "attrs": {
+    "Công báo": "307 + 308 , 309 + 310",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2013",
+    "Ngày hiệu lực": "24/06/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "17/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình khung trung cấp chuyên nghiệp các nhóm ngành: Chế biến lương thực, thực phẩm và đồ uống; Sản xuất, chế biến sợi, vải, giày, da; Sản xuất, chế biến khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-5647.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2013-06-10",
+  "files": [
+    {
+      "name": "2013_307 + 308-17_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbhzd9IGADpvjg0ihJRKSv_OGw9wygNU6Z8RWHW7wrxHMkfVOuxtRhjeOnscUV3txvt-mbsKHInaG-CRNGrPTAQ~~&file_name=2013_307+%2b+308-17_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5649/2013_307---308-17_2013_TT-BGDĐT.pdf",
+      "sha256": "113a0d221ce68d119e49e1c7b76a94f70de1e19b748af7003e2b83caa6245e10",
+      "bytes": 882610,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_309 + 310-17_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVITfQtCu2Msj8HG8juU6TqmSD0VBTOsTkchJG3baF4QRBvXiptRnpTlMSE9CnCZBjtQB03rExmHwKxLufp3qTg~~&file_name=2013_309+%2b+310-17_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5649/2013_309---310-17_2013_TT-BGDĐT.pdf",
+      "sha256": "7484a4cc413d935c2a6a381d6596d73b1132daab646e6c0ee2b39ea996728f5e",
+      "bytes": 813914,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

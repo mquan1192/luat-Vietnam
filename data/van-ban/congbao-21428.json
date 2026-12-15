@@ -1322,5 +1322,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "60/2010/QH12",
+      "id": "congbao-1848"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "15/2012/NĐ-CP",
+      "id": "congbao-793"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25057",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2017-tt-bgddt-25057.htm",
+  "fetched_at": "2026-12-14T08:32:36.656028580Z",
+  "page_sha256": "3392c3a01ca3ad14639c38d462fe75458638bb7806d11416b1a27ba917b70d85",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2017",
+    "Ngày hiệu lực": "15/11/2017",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "23/2017/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế thi đánh giá năng lực ngoại ngữ theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-25056.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2017-11-29",
+  "files": [
+    {
+      "name": "2017_851 + 852_23-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSs03qqEZA0EHrIxozmRJM50tPfnUAq718YZx1_307qnl2O4I8GF1aa5dAHDGhPIsFchBMfxhArxLw-9Va8u-9w~~&file_name=2017_851+%2b+852_23-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_851 + 852_23-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSs03qqEZA0EHrIxozmRJM4KQCxCsgWokAEAEIzRQmFNPeRiUqZ1t64ONETMoEihJ3IjbruSs3cXz17DASbLT6A~~&file_name=2017_851+%2b+852_23-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/25057/2017_851---852_23-2017-TT-BGDĐT.doc",
+      "sha256": "b1eac932380d4abc9868fa44a3c843121343d6caf99aad507da46009e3061ccd",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

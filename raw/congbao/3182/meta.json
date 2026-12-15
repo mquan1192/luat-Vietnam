@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3182",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2010-tt-byt-3182.htm",
+  "fetched_at": "2026-12-14T14:41:43.036674927Z",
+  "page_sha256": "326bd91fc41210bcab19afb62a140b79782aee57c16d4e509f84c4cf0227c1dd",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/09/2010",
+    "Ngày hiệu lực": "22/10/2010",
+    "Người ký": "CAO MINH QUANG",
+    "Số, ký hiệu": "38/2010/TT-BYT",
+    "Trích yếu": "hướng dẫn kiểm tra cuối năm việc thực hiện các quy định quản lý nhà nước về dược và mỹ phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-3169.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2010-10-04",
+  "files": [
+    {
+      "name": "2010_577 + 578-38_2010_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRinp-tPmYcf9ev8U65SNf6sjJg3GAXpnpSCPuDpWOlDaG8aDnDnXUIMYH8yw3-Pxj&file_name=2010_577+%2b+578-38_2010_TT-BYT.pdf",
+      "path": "raw/congbao/3182/2010_577---578-38_2010_TT-BYT.pdf",
+      "sha256": "6396b1d515340a8f6bf6eb9aecefc88d9d383ff32099d701b12a398245b85eea",
+      "bytes": 352250,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

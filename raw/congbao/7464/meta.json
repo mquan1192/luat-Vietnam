@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7464",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1395-qd-ttg-7464.htm",
+  "fetched_at": "2026-12-14T13:01:38.965909713Z",
+  "page_sha256": "0d414cca769bb8f877210bb1aa82823e47f995c59f1f9e4cc6d8cc4bccb43f6f",
+  "attrs": {
+    "Công báo": "501 + 502",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "13/08/2013",
+    "Ngày hiệu lực": "13/08/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1395/QĐ-TTg",
+    "Trích yếu": "phê duyệt Điều lệ về tổ chức và hoạt động của Bảo hiếm tiền gửi Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-7462.htm",
+  "cong_bao_title": "Công báo số 501 + 502 ngày 2013-08-26",
+  "files": [
+    {
+      "name": "2013_501 + 502-1395_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCGibsus-ekalkdyfSo4-KOXYFvXyiNkkBUmWKc2vn5BT5TsP1viA_IyZuOnoSqBl&file_name=2013_501+%2b+502-1395_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7464/2013_501---502-1395_QĐ-TTg.pdf",
+      "sha256": "2d46d0d69ac0054beef1974a431e5f6131eb48353250a3cd05d1d6db46e83c6f",
+      "bytes": 461108,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

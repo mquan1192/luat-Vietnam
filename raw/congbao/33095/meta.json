@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33095",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2020-tt-nhnn-33095.htm",
+  "fetched_at": "2026-12-14T06:44:38.224993539Z",
+  "page_sha256": "088f06d506583eb79c0c278b096d98c52fabea03c322a0674d3d7c7ef3d408c9",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "20/02/2021",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "26/2020/TT-NHNN",
+    "Trích yếu": "quy định việc phát ngôn và cung cấp thông tin của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-33094.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2021-02-02",
+  "files": [
+    {
+      "name": "2021_147 + 148_26-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROnupFEWAHHWL4_X2YBdQc8j_mXO2-KId8nuFZRAJFOLSyuZ8EmEXVcoPoSqNbNAMx5N9-_sIXIvmjFVgH9TkYQ~~&file_name=2021_147+%2b+148_26-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_147 + 148_26-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROnupFEWAHHWL4_X2YBdQc7PFvLmjfZ2oeL2DKnKy3w9yxD1dmAuFcM_WdTxyVKzFmejifWtPtdzbsQeM6EqZzQ~~&file_name=2021_147+%2b+148_26-2020-TT-NHNN.doc",
+      "path": "raw/congbao/33095/2021_147---148_26-2020-TT-NHNN.doc",
+      "sha256": "a2631af7fd409161019bceea66381a70f70c93fc884cde04268438b0b4f42836",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

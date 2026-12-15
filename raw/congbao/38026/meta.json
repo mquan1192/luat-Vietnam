@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38026",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2022-tt-ubdt-38026.htm",
+  "fetched_at": "2026-12-14T06:05:59.770698906Z",
+  "page_sha256": "0db57278f67bede00c0be7d4d8f2b8364d93f4fa7fcf34bfe67599756dc4c2eb",
+  "attrs": {
+    "Công báo": "779 + 780",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2022",
+    "Ngày hiệu lực": "15/11/2022",
+    "Người ký": "Hầu A Lềnh",
+    "Số, ký hiệu": "03/2022/TT-UBDT",
+    "Trích yếu": "quy định trình tự, thủ tục, soạn thảo, ban hành văn bản quy phạm pháp luật thuộc phạm vi quản lý nhà nước của Ủy ban Dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/779-780-38024.htm",
+  "cong_bao_title": "Công báo số 779 + 780 ngày 2022-10-18",
+  "files": [
+    {
+      "name": "2022_779 + 780_03-2022-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZYIpmtSEf7aQ22AN0akYeliIGUXuof3ug04CUo7KWAkt9dSuA0RTC4ysYLFmM2ICkCD5W0_omJOZn3_IAdA_Sw~~&file_name=2022_779+%2b+780_03-2022-TT-UBDT.pdf"
+    },
+    {
+      "name": "2022_779 + 780_03-2022-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZYIpmtSEf7aQ22AN0akYehRGufA0lDW7gl7qWQNpoWPg0F95a_Np4LiFWv_xsCqRDHz6SzBn-n84Ju0vXCd2gw~~&file_name=2022_779+%2b+780_03-2022-TT-UBDT.doc",
+      "path": "raw/congbao/38026/2022_779---780_03-2022-TT-UBDT.doc",
+      "sha256": "8a325a98ea2f55326744f3f2d39bff19daef93cc19fb0526d206110a061520e1",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

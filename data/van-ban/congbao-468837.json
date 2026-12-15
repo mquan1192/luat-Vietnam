@@ -1782,5 +1782,26 @@
         "| ③ CAM KẾT CỦA NGƯỜI ĐĂNG KÝ DỰ KIỂM TRA Tôi xin cam đoan các thông tin, tài liệu trong đơn là đúng sự thật và hoàn toàn chịu trách nhiệm trước pháp luật. …..…., ngày … tháng ... năm … Chữ ký, họ tên người đăng ký |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "131/2025/NĐ-CP",
+      "id": "congbao-45085"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "136/2025/NĐ-CP",
+      "id": "congbao-45098"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "151/2025/NĐ-CP",
+      "id": "congbao-45191"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

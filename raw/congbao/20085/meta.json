@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20085",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2016-ttlt-bca-bqp-bgtvt-20085.htm",
+  "fetched_at": "2026-12-14T14:50:26.961646668Z",
+  "page_sha256": "07c0d27f244b346178eacced960f5d5facdaa006c713606617f44a542277b7e9",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "BỘ CÔNG AN - BỘ QUỐC PHÒNG - BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "20/06/2016",
+    "Ngày hiệu lực": "03/08/2016",
+    "Người ký": "TRƯƠNG QUANG NGHĨA - ĐẠI TƯỚNG NGÔ XUÂN LỊCH - THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "02/2016/TTLT-BCA-BQP-BGTVT",
+    "Trích yếu": "hướng dẫn thực hiện đào tạo, bồi dưỡng cán bộ làm công tác phòng, chống khủng bố."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-20084.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2016-07-15",
+  "files": [
+    {
+      "name": "02_2016_TTLT-BCA-BQP-BGTVT(14588).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROtX8DECFqvyUHR3vddoJuO1u3YHy_QhALy6476L49GraymVtcNSPHt5REskpahztEiCTsqAcmnO3v5cemE4LYg~~&file_name=02_2016_TTLT-BCA-BQP-BGTVT(14588).pdf",
+      "path": "raw/congbao/20085/02_2016_TTLT-BCA-BQP-BGTVT-14588-.pdf",
+      "sha256": "9c3db6d1ab2254b331c5e4d6a497e0a14ebd8ec50cd39733108e4a76e42bb8a1",
+      "bytes": 2413263,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

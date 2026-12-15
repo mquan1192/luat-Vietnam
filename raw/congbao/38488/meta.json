@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38488",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2022-tt-bnnptnt-38488.htm",
+  "fetched_at": "2026-12-14T05:59:59.373064819Z",
+  "page_sha256": "4744d3409607e5e4ae09bd2a0897082b5a2ae276efd854dc830f5afe7c641f40",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "25/2022/TT-BNNPTNT",
+    "Trích yếu": "quy định về trồng rừng thay thế khi chuyển mục đích sử dụng rừng sang mục đích khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-38483.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2023-01-18",
+  "files": [
+    {
+      "name": "2023_33 + 34_25-2022-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_lzDGYFVe9cmxniPPehl2rLvKnjvzk3VBRzHI6-t7cWReayGysbbZoWBPOrFYdYPQ7ySs90GIxujc1ar9TkRKA~~&file_name=2023_33+%2b+34_25-2022-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2023_33 + 34_25-2022-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_lzDGYFVe9cmxniPPehl2iF17M6ulI2gZHmeTZJhqy3JkcqE13obB0ro5f2CfRnxIKGsIam_UapZFLYQ9UXvnQ~~&file_name=2023_33+%2b+34_25-2022-TT-BNNPTNT.doc",
+      "path": "raw/congbao/38488/2023_33---34_25-2022-TT-BNNPTNT.doc",
+      "sha256": "6aba71b58d30ff61af0ef5cf60f948d3b2ac2646ec62b9ad6e620baaa1a44196",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -309,5 +309,16 @@
         "| THỦ TRƯỞNG ĐƠN VỊ (Ký tên, ghi rõ họ tên và đóng dấu) | Bác sỹ/Y sỹ xác định tình trạng nghiện ma túy (Ký tên, ghi rõ họ tên) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "109/2021/NĐ-CP",
+      "id": "congbao-34939"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

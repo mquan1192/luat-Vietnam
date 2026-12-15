@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7943",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2014-tt-bnnptnt-7943.htm",
+  "fetched_at": "2026-12-14T13:05:33.461342940Z",
+  "page_sha256": "db24f111e79cc40b7c8981be3e90cd137b78b1a6220b21017a7329109e184fd3",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/02/2014",
+    "Ngày hiệu lực": "10/08/2014",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "05/2014/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật Quốc gia lĩnh vực trồng trọt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-7942.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2014-03-25",
+  "files": [
+    {
+      "name": "2014_399 + 400-05_2014_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIC1LbRXACs5wjdZM6GxchsK78em07lfH772mOjcTMhuih4t8YDpZlb5NbZZfl9F1QOYZmB9bqIZi7o5Q2XM-Sw~~&file_name=2014_399+%2b+400-05_2014_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/7943/2014_399---400-05_2014_TT-BNNPTNT.pdf",
+      "sha256": "d62921e819d5e85b384bf641ef55da69ffe51e1588be11d9f1de6e0db4d0478d",
+      "bytes": 4820374,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

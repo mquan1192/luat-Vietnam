@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31841",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2020-tt-bgddt-31841.htm",
+  "fetched_at": "2026-12-14T07:02:52.895984510Z",
+  "page_sha256": "96389238bff359b45b2e5e99754d26ff887f8ca199b9d20d74164b51e2984d6c",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2020",
+    "Ngày hiệu lực": "01/10/2020",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "21/2020/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng ngành Giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-31840.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2020-08-17",
+  "files": [
+    {
+      "name": "2020_831 + 832_21-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNA5aRcOwD1gvljDhUeUeZlkRiGyFzbJ3YSgv1m01KPMkhHxVmZ00kc23ueMU_oY6mGxBxstze3ZCkQa1tPGwJg~~&file_name=2020_831+%2b+832_21-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_831 + 832_21-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNA5aRcOwD1gvljDhUeUeZkohFaDwemtkACOibGxE_dpXQ0iNfREXBpCQDTUbuZUIYKWpIgjkmPgx6vbgNUhozw~~&file_name=2020_831+%2b+832_21-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31841/2020_831---832_21-2020-TT-BGDĐT.doc",
+      "sha256": "f12355435ad0bf3bc2cf2c4b8595c97351a8203c085fe39df265c4c8d7b6ef85",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

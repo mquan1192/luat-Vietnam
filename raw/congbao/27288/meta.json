@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27288",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2018-tt-bct-27288.htm",
+  "fetched_at": "2026-12-14T07:55:21.181105411Z",
+  "page_sha256": "1b9c6fd9dda10d1a272e2053f8c05bdc8109aeee01bba302de4a692c1a12acbb",
+  "attrs": {
+    "Công báo": "931 + 932",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2018",
+    "Ngày hiệu lực": "09/10/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "24/2018/TT-BCT",
+    "Trích yếu": "quy định phương pháp xác định giá sản phẩm, dịch vụ công ích trong lĩnh vực cung cấp điện cho vùng sâu, vùng xa, biên giới, hải đảo thực hiện theo phương thức Nhà nước đặt hàng sử dụng nguồn ngân sách Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/931-932-27287.htm",
+  "cong_bao_title": "Công báo số 931 + 932 ngày 2018-09-23",
+  "files": [
+    {
+      "name": "2018_931 + 932_24-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRadNGjN2-89i6qzqbovDLkUavNSOxu2GwkcQ8VOWJoUDlO0DoIX3VH0UuFenExi4pw0w8M0VecjjpKSaVFEyOVw~~&file_name=2018_931+%2b+932_24-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_931 + 932_24-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRadNGjN2-89i6qzqbovDLkehfy4tvX8VcqO7NQJUZ4trVBoH8WNtwjH8ueNBRosWBOp12WTT7hhCE7ZYqj01Quw~~&file_name=2018_931+%2b+932_24-2018-TT-BCT.doc",
+      "path": "raw/congbao/27288/2018_931---932_24-2018-TT-BCT.doc",
+      "sha256": "b9fdeb0d5461ea1bc99ea7b976c4fb9c4443ef6cdea1ce070eecca9870442cbf",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29484",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2019-tt-btnmt-29484.htm",
+  "fetched_at": "2026-12-14T07:29:34.919144777Z",
+  "page_sha256": "c98661d5db4140b760b162ba210764b19ce824c139481dcfe0ee3f5a31b4de1b",
+  "attrs": {
+    "Công báo": "677 + 678",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "20/08/2019",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "09/2019/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật Công bố siêu dữ liệu viễn thám quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/677-678-29482.htm",
+  "cong_bao_title": "Công báo số 677 + 678 ngày 2019-08-31",
+  "files": [
+    {
+      "name": "2019_677 + 678_09-2019-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpXCiKhb7KufbsCSTDMkgC5eYUp15geJ9-Nwd_gEOKshwnH6bAYhiApRcHPip5Do-I19WaacsKEh9Nkf0h-2CZw~~&file_name=2019_677+%2b+678_09-2019-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_677 + 678_09-2019-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpXCiKhb7KufbsCSTDMkgC_IDySgCuHQq9u-SEp0Sh0jk5GBSLBVHOr5TkWUj1bML-iWEFnhawSBURf0i4pp3ow~~&file_name=2019_677+%2b+678_09-2019-TT-BTNMT.doc",
+      "path": "raw/congbao/29484/2019_677---678_09-2019-TT-BTNMT.doc",
+      "sha256": "8b6672944a8deeed4956a1329dce47d102c1064031df6f4e8f459301ad376edb",
+      "bytes": 1490944,
+      "content_type": "application/msword"
+    }
+  ]
+}

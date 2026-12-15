@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45636",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2025-tt-bct-45636.htm",
+  "fetched_at": "2026-12-14T04:54:44.794241874Z",
+  "page_sha256": "4420d636e4ce525d36da6a0b12f8ad3a58b678fc1ee240994c5e800f90cb66a5",
+  "attrs": {
+    "Công báo": "1003 + 1004",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2025",
+    "Ngày hiệu lực": "10/12/2021",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "45/2025/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư của Bộ trưởng Bộ Công Thương trong lĩnh vực quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1003-1004-45633.htm",
+  "cong_bao_title": "Công báo số 1003 + 1004 ngày 2025-07-29",
+  "files": [
+    {
+      "name": "2025_1003 + 1004_45-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqQiZTQvKe548Pl9XNP_H18oE8FQX9NqjLDEiIqryUGKqh2-4tc0T5hI9kOCx37luUOD3u5KA-GkLOHJOBA_yRg~~&file_name=2025_1003+%2b+1004_45-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_1003 + 1004_45-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqQiZTQvKe548Pl9XNP_H13laeBPbsj8CUaw-MCTddNb7rA_XSA5eDKtlUMvsl9saVppgBD-xxs34Z93Tpolmiw~~&file_name=2025_1003+%2b+1004_45-2025-TT-BCT.doc",
+      "path": "raw/congbao/45636/2025_1003---1004_45-2025-TT-BCT.doc",
+      "sha256": "6586275c61e137365d64cd8bc640e674815cad7341a21ca14ca04b3f1039446a",
+      "bytes": 1053696,
+      "content_type": "application/msword"
+    }
+  ]
+}

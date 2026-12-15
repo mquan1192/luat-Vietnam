@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27589",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2018-tt-btnmt-27589.htm",
+  "fetched_at": "2026-12-14T07:50:26.899075141Z",
+  "page_sha256": "3b114073f0333faeadb298f1a3fd204bf9d10c6813f876aefcf37c813cb383e5",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2018",
+    "Ngày hiệu lực": "10/12/2018",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "15/2018/TT-BTNMT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật công tác phân tích XRF bằng thiết bị cầm tay hoặc di động để xác định hàm lượng các nguyên tố hóa học trong mẫu đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-27583.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2018-11-12",
+  "files": [
+    {
+      "name": "2018_1033 + 1034_15-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKLBWdEmY-ixdO32WUfFF1f8-1DF-D_488VxHJqdLXLXmRoLGZE1V79MwRU-OKgUe9egUhqIPppLyU8RPwIc2tA~~&file_name=2018_1033+%2b+1034_15-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_1033 + 1034_15-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKLBWdEmY-ixdO32WUfFF1d_xn0Pk8VvsRUwquLRs6dSFW7WRM-ZZLANpcKURYKCmKj5efzubPKRgaKgEUBgTQQ~~&file_name=2018_1033+%2b+1034_15-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27589/2018_1033---1034_15-2018-TT-BTNMT.doc",
+      "sha256": "ecef024a04576ffaa35259df923007e655299061bed341153f1c755eedf5c4f6",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

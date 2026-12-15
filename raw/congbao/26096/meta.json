@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26096",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2018-tt-byt-26096.htm",
+  "fetched_at": "2026-12-14T08:18:40.213784185Z",
+  "page_sha256": "440a63a8a300f42b8ce857493298d255500caa7b5022e76b812a903f92a2a621",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/02/2018",
+    "Ngày hiệu lực": "26/03/2018",
+    "Người ký": "TRƯƠNG QUỐC CƯỜNG",
+    "Số, ký hiệu": "04/2018/TT-BYT",
+    "Trích yếu": "quy định về Thực hành tốt phòng thí nghiệm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-26095.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2018-03-20",
+  "files": [
+    {
+      "name": "2018_459 + 460_04-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLlOrT1_gq_27kR9q7wYbTXZM0vqN-50nKv8Ujio5gJMe1_7P1vPRqW4UPJNtQyY5EPx1yqyntjIqYHUABuFO7g~~&file_name=2018_459+%2b+460_04-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2018_459 + 460_04-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLlOrT1_gq_27kR9q7wYbTdmueDUmO4IIXqTIJ3DlC5GgaA3DE7ePZj50RYo3qvNEdnIQwrCkp1qH0Pr3lWB6-g~~&file_name=2018_459+%2b+460_04-2018-TT-BYT.doc",
+      "path": "raw/congbao/26096/2018_459---460_04-2018-TT-BYT.doc",
+      "sha256": "718c130f5622e99b57fa8b25899d0f7c81648de33a547ca9cd667f53d5f8b72a",
+      "bytes": 1144320,
+      "content_type": "application/msword"
+    }
+  ]
+}

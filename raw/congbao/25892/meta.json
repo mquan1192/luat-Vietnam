@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25892",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-71-2017-tt-btnmt-25892.htm",
+  "fetched_at": "2026-12-14T08:21:36.126144482Z",
+  "page_sha256": "056c085d37bfd9c758fdccb22e6903f6c178070de7293fdc2bb5f32953e5007c",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "71/2017/TT-BTNMT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật xác định dòng chảy tối thiểu trên sông, suối và xây dựng quy trình vận hành liên hồ chứa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-25890.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2018-02-22",
+  "files": [
+    {
+      "name": "2018_397 + 398_71-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmx0_9QVdLRbk-RwhK262Es5irn-r6Iu9AvyfHuydrrc7aPKwCl9P4CUtQn2_b4KOyF4SR2e0sSP7WjuYbOwBxQ~~&file_name=2018_397+%2b+398_71-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_397 + 398_71-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmx0_9QVdLRbk-RwhK262Em5LzEuR-nWq5X-hW2sCDo-GaD4NQhYpfbzxAqAko4dhii0LtWQuqijRKa7Ghc5ZFw~~&file_name=2018_397+%2b+398_71-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25892/2018_397---398_71-2017-TT-BTNMT.doc",
+      "sha256": "e1997c4cd261487fa13caa299c3dafe71ac06acc0ecd4a9ac20f711c919fcbd0",
+      "bytes": 1327104,
+      "content_type": "application/msword"
+    }
+  ]
+}

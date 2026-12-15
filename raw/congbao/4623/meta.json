@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "4623",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2013-tt-bnnptnt-4623.htm",
+  "fetched_at": "2026-12-14T12:30:22.819097158Z",
+  "page_sha256": "690992442d12f84230356073a21790dd81e203639f4ca79129fdf92f0848365d",
+  "attrs": {
+    "Công báo": "233 + 234 , 235 + 236 , 237 + 238 , 239 + 240",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/04/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "21/2013/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục thuốc bảo vệ thực vật được phép sử dụng, hạn chế sử dụng, cấm sử dụng và Danh mục bổ sung giống cây trồng được phép sản xuất, kinh doanh ở Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/233-234-4618.htm",
+  "cong_bao_title": "Công báo số 233 + 234 ngày 2013-05-06",
+  "files": [
+    {
+      "name": "2013_233 + 234-21_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5QIDKFZks3rAtUsfp-sUB03SIYdlp96ZgmDaXiHQe1rfna4s8d9mflkpJHJbPiv2x3kXIoEHiKZhtrVCyGi02A~~&file_name=2013_233+%2b+234-21_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/4623/2013_233---234-21_2013_TT-BNNPTNT.pdf",
+      "sha256": "1e99f31f03dd3b1aace15f18e3c499051cc44d4ba499847b1a0f851889354d49",
+      "bytes": 1746866,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_235 + 236-21_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF3SZZ_L5S_gNFybc9lORG6XyoKKg9HIqtoslh2BTtc9plTAFGrFmJx2CleGVq7Kidl9ZNoL5GYvWK3ORC8Zdmw~~&file_name=2013_235+%2b+236-21_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/4623/2013_235---236-21_2013_TT-BNNPTNT.pdf",
+      "sha256": "670075de0d257d53654d6d9ea0960a5b73b10635bbeaeef27ebdbf26f3eb899e",
+      "bytes": 1703111,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_237 + 238-21_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-lA7S-0PFLy09-UydYXZH-c88_WWvp6IIqITZ-XHSFseZm7Qj6UEFFGUvKiMlBzoMPIj6Y6GRPVOV5QoZmQ6YA~~&file_name=2013_237+%2b+238-21_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/4623/2013_237---238-21_2013_TT-BNNPTNT.pdf",
+      "sha256": "ff9c58aca2e0bb83bff2566edb0cfef943ad6ba21d52482d1036b2b102e8b617",
+      "bytes": 1844030,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_239 + 240-21_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCc35MOX2nQVzMxEMr0GyS7xALVqLK8_7K1D9uohKiYRMIhUdBls9DUyesrJGcCQf8a2TxyQE84ZleN-znzOULw~~&file_name=2013_239+%2b+240-21_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/4623/2013_239---240-21_2013_TT-BNNPTNT.pdf",
+      "sha256": "8fdf087feac1d7db350d9ff47ec91e2402e8253d8d1e7aad1695d3c572977575",
+      "bytes": 1978432,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -752,5 +752,20 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "08/2007/QH12",
+      "id": "vanban-50875"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "171/2026/NĐ-CP",
+      "id": "congbao-469563"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

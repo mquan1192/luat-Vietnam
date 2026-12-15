@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8014",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2011-tt-bgddt-8014.htm",
+  "fetched_at": "2026-12-14T14:33:38.117733965Z",
+  "page_sha256": "3adee38fbf2d1debe44c3c8d622c92c4ed927b94cbc7ce5b4f021707fa42f44f",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "04/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định việc biên soạn, lựa chọn, thẩm định, duyệt và sử dụng giáo trình giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-8006.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2011-03-01",
+  "files": [
+    {
+      "name": "2011_111 + 112-04_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRItUiuSoaQQ2qcGsfAfV710WqsuGxgYjaEQ19KI3bgOqlocitsoibDHSlA2qTSvbw_1BX1VLvZIPNbLYIVtZAmA~~&file_name=2011_111+%2b+112-04_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/8014/2011_111---112-04_2011_TT-BGDĐT.pdf",
+      "sha256": "5a5cd53a1746aa98cbf91e75b1e885e78a5ad305aa5a337b68dc15ed1bc6b5cc",
+      "bytes": 315516,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

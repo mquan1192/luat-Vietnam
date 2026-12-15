@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27904",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2018-tt-btttt-27904.htm",
+  "fetched_at": "2026-12-14T07:44:04.097358140Z",
+  "page_sha256": "1ed2a4da37462c0dea2575daa5a805bd06ef8caaa3e9faa1f1a6bb15f5b6c323",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2018",
+    "Ngày hiệu lực": "21/01/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "16/2018/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 39/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về hợp đồng theo mẫu và điều kiện giao dịch chung trong lĩnh vực viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-27899.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2019-01-01",
+  "files": [
+    {
+      "name": "2019_01 + 02_16-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwUaObuPSdfaCSXN0dpyCm3JhCjhyxYe-pCPLdi6aunSpoXDzQEPiuH_AG3qnh1V30tS7OkgpzDJMh0-HVXFvtw~~&file_name=2019_01+%2b+02_16-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_01 + 02_16-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwUaObuPSdfaCSXN0dpyCmzeeb0Uk5Eja-a5kZG92J-9WiofNKPSflV0GqyvSsRf-xaCbm0FI23zdma7NMAvA5g~~&file_name=2019_01+%2b+02_16-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/27904/2019_01---02_16-2018-TT-BTTTT.doc",
+      "sha256": "90ba390b174c1b906b732215e417df4a9d71c67049495091f68e313cceb62eb1",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

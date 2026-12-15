@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33195",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2020-tt-bgddt-33195.htm",
+  "fetched_at": "2026-12-14T06:44:28.216946657Z",
+  "page_sha256": "bf5d753cac3915551841cce802fa8bd718f2c49b5374857703123bc5cb4bc5a4",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "NGÔ THỊ MINH",
+    "Số, ký hiệu": "47/2020/TT-BGDĐT",
+    "Trích yếu": "quy định việc lựa chọn đồ chơi, học liệu được sử dụng trong các cơ sở giáo dục mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-33193.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2021-02-18",
+  "files": [
+    {
+      "name": "2021_307 + 308_47-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR646MN_XFvMGqjupYyeUHQHXdmPRJ7Ah1cBxxqXaTxi4t6jme_aAMt5GxUUzrJDJiDpxbOCDIt4zFnlEcNYjtKw~~&file_name=2021_307+%2b+308_47-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_307 + 308_47-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR646MN_XFvMGqjupYyeUHQCdSQtZ6mFmTCCiVEsyFSTpoX2f6BYf_7DlWcJGyBGQeZEAH4DruD-Xa2hZBliQ-XQ~~&file_name=2021_307+%2b+308_47-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33195/2021_307---308_47-2020-TT-BGDĐT.doc",
+      "sha256": "81db65fa49236d3e9aae4abb16389cf70a63bfe50bda5904b96fa2ae4122c96b",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40164",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2023-tt-bkhdt-40164.htm",
+  "fetched_at": "2026-12-14T05:47:27.072530574Z",
+  "page_sha256": "25b400fa69d5683db58ff2bde3e536f7d44d52266f7f4f9561497718781016cb",
+  "attrs": {
+    "Công báo": "1049 + 1050 , 1051 + 1052",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/10/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "06/2023/TT-BKHĐT",
+    "Trích yếu": "quy định hệ thống chỉ tiêu thống kê ngành Thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1049-1050-40162.htm",
+  "cong_bao_title": "Công báo số 1049 + 1050 ngày 2023-10-09",
+  "files": [
+    {
+      "name": "2023_1049 + 1050_06-2023-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzFuEUdWV_vVgivlBNsQdPOBwA8ViRnZeQVn-3FV3wNdxUN_XbXgPnLTkb70fxXAuKHL4PJfe8sATi1ErS4Tm4g~~&file_name=2023_1049+%2b+1050_06-2023-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2023_1049 + 1050_06-2023-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzFuEUdWV_vVgivlBNsQdPGm09c2QA9as-3SQ1fYjvtOS0XE8_hRIUn8n-X3GpadGf0gfoAK7m4dhdijFbLRTig~~&file_name=2023_1049+%2b+1050_06-2023-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/40164/2023_1049---1050_06-2023-TT-BKHĐT.doc",
+      "sha256": "a14619777e04c05371516fa764799d2dde1c875d2d181eb2846286a6d1846b92",
+      "bytes": 1114112,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_1051 + 1052_06-2023-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzFuEUdWV_vVgivlBNsQdPNn9Uk-pwJ8mdiELiGYm4CUJy1FDPuqU9CP3M5aqyntC9SKIHAoD00e8v1IJRFSeCQ~~&file_name=2023_1051+%2b+1052_06-2023-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2023_1051 + 1052_06-2023-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzFuEUdWV_vVgivlBNsQdPH0mzrHKDADUiH6UtVh5n4abha0sAMnJDQYwrzfnvv8E8fKIitWQUp0IAkmIqG0UFA~~&file_name=2023_1051+%2b+1052_06-2023-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/40164/2023_1051---1052_06-2023-TT-BKHĐT.doc",
+      "sha256": "411147a1316aa65331a19f83ddc29d996a03dff8542185f9da27d1f4106a2ce9",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

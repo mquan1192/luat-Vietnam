@@ -838,5 +838,18 @@
         "(12) Người tiếp dân ghi chép, theo dõi quá trình, kết quả giải quyết đơn của công dân."
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "42/2013/QH13",
+      "id": "congbao-4233"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "64/2014/NĐ-CP",
+      "id": "congbao-11451"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

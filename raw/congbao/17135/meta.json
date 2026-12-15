@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17135",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2012-tt-bca-17135.htm",
+  "fetched_at": "2026-12-14T11:38:20.812074210Z",
+  "page_sha256": "3361faf82e830cda97cb8682348b863b4bb5180dbd6f9bb795c58ec64dec8ddf",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2012",
+    "Ngày hiệu lực": "22/12/2012",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "65/2012/TT-BCA",
+    "Trích yếu": "quy định nhiệm vụ, quyền hạn, hình thức, nội dung tuần tra, kiểm soát của Cảnh sát giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-17133.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2012-11-16",
+  "files": [
+    {
+      "name": "2012_655 + 656-65_2012_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm0p9CoPFjBTOvrNkWFfnUMUuTS5yZQB8ECuK6Kfq1e5U17aWY-qtCGw0gM5FwFzZjYXM71FptwG6cY9iPLtM5Q~~&file_name=2012_655+%2b+656-65_2012_TT-BCA.pdf",
+      "path": "raw/congbao/17135/2012_655---656-65_2012_TT-BCA.pdf",
+      "sha256": "a0f448df1480f7b340d510636b0c9acbc1bd3db31e12219a1dbfbb07d265599e",
+      "bytes": 348416,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

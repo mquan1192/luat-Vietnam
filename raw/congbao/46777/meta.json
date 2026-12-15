@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46777",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-4-2025-tt-vpcp-46777.htm",
+  "fetched_at": "2026-12-14T04:44:07.182987875Z",
+  "page_sha256": "21e0f1c403e81314a7b743225497ef757aba822e80318d29652365396627f75f",
+  "attrs": {
+    "Công báo": "1701 + 1702",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2025",
+    "Ngày hiệu lực": "25/01/2026",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "4/2025/TT-VPCP",
+    "Trích yếu": "quy định về thông tin, dữ liệu được kết nối, chia sẻ giữa Cổng dịch vụ công quốc gia với các Hệ thống thông tin giải quyết thủ tục hành chính, Cơ sở dữ liệu dùng chung của cơ quan nhà nước phục vụ giải quyết thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1701-1702-46775.htm",
+  "cong_bao_title": "Công báo số 1701 + 1702 ngày 2025-12-21",
+  "files": [
+    {
+      "name": "2025_1701 + 1702_4-2025-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKZapDdzu7YDzCwCYe7CEDaZF_1rI_c1ntBc7mEfaOJQ5KUy7H56i-g2RCdZhKN0aDp1BfFjAFBNeQmxmCXQR0w~~&file_name=2025_1701+%2b+1702_4-2025-TT-VPCP.pdf"
+    },
+    {
+      "name": "2025_1701 + 1702_4-2025-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKZapDdzu7YDzCwCYe7CEDR6lzeABAcU8wUrg2rFdz29DPIIyuz97c-oki49LLWZox1-kJ5Kie01u-Tc0r3Z41g~~&file_name=2025_1701+%2b+1702_4-2025-TT-VPCP.doc",
+      "path": "raw/congbao/46777/2025_1701---1702_4-2025-TT-VPCP.doc",
+      "sha256": "c27f89b6bfefebf83d94b56f323cbcc8a10766e8a16ce0e61fa2544193caaba9",
+      "bytes": 140800,
+      "content_type": "application/msword"
+    }
+  ]
+}

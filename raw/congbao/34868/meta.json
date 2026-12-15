@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34868",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2021-tt-btttt-34868.htm",
+  "fetched_at": "2026-12-14T06:30:21.808274235Z",
+  "page_sha256": "337e5a21d994db1bd9f63d0a96fcf3089eb702dfb8a851d4f4471ee60a28f02e",
+  "attrs": {
+    "Công báo": "1021 + 1022",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2021",
+    "Ngày hiệu lực": "29/10/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "16/2021/TT-BTTTT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Thông tin và Truyền thông ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1021-1022-34861.htm",
+  "cong_bao_title": "Công báo số 1021 + 1022 ngày 2021-12-06",
+  "files": [
+    {
+      "name": "2021_1021 + 1022_16-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRICCT0aPQa20ONNrNxf6-LH-Cm9SRDbo_SAd6bB6aYxSPRhlf76ZSxN7kTphXhFrgVKMk8aSRWfyP5b2vOu1n-w~~&file_name=2021_1021+%2b+1022_16-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_1021 + 1022_16-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRICCT0aPQa20ONNrNxf6-LLs7XPMoY4JMLbEBV89n6qSyM-2n1LiWAqXrbq-NlsQz6vvjoa3T7q5q7mDCF--JJw~~&file_name=2021_1021+%2b+1022_16-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/34868/2021_1021---1022_16-2021-TT-BTTTT.doc",
+      "sha256": "6002d11e39739b272d84c866b23a92a5cf0d53537e50a8d5d0811a313e8e636c",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

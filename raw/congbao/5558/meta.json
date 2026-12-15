@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5558",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2010-tt-btp-5558.htm",
+  "fetched_at": "2026-12-14T11:57:13.910383134Z",
+  "page_sha256": "ed73ac09b8e6e03ae052500bd5cde1fff703998562946c9df7f5a69e7ffbfa92",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2010",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "22/2010/TT-BTP",
+    "Trích yếu": "hướng dẫn về đăng ký, cung cấp thông tin trực tuyến giao dịch bảo đảm, hợp đồng, thông báo việc kê biên tài sản thi hành án."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-6079.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2010-12-22",
+  "files": [
+    {
+      "name": "2010_725 + 726-22_2010_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREc2ykYHd__Bqn4MU-dZSKBzgAsvAcLHVVtpk28fVDUTGASdc6AF_wRiRotuO3YFB&file_name=2010_725+%2b+726-22_2010_TT-BTP.pdf",
+      "path": "raw/congbao/5558/2010_725---726-22_2010_TT-BTP.pdf",
+      "sha256": "c227a0c746abf373b365032a0ae859d58220069e59924469c29785a173a726de",
+      "bytes": 320189,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

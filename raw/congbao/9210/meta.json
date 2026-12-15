@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9210",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2011-tt-bgtvt-9210.htm",
+  "fetched_at": "2026-12-14T14:31:06.824265207Z",
+  "page_sha256": "a874b5b28d7e4b35fcfbc6e5064c5b13d5c8c97af2947c608681d764362c4dcd",
+  "attrs": {
+    "Công báo": "213 + 214",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2011",
+    "Ngày hiệu lực": "15/05/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "18/2011/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 13/2007/QĐ-BGTVT ngày 26 tháng 3 năm 2007 của Bộ Giao thông vận tải về việc cấp, công nhận Giấy chứng nhận đủ điều kiện vận chuyển hàng nguy hiểm bằng đường hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/213-214-9204.htm",
+  "cong_bao_title": "Công báo số 213 + 214 ngày 2011-04-19",
+  "files": [
+    {
+      "name": "2011_213 + 214-18_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKRMsVRXjv6gPZRSpYRjvVghtPa4Vs3HoXjNkvW14lQ_ddbV7gjSyV4JtQh4rtto7QuETnRDj551NaujP9BzBJQ~~&file_name=2011_213+%2b+214-18_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/9210/2011_213---214-18_2011_TT-BGTVT.pdf",
+      "sha256": "3a16829da50b4f445f263259f9902f5096889ddb7db0eed3d9f6be01e43173e7",
+      "bytes": 319460,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

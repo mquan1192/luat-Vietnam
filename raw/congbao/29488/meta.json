@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29488",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2019-tt-btnmt-29488.htm",
+  "fetched_at": "2026-12-14T07:28:05.642820013Z",
+  "page_sha256": "7f9fd67f0ccf8c05e00a45f701dba014d9d552a768bdc78d598f5efc3347dc94",
+  "attrs": {
+    "Công báo": "681 + 682",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/08/2019",
+    "Ngày hiệu lực": "20/09/2019",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "12/2019/TT-BTNMT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật vận hành trạm thu dữ liệu viễn thám."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/681-682-29487.htm",
+  "cong_bao_title": "Công báo số 681 + 682 ngày 2019-08-31",
+  "files": [
+    {
+      "name": "2019_681 + 682_12-2019-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlPwpR4tbNb41tK1z0fqwyKDzqcpy3MwTnTJFOZV2M_3Gt5y5U6uz3H6MhFni7govs-dcVFNwiNKmMWK9o1vrFQ~~&file_name=2019_681+%2b+682_12-2019-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_681 + 682_12-2019-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlPwpR4tbNb41tK1z0fqwyA0PznZ59c6IaKQWiY5brXvc1eKGEE0lDyO7ed2jIMqDkWQvwAKepKcsU04vqz0n9Q~~&file_name=2019_681+%2b+682_12-2019-TT-BTNMT.doc",
+      "path": "raw/congbao/29488/2019_681---682_12-2019-TT-BTNMT.doc",
+      "sha256": "0cb0717d71ca47d246824f70d3deb120ab15bf74004852ed531539421c0086b5",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

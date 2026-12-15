@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "20535",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2015-tt-btnmt-20535.htm",
+  "fetched_at": "2026-12-14T11:41:37.880471761Z",
+  "page_sha256": "048407721bd97a2678e20a2613c5db18be0bdebecafba180375b8743b84d2f04",
+  "attrs": {
+    "Công báo": "845 + 846 , 847 + 848",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2015",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "75/2015/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về cơ sở dữ liệu đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/845-846-20530.htm",
+  "cong_bao_title": "Công báo số 845 + 846 ngày 2016-08-07",
+  "files": [
+    {
+      "name": "75_2015_TT-BTNMT(15063).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLzp5lwZyM8mxeXjbJc40S0Nm2BMfdOKD8_OZzgBePQbkEZ2qRyBb8u1_szmw7lKe&file_name=75_2015_TT-BTNMT(15063).pdf",
+      "path": "raw/congbao/20535/75_2015_TT-BTNMT-15063-.pdf",
+      "sha256": "0a79ba24fecc9a6bb4c31e4232de6df28d230e1cb94ad8ecf77e54b1aa13f845",
+      "bytes": 1155565,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "75_2015_TT-BTNMT(15065).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRew3TXFSetZz1-sCfSc4YX59eg5EFL_B-alG9H95-fn3uDowx3D8YZUL79T7aoNyK&file_name=75_2015_TT-BTNMT(15065).pdf",
+      "path": "raw/congbao/20535/75_2015_TT-BTNMT-15065-.pdf",
+      "sha256": "5317e0336a26e8238909a457c7cdb35e9161b2558ed901723fe2796dbf7211c0",
+      "bytes": 1147467,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

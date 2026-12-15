@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4669",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-22-2013-qd-ttg-4669.htm",
+  "fetched_at": "2026-12-14T12:45:30.052039181Z",
+  "page_sha256": "c5140a8f38db534b437ffd21ad40b282d147c195099e8c74e657bdfbef76e561",
+  "attrs": {
+    "Công báo": "255 + 256",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/04/2013",
+    "Ngày hiệu lực": "15/06/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "22/2013/QĐ-TTg",
+    "Trích yếu": "hỗ trợ người có công với cách mạng về nhà ở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-256-4674.htm",
+  "cong_bao_title": "Công báo số 255 + 256 ngày 2013-05-11",
+  "files": [
+    {
+      "name": "2013_255 + 256-22_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7jzptJ4OGmIrSztkOPQbtrgPO4LqldUHRyJDwgJkUkwQGAK6guYQv0L_8z_HkkN_&file_name=2013_255+%2b+256-22_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4669/2013_255---256-22_2013_QĐ-TTg.pdf",
+      "sha256": "b807bb2e9b7d628bc4c73a39dfe1f3cb108ba5b13ee4b61d3bdc492566749b65",
+      "bytes": 234489,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18212",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2015-tt-btnmt-18212.htm",
+  "fetched_at": "2026-12-14T11:49:18.910765269Z",
+  "page_sha256": "43210d0d55f11563af995b1b7ced6803a6254a6366e20a641a24f9c801f30ffd",
+  "attrs": {
+    "Công báo": "1187+1188",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2015",
+    "Ngày hiệu lực": "30/12/2015",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "49/2015/TT-BTNMT",
+    "Trích yếu": "quy định về quản lý, sử dụng và bảo vệ công trình xây dựng đo đạc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11871188-18199.htm",
+  "cong_bao_title": "Công báo số 1187+1188 ngày 2015-12-13",
+  "files": [
+    {
+      "name": "49_2015_TT-BTNMT(12798).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9gNInilRhn8JJ93KALQGCMikhL3Hv-AfI3dxMOw2HNlTxnlJPwVjsGSS_h6WnZmi&file_name=49_2015_TT-BTNMT(12798).pdf",
+      "path": "raw/congbao/18212/49_2015_TT-BTNMT-12798-.pdf",
+      "sha256": "ddb2b62e996d5b8ca1b50fc19a18d49224de4ae42c5bbdfb97f7b19586be23a7",
+      "bytes": 342118,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

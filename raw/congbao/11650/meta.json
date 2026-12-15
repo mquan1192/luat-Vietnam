@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11650",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2011-tt-byt-11650.htm",
+  "fetched_at": "2026-12-14T13:46:43.940600759Z",
+  "page_sha256": "7143da8e12de4b2fc2afb2642d1cc6ba1a8ea38b96adae754e9b7a32d63b847e",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "25/2011/TT-BYT",
+    "Trích yếu": "ban hành Danh mục hóa chất, chế phẩm diêt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế được phép đăng ký để sử dụng, được phép đăng ký nhưng hạn chế sử dụng và cấm sử dụng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-11641.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2011-07-28",
+  "files": [
+    {
+      "name": "2011_425 + 426-25_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR--TLR_rJRwT7UJkYGe7PTutONH0zIIRN3gwMaaCrScV-23-tHm9TBvdu3FfsZO0T&file_name=2011_425+%2b+426-25_2011_TT-BYT.pdf",
+      "path": "raw/congbao/11650/2011_425---426-25_2011_TT-BYT.pdf",
+      "sha256": "a7fd385e38929dfee09d5f321c3824c3b8ff992f167e2c0ea39511f1bb3645a0",
+      "bytes": 342144,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

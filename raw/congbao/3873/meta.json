@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3873",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-161-2010-tt-btc-3873.htm",
+  "fetched_at": "2026-12-14T14:39:27.336620361Z",
+  "page_sha256": "129e02e1772cabf636a0431fb3d788c2a664233a23f88d4094800f03c1fc44c5",
+  "attrs": {
+    "Công báo": "612 + 613",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2010",
+    "Ngày hiệu lực": "04/12/2010",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "161/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện quy chế xử lý nợ bị rủi ro của Ngân hàng Chính sách xã hội ban hành kèm theo Quyết định số 50/2010/QĐ-TTg ngày 28/7/2010 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/612-613-3863.htm",
+  "cong_bao_title": "Công báo số 612 + 613 ngày 2010-11-01",
+  "files": [
+    {
+      "name": "2010_612 + 613-161_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV0n75zUIPwHJDiOMCFt77Hn5ueVUGIfK9t259ETLIJUim5DAJtiuFNg0B2lntJHyflMXBtyiJY0bv7Jlwk12xw~~&file_name=2010_612+%2b+613-161_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3873/2010_612---613-161_2010_TT-BTC.pdf",
+      "sha256": "603e956cc4cf3d76644344f027257c942dff9976d7654e752cdce56e8a408ceb",
+      "bytes": 335746,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

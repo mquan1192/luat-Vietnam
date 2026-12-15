@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4431",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2010-tt-btnmt-4431.htm",
+  "fetched_at": "2026-12-14T12:58:56.261346793Z",
+  "page_sha256": "097326fff3c5a1064e76076b0444b1b3503693a33711dbb07d0e9638a8e4507b",
+  "attrs": {
+    "Công báo": "626 + 627",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/10/2010",
+    "Ngày hiệu lực": "10/12/2010",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "20/2010/TT-BTNMT",
+    "Trích yếu": "quy định bổ sung về Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/626-627-4414.htm",
+  "cong_bao_title": "Công báo số 626 + 627 ngày 2010-11-11",
+  "files": [
+    {
+      "name": "2010_626 + 627-20_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrQQ-vL_I4gVKUNFTBNPq2ZBo6DewX_NcIx1HMW1eb8ZnS0WMHf3E_ZrF-S0nB5VfCsm4NkbMCL3Y7qACimtVhQ~~&file_name=2010_626+%2b+627-20_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/4431/2010_626---627-20_2010_TT-BTNMT.pdf",
+      "sha256": "fa5ec25f77d8b797ec8646f2e60e932908802bbb376d4447078f1f9911090287",
+      "bytes": 354378,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

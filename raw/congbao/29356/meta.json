@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29356",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2019-tt-bvhttdl-29356.htm",
+  "fetched_at": "2026-12-14T07:29:44.969892700Z",
+  "page_sha256": "1e5ecfa2dc48fad9f4387ac54d040eaf5dbf21df6bec857ce89a51489e233cd9",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "01/09/2019",
+    "Người ký": "NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "02/2019/TT-BVHTTDL",
+    "Trích yếu": "quy định quy trình giám định tư pháp về quyền tác giả, quyền liên quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-29350.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2019-08-03",
+  "files": [
+    {
+      "name": "2019_611 + 612_02-2019-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuKrQjgcJ0XOqaJGw95V7IDzPcpV_UugNMjfL3_zpuKRLBHtF_MzopB6O2VcgaCc1fSe-9gVtUhaWLMYqXjoX_w~~&file_name=2019_611+%2b+612_02-2019-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2019_611 + 612_02-2019-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuKrQjgcJ0XOqaJGw95V7IJWlXH0WQVfPp_XuRm7viwc_ITIuCur0IzKEtuu13GXOGMjryWJTPgubnFtTpKS8ow~~&file_name=2019_611+%2b+612_02-2019-TT-BVHTTDL.doc",
+      "path": "raw/congbao/29356/2019_611---612_02-2019-TT-BVHTTDL.doc",
+      "sha256": "4f61ed71b87614bd14609b5648b111238b8fbf3d9546d8adef6b9bf66c3bc936",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

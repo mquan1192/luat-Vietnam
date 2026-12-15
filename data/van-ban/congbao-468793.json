@@ -989,5 +989,22 @@
         "| 41 | Các loại là khoáng sản nhóm III: cát, cuội, sỏi, sạn, đá, sét làm gạch, ngói | Ngàn m3 | > 1.000 |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "193/2025/NĐ-CP",
+      "id": "congbao-45461"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "54/2024/QH15",
+      "id": "congbao-43591"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

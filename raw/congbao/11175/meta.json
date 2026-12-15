@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11175",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2011-tt-bgddt-11175.htm",
+  "fetched_at": "2026-12-14T14:08:46.330386808Z",
+  "page_sha256": "68d79e39f4882e22c390ee88df524bf22a0739e87a293e0f15c4519482e2b598",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/05/2011",
+    "Ngày hiệu lực": "13/07/2011",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "22/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về hoạt động khoa học và công nghệ trong các cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-11173.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2011-06-27",
+  "files": [
+    {
+      "name": "2011_381 + 382-22_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsnPt3Qu4-zT4QmVHCf6WnvuBS1Kfy6Ns7t0X7or9ccsL4R_9e7O_fjWHSnabg862NRNTHr6sTXVfO8swxDFE5w~~&file_name=2011_381+%2b+382-22_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/11175/2011_381---382-22_2011_TT-BGDĐT.pdf",
+      "sha256": "2a787e38017f0293d158927f8f2ac93ba1a7324d38cce489b5a3313cf5d66ff7",
+      "bytes": 348560,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28184",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2019-tt-bct-28184.htm",
+  "fetched_at": "2026-12-14T07:36:58.232778477Z",
+  "page_sha256": "5f78fb89da9a6789f7511ba9e991e59fe692153f987b6bbfca9a9e28fca96265",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/01/2019",
+    "Ngày hiệu lực": "22/02/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "01/2019/TT-BCT",
+    "Trích yếu": "quy định cửa khẩu nhập khẩu phế liệu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-28182.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2019-01-28",
+  "files": [
+    {
+      "name": "2019_103 + 104_01-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVVueYZLs1j2GrrzsDWswtE5keI4gkp2P9jYXJVLiijWMg7A8DhnRAUfH412YYFBO4IOqhjhQpIpRT0fK6SFWeQ~~&file_name=2019_103+%2b+104_01-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_103 + 104_01-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVVueYZLs1j2GrrzsDWswtMRiRcpL3oxKUt8DQe3_UUjZtmXqZIm7418ir0aO1zX46jBLeo2gDFUYmXH2f4N-ZA~~&file_name=2019_103+%2b+104_01-2019-TT-BCT.doc",
+      "path": "raw/congbao/28184/2019_103---104_01-2019-TT-BCT.doc",
+      "sha256": "89d6de9ddd932a6645c854abd40371d71aba5410e85dbfc671da884360ac645f",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

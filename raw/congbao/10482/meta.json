@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10482",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-945-qd-bgddt-10482.htm",
+  "fetched_at": "2026-12-14T12:31:05.335728923Z",
+  "page_sha256": "2d57b05260f45aa2f19ac76caae9b511ef669ca9fd1cb09db109ef56bdd1ea2b",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/03/2015",
+    "Ngày hiệu lực": "27/03/2015",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "945/QĐ-BGDĐT",
+    "Trích yếu": "về việc đính chính Thông tư số 01/2015/TT-BGDĐT ngày 15 tháng 01 năm 2015 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Điều lệ trường cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-10459.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2015-04-27",
+  "files": [
+    {
+      "name": "2015_527 + 528-945_QĐ-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq6AKHvhwKpkZgIIpqrqoiUSfLUlhE1TzBpOKAxN8N2-iXwMgAETcQfLBABX1Iv-m&file_name=2015_527+%2b+528-945_Q%c4%90-BGD%c4%90T.pdf",
+      "path": "raw/congbao/10482/2015_527---528-945_QĐ-BGDĐT.pdf",
+      "sha256": "615009806abc8106a16641294da77eb1839d534d859ce31e5da086f46b5e39a6",
+      "bytes": 326495,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25287",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2017-tt-bct-25287.htm",
+  "fetched_at": "2026-12-14T08:26:16.426299854Z",
+  "page_sha256": "07a861a86d234bfb4862330306725a75bd8a53cd615103e5ba9d408a658b09a8",
+  "attrs": {
+    "Công báo": "1039 + 1040",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "28/2017/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung, bãi bỏ một số Thông tư trong lĩnh vực kinh doanh xăng dầu, kinh doanh dịch vụ đánh giá sự phù hợp và xuất nhập khẩu thuộc phạm vi quản lý nhà nước của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1039-1040-25284.htm",
+  "cong_bao_title": "Công báo số 1039 + 1040 ngày 2017-12-21",
+  "files": [
+    {
+      "name": "2017_1039 + 1040_28-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW41ggZxD15VTLxVVWE6DYOXSCtd02YQxHd3FHT12SJcv0sjvxRKdnFaUBabomzWkMmd28cXOckSuBXUInrUr8w~~&file_name=2017_1039+%2b+1040_28-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_1039 + 1040_28-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW41ggZxD15VTLxVVWE6DYLsAbmevmuDbTEuLi62WUcQlRN7jZM3JYO2w5ox4qE1YjbOY_3TuEMHzmoSUMPXqyA~~&file_name=2017_1039+%2b+1040_28-2017-TT-BCT.doc",
+      "path": "raw/congbao/25287/2017_1039---1040_28-2017-TT-BCT.doc",
+      "sha256": "21609acd5f686ebeb680b5c754e1bf00164b6e7ebaff09b26158c4b6a70743fe",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

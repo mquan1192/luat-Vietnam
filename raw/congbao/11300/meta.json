@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11300",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-87-2011-tt-btc-11300.htm",
+  "fetched_at": "2026-12-14T14:07:41.479082097Z",
+  "page_sha256": "a4e652ae51a6023347116618e81ad428d733fee4ff25cb4c8f165edbb82925fc",
+  "attrs": {
+    "Công báo": "393 + 394",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/06/2011",
+    "Ngày hiệu lực": "17/06/2011",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "87/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn kiểm kê, đánh giá lại tài sản và vốn của doanh nghiệp do nhà nước sở hữu 100% vốn điều lệ tại thời điểm 0 giờ ngày 01 tháng 7 năm 2011 theo Quyết định số 352/QĐ-TTg ngày 10/3/2011 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/393-394-11299.htm",
+  "cong_bao_title": "Công báo số 393 + 394 ngày 2011-07-03",
+  "files": [
+    {
+      "name": "2011_393 + 394-87_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReDy0xkUIxi89KVthKEuFwkuBjNNCvMqfkU4GOKxxNsRyHI9i12ZjcjMnn3989KvZ&file_name=2011_393+%2b+394-87_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11300/2011_393---394-87_2011_TT-BTC.pdf",
+      "sha256": "6c8c7ac89bcfef028d4eddc6dfbaa1996088b7ae2771a68db28f8c485253bff1",
+      "bytes": 1095472,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

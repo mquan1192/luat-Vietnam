@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "5631",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-bgtvt-5631.htm",
+  "fetched_at": "2026-12-14T12:35:31.488004579Z",
+  "page_sha256": "33cdfec97940acbfd72aaf704bb5fe6cf9ab6f98fd827390341133a0f8380caf",
+  "attrs": {
+    "Công báo": "187 + 188 , 189 + 190 , 191 + 192",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2011",
+    "Ngày hiệu lực": "31/03/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "02/2011/TT-BGTVT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật trong lĩnh vực cung ứng dịch vụ công ích bảo đảm an toàn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/187-188-8992.htm",
+  "cong_bao_title": "Công báo số 187 + 188 ngày 2011-04-11",
+  "files": [
+    {
+      "name": "2011_187 + 188-02_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6lQ0LBj1-Bj4Ye3XBM2Yc-DGzoisD2yxUsCLOX5lFh3sXot1C_1Ckj6lN6gayKR4mjs8Ve1cwcCgfQBubmXe7g~~&file_name=2011_187+%2b+188-02_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/5631/2011_187---188-02_2011_TT-BGTVT.pdf",
+      "sha256": "9fbfd98957d91886e15d94f94d8d4ff0901fc0b5f4c0f6c922b8a165c3364b79",
+      "bytes": 2041509,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_189 + 190-02_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj_jimD6qCUdp69kaqwAFEkZ9boATQAWBQxtiZMj9OxEQ85Tue-DDMEqDWofpFFUjg8mcpzzUS7MgipL50dRDfQ~~&file_name=2011_189+%2b+190-02_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/5631/2011_189---190-02_2011_TT-BGTVT.pdf",
+      "sha256": "f0a8db81603ec689b4c8b353a95bb0458cb64c93982c3e086397d5c28de4d13c",
+      "bytes": 2106946,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_191 + 192-02_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy8rx6rODel_LvLWn_mCU_ddG1n1UaXn7IUuuS2K8HibhS6dZu8d8AxH50CouxIW52YDZ2ld-UG-0DIya80LkXA~~&file_name=2011_191+%2b+192-02_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/5631/2011_191---192-02_2011_TT-BGTVT.pdf",
+      "sha256": "309c06ddfe1c870a5ce0d0e122f791369557bb94baeb4e98a7d28063e7dfaae8",
+      "bytes": 2269805,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -2084,5 +2084,13 @@
         "| Nơi nhận: - Như Điều 1; - Lưu: ... | THỦ TRƯỞNG CƠ QUAN CẤP (Ký, ghi rõ họ tên, chức vụ và đóng dấu) [Họ và tên] |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "134/2025/QH15",
+      "id": "congbao-468694"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

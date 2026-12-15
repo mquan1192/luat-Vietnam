@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15317",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2012-tt-nhnn-15317.htm",
+  "fetched_at": "2026-12-14T13:52:44.153538686Z",
+  "page_sha256": "bc54761f523e9e2e558b1f0704aa6c1438c0285bdcfdea9a86e78a4b7de1d172",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2012",
+    "Ngày hiệu lực": "01/04/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "06/2012/TT-NHNN",
+    "Trích yếu": "quy định về cho vay đặc biệt đối với tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-15302.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2012-04-03",
+  "files": [
+    {
+      "name": "2012_293 + 294-06_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm-Z0U1zX6nZ1ywjmgS6aaMAVBpyubhWoKizNprxBGM2usn07GVZwW2rltfA1wvAwtq4EDAuIGjFuNzvonJA6wQ~~&file_name=2012_293+%2b+294-06_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/15317/2012_293---294-06_2012_TT-NHNN.pdf",
+      "sha256": "4fe746cbd4595329110782fb072a6b51a6da2a7e8db690f4a80b96c9197c50cd",
+      "bytes": 266159,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

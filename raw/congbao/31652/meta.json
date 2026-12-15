@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31652",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2020-tt-btc-31652.htm",
+  "fetched_at": "2026-12-14T07:03:39.445257655Z",
+  "page_sha256": "9c7c64cb3c0ab2e85ca25046077f9c6d62d0b3caf6f83a1795f0e9bb38a6d94b",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/07/2020",
+    "Ngày hiệu lực": "23/08/2020",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "65/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 302/2016/TT-BTC ngày 15 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính hướng dẫn về lệ phí môn bài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-31643.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2020-07-22",
+  "files": [
+    {
+      "name": "2020_707 + 708_65-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUy0XLdtsL29HeFS2uWYkHcpvJds54H0TsEavV3eAI4fTvMx5sUo_HO0Tl-_aOVSNIuhhme5FU9CUh92YcsdSlQ~~&file_name=2020_707+%2b+708_65-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_707 + 708_65-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUy0XLdtsL29HeFS2uWYkHS9N3Go9c7rY6QD7A2urdzZuhQXge0LeZnonDUgZARj1BwnY5gsxRDvr-D-4DpVLPA~~&file_name=2020_707+%2b+708_65-2020-TT-BTC.doc",
+      "path": "raw/congbao/31652/2020_707---708_65-2020-TT-BTC.doc",
+      "sha256": "7e67e6dd701201af7e343e32fee98fbab14b4374d7d17b0cb6fe3372d3e77cbf",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

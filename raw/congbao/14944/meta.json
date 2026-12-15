@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14944",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2014-tt-byt-14944.htm",
+  "fetched_at": "2026-12-14T11:48:45.660365251Z",
+  "page_sha256": "22892dc4f3316f6b74c0409e8de7e327bb460177bd1121b2e48a7b87a039ea9b",
+  "attrs": {
+    "Công báo": "1147+1148",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "37/2014/TT-BYT",
+    "Trích yếu": "hướng dẫn đăng ký khám bệnh, chữa bệnh ban đầu và chuyển tuyến khám bệnh, chữa bệnh bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11471148-15402.htm",
+  "cong_bao_title": "Công báo số 1147+1148 ngày 2014-12-25",
+  "files": [
+    {
+      "name": "2014_1147+1148-37_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpWOQKMOGXI9BPoMciE7_kr2n3OLIsM8jAtUR8STFJyBQEvI_DTxcaYQABDeVSvwa4mBi2O7XVKhM4mefTo8pSQ~~&file_name=2014_1147%2b1148-37_2014_TT-BYT.pdf",
+      "path": "raw/congbao/14944/2014_1147-1148-37_2014_TT-BYT.pdf",
+      "sha256": "1c474804e418739a58b787f527ef6e50d7a469b335e6ca844108a6d4e75e6324",
+      "bytes": 360159,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

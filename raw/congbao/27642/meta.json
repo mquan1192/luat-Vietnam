@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27642",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2018-tt-byt-27642.htm",
+  "fetched_at": "2026-12-14T07:50:20.954252123Z",
+  "page_sha256": "f0787312edd39cee3bc08c695fdf0c11b9ae82f612300d989c786cf6b86e877c",
+  "attrs": {
+    "Công báo": "1063 + 1064",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2018",
+    "Ngày hiệu lực": "10/12/2018",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "26/2018/TT-BYT",
+    "Trích yếu": "quy định về tổ chức thực hiện các chương trình bồi dưỡng theo tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành y tế đối với các cơ sở đào tạo, nghiên cứu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-27640.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2018-11-28",
+  "files": [
+    {
+      "name": "2018_1063 + 1064_26-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHW-dnDaERWQcI7iEGEMFnkHWsw9PporgLaIWexim_0DV9WQrkqmFK46j76AJxya4Nrx8T1yi7RTiiXqwJYbqmA~~&file_name=2018_1063+%2b+1064_26-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2018_1063 + 1064_26-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHW-dnDaERWQcI7iEGEMFnoYJBwJKyc-T52QR5tOOSZ5_sWsRL27XO1E3Hef0nMi4J3nc-h5_MBXqoxehlEu6Iw~~&file_name=2018_1063+%2b+1064_26-2018-TT-BYT.doc",
+      "path": "raw/congbao/27642/2018_1063---1064_26-2018-TT-BYT.doc",
+      "sha256": "65bf6c8615d378476a4ae45755a52a404951310f1e4166fb89b707d5787a5d1f",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

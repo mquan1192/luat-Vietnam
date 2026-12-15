@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "20282",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-96-2016-tt-bqp-20282.htm",
+  "fetched_at": "2026-12-14T09:48:51.839980079Z",
+  "page_sha256": "8b785f68f519fc84f1f4ed136e49f138a53e9f968f58935b7473d68c28fb9d27",
+  "attrs": {
+    "Công báo": "767 + 768 , 769 + 770 , 771 + 772",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "TRUNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "96/2016/TT-BQP",
+    "Trích yếu": "quy định công tác kiểm tra, biểu mẫu nghiệp vụ về thi hành án dân sự trong Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/767-768-20280.htm",
+  "cong_bao_title": "Công báo số 767 + 768 ngày 2016-07-26",
+  "files": [
+    {
+      "name": "96_2016_TT-BQP(14861).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmHTo6yduvyg2CjLDrCI2tCcFyxJ_htpPiAiFAOuEYepomljhfaO7veCTfPBiU4K5&file_name=96_2016_TT-BQP(14861).pdf",
+      "path": "raw/congbao/20282/96_2016_TT-BQP-14861-.pdf",
+      "sha256": "28b350f2e98fe1e49eb8dd1d388292f72ae4b6b985b875c1d58fde97c5f6eac0",
+      "bytes": 31417474,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "96_2016_TT-BQP(14866).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmHTo6yduvyg2CjLDrCI2tFhQgrGvGOItUIoEL0KKmR1qw15rjzNty6yqPHXJRqHF&file_name=96_2016_TT-BQP(14866).pdf",
+      "path": "raw/congbao/20282/96_2016_TT-BQP-14866-.pdf",
+      "sha256": "322da9ded23327dd0fd9c32cd79e0689548c6bb7c7a5a02375adb5a52696c262",
+      "bytes": 44554144,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "96_2016_TT-BQP(14868).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmHTo6yduvyg2CjLDrCI2tBk9DJk14DPoNcAB_SR1vccHtEs5tHPWT33zqzZzjga5&file_name=96_2016_TT-BQP(14868).pdf",
+      "path": "raw/congbao/20282/96_2016_TT-BQP-14868-.pdf",
+      "sha256": "9f375410d200475903c7d35ff1e1dd3073fda186dce11303f3f6951b5a0e1fff",
+      "bytes": 36468906,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

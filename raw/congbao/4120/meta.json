@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4120",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-179-2012-tt-btc-4120.htm",
+  "fetched_at": "2026-12-14T13:07:58.473075959Z",
+  "page_sha256": "a21d185deac75977c2c1ce2d34a7e31c394d586ddbd41c54fe4a356f5f47a35d",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2012",
+    "Ngày hiệu lực": "10/12/2012",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "179/2012/TT-BTC",
+    "Trích yếu": "quy định về ghi nhận, đánh giá, xử lý các khoản chênh lệch tỷ giá hối đoái trong doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-17156.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2012-11-19",
+  "files": [
+    {
+      "name": "2012_657 + 658-179_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj1drSQm-bfKcEQru3uZRG-YAJ5K0kzqiMLh8U2cyWZgXH8GtqCkhv5w44bqWZroP_vM0pR9YPbmCBUcGbttIIQ~~&file_name=2012_657+%2b+658-179_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4120/2012_657---658-179_2012_TT-BTC.pdf",
+      "sha256": "2005b8c9697f38d20e7c70e317cf0d89ef528fe71eeaaa57a6787f8540d4d5bc",
+      "bytes": 127429,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

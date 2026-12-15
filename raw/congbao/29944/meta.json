@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29944",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2019-tt-bca-29944.htm",
+  "fetched_at": "2026-12-14T07:24:32.879095342Z",
+  "page_sha256": "7c3cdc782b594127558451b6431055dabc6e23c1ae1b9b9d611d145a5aa6d4dc",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/10/2019",
+    "Ngày hiệu lực": "18/11/2019",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "45/2019/TT-BCA",
+    "Trích yếu": "quy định về tiêu chuẩn sức khỏe và khám sức khỏe tuyển chọn công dân thực hiện nghĩa vụ tham gia Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-29942.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2019-11-19",
+  "files": [
+    {
+      "name": "2019_903 + 904_45-2019-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSVspgcFvNKGfZdR2scU2vXK9SD8TKW_X4csxFkIFuPNc8p0Pbs3ChYSKMF-8_Jrx7XFawaxqHZuvLZAKn1zihw~~&file_name=2019_903+%2b+904_45-2019-TT-BCA.pdf"
+    },
+    {
+      "name": "2019_903 + 904_45-2019-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSVspgcFvNKGfZdR2scU2vZTe_78aTsyiK75A-zloF-PluVqqWYG73ORVP7hUsUefZi6C90s_9WGUiur7vLHSZg~~&file_name=2019_903+%2b+904_45-2019-TT-BCA.doc",
+      "path": "raw/congbao/29944/2019_903---904_45-2019-TT-BCA.doc",
+      "sha256": "9a17ba3731be92c0270ef6d46b6ba5336e504d3b26749ced5681e9e2e1e857b1",
+      "bytes": 1769472,
+      "content_type": "application/msword"
+    }
+  ]
+}

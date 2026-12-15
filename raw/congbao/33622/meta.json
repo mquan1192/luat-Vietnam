@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33622",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2021-tt-bkhcn-33622.htm",
+  "fetched_at": "2026-12-14T06:42:46.703593708Z",
+  "page_sha256": "59da712cce29185b4b6cb58e948027afefec446db5b6c3e00ccc329b409bf2ea",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2021",
+    "Ngày hiệu lực": "25/04/2021",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "02/2021/TT-BKHCN",
+    "Trích yếu": "quy định tiêu chí phân loại, điều kiện thành lập, sáp nhập, hợp nhất, giải thể các tổ chức khoa học và công nghệ công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-33617.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2021-04-20",
+  "files": [
+    {
+      "name": "2021_551 + 552_02-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaUu2t29ARJTIXEQ4dJ0ck89Aw832PUmZkRFTN0wR9IqcFM_dyPXqQN4BI7QwPfwMNdDK9udR32_vRxxBOzAODA~~&file_name=2021_551+%2b+552_02-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2021_551 + 552_02-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaUu2t29ARJTIXEQ4dJ0ck27rPr_3cMB1NwOJJEePTCrIwYk4mnEX81WPhNZgAB-wtzLLOkQa8gKO1T3uSsv8BA~~&file_name=2021_551+%2b+552_02-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/33622/2021_551---552_02-2021-TT-BKHCN.doc",
+      "sha256": "73e41079a6da292db0381cff296a72de46af103ddac442b8f0d50ff0fe02861c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

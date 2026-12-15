@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25010",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-105-2017-tt-btc-25010.htm",
+  "fetched_at": "2026-12-14T08:32:04.426455094Z",
+  "page_sha256": "e60c083b4b6487133fe7644a6d8f0e16b9ba520e9d2520881f14ef2737f5435b",
+  "attrs": {
+    "Công báo": "829 + 830",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2017",
+    "Ngày hiệu lực": "20/11/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "105/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính thực hiện Quyết định số 2085/QĐ-TTg ngày 31 tháng 10 năm 2016 của Thủ tướng Chính phủ phê duyệt chính sách đặc thù hỗ trợ phát triển kinh tế - xã hội vùng dân tộc thiểu số và miền núi giai đoạn 2017 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/829-830-25005.htm",
+  "cong_bao_title": "Công báo số 829 + 830 ngày 2017-11-16",
+  "files": [
+    {
+      "name": "2017_829 + 830_105-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh-uNKgfQlMMBNz4760C43PWPxykrIutFW29rCjWat1TrWU9kqUs0TMqMsVov_1yMfUnr-9KzIsA_hU7LiNiiMw~~&file_name=2017_829+%2b+830_105-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_829 + 830_105-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh-uNKgfQlMMBNz4760C43AWcfajh7mKuTiCF1wfY2WS_e676SO1yvgsyJG6dxgtmZAYarY0Ed0O7cOttMY94nQ~~&file_name=2017_829+%2b+830_105-2017-TT-BTC.doc",
+      "path": "raw/congbao/25010/2017_829---830_105-2017-TT-BTC.doc",
+      "sha256": "c222bb34da96c414c7cff24bab4b0cd8e36c21a24bf48853cf0145938739edeb",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    }
+  ]
+}

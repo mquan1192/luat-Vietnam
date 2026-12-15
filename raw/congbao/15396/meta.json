@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15396",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2012-tt-bnnptnt-15396.htm",
+  "fetched_at": "2026-12-14T13:52:40.833614854Z",
+  "page_sha256": "4c906827891139b305c7bb84a7c346318135dd0dcb5751ffa48df9d3818a0454",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/03/2012",
+    "Ngày hiệu lực": "03/05/2012",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "13/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung phân bón được phép sản xuất, kinh doanh và sử dụng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-15393.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2012-04-05",
+  "files": [
+    {
+      "name": "2012_297 + 298-13_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrgqusddMM3iVKvSINfQUtWhPRFbdeAuUGWc77m_Klh4lqLy_a27W-i57MIsyBKH-E63AxL0LE9tSSEDbs_k3qQ~~&file_name=2012_297+%2b+298-13_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/15396/2012_297---298-13_2012_TT-BNNPTNT.pdf",
+      "sha256": "8e76e102bad605911f96be3ef7ea737c84a92d0f591233021d24d7ad02795622",
+      "bytes": 1320170,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

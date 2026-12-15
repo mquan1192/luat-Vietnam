@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46760",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2025-tt-nhnn-46760.htm",
+  "fetched_at": "2026-12-14T04:44:39.774242519Z",
+  "page_sha256": "62d6b385a68e1151f0a189958c8a4d6ce835addcfa0a0672169335e2fdd9e342",
+  "attrs": {
+    "Công báo": "1687 + 1688",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2025",
+    "Ngày hiệu lực": "15/01/2026",
+    "Người ký": "Phạm Tiến Dũng",
+    "Số, ký hiệu": "46/2025/TT-NHNN",
+    "Trích yếu": "quy định quản lý và sử dụng mạng máy tính của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1687-1688-46754.htm",
+  "cong_bao_title": "Công báo số 1687 + 1688 ngày 2025-12-16",
+  "files": [
+    {
+      "name": "2025_1687 + 1688_46-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7B_kcheZIRPqFWgBfXbXY8ojBxcRFCfCbrW9CDoL6Xh3pS1OxnLHFxKLP3nzZ91k1Kvyz3bOTrJAB-yfuzhFwA~~&file_name=2025_1687+%2b+1688_46-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1687 + 1688_46-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7B_kcheZIRPqFWgBfXbXY0bWIYPG1Jon5htPhMIu90g59jniY8nF3dmzWQINkALSzPQdyGcUzfe8ATsliA70Kw~~&file_name=2025_1687+%2b+1688_46-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46760/2025_1687---1688_46-2025-TT-NHNN.doc",
+      "sha256": "8e08f61e552221e42f93fd89d2e54d53617c5f08aa857d9a948b3ad1a06fc19f",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

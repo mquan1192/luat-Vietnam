@@ -9,3 +9,7 @@
 !/raw/**/
 !/raw/**/meta.json
 /.index/
+
+# Gói dữ liệu Thông tư, Quyết định: dựng ở máy thu thập, phát hành qua GitHub Releases.
+/goi/
+/dist/

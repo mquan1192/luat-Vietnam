@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2177",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2014-tt-bvhttdl-2177.htm",
+  "fetched_at": "2026-12-14T12:37:26.162787834Z",
+  "page_sha256": "83d1b2818219767e7817ce0fd133e105a13d3ff982a8b0e82ab8f943aabf7575",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/12/2014",
+    "Ngày hiệu lực": "10/02/2015",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "20/2014/TT-BVHTTDL",
+    "Trích yếu": "quy định hoạt động của Đội Tuyên truyền lưu động cấp tỉnh và cấp huyện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-2149.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2015-01-01",
+  "files": [
+    {
+      "name": "2015_01 + 02-20_2014_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4fOuD1wqqmtI2iwmkYWaywETboe-gBe3-z0zfC-wbt9_EIGgkIh8FpzebQA4EqtZ_eQEWEHBSrM42HoDfWYOvA~~&file_name=2015_01+%2b+02-20_2014_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/2177/2015_01---02-20_2014_TT-BVHTTDL.pdf",
+      "sha256": "32e7b44f63a71124390db26f399a5745d2a3c676271ab22947bebb8494382ac6",
+      "bytes": 304238,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

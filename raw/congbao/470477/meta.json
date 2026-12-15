@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470477",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2026-tt-ttcp-470477.htm",
+  "fetched_at": "2026-12-14T04:16:28.848510113Z",
+  "page_sha256": "06c9b4f29fa7487ee970810c67048ece5ff55ae6f441983ee4feda44476d60f8",
+  "attrs": {
+    "Công báo": "522",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2026",
+    "Ngày hiệu lực": "15/10/2026",
+    "Người ký": "Lê Tiến Đạt",
+    "Số, ký hiệu": "06/2026/TT-TTCP",
+    "Trích yếu": "Quy định quy tắc ứng xử trong ngành Thanh tra"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/522-47475.htm",
+  "cong_bao_title": "Công báo số 522 ngày 2026-09-24",
+  "files": [
+    {
+      "name": "2026_522_06/2026/TT-TTCP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZhrg6rrp6uDEScztKBeyaOI5aQiLThYP_AqzlOLPTkcDH3IV6YOF7_CkPOYVijD89JDVHcT1ptInrwfx7Qoigw~~&file_name=2026_522_06%2f2026%2fTT-TTCP.docx",
+      "path": "raw/congbao/470477/2026_522_06-2026-TT-TTCP.docx",
+      "sha256": "6465fcfc13cd11f4393d79c8d69861634a5b1c8a1a3ffb5fb8d2b36d59d46aee",
+      "bytes": 61943,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_522_06/2026/TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZhrg6rrp6uDEScztKBeyaL4AHw31hLQqxoVaBLztm4erhQmY892U1dhnK7UZflyXp6N4ovC-KwH-mPddKUN5uA~~&file_name=2026_522_06%2f2026%2fTT-TTCP.pdf"
+    }
+  ]
+}

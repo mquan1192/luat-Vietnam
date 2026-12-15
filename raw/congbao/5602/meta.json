@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5602",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2014-tt-bct-5602.htm",
+  "fetched_at": "2026-12-14T13:05:59.018133020Z",
+  "page_sha256": "a4df7dd6ffdd4c718ac6f91751072ebe18706f092f1f8b4abc2932ec6c1971ee",
+  "attrs": {
+    "Công báo": "235 + 236",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/01/2014",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "03/2014/TT-BCT",
+    "Trích yếu": "quy định về công nghệ, thiết bị sản xuất gang, thép."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/235-236-5593.htm",
+  "cong_bao_title": "Công báo số 235 + 236 ngày 2014-02-28",
+  "files": [
+    {
+      "name": "2014_235 + 236-03_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRb8uwEmU1qaPe0Xq6gxg72kCOF8sMETIMnvL7wcjo_EXLDiVSIFgtfEgEpBhrSfd&file_name=2014_235+%2b+236-03_2014_TT-BCT.pdf",
+      "path": "raw/congbao/5602/2014_235---236-03_2014_TT-BCT.pdf",
+      "sha256": "89a152624d4581d2331926de32b6c2bd014c682d30473e96d4f0c8635aa26799",
+      "bytes": 444470,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20876",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-132-2016-tt-btc-20876.htm",
+  "fetched_at": "2026-12-14T09:40:14.952212353Z",
+  "page_sha256": "2792124a9ac70d6b8956bc18d0774f6a99223eebb259368d57a0f8e167ce343e",
+  "attrs": {
+    "Công báo": "989 + 990",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/08/2016",
+    "Ngày hiệu lực": "03/10/2016",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "132/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn lập dự toán, quản lý, sử dụng và quyết toán kinh phí chuẩn bị và tổ chức Hội nghị cấp cao Hợp tác chiến lược kinh tế Ayeyawady - Chao Phraya - Mê Công lần thứ bảy, Hội nghị cấp cao Hợp tác bốn nước Campuchia - Lào - Myanmar - Việt Nam lần thứ tám và Hội nghị Diễn đàn Kinh tế thế giới về Mê Công tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/989-990-20871.htm",
+  "cong_bao_title": "Công báo số 989 + 990 ngày 2016-09-25",
+  "files": [
+    {
+      "name": "132_2016_TT-BTC(15396).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKo2Q8AtDqoGKx4nO1Bs-_CrU7_p-FQJtrZWSqGjviefbGZpIWpzwvqzezYTxC_QI&file_name=132_2016_TT-BTC(15396).pdf",
+      "path": "raw/congbao/20876/132_2016_TT-BTC-15396-.pdf",
+      "sha256": "44b20810b71d2600b17408e49fc0998ee9d71e41d0ca1abc95f58eaddf083b4e",
+      "bytes": 6524182,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

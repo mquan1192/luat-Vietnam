@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29288",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2019-tt-bct-29288.htm",
+  "fetched_at": "2026-12-14T07:30:35.690661005Z",
+  "page_sha256": "3f56f7f0b73d417d7639de71a0fe1c1b86b9a9878726375b0109f3bde9e54a8e",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/06/2019",
+    "Ngày hiệu lực": "12/08/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "08/2019/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu mặt hàng gạo và lá thuốc lá khô có xuất xứ từ Vương quốc Campuchia theo hạn ngạch thuế quan năm 2019 và năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-29286.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2019-07-23",
+  "files": [
+    {
+      "name": "2019_585 + 586_08-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi-Eoc6Wq3XPuJ1ZbPs670w6BNII313jGBTeLG_rU5q_ehWBvUqSsnii3jK7KV4-c8A7GZ0-7Uj4eN-kZ0cBzYA~~&file_name=2019_585+%2b+586_08-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_585 + 586_08-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi-Eoc6Wq3XPuJ1ZbPs670_QaHmuBbMD3sFG-4jc-FYh1hs7lVbmTFGHwb1hdvRNlQlQ0_GDy9-WCwqtcCg42hw~~&file_name=2019_585+%2b+586_08-2019-TT-BCT.doc",
+      "path": "raw/congbao/29288/2019_585---586_08-2019-TT-BCT.doc",
+      "sha256": "493a29eb5d0c973a2fcf1a628ab3ae1320440a86301aa805dabc037f47d606bc",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

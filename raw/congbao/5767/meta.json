@@ -1,0 +1,61 @@
+{
+  "source": "congbao",
+  "id": "5767",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2013-tt-bgtvt-5767.htm",
+  "fetched_at": "2026-12-14T11:26:34.266806807Z",
+  "page_sha256": "e15d2630e0580f340f23af76d2dfd727067077deb4416b1a70c4998a27278fde",
+  "attrs": {
+    "Công báo": "345 + 346 , 347 + 348 , 349 + 350 , 351 + 352 , 353 + 354",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/05/2013",
+    "Ngày hiệu lực": "01/11/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "05/2013/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về quy phạm phân cấp và đóng tàu biển vỏ thép - Sửa đổi lần 1 năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-346-5766.htm",
+  "cong_bao_title": "Công báo số 345 + 346 ngày 2013-06-24",
+  "files": [
+    {
+      "name": "2013_345 + 346-05_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp4D0qkQd7sEykmSQSf_YeJOcaUve5rbxPxl3xiV0SkkoEOZrhqEdmNdLSpTygBSUg1Zs5PP-SnQG9d4q21JoLw~~&file_name=2013_345+%2b+346-05_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/5767/2013_345---346-05_2013_TT-BGTVT.pdf",
+      "sha256": "18dbb984933b174b01845f58705f95728e69485beb52872f58ed73ce622427dc",
+      "bytes": 1202806,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_347 + 348-05_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8bSIfYF9eul2gDCoil0pU2L6-3hi_la9etyKDpfzTUcRBAdL3qcl_DRLZsjavjf3TYFDNUXbD3KBJbPNPTDemg~~&file_name=2013_347+%2b+348-05_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/5767/2013_347---348-05_2013_TT-BGTVT.pdf",
+      "sha256": "9374a55722eab41dc58bbfddfd67ca19851c3846b374080fa5452c401b741675",
+      "bytes": 1087703,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_349 + 350-05_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrMu-9cJZkJvX2fDgi4S6qPFe4x1YdmpeSRzc8QRujtjxj1cE0AuPzU1sr2iuo-_PtrZsXQ6az9lWoowQmxAgvA~~&file_name=2013_349+%2b+350-05_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/5767/2013_349---350-05_2013_TT-BGTVT.pdf",
+      "sha256": "9472199344eba165a813ba122fa69407edfe2a4070f25cfe9062d6a92f6371df",
+      "bytes": 1421656,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_351 + 352-05_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3V7RI4HzDdsXnvewaUdYekB3Hl23kH4x7bopRGMVEc5MDkk5A8j3uHWk0i64qVmRYVtN-qO_ZV6EnOs3WKvbig~~&file_name=2013_351+%2b+352-05_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/5767/2013_351---352-05_2013_TT-BGTVT.pdf",
+      "sha256": "35e84544ffa96fc06c3aa0cdc7004c7de14609c594066afcaee4d44fe60826eb",
+      "bytes": 2018793,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_353 + 354-05_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmMneGQvxFL3lzVVTdTgEAY48jylaxjg0BLPpISZYZDP9l4jfwsY347avFJnC4B3WW-18Vv7oz-9R1O5U2NeDeg~~&file_name=2013_353+%2b+354-05_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/5767/2013_353---354-05_2013_TT-BGTVT.pdf",
+      "sha256": "7795183b3476532b1a0a28563daf5e881700bc543434b4428e86c3ee843197dd",
+      "bytes": 1299253,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

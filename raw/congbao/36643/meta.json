@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "36643",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2021-tt-btttt-36643.htm",
+  "fetched_at": "2026-12-14T06:21:33.662104431Z",
+  "page_sha256": "85c09fba4083debe963926a866d13f29b3a331585c702606747a61f3bd436c41",
+  "attrs": {
+    "Công báo": "149 + 150 , 151 + 152",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "01/07/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "28/2021/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị đầu cuối mạng thông tin di động 5G lai ghép - Phần truy nhập vô tuyến”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/149-150-36640.htm",
+  "cong_bao_title": "Công báo số 149 + 150 ngày 2022-01-26",
+  "files": [
+    {
+      "name": "2022_149 + 150_28-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNtxi9ouCybXgnClq6IxgQn5THSrFfetj-GBTSIWje8SZ4G-_vNZdrzctkLaRwuLOUh2ZIf_ceHfRbprRhxnUzg~~&file_name=2022_149+%2b+150_28-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_149 + 150_28-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNtxi9ouCybXgnClq6IxgQqhHbwUhAJM1SXZ45EjdftjbGx_VSZ-CZ6uPsDcbX2rS65DnzNzBE5wrA6sKITAn7g~~&file_name=2022_149+%2b+150_28-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/36643/2022_149---150_28-2021-TT-BTTTT.doc",
+      "sha256": "88b2d3665457f5088010857923a045adc0ef0b13ccb43219e1213e04cc13d0bc",
+      "bytes": 2031616,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_151 + 152_28-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNtxi9ouCybXgnClq6IxgQhVh4HBwgSFn_sShBvQzqQe5HB2ZcRbVd2wTlx6_HAvIOp9tv5-uHFHrBZ57VNoh0Q~~&file_name=2022_151+%2b+152_28-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_151 + 152_28-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNtxi9ouCybXgnClq6IxgQpeXS_BfdKd6pRsKdBDlB2YZ4gQGiwsVOLMHAmW2z76BhTYFbWxvyxMJp3J35dWs3Q~~&file_name=2022_151+%2b+152_28-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/36643/2022_151---152_28-2021-TT-BTTTT.doc",
+      "sha256": "c8339b94d1d8b1774c6f31d8852cb6d248e2db52d139dff0fb0efa131340cc64",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

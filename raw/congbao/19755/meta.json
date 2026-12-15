@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19755",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2016-tt-bnv-19755.htm",
+  "fetched_at": "2026-12-14T11:28:00.167527854Z",
+  "page_sha256": "234e704ecae44434dee38ef02a12d72d4e9dfaaafb208a75a2a38886cdb5bd59",
+  "attrs": {
+    "Công báo": "379 + 380",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/05/2016",
+    "Ngày hiệu lực": "08/07/2016",
+    "Người ký": "NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "03/2016/TT-BNV",
+    "Trích yếu": "hướng dẫn về thành lập và hoạt động của Hội đồng quản lý trong đơn vị sự nghiệp công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/379-380-19754.htm",
+  "cong_bao_title": "Công báo số 379 + 380 ngày 2016-06-10",
+  "files": [
+    {
+      "name": "03_2016_TT-BNV(14242).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8_mwzCm5OMAII1uQgY7yvb91cLfDD_9DpDw5jrWNKKxC-ItdMRPf1Ek0692tKf7e&file_name=03_2016_TT-BNV(14242).pdf",
+      "path": "raw/congbao/19755/03_2016_TT-BNV-14242-.pdf",
+      "sha256": "5f3d687ab0764eede01836d10324bd68af6785756520c5b84b739852a8400cca",
+      "bytes": 5525689,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

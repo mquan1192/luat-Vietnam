@@ -166,5 +166,24 @@
         "| 2902.90.90 | - - Loại khác | 0 |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "26/2023/NĐ-CP",
+      "id": "congbao-39522"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "25/2026/NQ-CP",
+      "id": "congbao-469472"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

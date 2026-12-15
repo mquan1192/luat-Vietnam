@@ -1733,5 +1733,21 @@
         "10. Ghi bằng gốc nếu có bằng, ghi bằng gốc thất lạc nếu không có bằng gốc."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "06/2022/QH15",
+      "id": "congbao-37498"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "152/2025/NĐ-CP",
+      "id": "congbao-45160"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34824",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2021-tt-bgddt-34824.htm",
+  "fetched_at": "2026-12-14T06:28:14.297516914Z",
+  "page_sha256": "24d2939dc30d336129984978188a2a27657d00bf3bfd899dc5ea76db475a6533",
+  "attrs": {
+    "Công báo": "999 + 1000",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2021",
+    "Ngày hiệu lực": "26/12/2021",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "31/2021/TT-BGDĐT",
+    "Trích yếu": "quy định tiêu chuẩn, điều kiện thi hoặc xét thăng hạng; nội dung, hình thức và việc xác định người trúng tuyển trong kỳ xét thăng hạng chức danh nghề nghiệp viên chức giảng dạy trong các trường cao đẳng sư phạm và cơ sở giáo dục đại học công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/999-1000-34822.htm",
+  "cong_bao_title": "Công báo số 999 + 1000 ngày 2021-11-28",
+  "files": [
+    {
+      "name": "2021_999 + 1000_31-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKcmpn9dJ6JmGQ_h9i0oh_pTLgPEaOiA7IG1TQh89KIl9-BfzTFq0K6zmO_SuMofKogQ9yi8z5nvm78-_-DwBwQ~~&file_name=2021_999+%2b+1000_31-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_999 + 1000_31-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKcmpn9dJ6JmGQ_h9i0oh_ktiMulLX3_gnrbo8VRZW21b2JYhEw_Zr9UpGEJyTm7EqfwFE30PsON8iCga8Nr_aA~~&file_name=2021_999+%2b+1000_31-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/34824/2021_999---1000_31-2021-TT-BGDĐT.doc",
+      "sha256": "cfac2f9ad58f929aac779e3d6359c44bc0691feb4db0e120cd9ff7ae718edc99",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

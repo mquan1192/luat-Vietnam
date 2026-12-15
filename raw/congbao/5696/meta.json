@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5696",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2013-tt-btc-5696.htm",
+  "fetched_at": "2026-12-14T12:48:00.804933406Z",
+  "page_sha256": "2d9ea6d927f1a14c2cbbe5803454729bb343bbf05836a4684f2ea0ae2933920c",
+  "attrs": {
+    "Công báo": "331 + 332",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "64/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn thi hành Nghị định số 51/2010/NĐ-CP ngày 14 tháng 5 năm 2010 của Chính phủ quy định về hóa đơn bán hàng hóa, cung ứng dịch vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/331-332-5691.htm",
+  "cong_bao_title": "Công báo số 331 + 332 ngày 2013-06-15",
+  "files": [
+    {
+      "name": "2013_331 + 332-64_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRptHSZyHWCaY1rNTtHS71wblv5rS8EVVvNR3sIW8J7tBOysEiEsfdesIitK0WjgNM&file_name=2013_331+%2b+332-64_2013_TT-BTC.pdf",
+      "path": "raw/congbao/5696/2013_331---332-64_2013_TT-BTC.pdf",
+      "sha256": "b91ab669dccb5e20e78ec86fe9ac8cb00ffedd0975f2687e469c05872a560cb1",
+      "bytes": 942934,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

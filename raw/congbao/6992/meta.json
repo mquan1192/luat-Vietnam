@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6992",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2010-tt-btnmt-6992.htm",
+  "fetched_at": "2026-12-14T14:36:23.109141015Z",
+  "page_sha256": "22005e07f0f5cd939db96018dc24d33d5e47e2e691f4c72de379aed09d2ae43a",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "41/2010/TT-BTNMT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-6987.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2011-01-16",
+  "files": [
+    {
+      "name": "2011_57 + 58-41_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLeKWhQ16DSJsR1VUf-ajp-EcUYwrBpmxzKe7lP-V0_AVcP118eeeTPzy5YCjgON3&file_name=2011_57+%2b+58-41_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/6992/2011_57---58-41_2010_TT-BTNMT.pdf",
+      "sha256": "d3ef7eed05fa44a7c8f349c9fe07baf83d6e94fa58422988efa3c99f56c34b70",
+      "bytes": 335122,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

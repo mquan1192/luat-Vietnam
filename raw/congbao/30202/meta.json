@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30202",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-01-2019-ttlt-tandtc-bng-30202.htm",
+  "fetched_at": "2026-12-14T14:48:55.806357710Z",
+  "page_sha256": "a8f9d932a220285976da4d1bcd373d51bb57ab25dce9c46527a37274741ec635",
+  "attrs": {
+    "Công báo": "981 + 982",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO - BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "05/12/2019",
+    "Ngày hiệu lực": "03/02/2020",
+    "Người ký": "NGUYỄN THÚY HIỀN",
+    "Số, ký hiệu": "01/2019/TTLT-TANDTC-BNG",
+    "Trích yếu": "quy định về trình tự, thủ tục phối hợp giữa Tòa án nhân dân và Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài để thực hiện một số hoạt động tố tụng dân sự và tố tụng hành chính ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/981-982-30201.htm",
+  "cong_bao_title": "Công báo số 981 + 982 ngày 2019-12-22",
+  "files": [
+    {
+      "name": "2019_981 + 982_01-2019-TTLT-TANDTC-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbAbfqlsZWwU0x7-_l5jQ8K95U_zWMsji6JVJaUxeJkGMa6fYTDwNCo__XNzbbV-bvd_lWWJnXQWvbgJfUfsf6w~~&file_name=2019_981+%2b+982_01-2019-TTLT-TANDTC-BNG.pdf"
+    },
+    {
+      "name": "2019_981 + 982_01-2019-TTLT-TANDTC-BNG.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbAbfqlsZWwU0x7-_l5jQ8MSw1TeDlOv7TZmeskaP4hk9Bs0qZqAT7pdSVwlkE-P5iuMFxOdm1nTAZ-Ju8WDwLg~~&file_name=2019_981+%2b+982_01-2019-TTLT-TANDTC-BNG.doc",
+      "path": "raw/congbao/30202/2019_981---982_01-2019-TTLT-TANDTC-BNG.doc",
+      "sha256": "ee3ec5eac16d60c61a63f4dd949cd88854a6f86a2a668e9682577c0ee2d87df0",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

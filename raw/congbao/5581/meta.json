@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5581",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm",
+  "fetched_at": "2026-12-14T13:05:56.839860995Z",
+  "page_sha256": "fe1101d0f24bcdcef918cbd6c2672b4c782569de4807d93de3028fc168da9b2d",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG - BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "TRẦN HỒNG HÀ - NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "47/2011/TTLT-BCT-BTNMT",
+    "Trích yếu": "quy định việc quản lý nhập khẩu, xuất khẩu và tạm nhập - tái xuất các chất làm suy giảm tầng ô-dôn theo quy định của Nghị định thư Montreal về các chất làm suy giảm tầng ô-dôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-14096.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2012-01-23",
+  "files": [
+    {
+      "name": "2012_111 + 112-47_2011_TTLT-BCT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDO_Ykli4_1sxVQXjiS-ZKjSHv5gyCUlhwwF05zzE7vh0Ds01vqQDzh0FrHg9DoUExK50uG7C6RIRMmCZwDUbDw~~&file_name=2012_111+%2b+112-47_2011_TTLT-BCT-BTNMT.pdf",
+      "path": "raw/congbao/5581/2012_111---112-47_2011_TTLT-BCT-BTNMT.pdf",
+      "sha256": "2926935d77710291cc0868de6d82c6340e466e6e0844dd07e57b940b6ffbcacc",
+      "bytes": 353256,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32771",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2020-tt-bct-32771.htm",
+  "fetched_at": "2026-12-14T06:54:08.825794745Z",
+  "page_sha256": "61dd1882502c2c69a89460d59f60bba32ba7bb8641f3b0dd342e6c493929daa4",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2020",
+    "Ngày hiệu lực": "01/04/2021",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "42/2020/TT-BCT",
+    "Trích yếu": "quy định việc khai báo, quản lý và sử dụng cơ sở dữ liệu môi trường ngành Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-32770.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2021-01-02",
+  "files": [
+    {
+      "name": "2021_03 + 04_42-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmFA_P8eblp0jKKqMpexY06NG7e4UQrg9k0hx8S9YUI1-AfjDSLTJ7E73B_DIA_LRQsQBr4kj_SsQErYbRB-TPQ~~&file_name=2021_03+%2b+04_42-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_03 + 04_42-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmFA_P8eblp0jKKqMpexY09AoEN8DB9mspjuC9U3hMeJZ28tq4iv-J8JtS3K267KLTEdFi3Y_QSba2vTYf68CIg~~&file_name=2021_03+%2b+04_42-2020-TT-BCT.doc",
+      "path": "raw/congbao/32771/2021_03---04_42-2020-TT-BCT.doc",
+      "sha256": "cb2b9c92f26f3d3fbd259f232e42c9066f343bc67e3a4dfcc7c4ab471173361b",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

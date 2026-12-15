@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "10066",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-69-2011-tt-bgtvt-10066.htm",
+  "fetched_at": "2026-12-14T13:14:09.790485956Z",
+  "page_sha256": "aa14414f670cdc14e607a40854ff27e1977daece8ad0a3c495623c1d740b840f",
+  "attrs": {
+    "Công báo": "167 + 168 , 169 + 170",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "13/02/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "69/2011/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật dịch vụ công ích hoa tiêu hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-14567.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2012-02-23",
+  "files": [
+    {
+      "name": "2012_167 + 168-69_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-a5Wm4Mq93oFZKhk260Ql9i5acxom8gj0L6mm-fgzkWUN3u_HMbfNCt3yIYj2fbSvjJ5Pp2ftUlCAlShHAGv0w~~&file_name=2012_167+%2b+168-69_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/10066/2012_167---168-69_2011_TT-BGTVT.pdf",
+      "sha256": "a0bedfedef19de34b5deae51f19252e8f84e9556015c43b2fa1ac2ba104dca8c",
+      "bytes": 1838960,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_169 + 170-69_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-a5Wm4Mq93oFZKhk260Ql6TiQxIavYVebay_aWRFiH12LXvKT0zOq6bGrRjABrLa9PJ-GzPAXl_dKEdbY1T52A~~&file_name=2012_169+%2b+170-69_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/10066/2012_169---170-69_2011_TT-BGTVT.pdf",
+      "sha256": "9564154ceb529fedefd6f9d50e097c0b8fd801d68d8487c9c6d8c670e8c00edb",
+      "bytes": 1032654,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

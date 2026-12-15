@@ -342,5 +342,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "61/2017/NĐ-CP",
+      "id": "congbao-23808"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "18/2016/NĐ-CP",
+      "id": "congbao-19304"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "34/2015/NĐ-CP",
+      "id": "congbao-9860"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

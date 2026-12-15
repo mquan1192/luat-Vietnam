@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1207",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-32-2013-ttlt-bct-btc-1207.htm",
+  "fetched_at": "2026-12-14T14:33:16.750644236Z",
+  "page_sha256": "73d0b9b0e4c3a34510fbfaabb506f9f0a4808821c5d046359be0523601a6c6a8",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "04/12/2013",
+    "Ngày hiệu lực": "20/01/2014",
+    "Người ký": "TRẦN VĂN HIẾU - LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "32/2013/TTLT-BCT-BTC",
+    "Trích yếu": "hướng dẫn giao, nhận và hoàn trả vốn đầu tư tài sản lưới điện hạ áp nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-1200.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2014-01-07",
+  "files": [
+    {
+      "name": "2014_33 + 34-32_2013_TTLT-BCT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYquWfPt7pCbnOEfWOTsC_vKy-goCu2aMSArE1JYtTHtA52n3oIecsup1mpCoE3_7L-D8lNwZ0iFkcUgmNJz8yg~~&file_name=2014_33+%2b+34-32_2013_TTLT-BCT-BTC.pdf",
+      "path": "raw/congbao/1207/2014_33---34-32_2013_TTLT-BCT-BTC.pdf",
+      "sha256": "a3b31b24cdecd5fcb2b4486e20a355e31760ba8b61b636cf0c3e3de1ad2e5260",
+      "bytes": 546029,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

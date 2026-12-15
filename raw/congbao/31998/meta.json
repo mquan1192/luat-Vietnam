@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31998",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2020-tt-bgddt-31998.htm",
+  "fetched_at": "2026-12-14T07:01:49.850723488Z",
+  "page_sha256": "10bfaef8e9de59a19acc107473245588dc20be26bd732fd9574dbfe0082ff7b7",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/08/2020",
+    "Ngày hiệu lực": "11/10/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "25/2020/TT-BGDĐT",
+    "Trích yếu": "quy định việc lựa chọn sách giáo khoa trong cơ sở giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-31995.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2020-09-12",
+  "files": [
+    {
+      "name": "2020_869 + 870_25-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwURPgoEkbLtiG3GCJfPgYGLFQKJ1osCDHsXkwzk34UBH-7AcXpN8EUDaO4dTTiGkWgHAI7TtJaSDC2UrRliTCQ~~&file_name=2020_869+%2b+870_25-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_869 + 870_25-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwURPgoEkbLtiG3GCJfPgYAkCMuc7Z2jlVAaBiTUoQW1D66rqFF-9pQ0UPW2pSm3WJx1Hcv5fAlZaOGilfwG0SQ~~&file_name=2020_869+%2b+870_25-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31998/2020_869---870_25-2020-TT-BGDĐT.doc",
+      "sha256": "aa864c93a05680143ac3736ec6eadb5a91c245922b06349bc48c0a1b9cb8aae0",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32915",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2020-tt-nhnn-32915.htm",
+  "fetched_at": "2026-12-14T06:45:36.419195880Z",
+  "page_sha256": "2d0298380dc97e375e74e694a0cebe0113faf0a6a3c1a5f67da74ff112a6461c",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "16/02/2021",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "22/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 19/2016/TT-NHNN ngày 30 tháng 6 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về hoạt động thẻ ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-32912.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2021-01-17",
+  "files": [
+    {
+      "name": "2021_63 + 64_22-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsolak4Xth-2KqwfrjUf_je0dOw2NSvZGoCv84vCh3OXIvDv_qXMM-MQYUEXl-EDOshCdMx6U1PO3fe9pCejK9A~~&file_name=2021_63+%2b+64_22-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_63 + 64_22-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsolak4Xth-2KqwfrjUf_je4B7fbkWbmECnDm4AoI0Bpa7qVt-SNiPjwv28TZ_sH5Bn10EQGpbHo1eyHh_gLR2g~~&file_name=2021_63+%2b+64_22-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32915/2021_63---64_22-2020-TT-NHNN.doc",
+      "sha256": "0400d9dbed55b5579a58019ad091be5c036b33e56571d3081977a12e3bc2cc3b",
+      "bytes": 442368,
+      "content_type": "application/msword"
+    }
+  ]
+}

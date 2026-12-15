@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42185",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2024-tt-nhnn-42185.htm",
+  "fetched_at": "2026-12-14T05:29:45.021282385Z",
+  "page_sha256": "73d3a8b3377d9ea3a7779d5843dc4ca677fa0c0cb1e2f67e34e0146c37d8804f",
+  "attrs": {
+    "Công báo": "789 + 790",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "Phạm Tiến Dũng",
+    "Số, ký hiệu": "15/2024/TT-NHNN",
+    "Trích yếu": "quy định về cung ứng dịch vụ thanh toán không dùng tiền mặt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/789-790-42182.htm",
+  "cong_bao_title": "Công báo số 789 + 790 ngày 2024-07-14",
+  "files": [
+    {
+      "name": "2024_789 + 790_15-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm-qhgo3nbqP_NoHuaVsomnbaVC4dJ1mZubtzpxDC42unZpoZwnqRGbX2YAEg_f6b9HbRFVHGH5Hw7kXB5cwoUA~~&file_name=2024_789+%2b+790_15-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_789 + 790_15-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm-qhgo3nbqP_NoHuaVsomkLqlunnNn1gEManv23Sma61oxyCg0IdKE0jLDO5eS3ydqE-Bk0W_tWxkrLtIq8UxQ~~&file_name=2024_789+%2b+790_15-2024-TT-NHNN.doc",
+      "path": "raw/congbao/42185/2024_789---790_15-2024-TT-NHNN.doc",
+      "sha256": "6c965fe2b9bc78f73adca94c03da9e8fb4348bcd5851aff2a75ec37ca0a59a12",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

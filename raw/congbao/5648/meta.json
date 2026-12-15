@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5648",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2013-tt-bgddt-5648.htm",
+  "fetched_at": "2026-12-14T13:27:20.063518756Z",
+  "page_sha256": "795dfd884592b02f4f5c0cb13a194bf63b3f3ccf37d43bfa5305b8ea64b4ce89",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2013",
+    "Ngày hiệu lực": "24/06/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "15/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình khung trung cấp chuyên nghiệp nhóm ngành Khai thác vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-5647.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2013-06-10",
+  "files": [
+    {
+      "name": "2013_307 + 308-15_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_RcWuai7GHjvStBUE_NPA2v4JZ9G638TptyCneZEhlEeqTP341IwqQz0JpYI6GTt_1SJIAVZ_jnQmFoEw23Cww~~&file_name=2013_307+%2b+308-15_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5648/2013_307---308-15_2013_TT-BGDĐT.pdf",
+      "sha256": "39b6816136d48c4afc6f6295d0bf447436491561127404908ef7294d878eb114",
+      "bytes": 539928,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

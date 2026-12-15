@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32257",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2020-tt-bldtbxh-32257.htm",
+  "fetched_at": "2026-12-14T06:58:34.656513735Z",
+  "page_sha256": "afd0b0025ec486a5b93581fd29dc7c46da215831f4a88a9247e4fb9d9c0ddab7",
+  "attrs": {
+    "Công báo": "985 + 986",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/10/2020",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "ĐÀO NGỌC DUNG",
+    "Số, ký hiệu": "07/2020/TT-BLĐTBXH",
+    "Trích yếu": "quy định việc xây dựng, thẩm định và ban hành định mức kinh tế - kỹ thuật về đào tạo áp dụng trong lĩnh vực giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/985-986-32256.htm",
+  "cong_bao_title": "Công báo số 985 + 986 ngày 2020-10-25",
+  "files": [
+    {
+      "name": "2020_985 + 986_07-2020-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtdm70EUk38bPk6avOMrVf_sm9k-9HuM6quUjQz91ALG5MbjyDc5YhjhAEW8aYyP2FUZjIdFz2bq8hiNjqKmamQ~~&file_name=2020_985+%2b+986_07-2020-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2020_985 + 986_07-2020-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtdm70EUk38bPk6avOMrVf_cjWtPh8NxXe5KLNHANeRKgq01HEvga8nRfqWqA4Dt3mWgaVjhi11yy3sOzAPlErA~~&file_name=2020_985+%2b+986_07-2020-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/32257/2020_985---986_07-2020-TT-BLĐTBXH.doc",
+      "sha256": "0e76768c8d58c885b914d5bf327ac084bd682d362b25e88720062e17478123cd",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

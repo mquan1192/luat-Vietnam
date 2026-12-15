@@ -750,5 +750,16 @@
         "|  | GIÁM ĐỐC (Ký, ghi rõ họ tên và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "20/2017/QĐ-TT"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

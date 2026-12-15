@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28777",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2019-tt-btc-28777.htm",
+  "fetched_at": "2026-12-14T07:34:27.877528928Z",
+  "page_sha256": "3ff2c9d4fab035ff54860f999eece055d0c267a28ac2dbd4343910165b9bf3df",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/03/2019",
+    "Ngày hiệu lực": "01/05/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "13/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 180/2015/TT-BTC ngày 13 tháng 11 năm 2015 hướng dẫn về đăng ký giao dịch chứng khoán trên hệ thống giao dịch cho chứng khoán chưa niêm yết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-28773.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2019-04-07",
+  "files": [
+    {
+      "name": "2019_377 + 378_13-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5pM0tjNfFIZJ6PqP8KkYYhrGm3tCJ0DaY9vEvvttTTW5f8kMCBukGFUjPEBaky_lyPhRUByP70aZr8_bt1pJ4Q~~&file_name=2019_377+%2b+378_13-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_377 + 378_13-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5pM0tjNfFIZJ6PqP8KkYYtje4bDLsmbpsMd5LXrWABJokb62pdFwqZXsjV5U9xuRpjLRCidcD4XjwVUID0XTmA~~&file_name=2019_377+%2b+378_13-2019-TT-BTC.doc",
+      "path": "raw/congbao/28777/2019_377---378_13-2019-TT-BTC.doc",
+      "sha256": "3ac59132091f234fe72cb5e3439006dcc91e93dd929524ba759277f7fd9e41d9",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

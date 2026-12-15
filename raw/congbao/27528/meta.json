@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27528",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2018-tt-bvhttdl-27528.htm",
+  "fetched_at": "2026-12-14T07:52:52.345705986Z",
+  "page_sha256": "6fba844b4a73e38aedf786cbf4f35a0dc7ffa61d1f127ba5217b2ecb0c282fb4",
+  "attrs": {
+    "Công báo": "1019 + 1020",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "29/2018/TT-BVHTTDL",
+    "Trích yếu": "quy định về cơ sở vật chất, trang thiết bị và tập huấn nhân viên chuyên môn đối với môn Wushu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1019-1020-27522.htm",
+  "cong_bao_title": "Công báo số 1019 + 1020 ngày 2018-11-02",
+  "files": [
+    {
+      "name": "2018_1019 + 1020_29-2018-TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxoE3VaKxRQ2UER7wgn2Mh_X8Hmqoelx8Pn_4-RysNFth9TvCyvE46PaW85h2C8xwjy1RS2xOQ_0Np23C9x2JHA~~&file_name=2018_1019+%2b+1020_29-2018-TT-BVHTTDL.pdf"
+    },
+    {
+      "name": "2018_1019 + 1020_29-2018-TT-BVHTTDL.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxoE3VaKxRQ2UER7wgn2Mh3YKpDAlvRMiiLSpdLhe4i1b86nNQKxp207ENZX3xNA2llw30ZYNkGEhvJ7iM-Fd3w~~&file_name=2018_1019+%2b+1020_29-2018-TT-BVHTTDL.doc",
+      "path": "raw/congbao/27528/2018_1019---1020_29-2018-TT-BVHTTDL.doc",
+      "sha256": "7958ce119d1f1c2580ec2db9446474e4c9668740a2cfef0c2bd9aaed83647bff",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

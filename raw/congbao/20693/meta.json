@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20693",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-20-2016-ttlt-bgddt-bqp-20693.htm",
+  "fetched_at": "2026-12-14T14:50:14.303300868Z",
+  "page_sha256": "7f3dffe7dbae8d5aafc208e18a23d62c3c53ecf423a8dc8f31dcd2cdd9bedf1f",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO - BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "22/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "BÙI VĂN GA - TRUNG TƯỚNG PHAN VĂN GIANG",
+    "Số, ký hiệu": "20/2016/TTLT-BGDĐT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện pháp luật về nghĩa vụ quân sự và đào tạo nhân viên chuyên môn kỹ thuật cho quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-20689.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2016-09-03",
+  "files": [
+    {
+      "name": "20_2016_TTLT-BGDĐT-BQP(15217).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJB2ABGelrCakrlaTYT4thZejyKI8FnLHN_xWWK77W_VNhXqCSCA-Ww42Wx6Xs4tpe7Bc6slo1_Bk4yEEjn8HtA~~&file_name=20_2016_TTLT-BGD%c4%90T-BQP(15217).pdf",
+      "path": "raw/congbao/20693/20_2016_TTLT-BGDĐT-BQP-15217-.pdf",
+      "sha256": "3c48e684fefd72bd00674dda72d592447d8f4e5c8230f169ee20b2e817b5942d",
+      "bytes": 297766,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

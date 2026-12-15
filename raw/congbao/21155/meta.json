@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21155",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2016-tt-bgtvt-21155.htm",
+  "fetched_at": "2026-12-14T09:35:46.635646168Z",
+  "page_sha256": "1078b0e1349a608a753fdb65c9c22b59794ee56690352915225c28a06d431c89",
+  "attrs": {
+    "Công báo": "1141+1142",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "26/2016/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Nghệ An và khu vực quản lý của Cảng vụ Hàng hải Nghệ An."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11411142-21149.htm",
+  "cong_bao_title": "Công báo số 1141+1142 ngày 2016-10-27",
+  "files": [
+    {
+      "name": "26_2016_TT-BGTVT(15685).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8Nfz2zgWasjyq0ROs46agsA8IR00tOg4G2OiZ7sw9vCGtpYaWaTX5zoLqZ9WIrgF&file_name=26_2016_TT-BGTVT(15685).pdf",
+      "path": "raw/congbao/21155/26_2016_TT-BGTVT-15685-.pdf",
+      "sha256": "1632e3ea3000e463e8d27c051c552c5e1299b3d8140dc0717bfb53c70426e9d0",
+      "bytes": 300195,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

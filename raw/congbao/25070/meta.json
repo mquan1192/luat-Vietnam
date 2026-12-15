@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25070",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-111-2017-tt-btc-25070.htm",
+  "fetched_at": "2026-12-14T08:30:54.148871366Z",
+  "page_sha256": "1803025970a3fe2f46dd4a5e9901c550c586b390574491847a42864da8fdb98d",
+  "attrs": {
+    "Công báo": "859 + 860",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2017",
+    "Ngày hiệu lực": "11/12/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "111/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 257/2016/TT-BTC ngày 11 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý, sử dụng phí công chứng; phí chứng thực; phí thẩm định tiêu chuẩn, điều kiện hành nghề công chứng; phí thẩm định điều kiện hoạt động Văn phòng công chứng; lệ phí cấp thẻ công chứng viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/859-860-25067.htm",
+  "cong_bao_title": "Công báo số 859 + 860 ngày 2017-12-01",
+  "files": [
+    {
+      "name": "2017_859 + 860_111-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIJWvHjo_BoTOpMgahhPiPcbG5aGoUGMgVk7blT1QM06LrCX2wtnWA0Uh_5XnoRS1xCJa7vBb0ntVZcI8hI4jRA~~&file_name=2017_859+%2b+860_111-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_859 + 860_111-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIJWvHjo_BoTOpMgahhPiPUor9YHYfoP4AmMNTOYNGUC4Sqq2xOVgOsf9hqYiMOwpeNGW2mq-3h3S3kQSq3IS9A~~&file_name=2017_859+%2b+860_111-2017-TT-BTC.doc",
+      "path": "raw/congbao/25070/2017_859---860_111-2017-TT-BTC.doc",
+      "sha256": "cc8dfbfde8c835c98c8a9540417ba7b707e7eda8ddb360be521f2f654dc5412f",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

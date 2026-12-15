@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32284",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2020-tt-bldtbxh-32284.htm",
+  "fetched_at": "2026-12-14T06:58:16.046191381Z",
+  "page_sha256": "4ea164cd0c9fb37f8f2b6cfcc93f49dc5cbb1a9059a6ff0b615ef484cf9c0cbb",
+  "attrs": {
+    "Công báo": "1009 + 1010",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2020",
+    "Ngày hiệu lực": "01/12/2020",
+    "Người ký": "LÊ VĂN THANH",
+    "Số, ký hiệu": "08/2020/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn về bảo vệ việc làm của người tố cáo là người làm việc theo hợp đồng lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1009-1010-32283.htm",
+  "cong_bao_title": "Công báo số 1009 + 1010 ngày 2020-10-31",
+  "files": [
+    {
+      "name": "2020_1009 + 1010_08-2020-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvx337Poy8m2bQlsBFhrLsqwOkd9uBsl-_p1vMJFQwYnLkrIAiafbjaDYjgy-aSwf4fTIq390_-OcWDJCFZOcQ~~&file_name=2020_1009+%2b+1010_08-2020-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2020_1009 + 1010_08-2020-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvx337Poy8m2bQlsBFhrLkD_aUe-pOveIwjY2ovijkXcMzv2tJKGDngk5ORHQ_w3iStCf0oPrmdyDU_ueHo0nA~~&file_name=2020_1009+%2b+1010_08-2020-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/32284/2020_1009---1010_08-2020-TT-BLĐTBXH.doc",
+      "sha256": "24a2e195703a7c26694eddff3463180191acc8404bf239fa7dc528871e91187e",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

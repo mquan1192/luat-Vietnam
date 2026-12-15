@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4196",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-35-2013-qd-ttg-4196.htm",
+  "fetched_at": "2026-12-14T13:07:46.048974335Z",
+  "page_sha256": "b3c5222266b3cc5c2dd091f9be9ab0e86dac15956b14f62a29665e94e74270d0",
+  "attrs": {
+    "Công báo": "333 + 334",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/06/2013",
+    "Ngày hiệu lực": "25/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "35/2013/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế hoạt động của Kiểm soát viên công ty trách nhiệm hữu hạn một thành viên do Nhà nước nắm giữ 100% vốn điều lệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/333-334-5701.htm",
+  "cong_bao_title": "Công báo số 333 + 334 ngày 2013-06-16",
+  "files": [
+    {
+      "name": "2013_333 + 334-35_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS45Jed_u6VH11JrFvOyBYisORvSAHmLNmAnfaeLKldE6h58jlfU8iZaVFkDEsNWp&file_name=2013_333+%2b+334-35_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4196/2013_333---334-35_2013_QĐ-TTg.pdf",
+      "sha256": "81e22e6838cf85e01afb55a247a38a77f1c93667788164b853a7eee1c0d16dd1",
+      "bytes": 406700,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

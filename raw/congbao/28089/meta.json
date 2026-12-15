@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28089",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-111-2018-tt-btc-28089.htm",
+  "fetched_at": "2026-12-14T07:47:31.546872484Z",
+  "page_sha256": "54cb1adbe3dcec8b16f779bb0e7d28136438dde3c5a5a22c4298bbca5a454b2d",
+  "attrs": {
+    "Công báo": "69 + 70",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "111/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn phát hành và thanh toán công cụ nợ của Chính phủ tại thị trường trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/69-70-28088.htm",
+  "cong_bao_title": "Công báo số 69 + 70 ngày 2019-01-19",
+  "files": [
+    {
+      "name": "2019_69 + 70_111-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxHzTbBoMJzGX9JVq_CCglHtOVJvhw-dYYq_m19dQ2Qnrs6UF3a1y_u0l_YvCRNCm7TJdfFlqNbBJ16R7KXWQ7Q~~&file_name=2019_69+%2b+70_111-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_69 + 70_111-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxHzTbBoMJzGX9JVq_CCglBKfsf6qit9MkmsaP7dSqdysifTwuMHCnw2mwZl9sIzIL7xwEYlLLLs3I1UEPUt5MQ~~&file_name=2019_69+%2b+70_111-2018-TT-BTC.doc",
+      "path": "raw/congbao/28089/2019_69---70_111-2018-TT-BTC.doc",
+      "sha256": "253eea24527e705dd8aa2e8869d2cb62478dc59f61b911cef2b76e84c735aa6e",
+      "bytes": 1753088,
+      "content_type": "application/msword"
+    }
+  ]
+}

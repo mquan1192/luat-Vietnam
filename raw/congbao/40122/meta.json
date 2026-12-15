@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40122",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2023-tt-bnnptnt-40122.htm",
+  "fetched_at": "2026-12-14T05:48:05.003921425Z",
+  "page_sha256": "941a8d460fad8e05b14efb709e383888408412b8418c3630e5ac76e762feb115",
+  "attrs": {
+    "Công báo": "1029 + 1030",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2023",
+    "Ngày hiệu lực": "01/11/2023",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "06/2023/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn vị trí việc làm công chức nghiệp vụ chuyên ngành nông nghiệp và phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1029-1030-40121.htm",
+  "cong_bao_title": "Công báo số 1029 + 1030 ngày 2023-09-28",
+  "files": [
+    {
+      "name": "2023_1029 + 1030_06-2023-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNDR6YKx2NVhVfoeUs6O7U15uOukuTAAPQvcT6wzAtKCcJg_8WBX0sxyu_keLYNx9q-zxJCLKCOd1SywkXHjaPg~~&file_name=2023_1029+%2b+1030_06-2023-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2023_1029 + 1030_06-2023-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNDR6YKx2NVhVfoeUs6O7U5PjUlzz3jVcXyVBOZ4Go038RNLWMKf5clBNPEX2_UzR8JlzF13wjPIt2vtFaxwByg~~&file_name=2023_1029+%2b+1030_06-2023-TT-BNNPTNT.doc",
+      "path": "raw/congbao/40122/2023_1029---1030_06-2023-TT-BNNPTNT.doc",
+      "sha256": "42deb67dc794c5a8893999a086268a8d9c0c93553a183181fa33794b608f0670",
+      "bytes": 1277952,
+      "content_type": "application/msword"
+    }
+  ]
+}

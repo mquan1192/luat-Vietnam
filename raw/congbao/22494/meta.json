@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22494",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2017-tt-bct-22494.htm",
+  "fetched_at": "2026-12-14T09:07:40.577237714Z",
+  "page_sha256": "77a76d8bd6322e1a44d4eada3fe36d2423e7ef7b286f3cec7d35d5857baaf6b2",
+  "attrs": {
+    "Công báo": "207 + 208",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/03/2017",
+    "Ngày hiệu lực": "17/04/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "03/2017/TT-BCT",
+    "Trích yếu": "quy định về nguyên tắc điều hành hạn ngạch thuế quan nhập khẩu đối với mặt hàng muối, trứng gia cầm năm 2017."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/207-208-22492.htm",
+  "cong_bao_title": "Công báo số 207 + 208 ngày 2017-03-27",
+  "files": [
+    {
+      "name": "03_2017_TT-BCT(17010).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGuAWJ70npc8TtS24aqrzN7rODaU-4zCAvGMDS00dzdmCUnu0rNhFMKFyBphiHAej&file_name=03_2017_TT-BCT(17010).pdf",
+      "path": "raw/congbao/22494/03_2017_TT-BCT-17010-.pdf",
+      "sha256": "df33cbe97c8cfea8cfdd24706b8c99757c1c1075ec3d0ad507d7f6bcd467c52d",
+      "bytes": 295119,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

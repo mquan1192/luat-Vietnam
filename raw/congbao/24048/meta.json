@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24048",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-136-2017-tt-bqp-24048.htm",
+  "fetched_at": "2026-12-14T08:58:46.270830921Z",
+  "page_sha256": "186856b92efdb0206cbd3e1ac26952bce06adc2c0d61086f2961839cc89958c5",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/05/2017",
+    "Ngày hiệu lực": "11/07/2017",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "136/2017/TT-BQP",
+    "Trích yếu": "quy định danh mục, tiêu chuẩn bậc trình độ kỹ năng nghề của công nhân quốc phòng tương ứng với nghề đặc thù chuyên ngành kỹ thuật xe - máy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-24045.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2017-07-01",
+  "files": [
+    {
+      "name": "2017_473 + 474_136-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwFvSMFCbxr6Scf5IB2jZJAB6OPVnFAXcbDkXolnJdHhnl4eC9hlKRse0v8O5BubbO7-2sttkSh8yKVokdVCa6Q~~&file_name=2017_473+%2b+474_136-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_473 + 474_136-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwFvSMFCbxr6Scf5IB2jZJMdp0vQeowH7PBHdTw_CBcvTGml4Y3f_8F5_RPnyCP08p9SEuAuTzaM12tZI_Hf_fA~~&file_name=2017_473+%2b+474_136-2017-TT-BQP.doc",
+      "path": "raw/congbao/24048/2017_473---474_136-2017-TT-BQP.doc",
+      "sha256": "7132527af57e5f40b0846ddd04030b12019e511c6f337e49eb93bc9fdcd1a4e7",
+      "bytes": 78004224,
+      "content_type": "application/msword"
+    }
+  ]
+}

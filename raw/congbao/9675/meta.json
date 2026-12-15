@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9675",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-418-qd-ttg-9675.htm",
+  "fetched_at": "2026-12-14T13:51:35.562388848Z",
+  "page_sha256": "bd9ed1b6c24c40fa0fde1d4e127ea96c63b40909133e614dfd7781461ae6a97b",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/04/2012",
+    "Ngày hiệu lực": "11/04/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "418/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chiến lược phát triển khoa học và công nghệ giai đoạn 2011 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-15689.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2012-04-23",
+  "files": [
+    {
+      "name": "2012_343 + 344-418_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReQymXXVFHtHqeIfB_-nL3bmbVnZInnw3pRWBJNSCenLK6IvWekcTz3c_T9RLGWjl&file_name=2012_343+%2b+344-418_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9675/2012_343---344-418_QĐ-TTg.pdf",
+      "sha256": "d2dc3832f94ee39743e6764aec18bc97d255a88dbb1a72136972772d09358a13",
+      "bytes": 334645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

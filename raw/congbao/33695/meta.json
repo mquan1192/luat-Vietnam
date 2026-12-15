@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33695",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2021-tt-byt-33695.htm",
+  "fetched_at": "2026-12-14T06:41:20.095888757Z",
+  "page_sha256": "57f5fd98d53441c2c5454a814e8980e93e6f0a228445c80ffdd0f3bf708e17e2",
+  "attrs": {
+    "Công báo": "577 + 578",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/04/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "Trần Văn Thuấn",
+    "Số, ký hiệu": "04/2021/TT-BYT",
+    "Trích yếu": "hướng dẫn thanh toán chi phí khám bệnh, chữa bệnh bảo hiểm y tế theo định suất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/577-578-33694.htm",
+  "cong_bao_title": "Công báo số 577 + 578 ngày 2021-05-11",
+  "files": [
+    {
+      "name": "2021_577 + 578_04-2021-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjt7hqD2OTzc88BIaSd0uOIwMS5qVsKhFaJQP_PF-djd0Tv9xgYA-Oy8veO9ka7xnIfnTkcj7Xftf9NBU2-e6ZQ~~&file_name=2021_577+%2b+578_04-2021-TT-BYT.pdf"
+    },
+    {
+      "name": "2021_577 + 578_04-2021-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjt7hqD2OTzc88BIaSd0uOLCcxSv_s7wFBGTZyaIO-jnXWKE8nH8HAtmjeDQK9NO_qtebMR1xwNz82uesKzIeIg~~&file_name=2021_577+%2b+578_04-2021-TT-BYT.doc",
+      "path": "raw/congbao/33695/2021_577---578_04-2021-TT-BYT.doc",
+      "sha256": "07c50a3c2669b3d1a601fa1d9d5b1942c83b3793574d11ee9a863c69a6564b7e",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

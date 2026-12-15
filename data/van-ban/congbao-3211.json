@@ -1406,5 +1406,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "124/2014/NĐ-CP",
+      "id": "congbao-3213"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "48/2015/NĐ-CP",
+      "id": "congbao-12080"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

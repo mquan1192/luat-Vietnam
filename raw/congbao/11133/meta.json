@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11133",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-77-2011-tt-btc-11133.htm",
+  "fetched_at": "2026-12-14T13:59:41.751201434Z",
+  "page_sha256": "5f91a55dee4e4d4c301dc214c7f275e40b605dda3c69f49a40fa7ac733680903",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/06/2011",
+    "Ngày hiệu lực": "22/07/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "77/2011/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi mặt hàng amoniac thuộc mã số 2814.10.00.00 tại Biểu thuê nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-11121.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2011-06-24",
+  "files": [
+    {
+      "name": "2011_377 + 378-77_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRfTMUMYK0cheawfoUtM-G1D-Xt520ntxVQKUIAmSp-XEggsUa0hYDSVSRdTVa-Ho&file_name=2011_377+%2b+378-77_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11133/2011_377---378-77_2011_TT-BTC.pdf",
+      "sha256": "2a3916a3b828ce9d5199a60134d59f5bc0510130519496f8fe6d2f5562896039",
+      "bytes": 292022,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30515",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2019-tt-bxd-30515.htm",
+  "fetched_at": "2026-12-14T07:15:42.974875410Z",
+  "page_sha256": "39105bcf6dcc5cf951538ab27c1f9482e853121f8422056ce2070d687f113aba",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "15/2019/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định đơn giá nhân công xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-30512.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2020-01-27",
+  "files": [
+    {
+      "name": "2020_105 + 106_15-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJZLwuhbDNqJcp7JvzrTCJlpuRKkb4T6QV6KcoDjrlTqEfZstsobtgmCIKSQVIh_Kk35zsF9p0NB7KVSOhqWZpw~~&file_name=2020_105+%2b+106_15-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_105 + 106_15-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJZLwuhbDNqJcp7JvzrTCJh6jbW5pMpa0zp2Vg_x7lFvIgom6ClNYR9g86YfY-pII2OBRLrGk2N3XS8Pf3l9nwQ~~&file_name=2020_105+%2b+106_15-2019-TT-BXD.doc",
+      "path": "raw/congbao/30515/2020_105---106_15-2019-TT-BXD.doc",
+      "sha256": "cd731a3067191eb18bbc8bfea0cef7590820b23fe020b20ee9cb16a5dc54ae5d",
+      "bytes": 2113536,
+      "content_type": "application/msword"
+    }
+  ]
+}

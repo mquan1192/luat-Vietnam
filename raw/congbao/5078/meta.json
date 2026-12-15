@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5078",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-203-2014-tt-btc-5078.htm",
+  "fetched_at": "2026-12-14T07:59:48.570799023Z",
+  "page_sha256": "5f801dcf05e470e8bad3bb11e864cfd3289a9dd4ab3b52d16a146be4a1d75d34",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/12/2014",
+    "Ngày hiệu lực": "05/02/2015",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "203/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn xử lý hàng hóa tồn đọng thuộc địa bàn hoạt động hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-5061.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2015-01-23",
+  "files": [
+    {
+      "name": "2015_147 + 148-203_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg0v7Ov9EWYx_pjmPqonp1yIIYYonim1EEBRn1_pl8dDlBda2lwggJZYCpsifX37zO57Df4Q_15q1TNBM8eUhkA~~&file_name=2015_147+%2b+148-203_2014_TT-BTC.pdf",
+      "path": "raw/congbao/5078/2015_147---148-203_2014_TT-BTC.pdf",
+      "sha256": "aa5b5f5f6296ac12ca34486facf8799e18d31c47a006b43840a7a2ef3c082f68",
+      "bytes": 488512,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9411",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2014-tt-btc-9411.htm",
+  "fetched_at": "2026-12-14T13:01:53.447685986Z",
+  "page_sha256": "b3e37be61790b3f2a6e94ec88e465aa92029228402cff9fde68510951f6050e9",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/04/2014",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "40/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn thuế nhập khẩu ưu đãi đặc biệt đối với hàng hóa nhập khẩu có xuất xứ từ Vương quốc Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-9406.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2014-05-05",
+  "files": [
+    {
+      "name": "2014_475 + 476-40_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2vxOzrSLqyJ6AJDvd4yE2GhGPDD0LVMT1YbxLw4MxhzjtFr2_trexrlEVgRvKo9d&file_name=2014_475+%2b+476-40_2014_TT-BTC.pdf",
+      "path": "raw/congbao/9411/2014_475---476-40_2014_TT-BTC.pdf",
+      "sha256": "def525824e292d04e8df10410c931d5d846e3927792f81a71551cc222b8740f1",
+      "bytes": 396360,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28195",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2018-tt-btttt-28195.htm",
+  "fetched_at": "2026-12-14T07:39:30.107533113Z",
+  "page_sha256": "98dbec538fcefe4ecc14292cab1a7dba6a4fd6b787c0054d6012523a2e4aa314",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "12/02/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "22/2018/TT-BTTTT",
+    "Trích yếu": "ban hành Danh mục hàng hóa nhập khẩu, xuất khẩu trong lĩnh vực in, phát hành xuất bản phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-28194.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2019-01-29",
+  "files": [
+    {
+      "name": "2019_107 + 108_22-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1eMeeEPUeRjIfABoVE4zBShq2etaKnRGftnIYeJuY0mmfZKekXplSlhbQ8apeToIMdxmIgHN0y-bVB6lBWQaaA~~&file_name=2019_107+%2b+108_22-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_107 + 108_22-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1eMeeEPUeRjIfABoVE4zBUfUU_fumHCJAt3ch7osgFK_Ngv5v_LDAER4d9U1Z01JqRGiWh0MW9RExNrHDPKchg~~&file_name=2019_107+%2b+108_22-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/28195/2019_107---108_22-2018-TT-BTTTT.doc",
+      "sha256": "85fe05483825d514585d81009519324f93ec4fd84577811df442f79f80af3302",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2644",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2012-tt-byt-2644.htm",
+  "fetched_at": "2026-12-14T13:35:17.849831215Z",
+  "page_sha256": "a5064b78849d7b6806322bebde6dcbba43d7d12dbb0373146010e1b8f250273f",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "01/04/2013",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "33/2012/TT-BYT",
+    "Trích yếu": "ban hành Danh mục dược liệu có độc tính sử dụng làm thuốc tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-2635.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2013-02-26",
+  "files": [
+    {
+      "name": "2013_127 + 128-33_2012_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQdrQpLo-WwHcxU5mxV6xn8rAXLw6Jx66IR2hHez55DxkZL1pWjuA3tSdpQVHOqTR&file_name=2013_127+%2b+128-33_2012_TT-BYT.pdf",
+      "path": "raw/congbao/2644/2013_127---128-33_2012_TT-BYT.pdf",
+      "sha256": "45081ddcd52155bea4ec275a5737470ef8bfbc0b11691e248df0623ae565e8e4",
+      "bytes": 329392,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

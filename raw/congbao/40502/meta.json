@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "40502",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2023-tt-bgddt-40502.htm",
+  "fetched_at": "2026-12-14T05:46:01.953889165Z",
+  "page_sha256": "2278f2e1c8d5ada38e7bb8ff5da1a56f192e478122283b1a13d1f9ae17292598",
+  "attrs": {
+    "Công báo": "1247 + 1248 , 1249 + 1250",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2023",
+    "Ngày hiệu lực": "16/12/2023",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "20/2023/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn về vị trí việc làm, cơ cấu viên chức theo chức danh nghề nghiệp và định mức số lượng người làm việc trong các cơ sở giáo dục phổ thông và các trường chuyên biệt công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1247-1248-40501.htm",
+  "cong_bao_title": "Công báo số 1247 + 1248 ngày 2023-11-29",
+  "files": [
+    {
+      "name": "2023_1247 + 1248_20-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpM5cMo2dGZGdgOv6PNzUCFpkCQdKKdn5qau-grZ9B6XTJpCs35Lqcsc6C8GBW0BW0tNQETlNShnlHv8p6O3QfQ~~&file_name=2023_1247+%2b+1248_20-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_1247 + 1248_20-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpM5cMo2dGZGdgOv6PNzUCFk3uz4bL_SDDhhzI8n_DcSOOPtGwv8vJP0ss-6lKrW9JeEw9Xzck0tbeYl1RMyYfQ~~&file_name=2023_1247+%2b+1248_20-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/40502/2023_1247---1248_20-2023-TT-BGDĐT.doc",
+      "sha256": "f39f2a8892589464a2b803dd816ba60b98822d2eaceb64c98037595e937aa115",
+      "bytes": 1949696,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_1249 + 1250_20-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpM5cMo2dGZGdgOv6PNzUCMQrNmM2T8sc0Cv_rlfUooyYAw5UWyhq8aIeV1L9x4UxmJhqptfseKWdxkImN61Sbg~~&file_name=2023_1249+%2b+1250_20-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_1249 + 1250_20-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpM5cMo2dGZGdgOv6PNzUCKvk4j4dr-0pn8QGsU6Z20r5Hi0Uz_VKckHzY-TX7gd29KIraSDpL_ks7m91z4DGNA~~&file_name=2023_1249+%2b+1250_20-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/40502/2023_1249---1250_20-2023-TT-BGDĐT.doc",
+      "sha256": "5ddc8b3c5e36cab01df99ae79c9eb6d1a5adccb5140454a546f19dec862c6afe",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

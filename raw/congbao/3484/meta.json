@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "3484",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2013-tt-btnmt-3484.htm",
+  "fetched_at": "2026-12-14T08:42:25.487367872Z",
+  "page_sha256": "dc3d358e38f669fe14b8f99d60aa52eb3134ce54e62aed115febccd5ddba79b0",
+  "attrs": {
+    "Công báo": "145 + 146 , 147 + 148",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2013",
+    "Ngày hiệu lực": "10/02/2014",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "50/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật đo đạc địa chính, đăng ký đất đai, tài sản gắn liền với đất, lập hồ sơ địa chính, cấp Giấy chứng nhận quyền sử dụng đất, quyền sở hữu nhà ở và tài sản khác gắn liền với đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/145-146-3478.htm",
+  "cong_bao_title": "Công báo số 145 + 146 ngày 2014-01-26",
+  "files": [
+    {
+      "name": "2014_145 + 146-50_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVJc8iJ5TLifxPLPnmehYL9NpAIE0uBJKilzlY3Kd1Gj7DHwLTusmXyFyaCTxeaue-Npqx72fRfZcR7BfcSu-WA~~&file_name=2014_145+%2b+146-50_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/3484/2014_145---146-50_2013_TT-BTNMT.pdf",
+      "sha256": "6d53aef4e058a76e35f2e036721cc71f47c017104af9035d10c01097137e30ec",
+      "bytes": 905713,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_147 + 148-50_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRniFKAi4GUXn_b2wepXS3rO0gSuNSnH7okwjRwrqJ95nUPdJCpubNW4oZRm6ibP9NjalY_xcLxRm7ZVHGztymJQ~~&file_name=2014_147+%2b+148-50_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/3484/2014_147---148-50_2013_TT-BTNMT.pdf",
+      "sha256": "68c4c43b8b521a1be05bc1700ff71a3a6b990b361e6e5a98c3389e91b95d553c",
+      "bytes": 1853823,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

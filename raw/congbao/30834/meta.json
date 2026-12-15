@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30834",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2020-tt-bkhcn-30834.htm",
+  "fetched_at": "2026-12-14T07:11:13.074173880Z",
+  "page_sha256": "9e15c9969400dd63f0bdb088e77cd7f3a4c6fe3e9e209156e106a367a2fdc80a",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/01/2020",
+    "Ngày hiệu lực": "05/03/2020",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "01/2020/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư liên tịch số 24/2014/TTLT-BKHCN-BNV ngày 01 tháng 10 năm 2014 của Bộ trưởng Bộ Khoa học và Công nghệ và Bộ trưởng Bộ Nội vụ quy định mã số và tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-30832.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2020-03-11",
+  "files": [
+    {
+      "name": "2020_275 + 276_01-2020-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZTc4ByXgA_mAU6U0GzU5bEUw29l0oeXRHp_UvlNlsKpkok37IFSm5pT6Cx8Dx4nbS1_PUykAHRCN2jssF7-bNg~~&file_name=2020_275+%2b+276_01-2020-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2020_275 + 276_01-2020-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZTc4ByXgA_mAU6U0GzU5bHrv6Hutsc4u2y8kRhUiq7gOXuZFH85z5qC47yhGf9-QB7jOijENugor9hfPFGQwoA~~&file_name=2020_275+%2b+276_01-2020-TT-BKHCN.doc",
+      "path": "raw/congbao/30834/2020_275---276_01-2020-TT-BKHCN.doc",
+      "sha256": "32aff909c87e80e4c54319bb650541076a3d05d38156f2b60fad6e30707ae274",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

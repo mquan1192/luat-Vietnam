@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2868",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-154-2010-tt-btc-2868.htm",
+  "fetched_at": "2026-12-14T13:32:36.474221027Z",
+  "page_sha256": "feb2c0cdda4ee9721558cd4615c0ce725500c22d4c6d9a64c58ee10fedb894c8",
+  "attrs": {
+    "Công báo": "597 + 598",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2010",
+    "Ngày hiệu lực": "15/11/2010",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "154/2010/TT-BTC",
+    "Trích yếu": "về việc ban hành Quy chế tính giá tài sản, hàng hóa, dịch vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/597-598-3638.htm",
+  "cong_bao_title": "Công báo số 597 + 598 ngày 2010-10-18",
+  "files": [
+    {
+      "name": "2010_597 + 598-154_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO3EfBkaNT1g6G2sodep1QLNJ69o89Cg9Xoy220_M3zXrobUAoo3jOwrDbLjd3vdhb02ubv_XpoGUS73ojaYtWQ~~&file_name=2010_597+%2b+598-154_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2868/2010_597---598-154_2010_TT-BTC.pdf",
+      "sha256": "d7c5d5f9078f51874246387c5dd0bfe5cec983b8568d4879db48be87d8b3b5fd",
+      "bytes": 354941,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1439",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2010-tt-bgtvt-1439.htm",
+  "fetched_at": "2026-12-14T11:47:25.538023691Z",
+  "page_sha256": "c9b43eb1beef8e00aafa569b78153a1df8c6a09a7c27ce9074979cced4dde44e",
+  "attrs": {
+    "Công báo": "451+ 452",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "17/2010/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về báo hiệu hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-1427.htm",
+  "cong_bao_title": "Công báo số 451+ 452 ngày 2010-08-09",
+  "files": [
+    {
+      "name": "2010_451+ 452-17_2010_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh8oWpUC0v2d3zVcYdvl76k-k9BxSjn_NktkQq5cevghQUwvhYSgKq4VumW-valEp&file_name=2010_451%2b+452-17_2010_TT-BGTVT.pdf",
+      "path": "raw/congbao/1439/2010_451--452-17_2010_TT-BGTVT.pdf",
+      "sha256": "e77cb8592a51c15f3febfc4a9b7d8b13e9b45df8c026d42329ebec975c7a2af4",
+      "bytes": 596364,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

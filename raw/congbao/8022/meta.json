@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8022",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-btnmt-8022.htm",
+  "fetched_at": "2026-12-14T13:20:15.158491345Z",
+  "page_sha256": "92c39683386651c4ce5b4d8806898164974f7e0e32acc75f57c15af90d1637e2",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/09/2013",
+    "Ngày hiệu lực": "21/10/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "22/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Tuyên Quang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-8021.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2013-09-20",
+  "files": [
+    {
+      "name": "2013_575 + 576-22_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU3FslGwpGg1K1G-5TibHTy8F3BXCbrlBKLLSJa51XheQLLsvpSDnSBj-duoLf30sBxCGFYXI4uEFPLmU2ZkHNQ~~&file_name=2013_575+%2b+576-22_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/8022/2013_575---576-22_2013_TT-BTNMT.pdf",
+      "sha256": "7963c61c506e32567500a23dbe919fe2a0c7aea2a7a3ace79ae04dfb1b95ce41",
+      "bytes": 4016658,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

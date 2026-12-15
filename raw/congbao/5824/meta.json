@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "5824",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2014-tt-bldtbxh-5824.htm",
+  "fetched_at": "2026-12-14T13:05:18.688690646Z",
+  "page_sha256": "becb7c53de68bfeb16cf2a772ed9e66c57b976902ace340e8e72e5988a2b7857",
+  "attrs": {
+    "Công báo": "251 + 252 , 253 + 254 , 255 + 256",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2014",
+    "Ngày hiệu lực": "15/04/2014",
+    "Người ký": "BÙI HỒNG LĨNH",
+    "Số, ký hiệu": "04/2014/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn thực hiện chế độ trang bị phương tiện bảo vệ cá nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-5815.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2014-03-04",
+  "files": [
+    {
+      "name": "2014_251 + 252-04_2014_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR--WLg9w0_gs29WIay8z-Tmhz44SiIFNMKm6pg4ghd8i7XLZD_7mBgbYnJxhlb0qJpZ5gqZhkqTc3Vp-HXZFXxw~~&file_name=2014_251+%2b+252-04_2014_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/5824/2014_251---252-04_2014_TT-BLĐTBXH.pdf",
+      "sha256": "1574057e91f74766c9829ba0f2f9634c8bf9fffcd5cb9b4cf299844686a38788",
+      "bytes": 754541,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_253 + 254-04_2014_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPvM9tpdQm6rpBaIj-8WvsvcOKPzMUb63BOOYCTE8rlbig2ts7UxrJJSD2dnFYUZuANwfXj4jvSYzIQI86rMl_w~~&file_name=2014_253+%2b+254-04_2014_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/5824/2014_253---254-04_2014_TT-BLĐTBXH.pdf",
+      "sha256": "0f6d9af63b43e9dd18389f2c65e1395b2601e6468a4afb3b4b9e56c169402349",
+      "bytes": 813531,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_255 + 256-04_2014_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-VDW9hwk11aqEECd8rqxo-VtTQYrBjbIi9c0IrIfb5DCcVpGhC3UGRfMp2BNI_mVvrK_yw3zrSgVdHfHUf5VjA~~&file_name=2014_255+%2b+256-04_2014_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/5824/2014_255---256-04_2014_TT-BLĐTBXH.pdf",
+      "sha256": "39e2bf2acd726c469022e3822527aeb1359ed7998382b2beefc3acbd402a0d3c",
+      "bytes": 605441,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

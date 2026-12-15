@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24592",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2017-tt-bgtvt-24592.htm",
+  "fetched_at": "2026-12-14T08:35:09.835490533Z",
+  "page_sha256": "1fb4ab34c81d88242fbb14a00a1680d8fe7177d3da7cd95121cfb8291de898f3",
+  "attrs": {
+    "Công báo": "679 + 680",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/09/2017",
+    "Ngày hiệu lực": "15/10/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "29/2017/TT-BGTVT",
+    "Trích yếu": "quy định về đào tạo thẩm tra viên và quản lý chứng chỉ thẩm tra viên an toàn giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/679-680-24591.htm",
+  "cong_bao_title": "Công báo số 679 + 680 ngày 2017-09-14",
+  "files": [
+    {
+      "name": "2017_679 + 680_29-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBiWW-vuY_P0bGJSJOyzEXoMxy2hRG64cTvKIXP-F-NVK1qy-ONMHIziBQzGtlznduwy_0Vswjck4y8TC9GVHPw~~&file_name=2017_679+%2b+680_29-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_679 + 680_29-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBiWW-vuY_P0bGJSJOyzEXid8lw-ZG4MYxJfpGqlUGKzzX3xnP0VstfNLHXwM2_kgPXGNw_27FO6hSUbzs8purg~~&file_name=2017_679+%2b+680_29-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/24592/2017_679---680_29-2017-TT-BGTVT.doc",
+      "sha256": "f3f1834ae3d6b06ce23561000c311392279f04c8ecbdec33dd35066b75b844d5",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

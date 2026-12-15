@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2527",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2013-tt-btttt-2527.htm",
+  "fetched_at": "2026-12-14T09:29:49.062356183Z",
+  "page_sha256": "d9b229e1244be24c1f12e9dbccb46493b583fb0be6c0867978150c3d9bdf748b",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2013",
+    "Ngày hiệu lực": "01/04/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "21/2013/TT-BTTTT",
+    "Trích yếu": "quy định doanh thu dịch vụ viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-2514.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2014-01-15",
+  "files": [
+    {
+      "name": "2014_107 + 108-21_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRhB0rIyEaFSvOJsHnNx-jLCMp_-5hIrBeckAR5I_xVqisdM_KufksukFFc23y7nJAhMf2waLUEc770DCqGU2Hg~~&file_name=2014_107+%2b+108-21_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/2527/2014_107---108-21_2013_TT-BTTTT.pdf",
+      "sha256": "6ff709e1e6a7cbfe11c6b6efa02dc11b92e3e78aeb1336d7851b66bba4b406d8",
+      "bytes": 342089,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

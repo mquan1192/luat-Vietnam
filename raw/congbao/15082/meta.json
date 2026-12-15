@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15082",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2012-tt-btc-15082.htm",
+  "fetched_at": "2026-12-14T13:48:07.476458284Z",
+  "page_sha256": "7d75f2a916d96533cc1c670f85e990b3bfedf26f3487fc5384ae72a127881e3b",
+  "attrs": {
+    "Công báo": "263 + 264",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/03/2012",
+    "Ngày hiệu lực": "02/03/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "37/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc nhóm 2711 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/263-264-15076.htm",
+  "cong_bao_title": "Công báo số 263 + 264 ngày 2012-03-18",
+  "files": [
+    {
+      "name": "2012_263 + 264-37_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9Or2dbTYmHicLRlQ3TVHdOVwackN9wgrBepi06HevvhpN_7YeF-D5_amGslu1sZ5nBXGOszJ9CdxGB_YnqrNjw~~&file_name=2012_263+%2b+264-37_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15082/2012_263---264-37_2012_TT-BTC.pdf",
+      "sha256": "8c052b3ca358ff7982565d79226768c35e6a02f0d718cdc12fe3049ffbd001dc",
+      "bytes": 231421,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

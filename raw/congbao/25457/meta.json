@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25457",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-nhnn-25457.htm",
+  "fetched_at": "2026-12-14T08:23:05.511247417Z",
+  "page_sha256": "f38e3da8b10eb2dc2318c14b611f49f02dd813d3e5911c8d2f8bda0bac85ec99",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "20/2017/TT-NHNN",
+    "Trích yếu": "quy định về bán khoản phải thu từ hợp đồng cho thuê tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-25453.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2018-01-16",
+  "files": [
+    {
+      "name": "2018_47 + 48_20-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPFXd7jM7k1lkrhwiFT0HkVT7fqknYqV3fmkwkQ9GLv_tkdBhed422UL6UDnjk1l6xjSKLC5Ql4iVIUzxW3Oruw~~&file_name=2018_47+%2b+48_20-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_47 + 48_20-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPFXd7jM7k1lkrhwiFT0HkT08UgLeHMy1k-z-02rAHQKofRleI8C2bhX-VSBAApdHqFx20r_NC0ezZhNoaO-ZMQ~~&file_name=2018_47+%2b+48_20-2017-TT-NHNN.doc",
+      "path": "raw/congbao/25457/2018_47---48_20-2017-TT-NHNN.doc",
+      "sha256": "e7f8c1f749ee3169f77eed49097410e84aef200d7f48eeb9b3edb805cffa3443",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

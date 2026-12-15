@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11047",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2011-tt-bnnptnt-11047.htm",
+  "fetched_at": "2026-12-14T14:08:27.103336129Z",
+  "page_sha256": "1d80cc128c5384bdeae95f5b879790bd12b31d731bceb3bd625601d06c0f13b5",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/06/2011",
+    "Ngày hiệu lực": "17/07/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "41/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành \"Danh mục bổ sung giống cây trồng được phép sản xuất, kinh doanh ở Việt Nam\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-11040.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2011-06-16",
+  "files": [
+    {
+      "name": "2011_367 + 368-41_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8jk_UNLNTr40GK2_0puTQA6SB4o0kW_7fQv5t2wNQNTCsEy2dOBGgncrnUgrjKE3qD80ZaAC43fKXWvrf-rQog~~&file_name=2011_367+%2b+368-41_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/11047/2011_367---368-41_2011_TT-BNNPTNT.pdf",
+      "sha256": "7c0613a528717033ffae64db74b88e57840712da7b38d8023be74c433abd6c61",
+      "bytes": 288213,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

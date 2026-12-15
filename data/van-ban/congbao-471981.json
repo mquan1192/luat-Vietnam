@@ -332,5 +332,16 @@
         "- Trường hợp không đủ thông tin để xác nhận các nội dung trong đơn đề nghị là đúng sự thật hoặc trên thực tế, cơ quan không cử người đến kiểm tra, ghi nhận tại hiện trường ngay khi sự việc xảy ra, thì ghi rõ “Chưa đủ cơ sở xác nhận các thông tin tại đơn đề nghị của ông/bà................. là đúng sự thật”, đồng thời nêu rõ lý do hoặc nêu rõ những nội dung chưa chính xác."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "143/2024/NĐ-C"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

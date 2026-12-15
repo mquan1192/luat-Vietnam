@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20372",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2016-tt-bca-20372.htm",
+  "fetched_at": "2026-12-14T09:42:09.903769182Z",
+  "page_sha256": "fde289d4e3a388a4204ce9b81936b48caa25f7d8526972388706bdd358005af1",
+  "attrs": {
+    "Công báo": "795 + 796",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2016",
+    "Ngày hiệu lực": "25/08/2016",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "30/2016/TT-BCA",
+    "Trích yếu": "quy định công tác của Giáo viên chủ nhiệm ở trường giáo dưỡng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/795-796-20366.htm",
+  "cong_bao_title": "Công báo số 795 + 796 ngày 2016-08-01",
+  "files": [
+    {
+      "name": "30_2016_TT-BCA(14921).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_GfBB838V_WFUticEckF93cPIO2oLBc5VgJB5irr-AKRHtZ5w2eFV3BmLnNfkj_t&file_name=30_2016_TT-BCA(14921).pdf",
+      "path": "raw/congbao/20372/30_2016_TT-BCA-14921-.pdf",
+      "sha256": "d49f3f905169a7d28d61131b72b6cc9f7598a1cd43fc0c4ac7d5124681844bed",
+      "bytes": 323986,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

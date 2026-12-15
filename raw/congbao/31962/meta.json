@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31962",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2020-tt-btttt-31962.htm",
+  "fetched_at": "2026-12-14T07:02:00.856470239Z",
+  "page_sha256": "cbf15bbaa09c1a90803eb16894be1e97b37971e5978977fb3291f60828396c24",
+  "attrs": {
+    "Công báo": "851 + 852",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2020",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "17/2020/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị thu truyền hình số mặt đất DVB-T2”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/851-852-31960.htm",
+  "cong_bao_title": "Công báo số 851 + 852 ngày 2020-09-05",
+  "files": [
+    {
+      "name": "2020_851 + 852_17-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF0NBtWIZ1zvq_ul3N6PraLuW83ZoIjPbHGejsVv5ke-B3SYCJKVN-VeqluZ63RP9k4GadhcudvyQBPKT2PJtXQ~~&file_name=2020_851+%2b+852_17-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_851 + 852_17-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF0NBtWIZ1zvq_ul3N6PraPIWJyZkCTIxHzTE1TZamQU6ZR0o-d5YBoAMf4dym7vuWK39bDVqxriHa5ywuLBfVA~~&file_name=2020_851+%2b+852_17-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31962/2020_851---852_17-2020-TT-BTTTT.doc",
+      "sha256": "a070556a56428b3c5e67e2330fbdb956e0282600a6ab33e2bf14ba4abb072f4e",
+      "bytes": 3620864,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29137",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2019-tt-bnv-29137.htm",
+  "fetched_at": "2026-12-14T07:31:33.867462358Z",
+  "page_sha256": "6ba80351e772007b4458ec943653ae4a7c974e8eb0e29ae15c1ad2033b73007f",
+  "attrs": {
+    "Công báo": "515 + 516",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/06/2019",
+    "Ngày hiệu lực": "25/07/2019",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "08/2019/TT-BNV",
+    "Trích yếu": "quy định chế độ báo cáo công tác ngành Nội vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/515-516-29134.htm",
+  "cong_bao_title": "Công báo số 515 + 516 ngày 2019-06-30",
+  "files": [
+    {
+      "name": "2019_515 + 516_08-2019-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmaaWHKK2nm67htAnRlwGehC0ADvnSfQxf_yiHeianZF_OXuPsa4je8YG4k16E7BzwyY1Z5quR2qKXmfg6mQASA~~&file_name=2019_515+%2b+516_08-2019-TT-BNV.pdf"
+    },
+    {
+      "name": "2019_515 + 516_08-2019-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmaaWHKK2nm67htAnRlwGeupRE8MImctBkKvbk5z3lxkMT58s1w_XD1i7TNhzJEGMjKdEsjG2ojpACHlczAPr6g~~&file_name=2019_515+%2b+516_08-2019-TT-BNV.doc",
+      "path": "raw/congbao/29137/2019_515---516_08-2019-TT-BNV.doc",
+      "sha256": "dccdb8e0b1b7b17431155f00989bf70cf9e01da613681dd29c7795388dee5916",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19273",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2016-tt-btnmt-19273.htm",
+  "fetched_at": "2026-12-14T11:35:30.344551406Z",
+  "page_sha256": "e9323fc56557378494cdd90131ef0967f17a04edc19762d747a2dc1786c1b590",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/02/2016",
+    "Ngày hiệu lực": "15/04/2016",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "02/2016/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật cập nhật cơ sở dữ liệu nền địa lý tỷ lệ 1:2000, 1:5000 và 1:10.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-19272.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2016-03-27",
+  "files": [
+    {
+      "name": "02_2016_TT-BTNMT(13820).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS6jrUfX83AcaA_kPlNeYvTYRd9FfWVJjlm_Na5f979wjhfA9mKlCQXjUmcDVHrcr&file_name=02_2016_TT-BTNMT(13820).pdf",
+      "path": "raw/congbao/19273/02_2016_TT-BTNMT-13820-.pdf",
+      "sha256": "8dccf6b2081ae0725259eae062931f7bf9f0a583368f836897de848cdb40688e",
+      "bytes": 1565758,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

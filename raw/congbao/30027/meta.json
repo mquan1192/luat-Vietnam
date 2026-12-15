@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30027",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2019-tt-bca-30027.htm",
+  "fetched_at": "2026-12-14T07:24:37.438359048Z",
+  "page_sha256": "2e2fb9bf81b80fa9d5d2a8ba3cd768e2bab33fc025fffe32e596fdfb53a0346d",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2019",
+    "Ngày hiệu lực": "18/11/2019",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "40/2019/TT-BCA",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 07/2016/TT-BCA ngày 01 tháng 02 năm 2016 của Bộ trưởng Bộ Công an quy định chi tiết một số điều của Luật Căn cước công dân và Nghị định số 137/2015/ NĐ-CP ngày 31 tháng 12 năm 2015 quy định chi tiết một số điều và biện pháp thi hành Luật Căn cước công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-30025.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2019-12-06",
+  "files": [
+    {
+      "name": "2019_929 + 930_40-2019-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfsalAWj4-l7P8jT7LxudmTvS_Fxe2M2QWn68hM_y7dOUmAccLP5NjkIHiMHW6H5RzLhRLmXwf79AujWg5XRfrQ~~&file_name=2019_929+%2b+930_40-2019-TT-BCA.pdf"
+    },
+    {
+      "name": "2019_929 + 930_40-2019-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfsalAWj4-l7P8jT7LxudmcMTTOkNA7N4pB1ni7uU7qRjxeZVvs5Mz0xMdG0qD5XngDRAUPVl9hsGT4sQutAKYQ~~&file_name=2019_929+%2b+930_40-2019-TT-BCA.doc",
+      "path": "raw/congbao/30027/2019_929---930_40-2019-TT-BCA.doc",
+      "sha256": "818098b2625360e9c60e0f334c6ec7b62a7e8476bd70a5a338c8852a4909795a",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

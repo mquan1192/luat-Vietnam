@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "69",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-nhnn-69.htm",
+  "fetched_at": "2026-12-14T09:14:10.875939786Z",
+  "page_sha256": "39c9566d605fd228a0171cb2c6a883f2bedf2880d9d5549a38f54ebe86af6178",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2011",
+    "Ngày hiệu lực": "10/03/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "05/2011/TT-NHNN",
+    "Trích yếu": "quy định về thu phí cho vay của tổ chức tín dụng đối với khách hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-8612.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2011-03-25",
+  "files": [
+    {
+      "name": "2011_157 + 158-05_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcesI8oIGONh-cOzFOnbailBtDxKueaobsv7FW6OFy-ksMhEcst8uE5PpHo16Fywl&file_name=2011_157+%2b+158-05_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/69/2011_157---158-05_2011_TT-NHNN.pdf",
+      "sha256": "aeb3fa67a4cdf93b858663003a8588defb9b27c3dffff674b3a6c2989dff06c2",
+      "bytes": 272482,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

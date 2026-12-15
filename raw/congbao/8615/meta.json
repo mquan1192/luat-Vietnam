@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8615",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-16-2011-qd-ttg-8615.htm",
+  "fetched_at": "2026-12-14T14:28:23.275031592Z",
+  "page_sha256": "71e6d127807f43a434a7d4ca1c4d583bd51939d5688dc388b4fceaf062204b0f",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/03/2011",
+    "Ngày hiệu lực": "30/04/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "16/2011/QĐ-TTg",
+    "Trích yếu": "về việc thực hiện cơ chế quản lý tài chính và biên chế đối với Tổng cục Thuế và Tổng cục Hải quan giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-8612.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2011-03-25",
+  "files": [
+    {
+      "name": "2011_157 + 158-16_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE89vUe5a3fzkCjWiJtAim7yXgdX2uZ2Ncnm6GhKqqUALu6lE5EeRiCNiXhvpZAp2&file_name=2011_157+%2b+158-16_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8615/2011_157---158-16_2011_QĐ-TTg.pdf",
+      "sha256": "9b9418a6c594d1bced32f8eacc2a19dfeba4c70250f31a88f24b9867e736732b",
+      "bytes": 298875,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

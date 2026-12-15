@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39331",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2023-tt-bkhcn-39331.htm",
+  "fetched_at": "2026-12-14T05:54:25.287086517Z",
+  "page_sha256": "f0be174a5e9d5ad1c3e7667763822329d39b478163c9075cf810515b34248d16",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2023",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "03/2023/TT-BKHCN",
+    "Trích yếu": "hướng dẫn xử lý rủi ro trong hoạt động cho vay trực tiếp của Quỹ Đổi mới công nghệ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-39330.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2023-05-29",
+  "files": [
+    {
+      "name": "2023_719 + 720_03-2023-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwWTvQyV3TVGi5b6t_rqqOFBtrjFkrYqyMZaoe6zdTyGpJ8EkkZyM5e9aNZer9xQljP17wv_B4YsSnNeiqkS0kA~~&file_name=2023_719+%2b+720_03-2023-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2023_719 + 720_03-2023-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwWTvQyV3TVGi5b6t_rqqODUnppRlIgTCci01677Er8lkfzJ2Ef7A2LpqtIwQrx_ErvbOq4apXYb27zzNmvoSnA~~&file_name=2023_719+%2b+720_03-2023-TT-BKHCN.doc",
+      "path": "raw/congbao/39331/2023_719---720_03-2023-TT-BKHCN.doc",
+      "sha256": "69aaca42a3971e03e00d81104e8937be827efed1491091a224a04a403cd17615",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

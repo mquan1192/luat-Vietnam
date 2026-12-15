@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6336",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-bao-so-222-tb-vpcp-6336.htm",
+  "fetched_at": "2026-12-14T13:26:56.421219471Z",
+  "page_sha256": "1e4756cf9de46b63817b7e8aa09ad53b8816b6792da6006662dd68ab6423e656",
+  "attrs": {
+    "Công báo": "405 + 406",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông báo",
+    "Ngày ban hành": "28/06/2013",
+    "Ngày hiệu lực": "28/06/2013",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "222/TB-VPCP",
+    "Trích yếu": "kết luận của Thủ tướng Chính phủ Nguyễn Tấn Dũng tại buổi làm việc với Trung ương Hội Cựu chiến binh Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/405-406-6320.htm",
+  "cong_bao_title": "Công báo số 405 + 406 ngày 2013-07-12",
+  "files": [
+    {
+      "name": "2013_405 + 406-222_TB-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQZGJ1xwGS6nMICb4V1AVeppE2L6GnBbwOKovh6DY_3DzqhCwNc5Schb9K61iNCL-&file_name=2013_405+%2b+406-222_TB-VPCP.pdf",
+      "path": "raw/congbao/6336/2013_405---406-222_TB-VPCP.pdf",
+      "sha256": "023800c056fa838805afe912958f3c6b40a3fb60f5d711aa4006b440a33758a1",
+      "bytes": 383388,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

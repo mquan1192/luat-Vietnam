@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31548",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2020-tt-btc-31548.htm",
+  "fetched_at": "2026-12-14T07:05:53.410195855Z",
+  "page_sha256": "62a8fee9068c317f113e48d3e7f6dd45d1f26303d4f24e9381c69ea4e550f42d",
+  "attrs": {
+    "Công báo": "659 + 660",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/06/2020",
+    "Ngày hiệu lực": "27/07/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "58/2020/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí xử lý vụ việc cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-31545.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2020-07-01",
+  "files": [
+    {
+      "name": "2020_659 + 660_58-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCbO0C5HSvJ20c4MhkI_BD8_95SOqYKoKnQqcRartBahwTPOt35rJa8bvppaMC2AV0AoCW3VZ98Kz_SXQ1b5jBg~~&file_name=2020_659+%2b+660_58-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_659 + 660_58-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCbO0C5HSvJ20c4MhkI_BD5ia0VALL3m38ZVHqOg-zDnsdacneRz_ZWQgkmSIXjtjC-TTQSdcFCt_dlphwt6GHw~~&file_name=2020_659+%2b+660_58-2020-TT-BTC.doc",
+      "path": "raw/congbao/31548/2020_659---660_58-2020-TT-BTC.doc",
+      "sha256": "b22355dca56e09e369d34e4663e40922cece7686ae6abfe628f619f105c5fd7f",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

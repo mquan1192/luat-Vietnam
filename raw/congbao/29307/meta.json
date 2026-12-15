@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29307",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2019-tt-bxd-29307.htm",
+  "fetched_at": "2026-12-14T07:30:02.244908667Z",
+  "page_sha256": "812cbd88f00654ca488edceff9079fa5992701e16c92fe3f4d182a62174e6219",
+  "attrs": {
+    "Công báo": "603 + 604",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2019",
+    "Ngày hiệu lực": "15/08/2019",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "02/2019/TT-BXD",
+    "Trích yếu": "hướng dẫn chi tiết về chế độ báo cáo định kỳ; sửa đổi, bổ sung, thay thế một số điều của các Thông tư liên quan đến chế độ báo cáo định kỳ thuộc phạm vi quản lý nhà nước của Bộ Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/603-604-29304.htm",
+  "cong_bao_title": "Công báo số 603 + 604 ngày 2019-07-28",
+  "files": [
+    {
+      "name": "2019_603 + 604_02-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1qwDT0GGOFAkRmoqVyJRVtg0Zdgrvo01mQqlX2HY8lVp3H8V7dKO--c-FNv9hGb5qyma1Vl56cXo6UNsf9nXrQ~~&file_name=2019_603+%2b+604_02-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2019_603 + 604_02-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1qwDT0GGOFAkRmoqVyJRVu5KiY5RHscmAHsJxyWM2dLk2AhD6jXhOOBvKNDpxNvr6M7sjwSCnXsDVsJOaAXsWA~~&file_name=2019_603+%2b+604_02-2019-TT-BXD.doc",
+      "path": "raw/congbao/29307/2019_603---604_02-2019-TT-BXD.doc",
+      "sha256": "da486f22bda43d7a49e61fb520679dfa458230f5216a5cde40186f74c2f9d323",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

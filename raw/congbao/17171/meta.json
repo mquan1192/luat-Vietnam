@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "17171",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2012-tt-bkhdt-17171.htm",
+  "fetched_at": "2026-12-14T13:42:25.773613444Z",
+  "page_sha256": "b73240280e0d5fb0f59b36c4c2ee7c2954a3e544c9774d2b535d4e74116d47d0",
+  "attrs": {
+    "Công báo": "661 + 662 , 663 + 664",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/10/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "07/2012/TT-BKHĐT",
+    "Trích yếu": "quy định nội dung Bộ chỉ tiêu thống kê phát triển giới của quốc gia; Bộ chỉ tiêu thống kê phát triển giới cấp tỉnh, huyện, xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/661-662-17170.htm",
+  "cong_bao_title": "Công báo số 661 + 662 ngày 2012-11-23",
+  "files": [
+    {
+      "name": "2012_661 + 662-07_2012_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu_bQZoRvop1-ReYdbqqanyZJF9A7SZR7m-T229kJ5TaTOS7ys-4i-LemWuE8vCAWvyjd31g-WkxMp-YQtrKwGw~~&file_name=2012_661+%2b+662-07_2012_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/17171/2012_661---662-07_2012_TT-BKHĐT.pdf",
+      "sha256": "669eb8a8cd8e73e6d7bd7511a66aec26fec52b889f3ea89452476553f7470f06",
+      "bytes": 750723,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_663 + 664-07_2012_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu_bQZoRvop1-ReYdbqqan8fnSn4lL0ShIwb78Imx-LzJ1gm9XD3M6BybPyq6zqqWonRDE58E2tYV5GI8JXf03g~~&file_name=2012_663+%2b+664-07_2012_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/17171/2012_663---664-07_2012_TT-BKHĐT.pdf",
+      "sha256": "b2b65e937b6bd3cb692819e4afdb307985d1ad60540da7582bdf9f5662beffb3",
+      "bytes": 903039,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40673",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2023-tt-nhnn-40673.htm",
+  "fetched_at": "2026-12-14T05:42:57.011348063Z",
+  "page_sha256": "663066e091b64a5067c3ededb415ab4b3aaba966d2f1a451193ebc5cbbba17c6",
+  "attrs": {
+    "Công báo": "1323 + 1324",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2023",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "Phạm Tiến Dũng",
+    "Số, ký hiệu": "16/2023/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 28/2015/TT-NHNN ngày 18/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về việc quản lý, sử dụng chữ ký số, chứng thư số và dịch vụ chứng thực chữ ký số của Ngân hàng Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1323-1324-40672.htm",
+  "cong_bao_title": "Công báo số 1323 + 1324 ngày 2023-12-20",
+  "files": [
+    {
+      "name": "2023_1323 + 1324_16-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL9_tqDjxhbukalHo_igjQxFkqqxmuPN5gBWoIYEhfu7kyP1xp93NjooV7ldyBpk-ygO8-6T6E0-ZvnZQRpppWA~~&file_name=2023_1323+%2b+1324_16-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_1323 + 1324_16-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL9_tqDjxhbukalHo_igjQ6MK-XsK1XQg4M06NUYQdQFHcUZQAVnI23rbGzjaESF43zogPUj1KF6A3bF7PdiF1g~~&file_name=2023_1323+%2b+1324_16-2023-TT-NHNN.doc",
+      "path": "raw/congbao/40673/2023_1323---1324_16-2023-TT-NHNN.doc",
+      "sha256": "be1273d5a111774dc1463c59b84593e73ab6e548d830affaedbe3f80b6436de0",
+      "bytes": 884736,
+      "content_type": "application/msword"
+    }
+  ]
+}

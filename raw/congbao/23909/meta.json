@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23909",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2017-tt-bxd-23909.htm",
+  "fetched_at": "2026-12-14T09:00:54.558619967Z",
+  "page_sha256": "a0c143ce219cc90855ccd741192c726074e8e09c9296e393936033f68a2b788a",
+  "attrs": {
+    "Công báo": "421 + 422",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "PHAN THỊ MỸ LINH",
+    "Số, ký hiệu": "07/2017/TT-BXD",
+    "Trích yếu": "hướng dẫn phương pháp định giá dịch vụ xử lý chất thải rắn sinh hoạt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/421-422-23906.htm",
+  "cong_bao_title": "Công báo số 421 + 422 ngày 2017-06-07",
+  "files": [
+    {
+      "name": "2017_421 + 422_07-2017-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRSxSBVo7Cf2zlhwtxmC4rU62Ea1Oeiq05QolxUsP10aDvtgT-NVQcgYz4TfWHF55El7WgasVZdBybAh7jo8p0g~~&file_name=2017_421+%2b+422_07-2017-TT-BXD.pdf"
+    },
+    {
+      "name": "2017_421 + 422_07-2017-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRSxSBVo7Cf2zlhwtxmC4raJwzFA_-aAZrCRn0qUicrJt5ptS4dtjAD486oqDl6lF0v-yqp98wqxreLPyZy21rw~~&file_name=2017_421+%2b+422_07-2017-TT-BXD.doc",
+      "path": "raw/congbao/23909/2017_421---422_07-2017-TT-BXD.doc",
+      "sha256": "701e48d754caab0e6a119fc5b76a5d0f64edc21681ea648c10ccf345dcbed5e4",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

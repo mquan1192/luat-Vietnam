@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24523",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2017-tt-byt-24523.htm",
+  "fetched_at": "2026-12-14T08:41:59.727768340Z",
+  "page_sha256": "31f3d4d5dbfaa8b4c02db25970af5f22bfd6e340b6d2726b248b71ecbdc49ab9",
+  "attrs": {
+    "Công báo": "653 + 654",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/07/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "31/2017/TT-BYT",
+    "Trích yếu": "ban hành Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc phạm vi được phân công quản lý của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/653-654-24518.htm",
+  "cong_bao_title": "Công báo số 653 + 654 ngày 2017-09-03",
+  "files": [
+    {
+      "name": "2017_653 + 654_31-2017-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcwbON45LKzvg8z8XCKsJK4JT-nd5QHG64PNA4A_c-ggGrvq_jfOf6Sx5BykICAOEebXnL9ejy8ptfkOyCHDSQw~~&file_name=2017_653+%2b+654_31-2017-TT-BYT.pdf"
+    },
+    {
+      "name": "2017_653 + 654_31-2017-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcwbON45LKzvg8z8XCKsJKxeWWyrMq5_EZ7Q_dsx7MV_eO5zvUTtutOp9csziTUO20C3P7zF4G9laihZRmxEP5w~~&file_name=2017_653+%2b+654_31-2017-TT-BYT.doc",
+      "path": "raw/congbao/24523/2017_653---654_31-2017-TT-BYT.doc",
+      "sha256": "d136d119cf95db76816baaed2aab0449b12720a0429ce7ced05843f552d71cde",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

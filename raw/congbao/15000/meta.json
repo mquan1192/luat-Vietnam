@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15000",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-17-2012-ttlt-bqp-bgtvt-15000.htm",
+  "fetched_at": "2026-12-14T15:02:26.186104251Z",
+  "page_sha256": "32f94a2fc3eda96ec06f00e850d0fee5b1ecb18400ccbfcc226be18d7c07d03c",
+  "attrs": {
+    "Công báo": "249 + 250",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI - BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "23/02/2012",
+    "Ngày hiệu lực": "08/04/2012",
+    "Người ký": "NGUYỄN HỒNG TRƯỜNG - THƯỢNG TƯỚNG NGUYỄN THÀNH CHUNG",
+    "Số, ký hiệu": "17/2012/TTLT-BQP-BGTVT",
+    "Trích yếu": "hướng dẫn phối hợp thực hiện quản lý nhà nước giữa Bộ Quốc phòng và Bộ Giao thông vận tải về hoạt động của lực lượng Cảnh sát biển và việc phối hợp hoạt động giữa lực lượng Cảnh sát biển với các lực lượng có liên quan thuộc Bộ Giao thông vận tải trên các vùng biển và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-250-14998.htm",
+  "cong_bao_title": "Công báo số 249 + 250 ngày 2012-03-11",
+  "files": [
+    {
+      "name": "2012_249 + 250-17_2012_TTLT-BQP-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROv7SITUddAjlmbtS612niXsymkj6Nr3krbrTHV2ZvkD2yM3OiOkW8ZjDrQrWz6bQ51B3l60r_chzDzHME-yulg~~&file_name=2012_249+%2b+250-17_2012_TTLT-BQP-BGTVT.pdf",
+      "path": "raw/congbao/15000/2012_249---250-17_2012_TTLT-BQP-BGTVT.pdf",
+      "sha256": "b2aee6e5c6624f68410837ee278efb3aec961bc15d177c1929e6ebbfd296b5ca",
+      "bytes": 248526,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

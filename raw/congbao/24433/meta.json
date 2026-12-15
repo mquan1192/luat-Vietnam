@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "24433",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2017-tt-btnmt-24433.htm",
+  "fetched_at": "2026-12-14T08:41:46.855739061Z",
+  "page_sha256": "b8ad9fdcbdb0551a2bf92773df60e1349dfa1dff217339f586d5099673423eee",
+  "attrs": {
+    "Công báo": "601 + 602 , 603 + 604",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "19/2017/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Vĩnh Long."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-24432.htm",
+  "cong_bao_title": "Công báo số 601 + 602 ngày 2017-08-20",
+  "files": [
+    {
+      "name": "2017_601 + 602_19-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr96koc6Er4i1y5JKEMEEYfMpztaIfiY8zZ5pmKAIzGZMzqkzrnLLCssV_LSB2EsV1YdKdf24BcNPLHZuMm5KDQ~~&file_name=2017_601+%2b+602_19-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_601 + 602_19-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr96koc6Er4i1y5JKEMEEYZxU9G6a78enjycBQMJx0UxcjtFs4FqsRpS-kbGgjJ1975YWR8uy_CfVr4HluugS4Q~~&file_name=2017_601+%2b+602_19-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24433/2017_601---602_19-2017-TT-BTNMT.doc",
+      "sha256": "c1499639ce6d512ae22aac597ff6060251fa0ae0bcf3aedaa1d047edfe7b9974",
+      "bytes": 4915200,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_603 + 604_19-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr96koc6Er4i1y5JKEMEEYSOXnRoHEPN5-KpE51vHkqzX3WCCXYGyIeHOMPyDUN-GOLhGTBiewUMAKdXTErWRsA~~&file_name=2017_603+%2b+604_19-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_603 + 604_19-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr96koc6Er4i1y5JKEMEEYafkcskn3Kh5TIF9VoS-Z9sGB6BcuUAE9xt4Fr9aR77oPlDQiCfbHv40dV4XwO2sBA~~&file_name=2017_603+%2b+604_19-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24433/2017_603---604_19-2017-TT-BTNMT.doc",
+      "sha256": "48f12fd61d807b2598880ad7ba1ab41c7b66204015b7160ae76644a9afa3de03",
+      "bytes": 4063232,
+      "content_type": "application/msword"
+    }
+  ]
+}

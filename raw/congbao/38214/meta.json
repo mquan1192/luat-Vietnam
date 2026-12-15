@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38214",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2022-tt-btc-38214.htm",
+  "fetched_at": "2026-12-14T06:03:52.963898660Z",
+  "page_sha256": "8b8dc228dac87781a25fbcdaac5af8a4f9c8a6f31a27743cc4bd68d962afe82f",
+  "attrs": {
+    "Công báo": "869 + 870",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2022",
+    "Ngày hiệu lực": "23/12/2022",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "67/2022/TT-BTC",
+    "Trích yếu": "hướng dẫn về nghĩa vụ thuế khi doanh nghiệp trích lập và sử dụng Quỹ phát triển khoa học và công nghệ của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/869-870-38212.htm",
+  "cong_bao_title": "Công báo số 869 + 870 ngày 2022-11-27",
+  "files": [
+    {
+      "name": "2022_869 + 870_67-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCqH4rtz5ZSPznkzAeo1sqxoYNMNdn6lXTf0i2wo2xApBZ8KlOfbexVL467vXfALqZifxM7csE91loaJYDibPLQ~~&file_name=2022_869+%2b+870_67-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_869 + 870_67-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCqH4rtz5ZSPznkzAeo1sq_bTs52f8hrnnLLIFnU-udmSSrPTXL4tqylHOToVNtgVfwJNdsEnpOKsGufnn3k6pw~~&file_name=2022_869+%2b+870_67-2022-TT-BTC.doc",
+      "path": "raw/congbao/38214/2022_869---870_67-2022-TT-BTC.doc",
+      "sha256": "cb70c6efd31028d2bcf448289e74307ef9fffd1c06b5144c72f38dc0dcfe0b94",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

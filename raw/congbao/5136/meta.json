@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5136",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2015-tt-btc-5136.htm",
+  "fetched_at": "2026-12-14T12:23:42.592712269Z",
+  "page_sha256": "7ac78ffb1558c087f2467392fb3ab6a6e292866de2697cd11911a18a7097b73d",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/01/2015",
+    "Ngày hiệu lực": "07/01/2015",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "03/2015/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng xăng, dầu thuộc nhóm 27.10 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-5123.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2015-01-25",
+  "files": [
+    {
+      "name": "2015_153 + 154-03_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt1aP3NvrR0hAyIVJmtVJvvNCOtvapsUCHiLZ3A2POaTmYWFakYSvgQQp_PDLgyH0&file_name=2015_153+%2b+154-03_2015_TT-BTC.pdf",
+      "path": "raw/congbao/5136/2015_153---154-03_2015_TT-BTC.pdf",
+      "sha256": "9c0b966538c3f4c5264ee813c9455c50ce9fd6dee24fb61fd3802347ba238cc1",
+      "bytes": 349513,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

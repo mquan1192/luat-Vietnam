@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "167",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-24-2011-qd-ttg-167.htm",
+  "fetched_at": "2026-12-14T13:21:59.523127569Z",
+  "page_sha256": "41e86c1d8d6d148e443303c1660dabe835fbd935232a8b282b652a64c27d5b0c",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/04/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "24/2011/QĐ-TTg",
+    "Trích yếu": "về điều chỉnh giá bán điện theo cơ chế thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-9461.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2011-04-29",
+  "files": [
+    {
+      "name": "2011_231 + 232-24_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW1YW7Wk8r8MtbIrrwGXdCTTb578Z-_ptoysm8XlzJQNgR7YXy3xr10S5s9TDyByd&file_name=2011_231+%2b+232-24_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/167/2011_231---232-24_2011_QĐ-TTg.pdf",
+      "sha256": "0cb846eed896fbade6aee2f16598615fb14619ec2538995e722339d63d7f441f",
+      "bytes": 287730,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

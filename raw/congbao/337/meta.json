@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "337",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-90-2010-tt-btc-337.htm",
+  "fetched_at": "2026-12-14T14:45:44.580080883Z",
+  "page_sha256": "64f1b11d8781a5d119e6c322cfb580716e689ec45173a33bc3e725e625cfe560",
+  "attrs": {
+    "Công báo": "376 + 377",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2010",
+    "Ngày hiệu lực": "16/06/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "90/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2011."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/376-377-277.htm",
+  "cong_bao_title": "Công báo số 376 + 377 ngày 2010-07-03",
+  "files": [
+    {
+      "name": "2010_376 + 377-90_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT5_YeGHx9F5KK4Pl8qyCjCvt7GYZxUK9jeEG1zi6lNER9gsPWWR92Np1aWtB7Ooh&file_name=2010_376+%2b+377-90_2010_TT-BTC.pdf",
+      "path": "raw/congbao/337/2010_376---377-90_2010_TT-BTC.pdf",
+      "sha256": "5635d3f3298ab6d3b12ea3486fb88b9689d3449854982f37d5c7c626cbb9ab8e",
+      "bytes": 1007816,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

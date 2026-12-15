@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5365",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2010-tt-btttt-5365.htm",
+  "fetched_at": "2026-12-14T14:38:14.636408404Z",
+  "page_sha256": "fe5ef04a8bff629a551704a470b9e7283a6c38d15fe5e9b35016590e72db7fbb",
+  "attrs": {
+    "Công báo": "711+ 712",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "25/2010/TT-BTTTT",
+    "Trích yếu": "quy định việc thu thập, sử dụng, chia sẻ, đảm bảo an toàn và bảo vệ thông tin cá nhân trên trang thông tin điện tử hoặc cổng thông tin điện tử của cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-5349.htm",
+  "cong_bao_title": "Công báo số 711+ 712 ngày 2010-12-03",
+  "files": [
+    {
+      "name": "2010_711+ 712-25_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDLctUFGmcLArSB9U4JTdMpqJWQmPb8K3wusgvbcBpWF9g_s9htWBK5H0Ddjb5OJtYOiI6Kel0xDL77kSqsu49Q~~&file_name=2010_711%2b+712-25_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/5365/2010_711--712-25_2010_TT-BTTTT.pdf",
+      "sha256": "8ab70698410fa532fee9bc4546efd832b1c35a661519ff5a3828ccaf7b770b3a",
+      "bytes": 189070,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

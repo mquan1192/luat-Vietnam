@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1555",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-220-2012-ttlt-btc-bgtvt-1555.htm",
+  "fetched_at": "2026-12-14T15:01:03.369032648Z",
+  "page_sha256": "1f0e25e7f3245462cbbb8a6be697dff252d6c9850d60d6e048eae7b9a058a043",
+  "attrs": {
+    "Công báo": "67 + 68",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "24/12/2012",
+    "Ngày hiệu lực": "11/02/2013",
+    "Người ký": "NGUYỄN VĂN CÔNG - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "220/2012/TTLT-BTC-BGTVT",
+    "Trích yếu": "hướng dẫn viêc bảo đảm chi phí bắt giữ tàu biển và duy trì hoạt động của tàu biển trong thời gian bị bắt giữ từ ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/67-68-1547.htm",
+  "cong_bao_title": "Công báo số 67 + 68 ngày 2013-01-30",
+  "files": [
+    {
+      "name": "2013_67 + 68-220_2012_TTLT-BTC-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJJ-qVqg2iifHS8SScNz5GZi73tPxbaQQLU5Amr7XNp_7AYryBp7fQTljc5ZUkrb6w1IC1PSj5ovdhmIcbZk4hA~~&file_name=2013_67+%2b+68-220_2012_TTLT-BTC-BGTVT.pdf",
+      "path": "raw/congbao/1555/2013_67---68-220_2012_TTLT-BTC-BGTVT.pdf",
+      "sha256": "0e230f0a921d732cde8fa42e9b8dfeffe63e057a31dc04cb7a8e6413261da4f3",
+      "bytes": 234657,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

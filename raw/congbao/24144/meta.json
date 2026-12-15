@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24144",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2017-tt-btttt-24144.htm",
+  "fetched_at": "2026-12-14T08:56:55.503653952Z",
+  "page_sha256": "c2e68a10b542f9029b35f060fa7855add1f038ac04a28b6fa8c16d4a8ef5850b",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/06/2017",
+    "Ngày hiệu lực": "31/07/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "06/2017/TT-BTTTT",
+    "Trích yếu": "hướng dẫn thực hiện Dự án Truyền thông và giảm nghèo về thông tin thuộc Chương trình mục tiêu quốc gia Giảm nghèo bền vững giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-24137.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2017-07-14",
+  "files": [
+    {
+      "name": "2017_489 + 490_06-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp_MyI2fmcxF0LIqNURSVuxZ7ZXXnsQPHu_A4MFj2VfvFEZ3tL4Xyc4LKv6T1Ll8PmrVsfeLJCJaAIZ7MQH5Pug~~&file_name=2017_489+%2b+490_06-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_489 + 490_06-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp_MyI2fmcxF0LIqNURSVuxM7IflR6Eh06JgwEjKOV0-Wp-LDNf70Fx5oQ71J07K73jD23HmKj5caPzz8pAGR2g~~&file_name=2017_489+%2b+490_06-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24144/2017_489---490_06-2017-TT-BTTTT.doc",
+      "sha256": "305a790020b12ef5dfab83d79c71df74d1c65c41e6c0950597940f2985e0aac0",
+      "bytes": 1310720,
+      "content_type": "application/msword"
+    }
+  ]
+}

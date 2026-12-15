@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23919",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2017-tt-bkhcn-23919.htm",
+  "fetched_at": "2026-12-14T08:59:20.269424419Z",
+  "page_sha256": "fa81c2a80a92cc38617aa2388a0ae096c01a5d071549c5cadeb61d19dc6f5fb2",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/05/2017",
+    "Ngày hiệu lực": "15/07/2017",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "05/2017/TT-BKHCN",
+    "Trích yếu": "quy định ngưng hiệu lực một phần Thông tư số 13/2015/TT-BKHCN ngày 21 tháng 7 năm 2015 của Bộ trưởng Bộ Khoa học và Công nghệ sửa đổi, bổ sung Thông tư số 23/2010/TT-BKHCN ngày 29 tháng 12 năm 2010 hướng dẫn bảo đảm an ninh nguồn phóng xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-23916.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2017-06-09",
+  "files": [
+    {
+      "name": "2017_425 + 426_05-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzWhjcIK4Few1KvVPPIHYK6sWGUE8Pirb4ZFNmDyV_ws4-YbiK1X6O5tgfF3gZTIoIq3oTDgG-FU1OJdcpfx1IA~~&file_name=2017_425+%2b+426_05-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2017_425 + 426_05-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzWhjcIK4Few1KvVPPIHYK8o489ITpX14NsTnWih5KykZ0WI3NJmhGF7l8uxMSd1X4T-lBC63gjgCesWc_Y4zXQ~~&file_name=2017_425+%2b+426_05-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/23919/2017_425---426_05-2017-TT-BKHCN.doc",
+      "sha256": "6407ea088c335635c0c74d70a28acdec4a673e89777cf8abff630186fa4a6610",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

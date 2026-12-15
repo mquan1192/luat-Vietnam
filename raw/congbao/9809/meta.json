@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-bkhcn-9809.htm",
+  "fetched_at": "2026-12-14T14:29:58.759888678Z",
+  "page_sha256": "9ca2d9872931794e6460fbde55f37f82e6ed7832e6ace5d23b7a87896e1b44fc",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/04/2011",
+    "Ngày hiệu lực": "04/06/2011",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "03/2011/TT-BKHCN",
+    "Trích yếu": "hướng dẫn tuyển chọn và quản lý dự án thuộc Chương trình hỗ trợ phát triển tài sản trí tuệ giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-9808.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2011-05-10",
+  "files": [
+    {
+      "name": "2011_251 + 252-03_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2eL03Wr_y97p_yOploqDhNrpulX-HRaXcrtBS_WPX3ygUfwhE13S2vrn-HQrKbsNJoNrdIEWwWEyhNZnn5_f3w~~&file_name=2011_251+%2b+252-03_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/9809/2011_251---252-03_2011_TT-BKHCN.pdf",
+      "sha256": "8f977e6a3a8d0fcab3cd94ee25c5aef1881f21fe3e35dd2eb96a9f00b9e6577a",
+      "bytes": 450498,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

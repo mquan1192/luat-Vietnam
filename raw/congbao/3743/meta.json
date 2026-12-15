@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3743",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2356-qd-ttg-3743.htm",
+  "fetched_at": "2026-12-14T12:37:11.142015188Z",
+  "page_sha256": "173979686be8f591ef9fbd3bfa983f94234561fdd481505eca222c354179e551",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/12/2013",
+    "Ngày hiệu lực": "04/12/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "2356/QĐ-TTg",
+    "Trích yếu": "ban hành Chương trình hành động thực hiện Chiến lược công tác dân tộc đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-10679.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2013-12-18",
+  "files": [
+    {
+      "name": "2013_909 + 910-2356_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSU0Bu5nw1TU8VLgT4nr8Vhmqf_Q93B3mOgasNl0O_-yU_a9-CGYe-oavtukqiR7D&file_name=2013_909+%2b+910-2356_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3743/2013_909---910-2356_QĐ-TTg.pdf",
+      "sha256": "0ea8ca90f98c7e976c81ed58f46e04f75f844049358d76fa955adc0e3fbcbf8f",
+      "bytes": 433646,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

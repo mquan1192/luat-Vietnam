@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468771",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2026-tt-ktnn-468771.htm",
+  "fetched_at": "2026-12-14T04:37:24.745327991Z",
+  "page_sha256": "835ca86c1b270bbe2f126f07b3f5fc94b0366ae46391f818a908271dee798d6f",
+  "attrs": {
+    "Công báo": "66",
+    "Cơ quan ban hành": "KIỂM TOÁN NHÀ NƯỚC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/01/2026",
+    "Ngày hiệu lực": "01/03/2026",
+    "Người ký": "Ngô Văn Tuấn",
+    "Số, ký hiệu": "01/2026/TT-KTNN",
+    "Trích yếu": "Quy định theo dõi, kiểm tra việc thực hiện kết luận, kiến nghị kiểm toán của Kiểm toán nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/66-46964.htm",
+  "cong_bao_title": "Công báo số 66 ngày 2026-01-30",
+  "files": [
+    {
+      "name": "2026_66_01/2026/TT-KTNN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4iT0IdZlORY3kaU89N0-bJ1-ABlWlul5f2024vuMrT2RFVjCwopGsIKL2RoaYVh&file_name=2026_66_01%2f2026%2fTT-KTNN.docx",
+      "path": "raw/congbao/468771/2026_66_01-2026-TT-KTNN.docx",
+      "sha256": "3e4c0ee3f8c1f73225c530ad6f8297441cab01f9ce4db5c89ec42eca2dc5f075",
+      "bytes": 49484,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_66_01/2026/TT-KTNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwP4iT0IdZlORY3kaU89N0-cS6E4WesXPOME47WN3sSvIm9pvj8zLElVYFP-6GMHHScJK4J5V3tW2Zj4NdL_HGyg~~&file_name=2026_66_01%2f2026%2fTT-KTNN.pdf"
+    }
+  ]
+}

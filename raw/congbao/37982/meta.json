@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37982",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2022-tt-bldtbxh-37982.htm",
+  "fetched_at": "2026-12-14T06:06:24.514063973Z",
+  "page_sha256": "57654c4169e2b25e98fa1e2686b605e24688c679ce6bf4c700d8be421fdcd089",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2022",
+    "Ngày hiệu lực": "15/11/2022",
+    "Người ký": "LÊ VĂN THANH",
+    "Số, ký hiệu": "18/2022/TT-BLĐTBXH",
+    "Trích yếu": "bãi bỏ văn bản quy phạm pháp luật do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-37979.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2022-10-10",
+  "files": [
+    {
+      "name": "2022_751 + 752_18-2022-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAwNXAUSwSsRra04cy-m4Dm2whOin5ivZOjZh6eUH-ES6ggw38nLWckzrWTDcHo_nd1MLS4B4cmJZb4Qt5jfFgA~~&file_name=2022_751+%2b+752_18-2022-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2022_751 + 752_18-2022-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAwNXAUSwSsRra04cy-m4DvIu_jzWEf_7yzoAWTi-Bm3u7HrY4nvVt8KVr6zsbd5SZnHILDSQvPdGsGR3N7YHdQ~~&file_name=2022_751+%2b+752_18-2022-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/37982/2022_751---752_18-2022-TT-BLĐTBXH.doc",
+      "sha256": "e7a5d42a60e0cec3b239fccfcc71ff4452a816fce05f803f7da54b0b4d378c66",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

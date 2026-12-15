@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33938",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2021-tt-bca-33938.htm",
+  "fetched_at": "2026-12-14T06:40:51.147233462Z",
+  "page_sha256": "ba1b609403ea16914d0b5cf151ae6e7c766853c2b3800fe0e1ae8b3552740f1c",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "60/2021/TT-BCA",
+    "Trích yếu": "quy định trình tự cấp, đổi, cấp lại thẻ Căn cước công dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-33934.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2021-07-04",
+  "files": [
+    {
+      "name": "2021_655 + 656_60-2021-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq2y9ehZfnEEVVHJ6Bmd-Q6DeFOaLdKV-da4yHGYVQlGCO_RoM5D-DsSo5KmTZBbpGuoy820UjmZzvONbYNfkXA~~&file_name=2021_655+%2b+656_60-2021-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_655 + 656_60-2021-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq2y9ehZfnEEVVHJ6Bmd-Q7e_mG4gzfAF5qBtBXANj6WBd_fEnGpnpCtlQY-u3XMQ9CzIIpHPOIqtRBa_H4AG9A~~&file_name=2021_655+%2b+656_60-2021-TT-BCA.doc",
+      "path": "raw/congbao/33938/2021_655---656_60-2021-TT-BCA.doc",
+      "sha256": "07439a4e21d9e40314a8c6756a020d84c5379ff4bbd537a3a5902d50bf80f171",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

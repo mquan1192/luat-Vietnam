@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46597",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2025-tt-nhnn-46597.htm",
+  "fetched_at": "2026-12-14T04:47:32.991750100Z",
+  "page_sha256": "1b5cf352c711df0a0cdb4a11bf6dc758d25d02f69a3be08aef738d4f7d314d87",
+  "attrs": {
+    "Công báo": "1615 + 1616",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "40/2025/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với đầu tư ra nước ngoài trong hoạt động dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1615-1616-46595.htm",
+  "cong_bao_title": "Công báo số 1615 + 1616 ngày 2025-11-25",
+  "files": [
+    {
+      "name": "2025_1615 + 1616_40-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgnz1t4eqRVfQhRomFRDwTR6tViOAdmdOajiCfWTByh5c5hgOhC-RYIZfiB1vQCwAYfhMKIfwueOsmo_CLm6dIQ~~&file_name=2025_1615+%2b+1616_40-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1615 + 1616_40-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgnz1t4eqRVfQhRomFRDwTY1hwjzPunzDOHPctRL4U5fogIR1Niy_lCm8-sVQ3I1drl1IQoydm-fhv32eeDbOuw~~&file_name=2025_1615+%2b+1616_40-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46597/2025_1615---1616_40-2025-TT-NHNN.doc",
+      "sha256": "087cd066b37ca97df079109b702efdf86ebfbe1e8fc2198e239099848290eee2",
+      "bytes": 642560,
+      "content_type": "application/msword"
+    }
+  ]
+}

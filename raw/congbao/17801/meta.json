@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17801",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2015-tt-ca-17801.htm",
+  "fetched_at": "2026-12-14T11:54:20.705437093Z",
+  "page_sha256": "bc3656a43b5ef3864d74717e91ffe42ddcb2b9b3e6fab8cec2d431443f77888c",
+  "attrs": {
+    "Công báo": "1063+1064",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2015",
+    "Ngày hiệu lực": "26/11/2015",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "01/2015/TT-CA",
+    "Trích yếu": "quy định về Quy chế làm việc của các Tổ Thẩm phán trong quá trình giải quyết vụ việc phá sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10631064-17794.htm",
+  "cong_bao_title": "Công báo số 1063+1064 ngày 2015-10-26",
+  "files": [
+    {
+      "name": "2015_1063+1064-01_2015_TT-CA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUWfGUj3gIdTq-TGpkDIe3TnPGp2p3tu_RBZI8WLirX-4ohxCp_9q0D2BVo-bvTwR8dnYvJWboZyyXXmnQY-NUA~~&file_name=2015_1063%2b1064-01_2015_TT-CA.pdf",
+      "path": "raw/congbao/17801/2015_1063-1064-01_2015_TT-CA.pdf",
+      "sha256": "970489e0b12d6bcf5db653768b84d3dbf2c2f6526d6610350cfa0e74817d13f0",
+      "bytes": 723516,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

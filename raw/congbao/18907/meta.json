@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18907",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2015-tt-bnnptnt-18907.htm",
+  "fetched_at": "2026-12-14T11:40:37.374700136Z",
+  "page_sha256": "9f568efd7061ba189b9d241ce4c10d3923722f98a5a2f5d562669d7b33a28179",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "50/2015/TT-BNNPTNT",
+    "Trích yếu": "quy định việc chứng nhận, xác nhận thủy sản khai thác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-18902.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2016-02-03",
+  "files": [
+    {
+      "name": "50_2015_TT-BNNPTNT(13494).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5q7cRniEZ4hFrnW8SK3c507Uo5l5rc6OJ2ecoReV5t8UUO3JOWqUK42npjI7oI0w&file_name=50_2015_TT-BNNPTNT(13494).pdf",
+      "path": "raw/congbao/18907/50_2015_TT-BNNPTNT-13494-.pdf",
+      "sha256": "13cce0d70f779f25d50b3d77f52fd374edae16122d46303121ea07833715efac",
+      "bytes": 579934,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

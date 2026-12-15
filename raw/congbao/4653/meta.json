@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4653",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-bnv-4653.htm",
+  "fetched_at": "2026-12-14T12:32:11.508822295Z",
+  "page_sha256": "1cd5e68625ea8b2fe7b6d884e69b7869737c27f618fb0e50ecca558f3cdb51d9",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/01/2011",
+    "Ngày hiệu lực": "11/03/2011",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "03/2011/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 18/2010/NĐ-CP ngày 05 tháng 3 năm 2010 của Chính phủ về đào tạo, bồi dưỡng công chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-7723.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2011-02-22",
+  "files": [
+    {
+      "name": "2011_101 + 102-03_2011_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp29nrfGzdJNmNQvHEddAgFWf9BDHENAyNfv8DWrKA4idFryDGB_BlYpNyP-w7_pu&file_name=2011_101+%2b+102-03_2011_TT-BNV.pdf",
+      "path": "raw/congbao/4653/2011_101---102-03_2011_TT-BNV.pdf",
+      "sha256": "994cb7bce3199718cfb1c548c6dfb11801b6d472e2d96b7b5c5aa64d612f7a53",
+      "bytes": 424952,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

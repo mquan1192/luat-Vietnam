@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31482",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2020-tt-bgtvt-31482.htm",
+  "fetched_at": "2026-12-14T07:06:25.387891493Z",
+  "page_sha256": "95bad86c01beb4f1e352937e2dc3854da1873aa84e57967999ee1c1ddd13ac37",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2020",
+    "Ngày hiệu lực": "15/07/2020",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "12/2020/TT-BGTVT",
+    "Trích yếu": "quy định về tổ chức, quản lý hoạt động vận tải bằng xe ô tô và dịch vụ hỗ trợ vận tải đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-31481.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2020-06-16",
+  "files": [
+    {
+      "name": "2020_643 + 644_12-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2yDDOl2quU3hnyQ6oJ3StW8UJaLm57nyy4zjeD5TI2V5MRkgHLPvsTu1vyV9ki0ogfqwfOu4E55gaDrL3nOZ1Q~~&file_name=2020_643+%2b+644_12-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_643 + 644_12-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2yDDOl2quU3hnyQ6oJ3StYmKdRpo0Dn2xD2Xmyus-rS8mtkddD5XPrMY8-Xo1sMqtt97BWm-KN0yMnD1jUgMrQ~~&file_name=2020_643+%2b+644_12-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/31482/2020_643---644_12-2020-TT-BGTVT.doc",
+      "sha256": "bf4d2ca942d84c4a69fd179521ed40565777c59356447e8c396a851663730c15",
+      "bytes": 7700480,
+      "content_type": "application/msword"
+    }
+  ]
+}

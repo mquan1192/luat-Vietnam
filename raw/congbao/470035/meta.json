@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470035",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2026-tt-bxd-470035.htm",
+  "fetched_at": "2026-12-14T04:24:06.351493502Z",
+  "page_sha256": "f8f4553d4205eee8abcc1fd4bd974fa35c686c8658acb96f5693374111e07bf3",
+  "attrs": {
+    "Công báo": "425",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Bùi Xuân Dũng",
+    "Số, ký hiệu": "37/2026/TT-BXD",
+    "Trích yếu": "Hướng dẫn phương pháp xác định định mức dự toán và các chỉ tiêu kinh tế kỹ thuật"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-47352.htm",
+  "cong_bao_title": "Công báo số 425 ngày 2026-07-22",
+  "files": [
+    {
+      "name": "2026_425_37/2026/TT-BXD.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwF9TTPjHYYvTCwpPqqyafadJK38ZDo_SHiL79eg6g_yb6kDg8MHqe4eV-TutHOAzjlNfiGO-kzqYNa1BBqnyhLw~~&file_name=2026_425_37%2f2026%2fTT-BXD.docx",
+      "path": "raw/congbao/470035/2026_425_37-2026-TT-BXD.docx",
+      "sha256": "d68dcb2af843f1b52506fb5368458959011a489b08bc24ab6080a3c3ab7356b5",
+      "bytes": 571443,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_425_37/2026/TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwF9TTPjHYYvTCwpPqqyafaRTLLGQ_0XljkPh0rKkpSv4hxbzuRg565Ow9qEHxxuEqgGGlLXE8p_wcpsUxDUyrCQ~~&file_name=2026_425_37%2f2026%2fTT-BXD.pdf"
+    }
+  ]
+}

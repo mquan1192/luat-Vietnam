@@ -7,6 +7,8 @@ ngay_ban_hanh: 2024-09-16
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-42914.htm
 fetched_at: 2026-12-13T05:51:56.911033783+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng", "Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 05/VBHN-VPQH: hợp nhất Luật Thuế sử dụng đất phi nông nghiệp.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:51:56.911033783+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Thuế sử dụng đất phi nông nghiệp. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

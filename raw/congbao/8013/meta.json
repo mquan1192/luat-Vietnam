@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8013",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-bgddt-8013.htm",
+  "fetched_at": "2026-12-14T14:33:40.456313965Z",
+  "page_sha256": "26b3c0d3b8e27f48e8aa7bb41c940cb79047b81eb19700eed60c50e720c80f3d",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "03/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế Tổ chức và hoạt động của trung tâm ngoại ngữ, tin học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-8006.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2011-03-01",
+  "files": [
+    {
+      "name": "2011_111 + 112-03_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX0ywwmGd5oCYJzyueDNNGCdNCY0KrxE22eXz6B8uHBL1QQV-Pn_0WJtU8E1pam7BEJbxRi5JIApJuF58D3NghQ~~&file_name=2011_111+%2b+112-03_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/8013/2011_111---112-03_2011_TT-BGDĐT.pdf",
+      "sha256": "76607d394ba01b096a9418804bc68d3559d38adcef080e6fbb10d5f59d0effbc",
+      "bytes": 387424,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

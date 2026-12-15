@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20108",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2016-tt-bnnptnt-20108.htm",
+  "fetched_at": "2026-12-14T09:49:58.658194085Z",
+  "page_sha256": "ecca2a9438fbf9dfd9222bc4e3da15e0b662fc5f0ed12709169ebe9cc52b4abe",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/06/2016",
+    "Ngày hiệu lực": "10/08/2016",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "18/2016/TT-BNNPTNT",
+    "Trích yếu": "quy định một số nội dung về đánh giá môi trường chiến lược, đánh giá tác động môi trường do Bộ Nông nghiệp và Phát triển nông thôn quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-20103.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2016-07-16",
+  "files": [
+    {
+      "name": "18_2016_TT-BNNPTNT(14605).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnbyE8HwCcki_VI2hSLgDlzaSI4rtptF_QfQAxDlhMJgSJqy_P1V33yD2nfy_1ml0&file_name=18_2016_TT-BNNPTNT(14605).pdf",
+      "path": "raw/congbao/20108/18_2016_TT-BNNPTNT-14605-.pdf",
+      "sha256": "3132e422b160e1f6de37534e2fd787b06ca02952a394e6ceb2e47729cf14cf6c",
+      "bytes": 401535,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

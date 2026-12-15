@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14928",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2014-tt-btttt-14928.htm",
+  "fetched_at": "2026-12-14T12:39:53.318412909Z",
+  "page_sha256": "c075e23fd60296ddff59f07891ddf84b83697eb9b6e75a9abd99c930706c48b8",
+  "attrs": {
+    "Công báo": "1039+1040",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2014",
+    "Ngày hiệu lực": "10/01/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "17/2014/TT-BTTTT",
+    "Trích yếu": "quy định chế độ báo cáo về hoạt động chứng thực chữ ký số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10391040-14924.htm",
+  "cong_bao_title": "Công báo số 1039+1040 ngày 2014-12-09",
+  "files": [
+    {
+      "name": "2014_1039+1040-17_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6slwqYMGeYfuneMMqGECMWnMkmpuahHTkxuWBZS6TUb7wuzuWMTthmsGOGiZifHYKj43uKJVXVyFK6a8ESywGQ~~&file_name=2014_1039%2b1040-17_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/14928/2014_1039-1040-17_2014_TT-BTTTT.pdf",
+      "sha256": "32033d14a67ced588b458f39385c24cdf91fc1490401ba30564d712d2152c683",
+      "bytes": 315338,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

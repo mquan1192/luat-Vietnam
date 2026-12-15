@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7040",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-93-2013-tt-btc-7040.htm",
+  "fetched_at": "2026-12-14T13:23:27.447566355Z",
+  "page_sha256": "219ffa27b376e0c8e315c0c2d7d7e84350831baefc42b319008624e8f7dd2cc1",
+  "attrs": {
+    "Công báo": "453 + 454",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "93/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ tài chính đối với Ngân hàng hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/453-454-7033.htm",
+  "cong_bao_title": "Công báo số 453 + 454 ngày 2013-08-03",
+  "files": [
+    {
+      "name": "2013_453 + 454-93_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs3tFx4sy6Cj2QeTy6hcPstM9NiVadsTSo1KfoA5Oq5nnlOnq5neySemTR4h3qoQu&file_name=2013_453+%2b+454-93_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7040/2013_453---454-93_2013_TT-BTC.pdf",
+      "sha256": "85e66d59d8e7d9aa991fc0752dc87db8d2b7d24a9565215369ebb803eee54ebc",
+      "bytes": 510301,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

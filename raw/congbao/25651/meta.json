@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25651",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2017-tt-bgtvt-25651.htm",
+  "fetched_at": "2026-12-14T08:22:18.694608786Z",
+  "page_sha256": "54dc57b9544aa1d53d483f7f6ce3309cd9ae48b0059ec17d322843525d097b8c",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "52/2017/TT-BGTVT",
+    "Trích yếu": "quy định về bảo trì công trình hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-25649.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2018-01-30",
+  "files": [
+    {
+      "name": "2018_231 + 232_52-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT7DA52r8nf9wj1-A1tDaWWy5iowIiHBO1hh0-ne9PpdQHourB7ztBkd-i3QntZwQtRbTQPzxCC6NcxwzWd8zWw~~&file_name=2018_231+%2b+232_52-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_231 + 232_52-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT7DA52r8nf9wj1-A1tDaWQ4K9oA-BI9Mt5MdcT9r-r8-6owk8YyWJp5v1MxOwOq1XZoRKjQV7U1zViYJtLN5oA~~&file_name=2018_231+%2b+232_52-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25651/2018_231---232_52-2017-TT-BGTVT.doc",
+      "sha256": "58a26b8c586c7bde15e009bdde84d0322ca368c99ef60dfacb30af5ac626a351",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

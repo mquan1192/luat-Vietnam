@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33974",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2021-tt-bnv-33974.htm",
+  "fetched_at": "2026-12-14T06:38:48.810144351Z",
+  "page_sha256": "2c464bc1eeca19c5be023a8491a1b6249ec2612f34f8a1e9d4d5b35fe352fd02",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2021",
+    "Ngày hiệu lực": "15/08/2021",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "03/2021/TT-BNV",
+    "Trích yếu": "sửa đổi, bổ sung chế độ nâng bậc lương thường xuyên, nâng bậc lương trước thời hạn và chế độ phụ cấp thâm niên vượt khung đối với cán bộ, công chức, viên chức và người lao động"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-33969.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2021-07-12",
+  "files": [
+    {
+      "name": "2021_665 + 666_03-2021-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0nflChhCnrf-Ftd4SlFtRaSx8xi7glMJmwSZQnnxc2Nf5KkmPf8s12ZOiea3NAN2ecx-bcRI9bxxJWtxpkbj6A~~&file_name=2021_665+%2b+666_03-2021-TT-BNV.pdf"
+    },
+    {
+      "name": "2021_665 + 666_03-2021-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDsYgaGRkqtXMsG0Z6Bs5LdGIjK2sbB0AZfCIS0ZYcspJa_bh6yh-Nn8Va9NsmRHukj3dAC4SIdlAu4xVF_FRvQ~~&file_name=2021_665+%2b+666_03-2021-TT-BNV.doc",
+      "path": "raw/congbao/33974/2021_665---666_03-2021-TT-BNV.doc",
+      "sha256": "725a7b009ff7506ae3ec9a3e4cd92605d3d4c7168c4a4c76ee6329048d0caa50",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34970",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2021-tt-bkhcn-34970.htm",
+  "fetched_at": "2026-12-14T06:30:01.719626105Z",
+  "page_sha256": "b5c56fc1b7e1fcc8210ad982c2e87cc8644222aa5e8c6303c4dd66e2210c90ec",
+  "attrs": {
+    "Công báo": "1055 + 1056",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "LÊ XUÂN ĐỊNH",
+    "Số, ký hiệu": "09/2021/TT-BKHCN",
+    "Trích yếu": "sửa đổi 1:2021 QCVN 20:2019/BKHCN Quy chuẩn kỹ thuật quốc gia về thép không gỉ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1055-1056-34969.htm",
+  "cong_bao_title": "Công báo số 1055 + 1056 ngày 2021-12-24",
+  "files": [
+    {
+      "name": "2021_1055 + 1056_09-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRogjb2u2VaK74LGoj5Ru3DyVtyY-JKUK09_c5NnoFYe85Mp-U7j7p3DFH8PIMtpvVC5WvNTDR8f6Y35JwSBAPqg~~&file_name=2021_1055+%2b+1056_09-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2021_1055 + 1056_09-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRogjb2u2VaK74LGoj5Ru3D43EAOP98qADFE2SifJYeznCWTqbbPNkQCg8tsAUtQ3kaC6aHXNyCrqwItFO-vFv2Q~~&file_name=2021_1055+%2b+1056_09-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/34970/2021_1055---1056_09-2021-TT-BKHCN.doc",
+      "sha256": "503c0cba571201f14673e0086ccb158b56ba2b2e37831cef7ade831e59d2eb4d",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "576",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2010-tt-bgddt-576.htm",
+  "fetched_at": "2026-12-14T14:45:19.578408347Z",
+  "page_sha256": "f2528c59ba9d1eb003dc1d0f8418cda181e061ab4e004efa9982b1cf4a0d921d",
+  "attrs": {
+    "Công báo": "400 + 401",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2010",
+    "Ngày hiệu lực": "12/08/2010",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "18/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình khung trung cấp chuyên nghiệp các khối ngành: Nông nghiệp; Thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/400-401-575.htm",
+  "cong_bao_title": "Công báo số 400 + 401 ngày 2010-07-16",
+  "files": [
+    {
+      "name": "2010_400 + 401-18_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaHGXojZxUcxAaa9C_TbJemakOTr79wvZEynxKb-VZNkQBBbdRT_3JFxs68_BtfYt&file_name=2010_400+%2b+401-18_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/576/2010_400---401-18_2010_TT-BGDĐT.pdf",
+      "sha256": "b8054531844defde20f4ee6474fc5243640d97ad489f2c437fb707feb2e1ae9e",
+      "bytes": 709553,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

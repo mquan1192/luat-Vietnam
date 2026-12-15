@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27090",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2018-tt-nhnn-27090.htm",
+  "fetched_at": "2026-12-14T07:56:53.530322827Z",
+  "page_sha256": "9bc08b891f82c188ea108b66119956b851739b2f059e5ee31d03625d5f4a5395",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/08/2018",
+    "Ngày hiệu lực": "01/10/2018",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "17/2018/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư quy định về việc cấp Giấy phép, mạng lưới hoạt động và hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-27088.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2018-08-27",
+  "files": [
+    {
+      "name": "2018_863 + 864_17-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF7OATHzNBD2osrJ2aIoKFPpXm37Ft8UiZQJY8-diEBkBQfkomHfcIKQe8E08F_NjwE_VmPl7gI2ANnc8aE5q7A~~&file_name=2018_863+%2b+864_17-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_863 + 864_17-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF7OATHzNBD2osrJ2aIoKFIl93sngebFlpgj8FKMvmqvrMq4r1IwI1-5NYjuK3YHpGiZKAc3tHu3TuIuGGPzebQ~~&file_name=2018_863+%2b+864_17-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27090/2018_863---864_17-2018-TT-NHNN.doc",
+      "sha256": "b72931d874204ddab149e6553788c833213c4ba6d6eff0fd3667c9d7e54d82ea",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

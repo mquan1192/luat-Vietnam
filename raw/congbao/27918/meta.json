@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27918",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2018-tt-bldtbxh-27918.htm",
+  "fetched_at": "2026-12-14T07:43:54.162542149Z",
+  "page_sha256": "18d2ebd58178fd64b3b5bd0bb5e26a4baadacc94884dfdae509cd675e2c0566f",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2018",
+    "Ngày hiệu lực": "21/01/2019",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "24/2018/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Chương trình môn học Giáo dục chính trị thuộc khối các môn học chung trong chương trình đào tạo trình độ trung cấp, trình độ cao đẳng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-27910.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2019-01-02",
+  "files": [
+    {
+      "name": "2019_05 + 06_24-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx-i7tkWtu-Sl85KYEwj-bFh7-5gbeBVKhrmhKShWi8gW32xX8jU09ZFMoDhMh9RSarpwu-BTyndFh7Vw8v9JRg~~&file_name=2019_05+%2b+06_24-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_05 + 06_24-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx-i7tkWtu-Sl85KYEwj-bCsZP9SQsho31rjXrL_WDQ6vW_U068aZHlubH4hsWZAmG62s8MVkSk1wJrDj4gS5BQ~~&file_name=2019_05+%2b+06_24-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/27918/2019_05---06_24-2018-TT-BLĐTBXH.doc",
+      "sha256": "842a5d8e0d9b21316c6def81c38e476748474d7e21e699f17544dc354c3c818b",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

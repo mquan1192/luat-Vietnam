@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15607",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2014-tt-nhnn-15607.htm",
+  "fetched_at": "2026-12-14T09:34:57.105328541Z",
+  "page_sha256": "d1cf15aad5cad453771e65c1aae0a000377708a94a13bcbc0d63801fe33f8444",
+  "attrs": {
+    "Công báo": "1171+1172",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "39/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn về dịch vụ trung gian thanh toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11711172-15602.htm",
+  "cong_bao_title": "Công báo số 1171+1172 ngày 2014-12-30",
+  "files": [
+    {
+      "name": "2014_1171+1172-39_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPRshQJJdJnuJOYPqRfhoU6K_I0Db26NcH65vzxK7iRJ6RO0AxgmnmGU8SS8Bod76Eo-lf7NNkwi2MQrOKUO9tA~~&file_name=2014_1171%2b1172-39_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/15607/2014_1171-1172-39_2014_TT-NHNN.pdf",
+      "sha256": "93ea16b097f07f43b048f92d04f9e622be777f125601e98cf20a84b2a80db13d",
+      "bytes": 384257,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

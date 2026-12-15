@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39433",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2023-tt-btc-39433.htm",
+  "fetched_at": "2026-12-14T05:54:27.642810704Z",
+  "page_sha256": "c3681352fbc6a9c39c29a3efa9eeb9084b4a2412624056b78e311ed0e3152bd1",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2023",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "28/2023/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định dự án đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-39428.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2023-06-14",
+  "files": [
+    {
+      "name": "2023_735 + 736_28-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSqvk7-HI1eLed84tzQ3un4Id_Z43FUKJ4MjyMo_Koh0OoNn2Klp4kyyVrO-wzCp6baiZjUg6cpTeDgzcnXCK2A~~&file_name=2023_735+%2b+736_28-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_735 + 736_28-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSqvk7-HI1eLed84tzQ3unxtEtDhoU17xHCEWWN49JmThdfMJwP88zmeqze3nzmq58PhHYtFyZ9LJX0pT6AY0Kg~~&file_name=2023_735+%2b+736_28-2023-TT-BTC.doc",
+      "path": "raw/congbao/39433/2023_735---736_28-2023-TT-BTC.doc",
+      "sha256": "adc3cebdd5902e6112cfbf26d5c0742bf9ca0308ad991efdb73d9c615ffb1ee2",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

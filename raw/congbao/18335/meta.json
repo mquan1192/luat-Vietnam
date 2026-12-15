@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18335",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-183-2015-tt-btc-18335.htm",
+  "fetched_at": "2026-12-14T11:47:38.735723897Z",
+  "page_sha256": "5bde0e46b7e6e7f63d4f1ac44066abd3c4a74375cb6e27fb59b8d4edcc73ec9f",
+  "attrs": {
+    "Công báo": "1223+1224",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "183/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện thanh toán bằng quỹ đất cho Nhà đầu tư thực hiện Dự án đầu tư Xây dựng - Chuyển giao quy định tại Quyết định số 23/2015/QĐ-TTg ngày 26 tháng 6 năm 2015 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12231224-18327.htm",
+  "cong_bao_title": "Công báo số 1223+1224 ngày 2015-12-25",
+  "files": [
+    {
+      "name": "183_2015_TT-BTC(12909).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvBvhHHhmOyoVaH19vtwOeSV6S-AlPOJ1FKdkp9aAsR0ic6Gbujm5hOaZ9vHtieJY&file_name=183_2015_TT-BTC(12909).pdf",
+      "path": "raw/congbao/18335/183_2015_TT-BTC-12909-.pdf",
+      "sha256": "c6624f48594e560536ba76c9f0e9f1b5748edc11bb6e1f149bf7648810bac000",
+      "bytes": 360629,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38309",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2022-tt-bxd-38309.htm",
+  "fetched_at": "2026-12-14T06:02:48.599271464Z",
+  "page_sha256": "f92e25ba9a3629e4abcab6a43e13e8aa82288781b3e9b45a0c4f041338bea4ab",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2022",
+    "Ngày hiệu lực": "01/06/2023",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "05/2022/TT-BXD",
+    "Trích yếu": "ban hành QCVN 03:2022/BXD quy chuẩn kỹ thuật quốc gia về Phân cấp công trình phục vụ thiết kế xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-38305.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2022-12-17",
+  "files": [
+    {
+      "name": "2022_911 + 912_05-2022-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvxaSfvmrMLvEqp5AL6z0YD89fIdCzOY1bIWQbGlx5oiVTIEFe0dt0JN0heZvrb0eSDdQsWr6ny9VYWLK6Sma0A~~&file_name=2022_911+%2b+912_05-2022-TT-BXD.pdf"
+    },
+    {
+      "name": "2022_911 + 912_05-2022-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvxaSfvmrMLvEqp5AL6z0YBpc4b1HgIACKDogvkJz7-nKE9kmtOpaZWuxtAT9p6dIQptbRsS8TOUGHdX48RiK6w~~&file_name=2022_911+%2b+912_05-2022-TT-BXD.doc",
+      "path": "raw/congbao/38309/2022_911---912_05-2022-TT-BXD.doc",
+      "sha256": "10bd8e69158298c12988759ce90b3991ed198d2325fa46f4d509a9467413b266",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

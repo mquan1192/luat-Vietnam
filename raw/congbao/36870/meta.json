@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36870",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2022-tt-bgddt-36870.htm",
+  "fetched_at": "2026-12-14T06:20:02.467422054Z",
+  "page_sha256": "0cedcbfda047d7c08cdcd058d2b3342113fce236d92c7e32bf404d9f107ae177",
+  "attrs": {
+    "Công báo": "267 + 268",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/01/2022",
+    "Ngày hiệu lực": "04/03/2022",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "03/2022/TT-BGDĐT",
+    "Trích yếu": "quy định về việc xác định chỉ tiêu tuyển sinh đại học, thạc sĩ, tiến sĩ và chỉ tiêu tuyển sinh cao đẳng ngành Giáo dục Mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/267-268-36869.htm",
+  "cong_bao_title": "Công báo số 267 + 268 ngày 2022-03-12",
+  "files": [
+    {
+      "name": "2022_267 + 268_03-2022-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlcvpIF45CYVIZs_3JpDmpQnMusua-igxYLq0Yy_ygUVmr3KgPnmKHE-qj_a-FK_AiRHeGmmImMaEY00uSTdDXg~~&file_name=2022_267+%2b+268_03-2022-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_267 + 268_03-2022-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlcvpIF45CYVIZs_3JpDmpY0ZQ9hIKQzEbPmdDht7EoZAyequ0fzhTp6WHlkbssltLIUCM-83P3OzfDy6PZmy4g~~&file_name=2022_267+%2b+268_03-2022-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/36870/2022_267---268_03-2022-TT-BGDĐT.doc",
+      "sha256": "ce62d752708a84a71e4fbcc7674e38e8e1373366309c954b672d5436258553b3",
+      "bytes": 1622016,
+      "content_type": "application/msword"
+    }
+  ]
+}

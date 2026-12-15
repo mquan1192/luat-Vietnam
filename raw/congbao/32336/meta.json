@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32336",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2020-tt-btttt-32336.htm",
+  "fetched_at": "2026-12-14T06:57:51.638043211Z",
+  "page_sha256": "a68a4df25081153bcbc5821cc193a34027de85e9404c72bcde3e7cf0e00a5e44",
+  "attrs": {
+    "Công báo": "1035 + 1036",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/10/2020",
+    "Ngày hiệu lực": "12/12/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "29/2020/TT-BTTTT",
+    "Trích yếu": "hướng dẫn bổ nhiệm và xếp lương đối với chức danh nghề nghiệp viên chức chuyên ngành công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1035-1036-32334.htm",
+  "cong_bao_title": "Công báo số 1035 + 1036 ngày 2020-11-08",
+  "files": [
+    {
+      "name": "2020_1035 + 1036_29-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRql7v7AHykNW6PSo6s8aTGpGcZtb50tACX0BUI1VruAQlfAQQilihyLtSy_-sNNbI2-ZZ4cLkYX7U83YFKzmFMQ~~&file_name=2020_1035+%2b+1036_29-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_1035 + 1036_29-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRql7v7AHykNW6PSo6s8aTGp-Ih_3NbHrixZ8ieGpF3je7jdEjJ8C_E5nzsFzq0Knq64kBM8F0iZ-t4IhsgDji3w~~&file_name=2020_1035+%2b+1036_29-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32336/2020_1035---1036_29-2020-TT-BTTTT.doc",
+      "sha256": "7f6722297f98f79ba157d5fd15a5a4d294ffd286c098baa88ff4a6038cb26edb",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

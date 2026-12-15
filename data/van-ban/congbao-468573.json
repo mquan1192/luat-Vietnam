@@ -3107,5 +3107,24 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2019/QH14",
+      "id": "congbao-29273"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "170/2026/NĐ-CP",
+      "id": "congbao-469562"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

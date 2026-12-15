@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45611",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2025-tt-bnnmt-45611.htm",
+  "fetched_at": "2026-12-14T04:54:49.242569675Z",
+  "page_sha256": "192e818be867e4088bb9a0cec3d057780546fa69d6d22c0e02f40089250be1c8",
+  "attrs": {
+    "Công báo": "983 + 984",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/07/2025",
+    "Ngày hiệu lực": "19/01/2026",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "42/2025/TT-BNNMT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về khử khuẩn nhiệt chất thải y tế lây nhiễm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/983-984-45609.htm",
+  "cong_bao_title": "Công báo số 983 + 984 ngày 2025-07-26",
+  "files": [
+    {
+      "name": "2025_983 + 984_42-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWLlQHacZJbFbAahVk3GGnHEPRH9xx4S9OySNDVGIfL5JeWWTVXz18YGe6eIe2yCDIYDTeFjfQUwckXTr0H2N4w~~&file_name=2025_983+%2b+984_42-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_983 + 984_42-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWLlQHacZJbFbAahVk3GGnE3EsvGoqNLdyBEGVMHZCFdxTIcuiPxW_GFMJwQ1voTm324Guoi5WJh1Lrqop2q64g~~&file_name=2025_983+%2b+984_42-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45611/2025_983---984_42-2025-TT-BNNMT.doc",
+      "sha256": "d7db4fce3afcb1978ba0d7630f3ae3891a8be6d80ab2742ff3a959c06e83ec68",
+      "bytes": 178176,
+      "content_type": "application/msword"
+    }
+  ]
+}

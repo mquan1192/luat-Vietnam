@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-97-2013-tt-btc-7193.htm",
+  "fetched_at": "2026-12-14T13:22:36.911223450Z",
+  "page_sha256": "9c3de557c15325b1657e4d8fb3e5f90da4b08a1941faa333a03afab274ab8e97",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/07/2013",
+    "Ngày hiệu lực": "05/09/2013",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "97/2013/TT-BTC",
+    "Trích yếu": "quy định sửa đổi, bổ sung hệ thống mục lục ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-7188.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2013-08-11",
+  "files": [
+    {
+      "name": "2013_471 + 472-97_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKIcmBAx4eh55KkcUcQE92ZM-CsAhzaByyi5IP_Zmxd3Ns9vCPgK4ovbyTrbLo7J1&file_name=2013_471+%2b+472-97_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7193/2013_471---472-97_2013_TT-BTC.pdf",
+      "sha256": "0636651a9d5a05874db2a4c7248cd4d91de26df8167d91568cb3bdc13a56a56f",
+      "bytes": 360962,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13599",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-149-2011-ttlt-btc-bvhttdl-13599.htm",
+  "fetched_at": "2026-12-14T15:03:06.030453306Z",
+  "page_sha256": "8a27fc23b46f9739528a33bb7e01babc6dbbace1cd22043c70e9b40ab0c8e89c",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "07/11/2011",
+    "Ngày hiệu lực": "25/12/2011",
+    "Người ký": "LÊ KHÁNH HẢI - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "149/2011/TTLT-BTC-BVHTTDL",
+    "Trích yếu": "hướng dẫn thực hiện chế độ dinh dưỡng đặc thù đối với vận động viên, huấn luyện viên thể thao thành tích cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-13591.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2011-12-04",
+  "files": [
+    {
+      "name": "2011_611 + 612-149_2011_TTLT-BTC-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxuyjASH02FFCoiPhFX3wEeAa7FSWpmV8kfL7DvH0HNiNPAlFPsc76vdF8AIvD5EIJglwzc7bzyXD0LH2mS5E_A~~&file_name=2011_611+%2b+612-149_2011_TTLT-BTC-BVHTTDL.pdf",
+      "path": "raw/congbao/13599/2011_611---612-149_2011_TTLT-BTC-BVHTTDL.pdf",
+      "sha256": "b200c52730d5ee68277d86108178e1f3e4174aa4825b11258debdbaa6e5c7303",
+      "bytes": 243936,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

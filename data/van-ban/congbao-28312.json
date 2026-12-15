@@ -134,5 +134,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "68/2015/NĐ-CP",
+      "id": "congbao-16259"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "68/2015/NĐ-CP",
+      "id": "congbao-16259"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "64/2022/NĐ-CP",
+      "id": "congbao-37900"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

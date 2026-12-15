@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23603",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2017-tt-btc-23603.htm",
+  "fetched_at": "2026-12-14T09:04:05.202932216Z",
+  "page_sha256": "7ed6c2d756100a42b08aa661677fe2ed8688d3d6e1377b93208e4ce13c705eb1",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/04/2017",
+    "Ngày hiệu lực": "05/06/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "30/2017/TT-BTC",
+    "Trích yếu": "quy định tạm ứng ngân quỹ nhà nước cho ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-23765.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2017-05-15",
+  "files": [
+    {
+      "name": "2017_353 + 354_30-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh8oFjDXaOC7SR6w8Z6FXv9rooCxWiwueEpFHPqL7dFPqmUlPHaGpC5V9Hc8-LNru5x2lgBft88kNCADaM0-hSg~~&file_name=2017_353+%2b+354_30-2017-TT-BTC.doc",
+      "path": "raw/congbao/23603/2017_353---354_30-2017-TT-BTC.doc",
+      "sha256": "053973ec145bd15e2b64079d3738cdb3cd2e41a5482af2d3590df7d64314c56f",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_353 + 354_30-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh8oFjDXaOC7SR6w8Z6FXv9Yrb5Gy_86tgF2knEzsmMhj9nz5fr-hNJUOqDaOwGWSjDIlxsXgI6FVI21Wf-cg_A~~&file_name=2017_353+%2b+354_30-2017-TT-BTC.pdf"
+    }
+  ]
+}

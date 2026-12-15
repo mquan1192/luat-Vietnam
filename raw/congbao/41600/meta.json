@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41600",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2024-tt-btc-41600.htm",
+  "fetched_at": "2026-12-14T05:34:51.978287947Z",
+  "page_sha256": "5c4640383c94edd155a9d48d4b0be68fd8e11738113a5050a8c8e8c4683c1461",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/03/2024",
+    "Ngày hiệu lực": "15/05/2024",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "20/2024/TT-BTC",
+    "Trích yếu": "quy định về định mức chi phí nhập, chi phí xuất hàng dự trữ quốc gia tại cửa kho dự trữ quốc gia do Tổng cục Dự trữ Nhà nước trực tiếp quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-41598.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2024-04-14",
+  "files": [
+    {
+      "name": "2024_505 + 506_20-2024-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD53yP5cR8MXfJVi5QNsW94KNmny8ZrxaoltdxmGKjRuXVj1fpqc1ULG8msZZhsbmIN7pwxQQI1xL3PzPWdDEHA~~&file_name=2024_505+%2b+506_20-2024-TT-BTC.pdf"
+    },
+    {
+      "name": "2024_505 + 506_20-2024-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD53yP5cR8MXfJVi5QNsW9xYyfvAl7C1xgQLx35Cfy88h94hROxglc5dAc9ewy0HpYJzHg5uIsTAnP0vZCRY-Cw~~&file_name=2024_505+%2b+506_20-2024-TT-BTC.doc",
+      "path": "raw/congbao/41600/2024_505---506_20-2024-TT-BTC.doc",
+      "sha256": "83370c98653bfc655c6c9ea3235c6471016f9a8136c1c8f60d473b0aec04e42a",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

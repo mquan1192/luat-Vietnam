@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470110",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-127-2026-tt-bca-470110.htm",
+  "fetched_at": "2026-12-14T04:21:45.144951340Z",
+  "page_sha256": "d66c458f899170b815d4e3636f02b927474e623d6a06d181df104a0d10e0f2eb",
+  "attrs": {
+    "Công báo": "449",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "127/2026/TT-BCA",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật quốc gia về thiết kế và xây dựng các cơ sở giam giữ trong Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-47378.htm",
+  "cong_bao_title": "Công báo số 449 ngày 2026-07-28",
+  "files": [
+    {
+      "name": "2026_449_127/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB8Po6FcV1IByJhAA70jSSezyn0EKU-YObAVW3yemK0yMnji-unfdm1lpxp1zx0xsw0v4pGQc1c5caZeQvvILAQ~~&file_name=2026_449_127%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/470110/2026_449_127-2026-TT-BCA.docx",
+      "sha256": "ae8570f94bf44c642bafb75dde629091b6bf485cc6db67b7340f04be160a5aac",
+      "bytes": 98443,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_449_127/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB8Po6FcV1IByJhAA70jSSXBiHxdKqmIx9bKOCrR3wTUnSiKhDrOY_p-sqD9J32ZLTAHpIMSRxbSPe0Ct1gyI5w~~&file_name=2026_449_127%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

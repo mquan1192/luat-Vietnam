@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12542",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-46-2014-qd-ttg-12542.htm",
+  "fetched_at": "2026-12-14T09:22:06.332768629Z",
+  "page_sha256": "65c6a75c1c8c6775a94c31bf464049256e0d43b2c79080cdc7c81dafaca3e51f",
+  "attrs": {
+    "Công báo": "793 + 794",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/08/2014",
+    "Ngày hiệu lực": "01/10/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "46/2014/QĐ-TTg",
+    "Trích yếu": "quy định về dự báo, cảnh báo và truyền tin thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/793-794-12539.htm",
+  "cong_bao_title": "Công báo số 793 + 794 ngày 2014-08-30",
+  "files": [
+    {
+      "name": "2014_793 + 794-46_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR97O5wfGsQh-yt7Wz6zwp-d_fg8B3CWoWv9dUBEgcXiA4Kbll1uiyH1hPRW14b_4K&file_name=2014_793+%2b+794-46_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12542/2014_793---794-46_2014_QĐ-TTg.pdf",
+      "sha256": "d58a9c10b44cd99b57fb006e1654a684508a23f5eb8f222560418de9d67d4a74",
+      "bytes": 1420868,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

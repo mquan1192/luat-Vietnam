@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3893",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2010-tt-bgtvt-3893.htm",
+  "fetched_at": "2026-12-14T08:55:00.909235553Z",
+  "page_sha256": "87f9f59fc1593c357ea6e5f3781d7856e0d1ec66d6f45934727f907c7264b123",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2010",
+    "Ngày hiệu lực": "15/11/2010",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "30/2010/TT-BGTVT",
+    "Trích yếu": "quy định về phòng, chống khắc phục hậu quả lụt, bão trong ngành đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-3879.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2010-10-28",
+  "files": [
+    {
+      "name": "2010_609 + 610-30_2010_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROD6qhUUXhvGPXhH9jfdXFBD8IdI8WJLHJER2tFmlphFGrD5k0BAdXoDEU0bNS5eObJruRX7d8OhwdFCzw4_z7Q~~&file_name=2010_609+%2b+610-30_2010_TT-BGTVT.pdf",
+      "path": "raw/congbao/3893/2010_609---610-30_2010_TT-BGTVT.pdf",
+      "sha256": "e293b3a6960550db589159d1f816248711812f917bf37109e90130844bf0eced",
+      "bytes": 412365,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

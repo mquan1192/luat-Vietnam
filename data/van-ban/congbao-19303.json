@@ -1449,5 +1449,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Đối ngoại, hội nhập"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "52/2017/NĐ-CP",
+      "id": "congbao-23517"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "132/2018/NĐ-CP",
+      "id": "congbao-27400"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

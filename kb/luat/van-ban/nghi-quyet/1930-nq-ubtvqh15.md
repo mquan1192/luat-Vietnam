@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-12-09
 ngay_hieu_luc: 2025-12-09
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1930-nq-ubtvqh15-46819.htm
 fetched_at: 2026-12-13T22:38:39.274848621+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Nghị quyết số 1930/NQ-UBTVQH15: về việc phê chuẩn kết quả bầu Trưởng Đoàn đại biểu Quốc hội khóa XV tỉnh Quảng Ninh.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T22:38:39.274848621+00:00
 | Ngày hiệu lực | 09/12/2025 |
 | Người ký | Trần Thanh Mẫn |
 | Trích yếu | về việc phê chuẩn kết quả bầu Trưởng Đoàn đại biểu Quốc hội khóa XV tỉnh Quảng Ninh. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

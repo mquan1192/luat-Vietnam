@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24404",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2017-tt-bgtvt-24404.htm",
+  "fetched_at": "2026-12-14T08:41:32.844934794Z",
+  "page_sha256": "6287426e49ead89474b24219d68669d549d8808a783571221d022455c48c0446",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2017",
+    "Ngày hiệu lực": "01/10/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "24/2017/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung Phụ lục III và Phụ lục V ban hành kèm theo Thông tư số 43/2015/TT-BGTVT ngày 20 tháng 8 năm 2015 của Bộ trưởng Bộ Giao thông vận tải quy định thủ tục cấp, phê duyệt, thu hồi Bản công bố phù hợp lao động hàng hải và Giấy chứng nhận Lao động hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-24403.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2017-08-14",
+  "files": [
+    {
+      "name": "2017_585 + 586_24-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_mvXCHl-oGqrD8M23Y8qGDWamQXA4sAzv8u3mO537-3kNwyQ8dhejH6cMB3JuAFb_zW9Ng7n62VmPb8ImwWj7A~~&file_name=2017_585+%2b+586_24-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_585 + 586_24-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_mvXCHl-oGqrD8M23Y8qGC-nHuY7roqMXmWCE2OAoXeeEf09a4CskDxM7KQO8SZXN5e_4vVRXczQKFlPiyZ9_g~~&file_name=2017_585+%2b+586_24-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/24404/2017_585---586_24-2017-TT-BGTVT.doc",
+      "sha256": "f67d08e2562c30ce7a014e97c9501b149344abfb17d7fe2ec281c6be4b04ad82",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

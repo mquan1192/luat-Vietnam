@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45321",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2025-tt-btp-45321.htm",
+  "fetched_at": "2026-12-14T04:59:05.884453910Z",
+  "page_sha256": "ea50b34b82a2dc5d62a2ca23c2dc0a501b5b3267765dd8c161077f01bff2e8cb",
+  "attrs": {
+    "Công báo": "863 + 864 , 865 + 866",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/06/2025",
+    "Ngày hiệu lực": "04/08/2025",
+    "Người ký": "Nguyễn Thanh Ngọc",
+    "Số, ký hiệu": "10/2025/TT-BTP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 10/2020/TT-BTP ngày 28 tháng 12 năm 2020 của Bộ trưởng Bộ Tư pháp ban hành, hướng dẫn việc ghi chép, sử dụng, quản lý và lưu trữ Sổ, mẫu giấy tờ, hồ sơ nuôi con nuôi được sửa đổi, bổ sung một số điều theo Thông tư số 07/2023/TT-BTP."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-45314.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2025-07-10",
+  "files": [
+    {
+      "name": "2025_863 + 864_10-2025-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHnN08tWxfYzOGX1MGheYp84dBVyElmrIcShZfySH6p9tN0B3QTGyrpByo7VMgst64Ph7LzEntrzzLnYM0HjCzQ~~&file_name=2025_863+%2b+864_10-2025-TT-BTP.pdf"
+    },
+    {
+      "name": "2025_863 + 864_10-2025-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHnN08tWxfYzOGX1MGheYp04p_W-SbVaR5Lr0dRnB7kTtGnX3ncPHFXWOQDeKeO6c3Pv9u02aejwttjkrkAOJ7g~~&file_name=2025_863+%2b+864_10-2025-TT-BTP.doc",
+      "path": "raw/congbao/45321/2025_863---864_10-2025-TT-BTP.doc",
+      "sha256": "3b0b47f66f52ed8910e80ea81c133b953c544fc2d993b2f4b2a362a066940019",
+      "bytes": 242688,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_865 + 866_10-2025-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHnN08tWxfYzOGX1MGheYp-spVkoNx_hZ8hzQXUwcKUZMkRfsC7jKn75owo0eXWwnVuBBiIgheH04DyHP-WZK5Q~~&file_name=2025_865+%2b+866_10-2025-TT-BTP.pdf"
+    },
+    {
+      "name": "2025_865 + 866_10-2025-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHnN08tWxfYzOGX1MGheYp2FrmaxGxw2FxWKlOLkI_60N9jKy8soHOZR3kEz46TaEX38biGZungXT3UTpbw3GHA~~&file_name=2025_865+%2b+866_10-2025-TT-BTP.doc",
+      "path": "raw/congbao/45321/2025_865---866_10-2025-TT-BTP.doc",
+      "sha256": "38fe34f8d1e02be8e1cb12947a2437bb739ebe12f4dd135089f3fd436ed37456",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    }
+  ]
+}

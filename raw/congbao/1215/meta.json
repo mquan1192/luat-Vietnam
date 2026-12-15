@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1215",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2010-tt-bgddt-1215.htm",
+  "fetched_at": "2026-12-14T14:44:44.572377503Z",
+  "page_sha256": "e2894cf3600c0cb7fe7cdddee093422ccce4374cb3e8a9cec2d6de7da4a079f3",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2010",
+    "Ngày hiệu lực": "18/08/2010",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "19/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình khung khối ngành Khoa học sức khỏe trình độ trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-1210.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2010-08-05",
+  "files": [
+    {
+      "name": "2010_443 + 444-19_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsBk2CNljSUudk05kvFsJ1jOW2pbioDgYhjpUUCOJisWl0qCMOngTsab6kup96pgk&file_name=2010_443+%2b+444-19_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/1215/2010_443---444-19_2010_TT-BGDĐT.pdf",
+      "sha256": "03d36527f7e300b5d56034dfba231f22fb39ddaac9283f84167987c054d242c4",
+      "bytes": 587291,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38505",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2022-tt-nhnn-38505.htm",
+  "fetched_at": "2026-12-14T05:59:31.841815211Z",
+  "page_sha256": "fd2ecfd24c38dae39918ac885ebf6e4f7c191cb8cf245e650ba9bd5d1e1b6ff4",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "22/2022/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 05/2018/TT-NHNN ngày 12 tháng 3 năm 2018 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về hồ sơ, trình tự, thủ tục chấp thuận những thay đổi, danh sách dự kiến bầu, bổ nhiệm nhân sự của tổ chức tín dụng là hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-38502.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2023-01-20",
+  "files": [
+    {
+      "name": "2023_41 + 42_22-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVCZy-mFFdbU37RHMKaNVNkks3_SjjhfxMR6AVRIeP4KSh2_1XbQQbByl2oyhMhM7KvEmAU-JyuokSvv3v98L-A~~&file_name=2023_41+%2b+42_22-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_41 + 42_22-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVCZy-mFFdbU37RHMKaNVNpb9JnSkGwNUwh48lgYqOAsY51mMBcqGMUTC473bdFOnno6-NGvGHS0-AumMsPvZTg~~&file_name=2023_41+%2b+42_22-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38505/2023_41---42_22-2022-TT-NHNN.doc",
+      "sha256": "a06a7d289a0b07f8ee5ac19472cbd2dd3ae7d86384172d2c88e9511e4390c592",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

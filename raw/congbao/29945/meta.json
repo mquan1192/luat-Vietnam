@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29945",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2019-tt-bgtvt-29945.htm",
+  "fetched_at": "2026-12-14T07:22:43.941158603Z",
+  "page_sha256": "33e85db00c81524778c9f6e6ff331f3d5253d51b4ef7fdcb6885e505ad9b11e0",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2019",
+    "Ngày hiệu lực": "01/08/2020",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "43/2019/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 17/2017/TT-BGTVT ngày 31 tháng 5."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-29942.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2019-11-19",
+  "files": [
+    {
+      "name": "2019_903 + 904_43-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1xV8SM5ExqmljyzIpPPGWu05PWEL8kOAXsLkQOLOhbu-vlNrcz51hM-lWMpni5SNJcZ_T4NKe9lQ2KCjbInaJQ~~&file_name=2019_903+%2b+904_43-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_903 + 904_43-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1xV8SM5ExqmljyzIpPPGWh7G5vxBRYoFwC_fdYploWN3P5RGceJJOIsXP-wAO_2_BztLTXRgFJHTg9zIjKFxpw~~&file_name=2019_903+%2b+904_43-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/29945/2019_903---904_43-2019-TT-BGTVT.doc",
+      "sha256": "208d510b1ddfad3503ff983d8a5b76bff2325e4c7906671d30af7844c31726c5",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

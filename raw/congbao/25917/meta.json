@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25917",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2018-tt-bqp-25917.htm",
+  "fetched_at": "2026-12-14T08:18:53.447774778Z",
+  "page_sha256": "9efab85b2301921e12ad5e7ceccce3ad6b1a31b3e14c98c0ef52256367d9ab7a",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/02/2018",
+    "Ngày hiệu lực": "26/03/2018",
+    "Người ký": "",
+    "Số, ký hiệu": "19/2018/TT-BQP",
+    "Trích yếu": "quy định về chức danh cán bộ Ngành Thi hành án Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-25916.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2018-02-26",
+  "files": [
+    {
+      "name": "2018_409 + 410_19-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRijZ-vvgp6Rp4V05YxQCOSbq326X0T-8AJ7iV6vYHg_7hwykisvWqntVtFDPQUbALpG9xLt4kzUM8GDFDlmyz3Q~~&file_name=2018_409+%2b+410_19-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2018_409 + 410_19-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRijZ-vvgp6Rp4V05YxQCOSTqAUJlE9EZzyC-ai-pw9dsljVjiRRTWOt-Pc3DPvyeCHK8-pODFmsIPwDyHBesW_A~~&file_name=2018_409+%2b+410_19-2018-TT-BQP.doc",
+      "path": "raw/congbao/25917/2018_409---410_19-2018-TT-BQP.doc",
+      "sha256": "717ef0f76be0aa6333620f688436f5a5c284d0ba8d042264f9beefd3da049629",
+      "bytes": 17367040,
+      "content_type": "application/msword"
+    }
+  ]
+}

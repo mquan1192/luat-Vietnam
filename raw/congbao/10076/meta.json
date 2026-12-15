@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10076",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-nhnn-10076.htm",
+  "fetched_at": "2026-12-14T11:39:58.460213528Z",
+  "page_sha256": "c692f6e19aced706808949e219fb10dd7b55d4072b6c2aa5e94da5c4ad40dae9",
+  "attrs": {
+    "Công báo": "865 + 866",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/11/2013",
+    "Ngày hiệu lực": "02/01/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "23/2013/TT-NHNN",
+    "Trích yếu": "quy định việc các tổ chức tín dụng nhà nước duy trì số dư tiền gửi tại Ngân hàng Chính sách xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/865-866-10073.htm",
+  "cong_bao_title": "Công báo số 865 + 866 ngày 2013-12-05",
+  "files": [
+    {
+      "name": "2013_865 + 866-23_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyaJWh2BpOhuQC-RU7zCAF65ZOi0UBnFFpXEni0UjGaZFh3y0Li3DFrLeWpJV8nBiCOdFbJ1f08NvDnmgnCUMwQ~~&file_name=2013_865+%2b+866-23_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/10076/2013_865---866-23_2013_TT-NHNN.pdf",
+      "sha256": "27cd8b5e85b133a1424a1e8a46e12277a8d915daa44d29a3947f0aa068860e6c",
+      "bytes": 420093,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

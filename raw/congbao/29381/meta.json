@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29381",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2019-tt-nhnn-29381.htm",
+  "fetched_at": "2026-12-14T07:28:26.661314810Z",
+  "page_sha256": "243b8957d87a09a6855c38e7c4709660ca46b6bd4f50b1aca6d901890fd43816",
+  "attrs": {
+    "Công báo": "619 + 620",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2019",
+    "Ngày hiệu lực": "16/09/2019",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "09/2019/TT-NHNN",
+    "Trích yếu": "quy định về chế độ báo cáo định kỳ của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-29379.htm",
+  "cong_bao_title": "Công báo số 619 + 620 ngày 2019-08-12",
+  "files": [
+    {
+      "name": "2019_619 + 620_09-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDugWX8z_TNeYBQqZ7-nR4rHolt_hlHyPYSfqHAz2q4xUcv32mMwwEqigbptXKRzqIY9kofD2YJb5bbYP8ju9RQ~~&file_name=2019_619+%2b+620_09-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_619 + 620_09-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDugWX8z_TNeYBQqZ7-nR4soD18Vz_XEQjJ1OAnPtqpLICZ-kvvywh3S4012Bx6_CutbfxZL5dsUagI1MXqSJkw~~&file_name=2019_619+%2b+620_09-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29381/2019_619---620_09-2019-TT-NHNN.doc",
+      "sha256": "70e119c92855d8066a4e0a37bddb21b251712938769a3d011243ac9527cce85d",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

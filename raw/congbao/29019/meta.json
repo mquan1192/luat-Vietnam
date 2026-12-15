@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29019",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2019-tt-btc-29019.htm",
+  "fetched_at": "2026-12-14T07:32:13.640950399Z",
+  "page_sha256": "693c151e3ede93ef9cea8faf960c70491656f450a8fd451432d4ab7f17caafd5",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/05/2019",
+    "Ngày hiệu lực": "15/07/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "28/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số Điều của Thông tư số 01/2018/TT-BTC ngày 02 tháng 01 năm 2018 của Bộ Tài chính quy định việc quản lý và sử dụng kinh phí bảo đảm trật tự an toàn giao thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-29017.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2019-06-03",
+  "files": [
+    {
+      "name": "2019_463 + 464_28-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgA_anRVRJ9MIKmoyGs7S18l4TOziobayQBWrQdfuoIS5p0sChYEwI6tZxNRn4WDMZpn3lyBcDX7F3CsC9hunQA~~&file_name=2019_463+%2b+464_28-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_463 + 464_28-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgA_anRVRJ9MIKmoyGs7S1yRJN8FpwoP1__8_E8dYvQY6CT3Z2QBlBl_LfHE3SLgQ0D4YvvA14_rKdC27ktto7w~~&file_name=2019_463+%2b+464_28-2019-TT-BTC.doc",
+      "path": "raw/congbao/29019/2019_463---464_28-2019-TT-BTC.doc",
+      "sha256": "11e7e130f115576b3be6a261eaa6243abd3e913fdee1ec693d779ab09dad39c1",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

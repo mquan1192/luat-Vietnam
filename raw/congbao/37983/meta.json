@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37983",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2022-tt-bnnptnt-37983.htm",
+  "fetched_at": "2026-12-14T06:06:30.752538079Z",
+  "page_sha256": "9bcffb132a415fa2cfbb6b21f01294c40ee56bf38b69c4776fac36415c0ba904",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2022",
+    "Ngày hiệu lực": "28/11/2022",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "13/2022/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư về quản lý thuốc thú y."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-37979.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2022-10-10",
+  "files": [
+    {
+      "name": "2022_751 + 752_13-2022-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMCQzAlqTigXfJCpuVyA242PoBFn5-Wb9irMeCKWGSqL3ZDPcWLdjL028NrL6pNR_FZz1jc6HGa0-1yx-vPCPPA~~&file_name=2022_751+%2b+752_13-2022-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2022_751 + 752_13-2022-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMCQzAlqTigXfJCpuVyA245R2tyiMvJp9tAuVljmPSH4dTPqzMFs-Eio7cqJpZLZ1dfROlpJ77wn4pbAwDF-ibA~~&file_name=2022_751+%2b+752_13-2022-TT-BNNPTNT.doc",
+      "path": "raw/congbao/37983/2022_751---752_13-2022-TT-BNNPTNT.doc",
+      "sha256": "2909982e06c08b4e08565264e9eaca8d69bbf2635fb948aab659bfd89d5d78ba",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

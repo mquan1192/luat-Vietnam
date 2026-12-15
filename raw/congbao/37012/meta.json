@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37012",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2022-tt-btc-37012.htm",
+  "fetched_at": "2026-12-14T06:18:48.362873537Z",
+  "page_sha256": "7a9ec3aeaf66d0029b9318c536c67347eebb16cc8155bac8c03569113bc284fa",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2022",
+    "Ngày hiệu lực": "15/05/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "22/2022/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý và sử dụng kinh phí chi thường xuyên thực hiện Chương trình trọng điểm quốc gia phát triển Toán học giai đoạn 2021 - 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-37008.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2022-04-19",
+  "files": [
+    {
+      "name": "2022_307 + 308_22-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8IYeB97Jb8XprpCW8KAmFgzzIvjX6YwuiH8FfLuQDjpn94w-czdIbdcm9CUT42Yn4QevKqpPZLknB1PxjAfhSA~~&file_name=2022_307+%2b+308_22-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_307 + 308_22-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8IYeB97Jb8XprpCW8KAmFpZMv5A-IUxpOOEfYqNBai_y7KUB1KudDmk1GsFwy3IdeymofFHD-1lXncplbnXkxA~~&file_name=2022_307+%2b+308_22-2022-TT-BTC.doc",
+      "path": "raw/congbao/37012/2022_307---308_22-2022-TT-BTC.doc",
+      "sha256": "f55f8b632829b065886a381b0e8e0d52dee4f7efeb0d0788876c7a53b9c62bee",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

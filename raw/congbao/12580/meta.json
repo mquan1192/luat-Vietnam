@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12580",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-4740-qd-bca-12580.htm",
+  "fetched_at": "2026-12-14T12:54:56.830416436Z",
+  "page_sha256": "c6216f821ff2057f2a27f397dbecc47c03bb6682d50a864c308f16f8092a183a",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/08/2014",
+    "Ngày hiệu lực": "17/08/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "4740/QĐ-BCA",
+    "Trích yếu": "về việc đính chính Thông tư số 28/2014/TT-BCA ngày 07/7/2014 của Bộ trưởng Bộ Công an quy định về công tác điều tra hình sự trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-12573.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2014-09-05",
+  "files": [
+    {
+      "name": "2014_801 + 802-4740_QĐ-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgQRbEO_VDn2oUkXfdavQ1gDt7ysF9IbcA1tZI0b3q_76h2LWfL0P7crCuYCYbaRD&file_name=2014_801+%2b+802-4740_Q%c4%90-BCA.pdf",
+      "path": "raw/congbao/12580/2014_801---802-4740_QĐ-BCA.pdf",
+      "sha256": "01cebf59175f785e3274c3dae55d0476a2d4b9f2c0fe1afa13d6e13b919d1ec8",
+      "bytes": 321796,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

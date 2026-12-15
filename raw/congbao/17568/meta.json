@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17568",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2012-tt-bgddt-17568.htm",
+  "fetched_at": "2026-12-14T13:37:49.934602987Z",
+  "page_sha256": "05e43cd9db409383ac7003def77816cf7cdcb24da05bc9a1fb684041552ce01f",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2012",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "49/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về tiêu chuẩn đánh giá chất lượng chương trình đào tạo giáo viên trung học phổ thông trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-17565.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2012-12-31",
+  "files": [
+    {
+      "name": "2012_801 + 802-49_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMuao4FxEdZx0vp8NJ6fl3iCKsDsW5wkbx46_v6eLTzJ-ZFuia2A-mf_1SkV9rmU-xIbJgaiIB6hG4kB0p-JDfw~~&file_name=2012_801+%2b+802-49_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/17568/2012_801---802-49_2012_TT-BGDĐT.pdf",
+      "sha256": "afe517684ef19b7ce43faedf4d0504b619eb9e6d4e5759bef140ca3f177f045e",
+      "bytes": 283282,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25903",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-73-2017-tt-btnmt-25903.htm",
+  "fetched_at": "2026-12-14T08:21:31.918738527Z",
+  "page_sha256": "9bbaf237ae7935c1bd799917efdfcec54da00c663e52bb30a377c7957e616e2f",
+  "attrs": {
+    "Công báo": "401 + 402",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "15/03/2018",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "73/2017/TT-BTNMT",
+    "Trích yếu": "ban hành hệ thống chỉ tiêu thống kê ngành tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-25902.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2018-02-24",
+  "files": [
+    {
+      "name": "2018_401 + 402_73-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpYJi2xWQxfjNDzwcVCzYilhVPFAus_G0Tg22JpIYSsNJ4yI3TgkEEdpP2ZChh-6btgN0kuJEakSxM_XS424p2g~~&file_name=2018_401+%2b+402_73-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_401 + 402_73-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpYJi2xWQxfjNDzwcVCzYiqufYeCVB7QvDnsaJXcp0AE6dbgS1JacS3pkQvpxKIEj6GUf4yZlp9tC3u1Hi4PA8g~~&file_name=2018_401+%2b+402_73-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25903/2018_401---402_73-2017-TT-BTNMT.doc",
+      "sha256": "668178f819a7c3e73f9142ad3baf362d011ef01aa7ebd887c7348c84ce6e4b32",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

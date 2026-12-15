@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23779",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2017-tt-bgddt-23779.htm",
+  "fetched_at": "2026-12-14T09:02:30.543273743Z",
+  "page_sha256": "26949f01dda02760ba1fcf7bc546dc93e47e38708fc717c31c6c3548e87a255c",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/05/2017",
+    "Ngày hiệu lực": "20/06/2017",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "11/2017/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế xét tặng Giải thưởng “Khoa học và công nghệ dành cho giảng viên trẻ trong các cơ sở giáo dục đại học”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-23777.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2017-05-21",
+  "files": [
+    {
+      "name": "2017_361 + 362_11-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7YPvt5D7m6TQ1YyerfDiVscN-q_gUJm0-YTF_tH9ils3UlTmo3QPMn67mgL6ExEce5dRPEo0-Z2rsedNVIn3SA~~&file_name=2017_361+%2b+362_11-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_361 + 362_11-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7YPvt5D7m6TQ1YyerfDiVq12nwShZL5Eb7K6GlJ64O0C7jMmF31FIjevpaLsMAaCrH-As3bAjW3OBbFdEAl8iw~~&file_name=2017_361+%2b+362_11-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/23779/2017_361---362_11-2017-TT-BGDĐT.doc",
+      "sha256": "8b40f261d61707bf82658645914e7ade4d1d88b69ca1f559bf5ec5f63f5b75a2",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "372",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2010-tt-bxd-372.htm",
+  "fetched_at": "2026-12-14T09:42:43.553970503Z",
+  "page_sha256": "af2853ba5e8507e8004e275e0afe61b63027470c596e8c2d241e8f74bbcba5ba",
+  "attrs": {
+    "Công báo": "380 + 381",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/05/2010",
+    "Ngày hiệu lực": "15/07/2010",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "05/2010/TT-BXD",
+    "Trích yếu": "hướng dẫn về đào tạo bồi dưỡng nghiệp vụ định giá xây dựng và cấp chứng chỉ kỹ sư định giá xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/380-381-352.htm",
+  "cong_bao_title": "Công báo số 380 + 381 ngày 2010-07-07",
+  "files": [
+    {
+      "name": "2010_380 + 381-05_2010_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb2lBumLdSVGKsG5ONJQT4Gwqp28rARdSzYSOQVl2F2fjUhptO8ITbyl54oBV4qBb&file_name=2010_380+%2b+381-05_2010_TT-BXD.pdf",
+      "path": "raw/congbao/372/2010_380---381-05_2010_TT-BXD.pdf",
+      "sha256": "7fb30dbd5fabb605c9ba9f3080cd3d9d8847990e4222167b7f62a56a7103a99d",
+      "bytes": 426404,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

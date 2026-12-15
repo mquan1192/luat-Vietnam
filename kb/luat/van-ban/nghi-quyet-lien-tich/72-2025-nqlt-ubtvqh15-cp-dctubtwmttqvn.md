@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-02-20
 ngay_hieu_luc: 2025-02-20
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-lien-tich-so-72-2025-nqlt-ubtvqh15-cp-dctubtwmttqvn-44329.htm
 fetched_at: 2026-12-14T00:15:55.596088612+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Nghị quyết liên tịch số 72/2025/NQLT/UBTVQH15-CP-ĐCTUBTWMTTQVN: quy định chi tiết việc tổ chức tiếp xúc cử tri của đại biểu Quốc hội và đại biểu Hội đồng nhân dân các cấp.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-14T00:15:55.596088612+00:00
 | Ngày hiệu lực | 20/02/2025 |
 | Người ký | ĐỖ VĂN CHIẾN - Phạm Minh Chính - Trần Thanh Mẫn |
 | Trích yếu | quy định chi tiết việc tổ chức tiếp xúc cử tri của đại biểu Quốc hội và đại biểu Hội đồng nhân dân các cấp. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "46234",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2025-tt-bct-46234.htm",
+  "fetched_at": "2026-12-14T04:51:01.760436473Z",
+  "page_sha256": "1de3fd546b633ae12c01da6035db32ab6dcc8011c43fb149bd17a1acd59b7ae1",
+  "attrs": {
+    "Công báo": "1399 + 1400 , 1401 + 1402",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2025",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Phạm Minh Chính - Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "49/2025/TT-BCT",
+    "Trích yếu": "quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại hàng hóa thuộc Hiệp định khung về Hợp tác Kinh tế Toàn diện giữa Chính phủ các Nước thành viên Hiệp hội các quốc gia Đông Nam Á và Chính phủ Đại Hàn Dân Quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1399-1400-46230.htm",
+  "cong_bao_title": "Công báo số 1399 + 1400 ngày 2025-09-26",
+  "files": [
+    {
+      "name": "2025_1399 + 1400_49-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpogbImCowcfulvvBhza7rAN2HrqsC5s6mWTPg_ntHRzNNS0fPvtl2NlwO3wOj3sSbb6SYiBKbe09yQXZBnFFYA~~&file_name=2025_1399+%2b+1400_49-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_1399 + 1400_49-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpogbImCowcfulvvBhza7rFurycU9yJyd9LLaTjjhZD9SzOqcl49Gxr9N1-YDxKIte0FvNiXapAxnnOpVpIgz8Q~~&file_name=2025_1399+%2b+1400_49-2025-TT-BCT.doc",
+      "path": "raw/congbao/46234/2025_1399---1400_49-2025-TT-BCT.doc",
+      "sha256": "b2e23ca0b75e911545630624e59f4e9298e81789b60b7bcc0c0819f81899d4f8",
+      "bytes": 1076736,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1401 + 1402_49-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpogbImCowcfulvvBhza7rKV4YDniqQle_Vnf9v28mdbXLX5ewaWQMQ9o-g3au0GHYKaidTcOYksOQ4mk69tTEg~~&file_name=2025_1401+%2b+1402_49-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_1401 + 1402_49-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpogbImCowcfulvvBhza7rOejxFa-fTXFX-m354VdLHu7haPac13za7yBo0q_l3qr6phSDPUCWrnwyldAykQRug~~&file_name=2025_1401+%2b+1402_49-2025-TT-BCT.doc",
+      "path": "raw/congbao/46234/2025_1401---1402_49-2025-TT-BCT.doc",
+      "sha256": "70aba292a254e6f54b444f7aa98f05e86c8aebde0993fec2ff5f1e2ae110b20a",
+      "bytes": 2038272,
+      "content_type": "application/msword"
+    }
+  ]
+}

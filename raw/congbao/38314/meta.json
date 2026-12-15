@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38314",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2022-tt-bgtvt-38314.htm",
+  "fetched_at": "2026-12-14T06:02:04.556595706Z",
+  "page_sha256": "04b57eccef4a2bab97d37d3a81392e2da5e94947b12a85ff91c954e41d8af1cc",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "31/2022/TT-BGTVT",
+    "Trích yếu": "hướng dẫn giá dịch vụ sự nghiệp công thông tin duyên hải sử dụng kinh phí ngân sách nhà nước từ nguồn kinh phí thường xuyên, thực hiện theo phương thức đặt hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-38311.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2022-12-18",
+  "files": [
+    {
+      "name": "2022_913 + 914_31-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQAO8dcdvQJ6kN2Hyz5u5OgSOHdlvssv9J4xcrB_0VY3q4Wxc7URg-PglGaNGyYssG0jPgyzNkjooZGDr1kHVTw~~&file_name=2022_913+%2b+914_31-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_913 + 914_31-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQAO8dcdvQJ6kN2Hyz5u5OqQvxrNFS9hdPeTkAF6UEl4KoQ3n1Iy_JOpzehZRGVSeIR9NOnqh8F3Sl8dVmxMubQ~~&file_name=2022_913+%2b+914_31-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/38314/2022_913---914_31-2022-TT-BGTVT.doc",
+      "sha256": "09756e513556ed54af37f8de563b2e26365dfe708c5bc7d77394cf63bc972219",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

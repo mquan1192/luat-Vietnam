@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "16810",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2012-tt-bgtvt-16810.htm",
+  "fetched_at": "2026-12-14T11:26:40.861003664Z",
+  "page_sha256": "f0bca20bdc1e5345c892f22a5a63443cbd4c93bfa36815a88cb5f49dcddb9271",
+  "attrs": {
+    "Công báo": "607 + 608 , 609 + 610 , 611 + 612 , 613 + 614",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2012",
+    "Ngày hiệu lực": "01/02/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "28/2012/TT-BGTVT",
+    "Trích yếu": "ban hành \"Quy chuẩn kỹ thuật quốc gia về trang bị an toàn tàu biển\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-16809.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2012-09-28",
+  "files": [
+    {
+      "name": "2012_607 + 608-28_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoR2CoOlnKggDo5g_eFwPz2bVgAsXVgFETb36TkTTm8VD3Nux-5IifFEW4Rw-eZo5-3aq-RwQ1_V3amanXcTobA~~&file_name=2012_607+%2b+608-28_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/16810/2012_607---608-28_2012_TT-BGTVT.pdf",
+      "sha256": "4d899a3962028bc4703f917ddb99310815f505bd3cd0b808a20aba4cf0660ceb",
+      "bytes": 1156138,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_609 + 610-28_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoR2CoOlnKggDo5g_eFwPz3GMTR1qkB5SQC_LaBo-IW5Jb5wuJe_LFGlo3Fl889K7vN8NzETrHc8oPraoQkv85A~~&file_name=2012_609+%2b+610-28_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/16810/2012_609---610-28_2012_TT-BGTVT.pdf",
+      "sha256": "014da0779f29cfb542d96189381abb63a70256812ebfbee177d4dd13839d0b56",
+      "bytes": 1052268,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_611 + 612-28_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoR2CoOlnKggDo5g_eFwPzw0Zqt25YUEQPLjYjE7VIfSzOugJOHQNtOqOOD60CU2okPwIJXAoaVXcP1NHhjnzbw~~&file_name=2012_611+%2b+612-28_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/16810/2012_611---612-28_2012_TT-BGTVT.pdf",
+      "sha256": "3a318fa011f1c2bd56ebaaeb65a65c5d9ba0d91744031b29626e4612e75db1dd",
+      "bytes": 979339,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

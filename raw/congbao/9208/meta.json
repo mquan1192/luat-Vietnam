@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9208",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-05-2011-ttlt-bkhdt-btc-9208.htm",
+  "fetched_at": "2026-12-14T11:39:40.751738370Z",
+  "page_sha256": "069ebb58c42b30a2ac4ad771c0ca501e20fb420b9da811b19a8d3b78668cad1b",
+  "attrs": {
+    "Công báo": "213 + 214",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "31/03/2011",
+    "Ngày hiệu lực": "16/05/2011",
+    "Người ký": "TRẦN VĂN HIẾU - NGUYỄN VĂN TRUNG",
+    "Số, ký hiệu": "05/2011/TTLT-BKHĐT-BTC",
+    "Trích yếu": "hướng dẫn trợ giúp đào tạo, bồi dưỡng nguồn nhân lực cho các doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/213-214-9204.htm",
+  "cong_bao_title": "Công báo số 213 + 214 ngày 2011-04-19",
+  "files": [
+    {
+      "name": "2011_213 + 214-05_2011_TTLT-BKHĐT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG7-KzDmwo3KF1lfbAbtWmEJ5WOyrm-NvEUOtzSexsGHADKa-gigC6tqUaUkkoI6Ky96O3-qHCALcR3LM9zYcFA~~&file_name=2011_213+%2b+214-05_2011_TTLT-BKH%c4%90T-BTC.pdf",
+      "path": "raw/congbao/9208/2011_213---214-05_2011_TTLT-BKHĐT-BTC.pdf",
+      "sha256": "64a529ea29f557b2d6b76d484a83aaaae76d03fbba173ce897f8cdffdbc0a7fe",
+      "bytes": 509567,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

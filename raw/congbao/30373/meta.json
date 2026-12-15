@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30373",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2019-tt-nhnn-30373.htm",
+  "fetched_at": "2026-12-14T07:13:34.241468644Z",
+  "page_sha256": "2ced3e8d00d43214b588bf7e42af1722b303b06d9f81b49e3788a45a1ac334f5",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "35/2019/TT-NHNN",
+    "Trích yếu": "quy định hạch toán kế toán tài sản cố định, công cụ, dụng cụ và vật liệu của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-30372.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2020-01-11",
+  "files": [
+    {
+      "name": "2020_31 + 32_35-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVKmznDmLhioJZewjgpVL42XG7zvDRPbcowZDRXn9WPAgcJyjCVYfraJIti9eRT0aEHVbqZuBg3ml0o2MrHwcog~~&file_name=2020_31+%2b+32_35-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_31 + 32_35-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVKmznDmLhioJZewjgpVL43unoNMmKkMDL3bNh9HEc3ZUjPePT_uK3jztI1OrCdSDV1LtB83bflyZXKYO6Ltijg~~&file_name=2020_31+%2b+32_35-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30373/2020_31---32_35-2019-TT-NHNN.doc",
+      "sha256": "0bd3ef6b73e11f36bedac9fb03ebfbfcc79e235b42c8cb2a2d8af9bc25db8b1a",
+      "bytes": 1703936,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9677",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2014-tt-bct-9677.htm",
+  "fetched_at": "2026-12-14T12:57:42.118001618Z",
+  "page_sha256": "6b4b74f132533ec446312dc63dbd4bda66c529650d6f2ccfe46433f445100443",
+  "attrs": {
+    "Công báo": "579 + 580",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2014",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "16/2014/TT-BCT",
+    "Trích yếu": "quy định về thực hiện giá bán điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/579-580-10597.htm",
+  "cong_bao_title": "Công báo số 579 + 580 ngày 2014-06-12",
+  "files": [
+    {
+      "name": "2014_579 + 580-16_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNmSK8C-t4CqmZLuvLJAB8qfB6jOIbbcbfF8XmBHa0J27M-1uNU4qwT4uZjY1tB44&file_name=2014_579+%2b+580-16_2014_TT-BCT.pdf",
+      "path": "raw/congbao/9677/2014_579---580-16_2014_TT-BCT.pdf",
+      "sha256": "fa77b40f5e6d137ea8a318bd9e07a6dc8d1c4aaf9e7ebfd7bc5c08c9972adb99",
+      "bytes": 425929,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

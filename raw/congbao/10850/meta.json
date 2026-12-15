@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10850",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-18-2011-ttlt-bgddt-byt-10850.htm",
+  "fetched_at": "2026-12-14T14:36:15.118323430Z",
+  "page_sha256": "dd4479dbc5ca8e7eeec02baacbefb9b5d6a473be8d764dcd036681d2c638aab3",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "BỘ Y TẾ - BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "28/04/2011",
+    "Ngày hiệu lực": "12/06/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN - TRẦN QUANG QUÝ",
+    "Số, ký hiệu": "18/2011/TTLT-BGDĐT-BYT",
+    "Trích yếu": "quy định các nội dung đánh giá công tác y tế tại các trường tiểu học, trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-10845.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2011-06-05",
+  "files": [
+    {
+      "name": "2011_351 + 352-18_2011_TTLT-BGDĐT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1KbkGKsmxzVxkyyp21KraaozZRSeKtNxI4PDBoElK-gyF_kGSiD7HZuN7HuJSeJ-yH3ctABWs7ZDN3Gz3Op7Ew~~&file_name=2011_351+%2b+352-18_2011_TTLT-BGD%c4%90T-BYT.pdf",
+      "path": "raw/congbao/10850/2011_351---352-18_2011_TTLT-BGDĐT-BYT.pdf",
+      "sha256": "eb0202ad88b3a049d179f982f24dccb62b2edb8b3b62e29d18d34e4c6df0d532",
+      "bytes": 386637,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

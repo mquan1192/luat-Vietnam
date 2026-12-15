@@ -225,5 +225,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "91/2010/NĐ-CP",
+      "id": "congbao-1831"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "97/2022/NĐ-CP",
+      "id": "congbao-38263"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "97/2022/NĐ-CP",
+      "id": "congbao-38263"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13208",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2011-tt-bnv-13208.htm",
+  "fetched_at": "2026-12-14T14:01:23.554394961Z",
+  "page_sha256": "3e99aacdefd6d605ec1b9964b801d90bde2c6824a140ddb3ed1d877e9b43fe9b",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2011",
+    "Ngày hiệu lực": "08/12/2011",
+    "Người ký": "NGUYỄN THÁI BÌNH",
+    "Số, ký hiệu": "13/2011/TT-BNV",
+    "Trích yếu": "quy định thời hạn bảo quản tài liệu hình thành trong hoạt động của Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-13207.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2011-11-14",
+  "files": [
+    {
+      "name": "2011_585 + 586-13_2011_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnZ-UQyOR7qBZn_YuVPxeqeckaHViY04uGdyTCdMQ_CGBb4uBmFADepi7S1Spc9dGyzk7G-YjPxBzpAF079ZJoA~~&file_name=2011_585+%2b+586-13_2011_TT-BNV.pdf",
+      "path": "raw/congbao/13208/2011_585---586-13_2011_TT-BNV.pdf",
+      "sha256": "ae415532b804a097cd3e8cee868789960d2ca8340e14fe27acb9ec7466b4f808",
+      "bytes": 1008661,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

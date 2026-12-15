@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "39703",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2023-tt-bkhdt-39703.htm",
+  "fetched_at": "2026-12-14T05:52:32.683984198Z",
+  "page_sha256": "7f1ecc6626f9828f0c02009baa53e385c6f1e8bdd89b0860cb56aae56e8a8209",
+  "attrs": {
+    "Công báo": "815 + 816 , 817 + 818",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/06/2023",
+    "Ngày hiệu lực": "10/08/2023",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "04/2023/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn yêu cầu nội dung và kỹ thuật của cơ sở dữ liệu hồ sơ quy hoạch và sơ đồ, bản đồ quy hoạch cấp quốc gia, quy hoạch vùng, quy hoạch tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/815-816-39696.htm",
+  "cong_bao_title": "Công báo số 815 + 816 ngày 2023-07-12",
+  "files": [
+    {
+      "name": "2023_815 + 816_04-2023-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE9pcfdh_7f2fZgHzPR4c_-BREl1cw3mC4McvicGyFFDgUn1Xgk_T8fZNUZQX_dLLWbEmRfdlpy-kBbxtKmqZ4Q~~&file_name=2023_815+%2b+816_04-2023-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2023_815 + 816_04-2023-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE9pcfdh_7f2fZgHzPR4c_wt9RBqVqhnOhavRu71JmqTgqj3VbM6yhIVQA5Qu_gKMxankmCtQ2e6jH3Y4iCjhdA~~&file_name=2023_815+%2b+816_04-2023-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/39703/2023_815---816_04-2023-TT-BKHĐT.doc",
+      "sha256": "a3e0aa3b9da343664d1c850ab2e566f78002e4f73977f46f682935ee7ad97689",
+      "bytes": 6520832,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_817 + 818_04-2023-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE9pcfdh_7f2fZgHzPR4c_5TeuH1hhGeVaM7WK3E1J90LghGerGRDe94RlIhphfrn0pvKayJgW6SuMPIqHrL-aQ~~&file_name=2023_817+%2b+818_04-2023-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2023_817 + 818_04-2023-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE9pcfdh_7f2fZgHzPR4c_8l7qanZa-oqcBzAWVMrxIisNdWqaZRvy83UgH--d-T06a2bPg6Lt_SCTYBi__cWGg~~&file_name=2023_817+%2b+818_04-2023-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/39703/2023_817---818_04-2023-TT-BKHĐT.doc",
+      "sha256": "b25ba516cb1f99a8cc1d3a2f3a5f8c9ae644b8c3734bab0c6946330bab318937",
+      "bytes": 6176768,
+      "content_type": "application/msword"
+    }
+  ]
+}

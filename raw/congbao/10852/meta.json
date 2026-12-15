@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10852",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-ttcp-10852.htm",
+  "fetched_at": "2026-12-14T12:08:26.068953045Z",
+  "page_sha256": "61e81e03372f34ddd554d4263e1910982bc9f995bdbe60445986776f7d7a0b4a",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2011",
+    "Ngày hiệu lực": "03/07/2011",
+    "Người ký": "TRẦN VĂN TRUYỀN",
+    "Số, ký hiệu": "06/2011/TT-TTCP",
+    "Trích yếu": "hướng dẫn xét tặng Kỷ niệm chương \"Vì sự nghiệp Thanh tra\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-10845.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2011-06-05",
+  "files": [
+    {
+      "name": "2011_351 + 352-06_2011_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4TJJDOhIwskG_F3sLI-0_vxBO4UdMDWCgkxame-WPMZyH3Aa6Fw1iLGJi8MJ2_X3o7beR1QLPSEvybKObHt9Pw~~&file_name=2011_351+%2b+352-06_2011_TT-TTCP.pdf",
+      "path": "raw/congbao/10852/2011_351---352-06_2011_TT-TTCP.pdf",
+      "sha256": "49ec5c721d6a29b16955f4c370213f76c372063e2b3e8dd164e24f272c14d7fd",
+      "bytes": 300153,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

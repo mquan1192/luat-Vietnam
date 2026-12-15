@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27599",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2018-tt-btc-27599.htm",
+  "fetched_at": "2026-12-14T08:02:23.753720557Z",
+  "page_sha256": "be821ce0a54645e3aefe2ca33e01fc10e63351652c35bf944e486b72d4a88ce6",
+  "attrs": {
+    "Công báo": "1035 + 1036",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/05/2018",
+    "Ngày hiệu lực": "15/07/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "51/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, sử dụng kinh phí thực hiện Quyết định số 2080/QĐ-TTg ngày 22 tháng 12 năm 2017 của Thủ tướng Chính phủ về việc phê duyệt điều chỉnh, bổ sung Đề án dạy và học ngoại ngữ trong hệ thống giáo dục quốc dân giai đoạn 2017 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1035-1036-27593.htm",
+  "cong_bao_title": "Công báo số 1035 + 1036 ngày 2018-11-15",
+  "files": [
+    {
+      "name": "2018_1035 + 1036_51-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwtsNIY1K3yXCFxIX6dXEfs6PPcFfGX03QOOTHEgxjO69kj4t-E15gNEogNs7P9-VlWrqoQZSOPgPenxTfzdwoQ~~&file_name=2018_1035+%2b+1036_51-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1035 + 1036_51-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwtsNIY1K3yXCFxIX6dXEfgWZ0JiDUTPNRgBRbtgqx1znnvTVZzGw40CkMVzFRSEGl2t19GO5u7oLVVbYda13ng~~&file_name=2018_1035+%2b+1036_51-2018-TT-BTC.doc",
+      "path": "raw/congbao/27599/2018_1035---1036_51-2018-TT-BTC.doc",
+      "sha256": "e211a6b9cf1807f64548845249805ed78279eb39d76b5fd4669bdc86c7b3b2a0",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

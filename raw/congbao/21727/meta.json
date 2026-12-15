@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "21727",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2016-tt-bct-21727.htm",
+  "fetched_at": "2026-12-14T09:27:07.130436882Z",
+  "page_sha256": "94e4cdc290848ee7a31b4882c45a557f78d919c3284c46545f3be338f22f1ff4",
+  "attrs": {
+    "Công báo": "11 + 12 , 13 + 14",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2016",
+    "Ngày hiệu lực": "16/01/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "25/2016/TT-BCT",
+    "Trích yếu": "quy định hệ thống điện truyền tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-21726.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2017-01-07",
+  "files": [
+    {
+      "name": "25_2016_TT-BCT(16218).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnqQKlOdMtUNE0qvjRsMN-tkt8c2evjp1vURPDbV8aLBA3YjSSwoR4NdH4kuQ4kC2&file_name=25_2016_TT-BCT(16218).pdf",
+      "path": "raw/congbao/21727/25_2016_TT-BCT-16218-.pdf",
+      "sha256": "569e580bad44e3f6ff7e84d8c01fb430b6ed763095e77a25813815717e6517ff",
+      "bytes": 1489684,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "25_2016_TT-BCT(16223).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnqQKlOdMtUNE0qvjRsMN-kvvMUapIaqrgHekeporwbq1QyGU4M6fMPpGhcdjPJuR&file_name=25_2016_TT-BCT(16223).pdf",
+      "path": "raw/congbao/21727/25_2016_TT-BCT-16223-.pdf",
+      "sha256": "6100f235384b4d1da0ddb9ae695d62a206fbbf27ca5191870c06578f639acf9b",
+      "bytes": 407242,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

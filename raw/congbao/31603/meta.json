@@ -1,0 +1,49 @@
+{
+  "source": "congbao",
+  "id": "31603",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2020-tt-bgddt-31603.htm",
+  "fetched_at": "2026-12-14T07:04:18.110466305Z",
+  "page_sha256": "60037c2f6bba66e545eeb9aac676eba037f7a60573466174f3da2afa5688f3c3",
+  "attrs": {
+    "Công báo": "671 + 672 , 673 + 674",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2020",
+    "Ngày hiệu lực": "01/09/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "17/2020/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định chuẩn quốc gia về ngôn ngữ ký hiệu cho người khuyết tật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-31596.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2020-07-12",
+  "files": [
+    {
+      "name": "2020_671 + 672_17-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA3QwqAtweR4AB87WDOuKVrw5CpXd6G4JW0lf6-8Dptsc3JlINDyXVIFIl0o692u1FfgJSGzggoXZiZ_3-cqdmw~~&file_name=2020_671+%2b+672_17-2020-TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/31603/2020_671---672_17-2020-TT-BGDĐT.pdf",
+      "sha256": "bca251c1d42a79fe988c96c71f27fe3ea1675987a2adaf32f7a64580db99bcdc",
+      "bytes": 4880826,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2020_671 + 672_17-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA3QwqAtweR4AB87WDOuKVl0OZqOEfhImkVPq73pVGvGxBUg23AqZIpUJtUrywpNhi-k_Hrgkv8X5Gm950XtYkw~~&file_name=2020_671+%2b+672_17-2020-TT-BGD%c4%90T.doc"
+    },
+    {
+      "name": "2020_673 + 674_17-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLNfpTPjo5CUC4kol_pBDwUzJhXIMiBYtghVZoQj-It5P0T9lr5K6uQzRpgYH8V0Ot3ENPddihcMIwwOfUS7LMA~~&file_name=2020_673+%2b+674_17-2020-TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/31603/2020_673---674_17-2020-TT-BGDĐT.pdf",
+      "sha256": "c7748939756db2c0e4b041390b2255510aa86d51f805032305db12124b2a5fa9",
+      "bytes": 5064326,
+      "content_type": "application/pdf"
+    },
+    {
+      "name": "2020_673 + 674_17-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLNfpTPjo5CUC4kol_pBDwajcCjsfIU5Nd-Kdu50Yd_Hht837prdU6JGNFNCYenUi0uAOTdly1Fn4alrPd2wzSw~~&file_name=2020_673+%2b+674_17-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31603/2020_673---674_17-2020-TT-BGDĐT.doc",
+      "sha256": "9c11e5aa813af2017e25e2e2ed24885bd2d0261668d77da6c82bcbcf1abb7644",
+      "bytes": 8840192,
+      "content_type": "application/msword"
+    }
+  ]
+}

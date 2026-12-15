@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27455",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-85-2018-tt-btc-27455.htm",
+  "fetched_at": "2026-12-14T07:54:38.927708788Z",
+  "page_sha256": "9f81fb47f53cdcb45312797767211af61c1f989851551aa1ee47bd28b1e86606",
+  "attrs": {
+    "Công báo": "1005 + 1006",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/09/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "85/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước cho công tác phòng ngừa, giải quyết tranh chấp đầu tư quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1005-1006-27450.htm",
+  "cong_bao_title": "Công báo số 1005 + 1006 ngày 2018-10-24",
+  "files": [
+    {
+      "name": "2018_1005 + 1006_85-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRneKfSQ8fB7r4g-WL6d0HPPcm6Gmv9V8AloM2mDFh7mYMKwbT0lyezqHUW7MxIBCenyHyoAX6KJAPKUhlT-7m-w~~&file_name=2018_1005+%2b+1006_85-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1005 + 1006_85-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRneKfSQ8fB7r4g-WL6d0HPFVidjX6ScyAIJexI6IsDft8RYASPv1WZwmpXx3ricL182roT_L0SL6JXS5vPWg_XA~~&file_name=2018_1005+%2b+1006_85-2018-TT-BTC.doc",
+      "path": "raw/congbao/27455/2018_1005---1006_85-2018-TT-BTC.doc",
+      "sha256": "fc4b87fb1d130b531bc1913a5fe30f0b47b690b34f033367ca7bb1170266208e",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

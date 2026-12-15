@@ -1583,5 +1583,23 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "4388/BHXH-CĐCS"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "4427/BHXHVN"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "4730/BHXH-CĐCS"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

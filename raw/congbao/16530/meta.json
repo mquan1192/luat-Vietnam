@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16530",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2012-tt-btttt-16530.htm",
+  "fetched_at": "2026-12-14T13:46:10.271449030Z",
+  "page_sha256": "72cd9051b09a26fea88315ca612f9d6204b1b077fffac24c1bcee30e560163f6",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2012",
+    "Ngày hiệu lực": "01/12/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "12/2012/TT-BTTTT",
+    "Trích yếu": "quy định về thi tuyển quyền sử dụng tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-16529.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2012-08-19",
+  "files": [
+    {
+      "name": "2012_503 + 504-12_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaQHKN9EJHKhHiqOkIzxVe_1AdUJsTWC-Y_bbZh65qcZ0Blfefqjg3JcYv29UqsnW-U3EApIm6yhKjEuEtyLSHw~~&file_name=2012_503+%2b+504-12_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/16530/2012_503---504-12_2012_TT-BTTTT.pdf",
+      "sha256": "8a0c44653025d8271f0bd1ea4301fe10f8fab2578371d78835607e87a2695594",
+      "bytes": 261091,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

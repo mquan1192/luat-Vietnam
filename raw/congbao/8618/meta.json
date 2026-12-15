@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8618",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2011-tt-btc-8618.htm",
+  "fetched_at": "2026-12-14T14:32:16.118938680Z",
+  "page_sha256": "debeec23f1a4f9b0d9bc1d1db2eb33f668187485dfbca3bae4f35e7863121725",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/03/2011",
+    "Ngày hiệu lực": "01/05/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "31/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 100/2002/TT-BTC ngày 04/11/2002 của Bộ Tài chính hướng dẫn việc cấp bổ sung vốn điều lệ cho các Ngân hàng thương mại Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-8612.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2011-03-25",
+  "files": [
+    {
+      "name": "2011_157 + 158-31_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRINakuGPBa-js4INxllNpii7rDHrsezf0QN59YTuZs7k9-cuxQn2fog7mSGMrZVKH&file_name=2011_157+%2b+158-31_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8618/2011_157---158-31_2011_TT-BTC.pdf",
+      "sha256": "b2e79cf1f184cc9adb395cb7ddaf9a67d9d8cec1c99692d99b8b8ea1a07c9933",
+      "bytes": 270851,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

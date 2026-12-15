@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4831",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-30-2011-qd-ttg-4831.htm",
+  "fetched_at": "2026-12-14T13:29:22.798155326Z",
+  "page_sha256": "2a2dc57d3da1d29c0ea8948ecefd4017d59e58183cac1843631b6760590ac1e6",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "30/2011/QĐ-TTg",
+    "Trích yếu": "về chế độ thù lao đối với người đã nghỉ hưu giữ chức danh lãnh đạo chuyên trách tại các hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-10957.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2011-06-14",
+  "files": [
+    {
+      "name": "2011_365 + 366-30_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUIPD6BbY3xbx2LLfo4983qp5EM3c7DAQ6bn2ypeIsFSO9Gdlar9qHcJtFJHiRnpm&file_name=2011_365+%2b+366-30_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4831/2011_365---366-30_2011_QĐ-TTg.pdf",
+      "sha256": "63950245c9ef22a9b99c6cf7c2d08b7ef9cfc3b0f9ddb27f75294e1555d22725",
+      "bytes": 276670,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

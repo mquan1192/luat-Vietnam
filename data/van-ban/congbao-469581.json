@@ -178,5 +178,21 @@
         "(6) Chức vụ, chức danh của người lập biên bản (người giải quyết tố cáo hoặc người kiểm tra, xác minh thông tin về người tố cáo và điều kiện thụ lý tố cáo hoặc người xác minh nội dung tố cáo hoặc người tiếp nhận rút tố cáo)."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "25/2018/QH14",
+      "id": "congbao-26892"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "31/2019/NĐ-CP",
+      "id": "congbao-28838"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

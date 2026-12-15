@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27089",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2018-tt-bnnptnt-27089.htm",
+  "fetched_at": "2026-12-14T07:57:52.691534531Z",
+  "page_sha256": "38ebf9727f68b3d2e77f0f80a56f278a867c320fdef93ffa84f126077f5a9bae",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/08/2018",
+    "Ngày hiệu lực": "20/09/2018",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "08/2018/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong ngành Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-27088.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2018-08-27",
+  "files": [
+    {
+      "name": "2018_863 + 864_08-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5oe-8wUNhA4hptrlXetaNFrIygZAkcMK6DRav2pkSKuI9MTnMEwFNz-XgTj8ZP83ciKQ0htakOZb9DY0-QfJ6g~~&file_name=2018_863+%2b+864_08-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2018_863 + 864_08-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5oe-8wUNhA4hptrlXetaNLQUFHuCdP_rtW_kRUD4zZk5MVSGS96QDRAGlcwpetiu5MEkTuACgeJjGf_OvuADng~~&file_name=2018_863+%2b+864_08-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/27089/2018_863---864_08-2018-TT-BNNPTNT.doc",
+      "sha256": "042885e7d653a9079efd1dc6f7f4d741c7e8429d1dbea5ef7b486ba4ba8a3f15",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

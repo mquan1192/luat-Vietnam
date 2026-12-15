@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1348",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-74-2011-tt-bnnptnt-1348.htm",
+  "fetched_at": "2026-12-14T11:27:37.685210846Z",
+  "page_sha256": "bdc9b3e9a218b149c6957577f20f28a9d21bbac745275a8abbc6a5c3da08b5b0",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2011",
+    "Ngày hiệu lực": "15/12/2011",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "74/2011/TT-BNNPTNT",
+    "Trích yếu": "quy định về truy xuất nguồn gốc, thu hồi và xử lý thực phẩm nông lâm sản không bảo đảm an toàn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-13227.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2011-11-17",
+  "files": [
+    {
+      "name": "2011_589 + 590-74_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxGlf4HKERsp00pr_zfsU7XxMvS8SUuwzwim5vInelbyEQXofIDN7z8n6tmm4SteKHSVKnyG8iTd2lz9yfsoDbg~~&file_name=2011_589+%2b+590-74_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1348/2011_589---590-74_2011_TT-BNNPTNT.pdf",
+      "sha256": "6e18723d1fe16479dd0745c03cf8204685afce131768c238eb40db4b794ae58b",
+      "bytes": 294721,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

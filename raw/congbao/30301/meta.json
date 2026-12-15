@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30301",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2019-tt-btp-30301.htm",
+  "fetched_at": "2026-12-14T07:19:18.113828882Z",
+  "page_sha256": "c09b5d450525b137d7d2d23aa19c0787f20662d53d9a836e6db3d8e1b78dbec0",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2019",
+    "Ngày hiệu lực": "25/01/2020",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "09/2019/TT-BTP",
+    "Trích yếu": "quy định biện pháp hỗ trợ, hướng dẫn người bị thiệt hại thực hiện thủ tục yêu cầu bồi thường nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-30295.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2020-01-01",
+  "files": [
+    {
+      "name": "2020_01 + 02_09-2019-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSQUaGCX5hWEhpFtDNdSRO146o4NMvutCzt6d1bTan5L7bu1IEz7-eE3-3h5F5l8xFy8eHioqmr5mFCjbZQRHDg~~&file_name=2020_01+%2b+02_09-2019-TT-BTP.pdf"
+    },
+    {
+      "name": "2020_01 + 02_09-2019-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSQUaGCX5hWEhpFtDNdSRO7mJVnnjCVFvIFIrnrPb_sBOKLeT_dQPubpYWEkbh49w2GAAhfWy_JjPzh85TZbEug~~&file_name=2020_01+%2b+02_09-2019-TT-BTP.doc",
+      "path": "raw/congbao/30301/2020_01---02_09-2019-TT-BTP.doc",
+      "sha256": "87fc9f487bc94fce6613dd45aa1b79acb1531ad16da10b2c84f454cb6bc3d804",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

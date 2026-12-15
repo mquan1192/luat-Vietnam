@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11916",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-bkhcn-11916.htm",
+  "fetched_at": "2026-12-14T13:52:13.254354645Z",
+  "page_sha256": "67e0b237b3a7b5fe6303f7f83075d994096cbaf2cf03bd0b36a78be70bbeeb6c",
+  "attrs": {
+    "Công báo": "451 + 452",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "08/2011/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Quy định ban hành theo Quyết định số 10/2007/QĐ-BKHCN ngày 11/5/2007 và Quyết đinh số 11/2007/QĐ-BKHCN ngày 04/6/2007 của Bộ trưởng Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-11914.htm",
+  "cong_bao_title": "Công báo số 451 + 452 ngày 2011-08-14",
+  "files": [
+    {
+      "name": "2011_451 + 452-08_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRabL8VceynptasqQ6xpEGdnFd-W43BI7YHD9ZkXAVQKOI3LZ42oFhOk7FTbz2uh2NTF31tGxrOEIjBgtRfgEJAQ~~&file_name=2011_451+%2b+452-08_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/11916/2011_451---452-08_2011_TT-BKHCN.pdf",
+      "sha256": "d3503eb181462554f87ebd82dcdd86b7e0e1f5730c8566bedc83361527c6f1a2",
+      "bytes": 286807,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

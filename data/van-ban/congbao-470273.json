@@ -287,5 +287,17 @@
         "|  | - Định mức phân bổ | 600,0 | 150,8 | 8,1 | 9,6 | 33,0 | 231,0 | 2,0 | - | 52,5 | 146,0 |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "95/2025/UBTVQH15",
+      "id": "congbao-45905"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

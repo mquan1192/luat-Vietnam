@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4708",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2014-tt-bct-4708.htm",
+  "fetched_at": "2026-12-14T11:19:42.522882885Z",
+  "page_sha256": "56ca63857ef180ce9a60e5357b302e801a608dd3e09105512c69ac91771a927b",
+  "attrs": {
+    "Công báo": "963 + 964",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/10/2014",
+    "Ngày hiệu lực": "25/11/2014",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "32/2014/TT-BCT",
+    "Trích yếu": "quy định về trình tự xây dựng, áp dụng Biểu giá chi phí tránh được và ban hành Hợp đồng mua bán điện mẫu cho các nhà máy thủy điện nhỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/963-964-14455.htm",
+  "cong_bao_title": "Công báo số 963 + 964 ngày 2014-10-31",
+  "files": [
+    {
+      "name": "2014_963 + 964-32_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHK4xiECLLGjxv-dhG1d0zzE5LzEe7I70ok_EiNpPYIZid8VR_aVnKeH4uVYWtQO3&file_name=2014_963+%2b+964-32_2014_TT-BCT.pdf",
+      "path": "raw/congbao/4708/2014_963---964-32_2014_TT-BCT.pdf",
+      "sha256": "d7db5fc7ac0245aacfb825139ed1ffc179a266fcd84db4acfe5706df8661a136",
+      "bytes": 587722,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

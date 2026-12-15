@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26978",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-93-2018-tt-bqp-26978.htm",
+  "fetched_at": "2026-12-14T07:59:37.622414499Z",
+  "page_sha256": "7380b28cdff8f2002f055d3ebf0ab1beb6ac941373f4f091fb6bdfd1fb5472a8",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/07/2018",
+    "Ngày hiệu lực": "26/08/2018",
+    "Người ký": "THƯỢNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "93/2018/TT-BQP",
+    "Trích yếu": "bãi bỏ một phần các văn bản quy phạm pháp luật về quân sự, quốc phòng do Bộ trưởng Bộ Quốc phòng ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-26976.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2018-07-31",
+  "files": [
+    {
+      "name": "2018_817 + 818_93-2018-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZYyeSQPDbD5XKR3hPLwxhF_pSQyiT0Q5dmo70EbuCH7v5UCiCurQafWUekwPfTB1Lqj4n0lqddjSrJKm4TJ40g~~&file_name=2018_817+%2b+818_93-2018-TT-BQP.pdf"
+    },
+    {
+      "name": "2018_817 + 818_93-2018-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZYyeSQPDbD5XKR3hPLwxhMf0N6BJjxXHs1wlgQWVVmtdOQx8FUE06arxH8ZBnp_eRLLg90--8T0CYfYWt2i-fw~~&file_name=2018_817+%2b+818_93-2018-TT-BQP.doc",
+      "path": "raw/congbao/26978/2018_817---818_93-2018-TT-BQP.doc",
+      "sha256": "25a62e168a7771d59f7f0ee94802c4b1572bc70fc8e14892840851022927c071",
+      "bytes": 2113536,
+      "content_type": "application/msword"
+    }
+  ]
+}

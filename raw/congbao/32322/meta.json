@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32322",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2020-tt-vpcp-32322.htm",
+  "fetched_at": "2026-12-14T06:58:05.664932770Z",
+  "page_sha256": "7355f74fabd12f80e2e71b7c7bc4c903db5a3fb7495c2c51c579a2b58f366ecc",
+  "attrs": {
+    "Công báo": "1031 + 1032 , 1033 + 1034",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/10/2020",
+    "Ngày hiệu lực": "15/12/2020",
+    "Người ký": "MAI TIẾN DŨNG",
+    "Số, ký hiệu": "01/2020/TT-VPCP",
+    "Trích yếu": "quy định chế độ báo cáo định kỳ và quản lý, sử dụng, khai thác Hệ thống thông tin báo cáo của Văn phòng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1031-1032-32319.htm",
+  "cong_bao_title": "Công báo số 1031 + 1032 ngày 2020-11-05",
+  "files": [
+    {
+      "name": "2020_1031 + 1032_01-2020-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5gPykMzzMViyTQBsFebyUnkjIlqi9hsGvjwGQsPWQtrvcBfd_TBpQw3ff4_aOtmohsKH_zA5DZHw7Hzg2QRwXg~~&file_name=2020_1031+%2b+1032_01-2020-TT-VPCP.pdf"
+    },
+    {
+      "name": "2020_1031 + 1032_01-2020-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5gPykMzzMViyTQBsFebyUjlkDOAdzQ37OEKp6C6oAqi8ASzaeMwe6pXOYIF9mkpvje3UDGMgq1inpBATVjOlWA~~&file_name=2020_1031+%2b+1032_01-2020-TT-VPCP.doc",
+      "path": "raw/congbao/32322/2020_1031---1032_01-2020-TT-VPCP.doc",
+      "sha256": "9d4839c2f905f4fa91f1803d8841db1cbb618f62241f99e369545409dc0c2258",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_1033 + 1034_01-2020-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5gPykMzzMViyTQBsFebyUiVSR3n1f6rdjQGrn-0O1P40pIfWB-kCwMIZSnmZvOsQgf5U4jEQX45vzt27TVcJyw~~&file_name=2020_1033+%2b+1034_01-2020-TT-VPCP.pdf"
+    },
+    {
+      "name": "2020_1033 + 1034_01-2020-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5gPykMzzMViyTQBsFebyUlPTNY-iDlYdwt1tP--c3eZ1xMmqIp0V7cYeofsCrzhBcXjRqhUWyc__AOKSR9rLTA~~&file_name=2020_1033+%2b+1034_01-2020-TT-VPCP.doc",
+      "path": "raw/congbao/32322/2020_1033---1034_01-2020-TT-VPCP.doc",
+      "sha256": "92fa5a74e2a45886ecbd63e130b3d586b3256c8ca7564e4e3839be7ef46fbc62",
+      "bytes": 10223616,
+      "content_type": "application/msword"
+    }
+  ]
+}

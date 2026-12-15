@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6259",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2015-tt-bca-6259.htm",
+  "fetched_at": "2026-12-14T12:01:03.496368657Z",
+  "page_sha256": "ede7e4e17e4deb0749638332c09e74ce9464c239da776a53dfc7a613b88126ef",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/01/2015",
+    "Ngày hiệu lực": "16/03/2015",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "08/2015/TT-BCA",
+    "Trích yếu": "quy định danh mục bí mật nhà nước độ Mật trong ngành Thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-6255.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2015-02-18",
+  "files": [
+    {
+      "name": "2015_257 + 258-08_2015_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxoi4XfOlOkySXix9RIcMfTgysTDumsfNmin_BaR1LIS9jlsXn_SHiWrLfqDtFnow&file_name=2015_257+%2b+258-08_2015_TT-BCA.pdf",
+      "path": "raw/congbao/6259/2015_257---258-08_2015_TT-BCA.pdf",
+      "sha256": "67ba1dbf5dcc95745ce741ab6c6f275de9f6658209a082aaa574b44cbdc0037e",
+      "bytes": 278582,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

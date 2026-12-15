@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "3486",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2012-tt-btnmt-3486.htm",
+  "fetched_at": "2026-12-14T09:19:39.805574861Z",
+  "page_sha256": "f6ca3a680485998e5c0802816afac94426cd0ad796d530b68a27213da6f9fdfc",
+  "attrs": {
+    "Công báo": "761 + 762 , 763 + 764",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/11/2012",
+    "Ngày hiệu lực": "29/11/2012",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "16/2012/TT-BTNMT",
+    "Trích yếu": "Quy định về đề án thăm dò khoáng sản, đóng cửa mỏ khoáng sản và mẫu báo cáo kết quả hoạt động khoáng sản, mẫu văn bản trong hồ sơ cấp phép hoạt động khoáng sản, hồ sơ phê duyệt trữ lượng khoáng sản, hồ sơ đóng cửa mỏ khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/761-762-17479.htm",
+  "cong_bao_title": "Công báo số 761 + 762 ngày 2012-12-22",
+  "files": [
+    {
+      "name": "2012_761 + 762-16_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA2X4iYaJrIn6vb55Nr8sFxlv8g_7z9vpyLMwC_Ln3Sk4xzG6rvVFJnPfOmtl88yMB_yJEP8Kyix7EdXd2QoRng~~&file_name=2012_761+%2b+762-16_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/3486/2012_761---762-16_2012_TT-BTNMT.pdf",
+      "sha256": "310059b5b7787092cf8a7534568d72190c3cf829481cf00b6b4c9259b8d69da5",
+      "bytes": 683849,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_763 + 764-16_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA2X4iYaJrIn6vb55Nr8sF3DBxwgiB0HrsdR0deO8CPDff-Qg6jcNqeOOn9XWYJA8izIdjhryyQbHqWqGUQJZMQ~~&file_name=2012_763+%2b+764-16_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/3486/2012_763---764-16_2012_TT-BTNMT.pdf",
+      "sha256": "a93e03fbc032d9977320e6f88c9cddca58a21c5e77150f9958aa472a99315749",
+      "bytes": 1602567,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

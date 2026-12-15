@@ -837,5 +837,27 @@
         "(Thẻ giám định quyền tác giả, quyền liên quan có kích thước 12 cm x 18 cm)"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "116/2026/NĐ-CP",
+      "id": "congbao-469315"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "17/2023/NĐ-CP",
+      "id": "congbao-39279"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "50/2005/QH11",
+      "id": "vanban-30015"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

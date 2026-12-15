@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31414",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2020-tt-bgtvt-31414.htm",
+  "fetched_at": "2026-12-14T07:07:09.617096726Z",
+  "page_sha256": "80da06646684a4a3d5cbe9f550fc412e50f6b5d2f7c568cfb5121ece6dbed550",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/05/2020",
+    "Ngày hiệu lực": "01/08/2020",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "11/2020/TT-BGTVT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và xếp lương viên chức chuyên ngành cảng vụ hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-31413.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2020-06-01",
+  "files": [
+    {
+      "name": "2020_605 + 606_11-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpBT_mNnEdReKF_kJ-GC2disaHQ7YoJa9OQuFhrKzDCcDdjFKGvxhYwvJ0T0bzHACfv3nmRH4beAJ34YdPzbGeQ~~&file_name=2020_605+%2b+606_11-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_605 + 606_11-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpBT_mNnEdReKF_kJ-GC2duSfQp-ozjAE6hzuWBp8SLwESbm7zui4tOSurlgZtKIgVqmcZsbrzTjWP3bi2M5FXQ~~&file_name=2020_605+%2b+606_11-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/31414/2020_605---606_11-2020-TT-BGTVT.doc",
+      "sha256": "2a032b2b69a9909430f53841ff0b5b036866560b4604643a31f316859b865150",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

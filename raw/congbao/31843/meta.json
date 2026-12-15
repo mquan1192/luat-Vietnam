@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31843",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-71-2020-tt-btc-31843.htm",
+  "fetched_at": "2026-12-14T07:02:57.286944790Z",
+  "page_sha256": "b2b0f1352f6ad9f7337d9494ebc6328a3a181ee8b5e645c9bfda3367859767a6",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2020",
+    "Ngày hiệu lực": "30/07/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "71/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2021, kế hoạch tài chính -ngân sách nhà nước 03 năm 2021 - 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-31840.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2020-08-17",
+  "files": [
+    {
+      "name": "2020_831 + 832_71-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHJ8KhHvH18xLCeUUWBVhJHMMEur-TfLoSV2_Fm5yJAykZ_1YZA0mOPWuXaQLfVp7IcfVn4RBsWJzEdeKidxD-g~~&file_name=2020_831+%2b+832_71-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_831 + 832_71-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHJ8KhHvH18xLCeUUWBVhJNw0NZWbQjzatXwJwmq18mCOuHLfrJNub7IiMP32VgMT9tChiJmnGBb982SLf9Z-2A~~&file_name=2020_831+%2b+832_71-2020-TT-BTC.doc",
+      "path": "raw/congbao/31843/2020_831---832_71-2020-TT-BTC.doc",
+      "sha256": "c4caa738d59a91ae3489c453cecb82f85beceb19ef31a2932ef1d2eebcdcbe67",
+      "bytes": 1114112,
+      "content_type": "application/msword"
+    }
+  ]
+}

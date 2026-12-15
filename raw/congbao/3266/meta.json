@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "3266",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2013-tt-btc-3266.htm",
+  "fetched_at": "2026-12-14T13:32:49.767044936Z",
+  "page_sha256": "9af0e06cb9e4f5fc516dafa62dec16be5607222e2eb4dc45c66c37c8102698a3",
+  "attrs": {
+    "Công báo": "157 + 158 , 159 + 160",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/02/2013",
+    "Ngày hiệu lực": "02/04/2013",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "15/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn Hệ thống chỉ tiêu và Mẫu biểu báo cáo thống kê sử dụng tại các sở Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-3260.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2013-03-14",
+  "files": [
+    {
+      "name": "2013_157 + 158-15_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcgpC4PtxxixNkkKz_UvOIWprpmjvdt9E3-TuB6cHUNOqSMFkKSjTWwzcwFdPyl4j&file_name=2013_157+%2b+158-15_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3266/2013_157---158-15_2013_TT-BTC.pdf",
+      "sha256": "2cb23479a17fdde331a98f55192eac84c468c557a5b9102e943e8c9175b398ea",
+      "bytes": 2037744,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_159 + 160-15_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvEV2Bdhxdg8Pc29zcMZbft-DHRTfvaI6ilprWZUKi_PMZFU_hPZ7oR3fmwsc4LNW&file_name=2013_159+%2b+160-15_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3266/2013_159---160-15_2013_TT-BTC.pdf",
+      "sha256": "0531856d7503c1f04b05c9d1fd56d5a11b200ad40f15d8aab9f3a2e01d56b6e6",
+      "bytes": 1138242,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

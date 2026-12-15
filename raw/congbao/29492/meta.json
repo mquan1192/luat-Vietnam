@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29492",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2019-tt-btnmt-29492.htm",
+  "fetched_at": "2026-12-14T07:29:28.149148650Z",
+  "page_sha256": "1a7db479475df07a677af381731e0eeb689e50d0e86f918fe563c8c65928ae98",
+  "attrs": {
+    "Công báo": "683 + 684",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2019",
+    "Ngày hiệu lực": "23/08/2019",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "10/2019/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Hưng Yên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/683-684-29491.htm",
+  "cong_bao_title": "Công báo số 683 + 684 ngày 2019-09-01",
+  "files": [
+    {
+      "name": "2019_683 + 684_10-2019-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO7JxFATDvea3vm2SiUIas9a_PV4_7gwhPxfvq4bRx9oKfW_HqkuA5Zq2WVBn3h7zuKVjIEzhzj5VAuW38SSi_A~~&file_name=2019_683+%2b+684_10-2019-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_683 + 684_10-2019-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO7JxFATDvea3vm2SiUIas-1QNkMmz8Lj5UsyIs6OLpWMH-0HmHf69yGCyU7fSmFyhghH0f_pLtYMoI2hh_3qVw~~&file_name=2019_683+%2b+684_10-2019-TT-BTNMT.doc",
+      "path": "raw/congbao/29492/2019_683---684_10-2019-TT-BTNMT.doc",
+      "sha256": "a7b029b85dffbb4731e3872add7af5e254d9fa8f9d404dfa7117633e22c37819",
+      "bytes": 5308416,
+      "content_type": "application/msword"
+    }
+  ]
+}

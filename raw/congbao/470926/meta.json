@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470926",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2026-tt-bnnmt-470926.htm",
+  "fetched_at": "2026-12-14T04:11:20.887984246Z",
+  "page_sha256": "10e02ba3420925f1243ebac0561b9dcb4513d1389d49ef41f331510945ae58b8",
+  "attrs": {
+    "Công báo": "581",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2026",
+    "Ngày hiệu lực": "15/12/2026",
+    "Người ký": "Nguyễn Quốc Trị",
+    "Số, ký hiệu": "49/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-47604.htm",
+  "cong_bao_title": "Công báo số 581 ngày 2026-11-17",
+  "files": [
+    {
+      "name": "2026_581_49/2026/TT-BNNMT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwsgYJcejVqdf4Dgp73aQ6785mZoHyPRHYfQysbtsk6PcoBr7tNAyeCm6263Q9tIakEpfjVGCgVUn3q1FW7rIcTA~~&file_name=2026_581_49%2f2026%2fTT-BNNMT.docx",
+      "path": "raw/congbao/470926/2026_581_49-2026-TT-BNNMT.docx",
+      "sha256": "dfc5ad74e2f470197835bac2d6d9b70ff72515b20811698a9f8feec955326187",
+      "bytes": 410240,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_581_49/2026/TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwsgYJcejVqdf4Dgp73aQ676vUn9m_qLMPNBm9OJ7sAlq9L2DuzUqOOVxChVQ3JyqQtxG8UCXxHa49BL4RWYiOXg~~&file_name=2026_581_49%2f2026%2fTT-BNNMT.pdf"
+    }
+  ]
+}

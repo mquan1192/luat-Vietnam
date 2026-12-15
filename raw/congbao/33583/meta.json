@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33583",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-nhnn-33583.htm",
+  "fetched_at": "2026-12-14T06:42:09.010202795Z",
+  "page_sha256": "d8176a024d21406d5ff031ebb75113ee5889235b6df730136bf2415f7d43c9d3",
+  "attrs": {
+    "Công báo": "539 + 540",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2021",
+    "Ngày hiệu lực": "17/05/2021",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "01/2021/TT-NHNN",
+    "Trích yếu": "quy định về phát hành kỳ phiếu, tín phiếu, chứng chỉ tiền gửi, trái phiếu trong nước của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/539-540-33580.htm",
+  "cong_bao_title": "Công báo số 539 + 540 ngày 2021-04-14",
+  "files": [
+    {
+      "name": "2021_539 + 540_01-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDS7hdj49uQxVtdNkLPw6sJ6TECLWlFgBxLKqKOvKYf2ykEYDHxdoX0fyIK8Jyb_Zm4XSYamoZvhjUWXh3AidGQ~~&file_name=2021_539+%2b+540_01-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_539 + 540_01-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDS7hdj49uQxVtdNkLPw6sKmlptlFcR5osToAombmxXwD19G2RTQieFVuomLHYYsyfbW2lziQQgFpRmTmUMtOuA~~&file_name=2021_539+%2b+540_01-2021-TT-NHNN.doc",
+      "path": "raw/congbao/33583/2021_539---540_01-2021-TT-NHNN.doc",
+      "sha256": "223b25a91c2f135126db8d74fe5e28f866c7a5d9b50e736d3c37331ed2a6afc0",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

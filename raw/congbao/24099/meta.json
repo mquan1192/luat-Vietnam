@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24099",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2017-tt-btc-24099.htm",
+  "fetched_at": "2026-12-14T09:01:47.818983199Z",
+  "page_sha256": "957ff8de90012d5c9b463a2295d7cf5b5d6aa63cb53ffaba53769d886f3cb39e",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "45/2017/TT-BTC",
+    "Trích yếu": "quy định khung thù lao dịch vụ đấu giá tài sản theo quy định tại Luật đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-24098.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2017-07-12",
+  "files": [
+    {
+      "name": "2017_487 + 488_45-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv-DUG01AYPInHYnNcvXH7rgib3w0MB11BlF4CN_8gQ7-Hk6li4d8WqgJcBZV7Vj3rXYd5--WTFZCuPC_GGuNsA~~&file_name=2017_487+%2b+488_45-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_487 + 488_45-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv-DUG01AYPInHYnNcvXH7oiZJ6DWjjAZnOI7sT1i-3xVWqYMCSIR8HZdtlY_wHDoowM31nWGGQf4M3n9F15tXw~~&file_name=2017_487+%2b+488_45-2017-TT-BTC.doc",
+      "path": "raw/congbao/24099/2017_487---488_45-2017-TT-BTC.doc",
+      "sha256": "17857c3a975d2a1221ff790067fdb5421d9d641640e410d1b5faff6eb65c982e",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20956",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-130-2016-tt-bqp-20956.htm",
+  "fetched_at": "2026-12-14T09:37:55.985502910Z",
+  "page_sha256": "c7b8fa3ba988e1b4bc1f214a9ba01cb68a7fdea51e5cfb122fb6b4872b0e18ba",
+  "attrs": {
+    "Công báo": "1019+1020",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/09/2016",
+    "Ngày hiệu lực": "25/10/2016",
+    "Người ký": "TRUNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "130/2016/TT-BQP",
+    "Trích yếu": "hướng dẫn điều chỉnh trợ cấp hàng tháng đối với quân nhân, người làm công tác cơ yếu hưởng lương như đối với quân nhân đã phục viên, xuất ngũ, thôi việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10191020-20954.htm",
+  "cong_bao_title": "Công báo số 1019+1020 ngày 2016-09-29",
+  "files": [
+    {
+      "name": "130_2016_TT-BQP(15462).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWw943D5RQts-VqZeORHGVpb-SMQVnPRGvQezTkGsI1-zFYJneL-BZyDuofO4F4H_&file_name=130_2016_TT-BQP(15462).pdf",
+      "path": "raw/congbao/20956/130_2016_TT-BQP-15462-.pdf",
+      "sha256": "c71a913dff244a6020b02c8d712e55b4080f8f025309c34c7b6d5842a6d1ff26",
+      "bytes": 2074135,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14740",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2014-tt-bnv-14740.htm",
+  "fetched_at": "2026-12-14T11:41:54.019770420Z",
+  "page_sha256": "f3419ca727278ed74803fa86cf809302a9da2ab29d16c8c177711f52c227b402",
+  "attrs": {
+    "Công báo": "999 + 1000",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2014",
+    "Ngày hiệu lực": "15/12/2014",
+    "Người ký": "TRẦN ANH TUẤN",
+    "Số, ký hiệu": "13/2014/TT-BNV",
+    "Trích yếu": "quy định mã số và tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành lưu trữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/999-1000-14737.htm",
+  "cong_bao_title": "Công báo số 999 + 1000 ngày 2014-11-25",
+  "files": [
+    {
+      "name": "2014_999 + 1000-13_2014_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr7-aoSSrgjay0Z9rwdHRxjkpwOly_1zmABrcrahmdYlR9XlQ4_-vnXdEMIyZ_uGPPl6y-tBzbaP1RH6Blx_HnA~~&file_name=2014_999+%2b+1000-13_2014_TT-BNV.pdf",
+      "path": "raw/congbao/14740/2014_999---1000-13_2014_TT-BNV.pdf",
+      "sha256": "a1643502ec90f25e6bd4b771cb71fe707978a9e832268674713ca283574ad219",
+      "bytes": 322405,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

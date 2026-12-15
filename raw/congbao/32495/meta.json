@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32495",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-86-2020-tt-btc-32495.htm",
+  "fetched_at": "2026-12-14T06:58:01.307930605Z",
+  "page_sha256": "7faa9cf5c0507152307589cde69a592b5da79cde180db1f9b8fdedfe6fd616b3",
+  "attrs": {
+    "Công báo": "1109 + 1110",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "86/2020/TT-BTC",
+    "Trích yếu": "quy định chi tiết chế độ dinh dưỡng đặc thù đối với huấn luyện viên thể thao thành tích cao, vận động viên thể thao thành tích cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1109-1110-32493.htm",
+  "cong_bao_title": "Công báo số 1109 + 1110 ngày 2020-11-28",
+  "files": [
+    {
+      "name": "2020_1109 + 1110_86-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5H7bQPIoKvOahqpQn-U_wev2GSssWSXkjb-5P6REK-0R8oARVK24KlrjKMwq9nivhsjCaAPQIT4xtzFQypInlg~~&file_name=2020_1109+%2b+1110_86-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1109 + 1110_86-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5H7bQPIoKvOahqpQn-U_wfm1mMIuUMO5sns3hM1S_rrAXO2K9cBbzrgUM0ziqUSijz19NFDEvGIZi9azbfoIiw~~&file_name=2020_1109+%2b+1110_86-2020-TT-BTC.doc",
+      "path": "raw/congbao/32495/2020_1109---1110_86-2020-TT-BTC.doc",
+      "sha256": "c54a0a33d933d21ab709fe139a262e3b09becdf6145a847876d5a0d3af8759d4",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

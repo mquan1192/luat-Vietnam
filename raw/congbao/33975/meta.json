@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33975",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2021-tt-btc-33975.htm",
+  "fetched_at": "2026-12-14T06:39:03.000308894Z",
+  "page_sha256": "fe4f2fa6a6398cb5231b219dc7a187082cccd4bd1f521bca5de58b574c30306a",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/06/2021",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "47/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu một số khoản phí, lệ phí nhằm hỗ trợ, tháo gỡ khó khăn cho đối tượng chịu ảnh hưởng bởi dịch Covid-19"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-33969.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2021-07-12",
+  "files": [
+    {
+      "name": "2021_665 + 666_47-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPEq0XPxtjKd-xBxGrRFxRKmdfs7qbpyN8zG95STWKCkoCGPviR-vyC7t2Q8IYGJmpC7u67J1kwRP0tyLRj935Q~~&file_name=2021_665+%2b+666_47-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_665 + 666_47-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPEq0XPxtjKd-xBxGrRFxRFQLYU0SPByn10KIjPh--xkfAJOfqodwbAuQ59CRdUG8zR_hjhCZ0LCBE1f-1bzWzQ~~&file_name=2021_665+%2b+666_47-2021-TT-BTC.doc",
+      "path": "raw/congbao/33975/2021_665---666_47-2021-TT-BTC.doc",
+      "sha256": "c0f183f142fdaea6071e3718c2381bef1b04b54af01b95f6fbdfcb2d56056c22",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

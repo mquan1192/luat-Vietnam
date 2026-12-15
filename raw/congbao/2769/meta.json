@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2769",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2013-tt-bgtvt-2769.htm",
+  "fetched_at": "2026-12-14T12:43:49.095846005Z",
+  "page_sha256": "50fd6938980699ed9becb22b031a52b44d45072b1b0f810ecbbc439ff6c702e4",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "18/2013/TT-BGTVT",
+    "Trích yếu": "quy định về tổ chức, quản lý hoạt động kinh doanh vận tải bằng xe ô tô và dịch vụ hỗ trợ vận tải đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-7602.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2013-09-05",
+  "files": [
+    {
+      "name": "2013_523 + 524-18_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQdrl-i_BQ6WCBTN7xzcuDFbrOba_z6KQl1BWSnKB7k4A-tPaSUmjEyjFxNkKHv66pZ2UW99RSrGFcd8wKlheDw~~&file_name=2013_523+%2b+524-18_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/2769/2013_523---524-18_2013_TT-BGTVT.pdf",
+      "sha256": "39d26958f3ceabaa5b3c8af9fc091a5808cdc072d22ec8af8045ecdf985f8241",
+      "bytes": 1018544,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

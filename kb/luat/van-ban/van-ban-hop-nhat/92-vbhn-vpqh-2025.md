@@ -7,6 +7,7 @@ ngay_ban_hanh: 2025-08-22
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-92-vbhn-vpqh-45995.htm
 fetched_at: 2026-12-13T05:46:06.159382608+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 92/VBHN-VPQH: hợp nhất Luật Thanh niên.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T05:46:06.159382608+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Phạm Quốc Hưng - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Thanh niên. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

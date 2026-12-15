@@ -1437,5 +1437,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "25/2020/NĐ-CP",
+      "id": "congbao-30830"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "31/2021/NĐ-CP",
+      "id": "congbao-33579"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "22/2023/QH15",
+      "id": "congbao-39855"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

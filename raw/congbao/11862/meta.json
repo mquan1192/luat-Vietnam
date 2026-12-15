@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11862",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2014-tt-bca-11862.htm",
+  "fetched_at": "2026-12-14T12:54:51.604671197Z",
+  "page_sha256": "5900cf2b600c2d1de50ecf6c869e6999ce3243c41f5eb0848058a716daa36ca5",
+  "attrs": {
+    "Công báo": "711 + 712",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/07/2014",
+    "Ngày hiệu lực": "25/08/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "28/2014/TT-BCA",
+    "Trích yếu": "quy định về công tác điều tra hình sự trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-11858.htm",
+  "cong_bao_title": "Công báo số 711 + 712 ngày 2014-07-27",
+  "files": [
+    {
+      "name": "2014_711 + 712-28_2014_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHBKNgCRSO56Y5Jjz_eFHCd3cCJ0v29UB9fTcf7VGF5VHGjCKRZgO2QlfdxcH7GBv&file_name=2014_711+%2b+712-28_2014_TT-BCA.pdf",
+      "path": "raw/congbao/11862/2014_711---712-28_2014_TT-BCA.pdf",
+      "sha256": "29aa5a96cde8faac54147c203af8e02c4dd9f6f6af39fdd9ee64a38ef335c360",
+      "bytes": 571537,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

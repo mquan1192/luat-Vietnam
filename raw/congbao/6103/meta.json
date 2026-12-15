@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6103",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2010-tt-bxd-6103.htm",
+  "fetched_at": "2026-12-14T09:05:30.691015016Z",
+  "page_sha256": "b76571a6d7c6b8e8d9798585e30dfb3184a686335541d9f3db95199fb6f5fa79",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/12/2010",
+    "Ngày hiệu lực": "17/01/2011",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "22/2010/TT-BXD",
+    "Trích yếu": "quy định về an toàn lao động trong thi công xây dựng công trình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-6079.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2010-12-22",
+  "files": [
+    {
+      "name": "2010_725 + 726-22_2010_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYhJ5qtPiwXbBDYaaEkWLOC611OgGD1HpxS9ytif-hMYMOXRR2hbDdgG1ntkHi6vw&file_name=2010_725+%2b+726-22_2010_TT-BXD.pdf",
+      "path": "raw/congbao/6103/2010_725---726-22_2010_TT-BXD.pdf",
+      "sha256": "ba87ef7d2ac9864b3df1ab766f6dc673a78fc59db6520e6abdc13e4ceb077809",
+      "bytes": 307114,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

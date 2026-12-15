@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32088",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2020-tt-bgddt-32088.htm",
+  "fetched_at": "2026-12-14T07:01:05.522849961Z",
+  "page_sha256": "16531d9ddfc6104ca8ad014040a37742a800095134ff6f1c3a3960b55aad84d6",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2020",
+    "Ngày hiệu lực": "01/11/2020",
+    "Người ký": "PHÙNG XUÂN NHẠ",
+    "Số, ký hiệu": "30/2020/TT-BGDĐT",
+    "Trích yếu": "bãi bỏ văn bản quy phạm pháp luật do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành về chương trình khung giáo dục đại học và trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-32084.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2020-09-29",
+  "files": [
+    {
+      "name": "2020_901 + 902_30-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvIs2VPTDmi-82swBLeSMCi40WTfxXxnPdfcG_v7YbmtAOspYNFeg-ifh4PK_Rj5WWODLwIORO8weNLceSlxwxw~~&file_name=2020_901+%2b+902_30-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_901 + 902_30-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvIs2VPTDmi-82swBLeSMCv-TGW-bLWWel6A3ln-jMcGG5AQ6q1Fh2Yk1_5of4sskrFRpu-ULq5mcRCRqUKLcxA~~&file_name=2020_901+%2b+902_30-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32088/2020_901---902_30-2020-TT-BGDĐT.doc",
+      "sha256": "7fa281172bd3bce2126d9ff3b3fae0c7a46647910f998aeb37c38858db949c68",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

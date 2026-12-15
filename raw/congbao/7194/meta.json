@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7194",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-98-2013-tt-btc-7194.htm",
+  "fetched_at": "2026-12-14T13:22:34.750708996Z",
+  "page_sha256": "4c5f48a46ed19eb04446188960683b105cb67fb9e0184c68cebd86f0a863412b",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/07/2013",
+    "Ngày hiệu lực": "10/09/2013",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "98/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý, cấp phát, thanh toán, quyết toán nguồn vốn hỗ trợ người có công với cách mạng về nhà ở theo Quyết định số 22/2013/QĐ-TTg ngày 26/4/2013 của Thủ tướng Chính phủ về hỗ trợ người có công với cách mạng về nhà ở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-7188.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2013-08-11",
+  "files": [
+    {
+      "name": "2013_471 + 472-98_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkPdhb63aJtDBJhg1ohN-d2qnM2fkurNuiFkPSRDrB_c4aARGlpcu3BeMjrHPwyEC&file_name=2013_471+%2b+472-98_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7194/2013_471---472-98_2013_TT-BTC.pdf",
+      "sha256": "009104255259f15217be41869a206134ca7c6b2321838ef83aa50287237da656",
+      "bytes": 408889,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

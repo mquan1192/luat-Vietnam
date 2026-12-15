@@ -1004,5 +1004,16 @@
         "n) Đối với hóa đơn thương mại điện tử trên hóa đơn không nhất thiết phải có số định danh cá nhân, chữ ký số của người mua."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "108/2025/QH15",
+      "id": "congbao-468670"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

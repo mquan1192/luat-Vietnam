@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "21177",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2016-tt-bct-21177.htm",
+  "fetched_at": "2026-12-14T09:36:20.442507418Z",
+  "page_sha256": "76dd24a2e694e1730a0484c6cdc45d2be222348d59b1478ed146b01ada0c18c6",
+  "attrs": {
+    "Công báo": "1147+1148 , 1149+1150 , 1151+1152 , 1153+1154",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/10/2016",
+    "Ngày hiệu lực": "15/11/2016",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "22/2016/TT-BCT",
+    "Trích yếu": "thực hiện Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại hàng hóa ASEAN."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11471148-21176.htm",
+  "cong_bao_title": "Công báo số 1147+1148 ngày 2016-11-03",
+  "files": [
+    {
+      "name": "22_2016_TT-BCT(15705).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrJjs6fsLUvv5eYqNh5zewgSxzjawySFnQvEX9gwveHRUDJetxPmMFIiQsGxRWlpq&file_name=22_2016_TT-BCT(15705).pdf",
+      "path": "raw/congbao/21177/22_2016_TT-BCT-15705-.pdf",
+      "sha256": "c5be4650cbc6b919cf1fd6e3d03bd7bedd2e84ad6b557a155da009882578a555",
+      "bytes": 1677227,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "22_2016_TT-BCT(15707).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrJjs6fsLUvv5eYqNh5zewivS19S0nKivTBGZfFEyx2Zv1gdejSSlTIdlJM4huftR&file_name=22_2016_TT-BCT(15707).pdf",
+      "path": "raw/congbao/21177/22_2016_TT-BCT-15707-.pdf",
+      "sha256": "5f633075c35dd35140d2448caaa03fed40fd1643724fb59502d0f52e1d2ada09",
+      "bytes": 1243758,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "22_2016_TT-BCT(15709).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrJjs6fsLUvv5eYqNh5zewj3THJ-gwtj67XxCDLiSohFKOFpiDDLy-BO-hE5iGwM_&file_name=22_2016_TT-BCT(15709).pdf",
+      "path": "raw/congbao/21177/22_2016_TT-BCT-15709-.pdf",
+      "sha256": "3752c488657a7c9cca5307f5f4d16da88ed0445c3613b13ba8738fbb82718e0a",
+      "bytes": 1708481,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "22_2016_TT-BCT(15713).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrJjs6fsLUvv5eYqNh5zewr06rsUSlrIhD8-8VMtdEmJ4RQp-2YEZDOR8ATE83x8C&file_name=22_2016_TT-BCT(15713).pdf",
+      "path": "raw/congbao/21177/22_2016_TT-BCT-15713-.pdf",
+      "sha256": "16a65f69921d6dda48c5527fd8e7c4932c119d051ccbe330abb6c322b30e1a70",
+      "bytes": 3019430,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

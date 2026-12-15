@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25639",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-bnnptnt-25639.htm",
+  "fetched_at": "2026-12-14T08:20:43.137250173Z",
+  "page_sha256": "135a05911ce085897303f6ad0805fb259e4432f219e7d20e8c00565ef9240c5d",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/01/2018",
+    "Ngày hiệu lực": "03/03/2018",
+    "Người ký": "NGUYỄN XUÂN CƯỜNG",
+    "Số, ký hiệu": "01/2018/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục giống vật nuôi được sản xuất, kinh doanh tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-25635.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2018-01-30",
+  "files": [
+    {
+      "name": "2018_225 + 226_01-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP60hjmxvCJjomGN_kf2ywVcSQtvBR57wpb0xhVP-NEkJThV7Yn6IW7eWv-HdMAjkr0w1-KbEXSmWaDOgY0YxnQ~~&file_name=2018_225+%2b+226_01-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2018_225 + 226_01-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP60hjmxvCJjomGN_kf2ywb60Jt57YQ5SwD3nKBEf2uH7x7HHAb0T_KriRkoRjIMkouUAroMfVuFScunznY9Bjw~~&file_name=2018_225+%2b+226_01-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/25639/2018_225---226_01-2018-TT-BNNPTNT.doc",
+      "sha256": "b6e789ead961363025b40872eadfa96d8998f539ceb24fc109dd08ca7f905a4a",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

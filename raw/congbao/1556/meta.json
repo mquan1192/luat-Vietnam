@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1556",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-579-qd-ttg-1556.htm",
+  "fetched_at": "2026-12-14T15:00:55.417401747Z",
+  "page_sha256": "d19ce20d895f52e6158801d4cee188b33fc4c178505e6b9fd0996f84cec392bb",
+  "attrs": {
+    "Công báo": "233 + 234",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/04/2011",
+    "Ngày hiệu lực": "19/04/2011",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "579/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chiến lược phát triển nhân lực Việt Nam thời kỳ 2011 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/233-234-9517.htm",
+  "cong_bao_title": "Công báo số 233 + 234 ngày 2011-04-30",
+  "files": [
+    {
+      "name": "2011_233 + 234-579_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIUvI1cAoTOUAU6YoT45rP-LPAxhT_ByivJqx4GAClHdSSCI_v4fZErXG_kEZHOmy&file_name=2011_233+%2b+234-579_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1556/2011_233---234-579_QĐ-TTg.pdf",
+      "sha256": "4fa2db702eef67c81652330d2dd175af4da299d229c13b91d4a5012f9e28530a",
+      "bytes": 359484,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

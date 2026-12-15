@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "10738",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2014-tt-bldtbxh-10738.htm",
+  "fetched_at": "2026-12-14T12:58:08.793806921Z",
+  "page_sha256": "0ed618ab30f72d2323ffe287d6c79a1599aeb9b583d96631ab7ed404cd62ecda",
+  "attrs": {
+    "Công báo": "591 + 592 , 593 + 594",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/05/2014",
+    "Ngày hiệu lực": "12/07/2014",
+    "Người ký": "NGUYỄN NGỌC PHI",
+    "Số, ký hiệu": "11/2014/TT-BLĐTBXH",
+    "Trích yếu": "ban hành chương trình khung trình độ trung cấp nghề, chương trình khung trình độ cao đẳng nghề cho 12 nghề thuộc nhóm nghề Công nghệ kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-10737.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2014-06-17",
+  "files": [
+    {
+      "name": "2014_591 + 592-11_2014_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgT1RyP7OZBy9rxbnIVmfymT3fNjSoGohr8LsHbN6hOOoDRn0ymVWZc31NLWwgKAaAFkIikrF7nVyuKOYOSCnYw~~&file_name=2014_591+%2b+592-11_2014_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/10738/2014_591---592-11_2014_TT-BLĐTBXH.pdf",
+      "sha256": "cc731179fccddf43e462a409c7fcbb896562a652d7aeccd8c3150c97505fa034",
+      "bytes": 1672333,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_593 + 594-11_2014_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6SC4Sn56f9WOcGrZoAAdXc9M11qA7cJ63n_5imaUMLT6FN4GpgtlVw_xJVvPNupMoNmq1fm1PfBi-5LbACIidQ~~&file_name=2014_593+%2b+594-11_2014_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/10738/2014_593---594-11_2014_TT-BLĐTBXH.pdf",
+      "sha256": "287473b6e9d5dce644956d3d1fd5b8a2099cd1fa7f2824b3b43beceb41390da0",
+      "bytes": 1703988,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

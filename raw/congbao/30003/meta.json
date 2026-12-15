@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30003",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-nhnn-30003.htm",
+  "fetched_at": "2026-12-14T07:21:43.239969019Z",
+  "page_sha256": "21010ff20e8bd8b758fcbabb2a938ba9563ef71d27b61fb21138eed512410ed5",
+  "attrs": {
+    "Công báo": "921 + 922",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "22/2019/TT-NHNN",
+    "Trích yếu": "quy định các giới hạn, tỷ lệ bảo đảm an toàn trong hoạt động của ngân hàng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/921-922-30001.htm",
+  "cong_bao_title": "Công báo số 921 + 922 ngày 2019-12-02",
+  "files": [
+    {
+      "name": "2019_921 + 922_22-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2qon8HZhtWF6P5XD_VHs0hH__zhMmIokkYxnxT1kxF-pwokBK_cMHgz1AvhF2BUKOToMvju9QVDc17wY4ZDxSQ~~&file_name=2019_921+%2b+922_22-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_921 + 922_22-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2qon8HZhtWF6P5XD_VHs0paMQgRNbuHkmgXOSJv3OPi5T6Kz3t8p2XWHocJmn7OmF2MIm_-m5jsEy0FMmCMzmA~~&file_name=2019_921+%2b+922_22-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30003/2019_921---922_22-2019-TT-NHNN.doc",
+      "sha256": "1e18684f3b8cc0316a56eb1b22f9d6d501487bd8f891f2c084788278d9359406",
+      "bytes": 1261568,
+      "content_type": "application/msword"
+    }
+  ]
+}

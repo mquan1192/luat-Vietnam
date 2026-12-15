@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28211",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-bkhdt-28211.htm",
+  "fetched_at": "2026-12-14T07:39:27.917530946Z",
+  "page_sha256": "2ae72d20eb7edea6506b730ec78353da8f8243387ab5ded7a61dbd5546e3e56c",
+  "attrs": {
+    "Công báo": "113 + 114",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "09/2018/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 63/2018/NĐ-CP ngày 04 tháng 5 năm 2018 của Chính phủ về đầu tư theo hình thức đối tác công tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/113-114-28210.htm",
+  "cong_bao_title": "Công báo số 113 + 114 ngày 2019-01-31",
+  "files": [
+    {
+      "name": "2019_113 + 114_09-2018-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE7ojhEFlUBaBVL_suFLBjmjauGwnlg055iBE5YiC27ypAgxeoRWqrkfJXgGxTviqEFJlNOM6FgLyge0VtvyUkw~~&file_name=2019_113+%2b+114_09-2018-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2019_113 + 114_09-2018-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE7ojhEFlUBaBVL_suFLBjt8D527s0wUkCnqLJ23sQsMQ6LFme1GmZ1K7EAUDR7Bvh4Phppo35393PBbftmZI8g~~&file_name=2019_113+%2b+114_09-2018-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/28211/2019_113---114_09-2018-TT-BKHĐT.doc",
+      "sha256": "005f368484c37b43358c6ec6e488b8c4cfc2e87bc3557f15e983919a33429030",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

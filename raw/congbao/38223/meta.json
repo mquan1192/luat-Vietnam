@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38223",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2022-tt-bnnptnt-38223.htm",
+  "fetched_at": "2026-12-14T06:03:31.876650993Z",
+  "page_sha256": "8ab0d139c9d6c271fb2544a3e3b522e113f066552bbd9dab6198c1b9a3648962",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2022",
+    "Ngày hiệu lực": "09/01/2023",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "18/2022/TT-BNNPTNT",
+    "Trích yếu": "quy định quy trình tuần tra, kiểm tra, kiểm soát trên biển của lực lượng Kiểm ngư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-38220.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2022-11-29",
+  "files": [
+    {
+      "name": "2022_871 + 872_18-2022-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6PLguxmWTnjC2TzQBJrY1VgYpNqDS_Bj9nWeJ0woUwpnXGE6xh6a_ZiNplU3ZMtYTvnzJnwy9RwHZjeJ2rLqcQ~~&file_name=2022_871+%2b+872_18-2022-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2022_871 + 872_18-2022-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6PLguxmWTnjC2TzQBJrY1UB4SlqDaJoMs0CjUuedUtdeL_414V0_FBlK8gUin2PzxLOHdQvcyxA4pmfP_CKbNg~~&file_name=2022_871+%2b+872_18-2022-TT-BNNPTNT.doc",
+      "path": "raw/congbao/38223/2022_871---872_18-2022-TT-BNNPTNT.doc",
+      "sha256": "de5ca74535b5563bc3a7c74ac045ea20ca64a614e01ae15167b955867528704a",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

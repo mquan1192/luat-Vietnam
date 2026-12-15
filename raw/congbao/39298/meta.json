@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39298",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2023-tt-bkhcn-39298.htm",
+  "fetched_at": "2026-12-14T05:54:39.851514990Z",
+  "page_sha256": "7386a119c8bac1737c85ee0edbac8700c9c5722f2515c78f41aee290f45ef18b",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2023",
+    "Ngày hiệu lực": "23/06/2023",
+    "Người ký": "LÊ XUÂN ĐỊNH",
+    "Số, ký hiệu": "02/2023/TT-BKHCN",
+    "Trích yếu": "hướng dẫn một số nội dung chuyên môn phục vụ công tác xây dựng dự toán thực hiện nhiệm vụ khoa học và công nghệ có sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-39297.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2023-05-22",
+  "files": [
+    {
+      "name": "2023_709 + 710_02-2023-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpEMfLCtZjjXVCht3gJ0gZZoZNSmxcTdAlVJh0AZarVtwTXmGvk477czd4rFZbDZmeBIrN5Z41vJNGrS5nd_kDw~~&file_name=2023_709+%2b+710_02-2023-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2023_709 + 710_02-2023-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpEMfLCtZjjXVCht3gJ0gZdZKt6d8L_f3K1jFNxIi2E19lKRUrxG7SaAyzpvaTlYTj-s5xZoft2Rbqdl16nAMQA~~&file_name=2023_709+%2b+710_02-2023-TT-BKHCN.doc",
+      "path": "raw/congbao/39298/2023_709---710_02-2023-TT-BKHCN.doc",
+      "sha256": "8970b406608bd8553f46e425972af4320c2e5307fe06921e61bb5ea8cf140a98",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38880",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2023-tt-btttt-38880.htm",
+  "fetched_at": "2026-12-14T05:57:01.032836169Z",
+  "page_sha256": "c49854e451a9c44ada7226338a36ad4a23950146d3f544d33ad4191164630cd7",
+  "attrs": {
+    "Công báo": "481 + 482",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/02/2023",
+    "Ngày hiệu lực": "17/03/2023",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "01/2023/TT-BTTTT",
+    "Trích yếu": "quy định danh mục và thời hạn định kỳ chuyển đổi vị trí công tác trong lĩnh vực Thông tin và Truyền thông tại chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/481-482-38879.htm",
+  "cong_bao_title": "Công báo số 481 + 482 ngày 2023-02-18",
+  "files": [
+    {
+      "name": "2023_481 + 482_01-2023-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjJe745d6-E6cCJ_b_54a7q_fEodOHG8HlGC8ZSfaR0ua1nLvAyTU9F9VBpeb0oQl7hzuWDgwnFydowUypIJtwA~~&file_name=2023_481+%2b+482_01-2023-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2023_481 + 482_01-2023-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjJe745d6-E6cCJ_b_54a7lT-y2PjSlM-7Ta5NXXe3JS7DXipfA4BiI0P_gtpH9fV0ZwFHje3Vd_bTQoWBd4j2Q~~&file_name=2023_481+%2b+482_01-2023-TT-BTTTT.doc",
+      "path": "raw/congbao/38880/2023_481---482_01-2023-TT-BTTTT.doc",
+      "sha256": "c69c2ea8170ba79a5ab01f980e45bfbb17f00a6066ade37649912edf27048397",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

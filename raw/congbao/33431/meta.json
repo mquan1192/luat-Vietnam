@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33431",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2021-tt-bgtvt-33431.htm",
+  "fetched_at": "2026-12-14T06:42:52.278965879Z",
+  "page_sha256": "44ff44e15c7144b05d443420777adc6a23a69ee2d3bd5aba97f7d1063019fa53",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/02/2021",
+    "Ngày hiệu lực": "15/04/2021",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "04/2021/TT-BGTVT",
+    "Trích yếu": "quy định về điều kiện cơ sở đào tạo, nghiên cứu được tổ chức thực hiện các chương trình bồi dưỡng viên chức ngành Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-33430.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2021-03-22",
+  "files": [
+    {
+      "name": "2021_463 + 464_04-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-y6xN3kIK58_GduiWBgrOx9-dnNPyD3zRAIFyVkYvHhn19O6jmYS-nK3_q9ZxEFmzwkHixuc_nfyb3nuv_mC8g~~&file_name=2021_463+%2b+464_04-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_463 + 464_04-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-y6xN3kIK58_GduiWBgrOxsEM8ejvJhIv7zj06JEy5uee1YmKyjNmBqwt5gqHAhV25ycFxmWQdCCEunDIIhZlA~~&file_name=2021_463+%2b+464_04-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/33431/2021_463---464_04-2021-TT-BGTVT.doc",
+      "sha256": "28449045df9c0cdfd8dc5dfbcedae2d7136141089c9cdefa1c389359e841bda9",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "44866",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2025-tt-bxd-44866.htm",
+  "fetched_at": "2026-12-14T05:03:08.595090664Z",
+  "page_sha256": "0c7b5047f21a6a2fb8b1d30f4fffc6eb18cf920420b5c68382c91c48463d5cc0",
+  "attrs": {
+    "Công báo": "703 + 704 , 705 + 706",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2025",
+    "Ngày hiệu lực": "12/05/2025",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "05/2025/TT-BXD",
+    "Trích yếu": "ban hành định mức kinh tế -kỹ thuật trong bảo trì kết cấu hạ tầng hàng không thuộc khu bay tại các cảng hàng không, sân bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/703-704-44864.htm",
+  "cong_bao_title": "Công báo số 703 + 704 ngày 2025-05-24",
+  "files": [
+    {
+      "name": "2025_703 + 704_05-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FQokYKzuia1w_86GM4eUetqg5eum4cUwrVZ6DQoQNFHflMjSxxctcyFe_W2Gtvaar_XkVTm691UJVm2Z2YLaw~~&file_name=2025_703+%2b+704_05-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_703 + 704_05-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FQokYKzuia1w_86GM4eUZfTmMjKaIipo5WVNN1riGp64GWM1HntiTHhsVQsZt1I7Fx7VLjU2RWdNyZzI0XFQA~~&file_name=2025_703+%2b+704_05-2025-TT-BXD.doc",
+      "path": "raw/congbao/44866/2025_703---704_05-2025-TT-BXD.doc",
+      "sha256": "7634d17d50306c600e9d1bccdae9792ecb028e387dd77ec8f1ee4532a357c5dc",
+      "bytes": 1867776,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_705 + 706_05-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FQokYKzuia1w_86GM4eUVhH9gjIIGPAP7ZvQ9LrrR5sgvipA0yU7exl00p1dzwdp7S-abbHmvtgJ88RpOtBmA~~&file_name=2025_705+%2b+706_05-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_705 + 706_05-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FQokYKzuia1w_86GM4eUaQrekzNEYj4qxuPONjLh-KBwfxRH_sOtiz4EeEhjdK0usjT6k9BmhaUl0rpqjM0Bw~~&file_name=2025_705+%2b+706_05-2025-TT-BXD.doc",
+      "path": "raw/congbao/44866/2025_705---706_05-2025-TT-BXD.doc",
+      "sha256": "d29b6f2acfa303629f4ddaf5a98969781b4cb74ffeadb349c2db838499ed386b",
+      "bytes": 2244608,
+      "content_type": "application/msword"
+    }
+  ]
+}

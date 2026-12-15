@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1004",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2013-tt-bldtbxh-1004.htm",
+  "fetched_at": "2026-12-14T13:10:55.122165618Z",
+  "page_sha256": "78aa28d1b9ab1b5f16921267ea829d8d5be0d4275b6a42c45c8aae634b4e4e43",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2013",
+    "Ngày hiệu lực": "01/02/2014",
+    "Người ký": "PHẠM MINH HUÂN",
+    "Số, ký hiệu": "33/2013/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn thực hiện mức lương tối thiểu vùng đối với người lao động làm việc ở doanh nghiệp, hợp tác xã, tổ hợp tác, trang trại, hộ gia đình, cá nhân và các cơ quan, tổ chức có thuê mướn lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-998.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2014-01-06",
+  "files": [
+    {
+      "name": "2014_27 + 28-33_2013_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdiM_BVpFnKlHOnwBo5GsJuukc3jl-Lcu5Kvt4X2AoZhwh6HtLUWx7bR2JaeeZ4PLQGU-eBKEbFBpKisXJbOWEA~~&file_name=2014_27+%2b+28-33_2013_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/1004/2014_27---28-33_2013_TT-BLĐTBXH.pdf",
+      "sha256": "44f28d6fba9731b657b74451eac86860eacf15111f7b4be5e591ff426d119eaf",
+      "bytes": 304537,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

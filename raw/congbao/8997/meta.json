@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8997",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2011-tt-bgddt-8997.htm",
+  "fetched_at": "2026-12-14T14:31:39.997566726Z",
+  "page_sha256": "884d35e9a057cefa95ad37c833031612406c31bd2fe53325d5e6bdf44a860ec6",
+  "attrs": {
+    "Công báo": "193 + 194",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/03/2011",
+    "Ngày hiệu lực": "15/05/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "12/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ trường trung học cơ sở, trường trung học phổ thông và trường phổ thông có nhiều cấp học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/193-194-8994.htm",
+  "cong_bao_title": "Công báo số 193 + 194 ngày 2011-04-12",
+  "files": [
+    {
+      "name": "2011_193 + 194-12_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHCP4lwgF9hpEjhG8PD-ITt9Gg8kne8lh_r2Jwk68gWIBVtM2agdI8DkgqQPqNJ906-IW5hBmroXiDxK-B7Pm9Q~~&file_name=2011_193+%2b+194-12_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/8997/2011_193---194-12_2011_TT-BGDĐT.pdf",
+      "sha256": "d1a53b8f44dce2ca96be8ab31cc8e58e6d6a9139112c5bba18078662ee023aaa",
+      "bytes": 387881,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

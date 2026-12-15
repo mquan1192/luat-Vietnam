@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30599",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2019-tt-bgddt-30599.htm",
+  "fetched_at": "2026-12-14T07:14:03.156309285Z",
+  "page_sha256": "b5fb019d11da4ef0278e801443d3a13aafa6e866ee4e9704cad6f7c6277c67dc",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2019",
+    "Ngày hiệu lực": "01/03/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "27/2019/TT-BGDĐT",
+    "Trích yếu": "quy định nội dung chính ghi trên văn bằng và phụ lục văn bằng giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-30598.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2020-02-04",
+  "files": [
+    {
+      "name": "2020_177 + 178_27-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXcFXNIjfa8IKCrtttMNDJAlKRgcBRRK1lXtWh7hmFEisEvh1wMv-alqJhRem-KhYoHKRa2Zmlc2C-8_bn0OOow~~&file_name=2020_177+%2b+178_27-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_177 + 178_27-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXcFXNIjfa8IKCrtttMNDJPJjtYLO9_pNwqpLF3JJNnIv_1mJsWTICarqL7DBQWep0Rk52RNwc3XuYqTbEDgBeQ~~&file_name=2020_177+%2b+178_27-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/30599/2020_177---178_27-2019-TT-BGDĐT.doc",
+      "sha256": "3691e282b55ba19e931a54ae21f6d3ce5a935f233905f722760f1b6e36d2d514",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24158",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2017-tt-btttt-24158.htm",
+  "fetched_at": "2026-12-14T08:54:17.210791965Z",
+  "page_sha256": "4eb4917a56599bec1aecd78fb19c4e2a054a590b1ea7cf200de5905088547385",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "01/09/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "07/2017/TT-BTTTT",
+    "Trích yếu": "quy định về Mã bưu chính quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-24157.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2017-07-19",
+  "files": [
+    {
+      "name": "2017_497 + 498_07-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0dsKvfE3sGoC0trKyFV8qy4G3vu9LQCm4Dc3c6RLAY86zHWSmyx6jPmnRbi6_YyDmKBm2_k2aMw9rggfgJBn2A~~&file_name=2017_497+%2b+498_07-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_497 + 498_07-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0dsKvfE3sGoC0trKyFV8q393dPAXPBnxBfaV6mNNvsxBhmfq8FFwtIQs5fS-S8mf76lRDyxi6zT4ASAiE5hbDQ~~&file_name=2017_497+%2b+498_07-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24158/2017_497---498_07-2017-TT-BTTTT.doc",
+      "sha256": "69fa5c176b46c4450e93c962669d7dd11079b2a6b525160b7e3ee266cc65b3f4",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

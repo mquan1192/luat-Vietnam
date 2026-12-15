@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12500",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2014-tt-ubdt-12500.htm",
+  "fetched_at": "2026-12-14T12:53:05.052203211Z",
+  "page_sha256": "2d40085e7bd4bbcb08390b138fefdd0840425d17ebbce85028b11e8f76a49e89",
+  "attrs": {
+    "Công báo": "787 + 788",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2014",
+    "Ngày hiệu lực": "15/09/2014",
+    "Người ký": "GIÀNG SEO PHỬ",
+    "Số, ký hiệu": "02/2014/TT-UBDT",
+    "Trích yếu": "quy định trình tự, thủ tục soạn thảo, thẩm định, ban hành văn bản quy phạm pháp luật thuộc phạm vi quản lý nhà nước của Ủy ban dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/787-788-12495.htm",
+  "cong_bao_title": "Công báo số 787 + 788 ngày 2014-08-27",
+  "files": [
+    {
+      "name": "2014_787 + 788-02_2014_TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0Bmw8MbF5S8U3J2fn7o4vivwRjH2jkoZvg26_zBZxzOhLMDvj2Gb4jUti1S8ufv0wTCPPGapIs_v50qjmEY7dw~~&file_name=2014_787+%2b+788-02_2014_TT-UBDT.pdf",
+      "path": "raw/congbao/12500/2014_787---788-02_2014_TT-UBDT.pdf",
+      "sha256": "f98802046862c459a383fdd76470a3dc886082920a7ea4642ea1b5d3b9f9e2e9",
+      "bytes": 560828,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

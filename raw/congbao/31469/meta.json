@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31469",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2020-tt-btc-31469.htm",
+  "fetched_at": "2026-12-14T07:06:41.743567761Z",
+  "page_sha256": "744c7b183585c117115dd7f21c4eda15a77e8038e48178de537e856c3064ee41",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/05/2020",
+    "Ngày hiệu lực": "26/05/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "45/2020/TT-BTC",
+    "Trích yếu": "quy định mức thu, nộp phí đăng ký (xác nhận) sử dụng mã số mã vạch nước ngoài và lệ phí sở hữu công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-31460.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2020-06-14",
+  "files": [
+    {
+      "name": "2020_639 + 640_45-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvQhzoTQK820FU-w2kWVz10k-gDG2-DGGjZ7yGO3JaZ6V48YMxWE3twyGKf0xoeNqNk7zihAcPdoK6PWbHD84qg~~&file_name=2020_639+%2b+640_45-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_639 + 640_45-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvQhzoTQK820FU-w2kWVz10252-wIefYkr_02iHx1R5k86s2dAtLHzeZbudQC0HN2FfZTd6xjUYgd5mpLfM7h8Q~~&file_name=2020_639+%2b+640_45-2020-TT-BTC.doc",
+      "path": "raw/congbao/31469/2020_639---640_45-2020-TT-BTC.doc",
+      "sha256": "25a98bec6e64bcca826eff261b0cf51e0ab80336d5c284cf674441d64378bc44",
+      "bytes": 442368,
+      "content_type": "application/msword"
+    }
+  ]
+}

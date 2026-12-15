@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24941",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2017-tt-bgddt-24941.htm",
+  "fetched_at": "2026-12-14T08:31:04.511759576Z",
+  "page_sha256": "25aa02867c2018401adf5087c354bd3e4a3ace934807f9536b5e9d693f964df1",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/10/2017",
+    "Ngày hiệu lực": "04/12/2017",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "26/2017/TT-BGDĐT",
+    "Trích yếu": "quy định tổ chức hoạt động văn hóa của học sinh, sinh viên trong các cơ sở giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-24939.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2017-11-01",
+  "files": [
+    {
+      "name": "2017_807 + 808_26-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAPHcyNAh65RhBpuGFehzUTif69ZvPyob8QVPbv4Xm8D8CAKDACXUkt-vy-MoWbaKWcoWSGOZPJWWnynYBS9--g~~&file_name=2017_807+%2b+808_26-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_807 + 808_26-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAPHcyNAh65RhBpuGFehzUVrBirBSgEL0GVglx3BR_Izt41owOY68DWlRxJC-m6xoTfv8Y_2wQ_kGzCOqCxMiqw~~&file_name=2017_807+%2b+808_26-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/24941/2017_807---808_26-2017-TT-BGDĐT.doc",
+      "sha256": "b19868ddf5599dd48ffc861c8865559511030a06033ab64e08b9a0a38ae79847",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37072",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2022-tt-bca-37072.htm",
+  "fetched_at": "2026-12-14T06:18:20.595113330Z",
+  "page_sha256": "9a22ce33b93e8e4c86c1ed587a938f1fbab98a8db0611811d36a9289dacce672",
+  "attrs": {
+    "Công báo": "339 + 340",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/04/2022",
+    "Ngày hiệu lực": "06/06/2022",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "18/2022/TT-BCA",
+    "Trích yếu": "quy định quy trình thanh tra hành chính trong lực lượng Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/339-340-37070.htm",
+  "cong_bao_title": "Công báo số 339 + 340 ngày 2022-05-09",
+  "files": [
+    {
+      "name": "2022_339 + 340_18-2022-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTrwlZ5N-2thBZ-x6ZJKCbdhGgc0oEo5GtbHsz7SgFY891fXJLCKIU0iY0ZEt9SI3xC8FFd5Kdkx3ACyTgc344g~~&file_name=2022_339+%2b+340_18-2022-TT-BCA.pdf"
+    },
+    {
+      "name": "2022_339 + 340_18-2022-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTrwlZ5N-2thBZ-x6ZJKCbXW5chTPRZH3Rjx_Ge_vksZp8V0g-kj2Tl3SDGc3bVpCyZm_LODtnRsACsi38ShYqw~~&file_name=2022_339+%2b+340_18-2022-TT-BCA.doc",
+      "path": "raw/congbao/37072/2022_339---340_18-2022-TT-BCA.doc",
+      "sha256": "da8b5f1b239f775b809e264e23645fa6615b7073f1e13f813c6a167735ca67ca",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

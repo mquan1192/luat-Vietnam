@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37703",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2022-tt-nhnn-37703.htm",
+  "fetched_at": "2026-12-14T06:08:20.438419022Z",
+  "page_sha256": "73d952ecf973e1ac21249542eddccd4fa12266dd90156a1c973d78c90d9e00d1",
+  "attrs": {
+    "Công báo": "699 + 700",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2022",
+    "Ngày hiệu lực": "15/09/2022",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "10/2022/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với việc phát hành trái phiếu ra thị trường quốc tế của doanh nghiệp không được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/699-700-37700.htm",
+  "cong_bao_title": "Công báo số 699 + 700 ngày 2022-08-24",
+  "files": [
+    {
+      "name": "2022_699 + 700_10-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvQiBH_xUlHziwkaE6zi-Mw6CMhGTu_YP6e_kLorA3M1ih0rC_JWBl14hvrAS1oOSGVyV-wGFiAkYPAUR1l7hIw~~&file_name=2022_699+%2b+700_10-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_699 + 700_10-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvQiBH_xUlHziwkaE6zi-M4b1vr0JypJAbkcZi-sJCWumBGI3clLrSCgR-5bLZGudiEI8QXFYFsx5VxlcCgwCFQ~~&file_name=2022_699+%2b+700_10-2022-TT-NHNN.doc",
+      "path": "raw/congbao/37703/2022_699---700_10-2022-TT-NHNN.doc",
+      "sha256": "b1015228563f9ecd0c50d3dcadd2ea63b9e784712718174a24b96075a4a73734",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

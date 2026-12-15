@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30203",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2019-tt-bnv-30203.htm",
+  "fetched_at": "2026-12-14T07:20:38.592717939Z",
+  "page_sha256": "8fef29b20c56325e7fe29e8a2e0339f09049d04371a5752feaf59d7f4cdb7713",
+  "attrs": {
+    "Công báo": "981 + 982",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/11/2019",
+    "Ngày hiệu lực": "01/02/2020",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "15/2019/TT-BNV",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nội vụ liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/981-982-30201.htm",
+  "cong_bao_title": "Công báo số 981 + 982 ngày 2019-12-22",
+  "files": [
+    {
+      "name": "2019_981 + 982_15-2019-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdyGQa6OqjflNNoUIksjmbiO8j1ELSGXtMpcKBs-a2CUbnNSDDa2tZg2JOMr78bh3popQZd0EG3ag-U_Pm1X4OQ~~&file_name=2019_981+%2b+982_15-2019-TT-BNV.pdf"
+    },
+    {
+      "name": "2019_981 + 982_15-2019-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdyGQa6OqjflNNoUIksjmbg3_OzsKShijVOY_-pH_sbr3SeDyUTEDynH-KOfIBO1hvJkvDx6vxQeDW6T9-92_5A~~&file_name=2019_981+%2b+982_15-2019-TT-BNV.doc",
+      "path": "raw/congbao/30203/2019_981---982_15-2019-TT-BNV.doc",
+      "sha256": "10adeb4ec2bdb25e2d501bc8f889424315e387f43002d84a0e9fb3c91e71be70",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

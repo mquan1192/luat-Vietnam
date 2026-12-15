@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32401",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2020-tt-bgtvt-32401.htm",
+  "fetched_at": "2026-12-14T06:57:46.135276094Z",
+  "page_sha256": "12099ce1960796873c1c4900221b46f334c7d467d2332f30c6bfe3ecf01c82c4",
+  "attrs": {
+    "Công báo": "1069 + 1070",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2020",
+    "Ngày hiệu lực": "15/12/2020",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "27/2020/TT-BGTVT",
+    "Trích yếu": "công bố vùng nước cảng biển thuộc địa phận tỉnh Khánh Hòa, vùng nước cảng biển Ninh Thuận tại khu vực vịnh Phan Rang và khu vực quản lý của Cảng vụ Hàng hải Nha Trang."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1069-1070-32400.htm",
+  "cong_bao_title": "Công báo số 1069 + 1070 ngày 2020-11-13",
+  "files": [
+    {
+      "name": "2020_1069 + 1070_27-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi13w-iAqPz8okgu9kKlziOX-NA-f8CJZAuFw7TqvDmoZRAU7G1v2BPTKPJJm44yeO6dZUZjnoKVU75SUJTY9Gw~~&file_name=2020_1069+%2b+1070_27-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_1069 + 1070_27-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi13w-iAqPz8okgu9kKlziFNOxE3Ol1UI93umK3L_qXTm1uk30nUu3TP6j0ReE8YY-U0Kn23BE-fO_6OafdU9GA~~&file_name=2020_1069+%2b+1070_27-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/32401/2020_1069---1070_27-2020-TT-BGTVT.doc",
+      "sha256": "cea9f551d548ff50ffdedb53ead1c3072f718539a5865ed5be952a0048825fe8",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

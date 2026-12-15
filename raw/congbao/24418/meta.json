@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24418",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2017-tt-btc-24418.htm",
+  "fetched_at": "2026-12-14T08:42:31.713520375Z",
+  "page_sha256": "ab294585a6605f070335618c873eeb7694c3cb66fd9c7ed16473bcf8ea1137b1",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/07/2017",
+    "Ngày hiệu lực": "15/09/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "72/2017/TT-BTC",
+    "Trích yếu": "quy định về quản lý, sử dụng các khoản thu từ hoạt động quản lý dự án của các chủ đầu tư, ban quản lý dự án sử dụng vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-24416.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2017-08-17",
+  "files": [
+    {
+      "name": "2017_591 + 592_72-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_yH7yBKfS7wxbyTXCD7S1HJIvcG52SCefPUhvi1HU9mJCNFhiAWedtXszoO7Mni1BsXjfhFjBX6sjQlxeo21qg~~&file_name=2017_591+%2b+592_72-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_591 + 592_72-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_yH7yBKfS7wxbyTXCD7S1Ew01xx-jWmULMkEySZTIr8E28T1FebwCPjRWV7rNh8ViiFCy7G7cWEqrcnoKM0q-g~~&file_name=2017_591+%2b+592_72-2017-TT-BTC.doc",
+      "path": "raw/congbao/24418/2017_591---592_72-2017-TT-BTC.doc",
+      "sha256": "8f3adfacd17c4b9f884453fcfd4e976c0faa7565a9f2338c78a09733c997a473",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

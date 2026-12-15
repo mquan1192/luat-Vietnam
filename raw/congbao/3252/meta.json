@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3252",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2011-tt-bnnptnt-3252.htm",
+  "fetched_at": "2026-12-14T13:32:09.830994150Z",
+  "page_sha256": "603f23e497a15ca783079d5b45acb1dda68b4a9f77f23805822c9ea8a8ae83d5",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/05/2011",
+    "Ngày hiệu lực": "07/07/2011",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "38/2011/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 02/2010/NĐ-CP ngày 08 tháng 01 năm 2010 của Chính phủ về khuyến nông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-10957.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2011-06-14",
+  "files": [
+    {
+      "name": "2011_365 + 366-38_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnbpH_WtugYKsz_yEz44uU6zPop6ixoLSyaQqCcb8qve1VuvPkb7R32czWtZ4EXuEeN5Nn4gp9wNPwQz6rKK-SA~~&file_name=2011_365+%2b+366-38_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/3252/2011_365---366-38_2011_TT-BNNPTNT.pdf",
+      "sha256": "eced627472fa749fbc4b9b724a89f28397c6d8132de9eb057e06e5a1d77d7dda",
+      "bytes": 479404,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

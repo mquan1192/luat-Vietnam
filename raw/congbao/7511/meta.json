@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7511",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2010-tt-bkhcn-7511.htm",
+  "fetched_at": "2026-12-14T14:35:31.921388817Z",
+  "page_sha256": "82263fb67cd65778037517f890af62c05986ac8b9631f2d75c4d87dee1be4c0e",
+  "attrs": {
+    "Công báo": "89 + 90",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "13/02/2011",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "27/2010/TT-BKHCN",
+    "Trích yếu": "hướng dẫn về đo lường bức xạ, hạt nhân và xây dựng, quản lý mạng lưới quan trắc và cảnh báo phóng xạ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/89-90-7505.htm",
+  "cong_bao_title": "Công báo số 89 + 90 ngày 2011-02-09",
+  "files": [
+    {
+      "name": "2011_89 + 90-27_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREwqLJbh83nOxTsOtf_Njnmsvi210_VN8vs09axpNfSZfga4UQtfeAdhVggnMgizn&file_name=2011_89+%2b+90-27_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/7511/2011_89---90-27_2010_TT-BKHCN.pdf",
+      "sha256": "daad3005aba662c1411a9d836011428b1352f8904bc878904b96e0e4a7113694",
+      "bytes": 332716,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

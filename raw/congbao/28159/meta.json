@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28159",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-127-2018-tt-btc-28159.htm",
+  "fetched_at": "2026-12-14T07:40:12.099904821Z",
+  "page_sha256": "962b9ceb574b140b3179b507109dba3f82cde23030567a4e76568ff2b3fa66b3",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2018",
+    "Ngày hiệu lực": "15/02/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "127/2018/TT-BTC",
+    "Trích yếu": "quy định giá dịch vụ trong lĩnh vực chứng khoán áp dụng tại Sở giao dịch chứng khoán và Trung tâm lưu ký chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-28158.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2019-01-28",
+  "files": [
+    {
+      "name": "2019_101 + 102_127-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi5l-UokO9QYwrlBcBakkZmweLdlpWFxVnyrAKEZWiWUpG8qSdsq1LXP0F3SvojKRPHrJLKz7KDXM6NM_4avdsA~~&file_name=2019_101+%2b+102_127-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_101 + 102_127-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi5l-UokO9QYwrlBcBakkZlOHyFp4HH5BCaPjP62GZCrYYQFudpfZWsFnqSxUM0DyPRURGufRYltx_p5b9S_fgg~~&file_name=2019_101+%2b+102_127-2018-TT-BTC.doc",
+      "path": "raw/congbao/28159/2019_101---102_127-2018-TT-BTC.doc",
+      "sha256": "33c4983d398e134fa08312d6b40996f3a136f978b00818c5702c71dcb415c971",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

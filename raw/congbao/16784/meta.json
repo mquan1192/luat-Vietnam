@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16784",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2012-tt-bnnptnt-16784.htm",
+  "fetched_at": "2026-12-14T13:44:06.073044975Z",
+  "page_sha256": "10987d4cb4ad25216e9aaa284028b374a1c5cf16e6ed6b4e49daca03e160d7ff",
+  "attrs": {
+    "Công báo": "601 + 602",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/09/2012",
+    "Ngày hiệu lực": "26/10/2012",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "44/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành \"Danh mục bổ sung giống cây trồng được phép sản xuất, kinh doanh ở Việt Nam\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-16782.htm",
+  "cong_bao_title": "Công báo số 601 + 602 ngày 2012-09-24",
+  "files": [
+    {
+      "name": "2012_601 + 602-44_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSWUrp2aLmbXkhG3clH_nYJgb816zQDpPP2gPNTK1ONyqTYqeFea5VD2Y7xpOj_hqdfy6s5GbM3_GO9gt84eGkA~~&file_name=2012_601+%2b+602-44_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/16784/2012_601---602-44_2012_TT-BNNPTNT.pdf",
+      "sha256": "e85f3bea9f1cbcd39172cab0c34056b1ea78e9ab471a0d878f1e2797948ed880",
+      "bytes": 226718,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

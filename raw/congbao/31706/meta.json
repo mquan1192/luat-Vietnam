@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31706",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2020-tt-bnv-31706.htm",
+  "fetched_at": "2026-12-14T07:03:33.724360396Z",
+  "page_sha256": "c48f7de4d10eb6d6b77cb2f16996cb3a5a6e33c1589cbd8afb94d2140482d84f",
+  "attrs": {
+    "Công báo": "729 + 730",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/07/2020",
+    "Ngày hiệu lực": "01/09/2020",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "02/2020/TT-BNV",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 09/2014/TT-BNV ngày 01 tháng 10 năm 2014 của Bộ trưởng Bộ Nội vụ hướng dẫn về quản lý Chứng chỉ hành nghề lưu trữ và hoạt động dịch vụ lưu trữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/729-730-31703.htm",
+  "cong_bao_title": "Công báo số 729 + 730 ngày 2020-07-30",
+  "files": [
+    {
+      "name": "2020_729 + 730_02-2020-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_uqA807hhWEYfokNHOBJHTV7T_ATJ0KrNM540U1WJ-dAob6r-4JgJFGSERSbTaZhS9QZuS5ViDXV85CRDeOtdg~~&file_name=2020_729+%2b+730_02-2020-TT-BNV.pdf"
+    },
+    {
+      "name": "2020_729 + 730_02-2020-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_uqA807hhWEYfokNHOBJHeOmQDas_iZou7ddPW9SbFrJVSX2djQlUpKKtq2kwUcUaBC9MoHqcmRwoiHgUjIjgA~~&file_name=2020_729+%2b+730_02-2020-TT-BNV.doc",
+      "path": "raw/congbao/31706/2020_729---730_02-2020-TT-BNV.doc",
+      "sha256": "274715ad63bac67a2d6a8824536b8cde96221151a56f806a609c70371aa3561a",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

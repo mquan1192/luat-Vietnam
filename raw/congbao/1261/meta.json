@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1261",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-83-2010-ttlt-bqp-bca-1261.htm",
+  "fetched_at": "2026-12-14T15:04:59.526420328Z",
+  "page_sha256": "59ff8d79b0a704945b30455c8ba409ca18b8e5782bf2612211fc80a566c6e75c",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "BỘ CÔNG AN - BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "30/06/2010",
+    "Ngày hiệu lực": "15/08/2010",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH - ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "83/2010/TTLT-BQP-BCA",
+    "Trích yếu": "quy định chi tiết và hướng dẫn thi hành về mẫu dấu, khắc dấu, quản lý và sử dụng con dấu của Ban Chỉ huy quân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-1257.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2010-08-07",
+  "files": [
+    {
+      "name": "2010_447 + 448-83_2010_TTLT-BQP-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjDFVlLXkQ2gq0wo0pArZpTgWvp6zoHdEvbSFvmMU41iOEK6fOdIwKK-fQAzOHnLaYvKDs9qIEIQe-6y8z2eXCQ~~&file_name=2010_447+%2b+448-83_2010_TTLT-BQP-BCA.pdf",
+      "path": "raw/congbao/1261/2010_447---448-83_2010_TTLT-BQP-BCA.pdf",
+      "sha256": "dfe0e8ff7594ec290b4716b2fb3599f5dac2a449dfa76e194db168972922a8d8",
+      "bytes": 956405,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

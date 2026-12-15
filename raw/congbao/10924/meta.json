@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10924",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2013-tt-nhnn-10924.htm",
+  "fetched_at": "2026-12-14T13:11:36.277465791Z",
+  "page_sha256": "cc97b90005c704548e5e4d07b9f4aaf787884b6f5b36c133f2a71efdfbb76280",
+  "attrs": {
+    "Công báo": "987 + 988",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2013",
+    "Ngày hiệu lực": "01/04/2014",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "26/2013/TT-NHNN",
+    "Trích yếu": "ban hành Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/987-988-10922.htm",
+  "cong_bao_title": "Công báo số 987 + 988 ngày 2013-12-26",
+  "files": [
+    {
+      "name": "2013_987 + 988-26_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJm0RS1N03AhbvNck9ibiDKlF6XTbfJSrWXX4a8FBMJQZmKPSq_M7dKLBY0hKUErnFikScXsChKKaznOgaxxt3w~~&file_name=2013_987+%2b+988-26_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/10924/2013_987---988-26_2013_TT-NHNN.pdf",
+      "sha256": "914f0db3ac45f41bc47b6282bfe534e04421387c1d46c58a44ca80e319a3a977",
+      "bytes": 507509,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

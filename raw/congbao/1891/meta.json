@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1891",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2010-tt-btnmt-1891.htm",
+  "fetched_at": "2026-12-14T11:43:52.545819235Z",
+  "page_sha256": "e319ded14eef2e6af4867416bdb53190d3cf7f1f72a6bf28b440799ad05d6d18",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2010",
+    "Ngày hiệu lực": "15/09/2010",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "13/2010/TT-BTNMT",
+    "Trích yếu": "quy định về Giải thưởng Môi trường Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-1878.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2010-08-19",
+  "files": [
+    {
+      "name": "2010_497 + 498-13_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoW_8ri7rexYLFNtM7G4id-JOfTT7gO_hZAYTgz0-ZmaT8GfBKKCTowKDojAwQO8t&file_name=2010_497+%2b+498-13_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/1891/2010_497---498-13_2010_TT-BTNMT.pdf",
+      "sha256": "f521c7b7a5742d9da9e55ad884b791fb4704d5afcb84aee1d1f55252312f0960",
+      "bytes": 335555,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

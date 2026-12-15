@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36551",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2021-tt-bgddt-36551.htm",
+  "fetched_at": "2026-12-14T06:22:26.735203214Z",
+  "page_sha256": "bb62cca7492809ebe4e7016ec75f26686a546a4b4a4e98191f5232e0f82497ad",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "48/2021/TT-BGDĐT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành và liên tịch ban hành về chế độ, chính sách cho học sinh, sinh viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-36550.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2022-01-23",
+  "files": [
+    {
+      "name": "2022_127 + 128_48-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgY_XTZ4Tyzi0R4EitdAI_aMKvij55wMs1cfF6os9vmaFXJkFlllkBsNvtfyUM2DwxsecsGxnOQgrqIYcZ8Twug~~&file_name=2022_127+%2b+128_48-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_127 + 128_48-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgY_XTZ4Tyzi0R4EitdAI_SE-O0X770LpbKp0XVgxyydOG4K_SHCDtfdK_op_Bqwoi9bq-tKZC5j77y18Frjk7w~~&file_name=2022_127+%2b+128_48-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/36551/2022_127---128_48-2021-TT-BGDĐT.doc",
+      "sha256": "1fad13a52ec743a2a6f9ca7937d0a1a9460b3224d2c4cddbd94842d1bc5b9fe6",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

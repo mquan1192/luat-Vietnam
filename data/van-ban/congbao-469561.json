@@ -1002,5 +1002,21 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "102/2021/NĐ-CP",
+      "id": "congbao-34839"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "128/2020/NĐ-CP",
+      "id": "congbao-32316"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

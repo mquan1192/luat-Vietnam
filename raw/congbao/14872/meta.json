@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14872",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-76-2015-tt-btc-14872.htm",
+  "fetched_at": "2026-12-14T12:08:28.269472921Z",
+  "page_sha256": "76f5fff3c3047d8df2617d9dfef9452b8c41e37900ba1ee10e94fddc4c51e3e9",
+  "attrs": {
+    "Công báo": "833 + 834",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2015",
+    "Ngày hiệu lực": "19/05/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "76/2015/TT-BTC",
+    "Trích yếu": "quy định lãi suất cho vay tín dụng đầu tư, tín dụng xuất khẩu của Nhà nước và mức chênh lệch lãi suất được tính hỗ trợ sau đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/833-834-14868.htm",
+  "cong_bao_title": "Công báo số 833 + 834 ngày 2015-07-16",
+  "files": [
+    {
+      "name": "2015_833 + 834-76_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiSRHTsOsj9jIQGKm0--VIn7Mem51f2pt_0E3JAWjaSGJPi8v072A2f4Y4GTqDont&file_name=2015_833+%2b+834-76_2015_TT-BTC.pdf",
+      "path": "raw/congbao/14872/2015_833---834-76_2015_TT-BTC.pdf",
+      "sha256": "01ddd10c5737b64cda109987bd073b46a2fde263d3adf01ad5ef93175325c308",
+      "bytes": 287095,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

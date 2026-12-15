@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3124",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-191-2013-ttlt-btc-bnnptnt-3124.htm",
+  "fetched_at": "2026-12-14T09:01:39.005321720Z",
+  "page_sha256": "22c9bc6e3263d02df4325b63c4b768b3056b4174912256c3000220efc446492c",
+  "attrs": {
+    "Công báo": "137 + 138",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "13/12/2013",
+    "Ngày hiệu lực": "01/02/2014",
+    "Người ký": "LÊ QUỐC DOANH - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "191/2013/TTLT-BTC-BNNPTNT",
+    "Trích yếu": "hướng dẫn chế độ quản lý tài chính đối với kinh phí Chương trình khoa học và công nghệ phục vụ xây dựng nông thôn mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/137-138-3121.htm",
+  "cong_bao_title": "Công báo số 137 + 138 ngày 2014-01-24",
+  "files": [
+    {
+      "name": "2014_137 + 138-191_2013_TTLT-BTC-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGFvFrj2ybPQA_y5T5x7yqvAzSkZlWN132FFAZ2dMPEC78ZxD9Z82UDf-WdvVg3D_hk6JDwNJkzIygltHmp2b8g~~&file_name=2014_137+%2b+138-191_2013_TTLT-BTC-BNNPTNT.pdf",
+      "path": "raw/congbao/3124/2014_137---138-191_2013_TTLT-BTC-BNNPTNT.pdf",
+      "sha256": "95d7a88706299d1d455b7c3cb3ba53a216c7512b3dac37b5232204236f878bd7",
+      "bytes": 334837,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

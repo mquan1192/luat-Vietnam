@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "708",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2010-tt-btttt-708.htm",
+  "fetched_at": "2026-12-14T14:44:52.303355602Z",
+  "page_sha256": "2451c246dc96ed70e4c9a170be5fc1a28a536703d40555df35d340c81c69ff62",
+  "attrs": {
+    "Công báo": "408 + 409",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2010",
+    "Ngày hiệu lực": "15/08/2010",
+    "Người ký": "ĐỖ QUÝ DOÃN",
+    "Số, ký hiệu": "15/2010/TT-BTTTT",
+    "Trích yếu": "quy định về điều kiện, thủ tục phát sóng quảng bá trực tiếp các kênh chương trình truyền hình địa phương trên vệ tinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/408-409-705.htm",
+  "cong_bao_title": "Công báo số 408 + 409 ngày 2010-07-21",
+  "files": [
+    {
+      "name": "2010_408 + 409-15_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRieMRKtIkq5Od4NzKKSxgMYpnHSFtv-y3Rtozuk-FdWY1MAOU6GkaEQuVtxvZDgwj&file_name=2010_408+%2b+409-15_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/708/2010_408---409-15_2010_TT-BTTTT.pdf",
+      "sha256": "92ef8bc74aa3faec7d0f8dc4491403b06cc54eab4359b22b870ec21b36840cee",
+      "bytes": 278957,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7220",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-218-2010-tt-btc-7220.htm",
+  "fetched_at": "2026-12-14T09:31:51.605205435Z",
+  "page_sha256": "4764f04be8c421b70523751920aa6fab212e2f55047cc6694dfc4ff51c1504dc",
+  "attrs": {
+    "Công báo": "65 + 66",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2010",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "218/2010/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp và quản lý sử dụng phí thẩm định báo cáo đánh giá tác động môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/65-66-7212.htm",
+  "cong_bao_title": "Công báo số 65 + 66 ngày 2011-01-22",
+  "files": [
+    {
+      "name": "2011_65 + 66-218_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZsMBuaNtYz2wtkAcUrGmXUSZECKqnBTI9WVMhNYX3Y1gt_hzd2ZlFIsouYqe47bF&file_name=2011_65+%2b+66-218_2010_TT-BTC.pdf",
+      "path": "raw/congbao/7220/2011_65---66-218_2010_TT-BTC.pdf",
+      "sha256": "136fa8cf2437adc9730229a0849628e245016070762c91fbfe4e02e183cfd031",
+      "bytes": 286658,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

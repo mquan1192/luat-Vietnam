@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "33626",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2021-tt-bkhdt-33626.htm",
+  "fetched_at": "2026-12-14T06:41:34.772529062Z",
+  "page_sha256": "af928159f6cc313a227cb13370c001824c81eace4546627344e21f6aaa090f7b",
+  "attrs": {
+    "Công báo": "553 + 554 , 555 + 556 , 557 + 558",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/04/2021",
+    "Ngày hiệu lực": "09/04/2021",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "03/2021/TT-BKHĐT",
+    "Trích yếu": "quy định mẫu văn bản, báo cáo liên quan đến hoạt động đầu tư tại Việt Nam, đầu tư từ Việt Nam ra nước ngoài và xúc tiến đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/553-554-33625.htm",
+  "cong_bao_title": "Công báo số 553 + 554 ngày 2021-04-22",
+  "files": [
+    {
+      "name": "2021_553 + 554_03-2021-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzvfYRkZNLKZSV-DnV4-o7Fk7xKUovyEADi55Py29yP-N7ySfPIIYNkxu5kKnwwLJcNtT4qkL2ZjP-svmLTWyTg~~&file_name=2021_553+%2b+554_03-2021-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2021_553 + 554_03-2021-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzvfYRkZNLKZSV-DnV4-o7BfYnJz7rVEwvAsBpQzQLTpGz8swcWmhxruucXybmTsgUuFMCn17LBRaATBaijK-1g~~&file_name=2021_553+%2b+554_03-2021-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/33626/2021_553---554_03-2021-TT-BKHĐT.doc",
+      "sha256": "b50871dbc214ed39d4fc842cb7e86c2a1cedc6a3d74511937450831649497fea",
+      "bytes": 1441792,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_555 + 556_03-2021-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzvfYRkZNLKZSV-DnV4-o7IsOMuZilpKNthiKzPPEo6IsDD7o273JSSoThfsfOuyFb6_KPNO9Ix8N6cto3sNqkA~~&file_name=2021_555+%2b+556_03-2021-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2021_555 + 556_03-2021-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzvfYRkZNLKZSV-DnV4-o7BkqjcGR9HzKDzwZUXc8ZSbjQzMGa6Kzx7UaaZALpasJlTYIdcC61H53WKnjwIt70w~~&file_name=2021_555+%2b+556_03-2021-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/33626/2021_555---556_03-2021-TT-BKHĐT.doc",
+      "sha256": "d2016c4d73545eb27a4b205dde2174c68d86a45dd9def7fc6c2c5f0bea80a9dc",
+      "bytes": 1622016,
+      "content_type": "application/msword"
+    }
+  ]
+}

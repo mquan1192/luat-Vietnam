@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "181",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2012-tt-bnnptnt-181.htm",
+  "fetched_at": "2026-12-14T12:44:54.818992187Z",
+  "page_sha256": "8a01b6bbd82537861facee79803b489b1f345862a868768c0dfb22d24bd473ec",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/03/2012",
+    "Ngày hiệu lực": "06/07/2012",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "14/2012/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn hồ sơ nghiệp vụ kiểm dịch thực vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-15486.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2012-04-10",
+  "files": [
+    {
+      "name": "2012_307 + 308-14_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS_20iIO3hM6Uru_CLgIclM-yf5cvvOSKKy_M7wC33EHqFhPdsKtGuUnUXxD6dexRVlGLweSBao_SVvgcoimvDQ~~&file_name=2012_307+%2b+308-14_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/181/2012_307---308-14_2012_TT-BNNPTNT.pdf",
+      "sha256": "ef9c6448f1eaa11858e3f81a2f8e322b0f10dc94551c598df6024c4d0a17de45",
+      "bytes": 4362768,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

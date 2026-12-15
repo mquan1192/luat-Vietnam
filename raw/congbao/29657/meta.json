@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29657",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2019-tt-bgtvt-29657.htm",
+  "fetched_at": "2026-12-14T07:25:42.561331442Z",
+  "page_sha256": "be08d63c560aab349252b2ecbd577c62d0b336a1e5b16905153e8ce494984c5f",
+  "attrs": {
+    "Công báo": "765 + 766",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2019",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "35/2019/TT-BGTVT",
+    "Trích yếu": "quy định về hoạt động nạo vét trong vùng nước cảng biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/765-766-29655.htm",
+  "cong_bao_title": "Công báo số 765 + 766 ngày 2019-09-20",
+  "files": [
+    {
+      "name": "2019_765 + 766_35-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNjQaPuy2wIO0NBK0UWsCwt5T3U_weT2Qs7n0HIyaf_YnneF8X31hc1qPopC8WKExG6syI5yD2PsrfpvjMralww~~&file_name=2019_765+%2b+766_35-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_765 + 766_35-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNjQaPuy2wIO0NBK0UWsCwqLmzMAVqWh_jJij_rvWW1id_tBrQyRyQxJHYgJMRncmnBiw4XPf7PumHnFu_ASYQQ~~&file_name=2019_765+%2b+766_35-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/29657/2019_765---766_35-2019-TT-BGTVT.doc",
+      "sha256": "3b1c8b4dc1a3f246e2094fbb6b327e2bf7958ce8d11e662618ca95d6cba5aee1",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9312",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2011-tt-bgtvt-9312.htm",
+  "fetched_at": "2026-12-14T09:43:14.562774431Z",
+  "page_sha256": "5940ed5aa350517bd366474889061324b460a8dddee24aa695314d4a918410a1",
+  "attrs": {
+    "Công báo": "217 + 218",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2011",
+    "Ngày hiệu lực": "15/05/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "19/2011/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 16/2010/TT-BGTVT ngay 30 tháng 6 năm 2010 quy định chi tiết về quản lý, khai thác cảng hàng không, sân bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/217-218-9301.htm",
+  "cong_bao_title": "Công báo số 217 + 218 ngày 2011-04-22",
+  "files": [
+    {
+      "name": "2011_217 + 218-19_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG-c1eEU67gPfkn4TEa_34tSGam4XkzulwlMhpzj3oXNtuRziwn1Lfh-8krP6jYLT2jXV_I0M_mITPa29tNe8PA~~&file_name=2011_217+%2b+218-19_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/9312/2011_217---218-19_2011_TT-BGTVT.pdf",
+      "sha256": "17c5824f4a722ce3565d98f6f29f9b635bfe32202946a81b3fd6f1688a05642d",
+      "bytes": 269247,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

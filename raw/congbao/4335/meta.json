@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "4335",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-224-2012-tt-btc-4335.htm",
+  "fetched_at": "2026-12-14T13:36:12.632140260Z",
+  "page_sha256": "85cd212e07fe9f67a500d1c65a87e27323178ba61e327197a6d7dd21e81bb729",
+  "attrs": {
+    "Công báo": "209 + 210 , 211 + 212",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2012",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "224/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thành lập và quản lý quỹ đóng, quỹ thành viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/209-210-4333.htm",
+  "cong_bao_title": "Công báo số 209 + 210 ngày 2013-04-23",
+  "files": [
+    {
+      "name": "2013_209 + 210-224_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsM7XbR9RrIsyyjOT5uONp9Et8IODQioFwr2BgP-PhQ3DKGx4Wv8DpSwHZx1BZBkeyeD_wj0GCqeALiPogTn4Ow~~&file_name=2013_209+%2b+210-224_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4335/2013_209---210-224_2012_TT-BTC.pdf",
+      "sha256": "a4e230276fbb377671989301020cee0d04b3c70c4cac71799ed021682e66f7b1",
+      "bytes": 959187,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_211 + 212-224_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsM7XbR9RrIsyyjOT5uONp022oh4UFkIhIHUxA49Fb10kUoVCk-D9gSCpPhgvrH0vvmcpit5ZtZlkDqjb1qXSMw~~&file_name=2013_211+%2b+212-224_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4335/2013_211---212-224_2012_TT-BTC.pdf",
+      "sha256": "db139c2e33ee47b1215b3bb3d189a0e96cad3fef4998f1b6c041b33aab8a72d3",
+      "bytes": 513220,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

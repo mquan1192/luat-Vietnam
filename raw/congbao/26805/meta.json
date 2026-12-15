@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26805",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2017-tt-bkhcn-26805.htm",
+  "fetched_at": "2026-12-14T08:21:10.829879868Z",
+  "page_sha256": "84d0405ff775a7e0c4ed180159f37e74111bfdc586940b6ca9c396301f0411d2",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "11/02/2018",
+    "Người ký": "PHẠM CÔNG TẠC",
+    "Số, ký hiệu": "17/2017/TT-BKHCN",
+    "Trích yếu": "quy định quản lý Chương trình phát triển tài sản trí tuệ giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-26804.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2018-06-29",
+  "files": [
+    {
+      "name": "2018_753 + 754_17-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6meyyHmCh7lyq9Nvt30FRT_pUxCsHK1xRgQtF_HKQSij3PS3zAV3JceI28yM5ONAkr1r4NehmwxFSsWm-zDXfw~~&file_name=2018_753+%2b+754_17-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2018_753 + 754_17-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6meyyHmCh7lyq9Nvt30FRVDsqHAnopyx9LbkabyoDbTwxiFeVkXLaPUNDBlbkRd4EPfpx78OwS5BeGRtGTkN0A~~&file_name=2018_753+%2b+754_17-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/26805/2018_753---754_17-2017-TT-BKHCN.doc",
+      "sha256": "46deada88dba7172255c5d4cc2a84b344fc7090307aabff411dd7926a1b0ba46",
+      "bytes": 1769472,
+      "content_type": "application/msword"
+    }
+  ]
+}

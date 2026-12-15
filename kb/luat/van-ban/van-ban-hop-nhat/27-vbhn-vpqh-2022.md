@@ -7,6 +7,8 @@ ngay_ban_hanh: 2022-12-29
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-27-vbhn-vpqh-38893.htm
 fetched_at: 2026-12-13T05:55:32.717968810+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 27/VBHN-VPQH: hợp nhất Luật Tần số vô tuyến điện.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:55:32.717968810+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Tần số vô tuyến điện. |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

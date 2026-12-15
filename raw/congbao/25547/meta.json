@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25547",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2017-tt-bgddt-25547.htm",
+  "fetched_at": "2026-12-14T08:24:59.568055566Z",
+  "page_sha256": "555a3ce4be676ccb77ea029ff0bf88b4a3d67a9f3e3de91b61ba0138abfe89b4",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2017",
+    "Ngày hiệu lực": "03/02/2018",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "32/2017/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế thi nghiên cứu khoa học, kỹ thuật cấp quốc gia học sinh trung học cơ sở và trung học phổ thông ban hành kèm theo Thông tư số 38/2012/TT-BGDĐT ngày 02 tháng 11 năm 2012 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-25545.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2018-01-23",
+  "files": [
+    {
+      "name": "2018_155 + 156_32-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8mzfPKkDdsj6ZytW4_oNFMGcErYlY-ETc-lpU4iwNqRzPC5U1SH5L-MzJxfONlIe7eOqzs4frvQbO_myroht3w~~&file_name=2018_155+%2b+156_32-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_155 + 156_32-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8mzfPKkDdsj6ZytW4_oNFMyXUCDhJq9D-2CowQ2Tp4D28CAxFEa7NvTuBnDRhLScZNwNBF9ydOXR66zjPTR5TA~~&file_name=2018_155+%2b+156_32-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/25547/2018_155---156_32-2017-TT-BGDĐT.doc",
+      "sha256": "4d736dcea941290ec70d687bc59e0e547f465fa88e1dfadb9b142e40134f228e",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

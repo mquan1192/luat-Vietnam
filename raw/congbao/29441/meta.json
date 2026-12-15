@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29441",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2019-tt-btc-29441.htm",
+  "fetched_at": "2026-12-14T07:28:07.098488432Z",
+  "page_sha256": "244279700ac03dd9768cb066d6c1104037edd254090039990611f27615271c63",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/08/2019",
+    "Ngày hiệu lực": "20/09/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "47/2019/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí cung cấp thông tin doanh nghiệp, lệ phí đăng ký doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-29440.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2019-08-27",
+  "files": [
+    {
+      "name": "2019_649 + 650_47-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwhB1xMek61y7ysv3bfXoGRQj4pRcPFdia0qa0TU43mi-4x3WYzobADV6kjGGf14ktA4GGc8_KGRBtDWmzeNd2A~~&file_name=2019_649+%2b+650_47-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_649 + 650_47-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwhB1xMek61y7ysv3bfXoGUkl5BFmF5Ze8V4sdjt_PeU5SAjJLQIikXsKbaZKfbT2Wedex-LBf7kk2aVIi0vBtA~~&file_name=2019_649+%2b+650_47-2019-TT-BTC.doc",
+      "path": "raw/congbao/29441/2019_649---650_47-2019-TT-BTC.doc",
+      "sha256": "d19049a74956e355cba9930a2757cfc90035511ae147eaa26944c60c6e0d3c98",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

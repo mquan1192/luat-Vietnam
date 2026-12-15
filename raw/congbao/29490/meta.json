@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29490",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2019-tt-nhnn-29490.htm",
+  "fetched_at": "2026-12-14T07:27:04.922686112Z",
+  "page_sha256": "5e0b282838ea8e7577bf1d73f9129c7fdaadf7f33cf02e5e0fcc1c92624d24c7",
+  "attrs": {
+    "Công báo": "681 + 682",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/08/2019",
+    "Ngày hiệu lực": "05/10/2019",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "13/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư có liên quan đến việc cấp giấy phép, tổ chức và hoạt động của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/681-682-29487.htm",
+  "cong_bao_title": "Công báo số 681 + 682 ngày 2019-08-31",
+  "files": [
+    {
+      "name": "2019_681 + 682_13-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFZLppptIDoghsUWY9dTCxjldQ-WHTveCxOcx38MoSJTsPYxke0HmtOaItCauG9oEIV4PyWzm9dt0N9SK1yVGNA~~&file_name=2019_681+%2b+682_13-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_681 + 682_13-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFZLppptIDoghsUWY9dTCxplLjqUrUrjSL53x3RioIs-c-T62TWdfncI0aNtrhqUqC9qPgISAHCgiiH06qihKYA~~&file_name=2019_681+%2b+682_13-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29490/2019_681---682_13-2019-TT-NHNN.doc",
+      "sha256": "b5a32fa01b63ba040fb21e6c083de6110712046806a32b9187e50a74016c437a",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

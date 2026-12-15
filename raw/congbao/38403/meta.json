@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38403",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2022-tt-nhnn-38403.htm",
+  "fetched_at": "2026-12-14T06:00:59.794095669Z",
+  "page_sha256": "dc07a5875b9d5e1d25787d93ab465009fb775c43618b89ccf45e293e348e23c1",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2022",
+    "Ngày hiệu lực": "09/02/2023",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "18/2022/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 09/2015/TT-NHNN ngày 17 tháng 7 năm 2015 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về hoạt động mua, bán nợ của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-38397.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2023-01-03",
+  "files": [
+    {
+      "name": "2023_01 + 02_18-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz2OxuQIPC7r_xB-caIs8X5kdNBYW7fa60vc7ljC3YMWbOuRBk4CMQsP6oOGj1rlBGx_X7sSS6oX6w1bCc_g8Zg~~&file_name=2023_01+%2b+02_18-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_01 + 02_18-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz2OxuQIPC7r_xB-caIs8X7EDEgFLbz0QTRmnJa31PqVB5AzAzIGrXeGN8KjkwUmfIXDbIa5FwUDeK9AnQ10K1g~~&file_name=2023_01+%2b+02_18-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38403/2023_01---02_18-2022-TT-NHNN.doc",
+      "sha256": "ade428d8311df6c9c61074b85569205ecc0144ba7988634bd2b62c4b1d6768ba",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

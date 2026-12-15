@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3722",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2010-tt-bxd-3722.htm",
+  "fetched_at": "2026-12-14T14:40:24.186546333Z",
+  "page_sha256": "eefd987c6aa670c1c09f51c9860f933497f7c537f4e852081757590e2b12731e",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2010",
+    "Ngày hiệu lực": "15/11/2010",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "17/2010/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định và quản lý chi phí quy hoạch xây dựng và quy hoạch đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-3702.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2010-10-21",
+  "files": [
+    {
+      "name": "2010_599 + 600-17_2010_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPrsfR8mduV_-t1ogFjl7svFrgzR40tc77F6644Is3OzpSu7ztNlppzo5uDpBByhU&file_name=2010_599+%2b+600-17_2010_TT-BXD.pdf",
+      "path": "raw/congbao/3722/2010_599---600-17_2010_TT-BXD.pdf",
+      "sha256": "cb744666ae90caa4eac5749ee7271b13a10bfef02a16ac1ac55052d66d5bc344",
+      "bytes": 381098,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3540",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2010-tt-nhnn-3540.htm",
+  "fetched_at": "2026-12-14T14:40:28.680779350Z",
+  "page_sha256": "574ec262e0092df85c2e39fdb53fd82d87b4350b4e8e5a42c2ecd5d26ea56e1f",
+  "attrs": {
+    "Công báo": "593 + 594",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2010",
+    "Ngày hiệu lực": "29/09/2010",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "20/2010/TT-NHNN",
+    "Trích yếu": "hướng dẫn thực hiện các biện pháp điều hành công cụ chính sách tiền tệ để hỗ trợ tổ chức tín dụng cho vay phát triển nông nghiệp, nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/593-594-3536.htm",
+  "cong_bao_title": "Công báo số 593 + 594 ngày 2010-10-16",
+  "files": [
+    {
+      "name": "2010_593 + 594-20_2010_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4OTIkY7-gF4uVe9wS2-nkrXzqe55lHNoJcP3F9Y5YZpD1g2MUKfwBffA4cF0ot-d&file_name=2010_593+%2b+594-20_2010_TT-NHNN.pdf",
+      "path": "raw/congbao/3540/2010_593---594-20_2010_TT-NHNN.pdf",
+      "sha256": "56c517f4cd9541f16ca3d1b32d4b4edb40a246218c433d903ded5c424e36400b",
+      "bytes": 281627,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

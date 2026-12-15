@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7624",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2011-ttlt-vpcp-bnv-7624.htm",
+  "fetched_at": "2026-12-14T14:53:44.922664662Z",
+  "page_sha256": "93b2c53c8fc5f9230b4813769aa1b3aa226968976e557a0cc2256128ee9491dd",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "28/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "TRẦN VĂN TUẤN - NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "02/2011/TTLT-VPCP-BNV",
+    "Trích yếu": "hướng dẫn về chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-7621.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2011-02-12",
+  "files": [
+    {
+      "name": "2011_95 + 96-02_2011_TTLT-VPCP-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0cbiNjwVK5vyMdFPkZTF2oyZdHP-eVcHnDHaiELGtb9B0H_n557YP7KjQFhETTDtcmEvEzXyj9oeCPkuz7Lpqg~~&file_name=2011_95+%2b+96-02_2011_TTLT-VPCP-BNV.pdf",
+      "path": "raw/congbao/7624/2011_95---96-02_2011_TTLT-VPCP-BNV.pdf",
+      "sha256": "d084dbcc8db40bbd03542c6fe660ffd45fa24793012a0585ada15e264d30592d",
+      "bytes": 298645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13121",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2014-tt-btnmt-13121.htm",
+  "fetched_at": "2026-12-14T12:49:12.333739649Z",
+  "page_sha256": "e0a31efa1dd0e4bfb3c8f13c53f89c0fc4eaa03d1e331f3d3c1dfc1e1c19b5f0",
+  "attrs": {
+    "Công báo": "883 + 884",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2014",
+    "Ngày hiệu lực": "28/10/2014",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "53/2014/TT-BTNMT",
+    "Trích yếu": "quy định nộp mẫu vật địa chất, khoáng sản vào Bảo tàng Địa chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/883-884-13112.htm",
+  "cong_bao_title": "Công báo số 883 + 884 ngày 2014-09-29",
+  "files": [
+    {
+      "name": "2014_883 + 884-53_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREgCu_z8k0k_iSwFyGRrraC1PITp5wvyuvh-ijfNNtXKChWzFQrZSJ6baA9lYW7g70AcHFxiaBjIUk2I4dA8UhQ~~&file_name=2014_883+%2b+884-53_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/13121/2014_883---884-53_2014_TT-BTNMT.pdf",
+      "sha256": "6964e87c872c25116fdff841feed4ca9a430a3bf9f59baf725cba2bdd7447177",
+      "bytes": 321659,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

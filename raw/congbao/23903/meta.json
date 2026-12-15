@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23903",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2017-tt-bkhcn-23903.htm",
+  "fetched_at": "2026-12-14T08:59:38.382428268Z",
+  "page_sha256": "75a45ee1ab27ee52d789cb8ff3b9ca8046b678394dca7330984c63335310aed5",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "04/2017/TT-BKHCN",
+    "Trích yếu": "sửa đổi 1:2017 QCVN 1:2015/BKHCN quy chuẩn kỹ thuật quốc gia về xăng, nhiên liệu điêzen và nhiên liệu sinh học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-23901.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2017-06-06",
+  "files": [
+    {
+      "name": "2017_419 + 420_04-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbt1MljfNI3P5cTM94kFhDERB2veuwiLnCfJzMjymEn3kbGoQtk3xXkqdmYy_wQnj0ZTHpGcDIat_KBx4KlcP-Q~~&file_name=2017_419+%2b+420_04-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2017_419 + 420_04-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbt1MljfNI3P5cTM94kFhDNTzK6sL0ET5EFDiMl9-u1ZWuj5wNhUQalIStcT8Lo6i7FW6s_gBl0K7k91LZO5RKg~~&file_name=2017_419+%2b+420_04-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/23903/2017_419---420_04-2017-TT-BKHCN.doc",
+      "sha256": "27462dbb448ba270184fb4411df5b1c75ab92970f8436e8904d0477e1eee8991",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

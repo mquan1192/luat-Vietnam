@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34973",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2021-tt-btp-34973.htm",
+  "fetched_at": "2026-12-14T06:26:23.644740947Z",
+  "page_sha256": "159c516a3cd9c4b579749dbfa4066e0ebf86ebb842fb60b2855f2e8709b90291",
+  "attrs": {
+    "Công báo": "1057 + 1058",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2021",
+    "Ngày hiệu lực": "25/01/2022",
+    "Người ký": "PHAN CHÍ HIẾU",
+    "Số, ký hiệu": "10/2021/TT-BTP",
+    "Trích yếu": "hướng dẫn tập sự hành nghề luật sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1057-1058-34972.htm",
+  "cong_bao_title": "Công báo số 1057 + 1058 ngày 2021-12-24",
+  "files": [
+    {
+      "name": "2021_1057 + 1058_10-2021-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTBW1MsUI6A0hQ_PqKAomAXx10RT2UDBf8ahWrMLIyfCk2GEI8XIgZTSUnNha4skj85fKd3gkyEuBiqYZMLPEEQ~~&file_name=2021_1057+%2b+1058_10-2021-TT-BTP.pdf"
+    },
+    {
+      "name": "2021_1057 + 1058_10-2021-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTBW1MsUI6A0hQ_PqKAomAXtUrp827srSci84B703xrJOCryKw6tD5f6k_PPa_NlZCkWtMgpz5eieKnaU8SObvQ~~&file_name=2021_1057+%2b+1058_10-2021-TT-BTP.doc",
+      "path": "raw/congbao/34973/2021_1057---1058_10-2021-TT-BTP.doc",
+      "sha256": "16245931fc267f5489f13c0a15a4c0616104d9eee8d44433d64e2c6313a669c4",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

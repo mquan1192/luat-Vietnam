@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29364",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2019-tt-btp-29364.htm",
+  "fetched_at": "2026-12-14T07:30:52.195508765Z",
+  "page_sha256": "616290d16ddd3db5610f1cc12f63b598f4e97e136777cb9b65498e64f118bf74",
+  "attrs": {
+    "Công báo": "613 + 614",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2019",
+    "Ngày hiệu lực": "01/08/2019",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "04/2019/TT-BTP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tư pháp ban hành trong lĩnh vực quản lý tài chính, tài sản, đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/613-614-29361.htm",
+  "cong_bao_title": "Công báo số 613 + 614 ngày 2019-08-05",
+  "files": [
+    {
+      "name": "2019_613 + 614_04-2019-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLfXGpEs83da6dNsox8bbwx2wa5vVfsQ9M02Wk6ce9Z2mnkGlKhXWuxVdqKlaZ1_d5cyCE8t8BSpzmnag8l3eOw~~&file_name=2019_613+%2b+614_04-2019-TT-BTP.pdf"
+    },
+    {
+      "name": "2019_613 + 614_04-2019-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLfXGpEs83da6dNsox8bbw5RDAlxjVOCN1nmWxle7xTrfL-FawXjoJOkOq6OHr0wRuOBnK0WjRf4CO8TWpt6CsQ~~&file_name=2019_613+%2b+614_04-2019-TT-BTP.doc",
+      "path": "raw/congbao/29364/2019_613---614_04-2019-TT-BTP.doc",
+      "sha256": "b6df614cef9f963d4287100c4d6aeedff54b1c53389a0d795a5b13a587422eb0",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

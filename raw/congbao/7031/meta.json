@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7031",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2011-tt-nhnn-7031.htm",
+  "fetched_at": "2026-12-14T08:44:17.584896337Z",
+  "page_sha256": "5f7cc91c9df93274d8633af241fdc44207690cccc7aa4808a68305fe4c7e623d",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/08/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "18/2011/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với việc vay trung, dài hạn nước ngoài của các ngân hàng thương mại là doanh nghiệp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-12189.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2011-09-03",
+  "files": [
+    {
+      "name": "2011_487 + 488-18_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREObKr1tiV6jqm1YVSLuP2oz8Rti26mPktfESoCtYBLhxHzFtkKWNuo8kN60W9U1q&file_name=2011_487+%2b+488-18_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/7031/2011_487---488-18_2011_TT-NHNN.pdf",
+      "sha256": "d7570dcb123cd5560b0dbb5b4a417d8708a8a492838c83ca1cf6f424be68f5fc",
+      "bytes": 450969,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

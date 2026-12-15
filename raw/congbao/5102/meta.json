@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5102",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-127-2012-tt-btc-5102.htm",
+  "fetched_at": "2026-12-14T12:34:56.347537855Z",
+  "page_sha256": "6569a2b94a835dc4852500d07373be8f8bb2809b133eda1dc6e1296ff121c14b",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/08/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "127/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn về tiêu chuẩn, điều kiện và quy trình thủ tục công nhận tổ chức cung cấp dịch vụ xác định giá trị doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-16545.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2012-08-22",
+  "files": [
+    {
+      "name": "2012_509 + 510-127_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDe-H7hKjcMa2EHFThERf4sAj8lHlnHtKXe0eTHD8du5nFKZGtPlYXDmCOM1D0OB243OqwB6omKvFjahlq9bsPQ~~&file_name=2012_509+%2b+510-127_2012_TT-BTC.pdf",
+      "path": "raw/congbao/5102/2012_509---510-127_2012_TT-BTC.pdf",
+      "sha256": "9723249ec78280a38fc53f3f2d6a251f399e34c791d57a3ae3c554739d962f9e",
+      "bytes": 396998,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

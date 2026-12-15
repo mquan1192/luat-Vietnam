@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1340",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2457-qd-ttg-1340.htm",
+  "fetched_at": "2026-12-14T13:35:13.577489681Z",
+  "page_sha256": "1058597f04fb93f9483ccbeced8697502c5908c29de2f42897ab8cd5410368f5",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "31/12/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "2457/QĐ-TTg",
+    "Trích yếu": "về việc phê duyệt Chương trình quốc gia phát triển công nghệ cao đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-7128.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2011-01-20",
+  "files": [
+    {
+      "name": "2011_63 + 64-2457_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHtp6r-k2Il7fuKtGR8YwXh19dw-ZunhM0lVVnKNoDjMNEskKzo-Qj1p6PUs7N-Xx&file_name=2011_63+%2b+64-2457_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1340/2011_63---64-2457_QĐ-TTg.pdf",
+      "sha256": "3aed78866f79c38f8eac4dcc06d066c06b3fb1d976c7ed7714d0f3be821f1c83",
+      "bytes": 1580083,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

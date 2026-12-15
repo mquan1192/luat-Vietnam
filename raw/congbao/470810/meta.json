@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470810",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-152-2026-tt-btc-470810.htm",
+  "fetched_at": "2026-12-14T04:12:59.462383811Z",
+  "page_sha256": "41a0b018723a158c2aa499ebc1e7342dd309abbc3c7fcc9c839c20a6343bb67f",
+  "attrs": {
+    "Công báo": "560",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/10/2026",
+    "Ngày hiệu lực": "09/10/2026",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "152/2026/TT-BTC",
+    "Trích yếu": "Quy định mức thu, chế độ thu, nộp phí và lệ phí thuộc lĩnh vực an ninh mạng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/560-47565.htm",
+  "cong_bao_title": "Công báo số 560 ngày 2026-10-23",
+  "files": [
+    {
+      "name": "2026_560_152/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9PYgTKA7dIXOZCdQzgTP-_0GLkloMM0OBbZL0d5FTu-YmALV-9nKmQtO29VI6B8rFpLCS1bmufg1C5Tn39Vigg~~&file_name=2026_560_152%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/470810/2026_560_152-2026-TT-BTC.docx",
+      "sha256": "82bf2554af2ca5dda0f2b232642da2951ef82150baf5f6382a88f9bf284afc21",
+      "bytes": 55165,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_560_152/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw9PYgTKA7dIXOZCdQzgTP-xvJJAW78T2KAjsOX4r5lvJxFQTo4BlfwbEU3f9__EQF-k0KMT2_ixx3zQeynMEjwg~~&file_name=2026_560_152%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

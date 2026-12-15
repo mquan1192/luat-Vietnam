@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23933",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2017-tt-bct-23933.htm",
+  "fetched_at": "2026-12-14T08:59:13.121754886Z",
+  "page_sha256": "61740699e3daa63e774314a45fc4dac85afca3efbfc0cd072bdb23327c3ba6a8",
+  "attrs": {
+    "Công báo": "439 + 440",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/05/2017",
+    "Ngày hiệu lực": "26/05/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "06/2017/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 22/2009/TT-BCT ngày 04 tháng 8 năm 2009 của Bộ Công Thương quy định về quá cảnh hàng hóa của nước Cộng hòa dân chủ nhân dân Lào qua lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/439-440-23932.htm",
+  "cong_bao_title": "Công báo số 439 + 440 ngày 2017-06-12",
+  "files": [
+    {
+      "name": "2017_439 + 440_06-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJEgWdydG1r0GAs_V3K99-4PjIRDS6pkxZXU3IaQG2UwD5Ca0Mcy0VplJg9SwLvQab3VYHX6cICBCleu02vY0Cw~~&file_name=2017_439+%2b+440_06-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_439 + 440_06-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJEgWdydG1r0GAs_V3K99-xVFuwh-oPZv3604F6jkRFcCqjkvCO2P53zVZdLv8VicZtj2gMZaEVgAmThlb9P26Q~~&file_name=2017_439+%2b+440_06-2017-TT-BCT.doc",
+      "path": "raw/congbao/23933/2017_439---440_06-2017-TT-BCT.doc",
+      "sha256": "2ef9c1b77ebdff067327d48edb95452fc8c321ac35ef79d7f079e99314571f97",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

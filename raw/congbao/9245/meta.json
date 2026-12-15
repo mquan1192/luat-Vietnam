@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9245",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-137-2013-tt-btc-9245.htm",
+  "fetched_at": "2026-12-14T13:17:23.627927778Z",
+  "page_sha256": "03922eec205022660e37813a44e867ab4f168fd43a2a706f5e2a4067ecf1509c",
+  "attrs": {
+    "Công báo": "785 + 786",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/10/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "137/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, sử dụng và thanh toán, quyết toán kinh phí bảo đảm trật tự an toàn giao thông do ngân sách nhà nước cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/785-786-9236.htm",
+  "cong_bao_title": "Công báo số 785 + 786 ngày 2013-11-14",
+  "files": [
+    {
+      "name": "2013_785 + 786-137_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8cj5IKekbUJnlFEmqYpKNlDFZmol4eR0NdrfFN4Hl9DSAIZTblv-ti47zDppKv8cDtrqcyvjsIZa_i2zT7-inA~~&file_name=2013_785+%2b+786-137_2013_TT-BTC.pdf",
+      "path": "raw/congbao/9245/2013_785---786-137_2013_TT-BTC.pdf",
+      "sha256": "f7a04a20470fc2e2754cfc50a7ae3e2824a8fa46210aaacd00778d9007e5bcfc",
+      "bytes": 370425,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27903",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-104-2018-tt-btc-27903.htm",
+  "fetched_at": "2026-12-14T07:48:48.272831563Z",
+  "page_sha256": "ee234f5986211f1d0dcfc30afdc8740d2b1b4318b360d144b6c3249399ff9464",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "104/2018/TT-BTC",
+    "Trích yếu": "quy định thanh toán chi phí cho tổ chức, cá nhân được điều động, huy động trong hoạt động kiểm ngư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-27899.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2019-01-01",
+  "files": [
+    {
+      "name": "2019_01 + 02_104-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQzommde3bdI_LpN-Iil9zELRcbJmQkC5nntGniexMEOaDbQQgbJO5EKi4UrqBY0611uFWtmuSsZQjm-IFtw5eQ~~&file_name=2019_01+%2b+02_104-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_01 + 02_104-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQzommde3bdI_LpN-Iil9zKGzS0nrjfPg8hWDK0um_TSNWT8vi54Nn0WOy3EuN2T-lhANQeD0eZsehlXEzdxjkg~~&file_name=2019_01+%2b+02_104-2018-TT-BTC.doc",
+      "path": "raw/congbao/27903/2019_01---02_104-2018-TT-BTC.doc",
+      "sha256": "20d2d71844d15988d4b3cbcc7807448cdc4bc3f8caff4d2a4211d1aa10b386d9",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

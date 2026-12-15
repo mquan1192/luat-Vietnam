@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22080",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2016-tt-bvhttdl-22080.htm",
+  "fetched_at": "2026-12-14T09:21:55.294383040Z",
+  "page_sha256": "fd09cea345a5630526412f718e549a761569fb5c94cd10bf4ae070865c779d2d",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "NGUYỄN NGỌC THIỆN",
+    "Số, ký hiệu": "14/2016/TT-BVHTTDL",
+    "Trích yếu": "quy định tiêu chí của Trung tâm Văn hóa - Thể thao phường, thị trấn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-22077.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2017-01-27",
+  "files": [
+    {
+      "name": "14_2016_TT-BVHTTDL(16631).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9QwqV3E_39aAaDPlV1GRe5dilxw3-6NOvzdnkFK5YosFv_ZZcek8CMzVVmCwwtrP&file_name=14_2016_TT-BVHTTDL(16631).pdf",
+      "path": "raw/congbao/22080/14_2016_TT-BVHTTDL-16631-.pdf",
+      "sha256": "23860674d18579e87c582566ba8f34279246a9d84f250bd58e85800a39ab7e82",
+      "bytes": 315059,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -379,5 +379,22 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [ Mai Văn Chính |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "129/2021/NĐ-CP",
+      "id": "congbao-36432"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "45/2019/NĐ-CP",
+      "id": "congbao-29007"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

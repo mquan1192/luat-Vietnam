@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33962",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2021-tt-bct-33962.htm",
+  "fetched_at": "2026-12-14T06:39:29.996751187Z",
+  "page_sha256": "a45e88a1c117d2656d0f5c60f844f9032ed10dd5e06938025d433553434afed9",
+  "attrs": {
+    "Công báo": "663 + 664",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/06/2021",
+    "Ngày hiệu lực": "26/07/2021",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "03/2021/TT-BCT",
+    "Trích yếu": "hướng dẫn về đấu giá thí điểm hạn ngạch thuế quan nhập khẩu đường năm 2021"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/663-664-33961.htm",
+  "cong_bao_title": "Công báo số 663 + 664 ngày 2021-07-11",
+  "files": [
+    {
+      "name": "2021_663 + 664_03-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhzQVSdCHIrAHKIcswL6URo7iTIw5HqxxLIPEJNwU-mX-e60RRNvvHFkro5zLNT9SzaA1s_EVGDIVFfnrue5Yfw~~&file_name=2021_663+%2b+664_03-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_663 + 664_03-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhzQVSdCHIrAHKIcswL6URvPiZMSJuLNx4Gx8Kn-YflpfaITAl1A4anet-zA47fXaj4O507Pa8OfrenhSe6GUAA~~&file_name=2021_663+%2b+664_03-2021-TT-BCT.doc",
+      "path": "raw/congbao/33962/2021_663---664_03-2021-TT-BCT.doc",
+      "sha256": "765294749e496212ac214194734a7e1ae692464a57a52c97ecd2d3653431ed76",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

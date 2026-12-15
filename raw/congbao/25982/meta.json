@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25982",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2018-tt-bgtvt-25982.htm",
+  "fetched_at": "2026-12-14T08:18:25.205663528Z",
+  "page_sha256": "5632bcbc14cbe2b71cd72b5beea810290009b20ce85e2ecc150cab58b2303185",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/02/2018",
+    "Ngày hiệu lực": "15/04/2018",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "08/2018/TT-BGTVT",
+    "Trích yếu": "quy định mẫu biên bản, mẫu quyết định sử dụng trong xử phạt vi phạm hành chính lĩnh vực hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-25981.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2018-03-07",
+  "files": [
+    {
+      "name": "2018_425 + 426_08-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdzi-CuJ5r0gEbkPDax1CgjQv-swoJLee8tVkJHxxkIJL-M5wvb-0usT0aL0uoyeC2blm3r69zSDD6ysoqVxRRw~~&file_name=2018_425+%2b+426_08-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_425 + 426_08-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdzi-CuJ5r0gEbkPDax1Cgpl7JY-je_O6vkoEcwKP-E-Id_86xDd0ord0Z-xUBAZxcvqHk052FwzyXNU3RvCKJg~~&file_name=2018_425+%2b+426_08-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/25982/2018_425---426_08-2018-TT-BGTVT.doc",
+      "sha256": "eb5e52f4ed72f2dd4e766fea82ec5c6d1efb3eaa745a7b8cb1e9149682862c5a",
+      "bytes": 1327104,
+      "content_type": "application/msword"
+    }
+  ]
+}

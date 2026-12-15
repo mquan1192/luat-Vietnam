@@ -7,6 +7,8 @@ ngay_ban_hanh: 2019-06-17
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-vpqh-29461.htm
 fetched_at: 2026-12-13T06:00:54.121035148+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 05/VBHN-VPQH: hợp nhất Nghị quyết về việc thi hành Luật Tổ chức Tòa án nhân dân.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:00:54.121035148+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Nghị quyết về việc thi hành Luật Tổ chức Tòa án nhân dân. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

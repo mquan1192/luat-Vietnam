@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "170",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2012-tt-bct-170.htm",
+  "fetched_at": "2026-12-14T13:36:51.979379840Z",
+  "page_sha256": "cf7253b73a3bbd4dba7dd382dd5a4960fcacb9f10919afe1d49b92bc9b7f34b6",
+  "attrs": {
+    "Công báo": "427 + 428",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2012",
+    "Ngày hiệu lực": "01/07/2012",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "17/2012/TT-BCT",
+    "Trích yếu": "quy định về giá bán điện và hướng dẫn thực hiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/427-428-16267.htm",
+  "cong_bao_title": "Công báo số 427 + 428 ngày 2012-07-12",
+  "files": [
+    {
+      "name": "2012_427 + 428-17_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPG-VpscaDBdhj4Fgg5m_OEzzplXYFQ1HInwz453H_-I2FLz-as-E_o42Ajb-9mEL&file_name=2012_427+%2b+428-17_2012_TT-BCT.pdf",
+      "path": "raw/congbao/170/2012_427---428-17_2012_TT-BCT.pdf",
+      "sha256": "b89ce1f930688eab1cafa9aa21ac7b00b9b4ec6e07ec4aa088a9149860545153",
+      "bytes": 548668,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

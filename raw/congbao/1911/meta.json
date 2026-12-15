@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1911",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2012-tt-bldtbxh-1911.htm",
+  "fetched_at": "2026-12-14T09:48:04.583170194Z",
+  "page_sha256": "c9b665aa6c0ecde26868a506c5088d47b87a1a7838821b95513af0fd5b0e8bb8",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "01/05/2013",
+    "Người ký": "BÙI HỒNG LĨNH",
+    "Số, ký hiệu": "36/2012/TT-BLĐTBXH",
+    "Trích yếu": "ban hành bổ sung danh mục nghề, công việc nặng nhọc, độc hại, nguy hiểm và đặc biệt nặng nhọc, độc hại, nguy hiêm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-1903.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2013-02-09",
+  "files": [
+    {
+      "name": "2013_91 + 92-36_2012_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8uT3Mqhfiq8NOewmc6ULzsbDMFnqAQRhfE9DOrsxCLqzZwPrJBRAcsxzSvZ3Jd-VPPY_FdI5TMksQQvc1Bozjw~~&file_name=2013_91+%2b+92-36_2012_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/1911/2013_91---92-36_2012_TT-BLĐTBXH.pdf",
+      "sha256": "bb9bc1d43e680ed622a0c8d0cccf1c6baa49aa199a2bb897cd2bd09512bd6698",
+      "bytes": 416320,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

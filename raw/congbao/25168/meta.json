@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25168",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2017-tt-bct-25168.htm",
+  "fetched_at": "2026-12-14T08:27:25.625314500Z",
+  "page_sha256": "5076f0ce4e0c2b30fc7161260e99018445aba302841f0420ebde21f0280bd678",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/11/2017",
+    "Ngày hiệu lực": "10/01/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "24/2017/TT-BCT",
+    "Trích yếu": "quy định định mức tiêu hao năng lượng trong sản xuất giấy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-25167.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2017-12-10",
+  "files": [
+    {
+      "name": "2017_909 + 910_24-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtIbLP1bUkThLiRLMx6fi1qkOQqlmRjUvGV0bzB3tHDCcyAAbsRLso0fkPQIrfS8pNw3TWi3vZXPDNkbS82BPow~~&file_name=2017_909+%2b+910_24-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_909 + 910_24-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtIbLP1bUkThLiRLMx6fi1orgtuQO6ifwQvFSc4OFsf0fZGLHjUvMkAK-ObfNeNdW0hmXtIn-RLevYp9lyOHKPw~~&file_name=2017_909+%2b+910_24-2017-TT-BCT.doc",
+      "path": "raw/congbao/25168/2017_909---910_24-2017-TT-BCT.doc",
+      "sha256": "5791879a836900b6c86a6e06652633cafd5b7fe99668a269a237840875bc28f2",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

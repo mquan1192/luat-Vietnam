@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6825",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-207-2014-tt-btc-6825.htm",
+  "fetched_at": "2026-12-14T12:34:39.570685520Z",
+  "page_sha256": "90d238c5608d046842e8ba338410243b79f01edd71232251300a941f639ea0ce",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "207/2014/TT-BTC",
+    "Trích yếu": "quy định về xác định tiền thuê đất đối với công ty nông, lâm nghiệp sử dụng đất vào mục đích sản xuất nông nghiệp, lâm nghiệp, nuôi trồng thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-6819.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2015-03-01",
+  "files": [
+    {
+      "name": "2015_291 + 292-207_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPOfro-7muMKyVvdgSkkrgiu8yrquC5Lrmpi8QvFCXwA9SRjwem8EQdBaZBnELMI2xW9sDO6-kynOXqSV8_IdoA~~&file_name=2015_291+%2b+292-207_2014_TT-BTC.pdf",
+      "path": "raw/congbao/6825/2015_291---292-207_2014_TT-BTC.pdf",
+      "sha256": "8deb05c6ea73d366e1529ee69622f4fbf5233a9bd84fff347c542125c551aaaa",
+      "bytes": 309086,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

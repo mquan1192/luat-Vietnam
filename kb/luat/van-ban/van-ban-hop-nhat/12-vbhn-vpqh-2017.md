@@ -7,6 +7,8 @@ ngay_ban_hanh: 2017-12-12
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-12-vbhn-vpqh-25815.htm
 fetched_at: 2026-12-13T06:03:59.777544101+00:00
+linh_vuc: ["Y tế, dược, thực phẩm"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 12/VBHN-VPQH: hợp nhất Luật Khám bệnh, chữa bệnh.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:03:59.777544101+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Khám bệnh, chữa bệnh. |
+| Lĩnh vực (tự phân loại) | Y tế, dược, thực phẩm |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

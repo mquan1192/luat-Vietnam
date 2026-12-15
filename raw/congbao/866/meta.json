@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "866",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-bct-866.htm",
+  "fetched_at": "2026-12-14T09:36:26.681659307Z",
+  "page_sha256": "e9e5ad0987e35fee988194c0db8fcb20e116d51a887630ec58ccaaea93b60a68",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/01/2013",
+    "Ngày hiệu lực": "16/02/2013",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "01/2013/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 06/2011/TT-BCT ngày 21 tháng 3 năm 2011 của Bộ Công Thương quy định thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-837.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2013-01-20",
+  "files": [
+    {
+      "name": "2013_33 + 34-01_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdTjRJE38OMwT1UnCKNUsyWVu43geMN1efYw7ob3V4DTjv068KkOsrXv0DkNJYy64&file_name=2013_33+%2b+34-01_2013_TT-BCT.pdf",
+      "path": "raw/congbao/866/2013_33---34-01_2013_TT-BCT.pdf",
+      "sha256": "de495de788bbc1f05b035fe37bc6707afe4a99a7426e70b8396247225e56b438",
+      "bytes": 222191,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

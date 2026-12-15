@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19367",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-54-2016-tt-btc-19367.htm",
+  "fetched_at": "2026-12-14T11:33:42.845722350Z",
+  "page_sha256": "ba990202e44952709579d822581cef78997fd5bff45c196c1e8767d2e02e3175",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/03/2016",
+    "Ngày hiệu lực": "05/05/2016",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "54/2016/TT-BTC",
+    "Trích yếu": "quy định việc quản lý và sử dụng tiền lãi cho vay từ Quỹ quốc gia về việc làm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-19356.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2016-04-07",
+  "files": [
+    {
+      "name": "54_2016_TT-BTC(13903).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRumi0ynADuDmqcA2TBCnUUzKDd17l11K8fec5RJSE3GJRPuRiGIgftxitx-7wbQ5g&file_name=54_2016_TT-BTC(13903).pdf",
+      "path": "raw/congbao/19367/54_2016_TT-BTC-13903-.pdf",
+      "sha256": "922b547b3ff1767ff3bc6b9f449ba86e5de226b4666ead5c2a3c3e8c32213e62",
+      "bytes": 296477,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

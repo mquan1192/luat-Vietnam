@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6293",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-84-2010-qd-ttg-6293.htm",
+  "fetched_at": "2026-12-14T14:30:09.699870305Z",
+  "page_sha256": "2bad78eed1bb8787c5552c7c526393c5103f71a86ed553077fc40f68a1caea8e",
+  "attrs": {
+    "Công báo": "743 + 744",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "84/2010/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế khai thác dầu khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/743-744-6288.htm",
+  "cong_bao_title": "Công báo số 743 + 744 ngày 2010-12-30",
+  "files": [
+    {
+      "name": "2010_743 + 744-84_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDAxgm46Z5a5AdxyzDHT6FI2Gvx8sYN3zNV1BcMyg2AfPVtxgcBVUZobwCxcREkIO&file_name=2010_743+%2b+744-84_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6293/2010_743---744-84_2010_QĐ-TTg.pdf",
+      "sha256": "6b129da296a502ad9fec623a85463e8fb26584151fa63f49652378fdba3af0d7",
+      "bytes": 441192,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

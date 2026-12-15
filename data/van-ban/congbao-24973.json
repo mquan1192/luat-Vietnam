@@ -310,5 +310,47 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "04/1999/TT-BCA"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "05/1999/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "170/2007/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "18/2014/TT-BCA"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "31/2014/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "35/2014/TT-BCA"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "41/2011/TT-BCA"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "42/2011/TT-BCA"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "998/2001/QĐ-BCA"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

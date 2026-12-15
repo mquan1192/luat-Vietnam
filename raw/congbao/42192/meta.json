@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42192",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2024-tt-nhnn-42192.htm",
+  "fetched_at": "2026-12-14T05:29:26.914799915Z",
+  "page_sha256": "c8644c8f6c0c4c78595368fcaa15831401ff2eac4cd6be6f92141fd6f54f9124",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "20/2024/TT-NHNN",
+    "Trích yếu": "quy định về bao thanh toán và dịch vụ khác liên quan đến bao thanh toán của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-42188.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2024-07-15",
+  "files": [
+    {
+      "name": "2024_791 + 792_20-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnAnqYJ_zkgHin_6qK5-HOQEglBWiMpDV2rRtyrdj8sSW33oBJx92fI65jibAbQRT-61D20zzLLXns7X63mTHXQ~~&file_name=2024_791+%2b+792_20-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_791 + 792_20-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnAnqYJ_zkgHin_6qK5-HOY-D8qhry_uRD17PhsFyB5uo1UpkwzmkQQyE4NxNta-TqUJujmNPredwJUtnoR_2RQ~~&file_name=2024_791+%2b+792_20-2024-TT-NHNN.doc",
+      "path": "raw/congbao/42192/2024_791---792_20-2024-TT-NHNN.doc",
+      "sha256": "72d3472911a068210860ec00bebe6255a13f7b4b4883fa6585531be9c6457d69",
+      "bytes": 212992,
+      "content_type": "application/msword"
+    }
+  ]
+}

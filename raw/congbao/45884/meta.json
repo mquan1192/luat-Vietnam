@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45884",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2025-tt-bkhcn-45884.htm",
+  "fetched_at": "2026-12-14T04:52:28.996040986Z",
+  "page_sha256": "8fb3301a70c6d7ae8305598ffc1aa8c4c64107694d060dccfa6c08091014839c",
+  "attrs": {
+    "Công báo": "1115 + 1116",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2025",
+    "Ngày hiệu lực": "15/08/2025",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "15/2025/TT-BKHCN",
+    "Trích yếu": "quy định yêu cầu kỹ thuật đối với phần mềm ký số, phần mềm kiểm tra chữ ký số và Cổng kết nối dịch vụ chứng thực chữ ký số công cộng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1115-1116-45882.htm",
+  "cong_bao_title": "Công báo số 1115 + 1116 ngày 2025-09-01",
+  "files": [
+    {
+      "name": "2025_1115 + 1116_15-2025-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtxwlQGNUJn4Oatp9QHbxnU_oP6pjULhIdH-EsLtxs0uFGDpCNIvWMpLEjObI1LEAiJF_V9xgpQaC5D1T7g2sqg~~&file_name=2025_1115+%2b+1116_15-2025-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2025_1115 + 1116_15-2025-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtxwlQGNUJn4Oatp9QHbxnU7Z-KJJxM3nWcMTil8IIPQiro8UNjP3X_jBDNsHk-K8la1ajoALWpf_aRjDtsC8fg~~&file_name=2025_1115+%2b+1116_15-2025-TT-BKHCN.doc",
+      "path": "raw/congbao/45884/2025_1115---1116_15-2025-TT-BKHCN.doc",
+      "sha256": "8b227e2127104cb0c77c88e4d21dd723780690aaef51bdb30d88c5319b0338ef",
+      "bytes": 294912,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19003",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-52-2015-ttlt-btnmt-bnv-19003.htm",
+  "fetched_at": "2026-12-14T13:03:17.639984737Z",
+  "page_sha256": "b01446f2b16e3801246b651dcdf9dd3fab6e56fd84182a990a1f58f4658db974",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG - BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "08/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "TRẦN HỒNG HÀ - TRẦN ANH TUẤN",
+    "Số, ký hiệu": "52/2015/TTLT-BTNMT-BNV",
+    "Trích yếu": "quy định mã số và tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành địa chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-18983.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2016-02-10",
+  "files": [
+    {
+      "name": "52_2015_TTLT-BTNMT-BNV(13555).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS0c0yhPouDeBse69S5mi_VoCxiFqupuPCXzLN9j8iAmDUqPKKlTPDinqmlp_Ch_d2IfNaddat2nqaj_8DWG_Tg~~&file_name=52_2015_TTLT-BTNMT-BNV(13555).pdf",
+      "path": "raw/congbao/19003/52_2015_TTLT-BTNMT-BNV-13555-.pdf",
+      "sha256": "db61139dbad110f18adbb74bec421e6570b41f10209c838530b598f81484537f",
+      "bytes": 383648,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

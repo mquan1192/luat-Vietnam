@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12337",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2011-tt-nhnn-12337.htm",
+  "fetched_at": "2026-12-14T09:00:16.760690422Z",
+  "page_sha256": "893b75a6805f0f3f4501dc8110aab90070c9e5ef6170b31085afc805cc2928cb",
+  "attrs": {
+    "Công báo": "503 + 504",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2011",
+    "Ngày hiệu lực": "14/10/2011",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "24/2011/TT-NHNN",
+    "Trích yếu": "về việc thực thi phương án đơn giản hóa thủ tục hành chính lĩnh vực thành lập và hoạt động ngân hàng theo các Nghị quyết của Chính phủ về đơn giản hóa thủ tục hành chính thuộc phạm vi chức năng quản lý của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/503-504-12328.htm",
+  "cong_bao_title": "Công báo số 503 + 504 ngày 2011-09-17",
+  "files": [
+    {
+      "name": "2011_503 + 504-24_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMgeZvblA9l9DDVwt4Z7CL9Qz3UOsgiTIhjfUpg5cYgE8UcWsbJRkrLnkfDPXBWg_WkDunnf5PHvb7uXh2rb48Q~~&file_name=2011_503+%2b+504-24_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/12337/2011_503---504-24_2011_TT-NHNN.pdf",
+      "sha256": "1c6b44e95cab10813abd701d4427770795f9f96a99954fe4e63aeef1dd30692a",
+      "bytes": 384562,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

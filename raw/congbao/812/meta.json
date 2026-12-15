@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "812",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2010-tt-bct-812.htm",
+  "fetched_at": "2026-12-14T13:34:50.839330509Z",
+  "page_sha256": "6fca7bd39460c06c92ecde8369b848330fb30ff1cd603a1ae9cb76609a0acffa",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN NAM HẢI",
+    "Số, ký hiệu": "47/2010/TT-BCT",
+    "Trích yếu": "quy định việc kiểm tra chất lượng, vệ sinh an toàn thực phẩm đối với sản phẩm thực phẩm trong quá trình sản xuất thuộc trách nhiệm quản lý của Bộ Công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-7312.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2011-01-28",
+  "files": [
+    {
+      "name": "2011_71 + 72-47_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvk88-dX-ZN9MWhN73-iz0hRaZKOpnRlwLcO8BHLguDCCU68JcJ3XXn_vK9Db07AE&file_name=2011_71+%2b+72-47_2010_TT-BCT.pdf",
+      "path": "raw/congbao/812/2011_71---72-47_2010_TT-BCT.pdf",
+      "sha256": "d15cdca773a4364d29f95fecd0c7c9fdfc391f73de320da3325df5f3b3c80d1a",
+      "bytes": 320488,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

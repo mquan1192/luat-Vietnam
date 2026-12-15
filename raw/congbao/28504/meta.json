@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28504",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2019-tt-bct-28504.htm",
+  "fetched_at": "2026-12-14T07:36:41.051643450Z",
+  "page_sha256": "fee83f8344ebec16f92f4e433fa1976f80bc0bd7bf5e51cbac1303c4b0bcc4e3",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/01/2019",
+    "Ngày hiệu lực": "28/02/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "02/2019/TT-BCT",
+    "Trích yếu": "quy định thực hiện phát triển dự án điện gió và Hợp đồng mua bán điện mẫu cho các dự án điện gió."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-28503.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2019-03-03",
+  "files": [
+    {
+      "name": "2019_251 + 252_02-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzpnKCw1mLfyfBX7twJpOKajW-VR_7wPRxNbjSFDSvhN-s0B1d5q2qFZ75H5IsY8H4i4oAg1iH7JKoMKayPwndg~~&file_name=2019_251+%2b+252_02-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_251 + 252_02-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzpnKCw1mLfyfBX7twJpOKWZ8JQ0NqqtvNnZkky-Nox3Zg9gUr-08dC21VvypTsMHDkXJR5ifTlNbUr5ap9ORFg~~&file_name=2019_251+%2b+252_02-2019-TT-BCT.doc",
+      "path": "raw/congbao/28504/2019_251---252_02-2019-TT-BCT.doc",
+      "sha256": "d9dc9cdcf298010f574d306810dc9cf4dcea258babf9d3b06aded23c7e4f0050",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

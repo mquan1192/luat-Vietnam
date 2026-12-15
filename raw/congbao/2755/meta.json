@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2755",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-234-2012-tt-btc-2755.htm",
+  "fetched_at": "2026-12-14T09:10:24.049627524Z",
+  "page_sha256": "3d9792241b8f2d7825425ff9ee86fbbcc61d2343ba8bb8520bcadd59006108c6",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "18/03/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "234/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý giao dịch trái phiếu Chính phủ, trái phiếu được Chính phủ bảo lãnh và trái phiếu chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-2746.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2013-03-06",
+  "files": [
+    {
+      "name": "2013_135 + 136-234_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIA2WxDDi1nUpKSxVDYKwIja2WrIMfkrq8YwQnfpONnwp5kVrsznmRsrYhuofxgDsoW_XYwjufN336BJXczKtjQ~~&file_name=2013_135+%2b+136-234_2012_TT-BTC.pdf",
+      "path": "raw/congbao/2755/2013_135---136-234_2012_TT-BTC.pdf",
+      "sha256": "30868ca0faa9e4efbc3be5d382b20db8820cd24cef49d485cec4c3728ad58f83",
+      "bytes": 1246563,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

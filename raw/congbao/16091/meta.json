@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16091",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-82-2012-tt-btc-16091.htm",
+  "fetched_at": "2026-12-14T13:50:00.967459643Z",
+  "page_sha256": "eac215c18880e72c0dd7e9de9f8206ffff2a87b4051d7c8bdae9e52d03aca22f",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2012",
+    "Ngày hiệu lực": "17/02/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "82/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thuế nhập khẩu ưu đãi đặc biệt đối với hàng hóa nhập khẩu có xuất xứ từ Vương quốc Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-16084.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2012-06-17",
+  "files": [
+    {
+      "name": "2012_395 + 396-82_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqghEiPdQ2ekpSIDfQLh2NHsVoaaV5Z519QA-EJ-_C2oXDwgvV1Mmw-ys9ZOm1QiF8MGmZXDWW2KPuvqw7QuOGw~~&file_name=2012_395+%2b+396-82_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16091/2012_395---396-82_2012_TT-BTC.pdf",
+      "sha256": "b352fda7239a5f19bedb61f7d2ebaf68b2495b6b6f07cbf2d366dbdd39f5a080",
+      "bytes": 415054,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468878",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2026-tt-bct-468878.htm",
+  "fetched_at": "2026-12-14T04:36:38.674318229Z",
+  "page_sha256": "212d977d8514648d7461044de3a1095f0a2a233dd22c9bed52fa51a28daeb208",
+  "attrs": {
+    "Công báo": "101",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/01/2026",
+    "Ngày hiệu lực": "15/03/2026",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "04/2026/TT-BCT",
+    "Trích yếu": "Quy định về hạn ngạch thuế quan nhập khẩu thuốc lá nguyên liệu năm 2026"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-46999.htm",
+  "cong_bao_title": "Công báo số 101 ngày 2026-02-11",
+  "files": [
+    {
+      "name": "2026_101_04/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHgZNvMrj8Q66SZ9P9aPkkdiTG55YA-E-CSPVYYA0ZtvC4OV3j2JoDmrCLxFDeHQR&file_name=2026_101_04%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/468878/2026_101_04-2026-TT-BCT.docx",
+      "sha256": "7888c94fb69a5770e560c1aa50dd7fa70ab277556f9fad8350c1880a380f6329",
+      "bytes": 35383,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_101_04/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwPEL6IxCgZCPZTkr_GgZMc5LOaHfR8Dr10uZZDcijW9SCpQuyBeyK4kl27XB92KBv6sF_lXN0UtaBZhEjgWzEvg~~&file_name=2026_101_04%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21480",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-145-2016-tt-btc-21480.htm",
+  "fetched_at": "2026-12-14T09:35:51.073164857Z",
+  "page_sha256": "4f82f52fa24cedb77388dddc5449e554b0c888cbf8530f5dff610d650a7ae085",
+  "attrs": {
+    "Công báo": "1233+1234",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "145/2016/TT-BTC",
+    "Trích yếu": "ban hành Tiêu chuẩn thẩm định giá Việt Nam số 11."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12331234-21478.htm",
+  "cong_bao_title": "Công báo số 1233+1234 ngày 2016-12-14",
+  "files": [
+    {
+      "name": "145_2016_TT-BTC(16001).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRynJD7kMNdawUb8nRuVcqtuWqWh-cc28yOpT8hZWbb1XURJYP-KdXHDLOTrkVQX2X&file_name=145_2016_TT-BTC(16001).pdf",
+      "path": "raw/congbao/21480/145_2016_TT-BTC-16001-.pdf",
+      "sha256": "1103bde290061c98a0faca39d66dd369eb721d2f989e50b5465563eeb6ecdbd3",
+      "bytes": 483652,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

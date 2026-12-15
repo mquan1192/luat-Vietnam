@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18789",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-09-2015-ttlt-bca-byt-btc-18789.htm",
+  "fetched_at": "2026-12-14T14:51:27.361177239Z",
+  "page_sha256": "039ba83e8943ca91d4a34922b4ba8a65416060d78939c27a90c2ad89f46a9b31",
+  "attrs": {
+    "Công báo": "113 + 114",
+    "Cơ quan ban hành": "BỘ CÔNG AN - BỘ Y TẾ - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "28/12/2015",
+    "Ngày hiệu lực": "11/02/2016",
+    "Người ký": "THƯỢNG TƯỚNG BÙI QUANG BEN - PHẠM LÊ TUẤN - HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "09/2015/TTLT-BCA-BYT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện bảo hiểm y tế đối với người lao động, học sinh, sinh viên và thân nhân sĩ quan, hạ sĩ quan, chiến sĩ trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/113-114-18788.htm",
+  "cong_bao_title": "Công báo số 113 + 114 ngày 2016-01-26",
+  "files": [
+    {
+      "name": "09_2015_TTLT-BCA-BYT-BTC(13385).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo0j2zkvTt_kZM51UgminZRIhaMz2TwBsby5cHG0mGsFT55zYghNvzvaIFG_77R93ok4e4sBs4_BS-QA1gV7azA~~&file_name=09_2015_TTLT-BCA-BYT-BTC(13385).pdf",
+      "path": "raw/congbao/18789/09_2015_TTLT-BCA-BYT-BTC-13385-.pdf",
+      "sha256": "472ee475dd28b78e38f87925bdcb2f9833208fef3dbe82c1018f51a949f4716e",
+      "bytes": 8517207,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

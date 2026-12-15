@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25363",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2017-tt-btttt-25363.htm",
+  "fetched_at": "2026-12-14T08:26:03.643656720Z",
+  "page_sha256": "cab77da54f3d9393f03e492695e31f814db13bf5452e68f00e510c7ab4077a8e",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2017",
+    "Ngày hiệu lực": "28/01/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "38/2017/TT-BTTTT",
+    "Trích yếu": "hướng dẫn các cơ quan báo chí xây dựng chương trình, nội dung phổ biến kiến thức quốc phòng và an ninh cho toàn dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-25360.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2018-01-01",
+  "files": [
+    {
+      "name": "2018_01 + 02_38-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGNYIYuFQVidINWnIXaAeImOfQZXKBrbEirNSs54_kbsEUFCMfL5ZGkY4hib554dd-JAeNFhStjlwESDiS60tDw~~&file_name=2018_01+%2b+02_38-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_01 + 02_38-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGNYIYuFQVidINWnIXaAeIl_PG_yD5v48lCZxmuCacV6YsSTdgkd3r2rmCD8Uj0F2kRkIFqu5zxL38sPH1w-iqA~~&file_name=2018_01+%2b+02_38-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25363/2018_01---02_38-2017-TT-BTTTT.doc",
+      "sha256": "bf00bca047bdcce4f7e020a29dedca64dc4aefc3f25c9306e040395eb4f2b3fc",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

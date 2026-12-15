@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-183-2019-tt-bqp-30193.htm",
+  "fetched_at": "2026-12-14T07:19:39.207011117Z",
+  "page_sha256": "af2cb8b77e61610eda61a251c06182256206888056a73d1357d93781a686edc0",
+  "attrs": {
+    "Công báo": "979 + 980",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2019",
+    "Ngày hiệu lực": "22/01/2020",
+    "Người ký": "THƯỢNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "183/2019/TT-BQP",
+    "Trích yếu": "quy định về tổ chức bộ máy cơ quan quản lý thi hành án hình sự, cơ quan thi hành án hình sự trong Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/979-980-30188.htm",
+  "cong_bao_title": "Công báo số 979 + 980 ngày 2019-12-21",
+  "files": [
+    {
+      "name": "2019_979 + 980_183-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFMkmDNpws6JEhz0kaMZgzP7MqZ3kditGNTkodZvj53Az5xoNUkH4VdZBy9rtRTl21H6f1-qsjqnA0HW8IF3jFA~~&file_name=2019_979+%2b+980_183-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_979 + 980_183-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFMkmDNpws6JEhz0kaMZgzDrgPj56Be_ai2XNA1au1shJY3Qmw_YtVdZrNkOrus6oVI9g944lSv95420-9xe6hQ~~&file_name=2019_979+%2b+980_183-2019-TT-BQP.doc",
+      "path": "raw/congbao/30193/2019_979---980_183-2019-TT-BQP.doc",
+      "sha256": "2aa0d84193eede39c2fa9671ee2f1eea3ddc36147b33ba1c32397c2f749baf5f",
+      "bytes": 9191424,
+      "content_type": "application/msword"
+    }
+  ]
+}

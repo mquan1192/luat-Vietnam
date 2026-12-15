@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4941",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2013-tt-btc-4941.htm",
+  "fetched_at": "2026-12-14T12:54:18.272714234Z",
+  "page_sha256": "5ea55d2be98929285045cfc3defd4c568c9988b1cad98af1214a86f7026811f9",
+  "attrs": {
+    "Công báo": "289 + 290",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2013",
+    "Ngày hiệu lực": "22/06/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "59/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn thủ tục hải quan, kiêm tra, giám sát hải quan đối với một số loại hàng hóa kinh doanh tạm nhập tái xuất, chuyển khẩu và gửi kho ngoại quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/289-290-4934.htm",
+  "cong_bao_title": "Công báo số 289 + 290 ngày 2013-05-29",
+  "files": [
+    {
+      "name": "2013_289 + 290-59_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPmFOJpbkmQb-cNCclYtMPkLzfXTfFjtXClN5FsTByqQ9BTzNav0dt7BARnLb2MHI&file_name=2013_289+%2b+290-59_2013_TT-BTC.pdf",
+      "path": "raw/congbao/4941/2013_289---290-59_2013_TT-BTC.pdf",
+      "sha256": "0b31ecc0520188710094e546d38e1059134da07edac377050405896ec4744746",
+      "bytes": 318698,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

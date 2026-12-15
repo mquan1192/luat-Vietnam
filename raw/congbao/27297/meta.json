@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27297",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2018-tt-btc-27297.htm",
+  "fetched_at": "2026-12-14T07:55:47.942201996Z",
+  "page_sha256": "dc5e424923d66b5cc759209389f75a47baf08f26268f835030e391047084bb2f",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "80/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn mẫu biểu báo cáo về cho vay lại vốn vay ODA, vay ưu đãi nước ngoài của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-27293.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2018-09-26",
+  "files": [
+    {
+      "name": "2018_935 + 936_80-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcDgFsZlZI_RKcVl8aUz_H1Dvi9sGVTqxDlVQAfOJ2-62hQhGKTxHivf_N4hHsjAXYe6i7MWd84PgyfxhxBUUIA~~&file_name=2018_935+%2b+936_80-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_935 + 936_80-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcDgFsZlZI_RKcVl8aUz_H1yc5LhInM3xgv_L-DMgSjg5GwYC8Lw8QbQcwTQ0OnNgVW-U_QykaOfyeXOXPkLWcA~~&file_name=2018_935+%2b+936_80-2018-TT-BTC.doc",
+      "path": "raw/congbao/27297/2018_935---936_80-2018-TT-BTC.doc",
+      "sha256": "b6454cad503e2addd3de5e801231905ba2d908e5fb7e79c3196b5b0489242213",
+      "bytes": 1865216,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30514",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2019-tt-bxd-30514.htm",
+  "fetched_at": "2026-12-14T07:15:44.652963320Z",
+  "page_sha256": "9248d19b62bce614730833a783be8229b8fe1c3a9a54db1d08d8ccc9210fda1c",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "14/2019/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định và quản lý chỉ số giá xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-30512.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2020-01-27",
+  "files": [
+    {
+      "name": "2020_105 + 106_14-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD8cR_kbjd7pIHezfOnBG3YZd3ihZHzbXEypqyeAZqSzXbXrYPpNmQK3gp1LQJFkqh-x7H7mUgnq7st6r9QtLNw~~&file_name=2020_105+%2b+106_14-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_105 + 106_14-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD8cR_kbjd7pIHezfOnBG3UyHSmo8FmRqcpzruHSt45u0sEaOzZnLgmOyLXNACYmkSIfFOojA4E5WudkEwHdqEw~~&file_name=2020_105+%2b+106_14-2019-TT-BXD.doc",
+      "path": "raw/congbao/30514/2020_105---106_14-2019-TT-BXD.doc",
+      "sha256": "baddc5088cdef682aeefad878a9e11cab2361f2821eca201bf0d7bc036646b6c",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

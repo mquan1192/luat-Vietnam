@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7003",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2010-tt-bkhcn-7003.htm",
+  "fetched_at": "2026-12-14T14:35:54.035661696Z",
+  "page_sha256": "e97d362e386d616866090631c32206f804be4fb1d717a7a51c2183cdf3f88a14",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2010",
+    "Ngày hiệu lực": "12/02/2011",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "20/2010/TT-BKHCN",
+    "Trích yếu": "quy định về tổ chức, quản lý và điều hành Chương trình quốc gia \"Nâng cao năng suất và chất lượng sản phẩm, hàng hóa của doanh nghiệp Việt Nam đến năm 2020\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-6998.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2011-01-18",
+  "files": [
+    {
+      "name": "2011_59 + 60-20_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-5t5xYm0LGF4605Gz2V7gM4XXjN-MmXXLeQfxAdzKnSCKyFXOoZoNV0We88CKVjR&file_name=2011_59+%2b+60-20_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/7003/2011_59---60-20_2010_TT-BKHCN.pdf",
+      "sha256": "209f42b3e6ed3638365ac68d377a6027d94e9904f38b689daf4a0b9cfaeee5ca",
+      "bytes": 346999,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

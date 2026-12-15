@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4021",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-46-2012-qd-ttg-4021.htm",
+  "fetched_at": "2026-12-14T11:28:09.494283594Z",
+  "page_sha256": "52efcd32bca416be8aaf82e9be0e46e236a01dda7492e2c51e65e89643310626",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/10/2012",
+    "Ngày hiệu lực": "15/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "46/2012/QĐ-TTg",
+    "Trích yếu": "về việc quản lý sử dụng phí cho vay lại và phần trích phí bảo lãnh tại Bộ Tài chính giai đoạn 2012 -2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-17080.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2012-11-09",
+  "files": [
+    {
+      "name": "2012_649 + 650-46_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0-q4p5FZT9_CrlxMt-y1WnJWe68D6fe0J_hhzGmDHHYpdwvlTvoW2nhqeLPm-tRPjO6F17gcSOZdcRe297eIBg~~&file_name=2012_649+%2b+650-46_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4021/2012_649---650-46_2012_QĐ-TTg.pdf",
+      "sha256": "e6a583c4e4115ce9fa1bf9248805fc9e1b26f31e132e20125b11b0c6df31af16",
+      "bytes": 211795,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

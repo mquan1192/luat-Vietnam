@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4383",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-40-2011-qd-ttg-4383.htm",
+  "fetched_at": "2026-12-14T09:41:04.956490998Z",
+  "page_sha256": "672e36e43d523703a4e1752412284af4938e6dd62f235589b66053f20bf2bad9",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/07/2011",
+    "Ngày hiệu lực": "01/10/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "40/2011/QĐ-TTg",
+    "Trích yếu": "quy định về chế độ đối với thanh niên xung phong đã hoàn thành nhiệm vụ trong kháng chiến."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-11870.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2011-08-10",
+  "files": [
+    {
+      "name": "2011_447 + 448-40_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiR0BrKtgipn1m7mBKJxe-Mad1y1g9c6zV0wBjgpxIPlwsGawFF9wwPE6T7owKxWD&file_name=2011_447+%2b+448-40_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4383/2011_447---448-40_2011_QĐ-TTg.pdf",
+      "sha256": "9d3d81ef0843e4cb6a645b31dab43f0c82914d84c6e2fb749222a50f0b0ed44c",
+      "bytes": 296306,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

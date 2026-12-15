@@ -154,5 +154,21 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Thị Thanh Trà |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "158/2025/NĐ-CP",
+      "id": "congbao-45240"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "58/2020/NĐ-CP",
+      "id": "congbao-31423"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

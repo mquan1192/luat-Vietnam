@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469384",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2026-tt-bca-469384.htm",
+  "fetched_at": "2026-12-14T04:36:11.639726853Z",
+  "page_sha256": "5fe646b4124900703d452d653ff6f2196d93decd76e216af1658e0fad2b2a30f",
+  "attrs": {
+    "Công báo": "255",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/02/2026",
+    "Ngày hiệu lực": "26/03/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "16/2026/TT-BCA",
+    "Trích yếu": "Quy định về quản lý kho vật chứng và tài liệu, đồ vật trong Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/255-47173.htm",
+  "cong_bao_title": "Công báo số 255 ngày 2026-04-28",
+  "files": [
+    {
+      "name": "2026_255_16/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwh7M9aIa0H3JpkJYPOA9oVfyQy8B4lAvWo-1jNe-_2Dcg_8bnaE9OK4laUh3_5nyO2yGSTbLskKuVHvGYWX_LiQ~~&file_name=2026_255_16%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/469384/2026_255_16-2026-TT-BCA.docx",
+      "sha256": "ebb5ff82b9598e6812d3abe311e50d2e5774882e8205af475172543f3aa3c709",
+      "bytes": 142952,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_255_16/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwh7M9aIa0H3JpkJYPOA9oVVQNqWcfpO5FD6v7jbzisxPPeM05ueVunX_rCO5L6lpbu5kxvDjancg_OQf-NKadxQ~~&file_name=2026_255_16%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

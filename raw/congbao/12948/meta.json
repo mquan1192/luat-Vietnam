@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12948",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2014-tt-bgddt-12948.htm",
+  "fetched_at": "2026-12-14T09:37:16.607978085Z",
+  "page_sha256": "1d535ee2b7f9943d731fff776e2161165dcd09ee864bfec324e8954b3bb2cf68",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/08/2014",
+    "Ngày hiệu lực": "15/10/2014",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "30/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định đánh giá học sinh tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-12941.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2014-09-17",
+  "files": [
+    {
+      "name": "2014_857 + 858-30_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwCUehYd8q5Bh4iO5TCKS_rv8I_k1A66APjQhubWtqh1kA8HmJINa824vdss669uJ53zlZ4GFQSFIVbMChbPbLA~~&file_name=2014_857+%2b+858-30_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12948/2014_857---858-30_2014_TT-BGDĐT.pdf",
+      "sha256": "989be84d1ee23da430b591cdf99087c1bc731c3e0f9dbe440dd84057b537a1ab",
+      "bytes": 374647,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

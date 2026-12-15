@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10782",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2011-tt-bkhdt-10782.htm",
+  "fetched_at": "2026-12-14T14:09:26.327377554Z",
+  "page_sha256": "29088b9a860728bd5443bef7bdb8ca38459424b880452850cb561b456544c76b",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/05/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "VÕ HỒNG PHÚC",
+    "Số, ký hiệu": "07/2011/TT-BKHĐT",
+    "Trích yếu": "về việc áp dụng chỉ tiêu thống kê \"Chỉ số sản xuất công nghiệp hàng tháng\" thay thế chỉ tiêu \"Giá trị sản xuất công nghiệp theo giá cố định 1994 hàng tháng\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-10781.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2011-06-03",
+  "files": [
+    {
+      "name": "2011_349 + 350-07_2011_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPYIeZBeNNoa1rJ8-KVBTf8z465KDWZVGbZlpoJejGaIgdTTf0wNNyZKmXaPjuS0kwviXLiwj8pqeupyDdmrHEA~~&file_name=2011_349+%2b+350-07_2011_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/10782/2011_349---350-07_2011_TT-BKHĐT.pdf",
+      "sha256": "cd17b05fccb851302e843daaaa531a705249ecc197f222ddd42589e85149bc9b",
+      "bytes": 276721,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

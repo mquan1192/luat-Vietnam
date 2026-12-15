@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3750",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2010-tt-bgtvt-3750.htm",
+  "fetched_at": "2026-12-14T13:19:19.801963598Z",
+  "page_sha256": "4ba225256d17e877fdcf30b262ee0a94a8657ee9148b5c05cf82353eaace12d9",
+  "attrs": {
+    "Công báo": "601+ 602",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2010",
+    "Ngày hiệu lực": "15/10/2010",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "25/2010/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý hoạt động của cảng, bến thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-3747.htm",
+  "cong_bao_title": "Công báo số 601+ 602 ngày 2010-10-22",
+  "files": [
+    {
+      "name": "2010_601+ 602-25_2010_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmQKkW34fH9-GdUjE4HiMp8euuPIKV9jlYrvEUQL3_aomDRqxpghfsA3fnjAuDdZXs6K87tXjK3Jvc-6nOqiziw~~&file_name=2010_601%2b+602-25_2010_TT-BGTVT.pdf",
+      "path": "raw/congbao/3750/2010_601--602-25_2010_TT-BGTVT.pdf",
+      "sha256": "afe743b42cbe1ff429e01ae4be08bbd43e5224a5f98d77bd94c2547646f5831a",
+      "bytes": 521420,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

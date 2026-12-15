@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11909",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2014-tt-btnmt-11909.htm",
+  "fetched_at": "2026-12-14T12:55:05.881909506Z",
+  "page_sha256": "4f4abc770c0de6e76f5cd9dcdb0f30c1084a125cccbb85edbaedec82f4d7257a",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/07/2014",
+    "Ngày hiệu lực": "18/08/2014",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "39/2014/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật thành lập mô hình số độ cao bằng công nghệ bay quét LiDAR."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-11908.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2014-07-28",
+  "files": [
+    {
+      "name": "2014_719 + 720-39_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD2Xq9vLBcv_BnFGAMC9EG9QMrjOIKgNbZgQ4wbvrDvruc7gvDnXtMiwTJbNVWycTkF5Wn0-LTOLlq7MCGD-ehg~~&file_name=2014_719+%2b+720-39_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/11909/2014_719---720-39_2014_TT-BTNMT.pdf",
+      "sha256": "4dda344d2a90a0b34ffc23241cb9a49796c3e50e2fd956e76a5a4118f62788f0",
+      "bytes": 383652,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

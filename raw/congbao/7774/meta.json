@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7774",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-226-2010-tt-btc-7774.htm",
+  "fetched_at": "2026-12-14T08:38:35.117530369Z",
+  "page_sha256": "92725f68b7c17d5e940b46a2f52e72fad52033ce2546679130e09fcfc4022ffe",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "01/04/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "226/2010/TT-BTC",
+    "Trích yếu": "quy định chỉ tiêu an toàn tài chính và biện pháp xử lý đối với các tổ chức kinh doanh chứng khoán không đáp ứng chỉ tiêu an toàn tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-7770.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2011-02-24",
+  "files": [
+    {
+      "name": "2011_103 + 104-226_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdcR_FMN9HvntGZEj9AzxKB5j1Q_tVm-Q1FQ7vDUgvTMWl9v8ju25DyWLyB7-GLl9c808DYG_TIDj1RTMasfsFg~~&file_name=2011_103+%2b+104-226_2010_TT-BTC.pdf",
+      "path": "raw/congbao/7774/2011_103---104-226_2010_TT-BTC.pdf",
+      "sha256": "0fac85196ddc39ead3be252b8e4030d9bb361640f5d2e0d0c7957ef698c58bb7",
+      "bytes": 500205,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

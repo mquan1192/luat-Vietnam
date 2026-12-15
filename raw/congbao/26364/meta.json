@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26364",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2018-tt-bgtvt-26364.htm",
+  "fetched_at": "2026-12-14T08:04:27.956111333Z",
+  "page_sha256": "9f84ce71ed0e525381e9a64acc4ac7a4003293ea70d2f1aa1114e617de617fa9",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "24/2018/TT-BGTVT",
+    "Trích yếu": "quy định về xây dựng biểu đồ chạy tàu và điều hành giao thông vận tải đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-26361.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2018-05-17",
+  "files": [
+    {
+      "name": "2018_583 + 584_24-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCKnr0UQP8-S2FToYZdh8uvLlD4VVBfGOHPHzvqDTrweE6NLhVMex0aGBTiuVut1-33hviRwyRPMBgJjmN_32CQ~~&file_name=2018_583+%2b+584_24-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_583 + 584_24-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCKnr0UQP8-S2FToYZdh8uvgTBexguThGgRU074UXn73413cZDN2rLtuyxAfu3-YYa842zaGyrAuKlGJQ4wldfA~~&file_name=2018_583+%2b+584_24-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26364/2018_583---584_24-2018-TT-BGTVT.doc",
+      "sha256": "0c4eb320175dcbfdb7a2f8c4b2673b70e570e7b9295ba5363beb1a0fc51b420f",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

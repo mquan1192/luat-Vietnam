@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23990",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2017-tt-btc-23990.htm",
+  "fetched_at": "2026-12-14T09:01:50.004932410Z",
+  "page_sha256": "6e85a0fe62cf17259cacc070216e2f82afc9ba3eb0b8e33946edd7fb60584ae3",
+  "attrs": {
+    "Công báo": "451 + 452",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2017",
+    "Ngày hiệu lực": "01/08/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "46/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn hoạt động thanh toán giao dịch trái phiếu Chính phủ, trái phiếu được Chính phủ bảo lãnh và trái phiếu chính quyền địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-23988.htm",
+  "cong_bao_title": "Công báo số 451 + 452 ngày 2017-06-20",
+  "files": [
+    {
+      "name": "2017_451 + 452_46-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcixmBuORMqGgJOqKzFrMz8weJrEK63Nj454TLoYDyoYUAoWUYeHrffVsgxSjnZZVgwLwwNn6Q9n_F54f-L3dSw~~&file_name=2017_451+%2b+452_46-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_451 + 452_46-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcixmBuORMqGgJOqKzFrMz-HqSZS1FTMapXQ02lUH0IvTvJ3Lk9eybbe8icAwlCY0SQHkzYCuqfgU2yxekVhC_Q~~&file_name=2017_451+%2b+452_46-2017-TT-BTC.doc",
+      "path": "raw/congbao/23990/2017_451---452_46-2017-TT-BTC.doc",
+      "sha256": "1432706dfe090fa8dbdfdfd9fec7c4f4ee96fef91916339be89e3b0897c6ab26",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

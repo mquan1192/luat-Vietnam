@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24917",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2017-tt-bgddt-24917.htm",
+  "fetched_at": "2026-12-14T08:34:56.770211434Z",
+  "page_sha256": "f2f67fb9cee88f77f2ca72a0aa616f81f052b36a7314993e39abf4dacc85d7bb",
+  "attrs": {
+    "Công báo": "795 + 796",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2017",
+    "Ngày hiệu lực": "23/10/2017",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "22/2017/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định điều kiện, trình tự, thủ tục mở ngành đào tạo và đình chỉ tuyển sinh, thu hồi quyết định mở ngành đào tạo trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/795-796-24914.htm",
+  "cong_bao_title": "Công báo số 795 + 796 ngày 2017-10-24",
+  "files": [
+    {
+      "name": "2017_795 + 796_22-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjsfWci-pqCCwWb1vgMvKWp525iuVL-_5Kseeb75DfWih7U8QY36_M9FBinQNlUGpJtgMvoYEu-Q1uh1Sd3W_TQ~~&file_name=2017_795+%2b+796_22-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_795 + 796_22-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjsfWci-pqCCwWb1vgMvKWvIFG9OW1MJlCubtMXFBCjvGwjT01W2TYLPSSD5E-Ja8zQnF1cUULLtd9xxdbFGbhA~~&file_name=2017_795+%2b+796_22-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/24917/2017_795---796_22-2017-TT-BGDĐT.doc",
+      "sha256": "35d72dc58a40c5670d941e711ae11ee02945d0e8cc60ee2f85b3bd43365c615c",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

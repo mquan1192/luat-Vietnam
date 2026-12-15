@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12026",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2011-tt-btnmt-12026.htm",
+  "fetched_at": "2026-12-14T14:05:29.405920453Z",
+  "page_sha256": "1fbab6b1a1cb827ff2054922f9893f3a7542c5abeb91d3584d96b781dd92732b",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2011",
+    "Ngày hiệu lực": "15/09/2011",
+    "Người ký": "PHẠM KHÔI NGUYÊN",
+    "Số, ký hiệu": "34/2011/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật thành lập bản đồ địa hình đáy biển tỷ lệ 1: 100.000 bằng phương pháp đo vẽ trực tiếp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-12015.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2011-08-26",
+  "files": [
+    {
+      "name": "2011_465 + 466-34_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaCgshdKwSzWqQoL-v12AjP3r3hefMlxNoXfIWeNB_8KuDQJKsluzRmnGvJYJ1w3m0xo3ot46Q6Nxc8VoCGHbww~~&file_name=2011_465+%2b+466-34_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/12026/2011_465---466-34_2011_TT-BTNMT.pdf",
+      "sha256": "09f6720995168903878e82179e868d6c06fec7a48cb065e3e1281f2699dd8fc0",
+      "bytes": 1151743,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12647",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2011-tt-nhnn-12647.htm",
+  "fetched_at": "2026-12-14T09:16:35.276965534Z",
+  "page_sha256": "be9e7edbc7673a5cdcc764a952f17eabe3a82ab7746a1a9db7d72f90e05b87c1",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/09/2011",
+    "Ngày hiệu lực": "04/11/2011",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "29/2011/TT-NHNN",
+    "Trích yếu": "Quy định về an toàn, bảo mật cho việc cung cấp dịch vụ ngân hàng trên Internet."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-12634.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2011-10-08",
+  "files": [
+    {
+      "name": "2011_521 + 522-29_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVdQCrQrUzOJnwl6dBvAW8oGK0HFLzJvJy4b45xaFqCpgyd52FFIWGrQBy-B36FwjLBKCUGY3VpnsMbx0sMeQIA~~&file_name=2011_521+%2b+522-29_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/12647/2011_521---522-29_2011_TT-NHNN.pdf",
+      "sha256": "8d88a04a57f1b96cef85beff3db8a1fd63b40757ad85328b291ce8f1c3cc4185",
+      "bytes": 288926,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

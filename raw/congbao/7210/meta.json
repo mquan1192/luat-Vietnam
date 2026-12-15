@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7210",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2013-tt-bgddt-7210.htm",
+  "fetched_at": "2026-12-14T13:22:32.642700073Z",
+  "page_sha256": "c4f77e91247aadcde59c35677ede9b5b0622e9fb3502fcdf69bcad266e926fd7",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/07/2013",
+    "Ngày hiệu lực": "09/09/2013",
+    "Người ký": "TRẦN QUANG QUÝ",
+    "Số, ký hiệu": "29/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng nghiệp vụ tư vấn du học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-7203.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2013-08-13",
+  "files": [
+    {
+      "name": "2013_475 + 476-29_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjTkm5cpstSsnWHerNJV8dMgRL_qlAYmXW9Y7Dm5TtqIIixGcd4-2v79wZO1oQaTOaUcpGfWJbF9agnvsLu3RyA~~&file_name=2013_475+%2b+476-29_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/7210/2013_475---476-29_2013_TT-BGDĐT.pdf",
+      "sha256": "31f73b7863f7d2ed8f8dd6163bd67e673998cb922cef69547390296c88279164",
+      "bytes": 365113,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

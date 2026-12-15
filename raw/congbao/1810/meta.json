@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1810",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-181-2013-tt-btc-1810.htm",
+  "fetched_at": "2026-12-14T13:12:02.827467542Z",
+  "page_sha256": "17cb4b9bab24ef40dfc537fab7b69264da1597fe36f030b8c3e21104221d0aac",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/12/2013",
+    "Ngày hiệu lực": "17/01/2014",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "181/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện chính sách thuế và ưu đãi thuế đối với các chương trình, dự án sử dụng nguồn hỗ trợ phát triển chính thức (ODA) và nguồn vốn vay ưu đãi của các nhà tài trợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-1797.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2014-01-11",
+  "files": [
+    {
+      "name": "2014_75 + 76-181_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1DgknKw5FSFm0V_zvVrrDR8LfVyAC5HT-_N01EXadbmdPmub0QYnUJ5pEqHe3KU6&file_name=2014_75+%2b+76-181_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1810/2014_75---76-181_2013_TT-BTC.pdf",
+      "sha256": "42eeaec6060e8d497c86530e0a451433deb75dc6abab205ae02a7a2dbd0b2f51",
+      "bytes": 399187,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

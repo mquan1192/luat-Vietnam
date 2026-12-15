@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24539",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2017-tt-bnnptnt-24539.htm",
+  "fetched_at": "2026-12-14T08:36:12.186303807Z",
+  "page_sha256": "f7bffda5b7c6e234665e47a7e2ea992b6bfc908bca92e6ce74df4ce19f6a9053",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/08/2017",
+    "Ngày hiệu lực": "24/02/2018",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "16/2017/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về yêu cầu vệ sinh đối với cơ sở sản xuất tinh lợn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-24538.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2017-09-06",
+  "files": [
+    {
+      "name": "2017_665 + 666_16-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRACzGja-kTpgWdjEvDbZiHyel8fd5y8yqPLVYaREe0pvxyyGJHJ50GGDVjBS7IkkMoY4Pgu0TgTtQNaqY3Z2ZIw~~&file_name=2017_665+%2b+666_16-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2017_665 + 666_16-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRACzGja-kTpgWdjEvDbZiH-F2NjhhNq9JIWPW0HFRY77d4zfcJVkFth7n7BuegbO7ynaa5t0FRHbH34C2lxdadA~~&file_name=2017_665+%2b+666_16-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/24539/2017_665---666_16-2017-TT-BNNPTNT.doc",
+      "sha256": "ace370c916726ed29c1ed31891de8a094b1230ab962ebe03f92cf64e87e54237",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

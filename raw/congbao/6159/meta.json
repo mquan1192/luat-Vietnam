@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6159",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-20-qd-ttg-6159.htm",
+  "fetched_at": "2026-12-14T14:59:56.397728733Z",
+  "page_sha256": "831c5273dcf359d305c50096fcb062f61aebbad76ae23a5bc4d3e39a00c9f504",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/01/2012",
+    "Ngày hiệu lực": "04/01/2012",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "20/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chiến lược quốc gia An toàn thực phẩm giai đoạn 2011 - 2020 và tầm nhìn 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-14028.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2012-01-20",
+  "files": [
+    {
+      "name": "2012_105 + 106-20_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR50XTfV_1PTqqgPKiIwpp6U_hSDg1z6naZNslJVc1UYMS62fY7NXgfESICS74vQwy&file_name=2012_105+%2b+106-20_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6159/2012_105---106-20_QĐ-TTg.pdf",
+      "sha256": "b70219c2035f5e68cc42b038acbec3215ed2a28d188662e578ecfe8b6fc45033",
+      "bytes": 273497,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

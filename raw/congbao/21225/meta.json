@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21225",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-149-2016-tt-btc-21225.htm",
+  "fetched_at": "2026-12-14T09:35:15.835218949Z",
+  "page_sha256": "e621eb8e712cc27a3414c348c4d51651df44505d5aabaf545a28f53361ef656e",
+  "attrs": {
+    "Công báo": "1163+1164",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/10/2016",
+    "Ngày hiệu lực": "20/04/2017",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "149/2016/TT-BTC",
+    "Trích yếu": "về Quy chuẩn kỹ thuật quốc gia đối với thuốc thú y dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11631164-21223.htm",
+  "cong_bao_title": "Công báo số 1163+1164 ngày 2016-11-07",
+  "files": [
+    {
+      "name": "149_2016_TT-BTC(15749).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoEm2cWWst1WSjsDsHqIzKzPJJ1YKCLaoGfiK5QrFwIejJT1XgSGwh4KEnvln-XPX&file_name=149_2016_TT-BTC(15749).pdf",
+      "path": "raw/congbao/21225/149_2016_TT-BTC-15749-.pdf",
+      "sha256": "08644be3022ab195335a3f25a645c942b23f24e70792ecbb819d0edd2eb156ae",
+      "bytes": 7990015,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

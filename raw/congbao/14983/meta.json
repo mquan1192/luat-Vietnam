@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14983",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-171-2014-tt-btc-14983.htm",
+  "fetched_at": "2026-12-14T11:42:37.845577346Z",
+  "page_sha256": "e41f7d1bf731812a6faff76fb477847f1f7aacb03301c7a9d26a467f88c8a16c",
+  "attrs": {
+    "Công báo": "1047+1048",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2014",
+    "Ngày hiệu lực": "05/01/2015",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "171/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế tài chính hỗ trợ từ ngân sách nhà nước để thực hiện Chương trình Xúc tiến thương mại quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10471048-14975.htm",
+  "cong_bao_title": "Công báo số 1047+1048 ngày 2014-12-12",
+  "files": [
+    {
+      "name": "2014_1047+1048-171_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsWJrwgKErkOGW_tZ3j1Yq-3IoBWHQTbNCCpG4tGKSALMX8rGqwoEmrNFOUP90FirKZbAkVuEeiV4-_O6Xc4ZwA~~&file_name=2014_1047%2b1048-171_2014_TT-BTC.pdf",
+      "path": "raw/congbao/14983/2014_1047-1048-171_2014_TT-BTC.pdf",
+      "sha256": "fb84a23d7f8b489c2f7ee1178696fb2bb18d7fe71d1bb5f2df59ab395d385c3f",
+      "bytes": 341027,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

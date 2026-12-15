@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21163",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-45-vbhn-nhnn-21163.htm",
+  "fetched_at": "2026-12-14T09:36:16.198150783Z",
+  "page_sha256": "a56b44a3095e61bafdd93d2b9263c543ac9149c87bb3a6f6b29dac3bda662658",
+  "attrs": {
+    "Công báo": "1145+1146",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "17/10/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "45/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Thông tư hướng dẫn về phạm vi hoạt động ngoại hối, điều kiện, trình tự, thủ tục chấp thuận hoạt động ngoại hối của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11451146-21171.htm",
+  "cong_bao_title": "Công báo số 1145+1146 ngày 2016-11-01",
+  "files": [
+    {
+      "name": "45_VBHN-NHNN(15703).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT8zLbwD5MEV-kfb0f6Spk0rBUCXLhAok0i9VWY8RM184JlnkZyUX3WqoKKbMtHzE&file_name=45_VBHN-NHNN(15703).pdf",
+      "path": "raw/congbao/21163/45_VBHN-NHNN-15703-.pdf",
+      "sha256": "793b93f9d468d5064ebd1f05d8dac0092996bbeb22b904d88551d295ba635e0d",
+      "bytes": 956928,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

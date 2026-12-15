@@ -195,5 +195,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "26/2008/QH12",
+      "id": "vanban-81143"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "62/2015/NĐ-CP",
+      "id": "congbao-15642"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "152/2024/NĐ-CP",
+      "id": "congbao-43212"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

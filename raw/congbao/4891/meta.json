@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4891",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2014-tt-bct-4891.htm",
+  "fetched_at": "2026-12-14T11:19:40.327350582Z",
+  "page_sha256": "990ecb341f20f16a121a7c6d006871188e41cd94754277f872a7f9ce642f9845",
+  "attrs": {
+    "Công báo": "141 + 142",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2014",
+    "Ngày hiệu lực": "03/02/2015",
+    "Người ký": "CAO QUỐC HÙNG",
+    "Số, ký hiệu": "56/2014/TT-BCT",
+    "Trích yếu": "quy định phương pháp xác định giá phát điện, trình tự kiểm tra hợp đông mua bán điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/141-142-4889.htm",
+  "cong_bao_title": "Công báo số 141 + 142 ngày 2015-01-22",
+  "files": [
+    {
+      "name": "2015_141 + 142-56_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3lSlf6geNPVaIce6M_rIrvJYf9Re-swJkcVGa_MbwzaQ6q9McmTOsAY39Q7_--wd&file_name=2015_141+%2b+142-56_2014_TT-BCT.pdf",
+      "path": "raw/congbao/4891/2015_141---142-56_2014_TT-BCT.pdf",
+      "sha256": "0e6e1c882eb69d70279ade679b17403a945df419be0a39a9ae44b8d7b25fdc74",
+      "bytes": 903017,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

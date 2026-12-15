@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25937",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-139-2017-tt-btc-25937.htm",
+  "fetched_at": "2026-12-14T08:23:51.871916704Z",
+  "page_sha256": "feba215131acdb27b603062bcbc604952f10138d186fd5902a92fed72266cca1",
+  "attrs": {
+    "Công báo": "411 + 412",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2017",
+    "Ngày hiệu lực": "15/02/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "139/2017/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng kinh phí sự nghiệp thực hiện Chương trình mục tiêu Phát triển văn hóa giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/411-412-25936.htm",
+  "cong_bao_title": "Công báo số 411 + 412 ngày 2018-02-27",
+  "files": [
+    {
+      "name": "2018_411 + 412_139-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3BVFdfCPwwbFlDJIlknY4WMN4j_z-iO4EQKNwb_tXXc2qioJ8GFEwrVKKHQFE8GwERz2b0kW9N8QpyAcedfpcA~~&file_name=2018_411+%2b+412_139-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_411 + 412_139-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3BVFdfCPwwbFlDJIlknY4RyQkjZQpgNInA1zlMRpGv6ZJT3PDeRIWMXXvQ26AhDwrblrtQS6I9LG-8MtHdz5ng~~&file_name=2018_411+%2b+412_139-2017-TT-BTC.doc",
+      "path": "raw/congbao/25937/2018_411---412_139-2017-TT-BTC.doc",
+      "sha256": "40762d6aa6b672a449626c4eefa2c2927501f188cfc5eff7684f794370afb35d",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

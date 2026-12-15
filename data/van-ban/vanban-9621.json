@@ -1323,5 +1323,36 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "24/2013/NĐ-CP",
+      "id": "congbao-2851"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "68/2002/NĐ-CP",
+      "id": "vanban-10871"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "70/2001/NĐ-CP",
+      "id": "vanban-9758"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "69/NĐ-CP",
+      "id": "vanban-15352"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2014/QH13",
+      "id": "congbao-6127"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

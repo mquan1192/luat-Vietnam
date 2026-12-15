@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16640",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-129-2012-tt-btc-16640.htm",
+  "fetched_at": "2026-12-14T08:35:21.114981488Z",
+  "page_sha256": "f8fc8a095cae04a21d060141edb8f126a9ca98c8428c14b596342c4a4a5f11d7",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/08/2012",
+    "Ngày hiệu lực": "25/09/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "129/2012/TT-BTC",
+    "Trích yếu": "quy định về việc thi và cấp Chứng chỉ kiểm toán viên và Chứng chỉ hành nghề kế toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-16634.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2012-09-04",
+  "files": [
+    {
+      "name": "2012_581 + 582-129_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsm9TDXnBwkhn3iHlQijN_4Kp9SWGsnc_nYxHzx3QLnxMvbHzSb1WczkIAnueV5UeWDF-iNTygqaHjwEqk2VeOQ~~&file_name=2012_581+%2b+582-129_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16640/2012_581---582-129_2012_TT-BTC.pdf",
+      "sha256": "c7f1491a0d21968adc8f20da17b80ec1dd3de7891e5c2d29d8a47b5e3403aded",
+      "bytes": 435433,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

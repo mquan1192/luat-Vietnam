@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32183",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2020-tt-bgtvt-32183.htm",
+  "fetched_at": "2026-12-14T06:59:15.088116067Z",
+  "page_sha256": "5aef59f9d368fa03768f58112e3d7fb4f829b33860c6d8f4f8794b0cf3482c0b",
+  "attrs": {
+    "Công báo": "945 + 946",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "22/2020/TT-BGTVT",
+    "Trích yếu": "quy định quản lý nhiên liệu tiêu thụ và phát thải khí CO2 từ tàu bay trong hoạt động hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/945-946-32181.htm",
+  "cong_bao_title": "Công báo số 945 + 946 ngày 2020-10-14",
+  "files": [
+    {
+      "name": "2020_945 + 946_22-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS6-SjejAliK7odsuCo8Lv7-gG24MLmrwoazG5o4Wc5Xs5tFCg56QHtTs5hZU3N4wiXpTk8O9zA9wAcRB_bJUSw~~&file_name=2020_945+%2b+946_22-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_945 + 946_22-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS6-SjejAliK7odsuCo8Lv3Tn3A8WAOcieA3bg-RBDq78-bqoUjRchlApLkJhtV90dzggNqkMLFgQmbR1LAAd6g~~&file_name=2020_945+%2b+946_22-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/32183/2020_945---946_22-2020-TT-BGTVT.doc",
+      "sha256": "f0ad64ce77aaa540188239715ac98386b60cb260985faa832f171376a3617838",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

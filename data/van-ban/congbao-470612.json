@@ -195,5 +195,17 @@
         "|  | 4. Tỷ lệ hài lòng của tổ chức, cá nhân đối với kết quả bảo đảm an ninh, trật tự, an toàn xã hội trên địa bàn. |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "86/2023/NĐ-CP",
+      "id": "congbao-40634"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

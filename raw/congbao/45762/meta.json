@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45762",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2025-tt-nhnn-45762.htm",
+  "fetched_at": "2026-12-14T04:53:56.555847896Z",
+  "page_sha256": "ee94dc913bcde3815651039d81c7549bbd1b9ae54512cdcb4bc68d561705d81d",
+  "attrs": {
+    "Công báo": "1057 + 1058",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2025",
+    "Ngày hiệu lực": "15/09/2025",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "19/2025/TT-NHNN",
+    "Trích yếu": "quy định về mạng lưới hoạt động của tổ chức tài chính vi mô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1057-1058-45761.htm",
+  "cong_bao_title": "Công báo số 1057 + 1058 ngày 2025-08-14",
+  "files": [
+    {
+      "name": "2025_1057 + 1058_19-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGqQP5B4aX8PTqRA-YKIIAzCRMmkeRsfv73OO7mOO69c1QkHfQU3hox7U9g7o46URiHyPtkmWJnDPSlWhMTU0pQ~~&file_name=2025_1057+%2b+1058_19-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1057 + 1058_19-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGqQP5B4aX8PTqRA-YKIIA7iBlpJv57BhyQdO5ZMAPHKrowAxp5QbfC7AitC3FLCFV_-YY_FPeZgYs0tAjapOPg~~&file_name=2025_1057+%2b+1058_19-2025-TT-NHNN.doc",
+      "path": "raw/congbao/45762/2025_1057---1058_19-2025-TT-NHNN.doc",
+      "sha256": "32b5251153d10e8c256605f65a6b53d374204d62a26aadf3a75b67a9c865a7ce",
+      "bytes": 758272,
+      "content_type": "application/msword"
+    }
+  ]
+}

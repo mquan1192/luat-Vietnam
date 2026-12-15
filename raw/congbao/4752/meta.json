@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4752",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2013-tt-btnmt-4752.htm",
+  "fetched_at": "2026-12-14T09:03:23.619108415Z",
+  "page_sha256": "fe7dd9acd0b660e6c9665d591e658c102536841ba2c64e69416cd7cf7f4c319c",
+  "attrs": {
+    "Công báo": "275 + 276",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2013",
+    "Ngày hiệu lực": "10/06/2013",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "04/2013/TT-BTNMT",
+    "Trích yếu": "quy định về xây dựng cơ sở dữ liệu đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-4738.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2013-05-18",
+  "files": [
+    {
+      "name": "2013_275 + 276-04_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLzXruRBb3FQ1gVoHtC8X0nJkie6agFbSioB1nQrrsyOT7KG85FfNjIUMgKcexvuGdSj7OhLiuVTk6JqOg6BJBQ~~&file_name=2013_275+%2b+276-04_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/4752/2013_275---276-04_2013_TT-BTNMT.pdf",
+      "sha256": "f6659c2ca45fbab5b9b7e0527127e02d6dd40bd781664c9929baa7e881119635",
+      "bytes": 397508,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18483",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-51-2015-ttlt-byt-bnv-18483.htm",
+  "fetched_at": "2026-12-14T14:53:00.223001099Z",
+  "page_sha256": "41bf84015e5f23f10d07ef2902e7e026cd4a329399dc35f6de110a2876216f55",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ Y TẾ - BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "11/12/2015",
+    "Ngày hiệu lực": "25/01/2016",
+    "Người ký": "NGUYỄN THANH LONG - TRẦN ANH TUẤN",
+    "Số, ký hiệu": "51/2015/TTLT-BYT-BNV",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Sở Y tế thuộc Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và Phòng Y tế thuộc Ủy ban nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-18473.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2016-01-01",
+  "files": [
+    {
+      "name": "51_2015_TTLT-BYT-BNV(13110).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWBLqhOmPJPu19Pg1mehj9dQMR_SDiW-N5xFTBvyH5JL-X1Inh7ogrVACpbHTwG_MxRky_uKhiZn-f5Lsvx_K2w~~&file_name=51_2015_TTLT-BYT-BNV(13110).pdf",
+      "path": "raw/congbao/18483/51_2015_TTLT-BYT-BNV-13110-.pdf",
+      "sha256": "4e44b3454e76ebbbe7dc5007088fa9b11d038bcaeb64cdf8b197da2c8ea819dd",
+      "bytes": 374337,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "151",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-203-2011-tt-btc-151.htm",
+  "fetched_at": "2026-12-14T13:28:19.234647361Z",
+  "page_sha256": "b0ec98c41ec8c9e1d38ed644fb8ad0d048a30cedff668c17c46fdfaba5deb9a6",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "203/2011/TT-BTC",
+    "Trích yếu": "về việc hướng dẫn hỗ trợ tổ chức, đơn vị sử dụng lao động là người dân tộc thiểu số cư trú hợp pháp tại các tỉnh Tây Nguyên theo Quyết định số 75/2010/QĐ-TTg ngày 29/11/2010 của Thủ tướng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-14096.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2012-01-23",
+  "files": [
+    {
+      "name": "2012_111 + 112-203_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWrGzkCWtREyH5I79YDvyLJ-vjgD6et7JRuqb4h4KV0SFGDz7BN87NnYMwj2q-mcE&file_name=2012_111+%2b+112-203_2011_TT-BTC.pdf",
+      "path": "raw/congbao/151/2012_111---112-203_2011_TT-BTC.pdf",
+      "sha256": "23a3564d1390f7c70769c13cee05c0b63276d3010bfdf35b676fea26f90e46f9",
+      "bytes": 288204,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

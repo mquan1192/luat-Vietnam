@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37592",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2022-tt-btttt-37592.htm",
+  "fetched_at": "2026-12-14T06:13:33.119432467Z",
+  "page_sha256": "3804aab4df0aacb3b3ff1a4843bdb1a113f0e43580575a649ab57e9a47428b1c",
+  "attrs": {
+    "Công báo": "637 + 638",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/07/2022",
+    "Ngày hiệu lực": "15/09/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "10/2022/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 13/2018/TT-BTTTT ngày 15 tháng 10 năm 2018 của Bộ trưởng Bộ Thông tin và Truyền thông quy định Danh mục sản phẩm an toàn thông tin mạng nhập khẩu theo giấy phép và trình tự, thủ tục, hồ sơ cấp Giấy phép nhập khẩu sản phẩm an toàn thông tin mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/637-638-37591.htm",
+  "cong_bao_title": "Công báo số 637 + 638 ngày 2022-07-31",
+  "files": [
+    {
+      "name": "2022_637 + 638_10-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRREn02fmZVdpNHjjWnp3CXr7Aq0WIrCW1Lrze1DvZTR7qwJvrSGWI_mi3drdkDDe8FIEI3v0TXSEwyaRKAhjivA~~&file_name=2022_637+%2b+638_10-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_637 + 638_10-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRREn02fmZVdpNHjjWnp3CXjoYMiGBoFE1yh1ErXxQ5kYQ80__PRuiEEIOmSZ9KaujL6Asxw5UoZduGj7W5ybTGw~~&file_name=2022_637+%2b+638_10-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/37592/2022_637---638_10-2022-TT-BTTTT.doc",
+      "sha256": "ecf64f85f95f9ff1f33c059d07b5f0db812e7d5c806695d6380d9e0eb6769fe9",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

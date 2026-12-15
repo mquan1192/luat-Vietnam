@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10444",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2015-tt-bnnptnt-10444.htm",
+  "fetched_at": "2026-12-14T12:25:13.161660958Z",
+  "page_sha256": "d185341115bdebb04297b411521fc068cca47b068fe16df50447a55b201c4092",
+  "attrs": {
+    "Công báo": "519 + 520",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/03/2015",
+    "Ngày hiệu lực": "10/05/2015",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "13/2015/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn trình tự, thủ tục công nhận tiến bộ kỹ thuật và công nghệ mới ngành Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/519-520-10442.htm",
+  "cong_bao_title": "Công báo số 519 + 520 ngày 2015-04-22",
+  "files": [
+    {
+      "name": "2015_519 + 520-13_2015_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiALo2rQz-RM87IRfY3XHpRCo2Md7bTCTs6_ezXOyklFhFT3NY9YoJpC0luhWKzcHQn8xitdytnb2TRWEPUSVCw~~&file_name=2015_519+%2b+520-13_2015_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/10444/2015_519---520-13_2015_TT-BNNPTNT.pdf",
+      "sha256": "4cc2dc840ed87811742c8a2a821094243e0892041c0354a78919002e4d4b1535",
+      "bytes": 481825,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

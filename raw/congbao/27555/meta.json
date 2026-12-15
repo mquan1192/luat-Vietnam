@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27555",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-92-2018-tt-btc-27555.htm",
+  "fetched_at": "2026-12-14T07:52:24.598849244Z",
+  "page_sha256": "968d3de08acf379f8774f31bfe2ddb18cb2eddd2bfd4972d754d1ee2eea1e04e",
+  "attrs": {
+    "Công báo": "1025 + 1026",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/10/2018",
+    "Ngày hiệu lực": "20/11/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "92/2018/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 89/2015/TT-BTC ngày 11/6/2015 của Bộ trưởng Bộ Tài chính hướng dẫn nhập, xuất, mua, bán hàng dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1025-1026-27552.htm",
+  "cong_bao_title": "Công báo số 1025 + 1026 ngày 2018-11-06",
+  "files": [
+    {
+      "name": "2018_1025 + 1026_92-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRorjR-D6qALFy1d_8F_O3-IvLBC_ju_MJi3LCVUTcxJmYImOLyE_imtHHFHsyPdh1rCXN3yI3v4wyTkvMYGjzfw~~&file_name=2018_1025+%2b+1026_92-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1025 + 1026_92-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRorjR-D6qALFy1d_8F_O3-L4r7uQWiyybs8CiotDGyaAC9MliGlHEQgkV1cqdLLjRLCj0jUx_bfZEC3dGdbQMAA~~&file_name=2018_1025+%2b+1026_92-2018-TT-BTC.doc",
+      "path": "raw/congbao/27555/2018_1025---1026_92-2018-TT-BTC.doc",
+      "sha256": "5f665fab4c311bf6bd0c625f9cb300fee94b362eeeab815d9afb005cb087845b",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

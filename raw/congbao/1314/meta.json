@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1314",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2012-ttlt-btc-btp-1314.htm",
+  "fetched_at": "2026-12-14T09:17:58.403081221Z",
+  "page_sha256": "e5b1477d38e63f167634a0c4ad8475da43e5e33dd2dc80e34e32275988982311",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "16/03/2012",
+    "Ngày hiệu lực": "01/05/2012",
+    "Người ký": "ĐINH TRUNG TỤNG - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "47/2012/TTLT-BTC-BTP",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước bảo đảm cho công tác xây dựng và hoàn thiện văn bản quy phạm pháp luật của Hội đồng nhân dân, Ủy ban nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-15427.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2012-04-06",
+  "files": [
+    {
+      "name": "2012_299 + 300-47_2012_TTLT-BTC-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV6xGSaPA2no2XQzQNSD3cFQMhsjlKmpqS2JmEq22m00xS7eEorIivi5OOEEiZOCW06XyPzelr4UrmB2tVmTu7A~~&file_name=2012_299+%2b+300-47_2012_TTLT-BTC-BTP.pdf",
+      "path": "raw/congbao/1314/2012_299---300-47_2012_TTLT-BTC-BTP.pdf",
+      "sha256": "64ed696c530db491b5a33008b526d9edbc4acaccd3a178307b7ed9a436ea87ba",
+      "bytes": 258671,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

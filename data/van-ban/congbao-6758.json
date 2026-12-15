@@ -291,5 +291,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "40/2009/QH12",
+      "id": "vanban-92348"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "103/2003/NĐ-CP",
+      "id": "vanban-12222"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "109/2016/NĐ-CP",
+      "id": "congbao-22241"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

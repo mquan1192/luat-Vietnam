@@ -376,5 +376,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "01/2013/NQ-HĐTP",
+      "id": "congbao-9506"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "100/2015/QH13",
+      "id": "congbao-18442"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "01/2022/NQ-HĐTP",
+      "id": "congbao-37115"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

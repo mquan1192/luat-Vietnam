@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27426",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-75-2018-tt-btc-27426.htm",
+  "fetched_at": "2026-12-14T07:56:33.016804866Z",
+  "page_sha256": "1fbd2c1d67297baafa920d6338229fc086d713697e07f8723a51cf2cd14eb798",
+  "attrs": {
+    "Công báo": "989 + 990",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/08/2018",
+    "Ngày hiệu lực": "03/10/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "75/2018/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý, tính hao mòn tài sản kết cấu hạ tầng giao thông, thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/989-990-27425.htm",
+  "cong_bao_title": "Công báo số 989 + 990 ngày 2018-10-19",
+  "files": [
+    {
+      "name": "2018_989 + 990_75-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxU95GLxr17Oal-ZsUPaE9895ZdDdToa7Hv4tyqHaVcfxuBm4cHMwBpo8jFAMV69gBqt1rA28d7immUdlo0isZg~~&file_name=2018_989+%2b+990_75-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_989 + 990_75-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxU95GLxr17Oal-ZsUPaE90c9ph1p77LaXIoc_Oi7bxk_Qao14KOoUkhYexEXUGQCkdw_e83VMjo3_mJYj9f-Rw~~&file_name=2018_989+%2b+990_75-2018-TT-BTC.doc",
+      "path": "raw/congbao/27426/2018_989---990_75-2018-TT-BTC.doc",
+      "sha256": "5538375a5b9b13dfffdfbb87455ec09ea9fa2661c85fc96860b6b02fc9dfe51d",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

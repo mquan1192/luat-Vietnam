@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8058",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2014-tt-nhnn-8058.htm",
+  "fetched_at": "2026-12-14T13:02:41.388832548Z",
+  "page_sha256": "7490c1d43c54cf35ea5bc059094084c2dd453a8219522dd90c6e41dd22fd276a",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/03/2014",
+    "Ngày hiệu lực": "18/03/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "07/2014/TT-NHNN",
+    "Trích yếu": "quy định lãi suất đối với tiền gửi bằng đồng Việt Nam của tổ chức, cá nhân tại tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-8046.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2014-03-28",
+  "files": [
+    {
+      "name": "2014_403 + 404-07_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1KdAF89J7KUffi85B9LZtsvrEUaKkAdmJERG7z7bszcNUuz3h1WE5T5ScsVf730O&file_name=2014_403+%2b+404-07_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/8058/2014_403---404-07_2014_TT-NHNN.pdf",
+      "sha256": "0c69dd8df47f2d44a60b0827af7f4c13587d2c07db2fba1f8151d42944ad825d",
+      "bytes": 292031,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

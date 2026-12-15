@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10790",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2014-tt-bgddt-10790.htm",
+  "fetched_at": "2026-12-14T12:57:40.371883998Z",
+  "page_sha256": "bdab85bea9eef589384d7d4303a128a3ee87dcd39c3cf7fe14ae1a488c880ce4",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/05/2014",
+    "Ngày hiệu lực": "15/07/2014",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "19/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng giáo viên dạy tiếng Ba-na, Ê-đê và Chăm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-10789.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2014-06-19",
+  "files": [
+    {
+      "name": "2014_599 + 600-19_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiMS-Y3s8m1FG1GgWYXzy4WwJ9RhjsoNErE0L9x0IMBPM3pWuhSwxwwa_QfOrEyB6SdNWFcYSiM0i1roLEPylOw~~&file_name=2014_599+%2b+600-19_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/10790/2014_599---600-19_2014_TT-BGDĐT.pdf",
+      "sha256": "94e216cb0a2ea5fa58a2566579170f9c6083b603997758e789bc37f964b5d5a9",
+      "bytes": 684585,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

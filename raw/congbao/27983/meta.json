@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27983",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2018-tt-bldtbxh-27983.htm",
+  "fetched_at": "2026-12-14T07:41:44.847560363Z",
+  "page_sha256": "69d6f0ed5644d96df6a4b6e6a2259022231080724604ac50807b139a68f495b6",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2018",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "LÊ TẤN DŨNG",
+    "Số, ký hiệu": "29/2018/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn lao động khi làm việc trong không gian hạn chế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-27977.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2019-01-08",
+  "files": [
+    {
+      "name": "2019_29 + 30_29-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR1hc6NahP9H7MeVYY22CGck-6BSldN64sN5GAXTqPS-qxNEH6lW8C9IpcO2B97J37nvJ_myvViM_fM6mx7HOUQ~~&file_name=2019_29+%2b+30_29-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_29 + 30_29-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR1hc6NahP9H7MeVYY22CGV5BElrRZKprqGFgZwtTzPfonu3G9uCQMMT0er0zkyCFaxoivWMRPwz6iZznOYCQww~~&file_name=2019_29+%2b+30_29-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/27983/2019_29---30_29-2018-TT-BLĐTBXH.doc",
+      "sha256": "ee9ad21279c9e8fce966593339845e5599a2192a2fec7de756bbeafd44c5c91d",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

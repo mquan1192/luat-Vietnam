@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469061",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2026-tt-bct-469061.htm",
+  "fetched_at": "2026-12-14T04:35:15.779019364Z",
+  "page_sha256": "8b5d859ef314d316c179cadeda15420ceee372d6460ce5225c80a06f164f2b7b",
+  "attrs": {
+    "Công báo": "155",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/02/2026",
+    "Ngày hiệu lực": "01/09/2026",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "09/2026/TT-BCT",
+    "Trích yếu": "Ban hành Quy chuẩn kỹ thuật Quốc gia đối với các sản phẩm sữa dạng lỏng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-47068.htm",
+  "cong_bao_title": "Công báo số 155 ngày 2026-03-22",
+  "files": [
+    {
+      "name": "2026_155_09/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTpBiwr4_9cHQibYj3knrDDv0Oa6xx8-TuV37Jv59GgPyb6nSG49Niqjm5ilSxnqfyi8hsSQzXi_XGjWDszAohQ~~&file_name=2026_155_09%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/469061/2026_155_09-2026-TT-BCT.docx",
+      "sha256": "e9ac3b1c4fa1fa86118bcf513404cb1e675cf1fd856e25a3a294183751fa0b9d",
+      "bytes": 192356,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_155_09/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwTpBiwr4_9cHQibYj3knrDLf3fTqYE_swjk8E7yPuaIO2oeFrOdhaIjhpHTdJBQW06GqZV6DsHG1UPRyJwJilPw~~&file_name=2026_155_09%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

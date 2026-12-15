@@ -1550,5 +1550,17 @@
         "| CAM KẾT CỦA NGƯỜI NỘP ĐƠN Tôi xin cam đoan các thông tin, tài liệu trong đơn là đúng sự thật và hoàn toàn chịu trách nhiệm trước pháp luật. Khai tại: ….. ngày … tháng … năm… Chữ ký, họ tên người nộp đơn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "101/2026/NĐ-CP",
+      "id": "congbao-469275"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

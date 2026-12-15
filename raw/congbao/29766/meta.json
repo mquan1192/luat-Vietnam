@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29766",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2019-tt-btc-29766.htm",
+  "fetched_at": "2026-12-14T07:25:31.318210603Z",
+  "page_sha256": "426e66ec8b46c1289967a801777d790217ff46e58b955790d53093356f59f166",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/09/2019",
+    "Ngày hiệu lực": "01/11/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "65/2019/TT-BTC",
+    "Trích yếu": "quy định về nội dung đào tạo, thi, cấp và công nhận chứng chỉ về phụ trợ bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-29763.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2019-10-12",
+  "files": [
+    {
+      "name": "2019_819 + 820_65-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnLcaiL8YF2u-fYTcW5GIab9qqzJPgRQgWrY2l7p69aT-Vr7DijGfL0sD8og5oGWjBMvNHtXMZKZS3TDEpgZgVA~~&file_name=2019_819+%2b+820_65-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_819 + 820_65-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnLcaiL8YF2u-fYTcW5GIad7zXfBsSo6wLSUi44jntUDKnctcPdRHNLxbD-b3k40b-9BIjUOlgIjFcYDK1SJinQ~~&file_name=2019_819+%2b+820_65-2019-TT-BTC.doc",
+      "path": "raw/congbao/29766/2019_819---820_65-2019-TT-BTC.doc",
+      "sha256": "e1bdd7b0704027ffb9e64b511e5adb94c19912450a47fb24da230acbaf549f9c",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

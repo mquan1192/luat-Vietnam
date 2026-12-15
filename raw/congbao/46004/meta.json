@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46004",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2025-tt-vpcp-46004.htm",
+  "fetched_at": "2026-12-14T04:51:13.946029886Z",
+  "page_sha256": "4ba25a592e3fe65843440f5bfba9979fd0b606f920578dde32eb6821fb41308e",
+  "attrs": {
+    "Công báo": "1257 + 1258",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/09/2025",
+    "Ngày hiệu lực": "31/03/2017",
+    "Người ký": "Lê Đức - TRẦN VĂN SƠN",
+    "Số, ký hiệu": "02/2025/TT-VPCP",
+    "Trích yếu": "hướng dẫn thực hiện quy định về Công báo điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1257-1258-46003.htm",
+  "cong_bao_title": "Công báo số 1257 + 1258 ngày 2025-09-09",
+  "files": [
+    {
+      "name": "2025_1257 + 1258_02-2025-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0tV5d_963RHK75TN84RxMFBYvKkiVQqI-MDMHBV2gYyPzoUELzdJcZn2ijlagLzL7ZsissdfFFNcmiHYHZzu5w~~&file_name=2025_1257+%2b+1258_02-2025-TT-VPCP.pdf"
+    },
+    {
+      "name": "2025_1257 + 1258_02-2025-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0tV5d_963RHK75TN84RxMDK00lm6kBvjBDrWxNN45U_YbJHfNv4AQp9TBNTBFbagOwkhbwN6ps9ODH8u_r4JsQ~~&file_name=2025_1257+%2b+1258_02-2025-TT-VPCP.doc",
+      "path": "raw/congbao/46004/2025_1257---1258_02-2025-TT-VPCP.doc",
+      "sha256": "653abdff23abd6ea1760818ed7d8efb3006e13e42e14a1660ed6f14860939553",
+      "bytes": 209408,
+      "content_type": "application/msword"
+    }
+  ]
+}

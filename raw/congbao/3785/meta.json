@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3785",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-156-2010-tt-btc-3785.htm",
+  "fetched_at": "2026-12-14T14:39:50.011072237Z",
+  "page_sha256": "ce28dc128eae301fb3fb99cf0874190248c7a643319a4aced62faec7d8dadb8f",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/10/2010",
+    "Ngày hiệu lực": "25/11/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "156/2010/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế xuất khẩu đối với mặt hàng quặng Apatit thuộc nhóm 2510 quy định tại Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-3779.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2010-10-26",
+  "files": [
+    {
+      "name": "2010_605 + 606-156_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTazi8VzvUvC7f6oPZtzNVdZx8kVjN1_W-jRZ02Qqr3iMNf_qbu3RWcSdoiXRGash1Ggu_R3VwH7ykDba_OGgjw~~&file_name=2010_605+%2b+606-156_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3785/2010_605---606-156_2010_TT-BTC.pdf",
+      "sha256": "b6cccacd8fbb633a97d13b90dc9f0181d36ba6d790748b799ed0a3cc43ed5429",
+      "bytes": 308851,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

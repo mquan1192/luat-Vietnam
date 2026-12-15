@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34892",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2021-tt-bgtvt-34892.htm",
+  "fetched_at": "2026-12-14T06:27:29.372553922Z",
+  "page_sha256": "2cb8d9da3ed3d556bfa494b6972b357ce996ba6d5cff582f9dc86da981ca4cc4",
+  "attrs": {
+    "Công báo": "1025 + 1026",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2021",
+    "Ngày hiệu lực": "15/01/2022",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "24/2021/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý, bảo trì công trình hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1025-1026-34889.htm",
+  "cong_bao_title": "Công báo số 1025 + 1026 ngày 2021-12-09",
+  "files": [
+    {
+      "name": "2021_1025 + 1026_24-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmOeXdFTFzFoxS1n8jlBHJxVlDZbj6EIuWO0B4PBNM7QD9kSWhRgLQbHyaP7vTnxy4gkxC340dLXMyyHKRwU6mw~~&file_name=2021_1025+%2b+1026_24-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_1025 + 1026_24-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmOeXdFTFzFoxS1n8jlBHJ1sYfkLxAJGDTEpqg7X2zfGTYLZUAIfo0CGdO-H4_CE6SAwF8PElLxBkrHXtS0k8Dw~~&file_name=2021_1025+%2b+1026_24-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/34892/2021_1025---1026_24-2021-TT-BGTVT.doc",
+      "sha256": "a8cc98f4532696d161fc13ef6e903ce0a91fdd38a2475e423ce583b74e788d70",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

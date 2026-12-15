@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5834",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2014-tt-bkhcn-5834.htm",
+  "fetched_at": "2026-12-14T12:21:57.879273517Z",
+  "page_sha256": "303d85d5669e5d3f9ac84233b85c2a2e6b5aafa488cd2005e80c2784efac32fb",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/05/2014",
+    "Ngày hiệu lực": "01/08/2014",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "12/2014/TT-BKHCN",
+    "Trích yếu": "quy định quản lý các nhiệm vụ khoa học và công nghệ theo Nghị định thư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-11522.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2014-07-12",
+  "files": [
+    {
+      "name": "2014_665 + 666-12_2014_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTc3GenPeiGdE3ME0br0pKF_iYRrH6OQPaD0y6H0sPuM2Y9l65uKb1a_aHc8fCpKR4k2yDFWrLrhd6T_8rSxNBQ~~&file_name=2014_665+%2b+666-12_2014_TT-BKHCN.pdf",
+      "path": "raw/congbao/5834/2014_665---666-12_2014_TT-BKHCN.pdf",
+      "sha256": "92104455ea4491316f3a348afb8dfe903ea5154891bbe0931187d6f97295140f",
+      "bytes": 898897,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

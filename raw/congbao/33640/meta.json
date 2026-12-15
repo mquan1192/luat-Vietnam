@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "33640",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2021-tt-bgtvt-33640.htm",
+  "fetched_at": "2026-12-14T06:41:46.233780384Z",
+  "page_sha256": "f5dd1a6fef8e8bd27c84562b48bffa23f366e2e91a51f5cb7390e51ed3af406e",
+  "attrs": {
+    "Công báo": "559 + 560 , 561 + 562",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/04/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "06/2021/TT-BGTVT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về khí thải mức 5 đối với xe ô tô sản xuất, lắp ráp và nhập khẩu mới"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-33629.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2021-04-24",
+  "files": [
+    {
+      "name": "2021_559 + 560_06-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNaO6Z-4vWhFvVM9KK5uM5HKyvmW131_OQSd55QJvHQ-DIpJUtUlo0p6MUgMB3PQSlN5mA9JkkqqiAAeP3gmhhg~~&file_name=2021_559+%2b+560_06-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_559 + 560_06-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNaO6Z-4vWhFvVM9KK5uM5I1seDtTcaGdZB4pkdKPkPAKJzz5FVNn4PUQEh6cjM78SqfWs6TSpj5q7Er0msumoQ~~&file_name=2021_559+%2b+560_06-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/33640/2021_559---560_06-2021-TT-BGTVT.doc",
+      "sha256": "9f65e87a59dbc9dc47d48dac260baf72f31d8594e4213b47116741ef7a82d500",
+      "bytes": 1753088,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_561 + 562_06-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNaO6Z-4vWhFvVM9KK5uM5NsGkXPBJnRlFyCgqJFgzKCo8NbnBfcH0zm585Hclmox1G3TTQgxogV8YBsqnSnNLg~~&file_name=2021_561+%2b+562_06-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_561 + 562_06-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNaO6Z-4vWhFvVM9KK5uM5EXNRDvYrZaTcfPAoE9n_o97HCQoZ98ZILr0qst1HJlT0m1Q163fy0iftmu-Jxfd7Q~~&file_name=2021_561+%2b+562_06-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/33640/2021_561---562_06-2021-TT-BGTVT.doc",
+      "sha256": "fd673f08d87225d230e37a693e6ab06c0118345f748f7c64a568dbb7852f6e86",
+      "bytes": 1638400,
+      "content_type": "application/msword"
+    }
+  ]
+}

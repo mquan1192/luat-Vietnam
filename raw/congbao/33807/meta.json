@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33807",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2021-tt-bnnptnt-33807.htm",
+  "fetched_at": "2026-12-14T06:39:52.250355732Z",
+  "page_sha256": "1cdf1477b01fc6fcf1e712ec3be0087e0e2d24f345488420ed5b93e0f1b8002a",
+  "attrs": {
+    "Công báo": "637 + 638",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/06/2021",
+    "Ngày hiệu lực": "25/07/2021",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "02/2021/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn xây dựng kế hoạch phòng, chống thiên tai các cấp ở địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/637-638-33805.htm",
+  "cong_bao_title": "Công báo số 637 + 638 ngày 2021-06-16",
+  "files": [
+    {
+      "name": "2021_637 + 638_02-2021-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJD2ViEcU6T57lZaUT7aJsKZWdhNXcdiyuqFtnNZt-l5ZwZN9HIFBpiWO4yqbNApOPrGmoV1d-FUrXuPeWqILsw~~&file_name=2021_637+%2b+638_02-2021-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2021_637 + 638_02-2021-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJD2ViEcU6T57lZaUT7aJsMX_J8DXBsszeqco-zm_BeW8_WG0ESUw_b29hmFK5nEjXQbLulzStgrpRacSajINSg~~&file_name=2021_637+%2b+638_02-2021-TT-BNNPTNT.doc",
+      "path": "raw/congbao/33807/2021_637---638_02-2021-TT-BNNPTNT.doc",
+      "sha256": "493a388c2683a2eee7e012bc358c8710ea1246d49afca007e82186310feb512b",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

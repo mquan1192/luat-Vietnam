@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33723",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2021-tt-btc-33723.htm",
+  "fetched_at": "2026-12-14T06:41:22.331117784Z",
+  "page_sha256": "ecf2b2bc581ade8cd1a90b7e2f8eadd47e34cfe63f647cc5810172f87fc26d52",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/04/2021",
+    "Ngày hiệu lực": "15/06/2021",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "29/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý kinh phí thẩm định sách giáo khoa giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-33722.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2021-05-24",
+  "files": [
+    {
+      "name": "2021_591 + 592_29-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCKN67KWtAQxsZ8S0mS_rJ7x7_8Gxq89wts3jL7NlZRosEHfNJTLwiqNw2lzwj2tiegGSiJo8R69Rp6AgE3ky3Q~~&file_name=2021_591+%2b+592_29-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_591 + 592_29-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCKN67KWtAQxsZ8S0mS_rJxZ1O4pqp2Kal12iTUPRWyKPtt7elGuuMvwve3At0aEnL1BD0CGEJLk0NHwAWtAlxA~~&file_name=2021_591+%2b+592_29-2021-TT-BTC.doc",
+      "path": "raw/congbao/33723/2021_591---592_29-2021-TT-BTC.doc",
+      "sha256": "8f9353ef453e8bfd74ee18e24cd7fef0edb7bf3348fabdeb3fc545f8b380abd2",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

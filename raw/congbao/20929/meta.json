@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20929",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-04-2016-ttlt-bca-bng-20929.htm",
+  "fetched_at": "2026-12-14T14:49:43.845717465Z",
+  "page_sha256": "3b6497e669834a70641d8f6b9b7120f1f964ee0fa850eed32dfc36cdcc1859d4",
+  "attrs": {
+    "Công báo": "1011+1012",
+    "Cơ quan ban hành": "BỘ CÔNG AN - BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/09/2016",
+    "Người ký": "BÙI VĂN NAM - VŨ HỒNG NAM",
+    "Số, ký hiệu": "04/2016/TTLT-BCA-BNG",
+    "Trích yếu": "bãi bỏ Thông tư liên tịch số 05/2009/TTLT-BCA-BNG ngày 12 tháng 5 năm 2009 của Bộ Công an và Bộ Ngoại giao hướng dẫn thủ tục giải quyết cho công dân Việt Nam định cư ở nước ngoài đăng ký thường trú tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10111012-20928.htm",
+  "cong_bao_title": "Công báo số 1011+1012 ngày 2016-09-28",
+  "files": [
+    {
+      "name": "04_2016_TTLT-BCA-BNG(15442).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkZM-ljebImy61m3Mk_HiCVBk_I6qvzNQ_1AKZ_OXAGGWP6fM5Coa5r9JAEo8eoa3&file_name=04_2016_TTLT-BCA-BNG(15442).pdf",
+      "path": "raw/congbao/20929/04_2016_TTLT-BCA-BNG-15442-.pdf",
+      "sha256": "7f9ce8a55a6ae649a3161bef7d42390ffa9b81eba0033846c7ee11fb6226614b",
+      "bytes": 925449,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39044",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2023-tt-btc-39044.htm",
+  "fetched_at": "2026-12-14T05:56:54.429229832Z",
+  "page_sha256": "a29b8b44787ad73b5ab3ae763dd94c9b4382c14e4cde3b19b9edbbb95823945a",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2023",
+    "Ngày hiệu lực": "01/04/2023",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "09/2023/TT-BTC",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước bảo đảm cho công tác kiểm tra, xử lý, rà soát, hệ thống hóa văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-39041.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2023-03-12",
+  "files": [
+    {
+      "name": "2023_591 + 592_09-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfbECpAg6i0RiL6qQUIROc6HmvB17WwkEJ2r9b-Xeo9LqDj-yERFtnfB4gTo2AEb9VgGOL2Zi_plaOthCyWdh4A~~&file_name=2023_591+%2b+592_09-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_591 + 592_09-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfbECpAg6i0RiL6qQUIROcz6NSJ4X0BToN7ErqkRDN0wdWAfjJqMOFh2ikf6mY1oYm9ebMEqLzHl9DTiWTPx0qQ~~&file_name=2023_591+%2b+592_09-2023-TT-BTC.doc",
+      "path": "raw/congbao/39044/2023_591---592_09-2023-TT-BTC.doc",
+      "sha256": "1f374e7352cb66ef266b6c142fdc74070c0de5e45999deee054d75018cd17468",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12669",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2011-tt-ttcp-12669.htm",
+  "fetched_at": "2026-12-14T09:36:01.191027042Z",
+  "page_sha256": "874a4d8b37d41f7ee7b38240a6a324cf5abc4607a32907c30798ad6b8e5eb75e",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/09/2011",
+    "Ngày hiệu lực": "11/11/2011",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "10/2011/TT-TTCP",
+    "Trích yếu": "quy định công tác thi đua, khen thưởng ngành Thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-12664.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2011-10-10",
+  "files": [
+    {
+      "name": "2011_523 + 524-10_2011_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNtTRR_L-Ug6DlSdTZWHPefHIyzleKv2nL7xzdbeSgXDxMs5X2ddlR0vCcVE6RAl80qbWIhH4_Mr5rTDajP5JzQ~~&file_name=2011_523+%2b+524-10_2011_TT-TTCP.pdf",
+      "path": "raw/congbao/12669/2011_523---524-10_2011_TT-TTCP.pdf",
+      "sha256": "a016b04d46ab74d2c815393027563e646d32f0ab7625f1f78bf2c34574f27343",
+      "bytes": 336037,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

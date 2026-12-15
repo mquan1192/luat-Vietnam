@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23982",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2017-tt-bnnptnt-23982.htm",
+  "fetched_at": "2026-12-14T08:58:20.241952410Z",
+  "page_sha256": "74a42c3d0282ea0db69f4bbe7214aeafec0688b768a756da700dba317c600882",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2017",
+    "Ngày hiệu lực": "17/07/2017",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "10/2017/TT-BNNPTNT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-23979.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2017-06-18",
+  "files": [
+    {
+      "name": "2017_449 + 450_10-2017-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FS7DgN7_acGfg4tNSwglx61rG7Ar_jIqN_taFRj5t60zwsiFQkJrfjHdns3eXtVOiNZjdPmaTkS6z2OFYSm5g~~&file_name=2017_449+%2b+450_10-2017-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2017_449 + 450_10-2017-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6FS7DgN7_acGfg4tNSwglyVvD3XyFPSsjTE8rByB0XDUNniseRLGU2Xaxf-uxnWe7EeI3qdTskvDLXirlPDV2Q~~&file_name=2017_449+%2b+450_10-2017-TT-BNNPTNT.doc",
+      "path": "raw/congbao/23982/2017_449---450_10-2017-TT-BNNPTNT.doc",
+      "sha256": "1b1d1743a2222cdb3f2e43d03956494a734dfac00689aec3a938d18d7a65e049",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

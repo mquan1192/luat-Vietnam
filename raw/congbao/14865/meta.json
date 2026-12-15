@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "14865",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2015-tt-byt-14865.htm",
+  "fetched_at": "2026-12-14T09:05:38.756417894Z",
+  "page_sha256": "80daf9937cd11488d56f2025ff1a234fc713d54d193733015bb4289dc119ab3b",
+  "attrs": {
+    "Công báo": "835 + 836 , 837 + 838 , 839 + 840",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/05/2015",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "08/2015/TT-BYT",
+    "Trích yếu": "sửa đổi, bổ sung một số quy định của Thông tư số 27/2012/TT-BYT ngày 30 tháng 11 năm 2012 của Bộ trưởng Bộ Y tế hướng dẫn việc quản lý phụ gia thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/835-836-14864.htm",
+  "cong_bao_title": "Công báo số 835 + 836 ngày 2015-07-17",
+  "files": [
+    {
+      "name": "2015_835 + 836-08_2015_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe0Qzo17RDoB7DLVPEMxsyL1w6-2mtixi3Aqqqf92S7Fcw8DnxiRThBLoujcQ0jWN&file_name=2015_835+%2b+836-08_2015_TT-BYT.pdf",
+      "path": "raw/congbao/14865/2015_835---836-08_2015_TT-BYT.pdf",
+      "sha256": "47e0e00015a51e536c367c81a85badc7dab80a968456eac830c19002d5449690",
+      "bytes": 1050406,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_837 + 838-08_2015_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe0Qzo17RDoB7DLVPEMxsyCfXu_XJsd8CwwalFm7vjobX2qGVg_IaR9uGlckYF15S&file_name=2015_837+%2b+838-08_2015_TT-BYT.pdf",
+      "path": "raw/congbao/14865/2015_837---838-08_2015_TT-BYT.pdf",
+      "sha256": "89086a1d6f80516d0e41180c82825bf978c2b3446b76ff5a212429cff4cfc867",
+      "bytes": 1016425,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_839 + 840-08_2015_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe0Qzo17RDoB7DLVPEMxsyKt10RBweMGb2PZjC53REIHNFQ6IUvErbgfd8JXq1gB6&file_name=2015_839+%2b+840-08_2015_TT-BYT.pdf",
+      "path": "raw/congbao/14865/2015_839---840-08_2015_TT-BYT.pdf",
+      "sha256": "304a78a0a207c35a024c6f2e4ddea73e06e1e218ad6a0305035174623a819bfa",
+      "bytes": 1163520,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

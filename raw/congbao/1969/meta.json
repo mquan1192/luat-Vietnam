@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1969",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-120-2013-tt-btc-1969.htm",
+  "fetched_at": "2026-12-14T13:13:32.146936544Z",
+  "page_sha256": "c82ba08f6f8dc64ba866238803930ea7ce9f95504de4bf0c4aebea27caaf4fda",
+  "attrs": {
+    "Công báo": "561 + 562",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/08/2013",
+    "Ngày hiệu lực": "11/10/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "120/2013/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung mô tả hàng hóa của nhóm 9825 thuộc Chương 98 quy định tại Biểu thuế nhập khẩu ưu đãi ban hành kèm theo Thông tư số 193/2012/ TT-BTC ngày 15/11/2012 của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/561-562-7759.htm",
+  "cong_bao_title": "Công báo số 561 + 562 ngày 2013-09-11",
+  "files": [
+    {
+      "name": "2013_561 + 562-120_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy5j-ydpH9HWZ0px8Hpwh7FR8bWwjLs4lNJiULKddNEP8mUUD0fj1p6ELeO93yc1S&file_name=2013_561+%2b+562-120_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1969/2013_561---562-120_2013_TT-BTC.pdf",
+      "sha256": "53e16dcb07e8ac623456d73c4a2c06b6a54f44faa9daf97a0ffe9625fcfc6c47",
+      "bytes": 369185,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

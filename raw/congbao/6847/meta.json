@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6847",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-207-2010-tt-btc-6847.htm",
+  "fetched_at": "2026-12-14T11:53:40.750510614Z",
+  "page_sha256": "200ffeee3e677ee13d2963d8100f4e1a29ffcdbc24341125734534a120af8161",
+  "attrs": {
+    "Công báo": "49 + 50",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2010",
+    "Ngày hiệu lực": "29/01/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "207/2010/TT-BTC",
+    "Trích yếu": "ban hành định mức hao hụt thóc bảo quản đổ rời trong điều kiện áp suất thấp do Tổng cục Dự trữ Nhà nước trực tiếp quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-6845.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2011-01-12",
+  "files": [
+    {
+      "name": "2011_49 + 50-207_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw6FQJLPhgQ0S4gcUguXT1CR1O1LmJDyhsiURg7ItWn_HTCpd56JEABi3rMO0R6t-&file_name=2011_49+%2b+50-207_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6847/2011_49---50-207_2010_TT-BTC.pdf",
+      "sha256": "03439d75c8bf2d8246b49d1cb8a94b96612dbd336c3d31e9ac9427dacc7ceaf2",
+      "bytes": 271409,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}
