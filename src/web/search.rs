@@ -4,10 +4,11 @@
 use crate::build::VanBan;
 use crate::structure::Kind;
 use anyhow::{Context, Result};
+use std::collections::BTreeSet;
 use std::fs;
 use std::path::{Path, PathBuf};
 use tantivy::collector::{Count, TopDocs};
-use tantivy::query::{BooleanQuery, Occur, Query, QueryParser, TermQuery};
+use tantivy::query::{BooleanQuery, ConstScoreQuery, Occur, Query, QueryParser, TermQuery};
 use tantivy::schema::{
     Field, IndexRecordOption, Schema, TextFieldIndexing, TextOptions, Value, STORED, STRING,
 };
@@ -15,7 +16,7 @@ use tantivy::snippet::SnippetGenerator;
 use tantivy::tokenizer::{
     AsciiFoldingFilter, LowerCaser, RemoveLongFilter, SimpleTokenizer, TextAnalyzer,
 };
-use tantivy::{doc, Index, IndexReader, ReloadPolicy, TantivyDocument, Term};
+use tantivy::{doc, Index, IndexReader, ReloadPolicy, Searcher, TantivyDocument, Term};
 use unicode_normalization::UnicodeNormalization;
 
 /// Đổi số này khi đổi schema để chỉ mục tự dựng lại.
@@ -41,7 +42,13 @@ pub struct Search {
     index: Index,
     reader: IndexReader,
     f: Fields,
+    /// Mọi giá trị loại và năm có trong chỉ mục, để đếm theo từng giá trị khi lọc.
+    loai_vals: Vec<String>,
+    nam_vals: Vec<String>,
 }
+
+/// Loại văn bản được đẩy lên khi chọn "Ưu tiên luật trước".
+pub const LOAI_LUAT: [&str; 4] = ["Luật", "Bộ luật", "Hiến pháp", "Văn bản hợp nhất"];
 
 pub struct Hit {
     pub id: String,
@@ -56,6 +63,31 @@ pub struct Hit {
 pub struct Results {
     pub total: usize,
     pub hits: Vec<Hit>,
+    /// Số kết quả theo từng loại (đã áp bộ lọc năm), chỉ các loại có kết quả.
+    pub loai: Vec<(String, usize)>,
+    /// Số kết quả theo từng năm (đã áp bộ lọc loại), năm mới trước.
+    pub nam: Vec<(String, usize)>,
+}
+
+fn term_values(searcher: &Searcher, field: Field) -> Result<Vec<String>> {
+    let mut set = BTreeSet::new();
+    for seg in searcher.segment_readers() {
+        let inv = seg.inverted_index(field)?;
+        let mut st = inv.terms().stream()?;
+        while st.advance() {
+            if let Ok(v) = std::str::from_utf8(st.key()) {
+                set.insert(v.to_string());
+            }
+        }
+    }
+    Ok(set.into_iter().collect())
+}
+
+fn term_q(field: Field, v: &str) -> Box<dyn Query> {
+    Box::new(TermQuery::new(
+        Term::from_field_text(field, v),
+        IndexRecordOption::Basic,
+    ))
 }
 
 fn schema() -> (Schema, Fields) {
@@ -179,7 +211,17 @@ impl Search {
             .reader_builder()
             .reload_policy(ReloadPolicy::Manual)
             .try_into()?;
-        Ok(Search { index, reader, f })
+        let searcher = reader.searcher();
+        let loai_vals = term_values(&searcher, f.loai)?;
+        let mut nam_vals = term_values(&searcher, f.nam)?;
+        nam_vals.reverse();
+        Ok(Search {
+            index,
+            reader,
+            f,
+            loai_vals,
+            nam_vals,
+        })
     }
 
     fn fill(index: &Index, f: Fields, data_root: &Path, ids: &[String]) -> Result<()> {
@@ -243,6 +285,20 @@ impl Search {
         offset: usize,
         limit: usize,
     ) -> Result<Results> {
+        self.search_ex(q, loai, nam, offset, limit, false)
+    }
+
+    /// `luat_truoc`: cộng điểm cho Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất để chúng lên đầu
+    /// trong các kết quả khớp ngang nhau (không loại kết quả nào, không đổi tổng số).
+    pub fn search_ex(
+        &self,
+        q: &str,
+        loai: Option<&str>,
+        nam: Option<&str>,
+        offset: usize,
+        limit: usize,
+        luat_truoc: bool,
+    ) -> Result<Results> {
         let f = self.f;
         let q: String = q.nfc().collect();
         let mut qp = QueryParser::for_index(
@@ -274,6 +330,14 @@ impl Search {
                     IndexRecordOption::Basic,
                 )),
             ));
+        }
+        if luat_truoc {
+            for l in LOAI_LUAT {
+                clauses.push((
+                    Occur::Should,
+                    Box::new(ConstScoreQuery::new(term_q(f.loai, l), 12.0)),
+                ));
+            }
         }
         let query = BooleanQuery::new(clauses);
         let searcher = self.reader.searcher();
@@ -316,7 +380,40 @@ impl Search {
                 snippet_html,
             });
         }
-        Ok(Results { total, hits })
+        // Cột lọc: đếm theo từng loại với bộ lọc năm, và theo từng năm với bộ lọc loại.
+        let loai = loai.filter(|s| !s.is_empty());
+        let nam = nam.filter(|s| !s.is_empty());
+        let count = |field: Field, v: &str, other: Option<(Field, &str)>| -> Result<usize> {
+            let mut c: Vec<(Occur, Box<dyn Query>)> = vec![
+                (Occur::Must, main.box_clone()),
+                (Occur::Must, term_q(field, v)),
+            ];
+            if let Some((of, ov)) = other {
+                c.push((Occur::Must, term_q(of, ov)));
+            }
+            Ok(searcher.search(&BooleanQuery::new(c), &Count)?)
+        };
+        let mut loai_n = Vec::new();
+        for v in &self.loai_vals {
+            let n = count(f.loai, v, nam.map(|y| (f.nam, y)))?;
+            if n > 0 {
+                loai_n.push((v.clone(), n));
+            }
+        }
+        loai_n.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(&b.0)));
+        let mut nam_n = Vec::new();
+        for v in &self.nam_vals {
+            let n = count(f.nam, v, loai.map(|l| (f.loai, l)))?;
+            if n > 0 {
+                nam_n.push((v.clone(), n));
+            }
+        }
+        Ok(Results {
+            total,
+            hits,
+            loai: loai_n,
+            nam: nam_n,
+        })
     }
 }
 

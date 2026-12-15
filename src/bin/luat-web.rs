@@ -27,6 +27,10 @@ struct Cli {
     /// Gốc URL kho bản gốc, vd. https://goc.example.com (file = <gốc>/<đường dẫn trong raw/>)
     #[arg(long, env = "LUAT_GOC_BASE")]
     goc_base: Option<String>,
+    /// Địa chỉ công khai của trang, gồm cả tiền tố, vd. https://example.com/luat
+    /// (canonical, Open Graph, sitemap.xml). Không đặt thì không có sitemap.
+    #[arg(long, env = "LUAT_SITE_URL")]
+    site_url: Option<String>,
     /// Số luồng xử lý (mặc định 2: đủ cho máy nhà, RAM thấp).
     #[arg(long, default_value_t = 2, env = "LUAT_THREADS")]
     threads: usize,
@@ -43,6 +47,7 @@ fn main() -> Result<()> {
         index_dir,
         base: cli.base.clone(),
         goc_base: cli.goc_base.clone().filter(|s| !s.is_empty()),
+        site_url: cli.site_url.clone().filter(|s| !s.is_empty()),
     })?);
     let rt = tokio::runtime::Builder::new_multi_thread()
         .worker_threads(cli.threads.max(1))

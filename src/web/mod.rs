@@ -6,7 +6,7 @@ pub mod search;
 use crate::store::Manifest;
 use anyhow::{Context, Result};
 use axum::extract::{Path as AxPath, Query, State};
-use axum::http::{header, StatusCode};
+use axum::http::{header, HeaderValue, StatusCode};
 use axum::response::{Html, IntoResponse, Response};
 use axum::routing::get;
 use axum::Router;
@@ -15,6 +15,7 @@ use serde::Deserialize;
 use std::collections::{BTreeMap, HashMap, HashSet};
 use std::path::PathBuf;
 use std::sync::Arc;
+use tower_http::set_header::SetResponseHeaderLayer;
 
 #[derive(Debug, Clone, Deserialize)]
 pub struct CatItem {
@@ -54,6 +55,9 @@ pub struct App {
     pub base: String,
     /// Gốc URL kho bản gốc (vd. R2 có tên miền riêng). Không đặt = trỏ về URL của nguồn.
     pub goc_base: Option<String>,
+    /// Địa chỉ công khai của trang, gồm cả tiền tố (vd. https://example.com/luat): dùng cho
+    /// canonical, Open Graph và sitemap. Không đặt = dùng đường dẫn tương đối theo `base`.
+    pub site_url: Option<String>,
     pub as_of: Option<DateTime<Utc>>,
     pub catalog: Vec<CatItem>,
     pub ids: HashSet<String>,
@@ -69,6 +73,7 @@ pub struct Config {
     pub index_dir: PathBuf,
     pub base: String,
     pub goc_base: Option<String>,
+    pub site_url: Option<String>,
 }
 
 impl App {
@@ -126,6 +131,10 @@ impl App {
             data_root: cfg.data_root,
             base,
             goc_base: cfg.goc_base,
+            site_url: cfg
+                .site_url
+                .map(|u| u.trim().trim_end_matches('/').to_string())
+                .filter(|u| u.starts_with("https://") || u.starts_with("http://")),
             as_of,
             ids: id_list.into_iter().collect(),
             by_id: cat
@@ -142,6 +151,13 @@ impl App {
     }
 }
 
+impl App {
+    /// Gốc cho liên kết tuyệt đối: `site_url` nếu có, nếu không thì `base` (liên kết tương đối).
+    pub fn site_origin(&self) -> &str {
+        self.site_url.as_deref().unwrap_or(&self.base)
+    }
+}
+
 type St = State<Arc<App>>;
 
 #[derive(Deserialize, Default)]
@@ -155,6 +171,9 @@ struct ListQ {
     /// Thứ tự trong danh mục: "" mới trước, "cu", "ten".
     #[serde(default)]
     sx: String,
+    /// Cách xem kết quả tìm: "" gom theo văn bản, "dieu" từng điều, "luat" ưu tiên luật trước.
+    #[serde(default)]
+    xem: String,
     /// Kiểu hiển thị danh mục: "" thẻ, "bang".
     #[serde(default)]
     kieu: String,
@@ -221,23 +240,44 @@ async fn tim(State(app): St, Query(q): Query<ListQ>) -> Response {
     let app2 = app.clone();
     let (loai, nam) = (q.loai.clone(), q.nam.clone());
     let qq = query.clone();
+    let xem = match q.xem.as_str() {
+        x @ ("dieu" | "luat") => x,
+        _ => "",
+    };
+    let luat = xem == "luat";
     // Tìm kiếm là việc tính toán: chạy ngoài luồng async.
     let r = tokio::task::spawn_blocking(move || {
-        app2.search
-            .search(&qq, Some(&loai), Some(&nam), page * PER_PAGE, PER_PAGE)
+        app2.search.search_ex(
+            &qq,
+            Some(&loai),
+            Some(&nam),
+            page * PER_PAGE,
+            PER_PAGE,
+            luat,
+        )
     })
     .await;
     match r {
         Ok(Ok(res)) => Html(html::results(
-            &app, &query, &q.loai, &q.nam, page, &res, PER_PAGE,
+            &app, &query, &q.loai, &q.nam, xem, page, &res, PER_PAGE,
         ))
         .into_response(),
-        Ok(Err(e)) => (
-            StatusCode::INTERNAL_SERVER_ERROR,
-            format!("Lỗi tìm kiếm: {e:#}"),
-        )
-            .into_response(),
-        Err(e) => (StatusCode::INTERNAL_SERVER_ERROR, format!("Lỗi: {e}")).into_response(),
+        Ok(Err(e)) => {
+            eprintln!("Lỗi tìm kiếm ({query}): {e:#}");
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Html(html::server_error(&app)),
+            )
+                .into_response()
+        }
+        Err(e) => {
+            eprintln!("Lỗi luồng tìm kiếm: {e}");
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Html(html::server_error(&app)),
+            )
+                .into_response()
+        }
     }
 }
 
@@ -249,7 +289,16 @@ async fn van_ban(State(app): St, AxPath(id): AxPath<String>) -> Response {
     let root = app.data_root.clone();
     match tokio::task::spawn_blocking(move || search::load_doc(&root, &id)).await {
         Ok(Ok(d)) => Html(html::van_ban(&app, &d)).into_response(),
-        _ => (StatusCode::INTERNAL_SERVER_ERROR, "Không đọc được văn bản").into_response(),
+        r => {
+            if let Ok(Err(e)) = r {
+                eprintln!("Không đọc được văn bản: {e:#}");
+            }
+            (
+                StatusCode::INTERNAL_SERVER_ERROR,
+                Html(html::server_error(&app)),
+            )
+                .into_response()
+        }
     }
 }
 
@@ -328,12 +377,101 @@ async fn font(AxPath(name): AxPath<String>) -> Response {
     }
 }
 
+/// robots.txt: cho phép lập chỉ mục, chặn trang kết quả tìm (vô hạn tổ hợp truy vấn).
+/// Máy tìm kiếm chỉ đọc robots.txt ở gốc tên miền: khi chạy dưới tiền tố (/luat),
+/// trang nhà phải thêm các dòng này (xem README, mục "Máy tìm kiếm").
+async fn robots(State(app): St) -> Response {
+    let b = &app.base;
+    let mut s = format!("User-agent: *\nAllow: {b}/\nDisallow: {b}/tim\n");
+    if let Some(u) = &app.site_url {
+        s.push_str(&format!("Sitemap: {u}/sitemap.xml\n"));
+    }
+    (
+        [
+            (header::CONTENT_TYPE, "text/plain; charset=utf-8"),
+            (header::CACHE_CONTROL, "public, max-age=86400"),
+        ],
+        s,
+    )
+        .into_response()
+}
+
+/// sitemap.xml: các trang chính và mọi văn bản (dưới giới hạn 50.000 URL của một file).
+/// Cần `site_url` vì sitemap chỉ nhận URL tuyệt đối.
+async fn sitemap(State(app): St) -> Response {
+    let Some(u) = &app.site_url else {
+        return (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response();
+    };
+    let mut s = String::with_capacity(app.catalog.len() * 90 + 512);
+    s.push_str(
+        r#"<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+"#,
+    );
+    for p in ["/", "/danh-muc", "/tong-hop", "/huong-dan"] {
+        s.push_str(&format!("<url><loc>{u}{p}</loc></url>\n"));
+    }
+    for c in &app.catalog {
+        s.push_str(&format!(
+            "<url><loc>{u}/van-ban/{}</loc></url>\n",
+            html::esc(&c.id)
+        ));
+    }
+    s.push_str("</urlset>\n");
+    (
+        [
+            (header::CONTENT_TYPE, "application/xml; charset=utf-8"),
+            (header::CACHE_CONTROL, "public, max-age=3600"),
+        ],
+        s,
+    )
+        .into_response()
+}
+
 async fn healthz() -> &'static str {
     "ok"
 }
 
+async fn huong_dan(State(app): St) -> Response {
+    Html(html::huong_dan(&app)).into_response()
+}
+
 async fn not_found(State(app): St) -> Response {
     (StatusCode::NOT_FOUND, Html(html::not_found(&app))).into_response()
+}
+
+/// Chính sách nội dung: chỉ tải tài nguyên cùng nguồn. Script đầu trang (đặt sáng / tối trước khi vẽ)
+/// được phép theo mã băm SHA-256 của chính nó; thuộc tính `style="--h:…"` cần 'unsafe-inline' cho style.
+pub fn csp() -> &'static str {
+    static CSP: std::sync::OnceLock<String> = std::sync::OnceLock::new();
+    CSP.get_or_init(|| {
+        use sha2::{Digest, Sha256};
+        let h = b64(&Sha256::digest(html::HEAD_JS.as_bytes()));
+        format!(
+            "default-src 'self'; script-src 'self' 'sha256-{h}'; style-src 'self' 'unsafe-inline'; \
+             img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; \
+             base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+        )
+    })
+}
+
+/// Base64 chuẩn (có đệm) cho mã băm trong CSP; tránh thêm thư viện cho vài chục byte.
+fn b64(bytes: &[u8]) -> String {
+    const T: &[u8; 64] = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+    let mut o = String::with_capacity(bytes.len().div_ceil(3) * 4);
+    for c in bytes.chunks(3) {
+        let n = (c[0] as u32) << 16
+            | (*c.get(1).unwrap_or(&0) as u32) << 8
+            | *c.get(2).unwrap_or(&0) as u32;
+        for i in 0..4 {
+            if i <= c.len() {
+                o.push(T[(n >> (18 - 6 * i) & 63) as usize] as char);
+            } else {
+                o.push('=');
+            }
+        }
+    }
+    o
 }
 
 pub fn router(app: Arc<App>) -> Router {
@@ -342,12 +480,15 @@ pub fn router(app: Arc<App>) -> Router {
         .route("/tim", get(tim))
         .route("/danh-muc", get(danh_muc))
         .route("/tong-hop", get(tong_hop))
+        .route("/huong-dan", get(huong_dan))
         .route("/van-ban/{id}", get(van_ban))
         .route("/static/style.css", get(style))
         .route("/static/app.js", get(app_js))
         .route("/static/logo.svg", get(logo))
         .route("/static/fonts/{name}", get(font))
         .route("/healthz", get(healthz))
+        .route("/robots.txt", get(robots))
+        .route("/sitemap.xml", get(sitemap))
         .fallback(not_found)
         .with_state(app.clone());
     let r = if app.base.is_empty() {
@@ -359,4 +500,20 @@ pub fn router(app: Arc<App>) -> Router {
             .nest(&app.base, inner)
     };
     r.layer(tower_http::compression::CompressionLayer::new())
+        .layer(SetResponseHeaderLayer::if_not_present(
+            header::CONTENT_SECURITY_POLICY,
+            HeaderValue::from_static(csp()),
+        ))
+        .layer(SetResponseHeaderLayer::if_not_present(
+            header::X_CONTENT_TYPE_OPTIONS,
+            HeaderValue::from_static("nosniff"),
+        ))
+        .layer(SetResponseHeaderLayer::if_not_present(
+            header::REFERRER_POLICY,
+            HeaderValue::from_static("strict-origin-when-cross-origin"),
+        ))
+        .layer(SetResponseHeaderLayer::if_not_present(
+            header::X_FRAME_OPTIONS,
+            HeaderValue::from_static("SAMEORIGIN"),
+        ))
 }

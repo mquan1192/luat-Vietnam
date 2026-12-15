@@ -40,14 +40,6 @@
     new ResizeObserver(() => d.style.setProperty('--topH', top.offsetHeight + 'px')).observe(top);
   }
 
-  /* Ánh bóng sơn mài chạy theo con trỏ */
-  const hero = $('.hero');
-  if (hero) hero.addEventListener('pointermove', e => {
-    const r = hero.getBoundingClientRect();
-    hero.style.setProperty('--mx', e.clientX - r.left + 'px');
-    hero.style.setProperty('--my', e.clientY - r.top + 'px');
-  });
-
   /* Ánh sáng trên tấm kính đi theo con trỏ (gộp theo khung hình để nhẹ máy) */
   const GLASS = '.hit,.box,.toc,.filters,.empty,.facts>div,.chip,.pager a';
   let glEl = null, glX = 0, glY = 0, glRaf = 0;
@@ -149,6 +141,112 @@
     }, { threshold: .6 });
     io.observe(box);
   }
+
+  /* Sơ đồ văn bản: bấm một chương thì hiện mục và điều ở khung bên cạnh thay vì nhảy trang */
+  for (const dg of $$('.sodo')) {
+    const nodes = $$('.sn', dg), panels = $$('.sodo-c', dg), hint = $('.sodo-h', dg);
+    const show = k => {
+      nodes.forEach(n => n.toggleAttribute('aria-current', n.dataset.c === k));
+      panels.forEach(p => { p.hidden = p.dataset.c !== k; });
+      if (hint) hint.hidden = true;
+    };
+    for (const n of nodes) n.addEventListener('click', e => { e.preventDefault(); show(n.dataset.c); });
+  }
+
+  /* Hướng dẫn nhanh: nút ? mở hộp thoại; không có JavaScript thì là liên kết tới trang /huong-dan */
+  const hb = $('#helpBtn'), hd = $('#helpDlg');
+  if (hb && hd && hd.showModal) {
+    hb.addEventListener('click', e => { e.preventDefault(); hd.showModal(); });
+    $('#helpClose').addEventListener('click', () => hd.close());
+    hd.addEventListener('click', e => { if (e.target === hd) hd.close(); });
+    hd.addEventListener('close', () => hb.focus());
+  }
+
+  /* Sổ ghi: lưu các điều đã chọn trên máy này (localStorage), xuất Markdown hoặc câu lệnh cho AI */
+  const KEY = 'luat-so-ghi';
+  const load = () => {
+    try { const a = JSON.parse(localStorage.getItem(KEY) || '[]'); return Array.isArray(a) ? a.filter(m => m && typeof m.url === 'string') : []; } catch (e) { return []; }
+  };
+  const store = () => { try { localStorage.setItem(KEY, JSON.stringify(memo)); } catch (e) { /* chế độ riêng tư: giữ trong phiên */ } };
+  let memo = load(), kieu = 'md';
+  const soBtn = $('#soBtn'), drawer = $('#soDrawer');
+  const abs = u => location.origin + u;
+  const cut = m => (m.snip || '').replace(/\s+/g, ' ').trim();
+  const head = (m, i) => '### ' + (i + 1) + '. ' + (m.dieu ? 'Điều ' + m.dieu + '. ' : '') + m.title;
+  const out = () => {
+    if (!memo.length) return '';
+    const items = memo.map((m, i) => [head(m, i), '- Văn bản: ' + m.vb]
+      .concat(m.q ? ['- Tìm bằng: "' + m.q + '"'] : [], cut(m) ? ['- Trích: "' + cut(m) + '"'] : [],
+        ['- Đường dẫn: ' + abs(m.url)], m.note ? ['- Ghi chú của tôi: ' + m.note.replace(/\n+/g, ' ')] : []).join('\n')).join('\n\n');
+    if (kieu === 'md') return items;
+    const day = new Date().toLocaleDateString('vi-VN');
+    return 'Bạn là trợ lý pháp lý. Chỉ dựa vào các điều luật tôi cung cấp dưới đây, không tự thêm điều luật khác. Nếu thông tin chưa đủ để kết luận, hãy nói rõ còn thiếu gì. Khi trả lời, dẫn số điều và số hiệu văn bản.\n\nCâu hỏi của tôi: [viết câu hỏi vào đây]\n\nCác điều luật tôi đã tra (' + day + '):\n\n' + items;
+  };
+  const el = (tag, props, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+  function paintBtns() {
+    for (const b of $$('button.so-add')) {
+      const on = memo.some(m => m.url === b.dataset.url);
+      b.setAttribute('aria-pressed', on);
+      $('span', b).textContent = on ? 'Đã trong sổ' : 'Thêm vào sổ';
+    }
+  }
+  function paint(list) {
+    const n = memo.length, c = $('#soN');
+    if (c) { c.textContent = n; c.dataset.n = n; }
+    $('#soCount').textContent = n ? n + ' mục' : '';
+    $('#soOut').textContent = out() || 'Chưa có gì để xuất.';
+    $('#soCopy').disabled = !n; $('#soClear').disabled = !n;
+    if (list === false) return;
+    $('#soList').replaceChildren(...(n ? memo.map((m, i) => {
+      const x = el('button', { className: 'x', type: 'button', textContent: 'Bỏ' });
+      x.setAttribute('aria-label', 'Bỏ khỏi sổ: ' + head(m, i).replace(/^### /, ''));
+      x.addEventListener('click', () => { memo.splice(i, 1); store(); paintBtns(); paint(); });
+      const ta = el('textarea', { placeholder: 'Ghi chú riêng cho mục này', value: m.note || '' });
+      ta.setAttribute('aria-label', 'Ghi chú cho ' + (m.dieu ? 'Điều ' + m.dieu : m.title));
+      ta.addEventListener('input', () => { m.note = ta.value; store(); paint(false); });
+      return el('div', { className: 'mi' }, x, el('h3', { textContent: (m.dieu ? 'Điều ' + m.dieu + '. ' : '') + m.title }),
+        el('small', { textContent: m.vb + (m.q ? ' · tìm bằng "' + m.q + '"' : '') }), ta);
+    }) : [el('p', { className: 'empty', textContent: 'Sổ đang trống. Bấm "Thêm vào sổ" ở các điều cần giữ lại.' })]));
+  }
+  if (soBtn && drawer) {
+    soBtn.hidden = false; drawer.hidden = false;
+    let opener = soBtn;
+    const open = o => {
+      drawer.classList.toggle('open', o); drawer.setAttribute('aria-hidden', !o);
+      soBtn.setAttribute('aria-expanded', o);
+      if (o) { opener = document.activeElement || soBtn; paint(); $('#soClose').focus(); } else opener.focus();
+    };
+    soBtn.addEventListener('click', () => open(true));
+    $('#soClose').addEventListener('click', () => open(false));
+    addEventListener('keydown', e => { if (e.key === 'Escape' && drawer.classList.contains('open')) open(false); });
+    const setFmt = f => { kieu = f; $('#soMd').setAttribute('aria-pressed', f === 'md'); $('#soPr').setAttribute('aria-pressed', f === 'pr'); paint(false); };
+    $('#soMd').addEventListener('click', () => setFmt('md'));
+    $('#soPr').addEventListener('click', () => setFmt('pr'));
+    $('#soClear').addEventListener('click', () => { memo = []; store(); paintBtns(); paint(); });
+    $('#soCopy').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(out()); toast('Đã chép ' + memo.length + ' mục'); }
+      catch (e) {
+        const r = document.createRange(); r.selectNodeContents($('#soOut')); const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+        toast('Đã bôi đen, bấm Ctrl+C để chép');
+      }
+    });
+    for (const b of $$('button.so-add')) {
+      b.hidden = false;
+      b.addEventListener('click', () => {
+        const i = memo.findIndex(m => m.url === b.dataset.url);
+        if (i >= 0) memo.splice(i, 1);
+        else {
+          const dd = b.dataset, n = $('#soN');
+          memo.push({ url: dd.url, dieu: dd.dieu || '', title: dd.title, vb: dd.vb, q: dd.q || '', snip: (dd.snip || '').slice(0, 300), note: '' });
+          n.classList.remove('pop'); void n.offsetWidth; n.classList.add('pop');
+          toast('Đã thêm vào sổ' + (dd.dieu ? ': Điều ' + dd.dieu : ''));
+        }
+        store(); paintBtns(); paint();
+      });
+    }
+    addEventListener('storage', e => { if (e.key === KEY) { memo = load(); paintBtns(); paint(); } });
+    paintBtns(); paint();
+  }
 })();
 
 /* ---------- Tổng quan ở trang chủ: số đếm lên, ô nghiêng theo con trỏ, cột năm, thẻ nhóm, đổi Thẻ / Bảng ---------- */
@@ -204,6 +302,8 @@
   /* Dòng thời gian: rê hoặc đưa tiêu điểm vào cột nào thì đọc số của năm đó */
   const ny = document.getElementById('nam-y'), nn = document.getElementById('nam-n'), nam = ov.querySelector('.nam');
   if (ny && nn && nam) {
+    // Cột rộng tối thiểu 24px nên dòng thời gian có thể cuộn ngang: mở sẵn ở các năm gần nhất.
+    nam.scrollLeft = nam.scrollWidth;
     const y0 = ny.textContent, n0 = nn.textContent;
     const off = () => { $$('a.on', nam).forEach(x => x.classList.remove('on')); ny.textContent = y0; nn.textContent = n0; };
     for (const a of $$('a', nam)) {
