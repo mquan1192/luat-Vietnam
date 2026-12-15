@@ -1,5 +1,6 @@
 //! Dựng HTML ở máy chủ (không cần JavaScript).
 
+use super::search::Filt;
 use super::{App, CatItem};
 use crate::build::{vn_date, vn_datetime, VanBan};
 use crate::structure::Kind;
@@ -207,7 +208,11 @@ pub fn layout(app: &App, p: Page) -> String {
 {seo}
 <script>{HEAD_JS}</script>
 <link rel="preload" href="{b}/static/fonts/be-vietnam-pro-vietnamese-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" type="image/svg+xml" href="{b}/static/logo.svg?v={v}">
+<link rel="icon" href="{b}/static/icons/favicon.ico?v={v}" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="{b}/static/icons/favicon.svg?v={v}">
+<link rel="apple-touch-icon" href="{b}/static/icons/apple-touch-icon.png?v={v}">
+<link rel="manifest" href="{b}/manifest.webmanifest">
+<meta name="theme-color" content="{mau}">
 <link rel="stylesheet" href="{b}/static/style.css?v={v}">
 <script src="{b}/static/app.js?v={v}" defer></script>
 </head><body>
@@ -234,6 +239,7 @@ pub fn layout(app: &App, p: Page) -> String {
 <div class="list" id="soList"></div>
 <footer><div class="row"><button class="pill" type="button" id="soMd" aria-pressed="true">Markdown</button><button class="pill" type="button" id="soPr" aria-pressed="false">Prompt cho AI</button><button class="pill clr" type="button" id="soClear">Xóa hết</button></div><pre id="soOut" tabindex="0" aria-label="Bản xem trước"></pre><button class="pbtn" type="button" id="soCopy">Chép vào bộ nhớ tạm</button></footer></aside>
 </body></html>"#,
+        mau = "#7C0B13",
         title = esc(p.title),
         seo = seo_head(app, &p),
         v = asset_v(),
@@ -247,6 +253,51 @@ pub fn layout(app: &App, p: Page) -> String {
 
 pub fn fmt_num(n: usize) -> String {
     crate::build::fmt_num(n)
+}
+
+/// Ghi chú ngắn dưới mỗi nhóm lĩnh vực hoặc tình trạng: hai trường này do máy phân loại.
+pub const LV_NOTE: &str = "Tự phân loại, nên đối chiếu văn bản gốc.";
+
+/// Huy hiệu tình trạng hiệu lực; không có gì khi chưa rõ.
+fn tt_badge(t: &str) -> String {
+    let k = match t {
+        "con_hieu_luc" => "con",
+        "het_hieu_luc" => "het",
+        "chua_co_hieu_luc" => "chua",
+        _ => return String::new(),
+    };
+    format!(
+        r#"<span class="stt stt-{k}">{}</span>"#,
+        crate::quan_he::nhan_tinh_trang(t)
+    )
+}
+
+/// Class thêm cho dòng của văn bản đã hết hiệu lực (làm mờ nhẹ tiêu đề trong danh sách).
+fn het_cls(t: &str) -> &'static str {
+    if t == "het_hieu_luc" {
+        " het"
+    } else {
+        ""
+    }
+}
+
+/// Số văn bản theo từng nhóm lĩnh vực (theo thứ tự khung), và số văn bản chưa xếp loại.
+/// Văn bản có hai nhóm được tính ở cả hai.
+fn lv_stats(app: &App) -> (Vec<(&'static str, usize)>, usize) {
+    let v = crate::quan_he::LINH_VUC
+        .iter()
+        .map(|(ten, _)| {
+            (
+                *ten,
+                app.catalog
+                    .iter()
+                    .filter(|c| c.linh_vuc.iter().any(|x| x == ten))
+                    .count(),
+            )
+        })
+        .collect();
+    let none = app.catalog.iter().filter(|c| c.linh_vuc.is_empty()).count();
+    (v, none)
 }
 
 /// Tên nguồn để hiện cạnh mỗi dòng: lấy tên ghi trong danh mục, không có thì lấy tên miền của URL nguồn.
@@ -296,7 +347,7 @@ fn item_link(app: &App, it: &CatItem) -> String {
         it.trich_yeu.trim().trim_end_matches('.')
     };
     format!(
-        r#"<li class="hit"><div class="dieu">{loai}<b class="num y">{nam}</b></div><div><h3><a href="{b}/van-ban/{id}">{ty}</a></h3><p class="vb num">{cq}, ban hành {date}, {n} điều</p>{src}</div></li>"#,
+        r#"<li class="hit{het}"><div class="dieu">{loai}<b class="num y">{nam}</b></div><div><h3><a href="{b}/van-ban/{id}">{ty}</a>{tt}</h3><p class="vb num">{cq}, ban hành {date}, {n} điều</p>{src}</div></li>"#,
         b = app.base,
         id = esc(&it.id),
         loai = esc(&it.loai),
@@ -304,6 +355,8 @@ fn item_link(app: &App, it: &CatItem) -> String {
         cq = esc(&it.co_quan),
         n = it.so_dieu,
         src = src_line(it),
+        het = het_cls(&it.tinh_trang),
+        tt = tt_badge(&it.tinh_trang),
     )
 }
 
@@ -554,6 +607,40 @@ fn overview(app: &App, today: chrono::NaiveDate) -> String {
     }
     s.push_str("</nav></section>");
 
+    // 2b. Theo lĩnh vực: số văn bản theo từng nhóm; văn bản có hai nhóm được tính ở cả hai.
+    let (lvs, lv_none) = lv_stats(app);
+    let lv_max = lvs
+        .iter()
+        .map(|x| x.1)
+        .max()
+        .unwrap_or(0)
+        .max(lv_none)
+        .max(1);
+    let _ = write!(
+        s,
+        r#"<section id="linh-vuc" class="blk"><h2 class="sec">{ICON_COT}Theo lĩnh vực</h2><p class="note">Mười hai nhóm, xếp tự động theo từ khóa trong trích yếu. Một văn bản có thể thuộc hai nhóm. {LV_NOTE}</p><nav class="lvt" aria-label="Lĩnh vực">"#
+    );
+    for (k, (t, n)) in lvs.iter().enumerate() {
+        let _ = write!(
+            s,
+            r#"<a class="g lvc" style="--i:{k};--w:{w:.1}%" href="{b}/danh-muc?lv={q}"><strong>{t}</strong><b class="num">{n}</b><i aria-hidden="true"></i></a>"#,
+            q = qs(t),
+            t = esc(t),
+            n = fmt_num(*n),
+            w = (*n as f64 / lv_max as f64 * 100.0).max(2.0)
+        );
+    }
+    if lv_none > 0 {
+        let _ = write!(
+            s,
+            r#"<a class="g lvc none" style="--i:{k};--w:{w:.1}%" href="{b}/danh-muc?lv=-"><strong>Chưa xếp loại</strong><b class="num">{n}</b><i aria-hidden="true"></i></a>"#,
+            k = lvs.len(),
+            n = fmt_num(lv_none),
+            w = (lv_none as f64 / lv_max as f64 * 100.0).max(2.0)
+        );
+    }
+    s.push_str("</nav></section>");
+
     // 3. Thang văn bản.
     let _ = write!(
         s,
@@ -766,6 +853,10 @@ pub fn home_at(app: &App, today: chrono::NaiveDate) -> String {
 pub struct ListParams<'a> {
     pub loai: &'a str,
     pub nam: &'a str,
+    /// Lĩnh vực: tên nhóm, hoặc "-" = chưa xếp loại.
+    pub lv: &'a str,
+    /// Tình trạng hiệu lực: het_hieu_luc | chua_co_hieu_luc | con_hieu_luc.
+    pub tt: &'a str,
     /// Lọc nhanh theo tên hoặc số hiệu (không phân biệt hoa thường, dấu).
     pub q: &'a str,
     /// Thứ tự: "" = mới ban hành trước, "cu" = cũ trước, "ten" = theo tên.
@@ -797,6 +888,8 @@ impl ListParams<'_> {
             ("q", self.q),
             ("loai", self.loai),
             ("nam", self.nam),
+            ("lv", self.lv),
+            ("tt", self.tt),
             ("sx", self.sx),
             ("kieu", self.kieu),
         ] {
@@ -847,7 +940,7 @@ fn table_row(app: &App, it: &CatItem) -> String {
         it.trich_yeu.trim().trim_end_matches('.')
     };
     format!(
-        r#"<tr><td class="num"><b>{so}</b></td><td><a href="{b}/van-ban/{id}">{ty}</a></td><td>{loai}</td><td class="num">{bh}</td><td class="num">{n}</td><td>{ng}</td></tr>"#,
+        r#"<tr{het}><td class="num"><b>{so}</b></td><td><a href="{b}/van-ban/{id}">{ty}</a>{tt}</td><td>{loai}</td><td class="num">{bh}</td><td class="num">{n}</td><td>{ng}</td></tr>"#,
         so = esc(&it.so_ky_hieu),
         b = app.base,
         id = esc(&it.id),
@@ -860,6 +953,12 @@ fn table_row(app: &App, it: &CatItem) -> String {
             it.so_dieu.to_string()
         },
         ng = esc(&nguon_label(it)),
+        het = if it.tinh_trang == "het_hieu_luc" {
+            r#" class="het""#
+        } else {
+            ""
+        },
+        tt = tt_badge(&it.tinh_trang),
     )
 }
 
@@ -871,7 +970,14 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
             || fold(&c.so_ky_hieu).contains(&needle)
             || fold(&c.trich_yeu).contains(&needle)
     };
-    // Lọc theo ô tìm và năm trước, để đếm được số văn bản của từng loại trong phạm vi đang xem.
+    // Lọc theo ô tìm và năm trước; mỗi nhóm chip đếm theo các bộ lọc còn lại.
+    let lv_ok = |c: &CatItem| match p.lv {
+        "" => true,
+        "-" => c.linh_vuc.is_empty(),
+        l => c.linh_vuc.iter().any(|x| x == l),
+    };
+    let tt_ok = |c: &CatItem| p.tt.is_empty() || c.tinh_trang == p.tt;
+    let loai_ok = |c: &CatItem| p.loai.is_empty() || c.loai == p.loai;
     let base: Vec<&CatItem> = app
         .catalog
         .iter()
@@ -881,7 +987,7 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
     let mut items: Vec<&CatItem> = base
         .iter()
         .copied()
-        .filter(|c| p.loai.is_empty() || c.loai == p.loai)
+        .filter(|c| loai_ok(c) && lv_ok(c) && tt_ok(c))
         .collect();
     match p.sx {
         "cu" => items.reverse(),
@@ -892,7 +998,11 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
     let pages = total.div_ceil(per).max(1);
     let page = p.page.min(pages - 1);
     let pairs = p.pairs();
-    let filtered = !(p.loai.is_empty() && p.nam.is_empty() && needle.is_empty());
+    let filtered = !(p.loai.is_empty()
+        && p.nam.is_empty()
+        && p.lv.is_empty()
+        && p.tt.is_empty()
+        && needle.is_empty());
 
     let mut s = String::new();
     let title = if p.loai.is_empty() {
@@ -956,11 +1066,14 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
         r#"<a class="chip" href="{}"{}>Tất cả<small>{}</small></a>"#,
         dm_url(app, &pairs, &[("loai", "")]),
         cur(p.loai.is_empty()),
-        fmt_num(base.len())
+        fmt_num(base.iter().filter(|c| lv_ok(c) && tt_ok(c)).count())
     );
     for (l, _) in &app.loai_counts {
-        let n = base.iter().filter(|c| &c.loai == l).count();
-        if n == 0 && l != p.loai {
+        let n = base
+            .iter()
+            .filter(|c| &c.loai == l && lv_ok(c) && tt_ok(c))
+            .count();
+        if (n == 0 && l != p.loai) || l.is_empty() {
             continue;
         }
         let _ = write!(
@@ -974,6 +1087,82 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
     }
     s.push_str("</nav>");
 
+    // Lĩnh vực: chip theo từng nhóm, kèm số văn bản trong phạm vi đang lọc.
+    let _ = write!(
+        s,
+        r#"<nav class="chips facet" aria-label="Lĩnh vực"><span class="fh">Lĩnh vực<small>{LV_NOTE}</small></span>"#
+    );
+    let lv_n = |l: &str| {
+        base.iter()
+            .filter(|c| {
+                loai_ok(c)
+                    && tt_ok(c)
+                    && if l == "-" {
+                        c.linh_vuc.is_empty()
+                    } else {
+                        c.linh_vuc.iter().any(|x| x == l)
+                    }
+            })
+            .count()
+    };
+    let _ = write!(
+        s,
+        r#"<a class="chip" href="{}"{}>Tất cả<small>{}</small></a>"#,
+        dm_url(app, &pairs, &[("lv", "")]),
+        cur(p.lv.is_empty()),
+        fmt_num(base.iter().filter(|c| loai_ok(c) && tt_ok(c)).count())
+    );
+    let lvs = crate::quan_he::LINH_VUC
+        .iter()
+        .map(|(t, _)| *t)
+        .chain(std::iter::once("-"));
+    for l in lvs {
+        let n = lv_n(l);
+        if n == 0 && l != p.lv {
+            continue;
+        }
+        let _ = write!(
+            s,
+            r#"<a class="chip" href="{}"{}>{}<small>{}</small></a>"#,
+            dm_url(app, &pairs, &[("lv", l)]),
+            cur(l == p.lv),
+            esc(lv_ten(l)),
+            fmt_num(n)
+        );
+    }
+    s.push_str("</nav>");
+
+    // Tình trạng hiệu lực.
+    let _ = write!(
+        s,
+        r#"<nav class="chips facet" aria-label="Tình trạng hiệu lực"><span class="fh">Tình trạng<small>{LV_NOTE}</small></span>"#
+    );
+    let _ = write!(
+        s,
+        r#"<a class="chip" href="{}"{}>Tất cả<small>{}</small></a>"#,
+        dm_url(app, &pairs, &[("tt", "")]),
+        cur(p.tt.is_empty()),
+        fmt_num(base.iter().filter(|c| loai_ok(c) && lv_ok(c)).count())
+    );
+    for t in super::search::TINH_TRANG {
+        let n = base
+            .iter()
+            .filter(|c| c.tinh_trang == t && loai_ok(c) && lv_ok(c))
+            .count();
+        if n == 0 && t != p.tt {
+            continue;
+        }
+        let _ = write!(
+            s,
+            r#"<a class="chip" href="{}"{}>{}<small>{}</small></a>"#,
+            dm_url(app, &pairs, &[("tt", t)]),
+            cur(t == p.tt),
+            crate::quan_he::nhan_tinh_trang(t),
+            fmt_num(n)
+        );
+    }
+    s.push_str("</nav>");
+
     // Bộ lọc đang bật: bấm để gỡ từng cái.
     if filtered {
         s.push_str(r#"<p class="active"><span>Đang lọc</span>"#);
@@ -981,10 +1170,14 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
             ("q", format!("“{}”", p.q.trim())),
             ("loai", p.loai.to_string()),
             ("nam", format!("Năm {}", p.nam)),
+            ("lv", lv_ten(p.lv).to_string()),
+            ("tt", crate::quan_he::nhan_tinh_trang(p.tt).to_string()),
         ] {
             let on = match k {
                 "q" => !needle.is_empty(),
                 "loai" => !p.loai.is_empty(),
+                "lv" => !p.lv.is_empty(),
+                "tt" => !p.tt.is_empty(),
                 _ => !p.nam.is_empty(),
             };
             if on {
@@ -999,7 +1192,11 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
         let _ = write!(
             s,
             r#"<a class="clr" href="{}">Xóa hết bộ lọc</a></p>"#,
-            dm_url(app, &pairs, &[("q", ""), ("loai", ""), ("nam", "")])
+            dm_url(
+                app,
+                &pairs,
+                &[("q", ""), ("loai", ""), ("nam", ""), ("lv", ""), ("tt", "")],
+            )
         );
     }
 
@@ -1077,6 +1274,8 @@ pub fn danh_muc(app: &App, p: &ListParams) -> String {
             // Chỉ trang danh mục gốc được lập chỉ mục; trang có lọc hoặc phân trang là bản phụ.
             canon: (p.loai.is_empty()
                 && p.nam.is_empty()
+                && p.lv.is_empty()
+                && p.tt.is_empty()
                 && p.q.trim().is_empty()
                 && p.sx.is_empty()
                 && p.kieu.is_empty()
@@ -1164,9 +1363,15 @@ fn pager(
 }
 
 /// Địa chỉ trang tìm với các tham số không rỗng; `page` 0 thì bỏ `trang`.
-fn tim_url(app: &App, q: &str, loai: &str, nam: &str, xem: &str, page: usize) -> String {
+fn tim_url(app: &App, q: &str, f: Filt, xem: &str, page: usize) -> String {
     let mut u = format!("{}/tim?q={}", app.base, qs(q));
-    for (k, v) in [("loai", loai), ("nam", nam), ("xem", xem)] {
+    for (k, v) in [
+        ("loai", f.loai),
+        ("nam", f.nam),
+        ("lv", f.lv),
+        ("tt", f.tt),
+        ("xem", xem),
+    ] {
         if !v.is_empty() {
             let _ = write!(u, "&amp;{k}={}", qs(v));
         }
@@ -1177,50 +1382,95 @@ fn tim_url(app: &App, q: &str, loai: &str, nam: &str, xem: &str, page: usize) ->
     u
 }
 
+/// Tên hiển thị của một giá trị lĩnh vực ("-" là chưa xếp loại).
+fn lv_ten(v: &str) -> &str {
+    if v == "-" {
+        "Chưa xếp loại"
+    } else {
+        v
+    }
+}
+
 /// Cột lọc bên trái: mỗi dòng là một liên kết thường (không cần JavaScript), bấm lần nữa để bỏ lọc.
-fn facets(
-    app: &App,
-    q: &str,
-    loai: &str,
-    nam: &str,
-    xem: &str,
-    r: &super::search::Results,
-) -> String {
+fn facets(app: &App, q: &str, f: Filt, xem: &str, r: &super::search::Results) -> String {
     let mut s = String::from(r#"<aside class="fac" aria-label="Lọc kết quả">"#);
-    let block = |s: &mut String, h: &str, rows: &[(String, usize)], cur: &str, is_loai: bool| {
+    // `kind`: loai | nam | lv | tt. Bấm một dòng đang bật thì bỏ lọc đó.
+    let block = |s: &mut String, h: &str, note: &str, rows: &[(String, usize)], kind: &str| {
         let rows: Vec<&(String, usize)> =
             rows.iter().filter(|(l, _)| !l.trim().is_empty()).collect();
         if rows.is_empty() {
             return;
         }
+        let cur = match kind {
+            "loai" => f.loai,
+            "nam" => f.nam,
+            "lv" => f.lv,
+            _ => f.tt,
+        };
         let max = rows.iter().map(|r| r.1).max().unwrap_or(1).max(1);
-        let _ = write!(s, r#"<div><h2>{h}</h2><ul>"#);
+        let _ = write!(s, r#"<div><h2>{h}</h2>"#);
+        if !note.is_empty() {
+            let _ = write!(s, r#"<p class="fnote">{note}</p>"#);
+        }
+        s.push_str("<ul>");
         for (l, n) in rows {
             let on = l == cur;
-            let (a, b) = if is_loai {
-                (if on { "" } else { l.as_str() }, nam)
-            } else {
-                (loai, if on { "" } else { l.as_str() })
+            let v = if on { "" } else { l.as_str() };
+            let g = match kind {
+                "loai" => Filt { loai: v, ..f },
+                "nam" => Filt { nam: v, ..f },
+                "lv" => Filt { lv: v, ..f },
+                _ => Filt { tt: v, ..f },
+            };
+            let label = match kind {
+                "lv" => lv_ten(l).to_string(),
+                "tt" => crate::quan_he::nhan_tinh_trang(l).to_string(),
+                _ => l.clone(),
             };
             let _ = write!(
                 s,
                 r#"<li><a href="{}" style="--w:{}%"{}><span>{}</span><small class="num">{}</small></a></li>"#,
-                tim_url(app, q, a, b, xem, 0),
+                tim_url(app, q, g, xem, 0),
                 (n * 100 / max).max(2),
                 if on { r#" aria-current="true""# } else { "" },
-                esc(l),
+                esc(&label),
                 fmt_num(*n)
             );
         }
         s.push_str("</ul></div>");
     };
-    block(&mut s, "Loại văn bản", &r.loai, loai, true);
-    block(&mut s, "Năm ban hành", &r.nam, nam, false);
-    if !loai.is_empty() || !nam.is_empty() {
+    // Tình trạng: lối tắt "chỉ còn hiệu lực" đứng đầu cột.
+    {
+        let on = f.tt == "con_hieu_luc";
+        let n =
+            r.tt.iter()
+                .find(|(l, _)| l == "con_hieu_luc")
+                .map_or(0, |x| x.1);
+        let g = Filt {
+            tt: if on { "" } else { "con_hieu_luc" },
+            ..f
+        };
+        if n > 0 || on {
+            let _ = write!(
+                s,
+                r#"<a class="fonly" href="{}"{}><span>Chỉ văn bản còn hiệu lực</span><small class="num">{}</small></a>"#,
+                tim_url(app, q, g, xem, 0),
+                if on { r#" aria-current="true""# } else { "" },
+                fmt_num(n)
+            );
+        }
+    }
+    block(&mut s, "Loại văn bản", "", &r.loai, "loai");
+    block(&mut s, "Năm ban hành", "", &r.nam, "nam");
+    let lv_rows: Vec<(String, usize)> = r.lv.clone();
+    block(&mut s, "Lĩnh vực", LV_NOTE, &lv_rows, "lv");
+    let tt_rows: Vec<(String, usize)> = r.tt.clone();
+    block(&mut s, "Tình trạng", LV_NOTE, &tt_rows, "tt");
+    if !f.loai.is_empty() || !f.nam.is_empty() || !f.lv.is_empty() || !f.tt.is_empty() {
         let _ = write!(
             s,
             r#"<a class="fclr" href="{}">Bỏ mọi bộ lọc</a>"#,
-            tim_url(app, q, "", "", xem, 0)
+            tim_url(app, q, Filt::default(), xem, 0)
         );
     }
     s.push_str("</aside>");
@@ -1304,10 +1554,14 @@ fn hit_li(app: &App, h: &super::search::Hit, q: &str, in_group: bool) -> String 
     };
     let btn = so_btn("", &so, &t, &h.title, &href, &plain(&h.snippet_html), q);
     format!(
-        r#"<li class="hit"><div class="dieu">{left}</div><div><h3><a href="{href}">{t}</a></h3>{vb_line}<p class="snip">{snip}</p>{src}<div class="hact">{btn}</div></div></li>"#,
+        r#"<li class="hit{het}"><div class="dieu">{left}</div><div><h3><a href="{href}">{t}</a>{tt}</h3>{vb_line}<p class="snip">{snip}</p>{src}<div class="hact">{btn}</div></div></li>"#,
         href = esc(&href),
         t = esc(&t),
         snip = h.snippet_html,
+        het = cat.map_or("", |c| het_cls(&c.tinh_trang)),
+        tt = cat
+            .filter(|_| !in_group)
+            .map_or(String::new(), |c| tt_badge(&c.tinh_trang)),
     )
 }
 
@@ -1354,7 +1608,7 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
         };
         let _ = write!(
             s,
-            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong>{name}</strong><small class="num">{sub}</small></span></summary><ol class="gli">"#,
+            r#"<details class="grp"{open}><summary><i class="num">{k}</i><span><strong>{name}</strong>{tt}<small class="num">{sub}</small></span></summary><ol class="gli">"#,
             open = if n < 3 { " open" } else { "" },
             k = if d.so_dieu == 0 {
                 "VB".to_string()
@@ -1363,6 +1617,7 @@ fn grouped(app: &App, q: &str, nhom: &[super::search::Nhom]) -> String {
             },
             name = esc(&name),
             sub = esc(&sub),
+            tt = cat.map_or(String::new(), |c| tt_badge(&c.tinh_trang)),
         );
         for h in &d.hits {
             s.push_str(&hit_li(app, h, q, true));
@@ -1435,6 +1690,23 @@ pub fn results(
     r: &super::search::Results,
     per: usize,
 ) -> String {
+    let f = Filt {
+        loai,
+        nam,
+        ..Filt::default()
+    };
+    results_ex(app, q, f, xem, page, r, per)
+}
+
+pub fn results_ex(
+    app: &App,
+    q: &str,
+    f: Filt,
+    xem: &str,
+    page: usize,
+    r: &super::search::Results,
+    per: usize,
+) -> String {
     let xem = match xem {
         x @ ("dieu" | "luat") => x,
         _ => "",
@@ -1455,7 +1727,7 @@ pub fn results(
         }
     );
     s.push_str(r#"<div class="srch">"#);
-    s.push_str(&facets(app, q, loai, nam, xem, r));
+    s.push_str(&facets(app, q, f, xem, r));
     s.push_str(r#"<div class="srr">"#);
     if r.so_muc > 200 {
         let mut cach = vec!["thu hẹp bằng cột bên trái".to_string()];
@@ -1464,14 +1736,14 @@ pub fn results(
         if cum.split_whitespace().count() > 1 && !cum.contains('"') {
             cach.push(format!(
                 r#"<a href="{}">tìm đúng cụm “{}”</a>"#,
-                tim_url(app, &format!("\"{cum}\""), loai, nam, xem, 0),
+                tim_url(app, &format!("\"{cum}\""), f, xem, 0),
                 esc(cum)
             ));
         }
         if xem == "dieu" {
             cach.push(format!(
                 r#"<a href="{}">xem gom theo văn bản</a>"#,
-                tim_url(app, q, loai, nam, "", 0)
+                tim_url(app, q, f, "", 0)
             ));
         }
         let cach = match cach.len() {
@@ -1494,7 +1766,7 @@ pub fn results(
     let pill = |v: &str, label: &str| {
         format!(
             r#"<a class="pill" href="{}"{}>{label}</a>"#,
-            tim_url(app, q, loai, nam, v, 0),
+            tim_url(app, q, f, v, 0),
             if v == xem {
                 r#" aria-current="true""#
             } else {
@@ -1528,10 +1800,17 @@ pub fn results(
         } else {
             s.push_str(&grouped(app, q, &r.nhom));
         }
-        let pp: Vec<(&str, &str)> = [("q", q), ("loai", loai), ("nam", nam), ("xem", xem)]
-            .into_iter()
-            .filter(|(k, v)| *k == "q" || !v.is_empty())
-            .collect();
+        let pp: Vec<(&str, &str)> = [
+            ("q", q),
+            ("loai", f.loai),
+            ("nam", f.nam),
+            ("lv", f.lv),
+            ("tt", f.tt),
+            ("xem", xem),
+        ]
+        .into_iter()
+        .filter(|(k, v)| *k == "q" || !v.is_empty())
+        .collect();
         s.push_str(&pager(app, "tim", &pp, page, r.so_muc.min(1000), per));
     }
     s.push_str("</div></div>");
@@ -1616,7 +1895,7 @@ fn so_chuong(d: &VanBan) -> Vec<SoChuong> {
 /// Sơ đồ cấu trúc một văn bản: vòng tròn các chương quanh văn bản (dựng sẵn ở máy chủ, mỗi chương là một
 /// liên kết tới đúng chỗ trong trang). Có JavaScript thì bấm chương sẽ hiện mục và điều ở khung bên cạnh.
 /// Trên 24 chương thì dùng lưới thẻ chương cho gọn. Dưới 3 chương thì không vẽ.
-fn sodo(d: &VanBan, title: &str) -> String {
+fn sodo(d: &VanBan, title: &str, rel: &[(&'static str, usize)]) -> String {
     let ch = so_chuong(d);
     if ch.len() < 3 {
         return String::new();
@@ -1644,11 +1923,31 @@ fn sodo(d: &VanBan, title: &str) -> String {
     let rmax = (big * (std::f64::consts::PI / n).sin() * 0.92).clamp(12.0, 40.0);
     let rmin = rmax * 0.55;
     let most = ch.iter().map(|c| c.dieu).max().unwrap_or(1).max(1) as f64;
+    // Có văn bản liên quan thì mở rộng khung để có chỗ cho vòng ngoài.
+    let vb = if rel.is_empty() {
+        "0 0 600 600"
+    } else {
+        "-110 -110 820 820"
+    };
     let _ = write!(
         s,
-        r#"<svg class="sodo-svg" viewBox="0 0 600 600" role="group" aria-label="Sơ đồ các chương của {}">"#,
+        r#"<svg class="sodo-svg" viewBox="{vb}" role="group" aria-label="Sơ đồ các chương của {}">"#,
         esc(title)
     );
+    let rel_pos: Vec<(f64, f64)> = rel
+        .iter()
+        .enumerate()
+        .map(|(k, _)| {
+            let a = [-0.25, 0.25, 0.75, 1.25][k % 4] * std::f64::consts::PI;
+            (cx + 320.0 * a.cos(), cy + 320.0 * a.sin())
+        })
+        .collect();
+    for (x, y) in &rel_pos {
+        let _ = write!(
+            s,
+            r#"<line class="sl sr-l" x1="{cx}" y1="{cy}" x2="{x:.1}" y2="{y:.1}"/>"#
+        );
+    }
     let pos: Vec<(f64, f64, f64)> = ch
         .iter()
         .enumerate()
@@ -1690,6 +1989,15 @@ fn sodo(d: &VanBan, title: &str) -> String {
             so = esc(&c.so),
         );
     }
+    for ((lab, n), (x, y)) in rel.iter().zip(&rel_pos) {
+        let _ = write!(
+            s,
+            r##"<a class="sr" href="#lien-quan"><title>{lab}: {n} văn bản liên quan</title><rect x="{rx:.1}" y="{ry:.1}" width="136" height="40" rx="20"/><text x="{x:.1}" y="{ty:.1}">{lab} {n}</text></a>"##,
+            rx = x - 68.0,
+            ry = y - 20.0,
+            ty = y + 7.0,
+        );
+    }
     s.push_str("</svg>");
     s.push_str(
         r#"<div class="sodo-p" aria-live="polite"><p class="sodo-h">Bấm một chương để xem mục và điều của chương đó. Kích thước vòng tròn theo số điều.</p>"#,
@@ -1714,6 +2022,128 @@ fn sodo(d: &VanBan, title: &str) -> String {
         s.push_str("</ul></div>");
     }
     s.push_str("</div></div></details>");
+    s
+}
+
+/// Thứ tự và nhãn ngắn của các loại quan hệ (dùng cho vòng ngoài của sơ đồ).
+const KIND_ORDER: [(&str, &str); 4] = [
+    ("thay_the", "Thay thế"),
+    ("sua_doi", "Sửa đổi"),
+    ("bai_bo_mot_phan", "Bãi bỏ"),
+    ("huong_dan", "Hướng dẫn"),
+];
+
+/// Số quan hệ theo từng loại, cả hai chiều; chỉ loại có mục.
+fn rel_counts(d: &VanBan) -> Vec<(&'static str, usize)> {
+    let mut v: Vec<(&'static str, usize)> = KIND_ORDER
+        .iter()
+        .map(|(k, lab)| {
+            let n = d
+                .quan_he
+                .iter()
+                .chain(&d.bi_tac_dong)
+                .filter(|q| q.loai == *k)
+                .count();
+            (*lab, n)
+        })
+        .collect();
+    let khac = d
+        .quan_he
+        .iter()
+        .chain(&d.bi_tac_dong)
+        .filter(|q| !KIND_ORDER.iter().any(|(k, _)| *k == q.loai))
+        .count();
+    v.push(("Liên quan", khac));
+    v.retain(|x| x.1 > 0);
+    v
+}
+
+/// Một danh sách quan hệ một chiều, gom theo loại; quá 12 mục thì phần còn lại nằm trong "Xem thêm".
+fn rel_list(app: &App, list: &[crate::quan_he::QuanHe], ve: bool) -> String {
+    const CAP: usize = 12;
+    let mut flat: Vec<(&str, &crate::quan_he::QuanHe)> = Vec::new();
+    let mut keys: Vec<&str> = KIND_ORDER.iter().map(|x| x.0).collect();
+    for q in list {
+        if !keys.contains(&q.loai.as_str()) {
+            keys.push(&q.loai);
+        }
+    }
+    for k in &keys {
+        flat.extend(list.iter().filter(|q| q.loai == *k).map(|q| (*k, q)));
+    }
+    let render = |part: &[(&str, &crate::quan_he::QuanHe)]| {
+        let mut o = String::new();
+        let mut cur = "";
+        for (k, q) in part {
+            if *k != cur {
+                if !cur.is_empty() {
+                    o.push_str("</ul>");
+                }
+                let nh = crate::quan_he::nhan(k);
+                let _ = write!(o, r#"<h4>{}</h4><ul>"#, if ve { nh.1 } else { nh.0 });
+                cur = k;
+            }
+            let so = if q.so_ky_hieu.is_empty() {
+                "chưa rõ số hiệu"
+            } else {
+                q.so_ky_hieu.as_str()
+            };
+            match q.id.as_deref().filter(|i| app.ids.contains(*i)) {
+                Some(id) => {
+                    let _ = write!(
+                        o,
+                        r#"<li><a class="num" href="{}/van-ban/{}">{}</a></li>"#,
+                        app.base,
+                        esc(id),
+                        esc(so)
+                    );
+                }
+                None => {
+                    let _ = write!(o, r#"<li><span class="num">{}</span></li>"#, esc(so));
+                }
+            }
+        }
+        if !cur.is_empty() {
+            o.push_str("</ul>");
+        }
+        o
+    };
+    let (head, rest) = flat.split_at(flat.len().min(CAP));
+    let mut s = render(head);
+    if !rest.is_empty() {
+        let _ = write!(
+            s,
+            r#"<details class="more"><summary>Xem thêm {} văn bản</summary>{}</details>"#,
+            rest.len(),
+            render(rest)
+        );
+    }
+    s
+}
+
+/// Khối "Văn bản liên quan" ở cột bên; rỗng khi văn bản không có quan hệ nào.
+fn rel_block(app: &App, d: &VanBan) -> String {
+    if d.quan_he.is_empty() && d.bi_tac_dong.is_empty() {
+        return String::new();
+    }
+    let mut s = format!(
+        r#"<section class="box rel" id="lien-quan"><h2>{ICON_VB}Văn bản liên quan</h2><p class="fnote">{LV_NOTE}</p>"#
+    );
+    if !d.quan_he.is_empty() {
+        let _ = write!(
+            s,
+            r#"<h3>Văn bản này tác động tới</h3>{}"#,
+            rel_list(app, &d.quan_he, false)
+        );
+    }
+    if !d.bi_tac_dong.is_empty() {
+        let _ = write!(
+            s,
+            r#"<h3>Bị tác động bởi</h3>{}"#,
+            rel_list(app, &d.bi_tac_dong, true)
+        );
+    }
+    s.push_str("</section>");
     s
 }
 
@@ -1949,7 +2379,38 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         },
         ngay_tai.split(' ').next().unwrap_or(""),
     );
-    let sodo = sodo(d, &title);
+    let sodo = sodo(d, &title, &rel_counts(d));
+    // Văn bản hết hiệu lực: cảnh báo đầu phần nội dung.
+    let het = if d.tinh_trang == "het_hieu_luc" {
+        let goi = if d.quan_he.is_empty() && d.bi_tac_dong.is_empty() {
+            ""
+        } else {
+            r##" Hãy kiểm tra văn bản thay thế ở mục <a href="#lien-quan">Văn bản liên quan</a>."##
+        };
+        format!(
+            r#"<p class="warn het" role="note">{ICON_WARN}<span>Văn bản này được ghi nhận đã hết hiệu lực (tự phân loại).{goi}</span></p>"#
+        )
+    } else {
+        String::new()
+    };
+    // Lĩnh vực: chip nhỏ, mỗi chip dẫn tới danh mục lọc theo nhóm đó.
+    let lvs = if d.linh_vuc.is_empty() {
+        String::new()
+    } else {
+        let mut o = String::from(r#"<div class="chips lvs"><span class="fh">Lĩnh vực</span>"#);
+        for l in &d.linh_vuc {
+            let _ = write!(
+                o,
+                r#"<a class="chip" href="{}/danh-muc?lv={}">{}</a>"#,
+                app.base,
+                qs(l),
+                esc(l)
+            );
+        }
+        let _ = write!(o, "<small>{LV_NOTE}</small></div>");
+        o
+    };
+    let rel = rel_block(app, d);
     let (toc_html, cls) = if d.so_dieu > 0 {
         (
             format!(
@@ -1961,12 +2422,14 @@ pub fn van_ban(app: &App, d: &VanBan) -> String {
         (String::new(), "doc notoc")
     };
     let s = format!(
-        r#"<div class="{cls}">{toc_html}<article data-cite="{cite}"><p class="kind">{loai}, {cq}</p><h1 class="title">{t}</h1><p class="sub">{ty}</p>{facts}{note}{sodo}<div class="body">{body}</div></article><aside class="side" aria-label="Nguồn của văn bản"><div class="box">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div><p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"#,
+        r#"<div class="{cls}">{toc_html}<article data-cite="{cite}"><p class="kind">{loai}, {cq}</p><h1 class="title">{t}{tt}</h1><p class="sub">{ty}</p>{facts}{lvs}{het}{note}{sodo}<div class="body">{body}</div></article><aside class="side{hasrel}" aria-label="Nguồn của văn bản"><div class="box">{stamp}<h2>{ICON_KHIEN}Phiếu nguồn</h2>{src}</div>{rel}<p class="legal">Trang tra cứu cá nhân, không phải cổng thông tin nhà nước. Khi cần căn cứ pháp lý, hãy dùng bản gốc ở nguồn ghi trên.</p></aside></div>"#,
         cite = esc(&cite),
         loai = esc(&d.loai),
         cq = esc(&or_none(&d.co_quan)),
         t = esc(&title),
         ty = esc(d.trich_yeu.trim().trim_end_matches('.')),
+        tt = tt_badge(&d.tinh_trang),
+        hasrel = if rel.is_empty() { "" } else { " hasrel" },
     );
     layout(
         app,
@@ -2005,14 +2468,14 @@ pub fn huong_dan(app: &App) -> String {
         &mut s,
         2,
         "Thu hẹp kết quả",
-        "Cột bên trái liệt kê loại văn bản và năm ban hành kèm số văn bản khớp với chính truy vấn đang xem. Bấm một dòng để lọc, bấm lại để bỏ lọc. Phía trên danh sách có ba cách xem: gom theo văn bản, từng điều, và ưu tiên luật trước (Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất được đẩy lên đầu khi mức khớp ngang nhau).",
+        "Cột bên trái liệt kê loại văn bản, năm ban hành, lĩnh vực và tình trạng hiệu lực kèm số văn bản khớp với chính truy vấn đang xem; dòng \"Chỉ văn bản còn hiệu lực\" ở đầu cột lọc nhanh theo tình trạng. Bấm một dòng để lọc, bấm lại để bỏ lọc. Lĩnh vực và tình trạng do máy tự phân loại, nên đối chiếu văn bản gốc. Phía trên danh sách có ba cách xem: gom theo văn bản, từng điều, và ưu tiên luật trước (Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất được đẩy lên đầu khi mức khớp ngang nhau).",
         r#"<div class="hd-demo"><span class="pill on">Gom theo văn bản</span><span class="pill">Từng điều</span><span class="pill">Ưu tiên luật trước</span></div>"#,
     );
     sec(
         &mut s,
         3,
         "Đọc văn bản",
-        "Trang văn bản có mục lục để nhảy tới từng chương, mục, điều. Với văn bản có từ ba chương trở lên, khối \"Sơ đồ văn bản\" vẽ các chương quanh văn bản, vòng tròn lớn hơn là chương có nhiều điều hơn; bấm một chương để xem mục và điều của chương đó. Nút \"Chép trích dẫn\" ở mỗi điều chép nội dung điều kèm dòng nguồn.",
+        "Trang văn bản có mục lục để nhảy tới từng chương, mục, điều. Với văn bản có từ ba chương trở lên, khối \"Sơ đồ văn bản\" vẽ các chương quanh văn bản, vòng tròn lớn hơn là chương có nhiều điều hơn; bấm một chương để xem mục và điều của chương đó. Nút \"Chép trích dẫn\" ở mỗi điều chép nội dung điều kèm dòng nguồn. Đầu trang văn bản có huy hiệu tình trạng hiệu lực (còn hiệu lực, hết hiệu lực, chưa có hiệu lực) và các chip lĩnh vực; văn bản được ghi nhận là hết hiệu lực có thêm thanh cảnh báo. Khi kho nhận ra văn bản sửa đổi, hướng dẫn, thay thế hoặc bãi bỏ một phần, cột bên phải có khối \"Văn bản liên quan\" (văn bản này tác động tới, và bị tác động bởi), mỗi số hiệu có trong kho đều bấm mở được; sơ đồ thêm vòng ngoài cho từng loại quan hệ. Lĩnh vực, tình trạng và quan hệ đều do máy tự phân loại, nên đối chiếu văn bản gốc.",
         r#"<div class="hd-demo"><span class="so-add hd-fake"><span>Chép trích dẫn</span></span><span>và sơ đồ nằm trên phần nội dung, đóng sẵn</span></div>"#,
     );
     sec(
@@ -2034,7 +2497,7 @@ pub fn huong_dan(app: &App) -> String {
         6,
         "Danh mục và Tổng hợp",
         &format!(
-            "<a href=\"{b}/danh-muc\">Danh mục</a> liệt kê toàn bộ văn bản trong kho, lọc theo loại và năm, tìm theo tên hoặc số hiệu, xem dạng thẻ hoặc bảng. <a href=\"{b}/tong-hop\">Tổng hợp</a> cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào."
+            "<a href=\"{b}/danh-muc\">Danh mục</a> liệt kê toàn bộ văn bản trong kho, lọc theo loại, năm, lĩnh vực và tình trạng hiệu lực (hai mục sau do máy tự phân loại, nên đối chiếu văn bản gốc), tìm theo tên hoặc số hiệu, xem dạng thẻ hoặc bảng. Trang chủ có mục \"Theo lĩnh vực\" để vào thẳng từng nhóm. <a href=\"{b}/tong-hop\">Tổng hợp</a> cho biết kho có bao nhiêu văn bản theo loại và theo năm, dữ liệu tổng hợp đến ngày nào."
         ),
         "",
     );

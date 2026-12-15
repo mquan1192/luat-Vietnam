@@ -55,6 +55,10 @@ pub struct DocMeta {
     pub co_quan: String,
     pub trich_yeu: String,
     pub ngay_ban_hanh: Option<chrono::NaiveDate>,
+    /// Lĩnh vực (có thể nhiều); trống = chưa xếp loại ("-" ở cột lọc).
+    pub linh_vuc: Vec<String>,
+    /// Tình trạng hiệu lực; trống = chưa rõ.
+    pub tinh_trang: String,
 }
 
 impl DocMeta {
@@ -117,6 +121,17 @@ pub struct Nhom {
     pub ban_khac: Vec<VbHit>,
 }
 
+/// Bộ lọc của trang tìm; chuỗi rỗng = không lọc. `lv` "-" = chưa xếp lĩnh vực.
+#[derive(Clone, Copy, Default)]
+pub struct Filt<'a> {
+    pub loai: &'a str,
+    pub nam: &'a str,
+    pub lv: &'a str,
+    pub tt: &'a str,
+}
+
+pub const TINH_TRANG: [&str; 3] = ["con_hieu_luc", "het_hieu_luc", "chua_co_hieu_luc"];
+
 pub struct Results {
     /// Số văn bản khớp (sau lọc).
     pub total: usize,
@@ -132,6 +147,10 @@ pub struct Results {
     pub loai: Vec<(String, usize)>,
     /// Số văn bản theo từng năm (đã áp bộ lọc loại), năm mới trước.
     pub nam: Vec<(String, usize)>,
+    /// Số văn bản theo lĩnh vực (đã áp các bộ lọc khác); "-" = chưa xếp loại, xếp cuối.
+    pub lv: Vec<(String, usize)>,
+    /// Số văn bản theo tình trạng hiệu lực (đã áp các bộ lọc khác), theo thứ tự `TINH_TRANG`.
+    pub tt: Vec<(String, usize)>,
 }
 
 /// Bộ thu mọi mục khớp kèm điểm: (giá trị `vbn`, điểm, địa chỉ).
@@ -483,17 +502,20 @@ impl Search {
         offset: usize,
         limit: usize,
     ) -> Result<Results> {
-        self.search_ex(q, loai, nam, offset, limit, false, Xem::Dieu)
+        let fl = Filt {
+            loai: loai.unwrap_or(""),
+            nam: nam.unwrap_or(""),
+            ..Filt::default()
+        };
+        self.search_ex(q, fl, offset, limit, false, Xem::Dieu)
     }
 
     /// `luat_truoc`: cộng điểm cho Luật, Bộ luật, Hiến pháp, Văn bản hợp nhất để chúng lên đầu
     /// trong các kết quả khớp ngang nhau (không loại kết quả nào, không đổi tổng số).
-    #[allow(clippy::too_many_arguments)]
     pub fn search_ex(
         &self,
         q: &str,
-        loai: Option<&str>,
-        nam: Option<&str>,
+        fl: Filt,
         offset: usize,
         limit: usize,
         luat_truoc: bool,
@@ -534,8 +556,6 @@ impl Search {
                 field: "vbn".into(),
             },
         )?;
-        let loai = loai.filter(|s| !s.is_empty());
-        let nam = nam.filter(|s| !s.is_empty());
 
         // Điểm từng mục sau khi cộng ưu tiên (luật trước, văn bản mới).
         let n_vb = self.meta.len();
@@ -572,30 +592,73 @@ impl Search {
             a.muc.push((d, addr, la_dieu));
         }
 
-        // Cột lọc: đếm văn bản theo loại (áp lọc năm) và theo năm (áp lọc loại).
-        let mut loai_n: HashMap<&str, usize> = HashMap::new();
-        let mut nam_n: HashMap<&str, usize> = HashMap::new();
-        for &vb in by_vb.keys() {
-            let (l, y) = (self.meta[vb].loai.as_str(), self.nam_of[vb].as_str());
-            if nam.is_none_or(|x| x == y) && !l.is_empty() {
-                *loai_n.entry(l).or_default() += 1;
+        // Cột lọc: mỗi nhóm đếm văn bản theo từng giá trị, áp bộ lọc của các nhóm khác.
+        let lv_of = |vb: usize| -> Vec<&str> {
+            let l = &self.meta[vb].linh_vuc;
+            if l.is_empty() {
+                vec!["-"]
+            } else {
+                l.iter().map(String::as_str).collect()
             }
-            if loai.is_none_or(|x| x == l) && !y.is_empty() {
-                *nam_n.entry(y).or_default() += 1;
+        };
+        let tt_of = |vb: usize| -> &str {
+            let t = self.meta[vb].tinh_trang.as_str();
+            if t.is_empty() {
+                "-"
+            } else {
+                t
+            }
+        };
+        // [loai, nam, lv, tt]: văn bản qua bộ lọc nhóm i không?
+        let qua = |vb: usize| -> [bool; 4] {
+            [
+                fl.loai.is_empty() || fl.loai == self.meta[vb].loai,
+                fl.nam.is_empty() || fl.nam == self.nam_of[vb],
+                fl.lv.is_empty() || lv_of(vb).contains(&fl.lv),
+                fl.tt.is_empty() || fl.tt == tt_of(vb),
+            ]
+        };
+        let tru = |q: [bool; 4], i: usize| q.iter().enumerate().all(|(j, &x)| j == i || x);
+        let mut dem: [HashMap<&str, usize>; 4] = Default::default();
+        for &vb in by_vb.keys() {
+            let q = qua(vb);
+            let l = self.meta[vb].loai.as_str();
+            if tru(q, 0) && !l.is_empty() {
+                *dem[0].entry(l).or_default() += 1;
+            }
+            let y = self.nam_of[vb].as_str();
+            if tru(q, 1) && !y.is_empty() {
+                *dem[1].entry(y).or_default() += 1;
+            }
+            if tru(q, 2) {
+                for v in lv_of(vb) {
+                    *dem[2].entry(v).or_default() += 1;
+                }
+            }
+            if tru(q, 3) {
+                *dem[3].entry(tt_of(vb)).or_default() += 1;
             }
         }
-        let mut loai_v: Vec<(String, usize)> = loai_n
-            .into_iter()
-            .map(|(k, v)| (k.to_string(), v))
-            .collect();
-        loai_v.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(&b.0)));
-        let mut nam_v: Vec<(String, usize)> =
-            nam_n.into_iter().map(|(k, v)| (k.to_string(), v)).collect();
-        nam_v.sort_by(|a, b| b.0.cmp(&a.0));
-
-        let keep = |vb: usize| {
-            loai.is_none_or(|x| x == self.meta[vb].loai) && nam.is_none_or(|x| x == self.nam_of[vb])
+        let vec_of = |m: &HashMap<&str, usize>| -> Vec<(String, usize)> {
+            m.iter().map(|(k, v)| (k.to_string(), *v)).collect()
         };
+        let mut loai_v = vec_of(&dem[0]);
+        loai_v.sort_by(|a, b| b.1.cmp(&a.1).then(a.0.cmp(&b.0)));
+        let mut nam_v = vec_of(&dem[1]);
+        nam_v.sort_by(|a, b| b.0.cmp(&a.0));
+        let mut lv_v = vec_of(&dem[2]);
+        lv_v.sort_by(|a, b| {
+            (a.0 == "-")
+                .cmp(&(b.0 == "-"))
+                .then(b.1.cmp(&a.1))
+                .then(a.0.cmp(&b.0))
+        });
+        let tt_v: Vec<(String, usize)> = TINH_TRANG
+            .iter()
+            .filter_map(|t| dem[3].get(t).map(|n| (t.to_string(), *n)))
+            .collect();
+
+        let keep = |vb: usize| qua(vb).iter().all(|&x| x);
         by_vb.retain(|&vb, _| keep(vb));
         let total = by_vb.len();
         let total_dieu: usize = by_vb.values().map(|a| a.so_dieu).sum();
@@ -659,6 +722,8 @@ impl Search {
                 nhom: Vec::new(),
                 loai: loai_v,
                 nam: nam_v,
+                lv: lv_v,
+                tt: tt_v,
             });
         }
 
@@ -732,6 +797,8 @@ impl Search {
             nhom,
             loai: loai_v,
             nam: nam_v,
+            lv: lv_v,
+            tt: tt_v,
         })
     }
 }
