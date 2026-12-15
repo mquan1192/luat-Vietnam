@@ -11,7 +11,8 @@ Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-
 | Nguồn Công báo (congbao.chinhphu.vn) | Đang dùng. Đã thu Luật, Văn bản hợp nhất của Văn phòng Quốc hội (`vbhn-vpqh`) và Nghị định (2.759 văn bản, kèm khoảng 1.100 thông tư, quyết định... Công báo xếp chung mục). Các loại khác bật bằng `--loai`. Bản gốc trên R2 chỉ giữ luật, bộ luật, hiến pháp, pháp lệnh, văn bản hợp nhất (gói free); văn bản dưới luật dẫn về link nguồn, có sha256 để đối chiếu. |
 | Nguồn CSDL quốc gia về pháp luật (vbpl.vn) | Chưa dùng được: trang có lớp kiểm tra chống bot, chặn truy cập tự động. Hướng xử lý ở [docs/NGUON.md](docs/NGUON.md). |
 | Nguồn Bộ pháp điển (phapdien.moj.gov.vn) | Chưa dùng được: máy chủ ngắt kết nối từ môi trường thu thập. |
-| Bộ KB | `kb/luat/van-ban/`, một trang cho mỗi văn bản, tách Phần / Chương / Mục / Điều. |
+| Bộ KB | `kb/luat/van-ban/`, một trang cho mỗi văn bản, tách Phần / Chương / Mục / Điều. Thông tư, Thông tư liên tịch, Quyết định nằm trong gói `goi/` (xem dưới). |
+| Trường suy ra | `linh_vuc` (12 nhóm gom từ chủ đề Bộ pháp điển, theo từ khóa trích yếu), `quan_he` / `bi_tac_dong` (sửa đổi, hướng dẫn, làm hết hiệu lực, bãi bỏ một phần; nhận từ trích yếu và điều "Hiệu lực thi hành"), `tinh_trang` (còn / chưa có / hết hiệu lực theo dữ liệu trong kho, tính tới mốc tổng hợp). Đều là phân loại tự động, phải đối chiếu văn bản gốc. |
 | Web tra cứu | `luat-web` (Rust, axum + Tantivy): tìm tới từng điều, gõ có dấu hoặc không dấu, lọc theo loại / năm, trang văn bản có mục lục và nguồn. Xem mục "Web tra cứu". |
 
 ## Cấu trúc thư mục
@@ -26,6 +27,7 @@ Ngày tổng hợp dữ liệu: xem [`kb/luat/van-ban/TONG-HOP.md`](kb/luat/van-
 | `kb/` | Bộ KB theo gói `kb` của ai-skills: `INDEX.md`, `TONG-HOP.md`, `_sources.md`, trang từng văn bản |
 | `.qkb/`, `kb.config.json`, `.claude/` | Công cụ chỉ mục và skill tra KB (gói `kb` 2.3.1) |
 | `deploy/` | Mẫu systemd để chạy cập nhật định kỳ trên máy nhà |
+| `goi/` (không vào git) | Gói Thông tư, Thông tư liên tịch, Quyết định: `data/`, `kb/`, `docs/` cùng cấu trúc như gốc repo. `luat build` dựng khi máy có bản gốc; `deploy/dong-goi-du-lieu.sh` đóng gói `luat-du-lieu-goi.tar.gz` để đưa lên GitHub Releases. `meta.json` bản gốc của chúng vẫn ở `raw/` trong git |
 
 File gốc không đưa lên git vì có file tới hàng trăm MB (bản .doc chứa ảnh scan) và tổng dung lượng lên tới hàng GB. Bản gốc lưu trên máy thu thập (máy nhà), git giữ `meta.json` có sha256 để đối chiếu, cùng phần đã trích trong `data/` và `kb/`. Clone mới chạy `luat build` vẫn ra cùng KB vì dùng lại `data/van-ban/*.json`.
 
@@ -137,7 +139,8 @@ File chạy (`luat`, `luat-web`) do GitHub Actions build, máy nhà chỉ tải 
 - Chỉ mục ở `/opt/luat/index` (`LUAT_INDEX`, nằm trong `ReadWritePaths`). Khi dữ liệu đổi, `luat-web` chỉ dọn nội dung bên trong thư mục này rồi dựng lại, không xóa chính thư mục, nên chạy được với `ProtectSystem=strict`.
 - Nếu bản phát hành đã được tạo tay trên trang Releases trước khi workflow chạy, workflow chỉ đưa file lên (`gh release upload --clobber`).
 
-- Dữ liệu (`data/`, `kb/`) vẫn lấy bằng `git pull` trong `/opt/luat/repo`; đổi dữ liệu không cần bản phát hành mới.
+- Dữ liệu (`data/`, `kb/`) vẫn lấy bằng `git pull` trong `/opt/luat/repo`; script cài tự kéo `main` (tắt bằng `LUAT_KHONG_KEO_DU_LIEU=1`).
+- Gói Thông tư, Quyết định (`goi/`, ~2 GB giải nén) không nằm trong git: máy thu thập chạy `deploy/dong-goi-du-lieu.sh <tag>` để đưa `luat-du-lieu-goi.tar.gz` lên bản phát hành; script cài tải gói của bản đó (nếu có) vào `/opt/luat/repo/goi` (tắt bằng `LUAT_KHONG_TAI_GOI=1`). Web tự gộp danh mục gói; chỉ mục tìm kiếm cho ~18.200 văn bản cần ~0,9 GB đĩa, dựng lần đầu khoảng 1 phút, RAM đỉnh khoảng 400 MB (`MemoryMax=768M`).
 - Yêu cầu máy nhà: Linux x86_64, glibc từ 2.35 (Ubuntu 22.04, Debian 12 trở lên). Máy khác thì build tại chỗ bằng `cargo build --release`.
 - Tiết kiệm phút Actions: `release` chỉ chạy theo tag, `ci` chỉ chạy khi có pull request. Repo public nên Actions hiện không tính phút; nếu sau này chuyển private và hết phút free thì build ở máy nhà như cũ, `deploy/luat-cap-nhat.sh` tự dùng `cargo` khi không thấy `/opt/luat/current/luat`.
 
