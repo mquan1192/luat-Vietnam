@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "725",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2010-tt-bkhcn-725.htm",
+  "fetched_at": "2026-12-14T13:32:22.465973908Z",
+  "page_sha256": "408a0deabd897ba7b8502ad87e56bff2dbdc158c1d676ae663d1df18e67070a2",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2010",
+    "Ngày hiệu lực": "13/09/2010",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "13/2010/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số quy định của Thông tư số 17/2009/TT-BKHCN ngày 18/6/2009 và Thông tư số 01/2007/TT-BKHCN ngày 14/02/2007."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-2000.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2010-08-23",
+  "files": [
+    {
+      "name": "2010_501+ 502-13_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbiN-FkKiJCw8kI72abnoQLMbcGkG-CE5OLhPXBL_ZMkjrCoWT_1UZJNZW94ReDbf&file_name=2010_501%2b+502-13_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/725/2010_501--502-13_2010_TT-BKHCN.pdf",
+      "sha256": "3c09c9f1ab77aa3d09a9678ccafeca820eab05fc659a363e4b65a0e8df0af157",
+      "bytes": 333465,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22269",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2016-tt-btttt-22269.htm",
+  "fetched_at": "2026-12-14T09:20:01.389173740Z",
+  "page_sha256": "8b67e6c12d0b7d4136f69d8b925610b9e522a5ce14ad0d0c0f11b41557a620d4",
+  "attrs": {
+    "Công báo": "149 + 150",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "48/2016/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn việc cấp giấy phép hoạt động báo in và báo điện tử, xuất bản thêm ấn phẩm, mở chuyên trang của báo điện tử, xuất bản phụ trương, xuất bản bản tin, xuất bản đặc san."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/149-150-22263.htm",
+  "cong_bao_title": "Công báo số 149 + 150 ngày 2017-02-21",
+  "files": [
+    {
+      "name": "48_2016_TT-BTTTT(16794).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZke9x0IFeZ-4LeTJbpLrwbFe8KObyzoWPnuu6w2N2yjxlcIXodS3cebvRNEd-5qQ&file_name=48_2016_TT-BTTTT(16794).pdf",
+      "path": "raw/congbao/22269/48_2016_TT-BTTTT-16794-.pdf",
+      "sha256": "fe7119a62b995805ddc6182fc9a5bf09a6f15df9de4988d5554f9361c1c35772",
+      "bytes": 829573,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

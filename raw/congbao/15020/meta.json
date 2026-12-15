@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15020",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2012-tt-bqp-15020.htm",
+  "fetched_at": "2026-12-14T13:53:27.038506294Z",
+  "page_sha256": "482f13d5aed8c7d42cd4faa422075981843ae488b008058b893349b0c2d102c8",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/02/2012",
+    "Ngày hiệu lực": "06/04/2012",
+    "Người ký": "THƯỢNG TƯỚNG LÊ HỮU ĐỨC",
+    "Số, ký hiệu": "13/2012/TT-BQP",
+    "Trích yếu": "quy định chế độ thanh toán tiền nghỉ phép đối với người hưởng lương làm việc trong các cơ quan, đơn vị quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-15013.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2012-03-12",
+  "files": [
+    {
+      "name": "2012_251 + 252-13_2012_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsIM8S4Jjcl-e_p_mWmUG0lO_XGAw65Lso72StU0CgQV-yYH1m2n6BYHe-OHSsmAUD2SWcUkVYWasKEAOa7lmtw~~&file_name=2012_251+%2b+252-13_2012_TT-BQP.pdf",
+      "path": "raw/congbao/15020/2012_251---252-13_2012_TT-BQP.pdf",
+      "sha256": "852f830cff28f019684016e395743809e95100cfb857402b64d7b04385dfc576",
+      "bytes": 279854,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

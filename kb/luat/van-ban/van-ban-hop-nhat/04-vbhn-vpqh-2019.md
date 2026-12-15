@@ -7,6 +7,8 @@ ngay_ban_hanh: 2019-01-04
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-04-vbhn-vpqh-28606.htm
 fetched_at: 2026-12-13T06:01:12.541041522+00:00
+linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 04/VBHN-VPQH: hợp nhất Pháp lệnh Thư viện.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:01:12.541041522+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Pháp lệnh Thư viện. |
+| Lĩnh vực (tự phân loại) | Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

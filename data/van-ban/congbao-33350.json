@@ -116,5 +116,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "11/2012/QH13",
+      "id": "congbao-2179"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "89/2013/NĐ-CP",
+      "id": "congbao-4163"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "78/2024/NĐ-CP",
+      "id": "congbao-42240"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

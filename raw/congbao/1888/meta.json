@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1888",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-111-2010-tt-btc-1888.htm",
+  "fetched_at": "2026-12-14T14:43:20.094936635Z",
+  "page_sha256": "1cf33dea4abd3a799124d1f1ac35d4fbcc3ed9724f5bfc9699c3d166548ce008",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2010",
+    "Ngày hiệu lực": "13/09/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "111/2010/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc nhóm 9503 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-1878.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2010-08-19",
+  "files": [
+    {
+      "name": "2010_497 + 498-111_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1Sa_QQQ8Dw4gL33S93XKK-80PbMNW_AP8e_LgbejX9czIbmTCFl58exKT9cDQZva&file_name=2010_497+%2b+498-111_2010_TT-BTC.pdf",
+      "path": "raw/congbao/1888/2010_497---498-111_2010_TT-BTC.pdf",
+      "sha256": "8af2f817cef235f04f7000095ba905458f66eef535d7a014c263306557d8425a",
+      "bytes": 290548,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

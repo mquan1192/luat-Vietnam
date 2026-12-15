@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29935",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2019-tt-bnnptnt-29935.htm",
+  "fetched_at": "2026-12-14T07:23:04.839463311Z",
+  "page_sha256": "f7d2ea5db26913b043a0018cdba8974ba04ed75bbe479127f41dbfff4c89d322",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2019",
+    "Ngày hiệu lực": "18/12/2019",
+    "Người ký": "TRẦN THANH NAM",
+    "Số, ký hiệu": "16/2019/TT-BNNPTNT",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 109/2018/NĐ-CP ngày 29 tháng 8 năm 2018 của Chính phủ về nông nghiệp hữu cơ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-29931.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2019-11-18",
+  "files": [
+    {
+      "name": "2019_901 + 902_16-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3OtfS3nRADv36O-SBjoAG6k59VBGKzcj5Uwm3tjK5FMOFlWjveEGKMVIsEYqzxOynl0hCRceBC47hRtiORTVIQ~~&file_name=2019_901+%2b+902_16-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_901 + 902_16-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3OtfS3nRADv36O-SBjoAG6qX1H6lOPKt7sn3A0x0AUMC48QZbeiKr2Uj6-FkJEd-co1dAeCk5LIMBxjREDLtRw~~&file_name=2019_901+%2b+902_16-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/29935/2019_901---902_16-2019-TT-BNNPTNT.doc",
+      "sha256": "f0dea6c330f87a3761a74b912a056bfc14e187bf95ba2a07acf97b8151c66af2",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

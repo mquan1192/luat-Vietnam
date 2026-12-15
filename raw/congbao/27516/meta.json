@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27516",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2018-tt-btttt-27516.htm",
+  "fetched_at": "2026-12-14T07:51:05.189531361Z",
+  "page_sha256": "6637cbeb07b0f3656f31b4c6d66bcd11b80c289f15fb2d335581e8104c8c4774",
+  "attrs": {
+    "Công báo": "1017 + 1018",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2018",
+    "Ngày hiệu lực": "01/12/2018",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "13/2018/TT-BTTTT",
+    "Trích yếu": "quy định Danh mục sản phẩm an toàn thông tin mạng nhập khẩu theo giấy phép và trình tự, thủ tục, hồ sơ cấp Giấy phép nhập khẩu sản phẩm an toàn thông tin mạng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1017-1018-27514.htm",
+  "cong_bao_title": "Công báo số 1017 + 1018 ngày 2018-11-02",
+  "files": [
+    {
+      "name": "2018_1017 + 1018_13-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWX8EzYMO6IV1UcGhLCEK0oAs7hi66GoSPTEWp6GVCA4QzJXp2hN1iwczU317nJMb30oyNgXf2_ZaKewdX9LWqg~~&file_name=2018_1017+%2b+1018_13-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_1017 + 1018_13-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWX8EzYMO6IV1UcGhLCEK0nXEAWfJphVTIEsTh5Vf5iwJAKp5oYibT9OwayBfEv6Byga3L7hzkRShIgAhRGdHMg~~&file_name=2018_1017+%2b+1018_13-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/27516/2018_1017---1018_13-2018-TT-BTTTT.doc",
+      "sha256": "d1db7dc43e1e503893460923311e0fda0498c7aa2d595b5fa31961b747d618fa",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

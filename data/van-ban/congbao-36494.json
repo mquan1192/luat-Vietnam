@@ -48,5 +48,16 @@
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "88/2019/NĐ-CP",
+      "id": "congbao-29992"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

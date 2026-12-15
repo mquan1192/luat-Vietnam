@@ -527,5 +527,23 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "28/2004/QH11",
+      "id": "vanban-13657"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "137/2013/NĐ-CP",
+      "id": "congbao-4707"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

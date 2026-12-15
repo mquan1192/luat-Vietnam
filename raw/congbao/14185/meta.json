@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14185",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-198-2011-tt-btc-14185.htm",
+  "fetched_at": "2026-12-14T13:55:42.368614068Z",
+  "page_sha256": "ca541296cc3f066b76fdb8d56a3b6e83db65b787237e33e76a819bba93ad0255",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "198/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn việc thu, quản lý, sử dụng, nộp ngân sách nhà nước phí hoa tiêu hàng hải và cơ chế đặt hàng cung ứng dịch vụ hoa tiêu hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-14171.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2012-01-27",
+  "files": [
+    {
+      "name": "2012_131 + 132-198_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9093A7D7ci6MeddaN4J-WW1OnRphTF7qzoII5ghBPpoCbrNLQ7SzT0THAHaP-HtoeFNq2jYE8XOddT_wlY2Pdw~~&file_name=2012_131+%2b+132-198_2011_TT-BTC.pdf",
+      "path": "raw/congbao/14185/2012_131---132-198_2011_TT-BTC.pdf",
+      "sha256": "2f9df96bfaf5cb3506b0a65df26f8f217258b75d7796a6a77ca70f88c4778372",
+      "bytes": 279984,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

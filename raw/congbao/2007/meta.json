@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2007",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2010-tt-bnnptnt-2007.htm",
+  "fetched_at": "2026-12-14T13:27:07.596930446Z",
+  "page_sha256": "02bfda8a961d9533bf3502352774781bb5e4b89344e966cce64d624e52b912ec",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/08/2010",
+    "Ngày hiệu lực": "25/09/2010",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "48/2010/TT-BNNPTNT",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Nghị định số 33/2010/NĐ-CP ngày 31/3/2010 của Chính phủ về quản lý hoạt động khai thác thủy sản của tổ chức, cá nhân Việt Nam trên các vùng biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-2000.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2010-08-23",
+  "files": [
+    {
+      "name": "2010_501+ 502-48_2010_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRu2mok9gistq1CYkBQp1DkhdFqF5VKYHk3tjMJy1EcJ5fLbC-YYEMl_rSeMb2ijfTFglU60oQRks8HexlHDIy5Q~~&file_name=2010_501%2b+502-48_2010_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/2007/2010_501--502-48_2010_TT-BNNPTNT.pdf",
+      "sha256": "1701669175b1592f821e37bf66c8f52d13f8885cbfb7f4ef1f363b1933926418",
+      "bytes": 476403,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

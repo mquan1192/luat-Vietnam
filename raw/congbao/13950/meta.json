@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13950",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2011-tt-btp-13950.htm",
+  "fetched_at": "2026-12-14T11:37:04.745681502Z",
+  "page_sha256": "6c8762c2d437686f6e1d9f76495b2e5a451d0c91ad32ea25594099add25b04f3",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2011",
+    "Ngày hiệu lực": "20/01/2012",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH",
+    "Số, ký hiệu": "22/2011/TT-BTP",
+    "Trích yếu": "hướng dẫn thực hiện một số thủ tục trong quản lý hành chính về thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-13947.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2012-01-08",
+  "files": [
+    {
+      "name": "2012_59 + 60-22_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREspcyBMyErPIrfBhmhOKdRIG8xqZfMrcmFuAQazfx_JyTLybxNYTU_6yCTDXE8z8&file_name=2012_59+%2b+60-22_2011_TT-BTP.pdf",
+      "path": "raw/congbao/13950/2012_59---60-22_2011_TT-BTP.pdf",
+      "sha256": "3abe8a4373fcb5aca57490a08f1603cbfe88585a43d64705fe54323e9aed33ec",
+      "bytes": 774550,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

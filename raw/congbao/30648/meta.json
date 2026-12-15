@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30648",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2020-tt-bnnptnt-30648.htm",
+  "fetched_at": "2026-12-14T07:11:20.845471503Z",
+  "page_sha256": "39c6bf6eee23ca365a0c5cb647087b09b1d992ba3d49dbb682b29b4d10ec2dc4",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/01/2020",
+    "Ngày hiệu lực": "05/03/2020",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "01/2020/TT-BNNPTNT",
+    "Trích yếu": "quy định về chế độ báo cáo định kỳ thuộc phạm vi quản lý nhà nước của Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-30647.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2020-02-10",
+  "files": [
+    {
+      "name": "2020_203 + 204_01-2020-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwwu2WCz8irPPCPxNhBjxRLMcaGU6mfiUmUpm0BpBWARa09aIxK6I8YjK5f_7dYpPxjIdZ3zxLsRP2LvTABfkMg~~&file_name=2020_203+%2b+204_01-2020-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2020_203 + 204_01-2020-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwwu2WCz8irPPCPxNhBjxRD3ICNE5C8JVJ41BHh3nchAk4-RbuiJPATwElDyZ0wgVr8FMn0nQRfFGIBbfLB2X5g~~&file_name=2020_203+%2b+204_01-2020-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30648/2020_203---204_01-2020-TT-BNNPTNT.doc",
+      "sha256": "4aacb3ef64c9d6cc84d101f6863d78d1a81f19dcd85f16c59236cb7616117db2",
+      "bytes": 2621440,
+      "content_type": "application/msword"
+    }
+  ]
+}

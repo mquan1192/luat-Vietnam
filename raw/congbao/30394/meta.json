@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30394",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2019-tt-bkhcn-30394.htm",
+  "fetched_at": "2026-12-14T07:23:30.770565566Z",
+  "page_sha256": "b8777ea756b12f5825d61b966bc09abfc5b02415b929eb0e9388b64082e8d9a8",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2019",
+    "Ngày hiệu lực": "13/12/2019",
+    "Người ký": "BÙI THẾ DUY",
+    "Số, ký hiệu": "10/2019/TT-BKHCN",
+    "Trích yếu": "quy định quản lý nhiệm vụ khoa học và công nghệ theo Nghị định thư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-30393.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2020-01-15",
+  "files": [
+    {
+      "name": "2020_37 + 38_10-2019-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlYICpx4j2L_qP5HLMAtMBXe0YWQTTalHuGVFDKY82OmNyfpOoOUAmKRUKzW6W5N-Ugj8bdLvEPMCGnVuK1Ww6w~~&file_name=2020_37+%2b+38_10-2019-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2020_37 + 38_10-2019-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlYICpx4j2L_qP5HLMAtMBQXWh9oRl2Fie4gE67_BQQOZwZ0E9zi3dFD0_R-7mLMzm-0PGeBxLAc8EEjIrnn1YA~~&file_name=2020_37+%2b+38_10-2019-TT-BKHCN.doc",
+      "path": "raw/congbao/30394/2020_37---38_10-2019-TT-BKHCN.doc",
+      "sha256": "69f8feaae906bb09c1a319e6db5c9b98da3117c7999541610080c2a549e649e5",
+      "bytes": 1523712,
+      "content_type": "application/msword"
+    }
+  ]
+}

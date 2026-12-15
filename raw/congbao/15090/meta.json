@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15090",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-162-2014-tt-btc-15090.htm",
+  "fetched_at": "2026-12-14T08:59:17.866716290Z",
+  "page_sha256": "c5a3688b61320570da3dd2556dbf690d1dd57802f812a908bab27b2842a1cd0c",
+  "attrs": {
+    "Công báo": "1067+1068",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "162/2014/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý, tính hao mòn tài sản cố định trong các cơ quan nhà nước, đơn vị sự nghiệp công lập và các tổ chức có sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10671068-15084.htm",
+  "cong_bao_title": "Công báo số 1067+1068 ngày 2014-12-19",
+  "files": [
+    {
+      "name": "2014_1067+1068-162_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYpOOcCahNDOBi50mluC48qbG3CZ2llxJebgmLGHolhEoaXHZnnTDrQaOD2xUuvpWhOlVmvDFtPBavCPzGN8wMw~~&file_name=2014_1067%2b1068-162_2014_TT-BTC.pdf",
+      "path": "raw/congbao/15090/2014_1067-1068-162_2014_TT-BTC.pdf",
+      "sha256": "57bf91869d8454f28760627a180466f4a032b02ca0d2e83a52992d8491f48e3a",
+      "bytes": 479037,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24874",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-241-2017-tt-bqp-24874.htm",
+  "fetched_at": "2026-12-14T08:32:59.835172216Z",
+  "page_sha256": "177019254ff490531ee236dfcf94d5ebafed12cf5282b400fd8bc68194a896e4",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2017",
+    "Ngày hiệu lực": "15/11/2017",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "241/2017/TT-BQP",
+    "Trích yếu": "quy định về tuyển chọn, tuyển dụng quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-24872.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2017-10-18",
+  "files": [
+    {
+      "name": "2017_781 + 782_241-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfsNJNOrUyBJDFW3ur5FuHuMJhWkBIUIxW6qjH_thjrbHZRisxP0el_y2ZDDQM-uBhQ-9ijIfuZJPmEbT_IT6VA~~&file_name=2017_781+%2b+782_241-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_781 + 782_241-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfsNJNOrUyBJDFW3ur5FuHl_RF7ew79tKOZSoM1Q_qIwTWR8luo38vku9zz6-BL2vuHJSZsyDwgWSmSyBUP-uEw~~&file_name=2017_781+%2b+782_241-2017-TT-BQP.doc",
+      "path": "raw/congbao/24874/2017_781---782_241-2017-TT-BQP.doc",
+      "sha256": "101ac9cea0f9b4dbd8f36abb9889f2033a3b670608fdcac78fa6218c81dd95d2",
+      "bytes": 83492864,
+      "content_type": "application/msword"
+    }
+  ]
+}

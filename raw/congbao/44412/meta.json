@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44412",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2025-tt-btnmt-44412.htm",
+  "fetched_at": "2026-12-14T05:05:21.859938950Z",
+  "page_sha256": "a40f63e6a3d35491d22e7c753621332151f0ea53a458bd50f93db44916d518e7",
+  "attrs": {
+    "Công báo": "499 + 500",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/02/2025",
+    "Ngày hiệu lực": "01/09/2025",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "04/2025/TT-BTNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về nước thải chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-44410.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2025-03-16",
+  "files": [
+    {
+      "name": "2025_499 + 500_04-2025-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDbcRz7Gm9SaPEcQNDvL-2MQmyj6wWZe5QoNfFFVUYP-r5DcQCLTmYZgqkVUkOHmxZ40vJOgoTb0GzAI_OjZcRg~~&file_name=2025_499+%2b+500_04-2025-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2025_499 + 500_04-2025-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDbcRz7Gm9SaPEcQNDvL-2N3lz9oz5xFK0peIxnDcbKnzY1Uk8KbZ_Jt6JXxh5et0FtDESAeSmM7mjhNJI0u1cw~~&file_name=2025_499+%2b+500_04-2025-TT-BTNMT.doc",
+      "path": "raw/congbao/44412/2025_499---500_04-2025-TT-BTNMT.doc",
+      "sha256": "b204bdfb38cfa79a6cda489406c4b26f93803262c35e4313b82481e1301c4bb3",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21235",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2016-tt-byt-21235.htm",
+  "fetched_at": "2026-12-14T09:36:51.863362240Z",
+  "page_sha256": "823bb2386a1c9a3700199b9e0d14c64a35f8b2748dbf83badc2154dc911a5718",
+  "attrs": {
+    "Công báo": "1169+1170",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "PHẠM LÊ TUẤN",
+    "Số, ký hiệu": "35/2016/TT-BYT",
+    "Trích yếu": "ban hành Danh mục và tỷ lệ, điều kiện thanh toán đối với dịch vụ kỹ thuật y tế thuộc phạm vi được hưởng của người tham gia bảo hiểm y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11691170-21232.htm",
+  "cong_bao_title": "Công báo số 1169+1170 ngày 2016-11-08",
+  "files": [
+    {
+      "name": "35_2016_TT-BYT(15759).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAaGIR-MFWyRUqGY3Aah9YKADm7R0HHJdIYwxm7NOzxx_cdp2YsyAh3SFf7qlqXYH&file_name=35_2016_TT-BYT(15759).pdf",
+      "path": "raw/congbao/21235/35_2016_TT-BYT-15759-.pdf",
+      "sha256": "a0ac24a97f7bc7176cdb20949d77637fece46b909d6360321650a7d870bea447",
+      "bytes": 19228244,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34567",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2021-tt-bldtbxh-34567.htm",
+  "fetched_at": "2026-12-14T06:32:13.865448151Z",
+  "page_sha256": "64fd980f8d345468d6a95f52c83dbe88c9c5cca644e003fbc23ccccdd1903826",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2021",
+    "Ngày hiệu lực": "15/11/2021",
+    "Người ký": "LÊ VĂN THANH",
+    "Số, ký hiệu": "12/2021/TT-BLĐTBXH",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn thang máy thuộc thẩm quyền quản lý của Bộ Lao động - Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-34565.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2021-10-21",
+  "files": [
+    {
+      "name": "2021_857 + 858_12-2021-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA7SSn6g9KZ3p3WpqmvqjWehUBcIUmCNVIQZ8BRtwAkltR28XGiLY-LxGE6k0QepSyZTwpVFKvBHK0e_df_EykA~~&file_name=2021_857+%2b+858_12-2021-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2021_857 + 858_12-2021-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA7SSn6g9KZ3p3WpqmvqjWXbOJMIw9JNLFUWCifTcfEHjjJMAadoU1LOD60WXHPEPiUjrbRzeVtHtjNaEb-lyuw~~&file_name=2021_857+%2b+858_12-2021-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/34567/2021_857---858_12-2021-TT-BLĐTBXH.doc",
+      "sha256": "de8d39c7d7d1a9be9013d0a2b9f1e2a364032ecd0676c494477cb0ba03d6c015",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

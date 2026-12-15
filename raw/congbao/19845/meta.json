@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "19845",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2016-tt-bkhcn-19845.htm",
+  "fetched_at": "2026-12-14T09:14:25.412768230Z",
+  "page_sha256": "447f9c412b2326cb62418b5654128c590533f1ccbd0f6ebd030f4093ec1f37c8",
+  "attrs": {
+    "Công báo": "401 + 402 , 403 + 404",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/04/2016",
+    "Ngày hiệu lực": "08/06/2016",
+    "Người ký": "PHẠM CÔNG TẠC",
+    "Số, ký hiệu": "07/2016/TT-BKHCN",
+    "Trích yếu": "quy định quản lý Chương trình hỗ trợ ứng dụng, chuyển giao tiến bộ khoa học và công nghệ thúc đẩy phát triển kinh tế - xã hội nông thôn, miền núi, vùng dân tộc thiểu số giai đoạn 2016 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-19842.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2016-06-23",
+  "files": [
+    {
+      "name": "07_2016_TT-BKHCN(14316).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjYpywdLkFHrFcqHPvnDw5sj82fMW5okefeqmEXRSnExpVLrCpRLvD5GnMimAC-xA&file_name=07_2016_TT-BKHCN(14316).pdf",
+      "path": "raw/congbao/19845/07_2016_TT-BKHCN-14316-.pdf",
+      "sha256": "931eeacf0f1999cffe9292da46927bce30c3700724b50a30ae83539f1424af8c",
+      "bytes": 1124908,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "07_2016_TT-BKHCN(14319).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjYpywdLkFHrFcqHPvnDw5nLpmV8f7quHhrVewumDQwJ2ytZnVbp7-h_IBzOnqRTE&file_name=07_2016_TT-BKHCN(14319).pdf",
+      "path": "raw/congbao/19845/07_2016_TT-BKHCN-14319-.pdf",
+      "sha256": "42f23fd6418e47e50e0463c02505492ce8f04ba6a716adf2440e4d879ca5a088",
+      "bytes": 631739,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

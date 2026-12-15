@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9950",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2011-tt-btc-9950.htm",
+  "fetched_at": "2026-12-14T12:24:28.098654243Z",
+  "page_sha256": "fc7e8302b97d24f6a77413f48ccf9e9a6a5d7ada8815a43f9dbc295ff8902679",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/05/2011",
+    "Ngày hiệu lực": "28/06/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "64/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 19/2011/QĐ-TTg ngày 23 tháng 3 năm 2011 của Thủ tướng Chính phủ về việc thí điểm tiếp nhận bản khai hàng hóa, các chứng từ khác có liên quan và thông quan điện tử đối với tàu biển nhập cảnh, xuất cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-10781.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2011-06-03",
+  "files": [
+    {
+      "name": "2011_349 + 350-64_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoLBOVlPtcU9iYawmipJw39CTN1NLyWEuPAJsY1zedbi7v7et6JmsV-s3keshLNT5&file_name=2011_349+%2b+350-64_2011_TT-BTC.pdf",
+      "path": "raw/congbao/9950/2011_349---350-64_2011_TT-BTC.pdf",
+      "sha256": "6f118c2e2ad671a3a4734bb8a62421089034688a2f3d402b9262da7593890ef0",
+      "bytes": 401225,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

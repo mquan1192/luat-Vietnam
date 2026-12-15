@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45644",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2025-tt-bxd-45644.htm",
+  "fetched_at": "2026-12-14T04:56:36.463191095Z",
+  "page_sha256": "b06e2d962761f1437719bc580b5e9e14d901bc7413cf7b0b055a13c9ae56be4d",
+  "attrs": {
+    "Công báo": "1007 + 1008 , 1009 + 1010",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2025",
+    "Ngày hiệu lực": "01/09/2025",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "14/2025/TT-BXD",
+    "Trích yếu": "quy định về đào tạo lái xe; bồi dưỡng, kiểm tra, cấp chứng chỉ bồi dưỡng kiến thức pháp luật về giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1007-1008-45639.htm",
+  "cong_bao_title": "Công báo số 1007 + 1008 ngày 2025-07-29",
+  "files": [
+    {
+      "name": "2025_1007 + 1008_14-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrzNQT0Ylzzfw-fmQKuwVwH2wT4NUNvGqfqknoPcOjcoMSnB8ODX5FJdWWUn3vkjRZ17jKEO_pb-oBkCH3r5AAA~~&file_name=2025_1007+%2b+1008_14-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_1007 + 1008_14-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrzNQT0Ylzzfw-fmQKuwVwPoJov0enljuFcmv5At25jD0ZNKNhhj6k2gv7Q5QmbExgz36BTzXYlyE0BtERhxwSA~~&file_name=2025_1007+%2b+1008_14-2025-TT-BXD.doc",
+      "path": "raw/congbao/45644/2025_1007---1008_14-2025-TT-BXD.doc",
+      "sha256": "1f77fa3bb0ac007add41d0e1dd2f9a2889e2cee590185d9c396e50818357dcd1",
+      "bytes": 1135104,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1009 + 1010_14-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrzNQT0Ylzzfw-fmQKuwVwOpxEoJTwrtjBq1mmiieYxjit_N18f1Ce36nrxD6ko0NmEH_WDwB512rcUwqf5cuBg~~&file_name=2025_1009+%2b+1010_14-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_1009 + 1010_14-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrzNQT0Ylzzfw-fmQKuwVwJzO86KS9L5KmGAk-oozX2IzK8jvl0M3ofvrrVWn-KEGM-OGJBXu9HND2Av-1X9RIQ~~&file_name=2025_1009+%2b+1010_14-2025-TT-BXD.doc",
+      "path": "raw/congbao/45644/2025_1009---1010_14-2025-TT-BXD.doc",
+      "sha256": "d29df26137774fec2870c21bcda0f94599929305b4964ec02b3a0f880f61c288",
+      "bytes": 1828864,
+      "content_type": "application/msword"
+    }
+  ]
+}

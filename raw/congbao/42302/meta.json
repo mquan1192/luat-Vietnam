@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42302",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2024-tt-btc-42302.htm",
+  "fetched_at": "2026-12-14T05:28:11.767378131Z",
+  "page_sha256": "a27936847e1cbdcdd14ca17e45954a370dc307ad023af3c0f8cb4f03cdc38904",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "45/2024/TT-BTC",
+    "Trích yếu": "ban hành phương pháp định giá chung đối với hàng hóa, dịch vụ do Nhà nước định giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-42299.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2024-07-25",
+  "files": [
+    {
+      "name": "2024_857 + 858_45-2024-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRB_uggk2KhEn0jD3puYsIC_y11u-ScRq6B4MPAeUauuYcTj7fFQ_tKKwiWf6C2T8FcERjRdMubjCJYgnwUi-xw~~&file_name=2024_857+%2b+858_45-2024-TT-BTC.pdf"
+    },
+    {
+      "name": "2024_857 + 858_45-2024-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRB_uggk2KhEn0jD3puYsIPerVnoS8xnz2ETzAonZX8eHGoduAP4WNr8r1zu9_g4RC4LqZiGh6cJSGKBoiUtuKA~~&file_name=2024_857+%2b+858_45-2024-TT-BTC.doc",
+      "path": "raw/congbao/42302/2024_857---858_45-2024-TT-BTC.doc",
+      "sha256": "4b9ff8f144882c3d0191c5e9f41fc359d6ffe8d9598a87e0d88319d674ed6064",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2543",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-btttt-2543.htm",
+  "fetched_at": "2026-12-14T13:09:50.587446508Z",
+  "page_sha256": "beba6ac6229a0d300c5ee46f456035619cdf27f393dd2be54688536035819722",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2013",
+    "Ngày hiệu lực": "10/02/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "23/2013/TT-BTTTT",
+    "Trích yếu": "quy định về quản lý điểm truy nhập Internet công cộng và điểm cung cấp dịch vụ trò chơi điện tử công cộng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-2537.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2014-01-16",
+  "files": [
+    {
+      "name": "2014_109 + 110-23_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVVTF-MQaRYViubb9ctOBzNCtRfmcUegkPMcj7bWwpYVONDVu33KozIRrgA4X6B5glqTrljFiE4nwG3FfmxwZHw~~&file_name=2014_109+%2b+110-23_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/2543/2014_109---110-23_2013_TT-BTTTT.pdf",
+      "sha256": "09284c151d34f1bba072b3e6fa5bc7d638e86695654b8726305540b481c19159",
+      "bytes": 431254,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

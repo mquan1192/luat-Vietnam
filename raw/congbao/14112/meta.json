@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14112",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-67-2011-tt-bgddt-14112.htm",
+  "fetched_at": "2026-12-14T13:55:51.990334246Z",
+  "page_sha256": "d9c0147002403b6b0f1129c1f5ca89e853f7a82ca83e10638708b4742611fe28",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "14/02/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "67/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về Tiêu chuẩn đánh giá trường tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-14108.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2012-01-22",
+  "files": [
+    {
+      "name": "2012_109 + 110-67_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCWOzsqanQgUKO9vYRwfMQOiGx3wFe6V3G3i-rq-xiLP3jFFuIFb-_HccfPAWrowyw0nxqldXKSQDHBb19KwYmw~~&file_name=2012_109+%2b+110-67_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/14112/2012_109---110-67_2011_TT-BGDĐT.pdf",
+      "sha256": "79031bcb59e1dca8fa01dfc36a6e42417b59a52e02040c664dd18a2624160ddf",
+      "bytes": 271187,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

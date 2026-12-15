@@ -609,5 +609,16 @@
         "| NGƯỜI LẬP (Ký, ghi rõ họ và tên) | …………, ngày … tháng… năm …… TM. UBND XÃ (PHƯỜNG/ĐẶC KHU) ...... (Ký tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "112/2017/NĐ-CP",
+      "id": "congbao-24873"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

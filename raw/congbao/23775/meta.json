@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23775",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2017-tt-bxd-23775.htm",
+  "fetched_at": "2026-12-14T09:05:25.216808765Z",
+  "page_sha256": "7dfb9a82219a9eb10183472923707ca20e1115da9ab0ed413d5fb44da6656058",
+  "attrs": {
+    "Công báo": "359 + 360",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2017",
+    "Ngày hiệu lực": "15/05/2017",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "04/2017/TT-BXD",
+    "Trích yếu": "quy định về quản lý an toàn lao động trong thi công xây dựng công trình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/359-360-23774.htm",
+  "cong_bao_title": "Công báo số 359 + 360 ngày 2017-05-19",
+  "files": [
+    {
+      "name": "2017_359 + 360_04-2017-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpZVrdwKEMxbzm2J_PQc-KHS41VAOQyc5rDywsA7v3MdqFOWF3MfaYsl2eN0w6HvBIKOTmqSQZhnKsck0wHbDUw~~&file_name=2017_359+%2b+360_04-2017-TT-BXD.pdf"
+    },
+    {
+      "name": "2017_359 + 360_04-2017-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpZVrdwKEMxbzm2J_PQc-KCNGhOHymzdO8hGTFlM45pvtivyCA2iZVYgfZIdG7F0YrzW7u_ZsAh4CNDIq6eeLHg~~&file_name=2017_359+%2b+360_04-2017-TT-BXD.doc",
+      "path": "raw/congbao/23775/2017_359---360_04-2017-TT-BXD.doc",
+      "sha256": "7a77f9ce78e04b529deeef0a66dc64371961bf74b293ba137b6a16259e59fb7d",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

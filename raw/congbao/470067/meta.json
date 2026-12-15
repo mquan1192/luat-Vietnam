@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470067",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2026-tt-bxd-470067.htm",
+  "fetched_at": "2026-12-14T04:21:59.190439861Z",
+  "page_sha256": "dacf83f9d7fc16019f08d3ce01ac21dbeb3dc4393e871f69429e77f62bd0d40b",
+  "attrs": {
+    "Công báo": "439",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "52/2026/TT-BXD",
+    "Trích yếu": "Hướng dẫn về cảng hàng không và bãi cất, hạ cánh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/439-47368.htm",
+  "cong_bao_title": "Công báo số 439 ngày 2026-07-26",
+  "files": [
+    {
+      "name": "2026_439_52/2026/TT-BXD.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwGvIkjMBAWPvuah5lXWFI79lhI_y8U8uRwV0-gCitvsDBG9s2vmGh1KZJKY_vXap6hiPFSGkI4Jve9dh0sudA0w~~&file_name=2026_439_52%2f2026%2fTT-BXD.docx",
+      "path": "raw/congbao/470067/2026_439_52-2026-TT-BXD.docx",
+      "sha256": "7bf7f0ed304a15a1a6f0898d5255377ea465ac981c9dd19e1eb7f482707574d8",
+      "bytes": 517575,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_439_52/2026/TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwGvIkjMBAWPvuah5lXWFI72dYE9p1iQt2uPdxPim1wYV5Q06O4vLxWMKG18rhT7B41CLrJdbbiMEiilGAUZmdnQ~~&file_name=2026_439_52%2f2026%2fTT-BXD.pdf"
+    }
+  ]
+}

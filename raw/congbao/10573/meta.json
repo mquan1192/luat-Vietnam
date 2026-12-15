@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10573",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-28-2011-qd-ttg-10573.htm",
+  "fetched_at": "2026-12-14T14:05:38.100277455Z",
+  "page_sha256": "c72b251e2ad50300e749b4a91eeedbb9ceb8bbc164a97f84c867a431b1f1a930",
+  "attrs": {
+    "Công báo": "345 + 346",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "17/05/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "28/2011/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục dịch vụ xuất, nhập khẩu Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-346-10572.htm",
+  "cong_bao_title": "Công báo số 345 + 346 ngày 2011-05-31",
+  "files": [
+    {
+      "name": "2011_345 + 346-28_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQFZLh5yuTPiarYDqvv6xsVlrQrDxt_WPv66uwXM06aaYjj4oVh1o0t_FQAs9cycT&file_name=2011_345+%2b+346-28_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/10573/2011_345---346-28_2011_QĐ-TTg.pdf",
+      "sha256": "6a50b79b6e283ccf6b165b7183ffab64619b1d072f437a227285db956186ee06",
+      "bytes": 315510,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20960",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2016-tt-bxd-20960.htm",
+  "fetched_at": "2026-12-14T09:38:00.421513597Z",
+  "page_sha256": "7a9676b2ac8238ba8893f29296fdaddd6e2014895882701bcf7c4af4d602a932",
+  "attrs": {
+    "Công báo": "1019+1020",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2016",
+    "Ngày hiệu lực": "25/10/2016",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "25/2016/TT-BXD",
+    "Trích yếu": "về việc công bố danh mục và mã số HS vật liệu amiăng thuộc nhóm amfibole cấm nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10191020-20954.htm",
+  "cong_bao_title": "Công báo số 1019+1020 ngày 2016-09-29",
+  "files": [
+    {
+      "name": "25_2016_TT-BXD(15465).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ-yvXiIUcuAsB4K4GK0TZGUkM9cPoghUe7B1IiYVw8_mwowynagdbxeTuJUpcZqp&file_name=25_2016_TT-BXD(15465).pdf",
+      "path": "raw/congbao/20960/25_2016_TT-BXD-15465-.pdf",
+      "sha256": "ffd7d9601d3aaeddab1da3df51be7b3bbd86039735c6f4979d559b154be478ae",
+      "bytes": 275141,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

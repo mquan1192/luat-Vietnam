@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22464",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2017-tt-btnmt-22464.htm",
+  "fetched_at": "2026-12-14T09:07:30.493692697Z",
+  "page_sha256": "160f8ceece709fe8e1cfd21675a21e92e2b49c8c2ed8821bc4d3cf0e6dea9659",
+  "attrs": {
+    "Công báo": "199 + 200",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/03/2017",
+    "Ngày hiệu lực": "24/04/2017",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "02/2017/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật và định mức kinh tế - kỹ thuật lập báo cáo hiện trạng môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/199-200-22463.htm",
+  "cong_bao_title": "Công báo số 199 + 200 ngày 2017-03-24",
+  "files": [
+    {
+      "name": "02_2017_TT-BTNMT(16983).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrqAfxpLufjlAT4XvUbIqkcqWjU7u1yo12i95dYeO9bGbrmMAERioUgcCV9bKxYLE&file_name=02_2017_TT-BTNMT(16983).pdf",
+      "path": "raw/congbao/22464/02_2017_TT-BTNMT-16983-.pdf",
+      "sha256": "1a1592d7ca17087bc1e16a6d3e489d745f241f78342d4e993b0f3e1409feb072",
+      "bytes": 913217,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

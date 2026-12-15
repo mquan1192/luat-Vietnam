@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28267",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-134-2018-tt-btc-28267.htm",
+  "fetched_at": "2026-12-14T07:39:04.480517383Z",
+  "page_sha256": "2e2205c1003edf18112a47f698a3e755ff642a99c56ed5dc12de696181c6e6fe",
+  "attrs": {
+    "Công báo": "145 + 146",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "134/2018/TT-BTC",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia đối với xuồng (tàu) cao tốc dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/145-146-28266.htm",
+  "cong_bao_title": "Công báo số 145 + 146 ngày 2019-02-05",
+  "files": [
+    {
+      "name": "2019_145 + 146_134-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwoRHfEjg3Na3JXWls6t2OiI9XaTBibSIUn8-cJnguTb-rGayz3qabKwzYvREX6FagK1P28pVGM3LWLyeoTVuhg~~&file_name=2019_145+%2b+146_134-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_145 + 146_134-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwoRHfEjg3Na3JXWls6t2Om-q_F0V6yrVAG86-RSc-zjiUWdnnZIJ9YYNoiF5xbsnCNjXlRSbb6coJF_c13D1nQ~~&file_name=2019_145+%2b+146_134-2018-TT-BTC.doc",
+      "path": "raw/congbao/28267/2019_145---146_134-2018-TT-BTC.doc",
+      "sha256": "7d02a3a9808d977f740978a756f208feb840cced06cc66489750fedb84d863f1",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3630",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2013-tt-byt-3630.htm",
+  "fetched_at": "2026-12-14T13:31:09.164175195Z",
+  "page_sha256": "67df937191752c3feed89e9bef1a72d73e221e31d04e2b3049e21047fbf1cce3",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/03/2013",
+    "Ngày hiệu lực": "01/05/2013",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "07/2013/TT-BYT",
+    "Trích yếu": "quy định tiêu chuẩn, chức năng, nhiệm vụ của nhân viên y tế thôn, bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-3622.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2013-03-29",
+  "files": [
+    {
+      "name": "2013_177 + 178-07_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvc-AWpCW7HCSziDp7MpwuMT4n3O-d5-BSKbnHbmh9Rd8N2gOu6x7-oLYHHdR-ofx&file_name=2013_177+%2b+178-07_2013_TT-BYT.pdf",
+      "path": "raw/congbao/3630/2013_177---178-07_2013_TT-BYT.pdf",
+      "sha256": "cce54a149e44b0ed94d44ebe2e4e794e5857995794d89939772c4c118ca93022",
+      "bytes": 240926,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27770",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2018-tt-bgddt-27770.htm",
+  "fetched_at": "2026-12-14T07:51:50.584269926Z",
+  "page_sha256": "09694ba13c2aa5fbf01f04a7ad3d7ce6477857f6b43c45c2d8a43bd612131ba2",
+  "attrs": {
+    "Công báo": "1121 + 1122",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2018",
+    "Ngày hiệu lực": "23/11/2018",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "26/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định chuẩn nghề nghiệp giáo viên mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1121-1122-27768.htm",
+  "cong_bao_title": "Công báo số 1121 + 1122 ngày 2018-12-18",
+  "files": [
+    {
+      "name": "2018_1121 + 1122_26-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU1JDgSWI2FlHesQvqE_C18Ce37RyNrFkpCuj_x5d2vwLXQG23H-MwUINlR3Yc8FGRPw349y9FKWWLb7ffHKl-g~~&file_name=2018_1121+%2b+1122_26-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_1121 + 1122_26-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU1JDgSWI2FlHesQvqE_C18_kaclnD2Hr2R4ckeKwYlGOPaqZtXC6wBymYN5Xi1xVz7Byi0AlP3JuOSp8R4PxIg~~&file_name=2018_1121+%2b+1122_26-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27770/2018_1121---1122_26-2018-TT-BGDĐT.doc",
+      "sha256": "602294f9b5b0fc09f385e6745d1a39e654453a1fa02d0f39f4b3c54475d87481",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

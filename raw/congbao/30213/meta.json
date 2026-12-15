@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30213",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2019-tt-btttt-30213.htm",
+  "fetched_at": "2026-12-14T07:19:24.770184881Z",
+  "page_sha256": "e7ef65b7f16573fc53a69f0b9cc72d7c0599d682b071f5123a02a1c9c1ae93d2",
+  "attrs": {
+    "Công báo": "985 + 986",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2019",
+    "Ngày hiệu lực": "28/01/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "17/2019/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 17/2012/TT-BTTTT ngày 05 tháng 11 năm 2012 của Bộ trưởng Bộ Thông tin và Truyền thông quy định việc tổ chức và đảm bảo thông tin liên lạc phục vụ công tác chỉ đạo, điều hành phòng, chống thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/985-986-30211.htm",
+  "cong_bao_title": "Công báo số 985 + 986 ngày 2019-12-23",
+  "files": [
+    {
+      "name": "2019_985 + 986_17-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhiDt1NMprLUCGJRGq0wXaweJhyWm1oBFVC0KHaZZR8RREBN6eHu9yiY0ej-23v3m_f7yGRICCsFIntulLgHPSg~~&file_name=2019_985+%2b+986_17-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_985 + 986_17-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhiDt1NMprLUCGJRGq0wXa8zogALkJjj6oqHskVguAE5XsqaWA2plalUiF1-JksgyUNwezk6l5y1EoGNm4eY-vg~~&file_name=2019_985+%2b+986_17-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/30213/2019_985---986_17-2019-TT-BTTTT.doc",
+      "sha256": "4ef501e5479dd682d34f7445d9682db1ac6108a8754b777238f2fe59b86c4478",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

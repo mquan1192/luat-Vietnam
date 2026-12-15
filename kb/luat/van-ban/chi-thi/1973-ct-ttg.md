@@ -7,6 +7,7 @@ ngay_ban_hanh: 2011-11-07
 ngay_hieu_luc: 2011-11-07
 nguon: https://congbao.chinhphu.vn/van-ban/chi-thi-so-1973-ct-ttg-1082.htm
 fetched_at: 2026-12-14T00:06:12.574157380+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Chỉ thị số 1973/CT-TTg: về việc tiếp tục đẩy mạnh việc học tập và làm theo tấm gương đạo đức Hồ Chí Minh.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-14T00:06:12.574157380+00:00
 | Ngày hiệu lực | 07/11/2011 |
 | Người ký | NGUYỄN TẤN DŨNG |
 | Trích yếu | về việc tiếp tục đẩy mạnh việc học tập và làm theo tấm gương đạo đức Hồ Chí Minh. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

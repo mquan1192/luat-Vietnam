@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27913",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2018-tt-btnmt-27913.htm",
+  "fetched_at": "2026-12-14T07:49:40.199585028Z",
+  "page_sha256": "ea941098ca62617c5f03bef57208a94ecf14939ca31a85f348a881affbf68615",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "17/2018/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật thành lập, cập nhật bộ bản đồ chuẩn biên giới quốc gia và thể hiện đường biên giới quốc gia, chủ quyền lãnh thổ quốc gia trên các sản phẩm đo đạc và bản đồ, xuất bản phẩm bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-27910.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2019-01-02",
+  "files": [
+    {
+      "name": "2019_05 + 06_17-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-CrnHKk2RCjz5PI9ZnwoZHlb6TWaiRA3itNpGTuo9xlariypsVBIrDlj-u0tAgkgJVGy8fWxMdJsHoHYzOxarg~~&file_name=2019_05+%2b+06_17-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_05 + 06_17-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-CrnHKk2RCjz5PI9ZnwoZGJhFrWwpei-jOsEGnCHrRTBngY-YrCvO-z4oMrO2h5kbPc8eWFGDE3c1omW1slNyQ~~&file_name=2019_05+%2b+06_17-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27913/2019_05---06_17-2018-TT-BTNMT.doc",
+      "sha256": "4bd5e37f6b2a8fd2ebf7a75be5f6cd6f826adc447a9e137be102e174b7ade385",
+      "bytes": 4030464,
+      "content_type": "application/msword"
+    }
+  ]
+}

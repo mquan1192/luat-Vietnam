@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39646",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2023-tt-btc-39646.htm",
+  "fetched_at": "2026-12-14T05:53:21.909439813Z",
+  "page_sha256": "d638047351a686e78503d3f682d686fbaee593c9878b3b1bef05bcccb7e4bfe1",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2023",
+    "Ngày hiệu lực": "21/07/2023",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "36/2023/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí chứng nhận xuất xứ hàng hóa (C/O)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-39645.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2023-07-04",
+  "files": [
+    {
+      "name": "2023_801 + 802_36-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQdVGbdDpV1xtp2Eqw8y3dCejGysUGGVjM3P4HdWcsG9dN-IGwMRZVtwD2q8CpRQBUgMuQWJ1EPVpSfv2H-aBiw~~&file_name=2023_801+%2b+802_36-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_801 + 802_36-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQdVGbdDpV1xtp2Eqw8y3dID9GAQCccwSXP9v0jTDge2yvIZagxAm2NOHgSSU30hmVs0DXOeKrz8uSW6u3VPaNA~~&file_name=2023_801+%2b+802_36-2023-TT-BTC.doc",
+      "path": "raw/congbao/39646/2023_801---802_36-2023-TT-BTC.doc",
+      "sha256": "a58bc2d8f8bc88c83c4e44925de7422391bcd51cd253ef2dea55c05398a0ce3d",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

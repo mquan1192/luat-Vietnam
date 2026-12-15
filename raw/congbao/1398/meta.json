@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1398",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2013-tt-btp-1398.htm",
+  "fetched_at": "2026-12-14T11:36:52.591010814Z",
+  "page_sha256": "4c992d4cdd2ddb2ace1f3912f46530134325ece8364c660fbc971a8f7e802071",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/01/2013",
+    "Ngày hiệu lực": "20/02/2013",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "01/2013/TT-BTP",
+    "Trích yếu": "hướng dẫn Chế độ báo cáo thống kê thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-1352.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2013-01-27",
+  "files": [
+    {
+      "name": "2013_55 + 56-01_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ7yKx_OHqsirN_UgvM4fes8DzdvUvlTbKs9djXAyo7iw3zn6uVTCobNFmpPuq7To&file_name=2013_55+%2b+56-01_2013_TT-BTP.pdf",
+      "path": "raw/congbao/1398/2013_55---56-01_2013_TT-BTP.pdf",
+      "sha256": "632ac7e5508e793be171215661679e6cc258a06de234548c87f588846d2bfa49",
+      "bytes": 983896,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

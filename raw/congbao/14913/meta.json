@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14913",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-64-2012-ttlt-btc-btnmt-14913.htm",
+  "fetched_at": "2026-12-14T14:55:43.198728373Z",
+  "page_sha256": "6d20d5009ef7ae40d9282436b1ae0c5719a1ecf95181b5869625d31edc0bfcd1",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "25/04/2012",
+    "Ngày hiệu lực": "10/06/2012",
+    "Người ký": "NGUYỄN LINH NGỌC - VŨ THỊ MAI",
+    "Số, ký hiệu": "64/2012/TTLT-BTC-BTNMT",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư liên tịch số 186/2009/TTLT-BTC- BTNMT ngày 28/9/2009 của Liên Bộ Tài chính - Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-15849.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2012-05-14",
+  "files": [
+    {
+      "name": "2012_365 + 366-64_2012_TTLT-BTC-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsHwsu6DoWAiOWYua1EqkSmAQ7EXHa_axxVEeZmQYp47AcVzNknkK3ngPkd6Brr019Opea3NC09OrrdbiNbo2CQ~~&file_name=2012_365+%2b+366-64_2012_TTLT-BTC-BTNMT.pdf",
+      "path": "raw/congbao/14913/2012_365---366-64_2012_TTLT-BTC-BTNMT.pdf",
+      "sha256": "1873b33ed7640296b8ad608784964abd7e932b76dc7e47b1c09463b7a0230cec",
+      "bytes": 221894,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

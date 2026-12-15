@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5028",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2010-tt-bca-5028.htm",
+  "fetched_at": "2026-12-14T14:39:41.188429774Z",
+  "page_sha256": "26e332884eefae916da1ead89f7a352cf037cf0011a613c9c9e23689881e4ddc",
+  "attrs": {
+    "Công báo": "688 + 689",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/10/2010",
+    "Ngày hiệu lực": "06/12/2010",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "37/2010/TT-BCA",
+    "Trích yếu": "quy định quy trình đăng ký xe."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/688-689-5018.htm",
+  "cong_bao_title": "Công báo số 688 + 689 ngày 2010-11-23",
+  "files": [
+    {
+      "name": "2010_688 + 689-37_2010_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjCs_8DMPjy4jZC6Ka1miLpu5k-rHedq7NfkJXSw-vStmH4xJp0lTjHfuwaJS8786&file_name=2010_688+%2b+689-37_2010_TT-BCA.pdf",
+      "path": "raw/congbao/5028/2010_688---689-37_2010_TT-BCA.pdf",
+      "sha256": "23c91b30e99faba5914b978fb6b79acbc9ef968a8cd4a76b243534254fbd24bb",
+      "bytes": 404941,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

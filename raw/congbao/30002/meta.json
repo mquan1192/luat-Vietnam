@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30002",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2019-tt-bxd-30002.htm",
+  "fetched_at": "2026-12-14T07:22:26.827255383Z",
+  "page_sha256": "dbee3bfa26385643fe2f0b47b797131b4a2fa91072c1f748053b41d63b6ddcfd",
+  "attrs": {
+    "Công báo": "921 + 922",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "08/2019/TT-BXD",
+    "Trích yếu": "quy định về giám sát, quản lý chất lượng các công trình được đầu tư xây dựng theo hình thức đối tác công tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/921-922-30001.htm",
+  "cong_bao_title": "Công báo số 921 + 922 ngày 2019-12-02",
+  "files": [
+    {
+      "name": "2019_921 + 922_08-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnaS5yDqbbu2TgeS8LJrZcRvq9wXeVEs3WknY8BmpDfNUcPwEfc2XEY6qT8a_7Ini3qmE5PCCTisp0i1CC0LuEg~~&file_name=2019_921+%2b+922_08-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2019_921 + 922_08-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnaS5yDqbbu2TgeS8LJrZcQEaK6YnNi3G7M7yERjryThvbytkVVYixLdlBv5Tb7QA5BwlDVI8_EGZf8TA_N1nZw~~&file_name=2019_921+%2b+922_08-2019-TT-BXD.doc",
+      "path": "raw/congbao/30002/2019_921---922_08-2019-TT-BXD.doc",
+      "sha256": "1e85da6f989b9d7c10eec771e17d6f10eeda6775e8f7acd8e84035ada994389a",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

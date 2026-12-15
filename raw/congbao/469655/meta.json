@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469655",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2026-tt-bca-469655.htm",
+  "fetched_at": "2026-12-14T04:29:29.050155642Z",
+  "page_sha256": "24ccf373a7d453b60c750dbb4612df14b4d7552ca62483faffe744c9d2abf4a5",
+  "attrs": {
+    "Công báo": "323",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "56/2026/TT-BCA",
+    "Trích yếu": "Quy định quản lý, theo dõi người bị cấm đi khỏi nơi cư trú"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/323-47243.htm",
+  "cong_bao_title": "Công báo số 323 ngày 2026-06-11",
+  "files": [
+    {
+      "name": "2026_323_56/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw_010Oi7ABiE675Rd7dxItzoS_dJecacGluajySeFCZ72FJqAHJH5DfRjqVrscegwbqUPR2gFJUMdx8cET36AzQ~~&file_name=2026_323_56%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/469655/2026_323_56-2026-TT-BCA.docx",
+      "sha256": "c5c4d130b2022fb58b6eacc283d35ecae576381190a9eb012328232548078fa2",
+      "bytes": 73805,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_323_56/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw_010Oi7ABiE675Rd7dxIt7nw_BsMwkLfFYdGTh3b2rH4XvhC1DuMLfJF6kkgsmEKbP1KBGHd_evkpHVugD-l6A~~&file_name=2026_323_56%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

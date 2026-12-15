@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "43964",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2025-tt-bldtbxh-43964.htm",
+  "fetched_at": "2026-12-14T05:09:23.768515183Z",
+  "page_sha256": "2a89009c6f10b74b144f074cd8c61c0fad78e491d2142c50e77da6e8173957a6",
+  "attrs": {
+    "Công báo": "233 + 234 , 235 + 236",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/01/2025",
+    "Ngày hiệu lực": "25/02/2025",
+    "Người ký": "NGUYỄN BÁ HOAN",
+    "Số, ký hiệu": "02/2025/TT-BLĐTBXH",
+    "Trích yếu": "quy định Chế độ báo cáo thống kê Ngành Lao động - Thương binh và Xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/233-234-43963.htm",
+  "cong_bao_title": "Công báo số 233 + 234 ngày 2025-02-02",
+  "files": [
+    {
+      "name": "2025_233 + 234_02-2025-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt49Skbcx5VTe0Id9qx81UH8f-X0HAT569dgn-MkzrpQ5qJcl-D9voK9fOG16kzEr9Y8nis86_IRwK3I9mvHEhg~~&file_name=2025_233+%2b+234_02-2025-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2025_233 + 234_02-2025-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt49Skbcx5VTe0Id9qx81UKck1hUthXez0hIrLP6Tx47GUdutnt6HIGp7CZ6VY11ZmtjEiwKgP-CJFfFd9sdJ2Q~~&file_name=2025_233+%2b+234_02-2025-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/43964/2025_233---234_02-2025-TT-BLĐTBXH.doc",
+      "sha256": "b46641b9e11c44a975cfb2b5327d60a40b955ac03128029d75cf611e846df0a0",
+      "bytes": 1572864,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_235 + 236_02-2025-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt49Skbcx5VTe0Id9qx81UP6dIbonx5MPY1TLtyUDH69aFco9KCB5Z0nZEJ8i8kKfAhpGQ1aluaq8sKvUNGL3XA~~&file_name=2025_235+%2b+236_02-2025-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2025_235 + 236_02-2025-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt49Skbcx5VTe0Id9qx81UDzeotEQPJlk3MqVUDq98oZqolAc_dZHPFdVLFMrbOlVetSda-ig-5vGWwAExSOKNA~~&file_name=2025_235+%2b+236_02-2025-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/43964/2025_235---236_02-2025-TT-BLĐTBXH.doc",
+      "sha256": "79d7df72a0ebe8d922291086e54c182ccd9209bb17d6db310ad6c0ca9a47df2c",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

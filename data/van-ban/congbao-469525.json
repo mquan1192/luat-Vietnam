@@ -233,5 +233,22 @@
         "| 07 | Cửa khẩu Giang Thành | - Chính diện: tại mốc giới số 301, toạ độ (1164527.762 - 482630.312). - Bên phải theo hướng Đông Bắc, dọc theo kênh Vĩnh Tế là 04 km đến cống ngăn mặn Đầm Chít, toạ độ (1164240.035 - 487428.418). - Bên trái theo hướng Tây Nam, dọc sông Giang Thành là 3,5 km đến rạch Cái Đôi, toạ độ (1160999.703 - 482263.681). - Chiều sâu vào nội địa từ mốc giới số 301, dọc theo trục lộ Tân Hòa đến cầu Cống Bản là 2,5 km, toạ độ (1163063.292 - 484507.939). - Chiều sâu vào nội địa từ rạch Cái Đôi đi vào nội địa tới cầu Cái Đôi là 100 m, toạ độ (1160904.424 - 482501.406). |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "01/2015/NĐ-CP",
+      "id": "congbao-4249"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "12/2018/NĐ-CP",
+      "id": "congbao-25833"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

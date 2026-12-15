@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9484",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2011-tt-btnmt-9484.htm",
+  "fetched_at": "2026-12-14T13:15:37.010156255Z",
+  "page_sha256": "c6cfe9d4e9da7a72a8d15d871cc87c2a8de10d2765bc66e6805c85fffcedc0c4",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2011",
+    "Ngày hiệu lực": "25/01/2012",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "42/2011/TT-BTNMT",
+    "Trích yếu": "quy định Quy trình kỹ thuật và Định mức kinh tế - kỹ thuật về tư liệu môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-13869.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2012-01-02",
+  "files": [
+    {
+      "name": "2012_13 + 14-42_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtW_UFNZyKSND_tqIawF7GDrRdo1CXBfdVTIdD2yE6TBpuj65Ip3PNvCOQKFc7t-R&file_name=2012_13+%2b+14-42_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/9484/2012_13---14-42_2011_TT-BTNMT.pdf",
+      "sha256": "10baabd54cb93db95eecef1df2d08386c4ca4f70c139786f9913314228644e57",
+      "bytes": 1116762,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

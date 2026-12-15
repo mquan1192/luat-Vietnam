@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "28333",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2019-tt-bkhdt-28333.htm",
+  "fetched_at": "2026-12-14T07:36:19.764997823Z",
+  "page_sha256": "1ece6cd47b0a4a09bade85830e3c6764adb0fa25590802fef4af856871157ade",
+  "attrs": {
+    "Công báo": "167 + 168 , 169 + 170",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2019",
+    "Ngày hiệu lực": "08/03/2019",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "03/2019/TT-BKHĐT",
+    "Trích yếu": "quy định Bộ chỉ tiêu thống kê phát triển bền vững của Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-28332.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2019-02-11",
+  "files": [
+    {
+      "name": "2019_167 + 168_03-2019-TT-BKHĐT..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRErjB1l16F1wLxMfdpcOy_03VMxS-8Db_A7SDe2LUj0rBArhbV1C-Qesc-iePVT-e60EXx0Kf8AjXBdgYDnZl3w~~&file_name=2019_167+%2b+168_03-2019-TT-BKH%c4%90T..pdf"
+    },
+    {
+      "name": "2019_167 + 168_03-2019-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRErjB1l16F1wLxMfdpcOy_9S70W3zSLTfw0FJjktcmXkGwsQYhng0tNBgwyUtz44YEyvdQbIzHZ3YPBX2EIMy7w~~&file_name=2019_167+%2b+168_03-2019-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/28333/2019_167---168_03-2019-TT-BKHĐT.doc",
+      "sha256": "799718bedc183a7bbc6253643692743270f0889faa90f27a4e5a27ec5098580b",
+      "bytes": 1605632,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_169 + 170_03-2019-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRErjB1l16F1wLxMfdpcOy_23MHQBv6YKZdtOqAVgSFSmvnd60BLqwmE2tO4OYhybQ6gdDTB0h2Nf0hs6uKdEXDw~~&file_name=2019_169+%2b+170_03-2019-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2019_169 + 170_03-2019-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRErjB1l16F1wLxMfdpcOy_yiA12363Ej-2Sa50jEpxFBHaRN-u8QAS7sGXD-zETh-Lyv53uUgJMxiHC-T3METJQ~~&file_name=2019_169+%2b+170_03-2019-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/28333/2019_169---170_03-2019-TT-BKHĐT.doc",
+      "sha256": "65bde59e5c49cfd2e2a8863c1fdba5c4053aa2efeabe856f5ed5595f267e9a6e",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

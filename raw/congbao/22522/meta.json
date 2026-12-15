@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22522",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2017-tt-bqp-22522.htm",
+  "fetched_at": "2026-12-14T09:07:32.552207398Z",
+  "page_sha256": "9a94d5db0722fc72acff4cf4b80110385733b3d1768a84815a068d9adcd1b8dd",
+  "attrs": {
+    "Công báo": "217 + 218",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/03/2017",
+    "Ngày hiệu lực": "20/04/2017",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "48/2017/TT-BQP",
+    "Trích yếu": "ban hành Quy chế giám sát tài chính, đánh giá hiệu quả hoạt động đối với doanh nghiệp nhà nước và doanh nghiệp có vốn nhà nước thuộc Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/217-218-22518.htm",
+  "cong_bao_title": "Công báo số 217 + 218 ngày 2017-03-31",
+  "files": [
+    {
+      "name": "48_2017_TT-BQP(17036).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdQl_nkjn5eGoEi8TSK0yj-rhkCm0CNwzkfmBRyzNLv58fuhGJYDMbmHdIDGmYK9A&file_name=48_2017_TT-BQP(17036).pdf",
+      "path": "raw/congbao/22522/48_2017_TT-BQP-17036-.pdf",
+      "sha256": "d02c12e3d2ed27b94c174afff3e0957bc895c0fad160e2ed151f4028d82a6035",
+      "bytes": 37219434,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

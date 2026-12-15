@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40355",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2023-tt-btc-40355.htm",
+  "fetched_at": "2026-12-14T05:46:44.653537279Z",
+  "page_sha256": "bc52a75081ad65fff5306be8bdc55eadd79d2ecd61d5d1d76a0ec18eabec7afe",
+  "attrs": {
+    "Công báo": "1133 + 1134",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/10/2023",
+    "Ngày hiệu lực": "01/12/2023",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "63/2023/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của một số Thông tư quy định về phí, lệ phí của Bộ trưởng Bộ Tài chính nhằm khuyến khích sử dụng dịch vụ công trực tuyến."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1133-1134-40353.htm",
+  "cong_bao_title": "Công báo số 1133 + 1134 ngày 2023-11-18",
+  "files": [
+    {
+      "name": "2023_1133 + 1134_63-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXZtcKWLN0NYWdz1Cl87Y_Pzf8N1l80Yiv4sx9CbdZ2tyGa54gA6YPzPNPzVxmhSWOD6RP20VXChxzfuPvXjV8g~~&file_name=2023_1133+%2b+1134_63-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_1133 + 1134_63-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXZtcKWLN0NYWdz1Cl87Y_LqJkUvoNunDouDaWvn_sbUA-Skadz1ZAd4_dS2u4ZfjBrd9nr_nDDaw9qXRpfTFzQ~~&file_name=2023_1133+%2b+1134_63-2023-TT-BTC.doc",
+      "path": "raw/congbao/40355/2023_1133---1134_63-2023-TT-BTC.doc",
+      "sha256": "25fb7d30afe85c768a29de745197c0182c5dc637167bfc2d27bd3c964d6d78e2",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

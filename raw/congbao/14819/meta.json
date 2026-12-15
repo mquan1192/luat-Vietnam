@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14819",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2014-tt-btttt-14819.htm",
+  "fetched_at": "2026-12-14T12:43:03.877311329Z",
+  "page_sha256": "279bdf3c85c93470fc5ca44084911793a1233ec21f06ec3465bb1c9a169cf944",
+  "attrs": {
+    "Công báo": "1015+1016",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2014",
+    "Ngày hiệu lực": "01/05/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "14/2014/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về chất lượng tín hiệu truyền hình cáp số DVB - C tại điểm kết nối thuê bao”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10151016-14817.htm",
+  "cong_bao_title": "Công báo số 1015+1016 ngày 2014-11-29",
+  "files": [
+    {
+      "name": "2014_1015+1016-14_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROqzT0B__7O2p5yK8QKArUn-kaNxeDVd2L_S43RWxvI0ZjlaceyJyB3Xc4al9juG093NBLAB97gdg7LnMNs9-AA~~&file_name=2014_1015%2b1016-14_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/14819/2014_1015-1016-14_2014_TT-BTTTT.pdf",
+      "sha256": "4cc7b07d2a89fde1897a080a432078c2538467230e492f71a667086bda2e7d2e",
+      "bytes": 521180,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

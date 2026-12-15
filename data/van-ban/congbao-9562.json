@@ -1443,5 +1443,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp",
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "45/2005/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "158/2013/NĐ-CP",
+      "id": "congbao-9565"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "176/2013/NĐ-CP",
+      "id": "congbao-6310"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

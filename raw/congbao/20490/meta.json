@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20490",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-42-vbhn-nhnn-20490.htm",
+  "fetched_at": "2026-12-14T09:45:40.390561590Z",
+  "page_sha256": "386d04ed57931e55caf37d6283323f6ded280327a5fba677b3595d430b207ea7",
+  "attrs": {
+    "Công báo": "835 + 836",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "14/07/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "42/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Thông tư quy định về việc cấp tín dụng hợp vốn của các tổ chức tín dụng đối với khách hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/835-836-20489.htm",
+  "cong_bao_title": "Công báo số 835 + 836 ngày 2016-08-04",
+  "files": [
+    {
+      "name": "42_VBHN-NHNN(15036).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLaOeE3Fluc3vPrnphLEO1xXJEK-FUYt3H5Xb1MTptYfN8raqRJcOqVUQkP3H8qn2&file_name=42_VBHN-NHNN(15036).pdf",
+      "path": "raw/congbao/20490/42_VBHN-NHNN-15036-.pdf",
+      "sha256": "7a15dfb0508d6f77abe6fe2f696e8df4e2e9edcb32cf9d173287112d76d11d25",
+      "bytes": 374532,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

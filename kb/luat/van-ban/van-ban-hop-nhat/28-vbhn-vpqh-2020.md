@@ -7,6 +7,8 @@ ngay_ban_hanh: 2020-12-07
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-28-vbhn-vpqh-33444.htm
 fetched_at: 2026-12-13T05:57:44.946867370+00:00
+linh_vuc: ["Lao động, việc làm, an sinh xã hội", "Y tế, dược, thực phẩm"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 28/VBHN-VPQH: hợp nhất Luật Bảo hiểm y tế.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:57:44.946867370+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Bảo hiểm y tế. |
+| Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội; Y tế, dược, thực phẩm |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

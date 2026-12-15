@@ -1099,5 +1099,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "20/2021/NĐ-CP",
+      "id": "congbao-33456"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2021/NĐ-CP",
+      "id": "congbao-33484"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

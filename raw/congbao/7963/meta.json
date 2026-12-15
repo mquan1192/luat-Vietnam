@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "7963",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2014-tt-btnmt-7963.htm",
+  "fetched_at": "2026-12-14T12:30:35.945153787Z",
+  "page_sha256": "b91f815f75d85b86ef75a014da2b97d30dab2b70c29ec1acda41b28d0b55316f",
+  "attrs": {
+    "Công báo": "711 + 712 , 713 + 714",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/06/2014",
+    "Ngày hiệu lực": "17/07/2014",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "28/2014/TT-BTNMT",
+    "Trích yếu": "quy định về thống kê, kiểm kê đất đai và lập bản đồ hiện trạng sử dụng đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-11858.htm",
+  "cong_bao_title": "Công báo số 711 + 712 ngày 2014-07-27",
+  "files": [
+    {
+      "name": "2014_711 + 712-28_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwlulWiwu2hm4tmGVRddCZat-q5KxgTc_YmxhvbOpBZerpY5oAlBKzl0Iqh5S_wATOgCOv6uhTBpQVXszpymbjw~~&file_name=2014_711+%2b+712-28_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/7963/2014_711---712-28_2014_TT-BTNMT.pdf",
+      "sha256": "b3c0df4d6b8a60394a554da512c1c2c985798d8ad5dc4729225ca640d88ae609",
+      "bytes": 1061577,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_713 + 714-28_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR71zgo946ih0o2k3EfVWkOyVbrsXKVfTvgLBQvZmiBV_BvyhmTZ2XZRGJj--x7flOD-JMHlYB1AQ7Ytd3HR0QDA~~&file_name=2014_713+%2b+714-28_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/7963/2014_713---714-28_2014_TT-BTNMT.pdf",
+      "sha256": "9f851e0a511c53dde96ba2f85836dfc1a7837d95994c150b5f213a8ed45ca922",
+      "bytes": 4764403,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

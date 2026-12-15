@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37735",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2022-tt-bnnptnt-37735.htm",
+  "fetched_at": "2026-12-14T06:07:40.033486728Z",
+  "page_sha256": "de5fa8168bf6c55b7125b9616c89918d8bacbae632f819aec4b91874dc93261a",
+  "attrs": {
+    "Công báo": "709 + 710",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/08/2022",
+    "Ngày hiệu lực": "06/10/2022",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "09/2022/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư quy định về kiểm dịch động vật, sản phẩm động vật trên cạn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/709-710-37733.htm",
+  "cong_bao_title": "Công báo số 709 + 710 ngày 2022-09-05",
+  "files": [
+    {
+      "name": "2022_709 + 710_09-2022-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHCV06VA7C5KB7301iVH77UwxCA7TXpR7SWeXYK95c721jQduf8uZtqLWDI_DFrvioWiI6gFkpwu_xsjbCKTeMQ~~&file_name=2022_709+%2b+710_09-2022-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2022_709 + 710_09-2022-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHCV06VA7C5KB7301iVH77eKTwJbvi1RLd26TjjcgJSgEohgiZJc-GFDeSJGONP7qsepzQJe6odrdHta2qzppQg~~&file_name=2022_709+%2b+710_09-2022-TT-BNNPTNT.doc",
+      "path": "raw/congbao/37735/2022_709---710_09-2022-TT-BNNPTNT.doc",
+      "sha256": "d6dfa1e495c0137c6083cacbd37e631c3bccd23234a814c4144a2f7e5a65c020",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

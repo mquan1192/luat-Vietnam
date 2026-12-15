@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21602",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-176-2016-tt-btc-21602.htm",
+  "fetched_at": "2026-12-14T09:32:54.003815705Z",
+  "page_sha256": "9eec0a99d3599aa8a127ab92436ee05a2f7a3150441dd528a3768fe238090133",
+  "attrs": {
+    "Công báo": "1249+1250",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2016",
+    "Ngày hiệu lực": "15/12/2016",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "176/2016/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 10/2014/TT-BTC ngày 17 tháng 01 năm 2014 của Bộ Tài chính hướng dẫn xử phạt vi phạm hành chính về hóa đơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12491250-21601.htm",
+  "cong_bao_title": "Công báo số 1249+1250 ngày 2016-12-24",
+  "files": [
+    {
+      "name": "176_2016_TT-BTC(16102).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_pOIDxPH1u0kl6nvGT8wN992aRduuaoLlkMw7AxwfNIogPilPONvuoVSpCbbaEIR&file_name=176_2016_TT-BTC(16102).pdf",
+      "path": "raw/congbao/21602/176_2016_TT-BTC-16102-.pdf",
+      "sha256": "b91c7dcff01546f76d4e4e17dc7e45fa2cdbbd0e0809e4fe4b497314916c297d",
+      "bytes": 312772,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

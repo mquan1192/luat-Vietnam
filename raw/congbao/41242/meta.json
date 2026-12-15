@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41242",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2023-tt-bldtbxh-41242.htm",
+  "fetched_at": "2026-12-14T05:38:32.970786977Z",
+  "page_sha256": "f6525c578d17ee3479958ff5118c65bd4549da944c09ea6929889afdf087d398",
+  "attrs": {
+    "Công báo": "301 + 302",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "LÊ VĂN THANH",
+    "Số, ký hiệu": "19/2023/TT-BLĐTBXH",
+    "Trích yếu": "ban hành bổ sung Danh mục nghề, công việc nặng nhọc, độc hại, nguy hiểm và nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-41240.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2024-02-15",
+  "files": [
+    {
+      "name": "2024_301 + 302_19-2023-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2hLKc1imipmaPfmRYSHjlSla6A3NELUuq3bN5icX8ntx0x1Q2VsjbySmtkzZLzdiDwf2sZg6vsxHlSGkre7D_g~~&file_name=2024_301+%2b+302_19-2023-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2024_301 + 302_19-2023-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2hLKc1imipmaPfmRYSHjlWr8k9kSTvIQGDo7ASGdHqs6j3Vedzk_kMRUijWRmf1uGVeHSiea5fuK2JTrs9JHsw~~&file_name=2024_301+%2b+302_19-2023-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/41242/2024_301---302_19-2023-TT-BLĐTBXH.doc",
+      "sha256": "c5bfc028daa90db82ba905b04887cc72d295b54ad80acaa1d5b26c3513784c35",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

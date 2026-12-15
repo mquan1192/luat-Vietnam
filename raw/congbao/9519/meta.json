@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9519",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2010-tt-byt-9519.htm",
+  "fetched_at": "2026-12-14T14:38:03.631880611Z",
+  "page_sha256": "089281ac5a8343765311e1b3428d1f2cdc859174420f463b7bcf7abf8eb54043",
+  "attrs": {
+    "Công báo": "233 + 234",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2010",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "41/2010/TT-BYT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia đối với các sản phẩm sữa lên men."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/233-234-9517.htm",
+  "cong_bao_title": "Công báo số 233 + 234 ngày 2011-04-30",
+  "files": [
+    {
+      "name": "2011_233 + 234-41_2010_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJLcH-vvakjg903eIfn4rXMfV_kqx5cz2V6r776JmX0Y2cjUsPOo9lv_yv2kOX8i9&file_name=2011_233+%2b+234-41_2010_TT-BYT.pdf",
+      "path": "raw/congbao/9519/2011_233---234-41_2010_TT-BYT.pdf",
+      "sha256": "98d79ec5b27050898a9d82302ed61cf0e8138daca840cb21520da613297981b5",
+      "bytes": 372319,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

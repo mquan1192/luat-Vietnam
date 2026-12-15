@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37383",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2022-tt-bgddt-37383.htm",
+  "fetched_at": "2026-12-14T06:16:35.887656743Z",
+  "page_sha256": "2a9bb9391f5bedc09c274c7dec749b83c5d022fe6057536ea77cf40efcb20254",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2022",
+    "Ngày hiệu lực": "22/07/2022",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "09/2022/TT-BGDĐT",
+    "Trích yếu": "quy định Danh mục thống kê ngành đào tạo của giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-37382.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2022-06-28",
+  "files": [
+    {
+      "name": "2022_485 + 486_09-2022-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_csIaX-hDir2eFMX2D9WoGu3an-qerkawF7ZYFbh8DMeqCb4V382RpPyxVWPEne6SkBoVtk8b1gsj-mZn8kYGA~~&file_name=2022_485+%2b+486_09-2022-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_485 + 486_09-2022-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_csIaX-hDir2eFMX2D9WoOyUNaGk_2l_3GoFmgak-1qf5LGNLv1W413pG9CV8UDEctRL7ijfPDAaCbe0362K1Q~~&file_name=2022_485+%2b+486_09-2022-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/37383/2022_485---486_09-2022-TT-BGDĐT.doc",
+      "sha256": "370eda8a5176c10c720803ff9b5a919b64e47b0f295ad3e64238f079edca9ce6",
+      "bytes": 2605056,
+      "content_type": "application/msword"
+    }
+  ]
+}

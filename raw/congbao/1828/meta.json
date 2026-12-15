@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1828",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-08-2013-qd-ttg-1828.htm",
+  "fetched_at": "2026-12-14T09:16:02.271725554Z",
+  "page_sha256": "734bc6f5ed18a792b186bb22d79e4b762d3ecf758953151d78d43407ee9e12c6",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "08/2013/QĐ-TTg",
+    "Trích yếu": "về chế độ kế toán áp dụng đối với Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-1823.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2013-02-07",
+  "files": [
+    {
+      "name": "2013_83 + 84-08_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROtb2BZdkCQjJBQZAbUPiV4vzJtEQTUI9B2PSpKHCfMsvlUAzCrrkK3qp6AhXi9ds&file_name=2013_83+%2b+84-08_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1828/2013_83---84-08_2013_QĐ-TTg.pdf",
+      "sha256": "d315e2c089e74a2fd9c372eb4ff6a62156cf66ec51e3e27a7654a9cd52bf8df3",
+      "bytes": 211190,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

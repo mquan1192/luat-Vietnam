@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9483",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2013-tt-btnmt-9483.htm",
+  "fetched_at": "2026-12-14T13:16:09.310242521Z",
+  "page_sha256": "2d8810042347917c114e06ab2647f503b61a75903863a4b1578c0d986cecdc47",
+  "attrs": {
+    "Công báo": "795 + 796",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2013",
+    "Ngày hiệu lực": "11/12/2013",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "33/2013/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật lưu trữ tài liệu đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/795-796-9480.htm",
+  "cong_bao_title": "Công báo số 795 + 796 ngày 2013-11-17",
+  "files": [
+    {
+      "name": "2013_795 + 796-33_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6KKsNdabmR_NrDi1qksSoMBLWIFCoxl5PYl1wfviOWppNBDTklhHB_Yc9HQt8MpL9AX2B8EhjwIqtDaLMq7rmg~~&file_name=2013_795+%2b+796-33_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/9483/2013_795---796-33_2013_TT-BTNMT.pdf",
+      "sha256": "eb87d79a574fb86dd8070d77c97d0c825f971b2f81d55915c103faae05940aef",
+      "bytes": 921641,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

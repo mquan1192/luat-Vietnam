@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38072",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2022-tt-bqp-38072.htm",
+  "fetched_at": "2026-12-14T06:06:01.904893864Z",
+  "page_sha256": "59ae52114163d723c4fa9c5255b8a41d0dd4c9634ab48b8d036b2bd4d70f87c2",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2022",
+    "Ngày hiệu lực": "15/11/2022",
+    "Người ký": "Thượng tướng Nguyễn Tân Cương",
+    "Số, ký hiệu": "63/2022/TT-BQP",
+    "Trích yếu": "quy định về chứng chỉ đào tạo, bồi dưỡng, tập huấn trong nhà trường Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-38065.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2022-10-30",
+  "files": [
+    {
+      "name": "2022_799 + 800_63-2022-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQen8x2XDhGuTDpZFr6ydrCAwwoGyrA-B4mzGgN5ZfLNcYHRqwoDpm9kTRnsJkNzCEQhBZBG-du_y2CS5F04G3A~~&file_name=2022_799+%2b+800_63-2022-TT-BQP.pdf"
+    },
+    {
+      "name": "2022_799 + 800_63-2022-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQen8x2XDhGuTDpZFr6ydrL5HCVZZw2sk4CabULq4Q2wSoqr7A7_HUFJJUpCni8lunY7fzumjoB3RiHFtrXlHnQ~~&file_name=2022_799+%2b+800_63-2022-TT-BQP.doc",
+      "path": "raw/congbao/38072/2022_799---800_63-2022-TT-BQP.doc",
+      "sha256": "cb0c9d68158ea34737d075f01dd53b237b3b7cb1f0bc779986ec6297f4fbf085",
+      "bytes": 17154048,
+      "content_type": "application/msword"
+    }
+  ]
+}

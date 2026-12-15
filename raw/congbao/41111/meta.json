@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "41111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2023-tt-bxd-41111.htm",
+  "fetched_at": "2026-12-14T05:39:19.940198899Z",
+  "page_sha256": "ec9896f5e2ddc89e1296cb71ef4e4015b8ffb70a3aa00929f4c87fb6907fc250",
+  "attrs": {
+    "Công báo": "187 + 188 , 189 + 190",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2023",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "Nguyễn Tường Văn",
+    "Số, ký hiệu": "15/2023/TT-BXD",
+    "Trích yếu": "ban hành QCVN 07:2023/BXD quy chuẩn kỹ thuật quốc gia về Hệ thống công trình hạ tầng kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/187-188-41109.htm",
+  "cong_bao_title": "Công báo số 187 + 188 ngày 2024-01-30",
+  "files": [
+    {
+      "name": "2024_187 + 188_15-2023-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9UvBWhSlWI21DoBZPNX3Laxqukg19cqKoNjSgR14_Ly3yzxzfPCVwEeO31ciCHmuAMPibob1R1G0CgikB77WiA~~&file_name=2024_187+%2b+188_15-2023-TT-BXD.pdf"
+    },
+    {
+      "name": "2024_187 + 188_15-2023-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9UvBWhSlWI21DoBZPNX3LcFAbbW-7u02I9vh9eh7p1K7eQBZuzabqf4218vKGKX7vva1DqsFdhkYPYMKeQRx4A~~&file_name=2024_187+%2b+188_15-2023-TT-BXD.doc",
+      "path": "raw/congbao/41111/2024_187---188_15-2023-TT-BXD.doc",
+      "sha256": "31fc20a0fd79b68d5892bb4454af9f55424ac7b6bc0e4e8e81c7b9f1704a99af",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_189 + 190_15-2023-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9UvBWhSlWI21DoBZPNX3LXPxtjwuaB6eqhmtG33d2yM6is4xhNnEHxZvqb1PpTv_G-nktxKvzVw_Ir57hHGg8g~~&file_name=2024_189+%2b+190_15-2023-TT-BXD.pdf"
+    },
+    {
+      "name": "2024_189 + 190_15-2023-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9UvBWhSlWI21DoBZPNX3LeXZwJJHeob9NePeZgBeWEHElBo20BBfJpzNIGcPGQmaZon5n3n_mNwwzSVc0e3uSQ~~&file_name=2024_189+%2b+190_15-2023-TT-BXD.doc",
+      "path": "raw/congbao/41111/2024_189---190_15-2023-TT-BXD.doc",
+      "sha256": "fd29623b84f8c936c69d067d0ac116c2ba7474f793dc5e03933c55692e3054e2",
+      "bytes": 1540096,
+      "content_type": "application/msword"
+    }
+  ]
+}

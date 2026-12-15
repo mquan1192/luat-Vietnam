@@ -90,5 +90,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "24/2004/QH11",
+      "id": "vanban-30058"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "60/2011/QH12",
+      "id": "congbao-5725"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

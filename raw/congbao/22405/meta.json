@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22405",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2017-tt-btc-22405.htm",
+  "fetched_at": "2026-12-14T09:10:01.462918282Z",
+  "page_sha256": "046a1bc5741ae3076bfb634e8f69d06850515a5c086b2381ddf1a865a07836f0",
+  "attrs": {
+    "Công báo": "185 + 186",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/02/2017",
+    "Ngày hiệu lực": "27/03/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "12/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn trình tự, thủ tục hỗ trợ vốn đầu tư thiết bị của dự án triển khai ứng dụng sáng chế bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/185-186-22401.htm",
+  "cong_bao_title": "Công báo số 185 + 186 ngày 2017-03-14",
+  "files": [
+    {
+      "name": "12_2017_TT-BTC(16925).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLfmYUqZ7-A1HuF0RsTM3yTy8AoiyDwfMwLW4fuq5SzhhCF8WWNpKtVMssB4GoR3C&file_name=12_2017_TT-BTC(16925).pdf",
+      "path": "raw/congbao/22405/12_2017_TT-BTC-16925-.pdf",
+      "sha256": "9a096a471d06d05031ce63f9f20fdcab74b9a27831d22b10143e42679230966d",
+      "bytes": 291813,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

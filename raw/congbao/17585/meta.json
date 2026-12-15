@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17585",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-btttt-17585.htm",
+  "fetched_at": "2026-12-14T14:34:58.605381970Z",
+  "page_sha256": "28db01a64db7c898731839a306740f3c785a9f6ef1940bff53f70831fbeac7f9",
+  "attrs": {
+    "Công báo": "61 + 62",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/01/2011",
+    "Ngày hiệu lực": "25/02/2011",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "02/2011/TT-BTTTT",
+    "Trích yếu": "quy định nội dung giải quyết sự cố trong quá trình thực hiện đầu tư, bảo hành, vận hành các dự án ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/61-62-7018.htm",
+  "cong_bao_title": "Công báo số 61 + 62 ngày 2011-01-19",
+  "files": [
+    {
+      "name": "2011_61 + 62-02_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCuPwo_-rTfCwTp9Zf_38XvKl-xHQrj6qiydn1DKVOkTCjXatD_lJW03VcJ5e7zchWjGjZz_SNqywYrOvd9FWfA~~&file_name=2011_61+%2b+62-02_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/17585/2011_61---62-02_2011_TT-BTTTT.pdf",
+      "sha256": "c6a5ca22d27b3e9b0095774a1b61861e6d4a5ef9340dce3d9bdcec8cd1652cf7",
+      "bytes": 339006,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

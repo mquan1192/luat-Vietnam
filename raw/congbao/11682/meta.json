@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11682",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2011-tt-ubdt-11682.htm",
+  "fetched_at": "2026-12-14T11:46:35.895247046Z",
+  "page_sha256": "675711cde6cf715693177c79185be8f057031cf69dbf0413a56ace976a28825e",
+  "attrs": {
+    "Công báo": "431+ 432",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2011",
+    "Ngày hiệu lực": "29/08/2011",
+    "Người ký": "GIÀNG SEO PHỬ",
+    "Số, ký hiệu": "01/2011/TT-UBDT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong hệ thống cơ quan công tác dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/431-432-11679.htm",
+  "cong_bao_title": "Công báo số 431+ 432 ngày 2011-08-01",
+  "files": [
+    {
+      "name": "2011_431+ 432-01_2011_TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT6_pIk0U1Eosoj6_oID6hjRa44kPC-1WrLmQ442k5YN2A1uBRgFj8Ofden1Hhwy0JKWgdIUP3JVE7xlKKjLPWA~~&file_name=2011_431%2b+432-01_2011_TT-UBDT.pdf",
+      "path": "raw/congbao/11682/2011_431--432-01_2011_TT-UBDT.pdf",
+      "sha256": "040797d8d14d9b035f0a59f581ac6b72dc1e9ee08784642ee7a26122956cc019",
+      "bytes": 529279,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

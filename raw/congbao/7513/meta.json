@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7513",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-221-2010-tt-btc-7513.htm",
+  "fetched_at": "2026-12-14T14:35:07.044369781Z",
+  "page_sha256": "a4411d521956fc76ef2d8bdd467af4562335c73b5648599af6ae21bcb55891da",
+  "attrs": {
+    "Công báo": "89 + 90",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2010",
+    "Ngày hiệu lực": "16/02/2011",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "221/2010/TT-BTC",
+    "Trích yếu": "quy định việc quản lý và sử dụng kinh phí thực hiện Kế hoạch đào tạo, bồi dưỡng nâng cao chất lượng đội ngũ cán bộ, công chức giai đoạn 2010 - 2013 từ nguồn vốn vay ADB của Chương trình hỗ trợ cải cách hành chính tổng thể."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/89-90-7505.htm",
+  "cong_bao_title": "Công báo số 89 + 90 ngày 2011-02-09",
+  "files": [
+    {
+      "name": "2011_89 + 90-221_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1aa1esHOyO0eUQGL0Btcusvx_dkcmx3lNDTeN9veZPcKpMk7n1XrOcBfr1m8kAGK&file_name=2011_89+%2b+90-221_2010_TT-BTC.pdf",
+      "path": "raw/congbao/7513/2011_89---90-221_2010_TT-BTC.pdf",
+      "sha256": "33113a5985dec6fc8b7076a48b02c59f47bea25419693550a4242af8ceb6e570",
+      "bytes": 346115,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

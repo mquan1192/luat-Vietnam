@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18515",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2015-tt-bgddt-18515.htm",
+  "fetched_at": "2026-12-14T11:44:31.825357731Z",
+  "page_sha256": "f74cee27feec8fbec84d1a13e2575bdd44c50291c91018453c60b20549ae0b52",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2015",
+    "Ngày hiệu lực": "28/01/2016",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "31/2015/TT-BGDĐT",
+    "Trích yếu": "quy định bộ tiêu chí đánh giá sách giáo khoa tiếng Anh giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-18512.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2016-01-04",
+  "files": [
+    {
+      "name": "31_2015_TT-BGDĐT(13137).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTJR3bBMhMK8801pzxwtnSChJbdx-RUHaK1T9J5q7lsj87Tys9NnXOzGl8PCplIUj&file_name=31_2015_TT-BGD%c4%90T(13137).pdf",
+      "path": "raw/congbao/18515/31_2015_TT-BGDĐT-13137-.pdf",
+      "sha256": "d018af6852a74d0e38a3c6dcfac4b005b709192b3c592bf05bf7d1000053f210",
+      "bytes": 436579,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27970",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2018-tt-byt-27970.htm",
+  "fetched_at": "2026-12-14T07:44:27.873171949Z",
+  "page_sha256": "14783bcd24691c29538ae84eff9a9783979b125747167acf08c02715507cbaf7",
+  "attrs": {
+    "Công báo": "21 + 22 , 23 + 24",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2018",
+    "Ngày hiệu lực": "15/01/2019",
+    "Người ký": "NGUYỄN TRƯỜNG SƠN",
+    "Số, ký hiệu": "37/2018/TT-BYT",
+    "Trích yếu": "quy định mức tối đa khung giá dịch vụ khám bệnh, chữa bệnh không thuộc phạm vi thanh toán của Quỹ bảo hiểm y tế trong các cơ sở khám bệnh, chữa bệnh của Nhà nước và hướng dẫn áp dụng giá, thanh toán chi phí khám bệnh chữa bệnh trong một số trường hợp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-27968.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2019-01-06",
+  "files": [
+    {
+      "name": "2019_21 + 22_37-2018-TT-BYT..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvKwkhvC31cb8QrPdolU2y3CYnfFQ8xpYiTSUUDjGo5GWL2mgeuBBaVQzQnM8f_wkDmAOnGajgfDZeNsUlmU3A~~&file_name=2019_21+%2b+22_37-2018-TT-BYT..pdf"
+    },
+    {
+      "name": "2019_21 + 22_37-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvKwkhvC31cb8QrPdolU23ccXh--qy4Bo2vZK2-Cx9qt82YvpEkjf0JGdDymGhXcrQ7ODDG1GePdf-O24U_3Rw~~&file_name=2019_21+%2b+22_37-2018-TT-BYT.doc",
+      "path": "raw/congbao/27970/2019_21---22_37-2018-TT-BYT.doc",
+      "sha256": "b03f235104548a227d2879294876daf21078af476c4b3579eed70a2e2c608ec6",
+      "bytes": 3522560,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_23 + 24_37-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvKwkhvC31cb8QrPdolU2wazWnx4RQaSDdK88xx_vaimV5zh2NDJWKBV8aqAZea5KiZyTPI6E5RlyZaUaAC9eQ~~&file_name=2019_23+%2b+24_37-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2019_23 + 24_37-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhvKwkhvC31cb8QrPdolU2xQ_J7cwafy8Mz8wdqc81nRYDT6Vu0BBg6dXqqFKPm_rC3645nuhIbDwI6E7wwfM_g~~&file_name=2019_23+%2b+24_37-2018-TT-BYT.doc",
+      "path": "raw/congbao/27970/2019_23---24_37-2018-TT-BYT.doc",
+      "sha256": "fa9e1169889f42a22d233bfe84c06bfbe8810470f9cebd1a43c9865ef0946380",
+      "bytes": 2949120,
+      "content_type": "application/msword"
+    }
+  ]
+}

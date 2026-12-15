@@ -1208,5 +1208,26 @@
         "|  | THỦ TRƯỞNG ĐƠN VỊ (Ký, ghi rõ họ tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "08/2025/NĐ-CP",
+      "id": "congbao-43908"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "125/2025/NĐ-CP",
+      "id": "congbao-45072"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "127/2025/NĐ-CP",
+      "id": "congbao-45073"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

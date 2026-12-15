@@ -1183,5 +1183,22 @@
         "| 3.00 |  |  |  |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "132/2020/NĐ-CP",
+      "id": "congbao-32453"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "20/2025/NĐ-CP",
+      "id": "congbao-44154"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

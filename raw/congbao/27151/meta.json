@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27151",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2018-tt-bxd-27151.htm",
+  "fetched_at": "2026-12-14T07:57:14.406040046Z",
+  "page_sha256": "5776af3fb1a0129db1d88e07028def0b89961bcd6a8f8876dc536a1b7230eeb5",
+  "attrs": {
+    "Công báo": "889 + 890",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/08/2018",
+    "Ngày hiệu lực": "25/09/2018",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "06/2018/TT-BXD",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê ngành Xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/889-890-27149.htm",
+  "cong_bao_title": "Công báo số 889 + 890 ngày 2018-08-30",
+  "files": [
+    {
+      "name": "2018_889 + 890_06-2018-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIXvIrQEuQrFaUdsSeF5KQB_b3r9Qbi9kdhIWCvo_9h-WzTsCRNg_pGi3m2elm8wI8jG5F8c7FrcuidKaPt91hw~~&file_name=2018_889+%2b+890_06-2018-TT-BXD.pdf"
+    },
+    {
+      "name": "2018_889 + 890_06-2018-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIXvIrQEuQrFaUdsSeF5KQLdZUr2fSPQbCqN07AmwD4jjxaEIE3VNfKbJELUtJnNHRp9Mduz8Ne-MEbJtMgfdJQ~~&file_name=2018_889+%2b+890_06-2018-TT-BXD.doc",
+      "path": "raw/congbao/27151/2018_889---890_06-2018-TT-BXD.doc",
+      "sha256": "9a6bff85cb6ccefb20b34a64d2e2f3ecaeade9322d4ce5c49606503d7bfeb5b2",
+      "bytes": 927232,
+      "content_type": "application/msword"
+    }
+  ]
+}

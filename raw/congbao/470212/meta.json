@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470212",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-109-2026-tt-btc-470212.htm",
+  "fetched_at": "2026-12-14T04:19:44.916641448Z",
+  "page_sha256": "c883cea8bf74ff507bbaa0834db4dcdc45876e48a2b182655263c24f8ffe0946",
+  "attrs": {
+    "Công báo": "469",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/07/2026",
+    "Ngày hiệu lực": "24/07/2026",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "109/2026/TT-BTC",
+    "Trích yếu": "Quy định quản lý hoạt động kinh doanh dịch vụ làm thủ tục về thuế"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-47401.htm",
+  "cong_bao_title": "Công báo số 469 ngày 2026-08-13",
+  "files": [
+    {
+      "name": "2026_469_109/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw3H79ZzmZhyvEebElL4Bx0gLA58flYR0XK4VJer_rAYUO-aOO2teIrH5GCEInsYNRCBCROuYd6OTIkxl3aMZEtQ~~&file_name=2026_469_109%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/470212/2026_469_109-2026-TT-BTC.docx",
+      "sha256": "7b2b72ac17730cc0f72b25e30336c7c7b6235eb31808f92982c468a6a16f5c37",
+      "bytes": 96207,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_469_109/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw3H79ZzmZhyvEebElL4Bx0rtvFG_J-Sqw6NOV6IY5ZL5XDJSw_iwjHicmlKiutAOZ5DD1BEFbaCDvNvqLYOUALg~~&file_name=2026_469_109%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

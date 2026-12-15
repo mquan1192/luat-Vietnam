@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11470",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2015-tt-btttt-11470.htm",
+  "fetched_at": "2026-12-14T12:22:03.439388994Z",
+  "page_sha256": "a68a855db4fdc48088e9cb696ffea70945722309e6599753c7c88c9a5155c9b5",
+  "attrs": {
+    "Công báo": "563 + 564",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/05/2015",
+    "Ngày hiệu lực": "22/06/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "11/2015/TT-BTTTT",
+    "Trích yếu": "quy định Chuẩn kỹ năng nhân lực công nghệ thông tin chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/563-564-11466.htm",
+  "cong_bao_title": "Công báo số 563 + 564 ngày 2015-05-24",
+  "files": [
+    {
+      "name": "2015_563 + 564-11_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNdWAk2sA3Jk9pOa5gShMzCRcriqLXVj51fGGz0jhllhQjmfionJZOjFA9Cibaupm6b3muF8yXmnVf3RFgXfYcA~~&file_name=2015_563+%2b+564-11_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/11470/2015_563---564-11_2015_TT-BTTTT.pdf",
+      "sha256": "649952f6389741df4d38c4a41876e0d15425b73a0c90e44c38480cc7d78030d5",
+      "bytes": 777124,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

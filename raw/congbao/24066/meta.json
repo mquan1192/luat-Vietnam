@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24066",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2017-tt-ubdt-24066.htm",
+  "fetched_at": "2026-12-14T08:59:33.985096239Z",
+  "page_sha256": "7580786c1caf4855c30f7f28ea2642d1ffbc3ee801412cd9107cf69a3a4dbcd1",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/05/2017",
+    "Ngày hiệu lực": "07/07/2017",
+    "Người ký": "ĐỖ VĂN CHIẾN",
+    "Số, ký hiệu": "02/2017/TT-UBDT",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 2085/QĐ-TTg ngày 31 tháng 10 năm 2016 của Thủ tướng Chính phủ phê duyệt Chính sách đặc thù hỗ trợ phát triển kinh tế - xã hội vùng dân tộc thiểu số và miền núi giai đoạn 2017 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-24060.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2017-07-05",
+  "files": [
+    {
+      "name": "2017_479 + 480_02-2017-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnx7svZsBOeu5ZTHqkLyrjntw9Ovp0Kz5tNs6qRWLKMFulh5o2lWN4DUTI-gxI_ng3N-YWYO6oc-XEVxQJ8RkEQ~~&file_name=2017_479+%2b+480_02-2017-TT-UBDT.pdf"
+    },
+    {
+      "name": "2017_479 + 480_02-2017-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnx7svZsBOeu5ZTHqkLyrjqhMIpyCz8eQQTfLM6pX1f-pmX4P02syFJRoZGzvIGSMDK9F5vMRxRbHgMHiY36UQw~~&file_name=2017_479+%2b+480_02-2017-TT-UBDT.doc",
+      "path": "raw/congbao/24066/2017_479---480_02-2017-TT-UBDT.doc",
+      "sha256": "f856e58d87257dc1985d9efe2b4460d9b6459ccb2f6ed154793477656fd334f9",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

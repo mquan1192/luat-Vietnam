@@ -634,5 +634,35 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "05/2013/TTLT/BTP-BNG-BCA"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "24/2008/QH12",
+      "id": "vanban-81141"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "05/2010/TTLT/BTP-BNG-BCA"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "78/2009/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "191/2025/NĐ-CP",
+      "id": "congbao-45602"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

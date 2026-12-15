@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16133",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-94-2012-tt-btc-16133.htm",
+  "fetched_at": "2026-12-14T13:49:14.092234146Z",
+  "page_sha256": "b23cac4de1885705d323c44c223a569a03e07d364a043aa583ed253b9f6d45b2",
+  "attrs": {
+    "Công báo": "401 + 402",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/06/2012",
+    "Ngày hiệu lực": "08/06/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "94/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc nhóm 2710 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-16127.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2012-06-24",
+  "files": [
+    {
+      "name": "2012_401 + 402-94_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSP1Qx4-DHxM7m79HrHbdmQ8x4wcKt8uUlNGiml13-3mnpUQLHk70stG8ROvu9awy7RF6NU9Ru4S7cgMAlrxJlg~~&file_name=2012_401+%2b+402-94_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16133/2012_401---402-94_2012_TT-BTC.pdf",
+      "sha256": "d5a30382ff1584b84f862732fc30c18326d50b906194f308844347a472affe39",
+      "bytes": 277336,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

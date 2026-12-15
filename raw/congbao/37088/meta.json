@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37088",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2022-tt-btc-37088.htm",
+  "fetched_at": "2026-12-14T06:18:11.701576732Z",
+  "page_sha256": "a81dfc3bf125e57f008597fc741e39463a337f4763933808072f137975bc94cd",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/04/2022",
+    "Ngày hiệu lực": "01/07/2022",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "25/2022/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-37086.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2022-05-17",
+  "files": [
+    {
+      "name": "2022_343 + 344_25-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROgoC8LBHaC9FlOAbZiNXo1N4IoQHGq08Ll2P8KNbWANTxJsL8L0UJAoR4j-j1Te8WAGxbnNcTKC7Cf5Xht-qkA~~&file_name=2022_343+%2b+344_25-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_343 + 344_25-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROgoC8LBHaC9FlOAbZiNXo4GaKzSEJrwdLEdudu2AxJN8c8bjRsVKJ8oK9PMg9Uu2ODYdY2beBpI6NxeOm_9jiw~~&file_name=2022_343+%2b+344_25-2022-TT-BTC.doc",
+      "path": "raw/congbao/37088/2022_343---344_25-2022-TT-BTC.doc",
+      "sha256": "1d817015fd6e3eb514a5afbed11b9c1afb58864abf0a5fd1704049428afb4cb3",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

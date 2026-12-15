@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20623",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2016-tt-btnmt-20623.htm",
+  "fetched_at": "2026-12-14T09:42:03.665409408Z",
+  "page_sha256": "8be7c2bceebcfe518112d61d93b26f313b13443835f4a81b16e61733ab553f4e",
+  "attrs": {
+    "Công báo": "879 + 880",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2016",
+    "Ngày hiệu lực": "01/09/2016",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "14/2016/TT-BTNMT",
+    "Trích yếu": "ban hành Danh mục địa danh dân cư, sơn văn, thủy văn, kinh tế - xã hội phục vụ công tác thành lập bản đồ tỉnh Bình Dương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/879-880-20621.htm",
+  "cong_bao_title": "Công báo số 879 + 880 ngày 2016-08-22",
+  "files": [
+    {
+      "name": "14_2016_TT-BTNMT(15158).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZWsYH5-ATMlPrLJoC45zRpDoDFQajPiwFLP_QjDvHdUU9nDYS0s4CdPpCREbWvqL&file_name=14_2016_TT-BTNMT(15158).pdf",
+      "path": "raw/congbao/20623/14_2016_TT-BTNMT-15158-.pdf",
+      "sha256": "ee6f0426b6fb2a7b6d1b8cba42cfcb50210f75c3068e58b3091d1bfbe8471228",
+      "bytes": 2789007,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

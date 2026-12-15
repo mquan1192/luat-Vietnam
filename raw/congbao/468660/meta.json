@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468660",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2026-tt-bnnmt-468660.htm",
+  "fetched_at": "2026-12-14T04:37:37.929123554Z",
+  "page_sha256": "7cae6ea3d2ad4cb7393078fae4bdc7d66f4ef25dd5daab1b64a212283c9853db",
+  "attrs": {
+    "Công báo": "45",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/01/2026",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "02/2026/TT-BNNMT",
+    "Trích yếu": "Quy định về đăng kiểm viên tàu cá; bảo đảm an toàn kỹ thuật; đăng ký, xóa đăng ký tàu cá, tàu công vụ thủy sản, tàu phục vụ nuôi trồng thủy sản; treo cờ và đánh dấu tàu cá, tàu phục vụ nuôi trồng thủy sản; nhập khẩu tàu cá; phân loại cảng cá; công bố mở, đóng cảng cá"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/45-46943.htm",
+  "cong_bao_title": "Công báo số 45 ngày 2026-01-23",
+  "files": [
+    {
+      "name": "2026_45_02/2026/TT-BNNMT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw6iFgp7PRPQlKsvUTxQeZkfuraq9RUeNxkIDaVvMePJ81Oq0MhW8aQAh3zu2DOO5t&file_name=2026_45_02%2f2026%2fTT-BNNMT.docx",
+      "path": "raw/congbao/468660/2026_45_02-2026-TT-BNNMT.docx",
+      "sha256": "4bc7def069186113c5240c422b3ad6e8fc142708d78843cbc6b0c12b135f1834",
+      "bytes": 2115742,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_45_02/2026/TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwWtpnpCD4Ccei8QM_Q81BqIO1_PNa6QxPukTukEhW7D2vAvtzAYUIOFMbyxvIfrIu&file_name=2026_45_02%2f2026%2fTT-BNNMT.pdf"
+    }
+  ]
+}

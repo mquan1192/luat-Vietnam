@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28476",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2019-tt-bgtvt-28476.htm",
+  "fetched_at": "2026-12-14T07:36:52.335466447Z",
+  "page_sha256": "0cc4642c83739d8fc985fdf756d2ef1f892f03b9f98b04de09a218c7e111f12d",
+  "attrs": {
+    "Công báo": "237 + 238",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/01/2019",
+    "Ngày hiệu lực": "28/03/2019",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "03/2019/TT-BGTVT",
+    "Trích yếu": "quy định về phòng, chống và khắc phục hậu quả thiên tai trong lĩnh vực đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/237-238-28472.htm",
+  "cong_bao_title": "Công báo số 237 + 238 ngày 2019-02-28",
+  "files": [
+    {
+      "name": "2019_237 + 238_03-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHVQAx1uwRHS3YAp9WjempjEXT4RJrBAm0oT9Od9XPm1Z0Rg73h6cnbQG2T2DEShqXpq0OsrF4Pjm4L5Ln4_qgg~~&file_name=2019_237+%2b+238_03-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_237 + 238_03-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHVQAx1uwRHS3YAp9WjempumC3EgJMumqS45QeEG3mDklwmWrb9Nk_xNn2gBwrU05V2qU160QsECNWhbGUbiWvg~~&file_name=2019_237+%2b+238_03-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/28476/2019_237---238_03-2019-TT-BGTVT.doc",
+      "sha256": "7490519ca29ab4c16b940f5ea0047177244076105ee02a1c5fb1f3d44602c4e3",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

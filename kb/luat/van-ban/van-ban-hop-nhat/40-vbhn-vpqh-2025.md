@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-02-27
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-40-vbhn-vpqh-44486.htm
 fetched_at: 2026-12-13T05:48:33.644495853+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 40/VBHN-VPQH: hợp nhất Luật Lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:48:33.644495853+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15859",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2012-tt-bgddt-15859.htm",
+  "fetched_at": "2026-12-14T13:51:01.685251559Z",
+  "page_sha256": "c19d86b8cf541d9dddb8cc89836a852a6419edde1a392b897eda0f62b30f0d3d",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/05/2012",
+    "Ngày hiệu lực": "16/06/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "15/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về Tiêu chuẩn đánh giá trung tâm giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-15853.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2012-05-16",
+  "files": [
+    {
+      "name": "2012_367 + 368-15_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt2fUODtAlftDv4x3aIZj3CoJaDE1813B8OkNZDFbaU5LWCkqt4bezUPX0nl_D-8fwAsk5YeiQQIdDUwizLF48w~~&file_name=2012_367+%2b+368-15_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15859/2012_367---368-15_2012_TT-BGDĐT.pdf",
+      "sha256": "c239cf1eb94b0de6b853ef819c68e58ccc273695ad5f95eea76b825fd40edb48",
+      "bytes": 265918,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

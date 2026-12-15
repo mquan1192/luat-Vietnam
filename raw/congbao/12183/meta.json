@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12183",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-97-2014-tt-bqp-12183.htm",
+  "fetched_at": "2026-12-14T11:20:06.489984796Z",
+  "page_sha256": "b3ddf124754f2c4ed234e32b3ef9f88c286b7bd6579b65ad5dd504d799c0ef29",
+  "attrs": {
+    "Công báo": "741 + 742",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/07/2014",
+    "Ngày hiệu lực": "01/09/2014",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN THÀNH CUNG",
+    "Số, ký hiệu": "97/2014/TT-BQP",
+    "Trích yếu": "quy định về ban hành, quản lý và sử dụng biểu mẫu trong xử phạt vi phạm hành chính của Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/741-742-12182.htm",
+  "cong_bao_title": "Công báo số 741 + 742 ngày 2014-08-08",
+  "files": [
+    {
+      "name": "2014_741 + 742-97_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROdqNiFERR1u9kKClBIZucvm0cvW4tcvu_GQK4QCNPqx_92FO52bHD4lEzgNalqHW&file_name=2014_741+%2b+742-97_2014_TT-BQP.pdf",
+      "path": "raw/congbao/12183/2014_741---742-97_2014_TT-BQP.pdf",
+      "sha256": "9ca02c815e94830bab05190007e12e072fb2df3ee1e1631bd45d8be2f7648e72",
+      "bytes": 1290105,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

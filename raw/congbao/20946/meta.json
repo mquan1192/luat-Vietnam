@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20946",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-bct-20946.htm",
+  "fetched_at": "2026-12-14T09:39:02.898966705Z",
+  "page_sha256": "fcf3d137e8ed62f0b4590f1299b3b99b5167947749081997784e601a9f223034",
+  "attrs": {
+    "Công báo": "1015+1016",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "12/09/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "14/VBHN-BCT",
+    "Trích yếu": "hợp nhất Thông tư liên tịch hướng dẫn xử lý cụm công nghiệp hình thành trước khi Quy chế quản lý cụm công nghiệp ban hành kèm theo Quyết định số 105/2009/QĐ-TTg ngày 19 tháng 8 năm 2009 của Thủ tướng Chính phủ có hiệu lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10151016-20944.htm",
+  "cong_bao_title": "Công báo số 1015+1016 ngày 2016-09-28",
+  "files": [
+    {
+      "name": "14_VBHN-BCT(15454).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2E2wCBs_soZvL9P7nwDPIzAjrPnewoXq4jXISa-gx_OEj0G-ij8fsbUIuhCP2o23&file_name=14_VBHN-BCT(15454).pdf",
+      "path": "raw/congbao/20946/14_VBHN-BCT-15454-.pdf",
+      "sha256": "b9135d54456941d1770f6f20628a94c47d0045d55e92d7c8524b5afab7f50bb7",
+      "bytes": 729766,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

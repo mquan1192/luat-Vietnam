@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "1717",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-195-2012-tt-btc-1717.htm",
+  "fetched_at": "2026-12-14T11:49:11.794020063Z",
+  "page_sha256": "2608372878b84c56b13041405cf2351782abbeb22d42f3e0d90b746c9b3cd34c",
+  "attrs": {
+    "Công báo": "79 + 80 , 81 + 82",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "195/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng cho Đơn vị chủ đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/79-80-1715.htm",
+  "cong_bao_title": "Công báo số 79 + 80 ngày 2013-02-06",
+  "files": [
+    {
+      "name": "2013_79 + 80-195_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQk5yUo1Db4TKcceUVIabnLPC_8_O3JPCTMPftPw1Sh5TdnPb1CamTMsov_X0n5dv&file_name=2013_79+%2b+80-195_2012_TT-BTC.pdf",
+      "path": "raw/congbao/1717/2013_79---80-195_2012_TT-BTC.pdf",
+      "sha256": "1c5a927ff5006cc03b35395d05bfa08ff7a48321413cad60da5b3dc660fabff0",
+      "bytes": 882073,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_81 + 82-195_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpfSt3N_NUyUy7pVYtHToLUJzaWlWRNApZ5YoIA8hwcJbkRgrNKdv0p-vqA6dq_PO&file_name=2013_81+%2b+82-195_2012_TT-BTC.pdf",
+      "path": "raw/congbao/1717/2013_81---82-195_2012_TT-BTC.pdf",
+      "sha256": "ca99d83b9c362fc9f6689afc795e871c4ebb4cc74649ad064c1790874bd8efc8",
+      "bytes": 1915844,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

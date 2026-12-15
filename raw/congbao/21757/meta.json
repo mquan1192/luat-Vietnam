@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21757",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2016-tt-bgddt-21757.htm",
+  "fetched_at": "2026-12-14T09:24:24.966837371Z",
+  "page_sha256": "55439e2b1c4db4d1aa055ff9976916bce3f7c309bb5f25ab4c7521bab63fe452",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2016",
+    "Ngày hiệu lực": "30/01/2017",
+    "Người ký": "PHẠM MẠNH HÙNG",
+    "Số, ký hiệu": "25/2016/TT-BGDĐT",
+    "Trích yếu": "bãi bỏ văn bản quy phạm pháp luật của Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-21755.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2017-01-08",
+  "files": [
+    {
+      "name": "25_2016_TT-BGDĐT(16244).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvddMwDfFk3hgXPKidHCUkLtPfIVO1sq5WuNzeAIVyxhmhfcaaSG-lRtk3kgv4OkT&file_name=25_2016_TT-BGD%c4%90T(16244).pdf",
+      "path": "raw/congbao/21757/25_2016_TT-BGDĐT-16244-.pdf",
+      "sha256": "9a830dad388821f7f0b731d17f422b799f60e05274469a81c51ff58eddff6233",
+      "bytes": 272715,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

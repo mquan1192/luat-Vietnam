@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9590",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2013-tt-bnv-9590.htm",
+  "fetched_at": "2026-12-14T13:15:27.883673109Z",
+  "page_sha256": "323e05301c6e105b2e5f103fc529187cb7f6b302b7996f9a3f5065590457e92e",
+  "attrs": {
+    "Công báo": "825 + 826",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "VĂN TẤT THU",
+    "Số, ký hiệu": "09/2013/TT-BNV",
+    "Trích yếu": "quy định chế độ báo cáo thống kê công tác văn thư, lưu trữ và tài liệu lưu trữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/825-826-9585.htm",
+  "cong_bao_title": "Công báo số 825 + 826 ngày 2013-11-28",
+  "files": [
+    {
+      "name": "2013_825 + 826-09_2013_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw2N3qw7WA_uwkLdb5AmVRKNhP4rTy8Z1nvvKD7dZy209sah-6QzcBBm2nR-k0TDs&file_name=2013_825+%2b+826-09_2013_TT-BNV.pdf",
+      "path": "raw/congbao/9590/2013_825---826-09_2013_TT-BNV.pdf",
+      "sha256": "2076008c3e5b3d08f0acf8f4258fce56f1e42ac9671a1e04f3f987343252954d",
+      "bytes": 617637,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

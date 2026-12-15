@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2801",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2013-tt-btc-2801.htm",
+  "fetched_at": "2026-12-14T13:32:40.422067009Z",
+  "page_sha256": "2708641ea13615f04105b622dbb316b5194f58ccb80cc1698ad8d9b5a99443d8",
+  "attrs": {
+    "Công báo": "137 + 138",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2013",
+    "Ngày hiệu lực": "25/03/2013",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "16/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện việc gia hạn, giảm một số khoản thu ngân sách Nhà nước theo Nghị quyết số 02/NQ-CP ngày 07 tháng 01 năm 2013 của Chính phủ về một số giải pháp tháo gỡ khó khăn cho sản xuất kinh doanh, hỗ trợ thị trường, giải quyết nợ xấu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/137-138-2787.htm",
+  "cong_bao_title": "Công báo số 137 + 138 ngày 2013-03-08",
+  "files": [
+    {
+      "name": "2013_137 + 138-16_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSUbIGTKFfoXp0Ay49xLi2eIfwfZCmpDujRdnSTPQIrYXMmFeDQmFQAUBoQ6R5g9u&file_name=2013_137+%2b+138-16_2013_TT-BTC.pdf",
+      "path": "raw/congbao/2801/2013_137---138-16_2013_TT-BTC.pdf",
+      "sha256": "3d4d8210174805adecf5fcc84b519b75eec7ee86f97ee99ae33262dc1d836a73",
+      "bytes": 349121,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

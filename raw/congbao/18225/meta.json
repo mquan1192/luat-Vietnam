@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "18225",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-162-2015-tt-btc-18225.htm",
+  "fetched_at": "2026-12-14T11:52:18.151955224Z",
+  "page_sha256": "d44f180a9c0297960037346982fbf1db3304be775b1373ce01732ce1c6a0700b",
+  "attrs": {
+    "Công báo": "1193+1194 , 1195+1196",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2015",
+    "Ngày hiệu lực": "15/12/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "162/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn việc chào bán chứng khoán ra công chúng, chào bán cổ phiếu để hoán đổi, phát hành thêm cổ phiếu, mua lại cổ phiếu, bán cổ phiếu quỹ và chào mua công khai cổ phiếu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11931194-18223.htm",
+  "cong_bao_title": "Công báo số 1193+1194 ngày 2015-12-16",
+  "files": [
+    {
+      "name": "162_2015_TT-BTC(12816).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ2dEKFCoDqOlhNK5KDgGaZjgloVdJ0tGLjrLcjpZshoGfQ4TjJa3nn_Wqbgx_lBL&file_name=162_2015_TT-BTC(12816).pdf",
+      "path": "raw/congbao/18225/162_2015_TT-BTC-12816-.pdf",
+      "sha256": "9626996335358067fe1b5205e89712935134f6689d4d6a92263cc4730c8b4b09",
+      "bytes": 1087093,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "162_2015_TT-BTC(12818).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ2dEKFCoDqOlhNK5KDgGadEviGsKQ6yXJ7qre0jsBisHvAvZApGn7dHXn1Ucylie&file_name=162_2015_TT-BTC(12818).pdf",
+      "path": "raw/congbao/18225/162_2015_TT-BTC-12818-.pdf",
+      "sha256": "2386ca2eb172c4b6807f78a90d47c5b24536e5da2576aaf820e226dd395d1fb0",
+      "bytes": 1144495,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -222,5 +222,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "58/2024/QH15",
+      "id": "congbao-43571"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "85/2025/NĐ-CP",
+      "id": "congbao-44736"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

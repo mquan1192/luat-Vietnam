@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34049",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2021-tt-btc-34049.htm",
+  "fetched_at": "2026-12-14T06:37:14.460785732Z",
+  "page_sha256": "5422f8961d9d97211f0ddcb7bbf18de78ffce2526a413e9676c32357fae17f72",
+  "attrs": {
+    "Công báo": "685 + 686",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2021",
+    "Ngày hiệu lực": "25/08/2021",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "55/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý, cấp phát, tạm ứng và hoàn trả chi phí cưỡng chế thi hành án đối với pháp nhân thương mại"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/685-686-34046.htm",
+  "cong_bao_title": "Công báo số 685 + 686 ngày 2021-07-31",
+  "files": [
+    {
+      "name": "2021_685 + 686_55-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRer-_j2A7P6KhQprI9gMFCmnP61syulH2BZlBA3phjuUwo5UCrnxAv0i3byYaZhKHG5pRUni9mOZcR43fqgEcPg~~&file_name=2021_685+%2b+686_55-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_685 + 686_55-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRer-_j2A7P6KhQprI9gMFCuXaiqGQEw67EFPWTdWWMcjXK7agWnNAb5qoM7ONgpTJ4JPrn1lFYrKNqV1E9RatZg~~&file_name=2021_685+%2b+686_55-2021-TT-BTC.doc",
+      "path": "raw/congbao/34049/2021_685---686_55-2021-TT-BTC.doc",
+      "sha256": "2c3184b2a9d626ad0a841ea94a6ebfda1b37de31b78651032e73970389767371",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

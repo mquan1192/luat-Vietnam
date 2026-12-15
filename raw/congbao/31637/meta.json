@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31637",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-65-2020-tt-bca-31637.htm",
+  "fetched_at": "2026-12-14T07:05:20.758323735Z",
+  "page_sha256": "85ec37e9ff01cd314b0be95e92f95f73e769317680cdae69052b29eb43643a0c",
+  "attrs": {
+    "Công báo": "705 + 706",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/06/2020",
+    "Ngày hiệu lực": "05/08/2020",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "65/2020/TT-BCA",
+    "Trích yếu": "quy định nhiệm vụ, quyền hạn, hình thức, nội dung và quy trình tuần tra, kiểm soát, xử lý vi phạm hành chính về giao thông đường bộ của Cảnh sát giao thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-31635.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2020-07-20",
+  "files": [
+    {
+      "name": "2020_705 + 706_65-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt8l8bDUq05UsQ3lhUc7fJMqXj8nrrUtBxRjtBi9sOSJbocvMT8elNoYumK5jXRLSDbl_CUIW-wwOVB9rC1dW6A~~&file_name=2020_705+%2b+706_65-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2020_705 + 706_65-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt8l8bDUq05UsQ3lhUc7fJNkvNx98Vk5V3VAnA_azN6N0sIOlisD70wRuddsNq2fHxVv49IUstUyiotLoo_S6Lw~~&file_name=2020_705+%2b+706_65-2020-TT-BCA.doc",
+      "path": "raw/congbao/31637/2020_705---706_65-2020-TT-BCA.doc",
+      "sha256": "b0be85d0d1d789b304ca30f0c383f99ffffc37ed82009aad77d59646a4b53139",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

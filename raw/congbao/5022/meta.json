@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5022",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-26-2010-ttlt-btnmt-bnv-5022.htm",
+  "fetched_at": "2026-12-14T14:56:20.409882770Z",
+  "page_sha256": "0a731e7fbea625d565e6dfb604b97624a42d684be9d25984dcb5bd3600e03605",
+  "attrs": {
+    "Công báo": "688 + 689",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "05/11/2010",
+    "Ngày hiệu lực": "20/12/2010",
+    "Người ký": "PHẠM KHÔI NGUYÊN - TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "26/2010/TTLT-BTNMT-BNV",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn, tổ chức và biên chế của Chi cục Biển và Hải đảo trực thuộc Sở Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/688-689-5018.htm",
+  "cong_bao_title": "Công báo số 688 + 689 ngày 2010-11-23",
+  "files": [
+    {
+      "name": "2010_688 + 689-26_2010_TTLT-BTNMT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn_xHARcucDLk2r23LH5KhMG0DHuJKbqgx5AHxF3ApU8ldr0REWfCGehD8u5-Ttq-MeR7AAPbN6bXfMZg8SQ7GQ~~&file_name=2010_688+%2b+689-26_2010_TTLT-BTNMT-BNV.pdf",
+      "path": "raw/congbao/5022/2010_688---689-26_2010_TTLT-BTNMT-BNV.pdf",
+      "sha256": "d1223e0716c6f7b727422a07a29c030ea2619bec85416cc2623a91cf558b46f6",
+      "bytes": 296180,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

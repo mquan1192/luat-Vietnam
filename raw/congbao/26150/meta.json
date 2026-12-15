@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26150",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2018-tt-bgtvt-26150.htm",
+  "fetched_at": "2026-12-14T08:08:21.238895733Z",
+  "page_sha256": "9228f7884a59ad3d35c43e7f5775321101d038769bb8825ebd221794cb614014",
+  "attrs": {
+    "Công báo": "475 + 476",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/03/2018",
+    "Ngày hiệu lực": "10/05/2018",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "10/2018/TT-BGTVT",
+    "Trích yếu": "quy định về nhân viên hàng không; đào tạo, huấn luyện và sát hạch nhân viên hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/475-476-26148.htm",
+  "cong_bao_title": "Công báo số 475 + 476 ngày 2018-03-25",
+  "files": [
+    {
+      "name": "2018_475 + 476_10-2018-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF4Rv6JpH7D5lL4hC9uE_SMnDbgT611IM0_bFMOwqyRwLlruD3NUDWaQu7nkG3ghBPR5vmNx9AWPvqB93VgTP0w~~&file_name=2018_475+%2b+476_10-2018-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2018_475 + 476_10-2018-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF4Rv6JpH7D5lL4hC9uE_SLjzPusuMUztnNQbmq7w-z17qO4B-sr6I2RmmqMhY90zSzXLlFFQUrb43jmGCRzNMA~~&file_name=2018_475+%2b+476_10-2018-TT-BGTVT.doc",
+      "path": "raw/congbao/26150/2018_475---476_10-2018-TT-BGTVT.doc",
+      "sha256": "e9e21da8821df4298494313b9d5a041fff049b7de86f788287c0cac0caf39498",
+      "bytes": 1392640,
+      "content_type": "application/msword"
+    }
+  ]
+}

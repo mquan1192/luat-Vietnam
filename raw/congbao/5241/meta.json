@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5241",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-179-2010-tt-btc-5241.htm",
+  "fetched_at": "2026-12-14T14:38:24.972523778Z",
+  "page_sha256": "10fdcea9a3574f4771fa3e5f5c897c0f195b52c4b7d138c78802acda44facd05",
+  "attrs": {
+    "Công báo": "694 + 695",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/11/2010",
+    "Ngày hiệu lực": "25/12/2010",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "179/2010/TT-BTC",
+    "Trích yếu": "về việc sửa đổi Thông tư số 119/2010/TT-BTC ngày 10 tháng 8 năm 2010 của Bộ Tài chính hướng dẫn về thu, quản lý, sử dụng nguồn thu phí bảo đảm hàng hải và cơ chế tài chính trong lĩnh vực cung ứng dịch vụ công ích bảo đảm an toàn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/694-695-5225.htm",
+  "cong_bao_title": "Công báo số 694 + 695 ngày 2010-11-26",
+  "files": [
+    {
+      "name": "2010_694 + 695-179_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKxC__HzH06MIQmLx-V0UcJXps2RJQesUFUk3gRkZkaLvsOUdwZshjQOiVSgJ3zzaaURYyKuZQFp8IHiCuIes8g~~&file_name=2010_694+%2b+695-179_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5241/2010_694---695-179_2010_TT-BTC.pdf",
+      "sha256": "e15ace2f5ccda3ce76ccc702a4c75d6847e2dff14e4cf4f985a3f89135739ad8",
+      "bytes": 277491,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

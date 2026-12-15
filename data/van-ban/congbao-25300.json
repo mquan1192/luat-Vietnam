@@ -322,5 +322,32 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "07/2007/NĐ-CP"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "14/2013/NĐ-CP",
+      "id": "congbao-2102"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "11/2017/QH14",
+      "id": "congbao-24282"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "409/2026/NĐ-CP",
+      "id": "congbao-470961"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

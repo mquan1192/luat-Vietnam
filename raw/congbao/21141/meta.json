@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21141",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-41-2016-qd-ttg-21141.htm",
+  "fetched_at": "2026-12-14T08:57:13.104501191Z",
+  "page_sha256": "a2f78f032b4893f8be8b52def9a96676dea5e2c3faa5502b522f00ef1c5dac72",
+  "attrs": {
+    "Công báo": "1137+1138",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/10/2016",
+    "Ngày hiệu lực": "25/11/2016",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "41/2016/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế quản lý, điều hành thực hiện các chương trình mục tiêu quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11371138-21132.htm",
+  "cong_bao_title": "Công báo số 1137+1138 ngày 2016-10-22",
+  "files": [
+    {
+      "name": "41_2016_QĐ-TTg(15664).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjFd_-7L-oj6Xzof3KnwFWliUCZc1UZhJey6aBhzz8GRyIsgk-bd5IuT4pGQRrT4L&file_name=41_2016_Q%c4%90-TTg(15664).pdf",
+      "path": "raw/congbao/21141/41_2016_QĐ-TTg-15664-.pdf",
+      "sha256": "6bec8c3403ad1353aece00f8935470cce0cd640fd6b4fa347f4fe02a8fb4fe70",
+      "bytes": 411134,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

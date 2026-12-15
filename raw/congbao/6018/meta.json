@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6018",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2010-tt-bgddt-6018.htm",
+  "fetched_at": "2026-12-14T11:33:36.255719191Z",
+  "page_sha256": "ac822107ba2497ba0ad3e89048e30a5837c74e6b7512a9c5341c496999f84388",
+  "attrs": {
+    "Công báo": "721+ 722",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2010",
+    "Ngày hiệu lực": "17/01/2011",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "32/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định điều kiện, tiêu chuẩn, quy trình công nhận phổ cập giáo dục mầm non cho trẻ em năm tuổi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-5992.htm",
+  "cong_bao_title": "Công báo số 721+ 722 ngày 2010-12-18",
+  "files": [
+    {
+      "name": "2010_721+ 722-32_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnZh94_37gBAhJ6-9XUpcOUqv4opwHAr3ICMOpwWw9pxOrrb7JxNrDa4Jvkninz5s6PDvkX732M5q_IaNhprI-Q~~&file_name=2010_721%2b+722-32_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/6018/2010_721--722-32_2010_TT-BGDĐT.pdf",
+      "sha256": "2226fcd41ab5542198fd99b94dcb14a900d76a9755326782b21ec3f18c7ad179",
+      "bytes": 290120,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

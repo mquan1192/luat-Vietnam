@@ -1172,5 +1172,33 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "03/2003/PL-UBTVQH11"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "01/2014/NQ-HĐTP",
+      "id": "congbao-10341"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "63/2011/NĐ-CP",
+      "id": "congbao-4518"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "124/2018/NĐ-CP",
+      "id": "congbao-27335"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

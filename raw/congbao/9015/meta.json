@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9015",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2011-tt-btc-9015.htm",
+  "fetched_at": "2026-12-14T14:31:42.183515526Z",
+  "page_sha256": "99195bd6c5e92ddc2ac8caec47922a92b1020551dc453bd2d339b847d9d8d161",
+  "attrs": {
+    "Công báo": "197 + 198",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/03/2011",
+    "Ngày hiệu lực": "01/05/2011",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "42/2011/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý tài chính Quỹ hỗ trợ các hoạt động ngoại giao phục vụ kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/197-198-9008.htm",
+  "cong_bao_title": "Công báo số 197 + 198 ngày 2011-04-15",
+  "files": [
+    {
+      "name": "2011_197 + 198-42_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRS38KiDyXegCB21OJAFNZjbFk2HHFpuSSPoI7BULp6SPENlGp_ei4E6eHLD7lW6f2&file_name=2011_197+%2b+198-42_2011_TT-BTC.pdf",
+      "path": "raw/congbao/9015/2011_197---198-42_2011_TT-BTC.pdf",
+      "sha256": "34629a82cde555a761a8056d4a555336cf2eeacca153a35ebcdb912a72b316a6",
+      "bytes": 289868,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

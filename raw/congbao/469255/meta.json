@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469255",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2026-tt-btc-469255.htm",
+  "fetched_at": "2026-12-14T04:33:16.023696546Z",
+  "page_sha256": "aea1c1db2b1ca4f2c51fded582b685564c3adff02c9bdc2315bf036a49364711",
+  "attrs": {
+    "Công báo": "216",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2026",
+    "Ngày hiệu lực": "01/05/2026",
+    "Người ký": "Trần Quốc Phương",
+    "Số, ký hiệu": "33/2026/TT-BTC",
+    "Trích yếu": "Quy định về chế độ tài chính của Bảo hiểm tiền gửi Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/216-47134.htm",
+  "cong_bao_title": "Công báo số 216 ngày 2026-04-15",
+  "files": [
+    {
+      "name": "2026_216_33/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwpBIv5F3D3Cgq5zJzUy4DfoLs_jPRVBdJZ2mfAKXpZAsAc-A11GtoKDkViSPYK8Xdva3KRnLlRC3SMd-vu22sqA~~&file_name=2026_216_33%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/469255/2026_216_33-2026-TT-BTC.docx",
+      "sha256": "e81d36257394bf74b437efe5965a222353af7da67a826e3a5996e0bf9805560a",
+      "bytes": 92082,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_216_33/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwpBIv5F3D3Cgq5zJzUy4DfgotlRuWg2BeyT7wJ9dwLBfJe1lCRKjuosCvi0_6oaan-WyC27xMZZ9p_Wsxlo7k2g~~&file_name=2026_216_33%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

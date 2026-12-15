@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "264",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08a-2010-tt-btp-264.htm",
+  "fetched_at": "2026-12-14T11:48:16.047338680Z",
+  "page_sha256": "44113dba67db5703eb237f7bcc4757046257c53408546972f87740f8b7d9a4f6",
+  "attrs": {
+    "Công báo": "374 + 375",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/03/2010",
+    "Ngày hiệu lực": "10/05/2010",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "08a/2010/TT-BTP",
+    "Trích yếu": "về việc ban hành và hướng dẫn việc ghi chép, lưu trữ, sử dụng sổ, biểu mẫu hộ tịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/374-375-250.htm",
+  "cong_bao_title": "Công báo số 374 + 375 ngày 2010-07-01",
+  "files": [
+    {
+      "name": "2010_374 + 375-O8a_2010_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVYFr32vNzStBc0KaiW3EQBtQvToiVxqvhoKPJO4SghT6odIiStk2NpB3Uqi2U0IX&file_name=2010_374+%2b+375-O8a_2010_TT-BTP.pdf",
+      "path": "raw/congbao/264/2010_374---375-O8a_2010_TT-BTP.pdf",
+      "sha256": "491521c837be3ce2f350ca0688bb55ed76d720e719f9519028ac1c8044f37ea5",
+      "bytes": 334264,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

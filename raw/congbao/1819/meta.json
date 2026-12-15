@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "1819",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2010-tt-nhnn-1819.htm",
+  "fetched_at": "2026-12-14T13:11:02.808195653Z",
+  "page_sha256": "90ba9e970084526eb201f4aa6466df32f80dab1f7737e0af93f6ef938e977f3a",
+  "attrs": {
+    "Công báo": "605 + 606 , 607 + 608",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2010",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "21/2010/TT-NHNN",
+    "Trích yếu": "quy định Báo cáo thống kê áp dụng đối với các đơn vị thuộc Ngân hàng Nhà nước và các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-3779.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2010-10-26",
+  "files": [
+    {
+      "name": "2010_605 + 606-21_2010_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCX5AzdLPRD7oATmQVvSmFXXosy4_4NZdD3UCHBGQxuvJ1oYBoHMhTe9Y6A3FfAMzjFKCQqmfUZp6o5fY0br0fg~~&file_name=2010_605+%2b+606-21_2010_TT-NHNN.pdf",
+      "path": "raw/congbao/1819/2010_605---606-21_2010_TT-NHNN.pdf",
+      "sha256": "d1195a3e264096d4ae78a449adb2461af9a5e28fae0100d639d0f36aa9a16040",
+      "bytes": 2070310,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_607 + 608-21_2010_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU-OOstSbRymEYUVq-GyqflsJH7SBZi5YKSntB5fPVhVGu3-xi-gnL57p4mmtaEEUS0DzKlbvBpWEythUOygs6g~~&file_name=2010_607+%2b+608-21_2010_TT-NHNN.pdf",
+      "path": "raw/congbao/1819/2010_607---608-21_2010_TT-NHNN.pdf",
+      "sha256": "b466c2da114d323d964e199de4daf196e3971653a48c17ec570e3795010858ab",
+      "bytes": 671928,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

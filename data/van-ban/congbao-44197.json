@@ -47,5 +47,16 @@
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "76/2025/NĐ-CP",
+      "id": "congbao-44663"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14045",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2012-tt-bnnptnt-14045.htm",
+  "fetched_at": "2026-12-14T11:52:54.395844064Z",
+  "page_sha256": "962e2c8cb5d5d5ae329f70ecd72a39b052c4bf45aff6dd5213ce7ae0e12fc4a7",
+  "attrs": {
+    "Công báo": "107 + 108",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/01/2012",
+    "Ngày hiệu lực": "18/02/2012",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "01/2012/TT-BNNPTNT",
+    "Trích yếu": "quy định hồ sơ lâm sản hợp pháp và kiểm tra nguồn gốc lâm sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/107-108-14037.htm",
+  "cong_bao_title": "Công báo số 107 + 108 ngày 2012-01-21",
+  "files": [
+    {
+      "name": "2012_107 + 108-01_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFmWywpttd97Sn3ktI4hG5HfxZbq3ZsXxVqRmLDHwCGi60ngp-vAenm69zDZ_2127cRtFKPI73MDxhYobYW7cIQ~~&file_name=2012_107+%2b+108-01_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/14045/2012_107---108-01_2012_TT-BNNPTNT.pdf",
+      "sha256": "e8133406b8b3cb4524fa733b0902074da5f4ea772d66c6d203efdb6fc2bd9cd6",
+      "bytes": 338498,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

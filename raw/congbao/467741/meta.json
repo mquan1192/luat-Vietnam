@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "467741",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-126-2025-tt-bca-467741.htm",
+  "fetched_at": "2026-12-14T04:43:14.694918757Z",
+  "page_sha256": "91ef726dda9bffccda67e1fbec22bb346bee9ba8003535749aef98f2aded9eb1",
+  "attrs": {
+    "Công báo": "01",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "126/2025/TT-BCA",
+    "Trích yếu": "Quy định quản lý hoạt động thông tin khoa học, công nghệ và đổi mới sáng tạo trong Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-46884.htm",
+  "cong_bao_title": "Công báo số 01 ngày 2026-01-06",
+  "files": [
+    {
+      "name": "2026_01_126/2025/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2wRLng7el2k-woY5UHIq0gXL7c76KOHs91J9EBJqvaZDusW_yOvpt5xLTbJXWymI&file_name=2026_01_126%2f2025%2fTT-BCA.docx",
+      "path": "raw/congbao/467741/2026_01_126-2025-TT-BCA.docx",
+      "sha256": "c56e3bb63040dee2b392a93dfe0fe64f5d862b2443be4d46e8c29b6ef6d5789f",
+      "bytes": 46129,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_01_126/2025/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwH3gtVaDZ-kMFznNkFVwEAKqVapwj_x5N4W22t5u8fk4LRJNNru1UGjqXBwTwezDd&file_name=2026_01_126%2f2025%2fTT-BCA.pdf"
+    }
+  ]
+}

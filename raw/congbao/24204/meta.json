@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24204",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2017-tt-btc-24204.htm",
+  "fetched_at": "2026-12-14T08:53:16.306094602Z",
+  "page_sha256": "b1eb058d8663329615341cc0a745740aa447c3843811a9023bc2e728711872be",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2017",
+    "Ngày hiệu lực": "15/08/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "64/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn miễn lệ phí quốc tịch, lệ phí hộ tịch, đăng ký cư trú cho người được phép cư trú theo quy định của Thỏa thuận giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ nước Cộng hòa dân chủ nhân dân Lào về việc giải quyết vấn đề người di cư tự do, kết hôn không giá thú trong vùng biên giới hai nước khi làm các thủ tục về quốc tịch, đăng ký hộ tịch, đăng ký cư trú và các giấy tờ khác liên quan đến nhân thân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-24202.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2017-07-23",
+  "files": [
+    {
+      "name": "2017_509 + 510_64-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw7V80C1cn873RDyZTDvnYUX_QaN2RM2kzEf38_BkCWz20hAXBLqOy-VCTBUdbkZkrBhd6S8M40ZuMLmbBNQ1Jw~~&file_name=2017_509+%2b+510_64-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_509 + 510_64-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw7V80C1cn873RDyZTDvnYSsqy856ObEez1n6Lourmq1pbm3pM2izrhvZFiP7DRCzWNL1XnG7vdmCpQ12g1wPAQ~~&file_name=2017_509+%2b+510_64-2017-TT-BTC.doc",
+      "path": "raw/congbao/24204/2017_509---510_64-2017-TT-BTC.doc",
+      "sha256": "220d6ddf4be9a637edb9959eb312300316651ac34e54e5f047d47750e449ef7f",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

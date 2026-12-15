@@ -98,5 +98,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "36/2018/QH14",
+      "id": "congbao-27808"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "59/2019/NĐ-CP",
+      "id": "congbao-29202"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "184/2026/NĐ-CP",
+      "id": "congbao-469659"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

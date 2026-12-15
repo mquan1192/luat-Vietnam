@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32307",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2020-tt-bgtvt-32307.htm",
+  "fetched_at": "2026-12-14T06:58:13.851481392Z",
+  "page_sha256": "ad5ac4fa8d9cf808d5ea9a50bc568270e6504debacb8889d8831c0d7444ea652",
+  "attrs": {
+    "Công báo": "1017 + 1018",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/10/2020",
+    "Ngày hiệu lực": "15/12/2020",
+    "Người ký": "NGUYỄN NGỌC ĐÔNG",
+    "Số, ký hiệu": "26/2020/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư quy định về chế độ báo cáo định kỳ trong lĩnh vực đăng kiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1017-1018-32306.htm",
+  "cong_bao_title": "Công báo số 1017 + 1018 ngày 2020-11-02",
+  "files": [
+    {
+      "name": "2020_1017 + 1018_26-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIA9mFiw_kwGBfqxKHzIbSx7vh_el1X5RQhF8W1XQtdpFgfGtXI8ylacGZjfwaRm0fW8pnny7NJcHFl67xWkzHw~~&file_name=2020_1017+%2b+1018_26-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_1017 + 1018_26-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIA9mFiw_kwGBfqxKHzIbS8Z2rczusHg5ha7FF3_sS_HWQnrhEhwPQXHGAnb7G0GF-Zo_JqTQW0ufLyqQ4_YVYw~~&file_name=2020_1017+%2b+1018_26-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/32307/2020_1017---1018_26-2020-TT-BGTVT.doc",
+      "sha256": "4518ddd27e4947632cb5a7dc720442eb1b214ab350c4b6105180556d93a65164",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

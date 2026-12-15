@@ -488,5 +488,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "43/2013/NĐ-CP",
+      "id": "congbao-4824"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "50/2024/QH15",
+      "id": "congbao-43589"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

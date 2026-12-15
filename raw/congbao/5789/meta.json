@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5789",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-14-2014-ttlt-btc-btp-5789.htm",
+  "fetched_at": "2026-12-14T09:01:30.225059349Z",
+  "page_sha256": "3b120d108d712a0daa9a438efc906f351e40f06ec7120248a1d0b19a5a39ccb8",
+  "attrs": {
+    "Công báo": "245 + 246",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "27/01/2014",
+    "Ngày hiệu lực": "14/03/2014",
+    "Người ký": "NGUYỄN THÚY HIỀN - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "14/2014/TTLT-BTC-BTP",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước bảo đảm cho công tác phổ biến, giáo dục pháp luật và chuẩn tiếp cận pháp luật của người dân tại cơ sở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/245-246-5782.htm",
+  "cong_bao_title": "Công báo số 245 + 246 ngày 2014-03-03",
+  "files": [
+    {
+      "name": "2014_245 + 246-14_2014_TTLT-BTC-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcv6UQBmvfSQ0BpyTIUYWxLjx3qR-D8_bVs37k5W42S9eHLNTsrBwyJaoLV3jFL7Rj8b_5bTgimVNmskGSA8orQ~~&file_name=2014_245+%2b+246-14_2014_TTLT-BTC-BTP.pdf",
+      "path": "raw/congbao/5789/2014_245---246-14_2014_TTLT-BTC-BTP.pdf",
+      "sha256": "46667599711b0a627ade7e54dc81617e0e0ee4a8ab949bf418b343e633b5bda0",
+      "bytes": 450022,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

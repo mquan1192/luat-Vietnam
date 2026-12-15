@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6721",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2011-tt-bct-6721.htm",
+  "fetched_at": "2026-12-14T09:47:58.012454124Z",
+  "page_sha256": "944f1fbc5ce44f45eb3b5af822dd29b8bf8806e9de6edadfbf3ec57589279fc7",
+  "attrs": {
+    "Công báo": "373 + 374",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/05/2011",
+    "Ngày hiệu lực": "15/07/2011",
+    "Người ký": "VŨ HUY HOÀNG",
+    "Số, ký hiệu": "22/2011/TT-BCT",
+    "Trích yếu": "quy định về việc xây dựng, thẩm định và ban hành văn bản quy phạm pháp luật của Bộ Công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/373-374-11107.htm",
+  "cong_bao_title": "Công báo số 373 + 374 ngày 2011-06-20",
+  "files": [
+    {
+      "name": "2011_373 + 374-22_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD82SGUxOON2-6ACSjjkjGO4ILe7j_tGY1tEN2EJV0GwGzmu0NLv8kmu_dK_coLhO&file_name=2011_373+%2b+374-22_2011_TT-BCT.pdf",
+      "path": "raw/congbao/6721/2011_373---374-22_2011_TT-BCT.pdf",
+      "sha256": "4e592ac8b8abf27edcc96dd48f08939b416fc083cfb9d6136f8bffa69cf71e7b",
+      "bytes": 443107,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

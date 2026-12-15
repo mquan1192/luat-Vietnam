@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "21915",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2016-tt-bct-21915.htm",
+  "fetched_at": "2026-12-14T09:24:20.503781235Z",
+  "page_sha256": "dd60bb051006c48d49c2da149025cc324d7f46f17fe7ce50bed78211f9580f0f",
+  "attrs": {
+    "Công báo": "59 + 60 , 61 + 62",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2016",
+    "Ngày hiệu lực": "01/04/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "32/2016/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật Quốc gia về an toàn tời trục mỏ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-21913.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2017-01-17",
+  "files": [
+    {
+      "name": "32_2016_TT-BCT(16430).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0LgYgOrKV6tAhijl0y1yLe17OEC4eNosswME8SrDckZCifdN4A3J_-LspUxROh5s&file_name=32_2016_TT-BCT(16430).pdf",
+      "path": "raw/congbao/21915/32_2016_TT-BCT-16430-.pdf",
+      "sha256": "6ddcd1c02830d90b75a0ed5585d6d6221a59b5316f3707069c94f0d67703368e",
+      "bytes": 1303858,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "32_2016_TT-BCT(16440).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0LgYgOrKV6tAhijl0y1yLYNtt14f55bbMRCDNwayArm8MSqYhcGcwu7o9pSPO0bQ&file_name=32_2016_TT-BCT(16440).pdf",
+      "path": "raw/congbao/21915/32_2016_TT-BCT-16440-.pdf",
+      "sha256": "d2714b749301de427b3097d788defa2a348149c818d90d1e968066582204d120",
+      "bytes": 639126,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

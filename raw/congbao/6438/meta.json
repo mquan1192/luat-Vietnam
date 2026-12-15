@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6438",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-bng-6438.htm",
+  "fetched_at": "2026-12-14T09:30:50.950127429Z",
+  "page_sha256": "b227f34097ec7d778ce4cab21748112ebe22ffa7dbb92c0af3089017d56f6ebe",
+  "attrs": {
+    "Công báo": "409 + 410",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2013",
+    "Ngày hiệu lực": "15/08/2013",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "02/2013/TT-BNG",
+    "Trích yếu": "hướng dẫn việc cấp, gia hạn, sửa đổi, bổ sung hộ chiếu ngoại giao, hộ chiếu công vụ và cấp công hàm đề nghị cấp thị thực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/409-410-6426.htm",
+  "cong_bao_title": "Công báo số 409 + 410 ngày 2013-07-13",
+  "files": [
+    {
+      "name": "2013_409 + 410-02_2013_TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPd_gHi0S4866ZZtK0CgduZZR38wn6wiFfhqmEZDww4fJMRj5keyzV3nduVhhzWG1&file_name=2013_409+%2b+410-02_2013_TT-BNG.pdf",
+      "path": "raw/congbao/6438/2013_409---410-02_2013_TT-BNG.pdf",
+      "sha256": "90e48ed10ce366115bf4b4d6569b46f66d02437fd77832584d3618ccf0fe281c",
+      "bytes": 536117,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

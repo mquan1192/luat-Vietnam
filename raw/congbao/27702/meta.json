@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27702",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-105-2018-tt-btc-27702.htm",
+  "fetched_at": "2026-12-14T07:48:20.273928775Z",
+  "page_sha256": "fbaa797aa3af5426447680223d537814b10cf5ffe92c9eea818bc920bc00d0ff",
+  "attrs": {
+    "Công báo": "1083 + 1084",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "105/2018/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp lệ phí cấp giấy phép nhận chìm ở biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1083-1084-27698.htm",
+  "cong_bao_title": "Công báo số 1083 + 1084 ngày 2018-12-06",
+  "files": [
+    {
+      "name": "2018_1083 + 1084_105-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFNAvTwYJc84L5fR-w8jfPwXAaSuJjGPW6PpmizG0bz7ac0kd4-dfoUom0NDPajIYPnbjvFQU9lZ-50P6JZpFFA~~&file_name=2018_1083+%2b+1084_105-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1083 + 1084_105-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFNAvTwYJc84L5fR-w8jfP4YCP_odYEtVxP-FIswJwhL2L44cKaNXpsQrTWCjWC_JOL8U3sBQdHx2SDxKF5Xy_A~~&file_name=2018_1083+%2b+1084_105-2018-TT-BTC.doc",
+      "path": "raw/congbao/27702/2018_1083---1084_105-2018-TT-BTC.doc",
+      "sha256": "20c1536ec1f94c5991bbc7489df44289b94e30504d5ac11cf220478358fb2da3",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

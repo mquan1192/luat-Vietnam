@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16783",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2012-tt-bgtvt-16783.htm",
+  "fetched_at": "2026-12-14T13:44:10.470584969Z",
+  "page_sha256": "9d6eb18c4e234d7255924f3e903fe5b96d658442b9f21007c55a29aa0c02afdd",
+  "attrs": {
+    "Công báo": "601 + 602",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "35/2012/TT-BGTVT",
+    "Trích yếu": "quy định về lắp đặt báo hiệu kilômét - địa danh và cách ghi ký hiệu, số thứ tự trên báo hiệu đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/601-602-16782.htm",
+  "cong_bao_title": "Công báo số 601 + 602 ngày 2012-09-24",
+  "files": [
+    {
+      "name": "2012_601 + 602-35_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcAxkMWkL2DxmjEgyWFModcQR3Mn2vBIRZnRO6MjVtbcdLYADhjAIrphmjMFTI7UND1xJfZ7k3Q5wfhujJPoIMQ~~&file_name=2012_601+%2b+602-35_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/16783/2012_601---602-35_2012_TT-BGTVT.pdf",
+      "sha256": "f14f5529255abc580d22e210986f005c5b107de21963a5a98c5ebb774ee696fb",
+      "bytes": 503878,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

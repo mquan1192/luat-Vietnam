@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25368",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2017-tt-btnmt-25368.htm",
+  "fetched_at": "2026-12-14T08:26:11.669890252Z",
+  "page_sha256": "c2274818c2ff6d6b9cf711d89a02fe8963e0704b685abf6359630d8f60458b90",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2017",
+    "Ngày hiệu lực": "26/01/2018",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "60/2017/TT-BTNMT",
+    "Trích yếu": "quy định về phân cấp trữ lượng và tài nguyên khoáng sản rắn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-25366.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2018-01-02",
+  "files": [
+    {
+      "name": "2018_03 + 04_60-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmGEW06kJ9LDV8Q7NlRUbFdTyuPbQAF4XcnXeW-Ifjll7ovbgWuf87xZZhu7i82RCvJwNlIR0_higzU3ir_y9RA~~&file_name=2018_03+%2b+04_60-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_03 + 04_60-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmGEW06kJ9LDV8Q7NlRUbFfKma8_9zO6NVnkAvzzzIyOuPFlikk-7HiDTF8QIE9nM3at2cUe8aMqrse4FfXnjgA~~&file_name=2018_03+%2b+04_60-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/25368/2018_03---04_60-2017-TT-BTNMT.doc",
+      "sha256": "5db1161cc8231224fbc3fe51a7d3bb6deff7972335f8f7ba9b370de13a5a2c01",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

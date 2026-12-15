@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "1912",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2012-tt-bnnptnt-1912.htm",
+  "fetched_at": "2026-12-14T13:37:34.059920209Z",
+  "page_sha256": "d22c51f85f01ceeace35a4f8bcd6fc02071aaeb5a3f541cbb88ff7bbfb7da1b0",
+  "attrs": {
+    "Công báo": "91 + 92 , 93 + 94",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2012",
+    "Ngày hiệu lực": "16/06/2013",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "63/2012/TT-BNNPTNT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-1903.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2013-02-09",
+  "files": [
+    {
+      "name": "2013_91 + 92-63_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRt6DDpnmnocIrc7-uGmn_Fzj-ifXlhpRQaw2EUKgqBCB_WzH482KpzP85EcHDn-Rl1hTY2-2YPkYxcUHV3_qxuw~~&file_name=2013_91+%2b+92-63_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1912/2013_91---92-63_2012_TT-BNNPTNT.pdf",
+      "sha256": "741016c9c16f7d7ea086720d6982b36a3904e9eec70ac8688213b721b83bfb71",
+      "bytes": 1699171,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_93 + 94-63_2012_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLJeiqxKzIuhU86-hOTrFtXFkyQNIy5BGuIZoLof64aFEvuWgNoMEQGGM64B0jYpH7sN9_XRW6pHllTrlcOoeRw~~&file_name=2013_93+%2b+94-63_2012_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1912/2013_93---94-63_2012_TT-BNNPTNT.pdf",
+      "sha256": "1857c05abeadcb3012c4fb2718e16c5c7d3dde71ef07eceeaf9d361f730928e9",
+      "bytes": 1025934,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

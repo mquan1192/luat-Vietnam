@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4186",
+  "url": "https://congbao.chinhphu.vn/van-ban/so-68-2012-tt-btc-4186.htm",
+  "fetched_at": "2026-12-14T11:33:07.447268574Z",
+  "page_sha256": "216376750f6b956019d1dfd53b2619a95a45a9764e7f5bcc584a299c845cdea2",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "",
+    "Ngày ban hành": "26/04/2012",
+    "Ngày hiệu lực": "",
+    "Người ký": "",
+    "Số, ký hiệu": "68/2012/TT-BTC",
+    "Trích yếu": ""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-15973.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2012-05-28",
+  "files": [
+    {
+      "name": "2012_377 + 378-68_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6PV8Y2YwgrclAFuJjquoEjWcX8Xzj7Qx-MS2EX9tSGj4aVwQXsW7XsxXZz1XeInY&file_name=2012_377+%2b+378-68_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4186/2012_377---378-68_2012_TT-BTC.pdf",
+      "sha256": "a5c71134e8f9df62bbe28e42af099345948149a65cd7b01bc50accbc3c8dd666",
+      "bytes": 457387,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

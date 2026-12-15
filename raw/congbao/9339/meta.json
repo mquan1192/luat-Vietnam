@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9339",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2014-tt-bkhcn-9339.htm",
+  "fetched_at": "2026-12-14T13:01:32.441876407Z",
+  "page_sha256": "e1e1623e6841ac242ec7a4b14c25d55b1e91e97371c6162c270a5f32a47d2721",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2014",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "04/2014/TT-BKHCN",
+    "Trích yếu": "hướng dẫn đánh giá trình độ công nghệ sản xuất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-9338.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2014-05-01",
+  "files": [
+    {
+      "name": "2014_471 + 472-04_2014_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxvKzlb8wNdvVjDbyXevFY_XE8zlbl57nhAD_h2ebV3ZaS8JER8OHZXnkWOPKwC5svI6wxj-2RoTAsYWGNx2Q_g~~&file_name=2014_471+%2b+472-04_2014_TT-BKHCN.pdf",
+      "path": "raw/congbao/9339/2014_471---472-04_2014_TT-BKHCN.pdf",
+      "sha256": "d93ea918e05cc38f1e4b399b37a707d3dc9dc0accba34a31ffbf5ef29ecbf002",
+      "bytes": 591112,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

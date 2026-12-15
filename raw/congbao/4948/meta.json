@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4948",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-69-2010-qd-ttg-4948.htm",
+  "fetched_at": "2026-12-14T14:05:59.363351591Z",
+  "page_sha256": "842220093759e88a4e0c895b17d2a86ea5e9f1272024e6d3cd84daa8363dd70c",
+  "attrs": {
+    "Công báo": "684 + 685",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/11/2010",
+    "Ngày hiệu lực": "20/12/2010",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "69/2010/QĐ-TTg",
+    "Trích yếu": "quy định về thẩm quyền, trình tự, thủ tục công nhận doanh nghiệp nông nghiệp ứng dụng công nghệ cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/684-685-4947.htm",
+  "cong_bao_title": "Công báo số 684 + 685 ngày 2010-11-19",
+  "files": [
+    {
+      "name": "2010_684 + 685-69_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ZI7jExUqYuKLyPUdFfp0mPnnYO4cdGpEuOYXAV6zcvINZYzNwhvQwJcu5yRky8n&file_name=2010_684+%2b+685-69_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4948/2010_684---685-69_2010_QĐ-TTg.pdf",
+      "sha256": "83ef7eaa55045ccc1f38d6ce71e8401ce99aecff1f2ca098bdf6970f268ab107",
+      "bytes": 284111,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

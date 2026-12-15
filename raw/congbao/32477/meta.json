@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32477",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2020-tt-nhnn-32477.htm",
+  "fetched_at": "2026-12-14T06:56:54.931959045Z",
+  "page_sha256": "dfd9f60c517765367d6c85d6d094de1ae8973afa6b8ce05b6b920e92071690fd",
+  "attrs": {
+    "Công báo": "1105 + 1106",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2020",
+    "Ngày hiệu lực": "11/11/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "12/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 05/2020/TT-NHNN ngày 07 tháng 5 năm 2020 quy định về tái cấp vốn đối với Ngân hàng Chính sách xã hội theo Quyết định số 15/2020/QĐ-TTg ngày 24 tháng 4 năm 2020 của Thủ tướng Chính phủ quy định về việc thực hiện các chính sách hỗ trợ người dân gặp khó khăn do đại dịch COVID-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1105-1106-32476.htm",
+  "cong_bao_title": "Công báo số 1105 + 1106 ngày 2020-11-25",
+  "files": [
+    {
+      "name": "2020_1105 + 1106_12-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4H05IP1v09P2XwrQaNHuPGx4K2kKQBgP29ZTUoKCoY3ya-WMnxWaZOwidWXqD4sJmFLTAyNjfRC--HYHqlhThg~~&file_name=2020_1105+%2b+1106_12-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_1105 + 1106_12-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4H05IP1v09P2XwrQaNHuPFCUUWYi6s3KFqGwY4pgg2a86bwGmSCZ2whRjbqsg-YYO3_uhojMWoCs2ogQSiq0FA~~&file_name=2020_1105+%2b+1106_12-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32477/2020_1105---1106_12-2020-TT-NHNN.doc",
+      "sha256": "9e1efb888ce42447028ff6a49338e93e113dd009da1c406e67f888f080c4bea4",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

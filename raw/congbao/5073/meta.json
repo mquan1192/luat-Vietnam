@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5073",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2014-tt-bnnptnt-5073.htm",
+  "fetched_at": "2026-12-14T12:35:01.921168423Z",
+  "page_sha256": "76afc9b4c4dca44e8f237e76291fa9b76914354b8493b597b807c718c059f514",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2014",
+    "Ngày hiệu lực": "09/02/2015",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "49/2014/TT-BNNPTNT",
+    "Trích yếu": "quy định về giám định tư pháp trong lĩnh vực nông nghiệp và phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-5061.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2015-01-23",
+  "files": [
+    {
+      "name": "2015_147 + 148-49_2014_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6WYUeOxeN36OK8e-LxInj2Grqo49TrXZKIHuejNgQarS9Pk7D_PV59cQZAiBeAUGkfrGLHmQbNxDKUmROrsTbQ~~&file_name=2015_147+%2b+148-49_2014_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5073/2015_147---148-49_2014_TT-BNNPTNT.pdf",
+      "sha256": "7f56920db4df33c479aee5c04df97760c9a5298e5c7bb1ef8aa546cfc0b03ae5",
+      "bytes": 420568,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34002",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2021-tt-nhnn-34002.htm",
+  "fetched_at": "2026-12-14T06:38:25.869607234Z",
+  "page_sha256": "ea6ee8622ec7ec3966b3902df8986c2ee3098aff344534606d24cebb7762c8aa",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2021",
+    "Ngày hiệu lực": "16/08/2021",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "06/2021/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 39/2013/TT-NHNN ngày 31 tháng 12 năm 2013 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về xác định, trích lập, quản lý và sử dụng khoản dự phòng rủi ro của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-34000.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2021-07-19",
+  "files": [
+    {
+      "name": "2021_671 + 672_06-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiwFYMZoyo8Qwe8HAf7aq1SKjlwBt3FWwAkU_OitI7jjpelQmguRDJeMKDKDIOmJzv-8FkrCrs3zdOdnuh13_gg~~&file_name=2021_671+%2b+672_06-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_671 + 672_06-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiwFYMZoyo8Qwe8HAf7aq1dH5YIHCKDdL124hJECf-VKHE76DSKoD9W4o-Y_W_akIWbXERAGCZ17r5qudRUT5cQ~~&file_name=2021_671+%2b+672_06-2021-TT-NHNN.doc",
+      "path": "raw/congbao/34002/2021_671---672_06-2021-TT-NHNN.doc",
+      "sha256": "f433e2b3164fc0a73ae335443d52bc783cb3bc804c5f1477301aff7516b4a70e",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

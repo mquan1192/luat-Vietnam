@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36448",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2021-tt-bnnptnt-36448.htm",
+  "fetched_at": "2026-12-14T06:23:55.865003698Z",
+  "page_sha256": "895cee8acfafd0da06f15b2900dd0aa640c2b0088666318e3c06de2c147753c1",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2021",
+    "Ngày hiệu lực": "12/02/2022",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "22/2021/TT-BNNPTNT",
+    "Trích yếu": "quy định danh mục loài cây trồng lâm nghiệp chính; công nhận giống và nguồn giống cây trồng lâm nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-36446.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2022-01-15",
+  "files": [
+    {
+      "name": "2022_63 + 64_22-2021-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6aP2fKogogY0yG1mF-jnD9lX2GAVZtTGd-OI7IB2yltCdl3eRkoKahjVx02vTa9BnnID1nAc9EtqHm1Nku8mew~~&file_name=2022_63+%2b+64_22-2021-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2022_63 + 64_22-2021-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6aP2fKogogY0yG1mF-jnD32IEAUhulBCk7SJfmWrPJXQgmBDZ7pfEsREQQ7gfEGb1DZ56J1TnrrftKeOPt66aw~~&file_name=2022_63+%2b+64_22-2021-TT-BNNPTNT.doc",
+      "path": "raw/congbao/36448/2022_63---64_22-2021-TT-BNNPTNT.doc",
+      "sha256": "329f090f72f997689bc7740ba521dbc3ef80335f5b40e2a1e651689ab1b14528",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

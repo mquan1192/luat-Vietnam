@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22209",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2016-tt-btttt-22209.htm",
+  "fetched_at": "2026-12-14T09:20:18.353992397Z",
+  "page_sha256": "93be073e6eaa987ed95c9400d2d2d62566d49b4a9f62b441b6d02047fc824ff3",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "49/2016/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn về hồ sơ, thủ tục cấp, đổi, cấp lại và thu hồi thẻ nhà báo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-22205.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2017-02-10",
+  "files": [
+    {
+      "name": "49_2016_TT-BTTTT(16742).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXv0YOvDpEjSHU6-e-mL-OcK6B9sEDxdhzLd-u3TAkkuyzqDLxI9kgv3SeWhLExvK&file_name=49_2016_TT-BTTTT(16742).pdf",
+      "path": "raw/congbao/22209/49_2016_TT-BTTTT-16742-.pdf",
+      "sha256": "9b7ac0eb13cdc734147a98d72fc5f1e6a0212db3ea2bee429c319adacfc0f6bc",
+      "bytes": 390985,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

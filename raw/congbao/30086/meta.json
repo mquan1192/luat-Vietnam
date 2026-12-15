@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30086",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-77-2019-tt-btc-30086.htm",
+  "fetched_at": "2026-12-14T07:22:22.492845040Z",
+  "page_sha256": "0764202ed2570865c7996d7689b6baa6c3a92330b300f8ca12ead8e785b77166",
+  "attrs": {
+    "Công báo": "941 + 942",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "77/2019/TT-BTC",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chuyên môn, nghiệp vụ và xếp lương đối với các ngạch công chức chuyên ngành kế toán, thuế, hải quan, dự trữ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/941-942-30084.htm",
+  "cong_bao_title": "Công báo số 941 + 942 ngày 2019-12-11",
+  "files": [
+    {
+      "name": "2019_941 + 942_77-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT8zf0GDkksgIUHc2CbJijW55W392R9VvSFRBJyBgqpxRkMTDsPeAubm-B1ncCazSY7zGMzeHpoAgjvo4ltedqg~~&file_name=2019_941+%2b+942_77-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_941 + 942_77-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT8zf0GDkksgIUHc2CbJijWW3fhPrOKteGkPGcgFwohVacwW8Co2_sHklaOvS4XuZDO2qkBkM0UUVzjiZfn74cg~~&file_name=2019_941+%2b+942_77-2019-TT-BTC.doc",
+      "path": "raw/congbao/30086/2019_941---942_77-2019-TT-BTC.doc",
+      "sha256": "8a0b22159040d5376cc840dfe39d0c7b27b428ef463565cd9422e2d64bdc6afb",
+      "bytes": 792064,
+      "content_type": "application/msword"
+    }
+  ]
+}

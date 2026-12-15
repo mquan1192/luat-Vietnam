@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25597",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2017-tt-btttt-25597.htm",
+  "fetched_at": "2026-12-14T08:22:45.365877387Z",
+  "page_sha256": "6b5a9587ff1d49df58c8f7cf18627dbdcc4af7a61de2e8b20bbaaa11c85d2c4a",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "15/02/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "44/2017/TT-BTTTT",
+    "Trích yếu": "quy định về việc công nhận chứng chỉ công nghệ thông tin của tổ chức nước ngoài sử dụng ở Việt Nam đáp ứng chuẩn kỹ năng sử dụng công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-25592.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_205 + 206_44-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpthfIcz3ESxkVYB4VVCCoPJTfZX6HSKIJK3cE4TYTWYzSAb_fgiJxGdNlPfs_02IVHguNsRimTzekoZ6ZGFtFA~~&file_name=2018_205+%2b+206_44-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_205 + 206_44-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpthfIcz3ESxkVYB4VVCCoFcKUGXZOJv4CxPGqwNnynOBBjLON-a1XN0kONiciA2oc0fyQnIN5lG4NTFF2g8hvA~~&file_name=2018_205+%2b+206_44-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25597/2018_205---206_44-2017-TT-BTTTT.doc",
+      "sha256": "ff6c845130c4580cdcd6d1167cfaee8950485b32f490cd92aebd33038dbec05e",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

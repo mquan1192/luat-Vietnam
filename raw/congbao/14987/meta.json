@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14987",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2014-tt-ttcp-14987.htm",
+  "fetched_at": "2026-12-14T12:40:12.945465203Z",
+  "page_sha256": "48d54f90962b60b1ba58165310e1af6197bf151a44a1d8340e2f0e982f2483c0",
+  "attrs": {
+    "Công báo": "1047+1048",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/11/2014",
+    "Ngày hiệu lực": "15/12/2014",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "08/2014/TT-TTCP",
+    "Trích yếu": "quy định thẩm quyền, nội dung thanh tra trách nhiệm thực hiện pháp luật về thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10471048-14975.htm",
+  "cong_bao_title": "Công báo số 1047+1048 ngày 2014-12-12",
+  "files": [
+    {
+      "name": "2014_1047+1048-08_2014_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0R9_niz9N4b4JgF31LNvbRnT8iTnAvspIFySVOmh-39Dj-eA_yd_-uSegYQHgqlXsbCEHlLcNqkvllTReAtQjw~~&file_name=2014_1047%2b1048-08_2014_TT-TTCP.pdf",
+      "path": "raw/congbao/14987/2014_1047-1048-08_2014_TT-TTCP.pdf",
+      "sha256": "c7116db6827482b7fdc90802404604c4db8bf0cbe7a77e395a92547ed07f2051",
+      "bytes": 324635,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

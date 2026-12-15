@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45685",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2025-tt-bnnmt-45685.htm",
+  "fetched_at": "2026-12-14T04:54:36.060223448Z",
+  "page_sha256": "6a1cf60d3fbd82c917b2f4ecbf120fc02dfacaf4f3d2840993baf6d515b0f21e",
+  "attrs": {
+    "Công báo": "1029 + 1030 , 1031 + 1032",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/07/2025",
+    "Ngày hiệu lực": "01/09/2025",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "43/2025/TT-BNNMT",
+    "Trích yếu": "quy định quản lý nhiệm vụ khoa học và công nghệ của Bộ Nông nghiệp và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1029-1030-45684.htm",
+  "cong_bao_title": "Công báo số 1029 + 1030 ngày 2025-08-02",
+  "files": [
+    {
+      "name": "2025_1029 + 1030_43-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv-8zf0ksH0RUxIe3NQHtZUwzYxl9z26jl0EBVDCIunBGRXwbHxSLZw8nqB55i9FK0g73NXMGSZeQRLHlUjy5IA~~&file_name=2025_1029+%2b+1030_43-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1029 + 1030_43-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv-8zf0ksH0RUxIe3NQHtZfTgKL988JsqJ7nVydvE5V6xGVmROKfutfbONhXaOro6r3KkR5li6vy5ojfr5vHvww~~&file_name=2025_1029+%2b+1030_43-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45685/2025_1029---1030_43-2025-TT-BNNMT.doc",
+      "sha256": "f51beab5440ce11e9750a41dc6f0c55f5994ba64175ad257f51e88c1c8e82823",
+      "bytes": 2068992,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1031 + 1032_43-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv-8zf0ksH0RUxIe3NQHtZYzhXWWL3Eh-ZMkHChuJZz1JNcf5KOI9XXZJld9wXmi9A1e9Nd5jDFm-ed1xLI8rmg~~&file_name=2025_1031+%2b+1032_43-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1031 + 1032_43-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRv-8zf0ksH0RUxIe3NQHtZV_O6evLi40jumJZJEgiB_moun8ueFLrFODiu1MRImJGDaGDOibgVNHz8kSH-UdBSA~~&file_name=2025_1031+%2b+1032_43-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45685/2025_1031---1032_43-2025-TT-BNNMT.doc",
+      "sha256": "b512553848ec9813175ff72393865cf65faa186e211b401d26e7083ef4252d06",
+      "bytes": 1720320,
+      "content_type": "application/msword"
+    }
+  ]
+}

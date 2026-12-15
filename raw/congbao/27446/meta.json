@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27446",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2018-tt-bgddt-27446.htm",
+  "fetched_at": "2026-12-14T07:53:01.832401019Z",
+  "page_sha256": "a13463cfcac10df5523a3ae828b8d177943109f37fc56f19f6b2a3c5ce83e17b",
+  "attrs": {
+    "Công báo": "1001 + 1002",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2018",
+    "Ngày hiệu lực": "13/11/2018",
+    "Người ký": "PHẠM MẠNH HÙNG",
+    "Số, ký hiệu": "23/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ Hội thao giáo dục quốc phòng và an ninh trong trường trung học phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1001-1002-27445.htm",
+  "cong_bao_title": "Công báo số 1001 + 1002 ngày 2018-10-23",
+  "files": [
+    {
+      "name": "2018_1001 + 1002_23-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIJ7-2TyaRiC9fO6xEsRShHLVw5O7iGcx-GFCEwxNfRD96D5g5JDLhphYNqw1E_tR6AD2l-9VMtwNqiJ1eNcbNQ~~&file_name=2018_1001+%2b+1002_23-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_1001 + 1002_23-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIJ7-2TyaRiC9fO6xEsRShKnjTI6VsLWiTJ_UOpKjULz9DVtN1Gd8K1yhNVOZQw-cHUsae1rLD3CeOdOvik_oQQ~~&file_name=2018_1001+%2b+1002_23-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27446/2018_1001---1002_23-2018-TT-BGDĐT.doc",
+      "sha256": "edf97a63d2262d7ec8915c3786bb84250764a03dc455e71db2842490db1f0ae3",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

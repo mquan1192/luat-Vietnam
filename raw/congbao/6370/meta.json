@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6370",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-201-2010-tt-btc-6370.htm",
+  "fetched_at": "2026-12-14T14:00:01.423710093Z",
+  "page_sha256": "acf786e4b065dfd433ac97c0b9974a602d9f1ec25d364649062dafc1660fffe3",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2010",
+    "Ngày hiệu lực": "27/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "201/2010/TT-BTC",
+    "Trích yếu": "quy định mức thuế suất thuế nhập khẩu ưu đãi đối với vật tư, thiết bị nhập khẩu để phục vụ dự án chế tạo thiết bị sản xuất vật liệu xây không nung nhẹ và sản xuất gạch xi măng - cốt liệu công suất từ 7 triệu viên quy tiêu chuẩn/năm trở lên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-6362.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2011-01-01",
+  "files": [
+    {
+      "name": "2011_01 + 02-201_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaDteMe6yp1MxXQE4n2NHVP1MUcFDeF_mUk5gh5WAUSADDSqhx-LFU1IDOj1CEjRF&file_name=2011_01+%2b+02-201_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6370/2011_01---02-201_2010_TT-BTC.pdf",
+      "sha256": "e46596c2ffec2b7178787c4621e3791e4928e82afa89250a2e17158e46a59dcb",
+      "bytes": 282702,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

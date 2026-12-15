@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9518",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2011-tt-bgddt-9518.htm",
+  "fetched_at": "2026-12-14T14:30:39.720316932Z",
+  "page_sha256": "54dbdbf21f2e63b1389aad34a519b7b4a93c8eab601733557f9db59d4c7b60b7",
+  "attrs": {
+    "Công báo": "233 + 234",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2011",
+    "Ngày hiệu lực": "23/05/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "14/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định Chuẩn Hiệu trưởng trường tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/233-234-9517.htm",
+  "cong_bao_title": "Công báo số 233 + 234 ngày 2011-04-30",
+  "files": [
+    {
+      "name": "2011_233 + 234-14_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAhqlpZWHg5uOEG-AuBXykDglleZs8EPiEMrOeqos8CnIKqgjMHC5tu7eOdZlYHx8i7FKcF8EY0ZwZ3g-O42Meg~~&file_name=2011_233+%2b+234-14_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/9518/2011_233---234-14_2011_TT-BGDĐT.pdf",
+      "sha256": "db77f6768677fbf55dbafb743a18b8f6a7daca5ec4ac3784651eb61fe9f605bf",
+      "bytes": 358593,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

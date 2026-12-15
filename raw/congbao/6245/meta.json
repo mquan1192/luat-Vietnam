@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6245",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-56-2011-qd-ttg-6245.htm",
+  "fetched_at": "2026-12-14T12:27:12.220442529Z",
+  "page_sha256": "a0fdbb2ae192582efc67853a9717d93787a8e67b40fba7e28dc682769c0e3495",
+  "attrs": {
+    "Công báo": "533 + 534",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/10/2011",
+    "Ngày hiệu lực": "01/12/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "56/2011/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Bộ chỉ tiêu thống kê phát triển giới của quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/533-534-12852.htm",
+  "cong_bao_title": "Công báo số 533 + 534 ngày 2011-10-23",
+  "files": [
+    {
+      "name": "2011_533 + 534-56_2011_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT7CGHhNY-USUX69cpdlg3Yk6X7iVwVSghC0i73OiO7WzYcE6w_1GgCkP_AECS_lW&file_name=2011_533+%2b+534-56_2011_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6245/2011_533---534-56_2011_QĐ-TTg.pdf",
+      "sha256": "ec0d8bfcf30ddec7edbb701a6f1a222abbaa8f0dac138d8c4352a5fa52a01406",
+      "bytes": 492315,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

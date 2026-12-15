@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2336",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2010-tt-byt-2336.htm",
+  "fetched_at": "2026-12-14T14:46:11.630691055Z",
+  "page_sha256": "c3d0d192d60bc43eda387294307ff0bdcb2fc7bd87245b2e9af88532339780bd",
+  "attrs": {
+    "Công báo": "528 + 529",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2010",
+    "Ngày hiệu lực": "01/01/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "27/2010/TT-BYT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về phụ gia thực phẩm - Phẩm màu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/528-529-2335.htm",
+  "cong_bao_title": "Công báo số 528 + 529 ngày 2010-09-03",
+  "files": [
+    {
+      "name": "2010_528 + 529-27_2010_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUzKgOIwUxyo-0RgFLTJ6QhGgjIWflaqJo21cAVaG5Iy9L-CnIvbmQbknJYhJURDT&file_name=2010_528+%2b+529-27_2010_TT-BYT.pdf",
+      "path": "raw/congbao/2336/2010_528---529-27_2010_TT-BYT.pdf",
+      "sha256": "253fee5564f9730db0303273394027439b4a2cc105a676583a553356c4d689ba",
+      "bytes": 2788639,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

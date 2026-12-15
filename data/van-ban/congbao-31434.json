@@ -22986,5 +22986,39 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "125/2017/NĐ-CP",
+      "id": "congbao-25131"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "122/2016/NĐ-CP",
+      "id": "congbao-20790"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "125/2017/NĐ-CP",
+      "id": "congbao-25131"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "101/2021/NĐ-CP",
+      "id": "congbao-34821"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "51/2022/NĐ-CP",
+      "id": "congbao-37686"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

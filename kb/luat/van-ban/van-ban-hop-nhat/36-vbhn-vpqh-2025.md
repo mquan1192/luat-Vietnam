@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-02-27
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-36-vbhn-vpqh-44490.htm
 fetched_at: 2026-12-13T05:48:32.315317947+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 36/VBHN-VPQH: hợp nhất Luật Giá.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:48:32.315317947+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Giá. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22311",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-bkhdt-22311.htm",
+  "fetched_at": "2026-12-14T09:07:48.826998314Z",
+  "page_sha256": "5b4168ab3903020f05eaa0adab4f78ca6a50a8de336c723f77765b67771c666c",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2017",
+    "Ngày hiệu lực": "02/04/2017",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "01/2017/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn quy trình lập kế hoạch đầu tư cấp xã thực hiện các chương trình mục tiêu quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-22310.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2017-02-28",
+  "files": [
+    {
+      "name": "01_2017_TT-BKHĐT(16831).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFGTLoi8Kfy4N4ThorCv8l5i4k-7cGAcoSYeuL3CUAQ5D-W_S4FYhpimpiwz_0tWh&file_name=01_2017_TT-BKH%c4%90T(16831).pdf",
+      "path": "raw/congbao/22311/01_2017_TT-BKHĐT-16831-.pdf",
+      "sha256": "957f1725a5d8639873b54f4ba7428e96cb9b3836443b8815e59072702250234f",
+      "bytes": 4133348,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36422",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2021-tt-bct-36422.htm",
+  "fetched_at": "2026-12-14T06:25:46.463878174Z",
+  "page_sha256": "872eb4cc0a05bf852eec611cde0f564ace1a18d6cfee7a385b454531343207cc",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2021",
+    "Ngày hiệu lực": "01/02/2022",
+    "Người ký": "ĐỖ THẮNG HẢI",
+    "Số, ký hiệu": "23/2021/TT-BCT",
+    "Trích yếu": "quy định về danh mục chủng loại, tiêu chuẩn chất lượng khoáng sản xuất khẩu do Bộ Công Thương quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-36420.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2022-01-12",
+  "files": [
+    {
+      "name": "2022_51 + 52_23-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNKUOlJ5C1QHcLlk0Qa4CBYUhm5i2gwVzjQXJi9emXKHXQG1lZvmaYweS_9waJnVCjqAfaO7GaTnHCGQWTsqNvQ~~&file_name=2022_51+%2b+52_23-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_51 + 52_23-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNKUOlJ5C1QHcLlk0Qa4CBU8V2cshG8Bq7u7T8NplNrph2DjIyC8PkGQvd-x6-Y8Jdb-sTdqANCvXxTX-ZgnnVg~~&file_name=2022_51+%2b+52_23-2021-TT-BCT.doc",
+      "path": "raw/congbao/36422/2022_51---52_23-2021-TT-BCT.doc",
+      "sha256": "0d0e2cef934e7f9ba44aa01598d2cd3cf665e44e4ca40338d140a28e8175a840",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

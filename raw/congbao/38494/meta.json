@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38494",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2022-tt-btc-38494.htm",
+  "fetched_at": "2026-12-14T05:59:52.823918134Z",
+  "page_sha256": "4705ba5360cccb7506f1c168c49af589d594cf02f56893046e92f7e57f158d35",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "16/02/2023",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "80/2022/TT-BTC",
+    "Trích yếu": "hướng dẫn về định mức sử dụng kinh phí từ nguồn ngân sách nhà nước và quy chế quản lý tài chính đối với hoạt động xúc tiến đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-38490.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2023-01-18",
+  "files": [
+    {
+      "name": "2023_35 + 36_80-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROhqRf8TrfLryWbtobEJ_FMlQEBTtfxu3L_0htfvpGG2GWbdBJImiUCmAOZgJQqvCT6UIuRdtt0MKOah57x1Zzw~~&file_name=2023_35+%2b+36_80-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_35 + 36_80-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROhqRf8TrfLryWbtobEJ_FKelbVnx2p4hgCEcP-HYItunzRZPVzh_-56r57WXPpq27lGtNnhQlXQ9zWB-xlKmIA~~&file_name=2023_35+%2b+36_80-2022-TT-BTC.doc",
+      "path": "raw/congbao/38494/2023_35---36_80-2022-TT-BTC.doc",
+      "sha256": "6c9746c5c98cf5d7495e2d51a1b72062548d3b34dde2e727da1896effece3721",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

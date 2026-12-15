@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5085",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2010-tt-bgtvt-5085.htm",
+  "fetched_at": "2026-12-14T11:41:06.887890766Z",
+  "page_sha256": "f7f3e4ef30a40f4b49e3c0ac474eb1a1679581f13357c2344f9dc4d4d8395d39",
+  "attrs": {
+    "Công báo": "690 + 691",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2010",
+    "Ngày hiệu lực": "23/12/2010",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "34/2010/TT-BGTVT",
+    "Trích yếu": "quy định về tổ chức và hoạt động của Cảng vụ đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/690-691-5080.htm",
+  "cong_bao_title": "Công báo số 690 + 691 ngày 2010-11-24",
+  "files": [
+    {
+      "name": "2010_690 + 691-34_2010_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdxzNLukb0ozlCcvTspAJH9KilH1WK9zgcGt66S8cr6NHiY328e6J7-4QprpqQunjo4vJ4wc-Pv5AM2WDptBIiQ~~&file_name=2010_690+%2b+691-34_2010_TT-BGTVT.pdf",
+      "path": "raw/congbao/5085/2010_690---691-34_2010_TT-BGTVT.pdf",
+      "sha256": "fd277643ecdb76372dfb3e68efbd981db1ca374e4b76040c11761bd34206a9f3",
+      "bytes": 310111,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

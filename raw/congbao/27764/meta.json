@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27764",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2018-tt-bkhcn-27764.htm",
+  "fetched_at": "2026-12-14T07:47:58.331068159Z",
+  "page_sha256": "f0613e2894ca1c4a6168e7466565d2799e2d4d945f1fa71769c1c3ffac573ccd",
+  "attrs": {
+    "Công báo": "1117 + 1118 , 1119 + 1120",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/06/2019",
+    "Người ký": "PHẠM CÔNG TẠC",
+    "Số, ký hiệu": "14/2018/TT-BKHCN",
+    "Trích yếu": "ban hành 03 Quy chuẩn kỹ thuật quốc gia đối với thiết bị X-quang dùng trong y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1117-1118-27763.htm",
+  "cong_bao_title": "Công báo số 1117 + 1118 ngày 2018-12-16",
+  "files": [
+    {
+      "name": "2018_1117 + 1118_14-2018-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2xy1F0npLK-o9whSEYbvdEtQeJSHufhLzFWjppYnHsPg2QTXsvLqsd-SyrN8omklH6V9NbHkZD_HerTh3JxYKw~~&file_name=2018_1117+%2b+1118_14-2018-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2018_1117 + 1118_14-2018-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2xy1F0npLK-o9whSEYbvdBvfrhBOCtUzgYHFZUxN-wn1ydz8N50mOXlwmVT9eDpAS5PMDdbNSUlS2ZTIHOXh1w~~&file_name=2018_1117+%2b+1118_14-2018-TT-BKHCN.doc",
+      "path": "raw/congbao/27764/2018_1117---1118_14-2018-TT-BKHCN.doc",
+      "sha256": "9cef2d2b62eab83c28bec1b32f46d0b6150a15fc73bf06be00733a2cb75eb24d",
+      "bytes": 29245440,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_1119 + 1120_14-2018-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2xy1F0npLK-o9whSEYbvdOFuFGDnrPvt1ekBB8LNrePd_QwSbWAPNPL1ogt5FJHuMICarJxroKIzRH6SyNoKNg~~&file_name=2018_1119+%2b+1120_14-2018-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2018_1119 + 1120_14-2018-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2xy1F0npLK-o9whSEYbvdAayxCxJx3eHSyy3t8nlXnAyHSx2lqaSnj18ewKeoJMFqlOixteT7KMGZvrDRxkjRQ~~&file_name=2018_1119+%2b+1120_14-2018-TT-BKHCN.doc",
+      "path": "raw/congbao/27764/2018_1119---1120_14-2018-TT-BKHCN.doc",
+      "sha256": "beed2fd7233cee78fc3e5dae7f7ed0775eb4e18e88ca267b1febc129a9e04b65",
+      "bytes": 25001984,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4204",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2014-tt-byt-4204.htm",
+  "fetched_at": "2026-12-14T13:06:54.798649413Z",
+  "page_sha256": "aa6b7d490178c2d423d96ee87ba1d053cf2f2fabc22d90b1c220119ec7aba52b",
+  "attrs": {
+    "Công báo": "175 + 176",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/01/2014",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "02/2014/TT-BYT",
+    "Trích yếu": "quy định tiêu chuẩn, hồ sơ, thủ tục bổ nhiệm, miễn nhiệm giám định viên pháp y và giám định viên pháp y tâm thần."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/175-176-4202.htm",
+  "cong_bao_title": "Công báo số 175 + 176 ngày 2014-02-07",
+  "files": [
+    {
+      "name": "2014_175 + 176-02_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGkveqq1gd3a1KD3cxu_Artocu4gvEqZsTFUVG72rDamaT7ueW93nYJw0cJUIfuFZ&file_name=2014_175+%2b+176-02_2014_TT-BYT.pdf",
+      "path": "raw/congbao/4204/2014_175---176-02_2014_TT-BYT.pdf",
+      "sha256": "ac5b97b934acda8caf9dd6b56a7ba3174368ed4c35507ac25e2b7c59a74d4775",
+      "bytes": 392872,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

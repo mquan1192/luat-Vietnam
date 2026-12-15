@@ -155,5 +155,16 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "142/2025/QH15",
+      "id": "congbao-468702"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

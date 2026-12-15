@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2019-tt-bca-28798.htm",
+  "fetched_at": "2026-12-14T07:34:16.880286052Z",
+  "page_sha256": "12e62a716b9d52add0879fab5a3b4b796e5275db685c87063f621d9ec34a6786",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/03/2019",
+    "Ngày hiệu lực": "06/05/2019",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "07/2019/TT-BCA",
+    "Trích yếu": "quy định về các biểu mẫu sử dụng để xử phạt vi phạm hành chính thuộc thẩm quyền của Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-28797.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2019-04-10",
+  "files": [
+    {
+      "name": "2019_381 + 382_07-2019-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoAo5W29SqBGAqsBN2ijqBMqOBGCgfwC2MlE-ROTZ2bjmuyZtlHdQrhOl_XMi038NE2E6S0PZni2KixMi4vqVbw~~&file_name=2019_381+%2b+382_07-2019-TT-BCA.pdf"
+    },
+    {
+      "name": "2019_381 + 382_07-2019-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoAo5W29SqBGAqsBN2ijqBKke7FC4A9-SgKTFG85WbiI4M80ZEbV-vRvYo_tcJxycYKCJN-_HLsV3eKJU992aMw~~&file_name=2019_381+%2b+382_07-2019-TT-BCA.doc",
+      "path": "raw/congbao/28798/2019_381---382_07-2019-TT-BCA.doc",
+      "sha256": "84f54e71501df9759d2056eb3d7f2f7b5edba0d5c48f24cc1e7783fa52d3d048",
+      "bytes": 2146304,
+      "content_type": "application/msword"
+    }
+  ]
+}

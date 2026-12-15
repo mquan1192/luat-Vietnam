@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5099",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2015-qd-ttg-5099.htm",
+  "fetched_at": "2026-12-14T08:57:04.336376849Z",
+  "page_sha256": "f1fe64a241b6dcb3dbe3fbf5fa4fce34f1b9721c651cb67754f160112a7015af",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/01/2015",
+    "Ngày hiệu lực": "15/03/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/2015/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung Quyết định số 22/2009/QĐ-TTg ngày 16 tháng 02 năm 2009 của Thủ tướng Chính phủ về việc phê duyệt Quy hoạch truyền dẫn, phát sóng phát thanh, truyền hình đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-5098.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2015-01-24",
+  "files": [
+    {
+      "name": "2015_151 + 152-01_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiW6q-2AObp-yzlNszYR1IKgvIEXN0T2aEtjai8FDKw10yxDiANlLJx3zQvMgnOWD&file_name=2015_151+%2b+152-01_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5099/2015_151---152-01_2015_QĐ-TTg.pdf",
+      "sha256": "0e623c8d0e058163f2f86e1e3c1af3141c5c7567e4737d4926d69386d08008b8",
+      "bytes": 295438,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26387",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-byt-26387.htm",
+  "fetched_at": "2026-12-14T08:05:02.077131900Z",
+  "page_sha256": "84ebf295c0a9c92fddf8a4bd29489508bd58f8c96d299d29909b1098537ee852",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/04/2018",
+    "Ngày hiệu lực": "12/06/2018",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "09/2018/TT-BYT",
+    "Trích yếu": "ban hành Danh mục hóa chất, chế phẩm diệt côn trùng, diệt khuẩn dùng trong gia dụng và y tế thuộc lĩnh vực quản lý nhà nước của Bộ Y tế được xác định mã số hàng hóa theo Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-26384.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2018-05-20",
+  "files": [
+    {
+      "name": "2018_599 + 600_09-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhK4ZJZl7bOGyG9RM3xoFRezdmzJciS0f3YXVe44J6IaePW-swYYrSe2Ic5RbO7H_F4WiW3zrH7n1ZhPIaGyUZw~~&file_name=2018_599+%2b+600_09-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2018_599 + 600_09-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhK4ZJZl7bOGyG9RM3xoFRXgOtZrQcddc0HKvyoCM8tI8uW9_Dq1HkBrGpz0QbOk3jOTwe6lGRapGj-_UhvYB3A~~&file_name=2018_599+%2b+600_09-2018-TT-BYT.doc",
+      "path": "raw/congbao/26387/2018_599---600_09-2018-TT-BYT.doc",
+      "sha256": "1b74ead5f550467ce5522a9a0725282372c3a94b151772dd8c8b63e596ef4aa7",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

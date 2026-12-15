@@ -96,5 +96,27 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG [daky] Lê Thành Long |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "09/2012/QH13",
+      "id": "congbao-1875"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "117/2020/NĐ-CP",
+      "id": "congbao-32160"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "77/2013/NĐ-CP",
+      "id": "congbao-6969"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

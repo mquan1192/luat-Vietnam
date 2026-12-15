@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31725",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2020-tt-byt-31725.htm",
+  "fetched_at": "2026-12-14T07:11:04.266738496Z",
+  "page_sha256": "42e21b151d83c7d24c05a5a7fefc9e9b2ee94038a20c9bae13b019b8c6776fa2",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2020",
+    "Ngày hiệu lực": "16/03/2020",
+    "Người ký": "TRƯƠNG QUỐC CƯỜNG",
+    "Số, ký hiệu": "03/2020/TT-BYT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 11/2018/TT-BYT ngày 04 tháng 5 năm 2018 của Bộ trưởng Bộ Y tế quy định về chất lượng thuốc, nguyên liệu làm thuốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-31723.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2020-08-03",
+  "files": [
+    {
+      "name": "2020_735 + 736_03-2020-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9XuYZeDJoHHtRDj-kjVLFfTVsFreWrbP2DqxAHLtaRmAExVNLwFgMh7qYLXQi0kuU4t2C06PWTItzncYtvZkvQ~~&file_name=2020_735+%2b+736_03-2020-TT-BYT.pdf"
+    },
+    {
+      "name": "2020_735 + 736_03-2020-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9XuYZeDJoHHtRDj-kjVLFULLPZ9C2ohXwJb1S1mWVc7H6Gq0bhbXlwjAbSH_x_jo5spO7QKilL5v19ssuQAf9A~~&file_name=2020_735+%2b+736_03-2020-TT-BYT.doc",
+      "path": "raw/congbao/31725/2020_735---736_03-2020-TT-BYT.doc",
+      "sha256": "a2a90f2d0c46ac716a6df1d6a8abac8b42ddf0880d3f8ebb61004fd97571e28a",
+      "bytes": 1851392,
+      "content_type": "application/msword"
+    }
+  ]
+}

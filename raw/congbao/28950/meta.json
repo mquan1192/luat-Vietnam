@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28950",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2019-tt-btc-28950.htm",
+  "fetched_at": "2026-12-14T07:34:19.077754848Z",
+  "page_sha256": "d84f6905db5c43054f09aabe275c429cdb93495efcb82aa93c0d7c7258d438e6",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/03/2019",
+    "Ngày hiệu lực": "01/06/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "15/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính và đánh giá hiệu quả hoạt động của Quỹ bảo lãnh tín dụng cho doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-28948.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2019-05-18",
+  "files": [
+    {
+      "name": "2019_443 + 444_15-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT-F6IGQuTKbgLGqUE4_hmoMH47AWCyG96ZVP4Elt6hRPn56NEhU69guV9YRF3olwN9CbNggg-f9ZR_NPdvyuAw~~&file_name=2019_443+%2b+444_15-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_443 + 444_15-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT-F6IGQuTKbgLGqUE4_hmhfanRWZdhnKRFr1s81q5KHf_7nudu6nQ7Z67rJAS0wK1lp0lbhuQE-YwwNC0nQQ6g~~&file_name=2019_443+%2b+444_15-2019-TT-BTC.doc",
+      "path": "raw/congbao/28950/2019_443---444_15-2019-TT-BTC.doc",
+      "sha256": "bb8eb98849728a0dbec2ebc4f1999fc734f9ecba72495c29fe825ee3972e89f3",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

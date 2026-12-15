@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24341",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2017-tt-btttt-24341.htm",
+  "fetched_at": "2026-12-14T08:53:53.794122930Z",
+  "page_sha256": "28333df7582949ccdb68b00eada180b04ad89f76a65147dac7cf8a3d5fdfdcf1",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "15/08/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "16/2017/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết một số nội dung và biện pháp thi hành Quyết định số 55/2016/QĐ-TTg ngày 26 tháng 12 năm 2016 của Thủ tướng Chính phủ về Mạng bưu chính phục vụ cơ quan Đảng, Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-24339.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2017-08-03",
+  "files": [
+    {
+      "name": "2017_559 + 560_16-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPFqbr9OjeVgQDT3hMSRdl-PLMpuCkDy1f48-feuY4Hl-dc7Kuxsy62-wpbRwsCFRCi2JjaoHAC1OB4cyBzLU2w~~&file_name=2017_559+%2b+560_16-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_559 + 560_16-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPFqbr9OjeVgQDT3hMSRdl3jbncj8E239cPH9ytDJByqWXpDEiHibI8oqczFuyh9_5RMFaQJ8_FA_3Pdsh6rnkg~~&file_name=2017_559+%2b+560_16-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24341/2017_559---560_16-2017-TT-BTTTT.doc",
+      "sha256": "bcfa896668da82144a87c5b065aec95848d76f00c03b2f4b4ef00e6ec59f1bae",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

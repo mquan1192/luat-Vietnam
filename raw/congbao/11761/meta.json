@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11761",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-bxd-11761.htm",
+  "fetched_at": "2026-12-14T11:34:26.489628139Z",
+  "page_sha256": "f22348b46ff5e3ca7cb3fe6b9c83882313be63d7ae0639f75abc623639da92f0",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "08/2011/TT-BXD",
+    "Trích yếu": "Hướng dẫn mẫu hợp đồng một số công việc tư vấn xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-11756.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2011-08-08",
+  "files": [
+    {
+      "name": "2011_443 + 444-08_2011_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc06JbVKdj4p8_wVg7NxypK4YLrc1PMwDCB7ZWxLTpVTzc3-FBBDiVXVkNRETrogV&file_name=2011_443+%2b+444-08_2011_TT-BXD.pdf",
+      "path": "raw/congbao/11761/2011_443---444-08_2011_TT-BXD.pdf",
+      "sha256": "70b80237d929643f092b29cf81ca9e49bb636e260cdbfb8cd6d3edbb72d33e50",
+      "bytes": 463999,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

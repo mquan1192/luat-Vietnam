@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8933",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2013-tt-btttt-8933.htm",
+  "fetched_at": "2026-12-14T13:17:02.671686274Z",
+  "page_sha256": "287d6a52c6f6c7c9eb13605aea90163b5c604131768e666ca0adb3ae60fb3c93",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2013",
+    "Ngày hiệu lực": "15/04/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "18/2013/TT-BTTTT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-8929.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2013-11-04",
+  "files": [
+    {
+      "name": "2013_723 + 724-18_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-hdKUTaZ143fEPsIy2GvY5zOrSQpnw-KpEqIqT0DjqZFMfs7MTYuExP0DQaHtQciajSDEh6PNfEot0tY5gVfKA~~&file_name=2013_723+%2b+724-18_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/8933/2013_723---724-18_2013_TT-BTTTT.pdf",
+      "sha256": "7df20d19d4ed8c74dd352a15f68b4b789f9633bd1a560e56505ac4f1884f565a",
+      "bytes": 738954,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

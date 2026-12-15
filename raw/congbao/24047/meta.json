@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24047",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2017-tt-bgddt-24047.htm",
+  "fetched_at": "2026-12-14T09:02:45.921221007Z",
+  "page_sha256": "2970f48a145442c1c7af5dd04bd79a04856ba68651e468661d467a4c863aed65",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/04/2017",
+    "Ngày hiệu lực": "05/06/2017",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "10/2017/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế đào tạo từ xa trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-24045.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2017-07-01",
+  "files": [
+    {
+      "name": "2017_473 + 474_10-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSfR-CU1yv6rURJWXTki5PfxV3HiUKXTXInr6IKoSlz1cwgtwBMU0C7IOavzH3wJdZriIOI3DIawLB3vqHJnAqw~~&file_name=2017_473+%2b+474_10-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_473 + 474_10-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSfR-CU1yv6rURJWXTki5PdRfYmRrc8muacpNxLDNKCV8vs6KtU1pqdcKm4C6DMhWZcM5MrFZdvGZkf7GI2Swzw~~&file_name=2017_473+%2b+474_10-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/24047/2017_473---474_10-2017-TT-BGDĐT.doc",
+      "sha256": "733533caadb197055dc4f7d32d20c0afe4a8f70381719fef090287b6a7308d5f",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

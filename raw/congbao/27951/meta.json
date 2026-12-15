@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27951",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2018-tt-nhnn-27951.htm",
+  "fetched_at": "2026-12-14T07:42:04.147015935Z",
+  "page_sha256": "c390a602ec0f70cefda2a682ebd49288f28a564e3a55aa482fd0a92c79d0165f",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2018",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "35/2018/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 35/2016/TT-NHNN ngày 29 tháng 12 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về an toàn, bảo mật cho việc cung cấp dịch vụ ngân hàng trên Internet."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-27945.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2019-01-04",
+  "files": [
+    {
+      "name": "2019_13 + 14_35-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReeBl9Sb_4xob12XYOVc7euTa6fSZuPBC_-h2me8Ahy666CDFwgBKoOM-rOAEezR7Ek7SbCLanesUwDXtj2U1qA~~&file_name=2019_13+%2b+14_35-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_13 + 14_35-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReeBl9Sb_4xob12XYOVc7evJfBImG8tfRPqaqahxD1ibwSzZWcqDw5QdwiPTAgNBTuJ72m7yg0x1MTicqGt9rJA~~&file_name=2019_13+%2b+14_35-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27951/2019_13---14_35-2018-TT-NHNN.doc",
+      "sha256": "f7a82165854305f8828a140da533b1bf84473e0a74266d2d2038eb808303b648",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

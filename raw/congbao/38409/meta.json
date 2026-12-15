@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38409",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2022-tt-bca-38409.htm",
+  "fetched_at": "2026-12-14T06:03:55.282871396Z",
+  "page_sha256": "20bdf9e56053e8dc5a80e7046ebe4a7f7e665ebd4703fc33e00ec545f774daf6",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/11/2022",
+    "Ngày hiệu lực": "19/12/2022",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "46/2022/TT-BCA",
+    "Trích yếu": "quy định về việc kết nối, chia sẻ và khai thác thông tin giữa Cơ sở dữ liệu quốc gia về dân cư với cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và hệ thống thông tin khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-38408.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2023-01-05",
+  "files": [
+    {
+      "name": "2023_03 + 04_46-2022-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3KcfNcjMUkSIsLKDUUVd6h0AG80lLgkmjXsiUY0VpmQ8iTU1OnGfPi--yxqH4m9JD6qYULgTeHCXTer_eXnBRw~~&file_name=2023_03+%2b+04_46-2022-TT-BCA.pdf"
+    },
+    {
+      "name": "2023_03 + 04_46-2022-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3KcfNcjMUkSIsLKDUUVd6nxdBm9fO1BvGEbkfshPuAWWk6LOp7cKMdQu4mA8Zdnk69-pK6XlkASQlFeYZNze6g~~&file_name=2023_03+%2b+04_46-2022-TT-BCA.doc",
+      "path": "raw/congbao/38409/2023_03---04_46-2022-TT-BCA.doc",
+      "sha256": "f52648d1a9b4dc84c5aa572ce6bc32fff7602c24500fecf33b56cdbcd825809b",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1124,5 +1124,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội",
+    "Y tế, dược, thực phẩm"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "25/2008/QH12",
+      "id": "vanban-81142"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "02/2025/NĐ-CP",
+      "id": "congbao-43802"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "75/2023/NĐ-CP",
+      "id": "congbao-40269"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

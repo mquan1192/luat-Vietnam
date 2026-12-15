@@ -123,5 +123,16 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Tiến Châu |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "09/2026/NĐ-CP",
+      "id": "congbao-468752"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

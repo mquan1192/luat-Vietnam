@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31483",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2020-tt-btc-31483.htm",
+  "fetched_at": "2026-12-14T07:06:12.074138153Z",
+  "page_sha256": "b3ff4e7e15ea43e1e3d170f1e9319c80c7ccd01ad6b58489b2762b7fb27efef2",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/06/2020",
+    "Ngày hiệu lực": "01/06/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "50/2020/TT-BTC",
+    "Trích yếu": "quy định mức thu, nộp phí thẩm định điều kiện kinh doanh trong hoạt động kiểm định kỹ thuật an toàn lao động; huấn luyện an toàn, vệ sinh lao động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-31481.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2020-06-16",
+  "files": [
+    {
+      "name": "2020_643 + 644_50-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTFgXX_XNBI3VRd38LvsYtJEjlR8OrrXWhIv9HixukMdKHC9DEdi4HpYJN3Nf7UVpposCcHouabXPudBJaIH1uw~~&file_name=2020_643+%2b+644_50-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_643 + 644_50-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTFgXX_XNBI3VRd38LvsYtBpTl2oliFvelpRglT5_luiOTuuLMj7xW5I4pdPUEaP35qQItGe0r2wYTdVk9y6sjg~~&file_name=2020_643+%2b+644_50-2020-TT-BTC.doc",
+      "path": "raw/congbao/31483/2020_643---644_50-2020-TT-BTC.doc",
+      "sha256": "0e63adacb31c36a0ed28b8c86aba98c3685832011adaca79c4083dfea371cad5",
+      "bytes": 475136,
+      "content_type": "application/msword"
+    }
+  ]
+}

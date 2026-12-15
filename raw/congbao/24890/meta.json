@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24890",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2017-tt-btttt-24890.htm",
+  "fetched_at": "2026-12-14T08:32:57.634544322Z",
+  "page_sha256": "7a16778d94327966c6b9ef5afeefa7bd4c75c29678117e40d952bf7a56eeab8e",
+  "attrs": {
+    "Công báo": "787 + 788",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2017",
+    "Ngày hiệu lực": "15/11/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "21/2017/TT-BTTTT",
+    "Trích yếu": "quy định về cung cấp và sử dụng số liệu viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/787-788-24886.htm",
+  "cong_bao_title": "Công báo số 787 + 788 ngày 2017-10-20",
+  "files": [
+    {
+      "name": "2017_787 + 788_21-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa9Mbg1B9sl7irtkXi2ycSBOqcNMcPeYrFUSHK7s6D0ku6PvicFfU-U7je5GlZkq4gSDfoXvVADT4wwrCgWd4mA~~&file_name=2017_787+%2b+788_21-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_787 + 788_21-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa9Mbg1B9sl7irtkXi2ycSLiDiBWdzPkikwVfQNCHEqFnKpQS78FPWOUts5Jc8QvZ12r7pRXiJEcu1WpiJIsoRA~~&file_name=2017_787+%2b+788_21-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24890/2017_787---788_21-2017-TT-BTTTT.doc",
+      "sha256": "54c415b688a58409a8df66a8812a8b008178125ac676eb8e59dcc93ce98e7749",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

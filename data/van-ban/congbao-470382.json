@@ -665,5 +665,17 @@
         "3. Quy mô sử dụng: Người sử dụng/Hệ thống/Ứng dụng triển khai."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "116/2025/QH15",
+      "id": "congbao-468678"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

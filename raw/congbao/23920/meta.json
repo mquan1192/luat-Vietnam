@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23920",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2017-tt-bkhcn-23920.htm",
+  "fetched_at": "2026-12-14T08:59:15.417986723Z",
+  "page_sha256": "5da3afef39b70c4bc5724d633972272be61171394c77d45557241ed1a63f9d11",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "06/2017/TT-BKHCN",
+    "Trích yếu": "quy định định mức kinh tế -kỹ thuật hoạt động kiểm định, hiệu chuẩn phương tiện đo cho trạm quan trắc nước tự động, liên tục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-23916.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2017-06-09",
+  "files": [
+    {
+      "name": "2017_425 + 426_06-2017-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJd_ye7Euzf5W72QAZV6WGSruG-LnXHS9o8UdIo8uvlz9O0TU1c9to-q9mWi21YsNxftaBHdlAyplI_XIda4RDQ~~&file_name=2017_425+%2b+426_06-2017-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2017_425 + 426_06-2017-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJd_ye7Euzf5W72QAZV6WGf2GtbLSY_bii5NMrzIB1MDz7HgQZSOsUKFDL1RhzeUqA9cPk0dhC1ulj0qgwzEohw~~&file_name=2017_425+%2b+426_06-2017-TT-BKHCN.doc",
+      "path": "raw/congbao/23920/2017_425---426_06-2017-TT-BKHCN.doc",
+      "sha256": "9123ecd0e06b724efc9075c55f83f2f55b3561d971c7b72f6e4008eaa2939a8d",
+      "bytes": 1622016,
+      "content_type": "application/msword"
+    }
+  ]
+}

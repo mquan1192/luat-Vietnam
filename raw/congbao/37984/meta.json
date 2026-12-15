@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37984",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2022-tt-btp-37984.htm",
+  "fetched_at": "2026-12-14T06:07:16.576954933Z",
+  "page_sha256": "980f688b55ae615f35a2ee9c63caf69098a18376fe77e56b9b5959e686340c7c",
+  "attrs": {
+    "Công báo": "751 + 752",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/09/2022",
+    "Ngày hiệu lực": "20/10/2022",
+    "Người ký": "MAI LƯƠNG KHÔI",
+    "Số, ký hiệu": "05/2022/TT-BTP",
+    "Trích yếu": "quy định mã số, tiêu chuẩn và xếp lương đối với chức danh nghề nghiệp viên chức trợ giúp viên pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/751-752-37979.htm",
+  "cong_bao_title": "Công báo số 751 + 752 ngày 2022-10-10",
+  "files": [
+    {
+      "name": "2022_751 + 752_05-2022-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR59NQtx_v_ca7C5wStFD1exQD5h5HAy7ZRjr_b5DLddPEGFUXG_i8LiCEc89w_LRi6fDxMDtxcXjZBWhjFz5Iog~~&file_name=2022_751+%2b+752_05-2022-TT-BTP.pdf"
+    },
+    {
+      "name": "2022_751 + 752_05-2022-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR59NQtx_v_ca7C5wStFD1e9etHEJm86s2tm-Tk4984XbvEWyiN0Tf3j3xd5k0jR8uiVPtsnwjlqLfKRHzxPVD8w~~&file_name=2022_751+%2b+752_05-2022-TT-BTP.doc",
+      "path": "raw/congbao/37984/2022_751---752_05-2022-TT-BTP.doc",
+      "sha256": "53725b918ca3ca4a3384863fa33c73062666c38b58db38169d121939b7a1a09e",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

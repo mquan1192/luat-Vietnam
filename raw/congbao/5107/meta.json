@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5107",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2014-tt-btttt-5107.htm",
+  "fetched_at": "2026-12-14T12:33:37.349760106Z",
+  "page_sha256": "4b6c3f58b3edd0897f0fa7c3cd2929a7eb1ae5c5d505851969334808e71ec32a",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2014",
+    "Ngày hiệu lực": "16/02/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "26/2014/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết thi hành Nghị định số 187/2013/NĐ-CP ngay 20 tháng 11 năm 2013 của Chính phủ đối với việc nhập khẩu tem bưu chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-5098.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2015-01-24",
+  "files": [
+    {
+      "name": "2015_151 + 152-26_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRugKWciZhIDg8tLUAcpv05koq-7kqGLa2sbn2HezBwodHN8ToApAWoq7twfk4RMuXpm03n1B669YXC5TuHxFTZQ~~&file_name=2015_151+%2b+152-26_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/5107/2015_151---152-26_2014_TT-BTTTT.pdf",
+      "sha256": "9502db9853838aa0b79b4e098dbbe993a660e11cf98d6aff9e28eb687478daaa",
+      "bytes": 333356,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

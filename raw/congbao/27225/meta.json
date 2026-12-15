@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27225",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2018-tt-btc-27225.htm",
+  "fetched_at": "2026-12-14T07:56:06.788227039Z",
+  "page_sha256": "ff0e3f75931f95364db960b783a63f0dca450ed6907fd09dd031734221ab380c",
+  "attrs": {
+    "Công báo": "905 + 906",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2018",
+    "Ngày hiệu lực": "10/10/2018",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "79/2018/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp phí thẩm định cấp giấy phép hoặc văn bản chấp thuận cho tổ chức, cá nhân nước ngoài tiến hành nghiên cứu khoa học trong vùng biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/905-906-27221.htm",
+  "cong_bao_title": "Công báo số 905 + 906 ngày 2018-09-11",
+  "files": [
+    {
+      "name": "2018_905 + 906_79-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZc_FiqPifthk6M1W0oTiVArBKGMGXlmvrUN1m3DpPGVeAfC2XQ5sDOnnPH3RuQ_p2-vUJVw1Cvu3KdByjnsqLg~~&file_name=2018_905+%2b+906_79-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_905 + 906_79-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZc_FiqPifthk6M1W0oTiVKnstNFxsgs9i42M8Qym_ADfB7gSTvmDFMPxotqyVTGWMrOPQ0ypc36GLQ5-W-_Q4A~~&file_name=2018_905+%2b+906_79-2018-TT-BTC.doc",
+      "path": "raw/congbao/27225/2018_905---906_79-2018-TT-BTC.doc",
+      "sha256": "5f5125fc09f4c78dcf646fdbe14b7785753c1b514fb7825ed88aa7d679ad8557",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

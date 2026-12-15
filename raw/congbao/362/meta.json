@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "362",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-25-2010-ttlt-bct-bgtvt-btc-362.htm",
+  "fetched_at": "2026-12-14T15:05:02.893190297Z",
+  "page_sha256": "0ec6c802ed5be9b5dd1d2c81aa19edefdabd6e64b605160074fd14b37e844677",
+  "attrs": {
+    "Công báo": "380 + 381",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ GIAO THÔNG VẬN TẢI - BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "14/06/2010",
+    "Ngày hiệu lực": "29/07/2010",
+    "Người ký": "LÊ MẠNH HÙNG - NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "25/2010/TTLT-BCT-BGTVT-BTC",
+    "Trích yếu": "quy định việc nhập khẩu ôtô chở người dưới 16 chỗ ngồi, loại mới (chưa qua sử dụng)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/380-381-352.htm",
+  "cong_bao_title": "Công báo số 380 + 381 ngày 2010-07-07",
+  "files": [
+    {
+      "name": "2010_380 + 381-25_2010_TTLT-BCT-BGTVT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7QZNmv9-MtF6M0yA2aOq7M330c9X7ikChU8vLdjaXGwXQLjGkTwBpYfRyfzV_j3wmIelItT_3QBq6xUN7rXi2w~~&file_name=2010_380+%2b+381-25_2010_TTLT-BCT-BGTVT-BTC.pdf",
+      "path": "raw/congbao/362/2010_380---381-25_2010_TTLT-BCT-BGTVT-BTC.pdf",
+      "sha256": "c001db9b5b5a1337ec98a7c5e03a6114bb2e5afe7ea810b7c44e035e5b41d68d",
+      "bytes": 275699,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

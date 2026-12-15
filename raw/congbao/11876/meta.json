@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11876",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-101-2011-ttlt-btc-bkhcn-11876.htm",
+  "fetched_at": "2026-12-14T14:56:28.950867117Z",
+  "page_sha256": "7d1ebd5fa791c66c38ef7a8294b55691de2bd9d1d2a364c18605e1e2f79ef27f",
+  "attrs": {
+    "Công báo": "447 + 448",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "08/07/2011",
+    "Ngày hiệu lực": "24/08/2011",
+    "Người ký": "NGUYỄN QUÂN - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "101/2011/TTLT-BTC-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý tài chính đối với Chương trình Hỗ trợ ứng dụng và chuyển giao tiến bộ khoa học và công nghệ phục vụ phát triển kinh tế - xã hội nông thôn và miền núi giai đoạn 2011 -2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/447-448-11870.htm",
+  "cong_bao_title": "Công báo số 447 + 448 ngày 2011-08-10",
+  "files": [
+    {
+      "name": "2011_447 + 448-101_2011_TTLT-BTC-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8YBE-1gqeYNhiSMsX3yr8ZRfUSSmJouHyGJ7KcykGFttPDfIT0v5QkiBPlU3_Khs-ZpdOsbLyFLdmy1D8qKoew~~&file_name=2011_447+%2b+448-101_2011_TTLT-BTC-BKHCN.pdf",
+      "path": "raw/congbao/11876/2011_447---448-101_2011_TTLT-BTC-BKHCN.pdf",
+      "sha256": "1a888256bd040f95c577d633860fd14009f11e6b96c7a0c24d45039d895c5766",
+      "bytes": 325258,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

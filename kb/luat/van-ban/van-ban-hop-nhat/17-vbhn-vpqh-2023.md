@@ -7,6 +7,8 @@ ngay_ban_hanh: 2023-08-02
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-vpqh-40477.htm
 fetched_at: 2026-12-13T05:53:56.232736856+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 17/VBHN-VPQH: hợp nhất Luật Phí và lệ phí.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:53:56.232736856+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Phí và lệ phí. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

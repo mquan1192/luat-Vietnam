@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36454",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2021-tt-nhnn-36454.htm",
+  "fetched_at": "2026-12-14T06:23:53.710136111Z",
+  "page_sha256": "a52f84b4852682b86ec18ae25861048577968d5570dd4eb01cf129951b92c910",
+  "attrs": {
+    "Công báo": "65 + 66",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "22/2021/TT-NHNN",
+    "Trích yếu": "quy định thời hạn bảo quản hồ sơ, tài liệu hình thành trong hoạt động của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/65-66-36452.htm",
+  "cong_bao_title": "Công báo số 65 + 66 ngày 2022-01-16",
+  "files": [
+    {
+      "name": "2022_65 + 66_22-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVKdQRmgyKujqFAp1lRAgHusJH0hqe7OTJn5TlQJUBuseCwovRbkPWzQZb_VbCPx1Y_LvbCJIxhJrUo--ioz3YA~~&file_name=2022_65+%2b+66_22-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_65 + 66_22-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVKdQRmgyKujqFAp1lRAgHuR0Y1ZKzi52ItJ1W0yJbI3eOljFfnlRZWiH5bbrgKO_L02OmpDdNBM9qB1W6KH8Vw~~&file_name=2022_65+%2b+66_22-2021-TT-NHNN.doc",
+      "path": "raw/congbao/36454/2022_65---66_22-2021-TT-NHNN.doc",
+      "sha256": "d717c7da466fdf14552bb8d364adf93d87194bb507c9c1f2da473017d5179881",
+      "bytes": 1720320,
+      "content_type": "application/msword"
+    }
+  ]
+}

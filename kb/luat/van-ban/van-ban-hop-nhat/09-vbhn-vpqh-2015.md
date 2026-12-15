@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2015-12-31
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-vpqh-18899.htm
 fetched_at: 2026-12-13T06:05:10.366608692+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng", "Lao động, việc làm, an sinh xã hội"]
 ---
 
 # Văn bản hợp nhất số 09/VBHN-VPQH: hợp nhất Luật giáo dục nghề nghiệp.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:05:10.366608692+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật giáo dục nghề nghiệp. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Lao động, việc làm, an sinh xã hội |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

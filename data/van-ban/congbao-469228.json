@@ -110,5 +110,16 @@
         "|  | TM. CHÍNH PHỦ THỦ TƯỚNG Phạm Minh Chính |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "403/NQ-CP",
+      "id": "congbao-46788"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

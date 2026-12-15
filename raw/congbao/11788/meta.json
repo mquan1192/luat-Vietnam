@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "11788",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2014-tt-bgtvt-11788.htm",
+  "fetched_at": "2026-12-14T09:06:21.019922654Z",
+  "page_sha256": "11caa5d01a55e0b44e8bad8902c061970af98bb80dc2811ba616e513e6f68e9b",
+  "attrs": {
+    "Công báo": "697 + 698 , 699 + 700 , 701 + 702 , 703 + 704",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2014",
+    "Ngày hiệu lực": "01/10/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "24/2014/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về hệ thống chống hà tàu biển, Quy chuẩn kỹ thuật quốc gia về hoạt động kéo trên biển, Quy chuẩn kỹ thuật quốc gia về phân cấp và chế tạo phao neo, phao tín hiệu và Quy chuẩn kỹ thuật quốc gia về các hệ thống ngăn ngừa ô nhiễm biển của tàu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/697-698-11786.htm",
+  "cong_bao_title": "Công báo số 697 + 698 ngày 2014-07-21",
+  "files": [
+    {
+      "name": "2014_697 + 698-24_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3u0pmUJebrIOI3AZSfQnKHVCuHtFlJoI8S2QP1glFsYrM9hhIfybyevIuCmcA0ucq8ETGHWKhH7KzveAdpSvRg~~&file_name=2014_697+%2b+698-24_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/11788/2014_697---698-24_2014_TT-BGTVT.pdf",
+      "sha256": "fedfa9c32caca4470f00319b9868a390b1caa32bc69d2406aaa7ad0079f0e69a",
+      "bytes": 1686751,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_699 + 700-24_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3u0pmUJebrIOI3AZSfQnKDSuObzP8n66KM_Ssa_qXx2ljHffqu9BxdC1j1c8RGv3zeeAMI5r-aZvdFqxK1_s0w~~&file_name=2014_699+%2b+700-24_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/11788/2014_699---700-24_2014_TT-BGTVT.pdf",
+      "sha256": "90efcf29bdca633ab8f113e5bc4fab4e79ae68acaf1ebe84490fe541f5d0e800",
+      "bytes": 1381524,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_701 + 702-24_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3u0pmUJebrIOI3AZSfQnKIkleXZIm_ZsGEXfgLL6rFsdpdyqhHFrvq4IRR0Tj5C7St_GulpZj2rPE9MHlGMIMg~~&file_name=2014_701+%2b+702-24_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/11788/2014_701---702-24_2014_TT-BGTVT.pdf",
+      "sha256": "a6af2df170e2fc5f6e472ec2025bbfb2398cc36b447129e9c9cda81038a0760b",
+      "bytes": 1419813,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_703 + 704-24_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3u0pmUJebrIOI3AZSfQnKOoMIEpcd5rzTpA6hrVnjZcCCfGCvCKrKKp2QWDvmIzLlDbhVGTBI_OtxFXFEjJR1g~~&file_name=2014_703+%2b+704-24_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/11788/2014_703---704-24_2014_TT-BGTVT.pdf",
+      "sha256": "564512274956a4ab3ce77a10798b629ff18d1d5fcf132de424ed3d96701e5fe0",
+      "bytes": 730748,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

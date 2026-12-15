@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5448",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-77-2010-qd-ttg-5448.htm",
+  "fetched_at": "2026-12-14T14:02:00.448682136Z",
+  "page_sha256": "418fb29308ddecba54211202a5e405fd8b579e90853c97df425dbefb0540debd",
+  "attrs": {
+    "Công báo": "715 + 716",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "30/11/2010",
+    "Ngày hiệu lực": "15/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "77/2010/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Chế độ báo cáo thống kê cơ sở áp dụng đối với doanh nghiệp nhà nước, doanh nghiệp và dự án có vốn đầu tư trực tiếp nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/715-716-5440.htm",
+  "cong_bao_title": "Công báo số 715 + 716 ngày 2010-12-08",
+  "files": [
+    {
+      "name": "2010_715 + 716-77_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxWccsTpTRofUCHVQhQiK87-uV8Qb-NVXAfNHKmhQoWw4epoJmJtMvlwygB59_Nof&file_name=2010_715+%2b+716-77_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5448/2010_715---716-77_2010_QĐ-TTg.pdf",
+      "sha256": "35c27fff6cc79f7f39bd4741c6a8228b928291ce9f235c3b059936b4400fc1f1",
+      "bytes": 303082,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

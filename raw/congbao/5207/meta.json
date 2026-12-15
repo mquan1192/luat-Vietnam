@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5207",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2011-tt-nhnn-5207.htm",
+  "fetched_at": "2026-12-14T12:31:28.610092274Z",
+  "page_sha256": "bedbd5822afbeab2da022d10d84ea1a000f64ca2086b71a1dbfb718ade81bfbf",
+  "attrs": {
+    "Công báo": "649 + 650",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2011",
+    "Ngày hiệu lực": "25/01/2012",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "36/2011/TT-NHNN",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng ngành Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/649-650-13736.htm",
+  "cong_bao_title": "Công báo số 649 + 650 ngày 2011-12-27",
+  "files": [
+    {
+      "name": "2011_649 + 650-36_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnwCn-JFGntU19r0IR2jAcK5Q_AGLg3Ehyj2JPqgRNZO7W58FTWyPw2e9wV02svQk4o46d1w60ADUx8I1Q31LTA~~&file_name=2011_649+%2b+650-36_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/5207/2011_649---650-36_2011_TT-NHNN.pdf",
+      "sha256": "6f6fc2ba07d37e56c543f633bba3409c802bed3509222bdd0f31ecc8e5b6fe93",
+      "bytes": 789124,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

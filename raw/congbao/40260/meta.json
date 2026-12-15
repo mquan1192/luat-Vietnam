@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40260",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2023-tt-bnv-40260.htm",
+  "fetched_at": "2026-12-14T05:46:52.393089821Z",
+  "page_sha256": "65d56b4910e756d69fee12b918f125da0e9e1808cb3ea26ca428ca2707d2a90f",
+  "attrs": {
+    "Công báo": "1075 + 1076",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "15/2023/TT-BNV",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Luật Thi đua, khen thưởng đối với ngành Nội vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1075-1076-40255.htm",
+  "cong_bao_title": "Công báo số 1075 + 1076 ngày 2023-10-29",
+  "files": [
+    {
+      "name": "2023_1075 + 1076_15-2023-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNilF149AwwJNqnVfLsMHTZHNpCG7aJ27Y1iL6oOgRVXrw3U5_5edVtFIsyfOeeRuzOnWe_sk-eFuYg3gcf38ew~~&file_name=2023_1075+%2b+1076_15-2023-TT-BNV.pdf"
+    },
+    {
+      "name": "2023_1075 + 1076_15-2023-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNilF149AwwJNqnVfLsMHTbb2cCbQEzWVrtVY7El2J9udVt5qoLQqQjOYb0yP893AATSOGRsu_o4C3a7eP2iCQw~~&file_name=2023_1075+%2b+1076_15-2023-TT-BNV.doc",
+      "path": "raw/congbao/40260/2023_1075---1076_15-2023-TT-BNV.doc",
+      "sha256": "64880e1edd5bdeb2af9e7afc0a34f222ed1f8dc4fdf541904b57b085f599b149",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

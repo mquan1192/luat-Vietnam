@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5603",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2014-tt-bct-5603.htm",
+  "fetched_at": "2026-12-14T13:05:29.048960350Z",
+  "page_sha256": "494b1814d0f0efcb8c87ab552c1f968a621aa4815bce7f5ecf0190c9d70dd493",
+  "attrs": {
+    "Công báo": "235 + 236",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/02/2014",
+    "Ngày hiệu lực": "11/02/2014",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "06/2014/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu theo hạn ngạch thuế quan năm 2014 với thuế suất thuế nhập khẩu 0% đối với hàng hóa có xuất xứ từ Cộng hòa Dân chủ Nhân dân Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/235-236-5593.htm",
+  "cong_bao_title": "Công báo số 235 + 236 ngày 2014-02-28",
+  "files": [
+    {
+      "name": "2014_235 + 236-06_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoxVEZcfrPkYvpYMiq3FaMNlFzgyHrb8-LbTaDmBkm5zG2twSdK0oJyJeNVvicHwc&file_name=2014_235+%2b+236-06_2014_TT-BCT.pdf",
+      "path": "raw/congbao/5603/2014_235---236-06_2014_TT-BCT.pdf",
+      "sha256": "40be231966065a2041dfee766f72141513c033d27b437ca85297181f1bbb0e0b",
+      "bytes": 302036,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

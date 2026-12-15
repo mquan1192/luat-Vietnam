@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27500",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2018-tt-btttt-27500.htm",
+  "fetched_at": "2026-12-14T07:51:09.550824739Z",
+  "page_sha256": "83a41ce95715381340248726dc645ffda9bcd4a5ceba00d9151b1f461fb2ce89",
+  "attrs": {
+    "Công báo": "1011 + 1012",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2018",
+    "Ngày hiệu lực": "30/11/2018",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "11/2018/TT-BTTTT",
+    "Trích yếu": "công bố chi tiết Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu kèm theo mã số HS."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1011-1012-27497.htm",
+  "cong_bao_title": "Công báo số 1011 + 1012 ngày 2018-10-30",
+  "files": [
+    {
+      "name": "2018_1011 + 1012_11-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpTTECBwnWBgvALBf1VoMfZzvTl9bnhl0K7UW0UY9hFA1guokLwg4jL0m4MMAUX-HCFOYpQoDxrmWxdTee-uXgw~~&file_name=2018_1011+%2b+1012_11-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_1011 + 1012_11-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpTTECBwnWBgvALBf1VoMfV--g54_2hPdyXf-6T31het26ZuWsfvGUDClLpI6adN2eCnu1xGIshIfV6UHyegdFg~~&file_name=2018_1011+%2b+1012_11-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/27500/2018_1011---1012_11-2018-TT-BTTTT.doc",
+      "sha256": "b34f166c473579042e8353c280f559198daa05415dcd5e79a4ffa875feaba86b",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

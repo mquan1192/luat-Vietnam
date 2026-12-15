@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28949",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2019-tt-bct-28949.htm",
+  "fetched_at": "2026-12-14T07:33:10.533794089Z",
+  "page_sha256": "3a2d145d6933e59fe7e1d11089523754e2019f1a7530ab9166cbacb2aa1057e2",
+  "attrs": {
+    "Công báo": "443 + 444",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/04/2019",
+    "Ngày hiệu lực": "20/06/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "07/2019/TT-BCT",
+    "Trích yếu": "quy định về xuất khẩu hàng dệt may sang Mê-hi-cô theo Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/443-444-28948.htm",
+  "cong_bao_title": "Công báo số 443 + 444 ngày 2019-05-18",
+  "files": [
+    {
+      "name": "2019_443 + 444_07-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmvFVBeqGm-WPXgXlawNssj5t9ozUJQofyWH9TzrfaiR0x86ObvKfX47YSm3OyCAcVlM-hyVW8g-97amyAQdYMQ~~&file_name=2019_443+%2b+444_07-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_443 + 444_07-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmvFVBeqGm-WPXgXlawNssrJVnm74v5PMETKYU59ONuqpglbLBbUtnHIFHpo1--4SkL7KbgItc4fx05txDxMTeg~~&file_name=2019_443+%2b+444_07-2019-TT-BCT.doc",
+      "path": "raw/congbao/28949/2019_443---444_07-2019-TT-BCT.doc",
+      "sha256": "71440cc7661c50c60ca015554742ed1b16e114616e5376cff3f831e270ae6fbd",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

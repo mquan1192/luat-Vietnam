@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19017",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2016-tt-ca-19017.htm",
+  "fetched_at": "2026-12-14T11:37:25.200147879Z",
+  "page_sha256": "65f0142cc9e507f7e7eea649387185c1b252c0cb257fb65ca420981235e0166b",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/01/2016",
+    "Ngày hiệu lực": "11/03/2016",
+    "Người ký": "TRƯƠNG HÒA BÌNH",
+    "Số, ký hiệu": "01/2016/TT-CA",
+    "Trích yếu": "quy định việc tổ chức các Tòa chuyên trách tại Tòa án nhân dân tỉnh, thành phố trực thuộc Trung ương, Tòa án nhân dân huyện, quận, thị xã, thành phố thuộc tỉnh và tương đương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-19016.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2016-02-12",
+  "files": [
+    {
+      "name": "01_2016_TT-CA(13589).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR34YbUYj6itnXSP1tlWLiXYVz7b13wAuD-DDtgjjX7yckgqdg-vpu2bZjgLC9vpZi&file_name=01_2016_TT-CA(13589).pdf",
+      "path": "raw/congbao/19017/01_2016_TT-CA-13589-.pdf",
+      "sha256": "7a0c4fc1675fb8feeb52e2818c5b2303ff9c5bc8b814799c5f844ca0de4c632e",
+      "bytes": 317776,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

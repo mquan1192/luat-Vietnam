@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2013-12-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-24-vbhn-vpqh-1256.htm
 fetched_at: 2026-12-13T06:06:25.400856945+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
 ---
 
 # Văn bản hợp nhất số 24/VBHN-VPQH: hợp nhất Luật xây dựng
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:06:25.400856945+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật xây dựng |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

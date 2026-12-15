@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22118",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2016-tt-bkhcn-22118.htm",
+  "fetched_at": "2026-12-14T09:23:51.527988661Z",
+  "page_sha256": "3990bb4ce4135eac4f4524758c9601b6dd7835d0146bcad07600bb8b102fdacf",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2016",
+    "Ngày hiệu lực": "01/02/2017",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "21/2016/TT-BKHCN",
+    "Trích yếu": "ban hành Sửa đổi 1:2016 QCVN 4:2009/BKHCN Quy chuẩn kỹ thuật quốc gia về An toàn thiết bị điện và điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-22117.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2017-01-31",
+  "files": [
+    {
+      "name": "21_2016_TT-BKHCN(16656).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReEzRhBXdPJtmYuLwf7ISeK8grLa1ipHLoTUW4MYTCvUExvwy8dpfi0lWyCnOOnnW&file_name=21_2016_TT-BKHCN(16656).pdf",
+      "path": "raw/congbao/22118/21_2016_TT-BKHCN-16656-.pdf",
+      "sha256": "81050190a08a9ca4944628530112a111b6ed62c3a56d646a91ed2d6d633bf310",
+      "bytes": 501315,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

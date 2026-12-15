@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1430",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-51-2010-qd-ttg-1430.htm",
+  "fetched_at": "2026-12-14T13:05:40.895999921Z",
+  "page_sha256": "781ae6ce17aa711f852d3e70cbc93da0e4bfc15e50e869f0d7de7de668d3a5a2",
+  "attrs": {
+    "Công báo": "451+ 452",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "28/07/2010",
+    "Ngày hiệu lực": "20/09/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "51/2010/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Quy chế quản lý tổ chức xét tôn vinh danh hiệu và trao giải thưởng cho doanh nhân và doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-1427.htm",
+  "cong_bao_title": "Công báo số 451+ 452 ngày 2010-08-09",
+  "files": [
+    {
+      "name": "2010_451+ 452-51_2010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvmcCed7IUvSXmGA1QVf_Y6uCbN-Me1yVrkycaEu9Qrq6xnwwpx-AlRLCoe2sHjqH&file_name=2010_451%2b+452-51_2010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1430/2010_451--452-51_2010_QĐ-TTg.pdf",
+      "sha256": "62daaa06ec3360a3190236d67ffddeb8347ad785ab288fbc6073454328087396",
+      "bytes": 306515,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

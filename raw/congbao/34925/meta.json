@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34925",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2021-tt-btttt-34925.htm",
+  "fetched_at": "2026-12-14T06:26:47.078717931Z",
+  "page_sha256": "066ceab206e256197ef82275e0dedf0130af90f996f9c05b3a0db48550d3ac2b",
+  "attrs": {
+    "Công báo": "1037 + 1038",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/12/2021",
+    "Ngày hiệu lực": "02/02/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "19/2021/TT-BTTTT",
+    "Trích yếu": "ban hành Danh mục sản phẩm công nghệ thông tin trọng điểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1037-1038-34924.htm",
+  "cong_bao_title": "Công báo số 1037 + 1038 ngày 2021-12-16",
+  "files": [
+    {
+      "name": "2021_1037 + 1038_19-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxIA5Vm-ouALaOmuMTDBPP07OKD-ttN68MUXE-yzJs_QYnXRNHdUmJ4dt1mg5an9w6Ukj91yTVUL82CciYZrAjg~~&file_name=2021_1037+%2b+1038_19-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_1037 + 1038_19-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxIA5Vm-ouALaOmuMTDBPP4l9wOhoh5n08nH8kEwnHTxZuWPSjjmwSzt93jV2mIHb3cFOF9wQVVEKGY-KfosRQg~~&file_name=2021_1037+%2b+1038_19-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/34925/2021_1037---1038_19-2021-TT-BTTTT.doc",
+      "sha256": "1519bdf305bfe452c1146bda8378d73278acc6d625d3500f2bcce201788f4740",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

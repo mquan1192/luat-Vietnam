@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4445",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2010-tt-nhnn-4445.htm",
+  "fetched_at": "2026-12-14T14:29:14.345726270Z",
+  "page_sha256": "4ff5594bb378c22a3ae6fd87c12cbc1cb3292ba1021eea209be13ae39003232d",
+  "attrs": {
+    "Công báo": "628 + 629",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2010",
+    "Ngày hiệu lực": "29/10/2010",
+    "Người ký": "NGUYỄN VĂN GIÀU",
+    "Số, ký hiệu": "22/2010/TT-NHNN",
+    "Trích yếu": "quy định về huy động và cho vay vốn bằng vàng của tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/628-629-4438.htm",
+  "cong_bao_title": "Công báo số 628 + 629 ngày 2010-11-12",
+  "files": [
+    {
+      "name": "2010_628 + 629-22_2010_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRz2VU3_QqR6dzigQEmN6gQAagcz0-mtho2zkHv3f9s8tBR9umhkrXASRYQ5p-mbVWA52_VYXe5Ic8g1dMkDho1Q~~&file_name=2010_628+%2b+629-22_2010_TT-NHNN.pdf",
+      "path": "raw/congbao/4445/2010_628---629-22_2010_TT-NHNN.pdf",
+      "sha256": "24afb42a6202bedbcf3abf9030ae6d5a0c350c1d102d94e9a6fcb26fec0dd5e9",
+      "bytes": 288704,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

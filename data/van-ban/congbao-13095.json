@@ -24,5 +24,21 @@
   "kb_path": "kb/luat/van-ban/nghi-dinh/85-2014-nd-cp.md",
   "so_dieu": 0,
   "cau_truc": [],
-  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF)."
+  "ghi_chu": "Chưa có file gốc để trích toàn văn; xem bản gốc theo đường dẫn nguồn (chạy `luat bo-sung-pdf` để tải PDF).",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "101/2018/NĐ-CP",
+      "id": "congbao-26984"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2023/NĐ-CP",
+      "id": "congbao-41047"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

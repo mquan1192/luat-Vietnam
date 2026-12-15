@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33473",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2020-tt-bldtbxh-33473.htm",
+  "fetched_at": "2026-12-14T06:50:28.392937863Z",
+  "page_sha256": "a30f173ced1c6cd8e0cd43ea523d5055852902aa3a270eaac231fd7b2ca58be5",
+  "attrs": {
+    "Công báo": "485 + 486",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "14/02/2021",
+    "Người ký": "LÊ TẤN DŨNG",
+    "Số, ký hiệu": "26/2020/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Danh mục ngành, nghề đào tạo cấp IV trình độ trung cấp, trình độ cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/485-486-33471.htm",
+  "cong_bao_title": "Công báo số 485 + 486 ngày 2021-03-30",
+  "files": [
+    {
+      "name": "2021_485 + 486_26-2020-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRECzpncYSTRnztkaZ5eFUlByXhBABS3uh-42-JcjGWcwCuvauNJqPbyrRrZhVLvPANFTlHv-SukfrCLHmaBLLOw~~&file_name=2021_485+%2b+486_26-2020-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2021_485 + 486_26-2020-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRECzpncYSTRnztkaZ5eFUlHHYBGTr5nVpKAAi6CkYxsDPKzaElLT1FyIft6A9OWBHB5J1qMysoaaxaNezBQMSiA~~&file_name=2021_485+%2b+486_26-2020-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/33473/2021_485---486_26-2020-TT-BLĐTBXH.doc",
+      "sha256": "15d54922e3c7b758f14a9bb84e04927dac06b301616c771896a3eea32e897b86",
+      "bytes": 2752512,
+      "content_type": "application/msword"
+    }
+  ]
+}

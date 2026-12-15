@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-09-05
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-151-vbhn-vpqh-46194.htm
 fetched_at: 2026-12-13T05:43:32.410767731+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 151/VBHN-VPQH: hợp nhất Nghị quyết về Quy hoạch tổng thể quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:43:32.410767731+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Nguyễn Sinh Nhật Tân - Lê Quang Tùng |
 | Trích yếu | hợp nhất Nghị quyết về Quy hoạch tổng thể quốc gia thời kỳ 2021 - 2030, tầm nhìn đến năm 2050. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

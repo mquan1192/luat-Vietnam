@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6235",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2013-tt-btnmt-6235.htm",
+  "fetched_at": "2026-12-14T13:04:25.101768233Z",
+  "page_sha256": "b3c47c7575cccd9e0f2437947d26c712ea1852ae4c1d941b011e821aee15d4b8",
+  "attrs": {
+    "Công báo": "473 + 474",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/07/2013",
+    "Ngày hiệu lực": "03/09/2013",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "19/2013/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật quan trắc tài nguyên nước dưới đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/473-474-7198.htm",
+  "cong_bao_title": "Công báo số 473 + 474 ngày 2013-08-12",
+  "files": [
+    {
+      "name": "2013_473 + 474-19_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcCYVi44pGGZnGkF8pSL2YaXaCPCuWQOUj3O2vMoyItkGR83R7gbNNFhMwGTQFjVPxWCIE3Uabp7FSOIDZhYc4g~~&file_name=2013_473+%2b+474-19_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/6235/2013_473---474-19_2013_TT-BTNMT.pdf",
+      "sha256": "e50750029e563a513249dd447fbf172888ba153ef21abf0c0d7b745307678db5",
+      "bytes": 1074501,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -19,6 +19,8 @@ fetched_at: 2026-12-13T05:41:28.217005530+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Lưu trữ |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31296",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2020-tt-bgtvt-31296.htm",
+  "fetched_at": "2026-12-14T07:08:08.438139079Z",
+  "page_sha256": "95abac32438171b39f2fa7d6b8130b74c0f2997189658d50540e3379e2a11967",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/04/2020",
+    "Ngày hiệu lực": "15/06/2020",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "09/2020/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 19/2017/TT-BGTVT ngày 06 tháng 6 năm 2017 của Bộ trưởng Bộ Giao thông vận tải quy định về quản lý và bảo đảm hoạt động bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-31295.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2020-05-05",
+  "files": [
+    {
+      "name": "2020_575 + 576_09-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUMDDP9MO5_N7rl96PYkml671jDu_4aBYmi6nERj3RYY6veAWBd1XCCZHq0QDdo-J_5wr5SivrbQqcEgpw9M_gA~~&file_name=2020_575+%2b+576_09-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2020_575 + 576_09-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUMDDP9MO5_N7rl96PYkml60TZgpsZ0GVDRTDJ0kxh4dHsgGz7bA5zuV5OluL5Kq9NHuVxSqPgNSIV_BiZkllnQ~~&file_name=2020_575+%2b+576_09-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/31296/2020_575---576_09-2020-TT-BGTVT.doc",
+      "sha256": "a02297f8fbd92f779216c24934157d765d0aa0b4cc74ea56ff73fdc6399e62ab",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40686",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2023-tt-btc-40686.htm",
+  "fetched_at": "2026-12-14T05:43:49.049450441Z",
+  "page_sha256": "a16c75a59616dba87b6000c02489b0ffbef1f6020ecdbef69745b229670dfa25",
+  "attrs": {
+    "Công báo": "1327 + 1328",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/12/2023",
+    "Ngày hiệu lực": "01/02/2024",
+    "Người ký": "HỒ ĐỨC PHỚC",
+    "Số, ký hiệu": "72/2023/TT-BTC",
+    "Trích yếu": "quy định tiêu chí phân loại, điều kiện thành lập, sáp nhập, hợp nhất, giải thể đơn vị sự nghiệp công lập thuộc lĩnh vực tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1327-1328-40683.htm",
+  "cong_bao_title": "Công báo số 1327 + 1328 ngày 2023-12-22",
+  "files": [
+    {
+      "name": "2023_1327 + 1328_72-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ0MX4VgkP-Mnqpc4sUffURct42O7UDUas2G8l_r2JobkCH5xGAIt56931b775ULzFnSHCqgGfLU7zt32PH0aKA~~&file_name=2023_1327+%2b+1328_72-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_1327 + 1328_72-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZ0MX4VgkP-Mnqpc4sUffUV_96rSFt3rdkpMMahwrMUGutksf4F-gq58Khmt0bmqWtIdPOBnISU7Mar25efr5bA~~&file_name=2023_1327+%2b+1328_72-2023-TT-BTC.doc",
+      "path": "raw/congbao/40686/2023_1327---1328_72-2023-TT-BTC.doc",
+      "sha256": "f25e5a83ad962bbad719744876b59af5c2c64954d9fed41d12b202e3b37b7ab0",
+      "bytes": 9224192,
+      "content_type": "application/msword"
+    }
+  ]
+}

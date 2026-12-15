@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8150",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2014-tt-btttt-8150.htm",
+  "fetched_at": "2026-12-14T08:38:23.557383021Z",
+  "page_sha256": "04a4ec9fb546b0f79c0d667f15cf1d729a999358252af96f7cc913c1a09e1d95",
+  "attrs": {
+    "Công báo": "413 + 414",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/03/2014",
+    "Ngày hiệu lực": "28/04/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "03/2014/TT-BTTTT",
+    "Trích yếu": "quy định Chuẩn kỹ năng sử dụng công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/413-414-8149.htm",
+  "cong_bao_title": "Công báo số 413 + 414 ngày 2014-04-02",
+  "files": [
+    {
+      "name": "2014_413 + 414-03_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRG6lWG0xEjbrXypTC9NlnRHtY6d3Z3WhINMGjdEXqhodRQ2TiTHs9QVuD3IuULryKx7P1-7pZmzo0ayfS3PQU6g~~&file_name=2014_413+%2b+414-03_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/8150/2014_413---414-03_2014_TT-BTTTT.pdf",
+      "sha256": "bcfbaaaeaeca9e1906a44d3fd82e54c4a2271ae2365b465f281af92c2e587e6c",
+      "bytes": 906862,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

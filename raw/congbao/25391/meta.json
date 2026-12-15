@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25391",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2017-tt-bldtbxh-25391.htm",
+  "fetched_at": "2026-12-14T08:25:37.177059259Z",
+  "page_sha256": "d9530546a881c0986a8528713b5ca74c6f9c2bdf549d275af0be3238fe9b9395",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "28/2017/TT-BLĐTBXH",
+    "Trích yếu": "quy định hệ thống bảo đảm chất lượng của cơ sở giáo dục nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-25390.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2018-01-05",
+  "files": [
+    {
+      "name": "2018_11 + 12_28-2017-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_pgknBpIqi2DyPyggLtvazJGURnnXKc7FSmBD2EQlpuoJ9UV9v9Su31BjqL_aPnw6SKTrfWZfhHCYTvBuvtQ7A~~&file_name=2018_11+%2b+12_28-2017-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2018_11 + 12_28-2017-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_pgknBpIqi2DyPyggLtva-nBVzNzORXDoNIEhcWonMt5RFbq2vYvJgSBWG59pNceCXMd9tWEMcwhhI9TNLs2GQ~~&file_name=2018_11+%2b+12_28-2017-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/25391/2018_11---12_28-2017-TT-BLĐTBXH.doc",
+      "sha256": "5b6530f9858eac9d7cef97879a7b9ff0428262514a5d6b72064b4194ad467d2b",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

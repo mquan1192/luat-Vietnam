@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "11584",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2015-tt-bkhdt-11584.htm",
+  "fetched_at": "2026-12-14T11:34:18.112488489Z",
+  "page_sha256": "f8124cebae92c06b89bcf1758850611aa8ed568f833d8820128a8232aed6b514",
+  "attrs": {
+    "Công báo": "567 + 568 , 569 + 570 , 571 + 572 , 573 + 574",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/05/2015",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "03/2015/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết lập hồ sơ mời thầu xây lắp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-11575.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2015-05-26",
+  "files": [
+    {
+      "name": "2015_567 + 568-03_2015_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg4lXIxBl3LR4o5G5d-LbEBtIaZ-OGpH5usgu60lVtcQbj_Yn0t5Td9ZQr8GhCRNf5PNpNatw3bVjBqCZcLLJNA~~&file_name=2015_567+%2b+568-03_2015_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/11584/2015_567---568-03_2015_TT-BKHĐT.pdf",
+      "sha256": "a51b5f8dadac124bda89c553862170f3ea8e6cef0f502075131d6499f437fb86",
+      "bytes": 1081200,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_569 + 570-03_2015_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg4lXIxBl3LR4o5G5d-LbEJ5ofDf0YjNjyGoN_G4rar8YAhcsulR2ReQ3H7pcrrfoTdkm_2twgW7kaYPonAcZ_w~~&file_name=2015_569+%2b+570-03_2015_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/11584/2015_569---570-03_2015_TT-BKHĐT.pdf",
+      "sha256": "2e692957d44655d3fb5427f0bbc5a52a9bf3eba47587458f0604438c5ac8ef3e",
+      "bytes": 1196225,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_571 + 572-03_2015_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHm4yw89I9ceadH5p-4qkDZf5bhTXKKOI_KfCB_8a1FbteqLVF5kpTOio4N7qztj0tjys-gSKq1IYkg6scVCGrg~~&file_name=2015_571+%2b+572-03_2015_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/11584/2015_571---572-03_2015_TT-BKHĐT.pdf",
+      "sha256": "b27f07a714bf4aa6781ea1fd9c4f76dc477417c426a83caa270ebe7ab661e677",
+      "bytes": 1197024,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_573 + 574-03_2015_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHm4yw89I9ceadH5p-4qkDZCvgwthEH_DxYLPee_mAwDeTkYxd_YbagNIX119qZQ6h9MdFhAdp9njrqIrw_RTfQ~~&file_name=2015_573+%2b+574-03_2015_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/11584/2015_573---574-03_2015_TT-BKHĐT.pdf",
+      "sha256": "3bf5283c5cc304a639b290c24d23ab801b71f656ac8ec6ec181f4ffe7380b531",
+      "bytes": 1473779,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

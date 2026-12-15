@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37707",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2022-tt-bkhcn-37707.htm",
+  "fetched_at": "2026-12-14T06:08:09.030017946Z",
+  "page_sha256": "7a6867ce27fd97fdbe36230a27acab02f625e8ae354795f2a15fa0ffe1f536ef",
+  "attrs": {
+    "Công báo": "701 + 702",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/08/2022",
+    "Ngày hiệu lực": "01/10/2022",
+    "Người ký": "LÊ XUÂN ĐỊNH",
+    "Số, ký hiệu": "11/2022/TT-BKHCN",
+    "Trích yếu": "bãi bỏ các văn bản quy phạm pháp luật do Bộ trưởng Bộ Khoa học và Công nghệ ban hành quy định về phương pháp xác định tỷ lệ nội địa hóa đối với ô tô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/701-702-37706.htm",
+  "cong_bao_title": "Công báo số 701 + 702 ngày 2022-08-26",
+  "files": [
+    {
+      "name": "2022_701 + 702_11-2022-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuXZczv_RxpSAr16RV97nzaWbd6zq3SSAnzQ4tB6KcH7KjD3WhTBS5czD1PCtszP70Nvx6hjBse0xOt5lMV-HGA~~&file_name=2022_701+%2b+702_11-2022-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2022_701 + 702_11-2022-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuXZczv_RxpSAr16RV97nzUt_OPwsInua6Go3U3Amh-m7HlgEePjkzN3U6r75T6otqmhb_5w_Ah1SGVms-6ItRg~~&file_name=2022_701+%2b+702_11-2022-TT-BKHCN.doc",
+      "path": "raw/congbao/37707/2022_701---702_11-2022-TT-BKHCN.doc",
+      "sha256": "9a45667889dbe19597ea4676c1aa33a39c4ef09f0354a9549c686fd7df1360e4",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

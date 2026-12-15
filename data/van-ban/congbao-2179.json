@@ -843,5 +843,42 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "40/2002/PL-UBTVQH10"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "177/2013/NĐ-CP",
+      "id": "congbao-2816"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "89/2013/NĐ-CP",
+      "id": "congbao-4163"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "12/2021/NĐ-CP",
+      "id": "congbao-33350"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "149/2016/NĐ-CP",
+      "id": "congbao-21350"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "16/2023/QH15",
+      "id": "congbao-39825"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

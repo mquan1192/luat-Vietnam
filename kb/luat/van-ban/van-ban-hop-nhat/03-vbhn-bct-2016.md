@@ -6,6 +6,7 @@ co_quan: "BỘ CÔNG THƯƠNG"
 ngay_ban_hanh: 2016-06-21
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-03-vbhn-bct-19969.htm
 fetched_at: 2026-12-13T15:20:19.611846923+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức", "Doanh nghiệp, đầu tư, thương mại"]
 ---
 
 # Văn bản hợp nhất số 03/VBHN-BCT: hợp nhất Thông tư quy định chi tiết một số điều của Nghị định số 94/2012/NĐ-CP ngày 12 tháng 11 năm 2012 của Chính phủ về sản xuất, kinh doanh rượu.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T15:20:19.611846923+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | TRẦN TUẤN ANH |
 | Trích yếu | hợp nhất Thông tư quy định chi tiết một số điều của Nghị định số 94/2012/NĐ-CP ngày 12 tháng 11 năm 2012 của Chính phủ về sản xuất, kinh doanh rượu. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức; Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

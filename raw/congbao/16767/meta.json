@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16767",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2012-tt-nhnn-16767.htm",
+  "fetched_at": "2026-12-14T13:44:12.575242720Z",
+  "page_sha256": "573dd405917d62b6110c8ff32355ba403524a5a5e60871c20f816a808cdaa3ca",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2012",
+    "Ngày hiệu lực": "20/10/2012",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "25/2012/TT-NHNN",
+    "Trích yếu": "về việc bãi bỏ một số văn bản quy phạm pháp luật do Thống đốc Ngân hàng Nhà nước Việt Nam ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-16759.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2012-09-22",
+  "files": [
+    {
+      "name": "2012_599 + 600-25_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRabJFtHP1WMF603CTZOGFtFhGeO1_DNgplMu8oNZSmqAjb-_U7jSQy-B65PkmVvzXAvddvD8A-m2Tkg4_sM4b1A~~&file_name=2012_599+%2b+600-25_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/16767/2012_599---600-25_2012_TT-NHNN.pdf",
+      "sha256": "a07d04b9d1da67d0f2cee142d44c41710262f788095da26a3c15cde78a29d766",
+      "bytes": 417038,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

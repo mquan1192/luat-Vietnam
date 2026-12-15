@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45906",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2025-tt-bkhcn-45906.htm",
+  "fetched_at": "2026-12-14T04:52:08.474617298Z",
+  "page_sha256": "b4155643549647cade5e557c63923e690e8dc6990ac777a825ba3a914205547b",
+  "attrs": {
+    "Công báo": "1123 + 1124",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2025",
+    "Ngày hiệu lực": "20/08/2025",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "16/2025/TT-BKHCN",
+    "Trích yếu": "quy định quy chế chứng thực mẫu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1123-1124-45903.htm",
+  "cong_bao_title": "Công báo số 1123 + 1124 ngày 2025-09-03",
+  "files": [
+    {
+      "name": "2025_1123 + 1124_16-2025-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN3y5imMEOp16X62ma514EVQwdTzK9gRYqW6Zotr3Ut_OJV5wxWwxWuYn1PiaXccjPDi4F0iNU7jbl2MDe4AQUg~~&file_name=2025_1123+%2b+1124_16-2025-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2025_1123 + 1124_16-2025-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN3y5imMEOp16X62ma514ERs_6sa8Mv9TwHcNp3QLhQZkuGgfBP-cvAGlurDhp22LG-X4z7CMXqIGCxPHe2Mt_A~~&file_name=2025_1123+%2b+1124_16-2025-TT-BKHCN.doc",
+      "path": "raw/congbao/45906/2025_1123---1124_16-2025-TT-BKHCN.doc",
+      "sha256": "d3f205ef5431236b36a2bb5448a9b8d11b763b3713a3793f962552f366729156",
+      "bytes": 279552,
+      "content_type": "application/msword"
+    }
+  ]
+}

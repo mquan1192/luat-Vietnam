@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16454",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2012-tt-bct-16454.htm",
+  "fetched_at": "2026-12-14T09:14:58.396884086Z",
+  "page_sha256": "a182667c5663579796b907ca1787962c95d91720df58b5114f13eb85bb49bb32",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/07/2012",
+    "Ngày hiệu lực": "05/09/2012",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "19/2012/TT-BCT",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê ngành Công nghiệp và Thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-16448.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2012-08-05",
+  "files": [
+    {
+      "name": "2012_477 + 478-19_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdlbPYaZ3mdEIiUOEoeB3kkhO9USPxQTVV-aArpoN_QPbQnzmPxdDTe20DOG5xaLd8Rx3ItuFzE-BKVmx2CSv4w~~&file_name=2012_477+%2b+478-19_2012_TT-BCT.pdf",
+      "path": "raw/congbao/16454/2012_477---478-19_2012_TT-BCT.pdf",
+      "sha256": "79c5a51d30aadde222495839cdd9d892e0d130fe32b1bf968d83e5a2ec2597ad",
+      "bytes": 464412,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

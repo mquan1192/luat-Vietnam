@@ -6,6 +6,7 @@ co_quan: "VĂN BẢN HỢP NHẤT"
 ngay_ban_hanh: 2013-12-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-25-vbhn-vpqh-1289.htm
 fetched_at: 2026-12-13T06:06:24.401186153+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
 ---
 
 # Văn bản hợp nhất số 25/VBHN-VPQH: hợp nhất Pháp lệnh tổ chức điều tra hình sự.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T06:06:24.401186153+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Pháp lệnh tổ chức điều tra hình sự. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

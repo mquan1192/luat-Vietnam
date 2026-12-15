@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13449",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2011-tt-bgddt-13449.htm",
+  "fetched_at": "2026-12-14T13:59:06.140937013Z",
+  "page_sha256": "c488fcec799c2989f1c55dfc1a49dd164d29fd8e1d7fe97b7951dd9dc22f9792",
+  "attrs": {
+    "Công báo": "613 + 614",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2011",
+    "Ngày hiệu lực": "07/01/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "55/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ Ban đại diện cha mẹ học sinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/613-614-13447.htm",
+  "cong_bao_title": "Công báo số 613 + 614 ngày 2011-12-07",
+  "files": [
+    {
+      "name": "2011_613 + 614-55_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2zeUW4rAKM-VlB8nNLE2ithTEKikap_eOZQnEdCvj7HfXVQA5GwApcjMpf8d3FhXy7V3G4PzNW0qPx897lPwxg~~&file_name=2011_613+%2b+614-55_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/13449/2011_613---614-55_2011_TT-BGDĐT.pdf",
+      "sha256": "91130b01883efb3a27c7cc155e997f017e1cc5edd1a5e1aca4a4d771fff2e6db",
+      "bytes": 270734,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

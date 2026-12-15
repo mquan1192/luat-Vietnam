@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "9847",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2012-tt-btc-9847.htm",
+  "fetched_at": "2026-12-14T12:29:26.113028870Z",
+  "page_sha256": "b9e6fe033c7401837d45b101699aa9e837afc234818e098cdb5c8a96db551f07",
+  "attrs": {
+    "Công báo": "285 + 286 , 287 + 288 , 289 + 290 , 291 + 292",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/02/2012",
+    "Ngày hiệu lực": "01/04/2012",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "21/2012/TT-BTC",
+    "Trích yếu": "về việc ban hành Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Hiệp định Đối tác kinh tế Việt Nam - Nhật Bản giai đoạn 2012-2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/285-286-15251.htm",
+  "cong_bao_title": "Công báo số 285 + 286 ngày 2012-04-01",
+  "files": [
+    {
+      "name": "2012_285 + 286-21_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU8qwzhRcL346Y-A6eo1i1VOAECYtP3cuNJqn5ztGtAq46okPMnJE0siXDF8P6yM8&file_name=2012_285+%2b+286-21_2012_TT-BTC.pdf",
+      "path": "raw/congbao/9847/2012_285---286-21_2012_TT-BTC.pdf",
+      "sha256": "b50f3c985d0cdba60da6b22c8b012972cabc22b7215fb09fd590cac2f369c97e",
+      "bytes": 3842210,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_287 + 288-21_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU8qwzhRcL346Y-A6eo1i1exmWURzxytW5eob5ECRHysLFHtI6BW2mePV4njcebRe&file_name=2012_287+%2b+288-21_2012_TT-BTC.pdf",
+      "path": "raw/congbao/9847/2012_287---288-21_2012_TT-BTC.pdf",
+      "sha256": "7d7f22535e7d902ccff39e0fa12ce45fe9cf385263063a023be892a5ef1b294e",
+      "bytes": 3642371,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_289 + 290-21_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU8qwzhRcL346Y-A6eo1i1cxue0DsCChDMSZsvRvFy9KiUNZuXA8WN6RBwJAJx9Cy&file_name=2012_289+%2b+290-21_2012_TT-BTC.pdf",
+      "path": "raw/congbao/9847/2012_289---290-21_2012_TT-BTC.pdf",
+      "sha256": "bf2ecc124217354bf94abfbddf09e57a112e9eba9fa23742ed0f17b9729e8933",
+      "bytes": 4072181,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_291 + 292-21_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcr_N5smgbwiyThVgVmcsT3PKd6iAlf4shXN2IxkoxlqrIbK3tCZbNrpGrVGaBbs2&file_name=2012_291+%2b+292-21_2012_TT-BTC.pdf",
+      "path": "raw/congbao/9847/2012_291---292-21_2012_TT-BTC.pdf",
+      "sha256": "5c7957f77a2b502bd856e907915dabd7e7019240643c10d166cf345776c666db",
+      "bytes": 3924655,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

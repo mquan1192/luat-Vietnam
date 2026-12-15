@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7971",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-byt-7971.htm",
+  "fetched_at": "2026-12-14T12:27:59.046780774Z",
+  "page_sha256": "73cf8b2fb16a229a528acb9889253a3d649f5f61d46b390039e57106bb17b15b",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/08/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "22/2013/TT-BYT",
+    "Trích yếu": "hướng dẫn việc đào tạo liên tục cho cán bộ y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-8560.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2013-10-13",
+  "files": [
+    {
+      "name": "2013_655 + 656-22_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUIJKh8RLZkunL0N0f9vLo1sWea15wopT_STEUUFAki5qo8oWpa8_Cj3Cyyqb4uqx&file_name=2013_655+%2b+656-22_2013_TT-BYT.pdf",
+      "path": "raw/congbao/7971/2013_655---656-22_2013_TT-BYT.pdf",
+      "sha256": "076f90d644b646a839ded0ca91e643c10b664de7d7e1d78601e5a673d98488dc",
+      "bytes": 424907,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

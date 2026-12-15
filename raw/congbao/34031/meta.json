@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34031",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2021-tt-btp-34031.htm",
+  "fetched_at": "2026-12-14T06:40:15.232445297Z",
+  "page_sha256": "fe63d5c4198fa79d82d6b8ceeea8c74de94e2569d80059de818b3f9dcf6a0c27",
+  "attrs": {
+    "Công báo": "679 + 680",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/05/2021",
+    "Ngày hiệu lực": "15/07/2021",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "02/2021/TT-BTP",
+    "Trích yếu": "hướng dẫn cách tính thời gian theo buổi làm việc thực tế và khoán chi vụ việc trợ giúp pháp lý"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/679-680-34028.htm",
+  "cong_bao_title": "Công báo số 679 + 680 ngày 2021-07-26",
+  "files": [
+    {
+      "name": "2021_679 + 680_02-2021-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ52vKKDh7mwXExe2NlmGfj0_4Mz6VFCVsUymliPJSgnlQ8hSPVN7z1vMB1GHtY8Bu7sR9JWUiY5_2S9_OfT18w~~&file_name=2021_679+%2b+680_02-2021-TT-BTP.pdf"
+    },
+    {
+      "name": "2021_679 + 680_02-2021-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ52vKKDh7mwXExe2NlmGfgL95L-kfqgwBTVMZywxYM4XJmCk3uzcLp-ovv6oLdZWgFz39lU_Ng4WZ9ksAlSyQA~~&file_name=2021_679+%2b+680_02-2021-TT-BTP.doc",
+      "path": "raw/congbao/34031/2021_679---680_02-2021-TT-BTP.doc",
+      "sha256": "065a7e3f5926c41a0959f4dece7fe66b1f2ffa7635a5f98aed12ded473186e47",
+      "bytes": 966656,
+      "content_type": "application/msword"
+    }
+  ]
+}

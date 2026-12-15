@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6360",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-01-2014-ttlt-vkstc-bqp-6360.htm",
+  "fetched_at": "2026-12-14T14:58:10.284936519Z",
+  "page_sha256": "7206df03e2a41db4d675581251da86b637047898862055fc803cac7872bc0bbb",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG - VIỆN KIỂM SÁT NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "17/02/2014",
+    "Ngày hiệu lực": "15/04/2014",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN THÀNH CUNG - NGUYỄN HẢI PHONG",
+    "Số, ký hiệu": "01/2014/TTLT-VKSTC-BQP",
+    "Trích yếu": "hướng dẫn thực hiện việc bắt, tạm giữ hình sự và kiểm sát việc bắt, tạm giữ hình sự tại các đồn Biên phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-6358.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2014-03-13",
+  "files": [
+    {
+      "name": "2014_309 + 310-01_2014_TTLT-VKSTC-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYcxT8KRVdgdHzxAtD96NfYuRkR5m9yWx5GEbtdLcfSIFy43u5cuU1JXqD4VeNhgCTE54aVSiOqcX4ddZDHypNA~~&file_name=2014_309+%2b+310-01_2014_TTLT-VKSTC-BQP.pdf",
+      "path": "raw/congbao/6360/2014_309---310-01_2014_TTLT-VKSTC-BQP.pdf",
+      "sha256": "400288bb1a6758fab562c0a9f5fe0c53a767ad2752c553123306cabbee678d06",
+      "bytes": 350925,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

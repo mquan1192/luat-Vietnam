@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38573",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2023-tt-bgddt-38573.htm",
+  "fetched_at": "2026-12-14T05:57:40.742014137Z",
+  "page_sha256": "115ddcae125653071c97607274c1140da4ad47a4dd1f6a797520f5c8e466c245",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/01/2023",
+    "Ngày hiệu lực": "22/02/2023",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "01/2023/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của Trung tâm giáo dục nghề nghiệp -giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-38572.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2023-01-25",
+  "files": [
+    {
+      "name": "2023_97 + 98_01-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDbQEJFP1JsNWUO_PzPeXhhH7KARNbc7DIduyrOvsAXgpjWyIbtqu0jfgOrhAyHxHSkhVyIyqHM78_aXwx-W8WA~~&file_name=2023_97+%2b+98_01-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_97 + 98_01-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDbQEJFP1JsNWUO_PzPeXhixgymzhdGYbIR_qcGMFX2rT1aYB2LwuDXnspGZBf6Z_IeZbde4mamYIAGg2tvh-QA~~&file_name=2023_97+%2b+98_01-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/38573/2023_97---98_01-2023-TT-BGDĐT.doc",
+      "sha256": "409c45c4e13e13932a3afb5f575a0bfc6d2404d6cee34abf018901964cc19fd1",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10475",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2015-tt-byt-10475.htm",
+  "fetched_at": "2026-12-14T12:24:18.516156101Z",
+  "page_sha256": "253c6b1dfc28b6ae84085d2614e45f32b33a6fec0a3baef8c6b1e5d8cb18b290",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2015",
+    "Ngày hiệu lực": "15/05/2015",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "06/2015/TT-BYT",
+    "Trích yếu": "quy định công tác bảo vệ bí mật nhà nước trong ngành Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-10459.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2015-04-27",
+  "files": [
+    {
+      "name": "2015_527 + 528-06_2015_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRW4cMiD4Sa7sa5smG7Vembg2MCH6aaT6q3uxCfMnvyGsSjw0N0W678gfvWSb5Wp7M&file_name=2015_527+%2b+528-06_2015_TT-BYT.pdf",
+      "path": "raw/congbao/10475/2015_527---528-06_2015_TT-BYT.pdf",
+      "sha256": "5ac5424dd7736b3c8e2bcaeedeb760f04b2530baf57ca1585efd93b876dc221f",
+      "bytes": 367113,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

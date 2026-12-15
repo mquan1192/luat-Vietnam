@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36521",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-bqp-36521.htm",
+  "fetched_at": "2026-12-14T06:20:49.511165601Z",
+  "page_sha256": "11c6dacf88d59ff6a5d6ea55eb2d019c505f4fb1cf1db6ac2382ff1e46b6c788",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/01/2022",
+    "Ngày hiệu lực": "18/02/2022",
+    "Người ký": "Thượng tướng Vũ Hải Sản",
+    "Số, ký hiệu": "01/2022/TT-BQP",
+    "Trích yếu": "quy định về quản lý người giữ chức vụ, chức danh và người đại diện phần vốn nhà nước tại doanh nghiệp do Bộ Quốc phòng quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-36519.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2022-01-19",
+  "files": [
+    {
+      "name": "2022_111 + 112_01-2022-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0GdKfX-XnzjCBGz0p0Q-rCtY4yqnX8mcS0VaACD_1ib_zigqGpuv9NkpUGEvbyQAdYBTFNovmBybMLkuy6D7VQ~~&file_name=2022_111+%2b+112_01-2022-TT-BQP.pdf"
+    },
+    {
+      "name": "2022_111 + 112_01-2022-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0GdKfX-XnzjCBGz0p0Q-rNdcTXWulP2A-oABzkfu8F8cE5HDGTrS2ixjvll-Ob7t-JgI8_jsQ6Oj5th1crdi9A~~&file_name=2022_111+%2b+112_01-2022-TT-BQP.doc",
+      "path": "raw/congbao/36521/2022_111---112_01-2022-TT-BQP.doc",
+      "sha256": "29e911f8208e22710c0067457a21e8416a18c88a1f9a112abc88bc5edc3f8285",
+      "bytes": 14745600,
+      "content_type": "application/msword"
+    }
+  ]
+}

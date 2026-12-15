@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40406",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2023-tt-bct-40406.htm",
+  "fetched_at": "2026-12-14T05:45:36.449310012Z",
+  "page_sha256": "d93a7452021dcdd48269c9d7e09567da4202a11a8f378732aa950ff5102f3af7",
+  "attrs": {
+    "Công báo": "1183 + 1184",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2023",
+    "Ngày hiệu lực": "19/12/2023",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "19/2023/TT-BCT",
+    "Trích yếu": "quy định phương pháp xây dựng khung giá phát điện áp dụng cho nhà máy điện mặt trời, điện gió."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1183-1184-40405.htm",
+  "cong_bao_title": "Công báo số 1183 + 1184 ngày 2023-11-23",
+  "files": [
+    {
+      "name": "2023_1183 + 1184_19-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLPcQpJj_cPz3MN_nKTt8YZN2dC3JdC6AUz2y7y8XDAL_JA-NqpmjhaMJMvik-OR5DRIbxBGnKHhuItqUsTwN6A~~&file_name=2023_1183+%2b+1184_19-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_1183 + 1184_19-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLPcQpJj_cPz3MN_nKTt8YdXcETF8n82aCxdmiaqV2QdJZU0gYBXEPWPBCQDl7ba5fCcTskKkWjizvTARrT6sJA~~&file_name=2023_1183+%2b+1184_19-2023-TT-BCT.doc",
+      "path": "raw/congbao/40406/2023_1183---1184_19-2023-TT-BCT.doc",
+      "sha256": "f84da9eb3a532dcc71fe9fe11000fd4491b0c17b8231e0ed94855d6dc98f2e27",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

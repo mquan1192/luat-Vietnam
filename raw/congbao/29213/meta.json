@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29213",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2019-tt-btttt-29213.htm",
+  "fetched_at": "2026-12-14T07:29:55.773301571Z",
+  "page_sha256": "d7a15a4c73c719964f007ce3bc7f1fe1985728f5787e2790c8aca1e397973883",
+  "attrs": {
+    "Công báo": "553 + 554",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2019",
+    "Ngày hiệu lực": "01/09/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "04/2019/TT-BTTTT",
+    "Trích yếu": "quy định về việc liên thông giữa Tổ chức cung cấp dịch vụ chứng thực chữ ký số quốc gia và Tổ chức cung cấp dịch vụ chứng thực chữ ký số chuyên dùng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/553-554-29212.htm",
+  "cong_bao_title": "Công báo số 553 + 554 ngày 2019-07-15",
+  "files": [
+    {
+      "name": "2019_553 + 554_04-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPPNixpYb23W9uZMTVwmizzFagMMRb6EJjaJAzs90fxodVrutDlnxoRCagidOb5WIfDr0ZTz4bxUGazB1xic3yw~~&file_name=2019_553+%2b+554_04-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_553 + 554_04-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPPNixpYb23W9uZMTVwmiz1Ug0R_pFrJjGbnxJ-VBdL9HRC6W-y8yTWLNkc7RdGfWhkBbDAPt3endBFx_pqZP0g~~&file_name=2019_553+%2b+554_04-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/29213/2019_553---554_04-2019-TT-BTTTT.doc",
+      "sha256": "e90f7cf2dff08550b870fde4af028876b5c0dae3f4edb968650f571899e9f5ed",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

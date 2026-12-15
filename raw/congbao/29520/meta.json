@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29520",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2019-tt-btnmt-29520.htm",
+  "fetched_at": "2026-12-14T07:27:47.849043180Z",
+  "page_sha256": "38bc10917ca8b3111ae6ebeec5b60cb444568b8bf92fa89ac80e53c801316466",
+  "attrs": {
+    "Công báo": "689 + 690",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/08/2019",
+    "Ngày hiệu lực": "23/09/2019",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "13/2019/TT-BTNMT",
+    "Trích yếu": "ban hành Quy định Định mức kinh tế - kỹ thuật thống kê, kiểm kê đất đai và lập bản đồ hiện trạng sử dụng đất"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/689-690-29518.htm",
+  "cong_bao_title": "Công báo số 689 + 690 ngày 2019-09-01",
+  "files": [
+    {
+      "name": "2019_689 + 690_13-2019-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQPhnevWX_ZUUe1VOO9acbEpPaNbgPNF8nMPtg8OgFvaqR0Q0QM184BuCIxgjfh6gNOAmveq8fs72W5AbQj8CeA~~&file_name=2019_689+%2b+690_13-2019-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_689 + 690_13-2019-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQPhnevWX_ZUUe1VOO9acbD8B1CXeSHAv_7B-LZERZRHEJYpE8JeoTQ0A_NX-6M4yQXgfDKyl-yNrT188vwJTrQ~~&file_name=2019_689+%2b+690_13-2019-TT-BTNMT.doc",
+      "path": "raw/congbao/29520/2019_689---690_13-2019-TT-BTNMT.doc",
+      "sha256": "b574b75c7b8a06d336389537c3b095d2b63695d6fc51eac36afac185a9bfeb20",
+      "bytes": 2244608,
+      "content_type": "application/msword"
+    }
+  ]
+}

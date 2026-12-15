@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1575",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2011-tt-bnnptnt-1575.htm",
+  "fetched_at": "2026-12-14T12:26:40.792049301Z",
+  "page_sha256": "f36b0e0fd99862a58084861710fb0faf35d2460a944f785cdc19b728e3fd0ea7",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2011",
+    "Ngày hiệu lực": "01/07/2011",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "13/2011/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn viêc kiểm tra an toàn thực phẩm hàng hóa có nguồn gốc thực vật nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-8864.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2011-04-01",
+  "files": [
+    {
+      "name": "2011_165 + 166-13_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8f97GyH1P8Dxh_zKV4vzAfzCqAmpJdITWB_0UeqdXl0LRI7DLfRe_MQnof2d6ORZGaglj-xuNl9pcqJjPHOnLg~~&file_name=2011_165+%2b+166-13_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1575/2011_165---166-13_2011_TT-BNNPTNT.pdf",
+      "sha256": "a8280ff9245db4bb963f659751d1a71b9adc85889e41cb50f5a41071fe991f2a",
+      "bytes": 382471,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

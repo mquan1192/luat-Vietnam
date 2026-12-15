@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32876",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-112-2020-tt-btc-32876.htm",
+  "fetched_at": "2026-12-14T06:51:20.875838286Z",
+  "page_sha256": "30d4736a1b07d520b94cc9986d3376ad2196ea27ff5bb47c8a2edb0a247cc223",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "112/2020/TT-BTC",
+    "Trích yếu": "quy định mức thu một số khoản phí, lệ phí nhằm hỗ trợ, tháo gỡ khó khăn cho sản xuất kinh doanh, bảo đảm an sinh xã hội ứng phó với dịch Covid-19."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-32874.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2021-01-14",
+  "files": [
+    {
+      "name": "2021_43 + 44_112-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwpQQGM5e9Ihg3vxVB2E37WPxamAww7UcjWdDTRk_ytP1YFUSa4h41UTQiZOC4yz5f7_O8SulTAGWDlQQAH7W4Q~~&file_name=2021_43+%2b+44_112-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_43 + 44_112-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwpQQGM5e9Ihg3vxVB2E37Y5aWKzJNsisVGgc-sxuAnhXsEoh6rsgoyKP_ysVYUrZ33Mfm7I4-ESAyUdsw0PkOw~~&file_name=2021_43+%2b+44_112-2020-TT-BTC.doc",
+      "path": "raw/congbao/32876/2021_43---44_112-2020-TT-BTC.doc",
+      "sha256": "3f1f7cb686ed5a134083ead596faac8ff0eb05f50a2acc2b0c1b71d53ad7acd2",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

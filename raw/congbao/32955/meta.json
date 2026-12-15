@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32955",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2020-tt-nhnn-32955.htm",
+  "fetched_at": "2026-12-14T06:45:25.551736097Z",
+  "page_sha256": "823a5b1bf2484520ccbd4d6705aa02dde1fbf07ed19e8c51fdb3d4c96814b472",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "24/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 37/2014/TT-NHNN ngày 26 tháng 11 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định việc thiết kế mẫu tiền, chế bản và quản lý in, đúc tiền Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-32954.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2021-01-21",
+  "files": [
+    {
+      "name": "2021_95 + 96_24-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXPK78jZdGKu6w91UDFyS0NY7wic1JvKy4a-nF3MDLLZ--GgydbUx7-NUfSLOAm98bhPmEcsTtroPMmvOBaxtqQ~~&file_name=2021_95+%2b+96_24-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_95 + 96_24-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXPK78jZdGKu6w91UDFyS0B10aP7Guire6xmWIpbrKZkbR0M4jLL-_B8CvXyDkilnfKfK5PVmr0fE3XDAeSqnJw~~&file_name=2021_95+%2b+96_24-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32955/2021_95---96_24-2020-TT-NHNN.doc",
+      "sha256": "fd4e97eddaa9673595be730444b9eecc117d0b2f1ee2b12e64f98459d9fe2234",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33517",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2021-tt-bgddt-33517.htm",
+  "fetched_at": "2026-12-14T06:42:38.582309866Z",
+  "page_sha256": "141b9bf3b2f5dc49d0b4be0a97d88841981bb1cd8754c8bc31e8858bd69cfe6e",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/03/2021",
+    "Ngày hiệu lực": "27/04/2021",
+    "Người ký": "NGÔ THỊ MINH",
+    "Số, ký hiệu": "07/2021/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của trường phổ thông năng khiếu thể dục, thể thao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-33514.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2021-04-06",
+  "files": [
+    {
+      "name": "2021_505 + 506_07-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1iHfWiksCKUopEIRR0JztvH1nDuwORL2O0bVfPthfoB1tHiZmZvj4jj9UB9FBKaNFZmCb3uzzysPIAbJ6_taLw~~&file_name=2021_505+%2b+506_07-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_505 + 506_07-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1iHfWiksCKUopEIRR0JztlEaRKuepktXenh4oI5KQP4swmXAOCyaJWZTjbEJN-VOMh7kbpZytJWfSR_mvaBVRA~~&file_name=2021_505+%2b+506_07-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33517/2021_505---506_07-2021-TT-BGDĐT.doc",
+      "sha256": "91e7240c9a7dd6e47ab19a7e8673ae82d5ca8a792a54fba5e98b70230b728821",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

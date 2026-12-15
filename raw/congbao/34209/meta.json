@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34209",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-70-2021-tt-btc-34209.htm",
+  "fetched_at": "2026-12-14T06:35:33.467583558Z",
+  "page_sha256": "b29098074d9a4c9caf8a39a8a4a1cb801d134ce31242dbff4ac096a7c5140e92",
+  "attrs": {
+    "Công báo": "739 + 740",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/08/2021",
+    "Ngày hiệu lực": "01/10/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "70/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, miễn, quản lý và sử dụng phí sử dụng đường bộ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/739-740-34208.htm",
+  "cong_bao_title": "Công báo số 739 + 740 ngày 2021-08-31",
+  "files": [
+    {
+      "name": "2021_739 + 740_70-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPn3g2mQn5PJ5OYKz_r7rnUfMm8uk2MZdvHxNhBIHsFMqaWqmhkwfpbhTT20gU42bgoWb674r6y1SRDpD4U4Dgg~~&file_name=2021_739+%2b+740_70-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_739 + 740_70-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPn3g2mQn5PJ5OYKz_r7rnQdxSqF10yupul9sF-gE7vD9FdbKAtSzB426i7TocopEyaG-zLUcVavzsoui2wqS7w~~&file_name=2021_739+%2b+740_70-2021-TT-BTC.doc",
+      "path": "raw/congbao/34209/2021_739---740_70-2021-TT-BTC.doc",
+      "sha256": "39d2afd577b6f123083e76c24ab428bd1430262d7448b597c199b8c987065eff",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

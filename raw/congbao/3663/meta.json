@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3663",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2014-tt-bgddt-3663.htm",
+  "fetched_at": "2026-12-14T12:35:08.096343814Z",
+  "page_sha256": "bdff0259b40bbb5e91abfb21cb603ceaeeceeac7c81afe6b1316f51de6921156",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2014",
+    "Ngày hiệu lực": "09/02/2015",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "46/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình tiếng Thái cấp tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-3651.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2015-01-11",
+  "files": [
+    {
+      "name": "2015_43 + 44-46_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlSe_ZAfis_qKKVqZs9Hdth2vH17VU-BnbkwsrFoG3_8FLlUc8hcyRrxvtKI_rxew&file_name=2015_43+%2b+44-46_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/3663/2015_43---44-46_2014_TT-BGDĐT.pdf",
+      "sha256": "e1f172bd8d1d75b1aecdf1a1fe04b4661f9b7c15f61b9a4f2328524f68523104",
+      "bytes": 2625261,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

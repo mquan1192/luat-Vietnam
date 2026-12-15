@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1323",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-66-2012-ttlt-bnnptnt-btc-bkhcn-1323.htm",
+  "fetched_at": "2026-12-14T13:16:27.530187039Z",
+  "page_sha256": "59b43470af80789a1dfbc6a3a944172d460f4ba23dd521331ab6e4bd70319d5d",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ - BỘ TÀI CHÍNH - BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "12/02/2013",
+    "Người ký": "NGUYỄN THỊ MINH - CHU NGỌC ANH - BÙI BÁ BỔNG",
+    "Số, ký hiệu": "66/2012/TTLT-BNNPTNT-BTC-BKHCN",
+    "Trích yếu": "Hướng dẫn thực hiện một số điều Quyết định số 846/QĐ-TTg ngày 02 tháng 6 năm 2011 của Thủ tướng Chính phủ về việc thực hiện thí điểm đặt hàng một số sản phẩm khoa học và công nghệ của Bộ Nông nghiệp và Phát triển nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-1308.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_51 + 52-66_2012_TTLT-BNNPTNT-BTC-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtLW0mgb19QWxTUqwyN3BGDxkgKO3gTw-LUWAz_swd6PzJUH4a6T0Chi1qsoULNAvooSomJ8XBRPmDPW5aq6DqQ~~&file_name=2013_51+%2b+52-66_2012_TTLT-BNNPTNT-BTC-BKHCN.pdf",
+      "path": "raw/congbao/1323/2013_51---52-66_2012_TTLT-BNNPTNT-BTC-BKHCN.pdf",
+      "sha256": "2bbe42b94cdc719bf249dbd43ea55aadf40c764adc78fc43a92cede052525d32",
+      "bytes": 434602,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18224",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-142-2015-tt-btc-18224.htm",
+  "fetched_at": "2026-12-14T11:56:57.694520850Z",
+  "page_sha256": "f9bda00cc1e16d75a83577b4a77dca2e555bfafc16a3e4cd4ad62a2909a218d6",
+  "attrs": {
+    "Công báo": "1193+1194",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/09/2015",
+    "Ngày hiệu lực": "20/10/2015",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "142/2015/TT-BTC",
+    "Trích yếu": "quy định về Cơ sở dữ liệu quốc gia về giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11931194-18223.htm",
+  "cong_bao_title": "Công báo số 1193+1194 ngày 2015-12-16",
+  "files": [
+    {
+      "name": "142_2015_TT-BTC(12815).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmO6_DXubHqs_tVDLSCtdEKyVbK80YtIlY1OplPpyewh5EIVJqmS1RumzuQZmBkzL&file_name=142_2015_TT-BTC(12815).pdf",
+      "path": "raw/congbao/18224/142_2015_TT-BTC-12815-.pdf",
+      "sha256": "59174a3cb5bb89dc8cc00e745e28ebd80fd8871c0ac1437a9dfa47f392183bd6",
+      "bytes": 632485,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

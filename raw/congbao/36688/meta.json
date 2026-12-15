@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36688",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-128-2021-tt-btc-36688.htm",
+  "fetched_at": "2026-12-14T06:21:24.908980396Z",
+  "page_sha256": "81f6a99f63813847248b974e873cc1eb54f017756fac5497550b541c011064bd",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "31/12/2021",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "128/2021/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 46/2021/NĐ-CP ngày 31/3/2021 của Chính phủ về chế độ quản lý tài chính và đánh giá hiệu quả hoạt động đối với Ngân hàng Phát triển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-36684.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2022-02-01",
+  "files": [
+    {
+      "name": "2022_183 + 184_128-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLDFPRUc6Oom-dxtz0YAyRGcmqaY3-YnPC74gFp3qfDc6tsobFQsQvOB5ZgoB4sjPtKniUJH0pTyRguQbaz6JCg~~&file_name=2022_183+%2b+184_128-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_183 + 184_128-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLDFPRUc6Oom-dxtz0YAyRDiNkhv3zcr9XNOtrPIc115U8vYkeePTeDe8DqmiE9pGtaU_9hPYGOEApir6U54RpA~~&file_name=2022_183+%2b+184_128-2021-TT-BTC.doc",
+      "path": "raw/congbao/36688/2022_183---184_128-2021-TT-BTC.doc",
+      "sha256": "8cced18183d2b815f7164ec7e3f1e21174c704511bd18736bc82a3192c40096c",
+      "bytes": 2736128,
+      "content_type": "application/msword"
+    }
+  ]
+}

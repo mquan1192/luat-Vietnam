@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "1820",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2013-tt-nhnn-1820.htm",
+  "fetched_at": "2026-12-14T13:10:57.174394643Z",
+  "page_sha256": "2f5bf09249f847c68c718db631bc2af1ce658e28928e24fba029b05907c51669",
+  "attrs": {
+    "Công báo": "77 + 78 , 79 + 80 , 81 + 82",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/12/2013",
+    "Ngày hiệu lực": "01/12/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "31/2013/TT-NHNN",
+    "Trích yếu": "quy định Báo cáo thống kê áp dụng đối với các đơn vị thuộc Ngân hàng Nhà nước và các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-78-1816.htm",
+  "cong_bao_title": "Công báo số 77 + 78 ngày 2014-01-12",
+  "files": [
+    {
+      "name": "2014_77 + 78-31_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRid80x0DkQmqfwuZIi0h3zk41Og3AziQndiqvFu4qovTYv0tYg3lwFJOqc3mohh2B&file_name=2014_77+%2b+78-31_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/1820/2014_77---78-31_2013_TT-NHNN.pdf",
+      "sha256": "e18287e3c4ba22f1ca9a9bc4fe4fb008ffa0e04a7784e312dc4e2ad519fffad6",
+      "bytes": 1062518,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_79 + 80-31_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9dYUKJf2Aqj0hp1jG-hQ3mqqDK34XpBLqjGieFznpiZq5PDPksuyq9HzoctBwZ2O&file_name=2014_79+%2b+80-31_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/1820/2014_79---80-31_2013_TT-NHNN.pdf",
+      "sha256": "edaca8944b0c779870c6f25d05bb1db733c89917439d15a4cf1c3071bf297778",
+      "bytes": 1121821,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_81 + 82-31_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfO_ni53HUH6_tOCl3lMnvbmx_LQaZMGV-Y7OzXSyaBhlf4RrFgw_aZGM9vfaMk9O&file_name=2014_81+%2b+82-31_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/1820/2014_81---82-31_2013_TT-NHNN.pdf",
+      "sha256": "17195b0d2ecc95cd2594726c96086f93dc0e6769134897ba06b8a08c5b450b25",
+      "bytes": 1490633,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

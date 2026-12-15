@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31263",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2020-tt-bct-31263.htm",
+  "fetched_at": "2026-12-14T07:08:37.761088025Z",
+  "page_sha256": "7f92735ac0b1c143151f41cac6c05f90362ac91f07098cacd80c6db9a9b184ee",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2020",
+    "Ngày hiệu lực": "25/05/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "08/2020/TT-BCT",
+    "Trích yếu": "quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại Việt Nam - Cuba."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-31262.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2020-04-28",
+  "files": [
+    {
+      "name": "2020_565 + 566_08-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxvg0H9zrnH7oYqUNV08d6L0TspYEBLlNgeKL79gAtlOw2LT9zeH1QYzyk24_aBSCoDzNiS9pIlEydwQ91T1y-g~~&file_name=2020_565+%2b+566_08-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_565 + 566_08-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxvg0H9zrnH7oYqUNV08d6MsvtrFafutrCHmDdHDWmDjtgQEfHjrIEWykTkxk_HTumi_kudnk9gZhwNWC1niEvA~~&file_name=2020_565+%2b+566_08-2020-TT-BCT.doc",
+      "path": "raw/congbao/31263/2020_565---566_08-2020-TT-BCT.doc",
+      "sha256": "c747c3e7c329ea4286c42e2bfe5e7f814b282bfc73fc106b929c3f69d57bbed1",
+      "bytes": 4734976,
+      "content_type": "application/msword"
+    }
+  ]
+}

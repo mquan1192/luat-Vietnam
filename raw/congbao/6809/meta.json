@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2014-tt-btttt-6809.htm",
+  "fetched_at": "2026-12-14T09:20:22.753694354Z",
+  "page_sha256": "93be89f197b3bf552d9a2ee6b768c0d71c3de3b111990e7327ccc37f48b1799c",
+  "attrs": {
+    "Công báo": "331 + 332",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/02/2014",
+    "Ngày hiệu lực": "08/04/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "01/2014/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết về ưu tiên đầu tư, mua sắm sản phẩm, dịch vụ công nghệ thông tin sản xuất trong nước sử dụng nguồn vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/331-332-6805.htm",
+  "cong_bao_title": "Công báo số 331 + 332 ngày 2014-03-18",
+  "files": [
+    {
+      "name": "2014_331 + 332-01_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReR-4rAu7zvL5ZU5bie5t2hb-vhWF4ZhuLZERUBgAzTaItrUlDavQxwDfjRdGeuE_v3yyDWlhQqPy8YarHiN2YA~~&file_name=2014_331+%2b+332-01_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/6809/2014_331---332-01_2014_TT-BTTTT.pdf",
+      "sha256": "57e83ad93db137d8a7fb6b6a19c12c47cd9ec9de3e876311a3daa8d13ef8acc1",
+      "bytes": 367820,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469591",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2026-tt-bxd-469591.htm",
+  "fetched_at": "2026-12-14T04:30:16.120378866Z",
+  "page_sha256": "4bb301c3825a844409ad921cdb369e5d06ce6d4c46dae7d70ca808cd3d95b97d",
+  "attrs": {
+    "Công báo": "302",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/04/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "18/2026/TT-BXD",
+    "Trích yếu": "Ban hành Chương trình an toàn hàng không dân dụng Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/302-47221.htm",
+  "cong_bao_title": "Công báo số 302 ngày 2026-06-02",
+  "files": [
+    {
+      "name": "2026_302_18/2026/TT-BXD.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw8J4RMYNYcQr_IYUo4G3VcZY3aTfBBwbUJ2aLVGJwVOFJXEH0ZWmJrKp4pGUdJw2OvL9HyQINinFCSJqztxHD-Q~~&file_name=2026_302_18%2f2026%2fTT-BXD.docx",
+      "path": "raw/congbao/469591/2026_302_18-2026-TT-BXD.docx",
+      "sha256": "19e381e36553f1f128bd2a0d9495c5a3489cc53ef8c5af6c49bf0352fbdd0815",
+      "bytes": 259602,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_302_18/2026/TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw8J4RMYNYcQr_IYUo4G3VcZJHya-CbzMNDoIL0cdsNqFRjyJf-Eii93hcyakE2eCk_LgUnlphJ98lOsGLujYfuw~~&file_name=2026_302_18%2f2026%2fTT-BXD.pdf"
+    }
+  ]
+}

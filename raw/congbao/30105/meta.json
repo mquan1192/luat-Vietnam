@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30105",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2019-tt-bct-30105.htm",
+  "fetched_at": "2026-12-14T07:21:35.566518773Z",
+  "page_sha256": "96086443e824cdbb93ceb637c377c465adc4406c7221efd5790b81dacee7e0ee",
+  "attrs": {
+    "Công báo": "947 + 948",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "27/2019/TT-BCT",
+    "Trích yếu": "quy định về danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, kinh doanh chuyển khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/947-948-30103.htm",
+  "cong_bao_title": "Công báo số 947 + 948 ngày 2019-12-12",
+  "files": [
+    {
+      "name": "2019_947 + 948_27-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRslHzFcu7uKmFbKmraSVobMn3Q2rjukRMNZ284QZPWzI3SuZgRPxK99elj3eX0HVEIkmV9oIXf6gL3Em_qsBxlQ~~&file_name=2019_947+%2b+948_27-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_947 + 948_27-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRslHzFcu7uKmFbKmraSVobLVzITbwGc1u5wKCkfCNSkjRFEhdv24t9mbiUArcHU5zdzs83bpVt-0S4UtvRKKa8A~~&file_name=2019_947+%2b+948_27-2019-TT-BCT.doc",
+      "path": "raw/congbao/30105/2019_947---948_27-2019-TT-BCT.doc",
+      "sha256": "e0b56aff317a6b6cf31c4b15457e2fbe6db36952b6938e43fccccbbeb00cdc4b",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

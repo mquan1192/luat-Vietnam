@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "4749",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2010-tt-btnmt-4749.htm",
+  "fetched_at": "2026-12-14T11:41:40.400671034Z",
+  "page_sha256": "2c82d7f585d38024021ececd5101ad648b6ac21e5942c86f0e31674dc44633bb",
+  "attrs": {
+    "Công báo": "702 + 703 , 704 + 705",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/10/2010",
+    "Ngày hiệu lực": "19/11/2010",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "17/2010/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về chuẩn dữ liệu địa chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/702-703-5289.htm",
+  "cong_bao_title": "Công báo số 702 + 703 ngày 2010-11-29",
+  "files": [
+    {
+      "name": "2010_702 + 703-17_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIcwMXRUTonZOcGwAQir47KuONLHpf81ZTtwnWveenTFd_g6S1bp4n0xCwnsHBY2pu3G6tczogYSR1Bpx5qxesA~~&file_name=2010_702+%2b+703-17_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/4749/2010_702---703-17_2010_TT-BTNMT.pdf",
+      "sha256": "677578b2f654dd3db02c5058eacced84ae98de6711da5c985ee190cc6839a80a",
+      "bytes": 1952849,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_704 + 705-17_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKQA-HwQAjue8v3vqV4ctROb5B_j5ebmuz9Tify5I7KLnncpmq35_sAABu1GqvV3fMhXXnmRVQbK2bM1YBomFFA~~&file_name=2010_704+%2b+705-17_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/4749/2010_704---705-17_2010_TT-BTNMT.pdf",
+      "sha256": "5f35a20d07e3ca73b4cca9ab9176dc8d56815d088368fa5404e683299b46061b",
+      "bytes": 688501,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

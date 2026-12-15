@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27690",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2018-tt-bct-27690.htm",
+  "fetched_at": "2026-12-14T07:48:22.509019127Z",
+  "page_sha256": "ba1bddae069b1a775e8606ee9b5297fb14ea01ed4e406fb5c78cbb984c7f960c",
+  "attrs": {
+    "Công báo": "1077 + 1078",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "44/2018/TT-BCT",
+    "Trích yếu": "quy định về việc tạm ngừng kinh doanh tạm nhập, tái xuất gỗ tròn, gỗ xẻ từ rừng tự nhiên từ Lào và Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1077-1078-27687.htm",
+  "cong_bao_title": "Công báo số 1077 + 1078 ngày 2018-12-04",
+  "files": [
+    {
+      "name": "2018_1077 + 1078_44-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUFhVjnB4PZjALC7WC-BAcsn2Im-RT0eMhEY0kLuedfo4JyKXWRLNLXO1GNQxJknbAsR1Qgu6942ZrvenNotkQA~~&file_name=2018_1077+%2b+1078_44-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_1077 + 1078_44-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUFhVjnB4PZjALC7WC-BAcmNJ-g-JHUO4iwNPKr_Tb2DEJ8AAen3b6f3t4QAp1uXAgbHF2qp7tsO89Z9QJNDPPw~~&file_name=2018_1077+%2b+1078_44-2018-TT-BCT.doc",
+      "path": "raw/congbao/27690/2018_1077---1078_44-2018-TT-BCT.doc",
+      "sha256": "9dbcd13792b40044efd90071f6387300792b382771a01fb483014ce19f703fbc",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

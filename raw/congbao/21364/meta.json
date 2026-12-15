@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21364",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-13-vbhn-bnnptnt-21364.htm",
+  "fetched_at": "2026-12-14T11:35:52.260505104Z",
+  "page_sha256": "9df5df636eec9e2a812c5f924623d637aa11ffa4b5b33dd09889149dce110877",
+  "attrs": {
+    "Công báo": "1205+1206",
+    "Cơ quan ban hành": "",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "21/10/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "TRẦN THANH NAM",
+    "Số, ký hiệu": "13/VBHN-BNNPTNT",
+    "Trích yếu": "hợp nhất Thông tư hướng dẫn thực hiện một số điều của Quyết định số 68/2013/QĐ-TTg ngày 14/11/2013 của Thủ tướng Chính phủ về chính sách hỗ trợ nhằm giảm tổn thất trong nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12051206-21360.htm",
+  "cong_bao_title": "Công báo số 1205+1206 ngày 2016-11-25",
+  "files": [
+    {
+      "name": "13_VBHN-BNNPTNT(15875).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhRS6x39KIC1Q4tEuFvckLKve3xrQqCgTjhF39wpENgEZiqpfO2eSmEdMPwKCjXxP&file_name=13_VBHN-BNNPTNT(15875).pdf",
+      "path": "raw/congbao/21364/13_VBHN-BNNPTNT-15875-.pdf",
+      "sha256": "c58b9aab2c5c890958f712eef0c09b32a5ccda5af04ae52539d84b523d7d463d",
+      "bytes": 394607,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

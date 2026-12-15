@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "110",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2012-tt-bgddt-110.htm",
+  "fetched_at": "2026-12-14T13:37:20.447436614Z",
+  "page_sha256": "4571468d5ece10739b6a7506b9bcfb93713dc6c5f01a3231dd27a41a96605fbb",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2012",
+    "Ngày hiệu lực": "03/02/2013",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "51/2012/TT-BGDĐT",
+    "Trích yếu": "quy định về tổ chức và hoạt động thanh tra của cơ sở giáo dục đại học, trường trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-94.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2013-01-03",
+  "files": [
+    {
+      "name": "2013_03 + 04-51_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDN1BKdaVM3AmuysNO_EXeeoYp9mSxHbNs49RAVc65_AxWFSAVLJH7VRuq5VeHtFK&file_name=2013_03+%2b+04-51_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/110/2013_03---04-51_2012_TT-BGDĐT.pdf",
+      "sha256": "01c5351a7db50f83a4eeb577ac7d834e794a2ec29cbef2650be5735967aefb22",
+      "bytes": 267145,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

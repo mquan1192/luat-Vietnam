@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6088",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-190-2010-tt-btc-6088.htm",
+  "fetched_at": "2026-12-14T14:36:42.417786174Z",
+  "page_sha256": "81bed1564dbdbe26fbfd227b28b82b33ab7c451ec1750020464705ad7be29dd8",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/12/2010",
+    "Ngày hiệu lực": "01/12/2010",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "190/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng thuộc nhóm 2710 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-6079.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2010-12-22",
+  "files": [
+    {
+      "name": "2010_725 + 726-190_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMEyIbFrkqbQn3xmmlIjQLJfFWL00bJ0Y3oQP98i7r94Cqk6fFyh5ddCQLxLtTBitz_gf7xFV-Yjk2UY07iDrag~~&file_name=2010_725+%2b+726-190_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6088/2010_725---726-190_2010_TT-BTC.pdf",
+      "sha256": "f8c9306ab18abb85ef8c3d2ad4435068150ac6c1b8cbaeeba7ca7e481fefe874",
+      "bytes": 323274,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

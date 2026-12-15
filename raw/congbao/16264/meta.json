@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16264",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2015-tt-bgddt-16264.htm",
+  "fetched_at": "2026-12-14T11:58:47.415998187Z",
+  "page_sha256": "6470eff5fa1c59e3bd8aa15a4f56a2070b7448fa2d14a1b331123c276702952d",
+  "attrs": {
+    "Công báo": "957 + 958",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/08/2015",
+    "Ngày hiệu lực": "28/09/2015",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "16/2015/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế đánh giá kết quả rèn luyện của người học được đào tạo trình độ đại học hệ chính quy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/957-958-16258.htm",
+  "cong_bao_title": "Công báo số 957 + 958 ngày 2015-08-30",
+  "files": [
+    {
+      "name": "2015_957 + 958-16_2015_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5HIVxCgtyyb8j7dkmXWUSuNAhrxshm9AAPTym2QnLlYEEKbXukOxZBULlYq0SOiqn6tRZ58cl-Suzt_zCe9JCA~~&file_name=2015_957+%2b+958-16_2015_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/16264/2015_957---958-16_2015_TT-BGDĐT.pdf",
+      "sha256": "e6c12d0b995ecb97d269aeaaf1117b7f9b51ae45ad14cff838e48fa73d4fbf02",
+      "bytes": 334346,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

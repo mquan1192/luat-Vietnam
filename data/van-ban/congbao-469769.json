@@ -1772,5 +1772,36 @@
         "(4) Mã định danh công trình xây dựng theo quy định của Chính phủ về điều kiện năng lực hoạt động xây dựng, Hệ thống thông tin, Cơ sở dữ liệu quốc gia về hoạt động xây dựng."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "11/2013/NĐ-CP",
+      "id": "congbao-1530"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2025/NĐ-CP",
+      "id": "congbao-45089"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "144/2025/NĐ-CP",
+      "id": "congbao-45101"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "135/2025/QH15",
+      "id": "congbao-468695"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2021/NĐ-CP",
+      "id": "congbao-33158"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1258,5 +1258,51 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "129/2003/NĐ-CP",
+      "id": "vanban-12332"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "91/2017/NĐ-CP",
+      "id": "congbao-24401"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "121/2005/NĐ-CP",
+      "id": "vanban-14893"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "39/2012/NĐ-CP",
+      "id": "congbao-42"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "39/2013/QH13",
+      "id": "congbao-3047"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "47/2005/QH11",
+      "id": "vanban-14761"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2014/NĐ-CP",
+      "id": "congbao-4398"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2022/QH15",
+      "id": "congbao-37498"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

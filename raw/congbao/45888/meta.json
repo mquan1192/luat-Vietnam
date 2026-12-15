@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45888",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-66-2025-tt-bca-45888.htm",
+  "fetched_at": "2026-12-14T04:54:21.620689398Z",
+  "page_sha256": "f35626d53945fea10716ddc82336c136eabbd964b96cfc2bd8024713777cc844",
+  "attrs": {
+    "Công báo": "1117 + 1118",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/07/2025",
+    "Ngày hiệu lực": "04/09/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "66/2025/TT-BCA",
+    "Trích yếu": "quy định công tác giám sát việc thực hiện quyết định cấm tiếp xúc theo quy định của Luật Phòng, chống bạo lực gia đình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1117-1118-45887.htm",
+  "cong_bao_title": "Công báo số 1117 + 1118 ngày 2025-09-01",
+  "files": [
+    {
+      "name": "2025_1117 + 1118_66-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYsCOhV1IzYL2YgvwZROM1ScyjLLmvSxXkpj3ETgiyZMrvgLyfuRok-6uu1nQf01lhb2EK9rmSrVwZyK-u__niQ~~&file_name=2025_1117+%2b+1118_66-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_1117 + 1118_66-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYsCOhV1IzYL2YgvwZROM1aJLuo2IfwNS_D8D0Hdq1ZEQUwCXBnSxycYV4ycQDpLi-PnErJrdd6fXEYJ0mIr1WA~~&file_name=2025_1117+%2b+1118_66-2025-TT-BCA.doc",
+      "path": "raw/congbao/45888/2025_1117---1118_66-2025-TT-BCA.doc",
+      "sha256": "3b46fd231e4564c0fbf9e16f502bd3150e32ec8285dc8d8feefdc5d8abc0d0ad",
+      "bytes": 165376,
+      "content_type": "application/msword"
+    }
+  ]
+}

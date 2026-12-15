@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38306",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2022-tt-bgtvt-38306.htm",
+  "fetched_at": "2026-12-14T06:03:03.854661504Z",
+  "page_sha256": "5650307bd9e358b5e54570987d4a284043883a07866ea3f91a15e62be0d93b59",
+  "attrs": {
+    "Công báo": "911 + 912",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/11/2022",
+    "Ngày hiệu lực": "01/02/2023",
+    "Người ký": "Nguyễn Danh Huy",
+    "Số, ký hiệu": "28/2022/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý, duy trì, chia sẻ và đảm bảo an toàn thông tin dữ liệu đăng kiểm phương tiện giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/911-912-38305.htm",
+  "cong_bao_title": "Công báo số 911 + 912 ngày 2022-12-17",
+  "files": [
+    {
+      "name": "2022_911 + 912_28-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0-SZkJVNKM-_mtYMGP37zw85YJDGPb8lSwBQWULs3Lgc5YOhiRJxDe92a87ydJbATVWl2fHJ61Ovssimr4k_wg~~&file_name=2022_911+%2b+912_28-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_911 + 912_28-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0-SZkJVNKM-_mtYMGP37zxQA4v5HUUyo6s5Gw9uboAgFJb53sWspmcQsJS50a97yVAE6_cACjcipss3EylGNNA~~&file_name=2022_911+%2b+912_28-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/38306/2022_911---912_28-2022-TT-BGTVT.doc",
+      "sha256": "5372eeee8df6135ec3f585b82435bbd220c864e584a5c0912178d51ad8fdcd85",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

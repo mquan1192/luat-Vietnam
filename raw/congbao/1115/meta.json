@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1115",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2012-tt-bgtvt-1115.htm",
+  "fetched_at": "2026-12-14T08:56:41.802639574Z",
+  "page_sha256": "873017cf2aeda90f116f0c9796107fa2ccfd66d0ae2fcb7fc985464a9db635f6",
+  "attrs": {
+    "Công báo": "45 + 46",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2012",
+    "Ngày hiệu lực": "30/03/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "51/2012/TT-BGTVT",
+    "Trích yếu": "quy định về bản đồ, sơ đồ hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/45-46-1111.htm",
+  "cong_bao_title": "Công báo số 45 + 46 ngày 2013-01-24",
+  "files": [
+    {
+      "name": "2013_45 + 46-51_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHDbB0abqrhTRspxInKuK2Urn7PjSBzzDw5r4_YTCNQY25OOhfXADw3kJk1iX0CiW&file_name=2013_45+%2b+46-51_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/1115/2013_45---46-51_2012_TT-BGTVT.pdf",
+      "sha256": "ca9a114409a302cc695bb52d2c1efd6f55b8370f574ef48fd2c4591dc8457083",
+      "bytes": 7235024,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

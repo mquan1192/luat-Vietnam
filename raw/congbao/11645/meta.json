@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11645",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-99-2011-tt-btc-11645.htm",
+  "fetched_at": "2026-12-14T14:06:23.970843337Z",
+  "page_sha256": "a46149387d1f4fc94773af035acad053354fda4f5517509802085408cf0ae221",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/07/2011",
+    "Ngày hiệu lực": "22/08/2011",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "99/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý tài chính đối với việc thực hiện thí điểm bảo hiểm tín dụng xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-11641.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2011-07-28",
+  "files": [
+    {
+      "name": "2011_425 + 426-99_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIQ5BB-RzcKwVOLLnk1E_rw0AYfNomMCnTpWru9P0QX7b-F50rIBPNDjB0AD9PQeW&file_name=2011_425+%2b+426-99_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11645/2011_425---426-99_2011_TT-BTC.pdf",
+      "sha256": "98e53f96d795a6169d39b34b4e28f0fe3bd484beb5eced3cad45eca4efb5ea46",
+      "bytes": 404791,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

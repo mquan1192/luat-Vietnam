@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26085",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2018-tt-bct-26085.htm",
+  "fetched_at": "2026-12-14T08:18:12.049724785Z",
+  "page_sha256": "50359ed43123b8c8df926e9c41cc26f0a7649a9f66027eac1545519bb47ebe57",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/02/2018",
+    "Ngày hiệu lực": "27/02/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "02/2018/TT-BCT",
+    "Trích yếu": "quy định chi tiết Danh mục hàng hóa mua bán, trao đổi của cư dân biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-26083.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2018-03-19",
+  "files": [
+    {
+      "name": "2018_455 + 456_02-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9olBLa46a_5Iwn6ofK-3UGGleM0B1zKEQb5WVnygH0mGLdJQG2sMgkyZp65xVGWBVCTTZQf1PXRLZf_omh9m8Q~~&file_name=2018_455+%2b+456_02-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_455 + 456_02-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9olBLa46a_5Iwn6ofK-3UI78Li_mQekQ2Dilu4Eaxx39JuilIPY9IyVTIRFi_z_LwLtcVKMFz5Th_s6t7NMFDw~~&file_name=2018_455+%2b+456_02-2018-TT-BCT.doc",
+      "path": "raw/congbao/26085/2018_455---456_02-2018-TT-BCT.doc",
+      "sha256": "5777347cde4e04826b400b3a2fd1af087d87223f5d4f2852ea2f1ccbd8b934d5",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

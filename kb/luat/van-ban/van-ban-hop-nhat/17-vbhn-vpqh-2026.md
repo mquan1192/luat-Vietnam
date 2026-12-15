@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-02-12
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-17-vbhn-vpqh-468961.htm
 fetched_at: 2026-12-13T05:42:05.223253313+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp", "Hình sự, an ninh, quốc phòng"]
 ---
 
 # Văn bản hợp nhất số 17/VBHN-VPQH: hợp nhất Bộ luật Tố tụng hình sự
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:42:05.223253313+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Bộ luật Tố tụng hình sự |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp; Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

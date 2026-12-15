@@ -87,5 +87,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đối ngoại, hội nhập"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "79/2021/NĐ-CP",
+      "id": "congbao-36880"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "97/2018/NĐ-CP",
+      "id": "congbao-26930"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "84/2026/NĐ-CP",
+      "id": "congbao-469177"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

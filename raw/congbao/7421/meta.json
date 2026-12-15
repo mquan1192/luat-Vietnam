@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7421",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-bvhttdl-7421.htm",
+  "fetched_at": "2026-12-14T14:34:21.050014598Z",
+  "page_sha256": "1242e2d58a50a75742f8e9f4d199c2211072044b82f611b24ee87d9f6b1466b3",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/01/2011",
+    "Ngày hiệu lực": "17/02/2011",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "03/2011/TT-BVHTTDL",
+    "Trích yếu": "quy định về điều kiện hoạt động của cơ sở thể thao tổ chức hoạt động Khiêu vũ thể thao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-7411.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2011-02-02",
+  "files": [
+    {
+      "name": "2011_83 + 84-03_2011_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLQuKfmEXruBpAjaPIpETdqendNXfouc95g16W8VdKSK8HPEeKcwGK9pff8PiSgoId5c_p9EniBw6RUlH2DCikg~~&file_name=2011_83+%2b+84-03_2011_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/7421/2011_83---84-03_2011_TT-BVHTTDL.pdf",
+      "sha256": "9ab9d7126ac714012542f2fe013d07ff1968521e1d81dd9931b2a04e6d3bd65b",
+      "bytes": 276271,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

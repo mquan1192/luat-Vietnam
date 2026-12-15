@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23842",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2017-tt-bgddt-23842.htm",
+  "fetched_at": "2026-12-14T09:04:53.914724612Z",
+  "page_sha256": "4c81a748c42769b2de4548b9fa57c458e809bf0a15ddb4498064f69e24d05376",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/04/2017",
+    "Ngày hiệu lực": "20/05/2017",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "08/2017/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tuyển sinh và đào tạo trình độ tiến sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-23840.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2017-05-31",
+  "files": [
+    {
+      "name": "2017_389 + 390_08-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2-IoPhTnillDbLi7XRN7c_XciT69R0mgQh1sksquD-zEWpyckIkoNTW5J_AcVRwj-GJZSdPBUg9zoI4DaPVByw~~&file_name=2017_389+%2b+390_08-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_389 + 390_08-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2-IoPhTnillDbLi7XRN7cy6j6ufkoEKOpJH72SFFooPmLUgTBL6ULtYyXPDRyqIu9waqXfqtqAXH9Ji_ad61kQ~~&file_name=2017_389+%2b+390_08-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/23842/2017_389---390_08-2017-TT-BGDĐT.doc",
+      "sha256": "68b436e4ed85124e8e29e629e15d2b83cef9dfa18fe2ca9449c63accb1d4407e",
+      "bytes": 999424,
+      "content_type": "application/msword"
+    }
+  ]
+}

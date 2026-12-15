@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31686",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2020-tt-btttt-31686.htm",
+  "fetched_at": "2026-12-14T07:03:41.635059196Z",
+  "page_sha256": "11b43bd934249a9eb9df06c7a7700b6581113f8e6493278b3fa56abfa8371119",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2020",
+    "Ngày hiệu lực": "25/08/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "14/2020/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 08/2016/TT-BTTTT ngày 30 tháng 3 năm 2016 của Bộ trưởng Bộ Thông tin và Truyền thông hướng dẫn thực hiện Chương trình cung cấp dịch vụ viễn thông công ích đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-31683.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2020-07-25",
+  "files": [
+    {
+      "name": "2020_719 + 720_14-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRlq0qEzLry6gqocOQjGnNLFC8S2iCS2wOIc9KYuqiFLyCHleUg6rIWl4D8clcUK2qJN6hWIpy5SuwQOVv-1NLA~~&file_name=2020_719+%2b+720_14-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_719 + 720_14-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRlq0qEzLry6gqocOQjGnNBhVlYmKG7LXbKV2Xt0zz6vZvT2yKzN2ufaysoIY4nvd__VIbmyWWvDcD-MkMEeHhA~~&file_name=2020_719+%2b+720_14-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31686/2020_719---720_14-2020-TT-BTTTT.doc",
+      "sha256": "10a07f307420b444ba2c5ea9257f95fe0ecb5ce545befafbd364d4ff9019c27b",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

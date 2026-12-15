@@ -120,5 +120,33 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "115/2005/NĐ-CP",
+      "id": "vanban-14859"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "80/2007/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "54/2016/NĐ-CP",
+      "id": "congbao-19841"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "13/2019/NĐ-CP",
+      "id": "congbao-28418"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

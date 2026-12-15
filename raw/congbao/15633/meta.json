@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15633",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-99-2015-tt-btc-15633.htm",
+  "fetched_at": "2026-12-14T09:10:22.573808282Z",
+  "page_sha256": "6a704f1b865cf4d79cf6211ca721c1e7b61940c75b2cd199b4670b927a737ce0",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2015",
+    "Ngày hiệu lực": "01/08/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "99/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn về phát hành trái phiếu được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-15632.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2015-08-07",
+  "files": [
+    {
+      "name": "2015_913 + 914-99_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAb_xcluGNhT5mN7b807PQ_4iReduqKsFF3FaJwx4Oub-UAGjiN5vISCsEyDIlRM3fABYxmv8ESwX_UE-YyZiDA~~&file_name=2015_913+%2b+914-99_2015_TT-BTC.pdf",
+      "path": "raw/congbao/15633/2015_913---914-99_2015_TT-BTC.pdf",
+      "sha256": "15e44c18dbc729b12268addf5b6d52abe9025b6181fd69dc7232c36f53d8d070",
+      "bytes": 480641,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

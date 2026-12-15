@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-09-05
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-147-vbhn-vpqh-46190.htm
 fetched_at: 2026-12-13T05:43:37.455003503+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp", "Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 147/VBHN-VPQH: hợp nhất Pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiện bắt buộc.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:43:37.455003503+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Nguyễn Sinh Nhật Tân - Lê Quang Tùng |
 | Trích yếu | hợp nhất Pháp lệnh Trình tự, thủ tục Tòa án nhân dân xem xét, quyết định việc đưa người nghiện ma túy từ đủ 12 tuổi đến dưới 18 tuổi vào cơ sở cai nghiện bắt buộc. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp; Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

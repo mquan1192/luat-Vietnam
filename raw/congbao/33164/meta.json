@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33164",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2020-tt-btp-33164.htm",
+  "fetched_at": "2026-12-14T06:52:25.540154156Z",
+  "page_sha256": "ca465df9eb3cae884fddee96f1f321efff07ebbe26003e8ed8ff8acbdb47c147",
+  "attrs": {
+    "Công báo": "281 + 282",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2020",
+    "Ngày hiệu lực": "26/02/2021",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "10/2020/TT-BTP",
+    "Trích yếu": "ban hành, hướng dẫn việc ghi chép, sử dụng, quản lý và lưu trữ Sổ, mẫu giấy tờ, hồ sơ nuôi con nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/281-282-33163.htm",
+  "cong_bao_title": "Công báo số 281 + 282 ngày 2021-02-06",
+  "files": [
+    {
+      "name": "2021_281 + 282_10-2020-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqmnuemZrjrZP6aGdg2LrUX_-7ocCs6hVIMv4UMIULt-sUeYfRvDgQzXD-4lfmoKN70vQY98A8YEY1sdTQNDShQ~~&file_name=2021_281+%2b+282_10-2020-TT-BTP.pdf"
+    },
+    {
+      "name": "2021_281 + 282_10-2020-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqmnuemZrjrZP6aGdg2LrUcv1mCBpU59-gLO6qsvJHnsHvFjbUrJBm7x9BoeMX1vksJleKlzhwrK9x9otY-HATw~~&file_name=2021_281+%2b+282_10-2020-TT-BTP.doc",
+      "path": "raw/congbao/33164/2021_281---282_10-2020-TT-BTP.doc",
+      "sha256": "624388c1134338b8c69282fdd7f21d584a425e18e0f1c7b916471de4f61eea65",
+      "bytes": 1654784,
+      "content_type": "application/msword"
+    }
+  ]
+}

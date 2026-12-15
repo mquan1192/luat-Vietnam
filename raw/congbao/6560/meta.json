@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6560",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-54-2014-qd-ttg-6560.htm",
+  "fetched_at": "2026-12-14T12:30:18.547900631Z",
+  "page_sha256": "b0d5165e4233f0c4d1bdcda6cf9c09aeccc0fe14dc07659ce0f63268371c9e5b",
+  "attrs": {
+    "Công báo": "893 + 894",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/09/2014",
+    "Ngày hiệu lực": "15/11/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "54/2014/QĐ-TTg",
+    "Trích yếu": "về việc miễn thuế nhập khẩu đối với linh kiện nhập khẩu để sản xuất, lắp ráp sản phẩm trang thiết bị y tế cần được ưu tiên nghiên cứu, chế tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/893-894-13426.htm",
+  "cong_bao_title": "Công báo số 893 + 894 ngày 2014-10-03",
+  "files": [
+    {
+      "name": "2014_893 + 894-54_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0jaPk47wTU-ZQn4v8a5a1yk_3_xFfALLuW28qzKCwAMYl3pfFL2OQt27CcV1iF3h&file_name=2014_893+%2b+894-54_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6560/2014_893---894-54_2014_QĐ-TTg.pdf",
+      "sha256": "ee409aa847d8cd420f59434efa581ab32253dc29deef3b798f6186f3fc85f29e",
+      "bytes": 324299,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

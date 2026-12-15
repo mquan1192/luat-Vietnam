@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7592",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2013-tt-bgtvt-7592.htm",
+  "fetched_at": "2026-12-14T11:42:20.196859425Z",
+  "page_sha256": "e0425b4d2770c74c761859d5bb760ec80e9706e3ec1daef08c73e00b406d70cf",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/08/2013",
+    "Ngày hiệu lực": "01/02/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "20/2013/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý và bảo trì công trình đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-7591.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2013-09-04",
+  "files": [
+    {
+      "name": "2013_521 + 522-20_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQYRc1axzJ9DGZyjPFRMoQwu1P1cNHcs4wKPT57sbSSTmcCbpC-KwXRXVUldCBKA0vIWwjm-A0wHPNJ4bgL4Jvg~~&file_name=2013_521+%2b+522-20_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/7592/2013_521---522-20_2013_TT-BGTVT.pdf",
+      "sha256": "e60ad6b2d3986e59fec660c8fbdbf0ab7d4379e22343b02b7349092478153292",
+      "bytes": 543547,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

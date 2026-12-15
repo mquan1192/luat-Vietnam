@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2127",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2011-tt-bkhcn-2127.htm",
+  "fetched_at": "2026-12-14T13:33:24.625252488Z",
+  "page_sha256": "39f36b0ddf9fa743e0fcf35aecf4d191809381b98dfdc43ff6c9fe2acd0cb42e",
+  "attrs": {
+    "Công báo": "401+ 402",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2011",
+    "Ngày hiệu lực": "11/08/2011",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "07/2011/TT-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý Chương trình hỗ trợ ứng dụng và chuyển giao tiến bộ khoa học và công nghệ phục vụ phát triển kinh tế - xã hội nông thôn và miền núi giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-11426.htm",
+  "cong_bao_title": "Công báo số 401+ 402 ngày 2011-07-12",
+  "files": [
+    {
+      "name": "2011_401+ 402-07_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYHRdw1jfBoDeDLdYXpVdngzQzORNQB4Rw9ytfCLwJu3eqUpqXQx0IuKbso77HtNijSmHLsuwBeYxrOCjCl2cmA~~&file_name=2011_401%2b+402-07_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/2127/2011_401--402-07_2011_TT-BKHCN.pdf",
+      "sha256": "9ee2b2238adbc0645a1172fa7f12fd2e64a07ee290219837993a2daa22be7ca1",
+      "bytes": 334164,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

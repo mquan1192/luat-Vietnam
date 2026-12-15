@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16552",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2012-tt-btp-16552.htm",
+  "fetched_at": "2026-12-14T13:46:04.358316641Z",
+  "page_sha256": "f2f5a7caf9841d520a98f27c647cd2dd4cc9421540b1fe3a698ed0e4f85cf888",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2012",
+    "Ngày hiệu lực": "15/09/2012",
+    "Người ký": "NGUYỄN THÚY HIỀN",
+    "Số, ký hiệu": "07/2012/TT-BTP",
+    "Trích yếu": "hướng dẫn về cộng tác viên trợ giúp pháp lý của Trung tâm trợ giúp pháp lý nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-16545.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2012-08-22",
+  "files": [
+    {
+      "name": "2012_509 + 510-07_2012_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE9ZgXSCjpyytri3ifb-EtFqReuOPAeaWc-Sbtp6AehUUBrew8_rDa5GnYAr1lPkFDQOIzOF3UoPc69kr0qVpQg~~&file_name=2012_509+%2b+510-07_2012_TT-BTP.pdf",
+      "path": "raw/congbao/16552/2012_509---510-07_2012_TT-BTP.pdf",
+      "sha256": "6654f8b4e925f9b08911a9dca87421545d9cb4138ec4376d63ea9db6d3962fef",
+      "bytes": 390373,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

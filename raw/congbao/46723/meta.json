@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "46723",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2025-tt-bxd-46723.htm",
+  "fetched_at": "2026-12-14T04:46:13.814120188Z",
+  "page_sha256": "c44ca87749cffcc47974cd0fa2d10d8bae76a186ef42584c339817465672d364",
+  "attrs": {
+    "Công báo": "1669 + 1670 , 1671 + 1672",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Nguyễn Danh Huy",
+    "Số, ký hiệu": "34/2025/TT-BXD",
+    "Trích yếu": "quy định về quản lý, khai thác kết cấu hạ tầng đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1669-1670-46722.htm",
+  "cong_bao_title": "Công báo số 1669 + 1670 ngày 2025-12-11",
+  "files": [
+    {
+      "name": "2025_1669 + 1670_34-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo1v31pa0bVjlgWq9n6ERF93QBcM-0Fp2b5lCota11N2IRZNoxdyjZlFjlY3av8UKxboz-hPGFTU42cAszT95kg~~&file_name=2025_1669+%2b+1670_34-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_1669 + 1670_34-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo1v31pa0bVjlgWq9n6ERF3ex7yzKp-DLLQ2LdW33RyR9bPCcZjvrM1o9GUXzU3AlutP3pydvjS7Xx6tIzWothw~~&file_name=2025_1669+%2b+1670_34-2025-TT-BXD.doc",
+      "path": "raw/congbao/46723/2025_1669---1670_34-2025-TT-BXD.doc",
+      "sha256": "2482b070026b8ff4a13ff453290ae9c652d96f52c02923f22462730fab25e73d",
+      "bytes": 627712,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1671 + 1672_34-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo1v31pa0bVjlgWq9n6ERF9nuTFNi33kaiRrWU7mcfQVUkeWt7vFdhvZc8lY-pFu1nRMLT03aY254qrrKxs7puw~~&file_name=2025_1671+%2b+1672_34-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_1671 + 1672_34-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRo1v31pa0bVjlgWq9n6ERF0Ql4M4ooMEvlO2fdjkxBzjbjl2VwzEjkID8ToxCMuJS44dgZ5f9FAsfAq74vNyP0Q~~&file_name=2025_1671+%2b+1672_34-2025-TT-BXD.doc",
+      "path": "raw/congbao/46723/2025_1671---1672_34-2025-TT-BXD.doc",
+      "sha256": "2b923be1e18d7bffbcb7da9cf360cf74359ca901c870085b5362122d6fea6820",
+      "bytes": 1205760,
+      "content_type": "application/msword"
+    }
+  ]
+}

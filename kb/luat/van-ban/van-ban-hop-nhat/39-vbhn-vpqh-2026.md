@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-16
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-39-vbhn-vpqh-469124.htm
 fetched_at: 2026-12-13T05:41:16.214962578+00:00
+linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
 ---
 
 # Văn bản hợp nhất số 39/VBHN-VPQH: hợp nhất Luật Thư viện
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:41:16.214962578+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Thư viện |
+| Lĩnh vực (tự phân loại) | Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

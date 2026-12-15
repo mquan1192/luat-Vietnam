@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "8075",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2013-tt-bgtvt-8075.htm",
+  "fetched_at": "2026-12-14T08:33:38.855879494Z",
+  "page_sha256": "11600d4443d9fd052aa9cd9b57afea74cfa1a7bb999e966957d149d0586f8a9d",
+  "attrs": {
+    "Công báo": "585 + 586 , 587 + 588",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/08/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "24/2013/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về chế tạo, kiểm tra chứng nhận thiết bị áp lực trong giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-8072.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2013-09-26",
+  "files": [
+    {
+      "name": "2013_585 + 586-24_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5R9gkwVOU4nT-Uk6Dv2MG0w7DOQtqWmvyLIvWPTsDVJDYXokFVUart1S3_92ik5_-VNXJecGTrwgDe_id_0aeg~~&file_name=2013_585+%2b+586-24_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/8075/2013_585---586-24_2013_TT-BGTVT.pdf",
+      "sha256": "7bebe700572e1ecc26bc357f02c9d0b5858aac81fc70a54c48812e5efb5934e8",
+      "bytes": 1884469,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_587 + 588-24_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk3BHUbYccICRZQmxt5Aj2yRd5qg2sdKHHwuXyIpuZ5UMIFOMfAJFgco8PyvpJLW9I8yfKgbumcrbXS1a24FQ5g~~&file_name=2013_587+%2b+588-24_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/8075/2013_587---588-24_2013_TT-BGTVT.pdf",
+      "sha256": "539b3c56d40d8519301a49a4f1ed210829bcf24a2489a6d3f11e493892023323",
+      "bytes": 1422356,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

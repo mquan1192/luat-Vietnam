@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27396",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2018-tt-bnv-27396.htm",
+  "fetched_at": "2026-12-14T07:54:18.241536861Z",
+  "page_sha256": "6b5216b103611a6e87c5a21810efd3533f1c8f5664c1fc7d8f20e029482476fe",
+  "attrs": {
+    "Công báo": "971 + 972",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/09/2018",
+    "Ngày hiệu lực": "30/10/2018",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "11/2018/TT-BNV",
+    "Trích yếu": "ban hành Bộ chỉ tiêu thống kê về thanh niên Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/971-972-27395.htm",
+  "cong_bao_title": "Công báo số 971 + 972 ngày 2018-10-12",
+  "files": [
+    {
+      "name": "2018_971 + 972_11-2018-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdELh_GOxsI20Hu0lfVpAqrvJyk1zW9J50hlF6iOTrKgl0yUKb3pwT4tYHreAmA5Wr-cdWLoNe_dRoDwaxr8HXQ~~&file_name=2018_971+%2b+972_11-2018-TT-BNV.pdf"
+    },
+    {
+      "name": "2018_971 + 972_11-2018-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdELh_GOxsI20Hu0lfVpAqs2T1lb9CH8JWnUNkDisL4eSTCxx3WqStDbGcPWMAh5STaXH6nirkwh5Kn1cjV-yhw~~&file_name=2018_971+%2b+972_11-2018-TT-BNV.doc",
+      "path": "raw/congbao/27396/2018_971---972_11-2018-TT-BNV.doc",
+      "sha256": "0404114dfc249422545d40d5903c0e369b2ccbb8d7c5c8e6ecc60563f3a341a9",
+      "bytes": 1245184,
+      "content_type": "application/msword"
+    }
+  ]
+}

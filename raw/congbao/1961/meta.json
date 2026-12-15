@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1961",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2013-tt-btc-1961.htm",
+  "fetched_at": "2026-12-14T13:13:43.361825089Z",
+  "page_sha256": "e911414b77df65b33501da5d6f89f3317d1f2db7e08a7492e26fa968b4677f56",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/04/2013",
+    "Ngày hiệu lực": "24/05/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "39/2013/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi mặt hàng Hydro peroxit thuộc mã số 2847.00.10 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-4502.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2013-04-27",
+  "files": [
+    {
+      "name": "2013_223 + 224-39_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRItocuSzErldeFM1d7gvU1TPiWNrcB7q_N5uvDIlYYAqNozkEkL9OMS2RD1y1fJMJ&file_name=2013_223+%2b+224-39_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1961/2013_223---224-39_2013_TT-BTC.pdf",
+      "sha256": "235cbe5fdfaaacd04dc9c35573762cef12bce798db776c2bf6be449a532a731a",
+      "bytes": 221724,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

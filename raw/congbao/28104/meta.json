@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28104",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-116-2018-tt-btc-28104.htm",
+  "fetched_at": "2026-12-14T07:44:41.677274228Z",
+  "page_sha256": "0876baa77fa818368f9d912902c1e8849de5dfc67b660f77840eeb2f9fad1c1e",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2018",
+    "Ngày hiệu lực": "01/02/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "116/2018/TT-BTC",
+    "Trích yếu": "quy định chế độ báo cáo giá thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-28101.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2019-01-22",
+  "files": [
+    {
+      "name": "2019_75 + 76_116-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYJMJxuuH73EnJ4vwuPAnhy71MCegxnoyCiIG7H9FSrSOdOsMANwPihqN7o32I7tyREm6WqFEnzgPgqK4uMmLyg~~&file_name=2019_75+%2b+76_116-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_75 + 76_116-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYJMJxuuH73EnJ4vwuPAnh8FF2QohDx7sjqtLR_fzySg5BB6qxIJhJHzOCBHsIBjxgRbkbbvp3pEpntRzH0oGjQ~~&file_name=2019_75+%2b+76_116-2018-TT-BTC.doc",
+      "path": "raw/congbao/28104/2019_75---76_116-2018-TT-BTC.doc",
+      "sha256": "73934402b57398bd1f97fb9bb96819a14b4e41159b2fb7217edb6c76bf579f97",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    }
+  ]
+}

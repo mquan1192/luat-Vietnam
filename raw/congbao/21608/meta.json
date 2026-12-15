@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "21608",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2016-tt-btnmt-21608.htm",
+  "fetched_at": "2026-12-14T09:25:13.362383091Z",
+  "page_sha256": "3e70ed73611897da590c349cd58dc6c4d4ebce5f47e8b680b9f17af68c333fa3",
+  "attrs": {
+    "Công báo": "1251+1252 , 1253+1254 , 1255+1256",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2016",
+    "Ngày hiệu lực": "26/01/2017",
+    "Người ký": "CHU PHẠM NGỌC HIỀN",
+    "Số, ký hiệu": "36/2016/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật hoạt động của mạng lưới trạm khí tượng thủy văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12511252-21606.htm",
+  "cong_bao_title": "Công báo số 1251+1252 ngày 2016-12-25",
+  "files": [
+    {
+      "name": "36_2016_TT-BTNMT(16105).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3-vJYoXptmYNMMwhR612XKx12tVPxqY4K4BpDz0TvlVjW3gmqRNcSC1lZq1NDVU1&file_name=36_2016_TT-BTNMT(16105).pdf",
+      "path": "raw/congbao/21608/36_2016_TT-BTNMT-16105-.pdf",
+      "sha256": "18dedfaab88a2aa79fb20d8d52872c2c10b24372e376076a513cd6da61785b36",
+      "bytes": 2208674,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "36_2016_TT-BTNMT(16107).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3-vJYoXptmYNMMwhR612XAK0ar8tSUqkihXMeL60al0_ZpQ2Rci_Bj4qwo0iof3z&file_name=36_2016_TT-BTNMT(16107).pdf",
+      "path": "raw/congbao/21608/36_2016_TT-BTNMT-16107-.pdf",
+      "sha256": "1443ed7c1b4c2cb97235b99f90f47251ee0d14cb96b03f773890dc6c9f3c288b",
+      "bytes": 2368073,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "36_2016_TT-BTNMT(16109).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3-vJYoXptmYNMMwhR612XHVotanlFnqX8NaMg9UDR_wNLNTgCVVoZ_2260xc4Gtw&file_name=36_2016_TT-BTNMT(16109).pdf",
+      "path": "raw/congbao/21608/36_2016_TT-BTNMT-16109-.pdf",
+      "sha256": "032b9b9ef9958d2fee25611a7d6e0a3b3050a590c227eb1df15086d40e83035c",
+      "bytes": 1988402,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

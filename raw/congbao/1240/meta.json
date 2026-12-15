@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1240",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2010-tt-bvhttdl-1240.htm",
+  "fetched_at": "2026-12-14T13:52:28.219189771Z",
+  "page_sha256": "9a7df8459db0e708993b728b3ef4b3e29a8f9b263b634dda600d6a6eb82dfcd7",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/07/2010",
+    "Ngày hiệu lực": "25/08/2010",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "05/2010/TT-BVHTTDL",
+    "Trích yếu": "quy định việc xét duyệt đề tài khoa học và công nghệ, dự án sản xuất thử nghiệm của Bộ Văn hóa, Thể thao và Du lịch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-1235.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2010-08-06",
+  "files": [
+    {
+      "name": "2010_445 + 446-05_2010_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk6UPjA9owLtVigPQ1wkk_rtD7rb64QMj1rsC0rn2uKmiYvHqdhTPXUuSJmMgFtybhLPxSAuxk31axlOjFmGBgA~~&file_name=2010_445+%2b+446-05_2010_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/1240/2010_445---446-05_2010_TT-BVHTTDL.pdf",
+      "sha256": "d67040b915b78e6cad51525e6537af7d7f3842585cddb6c4a8460e173d42964d",
+      "bytes": 2004934,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

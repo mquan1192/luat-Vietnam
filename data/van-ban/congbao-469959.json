@@ -1224,5 +1224,16 @@
         "|  | - Hoạt động sản xuất các sản phẩm thuộc đối tượng tính thuế giá trị gia tăng theo phương pháp khấu trừ với mức thuế suất thuế giá trị gia tăng 5%; - Hoạt động cung cấp các dịch vụ thuộc đối tượng tính thuế giá trị gia tăng theo phương pháp khấu trừ với mức thuế suất thuế giá trị gia tăng 5%; - Hoạt động khác chưa được liệt kê ở các nhóm 1, 2, 3, 4 nêu trên. | 1% |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "109/2025/QH15",
+      "id": "congbao-468671"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

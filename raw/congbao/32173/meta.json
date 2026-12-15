@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32173",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2020-tt-bng-32173.htm",
+  "fetched_at": "2026-12-14T06:59:19.490063455Z",
+  "page_sha256": "0d062b5819411c3213d8bc4d927a9ae3ed4179e03e64f7a9df13cc5657c30458",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/09/2020",
+    "Ngày hiệu lực": "10/11/2020",
+    "Người ký": "PHẠM BÌNH MINH",
+    "Số, ký hiệu": "04/2020/TT-BNG",
+    "Trích yếu": "hướng dẫn việc cấp, gia hạn, hủy giá trị sử dụng hộ chiếu ngoại giao, hộ chiếu công vụ và cấp công hàm đề nghị phía nước ngoài cấp thị thực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-32170.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2020-10-11",
+  "files": [
+    {
+      "name": "2020_943 + 944_04-2020-TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2eN4RspLGbwy2Kd1Ghe7N_NyY5xzh5rNrytrb6P1hHho0eTbtMfwusPCgBbvpzKBtFcv3uI5o5BxyV28_ag5CA~~&file_name=2020_943+%2b+944_04-2020-TT-BNG.pdf"
+    },
+    {
+      "name": "2020_943 + 944_04-2020-TT-BNG.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2eN4RspLGbwy2Kd1Ghe7N6mgSb0IMt1swANzdlL77tYeasRsTaXSGqnZ0cJOKaJQws9y3yR8upqCyWOthjRpOA~~&file_name=2020_943+%2b+944_04-2020-TT-BNG.doc",
+      "path": "raw/congbao/32173/2020_943---944_04-2020-TT-BNG.doc",
+      "sha256": "d3d1745ad9336141c897e937e0b6bb33a893e93e10ece74a92162b6d42a824c7",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

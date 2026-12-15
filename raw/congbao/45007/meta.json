@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45007",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2025-tt-bct-45007.htm",
+  "fetched_at": "2026-12-14T05:00:51.475008922Z",
+  "page_sha256": "68eeb91d5e18ab85b36480967d736b875c28a1139071567a6f3a1a0004044b72",
+  "attrs": {
+    "Công báo": "755 + 756",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/06/2025",
+    "Ngày hiệu lực": "03/06/2025",
+    "Người ký": "Nguyễn Hoàng Long",
+    "Số, ký hiệu": "36/2025/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 16/2025/TT-BCT ngày 01 tháng 02 năm 2025 của Bộ trưởng Bộ Công Thương quy định vận hành thị trường bán buôn điện cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/755-756-45002.htm",
+  "cong_bao_title": "Công báo số 755 + 756 ngày 2025-06-17",
+  "files": [
+    {
+      "name": "2025_755 + 756_36-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD9ShHPXAD3PlOb3SM0gIRxjcLCBJ2hsFWzMc_MlGAax6u8HIIcgPTdLiyp1h0eSh3tznyBqWEOMMwL3Fwk43wQ~~&file_name=2025_755+%2b+756_36-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_755 + 756_36-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD9ShHPXAD3PlOb3SM0gIRw37jnxMAsSfeu-9oiCuH-Q9t1vErNkogXVEyRwpKDxb_eRN9fLQlfxAD3oStHTaxg~~&file_name=2025_755+%2b+756_36-2025-TT-BCT.doc",
+      "path": "raw/congbao/45007/2025_755---756_36-2025-TT-BCT.doc",
+      "sha256": "cbdeffb8cbae6dbc700dd44a7a158bcf3614c766b5c299764465617a3e929760",
+      "bytes": 196608,
+      "content_type": "application/msword"
+    }
+  ]
+}

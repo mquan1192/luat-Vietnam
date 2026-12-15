@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4929",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-66-2011-tt-btc-4929.htm",
+  "fetched_at": "2026-12-14T13:07:27.257054095Z",
+  "page_sha256": "41c0816ad26c236f2ba3ac16bde73b0912862979eae0921b3c4f6cdf8d61f8a8",
+  "attrs": {
+    "Công báo": "359 + 360",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/05/2011",
+    "Ngày hiệu lực": "04/07/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "66/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn lệ phí cấp Giấy phép kinh doanh vận tải bằng xe ô tô."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/359-360-10935.htm",
+  "cong_bao_title": "Công báo số 359 + 360 ngày 2011-06-07",
+  "files": [
+    {
+      "name": "2011_359 + 360-66_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT4E62g5Ez0bVGvfdEhCVX-5N5VXYMrm2dCibW0bmYz1UJSNTNRf2Zu9JKFOiL_-4&file_name=2011_359+%2b+360-66_2011_TT-BTC.pdf",
+      "path": "raw/congbao/4929/2011_359---360-66_2011_TT-BTC.pdf",
+      "sha256": "d4cb5662b97c5caafd79bcfcdbb3845640971180e4276e7b51db5076b3817fb8",
+      "bytes": 133107,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

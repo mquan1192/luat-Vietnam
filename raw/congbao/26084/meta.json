@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26084",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-bct-26084.htm",
+  "fetched_at": "2026-12-14T08:18:14.216187211Z",
+  "page_sha256": "bb69d20e5de4b4b9c27fdc7b65f1d46eb782c70dfbaf49d1513e1208197a5432",
+  "attrs": {
+    "Công báo": "455 + 456",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/02/2018",
+    "Ngày hiệu lực": "27/02/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "01/2018/TT-BCT",
+    "Trích yếu": "quy định chi tiết hàng hóa mua bán, trao đổi qua cửa khẩu phụ, lối mở biên giới của thương nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/455-456-26083.htm",
+  "cong_bao_title": "Công báo số 455 + 456 ngày 2018-03-19",
+  "files": [
+    {
+      "name": "2018_455 + 456_01-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh0y7EFeNoKychpj1ycTYDK5YwQ82m2kQKkhA2CG7vp6gGH1fEXTRljqnoHYxdZ_T6a70JszngP6ncKoNa32Q9Q~~&file_name=2018_455+%2b+456_01-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_455 + 456_01-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh0y7EFeNoKychpj1ycTYDNY1E3L-int-bpfQQ7wrU4zSYmBu_m0yJ29xnIM7hmkSRU0YqzwwTXXb9iZvTiW18Q~~&file_name=2018_455+%2b+456_01-2018-TT-BCT.doc",
+      "path": "raw/congbao/26084/2018_455---456_01-2018-TT-BCT.doc",
+      "sha256": "ba168dcd13794b652804fb4e3b06028f359428db17fed6227c919553a5cfdecf",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

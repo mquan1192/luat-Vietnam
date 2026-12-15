@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33180",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2020-tt-bgtvt-33180.htm",
+  "fetched_at": "2026-12-14T06:44:30.436279811Z",
+  "page_sha256": "dd3c32f2b259d468e17acd770bba654fc9c80c6b8f5c1cc17eb86550c8af8b0b",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "15/03/2021",
+    "Người ký": "LÊ ANH TUẤN",
+    "Số, ký hiệu": "42/2020/TT-BGTVT",
+    "Trích yếu": "thông tư sửa đổi, bổ sung một số điều của Bộ quy chế An toàn hàng không dân dụng lĩnh vực tàu bay và khai thác tàu bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-33179.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2021-02-14",
+  "files": [
+    {
+      "name": "2021_299 + 300_42-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5gsK_S8T57ikNLSwk8qWVV6k--B59fw_yQSKumQEePKrfHwokGBCFDKbIur6thcT21YykS8cUT1fyB1sLGDhJg~~&file_name=2021_299+%2b+300_42-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_299 + 300_42-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5gsK_S8T57ikNLSwk8qWVdX6wR39IzCSTTN2km1TKvyVEPABIrs9IO-CLZvHqYyC8NU10xgrLuFb9OEwZACKFg~~&file_name=2021_299+%2b+300_42-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/33180/2021_299---300_42-2020-TT-BGTVT.doc",
+      "sha256": "98004274f6291a165ac68d79a26cab004cd7bf3abbba794909c7f7895481a201",
+      "bytes": 1212416,
+      "content_type": "application/msword"
+    }
+  ]
+}

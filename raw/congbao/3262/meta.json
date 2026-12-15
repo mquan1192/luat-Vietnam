@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3262",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-16-2013-qd-ttg-3262.htm",
+  "fetched_at": "2026-12-14T11:57:39.981486466Z",
+  "page_sha256": "30c3c51717375e5b88624657ae5d8e6c9524f090425a3fd3b2e290e81b02c2ad",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "04/03/2013",
+    "Ngày hiệu lực": "05/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "16/2013/QĐ-TTg",
+    "Trích yếu": "về việc mua, bán vàng miếng trên thị trường trong nước của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-3260.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2013-03-14",
+  "files": [
+    {
+      "name": "2013_157 + 158-16_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRn72NiO-4WDR7XVCr5vE7PQzKNmxC0MZCGg3pzWkgKbCtYVD5KVw1yPvr6x53tS0&file_name=2013_157+%2b+158-16_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3262/2013_157---158-16_2013_QĐ-TTg.pdf",
+      "sha256": "86def5da41e2c961787de25fc45608d498a0c0b761f803b099e9bd3989dae085",
+      "bytes": 217470,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

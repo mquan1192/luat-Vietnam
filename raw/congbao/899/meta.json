@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "899",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2012-tt-bgddt-899.htm",
+  "fetched_at": "2026-12-14T08:59:52.890936789Z",
+  "page_sha256": "c6ea85a988ef333a3503e1340ba045f79e441b604b7f5d8aa702fb3ce009f8c0",
+  "attrs": {
+    "Công báo": "37 + 38",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "15/02/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "62/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về quy trình và chu kỳ kiểm định chất lượng giáo dục trường đại học, cao đẳng và trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/37-38-895.htm",
+  "cong_bao_title": "Công báo số 37 + 38 ngày 2013-01-22",
+  "files": [
+    {
+      "name": "2013_37 + 38-62_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaELgwalQtrabB8LESg8DP9RtUtKsDZT4lQTl3teb0Wji5karavluJu0JKY7yZOfU&file_name=2013_37+%2b+38-62_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/899/2013_37---38-62_2012_TT-BGDĐT.pdf",
+      "sha256": "d56263f270fc23d154b308f559c5905b0dc5b3e144d93a84d28ef4eaa883521e",
+      "bytes": 330874,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

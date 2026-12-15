@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14785",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2012-tt-nhnn-14785.htm",
+  "fetched_at": "2026-12-14T13:53:32.879137786Z",
+  "page_sha256": "9d5a4474a0289cebc42904c220481e332f28ea97d291b9d4c11d9a600feede7e",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/02/2012",
+    "Ngày hiệu lực": "31/03/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "01/2012/TT-NHNN",
+    "Trích yếu": "quy định về việc chiết khấu giấy tờ có giá của Ngân hàng Nhà nước Việt Nam đối với các tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-14782.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2012-03-05",
+  "files": [
+    {
+      "name": "2012_241 + 242-01_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJO5qWYE2I79ku-GQg9uN1dbcWTSU9dZnGHKpLUrdXymF0K_s3yuMcSSSWmdo1nF-Qm44MzsKhYaD2EiRtAyKpw~~&file_name=2012_241+%2b+242-01_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/14785/2012_241---242-01_2012_TT-NHNN.pdf",
+      "sha256": "6b5b6f850cf82d98db26adc04e72aa4b87664e8acf32e838907f499a4c83aa97",
+      "bytes": 541981,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

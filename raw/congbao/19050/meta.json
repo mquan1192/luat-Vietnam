@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19050",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-88-2015-tt-bgtvt-19050.htm",
+  "fetched_at": "2026-12-14T11:38:47.911346740Z",
+  "page_sha256": "587cb21d1bd9cc5836517472e3b23f094a971fd2deeaf54615a5b005243b1a48",
+  "attrs": {
+    "Công báo": "185 + 186",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "88/2015/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng an toàn kỹ thuật đối với rơ moóc và sơ mi rơ moóc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/185-186-19043.htm",
+  "cong_bao_title": "Công báo số 185 + 186 ngày 2016-02-17",
+  "files": [
+    {
+      "name": "88_2015_TT-BGTVT(13606).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5Je59hznjbURHX5ZcHXbStFbbOqMPIi65V5xJCCxIB7-QnQxLC0bt5qX5zCdfrbM&file_name=88_2015_TT-BGTVT(13606).pdf",
+      "path": "raw/congbao/19050/88_2015_TT-BGTVT-13606-.pdf",
+      "sha256": "dd79919f68ac8910cd8324b391f929e7f9fc55049f20aeb0539412b2527826c7",
+      "bytes": 1563898,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4098",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2013-tt-bkhcn-4098.htm",
+  "fetched_at": "2026-12-14T13:13:23.008104838Z",
+  "page_sha256": "839e1753f02ab6e45c2becc81064d334f0c5b0859f89429a22085fff1458f7fd",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "25/2013/TT-BKHCN",
+    "Trích yếu": "bãi bỏ Quyết định số 12/2001/QĐ-BKHCNMT ngày 04 tháng 6 năm 2001 của Bộ trưởng Bộ Khoa học, Công nghệ và Môi trường về việc ban hành \"Quy định tạm thời về yêu cầu kỹ thuật đối với xăng không chì RON 83\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-4085.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2014-02-01",
+  "files": [
+    {
+      "name": "2014_163 + 164-25_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy_HtmNQ99uNHV-gAFdL5rQxw5uplFX4M4fi-Uw5Tzc2dHxOrHONDcaGLPPJMJyR8ZBjWi9_Fi5EQxIq1UjA-3A~~&file_name=2014_163+%2b+164-25_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/4098/2014_163---164-25_2013_TT-BKHCN.pdf",
+      "sha256": "1d9d58ce32a85cffaee7134956240497bcb5a7283cf82172b4fb4a8c3c020c7d",
+      "bytes": 278508,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

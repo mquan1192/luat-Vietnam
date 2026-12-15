@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6981",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2010-tt-bkhcn-6981.htm",
+  "fetched_at": "2026-12-14T14:36:26.076844676Z",
+  "page_sha256": "b103dc15fb654e246722c08813dd0b3df900ad4b8e216013ad02121344a8de9d",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2010",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "19/2010/TT-BKHCN",
+    "Trích yếu": "hướng dẫn thanh tra chuyên ngành về an toàn bức xạ và hạt nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-6977.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2011-01-15",
+  "files": [
+    {
+      "name": "2011_55 + 56-19_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReYCPC15slPsxhWq54kQ0n9nKQls72g4K8JuAqt4v6dMXCxaklGg9lEuIK2uxnMLh&file_name=2011_55+%2b+56-19_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/6981/2011_55---56-19_2010_TT-BKHCN.pdf",
+      "sha256": "f9222d63a8ed1ce4c295186569d9cfc3f2f0897b42f9763a002eef7f085d8dbe",
+      "bytes": 593879,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

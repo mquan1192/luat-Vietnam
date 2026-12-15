@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27731",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-101-2018-tt-btc-27731.htm",
+  "fetched_at": "2026-12-14T07:48:50.468333576Z",
+  "page_sha256": "5944ab8876e88025b7ce447b833a5f4c6084c6fe8557931b4643013bacb03b0e",
+  "attrs": {
+    "Công báo": "1101 + 1102",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "101/2018/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng kinh phí thực hiện chính sách ưu đãi người có công với cách mạng và người trực tiếp tham gia kháng chiến do ngành Lao động - Thương binh và Xã hội quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1101-1102-27729.htm",
+  "cong_bao_title": "Công báo số 1101 + 1102 ngày 2018-12-12",
+  "files": [
+    {
+      "name": "2018_1101 + 1102_101-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuURIzAUHhPCiPVNHyRqLnd2Wap21XOyBnciw3uotWIKUcavbaRuedztpGr16Cw-fLxAsU2d5aI21Cb1MK2MUIQ~~&file_name=2018_1101+%2b+1102_101-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1101 + 1102_101-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuURIzAUHhPCiPVNHyRqLnZw7KifgVGcf2GiaVtSBUobqli_9G64si4BXR4Uk9srqzlIyV7wgWL0L2SEFunfiWg~~&file_name=2018_1101+%2b+1102_101-2018-TT-BTC.doc",
+      "path": "raw/congbao/27731/2018_1101---1102_101-2018-TT-BTC.doc",
+      "sha256": "10612cc17ebbc43fc1aca436c7d4a0a71aba978cc58ccdf51be6faeb9a58d825",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

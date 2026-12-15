@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32073",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2020-tt-btttt-32073.htm",
+  "fetched_at": "2026-12-14T07:01:31.199473066Z",
+  "page_sha256": "49354b6e19c2123a79673cbab35720ceadbf7da5266c21f5dd42dd35403cea8a",
+  "attrs": {
+    "Công báo": "895 + 896",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/09/2020",
+    "Ngày hiệu lực": "26/10/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "21/2020/TT-BTTTT",
+    "Trích yếu": "quy định về việc cấp Giấy chứng nhận lưu hành tự do đối với hàng hóa trong lĩnh vực thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/895-896-32069.htm",
+  "cong_bao_title": "Công báo số 895 + 896 ngày 2020-09-24",
+  "files": [
+    {
+      "name": "2020_895 + 896_21-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6zDeMCIHpZZFptjlkJ3uD6jH5iA8Zy6ifP5KPD_laBYE3jx2Ci92Fb50gmxuR6Q4_0nvgfScV5KCikcUp7qwLQ~~&file_name=2020_895+%2b+896_21-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_895 + 896_21-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6zDeMCIHpZZFptjlkJ3uD3nMni88MZh1ULdFf0ZTe0MuOEeMvj0cffB_oDlPXR6yENfbEO-gaE30kzEXcSKTVA~~&file_name=2020_895+%2b+896_21-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32073/2020_895---896_21-2020-TT-BTTTT.doc",
+      "sha256": "a51765660ac0738919bad6c03ee36da6840099acf397624cb4db5ad19ae937c1",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

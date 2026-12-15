@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5784",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2011-tt-bkhcn-5784.htm",
+  "fetched_at": "2026-12-14T12:54:27.680734253Z",
+  "page_sha256": "16fe0c5377396e61afe1ba3a6cc5a86de460f990ab6e313f7b07294f13826bb6",
+  "attrs": {
+    "Công báo": "529 + 530",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2011",
+    "Ngày hiệu lực": "20/08/2011",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "11/2011/TT-BKHCN",
+    "Trích yếu": "sửa đổi, bổ sung một số quy định của Thông tư số 09/2009/TT-BKHCN ngày 08 tháng 4 năm 2009 của Bộ trưởng Bộ Khoa học và Công nghệ hướng dẫn về yêu cầu, trình tự, thủ tục chỉ định tổ chức đánh giá sự phù hợp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-12808.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2011-10-18",
+  "files": [
+    {
+      "name": "2011_529 + 530-11_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4PGIR46rzKHlx7eYpODiufElOcRy5EVEMT_bwduPl7Ymc4ZHj7DDXDqjAuhJrRaRdzTuBccrFEyd9DpKWsNCXQ~~&file_name=2011_529+%2b+530-11_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/5784/2011_529---530-11_2011_TT-BKHCN.pdf",
+      "sha256": "2fceb7821e316df3d3cb50ff2b194b0bd4216d196cda2641c985fe7b345ca4e3",
+      "bytes": 218327,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

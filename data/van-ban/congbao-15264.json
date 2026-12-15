@@ -914,5 +914,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "190/CP",
+      "id": "vanban-2154"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "43/2005/QH11",
+      "id": "vanban-14764"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

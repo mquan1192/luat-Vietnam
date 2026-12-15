@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17759",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-148-2010-tt-btc-17759.htm",
+  "fetched_at": "2026-12-14T14:40:49.875442157Z",
+  "page_sha256": "bbc036e2e5b0ad82bc8b2798f6753453b4a841d5c62e4efa9e1726b06c6a0450",
+  "attrs": {
+    "Công báo": "611",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/09/2010",
+    "Ngày hiệu lực": "08/11/2010",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "148/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện các biện pháp phòng, chống rửa tiền đối với lĩnh vực bảo hiểm, chứng khoán và trò chơi giải trí có thưởng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-17752.htm",
+  "cong_bao_title": "Công báo số 611 ngày 2010-10-31",
+  "files": [
+    {
+      "name": "2010_611-148_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRalJP1Wmzpsw3ro6C4ACL7QUBcrH-POY7qcLJsM4XU3390JQ9BYG1rnam20WVDfAQ&file_name=2010_611-148_2010_TT-BTC.pdf",
+      "path": "raw/congbao/17759/2010_611-148_2010_TT-BTC.pdf",
+      "sha256": "313a1acffabe7350698d0d3b1d023d0070925a5a7c181ae0598862f3aad43fd1",
+      "bytes": 382593,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

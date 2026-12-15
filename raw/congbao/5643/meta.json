@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5643",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2013-tt-bgddt-5643.htm",
+  "fetched_at": "2026-12-14T13:27:22.992398769Z",
+  "page_sha256": "4ea9ea2f19384580c4fdfb0c1187e0c129fd19f49a026bb988fa5961636ab1ae",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2013",
+    "Ngày hiệu lực": "24/06/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "14/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình khung trung cấp chuyên nghiệp nhóm ngành Máy tính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-5639.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2013-06-08",
+  "files": [
+    {
+      "name": "2013_305 + 306-14_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROQXtizLLRVkDSuu4GxZIKcD2u9AGMnhhzS9ZLjc3ypbrX1oNUgEMNPQunMMqqA39FqljFYBmlaN8zZiEtJZT0A~~&file_name=2013_305+%2b+306-14_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5643/2013_305---306-14_2013_TT-BGDĐT.pdf",
+      "sha256": "34f49a741edd724d6de86a58153d3c0fc046a74fd325977b8d71653cd17ba543",
+      "bytes": 525528,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9230",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-bkhcn-9230.htm",
+  "fetched_at": "2026-12-14T12:55:10.127533372Z",
+  "page_sha256": "979923a89896e2ca108f52ca586a6e3b6f630de43862fb5e9acdb77c29adfbab",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2013",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "22/2013/TT-BKHCN",
+    "Trích yếu": "quy định về quản lý đo lường trong kinh doanh vàng và quản lý chất lượng vàng trang sức, mỹ nghệ lưu thông trên thị trương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-9221.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2013-11-08",
+  "files": [
+    {
+      "name": "2013_773 + 774-22_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM_0It9ux89UQyE8cIhC3Lqec22j5jzkD3zVHWYQ6iHrOgkjY8PAp2OgIW3QbYLZaYC2GYvLoq7OWcQmm8VD-ug~~&file_name=2013_773+%2b+774-22_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/9230/2013_773---774-22_2013_TT-BKHCN.pdf",
+      "sha256": "b299ef6f065612f911ce994ab85131fe4974c1d3ec9f35534ad508a562736f1e",
+      "bytes": 753702,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

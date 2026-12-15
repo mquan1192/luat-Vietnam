@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "44598",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2025-tt-bct-44598.htm",
+  "fetched_at": "2026-12-14T05:05:06.599417878Z",
+  "page_sha256": "cdcea0d041fe42f3431652a0b206574cc323627f2aa48fe6a14b7cccccfb4e1d",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/03/2025",
+    "Ngày hiệu lực": "02/05/2025",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "18/2025/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung, bãi bỏ một số quy định tại các Thông tư quy định về kinh doanh xăng dầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-44595.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2025-03-30",
+  "files": [
+    {
+      "name": "2025_607 + 608_18-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_QDFdmqb0FxvqLp_9JF-8to9iItYiLD_HM1ukea03mK56LCmYKtXSpmPE82ODlSeYbFhXqaUgwgqAwtvuNltlA~~&file_name=2025_607+%2b+608_18-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_607 + 608_18-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_QDFdmqb0FxvqLp_9JF-8nSmFG91jpeSqb0rGg86uPyy86HhNpQsQZsHkSrhpjuNr0nF6wgqSM_OVElm2-6N2g~~&file_name=2025_607+%2b+608_18-2025-TT-BCT.doc",
+      "path": "raw/congbao/44598/2025_607---608_18-2025-TT-BCT.doc",
+      "sha256": "055083450d47114d8c78fc96f7bcfc31fc9ecaa66ac836d12e946820b85672a8",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

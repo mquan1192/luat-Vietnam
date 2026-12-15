@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-17
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-45-vbhn-vpqh-469130.htm
 fetched_at: 2026-12-13T05:41:05.215730652+00:00
+linh_vuc: ["Lao động, việc làm, an sinh xã hội"]
 ---
 
 # Văn bản hợp nhất số 45/VBHN-VPQH: hợp nhất Luật Bình đẳng giới
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:41:05.215730652+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Bình đẳng giới |
+| Lĩnh vực (tự phân loại) | Lao động, việc làm, an sinh xã hội |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

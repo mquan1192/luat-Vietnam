@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37255",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2022-tt-bkhcn-37255.htm",
+  "fetched_at": "2026-12-14T06:17:15.985095792Z",
+  "page_sha256": "88aebda54cb4b0b9aea18e38e0ffdeaae2dc48add04781bf9d9ec47e500b16c7",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/05/2022",
+    "Ngày hiệu lực": "01/06/2022",
+    "Người ký": "LÊ XUÂN ĐỊNH",
+    "Số, ký hiệu": "05/2022/TT-BKHCN",
+    "Trích yếu": "hướng dẫn sử dụng Quỹ phát triển khoa học và công nghệ của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-37253.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2022-06-12",
+  "files": [
+    {
+      "name": "2022_399 + 400_05-2022-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmgNHWYkBuWnmJjLlvxn0gYKlIUw8gq4qKggSfYB0k6VhhqFzzBr65oZfIP-U42q2qnh_rt7eIIUVU3Ld7dYAug~~&file_name=2022_399+%2b+400_05-2022-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2022_399 + 400_05-2022-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmgNHWYkBuWnmJjLlvxn0gVMsVmNTOM95ay5Hf7avTM-0ga3ouXG5Yz38hZIygDQn8TNDNmevqXbAo0vIJScAdQ~~&file_name=2022_399+%2b+400_05-2022-TT-BKHCN.doc",
+      "path": "raw/congbao/37255/2022_399---400_05-2022-TT-BKHCN.doc",
+      "sha256": "277a23cdf65de03d724ae3b9f9184d8e674a92c019e16d26d55949acb7dd4322",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

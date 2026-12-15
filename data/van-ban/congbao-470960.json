@@ -445,5 +445,16 @@
         "| … | Xã, phường, đặc khu ... |  |  |  |  |  |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "62/2020/NĐ-CP",
+      "id": "congbao-31448"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

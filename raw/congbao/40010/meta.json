@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40010",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2023-tt-btc-40010.htm",
+  "fetched_at": "2026-12-14T05:49:23.226542848Z",
+  "page_sha256": "6674b9be951c5ce179df0eba7649e0e79b3b237c4a181c3d9508f12e0c4c82a7",
+  "attrs": {
+    "Công báo": "961 + 962",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/08/2023",
+    "Ngày hiệu lực": "23/09/2023",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "52/2023/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế sử dụng kinh phí ngân sách nhà nước chi thường xuyên hỗ trợ doanh nghiệp nhỏ và vừa theo quy định tại Nghị định số 80/2021/NĐ-CP ngày 26 tháng 8 năm 2021 của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/961-962-40005.htm",
+  "cong_bao_title": "Công báo số 961 + 962 ngày 2023-08-28",
+  "files": [
+    {
+      "name": "2023_961 + 962_52-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcJSlexwIAbfDCm4nVDfnFKCUNWa7IETxEJjgIP8thLcFwZYV5bovFOtv0sbsLtPZm0hDX3nNvXMJi93Yss2q_w~~&file_name=2023_961+%2b+962_52-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_961 + 962_52-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcJSlexwIAbfDCm4nVDfnFBwS-0uwvBVyyoi0iSZYDTHcPEyfqeX60_aFzaghgMudOc1Q181uyQBNmXCGRTKHaA~~&file_name=2023_961+%2b+962_52-2023-TT-BTC.doc",
+      "path": "raw/congbao/40010/2023_961---962_52-2023-TT-BTC.doc",
+      "sha256": "b43411bdd078f63181a01c3043f82a28e7eb62d2699902f79d8b528d6b1628f0",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37631",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2022-tt-btc-37631.htm",
+  "fetched_at": "2026-12-14T06:13:35.467527611Z",
+  "page_sha256": "a6b8e8ad643e50048c1d52b0f45f34ff5e8fd15a4a2b141c77b035a303f2419f",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/07/2022",
+    "Ngày hiệu lực": "05/09/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "43/2022/TT-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý và sử dụng kinh phí ngân sách nhà nước bảo đảm cho công tác điều ước quốc tế và công tác thỏa thuận quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-37628.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2022-08-09",
+  "files": [
+    {
+      "name": "2022_657 + 658_43-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnXaRB0wzWjiNto4lnEWvtTiJ2kHNmkfcCUSNh2OdF91ThMfnWgqcYZyc_tM9fpaT1rkBvFdXtPiySIraaPu7BA~~&file_name=2022_657+%2b+658_43-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_657 + 658_43-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnXaRB0wzWjiNto4lnEWvtSBYhs3R5lJHC5S7S7kDZ4XYb4NWeXiNhoon0Je_DPrRllGTGwdE4QhHR0S_yfZlhA~~&file_name=2022_657+%2b+658_43-2022-TT-BTC.doc",
+      "path": "raw/congbao/37631/2022_657---658_43-2022-TT-BTC.doc",
+      "sha256": "07486aff5759946be234220394247d1033190e02a0ae521f6197761e1c4c44ea",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29830",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2019-tt-bct-29830.htm",
+  "fetched_at": "2026-12-14T07:24:51.746519982Z",
+  "page_sha256": "47d7ce0fb825927b20353d60dbb8a026007b1bcc976bc743d7274565a31535e4",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2019",
+    "Ngày hiệu lực": "15/11/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "18/2019/TT-BCT",
+    "Trích yếu": "quy định về hoạt động công vụ của lực lượng Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-29829.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2019-10-27",
+  "files": [
+    {
+      "name": "2019_841 + 842_18-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYEpoG0gxJEgweSb9lrHb2Yi_-jXKdb8T7pUabAO5zhk1I4k9rroeNlDB-MnathriM8xu8onCftBtq0MiGg_0Xg~~&file_name=2019_841+%2b+842_18-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_841 + 842_18-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYEpoG0gxJEgweSb9lrHb2UkBOBfq3s47zC1DhMVEuskZHHaorhaTEhEZs4hD2ss9K3A0JXQ_ZNpFBb7nBslaXQ~~&file_name=2019_841+%2b+842_18-2019-TT-BCT.doc",
+      "path": "raw/congbao/29830/2019_841---842_18-2019-TT-BCT.doc",
+      "sha256": "24327bf230d0c9c2fc30cdcfc7587eba0cc840c7348d3aef9a2ff16258e817be",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

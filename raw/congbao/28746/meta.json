@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28746",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2019-tt-btp-28746.htm",
+  "fetched_at": "2026-12-14T07:34:31.226598922Z",
+  "page_sha256": "bcff879f64be92b8704b9b91e61a68bc3f2ae956d68150748176b671728530f4",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/03/2019",
+    "Ngày hiệu lực": "05/05/2019",
+    "Người ký": "PHAN CHÍ HIẾU",
+    "Số, ký hiệu": "02/2019/TT-BTP",
+    "Trích yếu": "quy định nghĩa vụ tham gia bồi dưỡng bắt buộc về chuyên môn, nghiệp vụ của luật sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-28742.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2019-03-31",
+  "files": [
+    {
+      "name": "2019_367 + 368_02-2019-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSH9zVOPOjbfEhMrafe3xXAchbHwkNFzC53Ny50jCUNTun8xlEN0DzFbDzDucZfJxLa_9YjQaMQY4ISqEzeqO5g~~&file_name=2019_367+%2b+368_02-2019-TT-BTP.pdf"
+    },
+    {
+      "name": "2019_367 + 368_02-2019-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSH9zVOPOjbfEhMrafe3xXIhnZ5n_-KdPjGVO1y_zqz5o0yNJxjAeDb-d7RqcBxcilmoDkwjcbW8dGm-TcwGSDA~~&file_name=2019_367+%2b+368_02-2019-TT-BTP.doc",
+      "path": "raw/congbao/28746/2019_367---368_02-2019-TT-BTP.doc",
+      "sha256": "81cc7a4dc12f41f2256dd7520870468eaed56839fa206735ee709bb1e6f3df00",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

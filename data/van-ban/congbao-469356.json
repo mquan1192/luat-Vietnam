@@ -390,5 +390,17 @@
         "| 1 | Tuyến đường số 1, đường nội đô thành phố Trà Vinh |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "47/2026/NQ-CP",
+      "id": "congbao-470945"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

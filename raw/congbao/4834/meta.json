@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4834",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-42-2012-qd-ttg-4834.htm",
+  "fetched_at": "2026-12-14T08:55:27.004863272Z",
+  "page_sha256": "af085de6c01d4ae1fd8a29f0c3623da494a26bbecd386403f2188d76a6c8d889",
+  "attrs": {
+    "Công báo": "629 + 630",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/10/2012",
+    "Ngày hiệu lực": "01/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "42/2012/QĐ-TTg",
+    "Trích yếu": "về việc hỗ trợ tổ chức, đơn vị sử dụng lao động là người dân tộc thiểu số tại khu vực miền núi, vùng đặc biệt khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/629-630-16926.htm",
+  "cong_bao_title": "Công báo số 629 + 630 ngày 2012-10-18",
+  "files": [
+    {
+      "name": "2012_629 + 630-42_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE0WbaiAWZfpABe5AX-7IrFqDPLhtVDd1BgibcGNJurJwNkOTBev04kf9nRsus4-iHkeusQvfV-CEYvhrqWo0Pw~~&file_name=2012_629+%2b+630-42_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4834/2012_629---630-42_2012_QĐ-TTg.pdf",
+      "sha256": "9e5532233001b673779da3a202d7c4dbefb2ec4128d6f67bb75c92c459bc5348",
+      "bytes": 258912,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

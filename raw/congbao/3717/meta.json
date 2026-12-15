@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3717",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2010-tt-btnmt-3717.htm",
+  "fetched_at": "2026-12-14T14:40:12.938709748Z",
+  "page_sha256": "55ddf1b2cb169d0710f0fb9b638e709345f6c0a42f6ac37db559e06c2a21f72b",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/10/2010",
+    "Ngày hiệu lực": "18/11/2010",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "18/2010/TT-BTNMT",
+    "Trích yếu": "quy định về định mức sử dụng diện tích nhà xưởng, thiết bị và biên chế cho trạm quan trắc môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-3702.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2010-10-21",
+  "files": [
+    {
+      "name": "2010_599 + 600-18_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRx3jpochb2d_16VzZu--8etLA-l5VMTSXq2jfMDdH_vl7qx78gGoj5I8BWTsFKfzGuruB_tsxwxTh4UHP1QR9Iw~~&file_name=2010_599+%2b+600-18_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/3717/2010_599---600-18_2010_TT-BTNMT.pdf",
+      "sha256": "a52d5324ad682a96b300867b4547d2a58e4e053dbdde2bd01bac18989768f646",
+      "bytes": 443875,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18802",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2016-tt-btc-18802.htm",
+  "fetched_at": "2026-12-14T09:29:44.491145952Z",
+  "page_sha256": "0216796f0dd8a20306ed767bae838419d46b9d7591bd07efeffb0472ac0cdd48",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2016",
+    "Ngày hiệu lực": "20/02/2016",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "01/2016/TT-BTC",
+    "Trích yếu": "quy định về phí, lệ phí hàng hải và biểu mức thu phí, lệ phí hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-18800.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2016-01-27",
+  "files": [
+    {
+      "name": "01_2016_TT-BTC(13402).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFLNI1UQpTor6ecVR4W2KkZBcJiLmw8W6uXRwTky3zG6sFimHyxGfcqGXW9AGq-bF&file_name=01_2016_TT-BTC(13402).pdf",
+      "path": "raw/congbao/18802/01_2016_TT-BTC-13402-.pdf",
+      "sha256": "1e6bc0dbd8246539d6091c782c251cf0f26277317b248023bb78683ed2e98669",
+      "bytes": 471589,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

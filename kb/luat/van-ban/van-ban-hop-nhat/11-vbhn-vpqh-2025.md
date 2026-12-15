@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-02-24
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-11-vbhn-vpqh-44425.htm
 fetched_at: 2026-12-13T05:49:52.303163247+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 11/VBHN-VPQH: hợp nhất Bộ Luật Hình sự.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:49:52.303163247+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Bộ Luật Hình sự. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

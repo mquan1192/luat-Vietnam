@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12453",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2011-tt-bgddt-12453.htm",
+  "fetched_at": "2026-12-14T14:03:24.543970062Z",
+  "page_sha256": "7b006ac12e7c7d8c2d921a4db1fe6834b6ae700a13eaf9fcdd1cbeb873b9cb50",
+  "attrs": {
+    "Công báo": "513 + 514",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/09/2011",
+    "Ngày hiệu lực": "02/11/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "40/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng nghiệp vụ sư phạm cho giáo viên trung học phố thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/513-514-12444.htm",
+  "cong_bao_title": "Công báo số 513 + 514 ngày 2011-09-30",
+  "files": [
+    {
+      "name": "2011_513 + 514-40_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRexXaFOZTpY4R4WgfooMMx_AzwdUOmAE68_dbJN-L6TlOM2kAVVllRLUN-Awk5ikrgy-lxyl6azkESYaO5WY1nQ~~&file_name=2011_513+%2b+514-40_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12453/2011_513---514-40_2011_TT-BGDĐT.pdf",
+      "sha256": "db31e5f2802ec6c16d32a64ba11cbd1ee72ae0cc6658365845ea7acbb42c20eb",
+      "bytes": 262836,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

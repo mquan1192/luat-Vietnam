@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20697",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2016-tt-byt-20697.htm",
+  "fetched_at": "2026-12-14T09:43:44.566312939Z",
+  "page_sha256": "fad539fc7ae8e084f6b48fb585f002cc44282f6f8477acb4d2a1e56033d91d46",
+  "attrs": {
+    "Công báo": "903 + 904",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/12/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "27/2016/TT-BYT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về rung - Giá trị cho phép tại nơi làm việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/903-904-20689.htm",
+  "cong_bao_title": "Công báo số 903 + 904 ngày 2016-09-03",
+  "files": [
+    {
+      "name": "27_2016_TT-BYT(15221).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF0wZlDs9Q3LiQ1S1z_YXncczZq_tA1nFf0YiImIolvDQq6erOcvNhPAgvO5Oibxb&file_name=27_2016_TT-BYT(15221).pdf",
+      "path": "raw/congbao/20697/27_2016_TT-BYT-15221-.pdf",
+      "sha256": "a788c5c6c2b13c3e02f72b82f5df61683a74bbcd51bd1e721fd0daf061d7dd9c",
+      "bytes": 452264,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8077",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2010-tt-bkhcn-8077.htm",
+  "fetched_at": "2026-12-14T12:55:12.530530518Z",
+  "page_sha256": "5ba8a7e19e9d3e4bb1175c4c0aacb7205e9def284d2caf2ea7dc871393f5cfd5",
+  "attrs": {
+    "Công báo": "521",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2010",
+    "Ngày hiệu lực": "13/09/2010",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "12/2010/TT-BKHCN",
+    "Trích yếu": "hướng dẫn về quản lý chất lượng, đo lường trong kinh doanh khí dầu mỏ hóa lỏng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-17680.htm",
+  "cong_bao_title": "Công báo số 521 ngày 2010-08-31",
+  "files": [
+    {
+      "name": "2010_521-12_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRampLVdNLQoSJU5xmhXFpqYG-o-KliwH_C5hRrqdbo9uJAJjpQRdOIqa9Q6VRMpk7&file_name=2010_521-12_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/8077/2010_521-12_2010_TT-BKHCN.pdf",
+      "sha256": "156ba9edc49f5fbbcbf5cb456d7ffd7579bcdff8bbb25c2f511ef644efa1b27c",
+      "bytes": 364044,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6919",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2013-tt-bct-6919.htm",
+  "fetched_at": "2026-12-14T09:26:26.643933441Z",
+  "page_sha256": "ef691040d885e656234180a10e7ff3f0614ea02e276817ea7eef49db6ca0bfa4",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "15/2013/TT-BCT",
+    "Trích yếu": "quy định về xuất khẩu than."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-6902.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2013-07-27",
+  "files": [
+    {
+      "name": "2013_437 + 438-15_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr2CAtdTRvKSq6h8zho2Bm5O35Bj6oNLD-LKlJtyKEqhHMEgBat9ADjoVkckMYxpj&file_name=2013_437+%2b+438-15_2013_TT-BCT.pdf",
+      "path": "raw/congbao/6919/2013_437---438-15_2013_TT-BCT.pdf",
+      "sha256": "b84d1967382b4c2a4baa962513da9ac07ae28caa2ec4893cca54d8f5ed564f90",
+      "bytes": 371187,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

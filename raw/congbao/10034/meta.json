@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10034",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2011-tt-btc-10034.htm",
+  "fetched_at": "2026-12-14T13:14:04.530799129Z",
+  "page_sha256": "3bc51ca3b662fecdab629c6b36eadd9997d853a97ecffaec86ce51a76ba82df3",
+  "attrs": {
+    "Công báo": "261 + 262",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/04/2011",
+    "Ngày hiệu lực": "10/06/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "51/2011/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 90/2004/TT-BTC ngày 07/9/2004 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/261-262-10023.htm",
+  "cong_bao_title": "Công báo số 261 + 262 ngày 2011-05-12",
+  "files": [
+    {
+      "name": "2011_261 + 262-51_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7ltwNFI-a94qXA0obvSrU4__TttXK6CNe3cDBFai972iV73tLPpSKIxr67q5HXLg&file_name=2011_261+%2b+262-51_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10034/2011_261---262-51_2011_TT-BTC.pdf",
+      "sha256": "f2b6e0a5425be4208d99a9b63471fab0a5261b22d1868437a7f3632d1a45adac",
+      "bytes": 271677,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

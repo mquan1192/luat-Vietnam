@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470077",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-115-2026-tt-bca-470077.htm",
+  "fetched_at": "2026-12-14T04:23:28.326604508Z",
+  "page_sha256": "3e8564241d199c0aabdd3fa8dab68c7e79590b07bc06fb76f95e02d6a7a33da8",
+  "attrs": {
+    "Công báo": "434",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "115/2026/TT-BCA",
+    "Trích yếu": "Quy định về thẻ, giấy phép, chứng nhận an ninh hàng không"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/434-47362.htm",
+  "cong_bao_title": "Công báo số 434 ngày 2026-07-24",
+  "files": [
+    {
+      "name": "2026_434_115/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwAocLbnFUo4yxVg3b3uH5BFi8BbHP8W66mDeu7wc90Y3peBBu-hHcmeP16OwFgitZ080vkZGAl-m80ZpFb8feqQ~~&file_name=2026_434_115%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/470077/2026_434_115-2026-TT-BCA.docx",
+      "sha256": "a2b5ffd2f87ed132b5bc7ac30e98bdcc468ea41bbe9b83dfba78d982e7a8ce50",
+      "bytes": 9185275,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_434_115/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwAocLbnFUo4yxVg3b3uH5BGPP3wSeW-lhTBr1x6bUY25eLaAWudfshucjr_JxL4JOXbFBkzJVaMNHFofOAiRBzw~~&file_name=2026_434_115%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

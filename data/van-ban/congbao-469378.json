@@ -1834,5 +1834,22 @@
         "| Nơi nhận: - Như trên...; - ........; - Lưu: VT, A.xx | QUYỀN HẠN, CHỨC VỤ CỦA NGƯỜI KÝ (Ký tên, đóng dấu, ghi rõ họ tên) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "15/2019/NĐ-CP",
+      "id": "congbao-28480"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "124/2025/QH15",
+      "id": "congbao-468685"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

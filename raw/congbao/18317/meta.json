@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18317",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-74-2015-tt-bgtvt-18317.htm",
+  "fetched_at": "2026-12-14T11:47:11.507355079Z",
+  "page_sha256": "4beb17b93b1808baba6fa9418dec623aa55f029c38d8dd6ffff00cd04c6fc16f",
+  "attrs": {
+    "Công báo": "1219+1220",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/11/2015",
+    "Ngày hiệu lực": "10/01/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "74/2015/TT-BGTVT",
+    "Trích yếu": "quy định về giải quyết sự cố, tai nạn giao thông trên đường sắt đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12191220-18306.htm",
+  "cong_bao_title": "Công báo số 1219+1220 ngày 2015-12-23",
+  "files": [
+    {
+      "name": "74_2015_TT-BGTVT(12887).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4XOwg6eocpc1ZDvYVeKmrN1XkG_QKth0EK7Yy_SYB3IUyUk_CoDyeknvUICW_4ZW&file_name=74_2015_TT-BGTVT(12887).pdf",
+      "path": "raw/congbao/18317/74_2015_TT-BGTVT-12887-.pdf",
+      "sha256": "7532e665b8235c3d965a0fe7a13cf345dde3f96bb0325e7c57f7257ae6825e2e",
+      "bytes": 396700,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

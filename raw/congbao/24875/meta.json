@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24875",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-242-2017-tt-bqp-24875.htm",
+  "fetched_at": "2026-12-14T08:32:11.473989651Z",
+  "page_sha256": "92f74ed6f39cf8bd8db31fd44813b0623fa8a2b6641799f38c2346a45cb2f7ae",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2017",
+    "Ngày hiệu lực": "20/11/2017",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "242/2017/TT-BQP",
+    "Trích yếu": "hướng dẫn điều chỉnh mức trợ cấp hàng tháng đối với quân nhân, người làm công tác cơ yếu hưởng lương như đối với quân nhân đã phục viên, xuất ngũ, thôi việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-24872.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2017-10-18",
+  "files": [
+    {
+      "name": "2017_781 + 782_242-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyfkUyQoGhIFD89IT7E7_xt9-8ADry0f68yBi9plXr99yOBfIdHHSoCxgFxTzDBJjV_a31GlJRZvNaO_p-ozACw~~&file_name=2017_781+%2b+782_242-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_781 + 782_242-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyfkUyQoGhIFD89IT7E7_xrMTLUSX8xWVvbtsUnMx5giUd1MtM6B3MChiErmF5_z4G2k9Icn6zPBBEkEuc2j_5w~~&file_name=2017_781+%2b+782_242-2017-TT-BQP.doc",
+      "path": "raw/congbao/24875/2017_781---782_242-2017-TT-BQP.doc",
+      "sha256": "cf2c6925f271f81dc2ccbad4ea85bd8e93ca1703b07b0bd659959eb46c5a3d2f",
+      "bytes": 11042816,
+      "content_type": "application/msword"
+    }
+  ]
+}

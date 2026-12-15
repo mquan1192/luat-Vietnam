@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23843",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2017-tt-bnv-23843.htm",
+  "fetched_at": "2026-12-14T09:02:13.551663553Z",
+  "page_sha256": "dd535fabc7e8336fb124444dd1cb8e20550d0a185703e2d722b44911ca625410",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRẦN ANH TUẤN",
+    "Số, ký hiệu": "02/2017/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện mức lương cơ sở đối với các đối tượng hưởng lương, phụ cấp trong các cơ quan, đơn vị sự nghiệp công lập của Đảng, Nhà nước, tổ chức chính trị - xã hội và hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-23840.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2017-05-31",
+  "files": [
+    {
+      "name": "2017_389 + 390_02-2017-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp0-Ulj3SPB45zqKuGLtMGcrZJW_jiuNj2ndAZQIUSGhZETla3scVzQrYtpdSssBWi4xXOu4-127G_AwmYYtvAA~~&file_name=2017_389+%2b+390_02-2017-TT-BNV.pdf"
+    },
+    {
+      "name": "2017_389 + 390_02-2017-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp0-Ulj3SPB45zqKuGLtMGcg77gKvsZzFNchw5Z145Ycs1h-dw_rbqDBKTeJiSdToJ4xPt2cIhTa-dejzF6k4Ew~~&file_name=2017_389+%2b+390_02-2017-TT-BNV.doc",
+      "path": "raw/congbao/23843/2017_389---390_02-2017-TT-BNV.doc",
+      "sha256": "eefe08c89ac210d20fca887e9de2da35c06bef215cc6b44c5ed0ffcb77744cf0",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

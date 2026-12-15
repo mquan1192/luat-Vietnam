@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "18790",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2015-tt-btnmt-18790.htm",
+  "fetched_at": "2026-12-14T11:44:01.656951181Z",
+  "page_sha256": "ac9d147569bcae11be54aed62229db6eb0090daae816a9b4e06c94a65018640d",
+  "attrs": {
+    "Công báo": "113 + 114 , 115 + 116",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "60/2015/TT-BTNMT",
+    "Trích yếu": "quy định về kỹ thuật điều tra, đánh giá đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/113-114-18788.htm",
+  "cong_bao_title": "Công báo số 113 + 114 ngày 2016-01-26",
+  "files": [
+    {
+      "name": "60_2015_TT-BTNMT(13386).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcRDv6HQbGqxjpQ8H8-JkQVtgJCw0ClEJSzK4H6fbAXwzc_JORaIqQmftFni0dpgF&file_name=60_2015_TT-BTNMT(13386).pdf",
+      "path": "raw/congbao/18790/60_2015_TT-BTNMT-13386-.pdf",
+      "sha256": "dd8af740b0dacd8407a6b8fb1a52deb410ca976a00b283e4678cb6440b2b3bab",
+      "bytes": 1912874,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "60_2015_TT-BTNMT(13388).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcRDv6HQbGqxjpQ8H8-JkQYblcIFVWWWsB5PuRn5XJfrBBBElJZEsCmQmkDwLPJzt&file_name=60_2015_TT-BTNMT(13388).pdf",
+      "path": "raw/congbao/18790/60_2015_TT-BTNMT-13388-.pdf",
+      "sha256": "0ef486982c5e6198422cde02be1c3bf995e6d6f5dd9694dbc162f1a497f30b93",
+      "bytes": 1110412,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

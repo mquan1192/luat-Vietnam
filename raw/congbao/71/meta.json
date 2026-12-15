@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "71",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2012-tt-nhnn-71.htm",
+  "fetched_at": "2026-12-14T13:36:35.094571607Z",
+  "page_sha256": "227e769b3a1c8002d20a508f022d306fabff5685f905c5d3e3bba09a2c7564ac",
+  "attrs": {
+    "Công báo": "401 + 402",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/06/2012",
+    "Ngày hiệu lực": "11/06/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "20/2012/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 14/2012/TT-NHNN ngày 04 tháng 5 năm 2012 quy định lãi suất cho vay ngắn hạn tối đa bằng đồng Việt Nam của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng vay để đáp ứng nhu cầu vốn phục vụ một số lĩnh vực, ngành kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/401-402-16127.htm",
+  "cong_bao_title": "Công báo số 401 + 402 ngày 2012-06-24",
+  "files": [
+    {
+      "name": "2012_401 + 402-20_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdRWIdzETcv6DtnRI_PheHmhBDsfbhlz4uOCzJzQxJzJl2RBQLbluy1CTUjf4SpBl&file_name=2012_401+%2b+402-20_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/71/2012_401---402-20_2012_TT-NHNN.pdf",
+      "sha256": "f4ffd8ed083274785c92c345c211776a30b300dab3d55661f909763d8a9c003d",
+      "bytes": 219913,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

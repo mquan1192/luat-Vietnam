@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45340",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2025-tt-bca-45340.htm",
+  "fetched_at": "2026-12-14T04:59:03.702406079Z",
+  "page_sha256": "18d82a2c8494b2d32380fd524062add34adae45e0af816f0e7835de025bfb55a",
+  "attrs": {
+    "Công báo": "873 + 874",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/06/2025",
+    "Ngày hiệu lực": "04/08/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "45/2025/TT-BCA",
+    "Trích yếu": "quy định quản lý học sinh trung học phổ thông trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/873-874-45338.htm",
+  "cong_bao_title": "Công báo số 873 + 874 ngày 2025-07-13",
+  "files": [
+    {
+      "name": "2025_873 + 874_45-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0FtfXg7m55LJC46XHvavVrSInj1sK2RXpGRwNJfVgBAermyTA6RBmYXWSZ_MUNvqyYH4N84f2FsvyEVA4-5CCw~~&file_name=2025_873+%2b+874_45-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_873 + 874_45-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0FtfXg7m55LJC46XHvavVh7h8WrK4lNZmEHgw0Zado1wEvrWhICXafYdavQ6JXtiwEB2vi-rkEQ24RJ_N5mbjQ~~&file_name=2025_873+%2b+874_45-2025-TT-BCA.doc",
+      "path": "raw/congbao/45340/2025_873---874_45-2025-TT-BCA.doc",
+      "sha256": "58431caa1956f8aea0edbc5bb135310485bd0e393bdf9f0102fccb6909696ef1",
+      "bytes": 591360,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2129",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2012-tt-btc-2129.htm",
+  "fetched_at": "2026-12-14T11:54:38.378647035Z",
+  "page_sha256": "9287602bfa0e9673f85732988da52fd7a508b6d11c4cfcaffec7f95bb5974d3a",
+  "attrs": {
+    "Công báo": "331 + 332",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/04/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "52/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn về việc công bố thông tin trên thị trường chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/331-332-15572.htm",
+  "cong_bao_title": "Công báo số 331 + 332 ngày 2012-04-19",
+  "files": [
+    {
+      "name": "2012_331 + 332-52_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR83Cf8U8QtSdtbkJqUXpS9JoLVec0qnpU6H4iII0PCH-1LlpnHD9Ah9L56yqcbiOC&file_name=2012_331+%2b+332-52_2012_TT-BTC.pdf",
+      "path": "raw/congbao/2129/2012_331---332-52_2012_TT-BTC.pdf",
+      "sha256": "f7b89fffa8d6a8e0508576e845913540970ef6419013578be58a71cd42c3f00b",
+      "bytes": 527795,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

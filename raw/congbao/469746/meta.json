@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469746",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-bca-469746.htm",
+  "fetched_at": "2026-12-14T04:29:09.823615168Z",
+  "page_sha256": "16144e17fcedace173f860eb92c63b6af6d0cc2a9c61c7c027abe7f183678e2d",
+  "attrs": {
+    "Công báo": "345",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "53/2026/TT-BCA",
+    "Trích yếu": "Quy định về hoạt động hỗ trợ tư pháp trong Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-47265.htm",
+  "cong_bao_title": "Công báo số 345 ngày 2026-06-24",
+  "files": [
+    {
+      "name": "2026_345_53/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHHPlC85JvPX_A1-dPktWoR7AZa1qjC2GI4WywXxrY9ptJXga8EjuEiaSWsve8Vz3O5yXzI9JUIvUftJ-md9n6A~~&file_name=2026_345_53%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/469746/2026_345_53-2026-TT-BCA.docx",
+      "sha256": "f227ba9a2041e9e0b5616b7f471eaef3ae5fcfa094fbb3e74dd692357212eb28",
+      "bytes": 69761,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_345_53/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwHHPlC85JvPX_A1-dPktWoY0IzSenePYPULbdev6hAeJO43GyKJup-dEAd7ysaro-XmCt940UyMQ4I6HllvMEMg~~&file_name=2026_345_53%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

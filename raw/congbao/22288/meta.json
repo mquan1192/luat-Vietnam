@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22288",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2017-tt-bct-22288.htm",
+  "fetched_at": "2026-12-14T09:10:05.134876662Z",
+  "page_sha256": "2989c4403a6d992777fcc7c2c10c181e300cca0ba12200cf53d807aa492646b7",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/02/2017",
+    "Ngày hiệu lực": "27/03/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "02/2017/TT-BCT",
+    "Trích yếu": "quy định phương pháp, trình tự lập, thẩm định và phê duyệt giá truyền tải điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-22282.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2017-02-26",
+  "files": [
+    {
+      "name": "02_2017_TT-BCT(16811).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9NAse8KK-BdOAXPe3qTDcJ-q7NQbmbEYz_H4lGzM_LZ8DL5L7WSdRDAv7c6mR4MA&file_name=02_2017_TT-BCT(16811).pdf",
+      "path": "raw/congbao/22288/02_2017_TT-BCT-16811-.pdf",
+      "sha256": "7015aeb0683bc98b33f8781fadff2e209ff699531e51813f0b95401e2509d6f8",
+      "bytes": 555636,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

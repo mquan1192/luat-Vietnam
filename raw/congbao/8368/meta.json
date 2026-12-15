@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8368",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2011-tt-btttt-8368.htm",
+  "fetched_at": "2026-12-14T14:32:28.443433599Z",
+  "page_sha256": "5052ba12a48aacb099e25377e6a9182796266ef9447ab2ee16aa4fad2f49e7a1",
+  "attrs": {
+    "Công báo": "133 + 134",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/02/2011",
+    "Ngày hiệu lực": "15/04/2011",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "06/2011/TT-BTTTT",
+    "Trích yếu": "quy định về lập và quản lý chi phí đầu tư ứng dụng công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/133-134-8363.htm",
+  "cong_bao_title": "Công báo số 133 + 134 ngày 2011-03-18",
+  "files": [
+    {
+      "name": "2011_133 + 134-06_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKch6WYkGhKvHxyB7kSdULSOMzcJq503Gle8ez7SBGHmTy9VoVV87H4f5b-F8BOOV-Ux54-HOMfOYYZoTdJLYBQ~~&file_name=2011_133+%2b+134-06_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/8368/2011_133---134-06_2011_TT-BTTTT.pdf",
+      "sha256": "fa026cc71dfe373283d667bbe389ad04a132130a3a9809c8e82e39f960f10369",
+      "bytes": 418304,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

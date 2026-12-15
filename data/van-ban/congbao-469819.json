@@ -2735,5 +2735,21 @@
         "| V.3 | Công trình nông nghiệp và môi trường khác |  | Cấp II trở lên |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "135/2025/QH15",
+      "id": "congbao-468695"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "175/2024/NĐ-CP",
+      "id": "congbao-43738"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

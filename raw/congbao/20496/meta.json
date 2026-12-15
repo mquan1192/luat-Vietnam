@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20496",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2016-tt-bct-20496.htm",
+  "fetched_at": "2026-12-14T09:42:30.344293624Z",
+  "page_sha256": "d0638c3e61f4fe7cd45fd997062870852ae32f3435a9480f84ee25362c21f50f",
+  "attrs": {
+    "Công báo": "837 + 838",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/07/2016",
+    "Ngày hiệu lực": "20/08/2016",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "11/2016/TT-BCT",
+    "Trích yếu": "quy định biểu mẫu thực hiện Nghị định số 07/2016/NĐ-CP ngày 25 tháng 01 năm 2016 của Chính phủ quy định chi tiết Luật Thương mại về Văn phòng đại diện, Chi nhánh của thương nhân nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/837-838-20494.htm",
+  "cong_bao_title": "Công báo số 837 + 838 ngày 2016-08-05",
+  "files": [
+    {
+      "name": "11_2016_TT-BCT(15041).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwStlL-9PsfBwcjoXgYpB75IuNp-ICbvTrupp3CvsiXYaX7zjz0r_wL9hf59NIc_0&file_name=11_2016_TT-BCT(15041).pdf",
+      "path": "raw/congbao/20496/11_2016_TT-BCT-15041-.pdf",
+      "sha256": "83b250aa0923413b9c5d7185aee4ba4ec5a9f62432aea9c1e22a589f8f7912a5",
+      "bytes": 484688,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

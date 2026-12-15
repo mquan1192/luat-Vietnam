@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "31587",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2020-tt-bkhdt-31587.htm",
+  "fetched_at": "2026-12-14T07:03:59.439127179Z",
+  "page_sha256": "1323d801c4b0eeba14ec642b9569c634502c9d7e46c60d536aa28686a164ebf4",
+  "attrs": {
+    "Công báo": "675 + 676 , 677 + 678",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2020",
+    "Ngày hiệu lực": "01/09/2020",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "05/2020/TT-BKHĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 04/2017/TT-BKHĐT ngày 15 tháng 11 năm 2017 của Bộ Kế hoạch và Đầu tư quy định chi tiết về lựa chọn nhà thầu qua Hệ thống mạng đấu thầu Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/675-676-31582.htm",
+  "cong_bao_title": "Công báo số 675 + 676 ngày 2020-07-14",
+  "files": [
+    {
+      "name": "2020_675 + 676_05-2020-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiwPFmQ80KAlzKim0ZPxAE3f9hBbOdHQUUyfDbZMsDnglmf_bejYzKXGoLaBjLX1TxYcT5QL53oaE1iT3A7r9yA~~&file_name=2020_675+%2b+676_05-2020-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2020_675 + 676_05-2020-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiwPFmQ80KAlzKim0ZPxAE2KoHLzTIQduCEiKCi4YpVriYyfWCQrQ_GROZsUNFfNflhiMthPPCDCZaCeI02dFUg~~&file_name=2020_675+%2b+676_05-2020-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/31587/2020_675---676_05-2020-TT-BKHĐT.doc",
+      "sha256": "0011e89168d3944ae18fcb708902b5c84d893064604fc10504fe849503149d2a",
+      "bytes": 775680,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2020_677 + 678_05-2020-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiwPFmQ80KAlzKim0ZPxAE2XstKkg8rIU6ufjSgA1UefmRdUSiNTFYks9QuRNWcBuuGziOEyCsvgfLhbk0YeZag~~&file_name=2020_677+%2b+678_05-2020-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2020_677 + 678_05-2020-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiwPFmQ80KAlzKim0ZPxAEwBo_X8BtZtPQmaWvTCke0d3W3C47fnIxMvuibaYcFNhzJsnl79e_fFWgiU2W610NA~~&file_name=2020_677+%2b+678_05-2020-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/31587/2020_677---678_05-2020-TT-BKHĐT.doc",
+      "sha256": "34d4652a0593e4b73861fbc63a3c3ba2e97e53995ac6209399e6d00d345430c8",
+      "bytes": 1358336,
+      "content_type": "application/msword"
+    }
+  ]
+}

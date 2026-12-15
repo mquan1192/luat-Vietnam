@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15723",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-183-2014-tt-btc-15723.htm",
+  "fetched_at": "2026-12-14T12:39:39.959408149Z",
+  "page_sha256": "6912601c110c142218b32f254c3ee1bd01595e1da1a2863af29208ed9d372926",
+  "attrs": {
+    "Công báo": "1179+1180",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2014",
+    "Ngày hiệu lực": "15/01/2015",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "183/2014/TT-BTC",
+    "Trích yếu": "quy định việc quản lý, sử dụng nguồn kinh phí giao thực hiện thí điểm cơ chế tài chính đối với Cục quản lý, giám sát bảo hiểm - Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11791180-15718.htm",
+  "cong_bao_title": "Công báo số 1179+1180 ngày 2014-12-31",
+  "files": [
+    {
+      "name": "2014_1179+1180-183_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrau9_K0nz2ZJZiFZ7LeW-69CXjjDpDi4ba-LfqYy-NvNjmJDiK1TspfTTiKOWTS1IKfQKGgNAtlntEoWjleZ5g~~&file_name=2014_1179%2b1180-183_2014_TT-BTC.pdf",
+      "path": "raw/congbao/15723/2014_1179-1180-183_2014_TT-BTC.pdf",
+      "sha256": "70c5fa718aab3dd32835059f683efff9d8141e69cba9a0dae6582da396faa5ff",
+      "bytes": 774019,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

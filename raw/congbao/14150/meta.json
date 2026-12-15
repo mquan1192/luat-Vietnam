@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "14150",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-90-2011-tt-bnnptnt-14150.htm",
+  "fetched_at": "2026-12-14T13:55:46.627006648Z",
+  "page_sha256": "96e5c1698c13afdcb856f54482505ac8853df508fd6d0069804ce5f37b1d419c",
+  "attrs": {
+    "Công báo": "115 + 116 , 117 + 118",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "30/12/2011",
+    "Người ký": "DIỆP KỈNH TẦN",
+    "Số, ký hiệu": "90/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục thuốc thú y, vắc xin, chế phẩm sinh học, vi sinh vật, hóa chất dùng trong thú y được gia hạn lưu hành tại Việt Nam đến 31.12.2012."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-14144.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2012-01-25",
+  "files": [
+    {
+      "name": "2012_115 + 116-90_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0SzbJAaO6OPYFYGtToaEtvSU1BqvVbXYHUWwbn56ZIOtW9h8lx50lGxRiB_9hQD0hPCYyGTgZMGHW5tzl6RyMA~~&file_name=2012_115+%2b+116-90_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/14150/2012_115---116-90_2011_TT-BNNPTNT.pdf",
+      "sha256": "200049de9bd1fd5bd5cdede653b717a96674fab5affe45bbb98371568dd73f5e",
+      "bytes": 1137204,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2012_117 + 118-90_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0SzbJAaO6OPYFYGtToaEtumm94e37gC9dkclMNQwwPcBH3mWl9Sw1WCBkekUbzQiwbxZNQHji3GC__UGk1PhLw~~&file_name=2012_117+%2b+118-90_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/14150/2012_117---118-90_2011_TT-BNNPTNT.pdf",
+      "sha256": "8da7a619f36467165283b0c3b30e371ed30553335791b8144feba988a79c75ae",
+      "bytes": 2231187,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

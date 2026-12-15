@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16871",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2012-tt-bgddt-16871.htm",
+  "fetched_at": "2026-12-14T09:11:29.018206559Z",
+  "page_sha256": "7c37f3a2e5de3ad6cad22eb5325092e489761f4424f7e9d5ed66698d07f52df4",
+  "attrs": {
+    "Công báo": "621 + 622",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2012",
+    "Ngày hiệu lực": "29/10/2012",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "31/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình Giáo dục quốc phòng - an ninh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-16867.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2012-10-08",
+  "files": [
+    {
+      "name": "2012_621 + 622-31_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmGHNE6vqtYmQgqu35fyd4wDxAaiiqoXLzHPBifKGhyn_bZBNj1YvMuUjxyXCw5YYvjKtq4x-qEglq1iHeMA-HA~~&file_name=2012_621+%2b+622-31_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/16871/2012_621---622-31_2012_TT-BGDĐT.pdf",
+      "sha256": "ea8d476abc52fbf2656af031a2acc53c9d72ff8c53163dec373181e55dd5abd8",
+      "bytes": 248051,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

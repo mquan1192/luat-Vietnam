@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7841",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-07-2011-ttlt-btnmt-bnv-7841.htm",
+  "fetched_at": "2026-12-14T15:04:03.002860332Z",
+  "page_sha256": "80124ad773cccde338fccbdef15b297afa8099cefd7dc97fcc78b59b2cf73d86",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "30/01/2011",
+    "Ngày hiệu lực": "15/03/2011",
+    "Người ký": "TRẦN VĂN TUẤN - PHẠM KHÔI NGUYÊN",
+    "Số, ký hiệu": "07/2011/TTLT-BTNMT-BNV",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức và biên chế của Trung tâm Công nghệ thông tin trực thuộc Sở Tài nguyên và Môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-7836.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2011-02-28",
+  "files": [
+    {
+      "name": "2011_109 + 110-07_2011_TTLT-BTNMT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRABezm5Ce2QG6k1_-dN1fmvkQ-RNUfbjtRDwUCEnc_DYBMppXuh8wPrnEw9v8p_60QA5dBkpHJkjGDl8Mk9lIIw~~&file_name=2011_109+%2b+110-07_2011_TTLT-BTNMT-BNV.pdf",
+      "path": "raw/congbao/7841/2011_109---110-07_2011_TTLT-BTNMT-BNV.pdf",
+      "sha256": "b36bb292d828512afd87e2e375b1622cf163cda12c43894806e9152edcdaabeb",
+      "bytes": 281211,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

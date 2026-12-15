@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22430",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2017-tt-bldtbxh-22430.htm",
+  "fetched_at": "2026-12-14T09:07:44.212917050Z",
+  "page_sha256": "bdad9f04dfaaf2b62c8b75c4ae4c1c67b84436f280da27efd8ac6e7827950d3c",
+  "attrs": {
+    "Công báo": "191 + 192",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/03/2017",
+    "Ngày hiệu lực": "15/04/2017",
+    "Người ký": "DOÃN MẬU DIỆP",
+    "Số, ký hiệu": "04/2017/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Danh mục ngành, nghề đào tạo cấp IV trình độ trung cấp, trình độ cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/191-192-22425.htm",
+  "cong_bao_title": "Công báo số 191 + 192 ngày 2017-03-18",
+  "files": [
+    {
+      "name": "04_2017_TT-BLĐTBXH(16950).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4L8dHnykvG6sqyuvyWbLlLSmfMrTuS8JmNnzGGlMJ5E9AK05KhZpPoNUTMXZ2h3f&file_name=04_2017_TT-BL%c4%90TBXH(16950).pdf",
+      "path": "raw/congbao/22430/04_2017_TT-BLĐTBXH-16950-.pdf",
+      "sha256": "f3a9ef4cd63c5691bc4c45d9198355a3518ef97e48642f5ad55f23fe927bfb5c",
+      "bytes": 673490,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4480",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-229-2012-tt-btc-4480.htm",
+  "fetched_at": "2026-12-14T11:30:10.901746875Z",
+  "page_sha256": "5eea209890e85a825408997d46690e4662461fe381504ebcddae98594ed84d6f",
+  "attrs": {
+    "Công báo": "221 + 222",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2012",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "229/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn thành lập và quản lý quỹ hoán đổi danh mục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-222-4479.htm",
+  "cong_bao_title": "Công báo số 221 + 222 ngày 2013-04-26",
+  "files": [
+    {
+      "name": "2013_221 + 222-229_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGqQgQd6RQpBcTTvTvZM6uH2LB9suUl5f1cB633RMJyIkLOGzGgMnJK-ek3RzOlu7TYv5K8h2bV9LZP8GQfFTjA~~&file_name=2013_221+%2b+222-229_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4480/2013_221---222-229_2012_TT-BTC.pdf",
+      "sha256": "956a27a4de86c44002e6bf25ac56e737b2091af8895704645654d1f6a64b453d",
+      "bytes": 1078154,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

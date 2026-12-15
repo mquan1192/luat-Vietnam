@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19965",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2016-tt-nhnn-19965.htm",
+  "fetched_at": "2026-12-14T09:50:36.483081620Z",
+  "page_sha256": "20898af8939ce2905cec5162fdd6832ae38c3deade3c4eb263d04fd20a578a8b",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "09/2016/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 31/2012/TT-NHNN ngày 26/11/2012 của Thống đốc Ngân hàng Nhà nước quy định về ngân hàng hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-19957.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2016-07-06",
+  "files": [
+    {
+      "name": "09_2016_TT-NHNN(14441).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR18wjWwT3yx8rNLpf8tIpJw8yykchMua8jNO6wrFIlVC2a_s6dntHYJ8fB524D8TY&file_name=09_2016_TT-NHNN(14441).pdf",
+      "path": "raw/congbao/19965/09_2016_TT-NHNN-14441-.pdf",
+      "sha256": "a6cbece2a73e36e51743ff833a4d29af46f4ec78fcfea755bc46c5e6400e7cc5",
+      "bytes": 304412,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

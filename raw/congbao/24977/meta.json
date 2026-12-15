@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24977",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-102-2017-tt-btc-24977.htm",
+  "fetched_at": "2026-12-14T08:32:06.625241649Z",
+  "page_sha256": "8ee47099f81115bfdb189c52d6b96ce597492139fcf4ac34630f27112192e60e",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2017",
+    "Ngày hiệu lực": "01/12/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "102/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều quy định tại Nghị định số 03/2017/NĐ-CP ngày 16 tháng 01 năm 2017 của Chính phủ về kinh doanh casino."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-24975.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2017-11-10",
+  "files": [
+    {
+      "name": "2017_819 + 820_102-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN7myix-BeGbrR4-3wrqJhAwj4Y1ZKqsmLke6mR1bmhZItioVUrwOjRV7UGSJ3JIPBmHr7w80P-XFA-1isT5Alw~~&file_name=2017_819+%2b+820_102-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_819 + 820_102-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN7myix-BeGbrR4-3wrqJhB4jDWByqn15CsQp8YTYjFK9Q8q8h-9XBErmXWCKO-tFz_7E7iKZd0qq_7WpvR6-2g~~&file_name=2017_819+%2b+820_102-2017-TT-BTC.doc",
+      "path": "raw/congbao/24977/2017_819---820_102-2017-TT-BTC.doc",
+      "sha256": "4c55dedb087d0b6b930b19f639cef65ed99aec0b0a873d5ec32fb96b29f23a4f",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

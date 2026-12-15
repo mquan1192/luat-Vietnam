@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14323",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-197-2011-tt-btc-14323.htm",
+  "fetched_at": "2026-12-14T13:56:15.794493458Z",
+  "page_sha256": "7d8f538014eb7ba3eaf73372a0c1ddc94f211a49ad3aee8a116b4804f28aec00",
+  "attrs": {
+    "Công báo": "145 + 146",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2011",
+    "Ngày hiệu lực": "28/12/2011",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "197/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện mức thuế suất thuế nhập khẩu ưu đãi đối với các mặt hàng thuộc nhóm 2110 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/145-146-14311.htm",
+  "cong_bao_title": "Công báo số 145 + 146 ngày 2012-01-31",
+  "files": [
+    {
+      "name": "2012_145 + 146-197_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFJ-W0FDLssoqUelQonAxoHcPhtMI65vPnkCm0UDuzxxUARAIovCZ6yC2qmXgLVonPAO7ma9TnaVa7a7SHM_HsQ~~&file_name=2012_145+%2b+146-197_2011_TT-BTC.pdf",
+      "path": "raw/congbao/14323/2012_145---146-197_2011_TT-BTC.pdf",
+      "sha256": "2e771b2ae82e0ab1445ebfd18ca585316c496e7ee74be14fec250d940a68657a",
+      "bytes": 325126,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1209,5 +1209,36 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "12/CP",
+      "id": "vanban-6666"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/CTN",
+      "id": "vanban-1801"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/L/CTN",
+      "id": "vanban-1789"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "18/2000/QH10",
+      "id": "vanban-9620"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "67/2014/QH13",
+      "id": "congbao-6861"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

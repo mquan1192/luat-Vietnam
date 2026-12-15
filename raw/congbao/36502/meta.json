@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36502",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2021-tt-nhnn-36502.htm",
+  "fetched_at": "2026-12-14T06:22:37.897053401Z",
+  "page_sha256": "e31977e9eb3a2e28b24876648d71b9d1cc0969821331f7c4d935c62734c01803",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "23/2021/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 52/2018/TT-NHNN ngày 31 tháng 12 năm 2018 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định xếp hạng tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-36498.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2022-01-19",
+  "files": [
+    {
+      "name": "2022_97 + 98_23-2021-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl8IF420d-xN4MDdLr2G7sHmr3A1mRu295_uNCE6VsSvoK_rNR9XNplIXlBLIU0NUQxKDE9TIRjsC-J1LQMlwuQ~~&file_name=2022_97+%2b+98_23-2021-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_97 + 98_23-2021-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl8IF420d-xN4MDdLr2G7sOkTGVxIgf-ExRiYVs9mom0ADQgVykFlCDr_vxJCT8rldWwYOvQRphO61LE52obswA~~&file_name=2022_97+%2b+98_23-2021-TT-NHNN.doc",
+      "path": "raw/congbao/36502/2022_97---98_23-2021-TT-NHNN.doc",
+      "sha256": "6aeaa16fb5d1d9d72fd38e674f5a31c5b72eed5f7258c8a0e5b2bc9cf9e64933",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

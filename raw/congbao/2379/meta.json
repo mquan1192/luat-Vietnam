@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2379",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1605-qd-ttg-2379.htm",
+  "fetched_at": "2026-12-14T15:02:30.624208388Z",
+  "page_sha256": "3d0683562ff597766c3d333ea291cd6a6449fbd8debf5826e8c780359e9c3d09",
+  "attrs": {
+    "Công báo": "536 + 537",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "27/08/2010",
+    "Ngày hiệu lực": "27/08/2010",
+    "Người ký": "NGUYỄN THIỆN NHÂN",
+    "Số, ký hiệu": "1605/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chương trình quốc gia về ứng dụng công nghệ thông tin trong hoạt động của cơ quan nhà nước giai đoạn 2011 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/536-537-2357.htm",
+  "cong_bao_title": "Công báo số 536 + 537 ngày 2010-09-08",
+  "files": [
+    {
+      "name": "2010_536 + 537-1605_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX5M-0_yyrsu3Vcsl707ytA_sIImA5VqBT3re0nHhf2oFAcSPjIchUkzD2s9F6j4h&file_name=2010_536+%2b+537-1605_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2379/2010_536---537-1605_QĐ-TTg.pdf",
+      "sha256": "661dfd7af2eb879f5def7ad03c17350cca3a859769e50a88c4ef745c1407c82b",
+      "bytes": 1679605,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

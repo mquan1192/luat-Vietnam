@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12613",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-ttcp-12613.htm",
+  "fetched_at": "2026-12-14T14:03:40.852586657Z",
+  "page_sha256": "9424b4e7a4d117714c5aeb9c4b62e92719d8bd0fddbbeb566f5f9f9bd9add6c4",
+  "attrs": {
+    "Công báo": "517 + 518",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/09/2011",
+    "Ngày hiệu lực": "27/10/2011",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "09/2011/TT-TTCP",
+    "Trích yếu": "quy định tiêu chuẩn Chánh thanh tra tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/517-518-12607.htm",
+  "cong_bao_title": "Công báo số 517 + 518 ngày 2011-10-03",
+  "files": [
+    {
+      "name": "2011_517 + 518-09_2011_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf9nhOMP613Wp5howwkTM_5P8Kv3uzqyaRVo-9F9ijBOBEaiKdkKSfOVCeJVLqMSJCXk-PthZjwy743-6yweZ6Q~~&file_name=2011_517+%2b+518-09_2011_TT-TTCP.pdf",
+      "path": "raw/congbao/12613/2011_517---518-09_2011_TT-TTCP.pdf",
+      "sha256": "457dae2e023db96e0ba9b0843150d8e609139c765fc2cf700c2052258014cb97",
+      "bytes": 229023,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

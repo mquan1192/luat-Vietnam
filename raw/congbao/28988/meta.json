@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28988",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-btc-28988.htm",
+  "fetched_at": "2026-12-14T07:33:12.707616896Z",
+  "page_sha256": "21520f755d003d5b270d454ec85e67f866cc93f38df1d9a40b486b8b22221e3e",
+  "attrs": {
+    "Công báo": "431 + 432",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/04/2019",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "22/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 12/2015/TT-BTC ngày 30 tháng 01 năm 2015 của Bộ trưởng Bộ Tài chính quy định chi tiết thủ tục cấp Chứng chỉ nghiệp vụ khai hải quan; cấp và thu hồi mã số nhân viên đại lý làm thủ tục hải quan; trình tự, thủ tục công nhận và hoạt động đại lý làm thủ tục hải quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/431-432-28985.htm",
+  "cong_bao_title": "Công báo số 431 + 432 ngày 2019-05-12",
+  "files": [
+    {
+      "name": "2019_431 + 432_22-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy3-8q2yVtFHLRMfobmLf4nHI8zT9fi3NKwS1N2FEWhfmcmyZe4KBM0VyfOXL8O9lj-oXBZHjeNJ-62iJjO68MQ~~&file_name=2019_431+%2b+432_22-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_431 + 432_22-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy3-8q2yVtFHLRMfobmLf4mr1H9689z4_0uU27ipJT5Rzo-gy8uBlgiY-8xq_SUGW2dbABb92pa3i6Nsfhs_ycQ~~&file_name=2019_431+%2b+432_22-2019-TT-BTC.doc",
+      "path": "raw/congbao/28988/2019_431---432_22-2019-TT-BTC.doc",
+      "sha256": "2923558acbb833c184070b34c8271ca8f0bb1f9191a45be1ce14b77846aadf0d",
+      "bytes": 784384,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26914",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2018-tt-bnv-26914.htm",
+  "fetched_at": "2026-12-14T08:00:19.255267156Z",
+  "page_sha256": "b038b958248a7a0690657ad5df53988a88f39053ec8d953dd6619acae87a6471",
+  "attrs": {
+    "Công báo": "781 + 782",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2018",
+    "Ngày hiệu lực": "15/08/2018",
+    "Người ký": "TRẦN ANH TUẤN",
+    "Số, ký hiệu": "08/2018/TT-BNV",
+    "Trích yếu": "hướng dẫn thực hiện điều chỉnh mức trợ cấp hàng tháng từ ngày 01 tháng 7 năm 2018 đối với cán bộ xã đã nghỉ việc theo Quyết định số 130-CP ngày 20 tháng 6 năm 1975 của Hội đồng Chính phủ và Quyết định số 111-HĐBT ngày 13 tháng 10 năm 1981 của Hội đồng Bộ trưởng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/781-782-26912.htm",
+  "cong_bao_title": "Công báo số 781 + 782 ngày 2018-07-16",
+  "files": [
+    {
+      "name": "2018_781 + 782_08-2018-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs12Fk5JGCoz9qEPwWVBzPJmLPnX7ZxOx8rZPr6onkaGukpHvBLbXQZoy7dWkH-Q1DG1p5FKp-rmEcTHNqFBC4A~~&file_name=2018_781+%2b+782_08-2018-TT-BNV.pdf"
+    },
+    {
+      "name": "2018_781 + 782_08-2018-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs12Fk5JGCoz9qEPwWVBzPLJ78KXVp_PaB_QyKNqkbOoPVq-00XEySEChEX0e1a3jF4QKZMx6nPNwbYdlIiCB4w~~&file_name=2018_781+%2b+782_08-2018-TT-BNV.doc",
+      "path": "raw/congbao/26914/2018_781---782_08-2018-TT-BNV.doc",
+      "sha256": "a16865b1df22b40a2af1f01d06e9c5e49f6ba1b7d090cb86a4062037cd32dce0",
+      "bytes": 3801088,
+      "content_type": "application/msword"
+    }
+  ]
+}

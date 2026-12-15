@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9198",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-520-qd-ttg-9198.htm",
+  "fetched_at": "2026-12-14T14:03:34.890397267Z",
+  "page_sha256": "2f928abacca052ee0e08ceef82fa9e16258372850c34819cbac58ff54c7ea5a8",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/04/2014",
+    "Ngày hiệu lực": "11/04/2014",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "520/QĐ-TTg",
+    "Trích yếu": "phê duyệt Kế hoạch bồi dưỡng kiến thức quốc phòng và an ninh cho đối tượng 1 giai đoạn 2014 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-9188.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2014-04-24",
+  "files": [
+    {
+      "name": "2014_457 + 458-520_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQRMdcyuCBHfrqH_OlhqmE4vRPLSf9e-w6SaqIy7kmDQpZv6vyw0NX1wqwvgUL0Bw&file_name=2014_457+%2b+458-520_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9198/2014_457---458-520_QĐ-TTg.pdf",
+      "sha256": "c67aea935654813ff2d33463cb87e0b02983a084180b2fbe2555779682268c90",
+      "bytes": 557578,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12489",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2015-tt-bct-12489.htm",
+  "fetched_at": "2026-12-14T12:08:11.253241833Z",
+  "page_sha256": "93d7eee49b4ee727b6a2fea0fd84c63f7cc0d531c4578a3e952d0bb49799b757",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/05/2015",
+    "Ngày hiệu lực": "27/05/2015",
+    "Người ký": "VŨ HUY HOÀNG",
+    "Số, ký hiệu": "08/2015/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu theo hạn ngạch thuế quan năm 2015 mặt hàng đường có xuất xứ từ Cộng hòa Dân chủ Nhân dân Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-12487.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2015-06-09",
+  "files": [
+    {
+      "name": "2015_589 + 590-08_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr7iWjg0OgKvHQFzsuWU5Ho9SOH1Oixg44Z2hAO-Ltl4eVVVWSHwpChwZxyXgkBFx&file_name=2015_589+%2b+590-08_2015_TT-BCT.pdf",
+      "path": "raw/congbao/12489/2015_589---590-08_2015_TT-BCT.pdf",
+      "sha256": "c03d0fed323daf11bc054daa9c38fcfc2955ea929a62cdcb3c7a98d5f800096c",
+      "bytes": 304010,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17580",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2011-tt-bkhdt-17580.htm",
+  "fetched_at": "2026-12-14T09:41:20.922813927Z",
+  "page_sha256": "d104bab3b65a1f3167cd208eba71dd639945580c09cb6de13cc4c4775f8c1aa5",
+  "attrs": {
+    "Công báo": "61 + 62",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/01/2011",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "VÕ HỒNG PHÚC",
+    "Số, ký hiệu": "01/2011/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết kiểm tra về công tác đấu thầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/61-62-7018.htm",
+  "cong_bao_title": "Công báo số 61 + 62 ngày 2011-01-19",
+  "files": [
+    {
+      "name": "2011_61 + 62-01_2011_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReCVOlQzh4rb8VTDLKxFXL2SeUoyNCf5ZnudUnyrq5LZrl8O0u46cBFWeF9V_h_0bgu4YhrDyRYfNhMxpj_FG2A~~&file_name=2011_61+%2b+62-01_2011_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/17580/2011_61---62-01_2011_TT-BKHĐT.pdf",
+      "sha256": "fc204e4e3d66f3b73660c9e8d685caedca0fe5d4ccb9364759e2c2ef46bc292e",
+      "bytes": 420315,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

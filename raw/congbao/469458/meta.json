@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469458",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2026-tt-ttcp-469458.htm",
+  "fetched_at": "2026-12-14T04:30:42.799037368Z",
+  "page_sha256": "5bf90f4743fdd2a48970d0c9a43908d7b802a16609957f182faf6a6aa4c24ebf",
+  "attrs": {
+    "Công báo": "272",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/04/2026",
+    "Ngày hiệu lực": "15/06/2026",
+    "Người ký": "Lê Tiến Đạt",
+    "Số, ký hiệu": "01/2026/TT-TTCP",
+    "Trích yếu": "Quy định xét tặng Kỷ niệm chương \"Vì sự nghiệp thanh tra\""
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/272-47190.htm",
+  "cong_bao_title": "Công báo số 272 ngày 2026-05-14",
+  "files": [
+    {
+      "name": "2026_272_01/2026/TT-TTCP.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwX6lSg2w9uB5ElIsWeMJkkSwX_TLkL5UtcCePPA7oHP6SCK9491zpqWOY0R7eS1l4nW8IN5RZHJ-uKBZzEf8I7Q~~&file_name=2026_272_01%2f2026%2fTT-TTCP.docx",
+      "path": "raw/congbao/469458/2026_272_01-2026-TT-TTCP.docx",
+      "sha256": "0a3b8bd86b5aaf0df4e11f0309ad90176d6403d96d2acc316ec5274678085696",
+      "bytes": 107295,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_272_01/2026/TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwX6lSg2w9uB5ElIsWeMJkkSIiqki9MZDva9dv-UGJSC5jcBoqNJ4v8GRjCOECrUAFxXHnOqiyvRFI9UntDQH7wQ~~&file_name=2026_272_01%2f2026%2fTT-TTCP.pdf"
+    }
+  ]
+}

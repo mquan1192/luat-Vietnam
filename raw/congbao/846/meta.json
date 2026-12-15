@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "846",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-01-2013-qd-ttg-846.htm",
+  "fetched_at": "2026-12-14T12:41:39.397402060Z",
+  "page_sha256": "4cbc27b063dc9b9794ecb3c97bf2fa1a29bb091cc326f5c38098d30d0c3c33bd",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "07/01/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "01/2013/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế lập, sử dụng và quản lý Quỹ tích lũy trả nợ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-837.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2013-01-20",
+  "files": [
+    {
+      "name": "2013_33 + 34-01_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReCFw9ZWLrTvMEw8KThHRjF-mRyvnmTinK0U_cpHmCSiT5n5HaLZLfG5xN5MmO4nX&file_name=2013_33+%2b+34-01_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/846/2013_33---34-01_2013_QĐ-TTg.pdf",
+      "sha256": "eaeb7b80f6cd4a2a8409bc5ee53d795fd69a96b85fe094d909f3272e305575bf",
+      "bytes": 253476,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

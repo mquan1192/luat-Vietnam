@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3013",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-133-2010-tt-btc-3013.htm",
+  "fetched_at": "2026-12-14T14:41:40.088961012Z",
+  "page_sha256": "578570cb7f32c1c496ccfd2c6735d2291f42536649287b29317395e7b6d06bda",
+  "attrs": {
+    "Công báo": "566 + 567",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2010",
+    "Ngày hiệu lực": "24/10/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "133/2010/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi một số mặt hàng tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/566-567-3001.htm",
+  "cong_bao_title": "Công báo số 566 + 567 ngày 2010-09-27",
+  "files": [
+    {
+      "name": "2010_566 + 567-133_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIZVTiyZ2aSBc2gxW6wkHl3heSuaHjWiCpqCNrojQp50pl-aNZY0ESKmncKUf4Oh_&file_name=2010_566+%2b+567-133_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3013/2010_566---567-133_2010_TT-BTC.pdf",
+      "sha256": "86646d5452b9944f932bbf9c65eab3a50e1e7c8cb5d71a2f4860162d4a7ef534",
+      "bytes": 553015,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

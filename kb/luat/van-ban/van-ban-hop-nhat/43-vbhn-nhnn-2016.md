@@ -19,6 +19,8 @@ fetched_at: 2026-12-13T14:25:59.658275115+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | NGUYỄN ĐỒNG TIẾN |
 | Trích yếu | hợp nhất Nghị định về thanh toán không dùng tiền mặt. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

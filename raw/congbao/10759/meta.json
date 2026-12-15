@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10759",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-182-2013-tt-btc-10759.htm",
+  "fetched_at": "2026-12-14T13:12:00.631892488Z",
+  "page_sha256": "29c0ac84179436b17e76ecea11fdfefb0f28c6e58c56dafa2d6edac255ab6009",
+  "attrs": {
+    "Công báo": "933 + 934",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2013",
+    "Ngày hiệu lực": "20/01/2014",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "182/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng, ban hành quy chuẩn kỹ thuật quốc gia hàng dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/933-934-10758.htm",
+  "cong_bao_title": "Công báo số 933 + 934 ngày 2013-12-25",
+  "files": [
+    {
+      "name": "2013_933 + 934-182_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa1VGSsUe5fmzezTdnPcVpoq3typ1cQQ9-RvT2jqkKJKb7MJLBuRdRAheSj_9qfzxDntykjLcVcRd65sjw3ZVBQ~~&file_name=2013_933+%2b+934-182_2013_TT-BTC.pdf",
+      "path": "raw/congbao/10759/2013_933---934-182_2013_TT-BTC.pdf",
+      "sha256": "3a243674141b00494b26de0404b1b786efe3fee6eae9538f47887bbc8f8f7d86",
+      "bytes": 499738,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

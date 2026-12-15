@@ -40,5 +40,39 @@
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "100/2015/QH13",
+      "id": "congbao-18442"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "101/2015/QH13",
+      "id": "congbao-18457"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "94/2015/QH13",
+      "id": "congbao-18437"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "99/2015/QH13",
+      "id": "congbao-18445"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "41/2017/QH14",
+      "id": "congbao-24114"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

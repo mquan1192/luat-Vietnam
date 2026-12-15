@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19780",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2016-tt-btnmt-19780.htm",
+  "fetched_at": "2026-12-14T11:28:53.850406564Z",
+  "page_sha256": "7789aee9847f1f231edd9dca974494a85bd7fe65bf9fbfaff584cf37fae37e29",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "05/2016/TT-BTNMT",
+    "Trích yếu": "quy định nội dung quan trắc khí tượng thủy văn đối với trạm thuộc mạng lưới trạm khí tượng thủy văn quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-19779.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2016-06-14",
+  "files": [
+    {
+      "name": "05_2016_TT-BTNMT(14269).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMImVCEoc-TxQIZodlBV3-pgdpz-GA6bJD3ISqiW5tk_JHlUHnGjcm9KpyT92c_5j&file_name=05_2016_TT-BTNMT(14269).pdf",
+      "path": "raw/congbao/19780/05_2016_TT-BTNMT-14269-.pdf",
+      "sha256": "90c9d33ebc0f61c20a417a36fc55901ee13a36fc0cfa67a945b6034db2dabc52",
+      "bytes": 419786,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

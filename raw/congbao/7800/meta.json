@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7800",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2011-tt-btc-7800.htm",
+  "fetched_at": "2026-12-14T12:49:59.770933473Z",
+  "page_sha256": "3549c4d535cefcf5f7d2847c2dbc56f04f8101f56d030ba34766a757c22a7781",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/02/2011",
+    "Ngày hiệu lực": "26/03/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "15/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn thành lập, tổ chức, hoạt động, quản lý và sử dụng Quỹ phát triển khoa học và công nghệ của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-7780.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2011-02-26",
+  "files": [
+    {
+      "name": "2011_105 + 106-15_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6iHfDw-OPL0cF9Gg9LeEylEm5qXxCs-gbqbaXjCPxcNKbnzMvNIxcb2Suw_hmxre&file_name=2011_105+%2b+106-15_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7800/2011_105---106-15_2011_TT-BTC.pdf",
+      "sha256": "fa6046ab25bf29fe68ef5100eee7bc26425ea3ed2fe4ef90f3a950f849ca407d",
+      "bytes": 316454,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

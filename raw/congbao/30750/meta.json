@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30750",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-92-2019-tt-btc-30750.htm",
+  "fetched_at": "2026-12-14T07:11:34.007543787Z",
+  "page_sha256": "aefb79e2ca2d3278a37d314ab3c1a928004a73c82a500653a0c18000824a989e",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "92/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều tại Thông tư số 72/2014/TT-BTC ngày 30 tháng 5 năm 2014 quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-30747.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2020-02-26",
+  "files": [
+    {
+      "name": "2020_241 + 242_92-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa97IyxUYUYv7PkzGdZARpJ5yeZ7EXYTnwDMqKb8B5dMHXDAWOPg57O1fRni6dN82rCfYgdVLpuE6_jv3EhHeoA~~&file_name=2020_241+%2b+242_92-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_241 + 242_92-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa97IyxUYUYv7PkzGdZARpMV5VHvD1ZMHkj7dmf5u4TJ1ZCQVsykIznx6MvYNX0EnftaRhrsBUNn1DBI2FKWFSQ~~&file_name=2020_241+%2b+242_92-2019-TT-BTC.doc",
+      "path": "raw/congbao/30750/2020_241---242_92-2019-TT-BTC.doc",
+      "sha256": "5cccbcf6db503134f52600d893acbdec86fde8c24d82065d81a8b08fa6be163d",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

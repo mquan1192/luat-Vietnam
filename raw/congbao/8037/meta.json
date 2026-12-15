@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8037",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-608-qd-ttg-8037.htm",
+  "fetched_at": "2026-12-14T14:59:13.532649630Z",
+  "page_sha256": "c9370f05a09614ee1eb40995176fcb7f00ca93950805e0e6f6a58040828db11d",
+  "attrs": {
+    "Công báo": "387 + 388",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "25/05/2012",
+    "Ngày hiệu lực": "25/05/2012",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "608/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chiến lược quốc gia phòng, chống HIV/AIDS đến năm 2020 và tầm nhìn 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/387-388-16036.htm",
+  "cong_bao_title": "Công báo số 387 + 388 ngày 2012-06-10",
+  "files": [
+    {
+      "name": "2012_387 + 388-608_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3tmAmepZ2J2akKrvHa8ALar7SiPDKVnYW0ieMUMs7ijkg3VRgcGgL8V-sL8ECXuU&file_name=2012_387+%2b+388-608_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8037/2012_387---388-608_QĐ-TTg.pdf",
+      "sha256": "a047645702f64d505bdcf26cda8ba346687ec72f4f3699d71b1467d48988cbdd",
+      "bytes": 301195,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

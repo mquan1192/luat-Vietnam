@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2169",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-187-2014-ttlt-btc-bca-2169.htm",
+  "fetched_at": "2026-12-14T14:55:31.825150752Z",
+  "page_sha256": "d73e7ef3914579f1dc527a555e73c94cdbad87248a0dcf5aafffdcbc42d19ec9",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ CÔNG AN - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "09/12/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "187/2014/TTLT-BTC-BCA",
+    "Trích yếu": "hướng dẫn phối hợp thực hiện công tác bảo đảm an ninh và an toàn tiền, tài sản trong hệ thống Kho bạc Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-2149.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2015-01-01",
+  "files": [
+    {
+      "name": "2015_01 + 02-187_2014_TTLT-BTC-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPH6VzJnM2EB46NPD8EG0lLQQkw23xfvwZcnpFgAuc0GhUO9GObNWOGQNbBf_buAdJ21IGoMeM_-g_miTItNxOA~~&file_name=2015_01+%2b+02-187_2014_TTLT-BTC-BCA.pdf",
+      "path": "raw/congbao/2169/2015_01---02-187_2014_TTLT-BTC-BCA.pdf",
+      "sha256": "8d4cd35ae2ff16625f981579adeb27a7379f8d8bfb8f1b0a175bd45b48bf84d9",
+      "bytes": 327606,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1475,5 +1475,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "05/2017/QH14",
+      "id": "congbao-24234"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "36/2005/QH11",
+      "id": "vanban-14765"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

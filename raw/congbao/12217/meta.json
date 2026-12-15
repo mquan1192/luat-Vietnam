@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12217",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2014-tt-bct-12217.htm",
+  "fetched_at": "2026-12-14T12:53:57.443979237Z",
+  "page_sha256": "6b70dddc225917075e6c7ded3fe3bd056831495086d292b4459b098cd7a33c83",
+  "attrs": {
+    "Công báo": "745 + 746",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/07/2014",
+    "Ngày hiệu lực": "10/09/2014",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "23/2014/TT-BCT",
+    "Trích yếu": "quy định trình tự lập, thẩm định và phê duyệt Hợp đồng thiết kế, chế tạo trong nước thiết bị phụ nhà máy nhiệt điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/745-746-12208.htm",
+  "cong_bao_title": "Công báo số 745 + 746 ngày 2014-08-10",
+  "files": [
+    {
+      "name": "2014_745 + 746-23_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWmCoXWGLfQjEIwUjFjuiiWMffBklSSkCUneGb4GjoDqVLvEkQmNaI0riUq83J6Oh&file_name=2014_745+%2b+746-23_2014_TT-BCT.pdf",
+      "path": "raw/congbao/12217/2014_745---746-23_2014_TT-BCT.pdf",
+      "sha256": "b1ce357d840194b5df6123904c84107da6d25a89ed8043a75e47b8ba04a05076",
+      "bytes": 399520,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

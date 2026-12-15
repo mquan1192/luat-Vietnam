@@ -2145,5 +2145,17 @@
         "Bản kết quả điện tử hợp lệ có giá trị pháp lý tương đương bản kết quả giấy theo quy định hiện hành."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "158/2024/NĐ-CP",
+      "id": "congbao-43540"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

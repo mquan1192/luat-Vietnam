@@ -574,5 +574,17 @@
         "| ĐẠI DIỆN CHÍNH QUYỀN ĐỊA PHƯƠNG/TỔ CHỨC KHAI THÁC CÔNG TRÌNH THỦY LỢI (Ký tên, đóng dấu) | ĐẠI DIỆN BỘ/ SỞ NÔNG NGHIỆP VÀ MÔI TRƯỜNG (Ký tên, đóng dấu) | ĐẠI DIỆN SỞ TÀI CHÍNH (Ký tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "96/2018/NĐ-CP",
+      "id": "congbao-26921"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

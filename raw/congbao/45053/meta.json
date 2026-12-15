@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45053",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2025-tt-bqp-45053.htm",
+  "fetched_at": "2026-12-14T05:00:38.353909810Z",
+  "page_sha256": "4966a6eaebbcbf5cd7064d4d56f8909e737523cbc676258998baf376c64dba22",
+  "attrs": {
+    "Công báo": "773 + 774",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/06/2025",
+    "Ngày hiệu lực": "21/07/2025",
+    "Người ký": "THƯỢNG TƯỚNG LÊ HUY VỊNH",
+    "Số, ký hiệu": "39/2025/TT-BQP",
+    "Trích yếu": "ban hành Danh mục tiêu chuẩn, quy chuẩn kỹ thuật đối với tàu bay không người lái, phương tiện bay khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/773-774-45049.htm",
+  "cong_bao_title": "Công báo số 773 + 774 ngày 2025-06-23",
+  "files": [
+    {
+      "name": "2025_773 + 774_39-2025-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjWxSlYJ8zp_DWbGGnHVm-r_J8A9mgEuWskxpN5X0iPrtw9gw2oVGbjVVP0fHJzbtf6FqsXjThtR0Pur3QvFrJA~~&file_name=2025_773+%2b+774_39-2025-TT-BQP.pdf"
+    },
+    {
+      "name": "2025_773 + 774_39-2025-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjWxSlYJ8zp_DWbGGnHVm-qS60OAba1pJKdWikgdYqGpNTdNiDUz0Wy9WTSv_sSC2TfzaLiV3fGyDCL6QR7S0QQ~~&file_name=2025_773+%2b+774_39-2025-TT-BQP.doc",
+      "path": "raw/congbao/45053/2025_773---774_39-2025-TT-BQP.doc",
+      "sha256": "01ee0c3c02d1b21ee201e53aedd7b843d64f29810f858ba208e8f3050cf98d1b",
+      "bytes": 20840448,
+      "content_type": "application/msword"
+    }
+  ]
+}

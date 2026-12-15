@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30801",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-bkhcn-30801.htm",
+  "fetched_at": "2026-12-14T07:18:45.988853086Z",
+  "page_sha256": "ec97e04b4e77b22b98723570ec4c7253c703b2f610205c9206440e295cdebeba",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2019",
+    "Ngày hiệu lực": "20/06/2020",
+    "Người ký": "PHẠM CÔNG TẠC",
+    "Số, ký hiệu": "22/2019/TT-BKHCN",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia đối với thiết bị X - quang chụp vú và thiết bị xạ trị áp sát nạp nguồn sau bằng điều khiển từ xa dùng trong y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-30799.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2020-03-04",
+  "files": [
+    {
+      "name": "2020_257 + 258_22-2019-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJMBbqPGHs6zeOJUTIznF3mAyqlfXnPFFe2ebBbCNopjbM5nQkZeGMRusGMUc21tcJc00xINN5rRqLA3QUrfhDQ~~&file_name=2020_257+%2b+258_22-2019-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2020_257 + 258_22-2019-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJMBbqPGHs6zeOJUTIznF3uw1th3tyR2pZzm8PRWPjPyJ10V9w4nmrMXznNsP_tlKbv1yxlG3srks350sCk6aoQ~~&file_name=2020_257+%2b+258_22-2019-TT-BKHCN.doc",
+      "path": "raw/congbao/30801/2020_257---258_22-2019-TT-BKHCN.doc",
+      "sha256": "3a49114305698c94db2ee156be1f9649fc3bcd08203301a454225b4ae1aa519c",
+      "bytes": 5947392,
+      "content_type": "application/msword"
+    }
+  ]
+}

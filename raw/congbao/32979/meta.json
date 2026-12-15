@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32979",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2020-tt-nhnn-32979.htm",
+  "fetched_at": "2026-12-14T06:45:16.920281568Z",
+  "page_sha256": "b213ded04e63287de51bde97cde34a27864d9f6b7c8e6a0752d5040f02a74e0e",
+  "attrs": {
+    "Công báo": "111 + 112",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/03/2021",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "25/2020/TT-NHNN",
+    "Trích yếu": "quy định Quy trình luân chuyển, kiểm soát, đối chiếu và tập hợp chứng từ kế toán trong hệ thống “Ngân hàng lõi, kế toán, lập ngân sách và tích hợp hệ thống” tại Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/111-112-32978.htm",
+  "cong_bao_title": "Công báo số 111 + 112 ngày 2021-01-23",
+  "files": [
+    {
+      "name": "2021_111 + 112_25-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTp6uJWRiyd5ZWBP7bK6R8xvPexLX1_ujimTLflcZ95YdOcEqHEVimAom7PgCr88Ias-PAjU1zVzDT5wDywEzyA~~&file_name=2021_111+%2b+112_25-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_111 + 112_25-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTp6uJWRiyd5ZWBP7bK6R8xub4gLK3_tONqOrkvcSKS5VlTHYaw0QaLmnE0jKBJl0IgtEfbIDjNbifI_y9ILCzQ~~&file_name=2021_111+%2b+112_25-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32979/2021_111---112_25-2020-TT-NHNN.doc",
+      "sha256": "d70b979833d3758280cf0baad87cc67c34563f12b106aeada84a00a546959914",
+      "bytes": 1474560,
+      "content_type": "application/msword"
+    }
+  ]
+}

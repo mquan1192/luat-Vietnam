@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30029",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2019-tt-bgddt-30029.htm",
+  "fetched_at": "2026-12-14T07:20:40.794551159Z",
+  "page_sha256": "c885a4c0dd709973a10eeb4a4b6bebfe3e2d073b4ee110cb359c2d8c9f0f3e0a",
+  "attrs": {
+    "Công báo": "929 + 930",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2019",
+    "Ngày hiệu lực": "15/01/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "20/2019/TT-BGDĐT",
+    "Trích yếu": "bãi bỏ các quy định về kiểm tra và cấp chứng chỉ ngoại ngữ theo chương trình giáo dục thường xuyên tại Quyết định số 30/2008/QĐ-BGDĐT ngày 06 tháng 6 năm 2008 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Quy định về tổ chức đào tạo, bồi dưỡng, kiểm tra và cấp chứng chỉ ngoại ngữ, tin học theo chương trình giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/929-930-30025.htm",
+  "cong_bao_title": "Công báo số 929 + 930 ngày 2019-12-06",
+  "files": [
+    {
+      "name": "2019_929 + 930_20-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3bO2nMm5XP2kTNY8cZzye1GLcW9Q5w0Sd2vhm-ujxYm8yNa8I3VlDc7tUtL0BsrdhFbvfcmVMnnGHbi0iZP4YA~~&file_name=2019_929+%2b+930_20-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_929 + 930_20-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3bO2nMm5XP2kTNY8cZzye45yoqE7kwC1v_k_w9VeO8LOYpG3-r33m4eTnGrJFxyhCEBluhFm6j9HMBVrMRGFWg~~&file_name=2019_929+%2b+930_20-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/30029/2019_929---930_20-2019-TT-BGDĐT.doc",
+      "sha256": "153416a5917a22ef3c3f1ec78ea79fce51603de954e7d3175b17e9662d93b19c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

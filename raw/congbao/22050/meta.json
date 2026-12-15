@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22050",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-218-2016-tt-bqp-22050.htm",
+  "fetched_at": "2026-12-14T09:19:25.572776052Z",
+  "page_sha256": "78bf8f59e2cee112dd569e6310e8c809077a45d8476b058a44aea42b749c0175",
+  "attrs": {
+    "Công báo": "91 + 92",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "218/2016/TT-BQP",
+    "Trích yếu": "quy định cấp, quản lý, sử dụng Giấy chứng minh sĩ quan; Chứng minh quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng; Thẻ hạ sĩ quan, binh sĩ tại ngũ; Thẻ sĩ quan dự bị; Thẻ quân nhân chuyên nghiệp và hạ sĩ quan, binh sĩ dự bị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/91-92-22044.htm",
+  "cong_bao_title": "Công báo số 91 + 92 ngày 2017-01-25",
+  "files": [
+    {
+      "name": "218_2016_TT-BQP(16570).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyGR1LEf6IQrlEPmsZsAA4dWgj-XkccI1lv88E9rMXqvhW-ZZtehOvczskMwECS6F&file_name=218_2016_TT-BQP(16570).pdf",
+      "path": "raw/congbao/22050/218_2016_TT-BQP-16570-.pdf",
+      "sha256": "cb5cbbf8b69f38edf7848e8d0c97252bc368a98604a0adf7033472a1191b17dd",
+      "bytes": 18906152,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

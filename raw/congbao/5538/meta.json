@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5538",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-673-qd-ttg-5538.htm",
+  "fetched_at": "2026-12-14T13:26:36.824627034Z",
+  "page_sha256": "09d441e7f341091a21ddf0895d56f816417445b47e99c4d5eb65b92455b1ab49",
+  "attrs": {
+    "Công báo": "291 + 292",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/05/2011",
+    "Ngày hiệu lực": "10/05/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "673/QĐ-TTg",
+    "Trích yếu": "về việc Hội Nông dân Việt Nam trực tiếp thực hiện một số chương trình, đề án phát triển kinh tế, văn hóa, xã hội nông thôn giai đoạn 2011 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/291-292-10266.htm",
+  "cong_bao_title": "Công báo số 291 + 292 ngày 2011-05-20",
+  "files": [
+    {
+      "name": "2011_291 + 292-673_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_oKMxiCqKBLF1QO8vgS_dsKH_aocFBNXXI9ote96A6yFMWd_qNXunv-bNxeILT-i&file_name=2011_291+%2b+292-673_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5538/2011_291---292-673_QĐ-TTg.pdf",
+      "sha256": "241a00912d9fd6b527d01cfda7caa42fa7dc219cf1038a9c0859677392f8328f",
+      "bytes": 291961,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

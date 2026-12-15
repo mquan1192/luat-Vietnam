@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31457",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2020-tt-bgddt-31457.htm",
+  "fetched_at": "2026-12-14T07:07:11.855853508Z",
+  "page_sha256": "cde7bf69be6d6e6a39ac27b71eaeeed68e80a453810856528d26e0fba653e87d",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "11/2020/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn thực hiện dân chủ trong hoạt động của cơ sở giáo dục công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-31453.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2020-06-08",
+  "files": [
+    {
+      "name": "2020_635 + 636_11-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYTEFwKyk09crtGYDsDmrXNE8OfVPQ2onqZ_ne5pLp70VxH9cJKud7s_MrY0aJvH9mUuULVbqC_Yl50Fj4VmKbA~~&file_name=2020_635+%2b+636_11-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_635 + 636_11-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYTEFwKyk09crtGYDsDmrXH6TiVNsnllAD_GfDLV8FaEhOjnAPMG0hBXLPgZ81RtREJW7Kdai--OJ7Vof4AGoVw~~&file_name=2020_635+%2b+636_11-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31457/2020_635---636_11-2020-TT-BGDĐT.doc",
+      "sha256": "0ec04951115bb60a58f9bc820ef8ec461c856c987af151b49c5987a71e89a713",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

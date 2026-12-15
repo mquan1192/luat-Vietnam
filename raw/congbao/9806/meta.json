@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9806",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2011-tt-vpcp-9806.htm",
+  "fetched_at": "2026-12-14T14:29:39.407580853Z",
+  "page_sha256": "be1cda0b513ad9508d2098bceaf4c44e2acf8599e5ffd476654f21a9bbd355bb",
+  "attrs": {
+    "Công báo": "249 + 250",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/04/2011",
+    "Ngày hiệu lực": "15/06/2011",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "03/2011/TT-VPCP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Nghị định số 100/2010/NĐ-CP ngày 28 tháng 9 năm 2010 của Chính phủ về Công báo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-250-9802.htm",
+  "cong_bao_title": "Công báo số 249 + 250 ngày 2011-05-09",
+  "files": [
+    {
+      "name": "2011_249 + 250-03_2011_TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK7VjE_-_4ee-Qv-UEPa-ploaQ-_KFHq7n_-a-9BBR23cwuv-kcWM-O1fFHNXO07S&file_name=2011_249+%2b+250-03_2011_TT-VPCP.pdf",
+      "path": "raw/congbao/9806/2011_249---250-03_2011_TT-VPCP.pdf",
+      "sha256": "0f564995053fc10f19e7a4447b7d00d82741ffdabe4d9c9a17344f75cd359b66",
+      "bytes": 450248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

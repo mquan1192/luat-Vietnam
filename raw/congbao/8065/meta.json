@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8065",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2011-tt-btc-8065.htm",
+  "fetched_at": "2026-12-14T13:50:34.301097491Z",
+  "page_sha256": "576398275d141f3992ecd4530839709527aa3f2bde32ba793a86db40fafd4c3f",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/02/2011",
+    "Ngày hiệu lực": "10/04/2011",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "21/2011/TT-BTC",
+    "Trích yếu": "quy định quản lý và sử dụng kinh phí chăm sóc sức khỏe ban đầu cho người cao tuổi tại nơi cư trú; chúc thọ, mừng thọ và biểu dương, khen thưởng người cao tuổi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-8269.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2011-03-10",
+  "files": [
+    {
+      "name": "2011_119 + 120-21_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHp-60GSSCriF0wZ3l5OSn4VkzK1xgo-isFZKNYfaBc99f9CUKMPQU0zLSLjMGcgb&file_name=2011_119+%2b+120-21_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8065/2011_119---120-21_2011_TT-BTC.pdf",
+      "sha256": "bba01878834b27da5c159ddb57092cc85d36423af8c15767906142391569a0a3",
+      "bytes": 285924,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

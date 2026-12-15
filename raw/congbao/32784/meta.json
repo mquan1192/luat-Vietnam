@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32784",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2020-tt-btp-32784.htm",
+  "fetched_at": "2026-12-14T06:53:34.219930751Z",
+  "page_sha256": "73bafd744ea86324eee019fa3416dfe419245cc37e9327f368b882d6d78409fa",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/12/2020",
+    "Ngày hiệu lực": "01/02/2021",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "06/2020/TT-BTP",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 08/2018/TT-BTP ngày 20 tháng 6 năm 2018 của Bộ trưởng Bộ Tư pháp hướng dẫn một số vấn đề về."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-32782.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2021-01-03",
+  "files": [
+    {
+      "name": "2021_11 + 12_06-2020-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJBgyMdoHm9dGv69ozKwT2DMz1Xv3wcV0RvUBxoLhcK7Rm0VeHwvXrAcTwMmsNxNXJaV3JqjvYCU4fKInhP4nHw~~&file_name=2021_11+%2b+12_06-2020-TT-BTP.pdf"
+    },
+    {
+      "name": "2021_11 + 12_06-2020-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJBgyMdoHm9dGv69ozKwT2OXOuAtC51BkK2EUxRqPnlfcBbrbN55PYAzzoqUkNJ0dx7IreZPNmoziaIL8xjr7Ow~~&file_name=2021_11+%2b+12_06-2020-TT-BTP.doc",
+      "path": "raw/congbao/32784/2021_11---12_06-2020-TT-BTP.doc",
+      "sha256": "2c9961d9df96ac0a9bb429880b557cdaf8d91bf114b68010c8901f6de3be6a84",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

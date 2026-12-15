@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-54-vbhn-vpqh-469184.htm
 fetched_at: 2026-12-13T05:40:44.210990889+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
 ---
 
 # Văn bản hợp nhất số 54/VBHN-VPQH: hợp nhất Luật Hải quan
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:40:44.210990889+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Hải quan |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

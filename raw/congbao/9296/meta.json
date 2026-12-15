@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9296",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2012-qd-ttg-9296.htm",
+  "fetched_at": "2026-12-14T11:36:30.848438392Z",
+  "page_sha256": "7cd05955e181d1357a0b50bec2dd48acb62b5a1e7249537a68cd349b2be9b720",
+  "attrs": {
+    "Công báo": "251 + 252",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/03/2012",
+    "Ngày hiệu lực": "15/04/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/2012/QĐ-TTg",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quyết định số 139/2002/QĐ-TTg ngày 15 tháng 10 năm 2002 của Thủ tướng Chính phủ về khám, chữa bệnh cho người nghèo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/251-252-15013.htm",
+  "cong_bao_title": "Công báo số 251 + 252 ngày 2012-03-12",
+  "files": [
+    {
+      "name": "2012_251 + 252-14_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbAV4AgRqBRhuO-3HEAbEhMtwn-9yInHu_S4AB_jgd4xD9eheJC8nWdP8KpAYRDMP&file_name=2012_251+%2b+252-14_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9296/2012_251---252-14_2012_QĐ-TTg.pdf",
+      "sha256": "0bdbbe126d796e0860c54813f4dd33db71212a233ce5f20f7c9b725908c642b9",
+      "bytes": 225994,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

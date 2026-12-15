@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28146",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2018-tt-nhnn-28146.htm",
+  "fetched_at": "2026-12-14T07:37:44.293769594Z",
+  "page_sha256": "f1d9a9c69650e7122ed119986250d1f0e98edd412736d9324c45d0fd0f28b45c",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2018",
+    "Ngày hiệu lực": "05/07/2019",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "48/2018/TT-NHNN",
+    "Trích yếu": "quy định về tiền gửi tiết kiệm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-28144.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2019-01-27",
+  "files": [
+    {
+      "name": "2019_97 + 98_48-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRyuXU-AmMV5RkvwYVCRWSrqPkPl2OjCrn3wtDm8RLe7ZwarspTsWyp6JobsuByQoeg9TIAgTVNZOgD3q45UC8Q~~&file_name=2019_97+%2b+98_48-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_97 + 98_48-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRyuXU-AmMV5RkvwYVCRWSjJbfkgIOGbv0l5sm4ia_oJXjnHonWB_FF3ifWyo394voUzmCxaM8f609S10Cwt0UQ~~&file_name=2019_97+%2b+98_48-2018-TT-NHNN.doc",
+      "path": "raw/congbao/28146/2019_97---98_48-2018-TT-NHNN.doc",
+      "sha256": "c3d7d058acdbac7dfbfe09af5d820b8f23c1f61e350cfd7ce2331d66d34aba27",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2685",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2013-tt-bct-2685.htm",
+  "fetched_at": "2026-12-14T13:32:43.272454166Z",
+  "page_sha256": "141e7a7dc3c29aa5bb0d6d6d2e2565e9f6da0fc45e31b66c6e589a8b19e273c3",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2013",
+    "Ngày hiệu lực": "08/02/2013",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "04/2013/TT-BCT",
+    "Trích yếu": "quy định về nguyên tắc điều hành hạn ngạch thuế quan nhập khẩu đối với mặt hàng đường, muối, trứng gia cầm năm 2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-2675.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2013-02-28",
+  "files": [
+    {
+      "name": "2013_129 + 130-04_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRptKawWs_S3TOUqZ7gkkxgq9Zb5N3hPuHnJu4ud3aUhq8DPmJh1tXSgmmxwBl7A0B&file_name=2013_129+%2b+130-04_2013_TT-BCT.pdf",
+      "path": "raw/congbao/2685/2013_129---130-04_2013_TT-BCT.pdf",
+      "sha256": "8e3b3bca95357c228931a6c0d19c0782faee7a3a0277e2a5615b6e27521e1020",
+      "bytes": 218866,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

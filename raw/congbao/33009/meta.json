@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33009",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2020-tt-bkhcn-33009.htm",
+  "fetched_at": "2026-12-14T06:53:44.197670426Z",
+  "page_sha256": "8e5b29a539054526084f6db16d59396a582deba6d8ded1e9af1730aef33f56d3",
+  "attrs": {
+    "Công báo": "123 + 124",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/12/2020",
+    "Ngày hiệu lực": "15/01/2021",
+    "Người ký": "LÊ XUÂN ĐỊNH",
+    "Số, ký hiệu": "06/2020/TT-BKHCN",
+    "Trích yếu": "quy định chi tiết và biện pháp thi hành một số điều Nghị định số 132/2008/NĐ-CP ngày 31 tháng 12 năm 2008, Nghị định số 74/2018/NĐ-CP ngày 15 tháng 5 năm 2018, Nghị định số 154/2018/NĐ-CP."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-33006.htm",
+  "cong_bao_title": "Công báo số 123 + 124 ngày 2021-01-28",
+  "files": [
+    {
+      "name": "2021_123 + 124_06-2020-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVYAWyn_XrSUu4khamgaszrchoaHMOHozb_9Is-nK_J4-8Bw2gQo9js4PMLHoQHhnzlm66AbBIxU7KGwVFayulg~~&file_name=2021_123+%2b+124_06-2020-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2021_123 + 124_06-2020-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVYAWyn_XrSUu4khamgaszlFwOk20m42lzCHSidFP3bdukGY0QJDTPbdpbZg-sugklEu8Q1WEUz5ZywAxQfRHDQ~~&file_name=2021_123+%2b+124_06-2020-TT-BKHCN.doc",
+      "path": "raw/congbao/33009/2021_123---124_06-2020-TT-BKHCN.doc",
+      "sha256": "cc3ca88ffeab2e8be9e2eaf16c6b436ca8d95a6cb3b70994a9727bdf1f8f259f",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18340",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-179-2015-tt-btc-18340.htm",
+  "fetched_at": "2026-12-14T09:30:48.752295751Z",
+  "page_sha256": "65b279c947ac8e3d7fd410f171208e6ebfa9cde8cd19f5b8d82a819d9354fc4d",
+  "attrs": {
+    "Công báo": "1225+1226",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "179/2015/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 02/2014/TT-BTC 02/01/2014 của Bộ Tài chính hướng dẫn về phí và lệ phí thuộc thẩm quyền quyết định của Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12251226-18339.htm",
+  "cong_bao_title": "Công báo số 1225+1226 ngày 2015-12-25",
+  "files": [
+    {
+      "name": "179_2015_TT-BTC(12915).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR90_X31-jl1AWaziIjqITjYPgd43H6CZcBeJuqVhbZR-OiQ1DwWTb0xJj-eqA6G8A&file_name=179_2015_TT-BTC(12915).pdf",
+      "path": "raw/congbao/18340/179_2015_TT-BTC-12915-.pdf",
+      "sha256": "e5981bc5309998001fc30177b2f584e4b218d82e61c18cbc9cbc83ba5fa352bf",
+      "bytes": 295895,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

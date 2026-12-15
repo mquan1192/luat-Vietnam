@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10008",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-269-qd-btc-10008.htm",
+  "fetched_at": "2026-12-14T12:46:52.854103708Z",
+  "page_sha256": "b5162d22191cd93341c6b1bd3404245465b97479e63f24e49b4c03de7e4564a1",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "11/02/2015",
+    "Ngày hiệu lực": "11/02/2015",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "269/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 147/2014/TT-BTC ngày 08/10/2014 của Bộ Tài chính hướng dẫn một số điều của Quyết định số 58/2013/QĐ-TTg ngày 15/10/2013 của Thủ tướng Chính phủ về ban hành Quy chế thành lập, tổ chức và hoạt động của Quỹ bảo lãnh tín dụng cho doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-10002.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2015-04-20",
+  "files": [
+    {
+      "name": "2015_507 + 508-269_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRglY1VBtsgpVrUKtPtjX6kOCz9U3DMN-h2GgmiqifR_sfrztoJbK4E-DlzEP3Tuu5&file_name=2015_507+%2b+508-269_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/10008/2015_507---508-269_QĐ-BTC.pdf",
+      "sha256": "fe0bc04809f5c1f686110afc767c97f05d7c834683202180ecd46801d3ea75d4",
+      "bytes": 624751,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

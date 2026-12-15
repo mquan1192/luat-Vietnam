@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2448",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2014-tt-nhnn-2448.htm",
+  "fetched_at": "2026-12-14T12:36:14.274710848Z",
+  "page_sha256": "365da79b163c19f53a8e031ed84570a140cff0b97cd8b72e27fddf701f301c63",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2014",
+    "Ngày hiệu lực": "25/12/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "41/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn việc cho vay của Ngân hàng Chính sách xã hội theo Quyết định số 48/2014/QĐ-TTg ngày 28/8/2014 của Thủ tướng Chính phủ về chính sách hỗ trợ hộ nghèo xây dựng nhà ở phòng, tránh bão, lụt khu vực miền Trung."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-2431.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2015-01-03",
+  "files": [
+    {
+      "name": "2015_07 + 08-41_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-4KvMZMiImr-cvfmkVnotBprEylG_jQLwfZSIf7iR0B5WI3Ne-AvPuhPm0Q7-FWt&file_name=2015_07+%2b+08-41_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/2448/2015_07---08-41_2014_TT-NHNN.pdf",
+      "sha256": "b3eb69f7d49c2f9b4f9485a1c4211b0ee0a39b89df66cf424ecb3756dfac02ba",
+      "bytes": 682126,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

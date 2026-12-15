@@ -315,5 +315,17 @@
         "|  | Xây dựng, triển khai “Đề án tăng cường nghiên cứu, phát triển, ứng dụng khoa học công nghệ, nhất là trí tuệ nhân tạo (AI), blockchain và dữ liệu lớn (Big Data), internet vạn vật (IoT) trong khám, chữa bệnh, phòng, chống dịch bệnh, nghiên cứu khoa học, đào tạo, quản lý y tế; bệnh viện thông minh” | Bộ trưởng Bộ Y tế | Bộ Y tế | Bộ Khoa học và Công nghệ | Đề án được cấp có thẩm quyền phê duyệt | Tháng 12/2026 |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "71/NQ-CP",
+      "id": "congbao-44701"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

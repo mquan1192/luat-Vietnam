@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28632",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2019-tt-bgtvt-28632.htm",
+  "fetched_at": "2026-12-14T07:34:44.840694185Z",
+  "page_sha256": "5f99f0319f23d0de969a2860c0541699105e24a1db22f6f25e612a8c472723d6",
+  "attrs": {
+    "Công báo": "323 + 324",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/03/2019",
+    "Ngày hiệu lực": "01/05/2019",
+    "Người ký": "NGUYỄN VĂN CÔNG",
+    "Số, ký hiệu": "10/2019/TT-BGTVT",
+    "Trích yếu": "quy định về phòng, chống thiên tai trong lĩnh vực hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/323-324-28631.htm",
+  "cong_bao_title": "Công báo số 323 + 324 ngày 2019-03-17",
+  "files": [
+    {
+      "name": "2019_323 + 324_10-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTnk6yt6E9AGnSId9JNmtb9Pj5vE6JHRNES17dqT37yVEyFvba0u2F7rxNRdlyykXQ-biklYULawQv6R_uXNGEg~~&file_name=2019_323+%2b+324_10-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_323 + 324_10-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTnk6yt6E9AGnSId9JNmtb6_x4l1ctCVtWG_08sPvFEldMWKJl8Su9y5-DJg5PKY5xvvLeS96CYmIM6iE2MR2RA~~&file_name=2019_323+%2b+324_10-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/28632/2019_323---324_10-2019-TT-BGTVT.doc",
+      "sha256": "2282c80dcbe04bf5ff58686203ba2d5de4d0e1ea1c0053b6842a3a20bb195c4e",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

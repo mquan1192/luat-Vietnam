@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37218",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2022-tt-bnv-37218.htm",
+  "fetched_at": "2026-12-14T06:17:33.527745196Z",
+  "page_sha256": "d32502c2d626562b14702489e1c71adea23062190287ef3dda827cc5123b1a82",
+  "attrs": {
+    "Công báo": "391 + 392",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/05/2022",
+    "Ngày hiệu lực": "23/05/2022",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "05/2022/TT-BNV",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 04/2012/TT-BNV ngày 31 tháng 8 năm 2012 của Bộ trưởng Bộ Nội vụ hướng dẫn về tổ chức và hoạt động của thôn, tổ dân phố."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/391-392-37214.htm",
+  "cong_bao_title": "Công báo số 391 + 392 ngày 2022-06-05",
+  "files": [
+    {
+      "name": "2022_391 + 392_05-2022-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDfDjs17EmlzcE-RliTm2TZByfYkM2IHy940qusHp8E9wadvrG_EXXedniyP_wiMWNq2LU5AEre7NhDQyZTqHZg~~&file_name=2022_391+%2b+392_05-2022-TT-BNV.pdf"
+    },
+    {
+      "name": "2022_391 + 392_05-2022-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDfDjs17EmlzcE-RliTm2TSREkW-hy7xshnwg8Qzml2hBWgZcGJPK3MmeUvpnkXB9Gen25h35yZXcVriXkXf7WA~~&file_name=2022_391+%2b+392_05-2022-TT-BNV.doc",
+      "path": "raw/congbao/37218/2022_391---392_05-2022-TT-BNV.doc",
+      "sha256": "8c06118a3eaa08b025c341346f71056c7227c90fc22c93d27588f873e97bd433",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

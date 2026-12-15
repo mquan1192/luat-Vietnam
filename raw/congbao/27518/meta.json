@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27518",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2018-tt-byt-27518.htm",
+  "fetched_at": "2026-12-14T07:52:54.558628022Z",
+  "page_sha256": "81f5ca2c0799dc9b2c06d5ba378894c73e89cef4bb620448df2c442e4c57c187",
+  "attrs": {
+    "Công báo": "1017 + 1018",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "PHẠM LÊ TUẤN",
+    "Số, ký hiệu": "25/2018/TT-BYT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật trong lĩnh vực y tế do Bộ trưởng Bộ Y tế ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1017-1018-27514.htm",
+  "cong_bao_title": "Công báo số 1017 + 1018 ngày 2018-11-02",
+  "files": [
+    {
+      "name": "2018_1017 + 1018_25-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMJR9Cxl7J9j08nekzXb68C8VSdCmqXGjuEzVyojNrrrRTK9DrpLOhG4ObwTYByZwmxkhaaervDD33CwQc0HgQw~~&file_name=2018_1017+%2b+1018_25-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2018_1017 + 1018_25-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMJR9Cxl7J9j08nekzXb68IYNpBELEOBmJtkmaSAmpTKBIxeU2-WpuMFb1nZ1OAtci07pHrAmrUdU39YOoaBvHw~~&file_name=2018_1017+%2b+1018_25-2018-TT-BYT.doc",
+      "path": "raw/congbao/27518/2018_1017---1018_25-2018-TT-BYT.doc",
+      "sha256": "0b76478dc08b90aaab2b7fe6131e592aa6d813266e04c1cba7a3199830caaf59",
+      "bytes": 8994816,
+      "content_type": "application/msword"
+    }
+  ]
+}

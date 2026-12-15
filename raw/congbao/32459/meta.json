@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32459",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2020-tt-bgddt-32459.htm",
+  "fetched_at": "2026-12-14T06:57:23.411842027Z",
+  "page_sha256": "83b03e411d144f1370cb73d84e3a2a31d270899857e94b0b579f2ef567422ba5",
+  "attrs": {
+    "Công báo": "1097 + 1098",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/11/2020",
+    "Ngày hiệu lực": "19/12/2020",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "43/2020/TT-BGDĐT",
+    "Trích yếu": "ban hành Danh mục thiết bị dạy học tối thiểu lớp 2."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1097-1098-32458.htm",
+  "cong_bao_title": "Công báo số 1097 + 1098 ngày 2020-11-22",
+  "files": [
+    {
+      "name": "2020_1097 + 1098_43-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm02-Y6mejaPuzExIRjI7G0EGjRtaUZYSZME6L6HqepOV9rU57d0pkXVDyvR90vzSpyuQu4NanIXdwG_JneHHWA~~&file_name=2020_1097+%2b+1098_43-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_1097 + 1098_43-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm02-Y6mejaPuzExIRjI7Gy5Oq5F_cp_OvXAH_jjnKHGEVec_VAnOw7sTPEHl6Ixn365eqhWlPGBmHqDA9Ip_pA~~&file_name=2020_1097+%2b+1098_43-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32459/2020_1097---1098_43-2020-TT-BGDĐT.doc",
+      "sha256": "ee85aaebd09db2f56abb62a147c08aebddcb9d12722065d2561d6f8135529b7a",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

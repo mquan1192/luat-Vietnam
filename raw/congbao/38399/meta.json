@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38399",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2022-tt-bgddt-38399.htm",
+  "fetched_at": "2026-12-14T06:00:50.985629141Z",
+  "page_sha256": "8862c3c739772995beb9759d3c2be94680aeb7afa39b13aedc4a521bea02f797",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2022",
+    "Ngày hiệu lực": "12/02/2023",
+    "Người ký": "PHẠM NGỌC THƯỞNG",
+    "Số, ký hiệu": "22/2022/TT-BGDĐT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp, bổ nhiệm và xếp lương viên chức giáo vụ trong trường phổ thông dân tộc nội trú; trường trung học phổ thông chuyên; trường dự bị đại học và trường dành cho người khuyết tật công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-38397.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2023-01-03",
+  "files": [
+    {
+      "name": "2023_01 + 02_22-2022-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2HnplHDojeAVPyQrNeQVg2aBilcP-8ZSlduKUE7wSpeLUGcrFPgKznswrzTOTeTbKpVPPcUBFyJqJ_3S17vYNA~~&file_name=2023_01+%2b+02_22-2022-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_01 + 02_22-2022-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2HnplHDojeAVPyQrNeQVgxh_BkB6bVzQkeeqwv7ZUNu-TAs49ZFWL6Im-G3tZvsEPIBmYEJXK5KgpQR7R7Nztg~~&file_name=2023_01+%2b+02_22-2022-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/38399/2023_01---02_22-2022-TT-BGDĐT.doc",
+      "sha256": "102e66b1c5454fe2b4f4e482daafe0c143b9487704e0904348336894b7af621a",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

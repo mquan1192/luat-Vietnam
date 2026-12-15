@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7672",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2010-tt-bgddt-7672.htm",
+  "fetched_at": "2026-12-14T14:35:29.704085683Z",
+  "page_sha256": "894c23a6f4cd068f4d5f1fd26e1459d786c3dd9ca3cdac7fb6961e1ca9f495dd",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "43/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về việc biên soạn, lựa chọn, thẩm định, duyệt và sử dụng giáo trình trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-7670.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2011-02-14",
+  "files": [
+    {
+      "name": "2011_97 + 98-43_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAtjaoYAkLTxCEUQpoUfERD-lqmk4eHX6RdF_LyRL3pKURnjqFoX4OzFaGx5vpNkd&file_name=2011_97+%2b+98-43_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/7672/2011_97---98-43_2010_TT-BGDĐT.pdf",
+      "sha256": "e2d14380dc4d00fc09d6db109d48ad5cd4c3246278cc3b48cae3769442a30832",
+      "bytes": 308354,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

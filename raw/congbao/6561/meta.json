@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6561",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2012-tt-bkhdt-6561.htm",
+  "fetched_at": "2026-12-14T11:47:49.718529805Z",
+  "page_sha256": "e070f852f3efde645d16453bd1f1041a8d899d0cb3cfa8787e91acb2eeee551a",
+  "attrs": {
+    "Công báo": "575 + 576",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/08/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "04/2012/TT-BKHĐT",
+    "Trích yếu": "ban hành danh mục máy móc, thiết bị, phụ tùng thay thế, phương tiện vận tải chuyên dùng, nguyên liệu, vật tư, bán thành phẩm trong nước đã sản xuất được."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/575-576-16610.htm",
+  "cong_bao_title": "Công báo số 575 + 576 ngày 2012-08-30",
+  "files": [
+    {
+      "name": "2012_575 + 576-04_2012_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2ucw1AxMg3N_M32rdR0_cCW37ins3oJnNViVRerX1erJmSwxWajtovgfP4rkp99ay6jii6eD-5vOAOdoXtk3Dg~~&file_name=2012_575+%2b+576-04_2012_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/6561/2012_575---576-04_2012_TT-BKHĐT.pdf",
+      "sha256": "a233bd837ea85373b8f34c32ee21e1056516523a54bc32a16da6b576cdee4398",
+      "bytes": 1857565,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32078",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2020-tt-btttt-32078.htm",
+  "fetched_at": "2026-12-14T07:01:12.144280481Z",
+  "page_sha256": "69e8ff61dc9a51c31bb78514ee411bc39f9c43e940b60593db69979d4e94e8cc",
+  "attrs": {
+    "Công báo": "897 + 898",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2020",
+    "Ngày hiệu lực": "25/10/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "23/2020/TT-BTTTT",
+    "Trích yếu": "quy định các nội dung đặc thù của hợp đồng thuê dịch vụ công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/897-898-32075.htm",
+  "cong_bao_title": "Công báo số 897 + 898 ngày 2020-09-26",
+  "files": [
+    {
+      "name": "2020_897 + 898_23-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRIBM3RUyE95egaoAKMtlv89vEKFOR2Ju_HziJgw_fiXxE-0Y3IfElTAChJAv4J3MhbWgI2yYko737_xg-LegpQ~~&file_name=2020_897+%2b+898_23-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_897 + 898_23-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRIBM3RUyE95egaoAKMtlvyV2NU1kqHf4bas-u5Lh4WSiyvZCYXONaFgrgIeVcCaWLmCN1lL1tNUv9phceY5OoA~~&file_name=2020_897+%2b+898_23-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32078/2020_897---898_23-2020-TT-BTTTT.doc",
+      "sha256": "cfdc98ab6391e3de2f25e129b0b194b1a092ebb66104da27f0c4cf19b8607319",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

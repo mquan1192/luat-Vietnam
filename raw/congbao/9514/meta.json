@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9514",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2012-tt-btc-9514.htm",
+  "fetched_at": "2026-12-14T09:36:11.844935906Z",
+  "page_sha256": "bb3b976e50db995724bbc087328039d7768de5c1b6ddcd7de3ba51c917734e2c",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/01/2012",
+    "Ngày hiệu lực": "15/03/2012",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "09/2012/TT-BTC",
+    "Trích yếu": "về việc sửa đổi, bổ sung Thông tư số 245/2009/TT-BTC ngày 31/12/2009 của Bộ Tài chính quy định thực hiện một số nội dung của Nghị định số 52/2009/NĐ-CP ngày 03/6/2009 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Quản lý, sử dụng tài sản nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-14387.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2012-02-16",
+  "files": [
+    {
+      "name": "2012_161 + 162-09_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWXUN56hozSUPt0HYf21JN6ZG6K73iG3qvsDWhCO3Fvka5L9VYZ_rgjDKdqZoIkT5&file_name=2012_161+%2b+162-09_2012_TT-BTC.pdf",
+      "path": "raw/congbao/9514/2012_161---162-09_2012_TT-BTC.pdf",
+      "sha256": "759c51a5543508e95561c95714300a53059dcb49e4b1cb45ed31e1d53e90d146",
+      "bytes": 625798,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

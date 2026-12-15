@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29803",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2019-tt-nhnn-29803.htm",
+  "fetched_at": "2026-12-14T07:24:05.759593270Z",
+  "page_sha256": "a0decdb448c21eb8b9ec50a2ac9f17389dd146e501e5bdb973b418b64978d2dd",
+  "attrs": {
+    "Công báo": "831 + 832",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/10/2019",
+    "Ngày hiệu lực": "25/11/2019",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "15/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số văn bản quy phạm pháp luật về hồ sơ, thủ tục hành chính trong lĩnh vực quản lý ngoại hối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-29798.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2019-10-20",
+  "files": [
+    {
+      "name": "2019_831 + 832_15-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp9kLDZgAQnqWIeDFbGvta7ICBJamL-ZpQiu4JOKgf4SERJdS3XG_j_7ouTpscxo8kZN7rYdmEBoh_dN8uOGCMQ~~&file_name=2019_831+%2b+832_15-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_831 + 832_15-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRp9kLDZgAQnqWIeDFbGvta0M5CLfkgNnucxROmMXVfunVnh-DodPz1_XoQ6tE2aOVrkElbIiSgylVLRpk9GgR3g~~&file_name=2019_831+%2b+832_15-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29803/2019_831---832_15-2019-TT-NHNN.doc",
+      "sha256": "3b3143aa0707d9958efc01da1b9b4b910464c0c107c2b0a11f8a06407d6dcc7c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

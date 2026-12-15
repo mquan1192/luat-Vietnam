@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30106",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2019-tt-bct-30106.htm",
+  "fetched_at": "2026-12-14T07:21:33.360054671Z",
+  "page_sha256": "4943dfc7615d2d4fc3bb5887d07f00a4230d154afe50d5158d81eb5237d3c95f",
+  "attrs": {
+    "Công báo": "947 + 948",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "28/2019/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 57/2018/TT-BCT ngày 26 tháng 12 năm 2018 của Bộ trưởng Bộ Công Thương quy định chi tiết một số điều của các Nghị định liên quan đến kinh doanh thuốc lá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/947-948-30103.htm",
+  "cong_bao_title": "Công báo số 947 + 948 ngày 2019-12-12",
+  "files": [
+    {
+      "name": "2019_947 + 948_28-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIDciFvhQ9VLisZ8p3uDPcsnQSQtqnsxk3w89jZ3smOTZdEWvtv0RtTjq_IZzMnY1No9Vv5SGRycoPOz3ChXO6g~~&file_name=2019_947+%2b+948_28-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_947 + 948_28-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIDciFvhQ9VLisZ8p3uDPcjVodtpCyU4tLEALIM1bQDjhaKEbw84C9wQGKFoGpBzaT7KKEQaxHq9YYasN4bsa5w~~&file_name=2019_947+%2b+948_28-2019-TT-BCT.doc",
+      "path": "raw/congbao/30106/2019_947---948_28-2019-TT-BCT.doc",
+      "sha256": "6aec12c94ef6eb083f3f57f3d9a155483be5f3ae317e54c6f7a80ddf319533e9",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

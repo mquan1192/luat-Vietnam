@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26715",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2018-tt-nhnn-26715.htm",
+  "fetched_at": "2026-12-14T08:02:10.166426106Z",
+  "page_sha256": "8790dd1d6115c0ac479f962545cc42a333a92e8d2600fe11f7914b297641ad1b",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2018",
+    "Ngày hiệu lực": "13/07/2018",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "14/2018/TT-NHNN",
+    "Trích yếu": "hướng dẫn thực hiện các biện pháp điều hành công cụ chính sách tiền tệ để hỗ trợ các tổ chức tín dụng cho vay phát triển nông nghiệp, nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-26713.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2018-06-17",
+  "files": [
+    {
+      "name": "2018_713 + 714_14-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoG_rpLZL9OghtAsZjpANVYlRAcVZ2MRNEzqszAR8BRa3IIagDaNaVT1HijUpMcTr1zSTSe2xBpJHS6KnrkaDMA~~&file_name=2018_713+%2b+714_14-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_713 + 714_14-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoG_rpLZL9OghtAsZjpANVbsZXYW8dfhRBmao8vxBKvrA-FnjtW58_wCGu2rMo5Tc9ZbOqDXytEZjITOf9Zo1nA~~&file_name=2018_713+%2b+714_14-2018-TT-NHNN.doc",
+      "path": "raw/congbao/26715/2018_713---714_14-2018-TT-NHNN.doc",
+      "sha256": "dfdcd308dd62b9fc5fa02fec688296616e7c68467572dfb7eaf40d12e0a5e27e",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

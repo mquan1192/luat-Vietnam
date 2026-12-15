@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3367",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-144-2010-ttlt-btc-btp-3367.htm",
+  "fetched_at": "2026-12-14T09:31:08.206656885Z",
+  "page_sha256": "60697fe6094376237a46ef8baa92a118b743f20aa4441d0ac01c0a414e00e0e0",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "22/09/2010",
+    "Ngày hiệu lực": "06/11/2010",
+    "Người ký": "NGUYỄN ĐỨC CHÍNH - ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "144/2010/TTLT-BTC-BTP",
+    "Trích yếu": "hướng dẫn về chế độ thu, nộp, quản lý và sử dụng phí thi hành án dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-3362.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2010-10-10",
+  "files": [
+    {
+      "name": "2010_585 + 586-144_2010_TTLT-BTC-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsYTdy-930NKspjjCOZkmbb4e8rK1YriFh4olOtaypmd7OsixmMncBeFS0d3NxNd3PqVcsUbu-Qtlzfu5VD_KbQ~~&file_name=2010_585+%2b+586-144_2010_TTLT-BTC-BTP.pdf",
+      "path": "raw/congbao/3367/2010_585---586-144_2010_TTLT-BTC-BTP.pdf",
+      "sha256": "0862e657165ee84cc3c6d1c6e5fff7cce6c6107714eb7f6c00c9a49297c208eb",
+      "bytes": 308464,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12781",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-135-2011-tt-btc-12781.htm",
+  "fetched_at": "2026-12-14T13:59:35.027399383Z",
+  "page_sha256": "5adc2e7f8a045208742ac8dfc761ab7a6a6c36e700d0d11a1283205cb292a0dc",
+  "attrs": {
+    "Công báo": "527 + 528",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/10/2011",
+    "Ngày hiệu lực": "16/11/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "135/2011/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế xuất khẩu mặt hàng Sten đồng thuộc nhóm 74.01 trong Biểu thuế xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/527-528-12775.htm",
+  "cong_bao_title": "Công báo số 527 + 528 ngày 2011-10-16",
+  "files": [
+    {
+      "name": "2011_527 + 528-135_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgyRTlw4tEprBFuVVh-z8JtOvrHpPjCNv7ti2t8uLYCkrXXTStzsA5m1soW4W5musSjaIDF6qA02jeaMnadgOJA~~&file_name=2011_527+%2b+528-135_2011_TT-BTC.pdf",
+      "path": "raw/congbao/12781/2011_527---528-135_2011_TT-BTC.pdf",
+      "sha256": "a17df5923fc546762287e9cb1378f41b61695c2e77e4b1054dc5ed60068fb0ea",
+      "bytes": 227037,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

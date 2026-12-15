@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36689",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-btc-36689.htm",
+  "fetched_at": "2026-12-14T06:20:31.026297085Z",
+  "page_sha256": "20c8fec5cb6151ae2fa04b25a3eae6f1f5a581cf390b35bc58117dfd6898aa13",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/01/2022",
+    "Ngày hiệu lực": "25/02/2022",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "01/2022/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí khai thác, sử dụng nguồn nước do cơ quan trung ương thực hiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-36684.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2022-02-01",
+  "files": [
+    {
+      "name": "2022_183 + 184_01-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdfwjdTbPFoHLw2qOWibuXrLG3MPxG0fSxXTKzdEL5I2NZVVMW0Y1MzR7F2r1YPLbwIW7EO3CaQntyVH2xzgwAg~~&file_name=2022_183+%2b+184_01-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_183 + 184_01-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdfwjdTbPFoHLw2qOWibuXr-uCrHRLYRXrxQu8wnWaBStCWMEVa6QU9eEzeGKE3LmNT7KEFP84vhyCrzKhScrDA~~&file_name=2022_183+%2b+184_01-2022-TT-BTC.doc",
+      "path": "raw/congbao/36689/2022_183---184_01-2022-TT-BTC.doc",
+      "sha256": "df97ebd6ad86f736b0c19b63a71a502187f17d064881002f10954c8794d4b148",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

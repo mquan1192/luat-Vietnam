@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24009",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2017-tt-bgtvt-24009.htm",
+  "fetched_at": "2026-12-14T08:58:08.512783739Z",
+  "page_sha256": "b7eb35d65db049a3a90e9970ff1c2fabd3116a89edc018a2965ad24526b2be2a",
+  "attrs": {
+    "Công báo": "459 + 460",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/05/2017",
+    "Ngày hiệu lực": "15/07/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "17/2017/TT-BGTVT",
+    "Trích yếu": "quy định về điều kiện để thuyền viên nước ngoài làm việc trên tàu biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/459-460-24008.htm",
+  "cong_bao_title": "Công báo số 459 + 460 ngày 2017-06-22",
+  "files": [
+    {
+      "name": "2017_459 + 460_17-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgM027pAIUVZWzY0S3ak4814LB0iXAGE7UpJK0ZEpiher3vqIN1hG343g67skx6OHvg7MoM3HjTlW4JI3XOkRkA~~&file_name=2017_459+%2b+460_17-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_459 + 460_17-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgM027pAIUVZWzY0S3ak489XkjF9IgLShX20MXmCcqVM30qH1faLH8zYTQJpn2FbfWosBJwsJmefiZaOvsUnNww~~&file_name=2017_459+%2b+460_17-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/24009/2017_459---460_17-2017-TT-BGTVT.doc",
+      "sha256": "e7dd3bbb947b9198a0a7ae5f3693090142b969cb847fbb213010df52561b4d8b",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

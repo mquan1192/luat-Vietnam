@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27741",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-99-2018-tt-btc-27741.htm",
+  "fetched_at": "2026-12-14T07:49:26.312669728Z",
+  "page_sha256": "31211c0f0e77c474272bd417355a0a02d604dc6fd2145ddd4f836a63050cd166",
+  "attrs": {
+    "Công báo": "1103 + 1104",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "99/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn lập báo cáo tài chính tổng hợp của đơn vị kế toán nhà nước là đơn vị kế toán cấp trên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1103-1104-27740.htm",
+  "cong_bao_title": "Công báo số 1103 + 1104 ngày 2018-12-12",
+  "files": [
+    {
+      "name": "2018_1103 + 1104_99-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbResO_aZEC7MP4Cygk4psYoQzw4sd16VWpdKBVWvBjKuNTLKlFyPbODIIz88cGBK8u1hSvVthdtfci-9ZPCVONxg~~&file_name=2018_1103+%2b+1104_99-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1103 + 1104_99-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbResO_aZEC7MP4Cygk4psYoWZVbSxwSaC1b_xqJP09C0Y9goGXdiZLmsD0gtstli0JW8k2v9d2l-Dspx4UngkjFQ~~&file_name=2018_1103+%2b+1104_99-2018-TT-BTC.doc",
+      "path": "raw/congbao/27741/2018_1103---1104_99-2018-TT-BTC.doc",
+      "sha256": "452f0051327c4237ef79560afb3b17a756faba7bd0a1a9171477577f486872ac",
+      "bytes": 1867776,
+      "content_type": "application/msword"
+    }
+  ]
+}

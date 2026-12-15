@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1942",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1386-qd-ttg-1942.htm",
+  "fetched_at": "2026-12-14T13:59:19.064982013Z",
+  "page_sha256": "dd03eab34c38984a8f4c2c15a8f4630b27363852b904f625a8c81d0e0c05b11f",
+  "attrs": {
+    "Công báo": "499 + 500",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "09/08/2010",
+    "Ngày hiệu lực": "09/08/2010",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1386/QĐ-TTg",
+    "Trích yếu": "bổ sung Quyết định số 1082/ QĐ-TTg ngày 14 tháng 7 năm 2010 của Thủ tướng Chính phủ về việc sửa đổi thẩm quyền định giá đối với sản phẩm, dịch vụ công ích trong lĩnh vực quản lý, bảo trì đường sắt quốc gia, đường bộ và đường thủy nội địa thực hiện theo phương thức Nhà nước đặt hàng, giao kế hoạch."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-1921.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2010-08-21",
+  "files": [
+    {
+      "name": "2010_499 + 500-1386_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyecZz1LknFzxC0eW79NJJ5qOQeOPNNcAHcCSYCiGgdi0hq_0AJu-ltRqwiiSYQTi&file_name=2010_499+%2b+500-1386_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1942/2010_499---500-1386_QĐ-TTg.pdf",
+      "sha256": "68fe86e9cef5a3c951f5e67ac0b65b64404118a1a77c6e2b98b78ec50dffaa07",
+      "bytes": 1537313,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "38578",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2022-tt-bct-38578.htm",
+  "fetched_at": "2026-12-14T06:01:30.392203003Z",
+  "page_sha256": "3e3ed35f8bc6e3eab66bb3b8267ddf9a6887fc9d008dc1f547240fa6a6a7e22b",
+  "attrs": {
+    "Công báo": "99 + 100 , 101 + 102",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2022",
+    "Ngày hiệu lực": "04/02/2023",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "33/2022/TT-BCT",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê ngành Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-38577.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2023-01-26",
+  "files": [
+    {
+      "name": "2023_101 + 102_33-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf1Ju_by-32dlvTmX45A7neZbZ5D-ocsyyLFOfIEXhM_CCfwRBvvThBb6k5jMAd31oqloIqZWDtnn4jmUHLVEvg~~&file_name=2023_101+%2b+102_33-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_101 + 102_33-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf1Ju_by-32dlvTmX45A7nZhJ18ktw0FKug6xsg5IHeNj1Ec3ZONoBlgAn4bytPPbkRYxYCMYBo14d2hN07s2ew~~&file_name=2023_101+%2b+102_33-2022-TT-BCT.doc",
+      "path": "raw/congbao/38578/2023_101---102_33-2022-TT-BCT.doc",
+      "sha256": "8edfaf41d640c41bbc1de2c02bd4eb7a6cf69dd21bdef0bf2983b0d72c657d69",
+      "bytes": 1228800,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2023_99 + 100_33-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf1Ju_by-32dlvTmX45A7nTnbcuh34KvYVsmDFlTZC1lGLuYLlppDfxeLlvpEmYBeTx1hwkWt00S3dl-DcKMk5A~~&file_name=2023_99+%2b+100_33-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_99 + 100_33-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRf1Ju_by-32dlvTmX45A7nUWtrKlDNqIsAFTfSv3O3XoMfRW5bEhVjNHRoGd6AFBJxMR7qRFTXWTOwo42s5MsRw~~&file_name=2023_99+%2b+100_33-2022-TT-BCT.doc",
+      "path": "raw/congbao/38578/2023_99---100_33-2022-TT-BCT.doc",
+      "sha256": "c419991e086e5561d7d74269c5504a45fe46b770d1b985a2464d4651f6f90e33",
+      "bytes": 1310720,
+      "content_type": "application/msword"
+    }
+  ]
+}

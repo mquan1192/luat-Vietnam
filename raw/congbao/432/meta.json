@@ -1,0 +1,85 @@
+{
+  "source": "congbao",
+  "id": "432",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2011-tt-bgtvt-432.htm",
+  "fetched_at": "2026-12-14T11:32:40.590182474Z",
+  "page_sha256": "c0b5c954abe129389d7005734355e91ba85ddbb30907349871f335009dfa4425",
+  "attrs": {
+    "Công báo": "137 + 138 , 139 + 140 , 141 + 142 , 143 + 144 , 145 + 146 , 147 + 148 , 149 + 150 , 151 + 152",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/01/2011",
+    "Ngày hiệu lực": "27/01/2012",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "01/2011/TT-BGTVT",
+    "Trích yếu": "ban hành Bộ quy chế An toàn hàng không dân dụng lĩnh vực tàu bay và khai thác tàu bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/137-138-8404.htm",
+  "cong_bao_title": "Công báo số 137 + 138 ngày 2011-03-22",
+  "files": [
+    {
+      "name": "2011_137 + 138-01_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiPb8YlENeemGFZ9AKObh5ctCrK05IJbrwOuPCyJEMMvGs4c75T6v0eC2OlOe7SGN&file_name=2011_137+%2b+138-01_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/432/2011_137---138-01_2011_TT-BGTVT.pdf",
+      "sha256": "4ca4fc5de0555182e39a4a1981f112d42d740bae8ea9b637d96c256afa8a2603",
+      "bytes": 2121780,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_139 + 140-01_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxpXdOKxUpgm58G6D4EPVPJva2IDWWvLEVoTsi5HSj2lyXNff3O1X9YFGIIRL3S82&file_name=2011_139+%2b+140-01_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/432/2011_139---140-01_2011_TT-BGTVT.pdf",
+      "sha256": "612030f5d62792249ff1e4476b9567cfb1796dd591135fc5f55f8e956b78e7e0",
+      "bytes": 2039841,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_141 + 142-01_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8-u-CnW1ebyBKHsuBiaYuAOJGg2CRM5B4Ax2JfmnDv1H4sArz20NThwn0O_VDEsT&file_name=2011_141+%2b+142-01_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/432/2011_141---142-01_2011_TT-BGTVT.pdf",
+      "sha256": "c984c3a8bbb965827b05ccb9bd4e71003f8f8d69620ee64a830de20795feb33d",
+      "bytes": 2163213,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_143 + 144-01_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5aRFLLot3brWJCbStriR-4vV1wECSH2cBWVLWEyQsFF9l_Vl7S7sz56NiRvFOvlA&file_name=2011_143+%2b+144-01_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/432/2011_143---144-01_2011_TT-BGTVT.pdf",
+      "sha256": "0856a1ea46155213d6689c691ff14635f98cec70ad87446d5261889924325f90",
+      "bytes": 2286946,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_145 + 146-01_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxFLUPodatGU-PXmVC3QPuUqTrudz4Lp-IybcO2AzOjoHDwHYwD4zDIogSPzUy9_9&file_name=2011_145+%2b+146-01_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/432/2011_145---146-01_2011_TT-BGTVT.pdf",
+      "sha256": "98a081426479c29bdeb528ef760a621553cb0dc1d8df1505ed9c3b27e573c23e",
+      "bytes": 2188906,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_147 + 148-01_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmdLwIk6XCTj5kf6ry8A05DVP93wScjNoxu-nZlMkJZjh6wnyvYo14zn0mEQrhpQs&file_name=2011_147+%2b+148-01_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/432/2011_147---148-01_2011_TT-BGTVT.pdf",
+      "sha256": "00f709b954ad94ffd5858774595d2ba4d06a59bf71b8a77b0545cffc18839a6f",
+      "bytes": 2110555,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_149 + 150-01_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHu8BtpvWp3bsUaJa2DGS31n4VhtoEx5yXt-P5hp7j7r_b-qTyhKxFlXWGnKljKBf&file_name=2011_149+%2b+150-01_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/432/2011_149---150-01_2011_TT-BGTVT.pdf",
+      "sha256": "996a4867f4b470f5be01baa0d5805c1e6813c2ee9f6b17b88f04cc0354edd73e",
+      "bytes": 2141579,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_151 + 152-01_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_4gY8vaqJn_rdVl540jj2VpAgSqaSECPbi80Il8wRtoxPsmRbNBbXtmn1fw6Bkix&file_name=2011_151+%2b+152-01_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/432/2011_151---152-01_2011_TT-BGTVT.pdf",
+      "sha256": "e094133f0b0eb50a22de5e944a533da9044c6d29b4f27cfff8805e0c192b8090",
+      "bytes": 3357861,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

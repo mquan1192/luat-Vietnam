@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22101",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-296-2016-tt-btc-22101.htm",
+  "fetched_at": "2026-12-14T09:28:18.305247079Z",
+  "page_sha256": "55398bb1df0b97810745fef5f2299cdc4b7c9e30ed03df9f8b18ca7e83172820",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "296/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn về cấp, thu hồi và quản lý Giấy chứng nhận đăng ký hành nghề dịch vụ kế toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-22095.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2017-01-29",
+  "files": [
+    {
+      "name": "296_2016_TT-BTC(16644).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKWZlw1hdxxEJYjVvDpDAwEfD5XLE5RD7V6Cbpobu3drM0LZC8UGws5s17tRin18K&file_name=296_2016_TT-BTC(16644).pdf",
+      "path": "raw/congbao/22101/296_2016_TT-BTC-16644-.pdf",
+      "sha256": "c6214b42eb0158be62c6db7da320b384ab314f41b099493bb7c83f5618314f6c",
+      "bytes": 557688,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

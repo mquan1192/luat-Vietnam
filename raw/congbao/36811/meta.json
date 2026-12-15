@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36811",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-108-2021-tt-btc-36811.htm",
+  "fetched_at": "2026-12-14T06:26:28.692099948Z",
+  "page_sha256": "4493c57e11c6dd2d6e6efa5ddfca4eea1ced0edb311ade9d280c666719169af4",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2021",
+    "Ngày hiệu lực": "24/01/2022",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "108/2021/TT-BTC",
+    "Trích yếu": "quy định về quản lý, sử dụng các khoản thu từ hoạt động tư vấn, quản lý dự án của các chủ đầu tư, ban quản lý dự án sử dụng vốn đầu tư công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-36808.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2022-02-22",
+  "files": [
+    {
+      "name": "2022_241 + 242_108-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRizhiVaBOR1TgOILoS0kYUA2sA7z2p-irFUeI_NUuHeHW3jxb7Zxp3s7AGHK7WhMEXnUJI4FQwwkt36LFae6I3Q~~&file_name=2022_241+%2b+242_108-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_241 + 242_108-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRizhiVaBOR1TgOILoS0kYUPgXd-At6NjcYES9KxAUu6BrsndKZbO6Yvr_1EXF1M8TUgHQhYOR6Xr-abKFyb_ahw~~&file_name=2022_241+%2b+242_108-2021-TT-BTC.doc",
+      "path": "raw/congbao/36811/2022_241---242_108-2021-TT-BTC.doc",
+      "sha256": "28924e99d852e9f79096e8cff196868500e8b207e5808527660c522885d24f5a",
+      "bytes": 1179648,
+      "content_type": "application/msword"
+    }
+  ]
+}

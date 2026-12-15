@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18220",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2015-tt-bkhdt-18220.htm",
+  "fetched_at": "2026-12-14T09:12:50.491300155Z",
+  "page_sha256": "910db5ace20fbcb3a24b8ae83ea8d139e4b39b4480e97144379a850779c7cc37",
+  "attrs": {
+    "Công báo": "1191+1192",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/11/2015",
+    "Ngày hiệu lực": "15/01/2016",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "19/2015/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết lập báo cáo thẩm định trong quá trình tổ chức lựa chọn nhà thầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11911192-18218.htm",
+  "cong_bao_title": "Công báo số 1191+1192 ngày 2015-12-15",
+  "files": [
+    {
+      "name": "19_2015_TT-BKHĐT(12808).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSpTZFDVo4m-ZXfkCFdDS-Kh3_XYgZP6BEbucxy6LmPLiunJAGgaaH_V9SgaLohpQ&file_name=19_2015_TT-BKH%c4%90T(12808).pdf",
+      "path": "raw/congbao/18220/19_2015_TT-BKHĐT-12808-.pdf",
+      "sha256": "1f522e8e170639d41eefbc285f58d96d1a9a1c4a5a0702e989827f2676f5a47c",
+      "bytes": 770107,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

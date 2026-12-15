@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3468",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-142-2010-ttlt-btc-btttt-3468.htm",
+  "fetched_at": "2026-12-14T14:44:37.869137741Z",
+  "page_sha256": "2b73009f5d0992a6793d01987c114f203da550fd766b889ae6d458903cc87129",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "22/09/2010",
+    "Ngày hiệu lực": "06/11/2010",
+    "Người ký": "TRẦN ĐỨC LAI - TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "142/2010/TTLT-BTC-BTTTT",
+    "Trích yếu": "hướng dẫn việc quản lý và sử dụng kinh phí chi phát triển công nghiệp công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-3459.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2010-10-14",
+  "files": [
+    {
+      "name": "2010_589 + 590-142_2010_TTLT-BTC-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmoMlekAAJzFKJ4ZnYEXGF80N0H_qDUc_zyrBGx0nUj3BLIcSSH1-PfNMTU7dDIMFSXBCv1QMMGIiJnzrCMICzg~~&file_name=2010_589+%2b+590-142_2010_TTLT-BTC-BTTTT.pdf",
+      "path": "raw/congbao/3468/2010_589---590-142_2010_TTLT-BTC-BTTTT.pdf",
+      "sha256": "45b2fe5249e1532e23a9bf958fe66daa494d89bcba55ab4c39ccb8727add15d9",
+      "bytes": 336850,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

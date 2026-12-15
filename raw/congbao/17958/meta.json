@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17958",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2015-tt-bgddt-17958.htm",
+  "fetched_at": "2026-12-14T11:56:01.580304255Z",
+  "page_sha256": "2a74ec745b636915b30d71dd24ef7148b8c87ac3052c6acd0246c2c2bd78619f",
+  "attrs": {
+    "Công báo": "1127+1128",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/09/2015",
+    "Ngày hiệu lực": "09/11/2015",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "24/2015/TT-BGDĐT",
+    "Trích yếu": "quy định chuẩn quốc gia đối với cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11271128-17954.htm",
+  "cong_bao_title": "Công báo số 1127+1128 ngày 2015-11-18",
+  "files": [
+    {
+      "name": "24_2015_TT-BGDĐT(12598).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQWa36iaVI86l4Ieed_aVtbuOGdii2vjoigvosuB14TEIQk_pyjp1f3Uwt13JwcN1&file_name=24_2015_TT-BGD%c4%90T(12598).pdf",
+      "path": "raw/congbao/17958/24_2015_TT-BGDĐT-12598-.pdf",
+      "sha256": "94249e50f3f5333ac66de02d6f710c225906914185d3473ff884354144c0d6d3",
+      "bytes": 339527,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

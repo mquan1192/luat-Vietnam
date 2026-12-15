@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3990",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-btttt-3990.htm",
+  "fetched_at": "2026-12-14T11:44:12.780201128Z",
+  "page_sha256": "742842ceb4141cb124f09b7454da588380f4ec742829cc5d0b50389128284fae",
+  "attrs": {
+    "Công báo": "185 + 186",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2013",
+    "Ngày hiệu lực": "08/03/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "02/2013/TT-BTTTT",
+    "Trích yếu": "quy định Danh mục dịch vụ viễn thông bắt buộc quản lý chất lượng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/185-186-3984.htm",
+  "cong_bao_title": "Công báo số 185 + 186 ngày 2013-04-08",
+  "files": [
+    {
+      "name": "2013_185 + 186-02_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIJtoWWpt4eYTZwq7Hs6tcr24M4VOyOs2gwyxyoSxktZLcP_HuZ6F7MSbJaOdKVQ6oaqin1Au2BxF7Sp2Y4CABg~~&file_name=2013_185+%2b+186-02_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/3990/2013_185---186-02_2013_TT-BTTTT.pdf",
+      "sha256": "d3c2b02ff47ed0f69fdf994be72351d2bd8204dfd4bef32d8df00cb2eed37ba7",
+      "bytes": 211257,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

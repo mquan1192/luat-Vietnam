@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12562",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-98-2014-tt-btc-12562.htm",
+  "fetched_at": "2026-12-14T12:53:47.546520649Z",
+  "page_sha256": "9e16f4c49b9c9bb618a64a723029ad8c275f5c1210fa8602f83402c4a4d70804",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/07/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "98/2014/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán tài sản kết cấu hạ tầng giao thông đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-12557.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2014-09-03",
+  "files": [
+    {
+      "name": "2014_799 + 800-98_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK01QWYShqH1JOhX_3PS_xQjWsFqJY4K4s-AC4cX1L2Y9IHqD6vxHnuCnqPo0e8IL&file_name=2014_799+%2b+800-98_2014_TT-BTC.pdf",
+      "path": "raw/congbao/12562/2014_799---800-98_2014_TT-BTC.pdf",
+      "sha256": "09e07a12e2f3a9baa1204f4a60fd30ea5bfda3d3036a8daf61af2948708d5e77",
+      "bytes": 598519,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

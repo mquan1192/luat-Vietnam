@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46759",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2025-tt-bkhcn-46759.htm",
+  "fetched_at": "2026-12-14T04:44:45.662045048Z",
+  "page_sha256": "e9d56355080b36abc1e1cf6ecc338e9a52edadbf9b393fbc3fff73b3b9456d6a",
+  "attrs": {
+    "Công báo": "1687 + 1688",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2025",
+    "Ngày hiệu lực": "15/01/2026",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "40/2025/TT-BKHCN",
+    "Trích yếu": "bãi bỏ một số thông tư do Bộ trưởng Bộ Thông tin và Truyền thông ban hành trong lĩnh vực viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1687-1688-46754.htm",
+  "cong_bao_title": "Công báo số 1687 + 1688 ngày 2025-12-16",
+  "files": [
+    {
+      "name": "2025_1687 + 1688_40-2025-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxRoTyaJ1FC7U3ZRz7tJ7nOZWK_E_iLGB8fxD_XmUFEpNMgY5tcjMfaID68Sc040kStIofgb_h4fLwAWdMPM2Xg~~&file_name=2025_1687+%2b+1688_40-2025-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2025_1687 + 1688_40-2025-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxRoTyaJ1FC7U3ZRz7tJ7nAH389NgRU5nwrXFgdRHD1zknd7cbWXdhSDTmVqwT6635-AR7j4phbTd0l2Z8031zA~~&file_name=2025_1687+%2b+1688_40-2025-TT-BKHCN.doc",
+      "path": "raw/congbao/46759/2025_1687---1688_40-2025-TT-BKHCN.doc",
+      "sha256": "97ab416b42f899ed43ce12c5964c74a3ccf5106bfcef6d853b69ab34dd17ef21",
+      "bytes": 442368,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6569",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2010-tt-btnmt-6569.htm",
+  "fetched_at": "2026-12-14T14:36:51.735172586Z",
+  "page_sha256": "209edcc7ad5514405bb6b703167c4a3fdb97a032ecb175511d3474766c09248a",
+  "attrs": {
+    "Công báo": "17+18",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "39/2010/TT-BTNMT",
+    "Trích yếu": "quy định Quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1718-6568.htm",
+  "cong_bao_title": "Công báo số 17+18 ngày 2011-01-05",
+  "files": [
+    {
+      "name": "2011_17+18-39_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPAbvbOiW3eECEX8aPcdxRDlsNzJKiRaX8OXQOc6I2qGmQF0gVaREd8okE09EIi1C&file_name=2011_17%2b18-39_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/6569/2011_17-18-39_2010_TT-BTNMT.pdf",
+      "sha256": "d1210f565dbfd5c3d7d636d99edb654fc7b244cba3ea7611a30c87101dd31a7f",
+      "bytes": 365109,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

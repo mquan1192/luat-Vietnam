@@ -111,5 +111,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "13/2014/NĐ-CP",
+      "id": "congbao-6302"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/2013/QH13",
+      "id": "congbao-2524"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

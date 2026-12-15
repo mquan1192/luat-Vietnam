@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29957",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2019-tt-bxd-29957.htm",
+  "fetched_at": "2026-12-14T07:23:11.442385289Z",
+  "page_sha256": "14ee26d704025705a0a70cc3bb4c8478b0aaa22b2057145a966fa70cb7a3dcb2",
+  "attrs": {
+    "Công báo": "905 + 906",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "06/2019/TT-BXD",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của các Thông tư liên quan đến quản lý, sử dụng nhà chung cư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/905-906-29953.htm",
+  "cong_bao_title": "Công báo số 905 + 906 ngày 2019-11-20",
+  "files": [
+    {
+      "name": "2019_905 + 906_06-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4u2NDc51ZlHFJ55JJf_HhrHoqjhEWS1IVfMte_YrlKFRLLQbXCMejnSzy11ZbTrrCg8irIFq7qGOcgTYAQzNvg~~&file_name=2019_905+%2b+906_06-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2019_905 + 906_06-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4u2NDc51ZlHFJ55JJf_Hhn-NxLiz5m7UTqQuEG92bF4MZ_wh9CtmNTv22BPGXSXMvUHPfVKyWt6OdnTZTz4gHg~~&file_name=2019_905+%2b+906_06-2019-TT-BXD.doc",
+      "path": "raw/congbao/29957/2019_905---906_06-2019-TT-BXD.doc",
+      "sha256": "25ea5ca7a949ec7fe6ee380aef0ff8f059ad2a92eb3cfa7c483815a6f8f58fd2",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

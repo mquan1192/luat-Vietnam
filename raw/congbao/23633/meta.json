@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "23633",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-193-2016-tt-btc-23633.htm",
+  "fetched_at": "2026-12-14T09:31:45.478169691Z",
+  "page_sha256": "f2ebddf7f1699efe0daa3f51f73ae74a8942f178e7487275e35b65d94ff47f00",
+  "attrs": {
+    "Công báo": "25 + 26",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "193/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/25-26-23651.htm",
+  "cong_bao_title": "Công báo số 25 + 26 ngày 2017-01-10",
+  "files": [
+    {
+      "name": "2017_25 + 26_193-2016-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc0mnOJxjQ32axEFg_RAqxUyJPt6SwGow7-OSeH6gaPQ0AF1oL-4p4-IB1JMXiRbPTtDYK05vLXmkr3QrDoj2TA~~&file_name=2017_25+%2b+26_193-2016-TT-BTC.pdf",
+      "path": "raw/congbao/23633/2017_25---26_193-2016-TT-BTC.pdf",
+      "sha256": "3ed97970cf71530a56f3b757c88a46e0b1b1953e4b7a99a341b7ad75544e060f",
+      "bytes": 378284,
+      "content_type": "application/pdf"
+    }
+  ]
+}

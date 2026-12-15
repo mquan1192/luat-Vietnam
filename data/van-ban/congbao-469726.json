@@ -555,5 +555,16 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Lê Tiến Châu |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "55/2022/NĐ-CP",
+      "id": "congbao-37726"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

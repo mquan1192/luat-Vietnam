@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9631",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-16-2011-ttlt-bct-bnv-9631.htm",
+  "fetched_at": "2026-12-14T15:03:53.709175864Z",
+  "page_sha256": "098ad67c69c5be8a2196dbca7db1d4df961e809838dda9360e35f66a9f5d94b2",
+  "attrs": {
+    "Công báo": "221 + 222",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "05/04/2011",
+    "Ngày hiệu lực": "20/05/2011",
+    "Người ký": "NGUYỄN DUY THĂNG - HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "16/2011/TTLT-BCT-BNV",
+    "Trích yếu": "hướng dẫn chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức và biên chế của Trung tâm Khuyến công và Tư vấn phát triển công nghiệp trực thuộc Sở Công thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/221-222-9627.htm",
+  "cong_bao_title": "Công báo số 221 + 222 ngày 2011-04-24",
+  "files": [
+    {
+      "name": "2011_221 + 222-16_2011_TTLT-BCT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-l433sxG7__hTy7_h0ohyiH57kpty3Z33DqC-ECw9a5PM1CrcmNvG3VURmasxnwHFqXV_5UjN2weKNkBtHRcuQ~~&file_name=2011_221+%2b+222-16_2011_TTLT-BCT-BNV.pdf",
+      "path": "raw/congbao/9631/2011_221---222-16_2011_TTLT-BCT-BNV.pdf",
+      "sha256": "d266af434efac2791222f161c508c7f0293cc2dac6b7aacb554c82785b1f294c",
+      "bytes": 280322,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

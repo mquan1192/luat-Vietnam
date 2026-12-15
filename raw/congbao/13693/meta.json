@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13693",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2011-tt-byt-13693.htm",
+  "fetched_at": "2026-12-14T08:42:01.940989610Z",
+  "page_sha256": "c02362bcffb5edbf23655e7c54a6fff9eb35d29bb9e02415598ac46478a873d2",
+  "attrs": {
+    "Công báo": "627 + 628",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2011",
+    "Ngày hiệu lực": "01/03/2012",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "44/2011/TT-BYT",
+    "Trích yếu": "Ban hành Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc phạm vi được phân công quản lý của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/627-628-13686.htm",
+  "cong_bao_title": "Công báo số 627 + 628 ngày 2011-12-19",
+  "files": [
+    {
+      "name": "2011_627 + 628-44_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWL8Hn6mPHEAsDcTUIDfADATykxeeHv8_xF24eBs1-G8XYPu74-6QWMcAsivw25L_nNEu65zJtQfgpFAmIrcwjA~~&file_name=2011_627+%2b+628-44_2011_TT-BYT.pdf",
+      "path": "raw/congbao/13693/2011_627---628-44_2011_TT-BYT.pdf",
+      "sha256": "1971e54aa80c40ba9430914f9b5143528be07cd9e3d0430c1db6f0acb212f872",
+      "bytes": 277672,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

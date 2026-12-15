@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4337",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2013-tt-btttt-4337.htm",
+  "fetched_at": "2026-12-14T12:40:43.621960065Z",
+  "page_sha256": "7165ddcf112e5cd6c42790bab0406e2d4f49d94401bee54c45d236bfd9b1c5b3",
+  "attrs": {
+    "Công báo": "211 + 212",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2013",
+    "Ngày hiệu lực": "23/05/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "09/2013/TT-BTTTT",
+    "Trích yếu": "ban hành Danh mục sản phẩm phần mềm và phần cứng, điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/211-212-4336.htm",
+  "cong_bao_title": "Công báo số 211 + 212 ngày 2013-04-23",
+  "files": [
+    {
+      "name": "2013_211 + 212-09_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlavaVZPF5lKIQ8IMyyQI3ZFESbmIpDUx-h9kTjcaUIccegpivtdmnGbgVDOIB3jy647IxtXJAELy6Rq9jiZTbQ~~&file_name=2013_211+%2b+212-09_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/4337/2013_211---212-09_2013_TT-BTTTT.pdf",
+      "sha256": "c427fed0302ea89a7b3e30d7899e48a98919f837252663a6cae345f6401fa9f7",
+      "bytes": 362602,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

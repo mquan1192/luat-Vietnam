@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5548",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-05-2011-ttlt-ubdt-btc-5548.htm",
+  "fetched_at": "2026-12-14T14:41:19.775638168Z",
+  "page_sha256": "bce072489696b91f70f2722eed5ce1d300e67720653f60e5e5594682ccd6f7fc",
+  "attrs": {
+    "Công báo": "113 + 114",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "16/12/2011",
+    "Ngày hiệu lực": "30/01/2012",
+    "Người ký": "NGUYỄN THỊ MINH - HOÀNG XUÂN LƯƠNG",
+    "Số, ký hiệu": "05/2011/TTLT-UBDT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện Quyết định số 18/2011/QĐ-TTg ngày 18 tháng 3 năm 2011 của Thủ tướng Chính phủ về chính sách đối với người có uy tín trong đồng bào dân tộc thiểu số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/113-114-14124.htm",
+  "cong_bao_title": "Công báo số 113 + 114 ngày 2012-01-24",
+  "files": [
+    {
+      "name": "2012_113 + 114-05_2011_TTLT-UBDT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAKJ127TiHy1rrXkGQ-UbXh4QYzADJy9CeOihdv9qDRsxYP81CObGMaRY6lQ2wLM1_LS3nIOaykIla4J5cOcbzg~~&file_name=2012_113+%2b+114-05_2011_TTLT-UBDT-BTC.pdf",
+      "path": "raw/congbao/5548/2012_113---114-05_2011_TTLT-UBDT-BTC.pdf",
+      "sha256": "88ef0191cd1cb65a970151883e23ac2936c81aebf95a7277761b89d75eaf48e0",
+      "bytes": 311508,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

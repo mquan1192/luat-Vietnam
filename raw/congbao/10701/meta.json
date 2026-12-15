@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10701",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2013-tt-nhnn-10701.htm",
+  "fetched_at": "2026-12-14T13:11:38.433352075Z",
+  "page_sha256": "3221bc49e412ffbd1c143b4ee2f7f22ff71caa2a3c42486df88f3401afd1d481",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2013",
+    "Ngày hiệu lực": "20/01/2014",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "28/2013/TT-NHNN",
+    "Trích yếu": "quy định về xử lý tiền giả, tiền nghi giả trong ngành ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-10687.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2013-12-20",
+  "files": [
+    {
+      "name": "2013_913 + 914-28_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5DXOybSGdZd2KibJRD867UGY2fTdB0Nr_XFmlhSEnh6ZC0Cbpm3wWB8LzTtE9KOZwqsZrGICnD0kIEgrvwmNhQ~~&file_name=2013_913+%2b+914-28_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/10701/2013_913---914-28_2013_TT-NHNN.pdf",
+      "sha256": "9d8d1a2990d6dab2a4ff67ec03a19869b1e3cf653ef2f1e8cb5083aee417a766",
+      "bytes": 407938,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

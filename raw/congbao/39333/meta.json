@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39333",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2023-tt-bnv-39333.htm",
+  "fetched_at": "2026-12-14T05:54:41.293824726Z",
+  "page_sha256": "017c7cc15c38cacab9bd48a9082fe9478c0edb1251678372b1503c1ca1f8b895",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/05/2023",
+    "Ngày hiệu lực": "05/05/2023",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "06/2023/TT-BNV",
+    "Trích yếu": "ban hành Quy chế cập nhật, sử dụng, khai thác dữ liệu, thông tin của Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức trong các cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-39330.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2023-05-29",
+  "files": [
+    {
+      "name": "2023_719 + 720_06-2023-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3cloW-mhbbKXYB1jfgtyQUYwBsH1V0v8gLo0fh_rdUJ8oxMJZPDmlF433o9GV7OqV8xgM_6pfWm7QZiknBcGlA~~&file_name=2023_719+%2b+720_06-2023-TT-BNV.pdf"
+    },
+    {
+      "name": "2023_719 + 720_06-2023-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3cloW-mhbbKXYB1jfgtyQfrdBy1lW0DFIRkzgB9Ub_ot3aCkXjG_oqeZYVfWCYTj0ecMj4X3ei7nYWRjRik1ow~~&file_name=2023_719+%2b+720_06-2023-TT-BNV.doc",
+      "path": "raw/congbao/39333/2023_719---720_06-2023-TT-BNV.doc",
+      "sha256": "27ed42a6c4255a20090cfee4a6f14fad77b163772f2db8dafc54b18a30e9c2f4",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27339",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-bnnptnt-27339.htm",
+  "fetched_at": "2026-12-14T07:56:59.761421922Z",
+  "page_sha256": "b7b19d5661751a0bf95726659e0d29512682fc740b9e6bc0a5a6d2e599a028dc",
+  "attrs": {
+    "Công báo": "945 + 946",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/08/2018",
+    "Ngày hiệu lực": "27/09/2018",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "09/2018/TT-BNNPTNT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/945-946-27334.htm",
+  "cong_bao_title": "Công báo số 945 + 946 ngày 2018-10-01",
+  "files": [
+    {
+      "name": "2018_945 + 946_09-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHtbYMKxrPm9MYRHm_WUPnGDwQ7Je5MaLMIbhfJafj52hh7TmSak6R4ubTf9IGObELiyJ0_9W3QcQNbbUzQjHCQ~~&file_name=2018_945+%2b+946_09-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2018_945 + 946_09-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHtbYMKxrPm9MYRHm_WUPnPgT1zeKNvTsVWcXjXH84BZB4yjXjX10YgPnjFqL5rHfKEkPMfIQIMcey-AwTs3lNQ~~&file_name=2018_945+%2b+946_09-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/27339/2018_945---946_09-2018-TT-BNNPTNT.doc",
+      "sha256": "39c25a6100e67d091099167e678d01d81bcafa744097cd9cc84d9847d00cdf16",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

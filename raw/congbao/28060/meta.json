@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28060",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2018-tt-nhnn-28060.htm",
+  "fetched_at": "2026-12-14T07:39:37.164666046Z",
+  "page_sha256": "ab0c528810ea97828795a1616f07cd335a8db476339eff549249ab503f49e8f0",
+  "attrs": {
+    "Công báo": "65 + 66",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "12/02/2019",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "47/2018/TT-NHNN",
+    "Trích yếu": "ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu kèm theo mã HS thuộc phạm vi quản lý của Ngân hàng Nhà nước Việt Nam trong lĩnh vực vàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/65-66-28055.htm",
+  "cong_bao_title": "Công báo số 65 + 66 ngày 2019-01-18",
+  "files": [
+    {
+      "name": "2019_65 + 66_47-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpeeIpjIgMW7L5dUrhgPeMWbaQuNt6wFmRNVpr9zHIlC2CmUGUVmkOJWXmPdioxIpN8q0ESBc32NwS2cSQcjeuA~~&file_name=2019_65+%2b+66_47-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_65 + 66_47-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpeeIpjIgMW7L5dUrhgPeMZK0LSDz6utdCFnwX77dnkSu857E6tIT8hDS_H5_eKaIqkOy4aewDpd0-tRqUQPJPg~~&file_name=2019_65+%2b+66_47-2018-TT-NHNN.doc",
+      "path": "raw/congbao/28060/2019_65---66_47-2018-TT-NHNN.doc",
+      "sha256": "7f183f6003cc412a7dd1a41b60ab48fd3560d230255f2829a1009d946dfa5a05",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

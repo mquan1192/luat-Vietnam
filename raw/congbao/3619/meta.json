@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3619",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2013-tt-nhnn-3619.htm",
+  "fetched_at": "2026-12-14T13:08:03.317413354Z",
+  "page_sha256": "9bb347f95a66af56c0c98a75ccb46ab3f2c66439942cae2325e89a658b99e874",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2013",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "39/2013/TT-NHNN",
+    "Trích yếu": "quy định về xác định, trích lập, quản lý và sử dụng khoản dự phòng rủi ro của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-3601.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2014-01-28",
+  "files": [
+    {
+      "name": "2014_155 + 156-39_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRorpIq4wRmN3auRs985fuwblwdY_UiqiyoX0KXiqWNdLxq7rtWxFKeckqxzVd_K7z9yiskpLHe5_MRD6a3MbXsQ~~&file_name=2014_155+%2b+156-39_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/3619/2014_155---156-39_2013_TT-NHNN.pdf",
+      "sha256": "45fd0fd21539f89ab41c2f674a7715add7f4da6d55018cb10c1027316607b066",
+      "bytes": 375113,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

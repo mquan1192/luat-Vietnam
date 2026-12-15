@@ -1405,5 +1405,13 @@
         "|  | THỦ TRƯỞNG CƠ QUAN/ĐƠN VỊ (Ký tên, đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "147/2025/NĐ-CP",
+      "id": "congbao-45091"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,61 @@
+{
+  "source": "congbao",
+  "id": "22357",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-334-2016-tt-btc-22357.htm",
+  "fetched_at": "2026-12-14T09:19:01.034715303Z",
+  "page_sha256": "e8cc947ce2b1ca2a4f6571fa9431c556da2a789bd15f703cf7891549bbd7f71b",
+  "attrs": {
+    "Công báo": "167 + 168 , 169 + 170 , 171 + 172 , 173 + 174 , 175 + 176",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2016",
+    "Ngày hiệu lực": "27/12/2016",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "334/2016/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung và thay thế phụ lục 02 và 04 của Thông tư 210/2014/TT-BTC ngày 30/12/2014 của Bộ Tài chính hướng dẫn kế toán áp dụng đối với công ty chứng khoán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-22356.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2017-03-06",
+  "files": [
+    {
+      "name": "334_2016_TT-BTC(16878).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfflvNAuwnvnWCVu8J4Ai138ouu02_BUXnGt7rkdAkaAbANaodZxJRAo13LMVqqof&file_name=334_2016_TT-BTC(16878).pdf",
+      "path": "raw/congbao/22357/334_2016_TT-BTC-16878-.pdf",
+      "sha256": "2edf5da78ad981454b9171c2905f62374cebfb3b92efaac74b52ffca87dd23c6",
+      "bytes": 2845957,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "334_2016_TT-BTC(16885).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfflvNAuwnvnWCVu8J4Ai1yj8Ntn2qO2UB_r4gcOpOhfUwh8dB21FP4i4OjYozAI9&file_name=334_2016_TT-BTC(16885).pdf",
+      "path": "raw/congbao/22357/334_2016_TT-BTC-16885-.pdf",
+      "sha256": "f39ec0c1f64e2adc270c98b9c241bbfad2bd1764d55cd07e2dc042631d22ccbc",
+      "bytes": 1291613,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "334_2016_TT-BTC(16887).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfflvNAuwnvnWCVu8J4Ai1yIf24kYnEwEoxtZFSVCB8PWHhyGQn4f0pHRO2MdVDdz&file_name=334_2016_TT-BTC(16887).pdf",
+      "path": "raw/congbao/22357/334_2016_TT-BTC-16887-.pdf",
+      "sha256": "d54fa65c5b3a792623813f5085800cec30189ec99cd0da5be6b4f1e2c993f271",
+      "bytes": 1395296,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "334_2016_TT-BTC(16889).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfflvNAuwnvnWCVu8J4Ai18Ao7zk9Tq7s2qHDTXeY2ox09zU0XUiWlLTJSeIkugbp&file_name=334_2016_TT-BTC(16889).pdf",
+      "path": "raw/congbao/22357/334_2016_TT-BTC-16889-.pdf",
+      "sha256": "e3eb84416047cd5d46ef40596c9a4d0e65ee557492fa8c7ccaf693bd69af491e",
+      "bytes": 1579025,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "334_2016_TT-BTC(16891).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfflvNAuwnvnWCVu8J4Ai16G3wCIHRx0i8aGojI-ll00rmBbMTATWTA82xpBYxlPs&file_name=334_2016_TT-BTC(16891).pdf",
+      "path": "raw/congbao/22357/334_2016_TT-BTC-16891-.pdf",
+      "sha256": "9e0cc5eac1e889605e03086c3a5b01e8b9a904a466859a05371e769bc39d05d6",
+      "bytes": 720867,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

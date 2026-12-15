@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22170",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2017-tt-btc-22170.htm",
+  "fetched_at": "2026-12-14T09:11:22.936356928Z",
+  "page_sha256": "a33287e24bd0d569e4f5064d0cc42542a3e2c41d922638f15ab7f6b48b49309d",
+  "attrs": {
+    "Công báo": "119 + 120",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/01/2017",
+    "Ngày hiệu lực": "02/03/2017",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "05/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý, tạm ứng và hoàn trả chi phí cưỡng chế thi hành quyết định xử phạt vi phạm hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/119-120-22168.htm",
+  "cong_bao_title": "Công báo số 119 + 120 ngày 2017-02-05",
+  "files": [
+    {
+      "name": "05_2017_TT-BTC(16714).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT3etCfu5EdsNQ2dAbD31LpiqvlpVzhYNQxbEDVCxm6srwHfqglVtJoFQ6RwBIJ3h&file_name=05_2017_TT-BTC(16714).pdf",
+      "path": "raw/congbao/22170/05_2017_TT-BTC-16714-.pdf",
+      "sha256": "72112cd04a2e8989c05be92bb988b84ac2907ce972910b3bc07718197a7a9cee",
+      "bytes": 307604,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6120",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-74-2013-tt-btc-6120.htm",
+  "fetched_at": "2026-12-14T09:50:32.468638693Z",
+  "page_sha256": "bc05dfedf36211c1aa929ee4e5b13135980937740e85def67bc13220471d4fc9",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/06/2013",
+    "Ngày hiệu lực": "01/08/2013",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "74/2013/TT-BTC",
+    "Trích yếu": "quy định các khoản chi phí và thực hiện việc cấp, quyết toán ngân sách nhà nước phục vụ Lễ Quốc tang, Lễ tang cấp Nhà nước, Lễ tang cấp cao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-6116.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2013-07-07",
+  "files": [
+    {
+      "name": "2013_395 + 396-74_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr5yj-K_vcAKlYiC1uWvYnd93fmHoAB5pcbS0e_BM1hEj4dN6QCTpmbd0poTxcjF1&file_name=2013_395+%2b+396-74_2013_TT-BTC.pdf",
+      "path": "raw/congbao/6120/2013_395---396-74_2013_TT-BTC.pdf",
+      "sha256": "1d28fbb300ac9d53fa1f296892000ae2bddd0999160f2b3567e5b1f39dd38b5f",
+      "bytes": 313929,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

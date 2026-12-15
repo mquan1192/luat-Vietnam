@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29551",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2018-tt-bldtbxh-29551.htm",
+  "fetched_at": "2026-12-14T07:37:59.831680196Z",
+  "page_sha256": "d6fdebdd54968825b700bc6c14f0cae05e9918758cc45320d0ec366a03c2e7fe",
+  "attrs": {
+    "Công báo": "711 + 712",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "10/02/2019",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "50/2018/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Quy định khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trình độ trung cấp, trình độ cao đẳng các ngành, nghề thuộc lĩnh vực kỹ thuật mỏ và kỹ thuật khác"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-29549.htm",
+  "cong_bao_title": "Công báo số 711 + 712 ngày 2019-09-03",
+  "files": [
+    {
+      "name": "2019_711 + 712_50-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlEhlzFRDTo37l2Hac1zTrH9kvXo7Mzhe0BYmoCJQSJg9w5Oko65zWKzrcDexNFs_b0p0yxz_B8cFKaRcdJd5cg~~&file_name=2019_711+%2b+712_50-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_711 + 712_50-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlEhlzFRDTo37l2Hac1zTrGL3B7qQcPqcIYLGsXWStqAOa0DfJUetOdwYGCiQCv9u2fiQDCYL-Qm2j8vEKfbDsA~~&file_name=2019_711+%2b+712_50-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/29551/2019_711---712_50-2018-TT-BLĐTBXH.doc",
+      "sha256": "49c7415b16bf191f7cadf9c2f97ff2dd468687ff6631997010c0c1c0ff2f5131",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

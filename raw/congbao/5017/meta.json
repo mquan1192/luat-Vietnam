@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5017",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1989-qd-ttg-5017.htm",
+  "fetched_at": "2026-12-14T13:24:53.800999179Z",
+  "page_sha256": "115f34999036e7906e874bf24f33d63ed50d6f669bdb1daf2ce83298bca4df05",
+  "attrs": {
+    "Công báo": "682 + 683",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/11/2010",
+    "Ngày hiệu lực": "01/11/2010",
+    "Người ký": "HOÀNG TRUNG HẢI",
+    "Số, ký hiệu": "1989/QĐ-TTg",
+    "Trích yếu": "về việc ban hành Danh mục lưu vực sông liên tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/682-683-5012.htm",
+  "cong_bao_title": "Công báo số 682 + 683 ngày 2010-11-17",
+  "files": [
+    {
+      "name": "2010_682 + 683-1989_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNtrC97I4X2OhXytnOoQDHiOkqAdDxv8vLD38OcwcDmpBpJNtnIFP_RZ6r9ddIfmG&file_name=2010_682+%2b+683-1989_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5017/2010_682---683-1989_QĐ-TTg.pdf",
+      "sha256": "5daec8d53e2e5a041cb425256b425c85624e25a9a11e73f9a05f30abcee949e6",
+      "bytes": 1805287,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

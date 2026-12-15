@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34745",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2021-tt-bct-34745.htm",
+  "fetched_at": "2026-12-14T06:30:40.496794462Z",
+  "page_sha256": "e743ddf73d50fe9ea8e3265cd17605f8f90247b2a4a724cc2c70f18f89f4a071",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2021",
+    "Ngày hiệu lực": "15/12/2021",
+    "Người ký": "Nguyễn Hồng Diên",
+    "Số, ký hiệu": "14/2021/TT-BCT",
+    "Trích yếu": "hướng dẫn thực hiện Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len về phòng vệ thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-34742.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2021-11-12",
+  "files": [
+    {
+      "name": "2021_943 + 944_14-2021-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzN5wLwU5CYWssxZN9Z4_ExfIuGjTny1t_ggX0Z1YG8CQjyA1mlKceOnkBIVE5Jn6oKnK7Hd-ZRhc-LeQ5NvSBQ~~&file_name=2021_943+%2b+944_14-2021-TT-BCT.pdf"
+    },
+    {
+      "name": "2021_943 + 944_14-2021-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzN5wLwU5CYWssxZN9Z4_E9YBkWIKkjZdTSsNchoagrkKNyUFGvXx4-NCsSCO3efp-on7JDvodsFQjsEnDO288A~~&file_name=2021_943+%2b+944_14-2021-TT-BCT.doc",
+      "path": "raw/congbao/34745/2021_943---944_14-2021-TT-BCT.doc",
+      "sha256": "660703ded0e3037cc632ded0409afa56c21c8609fe51c9753fd71f4abd2b3a5b",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

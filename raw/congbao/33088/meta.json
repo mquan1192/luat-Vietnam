@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33088",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2020-tt-btttt-33088.htm",
+  "fetched_at": "2026-12-14T06:44:46.992710496Z",
+  "page_sha256": "db5a54b98c85f0fd9121f213b5a6ca59ef03f234e3db89c82074bffe930a2fbf",
+  "attrs": {
+    "Công báo": "139 + 140",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/03/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "46/2020/TT-BTTTT",
+    "Trích yếu": "ban hành Định mức khảo sát đầu tư xây dựng hệ thống kiểm soát tần số vô tuyến điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/139-140-33085.htm",
+  "cong_bao_title": "Công báo số 139 + 140 ngày 2021-01-31",
+  "files": [
+    {
+      "name": "2021_139 + 140_46-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_4XzIA60Bl7brCliNAMS_5LQG3CHdUQqJfYyn3VMYwpOdBjUfYTvLmwkZnsuUORJWpqBOL8ypLxPlnmDqQT8EA~~&file_name=2021_139+%2b+140_46-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_139 + 140_46-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_4XzIA60Bl7brCliNAMS_2-JRZQ3jiKt1IIhN33I71TIous7_DvBMTRPYZ0qoqa8D0-_lo0DElSAIQUKW1jW_g~~&file_name=2021_139+%2b+140_46-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/33088/2021_139---140_46-2020-TT-BTTTT.doc",
+      "sha256": "1059591b66f063122eeb2c80c17cd6d7c98d488cdfafd63278921e7579d789f4",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

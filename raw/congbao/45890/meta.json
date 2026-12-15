@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45890",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-90-2025-tt-bqp-45890.htm",
+  "fetched_at": "2026-12-14T04:52:15.643426174Z",
+  "page_sha256": "fef56953b922e3aa78409ede6e4a084abdfb5735d91479a9c41204ecead404cd",
+  "attrs": {
+    "Công báo": "1117 + 1118",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/08/2025",
+    "Ngày hiệu lực": "02/10/2025",
+    "Người ký": "Thượng tướng Vũ Hải Sản",
+    "Số, ký hiệu": "90/2025/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện bảo hiểm xã hội bắt buộc đối với quân nhân và người làm công tác cơ yếu hưởng lương như đối với quân nhân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1117-1118-45887.htm",
+  "cong_bao_title": "Công báo số 1117 + 1118 ngày 2025-09-01",
+  "files": [
+    {
+      "name": "2025_1117 + 1118_90-2025-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWynwK-ke-etGTgp5kpB6l5UGfdfBGCIZAV_GcUMx8BT7iP1aeeg2wAQwDn2XyjSRVO086TISv3CKw2vXzP6YeA~~&file_name=2025_1117+%2b+1118_90-2025-TT-BQP.pdf"
+    },
+    {
+      "name": "2025_1117 + 1118_90-2025-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWynwK-ke-etGTgp5kpB6lwPnnR-UewCwsqiIXh_a7XNBIPPCiABqBHALgL7DxwEbA2VxN5_oN61rssfDAhRFJg~~&file_name=2025_1117+%2b+1118_90-2025-TT-BQP.doc",
+      "path": "raw/congbao/45890/2025_1117---1118_90-2025-TT-BQP.doc",
+      "sha256": "e09d24ab0d1dc1e2026248caa8ed1cf654f8093f2b441efb90e39e607188f03b",
+      "bytes": 19308032,
+      "content_type": "application/msword"
+    }
+  ]
+}

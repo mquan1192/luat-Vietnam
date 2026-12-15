@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12422",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-bkhdt-12422.htm",
+  "fetched_at": "2026-12-14T14:04:02.402764742Z",
+  "page_sha256": "5e03fa248e862f9e2176a9917edab248f4d7fd5d8c50baee13d0729fc2452264",
+  "attrs": {
+    "Công báo": "509 + 510",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/09/2011",
+    "Ngày hiệu lực": "01/11/2011",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "09/2011/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết lập Hồ sơ yêu cầu chỉ định thầu tư vấn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/509-510-12419.htm",
+  "cong_bao_title": "Công báo số 509 + 510 ngày 2011-09-23",
+  "files": [
+    {
+      "name": "2011_509 + 510-09_2011_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAVQcjWqoJDKwX-HhZBGbBeSJxKYVufadw1Gg1EhANSlfwj6tRWTisx8he7OjwqxwtDRVk1OkT4JPcD3fGztpbw~~&file_name=2011_509+%2b+510-09_2011_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/12422/2011_509---510-09_2011_TT-BKHĐT.pdf",
+      "sha256": "17fbbc9f9e85eaf144ec110f8228cc12410c7dd029378b18f1199238a09c3562",
+      "bytes": 1107449,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

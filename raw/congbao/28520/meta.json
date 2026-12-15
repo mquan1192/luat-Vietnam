@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28520",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2018-tt-bnnptnt-28520.htm",
+  "fetched_at": "2026-12-14T07:46:49.486238985Z",
+  "page_sha256": "a83ea895087ca559921edd5d64ddbc0f340968c2f15d0607df74b161cc14fa61",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "HÀ CÔNG TUẤN",
+    "Số, ký hiệu": "28/2018/TT-BNNPTNT",
+    "Trích yếu": "quy định về quản lý rừng bền vững."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-28519.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2019-03-05",
+  "files": [
+    {
+      "name": "2019_257 + 258_28-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtJpus8wGjIDTt8e1gPBw-LKd9cV3w_zm8d3-UB-mqmSfx0lW_qb2VLBHbRiRUuafLYScNCeb4ZzspPvd0BmVcg~~&file_name=2019_257+%2b+258_28-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_257 + 258_28-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtJpus8wGjIDTt8e1gPBw-Gn4lJzD8CLGigi7nn4eL71pb7Iou29Mr_gB2gy7qv2PYbg_cLHdV5OAl1M6OtELHw~~&file_name=2019_257+%2b+258_28-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28520/2019_257---258_28-2018-TT-BNNPTNT.doc",
+      "sha256": "4e0f4f1f7ed71800a51bd4ed9f0d98a0b30a76fb1ab36b06412e1135cf7aaa2b",
+      "bytes": 2293760,
+      "content_type": "application/msword"
+    }
+  ]
+}

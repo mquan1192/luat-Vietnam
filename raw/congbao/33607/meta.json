@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33607",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2021-tt-ttcp-33607.htm",
+  "fetched_at": "2026-12-14T06:42:19.563759407Z",
+  "page_sha256": "c11d087495c3289bcc59f0951252a0c3325095dc6a2bb7dcd71793325bd62b37",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/03/2021",
+    "Ngày hiệu lực": "10/05/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "02/2021/TT-TTCP",
+    "Trích yếu": "quy định chế độ báo cáo công tác thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo và phòng, chống tham nhũng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-33604.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2021-04-17",
+  "files": [
+    {
+      "name": "2021_547 + 548_02-2021-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5sgQXfkialWzFM3hOjQFL7Uc3LWycQC7BuMHLb4pWbyHsOnm1fSEkUrbugTx3W1YCm-xAJ33_z7BcvGYJtbxQQ~~&file_name=2021_547+%2b+548_02-2021-TT-TTCP.pdf"
+    },
+    {
+      "name": "2021_547 + 548_02-2021-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5sgQXfkialWzFM3hOjQFL-yPmoFFFQCUTYsb17RUI2daGoThdh6Z-hVGXaPP7iAdt7ttLJA7xi8SfFIOGuIu9w~~&file_name=2021_547+%2b+548_02-2021-TT-TTCP.doc",
+      "path": "raw/congbao/33607/2021_547---548_02-2021-TT-TTCP.doc",
+      "sha256": "aae898577177f98c13b2ae49cb52838544e5ee6341f6609944f3c1b8ee23dc9a",
+      "bytes": 1966080,
+      "content_type": "application/msword"
+    }
+  ]
+}

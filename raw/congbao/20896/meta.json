@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20896",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-126-2016-tt-bqp-20896.htm",
+  "fetched_at": "2026-12-14T09:39:10.632472233Z",
+  "page_sha256": "b762837333e42901d6adf82c803e4d025388eb29854817ccd870f5bd9b31b6e5",
+  "attrs": {
+    "Công báo": "995 + 996",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "126/2016/TT-BQP",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn đối với xà cẩu đạn tên lửa sử dụng trong Bộ Quốc phòng (QTKĐ 10:2016/BQP)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/995-996-20894.htm",
+  "cong_bao_title": "Công báo số 995 + 996 ngày 2016-09-26",
+  "files": [
+    {
+      "name": "126_2016_TT-BQP(15403).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8VYZ0dFkvdD0OnVFZzVrU_RV22a8AvAlxTvIyR9LRS___xvT0PoQEVBcNNTn91f1&file_name=126_2016_TT-BQP(15403).pdf",
+      "path": "raw/congbao/20896/126_2016_TT-BQP-15403-.pdf",
+      "sha256": "19198e3ca75fac07d6e31dafbdfd975a420fcc7d344cf528c41d373e3db3f55f",
+      "bytes": 7713135,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

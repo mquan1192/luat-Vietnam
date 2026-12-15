@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40526",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2023-tt-bct-40526.htm",
+  "fetched_at": "2026-12-14T05:44:59.271290789Z",
+  "page_sha256": "42523a190760ddf4eed5475edb4c5b12dd528439b494dcc79119066256774a91",
+  "attrs": {
+    "Công báo": "1263 + 1264",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2023",
+    "Ngày hiệu lực": "31/05/2024",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "23/2023/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn đường ống dẫn khí đốt cố định bằng kim loại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1263-1264-40525.htm",
+  "cong_bao_title": "Công báo số 1263 + 1264 ngày 2023-11-30",
+  "files": [
+    {
+      "name": "2023_1263 + 1264_23-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZrLFEpuWGUY_q3vz73vkE9u3MTAp3yFgmwwt1W3zGZObQB40l0wqUc6A23sX3NYU_iUvkZYfDhatiaMnIpxY_w~~&file_name=2023_1263+%2b+1264_23-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_1263 + 1264_23-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZrLFEpuWGUY_q3vz73vkExwWHAvpKpyLEHesQJqcZDEJT0W4HWPrdecrYngDOEVGI4ef8cgdIhZjWfx1RTrLDg~~&file_name=2023_1263+%2b+1264_23-2023-TT-BCT.doc",
+      "path": "raw/congbao/40526/2023_1263---1264_23-2023-TT-BCT.doc",
+      "sha256": "2c5643c4135f89848ebfcaccf90dec594d2b988be2ed264c0b8ae10c99d1d9f5",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

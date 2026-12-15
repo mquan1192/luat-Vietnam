@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27202",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2018-tt-btc-27202.htm",
+  "fetched_at": "2026-12-14T07:59:39.768042473Z",
+  "page_sha256": "1175a83857e75cd64e2f3085d985edc355bbef870891f285a2031ee4689994cc",
+  "attrs": {
+    "Công báo": "901 + 902",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/07/2018",
+    "Ngày hiệu lực": "01/09/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "58/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn biểu, mẫu cung cấp thông tin, báo cáo đối với các chương trình, dự án được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/901-902-27198.htm",
+  "cong_bao_title": "Công báo số 901 + 902 ngày 2018-09-06",
+  "files": [
+    {
+      "name": "2018_901 + 902_58-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIlC_WjIbQiz5bPYYnFI0yubDa-rgU4RcObkDG0bzr9E9riiTTOf9ndcZ2Txq5jsQXrGKgv-ciug_KpJQGoQvKg~~&file_name=2018_901+%2b+902_58-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_901 + 902_58-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIlC_WjIbQiz5bPYYnFI0yr_N6OMQ4X0WoKqDZ4r0-4PcUyNOcGmdgkeTDE6Pzuuds91y0JI9sAOcDXKT2GbayA~~&file_name=2018_901+%2b+902_58-2018-TT-BTC.doc",
+      "path": "raw/congbao/27202/2018_901---902_58-2018-TT-BTC.doc",
+      "sha256": "a8e9a973aca068355333a42475b6578cb7b187584f41c8557df24bfeeaee8420",
+      "bytes": 933888,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37114",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2022-tt-bkhcn-37114.htm",
+  "fetched_at": "2026-12-14T06:18:18.348792599Z",
+  "page_sha256": "c34f5072782619e1e8a4254cf867a40ed8372e425a9353a2fbbddb708257a5b6",
+  "attrs": {
+    "Công báo": "353 + 354",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/04/2022",
+    "Ngày hiệu lực": "15/06/2022",
+    "Người ký": "Nguyễn Hoàng Giang",
+    "Số, ký hiệu": "03/2022/TT-BKHCN",
+    "Trích yếu": "quy định về giám định tư pháp trong hoạt động khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/353-354-37112.htm",
+  "cong_bao_title": "Công báo số 353 + 354 ngày 2022-05-23",
+  "files": [
+    {
+      "name": "2022_353 + 354_03-2022-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRF_ssrWuMd5YXeH6n97pzXySB33rU05fwEq5ytuGVnKVBtXiM6BVPSdkke58D4hP9G8Mkodk5hkkHrvGtjPJaw~~&file_name=2022_353+%2b+354_03-2022-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2022_353 + 354_03-2022-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRF_ssrWuMd5YXeH6n97pzSKc3tEQmuPmOAYfXJ6SejXl3yjdd-AZIa0sOZ_lDn4crvKV94ZdCp29LwYsVVcQfA~~&file_name=2022_353+%2b+354_03-2022-TT-BKHCN.doc",
+      "path": "raw/congbao/37114/2022_353---354_03-2022-TT-BKHCN.doc",
+      "sha256": "ab07c8473e2d4ad9935d930a9e87e2cf9d5494ccf5c936b0e0b0c8547f0334bc",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37719",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2022-tt-btc-37719.htm",
+  "fetched_at": "2026-12-14T06:07:57.734362876Z",
+  "page_sha256": "e1413b1168fa36b7dbdd600220b10dfd006f0b761996750e9a1c43965c1f8152",
+  "attrs": {
+    "Công báo": "705 + 706",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/08/2022",
+    "Ngày hiệu lực": "11/08/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "51/2022/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 324/2016/TT-BTC ngày 21 tháng 12 năm 2016 của Bộ Tài chính quy định hệ thống mục lục ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/705-706-37717.htm",
+  "cong_bao_title": "Công báo số 705 + 706 ngày 2022-08-28",
+  "files": [
+    {
+      "name": "2022_705 + 706_51-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcyK1D1IbOLpl11z4jcbNcQ1WFP6FmB-WzdvU6pzqGkeQrHaW-TWXZmqAvTwF-64cv4pU9DDGNFHwPL1ou1ilUQ~~&file_name=2022_705+%2b+706_51-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_705 + 706_51-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcyK1D1IbOLpl11z4jcbNcZgZajDmubVamuLhegBZwJW95Sd1yoZl2P5wuzpp8YzgRjrC4AzIwRWe-LnDFmlKIg~~&file_name=2022_705+%2b+706_51-2022-TT-BTC.doc",
+      "path": "raw/congbao/37719/2022_705---706_51-2022-TT-BTC.doc",
+      "sha256": "cded01818b39b2e471e6a612f04ce68d5c6254e38b3ae2bccc72787b1c01f2a6",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

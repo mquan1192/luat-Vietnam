@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40842",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2023-tt-byt-40842.htm",
+  "fetched_at": "2026-12-14T05:42:12.530036870Z",
+  "page_sha256": "4bbf397213b71541fc6a9535330b0953a30555686c64de9564d432d6b77a0ce2",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/12/2023",
+    "Ngày hiệu lực": "03/02/2024",
+    "Người ký": "Nguyễn Thị Liên Hương",
+    "Số, ký hiệu": "24/2023/TT-BYT",
+    "Trích yếu": "quy định về quản lý nhiệm vụ khoa học và công nghệ thuộc trách nhiệm của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-40841.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2024-01-07",
+  "files": [
+    {
+      "name": "2024_33 + 34_24-2023-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6_PVMXrs3TxCmTemFYt7pWbyAZ38ssKHXf1q1_EaXbTcm0AzqfJIXh1uor8G0D7YVj30fLb2ZXv0w8jIq4aDlg~~&file_name=2024_33+%2b+34_24-2023-TT-BYT.pdf"
+    },
+    {
+      "name": "2024_33 + 34_24-2023-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6_PVMXrs3TxCmTemFYt7pbkS4atuLZIhEauVF8Cs_Onw40c8WlYgbZ1pA9p8GdqXWJlchU7SGsLjXIAds1Mw3w~~&file_name=2024_33+%2b+34_24-2023-TT-BYT.doc",
+      "path": "raw/congbao/40842/2024_33---34_24-2023-TT-BYT.doc",
+      "sha256": "9d2c07f1ef2c6122dc8a44d3a8d6acb158614a21e4495b6328b45753676135da",
+      "bytes": 2359296,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "4250",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-193-2014-tt-bqp-4250.htm",
+  "fetched_at": "2026-12-14T12:34:43.827634118Z",
+  "page_sha256": "bb52cf280cb1d98c59647d551d98ae8f924a4907b3a351cf57ab97ec649278a4",
+  "attrs": {
+    "Công báo": "75 + 76 , 77 + 78",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2014",
+    "Ngày hiệu lực": "14/02/2015",
+    "Người ký": "THƯỢNG TƯỚNG LÊ HỮU ĐỨC",
+    "Số, ký hiệu": "193/2014/TT-BQP",
+    "Trích yếu": "ban hành Tiêu chuẩn TCVN/QS 1822:2014, Trang phục Dân quân tự vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-4246.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2015-01-19",
+  "files": [
+    {
+      "name": "2015_75 + 76-193_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCHxCbQMLuRLUKtZ82_isF-nXXwSw128XaV6_wDPHqc37SNv-bEDdOricpkP0bpH5&file_name=2015_75+%2b+76-193_2014_TT-BQP.pdf",
+      "path": "raw/congbao/4250/2015_75---76-193_2014_TT-BQP.pdf",
+      "sha256": "0148ae1d8f134a3a825771e93f25c5e76ff74d0baaf9590b0ecd7b85311137d2",
+      "bytes": 902510,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_77 + 78-193_2014_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCHxCbQMLuRLUKtZ82_isF62gnWbugCqNUalAuVzV3SBnVaBJrdmvt2Z8eaAIjvRf&file_name=2015_77+%2b+78-193_2014_TT-BQP.pdf",
+      "path": "raw/congbao/4250/2015_77---78-193_2014_TT-BQP.pdf",
+      "sha256": "2e1bbb2d46a30276d856a4382e2b3e0ebed81e97196cee5a1317bfc43123c168",
+      "bytes": 1999170,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

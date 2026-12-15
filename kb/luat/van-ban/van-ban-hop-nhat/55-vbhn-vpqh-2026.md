@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-55-vbhn-vpqh-469185.htm
 fetched_at: 2026-12-13T05:40:42.215110782+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông", "Hình sự, an ninh, quốc phòng"]
 ---
 
 # Văn bản hợp nhất số 55/VBHN-VPQH: hợp nhất Luật Trật tự, an toàn giao thông đường bộ
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:40:42.215110782+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Trật tự, an toàn giao thông đường bộ |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông; Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31265",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2020-tt-btc-31265.htm",
+  "fetched_at": "2026-12-14T07:09:08.846542676Z",
+  "page_sha256": "84274525934449ed90355e5c39db27fc45712c23bd693f26afae5600e0022d5e",
+  "attrs": {
+    "Công báo": "565 + 566",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/03/2020",
+    "Ngày hiệu lực": "29/05/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "16/2020/TT-BTC",
+    "Trích yếu": "quy định chế độ báo cáo thuộc phạm vi quản lý nhà nước của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/565-566-31262.htm",
+  "cong_bao_title": "Công báo số 565 + 566 ngày 2020-04-28",
+  "files": [
+    {
+      "name": "2020_565 + 566_16-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvKzvLhqlP_VRM2-azW0ZTn9kfVvgBT8mIay9qsSY4UzzjCfaG1wtEp1prmKBjK9u9Ogc8XJyfSPqBLgFXAhkLg~~&file_name=2020_565+%2b+566_16-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_565 + 566_16-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvKzvLhqlP_VRM2-azW0ZTstfV5pil1ikxeRGUmeJUCTLv6Nr0Le0RJ4EIap4BRFcmZlsQnteni_o82AqBghs2A~~&file_name=2020_565+%2b+566_16-2020-TT-BTC.doc",
+      "path": "raw/congbao/31265/2020_565---566_16-2020-TT-BTC.doc",
+      "sha256": "7725d6c3e3a6609e7429f5d6d766378e0027d2f9e54d9ad56932d4357e345fac",
+      "bytes": 1310720,
+      "content_type": "application/msword"
+    }
+  ]
+}

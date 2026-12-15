@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "26377",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2018-tt-byt-26377.htm",
+  "fetched_at": "2026-12-14T08:06:18.808221935Z",
+  "page_sha256": "9a387094a050ea7aa1175fc3b830569af919f92ae4d38f0093ef8949f5a73966",
+  "attrs": {
+    "Công báo": "587 + 588 , 589 + 590",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/04/2018",
+    "Ngày hiệu lực": "21/05/2018",
+    "Người ký": "TRƯƠNG QUỐC CƯỜNG",
+    "Số, ký hiệu": "06/2018/TT-BYT",
+    "Trích yếu": "ban hành Danh mục thuốc, nguyên liệu làm thuốc dùng cho người và mỹ phẩm xuất khẩu, nhập khẩu được xác định mã số hàng hóa theo Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/587-588-26374.htm",
+  "cong_bao_title": "Công báo số 587 + 588 ngày 2018-05-18",
+  "files": [
+    {
+      "name": "2018_587 + 588_06-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPgPOk2pPs1OA3hc0Sng9LIiKz97d3NwaPxcS07ke1K1orae2MK_bxWvX9mo8Gp4nHfqYyBSL008ME-y4oc2oKw~~&file_name=2018_587+%2b+588_06-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2018_587 + 588_06-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPgPOk2pPs1OA3hc0Sng9LN98bYEBJWpne8gkV4AIb_TxZde49Buf_T-qqMxm9eedXTw9FBhilkNx0xk601finQ~~&file_name=2018_587+%2b+588_06-2018-TT-BYT.doc",
+      "path": "raw/congbao/26377/2018_587---588_06-2018-TT-BYT.doc",
+      "sha256": "28b295ab025eb50badbd778525a4b87e49cf01880681f2ad1fd67ccf38e0c409",
+      "bytes": 43794432,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2018_589 + 590_06-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPgPOk2pPs1OA3hc0Sng9LOl94WJeogyjXMBERD-VNJkkiT7h-TsRSNpfyJZUWgA1VHesZXQE9HObI_G9FH45Nw~~&file_name=2018_589+%2b+590_06-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2018_589 + 590_06-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPgPOk2pPs1OA3hc0Sng9LPZ6FeB6qgs4-9EJX1_ipY1NLjX04p35I3ozAcItStdN8B-UP8MgiFKTwO-EJCeITw~~&file_name=2018_589+%2b+590_06-2018-TT-BYT.doc",
+      "path": "raw/congbao/26377/2018_589---590_06-2018-TT-BYT.doc",
+      "sha256": "09d0d39f62e0d6048156d49c11155121d576117c12f4be6098feb35a05a0ab77",
+      "bytes": 53502976,
+      "content_type": "application/msword"
+    }
+  ]
+}

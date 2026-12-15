@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36839",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2022-tt-btp-36839.htm",
+  "fetched_at": "2026-12-14T06:19:45.540721665Z",
+  "page_sha256": "aa2c9a997cb4ae00ede27b7ee07e6bc0c9ab35474bdb11cf89ac63a9cdb50b38",
+  "attrs": {
+    "Công báo": "259 + 260",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2022",
+    "Ngày hiệu lực": "25/03/2022",
+    "Người ký": "PHAN CHÍ HIẾU",
+    "Số, ký hiệu": "02/2022/TT-BTP",
+    "Trích yếu": "hướng dẫn lựa chọn tổ chức đấu giá tài sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/259-260-36835.htm",
+  "cong_bao_title": "Công báo số 259 + 260 ngày 2022-03-05",
+  "files": [
+    {
+      "name": "2022_259 + 260_02-2022-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCw5EfTRnBHN93z9r9JtUOT7E8lGyfCcS9Ev-W82cq5A5BinpVMLSfofc65HzMbk5raZT48zESn9gkKe4yR99bA~~&file_name=2022_259+%2b+260_02-2022-TT-BTP.pdf"
+    },
+    {
+      "name": "2022_259 + 260_02-2022-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCw5EfTRnBHN93z9r9JtUOZkCHH1XUeyaQuJDPEBcolbjBwl2ALR4ao89W1wBv7emIRiqDo8qGMhii6qdXz3cmA~~&file_name=2022_259+%2b+260_02-2022-TT-BTP.doc",
+      "path": "raw/congbao/36839/2022_259---260_02-2022-TT-BTP.doc",
+      "sha256": "6d7d3e163c7d3ac4f7025291510773bbc254983c1a6dc0392ef83387a1168868",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12639",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2011-tt-bgddt-12639.htm",
+  "fetched_at": "2026-12-14T14:03:15.853985262Z",
+  "page_sha256": "23f16304efab4fd8e91e88a4b25523099770d787fbbae4e96d9ec553191375e2",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/09/2011",
+    "Ngày hiệu lực": "10/11/2011",
+    "Người ký": "TRẦN QUANG QUÝ",
+    "Số, ký hiệu": "41/2011/TT-BGDĐT",
+    "Trích yếu": "Ban hành Quy định chế độ thống kê, thông tin, báo cáo về tổ chức, hoạt động giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-12634.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2011-10-08",
+  "files": [
+    {
+      "name": "2011_521 + 522-41_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6JNYSe0OtUndRckwM3qKiJ9v5ZYsSJZGsgQus0lb2cB7RpCcJWtRu_xf5hkEpOeybQHbmqZwI2yShrypU7THVA~~&file_name=2011_521+%2b+522-41_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12639/2011_521---522-41_2011_TT-BGDĐT.pdf",
+      "sha256": "984cfea39e9b95b34bf896f2facff2484c9a9f6b7a360132b1ecc359efe02cc1",
+      "bytes": 246932,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

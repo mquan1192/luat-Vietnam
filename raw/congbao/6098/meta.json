@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6098",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-195-2010-tt-btc-6098.htm",
+  "fetched_at": "2026-12-14T13:05:52.423526498Z",
+  "page_sha256": "6b8db5d0022f98b16ab5010b37c205951631cb0170a0c94d0325d808f82e0dea",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2010",
+    "Ngày hiệu lực": "20/01/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "195/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn việc xử lý hàng hóa tồn đọng trong kho ngoại quan."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-6079.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2010-12-22",
+  "files": [
+    {
+      "name": "2010_725 + 726-195_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCHOo9YKh_SKi6-w2itp-IITbRABpZwrTnbK7fI3W89C_VdSRh7D6cxDW6NQU42Th6biMBM8jQJGtcim9YAuQSA~~&file_name=2010_725+%2b+726-195_2010_TT-BTC.pdf",
+      "path": "raw/congbao/6098/2010_725---726-195_2010_TT-BTC.pdf",
+      "sha256": "44e80487ac3fd790e59c6a60bd56d39ea6f2904214333534476ed43685fc125a",
+      "bytes": 337737,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

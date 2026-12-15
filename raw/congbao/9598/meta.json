@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "9598",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2013-tt-bnnptnt-9598.htm",
+  "fetched_at": "2026-12-14T09:09:48.138627990Z",
+  "page_sha256": "84fa856142afe916a85ea7adb9bbe2c2416d72198595e6fcfe09fbd7e2806988",
+  "attrs": {
+    "Công báo": "831 + 832 , 833 + 834 , 835 + 836 , 837 + 838",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/11/2013",
+    "Ngày hiệu lực": "26/12/2013",
+    "Người ký": "NGUYỄN THỊ XUÂN THU",
+    "Số, ký hiệu": "48/2013/TT-BNNPTNT",
+    "Trích yếu": "quy định về kiểm tra, chứng nhận an toàn thực phẩm thủy sản xuất khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/831-832-9597.htm",
+  "cong_bao_title": "Công báo số 831 + 832 ngày 2013-11-30",
+  "files": [
+    {
+      "name": "2013_831 + 832-48_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR87xY617n34iP6CkF0CkxDCiuzrik0ATT21BgXG1v6HmJ_1Bmlv3gEM58kaWPCeG5GU6q9UcmxV0c7Flm3Yb-fQ~~&file_name=2013_831+%2b+832-48_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/9598/2013_831---832-48_2013_TT-BNNPTNT.pdf",
+      "sha256": "6d990b9210784cf9d4ed248de775841c70c31ea8c16b9a591660a7f7c61f7895",
+      "bytes": 1159578,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_833 + 834-48_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR87xY617n34iP6CkF0CkxDI45Te3YtNkLXI5x1uxXnvY99MTB5iMtq6reNiSJYNXQRwi4gyT5jGMQMqOsEYF2xQ~~&file_name=2013_833+%2b+834-48_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/9598/2013_833---834-48_2013_TT-BNNPTNT.pdf",
+      "sha256": "d0a13d3f75162c42368d2646db46954f83cd9eea20dd64ae05ff979408984158",
+      "bytes": 1263928,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_835 + 836-48_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR87xY617n34iP6CkF0CkxDEiqveLFENev7qeLKXE_G6l0bWlK849HvKeUh_eori1SIEoonftD53KkvZzl2eGysQ~~&file_name=2013_835+%2b+836-48_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/9598/2013_835---836-48_2013_TT-BNNPTNT.pdf",
+      "sha256": "acbf4b75e88a30294960bf589ebf835fb4f04c2f776aa5d69ac4975c472bab16",
+      "bytes": 1767074,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_837 + 838-48_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR87xY617n34iP6CkF0CkxDPL5fgkqBfPQ_kb9WT61MPYdDvCiozu01CQehIp-dE1B81VQb2P51irtDV6r67I0DQ~~&file_name=2013_837+%2b+838-48_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/9598/2013_837---838-48_2013_TT-BNNPTNT.pdf",
+      "sha256": "fdf13aed9d177b5480d7d3c68eab74e1c59b9c61cacda085535bd573a6724d75",
+      "bytes": 1038648,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

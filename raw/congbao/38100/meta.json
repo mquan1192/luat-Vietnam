@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38100",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2022-tt-bnnptnt-38100.htm",
+  "fetched_at": "2026-12-14T06:05:28.467887165Z",
+  "page_sha256": "6d328066de4cb2252afb95754f5472a546cae4a648914abcfdfc66ad4e0a04ce",
+  "attrs": {
+    "Công báo": "807 + 808",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/10/2022",
+    "Ngày hiệu lực": "19/10/2022",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "14/2022/TT-BNNPTNT",
+    "Trích yếu": "bãi bỏ một số Thông tư ban hành quy chuẩn kỹ thuật quốc gia lĩnh vực xây dựng công trình thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/807-808-38099.htm",
+  "cong_bao_title": "Công báo số 807 + 808 ngày 2022-11-04",
+  "files": [
+    {
+      "name": "2022_807 + 808_14-2022-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtX0CBzSrmqQe40oQR8PmCouWjYOzCQtdP8aFNSxoRSuA0qmNK19nz-gCs6IMX3e93tfPBaxwGufU8d6rICBMDA~~&file_name=2022_807+%2b+808_14-2022-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2022_807 + 808_14-2022-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtX0CBzSrmqQe40oQR8PmCu-YsxcdyX-kzadMHq8fEod91FDMm2jUFCPDsGVrtvE9YwQYsjldVGjQYWRWuLR-wA~~&file_name=2022_807+%2b+808_14-2022-TT-BNNPTNT.doc",
+      "path": "raw/congbao/38100/2022_807---808_14-2022-TT-BNNPTNT.doc",
+      "sha256": "d46840104cd3fc4b171d36dbd0b2e31c748e37e64193b949f8793db2d5621f76",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

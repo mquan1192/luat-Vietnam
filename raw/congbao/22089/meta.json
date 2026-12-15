@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22089",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2016-tt-bgtvt-22089.htm",
+  "fetched_at": "2026-12-14T09:15:43.583766393Z",
+  "page_sha256": "6bb875c3ab60a4956202f048051e4cf03dac9b0542676ed4c9dbdfe16926013f",
+  "attrs": {
+    "Công báo": "99 + 100",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "48/2016/TT-BGTVT",
+    "Trích yếu": "quy định về bảo trì công trình hàng không."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/99-100-22077.htm",
+  "cong_bao_title": "Công báo số 99 + 100 ngày 2017-01-27",
+  "files": [
+    {
+      "name": "48_2016_TT-BGTVT(16628).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR21nR9AevGFmb3uxGWmueyknG11ETK29woOWQuTHXMRv3g0Xe_mmWjVN3QyJdpjp6&file_name=48_2016_TT-BGTVT(16628).pdf",
+      "path": "raw/congbao/22089/48_2016_TT-BGTVT-16628-.pdf",
+      "sha256": "22a6800487da63a0cd60dfc936bee375fc15855e2fcb2d4f5f446824ebbced8b",
+      "bytes": 363012,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

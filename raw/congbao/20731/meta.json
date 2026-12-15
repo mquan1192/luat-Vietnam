@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20731",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-19-2016-ttlt-bgddt-bnv-20731.htm",
+  "fetched_at": "2026-12-14T13:03:00.050566557Z",
+  "page_sha256": "1f61b11cf70fb76689c8dcdf4dee12b023e159c06185dac963f2f89cafd38ee7",
+  "attrs": {
+    "Công báo": "909 + 910",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO - BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "22/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "NGUYỄN THỊ NGHĨA - NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "19/2016/TTLT-BGDĐT-BNV",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp nhân viên hỗ trợ giáo dục người khuyết tật trong các cơ sở giáo dục công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-20722.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2016-09-07",
+  "files": [
+    {
+      "name": "19_2016_TTLT-BGDĐT-BNV(15247).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa9_UCptiiTIFZkYMUxMMmmWyGsCMDzYkHRv2OXDfKoNfxvW3nB3KcK2ByEcEZcbw0SHaQOw-XdPRmbftBaudUg~~&file_name=19_2016_TTLT-BGD%c4%90T-BNV(15247).pdf",
+      "path": "raw/congbao/20731/19_2016_TTLT-BGDĐT-BNV-15247-.pdf",
+      "sha256": "9bdf1c5637ec423f74f738c8ca4c9a50afd7c6cc8df9aaedaa60598b2b8107de",
+      "bytes": 311111,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

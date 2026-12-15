@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29119",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2019-tt-bqp-29119.htm",
+  "fetched_at": "2026-12-14T07:31:07.616763551Z",
+  "page_sha256": "b37f302cc8ba79971f55f4151d0853a50010d70ff8e69503715582518e8052bc",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/06/2019",
+    "Ngày hiệu lực": "25/07/2019",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "79/2019/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện mức lương cơ sở đối với các đối tượng đang hưởng lương hoặc phụ cấp quân hàm từ ngân sách nhà nước trong các cơ quan, đơn vị thuộc Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-29117.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2019-06-27",
+  "files": [
+    {
+      "name": "2019_511 + 512_79-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0IrIQCI_uZ7IaZVgK7NESusupSkh61HdEFVrjOofb_YeLpl4MsGZIFd_3dx8GVZ1u_wWMMVD-HzIi_6QKkDh_Q~~&file_name=2019_511+%2b+512_79-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_511 + 512_79-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0IrIQCI_uZ7IaZVgK7NEStzhISKYroyeyb9T-LYy1Car3Ksure-QrA1KwmqqGeq1aGHrTHay6v5H9dW3ITxkag~~&file_name=2019_511+%2b+512_79-2019-TT-BQP.doc",
+      "path": "raw/congbao/29119/2019_511---512_79-2019-TT-BQP.doc",
+      "sha256": "620b7bedfa8631cb9b80b4d71bf3f0b2533ed9984e5c864df2af4a8b97fe9c3a",
+      "bytes": 1228800,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25594",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-bnv-25594.htm",
+  "fetched_at": "2026-12-14T08:20:55.397268033Z",
+  "page_sha256": "a0f022dcadc7c146ef44a020f6076752115856293d7a458c0812687a977a55f3",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/01/2018",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "01/2018/TT-BNV",
+    "Trích yếu": "hướng dẫn một số điều của Nghị định số 101/2017/NĐ-CP ngày 01 tháng 9 năm 2017 của Chính phủ về đào tạo, bồi dưỡng cán bộ, công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-25592.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_205 + 206_01-2018-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4i1V1VE_ff_VO-9AskJXURRQgll46OnD39kb5Gv-MqUFtJD5SGPjPpacjyIcVEm_EqeZO4BcAH0rY_MW_rSYHg~~&file_name=2018_205+%2b+206_01-2018-TT-BNV.pdf"
+    },
+    {
+      "name": "2018_205 + 206_01-2018-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4i1V1VE_ff_VO-9AskJXUfStgLuro7RHpE_KGAHAOEf4OSFPw75zsNMIKmscG7gOEWZ_w6gkuoGLsYCkfZIOow~~&file_name=2018_205+%2b+206_01-2018-TT-BNV.doc",
+      "path": "raw/congbao/25594/2018_205---206_01-2018-TT-BNV.doc",
+      "sha256": "d94c317220819df6209b5ebeb1f43e413d79e866a58ab44aef4403d6590538fd",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

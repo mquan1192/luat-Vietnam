@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20376",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2016-tt-bng-20376.htm",
+  "fetched_at": "2026-12-14T09:45:08.581151266Z",
+  "page_sha256": "1ec54b95248a17ccb94f2802a28b75b7b23f2c84aa44f32e8bd982fac66d36d2",
+  "attrs": {
+    "Công báo": "797 + 798",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "VŨ HỒNG NAM",
+    "Số, ký hiệu": "03/2016/TT-BNG",
+    "Trích yếu": "hướng dẫn việc cấp, gia hạn, sửa đổi, bổ sung hộ chiếu ngoại giao, hộ chiếu công vụ và cấp công hàm đề nghị cấp thị thực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-20375.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2016-08-01",
+  "files": [
+    {
+      "name": "03_2016_TT-BNG(14951).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxmFilZUdEx9oh4glL8MDncZPMOgH6Kh77HAaCszTi4IqtiChU3fXkZwhBoiOddGF&file_name=03_2016_TT-BNG(14951).pdf",
+      "path": "raw/congbao/20376/03_2016_TT-BNG-14951-.pdf",
+      "sha256": "9fe3bedbec8c4437e9b6d46781f54bf0ea6dd74e09a11a4637710bccfecef2d0",
+      "bytes": 14711082,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

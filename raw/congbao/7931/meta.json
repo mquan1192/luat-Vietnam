@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7931",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2015-tt-bqp-7931.htm",
+  "fetched_at": "2026-12-14T12:27:47.735994886Z",
+  "page_sha256": "81abe4b3d1ca08d1fcf55354b31c7e3e87cb2a44f1d4b4fc43c6dcb88e9ecc9c",
+  "attrs": {
+    "Công báo": "359 + 360",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/03/2015",
+    "Ngày hiệu lực": "20/04/2015",
+    "Người ký": "THƯỢNG TƯỚNG LÊ HỮU ĐỨC",
+    "Số, ký hiệu": "08/2015/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện chế độ phụ cấp thâm niên nghề đối với một số đối tượng thuộc Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/359-360-7923.htm",
+  "cong_bao_title": "Công báo số 359 + 360 ngày 2015-03-18",
+  "files": [
+    {
+      "name": "2015_359 + 360-08_2015_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUC6y7db2meYrCb2gxE1zaoOefMO9xYCwCqmb1nXMwXROMh4MYaCBcdw78YeGsltc&file_name=2015_359+%2b+360-08_2015_TT-BQP.pdf",
+      "path": "raw/congbao/7931/2015_359---360-08_2015_TT-BQP.pdf",
+      "sha256": "63159951847ffd62d445e191c2cf24e3c93f6bf068fdb7e358e93184bcc924a2",
+      "bytes": 5309533,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

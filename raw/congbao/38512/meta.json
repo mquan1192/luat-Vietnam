@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38512",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2022-tt-bgtvt-38512.htm",
+  "fetched_at": "2026-12-14T05:59:26.787115849Z",
+  "page_sha256": "f21e680ab43dfce24f441485c5b54d9ab419d70307f755e20d9633b4a30d71fb",
+  "attrs": {
+    "Công báo": "43 + 44",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "Nguyễn Danh Huy",
+    "Số, ký hiệu": "49/2022/TT-BGTVT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và xếp lương viên chức chuyên ngành quản lý dự án đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/43-44-38509.htm",
+  "cong_bao_title": "Công báo số 43 + 44 ngày 2023-01-21",
+  "files": [
+    {
+      "name": "2023_43 + 44_49-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRanGMKJBtSc9C6Uwok9moZdXADLaa8BzZcinyyAsPGmmg-Ans59bJbWOfvbUabeZ_psqzGoGX1J3Rik6I7xyQsg~~&file_name=2023_43+%2b+44_49-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_43 + 44_49-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRanGMKJBtSc9C6Uwok9moZd8IfYGVWIhF9pAn24ROfh9QjOM_kiTlzsnbDA4uEfAQAosSuZ3Bw9WnmWwaAH83Bg~~&file_name=2023_43+%2b+44_49-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/38512/2023_43---44_49-2022-TT-BGTVT.doc",
+      "sha256": "f34e61ce36769ad4b005832bb44889fecda8c31241dbf0c469499d30cd32fd08",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

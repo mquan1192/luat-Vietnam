@@ -87,5 +87,31 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Phạm Gia Túc |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "05/2017/QH14",
+      "id": "congbao-24234"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "19/2023/QH15",
+      "id": "congbao-39843"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "23/2018/QH14",
+      "id": "congbao-26888"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "36/2005/QH11",
+      "id": "vanban-14765"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

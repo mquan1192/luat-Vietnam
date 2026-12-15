@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13903",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-23-2015-qd-ttg-13903.htm",
+  "fetched_at": "2026-12-14T11:33:25.237593502Z",
+  "page_sha256": "bf431aa138a05e9a1cebd3fe02abf6d6c32268fd8c2b472bc46525fd18aff4fd",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/06/2015",
+    "Ngày hiệu lực": "15/08/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "23/2015/QĐ-TTg",
+    "Trích yếu": "quy định cơ chế Nhà nước thanh toán bằng quỹ đất cho Nhà đầu tư khi thực hiện Dự án đầu tư xây dựng theo hình thức Xây dựng - Chuyển giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-13894.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2015-07-08",
+  "files": [
+    {
+      "name": "2015_657 + 658-23_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxeDouykAX9j9vjZVFjZpqMvRmjCCin4Tj9SLJU9g6FAtdqzgUaw7aJeSKCVhjA3t&file_name=2015_657+%2b+658-23_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/13903/2015_657---658-23_2015_QĐ-TTg.pdf",
+      "sha256": "5dbe092520e1be76002139b62ae6d83782455554d1ed239f12ca1b070527a0c3",
+      "bytes": 315238,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

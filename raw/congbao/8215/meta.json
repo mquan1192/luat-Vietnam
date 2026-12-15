@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8215",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2013-tt-bkhcn-8215.htm",
+  "fetched_at": "2026-12-14T12:54:21.498978530Z",
+  "page_sha256": "a728f3e8b7251b7d5e7e806605701578fcc7d3c6571a190f2cd42211f950f03d",
+  "attrs": {
+    "Công báo": "417 + 418",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/12/2013",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "28/2013/TT-BKHCN",
+    "Trích yếu": "quy định kiểm tra nhà nước về đo lường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/417-418-8206.htm",
+  "cong_bao_title": "Công báo số 417 + 418 ngày 2014-04-06",
+  "files": [
+    {
+      "name": "2014_417 + 418-28_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR73_Kt9X-7Iwn8CoNprH14KECSVOxGyuo2ZzpoNYLOsDBA6HfRQvADWZPru7URz0-346Qhcz3rfWRjAmmpKX25g~~&file_name=2014_417+%2b+418-28_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/8215/2014_417---418-28_2013_TT-BKHCN.pdf",
+      "sha256": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+      "bytes": 584987,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

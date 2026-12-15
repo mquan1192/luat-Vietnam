@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2291",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-123-2011-tt-btc-2291.htm",
+  "fetched_at": "2026-12-14T12:39:37.950562552Z",
+  "page_sha256": "30677a2fd8ef8b25bdb52105d8861ae17119bdb2cf1ab3aa90bd85099de835a0",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "123/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý, khai thác Phần mềm Quản lý đăng ký tài sản nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-12272.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2011-09-09",
+  "files": [
+    {
+      "name": "2011_497 + 498-123_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAYgcCUY8TMYZJ9_-cm6SqWuOCYewg0CEH_mwmfITrib4L6q13VpK_KaSR4uzTbOJ&file_name=2011_497+%2b+498-123_2011_TT-BTC.pdf",
+      "path": "raw/congbao/2291/2011_497---498-123_2011_TT-BTC.pdf",
+      "sha256": "ed62b21cdda9c861a6653f061639a97126a7f47cfa2b06d935f1f95c323b63e6",
+      "bytes": 266064,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

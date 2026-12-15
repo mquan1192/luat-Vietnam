@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1515",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-221-2012-ttlt-btc-bct-1515.htm",
+  "fetched_at": "2026-12-14T15:01:05.562600470Z",
+  "page_sha256": "a43522d86ac806f76aabf6f33d9edca637c4ecf07bee573e082949a31a246c0c",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "24/12/2012",
+    "Ngày hiệu lực": "10/02/2013",
+    "Người ký": "LÊ DƯƠNG QUANG - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "221/2012/TTLT-BTC-BCT",
+    "Trích yếu": "hướng dẫn chế độ quản lý, sử dụng kinh phí ngân sách nhà nước thực hiện Chiến lược sản xuất sạch hơn trong công nghiệp đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-1493.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2013-01-28",
+  "files": [
+    {
+      "name": "2013_59 + 60-221_2012_TTLT-BTC-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCndzxYASJNlKuJbwsh5EWZBXo3gO0SPgrS-zOUoMOlT3tWRBgB54RvYC5ojHXLkvv3buDpk2z8Fq58o-qunaNg~~&file_name=2013_59+%2b+60-221_2012_TTLT-BTC-BCT.pdf",
+      "path": "raw/congbao/1515/2013_59---60-221_2012_TTLT-BTC-BCT.pdf",
+      "sha256": "06f17767bbd9747c216cb41c273f1514cc1e4fb24eaec2dc3147d7d4d477a91f",
+      "bytes": 235493,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

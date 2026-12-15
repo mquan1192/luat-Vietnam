@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30299",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-86-2019-tt-btc-30299.htm",
+  "fetched_at": "2026-12-14T07:19:47.536598725Z",
+  "page_sha256": "89e509628a7419247743df3cff08686923ab99122362ce9ae2422cd9f16df448",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/12/2019",
+    "Ngày hiệu lực": "20/01/2020",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "86/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn xác định giá khởi điểm để đấu giá cho thuê, chuyển nhượng có thời hạn quyền khai thác tài sản kết cấu hạ tầng giao thông đường bộ do Nhà nước đầu tư, quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-30295.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2020-01-01",
+  "files": [
+    {
+      "name": "2020_01 + 02_86-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnRDE1nJN5ms82ckIiW_uFP-kwpbJKaqpNwhmGSRFA7QzdDWWI4V5Mnd1Hc-W2UYGYWQuaDx6ZdRnMjfrMErgdA~~&file_name=2020_01+%2b+02_86-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_01 + 02_86-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnRDE1nJN5ms82ckIiW_uFCkLggJ51VTi99SHQp3n-qvu27IViinzaI1rHEfEe7SOhBSX08l8nGP6BDVn2hq-FQ~~&file_name=2020_01+%2b+02_86-2019-TT-BTC.doc",
+      "path": "raw/congbao/30299/2020_01---02_86-2019-TT-BTC.doc",
+      "sha256": "12bdd87798ea3f55efd5ba2b073a4ec00b61405d9eeafeb6ed146b17b6841a4c",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

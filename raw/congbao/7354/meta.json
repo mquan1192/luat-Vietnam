@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7354",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2011-tt-btc-7354.htm",
+  "fetched_at": "2026-12-14T14:34:50.650555163Z",
+  "page_sha256": "85a6a4f95502b3e827022576e4f69ace99820dada275e00819434705d7b5ddee",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/01/2011",
+    "Ngày hiệu lực": "07/07/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "02/2011/TT-BTC",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về dự trữ nhà nước đối với kim loại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-7348.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2011-01-30",
+  "files": [
+    {
+      "name": "2011_75 + 76-02_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFhaKczJ8b3yZhctLzZ7SFrIC3SAJHLRZTFFAf5ekxa6Qox1CFb-rOHAE4SWW5ZBV&file_name=2011_75+%2b+76-02_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7354/2011_75---76-02_2011_TT-BTC.pdf",
+      "sha256": "dcc0c88780fbf528b266099d8ccc898c4e9378bd8b0c9a3d6d9092ae1aeb0df6",
+      "bytes": 400997,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

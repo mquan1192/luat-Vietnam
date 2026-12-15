@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21395",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2016-tt-btttt-21395.htm",
+  "fetched_at": "2026-12-14T09:32:47.914029832Z",
+  "page_sha256": "753676e97afeb06f55bca90d0ac659aa90d992fce7c1f744565bcee307f987d1",
+  "attrs": {
+    "Công báo": "1211+1212",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/11/2016",
+    "Ngày hiệu lực": "16/12/2016",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "23/2016/TT-BTTTT",
+    "Trích yếu": "quy định về điều tra sản lượng và giá cước bình quân đối với dịch vụ bưu chính công ích và dịch vụ công ích trong hoạt động phát hành báo chí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12111212-21385.htm",
+  "cong_bao_title": "Công báo số 1211+1212 ngày 2016-11-28",
+  "files": [
+    {
+      "name": "23_2016_TT-BTTTT(15925).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDmzJbqkGOhTNcDgUdKB_HVbFiel_PedAjrSXwrPN0CVqmgZEXguyeRqnZFshX0Pm&file_name=23_2016_TT-BTTTT(15925).pdf",
+      "path": "raw/congbao/21395/23_2016_TT-BTTTT-15925-.pdf",
+      "sha256": "821975ea78f15f298018d0e440b9d913a4f78a29a1a3eba01394a015d9d26996",
+      "bytes": 648424,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

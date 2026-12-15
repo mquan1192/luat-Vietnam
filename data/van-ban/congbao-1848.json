@@ -1375,5 +1375,41 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "15/2012/NĐ-CP",
+      "id": "congbao-793"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "158/2016/NĐ-CP",
+      "id": "congbao-21428"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "68/CP",
+      "id": "vanban-3222"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "160/2005/NĐ-CP",
+      "id": "vanban-15084"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "46/2005/QH11",
+      "id": "vanban-14762"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "54/2024/QH15",
+      "id": "congbao-43591"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

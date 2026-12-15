@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45334",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2025-tt-ttcp-45334.htm",
+  "fetched_at": "2026-12-14T04:59:16.392790988Z",
+  "page_sha256": "aeb9b1271568849535631ec13c0871f7fe0f66f95005e52ac23d81b14f4706c7",
+  "attrs": {
+    "Công báo": "871 + 872",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/06/2025",
+    "Ngày hiệu lực": "01/07/2025",
+    "Người ký": "Dương Quốc Huy",
+    "Số, ký hiệu": "01/2025/TT-TTCP",
+    "Trích yếu": "quy định thời hạn lưu trữ hồ sơ, tài liệu ngành Thanh tra."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/871-872-45331.htm",
+  "cong_bao_title": "Công báo số 871 + 872 ngày 2025-07-13",
+  "files": [
+    {
+      "name": "2025_871 + 872_01-2025-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgwPw8vqWgW55u7prklgXKpBh5qWvAh2NoJR3NMbtTUF-hcUgXggkFuI7LkseLYXquacZ2iw0Z0xqU1dFW0Tlpg~~&file_name=2025_871+%2b+872_01-2025-TT-TTCP.pdf"
+    },
+    {
+      "name": "2025_871 + 872_01-2025-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgwPw8vqWgW55u7prklgXKrqm-CaIjMoO9DUIXYDbaHsH6xs9DbYBe-joyXKGtY10Uw97zkPGOnTZBWccpI6p0w~~&file_name=2025_871+%2b+872_01-2025-TT-TTCP.doc",
+      "path": "raw/congbao/45334/2025_871---872_01-2025-TT-TTCP.doc",
+      "sha256": "4b7e685d499c8141af11a0b67cc3127e4b1585445b24ca5d03ed1263677b7089",
+      "bytes": 517632,
+      "content_type": "application/msword"
+    }
+  ]
+}

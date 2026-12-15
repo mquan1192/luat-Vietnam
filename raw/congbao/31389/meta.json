@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31389",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2020-tt-btttt-31389.htm",
+  "fetched_at": "2026-12-14T07:07:22.541566404Z",
+  "page_sha256": "2e807c804d6c8a9bd5b1adac5ead53b53b7af3e3795e1c1ddc579c3ed42bd2c1",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/05/2020",
+    "Ngày hiệu lực": "01/07/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "11/2020/TT-BTTTT",
+    "Trích yếu": "quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-31387.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2020-05-28",
+  "files": [
+    {
+      "name": "2020_599 + 600_11-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVbh5FRqSU5G2tJz93INyHgurH0KihVXosxh2LIwOQx0Bl0z3neWEDXVlpp6Az7aGPD1qyE3yGFmDzQHx-ejpcQ~~&file_name=2020_599+%2b+600_11-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_599 + 600_11-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVbh5FRqSU5G2tJz93INyHr1JljCO2I10ek0VZjZA9nOnDkD3jRWrNja3QDNdZc88abWXuIfEdt4cbqz5m9JPJQ~~&file_name=2020_599+%2b+600_11-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/31389/2020_599---600_11-2020-TT-BTTTT.doc",
+      "sha256": "5f2ab920c694ffeafd5a3b4729b3c7d05f40af561b839e4cfe2557f4bd0f3f73",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

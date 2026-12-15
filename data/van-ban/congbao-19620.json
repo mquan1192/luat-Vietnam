@@ -117,5 +117,26 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn."
+  "ghi_chu": "Nguồn chỉ có bản PDF scan; nội dung nhận dạng chữ bằng OCR (tesseract), có thể sai chữ, số. Đối chiếu bản PDF gốc trước khi trích dẫn.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "13/2008/QH12",
+      "id": "vanban-70797"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "27/2008/QH12",
+      "id": "vanban-81144"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "78/2006/QH11",
+      "id": "vanban-29975"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

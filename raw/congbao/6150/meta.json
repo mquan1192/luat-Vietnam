@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6150",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-2281-qd-ttg-6150.htm",
+  "fetched_at": "2026-12-14T15:03:17.195463631Z",
+  "page_sha256": "a6bc6d7a84cde3c34f4186ef95656a252c208a1fbe8d9bef3a1666a8925d2335",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "10/12/2010",
+    "Ngày hiệu lực": "10/12/2010",
+    "Người ký": "NGUYỄN SINH HÙNG",
+    "Số, ký hiệu": "2281/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chương trình Quốc gia về an toàn lao động, vệ sinh lao động giai đoạn 2011 -2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-6142.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2010-12-27",
+  "files": [
+    {
+      "name": "2010_735 + 736-2281_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJZYZkjrV3h3S_pbdnGz1YYK1Ru6KHnXjnJq-ogsMY1KQPbijjNw3GynM-iwsqWE1&file_name=2010_735+%2b+736-2281_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6150/2010_735---736-2281_QĐ-TTg.pdf",
+      "sha256": "68af2196fa9dcf75917d3e185960bce30f06027c55544517d9f247b7b22cb783",
+      "bytes": 1566974,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

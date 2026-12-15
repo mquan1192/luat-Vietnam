@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21302",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-12-2016-ttlt-btp-bng-tandtc-21302.htm",
+  "fetched_at": "2026-12-14T14:49:32.299749508Z",
+  "page_sha256": "7f7410c854f01f743a546221f891a40a1cdcaf71713fa3cfd9da02e8e97f4cde",
+  "attrs": {
+    "Công báo": "1183+1184",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - BỘ NGOẠI GIAO - TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "19/10/2016",
+    "Ngày hiệu lực": "06/12/2016",
+    "Người ký": "NGUYỄN KHÁNH NGỌC - NGUYỄN THÚY HIỀN - NGUYỄN QUỐC DŨNG",
+    "Số, ký hiệu": "12/2016/TTLT-BTP-BNG-TANDTC",
+    "Trích yếu": "quy định về trình tự, thủ tục tương trợ tư pháp trong lĩnh vực dân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11831184-21300.htm",
+  "cong_bao_title": "Công báo số 1183+1184 ngày 2016-11-18",
+  "files": [
+    {
+      "name": "12_2016_TTLT-BTP-BNG-TANDTC(15817).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoXt3Uz-vBxE30bQYiYU8FCGO5JIklyJvn6LXzuOlCcrLRIR1oyeAAIIjBtKhka5fsYaa4xmZP7hGs_GuHvBSBw~~&file_name=12_2016_TTLT-BTP-BNG-TANDTC(15817).pdf",
+      "path": "raw/congbao/21302/12_2016_TTLT-BTP-BNG-TANDTC-15817-.pdf",
+      "sha256": "fb3e288a92761168c2f5314f780881b7ce289015e695534eba689ee4118e8c53",
+      "bytes": 515433,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

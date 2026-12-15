@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1849",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2012-tt-btnmt-1849.htm",
+  "fetched_at": "2026-12-14T13:35:23.697324526Z",
+  "page_sha256": "307ece14bcacede98bb034ea8c105250dae1cc3b23b0e289c4141eaa9e5f180f",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "05/03/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "24/2012/TT-BTNMT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về sử dụng mẫu chuẩn được chứng nhận trong phân tích mẫu địa chất, khoáng sản rắn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-1823.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2013-02-07",
+  "files": [
+    {
+      "name": "2013_83 + 84-24_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_gsx0qgDDfdE5pvriWiXqDXaPhEqYOjB081F3VmoP6CjdXYXb5hgm0mXESUc5dSd&file_name=2013_83+%2b+84-24_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/1849/2013_83---84-24_2012_TT-BTNMT.pdf",
+      "sha256": "faa1d27de54c8b4ff7b5bd3d7d459bd4dbf50c11deb0457f1e353e6c0e1faf8d",
+      "bytes": 355984,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

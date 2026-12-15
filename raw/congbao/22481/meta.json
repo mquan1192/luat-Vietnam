@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "22481",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2016-tt-btnmt-22481.htm",
+  "fetched_at": "2026-12-14T09:19:35.831722122Z",
+  "page_sha256": "ad81a5075061d32109b9da68583083a94c2fbe3092d89914fa3d20f695e83a67",
+  "attrs": {
+    "Công báo": "201 + 202 , 203 + 204",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2016",
+    "Ngày hiệu lực": "15/03/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "45/2016/TT-BTNMT",
+    "Trích yếu": "quy định về đề án thăm dò khoáng sản, đóng cửa mỏ khoáng sản và mẫu báo cáo kết quả hoạt động khoáng sản, mẫu văn bản trong hồ sơ cấp phép hoạt động khoáng sản, hồ sơ phê duyệt trữ lượng khoáng sản; trình tự, thủ tục đóng cửa mỏ khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/201-202-22479.htm",
+  "cong_bao_title": "Công báo số 201 + 202 ngày 2017-03-25",
+  "files": [
+    {
+      "name": "45_2016_TT-BTNMT(16999).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRONZyKwVk-_nHpWq7fKfr6Oh2EHUFqa50An82hFx1We_G83Dvn7BKrNFMP6ks5AB2&file_name=45_2016_TT-BTNMT(16999).pdf",
+      "path": "raw/congbao/22481/45_2016_TT-BTNMT-16999-.pdf",
+      "sha256": "e62d904f188687415179afe955a7096805fe9588933e66bc833396393f66ade6",
+      "bytes": 1238558,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "45_2016_TT-BTNMT(17001).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRONZyKwVk-_nHpWq7fKfr6NSbNPWQced5VScurhexpcaKIWWyBQwIKA2K5MeuJyFn&file_name=45_2016_TT-BTNMT(17001).pdf",
+      "path": "raw/congbao/22481/45_2016_TT-BTNMT-17001-.pdf",
+      "sha256": "66a202ffe0640e48708f93cffcb2563f8829fceea7112244a777c2b7474c0b4e",
+      "bytes": 1476073,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

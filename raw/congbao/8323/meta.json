@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8323",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2011-tt-bct-8323.htm",
+  "fetched_at": "2026-12-14T13:57:27.612542949Z",
+  "page_sha256": "30508b2fa2737d67cbb14a63b5f1dd6974ca6c293069228ba758beec022d675a",
+  "attrs": {
+    "Công báo": "129 + 130",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/02/2011",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "05/2011/TT-BCT",
+    "Trích yếu": "quy định về giá bán điện năm 2011 và hướng dẫn thực hiện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/129-130-8318.htm",
+  "cong_bao_title": "Công báo số 129 + 130 ngày 2011-03-16",
+  "files": [
+    {
+      "name": "2011_129 + 130-05_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8eOo3GUC_dKFRLDDus_-PygR0CJl5t9l_SpzMpqc13eeOcxXmwXUr6gPUgD0No6R&file_name=2011_129+%2b+130-05_2011_TT-BCT.pdf",
+      "path": "raw/congbao/8323/2011_129---130-05_2011_TT-BCT.pdf",
+      "sha256": "951aed1d2745c12c9e3679fbc08384e41f637511f33be70369e4f84178c0f31e",
+      "bytes": 453421,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

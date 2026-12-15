@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38150",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2022-tt-nhnn-38150.htm",
+  "fetched_at": "2026-12-14T06:04:40.653452143Z",
+  "page_sha256": "8d1da67023ce69acf591927ac054fe2001209c16ea74f1b09083fa2b2d32c06f",
+  "attrs": {
+    "Công báo": "837 + 838",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2022",
+    "Ngày hiệu lực": "01/01/2023",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "14/2022/TT-NHNN",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chuyên môn, nghiệp vụ và xếp lương đối với các ngạch công chức chuyên ngành Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/837-838-38149.htm",
+  "cong_bao_title": "Công báo số 837 + 838 ngày 2022-11-16",
+  "files": [
+    {
+      "name": "2022_837 + 838_14-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP8jWMGckjtACz3BAb0TJxEpNlBeDtayoUKAbDZOVkH-a3Q-GJUbKUM7DO74Q_ns7jbqRb4JFdcNCrw1I4UQwAQ~~&file_name=2022_837+%2b+838_14-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_837 + 838_14-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP8jWMGckjtACz3BAb0TJxLpGTBTSu1e_AahFBR2dg3lghWvGfK7YEPXK8fhfUwoZ4D9WI8ZwDMTmJBau-MS2gg~~&file_name=2022_837+%2b+838_14-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38150/2022_837---838_14-2022-TT-NHNN.doc",
+      "sha256": "820ae1193966eaede041da40cb4faac353072aa2c59e295ebdaed727ebd44418",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

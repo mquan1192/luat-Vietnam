@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13371",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2011-tt-byt-13371.htm",
+  "fetched_at": "2026-12-14T14:00:24.649542987Z",
+  "page_sha256": "d5fd1cddc388bff36ae3eef9d722be6e71b46f6cba25912e0298b6fa56496542",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "40/2011/TT-BYT",
+    "Trích yếu": "bãi bỏ Quyết định số 08/2005/QĐ-BYT ngày 11/3/2005 của Bộ trưởng Bộ Y tế về việc ban hành Tiêu chuẩn ngành: Tiêu chuẩn vệ sinh đối với các loại nhà tiêu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-13356.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2011-11-29",
+  "files": [
+    {
+      "name": "2011_605 + 606-40_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO8GqwumDVlYq2355kUERN6DxsJf41DoCGOZFEJVABX_KhiH1MVu03NaFnTikoG1fDatEwewWA12UUVarx7K2Yg~~&file_name=2011_605+%2b+606-40_2011_TT-BYT.pdf",
+      "path": "raw/congbao/13371/2011_605---606-40_2011_TT-BYT.pdf",
+      "sha256": "0a0470f73f8351f5ccf4de1fdd7efa278a6c24aad1928dfcba0fa529f4bc3922",
+      "bytes": 204460,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

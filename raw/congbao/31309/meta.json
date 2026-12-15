@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31309",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2020-tt-btc-31309.htm",
+  "fetched_at": "2026-12-14T07:08:51.093574349Z",
+  "page_sha256": "2316e8a4444eb31024225cba9a11a9d4853ab67afbf80f611e3f6e9b4983143d",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/04/2020",
+    "Ngày hiệu lực": "20/05/2020",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "20/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư tố 312/2016/TT-BTC ngày 24 tháng 11 năm 2016 của Bộ Tài chính quy định chế độ tài chính đối với Bảo hiểm tiền gửi Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-31305.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2020-05-09",
+  "files": [
+    {
+      "name": "2020_581 + 582_20-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaNRD-bWsasvM4VAGU1IjWr3r67BXzO3KmS1yYix2nwbOevP9AFP9kufaWYszR6SB-wdc8Aa_83jPEvuIZKh8ig~~&file_name=2020_581+%2b+582_20-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_581 + 582_20-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaNRD-bWsasvM4VAGU1IjWoMG0945mOEYkjJWmASWMk0-FJLT-Btx9f4-TXvQMLxBKlmmXm1FXbVZSkp9PDz2bQ~~&file_name=2020_581+%2b+582_20-2020-TT-BTC.doc",
+      "path": "raw/congbao/31309/2020_581---582_20-2020-TT-BTC.doc",
+      "sha256": "4fde5321a215504194503f3a1c9a56cb0a54af4be091993e88f795930ac897d0",
+      "bytes": 9994240,
+      "content_type": "application/msword"
+    }
+  ]
+}

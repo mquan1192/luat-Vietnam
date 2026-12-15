@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3410",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-232-2012-tt-btc-3410.htm",
+  "fetched_at": "2026-12-14T13:35:08.539627307Z",
+  "page_sha256": "22c8fc0761273d6310ce267c1a8de361f9c99de00d9dc526bc9990bbc4ca45ce",
+  "attrs": {
+    "Công báo": "167 + 168",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "232/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng đối với doanh nghiệp bảo hiểm phi nhân thọ, doanh nghiệp tái bảo hiểm và chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/167-168-3408.htm",
+  "cong_bao_title": "Công báo số 167 + 168 ngày 2013-03-23",
+  "files": [
+    {
+      "name": "2013_167 + 168-232_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfnbLYERsqIIaFHltO_IRZUgueyUOeADfj5IESeqJ0snUoQ_xsntOMFqJ0T3ZUTJY1B4IALOaJppPQh4Rkjoutw~~&file_name=2013_167+%2b+168-232_2012_TT-BTC.pdf",
+      "path": "raw/congbao/3410/2013_167---168-232_2012_TT-BTC.pdf",
+      "sha256": "8cb3d568289a2203ed1274ed3d149a270e37b0475fa45421c886a7cdb2107e26",
+      "bytes": 10320481,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ ngay_ban_hanh: 2021-08-06
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-01-vbhn-vpqh-37554.htm
 fetched_at: 2026-12-13T05:56:58.752687657+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng", "Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 01/VBHN-VPQH: hợp nhất Nghị quyết về Biểu thuế bảo vệ môi trường.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:56:58.752687657+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Nghị quyết về Biểu thuế bảo vệ môi trường. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

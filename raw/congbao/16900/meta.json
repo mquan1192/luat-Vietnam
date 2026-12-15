@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16900",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-11-2012-ttlt-bca-byt-btc-16900.htm",
+  "fetched_at": "2026-12-14T14:51:30.253378220Z",
+  "page_sha256": "c2d8cc1cbff877aa37b82eec92051af040fed573a2aaf3539fedec04051a956e",
+  "attrs": {
+    "Công báo": "625 + 626",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ Y TẾ - BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "12/09/2012",
+    "Ngày hiệu lực": "26/10/2012",
+    "Người ký": "NGUYỄN THỊ XUYÊN - NGUYỄN CÔNG NGHIỆP - TRUNG TƯỚNG BÙI QUANG BEN",
+    "Số, ký hiệu": "11/2012/TTLT-BCA-BYT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện bảo hiểm y tế đối với thân nhân của sĩ quan, hạ sĩ quan, chiến sĩ đang công tác trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/625-626-16896.htm",
+  "cong_bao_title": "Công báo số 625 + 626 ngày 2012-10-14",
+  "files": [
+    {
+      "name": "2012_625 + 626-11_2012_TTLT-BCA-BYT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBIJ7dGXuh58RCn-Q6plu2km1F3cy-NxGGo6r-11pSHpX9qEEyrlP-u6zGo01ya4hOGwuSHCb9R-3qfPiupc4aQ~~&file_name=2012_625+%2b+626-11_2012_TTLT-BCA-BYT-BTC.pdf",
+      "path": "raw/congbao/16900/2012_625---626-11_2012_TTLT-BCA-BYT-BTC.pdf",
+      "sha256": "2bc1f64e789eaf3d0c46a81b7eba141a2d68cab8d1546b69900f903c73831873",
+      "bytes": 482590,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

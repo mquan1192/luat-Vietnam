@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14616",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2012-tt-btc-14616.htm",
+  "fetched_at": "2026-12-14T13:53:49.285349083Z",
+  "page_sha256": "40140653d18afabf4f3bf5e92d6324f980627aeca001d268c36cc675fa566ff4",
+  "attrs": {
+    "Công báo": "175 + 176",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2012",
+    "Ngày hiệu lực": "26/03/2012",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "16/2012/TT-BTC",
+    "Trích yếu": "quy định in, phát hành, quản lý và sử dụng hóa đơn bán hàng dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/175-176-14611.htm",
+  "cong_bao_title": "Công báo số 175 + 176 ngày 2012-02-28",
+  "files": [
+    {
+      "name": "2012_175 + 176-16_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlLHPT87bJxTAAsHNYXK-MTnhn9AGcEWrZRemv_UwLmXtql3Yb-vpFpdSOn5e1D2j&file_name=2012_175+%2b+176-16_2012_TT-BTC.pdf",
+      "path": "raw/congbao/14616/2012_175---176-16_2012_TT-BTC.pdf",
+      "sha256": "6788afd8c1f524a91c8eab170d78a45173b429a632aa4a1bcef3c74ccdba21a4",
+      "bytes": 552443,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

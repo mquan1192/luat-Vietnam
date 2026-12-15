@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24076",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2017-tt-btc-24076.htm",
+  "fetched_at": "2026-12-14T08:55:20.442526197Z",
+  "page_sha256": "dc6f3632e3a4118e91c79683352285bd661d2d50814d58970e636c3191bb7e8e",
+  "attrs": {
+    "Công báo": "483 + 484",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/06/2017",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "58/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn một số chính sách hỗ trợ tài chính cho các tổ chức, đơn vị sử dụng lao động là người dân tộc thiểu số tại khu vực miền núi, vùng đặc biệt khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/483-484-24074.htm",
+  "cong_bao_title": "Công báo số 483 + 484 ngày 2017-07-08",
+  "files": [
+    {
+      "name": "2017_483 + 484_58-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWZjvM5KbRl1O4e87mYXbAu2y8FnaO0AzAR7US6uLjL-dyYCZeBn8DzNdzhi7SHW0ZThFP4Q6VsIAN_N19PX17Q~~&file_name=2017_483+%2b+484_58-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_483 + 484_58-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWZjvM5KbRl1O4e87mYXbAoNB9BuI13GtOAD3QGPGebWvVMxv_Q8bB1XTIfsIb4RjQZ2_2SKnYrlqrlNyryyzOQ~~&file_name=2017_483+%2b+484_58-2017-TT-BTC.doc",
+      "path": "raw/congbao/24076/2017_483---484_58-2017-TT-BTC.doc",
+      "sha256": "9053d1a071170f97dda791abc077b4f7adec8dfd9f156fcb837118eb77b45d87",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

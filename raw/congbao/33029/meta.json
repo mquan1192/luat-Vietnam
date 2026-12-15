@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33029",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2020-tt-btp-33029.htm",
+  "fetched_at": "2026-12-14T06:44:53.980357455Z",
+  "page_sha256": "3f26471ebd8c426498d425ef841ceda6fde026436328de117f5c7d25f1318b5e",
+  "attrs": {
+    "Công báo": "127 + 128",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "14/02/2021",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "11/2020/TT-BTP",
+    "Trích yếu": "quy định về mẫu thẻ, trình tự, thủ tục cấp mới, cấp lại thẻ giám định viên tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/127-128-33027.htm",
+  "cong_bao_title": "Công báo số 127 + 128 ngày 2021-01-29",
+  "files": [
+    {
+      "name": "2021_127 + 128_11-2020-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbUVn63jtm8KtMSC3brZNQB6793PqUJCxFQ2MKnNY6HVYG47teO_FHY_pHwmGSP7SkFKraUocpqCm4KxzFwOOnA~~&file_name=2021_127+%2b+128_11-2020-TT-BTP.pdf"
+    },
+    {
+      "name": "2021_127 + 128_11-2020-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbUVn63jtm8KtMSC3brZNQGe7SmkGXOgBD3MCDZemIdLCPDOVh-_-Vaq-PnTGY0YFvWdy72Ic3a18HAvef1Phhw~~&file_name=2021_127+%2b+128_11-2020-TT-BTP.doc",
+      "path": "raw/congbao/33029/2021_127---128_11-2020-TT-BTP.doc",
+      "sha256": "c6bbc82a04689e0deaa56c62ce458eb9397eb33db5a0c2ed82aeb503bd577467",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

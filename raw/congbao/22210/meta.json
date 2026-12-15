@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22210",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2016-tt-byt-22210.htm",
+  "fetched_at": "2026-12-14T09:14:38.208575768Z",
+  "page_sha256": "04cb750d41e91786fbfc5f00090c3e18a3379373cf8e0d410c041ec4f6f43648",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "51/2016/TT-BYT",
+    "Trích yếu": "quy định giá cụ thể đối với dịch vụ kiểm dịch y tế, y tế dự phòng tại cơ sở y tế công lập sử dụng ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-22205.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2017-02-10",
+  "files": [
+    {
+      "name": "51_2016_TT-BYT(16743).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAEA7pe3sIayvQ7udNiIRvuzeON33a5I2A-1NFWR4ePjxc9gH7OrbEhZ0weB6m6dx&file_name=51_2016_TT-BYT(16743).pdf",
+      "path": "raw/congbao/22210/51_2016_TT-BYT-16743-.pdf",
+      "sha256": "41560fbb87452c9899378117f922e3d471c5d67f3f9d86f652544b611bb6917e",
+      "bytes": 1048732,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

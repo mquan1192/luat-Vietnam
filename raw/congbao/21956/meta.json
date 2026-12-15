@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21956",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2016-tt-bgddt-21956.htm",
+  "fetched_at": "2026-12-14T09:16:07.799264114Z",
+  "page_sha256": "a511dc8b2caea918f1279c4603ac1d89f8eb243fd5eb6c448f5ced45e3b2c382",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "PHẠM MẠNH HÙNG",
+    "Số, ký hiệu": "27/2016/TT-BGDĐT",
+    "Trích yếu": "Quy định thời hạn bảo quản tài liệu chuyên môn nghiệp vụ của ngành Giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-21951.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2017-01-15",
+  "files": [
+    {
+      "name": "27_2016_TT-BGDĐT(16479).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXgevmrfCgHUIyfsXQzA2bOFGzZkImkcPzB_w9xi-O0agcM4zt3muw_NnCknhnMla&file_name=27_2016_TT-BGD%c4%90T(16479).pdf",
+      "path": "raw/congbao/21956/27_2016_TT-BGDĐT-16479-.pdf",
+      "sha256": "805f6a7db77efddf243d11807d6456fa6065c5e8144b193d30fb777be011b8e2",
+      "bytes": 536296,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

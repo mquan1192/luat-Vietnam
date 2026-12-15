@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4541",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2013-tt-bnv-4541.htm",
+  "fetched_at": "2026-12-14T09:47:49.602386511Z",
+  "page_sha256": "67436dd399d6f70e230c77a793ca6e7a2d1f9170eddc9e410e92651a739b69b3",
+  "attrs": {
+    "Công báo": "257 + 258",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/04/2013",
+    "Ngày hiệu lực": "01/06/2013",
+    "Người ký": "VĂN TẤT THU",
+    "Số, ký hiệu": "04/2013/TT-BNV",
+    "Trích yếu": "hướng dẫn xây dựng Quy chế công tác văn thư, lưu trữ của các cơ quan, tổ chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/257-258-4651.htm",
+  "cong_bao_title": "Công báo số 257 + 258 ngày 2013-05-14",
+  "files": [
+    {
+      "name": "2013_257 + 258-04_2013_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhYkvfutM4Bvi-cAK-xoeFnxPWXPbLxqgkcNA_q0NTIXUWcbNyFCIz1vXee1_HwBx&file_name=2013_257+%2b+258-04_2013_TT-BNV.pdf",
+      "path": "raw/congbao/4541/2013_257---258-04_2013_TT-BNV.pdf",
+      "sha256": "4e5700e0c1a5778b5b705ea7206b0b8fe899c3dd9e319139fc99cac5dd7cc333",
+      "bytes": 436711,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

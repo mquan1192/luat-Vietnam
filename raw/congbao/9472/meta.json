@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9472",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-btttt-9472.htm",
+  "fetched_at": "2026-12-14T11:58:25.216368304Z",
+  "page_sha256": "583d0881c490a60b709d30da1ed935bdedc243f201fcc51a47fe88963255d2b9",
+  "attrs": {
+    "Công báo": "231 + 232",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2011",
+    "Ngày hiệu lực": "25/05/2011",
+    "Người ký": "NGUYỄN THÀNH HƯNG",
+    "Số, ký hiệu": "09/2011/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số quy định của Thông tư số 09/2008/TT-BTTTT ngày 24/12/2008 và Thông tư số 12/2008/TT-BTTTT ngày 30/12/2008."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/231-232-9461.htm",
+  "cong_bao_title": "Công báo số 231 + 232 ngày 2011-04-29",
+  "files": [
+    {
+      "name": "2011_231 + 232-09_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRr9VZqs4LUkVPn8kCQr3IU3bJfL3ThyMxn38UmBt0wXLqIcQrK5zLisVBRzKF6bMuzSrvTU2V_Ky9hZ_g2mXSLA~~&file_name=2011_231+%2b+232-09_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/9472/2011_231---232-09_2011_TT-BTTTT.pdf",
+      "sha256": "3df0c517484f17608ca9f11f3138d34b1ebfc6edc66b6b8d6f62448b2bc62c93",
+      "bytes": 322864,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

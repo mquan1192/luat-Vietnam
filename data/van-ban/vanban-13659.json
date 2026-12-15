@@ -646,5 +646,40 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "111/2005/NĐ-CP",
+      "id": "vanban-14845"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "195/2013/NĐ-CP",
+      "id": "congbao-4253"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "110/2010/NĐ-CP",
+      "id": "congbao-5020"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "12/2008/QH12",
+      "id": "vanban-70937"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "17/2026/QH16",
+      "id": "congbao-470452"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "72/2011/NĐ-CP",
+      "id": "congbao-5545"
+    }
+  ]
 }

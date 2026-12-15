@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-25
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-73-vbhn-vpqh-469203.htm
 fetched_at: 2026-12-13T05:40:04.204370760+00:00
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
 ---
 
 # Văn bản hợp nhất số 73/VBHN-VPQH: hợp nhất Luật Đa dạng sinh học
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:40:04.204370760+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Đa dạng sinh học |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

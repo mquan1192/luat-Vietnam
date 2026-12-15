@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45320",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-bqp-45320.htm",
+  "fetched_at": "2026-12-14T04:57:47.408233168Z",
+  "page_sha256": "0537c6de6297e9ee4963190db7a6fc9fff4a3ec896ca4adc39e693efeff52cfd",
+  "attrs": {
+    "Công báo": "863 + 864",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/06/2025",
+    "Ngày hiệu lực": "07/01/2025",
+    "Người ký": "Đại tướng Phan Văn Giang",
+    "Số, ký hiệu": "56/2025/TT-BQP",
+    "Trích yếu": "quy định chế độ nghỉ của sĩ quan, quân nhân chuyên nghiệp, công nhân và viên chức quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/863-864-45314.htm",
+  "cong_bao_title": "Công báo số 863 + 864 ngày 2025-07-10",
+  "files": [
+    {
+      "name": "2025_863 + 864_56-2025-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwGgorEWo0HZCqe89g7uWcwdFBASG2fYiewfhePavJ6lwh5W2AqfG4ibpql--V4IswQJH3tRntpYs1G6Daa3inw~~&file_name=2025_863+%2b+864_56-2025-TT-BQP.pdf"
+    },
+    {
+      "name": "2025_863 + 864_56-2025-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwGgorEWo0HZCqe89g7uWc0SR4UhJ7b5TYwe3kXRnGFWMoByDtobgVBHf7YidUws1wMMlw3aj8ot5dokaAYeG3w~~&file_name=2025_863+%2b+864_56-2025-TT-BQP.doc",
+      "path": "raw/congbao/45320/2025_863---864_56-2025-TT-BQP.doc",
+      "sha256": "e3687d3bd28231ed0a2f6b9080e9ff594d2d263c26eaf082a2c7cf64a7fb21ca",
+      "bytes": 8783360,
+      "content_type": "application/msword"
+    }
+  ]
+}

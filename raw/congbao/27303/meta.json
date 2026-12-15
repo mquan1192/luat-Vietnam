@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27303",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2018-tt-nhnn-27303.htm",
+  "fetched_at": "2026-12-14T07:54:34.499641583Z",
+  "page_sha256": "5f2e9eaefe1c0b216c5eb2b8797e6808bdc19fd79ba2f73732ffe0852cc7dcc4",
+  "attrs": {
+    "Công báo": "937 + 938",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/09/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "23/2018/TT-NHNN",
+    "Trích yếu": "quy định về tổ chức lại, thu hồi Giấy phép và thanh lý tài sản của quỹ tín dụng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/937-938-27299.htm",
+  "cong_bao_title": "Công báo số 937 + 938 ngày 2018-09-27",
+  "files": [
+    {
+      "name": "2018_937 + 938_23-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtsKPkpTE2d0GNaSb9yFMeYH6hZ5c5oAIYk8_lyLR6uuSBHk-WSHuLWcKXNiPJrW2PtxYCICHfq043_Zea6lEZg~~&file_name=2018_937+%2b+938_23-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_937 + 938_23-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtsKPkpTE2d0GNaSb9yFMeY-FuZZ-SKpUF7nadzFTO80t2lIAcgCE-TsWsCab3S4ncZDEAswui7q5xP9KQ8_Rnw~~&file_name=2018_937+%2b+938_23-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27303/2018_937---938_23-2018-TT-NHNN.doc",
+      "sha256": "dcdac8d0af8af13d90f5382e3a0d6195b312b5c3a2d6d437145a8ff4f7cf89f5",
+      "bytes": 715264,
+      "content_type": "application/msword"
+    }
+  ]
+}

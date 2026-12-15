@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470606",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-137-2026-tt-btc-470606.htm",
+  "fetched_at": "2026-12-14T04:14:49.785628023Z",
+  "page_sha256": "4d9c81ff89611780f03e2b2fe7c05c21573e7f7bb2c32a40274f9511eea8e157",
+  "attrs": {
+    "Công báo": "544",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/09/2026",
+    "Ngày hiệu lực": "01/01/2029",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "137/2026/TT-BTC",
+    "Trích yếu": "Ban hành 02 chuẩn mực kiểm toán Việt Nam về quản lý chất lượng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/544-47516.htm",
+  "cong_bao_title": "Công báo số 544 ngày 2026-10-13",
+  "files": [
+    {
+      "name": "2026_544_137/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw25-TT9yP4c6HfG3LMGsP4tCmMerqtCBSjp-qrCozfxRSRFXyWASNKqtVoldUdTIVlPaSKbe_hCKkGuysjGzwjQ~~&file_name=2026_544_137%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/470606/2026_544_137-2026-TT-BTC.docx",
+      "sha256": "b564b6cb9f7d5d908fc7bea8028019c90db462fa0ed1b7130ed0ab2b9156ceaf",
+      "bytes": 232740,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_544_137/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw25-TT9yP4c6HfG3LMGsP4pnXWy9OdO-Z5wghJ7DWVIoOyZT2Q5EfV_TE6JFoAanquHVF-s2o_2vYhuV7Z3Qdvw~~&file_name=2026_544_137%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

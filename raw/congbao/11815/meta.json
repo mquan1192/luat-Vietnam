@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11815",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2012-tt-bkhcn-11815.htm",
+  "fetched_at": "2026-12-14T12:46:48.278574803Z",
+  "page_sha256": "b59b30e7da5d20156ebeff76a54861a0900ca1c8379fe261f3e2cc21abc641d1",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2012",
+    "Ngày hiệu lực": "18/01/2013",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "24/2012/TT-BKHCN",
+    "Trích yếu": "hướng dẫn lập và phê duyệt kế hoạch ứng phó sự cố bức xạ, sự cố hạt nhân cấp cơ sở và cấp tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-17383.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2012-12-19",
+  "files": [
+    {
+      "name": "2012_753 + 754-24_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk0uVmHxFj57-3JXS8_2jWNMd7alUy9VzB3FC7sVrXtadp6V4QUk2SVz2cNSK-O5i4z2EOpksDd2cDnHbBpiE3A~~&file_name=2012_753+%2b+754-24_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/11815/2012_753---754-24_2012_TT-BKHCN.pdf",
+      "sha256": "e447b89db49160834a350d12316d12ac2f745c2d3c0d9a80c2d8f208ba89a6ac",
+      "bytes": 335605,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

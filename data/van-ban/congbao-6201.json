@@ -756,5 +756,36 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "05/2012/NĐ-CP",
+      "id": "congbao-8422"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "131/2008/NĐ-CP"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "65/2006/QH11",
+      "id": "vanban-29875"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "28/2007/NĐ-CP"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "137/2018/NĐ-CP",
+      "id": "congbao-27418"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

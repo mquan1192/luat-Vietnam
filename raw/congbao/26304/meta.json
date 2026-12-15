@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26304",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2018-tt-btc-26304.htm",
+  "fetched_at": "2026-12-14T08:07:28.238426527Z",
+  "page_sha256": "eeb8b3610ed32889bc4638a1eb30d316dabd3901b986418aa2a507dd740856bd",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2018",
+    "Ngày hiệu lực": "14/05/2018",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "33/2018/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp và quản lý phí thẩm định cấp Giấy phép kinh doanh dịch vụ lữ hành quốc tế, Giấy phép kinh doanh dịch vụ lữ hành nội địa; phí thẩm định cấp thẻ hướng dẫn viên du lịch; lệ phí cấp Giấy phép thành lập văn phòng đại diện tại Việt Nam của doanh nghiệp kinh doanh dịch vụ lữ hành nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-26298.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2018-04-30",
+  "files": [
+    {
+      "name": "2018_535 + 536_33-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_J9Fi1h0-W319OFRAdMVsh4Np3LutpgacYWhnQga9QU-L-SJbVHNudNkS-jWYzUEZE2P1qzDooGlEloxuysDcg~~&file_name=2018_535+%2b+536_33-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_535 + 536_33-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_J9Fi1h0-W319OFRAdMVshzXSizckBJmG1Pf_NXkCYKeO6jSk-TUw6jOPP9lTAc7czwRa7MpSafHwd_bWB7BmQ~~&file_name=2018_535+%2b+536_33-2018-TT-BTC.doc",
+      "path": "raw/congbao/26304/2018_535---536_33-2018-TT-BTC.doc",
+      "sha256": "0743341dcfbbe8194be754e43517a8b3a5b01c650b1f07d3d925e19e4549f005",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

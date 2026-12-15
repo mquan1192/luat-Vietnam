@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9395",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2011-tt-btc-9395.htm",
+  "fetched_at": "2026-12-14T14:30:46.125122451Z",
+  "page_sha256": "dfbcb627c3949b9128976ac33b9cc8272fd709e176afcd8cdcb2260cc97de464",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2011",
+    "Ngày hiệu lực": "20/05/2011",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "48/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn xác định nhu cầu, nguồn và phương thức chi thực hiện trợ cấp khó khăn đối với cán bộ, công chức, viên chức, lực lượng vũ trang, người hưởng lương hưu có mức lương thấp, người hưởng trợ cấp ưu đãi người có công và hộ nghèo đời sống khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-9353.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2011-04-25",
+  "files": [
+    {
+      "name": "2011_223 + 224-48_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAxuSqMr6-co2IE5jXw5Onv3dCdEarcrC-oeNbaOUnyQOBxDE2BZ6H3TTD9bZxSJL&file_name=2011_223+%2b+224-48_2011_TT-BTC.pdf",
+      "path": "raw/congbao/9395/2011_223---224-48_2011_TT-BTC.pdf",
+      "sha256": "b801919e853d607f99c89bd0c4ef3c82e8fdc964cfd87c91de945f2ff140559c",
+      "bytes": 1579082,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

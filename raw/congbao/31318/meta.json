@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31318",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2020-tt-btc-31318.htm",
+  "fetched_at": "2026-12-14T07:08:11.831607657Z",
+  "page_sha256": "dd86c5d2e07c65f2e49ead1884eb5c4d555696b81cb738fc39ede196a66053b5",
+  "attrs": {
+    "Công báo": "583 + 584",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/04/2020",
+    "Ngày hiệu lực": "05/06/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "27/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý và sử dụng kinh phí xây dựng tiêu chuẩn quốc gia và quy chuẩn kỹ thuật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/583-584-31317.htm",
+  "cong_bao_title": "Công báo số 583 + 584 ngày 2020-05-11",
+  "files": [
+    {
+      "name": "2020_583 + 584_27-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAali-N1uGpxwq_eXStc-BXJrlksOSBaZ3qsyJyw6kJxq29cTt3DdjBN1gZDNUrxpFPTOaMB4lEQF4EORZQvP-g~~&file_name=2020_583+%2b+584_27-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_583 + 584_27-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAali-N1uGpxwq_eXStc-BZUBTtJg6r7EDEaAM8tCKHFv4j0oTicTdHQHrRwFF0zyLiEA6P01XBo8OrRd_LAR6w~~&file_name=2020_583+%2b+584_27-2020-TT-BTC.doc",
+      "path": "raw/congbao/31318/2020_583---584_27-2020-TT-BTC.doc",
+      "sha256": "40ea9eee183d8f0a1dcb631f8dca0429420eb190567c9ffe870ad7c491bae7a6",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

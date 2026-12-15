@@ -126,5 +126,67 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "99/2015/QH13",
+      "id": "congbao-18445"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "100/2015/QH13",
+      "id": "congbao-18442"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "101/2015/QH13",
+      "id": "congbao-18457"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "12/2017/QH14",
+      "id": "vanban-190507"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "94/2015/QH13",
+      "id": "congbao-18437"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "99/2015/QH13",
+      "id": "congbao-18445"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "100/2015/QH13",
+      "id": "congbao-18442"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "101/2015/QH13",
+      "id": "congbao-18457"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "109/2015/QH13",
+      "id": "congbao-18452"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "144/2016/QH13",
+      "id": "congbao-19934"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "94/2015/QH13",
+      "id": "congbao-18437"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

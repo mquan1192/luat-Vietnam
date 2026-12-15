@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24521",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-186-2017-tt-bqp-24521.htm",
+  "fetched_at": "2026-12-14T08:39:13.510826741Z",
+  "page_sha256": "7b9df54df03e97d346fd75ff5886f96e84cde630ebbfc20c57037d0a611d9f4c",
+  "attrs": {
+    "Công báo": "653 + 654",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/08/2017",
+    "Ngày hiệu lực": "25/09/2017",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "186/2017/TT-BQP",
+    "Trích yếu": "quy định quản lý cho thuê, bán nhà ở cũ thuộc sở hữu nhà nước do Bộ Quốc phòng đang quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/653-654-24518.htm",
+  "cong_bao_title": "Công báo số 653 + 654 ngày 2017-09-03",
+  "files": [
+    {
+      "name": "2017_653 + 654_186-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpKoWfZwZ3gOw7LQqNUxlCI2wx7k08OYoe7IYyItKcNkmLf8mjQ3hVaYbuyR3gug9njjdRoqOAkzP6sAUQRKCAA~~&file_name=2017_653+%2b+654_186-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_653 + 654_186-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpKoWfZwZ3gOw7LQqNUxlCNTXuEsRS_xRAjKdtftufn6eKbtdRpaqX0Ft8weCJZ50WY8buQyYODp5PgxaIE1mng~~&file_name=2017_653+%2b+654_186-2017-TT-BQP.doc",
+      "path": "raw/congbao/24521/2017_653---654_186-2017-TT-BQP.doc",
+      "sha256": "762436aa38d7ce98fa81f32e6c9e49baec882aadc17d2fdb5f95877961d0eabd",
+      "bytes": 55328768,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -604,5 +604,17 @@
         "Phụ lục: Tài liệu kèm theo Đề án"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài nguyên, môi trường, nông nghiệp",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "10/2024/NĐ-CP",
+      "id": "congbao-41263"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

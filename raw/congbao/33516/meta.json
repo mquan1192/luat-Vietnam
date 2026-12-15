@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33516",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2021-tt-bgddt-33516.htm",
+  "fetched_at": "2026-12-14T06:42:40.135218024Z",
+  "page_sha256": "e2ef38dd653690e71876b485b7758773fff2a563d18fe23bc1b6b25f24ce6c95",
+  "attrs": {
+    "Công báo": "505 + 506",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/03/2021",
+    "Ngày hiệu lực": "27/04/2021",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "05/2021/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy chế thi tốt nghiệp trung học phổ thông ban hành kèm theo Thông tư số 15/2020/TT-BGDĐT ngày 26 tháng 5 năm 2020 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/505-506-33514.htm",
+  "cong_bao_title": "Công báo số 505 + 506 ngày 2021-04-06",
+  "files": [
+    {
+      "name": "2021_505 + 506_05-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDtgDXm_yjcSWVG6CmycOcUUw4ybOiuXriF32RWQct5s1dDiXFpLud3YtZ_WwvDbGKtgSOOhe3HrdybI6B83wBg~~&file_name=2021_505+%2b+506_05-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2021_505 + 506_05-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDtgDXm_yjcSWVG6CmycOcYHTPevOXLOfNhnC7g6bFY2Iy_CDybDmDvAhO9AgZbujIL9pcAShbWt9vsKt4jOqzw~~&file_name=2021_505+%2b+506_05-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/33516/2021_505---506_05-2021-TT-BGDĐT.doc",
+      "sha256": "65fc008527812d5d9617b05abf833033072940ed502a4b066beeb741617339fb",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

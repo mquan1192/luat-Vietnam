@@ -1632,5 +1632,21 @@
         "|  | ……….., ngày.... tháng.... năm ... TÊN DOANH NGHIỆP PHÁT HÀNH (Người đại diện theo pháp luật) (Ký, ghi rõ họ tên và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "153/2020/NĐ-CP",
+      "id": "congbao-32872"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "65/2022/NĐ-CP",
+      "id": "congbao-37910"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

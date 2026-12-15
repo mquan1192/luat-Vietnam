@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "469802",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-82-2026-tt-bca-469802.htm",
+  "fetched_at": "2026-12-14T04:26:58.234713962Z",
+  "page_sha256": "b94ba3042895b6a32473a357da3a64073312d18759722b4817bae7b15efe368c",
+  "attrs": {
+    "Công báo": "360",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "82/2026/TT-BCA",
+    "Trích yếu": "Quy định thực hiện mức lương cơ sở trong Công an nhân dân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/360-47280.htm",
+  "cong_bao_title": "Công báo số 360 ngày 2026-06-30",
+  "files": [
+    {
+      "name": "2026_360_82/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwzHTO3UARVkA5Mk_hppCr4EgmmitMKXeti_Ac2UD0U8yoPHy9_1S2Xv5NZzyP0aTRlyLFADLyFqtKcFi0fhNdFQ~~&file_name=2026_360_82%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/469802/2026_360_82-2026-TT-BCA.docx",
+      "sha256": "bc5497cd86e1ed3a29a3266be9059a82cb4fb0401ccd8b53a9ba04d52d78c641",
+      "bytes": 58800,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_360_82/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwzHTO3UARVkA5Mk_hppCr4Def4h2oz1l7949cnChiknUartPHJvXaVNhEP9H5DSUawreBo56x5Er4APrjI9q3-Q~~&file_name=2026_360_82%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8133",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-byt-8133.htm",
+  "fetched_at": "2026-12-14T14:33:50.216476153Z",
+  "page_sha256": "c9f3a672805f56a6a9230b6dbbf5ff844afb8bf3b40992713c3e683a950e913d",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/01/2011",
+    "Ngày hiệu lực": "01/03/2011",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "08/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn về công tác dinh dưỡng, tiết chế trong bệnh viện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-8122.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2011-03-06",
+  "files": [
+    {
+      "name": "2011_115 + 116-08_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs-4YzVd-otlfgR9v2mACoVi4XzSYROUv6aMZP8_m1zPLhQ9MEZ0cM_joof6HbTdw&file_name=2011_115+%2b+116-08_2011_TT-BYT.pdf",
+      "path": "raw/congbao/8133/2011_115---116-08_2011_TT-BYT.pdf",
+      "sha256": "61e72c4126e4ef192a6c62a4cee2b7384e4ffe52be9514fe2354cac8f9aaa150",
+      "bytes": 306649,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

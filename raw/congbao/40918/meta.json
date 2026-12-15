@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40918",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2023-tt-bct-40918.htm",
+  "fetched_at": "2026-12-14T05:40:46.750659355Z",
+  "page_sha256": "a2dc32debddd119724f32c43df85b61bf6061ab706008fb62aa57f838f463716",
+  "attrs": {
+    "Công báo": "73 + 74",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2023",
+    "Ngày hiệu lực": "15/02/2024",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "41/2023/TT-BCT",
+    "Trích yếu": "ban hành Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/73-74-40917.htm",
+  "cong_bao_title": "Công báo số 73 + 74 ngày 2024-01-16",
+  "files": [
+    {
+      "name": "2024_73 + 74_41-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREwJJcgwukQkZPfJ89swv_K-m0NRtrbHzf1KZJAY6wc4cz5DFoazKbg_rsKf46C5b-EcMw05wYFGxjCkcUbNMJw~~&file_name=2024_73+%2b+74_41-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2024_73 + 74_41-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREwJJcgwukQkZPfJ89swv_OnbGu1qZbQh97L1utk4m9sgiihjaZw0EZMd1-mQrZ8_OGY43gGBgDP1wki5smEK_g~~&file_name=2024_73+%2b+74_41-2023-TT-BCT.doc",
+      "path": "raw/congbao/40918/2024_73---74_41-2023-TT-BCT.doc",
+      "sha256": "74b39cc998a589b4341066e53b0159598c57edfa07b0d1a64553e587a5c641a3",
+      "bytes": 635392,
+      "content_type": "application/msword"
+    }
+  ]
+}

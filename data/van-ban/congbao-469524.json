@@ -2083,5 +2083,21 @@
         "Chế độ báo cáo thống kê của Bộ Tư pháp."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "106/2025/QH15",
+      "id": "congbao-468668"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "62/2015/NĐ-CP",
+      "id": "congbao-15642"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11901",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2011-tt-bgddt-11901.htm",
+  "fetched_at": "2026-12-14T12:02:33.493932425Z",
+  "page_sha256": "d7034b1e713e5c433107c1c512780be17e1e130c4acb028c96ce9dbf8418d5e7",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2011",
+    "Ngày hiệu lực": "29/08/2011",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "28/2011/TT-BGDĐT",
+    "Trích yếu": "Về việc sửa đổi, bổ sung một số điều của Quy chế tổ chức và hoạt động trường mầm non tư thục ban hành kèm theo Quyết định số 41/2008/ QĐ-BGDĐT ngày 25 tháng 7 năm 2008 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-11899.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2011-08-12",
+  "files": [
+    {
+      "name": "2011_449 + 450-28_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw5TVB1xm-FUq1QC8_BVScF7kEDBbsBioZ_buKkqMI4Ist1GgNd1yFatRIOLFIkCDoBUY9MbSnAgYvEn7YXVjpQ~~&file_name=2011_449+%2b+450-28_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/11901/2011_449---450-28_2011_TT-BGDĐT.pdf",
+      "sha256": "3a4ce4f181ec269059cb4193ed090ef2f523a6370e5732b573f7bcd5e9515299",
+      "bytes": 361772,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

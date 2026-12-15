@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46862",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2025-tt-bxd-46862.htm",
+  "fetched_at": "2026-12-14T04:43:42.327856266Z",
+  "page_sha256": "d619b4602149c285f9fe72248373a7377abe444f67d354ab3c1474936159ca80",
+  "attrs": {
+    "Công báo": "1743 + 1744",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/12/2025",
+    "Ngày hiệu lực": "01/02/2025",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "45/2025/TT-BXD",
+    "Trích yếu": "hướng dẫn phương pháp xác định chi phí bảo trì kết cấu hạ tầng đường thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1743-1744-46858.htm",
+  "cong_bao_title": "Công báo số 1743 + 1744 ngày 2025-12-30",
+  "files": [
+    {
+      "name": "2025_1743 + 1744_45-2025-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvgiViRlu68japBr7oJjThccuKG8rj0IGQg3EUqDpo1grPr3M6L2niY5XRFjSpm6Cr9pYnNXWMaA7Fmz7CiZb4A~~&file_name=2025_1743+%2b+1744_45-2025-TT-BXD.pdf"
+    },
+    {
+      "name": "2025_1743 + 1744_45-2025-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvgiViRlu68japBr7oJjThUw2DXpYHFVbBTFOkLU0lCrSoslk6Qe10Khdu1L_uP4_YZKZ8oWysPbSg1lok0NosA~~&file_name=2025_1743+%2b+1744_45-2025-TT-BXD.doc",
+      "path": "raw/congbao/46862/2025_1743---1744_45-2025-TT-BXD.doc",
+      "sha256": "ca7503bdb72fba4d5f6394d5356355ca2f93a8b4bab1cc50053f381676537407",
+      "bytes": 785920,
+      "content_type": "application/msword"
+    }
+  ]
+}

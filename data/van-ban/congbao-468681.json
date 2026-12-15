@@ -167,5 +167,17 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "38/2024/QH15",
+      "id": "congbao-42563"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

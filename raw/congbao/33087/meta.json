@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33087",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2020-tt-btttt-33087.htm",
+  "fetched_at": "2026-12-14T06:44:52.539471998Z",
+  "page_sha256": "d35cb0f0b29faef04972391f68ffb0cc5ff546d2c05f9ad8245c47e299295d12",
+  "attrs": {
+    "Công báo": "139 + 140",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/03/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "45/2020/TT-BTTTT",
+    "Trích yếu": "ban hành Định mức khảo sát để lập dự án công trình bưu chính, viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/139-140-33085.htm",
+  "cong_bao_title": "Công báo số 139 + 140 ngày 2021-01-31",
+  "files": [
+    {
+      "name": "2021_139 + 140_45-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDmuF1WPUPhiRvwidqEmr31DliWrC5b1lLfb9oEIViEb_Ov6aTQ-zMJ4VMSE6xjOa_QZeRM2S_RRZ5gYgj-woig~~&file_name=2021_139+%2b+140_45-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_139 + 140_45-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDmuF1WPUPhiRvwidqEmr32AqKJByT9f7FBx62NrFeoSntZ-R2wu6o2vZRyYpoNmHAVdQVb37yRZOxcZcC9JFSQ~~&file_name=2021_139+%2b+140_45-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/33087/2021_139---140_45-2020-TT-BTTTT.doc",
+      "sha256": "26a20a9659114ed2176f9fd548bb453d3cd08a4693f4ca46bc19da5fb2a23bfb",
+      "bytes": 1343488,
+      "content_type": "application/msword"
+    }
+  ]
+}

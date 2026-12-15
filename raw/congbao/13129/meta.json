@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13129",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2014-tt-bca-13129.htm",
+  "fetched_at": "2026-12-14T12:49:04.634605018Z",
+  "page_sha256": "4369f32695878bfb62a23c81344341cc54645c900bcae6ee9b5c9cb4a80c48dd",
+  "attrs": {
+    "Công báo": "885 + 886",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2014",
+    "Ngày hiệu lực": "28/10/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "36/2014/TT-BCA",
+    "Trích yếu": "quy định về biểu mẫu sử dụng trong đăng ký, quản lý cư trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/885-886-13125.htm",
+  "cong_bao_title": "Công báo số 885 + 886 ngày 2014-09-30",
+  "files": [
+    {
+      "name": "2014_885 + 886-36_2014_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPzG9F_icdtyTH6z44Jo54bsAH5idfG2KpfYZNHx0syANGvwri3jPU-QPctTaq-Wb&file_name=2014_885+%2b+886-36_2014_TT-BCA.pdf",
+      "path": "raw/congbao/13129/2014_885---886-36_2014_TT-BCA.pdf",
+      "sha256": "d04b460357fc7a57c68a61530565cc6c57c3f2e84205d4dd8cf71423c99bb846",
+      "bytes": 1220612,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

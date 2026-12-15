@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19434",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2016-tt-bgddt-19434.htm",
+  "fetched_at": "2026-12-14T11:32:11.756201269Z",
+  "page_sha256": "4885478cd11a14859aad8af0d9101d4afa68342d12174723c9871f03868e03ab",
+  "attrs": {
+    "Công báo": "289 + 290",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/04/2016",
+    "Ngày hiệu lực": "23/05/2016",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "10/2016/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/289-290-19422.htm",
+  "cong_bao_title": "Công báo số 289 + 290 ngày 2016-04-17",
+  "files": [
+    {
+      "name": "10_2016_TT-BGDĐT(13959).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLDJtt1Ove7LcuiPbWNF3jSK7RIlaPetdUNAwH-xYCSg477FPpk_KJnDlfoPFiZSi&file_name=10_2016_TT-BGD%c4%90T(13959).pdf",
+      "path": "raw/congbao/19434/10_2016_TT-BGDĐT-13959-.pdf",
+      "sha256": "3c1c25f87ace30de491627536c04e7ce8f678ee3ef1b8ab5f2abeedec81161cd",
+      "bytes": 455212,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

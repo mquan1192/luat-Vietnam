@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "6688",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1049-qd-ttg-6688.htm",
+  "fetched_at": "2026-12-14T11:29:59.815264761Z",
+  "page_sha256": "5f10a5ccd922f3ff91b25358ba4114d0ed5d1159974ea075d0d086a771854a8f",
+  "attrs": {
+    "Công báo": "659 + 660 , 661 + 662",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/06/2014",
+    "Ngày hiệu lực": "26/06/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1049/QĐ-TTg",
+    "Trích yếu": "ban hành Danh mục các đơn vị hành chính thuộc vùng khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/659-660-11462.htm",
+  "cong_bao_title": "Công báo số 659 + 660 ngày 2014-07-11",
+  "files": [
+    {
+      "name": "2014_659 + 660-1049_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRREfoD8Kx_Ut0Gci_FQiUJwJADRxMU5xkee603PphmGNBrYibcZoR6XxDGNliEyS&file_name=2014_659+%2b+660-1049_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6688/2014_659---660-1049_QĐ-TTg.pdf",
+      "sha256": "884435b31f63f54cf0708487a08713f3ab5c8a86b2a968dc07cf949940ece16c",
+      "bytes": 1322819,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_661 + 662-1049_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrqJhK3cJmj5M3T7NuPLBktL-_tOCC3y6J47tjyDNIBOUbfyMOVdRQD1yhUfWWF6R&file_name=2014_661+%2b+662-1049_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6688/2014_661---662-1049_QĐ-TTg.pdf",
+      "sha256": "fe3164564f4f5b69a70851907de42adc2b84dc2abbac3a4edd36ac8a4c889efe",
+      "bytes": 1520544,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

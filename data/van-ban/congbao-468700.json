@@ -107,5 +107,23 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "16/2023/QH15",
+      "id": "congbao-39825"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "128/2026/NĐ-CP",
+      "id": "congbao-469347"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

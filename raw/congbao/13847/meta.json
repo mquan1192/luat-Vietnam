@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13847",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-22-2015-qd-ttg-13847.htm",
+  "fetched_at": "2026-12-14T09:11:37.723007743Z",
+  "page_sha256": "f8bf7977809569b5757dc6e10ef8255ddd24694f6544f24925b9d11402078b2d",
+  "attrs": {
+    "Công báo": "655 + 656",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/06/2015",
+    "Ngày hiệu lực": "10/08/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "22/2015/QĐ-TTg",
+    "Trích yếu": "về việc chuyển đơn vị sự nghiệp công lập thành công ty cổ phần."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/655-656-13846.htm",
+  "cong_bao_title": "Công báo số 655 + 656 ngày 2015-07-07",
+  "files": [
+    {
+      "name": "2015_655 + 656-22_2015_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRimNT_JdCzTsmI6om5ywKkmMN2SR28ANkS16yhs4xBWvulMVi4zwnNHMvFQJEVedX&file_name=2015_655+%2b+656-22_2015_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/13847/2015_655---656-22_2015_QĐ-TTg.pdf",
+      "sha256": "2ed1f29ee5c4c32561b98e18e6435b837bf59b850b347b2b6b6989a509bd7fdc",
+      "bytes": 464399,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

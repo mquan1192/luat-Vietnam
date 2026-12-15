@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24058",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2017-tt-btnmt-24058.htm",
+  "fetched_at": "2026-12-14T08:56:05.845113696Z",
+  "page_sha256": "bf2898c1b947d668ecae61cc2cd74f4260d0595c301987959f1be82d7efae874",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2017",
+    "Ngày hiệu lực": "24/07/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "10/2017/TT-BTNMT",
+    "Trích yếu": "quy định quy trình thành lập bản đồ chuyên đề bằng ảnh viễn thám tỷ lệ 1:5.000, 1:10.000, 1:500.000, 1:1.000.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-24052.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2017-07-03",
+  "files": [
+    {
+      "name": "2017_477 + 478_10-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9XyxllEKtO1dwIsrUyiG_Ee7mqgp99lvLLEtzJ_XuKnKNfns9nXLW9I6m4f9tp-GoBeTwgYpwOGQSJFHrubf4w~~&file_name=2017_477+%2b+478_10-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_477 + 478_10-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9XyxllEKtO1dwIsrUyiG_CRNrvKKRBtCkgpDAdYIiKbMs21MrP79uk-crA_bBL7tskrPa1u-TCO1cZNPWBTiGg~~&file_name=2017_477+%2b+478_10-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24058/2017_477---478_10-2017-TT-BTNMT.doc",
+      "sha256": "70f01acf518291631574aeb35c86959da2a00737625869c9ae13b4d055e3f440",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

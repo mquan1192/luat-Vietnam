@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6349",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2014-tt-btc-6349.htm",
+  "fetched_at": "2026-12-14T13:04:13.941331909Z",
+  "page_sha256": "2cb50e1dc171ae3e5a11ba693b96543ec33c7590afb28117eeabfd353ae288d5",
+  "attrs": {
+    "Công báo": "307 + 308",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/02/2014",
+    "Ngày hiệu lực": "08/04/2014",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "27/2014/TT-BTC",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia đối với muối ăn dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/307-308-6337.htm",
+  "cong_bao_title": "Công báo số 307 + 308 ngày 2014-03-13",
+  "files": [
+    {
+      "name": "2014_307 + 308-27_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfpgO2fCJGCDtbxSilXhx1GTzuW3sm9sJgcbVNkLkZh5lcscNZTBdVlh0N9L1FWKw&file_name=2014_307+%2b+308-27_2014_TT-BTC.pdf",
+      "path": "raw/congbao/6349/2014_307---308-27_2014_TT-BTC.pdf",
+      "sha256": "d25b3039907d7eec75ab0e021cdfc58b0f50212f4645c00b1fc80afd2f5616db",
+      "bytes": 348128,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

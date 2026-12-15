@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1959",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2013-tt-btc-1959.htm",
+  "fetched_at": "2026-12-14T13:13:47.758783975Z",
+  "page_sha256": "a6da2dcfe5e33eaa587bb1435dcd147affa84f1c398dbc50e9ff24d7a096b02a",
+  "attrs": {
+    "Công báo": "103 + 104",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/01/2013",
+    "Ngày hiệu lực": "07/03/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "12/2013/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi mặt hàng dây thép không hợp kim thuộc mã sô 7217.10.39 tại Biểu thuế nhập khẩu ưu đãi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/103-104-2051.htm",
+  "cong_bao_title": "Công báo số 103 + 104 ngày 2013-02-12",
+  "files": [
+    {
+      "name": "2013_103 + 104-12_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlacMRHzaR3sSvDBazPsoQCNzxcxfrgIUpWzlVDrRURsdYmBqA0auQZ1Mu2mVirYy&file_name=2013_103+%2b+104-12_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1959/2013_103---104-12_2013_TT-BTC.pdf",
+      "sha256": "b345eb0c0357edb7292560988fe4cb14423950cbedb21d7cfc94004b762caea7",
+      "bytes": 226780,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

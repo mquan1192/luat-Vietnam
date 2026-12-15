@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "37057",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2021-tt-bkhcn-37057.htm",
+  "fetched_at": "2026-12-14T06:22:56.523000336Z",
+  "page_sha256": "12c61c0416bf55643f957db76d9f792c9eb136ddacd681802e4fb896ad686781",
+  "attrs": {
+    "Công báo": "331 + 332 , 333 + 334",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2021",
+    "Ngày hiệu lực": "16/05/2022",
+    "Người ký": "BÙI THẾ DUY",
+    "Số, ký hiệu": "13/2021/TT-BKHCN",
+    "Trích yếu": "quy định chế độ báo cáo định kỳ thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/331-332-37055.htm",
+  "cong_bao_title": "Công báo số 331 + 332 ngày 2022-05-04",
+  "files": [
+    {
+      "name": "2022_331 + 332_13-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyMjgPofHYOzqwp6urwcKb3A1Gz7jMLr5O6RG8jKgl_EyMh5oGHjZZ6wUlgJjyO3sUUP-id_Rx0YWwmHXzBIETA~~&file_name=2022_331+%2b+332_13-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2022_331 + 332_13-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyMjgPofHYOzqwp6urwcKb1xXn23Vep6pFYQZBtFHiFOnb-iR01DhiAH5VEjWIemZDT3qbGyWlxD-zMQitG02SQ~~&file_name=2022_331+%2b+332_13-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/37057/2022_331---332_13-2021-TT-BKHCN.doc",
+      "sha256": "17a96169819521e531f19d96bdc1974e16ac9a5715f29cca76fa7ba96fdf22e3",
+      "bytes": 2031616,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2022_333 + 334_13-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyMjgPofHYOzqwp6urwcKbwdR8_CRGFBWVjcElUGuCq0RhrtNj1dR_Dl69l40KeMFj4aPbXQoHGrJ-PSbH89ARw~~&file_name=2022_333+%2b+334_13-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2022_333 + 334_13-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyMjgPofHYOzqwp6urwcKb7LnKuSCgl81JR5o9YfI2AbRwnUJBwTlxktb3-PMOXJAw3s5G4xRWaqUN47hUdmhmw~~&file_name=2022_333+%2b+334_13-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/37057/2022_333---334_13-2021-TT-BKHCN.doc",
+      "sha256": "fb8922efb5e1ab137dd0fb95beeeb580580c71377c1bb880004b62d19446b843",
+      "bytes": 1359872,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32383",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2020-tt-nhnn-32383.htm",
+  "fetched_at": "2026-12-14T06:57:31.064807298Z",
+  "page_sha256": "1be3a3ba4a41d4b5a4fcd764dfb73f893374c1da73b0d92609daf5150a08fca3",
+  "attrs": {
+    "Công báo": "1059 + 1060",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "10/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 28/2015/TT-NHNN ngày 18/12/2015 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về việc quản lý, sử dụng chữ ký số, chứng thư số và dịch vụ chứng thực chữ ký số của Ngân hàng Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1059-1060-32382.htm",
+  "cong_bao_title": "Công báo số 1059 + 1060 ngày 2020-11-12",
+  "files": [
+    {
+      "name": "2020_1059 + 1060_10-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0g2ld8v76nb0M7ust9g0xWlsyrbipgOFQHzZuhrVp07UcnlAxBFHYPNDidQUXYcd7DmwQ6IEBKqQxiIcWz7Djg~~&file_name=2020_1059+%2b+1060_10-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_1059 + 1060_10-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0g2ld8v76nb0M7ust9g0xaKOeeNwuT5sjWdW-ugV0D1pazxfU0Brgg2Pl5w8hldKSRjIZbr4_Be9yZbeoI-KSg~~&file_name=2020_1059+%2b+1060_10-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32383/2020_1059---1060_10-2020-TT-NHNN.doc",
+      "sha256": "01338290888e8fcbbeeaec6fbd9706aab46376ec8896606dcb6ac8cb367bad6f",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

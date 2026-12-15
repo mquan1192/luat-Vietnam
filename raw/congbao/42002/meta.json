@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42002",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2024-tt-nhnn-42002.htm",
+  "fetched_at": "2026-12-14T05:31:08.018871967Z",
+  "page_sha256": "d5dd7ca5687edc429945d8d634527ab45973e5502a5c8e29397f2ecdbcd81357",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/05/2024",
+    "Ngày hiệu lực": "15/07/2024",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "04/2024/TT-NHNN",
+    "Trích yếu": "hướng dẫn hoạt động thanh toán, chuyển tiền song phương Việt Nam - Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-42000.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2024-06-13",
+  "files": [
+    {
+      "name": "2024_707 + 708_04-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR114L4I39G-RRfC6uUFWPg5V4PsSxtJ0jQhIUvhDF7yS9EOu3ST24gDJoIIwL-8zMODt6OE03exRBu7oHcCPRPw~~&file_name=2024_707+%2b+708_04-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_707 + 708_04-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR114L4I39G-RRfC6uUFWPg9kY4mDppIFzjL5F2i9BkbAqMWSnprq6VT92paXFuxZQlAdjyHry5iK7Ej6RoYa5sA~~&file_name=2024_707+%2b+708_04-2024-TT-NHNN.doc",
+      "path": "raw/congbao/42002/2024_707---708_04-2024-TT-NHNN.doc",
+      "sha256": "9f4fb755690160c54890279f2bd021da28b7a5d2d80c2f1137e663a3754580f2",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

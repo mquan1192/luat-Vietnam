@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29965",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2019-tt-btttt-29965.htm",
+  "fetched_at": "2026-12-14T07:22:48.376532490Z",
+  "page_sha256": "eaea8cb41a7e49109a4ca04b0faa0c1cfbff987ecd1ca5a66af90cff3d3f6102",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2019",
+    "Ngày hiệu lực": "24/12/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "12/2019/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 27/2017/TT-BTTTT ngày 20/10/2017 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về quản lý, vận hành, kết nối, sử dụng và bảo đảm an toàn thông tin trên mạng truyền số liệu chuyên dùng của các cơ quan Đảng, Nhà nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-29959.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2019-11-22",
+  "files": [
+    {
+      "name": "2019_907 + 908_12-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQusqAToj9KzvOZFqhlCOBoo4DaPInPpeGzWWvbEHRDjCsxTCifx-Wvz_m47yvj-cw2fe29a7nKisUPtGJ3sHCg~~&file_name=2019_907+%2b+908_12-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2019_907 + 908_12-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQusqAToj9KzvOZFqhlCOBkOvFD0rXMApHGUlsAbYq3W3bgK8o_6O55yv3fqRoZrgKIapb1_Y3C8_GpU7-PuzUA~~&file_name=2019_907+%2b+908_12-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/29965/2019_907---908_12-2019-TT-BTTTT.doc",
+      "sha256": "7bb9b6b57c2ae53a38dd27a8e0632081a3b2257092267323a4178154f1f81cd1",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

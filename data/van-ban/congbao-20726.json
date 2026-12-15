@@ -183,5 +183,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "74/2020/NĐ-CP",
+      "id": "congbao-31600"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "79/2024/NĐ-CP",
+      "id": "congbao-42229"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "82/2021/NĐ-CP",
+      "id": "congbao-34272"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

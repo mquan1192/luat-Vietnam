@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4792",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-92-2012-tt-btc-4792.htm",
+  "fetched_at": "2026-12-14T13:28:33.760856229Z",
+  "page_sha256": "fbb0bd09847324f57f3433f63fc1bfce60f1ffa480c43bea7dd23b6a5682d644",
+  "attrs": {
+    "Công báo": "397 + 398",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/06/2012",
+    "Ngày hiệu lực": "01/08/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "92/2012/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 110/2008/TT-BTC ngày 21/11/2008 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí khai thác và sử dụng tư liệu đo đạc - bản đồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/397-398-16107.htm",
+  "cong_bao_title": "Công báo số 397 + 398 ngày 2012-06-19",
+  "files": [
+    {
+      "name": "2012_397 + 398-92_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj91t3JH1qsJQMWzcn4ODDom3nIbRxxUGX5GA7eTIwyng6IZktnZPmct9Ir1rQzEW&file_name=2012_397+%2b+398-92_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4792/2012_397---398-92_2012_TT-BTC.pdf",
+      "sha256": "42aab7514f21d2c42ab5d8a15d1cb5330d71f3ad8445434c3e795956a8bc4103",
+      "bytes": 215894,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

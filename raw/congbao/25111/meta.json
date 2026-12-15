@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25111",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2017-tt-bct-25111.htm",
+  "fetched_at": "2026-12-14T08:30:14.819325430Z",
+  "page_sha256": "12667f0894fb82ad21e7d88e1b8ff3a9b7251cb60407030b1fa55d5873d1a571",
+  "attrs": {
+    "Công báo": "877 + 878",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/10/2017",
+    "Ngày hiệu lực": "12/12/2017",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "22/2017/TT-BCT",
+    "Trích yếu": "quy định khởi động đen và khôi phục hệ thống điện quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/877-878-25109.htm",
+  "cong_bao_title": "Công báo số 877 + 878 ngày 2017-12-06",
+  "files": [
+    {
+      "name": "2017_877 + 878_22-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdF8u8C90a9cs6ILgVYyL9Iovzy4U6LaQUd7HJHX2-maz91tHgpPxwM8_vdDN_74Ilp835r2OFlJrUR8c-vzf-g~~&file_name=2017_877+%2b+878_22-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_877 + 878_22-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdF8u8C90a9cs6ILgVYyL9AQJkT89pTJEVhRggATMXGzg-BDimd8tQtdUAVTmUjkowGD4qFN5595Q1UunSbcJkQ~~&file_name=2017_877+%2b+878_22-2017-TT-BCT.doc",
+      "path": "raw/congbao/25111/2017_877---878_22-2017-TT-BCT.doc",
+      "sha256": "75970db1bd9c26112b474c7159e12a0069d4fd71ef91498c017436e9adff2e74",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

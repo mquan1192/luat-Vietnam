@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25440",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2017-tt-nhnn-25440.htm",
+  "fetched_at": "2026-12-14T08:23:47.616339498Z",
+  "page_sha256": "bd058529a9c6b0279176b999db609b00a81b6af3f0c0991d27e16e3c5f04e121",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "19/2017/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 36/2014/TT-NHNN ngày 20 tháng 11 năm 2014 của Thống đốc Ngân hàng Nhà nước quy định các giới hạn, tỷ lệ bảo đảm an toàn trong hoạt động của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-25433.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2018-01-14",
+  "files": [
+    {
+      "name": "2018_39 + 40_19-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg2pwM5FfwU4RchT5vUzj3PcPBo2AbfuYgnAmChS8hhEPYu7UfM21T_hxuCJ3iXdtAkuS--rZpBcdYT89yn42fA~~&file_name=2018_39+%2b+40_19-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_39 + 40_19-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg2pwM5FfwU4RchT5vUzj3Coq3Qyehhqa3m4oV8YQ9Lg2aW2rgj1vtN8oP9mQ2wEdLAzQb3PuDlVXMCj48cy6hg~~&file_name=2018_39+%2b+40_19-2017-TT-NHNN.doc",
+      "path": "raw/congbao/25440/2018_39---40_19-2017-TT-NHNN.doc",
+      "sha256": "3ccf0011854408ae7a3fe2fe069c1083e343c9017e7a55fae0e90b3919f7b613",
+      "bytes": 1130496,
+      "content_type": "application/msword"
+    }
+  ]
+}

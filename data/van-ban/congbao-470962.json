@@ -513,5 +513,16 @@
         "X. TỔ CHỨC THỰC HIỆN"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "113/2013/NĐ-CP",
+      "id": "congbao-4725"
+    }
+  ],
+  "tinh_trang": "chua_co_hieu_luc"
 }

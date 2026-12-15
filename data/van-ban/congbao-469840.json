@@ -681,5 +681,16 @@
         "| Người lập biểu (Ký và ghi rõ họ tên) | Chuyên gia tính toán (Ký và ghi rõ họ tên) | Kế toán trưởng (Ký và ghi rõ họ tên) | ..., ngày ... tháng ... năm ... Người đại diện theo pháp luật (Ký và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Dân sự, gia đình, tư pháp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "67/2023/NĐ-C"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

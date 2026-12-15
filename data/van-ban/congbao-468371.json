@@ -1337,5 +1337,21 @@
         "| STT | Tên tổ chức/cá nhân | Mã số thuế | Thông tin Bộ phận/ Nhân sự bảo vệ dữ liệu cá nhân | Hợp đồng/ Thỏa thuận xử lý dữ liệu cá nhân (Số, ngày tháng năm) | Dịch vụ hợp tác | Ghi chú (Lý do, nội dung giải thích) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "91/2025/QH15",
+      "id": "congbao-45578"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "13/2023/NĐ-CP",
+      "id": "congbao-39228"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

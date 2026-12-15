@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "5636",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2013-tt-bgddt-5636.htm",
+  "fetched_at": "2026-12-14T13:27:25.081117966Z",
+  "page_sha256": "d41a6d8093ba1a26af0bdb57ecf8e463ddfac813038547bd570f96f16752c4c1",
+  "attrs": {
+    "Công báo": "301 + 302 , 303 + 304",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2013",
+    "Ngày hiệu lực": "24/06/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "13/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình khung trung cấp chuyên nghiệp các nhóm ngành: Công nghệ hóa học, vật liệu, luyện kim và môi trường; Công nghệ kỹ thuật cơ khí; Công nghệ kỹ thuật điện, điện tử và viễn thông; Công nghệ dầu khí và khai thác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/301-302-5635.htm",
+  "cong_bao_title": "Công báo số 301 + 302 ngày 2013-06-07",
+  "files": [
+    {
+      "name": "2013_301 + 302-13_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJTv35sNF-74xPnW5cBXmjH7MD75N-fwnnJ0Ky_G06xreX1lsSHwGzTq4zlrV5zLeghJn85h4szCofa7wzGcpXA~~&file_name=2013_301+%2b+302-13_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5636/2013_301---302-13_2013_TT-BGDĐT.pdf",
+      "sha256": "dfb9e31a9fa5acd1aa4adbe3e2dc6f97cda1211b812462e1629b9457c60e24fc",
+      "bytes": 1195979,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_303 + 304-13_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg2aQlKB6vk_iijdmgrgzAPNBmZfnNPynwQJD9LOPxi9dYGF5xwimG0mGR3AqVz_9iOWSyEOkREgDpbc8bnOL9Q~~&file_name=2013_303+%2b+304-13_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5636/2013_303---304-13_2013_TT-BGDĐT.pdf",
+      "sha256": "96557699909c30ea76aadc057e009a6e12295d9123adeb2f10dd354dfe0e526f",
+      "bytes": 872214,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

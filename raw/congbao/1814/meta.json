@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1814",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-btttt-1814.htm",
+  "fetched_at": "2026-12-14T11:45:46.936947457Z",
+  "page_sha256": "8d4cad545f88f10619d4a5fd10713558b96ed83527755ca73ee6ff7d12a78079",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2013",
+    "Ngày hiệu lực": "15/02/2014",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "22/2013/TT-BTTTT",
+    "Trích yếu": "ban hành Danh mục tiêu chuẩn kỹ thuật vê ứng dụng công nghệ thông tin trong cơ quan nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-1797.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2014-01-11",
+  "files": [
+    {
+      "name": "2014_75 + 76-22_2013_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5XeY8Bwlx1PmabaHkk_2caPpI4Lp5pqVUrszubdMvSWoG5wfeX7re5F0cXMgOWLp&file_name=2014_75+%2b+76-22_2013_TT-BTTTT.pdf",
+      "path": "raw/congbao/1814/2014_75---76-22_2013_TT-BTTTT.pdf",
+      "sha256": "3ccf8c2af1cd1dff203dcc5dd9b1567197424329465a0ab7dec91ab0f1463634",
+      "bytes": 408482,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

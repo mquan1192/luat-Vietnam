@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "7380",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2013-tt-bgtvt-7380.htm",
+  "fetched_at": "2026-12-14T08:41:26.884961214Z",
+  "page_sha256": "25597f29dbbadafd64b2c8176f9b096e8094e84b72edf0a46a1416a17bd15b7d",
+  "attrs": {
+    "Công báo": "491 + 492 , 493 + 494",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2013",
+    "Ngày hiệu lực": "25/09/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "15/2013/TT-BGTVT",
+    "Trích yếu": "quy định về biểu mẫu giấy chứng nhận và sổ kiểm tra an toàn kỹ thuật và bảo vệ môi trường cấp cho tàu biển, phương tiện thủy nội địa và sản phẩm công nghiệp sử dụng cho phương tiện thủy nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/491-492-7375.htm",
+  "cong_bao_title": "Công báo số 491 + 492 ngày 2013-08-23",
+  "files": [
+    {
+      "name": "2013_491 + 492-15_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1P9_w8DsGOukKLdLl3-MJTjCxQFmTQuzxbFXEFK5wcHytCuBBTu3c1zQ3fAya7o0DEig5Q16rjuahKNqDUqxKw~~&file_name=2013_491+%2b+492-15_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/7380/2013_491---492-15_2013_TT-BGTVT.pdf",
+      "sha256": "4313ad10ea27443d2e3af52f9097bd53279d3f555a56fc6b6afa0d3702faaee3",
+      "bytes": 1715177,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_493 + 494-15_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCF72C1JMf_IxZB_kUj6LT4T3HdigGvTiDx8Onqgat4ZVi7ClXneTvqhNMANZwLmnRIY73PudnXoY4TZO2gwagA~~&file_name=2013_493+%2b+494-15_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/7380/2013_493---494-15_2013_TT-BGTVT.pdf",
+      "sha256": "40a9c1744f6544a6967f84cad47a2ece7ec7caf1429f1ac6d5f8b74189995cf2",
+      "bytes": 958409,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4272",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2014-tt-btttt-4272.htm",
+  "fetched_at": "2026-12-14T11:45:45.257923547Z",
+  "page_sha256": "2bcfcb5609ec152df419cf22ed77f37c9b7010ad4228a6940553b13eede59548",
+  "attrs": {
+    "Công báo": "81 + 82",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2014",
+    "Ngày hiệu lực": "13/02/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "25/2014/TT-BTTTT",
+    "Trích yếu": "quy định về triển khai các hệ thống thông tin có quy mô và phạm vi từ Trung ương đến địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/81-82-4264.htm",
+  "cong_bao_title": "Công báo số 81 + 82 ngày 2015-01-19",
+  "files": [
+    {
+      "name": "2015_81 + 82-25_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3zXJTYcxP_8mfGAn0V3FJ-CqquXZxGtRxpituixiZd6NVBCKKcK2eQU2wKDajwUz&file_name=2015_81+%2b+82-25_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/4272/2015_81---82-25_2014_TT-BTTTT.pdf",
+      "sha256": "93ae6a083edfb4f07d27c81c1c77c8485234d674a51ab7d7d921e68680cfcdc2",
+      "bytes": 357751,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

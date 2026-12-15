@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36467",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2021-tt-btttt-36467.htm",
+  "fetched_at": "2026-12-14T06:23:51.469054307Z",
+  "page_sha256": "9134794c3c0b8ef42cdf6bbdaa3ab455b71a08c92de63cb5ccf69024b6fe851e",
+  "attrs": {
+    "Công báo": "77 + 78",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2021",
+    "Ngày hiệu lực": "01/03/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "25/2021/TT-BTTTT",
+    "Trích yếu": "quy định về tem bưu chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-78-36466.htm",
+  "cong_bao_title": "Công báo số 77 + 78 ngày 2022-01-16",
+  "files": [
+    {
+      "name": "2022_77 + 78_25-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcjistRhwrJwG3F5bXF7q0vnNMLHZBzebPNwCQl1Tj830ur73N2kcfpUg4PXpZ_rJSIT5W69LVXYKuzfLYd1brQ~~&file_name=2022_77+%2b+78_25-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_77 + 78_25-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcjistRhwrJwG3F5bXF7q0tGnBTEOh1H5TgVlGPibRvTG8xuGXv23aoZ4ka-zGGBPlNHQTII528H2fXW7Oj_QUg~~&file_name=2022_77+%2b+78_25-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/36467/2022_77---78_25-2021-TT-BTTTT.doc",
+      "sha256": "f6adcb30b1552f771c627a79918726c6e760a60f436e7bdd10180138993d46ae",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25072",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-113-2017-tt-btc-25072.htm",
+  "fetched_at": "2026-12-14T08:30:43.000371536Z",
+  "page_sha256": "684e99926f540d35cffec17c6218c12c40c1c464bb0b08febc2b239341812477",
+  "attrs": {
+    "Công báo": "859 + 860",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2017",
+    "Ngày hiệu lực": "11/12/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "113/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 202/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực đăng ký giao dịch bảo đảm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/859-860-25067.htm",
+  "cong_bao_title": "Công báo số 859 + 860 ngày 2017-12-01",
+  "files": [
+    {
+      "name": "2017_859 + 860_113-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUEGYhs5KLn_H0h40ZFh3uaZwUwwqQLhgLh8G5AMjWZKiads7JrxmkPDmau3k3KgJ1RinWIuWavntGq7l0YeK1A~~&file_name=2017_859+%2b+860_113-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_859 + 860_113-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUEGYhs5KLn_H0h40ZFh3uQ7LIVcNsCvtyoXaCtKRJ8gMrHJT9z3iuC7GPQAkAr9GlrmfPuKSa5ezepfn5_sneQ~~&file_name=2017_859+%2b+860_113-2017-TT-BTC.doc",
+      "path": "raw/congbao/25072/2017_859---860_113-2017-TT-BTC.doc",
+      "sha256": "907a0aa3cba6637e110fa0c5cce3005a74ccc02adaa445d9689264ae1cfe168c",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

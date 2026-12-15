@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8126",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2011-tt-bgtvt-8126.htm",
+  "fetched_at": "2026-12-14T11:46:25.468401843Z",
+  "page_sha256": "3e815400e6ff91d689b07827e579baf21412bdba084b8dd8ebf1b32f961fede8",
+  "attrs": {
+    "Công báo": "115 + 116",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/02/2011",
+    "Ngày hiệu lực": "08/04/2011",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "04/2011/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều liên quan đến thủ tục hành chính của Quy chế quản lý, sát hạch, cấp, đổi, thu hồi giấy phép lái tàu ban hành kèm theo Quyết định số 44/2005/QĐ-BGTVT ngày 22 tháng 9 năm 2005 của Bộ trưởng Bộ Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/115-116-8122.htm",
+  "cong_bao_title": "Công báo số 115 + 116 ngày 2011-03-06",
+  "files": [
+    {
+      "name": "2011_115 + 116-04_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAVVIGvvUeL3WciSmJ5J4aQiNypxiZxHPHo9xhxab8-0ccyBQoW4gW1-x4twObcErzsqw67wXhPHQTfT7yd8yOQ~~&file_name=2011_115+%2b+116-04_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/8126/2011_115---116-04_2011_TT-BGTVT.pdf",
+      "sha256": "ae56101b3932e99df4e59800e740357c4ec78861dc741ced2c5200b58c0a6598",
+      "bytes": 274160,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

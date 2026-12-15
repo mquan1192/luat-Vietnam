@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22373",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2017-tt-btnmt-22373.htm",
+  "fetched_at": "2026-12-14T09:10:09.501370343Z",
+  "page_sha256": "e1ec7b2372bf28b148fbd1e0ec9f4ba27936c3328858fb72677d3ddb2bf0a138",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/02/2017",
+    "Ngày hiệu lực": "30/03/2017",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "01/2017/TT-BTNMT",
+    "Trích yếu": "quy định Định mức sử dụng đất xây dựng cơ sở văn hóa, cơ sở y tế, cơ sở giáo dục và đào tạo, cơ sở thể dục thể thao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-22372.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2017-03-08",
+  "files": [
+    {
+      "name": "01_2017_TT-BTNMT(16898).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB40dfD9fWnPav89IsWYndNoyuuszRciMgSyMWtWMuFteUOm79NBRLpTDbKmb1rSy&file_name=01_2017_TT-BTNMT(16898).pdf",
+      "path": "raw/congbao/22373/01_2017_TT-BTNMT-16898-.pdf",
+      "sha256": "90f5e7603fb87fbe3a8d00fb72bff81718895c5b6247df8903edd304692561c8",
+      "bytes": 758874,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

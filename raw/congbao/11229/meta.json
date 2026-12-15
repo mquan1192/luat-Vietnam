@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11229",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-35-2014-qd-ttg-11229.htm",
+  "fetched_at": "2026-12-14T08:40:34.023566742Z",
+  "page_sha256": "43dbca833a7e378ff2e5902bf793e8542354af156b014817dd9781b9854d40e8",
+  "attrs": {
+    "Công báo": "629 + 630",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/06/2014",
+    "Ngày hiệu lực": "01/08/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "35/2014/QĐ-TTg",
+    "Trích yếu": "quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Cơ quan Thanh tra, giám sát ngân hàng trực thuộc Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/629-630-11222.htm",
+  "cong_bao_title": "Công báo số 629 + 630 ngày 2014-06-29",
+  "files": [
+    {
+      "name": "2014_629 + 630-35_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjoBCZ5Us1XN5xi25aYRuoXOaixX1bd5ZujQdF7zOcZVLrEXVZomDXGBU9dc7Qt4v&file_name=2014_629+%2b+630-35_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/11229/2014_629---630-35_2014_QĐ-TTg.pdf",
+      "sha256": "3d374192ba9fa5a43760507ed71f7a1f8ae6196b0225b40af5275c63deb5ecb0",
+      "bytes": 401244,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

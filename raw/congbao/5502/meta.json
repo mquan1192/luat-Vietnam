@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5502",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2012-tt-bkhcn-5502.htm",
+  "fetched_at": "2026-12-14T13:29:27.084390826Z",
+  "page_sha256": "716febf818bcf0ed778335218227aaf809858d25c4fd94ef2791a5a1f82b122a",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/04/2012",
+    "Ngày hiệu lực": "01/06/2012",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "11/2012/TT-BKHCN",
+    "Trích yếu": "ban hành \"Quy chuẩn kỹ thuật quốc gia về tương thích điện từ đối vơi thiết bị điện và điện tử gia dụng và các mục đích tương tự\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-16113.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2012-06-21",
+  "files": [
+    {
+      "name": "2012_399 + 400-11_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHLg1KPbIoi_Zgq5SuFl3soSkFLt0kADngwzEn2WPSyIZva3fqJGawulLfyUpfscCoJLK3nWx6hKKUnZscOAeQA~~&file_name=2012_399+%2b+400-11_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/5502/2012_399---400-11_2012_TT-BKHCN.pdf",
+      "sha256": "d144b28f84fbb0ebe4b8e06c99e117b9f96aaf7fbc1363b80970dc1a0d5e2bd4",
+      "bytes": 277013,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

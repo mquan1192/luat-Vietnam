@@ -312,5 +312,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "22/2008/QH12",
+      "id": "vanban-81139"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "58/2010/QH12",
+      "id": "congbao-52"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

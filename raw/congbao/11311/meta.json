@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11311",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-90-2011-tt-btc-11311.htm",
+  "fetched_at": "2026-12-14T14:07:30.860393989Z",
+  "page_sha256": "8c2af3fb27270dfd0fdb56d5d22f25587e6c470e847282af63454ab27abdff13",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/06/2011",
+    "Ngày hiệu lực": "04/08/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "90/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn miễn thuế xuất khẩu mặt hàng trầm hương được sản xuất, tạo ra từ cây Dó bầu trồng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-11303.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2011-07-06",
+  "files": [
+    {
+      "name": "2011_395 + 396-90_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDxFZN1y_Xx2GTAbU_qUjAPlcubkqQdvK-W-w2AybboxcdZH9JfTubWKleja8IWZS&file_name=2011_395+%2b+396-90_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11311/2011_395---396-90_2011_TT-BTC.pdf",
+      "sha256": "6b36a18c8f831a42e16e4754ff90142960176ce9741a868a733cb1a4ad0bc99f",
+      "bytes": 301692,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

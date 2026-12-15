@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34180",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2021-tt-btc-34180.htm",
+  "fetched_at": "2026-12-14T06:35:48.685391967Z",
+  "page_sha256": "7e61fc8d7592530a6ee27ec8ee1a869d2c6eb96c6ce2d4335c8cadfac2db59cb",
+  "attrs": {
+    "Công báo": "723 + 724",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/08/2021",
+    "Ngày hiệu lực": "06/08/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "68/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu một số khoản phí, lệ phí trong lĩnh vực thú y nhằm hỗ trợ, tháo gỡ khó khăn cho đối tượng chịu ảnh hưởng bởi dịch Covid-19"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/723-724-34173.htm",
+  "cong_bao_title": "Công báo số 723 + 724 ngày 2021-08-23",
+  "files": [
+    {
+      "name": "2021_723 + 724_68-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdTnqgJrLn6j15SGulDIFizpHXILZoClai1ISu6ztgfcp9umEeytit_1IqexcPWwLgBonrwUxyiB3xWfzumHK1w~~&file_name=2021_723+%2b+724_68-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_723 + 724_68-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdTnqgJrLn6j15SGulDIFi1WuARb8GaCDAjCfjCMGVD9sb1hHlP8xkbxmmoBqn_pRlOMw3BDgk0qGWgfbsg4ogQ~~&file_name=2021_723+%2b+724_68-2021-TT-BTC.doc",
+      "path": "raw/congbao/34180/2021_723---724_68-2021-TT-BTC.doc",
+      "sha256": "c0b453e4ba9b2c7514975bfee0bc4bf50f486ce82a6d7d881f31eaf5e807670b",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26171",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2018-tt-nhnn-26171.htm",
+  "fetched_at": "2026-12-14T08:08:28.927085825Z",
+  "page_sha256": "db851e0905ba722eede6fbda6687f7b49beb68f2317748331649d596606cde41",
+  "attrs": {
+    "Công báo": "481 + 482",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/03/2018",
+    "Ngày hiệu lực": "01/06/2018",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "05/2018/TT-NHNN",
+    "Trích yếu": "quy định về hồ sơ, trình tự, thủ tục chấp thuận những thay đổi, danh sách dự kiến bầu, bổ nhiệm nhân sự của tổ chức tín dụng là hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/481-482-26167.htm",
+  "cong_bao_title": "Công báo số 481 + 482 ngày 2018-03-26",
+  "files": [
+    {
+      "name": "2018_481 + 482_05-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhfGGSAya1JAfHngTxhciYHcJS4_L_7O1VEYsx_KHbNK6va3aQW89F34v_Xh882axKgaREVJpZpVy318-YYNWOQ~~&file_name=2018_481+%2b+482_05-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_481 + 482_05-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhfGGSAya1JAfHngTxhciYPC2oS8M6ZuvnRTfoAXhIqpdJ9rp1HjWnxzU_VIorZnyir9WWG6yL4O-ZwY56r-zkg~~&file_name=2018_481+%2b+482_05-2018-TT-NHNN.doc",
+      "path": "raw/congbao/26171/2018_481---482_05-2018-TT-NHNN.doc",
+      "sha256": "5907fe45a1c39372ad9a35dbbc102bf0032275beaf9f812d9c92607604305276",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

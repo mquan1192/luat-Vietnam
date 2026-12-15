@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4234",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-81-2014-qd-ttg-4234.htm",
+  "fetched_at": "2026-12-14T11:54:55.568611427Z",
+  "page_sha256": "00429e0935ac1e4512de00d0036351efaa5345ead2333d5ff836ffc75bb3d6fc",
+  "attrs": {
+    "Công báo": "71 + 72",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/12/2014",
+    "Ngày hiệu lực": "20/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "81/2014/QĐ-TTg",
+    "Trích yếu": "về việc phối hợp giữa các Bộ, ngành, ủy ban nhân dân các cấp với các cấp Hội Nông dân Việt Nam trong việc tiếp công dân, giải quyết khiếu nại, tố cáo của nông dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/71-72-4229.htm",
+  "cong_bao_title": "Công báo số 71 + 72 ngày 2015-01-18",
+  "files": [
+    {
+      "name": "2015_71 + 72-81_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZJmvUSLtl2hqGdwzu3lS0HRXQEpp1dHiirHN8T86x6E_GThNlUso5PXmRFUWsSZH&file_name=2015_71+%2b+72-81_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4234/2015_71---72-81_2014_QĐ-TTg.pdf",
+      "sha256": "fa9ad5c3388f4fe2e8458476825236a7543ed15d48d565d6d417557535e2c59f",
+      "bytes": 294312,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11814",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2011-tt-byt-11814.htm",
+  "fetched_at": "2026-12-14T09:43:25.515142097Z",
+  "page_sha256": "ec322a93dc3aea4fa962ac7da4e9c0b8eb13471e8953453ed5bcc0c5100fe4d0",
+  "attrs": {
+    "Công báo": "487 + 488",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/06/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "19/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn quản lý vệ sinh lao động, sức khỏe người lao động về bệnh nghề nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/487-488-12189.htm",
+  "cong_bao_title": "Công báo số 487 + 488 ngày 2011-09-03",
+  "files": [
+    {
+      "name": "2011_487 + 488-19_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR37w_fwbvCgjJZ1F8wG0eNRWhGd4RSO-t36eUM_i5kNhBMCdalv4n_3tRzLgTzHNw&file_name=2011_487+%2b+488-19_2011_TT-BYT.pdf",
+      "path": "raw/congbao/11814/2011_487---488-19_2011_TT-BYT.pdf",
+      "sha256": "21a664484cb10ef746ff587cbca4fc17185989fd557e5828f22e4d2f126f99a1",
+      "bytes": 1259494,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

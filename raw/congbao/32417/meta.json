@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32417",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2020-tt-btttt-32417.htm",
+  "fetched_at": "2026-12-14T06:57:09.762107473Z",
+  "page_sha256": "bdbe4fb11d7bef13c60c579b8cec9c68277e3838b886582e5f56398296487eed",
+  "attrs": {
+    "Công báo": "1077 + 1078",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/11/2020",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "34/2020/TT-BTTTT",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thiết bị vô tuyến cự ly ngắn băng tần 1 GHz đến 40 GHz”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1077-1078-32416.htm",
+  "cong_bao_title": "Công báo số 1077 + 1078 ngày 2020-11-17",
+  "files": [
+    {
+      "name": "2020_1077 + 1078_34-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIy_5fKfzqt0TrZt9E5fOBE-w-fdITTUu5g9yoALH2FjBanXDJEdRw6458JQ974A2vCxHEtFUWJcdBYqaPvYd9g~~&file_name=2020_1077+%2b+1078_34-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_1077 + 1078_34-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIy_5fKfzqt0TrZt9E5fOBD6vhvLiO288XNa4tkrDla3TRh4xOSo4MbjBAt3e7axemtiTNqOn7V-SrHRIIgNKew~~&file_name=2020_1077+%2b+1078_34-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32417/2020_1077---1078_34-2020-TT-BTTTT.doc",
+      "sha256": "6e26a27d3df3ca5aeac5fe354d061fabe316738c4761aa11838e9529e0b8342e",
+      "bytes": 1638400,
+      "content_type": "application/msword"
+    }
+  ]
+}

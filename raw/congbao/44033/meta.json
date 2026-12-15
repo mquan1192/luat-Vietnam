@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "44033",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2025-tt-bgtvt-44033.htm",
+  "fetched_at": "2026-12-14T05:09:18.835841318Z",
+  "page_sha256": "ef27cd6051946adcd046c52e8d5449ca31486c8b853ec2061c66dfa7c210f776",
+  "attrs": {
+    "Công báo": "287 + 288 , 289 + 290",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/01/2025",
+    "Ngày hiệu lực": "01/03/2025",
+    "Người ký": "Nguyễn Xuân Sang",
+    "Số, ký hiệu": "04/2025/TT-BGTVT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật trong hoạt động phối hợp tìm kiếm, cứu nạn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/287-288-44032.htm",
+  "cong_bao_title": "Công báo số 287 + 288 ngày 2025-02-05",
+  "files": [
+    {
+      "name": "2025_287 + 288_04-2025-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNpcuo2So4j71su8DjQ9HEp-5W2xAHrDnM1O46cu7FAwdiag6bXecsNp3M2UMK1z8AI4ohkkGmGjWs9ZkYTLPBw~~&file_name=2025_287+%2b+288_04-2025-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2025_287 + 288_04-2025-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNpcuo2So4j71su8DjQ9HEh8sNJ-3S3fnrDgbzg_tL_I3qnsB8ovv8Lj7rRNfmhjqCifCzr7gtf_V95mupA3BRw~~&file_name=2025_287+%2b+288_04-2025-TT-BGTVT.doc",
+      "path": "raw/congbao/44033/2025_287---288_04-2025-TT-BGTVT.doc",
+      "sha256": "394c8cf971e72167ed4f46643a481f9896690a71bf9a26aee72c6a04f86b50b4",
+      "bytes": 2801664,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_289 + 290_04-2025-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNpcuo2So4j71su8DjQ9HEmm1y16OqSPLTDG1QaTNoEEVvZ3zcLtRwydV6SHZnrE5Cv3iaUqgA2HCUbKbY_Picw~~&file_name=2025_289+%2b+290_04-2025-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2025_289 + 290_04-2025-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNpcuo2So4j71su8DjQ9HEv7LRcM6_rzFWqmQEvbVoxyB9OxZqKANbUxYPlgGJfoOqV1sPBOjNtq1kPc7fCdSfg~~&file_name=2025_289+%2b+290_04-2025-TT-BGTVT.doc",
+      "path": "raw/congbao/44033/2025_289---290_04-2025-TT-BGTVT.doc",
+      "sha256": "8be4220cb920db5a33020ff89168d316c14e3950e63ac78b7498eb18a65331b8",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

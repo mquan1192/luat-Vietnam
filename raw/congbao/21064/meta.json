@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21064",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-675-qd-bkhcn-21064.htm",
+  "fetched_at": "2026-12-14T08:59:22.269081546Z",
+  "page_sha256": "de143f188b800b187494a3cb152a0cb3453443e1f4457a540458e8a4d9581eda",
+  "attrs": {
+    "Công báo": "1111+1112",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/03/2016",
+    "Ngày hiệu lực": "31/03/2016",
+    "Người ký": "PHẠM CÔNG TẠC",
+    "Số, ký hiệu": "675/QĐ-BKHCN",
+    "Trích yếu": "gia hạn thời gian áp dụng một số quy định tại Thông tư số 13/2015/TT-BKHCN ngày 21 tháng 7 năm 2015 của Bộ trưởng Bộ Khoa học và Công nghệ về việc sửa đổi, bổ sung Thông tư số 23/2010/TT-BKHCN ngày 29 tháng 12 năm 2010 hướng dẫn bảo đảm an ninh nguồn phóng xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11111112-21059.htm",
+  "cong_bao_title": "Công báo số 1111+1112 ngày 2016-10-14",
+  "files": [
+    {
+      "name": "675_QĐ-BKHCN(15600).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRh2ypRyX22P7ffRMfss52WqG9TlpK2hWgwr7l1Ept0CzlYohWK5RfyJU6WBo-3ijW&file_name=675_Q%c4%90-BKHCN(15600).pdf",
+      "path": "raw/congbao/21064/675_QĐ-BKHCN-15600-.pdf",
+      "sha256": "919cec6e084ad06c367c8a12ec13cee2b519fb2d515d8bafb0d9b402ee685fb6",
+      "bytes": 635097,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

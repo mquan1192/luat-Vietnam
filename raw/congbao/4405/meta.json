@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4405",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-bnv-4405.htm",
+  "fetched_at": "2026-12-14T12:36:40.583592693Z",
+  "page_sha256": "e3dce910d161a2f33c8cda6f742b3322e8a0727af1a657041d52bf4581f0775a",
+  "attrs": {
+    "Công báo": "377 + 378",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/06/2011",
+    "Ngày hiệu lực": "18/07/2011",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "09/2011/TT-BNV",
+    "Trích yếu": "quy định về thời hạn bảo quản hồ sơ, tài liệu hình thành phổ biến trong hoạt động của các cơ quan, tổ chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/377-378-11121.htm",
+  "cong_bao_title": "Công báo số 377 + 378 ngày 2011-06-24",
+  "files": [
+    {
+      "name": "2011_377 + 378-09_2011_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfSsiAUd8k3LfQmAyzRMkmihZtm3FNItI_fS1_J0NIlG7wi_8-gUu2K1D9FhYnfnL&file_name=2011_377+%2b+378-09_2011_TT-BNV.pdf",
+      "path": "raw/congbao/4405/2011_377---378-09_2011_TT-BNV.pdf",
+      "sha256": "3ec2c15c6fe9ef0bf66b2be38e657468bd43b6671fb348d35b3152536357e82e",
+      "bytes": 408967,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "539",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2012-tt-bnv-539.htm",
+  "fetched_at": "2026-12-14T13:38:51.058829516Z",
+  "page_sha256": "48bff162944366a98322a26452624496648e3208fbc70a9798c4538a1de5123f",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2012",
+    "Ngày hiệu lực": "11/01/2013",
+    "Người ký": "VĂN TẤT THU",
+    "Số, ký hiệu": "08/2012/TT-BNV",
+    "Trích yếu": "quy định định mức kinh tế - kỹ thuật Lập danh mục tài liệu hạn chế sử dụng của một phông lưu trữ và Phục vụ độc giả tại Phòng đọc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-531.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2013-01-12",
+  "files": [
+    {
+      "name": "2013_15 + 16-08_2012_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHjWVwGdOSvs6lVRNZeoyrCWnlvVfkOlJMoEm99MXqSqSn7vqykB3HMUsldoVwyyH&file_name=2013_15+%2b+16-08_2012_TT-BNV.pdf",
+      "path": "raw/congbao/539/2013_15---16-08_2012_TT-BNV.pdf",
+      "sha256": "414678f0854b2d90c872bcabc4299d7a363b922858cb78a762f3a8903792d339",
+      "bytes": 640839,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

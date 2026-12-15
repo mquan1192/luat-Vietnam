@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24558",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2017-tt-bca-24558.htm",
+  "fetched_at": "2026-12-14T08:37:04.157767747Z",
+  "page_sha256": "e9738049dba0d3d1f5bc57ae79ca42d5fe074465ec53bc8f8df9cd18d3f30eac",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2017",
+    "Ngày hiệu lực": "06/10/2017",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "27/2017/TT-BCA",
+    "Trích yếu": "quy định về quy tắc ứng xử của Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-24557.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2017-09-08",
+  "files": [
+    {
+      "name": "2017_671 + 672_27-2017-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7EjxiRM8CLI1Ov8M2Ad6JrsvbbETqkRpsPM5RZ0fuSORD0AEdMDfagiF7awZD0pvixF03xlD_v9ucp48LOmwlQ~~&file_name=2017_671+%2b+672_27-2017-TT-BCA.pdf"
+    },
+    {
+      "name": "2017_671 + 672_27-2017-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7EjxiRM8CLI1Ov8M2Ad6JpHH8LwzV4OrCs3oz8ku170CsI3eCU-KL3j-CgxlvFRx_c2qXgZv7BjAoTDECSnsbw~~&file_name=2017_671+%2b+672_27-2017-TT-BCA.doc",
+      "path": "raw/congbao/24558/2017_671---672_27-2017-TT-BCA.doc",
+      "sha256": "37e6c7b34bf796937bc3d99a369d11aa16a9709d30bd1c501f5821b528f3a7eb",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

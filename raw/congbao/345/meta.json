@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "345",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-92-2010-tt-btc-345.htm",
+  "fetched_at": "2026-12-14T13:19:13.232518277Z",
+  "page_sha256": "97abbf7281b72b550f637d31e2253383e84bc21338f3a69b2a8e9fcf21ef626f",
+  "attrs": {
+    "Công báo": "376 + 377",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/06/2010",
+    "Ngày hiệu lực": "17/06/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "92/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn thủ tục gia hạn nộp thuế và hoàn thuế giá trị gia tăng đối với thiết bị, máy móc, phương tiện vận tải chuyên dùng nằm trong dây chuyền công nghệ và vật tư xây dựng thuộc loại trong nước chưa sản xuất được cần nhập khẩu để tạo tài sản cố định của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/376-377-277.htm",
+  "cong_bao_title": "Công báo số 376 + 377 ngày 2010-07-03",
+  "files": [
+    {
+      "name": "2010_376 + 377-92_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUVdGpyvCLW2IpTr2e96ghKNuwhIp4dpRGpjBIYH-B10iKlepN7_hvbtN3UB2wJrz&file_name=2010_376+%2b+377-92_2010_TT-BTC.pdf",
+      "path": "raw/congbao/345/2010_376---377-92_2010_TT-BTC.pdf",
+      "sha256": "c4d9a4e17b5dfc3e182007074f28a523d1102a9013fc9d3038a30770f3b852d9",
+      "bytes": 318086,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

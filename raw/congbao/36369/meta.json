@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36369",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2021-tt-byt-36369.htm",
+  "fetched_at": "2026-12-14T06:25:19.089687142Z",
+  "page_sha256": "f57d42b35b916e98007ed0142f9679381059e89fbfaee38c465b96681655bdf6",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2021",
+    "Ngày hiệu lực": "02/02/2022",
+    "Người ký": "ĐỖ XUÂN TUYÊN",
+    "Số, ký hiệu": "28/2021/TT-BYT",
+    "Trích yếu": "ban hành danh mục thực phẩm, phụ gia thực phẩm và dụng cụ, vật liệu bao gói, chứa đựng thực phẩm đã được xác định mã số hàng hóa theo danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam phục vụ cho kiểm tra nhà nước về an toàn thực phẩm đối với thực phẩm nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-36367.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2022-01-04",
+  "files": [
+    {
+      "name": "2022_15 + 16_28-2021-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQiBHKuOzHqorD9nWocXTn7tCUo_jiiAAWn4xt_Kt2aCysRrhQ1EIsYIUwm8hjSiSWgLzhyANaEN8-YlhX9j4qg~~&file_name=2022_15+%2b+16_28-2021-TT-BYT.pdf"
+    },
+    {
+      "name": "2022_15 + 16_28-2021-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQiBHKuOzHqorD9nWocXTn7oMTmJaUh3Iy1METJW_yXQzdEKQf-fyWO_WqaRP9bSdN7sMXFs3bAjzlAZI2QmRFw~~&file_name=2022_15+%2b+16_28-2021-TT-BYT.doc",
+      "path": "raw/congbao/36369/2022_15---16_28-2021-TT-BYT.doc",
+      "sha256": "631843779e2bf2b749558db03f6a53f04110bc953dc38d9723b5fcc2583359ab",
+      "bytes": 1392640,
+      "content_type": "application/msword"
+    }
+  ]
+}

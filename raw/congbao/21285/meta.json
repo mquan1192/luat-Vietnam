@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21285",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2016-tt-btttt-21285.htm",
+  "fetched_at": "2026-12-14T09:34:30.155605961Z",
+  "page_sha256": "f94278b94923c5f04df3fb93644b6e0974305a803d8950eec7cbf5b82e2b36f0",
+  "attrs": {
+    "Công báo": "1179+1180",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/10/2016",
+    "Ngày hiệu lực": "02/12/2016",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "22/2016/TT-BTTTT",
+    "Trích yếu": "hướng dẫn quản lý hoạt động thông tin đối ngoại của các tỉnh, thành phố trực thuộc Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11791180-21277.htm",
+  "cong_bao_title": "Công báo số 1179+1180 ngày 2016-11-16",
+  "files": [
+    {
+      "name": "22_2016_TT-BTTTT(15807).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnoh3Qy6eOEkDGMZ42L14IAo_4jtf2GIB_LCt83E9k1oiaR7ZJvwF1ku63Ix3EfCT&file_name=22_2016_TT-BTTTT(15807).pdf",
+      "path": "raw/congbao/21285/22_2016_TT-BTTTT-15807-.pdf",
+      "sha256": "b806e08935df42cf4f23dc5c175f28ded7a382c511afdc0e92b19083431dd876",
+      "bytes": 677543,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3113",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2013-tt-btc-3113.htm",
+  "fetched_at": "2026-12-14T08:42:36.643591504Z",
+  "page_sha256": "de68408ad880e42843e5b8238ea0a1549d686b14f3715f1550353ad71fb1846e",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/02/2013",
+    "Ngày hiệu lực": "05/04/2013",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "17/2013/TT-BTC",
+    "Trích yếu": "sửa đổi Khoản 1 Điều 6 Thông tư số 10/2011/TT-BTC ngày 26/01/2011 của Bộ Tài chính quy định về quản lý, sử dụng chi phí quản lý dự án của các dự án đầu tư xây dựng sử dụng vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-3107.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2013-03-12",
+  "files": [
+    {
+      "name": "2013_147 + 148-17_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKeEvoLDm4e2ZMw23je9kHmr_soUGzn3N9x44dkKXdnPHNco7quOx5au1nT_72MVa&file_name=2013_147+%2b+148-17_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3113/2013_147---148-17_2013_TT-BTC.pdf",
+      "sha256": "0e547386934d726fb1865af400777187815217aae093b1ff4bf7087473bc6f9c",
+      "bytes": 219332,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

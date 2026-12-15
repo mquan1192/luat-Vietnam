@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30366",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2019-tt-nhnn-30366.htm",
+  "fetched_at": "2026-12-14T07:13:41.884318726Z",
+  "page_sha256": "4a6c9b55adde9e1d7086067a694ae62afb478d8bd9bbba2fbbda8ae6d66bf025",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "14/02/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "32/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 19/2013/TT-NHNN ngày 06 tháng 9 năm 2013 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về việc mua, bán và xử lý nợ xấu của Công ty Quản lý tài sản của các tổ chức tín dụng Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-30365.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2020-01-10",
+  "files": [
+    {
+      "name": "2020_29 + 30_32-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVgfZB0s9kfAGsiqW-sFaocRQah3QWCqziL2VY2_Ij5Z52je0ydwco-z4CkC_EaC90O-N54_1JWZl4i_l-1Unog~~&file_name=2020_29+%2b+30_32-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_29 + 30_32-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVgfZB0s9kfAGsiqW-sFaoUmgEx8lGXnv_B61YMmDS2IeO49yd2ZZiIMdhbLaWvsi175v8NAAJoeOytn_GncWig~~&file_name=2020_29+%2b+30_32-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30366/2020_29---30_32-2019-TT-NHNN.doc",
+      "sha256": "a56679f50714cc2f15e40be9c7f870aa776a3c82d931c86b745bb28d464568bf",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

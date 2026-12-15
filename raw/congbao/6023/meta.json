@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6023",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2010-tt-bnv-6023.htm",
+  "fetched_at": "2026-12-14T14:37:55.324331669Z",
+  "page_sha256": "0ca2afbd3695a9321cc9b9c9545e0b1223e206358615c946aa754af29cafc203",
+  "attrs": {
+    "Công báo": "721+ 722",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2010",
+    "Ngày hiệu lực": "10/01/2011",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "12/2010/TT-BNV",
+    "Trích yếu": "hướng dẫn phương pháp xác định đơn giá chỉnh lý tài liệu giấy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/721-722-5992.htm",
+  "cong_bao_title": "Công báo số 721+ 722 ngày 2010-12-18",
+  "files": [
+    {
+      "name": "2010_721+ 722-12_2010_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzBYIHkexf4urxEZ1FzDOq8OdAFv3F37u-WiOfqnZUDkYd1Pa_VZvTzOhrgpAQ-Ex&file_name=2010_721%2b+722-12_2010_TT-BNV.pdf",
+      "path": "raw/congbao/6023/2010_721--722-12_2010_TT-BNV.pdf",
+      "sha256": "202703df032d754f3309ccf49393d8a464320258dc9261407499caaf4679a9fa",
+      "bytes": 298007,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

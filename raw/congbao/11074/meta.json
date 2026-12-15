@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11074",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2011-tt-bct-11074.htm",
+  "fetched_at": "2026-12-14T12:22:51.838438636Z",
+  "page_sha256": "5b9a3ec384ba20daacc2ca12e9e3da916d6ecea558247aebe6c0fbca733eb473",
+  "attrs": {
+    "Công báo": "613 + 614",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2011",
+    "Ngày hiệu lực": "31/12/2011",
+    "Người ký": "NGUYỄN NAM HẢI",
+    "Số, ký hiệu": "40/2011/TT-BCT",
+    "Trích yếu": "quy định về khai báo hóa chất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/613-614-13447.htm",
+  "cong_bao_title": "Công báo số 613 + 614 ngày 2011-12-07",
+  "files": [
+    {
+      "name": "2011_613 + 614-40_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGvzVCbkMF6S0uScrbNCWqj0kPyo4SYDtQk8lfkqvP6SEKjd_RxNNJMyMxdGlitTMCRylm5I2zDTz49HVaQD0pQ~~&file_name=2011_613+%2b+614-40_2011_TT-BCT.pdf",
+      "path": "raw/congbao/11074/2011_613---614-40_2011_TT-BCT.pdf",
+      "sha256": "07c0d745a3b4f880e6eef2c8eb09b408e4425f7af9eab98dbbcb878e67461ff9",
+      "bytes": 315925,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

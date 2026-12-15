@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36821",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-btp-36821.htm",
+  "fetched_at": "2026-12-14T06:20:45.269898932Z",
+  "page_sha256": "fafbd81144cac0516b0812f5c05d0fe84b6459d39eb284d80f64c8e2463966a5",
+  "attrs": {
+    "Công báo": "245 + 246",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/01/2022",
+    "Ngày hiệu lực": "18/02/2022",
+    "Người ký": "NGUYỄN KHÁNH NGỌC",
+    "Số, ký hiệu": "01/2022/TT-BTP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Nghị định số 87/2020/NĐ-CP ngày 28 tháng 7 năm 2020 của Chính phủ quy định về Cơ sở dữ liệu hộ tịch điện tử, đăng ký hộ tịch trực tuyến."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/245-246-36819.htm",
+  "cong_bao_title": "Công báo số 245 + 246 ngày 2022-02-28",
+  "files": [
+    {
+      "name": "2022_245 + 246_01-2022-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROn70W6U1o-1m1q9uv3fuV4p8naILy8jHTaDSPpc7xICO8B0saqCqG5P1aLelKvZ11As9wCo_-FVQNzHVSy58gQ~~&file_name=2022_245+%2b+246_01-2022-TT-BTP.pdf"
+    },
+    {
+      "name": "2022_245 + 246_01-2022-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROn70W6U1o-1m1q9uv3fuVy9zUbDrsgkXL7L5r264GjoAuZGyfY-F6_iDmoYedRpgKTJhl6VjQyvq6OnTlcks-Q~~&file_name=2022_245+%2b+246_01-2022-TT-BTP.doc",
+      "path": "raw/congbao/36821/2022_245---246_01-2022-TT-BTP.doc",
+      "sha256": "e0895c884a9f73345c5ee15ecf778d34a037275d1cc3c4dd15a3e21e87bb07e5",
+      "bytes": 1900544,
+      "content_type": "application/msword"
+    }
+  ]
+}

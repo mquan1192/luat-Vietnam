@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28603",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2019-tt-bct-28603.htm",
+  "fetched_at": "2026-12-14T07:34:59.466287346Z",
+  "page_sha256": "daff0389b5a87cfebe0598f0ae088f7e6a45b1ebc746e90f78b7ff7efdb05c40",
+  "attrs": {
+    "Công báo": "303 + 304",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/03/2019",
+    "Ngày hiệu lực": "17/04/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "04/2019/TT-BCT",
+    "Trích yếu": "quy định về nguyên tắc điều hành hạn ngạch thuế quan nhập khẩu đối với mặt hàng muối, trứng gia cầm năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/303-304-28602.htm",
+  "cong_bao_title": "Công báo số 303 + 304 ngày 2019-03-13",
+  "files": [
+    {
+      "name": "2019_303 + 304_04-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV8zFmX4FLpGk9u8DZD29Q8GgdvgqIJjwBW_2MlafJ6QLLmvsB6SUgg81x0urhySMtMzEbyfKsn6486Uc5asLEA~~&file_name=2019_303+%2b+304_04-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_303 + 304_04-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRV8zFmX4FLpGk9u8DZD29Qy-wnn07eR1s9bPSzXCGjtkvrj7Zx3OLMih1EKo3WuJWCD1ARvbmCr5RUP_gI4Dq9A~~&file_name=2019_303+%2b+304_04-2019-TT-BCT.doc",
+      "path": "raw/congbao/28603/2019_303---304_04-2019-TT-BCT.doc",
+      "sha256": "36613767d0ad617e28517ed1553ac2e190c5c13a76cebd0be8eb4b12641c696c",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

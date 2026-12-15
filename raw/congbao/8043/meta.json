@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8043",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2013-tt-btnmt-8043.htm",
+  "fetched_at": "2026-12-14T13:20:08.854866679Z",
+  "page_sha256": "5cb3da68eb6b923bbf1e4c9b704fe9d0d9fbc593a0b4b20d018398cf65cbe35c",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/09/2013",
+    "Ngày hiệu lực": "21/10/2013",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "24/2013/TT-BTNMT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật đo trọng lực chi tiết."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-8036.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2013-09-23",
+  "files": [
+    {
+      "name": "2013_581 + 582-24_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRs8cypxE-eo2V5Lvnc3I37R1U5L7kh73S_JInasPnGX91YqkP2hEAfIXiuK6wUSyC-MFeieixt7CiGaFvhgytHg~~&file_name=2013_581+%2b+582-24_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/8043/2013_581---582-24_2013_TT-BTNMT.pdf",
+      "sha256": "43bdbe7f5d681f18b85bbd411e328215adb4f65dea519e9c59b53a317395034b",
+      "bytes": 850923,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

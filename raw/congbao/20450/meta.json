@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20450",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2016-tt-bqp-20450.htm",
+  "fetched_at": "2026-12-14T09:44:14.501962288Z",
+  "page_sha256": "498313728394f4c6338eba57a43ad9f04e2c6ca3c8866f09501da6be7d5d0a74",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "20/08/2016",
+    "Người ký": "TRUNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "103/2016/TT-BQP",
+    "Trích yếu": "quy định về khám bệnh, chữa bệnh nhân đạo đối với các cơ sở khám bệnh, chữa bệnh thuộc Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-20449.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2016-08-03",
+  "files": [
+    {
+      "name": "103_2016_TT-BQP(15003).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlfwDk_2cO5uCHBM_e7DMVs4t8YlgemXQgg61kRaFxOdzlyqIbzESghlduYPtPihy&file_name=103_2016_TT-BQP(15003).pdf",
+      "path": "raw/congbao/20450/103_2016_TT-BQP-15003-.pdf",
+      "sha256": "3f606f9bfb7a69caba088b4b69cb033dea487ef142886037ffd5aeabeb182f75",
+      "bytes": 11245224,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

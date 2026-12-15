@@ -7,6 +7,8 @@ ngay_ban_hanh: 2017-12-12
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-08-vbhn-vpqh-25809.htm
 fetched_at: 2026-12-13T06:04:12.979204337+00:00
+linh_vuc: ["Đối ngoại, hội nhập"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 08/VBHN-VPQH: hợp nhất Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T06:04:12.979204337+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài. |
+| Lĩnh vực (tự phân loại) | Đối ngoại, hội nhập |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

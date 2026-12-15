@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27769",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2018-tt-bgddt-27769.htm",
+  "fetched_at": "2026-12-14T07:51:52.760975920Z",
+  "page_sha256": "a436a69e5c89acd4186a3d60b5ace961248a0995d7c8580971b4f640bd06dacc",
+  "attrs": {
+    "Công báo": "1121 + 1122",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/10/2018",
+    "Ngày hiệu lực": "23/11/2018",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "25/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định chuẩn hiệu trưởng cơ sở giáo dục mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1121-1122-27768.htm",
+  "cong_bao_title": "Công báo số 1121 + 1122 ngày 2018-12-18",
+  "files": [
+    {
+      "name": "2018_1121 + 1122_25-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAPqseWnZRaX5yLQ_HvJilu_DZp8n31kiykS2SQ4PtJQPuGGBumKovNaVzIxTwgndhIXSs5P1WHmfbxrCN2TqVg~~&file_name=2018_1121+%2b+1122_25-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_1121 + 1122_25-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAPqseWnZRaX5yLQ_HvJilqx6Hyq9-_TqdLmiHuT_c0Z2_ZaPOf86GPdso2YD4r8r__rMk2X8IgNJJ3p_grfbdQ~~&file_name=2018_1121+%2b+1122_25-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/27769/2018_1121---1122_25-2018-TT-BGDĐT.doc",
+      "sha256": "d6ba9d9a0080f262c2a0836685caf2a979c6df0653f0d6f1f82b254194d0e238",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

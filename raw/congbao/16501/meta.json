@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16501",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-119-2012-tt-btc-16501.htm",
+  "fetched_at": "2026-12-14T13:39:57.703146050Z",
+  "page_sha256": "b8d8f2c070b224082fd9cf27bccd4363ad22488f154c6950fa46262548feb43d",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/07/2012",
+    "Ngày hiệu lực": "03/09/2012",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "119/2012/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 157/2011/TT-BTC ngày 14/11/2011 của Bộ Tài chính ban hành Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi theo danh mục mặt hàng chịu thuế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-16500.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2012-08-15",
+  "files": [
+    {
+      "name": "2012_493 + 494-119_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjcKG7XZJ7WfpLeSeY3Nr5qGvybx9GR97sK0hYbuYSi9ALEFz1QAOHnCJqHubsZZCTATHWZN4jy7dcuDW7gDtUQ~~&file_name=2012_493+%2b+494-119_2012_TT-BTC.pdf",
+      "path": "raw/congbao/16501/2012_493---494-119_2012_TT-BTC.pdf",
+      "sha256": "21d4cf763b8a6f030add24af11e7320a2aa27d9a3868424a4498d152172f7d59",
+      "bytes": 263331,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

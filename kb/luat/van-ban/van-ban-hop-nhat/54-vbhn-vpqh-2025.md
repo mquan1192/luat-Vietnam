@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-11
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-54-vbhn-vpqh-45821.htm
 fetched_at: 2026-12-13T05:47:34.611902607+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 54/VBHN-VPQH: hợp nhất Luật Ban hành văn bản quy phạm pháp luật.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:47:34.611902607+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Ban hành văn bản quy phạm pháp luật. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

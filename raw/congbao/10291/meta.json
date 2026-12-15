@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10291",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2014-tt-bgtvt-10291.htm",
+  "fetched_at": "2026-12-14T12:52:33.559966307Z",
+  "page_sha256": "9b4f8f2930540ae7c0dad9b84ec4f795389f92a527187e9bd02b82ef809f66e8",
+  "attrs": {
+    "Công báo": "571 + 572",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/04/2014",
+    "Ngày hiệu lực": "15/06/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "12/2014/TT-BGTVT",
+    "Trích yếu": "hướng dẫn quản lý, vận hành khai thác cầu trên đường giao thông nông thôn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/571-572-10379.htm",
+  "cong_bao_title": "Công báo số 571 + 572 ngày 2014-06-08",
+  "files": [
+    {
+      "name": "2014_571 + 572-12_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9RAlTPe8hMlXHYlD0sjb461PTYqPY3GXqDDJsZBPK4XN9yD14EVZoJ4lL-k1TgtLr6UrrhOhXOrxHcrZyblpCw~~&file_name=2014_571+%2b+572-12_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/10291/2014_571---572-12_2014_TT-BGTVT.pdf",
+      "sha256": "26169888fe7a199e3d151e401f2b44cb3882fc987edd79eeab20c4b118e71df9",
+      "bytes": 428057,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

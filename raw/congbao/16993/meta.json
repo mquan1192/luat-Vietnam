@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16993",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-139-2015-tt-btc-16993.htm",
+  "fetched_at": "2026-12-14T11:20:10.665239354Z",
+  "page_sha256": "a000288e8a1be33a82ad538ab55be84abaf84c91361af54bdca9ebeab576e26b",
+  "attrs": {
+    "Công báo": "999 + 1000",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/09/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "139/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn việc bảo đảm tiền vay cho khoản vay lại vốn vay nước ngoài của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/999-1000-16991.htm",
+  "cong_bao_title": "Công báo số 999 + 1000 ngày 2015-09-23",
+  "files": [
+    {
+      "name": "2015_999 + 1000-139_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzMeaToNxepngs-kjx29d6IVyd-yAFkIUgXr2lWqF6oTYtfQqX_E9_REU4TvCkkNHK--1obWw9w7G5keHt1H8dQ~~&file_name=2015_999+%2b+1000-139_2015_TT-BTC.pdf",
+      "path": "raw/congbao/16993/2015_999---1000-139_2015_TT-BTC.pdf",
+      "sha256": "203c40fa3c1f67684d695e94c24439941444a52880abbd996f1aa467fed89751",
+      "bytes": 589566,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

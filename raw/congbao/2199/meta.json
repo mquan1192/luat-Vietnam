@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2199",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2010-tt-bkhcn-2199.htm",
+  "fetched_at": "2026-12-14T11:57:53.189895593Z",
+  "page_sha256": "a127adb9671afc40f88cbe2f0af01712abc07906f90e0d087998037ab6669edb",
+  "attrs": {
+    "Công báo": "519 + 520",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2010",
+    "Ngày hiệu lực": "13/09/2010",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "11/2010/TT-BKHCN",
+    "Trích yếu": "quy định về quản lý đo lường, chất lượng trong kinh doanh xăng dầu quy định tại Nghị định số 84/2009/NĐ-CP ngày 15 tháng 10 năm 2009 của Chính phủ về kinh doanh xăng dầu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/519-520-2188.htm",
+  "cong_bao_title": "Công báo số 519 + 520 ngày 2010-08-29",
+  "files": [
+    {
+      "name": "2010_519 + 520-11_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfjqZGwvZXIiINOSx7OvIXPZey_NmrFbC7SEjIwRSBVGUSEXIt3Os2nnUjzccG5J-&file_name=2010_519+%2b+520-11_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/2199/2010_519---520-11_2010_TT-BKHCN.pdf",
+      "sha256": "96fa788b2cdd6f8ea2d3a34616fd1eb3b660ea013bf6fbb1d3f28ea395e33e9b",
+      "bytes": 293955,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

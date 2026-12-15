@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20033",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2016-tt-btttt-20033.htm",
+  "fetched_at": "2026-12-14T09:49:41.607747895Z",
+  "page_sha256": "87f9f3dd77cdd7d12502681a439db99ad3c9325e1caffd65f7a9646319e200c7",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2016",
+    "Ngày hiệu lực": "12/08/2016",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "17/2016/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết về quy trình, thủ tục đăng ký cung cấp dịch vụ nội dung thông tin trên mạng viễn thông di động."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-20032.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2016-07-13",
+  "files": [
+    {
+      "name": "17_2016_TT-BTTTT(14503).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9A9e4EbqdANwyarxJeeGknolChqsoM9ZomQo9H7b7Vmtzjj4454BeTFqtP46GXRe&file_name=17_2016_TT-BTTTT(14503).pdf",
+      "path": "raw/congbao/20033/17_2016_TT-BTTTT-14503-.pdf",
+      "sha256": "aab9345872c827b95cc7d1730c0cea54880b0443f5a0a919d586cb9af4448899",
+      "bytes": 764277,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

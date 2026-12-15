@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25960",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2018-tt-btc-25960.htm",
+  "fetched_at": "2026-12-14T08:20:01.012716502Z",
+  "page_sha256": "3374bb2912b0340ef0c1c1f72235f39873ae4c288f3bc89670834558d1b5e7e3",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/01/2018",
+    "Ngày hiệu lực": "20/03/2018",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "11/2018/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 77/2014/TT-BTC ngày 16 tháng 6 năm 2014 của Bộ Tài chính hướng dẫn một số điều của Nghị định số 46/2014/NĐ-CP ngày 15 tháng 5 năm 2014 của Chính phủ quy định về thu tiền thuê đất, thuê mặt nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-25956.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2018-03-03",
+  "files": [
+    {
+      "name": "2018_419 + 420_11-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUzoFwM7urKrtk3jGKNsugD1bSpKl9HWPOLMU_b3eMz4xYSIiAZNP7szEx2SSkXYaKk5PZB13gNdIpSVMdvKGJw~~&file_name=2018_419+%2b+420_11-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_419 + 420_11-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUzoFwM7urKrtk3jGKNsugPcX9aAzEsZQ58A7hhSAq2PYq3LaQ3oMSEyrgALVmG2Ns6YKgeQQ3OcWP2yoG6PVwQ~~&file_name=2018_419+%2b+420_11-2018-TT-BTC.doc",
+      "path": "raw/congbao/25960/2018_419---420_11-2018-TT-BTC.doc",
+      "sha256": "acc0a492eb1e85cade4cb0a079c98ab0eebad77680dcd2979a8ca23a96d1e077",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

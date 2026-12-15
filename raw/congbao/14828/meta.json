@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14828",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2014-tt-btttt-14828.htm",
+  "fetched_at": "2026-12-14T12:41:33.377133189Z",
+  "page_sha256": "5910596a8ca81dbea7bd8ce436251d5fdc738200c4b4dd90bb1f87ded86ef135",
+  "attrs": {
+    "Công báo": "1019+1020",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "15/2014/TT-BTTTT",
+    "Trích yếu": "ban hành Danh mục hàng hóa theo mã số HS thuộc diện quản lý chuyên ngành của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10191020-14827.htm",
+  "cong_bao_title": "Công báo số 1019+1020 ngày 2014-11-30",
+  "files": [
+    {
+      "name": "2014_1019+1020-15_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHD97D27iXxb81uhlVTH-5ywyJ-BAWj7lJwlnu3OF-cxsZpI7z-Woyk9ItKaN0BT8gZ9jbmmHZMYTCqPaPt8gpQ~~&file_name=2014_1019%2b1020-15_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/14828/2014_1019-1020-15_2014_TT-BTTTT.pdf",
+      "sha256": "110e2dd93fd1977111725eea1923bdb33f6df19b02551a678b5dffe08c2ca25f",
+      "bytes": 1162893,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

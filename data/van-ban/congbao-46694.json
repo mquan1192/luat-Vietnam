@@ -95,5 +95,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "17/2003/QH11",
+      "id": "vanban-80047"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "26/2019/NĐ-CP",
+      "id": "congbao-28727"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "37/2024/NĐ-CP",
+      "id": "congbao-41659"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "21224",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2016-tt-ubdt-21224.htm",
+  "fetched_at": "2026-12-14T09:35:34.502570167Z",
+  "page_sha256": "6802e9ca1b26a34dec6e380002bf41dc8da4f94d47cdfd9835e9aafd8b359601",
+  "attrs": {
+    "Công báo": "1163+1164 , 1165+1166",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/10/2016",
+    "Ngày hiệu lực": "28/11/2016",
+    "Người ký": "ĐỖ VĂN CHIẾN",
+    "Số, ký hiệu": "01/2016/TT-UBDT",
+    "Trích yếu": "quy định về quản lý nhiệm vụ khoa học và công nghệ cấp Bộ của Ủy ban Dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11631164-21223.htm",
+  "cong_bao_title": "Công báo số 1163+1164 ngày 2016-11-07",
+  "files": [
+    {
+      "name": "01_2016_TT-UBDT(15752).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtV84RKWeyO7e_-sLRyKBoJpPZcXqhbg79U8vgGzJZPSXKXh25TDGy1c3qtfgKWxx&file_name=01_2016_TT-UBDT(15752).pdf",
+      "path": "raw/congbao/21224/01_2016_TT-UBDT-15752-.pdf",
+      "sha256": "0f88f7c9f7c27b1c58efd62295b11fd3c2ba842e634b6c86df282f0c5e18b982",
+      "bytes": 988157,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "01_2016_TT-UBDT(15754).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtV84RKWeyO7e_-sLRyKBoDAKKxP4Zfvq0vk8FtnduLQ-72nhvOsfsCfeWxit7M0O&file_name=01_2016_TT-UBDT(15754).pdf",
+      "path": "raw/congbao/21224/01_2016_TT-UBDT-15754-.pdf",
+      "sha256": "c683ba3f3ffc8e2169e18a0e0de9ce8dfa804342259ce38215d3656fd896e4b3",
+      "bytes": 1339522,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

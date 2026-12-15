@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12131",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2014-tt-btnmt-12131.htm",
+  "fetched_at": "2026-12-14T12:55:20.753946251Z",
+  "page_sha256": "348ac44d1ad82351a68a257fd7bd0e66bbf8569309d6e070b2c06c92540859f5",
+  "attrs": {
+    "Công báo": "737 + 738",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2014",
+    "Ngày hiệu lực": "13/08/2014",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "35/2014/TT-BTNMT",
+    "Trích yếu": "quy định việc điều tra, đánh giá đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/737-738-12128.htm",
+  "cong_bao_title": "Công báo số 737 + 738 ngày 2014-08-06",
+  "files": [
+    {
+      "name": "2014_737 + 738-35_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRprjIwrOAf7Y2Xd1P6yZCtVQgsZIqZd1rU4qNvHtIEo8MefwtzGBWCUDIZHY_dnODnCzpQkbDzJDjbyfGpfuOYQ~~&file_name=2014_737+%2b+738-35_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/12131/2014_737---738-35_2014_TT-BTNMT.pdf",
+      "sha256": "0a68111c48858591c4cbdaec2dd27f5ffb6940094def2470047ac66b472cc7f2",
+      "bytes": 321457,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

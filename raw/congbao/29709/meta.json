@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29709",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2019-tt-bgddt-29709.htm",
+  "fetched_at": "2026-12-14T07:26:13.826183530Z",
+  "page_sha256": "43099381fbcf71a3dff24c27987e76a1dec23e765d73082ea88a08b1bb488e15",
+  "attrs": {
+    "Công báo": "785 + 786",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2019",
+    "Ngày hiệu lực": "15/10/2019",
+    "Người ký": "LÊ HẢI AN",
+    "Số, ký hiệu": "14/2019/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn xây dựng, thẩm định, ban hành định mức kinh tế - kỹ thuật và phương pháp xây dựng giá dịch vụ giáo dục đào tạo áp dụng trong lĩnh vực giáo dục đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/785-786-29708.htm",
+  "cong_bao_title": "Công báo số 785 + 786 ngày 2019-09-30",
+  "files": [
+    {
+      "name": "2019_785 + 786_14-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1yRJTTlygWLr6af7hyLtVoPhyZMaNhFkaStc50UcJ5eM__xHnfFshWcNvvkg-yOgmWqDxOca-wQbV4yEvWqSYw~~&file_name=2019_785+%2b+786_14-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_785 + 786_14-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1yRJTTlygWLr6af7hyLtVsBjOTLJDneUNhiVP7Kr-dbkrm1NNpDX6_ceYGT1pO6vYektBCaXEnXdVqm9fshy3Q~~&file_name=2019_785+%2b+786_14-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/29709/2019_785---786_14-2019-TT-BGDĐT.doc",
+      "sha256": "58e5ac75599bccdd162a67155fcde6f1caeddf1708bad2a13e81b7ce260da931",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

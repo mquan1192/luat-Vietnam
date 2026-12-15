@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "84",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-58-2012-qd-ttg-84.htm",
+  "fetched_at": "2026-12-14T09:30:53.590787971Z",
+  "page_sha256": "3645bba242c6694e9d9cefd39cfd4a992b173234438eedc9fcfa6e2a0cb13f2d",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/12/2012",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "58/2012/QĐ-TTg",
+    "Trích yếu": "về việc sử dụng và quản lý hộ chiếu ngoại giao, hộ chiếu công vụ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-80.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2013-01-01",
+  "files": [
+    {
+      "name": "2013_01+02-58_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQKG8YYyAlQNAvZv0m8zHAqEN25OecJvpxwc4rQ03yK-_UQ_Q1rEsv1x5G_MAWuKS&file_name=2013_01%2b02-58_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/84/2013_01-02-58_2012_QĐ-TTg.pdf",
+      "sha256": "7a46ebb5392460628702b5c989c6eb4562a445fae9dee5023bdf54da347413b8",
+      "bytes": 226846,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

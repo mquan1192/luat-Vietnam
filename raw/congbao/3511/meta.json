@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3511",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-07-2013-ttlt-bgddt-bnv-btc-3511.htm",
+  "fetched_at": "2026-12-14T09:01:32.411735713Z",
+  "page_sha256": "bd0d1b92345017b1634cfc1c153ec35e43b9737c42e8cc3113c8387d11a03ebc",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ NỘI VỤ - BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "08/03/2013",
+    "Ngày hiệu lực": "22/04/2013",
+    "Người ký": "NGUYỄN THỊ MINH - NGUYỄN DUY THĂNG - NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "07/2013/TTLT-BGDĐT-BNV-BTC",
+    "Trích yếu": "hướng dẫn thực hiện chế độ trả lương dạy thêm giờ đối với nhà giáo trong các cơ sở giáo dục công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-3504.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2013-03-26",
+  "files": [
+    {
+      "name": "2013_171 + 172-07_2013_TTLT-BGDĐT-BNV-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAk8qbSvKlr7iDmwjrkkLUtqgSxK5a6VArghPq80Txmxxmy2_WgFSVUMcn13NdfVIVV4RY5srZ4_r-HnYa_WuKw~~&file_name=2013_171+%2b+172-07_2013_TTLT-BGD%c4%90T-BNV-BTC.pdf",
+      "path": "raw/congbao/3511/2013_171---172-07_2013_TTLT-BGDĐT-BNV-BTC.pdf",
+      "sha256": "fd2653e012151bf6a5e1528b8155e0b84f4f83d486e4b07cd921ba3222a8343e",
+      "bytes": 253245,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

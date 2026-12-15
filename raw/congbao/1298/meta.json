@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1298",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-342-qd-ttg-1298.htm",
+  "fetched_at": "2026-12-14T13:18:11.266186847Z",
+  "page_sha256": "04af9c6cdedf16d9f002f98006f74dd99402b8cbfc79d5fc13bce4d23b8b3771",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/02/2013",
+    "Ngày hiệu lực": "20/02/2013",
+    "Người ký": "VŨ VĂN NINH",
+    "Số, ký hiệu": "342/QĐ-TTg",
+    "Trích yếu": "sửa đổi một số tiêu chí của Bộ tiêu chí quốc gia về nông thôn mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-3438.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2013-03-01",
+  "files": [
+    {
+      "name": "2013_131 + 132-342_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXMc1eiR1ehH-lm4S_bbs2RAMvFjfDPt1K3WOlRh7SOwxdOTUqo36lbLI_D3ZzIug&file_name=2013_131+%2b+132-342_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1298/2013_131---132-342_QĐ-TTg.pdf",
+      "sha256": "dfd5b111c26f8274988cae0d8be8c841e930fd3c43ec8730b3ab80bfe92336fb",
+      "bytes": 310685,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

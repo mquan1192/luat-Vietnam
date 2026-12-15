@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3315",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2013-tt-btc-3315.htm",
+  "fetched_at": "2026-12-14T13:32:14.241824387Z",
+  "page_sha256": "d48d48c1800d7e1ac500ffd23bbd9c5fc5d8c41890d8ba0e78d064b2e170c1e8",
+  "attrs": {
+    "Công báo": "161 + 162",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/02/2013",
+    "Ngày hiệu lực": "11/04/2013",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "21/2013/TT-BTC",
+    "Trích yếu": "quy định về định mức phí nhập, xuất và bảo quản hạt giống rau dự trữ quốc gia do Bộ Nông nghiệp và Phát triển nông thôn quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/161-162-3309.htm",
+  "cong_bao_title": "Công báo số 161 + 162 ngày 2013-03-17",
+  "files": [
+    {
+      "name": "2013_161 + 162-21_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwYDdz5TOtyB1UUqZvbIfb6_2K9gr_2Bi4CZyMQGxKsI1ryGBAQXnejFEEwCwv-YB&file_name=2013_161+%2b+162-21_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3315/2013_161---162-21_2013_TT-BTC.pdf",
+      "sha256": "6ea5431188592e319e644980a463f3f5f65b1d7bc1e687b904635e67da2082a5",
+      "bytes": 212811,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

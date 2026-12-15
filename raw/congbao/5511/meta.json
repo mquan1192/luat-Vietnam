@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5511",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-188-qd-ttg-5511.htm",
+  "fetched_at": "2026-12-14T12:23:59.510746997Z",
+  "page_sha256": "b3db584b06ebdd3ba10a3f67417f534bee52a807056e08289b90a1a1d675498e",
+  "attrs": {
+    "Công báo": "97 + 98",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/01/2011",
+    "Ngày hiệu lực": "29/01/2011",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "188/QĐ-TTg",
+    "Trích yếu": "về việc ban hành cơ chế quản lý và thực hiện Dự án thủy điện Lai Châu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/97-98-7670.htm",
+  "cong_bao_title": "Công báo số 97 + 98 ngày 2011-02-14",
+  "files": [
+    {
+      "name": "2011_97 + 98-188_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWTx0Cdy2JjmIha2602S7HUTel50_4Vx0sOsfkXXEk5eQhFFcz0xry8c5uCGP6fzd&file_name=2011_97+%2b+98-188_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5511/2011_97---98-188_QĐ-TTg.pdf",
+      "sha256": "c198a4db05ef18ba65ef208b578dd1b4bf6f82f7e3e56c81311952980ae170fb",
+      "bytes": 320943,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

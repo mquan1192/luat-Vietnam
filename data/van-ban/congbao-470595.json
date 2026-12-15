@@ -268,5 +268,17 @@
         "- Đối với chức danh từ STT 5 đến STT 8 thì diện tích tối đa nêu trên bao gồm diện tích làm việc, diện tích tiếp khách."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "155/2025/NĐ-CP",
+      "id": "congbao-45104"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

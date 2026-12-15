@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30908",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2020-tt-bqp-30908.htm",
+  "fetched_at": "2026-12-14T07:10:00.097199476Z",
+  "page_sha256": "fba01e11c5da88393dca1a6a9462615b969712804591bdb5b95a56878f3c213f",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/03/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "25/2020/TT-BQP",
+    "Trích yếu": "quy định về xây dựng, ban hành và áp dụng tiêu chuẩn, quy chuẩn kỹ thuật trong lĩnh vực quân sự, quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-30907.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2020-03-26",
+  "files": [
+    {
+      "name": "2020_305 + 306_25-2020-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8amOCh8Soh7-DYMakEI6h4cnmPyyCJHBvu2A9XiX0FCkBVVyCnjxYEv0TmLv_j2j30AF7Z6ICZWN5l2smKpPpw~~&file_name=2020_305+%2b+306_25-2020-TT-BQP.pdf"
+    },
+    {
+      "name": "2020_305 + 306_25-2020-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8amOCh8Soh7-DYMakEI6h3yIU1bgyQ48kuCsTl4q9U6fQoyf7HvvgyEGNinz3HSzIIdLUuy7pOes5YNChYkPrw~~&file_name=2020_305+%2b+306_25-2020-TT-BQP.doc",
+      "path": "raw/congbao/30908/2020_305---306_25-2020-TT-BQP.doc",
+      "sha256": "c8d6b434ee5110eb3c8e4fd0eb5551f6a203d2035785bbf0a82b41f2891885f1",
+      "bytes": 3833856,
+      "content_type": "application/msword"
+    }
+  ]
+}

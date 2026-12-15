@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27457",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2018-tt-btp-27457.htm",
+  "fetched_at": "2026-12-14T07:53:39.228777017Z",
+  "page_sha256": "775c6ce716d541c847a109d65f46481925e3853621081f01fa290acca14e717c",
+  "attrs": {
+    "Công báo": "1005 + 1006",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "13/2018/TT-BTP",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tư pháp ban hành, liên tịch ban hành trong lĩnh vực trợ giúp pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1005-1006-27450.htm",
+  "cong_bao_title": "Công báo số 1005 + 1006 ngày 2018-10-24",
+  "files": [
+    {
+      "name": "2018_1005 + 1006_13-2018-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzGsh8tlpBCrx_WPVW6KF7nKeFZ0pk8DAnIy9vAdU8xLNtZUBh2M24qGzpvSg3XAefEyISq2caPGAIfK1Gmw6fw~~&file_name=2018_1005+%2b+1006_13-2018-TT-BTP.pdf"
+    },
+    {
+      "name": "2018_1005 + 1006_13-2018-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzGsh8tlpBCrx_WPVW6KF7ph8h6UoVoNSyFqUc7zWknV7l1Na7b15YzCIwwzTWJzHyGG1KqltsXqTt4D3qgcwrg~~&file_name=2018_1005+%2b+1006_13-2018-TT-BTP.doc",
+      "path": "raw/congbao/27457/2018_1005---1006_13-2018-TT-BTP.doc",
+      "sha256": "268c8b18b0e4b08a74b486227dcd6451eb75dec36fc264eccca0b4813c1b6cb3",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

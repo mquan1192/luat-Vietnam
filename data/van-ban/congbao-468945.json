@@ -118,5 +118,17 @@
         "| 3 | Thông tư số 05/2025/TT-BTP quy định chi tiết một số điều và biện pháp thi hành Luật Công chứng |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Dân sự, gia đình, tư pháp",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "104/2025/NĐ-CP",
+      "id": "congbao-44892"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

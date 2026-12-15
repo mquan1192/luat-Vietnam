@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3023",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-189-2014-tt-btc-3023.htm",
+  "fetched_at": "2026-12-14T12:08:33.450102537Z",
+  "page_sha256": "196e28fe7a614c8f32a9353cac1000083501255ec0697dc21a301c2e50023f47",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "11/12/2014",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "189/2014/TT-BTC",
+    "Trích yếu": "quy định lãi suất cho vay tín dụng đầu tư, tín dụng xuất khấu của Nhà nước và mức chênh lệch lãi suất được tính hỗ trợ sau đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-3020.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2015-01-08",
+  "files": [
+    {
+      "name": "2015_35 + 36-189_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCZ9cH3bPKPwAgNEGuOpJIqc3HE4ddAw1EPVG5lbKVtbziD970LXwPymd7WUslIJk&file_name=2015_35+%2b+36-189_2014_TT-BTC.pdf",
+      "path": "raw/congbao/3023/2015_35---36-189_2014_TT-BTC.pdf",
+      "sha256": "b2b3e9663e77e68791a90b473a68768bb35d34fd2b3400fe43f7dc046b06ad00",
+      "bytes": 276149,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

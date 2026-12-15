@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25401",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-132-2017-tt-btc-25401.htm",
+  "fetched_at": "2026-12-14T08:25:34.913819058Z",
+  "page_sha256": "f17e0a8d241d35f8d12d0e8b0eced1e6147bc6c3f5f919d14043bb1db423a873",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2017",
+    "Ngày hiệu lực": "29/01/2018",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "132/2017/TT-BTC",
+    "Trích yếu": "quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2018."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-25400.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2018-01-07",
+  "files": [
+    {
+      "name": "2018_15 + 16_132-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMUIHNpayvO1hrCL7WLC_BUfgmyTID3rzgQZbz4cfqee9XhCg76LF373kyDOnqVroxkLY5zU5GOn-5WMJaiB3aA~~&file_name=2018_15+%2b+16_132-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_15 + 16_132-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMUIHNpayvO1hrCL7WLC_BZ-suUoB_cgpDYGvs0a4wGcel_NEJ2WQrVlM_GWc05U9Ho31KKj32k37ShXquRAGkw~~&file_name=2018_15+%2b+16_132-2017-TT-BTC.doc",
+      "path": "raw/congbao/25401/2018_15---16_132-2017-TT-BTC.doc",
+      "sha256": "94be108f57c38dc24294695584fa47b1af0d9e0f8b2bed1a699b5b0c7770c217",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

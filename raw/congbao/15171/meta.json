@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15171",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2012-tt-btc-15171.htm",
+  "fetched_at": "2026-12-14T13:52:38.546466025Z",
+  "page_sha256": "0198812df79e5410e390e685a25cbafca918f3ab381f3d8de1e552471d67c7d1",
+  "attrs": {
+    "Công báo": "273 + 274",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/03/2012",
+    "Ngày hiệu lực": "05/05/2012",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "49/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn việc hỗ trợ kinh phí hoạt động của Chi hội thuộc các tổ chức Chính trị - xã hội thuộc các xã đặc biệt khó khăn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/273-274-15164.htm",
+  "cong_bao_title": "Công báo số 273 + 274 ngày 2012-03-26",
+  "files": [
+    {
+      "name": "2012_273 + 274-49_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxI1T5Po9aJXDn4cGvWmsnfCI2_FpSAbhuP4GsGAi0-fCmq-arbuz-o6jHEy9L79nclT83L_2wT--YIoZ9JyzPg~~&file_name=2012_273+%2b+274-49_2012_TT-BTC.pdf",
+      "path": "raw/congbao/15171/2012_273---274-49_2012_TT-BTC.pdf",
+      "sha256": "abdc8d049d20e40c242295e5e63ef33bc22d0256ccf2e4054bf6429b62ece2ad",
+      "bytes": 216748,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

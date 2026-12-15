@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "230",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2012-tt-btttt-230.htm",
+  "fetched_at": "2026-12-14T13:37:09.606395775Z",
+  "page_sha256": "0c64fe5be4068c36254d983e99381a6bbd335555c64405cdced44887988481bd",
+  "attrs": {
+    "Công báo": "05 + 06",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2012",
+    "Ngày hiệu lực": "03/02/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "23/2012/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết và hướng dẫn một số nội dung về tem bưu chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/05-06-162.htm",
+  "cong_bao_title": "Công báo số 05 + 06 ngày 2013-01-06",
+  "files": [
+    {
+      "name": "2013_05 + 06-23_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4VHO6F99JOCEgNhLmYy4cPbjL5lt3YqOB7OfkjkgCs8dV2eiaGuUUzfkSyZs3Z0W&file_name=2013_05+%2b+06-23_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/230/2013_05---06-23_2012_TT-BTTTT.pdf",
+      "sha256": "c6db25201d3f8b62878c5d6cfe5cfd0ee7c1985a9c5862d40faa9a4f23111df6",
+      "bytes": 479561,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

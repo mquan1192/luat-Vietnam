@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28322",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2018-tt-bgddt-28322.htm",
+  "fetched_at": "2026-12-14T07:38:53.836406362Z",
+  "page_sha256": "93c35eb533d0fc36815c160cd28ce863950ab468b38b32f9e4a64b8e87a488bc",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "12/02/2019",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "34/2018/TT-BGDĐT",
+    "Trích yếu": "quy định Chương trình giáo dục thường xuyên về tiếng Nhật thực hành"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-28317.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2019-02-08",
+  "files": [
+    {
+      "name": "2019_159 + 160_34-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQX-jnaq1URimltO8334Uvnmj-P9WiUtXh8WbP72oC1UEM4v4OC-YJ2WumvD1XiAQaH91oxeDyX1fDFrhCewedA~~&file_name=2019_159+%2b+160_34-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_159 + 160_34-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQX-jnaq1URimltO8334UvuLBXM2gW0ZTLViG7uXMVzr7IqGbHss9ViLulcpgEYYuCyh5tsT-6K7V9pNsgW9EgQ~~&file_name=2019_159+%2b+160_34-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/28322/2019_159---160_34-2018-TT-BGDĐT.doc",
+      "sha256": "a9f20cc18490c4dc17aa59bb6fda66a21642a6e3734862d5dd50e22ea6bbfe89",
+      "bytes": 5636096,
+      "content_type": "application/msword"
+    }
+  ]
+}

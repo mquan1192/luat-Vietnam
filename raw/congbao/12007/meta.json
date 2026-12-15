@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12007",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2011-tt-bct-12007.htm",
+  "fetched_at": "2026-12-14T14:05:06.470618498Z",
+  "page_sha256": "796b403cd546e67060db9245b7d009c75a1e16e001c8582ea72164f08c70c62f",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/08/2011",
+    "Ngày hiệu lực": "23/09/2011",
+    "Người ký": "NGUYỄN NAM HẢI",
+    "Số, ký hiệu": "30/2011/TT-BCT",
+    "Trích yếu": "quy định tạm thời về giới hạn hàm lượng cho phép của một số hóa chất độc hại trong sản phẩm điện, điện tử."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-12005.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2011-08-24",
+  "files": [
+    {
+      "name": "2011_463 + 464-30_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPz8P9xTVLrtCP_VJS7PRPgb3dzPKJ1zkXivoGPIjG3d7yvatXAa8OqxIo3peDBdH&file_name=2011_463+%2b+464-30_2011_TT-BCT.pdf",
+      "path": "raw/congbao/12007/2011_463---464-30_2011_TT-BCT.pdf",
+      "sha256": "d107d2ce40f84a7436b9d34d095bb67ecc67767ea36cd696e646f5d6210b1fb1",
+      "bytes": 375481,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

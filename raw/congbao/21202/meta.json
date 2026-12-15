@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21202",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2016-tt-bgtvt-21202.htm",
+  "fetched_at": "2026-12-14T09:34:25.711413345Z",
+  "page_sha256": "9ac0dff4bf5364ebc60264aa692f64808ca5e453ff36e9c74e6e1adc4d44737d",
+  "attrs": {
+    "Công báo": "1157+1158",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/10/2016",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "29/2016/TT-BGTVT",
+    "Trích yếu": "quy định về cách thức phân chia tiền công cứu hộ của thuyền bộ tàu biển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11571158-21195.htm",
+  "cong_bao_title": "Công báo số 1157+1158 ngày 2016-11-06",
+  "files": [
+    {
+      "name": "29_2016_TT-BGTVT(15726).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNSiY-HZ64FUyg4HK72Z0oPb6IjqTJFT378ppD2Q1sSdZk61HTmircYWxQvcriS_2&file_name=29_2016_TT-BGTVT(15726).pdf",
+      "path": "raw/congbao/21202/29_2016_TT-BGTVT-15726-.pdf",
+      "sha256": "21477f09cba4806d3e65ea7a52a224103f03687dd520bc10879aecec526c6c54",
+      "bytes": 276174,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

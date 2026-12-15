@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38778",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2023-tt-btc-38778.htm",
+  "fetched_at": "2026-12-14T05:57:20.397532148Z",
+  "page_sha256": "33f4de19f080f85df90d73969b63b142fb3fc6c0af8eb0bf644094f75c98d2a9",
+  "attrs": {
+    "Công báo": "357 + 358",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/01/2023",
+    "Ngày hiệu lực": "19/03/2023",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "04/2023/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, thu chi tài chính cho công tác tổ chức lễ hội và tiền công đức, tài trợ cho di tích và hoạt động lễ hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/357-358-38777.htm",
+  "cong_bao_title": "Công báo số 357 + 358 ngày 2023-02-13",
+  "files": [
+    {
+      "name": "2023_357 + 358_04-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRByDkuj44XV3-ITPR0TpeWK8LoknqxqVLgrsyMP5RVw0t96QcjUUe8aidmJHY7ncvo6N_nPA04lykzfZkykzdGw~~&file_name=2023_357+%2b+358_04-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_357 + 358_04-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRByDkuj44XV3-ITPR0TpeWPR0BuaG6lT6auqCy1F1I2eHrGGzNf6jnft5CmOJBeQ6NV-xIp5NXsvakP9V5gv7QA~~&file_name=2023_357+%2b+358_04-2023-TT-BTC.doc",
+      "path": "raw/congbao/38778/2023_357---358_04-2023-TT-BTC.doc",
+      "sha256": "a909b9983aa9875179f1a3e0da1e6788d75c41f0cb577d0a0671ec3929a80c22",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

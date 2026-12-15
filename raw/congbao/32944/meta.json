@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32944",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2020-tt-nhnn-32944.htm",
+  "fetched_at": "2026-12-14T06:45:27.712635036Z",
+  "page_sha256": "509bf5fe0c540032e15f03e5781d292edb5f97a18c06101bee140e7c86924490",
+  "attrs": {
+    "Công báo": "89 + 90",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "14/02/2021",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "23/2020/TT-NHNN",
+    "Trích yếu": "quy định các giới hạn, tỷ lệ bảo đảm an toàn trong hoạt động của tổ chức tín dụng phi ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/89-90-32943.htm",
+  "cong_bao_title": "Công báo số 89 + 90 ngày 2021-01-20",
+  "files": [
+    {
+      "name": "2021_89 + 90_23-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIpzRbZo67xN587sflV8JBUvxUTxJ37NSBQNzNHaHkq4XqBVdDljlD7FsuDDlU09tY-eRCZ3yUDERnGjYCMdZMQ~~&file_name=2021_89+%2b+90_23-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_89 + 90_23-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIpzRbZo67xN587sflV8JBcaHv9zLgT1b_rbwhBXh5UVb0gOltkvONjABtIc1ffuhkOjuGJje6JUtU7Ptb0L6dw~~&file_name=2021_89+%2b+90_23-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32944/2021_89---90_23-2020-TT-NHNN.doc",
+      "sha256": "06b27948a3c028de7528390f3f1a78cebadb5dd6c62f6f58682965854eafcbe9",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

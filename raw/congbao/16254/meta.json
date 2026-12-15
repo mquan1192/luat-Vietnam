@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16254",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2012-tt-bct-16254.htm",
+  "fetched_at": "2026-12-14T13:48:46.742618670Z",
+  "page_sha256": "9b4005d548ad0ce925e1d3dd6b521583c0674d6aab2d36416150899edb0662fa",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/06/2012",
+    "Ngày hiệu lực": "26/07/2012",
+    "Người ký": "NGUYỄN NAM HẢI",
+    "Số, ký hiệu": "15/2012/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về dây dẫn tín hiệu nổ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-16250.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2012-07-11",
+  "files": [
+    {
+      "name": "2012_425 + 426-15_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7n-64t0nC9i0wpp26gc-SKRTcyhQAnls3h2PGfgqskWEmjKP_sdaZiYr-NJDlhgIrraE6Vol_gzv_ATl9t9qFA~~&file_name=2012_425+%2b+426-15_2012_TT-BCT.pdf",
+      "path": "raw/congbao/16254/2012_425---426-15_2012_TT-BCT.pdf",
+      "sha256": "0b4432aecaacb53d37cd26cea8c88b9102b0d957f622e248e1a67b3e2b7acd5c",
+      "bytes": 293347,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

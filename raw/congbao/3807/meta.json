@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3807",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2013-tt-nhnn-3807.htm",
+  "fetched_at": "2026-12-14T11:58:43.089134858Z",
+  "page_sha256": "5cd131bf6bf50222d7a8b1a6581345324ed70f6f95300e018de4f32dbe8b2a77",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2013",
+    "Ngày hiệu lực": "14/02/2014",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "35/2013/TT-NHNN",
+    "Trích yếu": "hướng dẫn thực hiện một số quy định về phòng, chống rửa tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-3792.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2014-01-29",
+  "files": [
+    {
+      "name": "2014_157 + 158-35_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwPWzURBl60OMWv0ln2uqOLvT2qiJ37O3Hxl_PsxSgeOiEfCq4WNsZSTQwyiRHtqAWhW6nxOz6Xq9DyRt-cP49A~~&file_name=2014_157+%2b+158-35_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/3807/2014_157---158-35_2013_TT-NHNN.pdf",
+      "sha256": "45bdb9b517f25d04ce6c4221335a8637ebcfdccde11cd150fd62365fd0e4d2bf",
+      "bytes": 389981,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

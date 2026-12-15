@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25683",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-bxd-25683.htm",
+  "fetched_at": "2026-12-14T08:20:57.635682622Z",
+  "page_sha256": "f2607f11f2e1305a282fb4a11adc98c5997cadb7985c3a66c518f304c8fcc273",
+  "attrs": {
+    "Công báo": "263 + 264",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2018",
+    "Ngày hiệu lực": "20/02/2018",
+    "Người ký": "PHAN THỊ MỸ LINH",
+    "Số, ký hiệu": "01/2018/TT-BXD",
+    "Trích yếu": "quy định về chỉ tiêu xây dựng đô thị tăng trưởng xanh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/263-264-25681.htm",
+  "cong_bao_title": "Công báo số 263 + 264 ngày 2018-02-01",
+  "files": [
+    {
+      "name": "2018_263 + 264_01-2018-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROm5o7yEdWkrQlFV4k1xSbOc9hKot7bFr_fyzkuM773hCgaxPmYg0yBeMayy-GJZ2BvIzWRZ28Uy2Hci36eGnrw~~&file_name=2018_263+%2b+264_01-2018-TT-BXD.pdf"
+    },
+    {
+      "name": "2018_263 + 264_01-2018-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROm5o7yEdWkrQlFV4k1xSbOA_EQOI7z6EFpkutIYJnMsnwFDrYDj_E_bzdMFwvLRvPYYwHDcTVwdMGp3SW5avWg~~&file_name=2018_263+%2b+264_01-2018-TT-BXD.doc",
+      "path": "raw/congbao/25683/2018_263---264_01-2018-TT-BXD.doc",
+      "sha256": "36e2be73d58640575dd663697a24b48fc86524b2f05184b933a4dc3d651d5034",
+      "bytes": 786432,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17243",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-20-2015-ttlt-bgddt-bnv-17243.htm",
+  "fetched_at": "2026-12-14T08:37:46.021050189Z",
+  "page_sha256": "42705593771e7a3c2f9af0e9e2e6c1cd9cea5962dfdd42a3516fcc16f0bb32a1",
+  "attrs": {
+    "Công báo": "1007+1008",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "14/09/2015",
+    "Ngày hiệu lực": "01/11/2015",
+    "Người ký": "TRẦN ANH TUẤN - NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "20/2015/TTLT-BGDĐT-BNV",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp giáo viên mầm non."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10071008-17235.htm",
+  "cong_bao_title": "Công báo số 1007+1008 ngày 2015-09-27",
+  "files": [
+    {
+      "name": "2015_1007+1008-20_2015_TTLT-BGDĐT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsM6uFonMnTp9nciV7G_N0AazMDrDl6UtNXhkQ2HhZsJyqYanoPoCe0BvcIPr-RuCqzRdQWa9ZiLtPuR80SLgVA~~&file_name=2015_1007%2b1008-20_2015_TTLT-BGD%c4%90T-BNV.pdf",
+      "path": "raw/congbao/17243/2015_1007-1008-20_2015_TTLT-BGDĐT-BNV.pdf",
+      "sha256": "8f24fd866e20cdc441b74bb5888f625bf3d41098cdeec134d59551b52e5c07ae",
+      "bytes": 339844,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

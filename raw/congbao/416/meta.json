@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "416",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2010-tt-bkhcn-416.htm",
+  "fetched_at": "2026-12-14T14:45:35.298072500Z",
+  "page_sha256": "c5565e9e4cbdd6023279dbac392b1084ac1bd46dfca7592167192cfa7b21c63e",
+  "attrs": {
+    "Công báo": "384 + 385",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/06/2010",
+    "Ngày hiệu lực": "01/09/2010",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "04/2010/TT-BKHCN",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 49/2009/NĐ-CP ngày 21 tháng 5 năm 2009 của Chính phủ quy định về xử phạt vi phạm hành chính trong hoạt động chuyển giao công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/384-385-411.htm",
+  "cong_bao_title": "Công báo số 384 + 385 ngày 2010-07-09",
+  "files": [
+    {
+      "name": "2010_384 + 385-04_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9TMIOxeMqaFwHdWVsuHzE-QW2qgFSfw_cmCsqFaUzzxHTOL-XWFZwvIQCuWKquvg&file_name=2010_384+%2b+385-04_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/416/2010_384---385-04_2010_TT-BKHCN.pdf",
+      "sha256": "5d6bc0eb7e3caa349e648a39a2624ac3eea86714b2b81d7d8fa5a37288dc1891",
+      "bytes": 317245,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

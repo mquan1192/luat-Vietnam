@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27373",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2018-tt-btc-27373.htm",
+  "fetched_at": "2026-12-14T07:57:05.595388642Z",
+  "page_sha256": "8b90a7fc6713b1691226c76636f039e2ee9d9ee78ff22b11d7fc923c4add347c",
+  "attrs": {
+    "Công báo": "963 + 964",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/08/2018",
+    "Ngày hiệu lực": "25/09/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "72/2018/TT-BTC",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê ngành Dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/963-964-27369.htm",
+  "cong_bao_title": "Công báo số 963 + 964 ngày 2018-10-07",
+  "files": [
+    {
+      "name": "2018_963 + 964_72-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVsk-0sKlkiT2H-HPaWY2Yx-ipSmW6pki6Nm5TNIGwMHPbnDv1xMWlCnjgT-SSg0Ut3i4xSzNyuX1N5qJh_rAOQ~~&file_name=2018_963+%2b+964_72-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_963 + 964_72-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVsk-0sKlkiT2H-HPaWY2Yzz0ppP4hxl9oJLf7iuJh9kogblnEr94zuJ9f-Tr_BnUbTLCqaYuNH2ViRZrI9C-Lw~~&file_name=2018_963+%2b+964_72-2018-TT-BTC.doc",
+      "path": "raw/congbao/27373/2018_963---964_72-2018-TT-BTC.doc",
+      "sha256": "74da3cd1a5c699b35e65b495d6291e9d41e13c64ba5dc243024ca63846d01303",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

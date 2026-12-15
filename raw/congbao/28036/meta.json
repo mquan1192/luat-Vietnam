@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28036",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2018-tt-bct-28036.htm",
+  "fetched_at": "2026-12-14T07:41:14.941484764Z",
+  "page_sha256": "d3331f87e011475e54e98bba9d30f388aa40ed906026bd3160034bcdca0159eb",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2018",
+    "Ngày hiệu lực": "19/02/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "55/2018/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu thuốc lá nguyên liệu theo hạn ngạch thuế quan năm 2019."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-28034.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2019-01-17",
+  "files": [
+    {
+      "name": "2019_59 + 60_55-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1INM80_Nr-gNEd9sWTiVIq7T1UlcINyiOmilBK__PhbBCaXYLhz-9rcvFBkBDXDjhj92XFJYZvDQhDcJ2YS-9w~~&file_name=2019_59+%2b+60_55-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_59 + 60_55-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1INM80_Nr-gNEd9sWTiVIvLqk3_oDoIZguknps2lqPcCE7SBSs27NEnuv0meX5Xm7lcnldy1J2B4SdNaWcBBUg~~&file_name=2019_59+%2b+60_55-2018-TT-BCT.doc",
+      "path": "raw/congbao/28036/2019_59---60_55-2018-TT-BCT.doc",
+      "sha256": "17176327aff12b9a2ff3f35a6829b16ba07ed0ba837cb44ee7478743d04c48d5",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

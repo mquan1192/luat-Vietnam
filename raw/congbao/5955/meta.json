@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5955",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2014-tt-bkhcn-5955.htm",
+  "fetched_at": "2026-12-14T12:51:20.544012548Z",
+  "page_sha256": "a4feedd126217e806717dbda62f487576a135f594794778ff75fb94dc43000c1",
+  "attrs": {
+    "Công báo": "279 + 280",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/02/2014",
+    "Ngày hiệu lực": "15/04/2014",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "01/2014/TT-BKHCN",
+    "Trích yếu": "hướng dẫn xác định phương tiện vận tải chuyên dùng trong dây chuyền công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/279-280-5952.htm",
+  "cong_bao_title": "Công báo số 279 + 280 ngày 2014-03-09",
+  "files": [
+    {
+      "name": "2014_279 + 280-01_2014_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRllSK-LSg_a0ElwP7M_AxUFCNT-ZFGS5BXAn6ADqVKjTHF9pSo5TX58pNSY73_3p_JDAe_JDphA_pv45-rM620Q~~&file_name=2014_279+%2b+280-01_2014_TT-BKHCN.pdf",
+      "path": "raw/congbao/5955/2014_279---280-01_2014_TT-BKHCN.pdf",
+      "sha256": "a9f10d0864f8c3617a94e5ea0a218507c9f7d72fd982d43cc61950d9f6a4cc5c",
+      "bytes": 301625,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

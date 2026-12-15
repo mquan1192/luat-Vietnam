@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19183",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2016-tt-bqp-19183.htm",
+  "fetched_at": "2026-12-14T09:06:57.070366713Z",
+  "page_sha256": "aa3fee694fd43a5ae23173d18eed5d78002f74d628b8114dffcef04d52b04ca1",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/02/2016",
+    "Ngày hiệu lực": "17/03/2016",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "08/2016/TT-BQP",
+    "Trích yếu": "quy định về cung cấp, quản lý, sử dụng dịch vụ chứng thực chữ ký số chuyên dùng phục vụ các cơ quan Đảng, Nhà nước, tổ chức chính trị - xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-19182.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2016-03-14",
+  "files": [
+    {
+      "name": "08_2016_TT-BQP(13731).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKB4jYgyMwtUyTe9GzxkGXdQbKlqfrYXALAkHDbs75kp8GzRkV-CfYi6QHojebvH3&file_name=08_2016_TT-BQP(13731).pdf",
+      "path": "raw/congbao/19183/08_2016_TT-BQP-13731-.pdf",
+      "sha256": "c0c29e9abba96455c39f0a650cbd6c72c978e37714527d8a7c507316cf8b88ad",
+      "bytes": 22075092,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

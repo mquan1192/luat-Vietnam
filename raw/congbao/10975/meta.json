@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10975",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2014-tt-byt-10975.htm",
+  "fetched_at": "2026-12-14T12:59:04.328955051Z",
+  "page_sha256": "82aabe748b9b57314bd6afcb7dd440398854ec454439f388f4d250fb1c41a676",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2014",
+    "Ngày hiệu lực": "01/07/2014",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "15/2014/TT-BYT",
+    "Trích yếu": "hướng dẫn thông tin, báo cáo hoạt động kiểm dịch y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-10970.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2014-06-22",
+  "files": [
+    {
+      "name": "2014_609 + 610-15_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrGly5lvvyWgxPC9gCuIWq5NEziViOEO9yEt-yUl1H-MNIjeW4LUrV8kgyFWB2vg6&file_name=2014_609+%2b+610-15_2014_TT-BYT.pdf",
+      "path": "raw/congbao/10975/2014_609---610-15_2014_TT-BYT.pdf",
+      "sha256": "cf8648c92e81422ffbb5005e917f71305b42eb5c835e732a4eed73897e5dc6b0",
+      "bytes": 849008,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

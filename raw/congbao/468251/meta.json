@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468251",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-132-2025-tt-btc-468251.htm",
+  "fetched_at": "2026-12-14T04:42:14.831842313Z",
+  "page_sha256": "a8f0080bcb4a7fde02f6607ba8fd1dfb7a0291d52c6c19420d61b9c37555633b",
+  "attrs": {
+    "Công báo": "08",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "132/2025/TT-BTC",
+    "Trích yếu": "Hướng dẫn tổ chức vận hành, khai thác Hệ thống thông tin quản lý Ngân sách và Kho bạc (TABMIS)"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/08-46900.htm",
+  "cong_bao_title": "Công báo số 08 ngày 2026-01-10",
+  "files": [
+    {
+      "name": "2026_08_132/2025/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw5TXIUWDOy-KVOPkWS7PTmTizIeowGmtKXMXD4m1aG762BMiCukK5LnSVSbuB__H6&file_name=2026_08_132%2f2025%2fTT-BTC.docx",
+      "path": "raw/congbao/468251/2026_08_132-2025-TT-BTC.docx",
+      "sha256": "dac9ec47da7f301b25297892d7ae2e006beca323193c6d23932e7ebb2af0b6de",
+      "bytes": 51510,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_08_132/2025/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrTW3LmZEh6VF4OeCqp3ggzkJRg5F6gaefdPnYfr58w52L1MISIzCR1Pvq98znbW-nh6esHPBrGTNn-ElBek42w~~&file_name=2026_08_132%2f2025%2fTT-BTC.pdf"
+    }
+  ]
+}

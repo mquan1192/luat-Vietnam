@@ -186,5 +186,20 @@
         "|  | TM. ỦY BAN THƯỜNG VỤ QUỐC HỘI CHỦ TỊCH Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "29/2022/UBTVQH15"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "90/2025/UBTVQH15",
+      "id": "congbao-45648"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

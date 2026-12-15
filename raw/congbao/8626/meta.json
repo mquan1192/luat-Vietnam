@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8626",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2011-tt-nhnn-8626.htm",
+  "fetched_at": "2026-12-14T14:32:09.821914580Z",
+  "page_sha256": "8616f72676b5bd2fcd5ecaa783be28d5ac99dd950a6a443d30e23d335e0dd33e",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2011",
+    "Ngày hiệu lực": "10/03/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "04/2011/TT-NHNN",
+    "Trích yếu": "quy định áp dụng lãi suất trong trường hợp tổ chức, cá nhân rút tiền gửi trước hạn tại tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-8612.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2011-03-25",
+  "files": [
+    {
+      "name": "2011_157 + 158-04_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg-8B4dXeHNy13Thwl9LDmJTS5MV6jTXV5X2nkIwa2dPsxStmVa4X7B0jmGZTwLop&file_name=2011_157+%2b+158-04_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/8626/2011_157---158-04_2011_TT-NHNN.pdf",
+      "sha256": "dc011cf740d77c0685a5fb7bd21a533666b74b6d257d8d237f18d8b8a0b24ac8",
+      "bytes": 273439,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

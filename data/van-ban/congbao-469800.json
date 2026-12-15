@@ -108,5 +108,24 @@
         "| 3 | Xây dựng và triển khai Đề án phát triển 05-10 thương hiệu quốc gia về công nghiệp văn hóa trong các lĩnh vực có tiềm năng như điện ảnh, nghệ thuật biểu diễn, du lịch văn hóa, thiết kế thời trnag, trong đó có ít nhất 01 thương hiệu nhà nước mang tính dẫn dắt, 01 thương hiệu về văn hóa số. | Bộ VHTTDL | Bộ Công Thương, Bộ Xây dựng, các bộ, ngành, địa phương | Quyết định của Bộ trưởng Bộ VHTTDL phê duyệt Đề án Đến năm 2030 có 05 - 10 thương hiệu quốc gia về công nghiệp văn hóa | Quý II năm 2026 |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "30/NQ-CP",
+      "id": "congbao-468997"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "299/NQ-CP",
+      "id": "congbao-470607"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

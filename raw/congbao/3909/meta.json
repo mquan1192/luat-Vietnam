@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3909",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2010-tt-btttt-3909.htm",
+  "fetched_at": "2026-12-14T14:39:33.168149939Z",
+  "page_sha256": "830528d6da6e195f459406aa059be081bbbd96c4723c9b35b37018a1afe69508",
+  "attrs": {
+    "Công báo": "614 + 615",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2010",
+    "Ngày hiệu lực": "01/12/2010",
+    "Người ký": "NGUYỄN MINH HỒNG",
+    "Số, ký hiệu": "23/2010/TT-BTTTT",
+    "Trích yếu": "quy định về cung cấp thông tin trên Trang Thông tin điện tử về năng lực quản lý, đầu tư ứng dụng công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/614-615-3908.htm",
+  "cong_bao_title": "Công báo số 614 + 615 ngày 2010-11-03",
+  "files": [
+    {
+      "name": "2010_614 + 615-23_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR--cpQ2uIsHqtnGvYjAX-YS_Txm5xnlPBZJ4k1fUEKclUBubOYXkm8EvArHIPeW0DHlB0ihr2eySFtEOB2dACtA~~&file_name=2010_614+%2b+615-23_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/3909/2010_614---615-23_2010_TT-BTTTT.pdf",
+      "sha256": "fba7446fa2a703793783646c52a09c2e5e6b60f4db17e18c12a5b880c473f220",
+      "bytes": 393405,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

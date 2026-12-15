@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17334",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2012-tt-bgddt-17334.htm",
+  "fetched_at": "2026-12-14T13:38:57.674212269Z",
+  "page_sha256": "420a2af5e7db022a89f0f83c7e7ae9b80ba326f6869c1a31947422fffc91d03a",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2012",
+    "Ngày hiệu lực": "15/01/2013",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "43/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Điều lệ hội thi giáo viên chủ nhiệm lớp giỏi giáo dục phổ thông và giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-17329.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2012-12-10",
+  "files": [
+    {
+      "name": "2012_731 + 732-43_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzHNNHDGEr9RspMZ2K0lzMhDgdp0oW4EG34WiqCIfFH0XwnxNFM8vJothaURYrzwC1KUXnJU4ipNdNOw6aD2kgw~~&file_name=2012_731+%2b+732-43_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/17334/2012_731---732-43_2012_TT-BGDĐT.pdf",
+      "sha256": "6824dabdf267c6347adb4f50ef7fbacf234d01514f27dc29b9e4f73778d13663",
+      "bytes": 278568,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

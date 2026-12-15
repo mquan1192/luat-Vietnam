@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46646",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-106-2025-tt-bca-46646.htm",
+  "fetched_at": "2026-12-14T04:46:04.805632338Z",
+  "page_sha256": "4bb74c2364ca66eda9f16a45243402949defc97f393116e7acf3b36ede011bf1",
+  "attrs": {
+    "Công báo": "1637 + 1638",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/11/2025",
+    "Ngày hiệu lực": "25/11/2025",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "106/2025/TT-BCA",
+    "Trích yếu": "quy định việc thực hiện kết luận thanh tra của lực lượng Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1637-1638-46642.htm",
+  "cong_bao_title": "Công báo số 1637 + 1638 ngày 2025-12-01",
+  "files": [
+    {
+      "name": "2025_1637 + 1638_106-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMv4-0MDnNkoTE_LDvmJzn-eZRy-reA8g110swqysYIjd9enR4m12xYNsuWGeIaJJje3C87gu1UBuc4cmWfLYPg~~&file_name=2025_1637+%2b+1638_106-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_1637 + 1638_106-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMv4-0MDnNkoTE_LDvmJzn09_6aJxj7j8UGp81ddZ1OQxcFRmO-x6hXh4nFXF0dA7aYPQL5Qq27Z_ipr7NVogjg~~&file_name=2025_1637+%2b+1638_106-2025-TT-BCA.doc",
+      "path": "raw/congbao/46646/2025_1637---1638_106-2025-TT-BCA.doc",
+      "sha256": "ab376a089f77afbfdc23c21a2d81b5104df1a936111dbe8ff4e633457b5526cd",
+      "bytes": 118784,
+      "content_type": "application/msword"
+    }
+  ]
+}

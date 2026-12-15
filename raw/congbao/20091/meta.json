@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20091",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2016-tt-btttt-20091.htm",
+  "fetched_at": "2026-12-14T09:49:30.523066215Z",
+  "page_sha256": "69fe12f4707bb543d26afca95ff3a1be7304f3189c2ee00e6f80958efc431e86",
+  "attrs": {
+    "Công báo": "555 + 556",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "16/2016/TT-BTTTT",
+    "Trích yếu": "hướng dẫn chuyển nhượng quyền sử dụng tên miền Internet được cấp không thông qua đấu giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/555-556-20084.htm",
+  "cong_bao_title": "Công báo số 555 + 556 ngày 2016-07-15",
+  "files": [
+    {
+      "name": "16_2016_TT-BTTTT(14593).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTGVlkdolb0wzmEle13smbLoqQDkpH0AreuvljAjJBz9LX3JR0PN2SW02q2eut5HU&file_name=16_2016_TT-BTTTT(14593).pdf",
+      "path": "raw/congbao/20091/16_2016_TT-BTTTT-14593-.pdf",
+      "sha256": "0013361be712aea112cf91952b1478b19abac514bf55e3c4c10a040b42d8aa3d",
+      "bytes": 702230,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

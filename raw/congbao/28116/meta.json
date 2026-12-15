@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28116",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2018-tt-bnnptnt-28116.htm",
+  "fetched_at": "2026-12-14T07:47:27.097825594Z",
+  "page_sha256": "ad8f64f5824951cf5dc29c1819356a9aa386a44c3d953d0617ec4da0f1ef4849",
+  "attrs": {
+    "Công báo": "79 + 80",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "20/2018/TT-BNNPTNT",
+    "Trích yếu": "quy định về trang phục, biểu trưng, cờ hiệu, cờ truyền thống, thẻ kiểm ngư và màu sơn tàu, xuồng kiểm ngư"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/79-80-28114.htm",
+  "cong_bao_title": "Công báo số 79 + 80 ngày 2019-01-23",
+  "files": [
+    {
+      "name": "2019_79 + 80_20-2018-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJtkDL2Qt24lSgeOdo4OYBx5vK3u29ZODzMXcR8zP06J9pF3Z5RZ_KRuDbZTdSgsyFHB7DpuvbsD8qv-vsOMmvA~~&file_name=2019_79+%2b+80_20-2018-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_79 + 80_20-2018-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJtkDL2Qt24lSgeOdo4OYB3f4fY3HIyrhjjsvd8UOPhH43tIFyCbFD8eHzlJk7Twj8UvDBA5-b8OA6arpYBrlYg~~&file_name=2019_79+%2b+80_20-2018-TT-BNNPTNT.doc",
+      "path": "raw/congbao/28116/2019_79---80_20-2018-TT-BNNPTNT.doc",
+      "sha256": "28c112fb2f2baf9b89a7002ea3318bd726cf19f038f9f1bd1bcfad839d380fa4",
+      "bytes": 5865472,
+      "content_type": "application/msword"
+    }
+  ]
+}

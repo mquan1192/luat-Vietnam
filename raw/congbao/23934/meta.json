@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23934",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2017-tt-bct-23934.htm",
+  "fetched_at": "2026-12-14T08:58:41.870188515Z",
+  "page_sha256": "e06a03e13ad69e751b33b999bcd7392317acce802b74c057e98e6c373eff9ad3",
+  "attrs": {
+    "Công báo": "439 + 440",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/05/2017",
+    "Ngày hiệu lực": "13/07/2017",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "07/2017/TT-BCT",
+    "Trích yếu": "quy định cửa khẩu nhập khẩu một số mặt hàng phân bón."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/439-440-23932.htm",
+  "cong_bao_title": "Công báo số 439 + 440 ngày 2017-06-12",
+  "files": [
+    {
+      "name": "2017_439 + 440_07-2017-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy_XzGlBr3JSpjcmMFdWBJG9Y9xvPYqJdyVLck1SB5x4_9KZxNlnm6leJkHIJTUkWtwTo60EFt8G5iiOKl1ov2w~~&file_name=2017_439+%2b+440_07-2017-TT-BCT.pdf"
+    },
+    {
+      "name": "2017_439 + 440_07-2017-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy_XzGlBr3JSpjcmMFdWBJHnX5VZczuD4L51i-MLtG2zx5tzcbnHG_9IhlBboy2qSpTCe3ugUw2CkPa3_sj4QzA~~&file_name=2017_439+%2b+440_07-2017-TT-BCT.doc",
+      "path": "raw/congbao/23934/2017_439---440_07-2017-TT-BCT.doc",
+      "sha256": "0ffb19f72386471a002b12d961aa4d885b18b6735a4e75df98c6d0ad7c3047f4",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

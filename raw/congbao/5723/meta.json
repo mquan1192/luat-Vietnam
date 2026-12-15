@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5723",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2013-tt-bgddt-5723.htm",
+  "fetched_at": "2026-12-14T13:25:42.607517961Z",
+  "page_sha256": "6b3b84d6f6743aece98a3f24d8c911ad8a28c288f19ce969804f849d3b659f9e",
+  "attrs": {
+    "Công báo": "335 + 336",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/06/2013",
+    "Ngày hiệu lực": "16/07/2013",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "19/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành Chương trình bồi dưỡng giáo viên dạy tiếng Jrai, Khmer và Mông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/335-336-5721.htm",
+  "cong_bao_title": "Công báo số 335 + 336 ngày 2013-06-18",
+  "files": [
+    {
+      "name": "2013_335 + 336-19_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4guIXeQSky7SetBfiLEMfHad4emx7ZjG8mScv0lZiN95dwDyfTiEz4cgrSza4COJb2bzfGRBUoMLzFpxNfeZqw~~&file_name=2013_335+%2b+336-19_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/5723/2013_335---336-19_2013_TT-BGDĐT.pdf",
+      "sha256": "5e16d08608962e3d6d08d121f79e368eb356761d173ae3c212bb8b782b9d4e44",
+      "bytes": 674859,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28592",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2019-tt-bgddt-28592.htm",
+  "fetched_at": "2026-12-14T07:35:12.355061996Z",
+  "page_sha256": "7f6109e810bbb6437edaaf04465365df697e31ff073788fb90681f0a57960f1c",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/02/2019",
+    "Ngày hiệu lực": "12/04/2019",
+    "Người ký": "LÊ HẢI AN",
+    "Số, ký hiệu": "01/2019/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 06/2018/TT-BGDĐT ngày 28 tháng 02 năm 2018 của Bộ trưởng Bộ Giáo dục và Đào tạo ban hành Quy định về việc xác định chỉ tiêu tuyển sinh trình độ trung cấp, cao đẳng các ngành đào tạo giáo viên; trình độ đại học, thạc sĩ, tiến sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-28591.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2019-03-12",
+  "files": [
+    {
+      "name": "2019_297 + 298_01-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSA5qwJeACuWwshSxASVBPW-EvbQaE-tDmjFGBETP3M4qPJWz7vVGbNniLj4KsuWjDXq41IK8BdTMS5H9eUC9qg~~&file_name=2019_297+%2b+298_01-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_297 + 298_01-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSA5qwJeACuWwshSxASVBPekSYOeSyR6VMBgAoRvCVg8NCqsubeoYLT74DEN25zf0ORg_8P31bQ3U3jiWBRFxzg~~&file_name=2019_297+%2b+298_01-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/28592/2019_297---298_01-2019-TT-BGDĐT.doc",
+      "sha256": "14351b077584fc3fd7a89fb9629caa175f656eb0879c6d71416ebaf384295679",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

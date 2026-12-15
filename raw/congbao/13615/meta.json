@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13615",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2011-tt-btnmt-13615.htm",
+  "fetched_at": "2026-12-14T13:58:49.187995157Z",
+  "page_sha256": "39a57ce9180d21df268d3c9fc314e917b4878561b4a5ff8a5b28ca7dda182a53",
+  "attrs": {
+    "Công báo": "623 + 624",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2011",
+    "Ngày hiệu lực": "16/01/2012",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "41/2011/TT-BTNMT",
+    "Trích yếu": "quy định về Định mức kinh tế - kỹ thuật lập quy hoạch, điều chỉnh quy hoạch sử dụng tài nguyên và bảo vệ môi trường biển, hải đảo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/623-624-13604.htm",
+  "cong_bao_title": "Công báo số 623 + 624 ngày 2011-12-16",
+  "files": [
+    {
+      "name": "2011_623 + 624-41_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3YYvDn8kTUHd5ZySqJwJ7vnqhS7xIY1-3n7ITfCRJWOg7Hf6U-gl8feU5sddK15YflOcm_1uPbpShJC1GAQDDQ~~&file_name=2011_623+%2b+624-41_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/13615/2011_623---624-41_2011_TT-BTNMT.pdf",
+      "sha256": "6e28a6a2d977ede1e977ec84d354e32cd2b8fdfa41d77e6ccf66a18102b40cb8",
+      "bytes": 1233367,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46614",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2025-tt-nhnn-46614.htm",
+  "fetched_at": "2026-12-14T04:46:43.777506746Z",
+  "page_sha256": "e39d3ecec1f5f93d7afdd0fa83fec308c64e04cb9462a37b3833e7a2b16dc297",
+  "attrs": {
+    "Công báo": "1625 + 1626",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "43/2025/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 08/2022/TT-NHNN quy định về trình tự, thủ tục giám sát ngân hàng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1625-1626-46612.htm",
+  "cong_bao_title": "Công báo số 1625 + 1626 ngày 2025-11-28",
+  "files": [
+    {
+      "name": "2025_1625 + 1626_43-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtGPgxA9JOXOCCn5z3NtekXEaCgN3X8oWDcxmbuf0gFNMphz-fod2NivM2h3R0dZAyP8bHz1OOkaYaTPBVk0-OQ~~&file_name=2025_1625+%2b+1626_43-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1625 + 1626_43-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtGPgxA9JOXOCCn5z3NtekfS-8W4VtFqDW6nfQ8VxsVhhCdwhD7T3fvwGRZDYWnCQrrtkeEKwSNisURxaPhMAxQ~~&file_name=2025_1625+%2b+1626_43-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46614/2025_1625---1626_43-2025-TT-NHNN.doc",
+      "sha256": "bd158110746c7ebae36b87b86ac5fee3406505cfda822143a610105e9e584dd7",
+      "bytes": 186368,
+      "content_type": "application/msword"
+    }
+  ]
+}

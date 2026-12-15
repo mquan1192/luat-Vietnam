@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468811",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2026-tt-bnnmt-468811.htm",
+  "fetched_at": "2026-12-14T04:37:01.188577809Z",
+  "page_sha256": "b9988e38af2196dee10d09a2d280ab27eaf58a2284a8c8424d523c24f7cec91a",
+  "attrs": {
+    "Công báo": "80",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/01/2026",
+    "Ngày hiệu lực": "17/01/2026",
+    "Người ký": "NGUYỄN HOÀNG HIỆP",
+    "Số, ký hiệu": "06/2026/TT-BNNMT",
+    "Trích yếu": "Sửa đổi, bổ sung một số điều của các thông tư khác trong lĩnh vực tài nguyên nước"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/80-46978.htm",
+  "cong_bao_title": "Công báo số 80 ngày 2026-02-03",
+  "files": [
+    {
+      "name": "2026_80_06/2026/TT-BNNMT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwJ0Gb5JAd-_w-vB0iTwewAELrxBaLZG8_KwCIrSnoC3HSEUqwmZXoe1qMKvETQ4W9&file_name=2026_80_06%2f2026%2fTT-BNNMT.docx",
+      "path": "raw/congbao/468811/2026_80_06-2026-TT-BNNMT.docx",
+      "sha256": "1285c2200bbe3fbe48062c59db3d470b10f5a55a90d004305f1c100e278f46e4",
+      "bytes": 56701,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_80_06/2026/TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrdRGqyYIiWvjSBtk2v9CMJSvIBlIlFIOPejcbGznsSdnBG3g6BlESB253Jc7WGka&file_name=2026_80_06%2f2026%2fTT-BNNMT.pdf"
+    }
+  ]
+}

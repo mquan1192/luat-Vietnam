@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37618",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2022-tt-btttt-37618.htm",
+  "fetched_at": "2026-12-14T06:13:55.446731729Z",
+  "page_sha256": "f1219b2c4c5d91ab4a53182096c6d11270c8c17d94ec06e81d565a71a7946127",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2022",
+    "Ngày hiệu lực": "14/08/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "06/2022/TT-BTTTT",
+    "Trích yếu": "hướng dẫn thực hiện Dự án Truyền thông và giảm nghèo về thông tin thuộc Chương trình mục tiêu quốc gia giảm nghèo bền vững giai đoạn 2021 - 2025."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-37614.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2022-08-06",
+  "files": [
+    {
+      "name": "2022_651 + 652_06-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUsdNLMUrQBRiQIJ7WxZPmZz0pqQHyXJMnLc-Z5s59Gm0YZavs7Ze_gj07OI8e1x4O-DNZsLF-yddjoqA7aNOcA~~&file_name=2022_651+%2b+652_06-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_651 + 652_06-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUsdNLMUrQBRiQIJ7WxZPmVXplwaAiExRkB-jlxZRI4Z4IIrQLBYJtZGZ-TGRvGRgG0CGQs_h6zFZUt4Ne7Vf6A~~&file_name=2022_651+%2b+652_06-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/37618/2022_651---652_06-2022-TT-BTTTT.doc",
+      "sha256": "a92da177d11ae7719ff642668084d5bab62dedf5832ce877719756804a9b3214",
+      "bytes": 1163264,
+      "content_type": "application/msword"
+    }
+  ]
+}

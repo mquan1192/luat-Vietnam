@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39943",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2023-tt-ubdt-39943.htm",
+  "fetched_at": "2026-12-14T05:49:55.313995680Z",
+  "page_sha256": "87b1fa4e1223a032f4b3105ffe3a1ca0b55984e9d18ec71978e979c69cdd46cb",
+  "attrs": {
+    "Công báo": "923 + 924",
+    "Cơ quan ban hành": "ỦY BAN DÂN TỘC",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/07/2023",
+    "Ngày hiệu lực": "15/09/2023",
+    "Người ký": "Hầu A Lềnh",
+    "Số, ký hiệu": "01/2023/TT-UBDT",
+    "Trích yếu": "hướng dẫn về vị trí việc làm công chức nghiệp vụ chuyên ngành công tác dân tộc trong cơ quan, tổ chức thuộc ngành, lĩnh vực công tác dân tộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/923-924-39941.htm",
+  "cong_bao_title": "Công báo số 923 + 924 ngày 2023-08-13",
+  "files": [
+    {
+      "name": "2023_923 + 924_01-2023-TT-UBDT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6-_MdaLO7IyNZ3QmEm1zYuJqyFV_0J-x12YVxGttlsqsmqgDaqzAU4EVWiRMOdXU7jf9eUv6Glk_mNQFjUmRPA~~&file_name=2023_923+%2b+924_01-2023-TT-UBDT.pdf"
+    },
+    {
+      "name": "2023_923 + 924_01-2023-TT-UBDT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6-_MdaLO7IyNZ3QmEm1zYvXVxH1t8yCeljUr-ZNI5ExbDBuQpTTIhwuvYXvax1a87X4qrhxCJigDNz8mofv7NQ~~&file_name=2023_923+%2b+924_01-2023-TT-UBDT.doc",
+      "path": "raw/congbao/39943/2023_923---924_01-2023-TT-UBDT.doc",
+      "sha256": "1b77ef84be59f767bda2f6f0da2d35de83d2eafd49a8851a71b2755c11c4b602",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

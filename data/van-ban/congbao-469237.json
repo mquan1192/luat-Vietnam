@@ -595,5 +595,16 @@
         "5 Chủ xe."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "166/2024/NĐ-CP",
+      "id": "congbao-43743"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

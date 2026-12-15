@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "8397",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-130-2013-tt-bqp-8397.htm",
+  "fetched_at": "2026-12-14T09:49:18.937660163Z",
+  "page_sha256": "43938b0a7f8a69a6e59cade85bd7d7bfb038d23ce5df86398b7724bac00ef0cf",
+  "attrs": {
+    "Công báo": "637 + 638 , 639 + 640",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/07/2013",
+    "Ngày hiệu lực": "07/09/2013",
+    "Người ký": "THƯỢNG TƯỚNG NGUYỄN THÀNH CUNG",
+    "Số, ký hiệu": "130/2013/TT-BQP",
+    "Trích yếu": "quy định quản lý, sử dụng mẫu sổ, biểu mẫu nghiệp vụ thi hành án dân sự trong Quân đội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/637-638-8395.htm",
+  "cong_bao_title": "Công báo số 637 + 638 ngày 2013-10-06",
+  "files": [
+    {
+      "name": "2013_637 + 638-130_2013_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSedbo-Rd4dN2D8YdpiUnXtqlmPwGz9BMeIX9Dd6G6tPXO4cEqhkzFylwxF-AigZG&file_name=2013_637+%2b+638-130_2013_TT-BQP.pdf",
+      "path": "raw/congbao/8397/2013_637---638-130_2013_TT-BQP.pdf",
+      "sha256": "4168e2a2359deddb83df437e1255b197915a7b87d31fb4bdd0ddfbb2d5ba50af",
+      "bytes": 775435,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_639 + 640-130_2013_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR73UbmXLkxLIX6CJ0fdc3p_O4pcGma0bz778IRgRQclG6jJnYyKew0i6nbLAyW8Tu&file_name=2013_639+%2b+640-130_2013_TT-BQP.pdf",
+      "path": "raw/congbao/8397/2013_639---640-130_2013_TT-BQP.pdf",
+      "sha256": "a98dfd573891ccd63f30fd4f4847241c9e32d06268f3a26422c2cdf83cce92c4",
+      "bytes": 579176,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

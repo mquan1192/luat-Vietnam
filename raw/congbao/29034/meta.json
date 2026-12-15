@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29034",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2019-tt-bgtvt-29034.htm",
+  "fetched_at": "2026-12-14T07:32:15.843961730Z",
+  "page_sha256": "2a9221db66fcc55e9da1a4c6fc32438e0b0d3b506ce9d2d36deac6d0b06c52a3",
+  "attrs": {
+    "Công báo": "469 + 470",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2019",
+    "Ngày hiệu lực": "05/07/2019",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "18/2019/TT-BGTVT",
+    "Trích yếu": "hướng dẫn thực hiện Nghị định số 139/2018/NĐ-CP ngày 08 tháng 10 năm 2018 của Chính phủ quy định về kinh doanh dịch vụ kiểm định xe cơ giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/469-470-29033.htm",
+  "cong_bao_title": "Công báo số 469 + 470 ngày 2019-06-06",
+  "files": [
+    {
+      "name": "2019_469 + 470_18-2019-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvypHIGEAneZtG7HMwbAm_rVUoFoX7S8mSVHceJJwIrOV3545DJVWhJsuv5Ly42XCRcY-Ty42VHClxn8arP587A~~&file_name=2019_469+%2b+470_18-2019-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2019_469 + 470_18-2019-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvypHIGEAneZtG7HMwbAm_lzouQkE3CMtNkq1p3F4rBbhmn3iiHAtxia-KIorOa10_4UmXS2bLOk1OkzkTr_F-Q~~&file_name=2019_469+%2b+470_18-2019-TT-BGTVT.doc",
+      "path": "raw/congbao/29034/2019_469---470_18-2019-TT-BGTVT.doc",
+      "sha256": "76c3b9ecd717b3a5f6e5a1142b257ffcc588bb86adf3d05b17df4d5f94e6ef95",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

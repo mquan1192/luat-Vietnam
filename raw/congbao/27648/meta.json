@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27648",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-91-2018-tt-btc-27648.htm",
+  "fetched_at": "2026-12-14T07:52:45.743141071Z",
+  "page_sha256": "2057057c98a0fd62d03ee30a9d90b6bf8e8d413ed10b49bc5b5c81111f2b7973",
+  "attrs": {
+    "Công báo": "1065 + 1066",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2018",
+    "Ngày hiệu lực": "18/12/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "91/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn lập, quản lý và sử dụng kinh phí thực hiện lộ trình dán nhãn năng lượng và áp dụng mức hiệu suất năng lượng tối thiểu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1065-1066-27645.htm",
+  "cong_bao_title": "Công báo số 1065 + 1066 ngày 2018-11-30",
+  "files": [
+    {
+      "name": "2018_1065 + 1066_91-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdqcfv5v7KhvEfh1Bmz5NSFA3P5IWFfqBpDpctJXgPgnYdWB-LxOOoz33ZTzQUfquupcdFnidjv-HPTXjD06cEQ~~&file_name=2018_1065+%2b+1066_91-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_1065 + 1066_91-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdqcfv5v7KhvEfh1Bmz5NSB0KRJvsj8Jkxm3-70oP7kbsTzpq94LOdNHv5kS7G3cpdUoeoUpRRBkRLcStkudVnQ~~&file_name=2018_1065+%2b+1066_91-2018-TT-BTC.doc",
+      "path": "raw/congbao/27648/2018_1065---1066_91-2018-TT-BTC.doc",
+      "sha256": "115ef5fdc4a81abaae2f3ee844ee6588fcfdae96881aa482eff7e15ef836a678",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

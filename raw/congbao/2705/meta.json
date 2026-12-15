@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2705",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2014-tt-byt-2705.htm",
+  "fetched_at": "2026-12-14T12:40:08.396507176Z",
+  "page_sha256": "81e4e2e5b49e3a7462a2bc9da6e0a3c4ee3715366e45281ed521329e0ef2bfbc",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/11/2014",
+    "Ngày hiệu lực": "01/02/2015",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "43/2014/TT-BYT",
+    "Trích yếu": "quy định về quản lý thực phẩm chức năng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-2700.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2015-01-04",
+  "files": [
+    {
+      "name": "2015_09 + 10-43_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcY2TncKRayibR-XZF1aCrTG6uc96uoLCBYqnGdveaEfnA8J6vH7uwu70S7Wh33P1&file_name=2015_09+%2b+10-43_2014_TT-BYT.pdf",
+      "path": "raw/congbao/2705/2015_09---10-43_2014_TT-BYT.pdf",
+      "sha256": "6c3433d5634b2d60ae0af273bb32be764736f4292c376a137d6474cfdb9a1b39",
+      "bytes": 473120,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

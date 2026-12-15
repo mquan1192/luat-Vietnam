@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14283",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2014-tt-bct-14283.htm",
+  "fetched_at": "2026-12-14T12:47:10.301384620Z",
+  "page_sha256": "7c79b18bb50ec6bf26beb14c21064e61cc5f89a7c6ea29fe8fe5c84c1f9d852e",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/10/2014",
+    "Ngày hiệu lực": "18/11/2014",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "31/2014/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số nội dung về an toàn điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-14276.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2014-10-19",
+  "files": [
+    {
+      "name": "2014_943 + 944-31_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROjJu1vh-YxTUJn2hGT40oWgCRu31O7bT7ih6dVb8xWe_iiqAeWLNj-rcoxU84YbYLMLD8NLG3QX9Xvt1WeNpyg~~&file_name=2014_943+%2b+944-31_2014_TT-BCT.pdf",
+      "path": "raw/congbao/14283/2014_943---944-31_2014_TT-BCT.pdf",
+      "sha256": "5c97d6ebbfd1766e32c44e2e9a8b4a7deb5ec5fa9287971217a248d2f4e1bf3a",
+      "bytes": 1340256,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

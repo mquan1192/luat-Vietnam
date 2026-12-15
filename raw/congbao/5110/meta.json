@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5110",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2014-tt-btttt-5110.htm",
+  "fetched_at": "2026-12-14T12:33:32.973830405Z",
+  "page_sha256": "7a7c9c26d998fcf02bfe4637140511f5d6249b06767253e56b27e57d29c5f726",
+  "attrs": {
+    "Công báo": "151 + 152",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2014",
+    "Ngày hiệu lực": "16/02/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "27/2014/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết về lưu trữ quốc gia đối với tem bưu chính Việt Nam, hồ sơ mẫu thiết kế tem bưu chính Việt Nam và tem bưu chính các giai đoạn trước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/151-152-5098.htm",
+  "cong_bao_title": "Công báo số 151 + 152 ngày 2015-01-24",
+  "files": [
+    {
+      "name": "2015_151 + 152-27_2014_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQYHV2bKyxqlXBa6FJOYopyeBfWxLjd1NlJXrJRPfpYRaDul_dsCpe3VP_Cb_Zbfrr0DNrc2Cf0bw89DM5BrdqA~~&file_name=2015_151+%2b+152-27_2014_TT-BTTTT.pdf",
+      "path": "raw/congbao/5110/2015_151---152-27_2014_TT-BTTTT.pdf",
+      "sha256": "f110fadd0efab1b7059280dbf98db85fd97b513ffc21ddea89ed4d4a34dcd111",
+      "bytes": 367571,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

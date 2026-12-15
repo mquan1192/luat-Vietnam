@@ -7,6 +7,7 @@ ngay_ban_hanh: 2012-10-29
 ngay_hieu_luc: 2012-10-29
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-06-vbhn-vpqh-17124.htm
 fetched_at: 2026-12-13T06:07:09.411535086+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 06/VBHN-VPQH: hợp nhất Pháp lệnh quy định danh hiệu vinh dự Nhà nước "Bà mẹ Việt Nam anh hùng".
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T06:07:09.411535086+00:00
 | Ngày hiệu lực | 29/10/2012 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Pháp lệnh quy định danh hiệu vinh dự Nhà nước "Bà mẹ Việt Nam anh hùng". |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20383",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2016-tt-bng-20383.htm",
+  "fetched_at": "2026-12-14T09:45:06.381529721Z",
+  "page_sha256": "9f4733ae5936fc067e271253aa94d35a7dcd231e6795c5711db8228aa9089743",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "01/09/2016",
+    "Người ký": "VŨ HỒNG NAM",
+    "Số, ký hiệu": "04/2016/TT-BNG",
+    "Trích yếu": "hướng dẫn thủ tục cấp thị thực, gia hạn tạm trú, cấp thẻ tạm trú cho người nước ngoài tại Việt Nam thuộc thẩm quyền của Bộ Ngoại giao."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-20382.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2016-08-01",
+  "files": [
+    {
+      "name": "04_2016_TT-BNG(14932).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK6v4ci-5Sh7WD3rsfN2B4sRJO6nc2h7ExnI6wqxbwcsNnY5dqLqvu19vHrh9g4n5&file_name=04_2016_TT-BNG(14932).pdf",
+      "path": "raw/congbao/20383/04_2016_TT-BNG-14932-.pdf",
+      "sha256": "b40c4dd63f2705ddeef6c9f96550c106e11e38eec69f0ea31d6078232e445074",
+      "bytes": 345648,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

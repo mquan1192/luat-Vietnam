@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2861",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2011-tt-bct-2861.htm",
+  "fetched_at": "2026-12-14T13:27:35.753749591Z",
+  "page_sha256": "615dfb1706a7869baf954bd9f6a8bc1f86fc74c05781800da55afe1f86889d9e",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2011",
+    "Ngày hiệu lực": "03/07/2011",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "21/2011/TT-BCT",
+    "Trích yếu": "quy định về quản lý hoạt động kinh doanh tạm nhập tái xuất thực phẩm đông lạnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-10868.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2011-06-09",
+  "files": [
+    {
+      "name": "2011_361 + 362-21_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC-bwSGNbSBFkjZHio_hQlfuc7A5EykYkC03jJhzZSVLiXhlr0dri1itSRR63vcoZ&file_name=2011_361+%2b+362-21_2011_TT-BCT.pdf",
+      "path": "raw/congbao/2861/2011_361---362-21_2011_TT-BCT.pdf",
+      "sha256": "980cd4210cd0527a75b1a0918c48088bb8a42f0120329b69291dd65ef8a35a92",
+      "bytes": 338371,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

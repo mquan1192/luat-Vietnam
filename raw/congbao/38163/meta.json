@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38163",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2022-tt-btp-38163.htm",
+  "fetched_at": "2026-12-14T06:04:07.143805160Z",
+  "page_sha256": "6c91117648452a2bc992ba76c2981a8c219034504e46df936402e6462b954824",
+  "attrs": {
+    "Công báo": "843 + 844",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2022",
+    "Ngày hiệu lực": "22/12/2022",
+    "Người ký": "PHAN CHÍ HIẾU",
+    "Số, ký hiệu": "08/2022/TT-BTP",
+    "Trích yếu": "ban hành Quy tắc đạo đức nghề nghiệp Thừa phát lại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/843-844-38159.htm",
+  "cong_bao_title": "Công báo số 843 + 844 ngày 2022-11-17",
+  "files": [
+    {
+      "name": "2022_843 + 844_08-2022-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU8uVOAugbj3E6jOYOqOP6PnhS3exBFTbSxRg6hJeV7gm9Jf6k7qWMR47PdeTQJ-0tZibH9QkB16FinCpsDZh8Q~~&file_name=2022_843+%2b+844_08-2022-TT-BTP.pdf"
+    },
+    {
+      "name": "2022_843 + 844_08-2022-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU8uVOAugbj3E6jOYOqOP6Hzfw3nZhlU2iDyYIeO0naEDeLbcz0oSCDHpg5fyM2KyFNpBZ6ydcqfopLVrJky4Gg~~&file_name=2022_843+%2b+844_08-2022-TT-BTP.doc",
+      "path": "raw/congbao/38163/2022_843---844_08-2022-TT-BTP.doc",
+      "sha256": "63a375d3db4d8128fe354d8eb4d75298cc5fcea4514c9ec44c46260fa88c293a",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

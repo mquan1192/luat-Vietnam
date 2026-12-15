@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11110",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-72-2011-ttlt-btc-bgtvt-11110.htm",
+  "fetched_at": "2026-12-14T14:32:19.891459144Z",
+  "page_sha256": "cce2874b2368726590bea4a365e5a0ec79c823194df8bbecdde2eb67a09224b2",
+  "attrs": {
+    "Công báo": "373 + 374",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "27/05/2011",
+    "Ngày hiệu lực": "11/07/2011",
+    "Người ký": "NGUYỄN HỒNG TRƯỜNG - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "72/2011/TTLT-BTC-BGTVT",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính đào tạo lái xe cơ giới đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/373-374-11107.htm",
+  "cong_bao_title": "Công báo số 373 + 374 ngày 2011-06-20",
+  "files": [
+    {
+      "name": "2011_373 + 374-72_2011_TTLT-BTC-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLJkgSzLBva1r7fszl5Kj1vF3c21q06Y7g6bqusQyFlkvBWcUFDKXaz_T2ZqjmtfX9wNr1xKe0uqbNyIC25Ukwg~~&file_name=2011_373+%2b+374-72_2011_TTLT-BTC-BGTVT.pdf",
+      "path": "raw/congbao/11110/2011_373---374-72_2011_TTLT-BTC-BGTVT.pdf",
+      "sha256": "63e0ff94e936d1817d445844f8ce59db73d96801dae9381d1c64463be0bf62ec",
+      "bytes": 302478,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

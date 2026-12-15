@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8229",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2014-tt-bgddt-8229.htm",
+  "fetched_at": "2026-12-14T13:02:51.196684556Z",
+  "page_sha256": "1fba0cc7f874af449f91792c88d1b45c0e2af3a0967e0722faf454501c8193ac",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/03/2014",
+    "Ngày hiệu lực": "29/04/2014",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "07/2014/TT-BGDĐT",
+    "Trích yếu": "quy định về hoạt động chữ thập đỏ trong trường học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-8219.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2014-04-04",
+  "files": [
+    {
+      "name": "2014_415 + 416-07_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVBMO4c1yPQdD6pVMPQZVtGtcMJfkw-jFnZtk3BG9mVmsQHMaQYtVAvnNJOaOx7fdCJmFH5nEZ4ccUuqHd-VZrA~~&file_name=2014_415+%2b+416-07_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/8229/2014_415---416-07_2014_TT-BGDĐT.pdf",
+      "sha256": "85780faeaa174f3dd95a14fe1b01300a375f1ba3042985200cfe94da89f65c4a",
+      "bytes": 320708,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

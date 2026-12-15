@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5472",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-32-2013-qd-ttg-5472.htm",
+  "fetched_at": "2026-12-14T11:35:58.989008045Z",
+  "page_sha256": "3ddaf9093de87714efa04cf9d9b4d420b6361e59ee7c56bbf20f2caa283bef16",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "22/05/2013",
+    "Ngày hiệu lực": "15/07/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "32/2013/QĐ-TTg",
+    "Trích yếu": "về một số cơ chế, chính sách ưu đãi đối với địa bàn Côn Đảo, tỉnh Bà Rịa - Vũng Tàu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-5463.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2013-06-01",
+  "files": [
+    {
+      "name": "2013_293 + 294-32_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXaYeR8f_b14KvMQxbqOUOCEVJI9FyB68dMAKASeKSiMUk3z8EjTK6FRSQgGc0tEP&file_name=2013_293+%2b+294-32_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/5472/2013_293---294-32_2013_QĐ-TTg.pdf",
+      "sha256": "9b391b39dca0e639e7bd38b79ad0933d737419470651a514a701b1e2c4007b8f",
+      "bytes": 240206,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

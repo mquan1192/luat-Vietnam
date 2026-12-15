@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "19193",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-209-2015-tt-btc-19193.htm",
+  "fetched_at": "2026-12-14T11:41:44.663906064Z",
+  "page_sha256": "64d1c7c6064f7a5a30da16a8f30c2f49ce4ad215fbc8439282863cc787d6a1cc",
+  "attrs": {
+    "Công báo": "225 + 226 , 227 + 228",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2015",
+    "Ngày hiệu lực": "11/02/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "209/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng đối với Quỹ đầu tư phát triển địa phương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-19191.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2016-03-15",
+  "files": [
+    {
+      "name": "209_2015_TT-BTC(13736).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbr1-F_xOhc_kBotto_4MWUAQL7gT3_X8nxVi9S-MM2Jp9GEmNMVoI28N3sWN89P_&file_name=209_2015_TT-BTC(13736).pdf",
+      "path": "raw/congbao/19193/209_2015_TT-BTC-13736-.pdf",
+      "sha256": "ac0694ff8d977be7b0f1fb76f829ec9b3413cf67d35f1ecbe1529181c12197b9",
+      "bytes": 1678118,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "209_2015_TT-BTC(13740).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbr1-F_xOhc_kBotto_4MWXSosY3Ul8_pE9BDGQ3AlxW8yp9-v5bT0B1h-5TDRIyB&file_name=209_2015_TT-BTC(13740).pdf",
+      "path": "raw/congbao/19193/209_2015_TT-BTC-13740-.pdf",
+      "sha256": "03c6e3d513fadd058772e532133e6c277c8ed03280d981b63ac5a2e5649342c7",
+      "bytes": 471139,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

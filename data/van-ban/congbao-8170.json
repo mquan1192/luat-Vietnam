@@ -398,5 +398,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "113/2018/NĐ-CP",
+      "id": "congbao-27222"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "143/2020/NĐ-CP",
+      "id": "congbao-32694"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

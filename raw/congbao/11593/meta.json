@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11593",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2011-tt-bca-11593.htm",
+  "fetched_at": "2026-12-14T12:01:27.038897743Z",
+  "page_sha256": "f43631e3d324724fe6987b43eeb8f3f2c4b32a636d885db8213f98912b15b6bc",
+  "attrs": {
+    "Công báo": "419 + 420",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2011",
+    "Ngày hiệu lực": "14/08/2011",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "45/2011/TT-BCA",
+    "Trích yếu": "hướng dẫn cấp giấy phép xuất nhập cảnh cho người nước ngoài thường trú tại Việt Nam không có hộ chiếu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/419-420-11590.htm",
+  "cong_bao_title": "Công báo số 419 + 420 ngày 2011-07-25",
+  "files": [
+    {
+      "name": "2011_419 + 420-45_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRguUqun28LACe1Squ8LGqySaMeI8vWjsSnso0mfDcDtFGRITOwuMatNHyNLIgm8Xe&file_name=2011_419+%2b+420-45_2011_TT-BCA.pdf",
+      "path": "raw/congbao/11593/2011_419---420-45_2011_TT-BCA.pdf",
+      "sha256": "16234afac03f5c97f99efedaa140a36b1e65526066354b2ada9b8f8044d99e43",
+      "bytes": 337681,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

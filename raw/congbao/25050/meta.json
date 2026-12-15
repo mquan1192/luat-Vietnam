@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25050",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2017-tt-bgtvt-25050.htm",
+  "fetched_at": "2026-12-14T08:29:43.882591915Z",
+  "page_sha256": "70814a2140392d98951446f999d28f12e70c4fb744a761a422df97a3132ff3a3",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/11/2017",
+    "Ngày hiệu lực": "15/12/2017",
+    "Người ký": "NGUYỄN VĂN THỂ",
+    "Số, ký hiệu": "38/2017/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 31/2014/TT-BGTVT ngày 08 tháng 5 năm 2014 của Bộ trưởng Bộ Giao thông vận tải hướng dẫn đấu thầu, đặt hàng sản xuất và cung ứng sản phẩm, dịch vụ công ích quản lý, bảo trì công trình đường bộ sử dụng Quỹ bảo trì đường bộ Trung ương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-25049.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2017-11-28",
+  "files": [
+    {
+      "name": "2017_849 + 850_38-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0dB0Xieqr6d6wzu6cMZjRzy5KR0yyV6rupzdxo6x9bGvZcuexoygyj5MzFx6xWZKgPjrhWfRL2monm8djXnplg~~&file_name=2017_849+%2b+850_38-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_849 + 850_38-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0dB0Xieqr6d6wzu6cMZjR-oUDIoVHCIWJHJxryYOnxctwVwgOxOafUULqDOGRo4TtO9bg0u4xUpx5fRCqL-s_g~~&file_name=2017_849+%2b+850_38-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25050/2017_849---850_38-2017-TT-BGTVT.doc",
+      "sha256": "017efb19bf0cd423b223e468e7625d5f5594c839c5288c59d54066b60547ac2f",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

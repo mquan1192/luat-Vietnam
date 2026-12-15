@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26337",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2018-tt-btc-26337.htm",
+  "fetched_at": "2026-12-14T08:07:21.628134852Z",
+  "page_sha256": "15fd301c17314cd2a3de3e222ea71559a92f61b073ea65bb40275887ec0f544f",
+  "attrs": {
+    "Công báo": "551 + 552",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2018",
+    "Ngày hiệu lực": "15/05/2018",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "32/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 74/2017/NĐ-CP ngày 20 tháng 6 năm 2017 của Chính phủ quy định cơ chế, chính sách đặc thù đối với Khu Công nghệ cao Hòa Lạc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/551-552-26332.htm",
+  "cong_bao_title": "Công báo số 551 + 552 ngày 2018-05-08",
+  "files": [
+    {
+      "name": "2018_551 + 552_32-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFL6FXqcFqw5qFweK2r1TDUUFAPrar7ezgMcJEN56_DE-1IBcacKQY-vHDKH18KauNSymSqnglLHv7Yjf2-asdQ~~&file_name=2018_551+%2b+552_32-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_551 + 552_32-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFL6FXqcFqw5qFweK2r1TDbb0h2XgSHaVMYHHiVaogmtiSH9ROobuwhBE-qp1YSLAuUaGbU6aCvzQWW3GrQNy3A~~&file_name=2018_551+%2b+552_32-2018-TT-BTC.doc",
+      "path": "raw/congbao/26337/2018_551---552_32-2018-TT-BTC.doc",
+      "sha256": "d99839f8c2fc011a6196481c0e068c610e32bb230a1a0e3a21f367233019ee5e",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

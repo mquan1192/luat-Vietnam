@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4081",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2014-tt-btc-4081.htm",
+  "fetched_at": "2026-12-14T08:42:43.253197983Z",
+  "page_sha256": "1bfbe0afaab6fbb8145caec31a8ebf64a3429edfc2789cc06b969a46f6ff4779",
+  "attrs": {
+    "Công báo": "173 + 174",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/01/2014",
+    "Ngày hiệu lực": "20/02/2014",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "05/2014/TT-BTC",
+    "Trích yếu": "quy định về quản lý, sử dụng các khoản thu từ hoạt động quản lý dự án của các chủ đầu tư, ban quản lý dự án sử dụng vốn ngân sách nhà nước và vốn trái phiếu Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/173-174-4075.htm",
+  "cong_bao_title": "Công báo số 173 + 174 ngày 2014-02-07",
+  "files": [
+    {
+      "name": "2014_173 + 174-05_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDlZ0WqXC_XGKYCSh2iFkMfBIrOR62KcpaGD26cLKibKjesn0Mie8jxMaPU_B044w&file_name=2014_173+%2b+174-05_2014_TT-BTC.pdf",
+      "path": "raw/congbao/4081/2014_173---174-05_2014_TT-BTC.pdf",
+      "sha256": "746eac359228bbf2c9b80a6ce45bb186b1c23534bdc23fd520b37bca1ee519d1",
+      "bytes": 595922,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

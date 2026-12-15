@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21990",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2016-tt-nhnn-21990.htm",
+  "fetched_at": "2026-12-14T09:15:59.884735553Z",
+  "page_sha256": "b581d9ecd179342d05c3c93c07426b74b749b8274866cdf270de7e22bc8f76cf",
+  "attrs": {
+    "Công báo": "77 + 78",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "38/2016/TT-NHNN",
+    "Trích yếu": "quy định về phương pháp tính và hạch toán thu, trả lãi trong hoạt động nhận tiền gửi và cho vay giữa Ngân hàng Nhà nước Việt Nam với tổ chức tín dụng và các tổ chức khác."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/77-78-21988.htm",
+  "cong_bao_title": "Công báo số 77 + 78 ngày 2017-01-22",
+  "files": [
+    {
+      "name": "38_2016_TT-NHNN(16524).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhyWuEAGJq9lZRCWP1hiZaiD3apLGYMmg5yEywrdycjZjEwqDzQ9LNFAx332xMlST&file_name=38_2016_TT-NHNN(16524).pdf",
+      "path": "raw/congbao/21990/38_2016_TT-NHNN-16524-.pdf",
+      "sha256": "08abc13c9d184733f71cabaef51682f389126e582e1f3dce613c988154cec377",
+      "bytes": 357289,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

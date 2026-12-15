@@ -409,5 +409,16 @@
         "| XÁC NHẬN CỦA CƠ QUAN/TỔ CHỨC2 | CÁ NHÂN/TỔ CHỨC CHẤP THUẬN3 (Ký, ghi rõ họ tên, đóng dấu (nếu có)) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "01/2026/QH16",
+      "id": "congbao-469528"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

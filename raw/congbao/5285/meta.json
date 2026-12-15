@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5285",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2013-tt-btp-5285.htm",
+  "fetched_at": "2026-12-14T11:52:45.612795848Z",
+  "page_sha256": "0298ea1df147b730dfce19cc063521a77fac7c7d2bb950fec96946e1cf4fa3fb",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2013",
+    "Ngày hiệu lực": "01/08/2013",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "09/2013/TT-BTP",
+    "Trích yếu": "quy định chi tiết thi hành Nghị định số 16/2013/NĐ-CP ngày 06/02/2013 của Chính phủ về rà soát, hệ thống hóa văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-6155.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2013-07-10",
+  "files": [
+    {
+      "name": "2013_399 + 400-09_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNqNhKEbpzTmK2l6lWe_cxhItHkj31XpAI3ISy7mMPVaSKiI9p8EDNysXSrxEpWYb&file_name=2013_399+%2b+400-09_2013_TT-BTP.pdf",
+      "path": "raw/congbao/5285/2013_399---400-09_2013_TT-BTP.pdf",
+      "sha256": "3735a93eaea0065008247b1c0abdf4c1e1d402889bd06d35fab2dd5a4753df3d",
+      "bytes": 600121,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

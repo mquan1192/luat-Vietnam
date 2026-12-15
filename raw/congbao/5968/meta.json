@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5968",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2010-tt-btttt-5968.htm",
+  "fetched_at": "2026-12-14T09:20:33.798650494Z",
+  "page_sha256": "ef21a8f7593c39947ca79649a9b99c90c84a88dfa798cc07e0c7e89894d690e9",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/11/2010",
+    "Ngày hiệu lực": "01/02/2011",
+    "Người ký": "LÊ NAM THẮNG",
+    "Số, ký hiệu": "27/2010/TT-BTTTT",
+    "Trích yếu": "ban hành \"Quy hoạch băng tần 2500 - 2690 MHz cho hệ thống thông tin di động IMT của Việt Nam\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-5958.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2010-12-11",
+  "files": [
+    {
+      "name": "2010_717 + 718-27_2010_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUdQ4ILM1j3RsRTMVKjZJZd_du780XTrUlb7dCFmUWNb8EWm9lhkAytqklI-BCPr05OcAzQEDWIWk7zTh392zOw~~&file_name=2010_717+%2b+718-27_2010_TT-BTTTT.pdf",
+      "path": "raw/congbao/5968/2010_717---718-27_2010_TT-BTTTT.pdf",
+      "sha256": "c83022cbf886f45f392418312912a5235068bb4595ac3e6d306c108c1e0933b8",
+      "bytes": 268222,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

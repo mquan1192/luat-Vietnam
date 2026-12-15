@@ -862,5 +862,41 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Bùi Thanh Sơn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "146/2025/NĐ-CP",
+      "id": "congbao-45086"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "17/2020/NĐ-CP",
+      "id": "congbao-30717"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "33/2024/NĐ-CP",
+      "id": "congbao-41584"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "82/2022/NĐ-CP",
+      "id": "congbao-38082"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "69/2025/QH15",
+      "id": "vanban-214610"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "113/2017/NĐ-CP",
+      "id": "congbao-24884"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

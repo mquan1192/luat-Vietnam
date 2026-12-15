@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46851",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-124-2025-tt-bca-46851.htm",
+  "fetched_at": "2026-12-14T04:43:33.159650294Z",
+  "page_sha256": "0adc4adb276e939b5a503c7240c8f51dfb37a862058013a8466721ad2591f3ae",
+  "attrs": {
+    "Công báo": "1741 + 1742",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2025",
+    "Ngày hiệu lực": "25/01/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "124/2025/TT-BCA",
+    "Trích yếu": "quy định quản lý hội thảo, tọa đàm khoa học thuộc trách nhiệm quản lý của Bộ Công an."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1741-1742-46850.htm",
+  "cong_bao_title": "Công báo số 1741 + 1742 ngày 2025-12-30",
+  "files": [
+    {
+      "name": "2025_1741 + 1742_124-2025-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9vYLsgF-Bpl_PARYD0JKf3qVKGjmOi6K0zSWZ4bbaiAF6nFJ0dfRbfvGJFBwI5MiRj_A9AIVjz9jY_7S3oto9A~~&file_name=2025_1741+%2b+1742_124-2025-TT-BCA.pdf"
+    },
+    {
+      "name": "2025_1741 + 1742_124-2025-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9vYLsgF-Bpl_PARYD0JKf0ZKZT9dxNR_hPrqTmIGYS1KYaB5n5a3Vu4dgPAL78haESK7xsxaN-STRtyy6Sp-Gw~~&file_name=2025_1741+%2b+1742_124-2025-TT-BCA.doc",
+      "path": "raw/congbao/46851/2025_1741---1742_124-2025-TT-BCA.doc",
+      "sha256": "70951e6477610656861fb91a2ed7ce56cf105e8799c7a51fcb72a64e0e19e8b2",
+      "bytes": 204800,
+      "content_type": "application/msword"
+    }
+  ]
+}

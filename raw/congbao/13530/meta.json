@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13530",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2011-tt-btp-13530.htm",
+  "fetched_at": "2026-12-14T13:59:09.572207323Z",
+  "page_sha256": "80039f664aa525fab5aff84fc53bea70805f56cb4aa911c9110fa9def26f6794",
+  "attrs": {
+    "Công báo": "619 + 620",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/11/2011",
+    "Ngày hiệu lực": "05/01/2012",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "21/2011/TT-BTP",
+    "Trích yếu": "về việc quản lý Văn phòng con nuôi nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-13520.htm",
+  "cong_bao_title": "Công báo số 619 + 620 ngày 2011-12-12",
+  "files": [
+    {
+      "name": "2011_619 + 620-21_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNnqGdUuq7wBz9zUJMn_xeh876lVWauxCQawVvZDhnZiUjmZqhY0Yx6pSeov-bJOPb7mzd9olzZtM2hJ_8fh-dA~~&file_name=2011_619+%2b+620-21_2011_TT-BTP.pdf",
+      "path": "raw/congbao/13530/2011_619---620-21_2011_TT-BTP.pdf",
+      "sha256": "810e915dd47d943235308e409a5e0d081d4d5326bc1f991f176582010eeecaf7",
+      "bytes": 325086,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

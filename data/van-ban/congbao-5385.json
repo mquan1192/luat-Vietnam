@@ -248,5 +248,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "57/2015/NĐ-CP",
+      "id": "congbao-13563"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "30/2024/NĐ-CP",
+      "id": "congbao-41450"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

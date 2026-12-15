@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4221",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-05-vbhn-bnnptnt-4221.htm",
+  "fetched_at": "2026-12-14T12:38:14.873630008Z",
+  "page_sha256": "2936029db21e0d7619b223ea4f10838e86a30cb717790a28daea20894440da14",
+  "attrs": {
+    "Công báo": "305 + 306",
+    "Cơ quan ban hành": "VĂN BẢN HỢP NHẤT",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "14/02/2014",
+    "Ngày hiệu lực": "",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "05/VBHN-BNNPTNT",
+    "Trích yếu": "hợp nhất Thông tư quy định việc kiểm tra, đánh giá cơ sở sản xuất kinh doanh vật tư nông nghiệp và sản phẩm nông lâm thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/305-306-6315.htm",
+  "cong_bao_title": "Công báo số 305 + 306 ngày 2014-03-12",
+  "files": [
+    {
+      "name": "2014_305 + 306-05_VBHN-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvMh55gGD6NFN8yJKmnJ8OFjcwAH0DolbyLZk7YMlkQA-DwYEkJ5gq8d-vasuDdOtLrsKM8k5a8sx7Ye9yFNGfA~~&file_name=2014_305+%2b+306-05_VBHN-BNNPTNT.pdf",
+      "path": "raw/congbao/4221/2014_305---306-05_VBHN-BNNPTNT.pdf",
+      "sha256": "bdd5f8df090e91c3d5e5261b8bea233842a41877c1c0f007c72ebbdad02fb1d6",
+      "bytes": 509591,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

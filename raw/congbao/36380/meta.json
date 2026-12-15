@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36380",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2021-tt-bkhcn-36380.htm",
+  "fetched_at": "2026-12-14T06:27:33.040603117Z",
+  "page_sha256": "bb486f033956253bda5aac2fbe1a910f69d98bd8f3e06fc49eae9a832f2c6194",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2021",
+    "Ngày hiệu lực": "06/01/2022",
+    "Người ký": "LÊ XUÂN ĐỊNH",
+    "Số, ký hiệu": "11/2021/TT-BKHCN",
+    "Trích yếu": "quy định chi tiết xây dựng và áp dụng tiêu chuẩn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-36377.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2022-01-06",
+  "files": [
+    {
+      "name": "2022_21 + 22_11-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzntExpWJtHiOu8VPkBK1cy56g5XKhm2pjWFnyz0y1QsG20tsJlDsVzUTLIszkPDlYUnlKtro12KKO6q9zq3l9Q~~&file_name=2022_21+%2b+22_11-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2022_21 + 22_11-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzntExpWJtHiOu8VPkBK1c7xS6ag6iL2-KVZ2u8-Brz7uvTxGQr_lxoEF3U7Yw2HXXZN08yGctPoAQJ9xtLDPhg~~&file_name=2022_21+%2b+22_11-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/36380/2022_21---22_11-2021-TT-BKHCN.doc",
+      "sha256": "7fcf1d95c07236aff34027a988618446f8f1aa3f7ccbae220e9cc40f5ea479d3",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

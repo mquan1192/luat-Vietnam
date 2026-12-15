@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "1190",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2011-tt-bnnptnt-1190.htm",
+  "fetched_at": "2026-12-14T12:38:23.317264269Z",
+  "page_sha256": "cc06b355e5c3d65fda8ac01824467b87c2e081110748a49ef93d069c21d1e15a",
+  "attrs": {
+    "Công báo": "205 + 206 , 207 + 208 , 209 + 210 , 211 + 212",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/03/2011",
+    "Ngày hiệu lực": "13/05/2011",
+    "Người ký": "CAO ĐỨC PHÁT",
+    "Số, ký hiệu": "14/2011/TT-BNNPTNT",
+    "Trích yếu": "quy định việc kiểm tra, đánh giá cơ sở sản xuất kinh doanh vật tư nông nghiệp và sản phẩm nông lâm thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-9138.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2011-04-18",
+  "files": [
+    {
+      "name": "2011_205 + 206-14_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTQAA-XpWo4vlnTpSTw2FL3od1duIdBfo3a3xTA6ZRfl8623O_cen6LcvbUVKaQYv9hH5G36nZCgc2ElSdn3hFQ~~&file_name=2011_205+%2b+206-14_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1190/2011_205---206-14_2011_TT-BNNPTNT.pdf",
+      "sha256": "7b6d529337670bc1c7f1b225823fcc638e81a5e95ab02e7621ed767d02acabd2",
+      "bytes": 1942830,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_207 + 208-14_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3atPncBQjR9gmParEK8TSW28FFioZwvdEemYj-Z-D-K4bHARp6f9aT4shIpHlmJ82a8RrLK1pgMUkCAU__ylxA~~&file_name=2011_207+%2b+208-14_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1190/2011_207---208-14_2011_TT-BNNPTNT.pdf",
+      "sha256": "3bb5a20080d86bfe5e0d17fcb365b4b617f26ebd0f85c86fa238e7691216f906",
+      "bytes": 2249831,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_209 + 210-14_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRd2kHkQh4eoSWZ_c4ytKFzbM36McOm-CNKee2jaSaG7UD271YZ3arJ1ldmbtWeFeNcgZjkfvjlP7PKuz41fZt9A~~&file_name=2011_209+%2b+210-14_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1190/2011_209---210-14_2011_TT-BNNPTNT.pdf",
+      "sha256": "6e039ff4571db7571168b567a8093b126a1867a85707fe3c8dac034f23035b42",
+      "bytes": 2040773,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_211 + 212-14_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSSEIJXDEUUCobgg8WN27wwlE9Wy1xcGb3J2v1FwuI8h1GzeoK_0NDdOPtD8PFelCQtLIjT2YZQeRn20qUgZUdA~~&file_name=2011_211+%2b+212-14_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/1190/2011_211---212-14_2011_TT-BNNPTNT.pdf",
+      "sha256": "70a3335e1e920572601835f1cf31fc85e11b4d3922101f8e793af47952ba5757",
+      "bytes": 1015215,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30420",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-btttt-30420.htm",
+  "fetched_at": "2026-12-14T07:13:25.439836344Z",
+  "page_sha256": "fe4033e9206ab906430d9ea454fdc2b9a0f43f3a5affd084ec795f57cc3bb4c0",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "20/02/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "22/2019/TT-BTTTT",
+    "Trích yếu": "quy định về tiêu chí chức năng, tính năng kỹ thuật của Cổng Dịch vụ công và Hệ thống thông tin một cửa điện tử cấp bộ, cấp tỉnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-30419.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2020-01-18",
+  "files": [
+    {
+      "name": "2020_51 + 52_22-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNYW-ZV660E1RNMJ9hPGZgHrkM7yInCFAcCJMx6quUiO0Qp_LoFSI3JXcJPxpyhVkx_foAzCQmENj0QqkqRSF_w~~&file_name=2020_51+%2b+52_22-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_51 + 52_22-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNYW-ZV660E1RNMJ9hPGZgCVXXky4ii-ZQdhlO-ryjgoh3YMHhr6SR6pIbHqMEs-y4Evawli8c9o9d9EB9hbkPg~~&file_name=2020_51+%2b+52_22-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/30420/2020_51---52_22-2019-TT-BTTTT.doc",
+      "sha256": "e0c63a9bd16192a2a2c1b0be0a874976d600588b3ba209667b8d0d4395c8607b",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

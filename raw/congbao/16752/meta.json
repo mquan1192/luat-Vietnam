@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16752",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2012-tt-bng-16752.htm",
+  "fetched_at": "2026-12-14T13:44:15.705130236Z",
+  "page_sha256": "b3494bcda0072b9ec1e0473d17264d92adc1ac277bbd225b515c5db5da8f7d14",
+  "attrs": {
+    "Công báo": "597 + 598",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/09/2012",
+    "Ngày hiệu lực": "21/10/2012",
+    "Người ký": "HỒ XUÂN SƠN",
+    "Số, ký hiệu": "04/2012/TT-BNG",
+    "Trích yếu": "hướng dẫn trình tự, thủ tục mở chính thức, mở mới, nâng cấp cửa khẩu, đường qua lại biên giới trên đất liền Việt Nam - Trung Quốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/597-598-16751.htm",
+  "cong_bao_title": "Công báo số 597 + 598 ngày 2012-09-20",
+  "files": [
+    {
+      "name": "2012_597 + 598-04_2012_TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgc4IQsN57p_FFIbShIBX7Fmt3tTM508sFTOSFyrBG3oa-VekuSOUMxNChag9E2lkthtlrj20F5TZ0Bwx7dhhSw~~&file_name=2012_597+%2b+598-04_2012_TT-BNG.pdf",
+      "path": "raw/congbao/16752/2012_597---598-04_2012_TT-BNG.pdf",
+      "sha256": "121acbaebdad3f3e11fa694608861a3ec56b2050cbea32d0f08c34b91b400f57",
+      "bytes": 241301,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

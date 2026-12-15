@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24978",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2017-tt-btnmt-24978.htm",
+  "fetched_at": "2026-12-14T08:30:38.458439377Z",
+  "page_sha256": "63bb82af78f9ef83ea80a8cf44b7d7f1e6333a3c956110393132a9c5ec3db10c",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/10/2017",
+    "Ngày hiệu lực": "01/12/2017",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "46/2017/TT-BTNMT",
+    "Trích yếu": "quy định xây dựng cơ sở dữ liệu địa giới hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-24975.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2017-11-10",
+  "files": [
+    {
+      "name": "2017_819 + 820_46-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQcZoiofKVXdcY5D--2_c8CdMFzx6x_DL49W9ECM1HjOVWCiFi763G-XbitG12htrk2-iDplY7TYvCNBVGaVJRA~~&file_name=2017_819+%2b+820_46-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_819 + 820_46-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQcZoiofKVXdcY5D--2_c8MSLMzrGN-r6An8P3I30krv59m5jnDRggYJThbMu6UdAy0f2F2LutpPTnJ9o2Yk6gw~~&file_name=2017_819+%2b+820_46-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24978/2017_819---820_46-2017-TT-BTNMT.doc",
+      "sha256": "bbcfddadee81c3713d0afe0474db7a0a15d2ceb51684e678e19a4ecb6bcc0773",
+      "bytes": 1998848,
+      "content_type": "application/msword"
+    }
+  ]
+}

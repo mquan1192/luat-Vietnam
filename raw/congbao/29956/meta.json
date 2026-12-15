@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29956",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-76-2019-tt-btc-29956.htm",
+  "fetched_at": "2026-12-14T07:22:50.581145914Z",
+  "page_sha256": "995e69190fcb43338b3e7cb03d36c17beb9a975b1c4b8999d667a9b5efeada9c",
+  "attrs": {
+    "Công báo": "905 + 906",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "76/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán tài sản kết cấu hạ tầng giao thông, thủy lợi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/905-906-29953.htm",
+  "cong_bao_title": "Công báo số 905 + 906 ngày 2019-11-20",
+  "files": [
+    {
+      "name": "2019_905 + 906_76-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTZpfW6ScQXdkktgHPmJbZVLQWWjqyss4ZnrieM4wDlCsUtzxme2HdzYTsX7OVV_VyJewUDul5iBgFG3noNrzRw~~&file_name=2019_905+%2b+906_76-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_905 + 906_76-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTZpfW6ScQXdkktgHPmJbZe-UihZ-q3-aD4brjdszF8p0EsfObJqDZQNxLtMUgbIJI7mDljtBbGMtYodCfZV9Eg~~&file_name=2019_905+%2b+906_76-2019-TT-BTC.doc",
+      "path": "raw/congbao/29956/2019_905---906_76-2019-TT-BTC.doc",
+      "sha256": "5d9475bb83278b26082b5274e3a7d8bba189de1aeaabd0e624ac0c0694a2b05d",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

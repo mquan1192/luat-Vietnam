@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13377",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-146-2011-tt-btc-13377.htm",
+  "fetched_at": "2026-12-14T14:01:00.168735615Z",
+  "page_sha256": "6a0aac9d7652497ffadf42239b7319261d400a16f5a3b06e28ae40d2f6500292",
+  "attrs": {
+    "Công báo": "607 + 608",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/10/2011",
+    "Ngày hiệu lực": "01/01/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "146/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn sửa đổi, bổ sung Chế độ kế toán Ngân sách và Tài chính xã ban hành kèm theo Quyết định số 94/2005/QĐ-BTC ngày 12/12/2005 của Bộ trưởng Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/607-608-13375.htm",
+  "cong_bao_title": "Công báo số 607 + 608 ngày 2011-11-30",
+  "files": [
+    {
+      "name": "2011_607 + 608-146_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcP8QrDTPFg3QZYTeDXu5UeFvhA0rcWMD8cpbOkQd1GRjm2ECCja9hhJO6y6DZ42ptVCbUxxC5IQ9guRKXAAUiA~~&file_name=2011_607+%2b+608-146_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13377/2011_607---608-146_2011_TT-BTC.pdf",
+      "sha256": "9b14c2393aedcb8e4851a433025e58f05070997870b2cdca32bd2a9d9c074e1a",
+      "bytes": 1363594,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6200",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2015-tt-bqp-6200.htm",
+  "fetched_at": "2026-12-14T12:31:10.597498323Z",
+  "page_sha256": "00779b8ba7d7405ab9ccd34e693a7ca1353fe17683c115e80587458a04bc6232",
+  "attrs": {
+    "Công báo": "243 + 244",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2015",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "THƯỢNG TƯỚNG ĐỖ BÁ TỴ",
+    "Số, ký hiệu": "04/2015/TT-BQP",
+    "Trích yếu": "quy định quản lý, sử dụng trang phục dân quân tự vệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/243-244-6191.htm",
+  "cong_bao_title": "Công báo số 243 + 244 ngày 2015-02-16",
+  "files": [
+    {
+      "name": "2015_243 + 244-04_2015_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTRtWR-3zbyZy3_vCqFEoKkbwS6CVe0Qh6wXuhCYD6NIepIs4qVZDZSQTwwMttNZy&file_name=2015_243+%2b+244-04_2015_TT-BQP.pdf",
+      "path": "raw/congbao/6200/2015_243---244-04_2015_TT-BQP.pdf",
+      "sha256": "064521dd1775576d1eb854542ee2ad5725ab46382f68dbb27a791709ad328c69",
+      "bytes": 325536,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

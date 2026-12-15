@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38402",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2022-tt-nhnn-38402.htm",
+  "fetched_at": "2026-12-14T06:01:02.014733628Z",
+  "page_sha256": "b4a22ef2fc9fadb04c54607fcbe86152a5d80db514f6d1ad85227585ae2855ab",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2022",
+    "Ngày hiệu lực": "01/06/2023",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "17/2022/TT-NHNN",
+    "Trích yếu": "hướng dẫn thực hiện quản lý rủi ro về môi trường trong hoạt động cấp tín dụng của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-38397.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2023-01-03",
+  "files": [
+    {
+      "name": "2023_01 + 02_17-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtKzIc9qucg0XrL5PvG6zp9B2Dfl4h85E5vGkW8xviC39VbOVusW_3mqQGrh8hwsvrNUzwkI8dTLioOMDeOuO0Q~~&file_name=2023_01+%2b+02_17-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_01 + 02_17-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtKzIc9qucg0XrL5PvG6zp41mH_GRMGtCHcN3HXRiUfHfGj4klgYROcpYypEitGbenaiMc7ANX_FrkbHK_GszGw~~&file_name=2023_01+%2b+02_17-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38402/2023_01---02_17-2022-TT-NHNN.doc",
+      "sha256": "d8aee131719985598f89f95c82466cb77473257eac2976e357d916dab0891df2",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

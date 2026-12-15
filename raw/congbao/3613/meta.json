@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3613",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2013-tt-btp-3613.htm",
+  "fetched_at": "2026-12-14T12:53:07.271518929Z",
+  "page_sha256": "2078ee209bf5b1dd94750ab08a102ada1233936fa5e0ab8ad47e442b742bf6ec",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/08/2013",
+    "Ngày hiệu lực": "23/09/2013",
+    "Người ký": "LÊ HỒNG SƠN",
+    "Số, ký hiệu": "12/2013/TT-BTP",
+    "Trích yếu": "quy định quy trình ra thông cáo báo chí về văn bản quy phạm pháp luật do Chính phủ, Thủ tướng Chính phủ ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-7403.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2013-08-25",
+  "files": [
+    {
+      "name": "2013_497 + 498-12_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1E9CPaXmV27UaIs0hnipxeM-bfItX1QJePPfcohjwZdPYE-L6IcX-t8xNvrSlOg-&file_name=2013_497+%2b+498-12_2013_TT-BTP.pdf",
+      "path": "raw/congbao/3613/2013_497---498-12_2013_TT-BTP.pdf",
+      "sha256": "4ac4dd1b3517cd3dd3016da0801814e9e631b09d3e9a372ebfb23dbf864a3879",
+      "bytes": 367634,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

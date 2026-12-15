@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2014-tt-bgddt-6798.htm",
+  "fetched_at": "2026-12-14T13:04:09.560382896Z",
+  "page_sha256": "525fd95c8a85f59ac9916fd523e0a69b7e8e8e701006866173a9af2aa7657fb8",
+  "attrs": {
+    "Công báo": "327 + 328",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/02/2014",
+    "Ngày hiệu lực": "11/04/2014",
+    "Người ký": "TRẦN QUANG QUÝ",
+    "Số, ký hiệu": "03/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế quản lý người nước ngoài học tập tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/327-328-6794.htm",
+  "cong_bao_title": "Công báo số 327 + 328 ngày 2014-03-17",
+  "files": [
+    {
+      "name": "2014_327 + 328-03_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKiEI8_-oYVFZhcPdFHiHkuAYnD7P730cyr8IwAjdpcOVkOHJeDI78e9Xr97Lbz12IGv3g7CAtHyQhqv4U3P-AQ~~&file_name=2014_327+%2b+328-03_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/6798/2014_327---328-03_2014_TT-BGDĐT.pdf",
+      "sha256": "35f1b10087b610cea24688257cce76fcbac96703110497a90007590663d48e9b",
+      "bytes": 774355,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

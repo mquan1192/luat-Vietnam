@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7030",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2011-tt-nhnn-7030.htm",
+  "fetched_at": "2026-12-14T13:23:05.614440911Z",
+  "page_sha256": "776f5aea851b55bac3fc814f41ea1822502ae2598fff754065c4dc5428102c7c",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/08/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "19/2011/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với việc phát hành trái phiếu quốc tế của doanh nghiệp không được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-12272.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2011-09-09",
+  "files": [
+    {
+      "name": "2011_497 + 498-19_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReX-Ykg0sF8DRuoqsD30gsyKRL46uF9fuDvUGKZBLzhEgRZVX2TW84wr1q7wvtxuL&file_name=2011_497+%2b+498-19_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/7030/2011_497---498-19_2011_TT-NHNN.pdf",
+      "sha256": "2e015dd5f30815dbc629ae6be0d2ac61b06eab6053c95bc55166e8f2e9f7f343",
+      "bytes": 419321,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

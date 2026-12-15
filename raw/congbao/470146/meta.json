@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470146",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2026-tt-bkhcn-470146.htm",
+  "fetched_at": "2026-12-14T04:20:44.656135908Z",
+  "page_sha256": "e1278c65705fb5a1e8e3a0183aa6d3f43a09bc4bf272b0fb10e791c5941a4a0b",
+  "attrs": {
+    "Công báo": "457",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Vũ Hải Quân",
+    "Số, ký hiệu": "42/2026/TT-BKHCN",
+    "Trích yếu": "Quy định trình tự, thủ tục xây dựng, thẩm định, phê duyệt nhiệm vụ nghiên cứu và phát triển công nghệ chiến lược đặt hàng thuộc Chương trình khoa học, công nghệ và đổi mới sáng tạo quốc gia đặc biệt về công nghệ chiến lược"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-47387.htm",
+  "cong_bao_title": "Công báo số 457 ngày 2026-08-04",
+  "files": [
+    {
+      "name": "2026_457_42/2026/TT-BKHCN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2JbJGllAId1qUL6oEb8zlA1CS0bqdJuth5KuU_Ez3zl2L1eE6WMdQ3h7nuM_9WMNiFon_vee3P8UWqgycVGeJw~~&file_name=2026_457_42%2f2026%2fTT-BKHCN.docx",
+      "path": "raw/congbao/470146/2026_457_42-2026-TT-BKHCN.docx",
+      "sha256": "d69a0121e6d54b446563dc8d92e714b6346279b8c8aadcb7fb4e3ee69ba7a5f9",
+      "bytes": 237905,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_457_42/2026/TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izw2JbJGllAId1qUL6oEb8zlJ4WR9loGdkBqthjbASd2yG3pTR7pK8rOfvKh0WlFjf_Wu_yaiItylH--xTb1IeaJg~~&file_name=2026_457_42%2f2026%2fTT-BKHCN.pdf"
+    }
+  ]
+}

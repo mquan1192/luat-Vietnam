@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30090",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2019-tt-btc-30090.htm",
+  "fetched_at": "2026-12-14T07:21:37.765648317Z",
+  "page_sha256": "5ae992ccbf731826210de0fb6a123a59f56942fc81ce7f6ae02e75760c69de91",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "80/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn thủ tục hải quan, quản lý thuế, phí và lệ phí đối với hàng hóa xuất khẩu, nhập khẩu theo Nghị định số 14/2018/NĐ-CP ngày 23 tháng 01 năm 2018 của Chính phủ quy định chi tiết về hoạt động thương mại biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-30088.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2019-12-11",
+  "files": [
+    {
+      "name": "2019_943 + 944_80-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzaTivYbMppDKmqCwIPRujRxi2zA8cz9sKk3qjEl1stE6qW2LjTXSgz2mzUPVwwAQ7V1cSxX46qEKv3fbaeTRsA~~&file_name=2019_943+%2b+944_80-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_943 + 944_80-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzaTivYbMppDKmqCwIPRujcrDx4HJrsBWDTMmczAIHXzqQ5_RJ39UJZQqeXR3cYwCUC0sSmsUGLQMHfttXPXCEA~~&file_name=2019_943+%2b+944_80-2019-TT-BTC.doc",
+      "path": "raw/congbao/30090/2019_943---944_80-2019-TT-BTC.doc",
+      "sha256": "a856999d9ed294d205c7ba1cb731b6545952a496714ba1f2a96b64042cedbd84",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

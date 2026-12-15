@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "4940",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-194-2010-tt-btc-4940.htm",
+  "fetched_at": "2026-12-14T13:19:06.590514064Z",
+  "page_sha256": "83ca41329cb808721ecd09f746fef8bf5908c1d603968588199b1e42e864d19a",
+  "attrs": {
+    "Công báo": "13 + 14 , 15 + 16 , 17+18",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2010",
+    "Ngày hiệu lực": "20/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "194/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn về thủ tục hải quan; kiểm tra, giám sát hải quan; thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-6534.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2011-01-05",
+  "files": [
+    {
+      "name": "2011_13 + 14-194_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbXi9GbipzVZaterxw1wQNnKjzqvu15WRjIC0FyZhdPOS0NiV44NZf6jfoNT8x5_g&file_name=2011_13+%2b+14-194_2010_TT-BTC.pdf",
+      "path": "raw/congbao/4940/2011_13---14-194_2010_TT-BTC.pdf",
+      "sha256": "59ea413fae2a15217ca8fc90b3f8206ca22c1b29e7ac4f6912308505b4c61836",
+      "bytes": 2067073,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_15 + 16-194_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbXi9GbipzVZaterxw1wQNkp2FUfiGgzx3DyTRLn0JSFgoEs_xanWhrlAB9LmpDGx&file_name=2011_15+%2b+16-194_2010_TT-BTC.pdf",
+      "path": "raw/congbao/4940/2011_15---16-194_2010_TT-BTC.pdf",
+      "sha256": "fb7d8f2e393b6a14fe2dbfbccf73e974ada37dc07f5f717567c00f6c7f961664",
+      "bytes": 2098150,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2011_17+18-194_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2AuraKN4yLB-ZUbY_KfI1nMlMGPvWzVbQYiJrMTdfZejA-9TvUtArVO_LNZ_seBc&file_name=2011_17%2b18-194_2010_TT-BTC.pdf",
+      "path": "raw/congbao/4940/2011_17-18-194_2010_TT-BTC.pdf",
+      "sha256": "6c33bacd895c910a8a796f1e19859d76cbddecd37ed7850bf87d5b2b0f37e299",
+      "bytes": 693645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

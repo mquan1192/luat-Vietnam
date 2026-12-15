@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14320",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-bqp-14320.htm",
+  "fetched_at": "2026-12-14T13:54:56.156688896Z",
+  "page_sha256": "741f73afa7aee31b572d6f4978b9c259221d917b88683d3c2281c7993c194d5a",
+  "attrs": {
+    "Công báo": "145 + 146",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/01/2012",
+    "Ngày hiệu lực": "27/02/2012",
+    "Người ký": "ĐẠI TƯỚNG PHÙNG QUANG THANH",
+    "Số, ký hiệu": "02/2012/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện một số điều của Nghị định số 89/2009/NĐ-CP ngày 19 tháng 10 năm 2009 của Chính phủ về hoạt động đối ngoại biên phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/145-146-14311.htm",
+  "cong_bao_title": "Công báo số 145 + 146 ngày 2012-01-31",
+  "files": [
+    {
+      "name": "2012_145 + 146-02_2012_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTcGapIt13SgCuaM3D6mZJQSMITcpgozG3ttbIsu0gjWZAMIZCO0joKUte2KYCV3j&file_name=2012_145+%2b+146-02_2012_TT-BQP.pdf",
+      "path": "raw/congbao/14320/2012_145---146-02_2012_TT-BQP.pdf",
+      "sha256": "ad9d28a55acfa03056093d4676a2ca4723d58564579f21cadc36f22f28f515b2",
+      "bytes": 517295,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

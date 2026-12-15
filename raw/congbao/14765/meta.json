@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14765",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2014-tt-btp-14765.htm",
+  "fetched_at": "2026-12-14T12:43:53.423065526Z",
+  "page_sha256": "2b2d91d5aaa285db4f56a54cb3c0996e79cf42a314971515902c1cd654ea5de9",
+  "attrs": {
+    "Công báo": "1005+1006",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/11/2014",
+    "Ngày hiệu lực": "25/12/2014",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "21/2014/TT-BTP",
+    "Trích yếu": "quy định mẫu trang phục, việc quản lý, sử dụng trang phục của Trợ giúp viên pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10051006-14764.htm",
+  "cong_bao_title": "Công báo số 1005+1006 ngày 2014-11-27",
+  "files": [
+    {
+      "name": "2014_1005 + 1006-21_2014_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR438mSXlzu4vpHk3YpGXVPLDo7p2jJVI_PcPe3e-TOeoAzj-wx-u-nO0P0wf85gOeQg1qbRByZfTN-BPAALK9kg~~&file_name=2014_1005+%2b+1006-21_2014_TT-BTP.pdf",
+      "path": "raw/congbao/14765/2014_1005---1006-21_2014_TT-BTP.pdf",
+      "sha256": "a611ebd6c746190bff0faa445e32661c2659e73e1f09cac471294ecca2488b95",
+      "bytes": 688368,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

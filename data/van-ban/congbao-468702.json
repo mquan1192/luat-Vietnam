@@ -1620,5 +1620,43 @@
         "Trần Thanh Mẫn"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "51/2014/QH13",
+      "id": "congbao-7649"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "02/2026/NQ-HĐTP",
+      "id": "congbao-469676"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "187/2026/NĐ-CP",
+      "id": "congbao-469661"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "318/2026/NĐ-CP",
+      "id": "congbao-470284"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "64/2026/NĐ-CP",
+      "id": "congbao-469038"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "65/2026/NĐ-CP",
+      "id": "congbao-469095"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

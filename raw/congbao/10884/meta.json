@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10884",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-70-2011-tt-btc-10884.htm",
+  "fetched_at": "2026-12-14T14:08:56.169923746Z",
+  "page_sha256": "e2e508d6b72718e4f2c9edba101ac01cc3d428e816be340610c0a70627eb28c6",
+  "attrs": {
+    "Công báo": "361 + 362",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/05/2011",
+    "Ngày hiệu lực": "07/07/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "70/2011/TT-BTC",
+    "Trích yếu": "quy định chi tiết một số nội dung của Quyết định số 15/2011/QĐ-TTg ngày 09/3/2011 của Thủ tướng Chính phủ về việc mua lương thực dự trữ nhà nước hàng năm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/361-362-10868.htm",
+  "cong_bao_title": "Công báo số 361 + 362 ngày 2011-06-09",
+  "files": [
+    {
+      "name": "2011_361 + 362-70_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdCML5xJEGvK3rOwD2F_jJhDmFzJEBzvN09BNFpDzOtc9MavBJFONBOVFBPhfQ_rp&file_name=2011_361+%2b+362-70_2011_TT-BTC.pdf",
+      "path": "raw/congbao/10884/2011_361---362-70_2011_TT-BTC.pdf",
+      "sha256": "c3fa6f3048fc824ffd419f7a95473b22ba20ff56733ad879ffbf4890534f0c1c",
+      "bytes": 285706,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

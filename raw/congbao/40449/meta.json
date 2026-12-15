@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40449",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2023-tt-bnv-40449.htm",
+  "fetched_at": "2026-12-14T05:45:09.046749971Z",
+  "page_sha256": "e47b5adb93601a0369aff1b066e1c02981b21d38e6c2449f41a152f06df0ddbc",
+  "attrs": {
+    "Công báo": "1213 + 1214",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2023",
+    "Ngày hiệu lực": "01/01/2024",
+    "Người ký": "Phạm Thị Thanh Trà",
+    "Số, ký hiệu": "16/2023/TT-BNV",
+    "Trích yếu": "quy định định mức kinh tế -kỹ thuật chỉnh lý tài liệu nền giấy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1213-1214-40447.htm",
+  "cong_bao_title": "Công báo số 1213 + 1214 ngày 2023-11-27",
+  "files": [
+    {
+      "name": "2023_1213 + 1214_16-2023-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXs2KYhX3yQSN6dA6A_tuIXfbO_8jGeYrkDUKKGLTEFFoKZAWpM4CKGuQVCHAYS0fhR-Fb-r6WEHy95myUeB_CA~~&file_name=2023_1213+%2b+1214_16-2023-TT-BNV.pdf"
+    },
+    {
+      "name": "2023_1213 + 1214_16-2023-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXs2KYhX3yQSN6dA6A_tuIStT5sbGk86A-TapDk-d2kGN2n_9_F27bhKzU9Ulv2BB3nYQJ8AiIV2vBPxihyDQLQ~~&file_name=2023_1213+%2b+1214_16-2023-TT-BNV.doc",
+      "path": "raw/congbao/40449/2023_1213---1214_16-2023-TT-BNV.doc",
+      "sha256": "652a5a15cca3664deb0ab9e4e6496e47b5ec6e92dee1b359f5109ae0a296f5ce",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

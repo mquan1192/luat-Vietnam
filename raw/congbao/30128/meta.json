@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30128",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2019-tt-bnnptnt-30128.htm",
+  "fetched_at": "2026-12-14T07:20:29.792281660Z",
+  "page_sha256": "7f0df5ed68d12ab768249db83aa1cee7f8b0b776c0b07680302ff2fad65cae3d",
+  "attrs": {
+    "Công báo": "955 + 956",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/11/2019",
+    "Ngày hiệu lực": "14/01/2020",
+    "Người ký": "PHÙNG ĐỨC TIẾN",
+    "Số, ký hiệu": "21/2019/TT-BNNPTNT",
+    "Trích yếu": "hướng dẫn một số điều của Luật Chăn nuôi về thức ăn chăn nuôi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/955-956-30126.htm",
+  "cong_bao_title": "Công báo số 955 + 956 ngày 2019-12-15",
+  "files": [
+    {
+      "name": "2019_955 + 956_21-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB-lx9Q7zCl7ewHOBqOkarvottHWwEAdJk4KH5NvyNAK3u4bj-GX3VHGVf_LqBz1BrMFSEd_Tb0zvenrTYYd9hQ~~&file_name=2019_955+%2b+956_21-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2019_955 + 956_21-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRB-lx9Q7zCl7ewHOBqOkartZS2LKucCK4WwHiENyyNFmigiL_9AlPtPikrQQvKD0sIC8oqwO3W1PzK5s1OEX_Qg~~&file_name=2019_955+%2b+956_21-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30128/2019_955---956_21-2019-TT-BNNPTNT.doc",
+      "sha256": "ef5d1f6d093aa5a3336c71818acd1245c0624e859e39dc7f1e515c98815377f9",
+      "bytes": 1507328,
+      "content_type": "application/msword"
+    }
+  ]
+}

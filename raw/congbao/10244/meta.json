@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10244",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2012-tt-btc-10244.htm",
+  "fetched_at": "2026-12-14T12:02:52.344649231Z",
+  "page_sha256": "f5bd5684752b7b49f570afe22eda2178b39070061879038105983382927644c3",
+  "attrs": {
+    "Công báo": "261 + 262",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2012",
+    "Ngày hiệu lực": "18/04/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "34/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn về phát hành trái phiếu được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/261-262-15237.htm",
+  "cong_bao_title": "Công báo số 261 + 262 ngày 2012-03-16",
+  "files": [
+    {
+      "name": "2012_261 + 262-34_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJa9Nyuc4kC0hOxWNpXaeWbI-1zlAg2JCJ7GbvWhzQpR0PnJmtmuukdKRWO0moKEX5r0kVqlXRPU3OfetwJ5xFw~~&file_name=2012_261+%2b+262-34_2012_TT-BTC.pdf",
+      "path": "raw/congbao/10244/2012_261---262-34_2012_TT-BTC.pdf",
+      "sha256": "3704c2f26e0441ad76ca528de81f534afb3a35db6705dde4bf12e354c2141904",
+      "bytes": 440534,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15732",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2012-tt-bgddt-15732.htm",
+  "fetched_at": "2026-12-14T11:39:45.253298568Z",
+  "page_sha256": "41ae5882fb170fb80dd98718f6e5e808e024839d11c0fe0b7ced48ee1b9b0268",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/04/2012",
+    "Ngày hiệu lực": "18/05/2012",
+    "Người ký": "TRẦN QUANG QUÝ",
+    "Số, ký hiệu": "12/2012/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn công tác thi đua, khen thưởng trong ngành Giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-15728.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2012-04-26",
+  "files": [
+    {
+      "name": "2012_349 + 350-12_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUu_YatD_KsKuFBBrjlP_NHzXBDl2ggbUXRawMHa3uYmMgGTaObNPwQKCUpRXqWuuxxK3UCkCUvLDjmUfNvCJwA~~&file_name=2012_349+%2b+350-12_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/15732/2012_349---350-12_2012_TT-BGDĐT.pdf",
+      "sha256": "bc1403fdc62b1191d27243b1ba76377976a6f126b7447378bd0bd0f16ac9b120",
+      "bytes": 370361,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

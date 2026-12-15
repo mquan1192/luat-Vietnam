@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15380",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-btnmt-15380.htm",
+  "fetched_at": "2026-12-14T09:10:38.051469722Z",
+  "page_sha256": "ed9dd9a910eb40ad9677c933ea08912cdf244d64cd012564e5f439d2ff4ba34a",
+  "attrs": {
+    "Công báo": "875 + 876",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2015",
+    "Ngày hiệu lực": "17/08/2015",
+    "Người ký": "NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "38/2015/TT-BTNMT",
+    "Trích yếu": "về cải tạo, phục hồi môi trường trong hoạt động khai thác khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/875-876-15375.htm",
+  "cong_bao_title": "Công báo số 875 + 876 ngày 2015-07-31",
+  "files": [
+    {
+      "name": "2015_875 + 876-38_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIJss6sdB586twyLxm9rNEF2ke92XE87_HdwzqpSz07HyQ-C873OMQGeXJsF-wIE9Yw7A-2km3h0PizDtgdzQLQ~~&file_name=2015_875+%2b+876-38_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/15380/2015_875---876-38_2015_TT-BTNMT.pdf",
+      "sha256": "ff07aefe2720dba3b3c5c23bd20d49b7e30a78f74884e4c2e48ab965a2eccb62",
+      "bytes": 909257,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

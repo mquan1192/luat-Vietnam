@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37207",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2022-tt-bct-37207.htm",
+  "fetched_at": "2026-12-14T06:17:46.492596498Z",
+  "page_sha256": "b27c70d279d67706f5a7aec86c2995b9b625ea22588561a99f0d5e6b44853d68",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2022",
+    "Ngày hiệu lực": "20/05/2022",
+    "Người ký": "ĐỖ THẮNG HẢI",
+    "Số, ký hiệu": "08/2022/TT-BCT",
+    "Trích yếu": "bãi bỏ toàn bộ Thông tư số 28/2011/TT-BCT ngày 21 tháng 7 năm 2011 của Bộ trưởng Bộ Công Thương hướng dẫn quản lý kinh doanh xăng dầu tại khu vực biên giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-37205.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2022-06-01",
+  "files": [
+    {
+      "name": "2022_389 + 390_08-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFzEvctSgazixntBh_LTc_1CEVtLUxN72Jtwo5npI_PTe2bUebt-cHS7wt8cb8pwOogrhVbLzqZrzq2T7EDzgkw~~&file_name=2022_389+%2b+390_08-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_389 + 390_08-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFzEvctSgazixntBh_LTc_y-zjjzkDI8s6ECka_fPjHNgvP_pEgYz5qQpMcDc0ofRh1vhaCRk04WXzZvAJEawdw~~&file_name=2022_389+%2b+390_08-2022-TT-BCT.doc",
+      "path": "raw/congbao/37207/2022_389---390_08-2022-TT-BCT.doc",
+      "sha256": "105317943ad22f4736e4e12d693c939f313f8aa70b2d9ef7772f8e2bc3385ed5",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5543",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1173-qd-btc-5543.htm",
+  "fetched_at": "2026-12-14T13:28:40.309082762Z",
+  "page_sha256": "886ac3cbedb7e82ca5b0404fba7ad11167612cec08f7c681f58de636c1fac22e",
+  "attrs": {
+    "Công báo": "299 + 300",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/05/2013",
+    "Ngày hiệu lực": "21/05/2013",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "1173/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 45/2013/TT-BTC ngày 25/4/2013 của Bộ Tài chính hướng dẫn chế độ quản lý, sử dụng và trích khấu hao tài sản cố định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/299-300-5526.htm",
+  "cong_bao_title": "Công báo số 299 + 300 ngày 2013-06-06",
+  "files": [
+    {
+      "name": "2013_299 + 300-1173_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8DpHzRpGSxFW4_-oY9uxkDqjKvHT0JyVfpFvu4A_tCSDN1hbO_9gFmnHVr3Gx8et&file_name=2013_299+%2b+300-1173_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/5543/2013_299---300-1173_QĐ-BTC.pdf",
+      "sha256": "940a956b5ab4dbe99f41700d7bbee8aaee6238e073555e8f81cfa9bbb4b1c2a2",
+      "bytes": 207748,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26241",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-bgddt-26241.htm",
+  "fetched_at": "2026-12-14T08:07:35.856394398Z",
+  "page_sha256": "9a360fb7f371c9786fce6c08cdb7e3b456f2321c96fb65437d3d6a9059db160e",
+  "attrs": {
+    "Công báo": "501 + 502",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2018",
+    "Ngày hiệu lực": "15/05/2018",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "09/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định về quản lý Chương trình khoa học và công nghệ cấp bộ của Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-26239.htm",
+  "cong_bao_title": "Công báo số 501 + 502 ngày 2018-04-14",
+  "files": [
+    {
+      "name": "2018_501 + 502_09-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKv-0-6kBgecb07qv4ie0DqO9pfCKR_1z3iWcZ_r6FOCXWwNqbxbuwAU0cCTXhOiHAAzt9dgxk-uf-BU59fhf4Q~~&file_name=2018_501+%2b+502_09-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_501 + 502_09-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKv-0-6kBgecb07qv4ie0DlnBwq3IuYI6YiJYNjW0BII3_EbZJtnJInW99j6CzcXr2sHlHfkSkOKDkTpp0rJQIw~~&file_name=2018_501+%2b+502_09-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/26241/2018_501---502_09-2018-TT-BGDĐT.doc",
+      "sha256": "15ed842b5929fa442c77abc8c82ab228222e6c89d56aa05f8d0719be471db7e2",
+      "bytes": 1441792,
+      "content_type": "application/msword"
+    }
+  ]
+}

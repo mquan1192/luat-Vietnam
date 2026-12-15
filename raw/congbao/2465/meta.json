@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2465",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2011-tt-btp-2465.htm",
+  "fetched_at": "2026-12-14T13:14:34.293832339Z",
+  "page_sha256": "d7477e987bd78c50acef5423a6e70f2bec7b028867846b466fd5796222becc26",
+  "attrs": {
+    "Công báo": "403 + 404",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/06/2011",
+    "Ngày hiệu lực": "12/08/2011",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "13/2011/TT-BTP",
+    "Trích yếu": "về việc ban hành và hướng dẫn sử dụng biểu mẫu và mẫu sổ lý lịch tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/403-404-11476.htm",
+  "cong_bao_title": "Công báo số 403 + 404 ngày 2011-07-14",
+  "files": [
+    {
+      "name": "2011_403 + 404-13_2011_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReS5EwIOFb5pw4Yk8UIPgPW937LbX-y2qGagB1_sgHS7JtlszAj7_kUPaGxEP2AF8&file_name=2011_403+%2b+404-13_2011_TT-BTP.pdf",
+      "path": "raw/congbao/2465/2011_403---404-13_2011_TT-BTP.pdf",
+      "sha256": "7b387ab6554e5e14151e6697f4bbe4c94021bccef9fbb2c96217326e9f3195eb",
+      "bytes": 489740,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

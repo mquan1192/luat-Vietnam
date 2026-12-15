@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7072",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-101-2012-tt-btc-7072.htm",
+  "fetched_at": "2026-12-14T13:22:43.496428047Z",
+  "page_sha256": "3bb011405303303d807034453a881c53f9d26206dd7b5cab928f61890823a5cc",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/06/2012",
+    "Ngày hiệu lực": "06/08/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "101/2012/TT-BTC",
+    "Trích yếu": "quy định một số vấn đề về tài chính đối với các doanh nghiệp bảo hiểm, doanh nghiệp tái bảo hiểm thực hiện thí điểm bảo hiểm nông nghiệp theo Quyết định số 315/QĐ-TTg ngày 01/3/2011 cua Thủ tướng Chính phủ về việc thực hiện thí điểm bảo hiểm nông nghiệp giai đoạn 2011 -2013."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-16396.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2012-07-29",
+  "files": [
+    {
+      "name": "2012_465 + 466-101_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRb058UNI1peEFNO_LvugBAdcPTNkHSMZ95Oi9vaaHuQiwEB3feh_Z7astsMJlYflKbeArvnIKEhaHyPIztqz2qQ~~&file_name=2012_465+%2b+466-101_2012_TT-BTC.pdf",
+      "path": "raw/congbao/7072/2012_465---466-101_2012_TT-BTC.pdf",
+      "sha256": "aa0e8e21b4a50afbfd0a1aafd98cc1252c68d850c1a25ecf70843d9e0df248a0",
+      "bytes": 135963,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

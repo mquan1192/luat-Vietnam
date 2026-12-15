@@ -1227,5 +1227,39 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "140/2018/NĐ-CP",
+      "id": "congbao-27432"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "38/2013/QH13",
+      "id": "congbao-3071"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "196/2013/NĐ-CP",
+      "id": "congbao-3850"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "52/2014/NĐ-CP",
+      "id": "congbao-10357"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "352/2025/NĐ-CP",
+      "id": "congbao-468351"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8427",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-nhnn-8427.htm",
+  "fetched_at": "2026-12-14T13:18:44.682462014Z",
+  "page_sha256": "40b15d90c009483395c7c17b96cc4fa3d31ec5461ced8fbf67465dc527b3bb95",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/09/2013",
+    "Ngày hiệu lực": "01/10/2013",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "22/2013/TT-NHNN",
+    "Trích yếu": "hướng dẫn thủ tục đăng ký, đăng ký thay đổi khoản vay nước ngoài và khoản phát hành trái phiếu quốc tế được Chính phủ bảo lãnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-8420.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2013-10-09",
+  "files": [
+    {
+      "name": "2013_643 + 644-22_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk4SXKN_3HqWXHth2PyFwFKgTqbFAV83CZYZUBRyeAsNnNw9_dZAb_dQMnpMWpCy6&file_name=2013_643+%2b+644-22_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/8427/2013_643---644-22_2013_TT-NHNN.pdf",
+      "sha256": "1a824950471c90fb061ebc65b2c80c4d6eb4a9b64ee91dbc481fb7b301b32a67",
+      "bytes": 460776,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

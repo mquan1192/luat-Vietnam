@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12898",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2011-tt-bldtbxh-12898.htm",
+  "fetched_at": "2026-12-14T13:44:38.043358674Z",
+  "page_sha256": "e655c2d903c6842a1504b4479ce98f3ccefc4707bb950185bda985a653cc042c",
+  "attrs": {
+    "Công báo": "541+ 542",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2011",
+    "Ngày hiệu lực": "15/11/2011",
+    "Người ký": "PHẠM MINH HUÂN",
+    "Số, ký hiệu": "25/2011/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn xếp lương đối với người tốt nghiệp cao đẳng nghề, trung cấp nghề, sơ cấp nghề làm việc trong các doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/541-542-12891.htm",
+  "cong_bao_title": "Công báo số 541+ 542 ngày 2011-10-29",
+  "files": [
+    {
+      "name": "2011_541+ 542-25_2011_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa1i_WtHqp1bj_wDfdSG-QjZsEPWLmAi54SHl0Yh25gfP96vZwXOotPTfXp3nNF8XuLchWai9V4Zcmv3RmIUv5A~~&file_name=2011_541%2b+542-25_2011_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/12898/2011_541--542-25_2011_TT-BLĐTBXH.pdf",
+      "sha256": "f141a54b059e57fa70aa29d853e647d7a2fbe6c6c0398b1a289be6e79622a3b3",
+      "bytes": 228079,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

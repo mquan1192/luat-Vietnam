@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33978",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2021-tt-bxd-33978.htm",
+  "fetched_at": "2026-12-14T06:38:32.592339878Z",
+  "page_sha256": "2e3a7961431ab9d78b74a541cddbc07034d9d6c5ed670506b4df61b753b7e97c",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2021",
+    "Ngày hiệu lực": "15/08/2021",
+    "Người ký": "NGUYỄN VĂN SINH",
+    "Số, ký hiệu": "05/2021/TT-BXD",
+    "Trích yếu": "bãi bỏ các văn bản quy phạm pháp luật do Bộ trưởng Bộ Xây dựng ban hành hoặc liên tịch ban hành"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-33969.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2021-07-12",
+  "files": [
+    {
+      "name": "2021_665 + 666_05-2021-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWAZ7hTBmqKIvdOPo2OZ5SaXJ8ARJKRyWAf1xUDhQ5_Y6ZNCmH8stLuSMQ70szjlxDtloEbxRKcwRU-28b9adSg~~&file_name=2021_665+%2b+666_05-2021-TT-BXD.pdf"
+    },
+    {
+      "name": "2021_665 + 666_05-2021-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWAZ7hTBmqKIvdOPo2OZ5SY3fugep605z3VL2Gkp6SZsNu1vY0_6N2YV396t1hSop7_kphVqkSr9poiTX-OQamg~~&file_name=2021_665+%2b+666_05-2021-TT-BXD.doc",
+      "path": "raw/congbao/33978/2021_665---666_05-2021-TT-BXD.doc",
+      "sha256": "df2696af2d91d17258392070759f1ade8186cb9d92643e75bc5e72465d0881aa",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

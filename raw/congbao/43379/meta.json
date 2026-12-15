@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "43379",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2024-tt-bgtvt-43379.htm",
+  "fetched_at": "2026-12-14T05:20:43.331364039Z",
+  "page_sha256": "6a73d49e008efd28fe43d811482bab6af2002a25d6d529d51b2a3a97954e6c92",
+  "attrs": {
+    "Công báo": "1355 + 1356 , 1357 + 1358",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2024",
+    "Ngày hiệu lực": "01/01/2025",
+    "Người ký": "Nguyễn Duy Lâm",
+    "Số, ký hiệu": "41/2024/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý, vận hành, khai thác và bảo trì kết cấu hạ tầng đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1355-1356-43374.htm",
+  "cong_bao_title": "Công báo số 1355 + 1356 ngày 2024-12-18",
+  "files": [
+    {
+      "name": "2024_1355 + 1356_41-2024-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZR-Jqc51kZVLFG1zsQk69XJDaIEeiv6dRtvi9iHPSQY2__RHl12JhP2vfjsqBBRSLIlKIEhQs9wMPFFvlnJGwA~~&file_name=2024_1355+%2b+1356_41-2024-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2024_1355 + 1356_41-2024-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZR-Jqc51kZVLFG1zsQk69c8w1uiIFPNgHZddnBnCqVvPesbIbo4u3ioKXVeqyhERS38QUbZRe76DwZIqYGIBpg~~&file_name=2024_1355+%2b+1356_41-2024-TT-BGTVT.doc",
+      "path": "raw/congbao/43379/2024_1355---1356_41-2024-TT-BGTVT.doc",
+      "sha256": "61d6e17c6297a7116fa4f48da2bbcd66fe1b7068346bdb7b99ca0808c4061134",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2024_1357 + 1358_41-2024-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZR-Jqc51kZVLFG1zsQk69WxnjDzoPY3D08PSXiX7mCNsM-SaumuS31vQwdI0EGvXKJo9ly3hkh1XtwGz0WRJjw~~&file_name=2024_1357+%2b+1358_41-2024-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2024_1357 + 1358_41-2024-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZR-Jqc51kZVLFG1zsQk69ZD0nVRD-0HJRWIGpj9wR-a-0cI6FR-q1OnvTrrlSnZ1HLpqSg1V3ar3DkTOVccIbQ~~&file_name=2024_1357+%2b+1358_41-2024-TT-BGTVT.doc",
+      "path": "raw/congbao/43379/2024_1357---1358_41-2024-TT-BGTVT.doc",
+      "sha256": "4daf4a2eba8f7ca2bb71ed7b545d064dd42a27fa6bc8d105dfc98eed38332e6b",
+      "bytes": 376832,
+      "content_type": "application/msword"
+    }
+  ]
+}

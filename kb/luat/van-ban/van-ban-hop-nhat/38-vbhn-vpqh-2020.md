@@ -7,6 +7,8 @@ ngay_ban_hanh: 2020-12-07
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-38-vbhn-vpqh-33469.htm
 fetched_at: 2026-12-13T05:57:21.855811140+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 38/VBHN-VPQH: hợp nhất Luật Đầu tư.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:57:21.855811140+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | không nêu |
 | Trích yếu | hợp nhất Luật Đầu tư. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

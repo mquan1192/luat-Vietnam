@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29785",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2019-tt-bgddt-29785.htm",
+  "fetched_at": "2026-12-14T07:24:18.963452292Z",
+  "page_sha256": "810061a14a26da6150d9f4d32cdff86be01d273eb8becf32c25e15f116de1ec6",
+  "attrs": {
+    "Công báo": "825 + 826",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/10/2019",
+    "Ngày hiệu lực": "20/11/2019",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "16/2019/TT-BGDĐT",
+    "Trích yếu": "hướng dẫn tiêu chuẩn, định mức sử dụng máy móc, thiết bị chuyên dùng thuộc lĩnh vực giáo dục và đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/825-826-29782.htm",
+  "cong_bao_title": "Công báo số 825 + 826 ngày 2019-10-16",
+  "files": [
+    {
+      "name": "2019_825 + 826_16-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPaOfnOKuwa24v86pLiPbS2_DGhUX3lujjE6cRse5SygPoplXLvxkE0fT8mj-88FabHaouSrp_Enhu1oGGLMUTQ~~&file_name=2019_825+%2b+826_16-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_825 + 826_16-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPaOfnOKuwa24v86pLiPbSzF2QU4yk0AxN1p6RYHGEYe-XZQezqFK0puRM5-MbyFyuU7TzbpfaiyMDhB-YT0P8A~~&file_name=2019_825+%2b+826_16-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/29785/2019_825---826_16-2019-TT-BGDĐT.doc",
+      "sha256": "18ae0bdf1711e8a65a9317cce3561588a41b4fb5fe0263c45e18eb65dae1a30d",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

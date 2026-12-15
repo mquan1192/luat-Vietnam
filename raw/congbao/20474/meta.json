@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20474",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2016-tt-nhnn-20474.htm",
+  "fetched_at": "2026-12-14T09:47:02.356439169Z",
+  "page_sha256": "927940fc78c03b23ab30ecc22281101583a7a7c38025b66edab5cd5bdca18a27",
+  "attrs": {
+    "Công báo": "821 + 822",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "13/08/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "12/2016/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với hoạt động đầu tư ra nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/821-822-20472.htm",
+  "cong_bao_title": "Công báo số 821 + 822 ngày 2016-08-04",
+  "files": [
+    {
+      "name": "12_2016_TT-NHNN(15016).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReaQrNKbhZ0npliN6NyN1vzW0Awwm3qvvpcw6gazoNYUrnudEvhvPuWDMVYUeJlyy&file_name=12_2016_TT-NHNN(15016).pdf",
+      "path": "raw/congbao/20474/12_2016_TT-NHNN-15016-.pdf",
+      "sha256": "a30cc8f18e076cf97de2ff032c9127bee14acc5ea4e71a51f3910068d5b3944d",
+      "bytes": 872681,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7781",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-bnnptnt-7781.htm",
+  "fetched_at": "2026-12-14T14:30:51.326185106Z",
+  "page_sha256": "c394ba67b0c0c2e8571337afaf8f8ca33cc6e773722ce741fdcb5348f52c95cb",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/02/2011",
+    "Ngày hiệu lực": "31/03/2011",
+    "Người ký": "DIỆP KỈNH TẦN",
+    "Số, ký hiệu": "08/2011/TT-BNNPTNT",
+    "Trích yếu": "quy định trình tự, thủ tục đánh giá, công nhận phòng chẩn đoán, xét nghiệm bệnh thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-7780.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2011-02-26",
+  "files": [
+    {
+      "name": "2011_105 + 106-08_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDYpxwlilZfbHI6Ar9jb7uPPcMrZqhMHBJvNjiY-WCHVTN8y-BtRV1Sl8Te25RE2WyWwCoNe4l5S8mmSE6Z1Snw~~&file_name=2011_105+%2b+106-08_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/7781/2011_105---106-08_2011_TT-BNNPTNT.pdf",
+      "sha256": "ef04fd6e9229c9f15d4dad1d5b739d3162a1bdd5c54b02f5b90b85a27b0b04ad",
+      "bytes": 381540,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

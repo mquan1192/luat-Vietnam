@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5326",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-125-2012-tt-btc-5326.htm",
+  "fetched_at": "2026-12-14T09:00:50.118244019Z",
+  "page_sha256": "58a99705a9c105e22cf1b40584282a268ba24ffd553a15dfc3736fa5a918967b",
+  "attrs": {
+    "Công báo": "511 + 512",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "125/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ tài chính đối với doanh nghiệp bảo hiểm, doanh nghiệp tái bảo hiểm, doanh nghiệp môi giới bảo hiểm, và chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/511-512-16555.htm",
+  "cong_bao_title": "Công báo số 511 + 512 ngày 2012-08-23",
+  "files": [
+    {
+      "name": "2012_511 + 512-125_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6Wn7p2CkBtbdNAyOQ54_Fe9G_bD5bV05_azi0DXta8aNGBR4cdDiKWtuNM9O7yTwHb9Twyc7CaXrmuDc3YeBPw~~&file_name=2012_511+%2b+512-125_2012_TT-BTC.pdf",
+      "path": "raw/congbao/5326/2012_511---512-125_2012_TT-BTC.pdf",
+      "sha256": "5994847801c7f3df0e3e5be782e636bed58761be7919c4a6e2c2758ba431c7c0",
+      "bytes": 2065264,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

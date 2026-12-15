@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "753",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2012-tt-nhnn-753.htm",
+  "fetched_at": "2026-12-14T13:11:27.332146582Z",
+  "page_sha256": "c095071664c3238eaf62791a0f7d1d92e278fb6cf60c37f1301107c52bb1722c",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "37/2012/TT-NHNN",
+    "Trích yếu": "quy đinh cho vay bằng ngoại tệ của tô chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng vay là người cư trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-740.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2013-01-15",
+  "files": [
+    {
+      "name": "2013_19 + 20-37_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4E8P3PxlAt41l032aNx3trG6PM3_okf141IXBxLxPOjUuGNiJnDDbtf1p_oyLkaU&file_name=2013_19+%2b+20-37_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/753/2013_19---20-37_2012_TT-NHNN.pdf",
+      "sha256": "df30e4e0097b8b56f91e68f34d453644dc8c9432a6fe2e096a105b15183c1b03",
+      "bytes": 271223,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

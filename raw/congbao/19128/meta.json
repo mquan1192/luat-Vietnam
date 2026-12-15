@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19128",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-05-2016-qd-ttg-19128.htm",
+  "fetched_at": "2026-12-14T11:28:11.689433175Z",
+  "page_sha256": "07b2db57471033b04f69dd508731b46a7253c1535a41d33134ab2be02455bb8b",
+  "attrs": {
+    "Công báo": "203 + 204",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/02/2016",
+    "Ngày hiệu lực": "25/03/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "05/2016/QĐ-TTg",
+    "Trích yếu": "về việc quản lý sử dụng phí cho vay lại và phần trích phí bảo lãnh tại Bộ Tài chính giai đoạn 2016 - 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/203-204-19127.htm",
+  "cong_bao_title": "Công báo số 203 + 204 ngày 2016-02-29",
+  "files": [
+    {
+      "name": "05_2016_QĐ-TTg(13674).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROdCcTT3MJWr8yTF0pYOxN5LbYQxsh18HzBC13SX3GOQeGiEi2nXb7EEopsUECHKM&file_name=05_2016_Q%c4%90-TTg(13674).pdf",
+      "path": "raw/congbao/19128/05_2016_QĐ-TTg-13674-.pdf",
+      "sha256": "814f64ac5cb0e36b7d634fca880d02afb015631a1e60b913a635185563e96988",
+      "bytes": 298340,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

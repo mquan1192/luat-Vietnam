@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "83",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-56-2012-qd-ttg-83.htm",
+  "fetched_at": "2026-12-14T09:06:08.898891879Z",
+  "page_sha256": "87c238b17860208b0009bbece357b2b298bb8d7e6c7c5d65a7eece20c288042a",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/12/2012",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "56/2012/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế quản lý và xử lý rủi ro đối với danh mục nợ công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-80.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2013-01-01",
+  "files": [
+    {
+      "name": "2013_01+02-56_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRixoXhAqR9bNU9lDMxABdM559Ib_h7d44Ka231mNQ_XHLXPoidWLSJmsN_lzV17fc&file_name=2013_01%2b02-56_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/83/2013_01-02-56_2012_QĐ-TTg.pdf",
+      "sha256": "a370798264bea64eff7ccc70c6e22f4fbf796d3cd3f1d40d8c02148c163087b5",
+      "bytes": 284248,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

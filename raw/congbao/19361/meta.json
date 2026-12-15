@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "19361",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2016-tt-bxd-19361.htm",
+  "fetched_at": "2026-12-14T11:34:35.357350750Z",
+  "page_sha256": "cf971a9be4029211b6a689a2e672f0bcd4fac5df38a6a62674a23c863e619e78",
+  "attrs": {
+    "Công báo": "275 + 276 , 277 + 278",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/03/2016",
+    "Ngày hiệu lực": "01/05/2016",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "06/2016/TT-BXD",
+    "Trích yếu": "hướng dẫn xác định và quản lý chi phí đầu tư xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/275-276-19356.htm",
+  "cong_bao_title": "Công báo số 275 + 276 ngày 2016-04-07",
+  "files": [
+    {
+      "name": "06_2016_TT-BXD(13905).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ9NztX2j0_bsEcjqv0w6gVXNdkgTzMwlmA-r5-OGS8XeSa_dm2Jql6PIYgBhAlpr&file_name=06_2016_TT-BXD(13905).pdf",
+      "path": "raw/congbao/19361/06_2016_TT-BXD-13905-.pdf",
+      "sha256": "b426f9e14910be5d4db3c8d7ac64d2cbdb797eac19ecf5d3e6c0e1047eaa1cb1",
+      "bytes": 762445,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "06_2016_TT-BXD(13907).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQ9NztX2j0_bsEcjqv0w6gZpYMY_qem2fEAZEACNY3tJehYCXM82BJZ-BSFmakcuy&file_name=06_2016_TT-BXD(13907).pdf",
+      "path": "raw/congbao/19361/06_2016_TT-BXD-13907-.pdf",
+      "sha256": "ecb5d3316fa8181beb15bf8e068fade84d4ba75472be7cfacad90777f9a851fe",
+      "bytes": 1325467,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "2825",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-71-2013-qd-ttg-2825.htm",
+  "fetched_at": "2026-12-14T08:57:25.997223282Z",
+  "page_sha256": "9cc7082641c66c47db7d6a91e935ccd663a34fc97033c98c98c1acc4b3294f39",
+  "attrs": {
+    "Công báo": "883 + 884 , 885 + 886",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "21/11/2013",
+    "Ngày hiệu lực": "15/01/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "71/2013/QĐ-TTg",
+    "Trích yếu": "ban hành Quy hoạch phổ tần số vô tuyến điện quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/883-884-10215.htm",
+  "cong_bao_title": "Công báo số 883 + 884 ngày 2013-12-08",
+  "files": [
+    {
+      "name": "2013_883 + 884-71_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoFcKcCocDPCzhWvYdvlVQLzBdTJ3C3RSXsXMmopPaXWlcDuDxjEfnmDjsxYDd5vJ&file_name=2013_883+%2b+884-71_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2825/2013_883---884-71_2013_QĐ-TTg.pdf",
+      "sha256": "76721c7b391a7d34318d523a0b9a5b4a5652bd6f48dbd207a82ae7ae4eb89a17",
+      "bytes": 844197,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_885 + 886-71_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoFcKcCocDPCzhWvYdvlVQHBUZ-FKD8VVAIYkqxDTUCq_5T4nwaXyK5iSyOLHwEVu&file_name=2013_885+%2b+886-71_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2825/2013_885---886-71_2013_QĐ-TTg.pdf",
+      "sha256": "dcc24d24c00007b9ccf2a6b030d9ea4dd9881a5a4c67fde875f6db3b0828bd38",
+      "bytes": 1078946,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

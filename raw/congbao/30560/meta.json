@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30560",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2019-tt-bkhdt-30560.htm",
+  "fetched_at": "2026-12-14T07:19:03.816153952Z",
+  "page_sha256": "6df0a46b40e3d4eefa84a8a686556ba87de3fb157cff81b88dae5a349553d0d8",
+  "attrs": {
+    "Công báo": "153 + 154",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2019",
+    "Ngày hiệu lực": "01/02/2020",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "11/2019/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết việc cung cấp, đăng tải thông tin về đấu thầu, lộ trình áp dụng lựa chọn nhà thầu qua mạng và quản lý, sử dụng giá trị bảo đảm dự thầu, bảo đảm thực hiện hợp đồng không được hoàn trả."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/153-154-30558.htm",
+  "cong_bao_title": "Công báo số 153 + 154 ngày 2020-01-29",
+  "files": [
+    {
+      "name": "2020_153 + 154_11-2019-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIvksRYytzEgTwo8Bt_vX3NwyOnKSbioP8-SBmatNSRyFMDWq2ys35Z77GaFSwhjwpTwyK14NCHH1zHATRjsW4A~~&file_name=2020_153+%2b+154_11-2019-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2020_153 + 154_11-2019-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIvksRYytzEgTwo8Bt_vX3E0KME81dEPd7wNGUDe1WzckSQ0ROMA_tRXM7ELPEJ9NJnM8aEUp_cE6qg5NQkaFrg~~&file_name=2020_153+%2b+154_11-2019-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/30560/2020_153---154_11-2019-TT-BKHĐT.doc",
+      "sha256": "14d35c241b7d050aade1e8aae9aeb0e910edf43cbcc9fff1fff444f7c88f4512",
+      "bytes": 3162112,
+      "content_type": "application/msword"
+    }
+  ]
+}

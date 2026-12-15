@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15873",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2012-tt-btnmt-15873.htm",
+  "fetched_at": "2026-12-14T13:50:46.915430844Z",
+  "page_sha256": "db3774a0bf520f4186e65df0419a99b2164e78602ba18cd3b2d7ac11ce42106b",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2012",
+    "Ngày hiệu lực": "20/06/2012",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "05/2012/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật hiện chỉnh bản đồ địa hình quốc gia tỷ lệ 1: 25000 và 1: 50000 bằng ảnh vệ tinh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-15862.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2012-05-19",
+  "files": [
+    {
+      "name": "2012_369 + 370-05_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCzCbIS2lC43bmi4Gm0KGHR2tifRxnnXmhNoP1RYy-tmYwbzlykqkxbsqnLYDMI8_651tF2YSWiVqJVf42fUAHg~~&file_name=2012_369+%2b+370-05_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/15873/2012_369---370-05_2012_TT-BTNMT.pdf",
+      "sha256": "85414724fd589f364aae1d70387e1a78ca2c99a84f907a29f173ffb5d0f1b096",
+      "bytes": 385448,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

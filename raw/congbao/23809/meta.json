@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2017-tt-btc-23809.htm",
+  "fetched_at": "2026-12-14T07:57:23.698420952Z",
+  "page_sha256": "5629e566b77448dcf2395e5f6aa78056f45bb03ec32902a53ba9f9f634d04dea",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/04/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "40/2017/TT-BTC",
+    "Trích yếu": "quy định chế độ công tác phí, chế độ chi hội nghị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-23806.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2017-05-29",
+  "files": [
+    {
+      "name": "2017_383 + 384_40-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRebCJxziC_ZMZb2tmRvy_zLKYK7heB869E9puUBlxULZhRSdYpWNPasHtnyNtn65YFVcLCBqiaOY1CbhQem7hHg~~&file_name=2017_383+%2b+384_40-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_383 + 384_40-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRebCJxziC_ZMZb2tmRvy_zNnWJKVibKf7eWfaAIax09fL6_UK42jrx6RMIjc9zLmeVDXtA2wHg-RHUOLTaoQq1g~~&file_name=2017_383+%2b+384_40-2017-TT-BTC.doc",
+      "path": "raw/congbao/23809/2017_383---384_40-2017-TT-BTC.doc",
+      "sha256": "60cac5f2787d4cbdbcb3258d71d5ed86c25aceb591cd2d08eb823a8895249879",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

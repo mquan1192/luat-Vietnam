@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38489",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-78-2022-tt-btc-38489.htm",
+  "fetched_at": "2026-12-14T06:00:55.393679943Z",
+  "page_sha256": "171ce703ed0f5a85de9d490679d921e6aabaca7285516848a11d76a16ed7c799",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2022",
+    "Ngày hiệu lực": "09/02/2023",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "78/2022/TT-BTC",
+    "Trích yếu": "quy định về tổ chức thực hiện dự toán ngân sách nhà nước năm 2023."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-38483.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2023-01-18",
+  "files": [
+    {
+      "name": "2023_33 + 34_78-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7o8nJR6x1XEZuJ6LVcJkPpWqKBB_D7PJG5-KZx54WUlfKm6vvj70VcXMZQV92SHD5L-vYlsphtqjULM6x14mTw~~&file_name=2023_33+%2b+34_78-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_33 + 34_78-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7o8nJR6x1XEZuJ6LVcJkPrZIQ2vQ0NnkAngn3RodZei7CnKdcZoN9jBBIP8ZiNFWvncb7bj5A7hGPO8VWAMung~~&file_name=2023_33+%2b+34_78-2022-TT-BTC.doc",
+      "path": "raw/congbao/38489/2023_33---34_78-2022-TT-BTC.doc",
+      "sha256": "a025682f1c44ada45572200fae444f3b63bbcf123bdda6b81f5259fd17a4d7a3",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

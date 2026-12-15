@@ -984,5 +984,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "06/2017/QH14",
+      "id": "congbao-24236"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "16/2026/NĐ-CP",
+      "id": "congbao-468792"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "128/2026/NĐ-CP",
+      "id": "congbao-469347"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

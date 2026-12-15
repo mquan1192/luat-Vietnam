@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1174",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2010-tt-bng-1174.htm",
+  "fetched_at": "2026-12-14T14:44:14.526690493Z",
+  "page_sha256": "301b568a8cfdea520d158d4f502bf4d148e9fefd889b1c7b8b6b94d79310c3af",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "BỘ NGOẠI GIAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2010",
+    "Ngày hiệu lực": "18/08/2010",
+    "Người ký": "ĐOÀN XUÂN HƯNG",
+    "Số, ký hiệu": "01/2010/TT-BNG",
+    "Trích yếu": "hướng dẫn sử dụng biểu tượng quốc gia và nghi thức nhà nước tổ chức một số hoạt động đối ngoại tại cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-1167.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2010-08-03",
+  "files": [
+    {
+      "name": "2010_441+ 442-01_2010_TT-BNG.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRErd6g9jom0XDj58-KiT2uRvDJ9GcT09x2L3VbGafTsWceK8jN6UAityYjDeE1vfI&file_name=2010_441%2b+442-01_2010_TT-BNG.pdf",
+      "path": "raw/congbao/1174/2010_441--442-01_2010_TT-BNG.pdf",
+      "sha256": "79578d1d6f5b1a33184e9715a598f98c6be637c165491d38bced3960e5d209a9",
+      "bytes": 1644177,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

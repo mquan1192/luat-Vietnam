@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19081",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2015-tt-bct-19081.htm",
+  "fetched_at": "2026-12-14T11:41:47.402340131Z",
+  "page_sha256": "c3e3ab45225b2c5daa0bd018f81919c7143ce87c873c433b6a90307ed77f1b34",
+  "attrs": {
+    "Công báo": "195 + 196",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2015",
+    "Ngày hiệu lực": "15/02/2016",
+    "Người ký": "VŨ HUY HOÀNG",
+    "Số, ký hiệu": "50/2015/TT-BCT",
+    "Trích yếu": "quy định về nội dung, trình tự, thủ tục lập, thẩm định, phê duyệt, công bố, quản lý quy hoạch phát triển ngành công nghiệp và thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-196-19071.htm",
+  "cong_bao_title": "Công báo số 195 + 196 ngày 2016-02-23",
+  "files": [
+    {
+      "name": "50_2015_TT-BCT(13635).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBYEqEmMf6T8djQ8iFGY5Sse6Pbm3yvXm5sXlYAY9XtPuUNDN0w5I1ayqBdXWKtzC&file_name=50_2015_TT-BCT(13635).pdf",
+      "path": "raw/congbao/19081/50_2015_TT-BCT-13635-.pdf",
+      "sha256": "1dec8de24e78ae57dd500f6a694502cf7354c43301beb53f7471b7eadb4f7fbf",
+      "bytes": 484530,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27442",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2018-tt-bct-27442.htm",
+  "fetched_at": "2026-12-14T07:52:28.998959710Z",
+  "page_sha256": "85b30e29dcbbdbd5812b64152e84988ddc04d4e045869d0211b5427e68b56602",
+  "attrs": {
+    "Công báo": "997 + 998",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "30/2018/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 107/2018/NĐ-CP ngày 15 tháng 8 năm 2018 của Chính phủ về kinh doanh xuất khẩu gạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/997-998-27440.htm",
+  "cong_bao_title": "Công báo số 997 + 998 ngày 2018-10-22",
+  "files": [
+    {
+      "name": "2018_997 + 998_30-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj8dANr9K2HSiL8iSILCZFAH_cKoyZJBfuBzzsxeNMWMqRnu0W3l5Nq4Kq7PCYFADuBTsAc9sTe9HOeGhtgW8aw~~&file_name=2018_997+%2b+998_30-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_997 + 998_30-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj8dANr9K2HSiL8iSILCZFMLwea9eQQ8rplKuSy6O5SmbHQ6LBu0gcCxkjOfRvxgOJopZ0PMwGIRhV36o8YL-oQ~~&file_name=2018_997+%2b+998_30-2018-TT-BCT.doc",
+      "path": "raw/congbao/27442/2018_997---998_30-2018-TT-BCT.doc",
+      "sha256": "bc3382c736708535341597e153f13093eb9a5ecaa69246500cb00741ead91789",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

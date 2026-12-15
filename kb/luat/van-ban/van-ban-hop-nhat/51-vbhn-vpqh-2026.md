@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-18
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-51-vbhn-vpqh-469181.htm
 fetched_at: 2026-12-13T05:40:51.212399427+00:00
+linh_vuc: ["Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"]
 ---
 
 # Văn bản hợp nhất số 51/VBHN-VPQH: hợp nhất Luật Di sản văn hóa
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:40:51.212399427+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Di sản văn hóa |
+| Lĩnh vực (tự phân loại) | Văn hóa, thể thao, du lịch, dân tộc, tôn giáo |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

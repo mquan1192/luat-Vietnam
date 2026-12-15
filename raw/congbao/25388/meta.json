@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25388",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2017-tt-bldtbxh-25388.htm",
+  "fetched_at": "2026-12-14T08:25:39.330156389Z",
+  "page_sha256": "45094634c8e0f7e839907a4c9e8278e612a1ca5b0106702a9dd155c76508d959",
+  "attrs": {
+    "Công báo": "09 + 10",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2017",
+    "Ngày hiệu lực": "29/01/2018",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "29/2017/TT-BLĐTBXH",
+    "Trích yếu": "quy định về liên kết tổ chức thực hiện chương trình đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/09-10-25387.htm",
+  "cong_bao_title": "Công báo số 09 + 10 ngày 2018-01-04",
+  "files": [
+    {
+      "name": "2018_09 + 10_29-2017-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREee8v4-hpcm9oSb1Nah3ITE1URrGlMCAGzHmXW325xnY3h7moSnj1ZYLcCoeCbJGgEaD1w6L6rJ5kuGpI0N6gA~~&file_name=2018_09+%2b+10_29-2017-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2018_09 + 10_29-2017-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREee8v4-hpcm9oSb1Nah3IRR1TJ8uMqnAzjqKvQLxy80eOXxCu10_EaiMaKVH8JxW0XWvTyAIUoSGtKrGlmClbg~~&file_name=2018_09+%2b+10_29-2017-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/25388/2018_09---10_29-2017-TT-BLĐTBXH.doc",
+      "sha256": "82a846ddb82ca93a4050ae62f1f90df0201b85debfba136c7e46e8c3b5dde725",
+      "bytes": 770048,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4490",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2011-tt-byt-4490.htm",
+  "fetched_at": "2026-12-14T13:29:59.515162220Z",
+  "page_sha256": "a55cabcf33bdb4e3c4d04b8214449da66239efc179a3f37e869230fa87879fa4",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/12/2011",
+    "Ngày hiệu lực": "05/02/2012",
+    "Người ký": "CAO MINH QUANG",
+    "Số, ký hiệu": "46/2011/TT-BYT",
+    "Trích yếu": "ban hành nguyên tắc, tiêu chuẩn \"Thực hành tốt nhà thuốc\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-14108.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2012-01-22",
+  "files": [
+    {
+      "name": "2012_109 + 110-46_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCtbMyykfwe4d2Ru7MJ3TXa3gJPPIQSXMR3r5_Kf5TwtPkIWIKY8up588GQfEdTkX&file_name=2012_109+%2b+110-46_2011_TT-BYT.pdf",
+      "path": "raw/congbao/4490/2012_109---110-46_2011_TT-BYT.pdf",
+      "sha256": "e338e680f36046d2a25475be47a79c677cde974c4cddff50485b7956821d1b75",
+      "bytes": 510059,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

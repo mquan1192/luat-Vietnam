@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2015",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-116-2010-tt-btc-2015.htm",
+  "fetched_at": "2026-12-14T12:51:22.541459027Z",
+  "page_sha256": "0d0d775568e19d7bd0171a21b28d27d215eb31075cb878c8f36caa7fddc13e0c",
+  "attrs": {
+    "Công báo": "501+ 502",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/08/2010",
+    "Ngày hiệu lực": "04/08/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "116/2010/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 13 7/2009/TT-BTC ngày 03/7/2009 của Bộ Tài chính hướng dẫn thực hiện một số điều của Quyết định số 33/2009/QĐ- TTg ngày 02/3/2009 của Thủ tướng Chính phủ ban hành cơ chế, chính sách tài chính đối với khu kinh tế cửa khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/501-502-2000.htm",
+  "cong_bao_title": "Công báo số 501+ 502 ngày 2010-08-23",
+  "files": [
+    {
+      "name": "2010_501+ 502-116_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-6MIq13DlMAjMdUcHc-XAsHrJiuPuGR4ZvEpCNSAZbdMxC-gbrPrqqEBujZkkHFr&file_name=2010_501%2b+502-116_2010_TT-BTC.pdf",
+      "path": "raw/congbao/2015/2010_501--502-116_2010_TT-BTC.pdf",
+      "sha256": "a014bbf91b815c248d99cfc106f9816e8b144cd5d7c099aa0ffca586340fcfce",
+      "bytes": 295146,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

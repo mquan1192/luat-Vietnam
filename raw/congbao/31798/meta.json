@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2020-tt-bnv-31798.htm",
+  "fetched_at": "2026-12-14T07:03:08.289431378Z",
+  "page_sha256": "3c4eb293079a8a1dfb6bdc882dfdc7906d7bce3ca57be714a818983e72b1c615",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/07/2020",
+    "Ngày hiệu lực": "05/09/2020",
+    "Người ký": "LÊ VĨNH TÂN",
+    "Số, ký hiệu": "03/2020/TT-BNV",
+    "Trích yếu": "quy định chi tiết về thẩm quyền, trình tự, thủ tục, biện pháp bảo vệ vị trí công tác của người tố cáo là cán bộ, công chức, viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-31795.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2020-08-08",
+  "files": [
+    {
+      "name": "2020_817 + 818_03-2020-TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuPoGXuGCnljaz7unzyju0sdhfYaQPL8f9p08DhCV7ilFFdR16Uni90FyROSoqZf2xcKFBzM8gECCnQZE-_D1Og~~&file_name=2020_817+%2b+818_03-2020-TT-BNV.pdf"
+    },
+    {
+      "name": "2020_817 + 818_03-2020-TT-BNV.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuPoGXuGCnljaz7unzyju0vGCqpy6ZcvXjF7FKI8E4CbKzmgXXnxQXmF1EIeOEGH3vrNcDs8Ox8uAgX307NptSw~~&file_name=2020_817+%2b+818_03-2020-TT-BNV.doc",
+      "path": "raw/congbao/31798/2020_817---818_03-2020-TT-BNV.doc",
+      "sha256": "e6172369406fa715b94ac5453fd9dc51dd76a23f643fcbdf2a7dfbb7915fa99a",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

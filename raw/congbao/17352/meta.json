@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17352",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2012-tt-nhnn-17352.htm",
+  "fetched_at": "2026-12-14T09:50:39.536029797Z",
+  "page_sha256": "419a6a135188f6fc43bfcf011a5482853d28ddce89eccdbed93b13cdbc343cf6",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "31/2012/TT-NHNN",
+    "Trích yếu": "quy định về ngân hàng hợp tác xã."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-17347.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2012-12-14",
+  "files": [
+    {
+      "name": "2012_735 + 736-31_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsUGB3-KoR1HBapH276sjYL9YJO90t8VlEUSKcPw-9z6de12c9AfQjdjvJ4CsyS2f05glUBCZ8-T5gm5mFfVpQg~~&file_name=2012_735+%2b+736-31_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/17352/2012_735---736-31_2012_TT-NHNN.pdf",
+      "sha256": "c3dd15c0ff5270f387b6756802b1bbdfeef11d5104d4bf63f44be4b6780aa8cf",
+      "bytes": 404206,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

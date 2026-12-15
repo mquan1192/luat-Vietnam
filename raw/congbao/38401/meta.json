@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38401",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2022-tt-bldtbxh-38401.htm",
+  "fetched_at": "2026-12-14T06:01:54.657442252Z",
+  "page_sha256": "2545092f058d9e1f66f99501ffcc7b8b4d4780d39b708204a5deb282bd3ee496",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2022",
+    "Ngày hiệu lực": "28/01/2023",
+    "Người ký": "Nguyễn Văn Hồi",
+    "Số, ký hiệu": "26/2022/TT-BLĐTBXH",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và xếp lương viên chức chuyên ngành công tác xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-38397.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2023-01-03",
+  "files": [
+    {
+      "name": "2023_01 + 02_26-2022-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8zH3BhXUb_GOu_Z01hz0XYP9tS8-J4DWJG8wYuiTuFzb_55gbAlQ0hT9lfvsvEVaNc5Wi8dp10aiN12iuDVXfA~~&file_name=2023_01+%2b+02_26-2022-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2023_01 + 02_26-2022-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8zH3BhXUb_GOu_Z01hz0XUWrEms8uqk-bLBL2W1fPUnr_LrDJ-knTp3puRjasVM3EZKMB2HHqy37kn54kKi3wQ~~&file_name=2023_01+%2b+02_26-2022-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/38401/2023_01---02_26-2022-TT-BLĐTBXH.doc",
+      "sha256": "09f325c4114f97a81b160782a502dfb45290a4e487a995710ff9121d323ecd25",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

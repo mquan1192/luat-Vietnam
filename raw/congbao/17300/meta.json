@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17300",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-190-2012-tt-btc-17300.htm",
+  "fetched_at": "2026-12-14T11:54:11.460958882Z",
+  "page_sha256": "ed800869d590551990615dd0e218d001f0a9c8e1a25991f3d7d3db15f02f6999",
+  "attrs": {
+    "Công báo": "725 + 726",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "190/2012/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung Thông tư số 66/2009/TT-BTC ngày 30/3/2009 của Bộ Tài chính quy định chế độ thu, nộp, quản lý và sử dụng lệ phí cấp hộ chiếu, thị thực, giấy tờ về nhập cảnh, xuất cảnh, quá cảnh và cư trú tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/725-726-17296.htm",
+  "cong_bao_title": "Công báo số 725 + 726 ngày 2012-12-05",
+  "files": [
+    {
+      "name": "2012_725 + 726-190_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNYVtfTqHS6h7znASJot5Oy9xFF9Zb82P-u_bDfsSAiOTc5qfxbAyyujgjjByA7pS727mYRwgDHecns6bmyaTow~~&file_name=2012_725+%2b+726-190_2012_TT-BTC.pdf",
+      "path": "raw/congbao/17300/2012_725---726-190_2012_TT-BTC.pdf",
+      "sha256": "a8d5fe65b6009274e74cb2245731e9955787b6ebafa056b48ffc7b3dfc07d178",
+      "bytes": 223884,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

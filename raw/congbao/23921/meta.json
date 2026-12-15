@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23921",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2017-tt-bxd-23921.htm",
+  "fetched_at": "2026-12-14T09:00:25.513591457Z",
+  "page_sha256": "46936753988cea9c1b6cdbd26e367ec996628bad2a308933ecba3726a16e243d",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "PHAN THỊ MỸ LINH",
+    "Số, ký hiệu": "08/2017/TT-BXD",
+    "Trích yếu": "quy định về quản lý chất thải rắn xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-23916.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2017-06-09",
+  "files": [
+    {
+      "name": "2017_425 + 426_08-2017-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtoux6YvgWbtJ2zYoGT_3-nrHSlUx9MxkBuQSQVmyLY9IAfLCWaU3S_kZYV-j0AHeltE6Kfezg1W_F_WFAlGHKQ~~&file_name=2017_425+%2b+426_08-2017-TT-BXD.pdf"
+    },
+    {
+      "name": "2017_425 + 426_08-2017-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtoux6YvgWbtJ2zYoGT_3-iA0CAZ2vDPF7qwuOSntr9G-YW2oXQt76-st7lSrYET2DwLz6i6ElzAt5eL_JlL4aA~~&file_name=2017_425+%2b+426_08-2017-TT-BXD.doc",
+      "path": "raw/congbao/23921/2017_425---426_08-2017-TT-BXD.doc",
+      "sha256": "d12d801bfa852bfa1240246ecf47ba9c205b20ca517aabd62f4c676df9d7d03e",
+      "bytes": 983040,
+      "content_type": "application/msword"
+    }
+  ]
+}

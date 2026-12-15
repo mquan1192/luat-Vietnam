@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25435",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-138-2017-tt-btc-25435.htm",
+  "fetched_at": "2026-12-14T08:24:18.172178364Z",
+  "page_sha256": "7d6d476712817e854a02f8ec5d738f2097d730140e9c55b6551e43e44068fd0b",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2017",
+    "Ngày hiệu lực": "10/02/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "138/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn một số khoản chi phí đặc thù đối với doanh nghiệp kinh doanh xổ số quy định tại Nghị định số 122/2017/NĐ-CP ngày 13 tháng 11 năm 2017 của Chính phủ quy định một số nội dung đặc thù về cơ chế quản lý tài chính và đánh giá hiệu quả hoạt động đối với doanh nghiệp kinh doanh xổ số; Sở Giao dịch Chứng khoán và Trung tâm Lưu ký Chứng khoán Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-25433.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2018-01-14",
+  "files": [
+    {
+      "name": "2018_39 + 40_138-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXmV4odLOk0Bv0ibtZ-VUvkUV1Io7j6aYwqTHWH_rkZc63rC1b2S61iJ3JFdU_B9rSS5m1LaR99WWixRk0y-LqQ~~&file_name=2018_39+%2b+40_138-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_39 + 40_138-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXmV4odLOk0Bv0ibtZ-VUviO411bByAHsPbtTq88YqrZMErdyK_LeYxDzDkDqTcJDeR-1_KNLi9g3SR0hquS21Q~~&file_name=2018_39+%2b+40_138-2017-TT-BTC.doc",
+      "path": "raw/congbao/25435/2018_39---40_138-2017-TT-BTC.doc",
+      "sha256": "ae1ec4aea1e2436778f6fd85d2bce8776053e044f4ba7ada64cca818b6faf439",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

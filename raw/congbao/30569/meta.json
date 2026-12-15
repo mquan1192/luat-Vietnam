@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30569",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2019-tt-bgddt-30569.htm",
+  "fetched_at": "2026-12-14T07:14:14.408156031Z",
+  "page_sha256": "ab7897245f89c189e9866b5523d8ea7a01072de651de0d0fa9c66f616a64d9bc",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "26/2019/TT-BGDĐT",
+    "Trích yếu": "quy định về quản lý, vận hành và sử dụng Hệ thống cơ sở dữ liệu ngành về giáo dục mầm non, giáo dục phổ thông và giáo dục thường xuyên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-30568.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2020-01-31",
+  "files": [
+    {
+      "name": "2020_157 + 158_26-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8NmjDIoy26Ui20uFZTn9bZVvYHwvhbkG_zD4w7gHlgHsTt5a4Gw3makmtAvdYTYAiVCsuGwoInNRp1GiEGJfPQ~~&file_name=2020_157+%2b+158_26-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_157 + 158_26-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8NmjDIoy26Ui20uFZTn9bSmQ-CRW3B8yKrle0pD5yT_cvlwfuo4Xgd15Z9zSaJXwCka92WuMS5LfudzmaHVdIA~~&file_name=2020_157+%2b+158_26-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/30569/2020_157---158_26-2019-TT-BGDĐT.doc",
+      "sha256": "1cf9a28c6517f605946e655558ec2adeda8cd0cac46894e6a8f4f229b1b86bc8",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

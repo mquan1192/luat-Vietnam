@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34548",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-82-2021-tt-btc-34548.htm",
+  "fetched_at": "2026-12-14T06:32:24.352141486Z",
+  "page_sha256": "20f06b3e5ec5eda0089b471c3928dda1552c5d5d2414ad14d3dabf06421a03ed",
+  "attrs": {
+    "Công báo": "849 + 850",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2021",
+    "Ngày hiệu lực": "30/09/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "82/2021/TT-BTC",
+    "Trích yếu": "quy định về giám sát hải quan đối với hàng hóa nhập khẩu chuyển cửa khẩu trong trường hợp hàng hóa nhập khẩu ùn tắc hoặc có nguy cơ ùn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/849-850-34545.htm",
+  "cong_bao_title": "Công báo số 849 + 850 ngày 2021-10-12",
+  "files": [
+    {
+      "name": "2021_849 + 850_82-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5Gld2YXp1MTPX8dabRa2pkIZ4qkzT-TLGPlvGsjxGKDjLM_qt2__QaLG1mcSU7Z_cxyhllLcH9_2mhhWGDVNA~~&file_name=2021_849+%2b+850_82-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_849 + 850_82-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn5Gld2YXp1MTPX8dabRa2hOgCUXPyEdgwQhGZacgnH71shWgZwuB2BEwlVLvJQA6Oqjr67NQfsH96snPfWwlxg~~&file_name=2021_849+%2b+850_82-2021-TT-BTC.doc",
+      "path": "raw/congbao/34548/2021_849---850_82-2021-TT-BTC.doc",
+      "sha256": "28e2bf2c9a18ad5ec694e0361949f8765301f614f7c946f44e3a909ad1a65484",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

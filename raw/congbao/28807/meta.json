@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28807",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2019-tt-bct-28807.htm",
+  "fetched_at": "2026-12-14T07:34:11.050621093Z",
+  "page_sha256": "ea40f7170c91cea6e48f7e09fe7f44e9d0124cb67a1c2f51775780cdb5398728",
+  "attrs": {
+    "Công báo": "383 + 384",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/03/2019",
+    "Ngày hiệu lực": "08/05/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "06/2019/TT-BCT",
+    "Trích yếu": "quy định cửa khẩu nhập khẩu ô tô chở người dưới 16 chỗ ngồi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/383-384-28806.htm",
+  "cong_bao_title": "Công báo số 383 + 384 ngày 2019-04-14",
+  "files": [
+    {
+      "name": "2019_383 + 384_06-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlHWIvq85vVcP7yHqaxGOj6po3LJdtOzDJE7poWtJVf6Iisi2sAkr9KyXq7v_qIIQZ-o_r_7BkMS8hkfFTyBqsg~~&file_name=2019_383+%2b+384_06-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_383 + 384_06-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlHWIvq85vVcP7yHqaxGOjxV9M8ZQq8BSKU5MzvPbO9K0TwE0WPBqTysSN8oSaB113v2qey6fV_AWjZiO2Gi_GA~~&file_name=2019_383+%2b+384_06-2019-TT-BCT.doc",
+      "path": "raw/congbao/28807/2019_383---384_06-2019-TT-BCT.doc",
+      "sha256": "60f8191cebd58093936e64f51ab5cf69900525f90f946c95ccf9354ad8f4f282",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

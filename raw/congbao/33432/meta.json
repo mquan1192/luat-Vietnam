@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33432",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2021-tt-ttcp-33432.htm",
+  "fetched_at": "2026-12-14T06:42:42.372635410Z",
+  "page_sha256": "e68855ccb084979ccd4a14f3b045ada89076e746e47ad64ebe4f9e5549c122c1",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/03/2021",
+    "Ngày hiệu lực": "01/05/2021",
+    "Người ký": "LÊ MINH KHÁI",
+    "Số, ký hiệu": "01/2021/TT-TTCP",
+    "Trích yếu": "quy định quy tắc ứng xử của cán bộ, công chức, viên chức trong ngành Thanh tra và cán bộ, công chức làm công tác tiếp công dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-33430.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2021-03-22",
+  "files": [
+    {
+      "name": "2021_463 + 464_01-2021-TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Wn-WNsEjK21OiBRxsS5kWFLzZ2Bf9--qbR7J9AjWE4x_6S7GUXJVhVg6Iq_jzldgKvfQl7drHSYNw95IBiGzw~~&file_name=2021_463+%2b+464_01-2021-TT-TTCP.pdf"
+    },
+    {
+      "name": "2021_463 + 464_01-2021-TT-TTCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Wn-WNsEjK21OiBRxsS5kZC6hJxi5i-57QtR7ll3nSGolb5DPquR_ouwRVGjMyVqEvP2IZ57nq_OgGHXBm14kA~~&file_name=2021_463+%2b+464_01-2021-TT-TTCP.doc",
+      "path": "raw/congbao/33432/2021_463---464_01-2021-TT-TTCP.doc",
+      "sha256": "ef2c85b832407a2b76ba371b26f1c878a60966536b872f6169abb0e1a2b6d69c",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

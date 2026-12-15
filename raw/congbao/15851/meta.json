@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15851",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2012-tt-bct-15851.htm",
+  "fetched_at": "2026-12-14T13:51:16.894150319Z",
+  "page_sha256": "7bd9bd5929633e7095c77c8409b28b6475a7f307678ebbda41588dc5fe9dde20",
+  "attrs": {
+    "Công báo": "365 + 366",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/04/2012",
+    "Ngày hiệu lực": "05/06/2012",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "09/2012/TT-BCT",
+    "Trích yếu": "quy định về việc lập kế hoạch, báo cáo thực hiện kế hoạch sử dụng năng lượng tiết kiệm và hiệu quả; thực hiện kiểm toán năng lượng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/365-366-15849.htm",
+  "cong_bao_title": "Công báo số 365 + 366 ngày 2012-05-14",
+  "files": [
+    {
+      "name": "2012_365 + 366-09_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvulcHVV8gdSwfa_0wcRvZCzt4nAZpXhhOQLbI2wLBJGl1tOIkteEEaPlsmOwX9HsdHkYSaak6NR4oT74CBsUNA~~&file_name=2012_365+%2b+366-09_2012_TT-BCT.pdf",
+      "path": "raw/congbao/15851/2012_365---366-09_2012_TT-BCT.pdf",
+      "sha256": "431aed98dff7ef0d0b3f50bdf89514c64d9f6072b81107490927e24867cf1356",
+      "bytes": 1815415,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

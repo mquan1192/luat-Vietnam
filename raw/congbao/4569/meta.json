@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4569",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2012-tt-btc-4569.htm",
+  "fetched_at": "2026-12-14T12:29:24.187193538Z",
+  "page_sha256": "7b7ec3d10e809f545813ac1ec5f52000458b59cb6e9314139e2c7c830d1d6f19",
+  "attrs": {
+    "Công báo": "367 + 368",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/04/2012",
+    "Ngày hiệu lực": "07/06/2012",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "63/2012/TT-BTC",
+    "Trích yếu": "sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đặc biệt đối với một số nhóm mặt hàng trong các Biểu thuế nhập khẩu ưu đãi đặc biệt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/367-368-15853.htm",
+  "cong_bao_title": "Công báo số 367 + 368 ngày 2012-05-16",
+  "files": [
+    {
+      "name": "2012_367 + 368-63_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjT9sitnG_DozoNEIfb6bppAyygNfpwko_JCcOqdcRv5nUrOKtnZKoZLILooRSYIe&file_name=2012_367+%2b+368-63_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4569/2012_367---368-63_2012_TT-BTC.pdf",
+      "sha256": "cadfc68d47f73c114453026a91146c1c2bb7c9e5b679861d0394314954f8d624",
+      "bytes": 1077547,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

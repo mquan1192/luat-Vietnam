@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9121",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2013-tt-byt-9121.htm",
+  "fetched_at": "2026-12-14T12:02:58.894973286Z",
+  "page_sha256": "a98f6dd1f4932623696abe33e7b36921da64726ba041e95ada790b1202c86941",
+  "attrs": {
+    "Công báo": "771 + 772",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/10/2013",
+    "Ngày hiệu lực": "15/12/2013",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "32/2013/TT-BYT",
+    "Trích yếu": "hướng dẫn quản lý, theo dõi điều trị người nhiễm HlV và người phơi nhiễm với HIV."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/771-772-9109.htm",
+  "cong_bao_title": "Công báo số 771 + 772 ngày 2013-11-07",
+  "files": [
+    {
+      "name": "2013_771 + 772-32_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpYycd3H101hbJ4yXdrAmxV9z8EmSu_Zp-CAJu4-iPYMD9iKlYla2RWimhMqet_6a&file_name=2013_771+%2b+772-32_2013_TT-BYT.pdf",
+      "path": "raw/congbao/9121/2013_771---772-32_2013_TT-BYT.pdf",
+      "sha256": "068e9dc71aa0d92e34cd84ff426cf12de3066cd38c199eded56ee5feaebc30a2",
+      "bytes": 572994,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30363",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-bgddt-30363.htm",
+  "fetched_at": "2026-12-14T07:18:48.412533735Z",
+  "page_sha256": "143da88281321f14359efbe92ed59c7770fcb13b1efd54a7ef162d38ebc475b0",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2019",
+    "Ngày hiệu lực": "12/02/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "22/2019/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về Hội thi giáo viên dạy giỏi cơ sở giáo dục mầm non; giáo viên dạy giỏi, giáo viên chủ nhiệm lớp giỏi cơ sở giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-30360.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2020-01-10",
+  "files": [
+    {
+      "name": "2020_27 + 28_22-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1ooxES5ilHBVNVNU3IOKpf2ZLieys057Uxif3CNdMMMxQQzhCcUDg2p0DVmtwHsGBudDIJ7ospXfGZrGjhqIHQ~~&file_name=2020_27+%2b+28_22-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_27 + 28_22-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1ooxES5ilHBVNVNU3IOKpZmpb4AjxIElnJOnwqG-6WpHOyMjD4YCaeoW8cfzmJlCCV820qtw9WYEGRq_3QHOxw~~&file_name=2020_27+%2b+28_22-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/30363/2020_27---28_22-2019-TT-BGDĐT.doc",
+      "sha256": "0a90bdfcbe2add036ca3585c5ba4a135110c7fcfb465f9373237d97c056a9064",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

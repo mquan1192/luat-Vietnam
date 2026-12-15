@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21366",
+  "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-46-vbhn-nhnn-21366.htm",
+  "fetched_at": "2026-12-14T09:34:50.686373697Z",
+  "page_sha256": "a311d8f42a4b5c5454d6bc37e090ff6d12e119d3a439ab0427ea8479649fa295",
+  "attrs": {
+    "Công báo": "1205+1206",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Văn bản hợp nhất",
+    "Ngày ban hành": "09/11/2016",
+    "Ngày hiệu lực": "",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "46/VBHN-NHNN",
+    "Trích yếu": "hợp nhất Thông tư quy định về hoạt động thẻ ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12051206-21360.htm",
+  "cong_bao_title": "Công báo số 1205+1206 ngày 2016-11-25",
+  "files": [
+    {
+      "name": "46_VBHN-NHNN(15876).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgWh_Lj5hMr7NndkGgP642Qgs4BBBP7s4PGdMV1YhDyurh5efPlsugsuG2dhJaLJM&file_name=46_VBHN-NHNN(15876).pdf",
+      "path": "raw/congbao/21366/46_VBHN-NHNN-15876-.pdf",
+      "sha256": "03d6cbe1953fbc07cb6775e1a2ddd1789a9a3d738e4350c860da4ebb24d714f7",
+      "bytes": 865191,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

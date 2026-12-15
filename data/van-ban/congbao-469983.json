@@ -2022,5 +2022,16 @@
         "| Nơi nhận: - Như trên; - Lưu: | NGƯỜI CHỊU TRÁCH NHIỆM TRƯỚC PHÁP LUẬT/ NGƯỜI ĐƯỢC ỦY QUYỀN HỢP PHÁP (Ký, ghi rõ họ tên, chức danh và đóng dấu/ký số) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "122/2025/QH15",
+      "id": "congbao-468683"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2440",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2014-tt-bkhcn-2440.htm",
+  "fetched_at": "2026-12-14T12:36:56.867420403Z",
+  "page_sha256": "eb68988c792eb15477e2c87ec96cafdde553cac3717c99a03c96217dde341e7b",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "26/01/2015",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "35/2014/TT-BKHCN",
+    "Trích yếu": "quy định về giám định tư pháp trong hoạt động khoa học và công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-2431.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2015-01-03",
+  "files": [
+    {
+      "name": "2015_07 + 08-35_2014_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_Xst9x0VZmQJjw3Zz7TRbfROKKelnxcRJERxBwEyQNS9b3FywdWGLRQJXWzpnpO1&file_name=2015_07+%2b+08-35_2014_TT-BKHCN.pdf",
+      "path": "raw/congbao/2440/2015_07---08-35_2014_TT-BKHCN.pdf",
+      "sha256": "c67d07587a7e8b6da38916cba24840ad75404d639ee2af625171c4190b3888b9",
+      "bytes": 406159,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

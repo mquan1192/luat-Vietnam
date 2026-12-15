@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1405",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2013-tt-btp-1405.htm",
+  "fetched_at": "2026-12-14T13:34:29.219570225Z",
+  "page_sha256": "0a405f31539a32c7ff72feeb2b59d56d61755201f470a552020feccde06dfa03",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/01/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN THÚY HIỀN",
+    "Số, ký hiệu": "02/2013/TT-BTP",
+    "Trích yếu": "ban hành Bộ Tiêu chuẩn đánh giá chất lượng vụ việc trợ giúp pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-1403.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2013-01-27",
+  "files": [
+    {
+      "name": "2013_57 + 58-02_2013_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRq2gZGGOp3-nhu-fP0dOGK1xQW62TPcFLknpmwNhOoBpk5ylYzC4iavTktUg9gYkQ&file_name=2013_57+%2b+58-02_2013_TT-BTP.pdf",
+      "path": "raw/congbao/1405/2013_57---58-02_2013_TT-BTP.pdf",
+      "sha256": "8e0558abdc65d923a99a62b7bf821c549e8496b4c59cccf9f9f4ca631211799f",
+      "bytes": 384132,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

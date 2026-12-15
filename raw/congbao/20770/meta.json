@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20770",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-125-2016-tt-btc-20770.htm",
+  "fetched_at": "2026-12-14T09:40:42.790001581Z",
+  "page_sha256": "a8f2ae4f9a5a5bbebc43bac59ca402c523e70d5143ae00439dcb79adc7d5fff4",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/08/2016",
+    "Ngày hiệu lực": "20/09/2016",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "125/2016/TT-BTC",
+    "Trích yếu": "sửa đổi Thông tư số 33/2016/ TT-BTC ngày 25/02/2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Mỹ Lộc quốc lộ 21B, tỉnh Nam Định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-20761.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2016-09-09",
+  "files": [
+    {
+      "name": "125_2016_TT-BTC(15269).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREfSGDQY3O50y-Oq1EeUwUR_c0G0SJzukb2b0D5jCrc_vYHo2PQIKtYkfo8UE5mg4&file_name=125_2016_TT-BTC(15269).pdf",
+      "path": "raw/congbao/20770/125_2016_TT-BTC-15269-.pdf",
+      "sha256": "fcae43b3a2fd25f7fecedebf4a4f897417f0ce94051b1dd66523a575d3059e65",
+      "bytes": 287404,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

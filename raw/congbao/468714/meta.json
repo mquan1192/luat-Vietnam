@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468714",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-152-2025-tt-btc-468714.htm",
+  "fetched_at": "2026-12-14T04:39:26.927758981Z",
+  "page_sha256": "552125b4019b25a3c79595b416d8d175834b97d90aa81425cc0b73c2c376050b",
+  "attrs": {
+    "Công báo": "51",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "01/01/2026",
+    "Người ký": "Nguyễn Đức Tâm",
+    "Số, ký hiệu": "152/2025/TT-BTC",
+    "Trích yếu": "Hướng dẫn kế toán cho các hộ kinh doanh, cá nhân kinh doanh"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-46949.htm",
+  "cong_bao_title": "Công báo số 51 ngày 2026-01-23",
+  "files": [
+    {
+      "name": "2026_51_152/2025/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZWVVADn1TSAooR7GnX8pKYqmNJOe6Hpcywyolp7v-jXqtiFxIWEvoxEMM8460xJxkt-HTA5hjIHVOihwkrssxg~~&file_name=2026_51_152%2f2025%2fTT-BTC.docx",
+      "path": "raw/congbao/468714/2026_51_152-2025-TT-BTC.docx",
+      "sha256": "95c3f4eebf6027e37078af36dc68c4b5a05156441a5a4a41b31a810c74cef11a",
+      "bytes": 89679,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_51_152/2025/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwZWVVADn1TSAooR7GnX8pKbd093NJsf2i01qC53PNuX7eQjBE-jbTkITxFQzln08M6vx4K0NSFQjSXh0sPLz9Bg~~&file_name=2026_51_152%2f2025%2fTT-BTC.pdf"
+    }
+  ]
+}

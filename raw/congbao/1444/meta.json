@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1444",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2010-tt-bnv-1444.htm",
+  "fetched_at": "2026-12-14T14:40:10.780049416Z",
+  "page_sha256": "1ff6c3f007a87a51af47f70e3c0ded499b72f52137672403c0b254ec23174e76",
+  "attrs": {
+    "Công báo": "451+ 452",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2010",
+    "Ngày hiệu lực": "09/09/2010",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "06/2010/TT-BNV",
+    "Trích yếu": "quy định chức danh, mã số các ngạch viên chức Trợ giúp viên pháp lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-1427.htm",
+  "cong_bao_title": "Công báo số 451+ 452 ngày 2010-08-09",
+  "files": [
+    {
+      "name": "2010_451+ 452-06_2010_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy6w7CszqVX98x_uQ3YM5G3LgwKN8M2LKKJND7VZMykwfb8HOJDSo8SPshhLePYga&file_name=2010_451%2b+452-06_2010_TT-BNV.pdf",
+      "path": "raw/congbao/1444/2010_451--452-06_2010_TT-BNV.pdf",
+      "sha256": "7afe1ced2485912cf7a6108e3ac2701b6ac1dec5eb7041889c9de336e7606274",
+      "bytes": 271061,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

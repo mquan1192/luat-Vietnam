@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468833",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-100-2025-tt-bnnmt-468833.htm",
+  "fetched_at": "2026-12-14T04:38:04.046839768Z",
+  "page_sha256": "b7ce66ea41d71fe53683f592f81cca57d15520c62ca44928957dc81756d7aafb",
+  "attrs": {
+    "Công báo": "86",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "15/02/2026",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "100/2025/TT-BNNMT",
+    "Trích yếu": "Ban hành định mức kinh tế - kỹ thuật công tác điều tra, đánh giá khoáng sản cát, sỏi lòng sông, lòng hồ"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/86-46984.htm",
+  "cong_bao_title": "Công báo số 86 ngày 2026-02-05",
+  "files": [
+    {
+      "name": "2026_86_100/2025/TT-BNNMT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwKD_U4zqAYkzLC08vqsfr4Xs-WZaekyx3ZsgblfL835dnO38NwRapeI84zt5_jo5z&file_name=2026_86_100%2f2025%2fTT-BNNMT.docx",
+      "path": "raw/congbao/468833/2026_86_100-2025-TT-BNNMT.docx",
+      "sha256": "68935111784841c011ac79d385c5f71294be9aae4708f844558a4b639f3a3317",
+      "bytes": 718708,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_86_100/2025/TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwKssalDh2Ac78UrHDMNbm5ydlQ4D7-JAfSMSJ2CM71Giz_ix_L8llDB_CXmsQ6b5A&file_name=2026_86_100%2f2025%2fTT-BNNMT.pdf"
+    }
+  ]
+}

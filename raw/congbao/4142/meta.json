@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4142",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-03-2014-ttlt-btp-nhnnvn-4142.htm",
+  "fetched_at": "2026-12-14T14:58:26.151415206Z",
+  "page_sha256": "ed4ebeb4acbc0955d50344515bacbc398c6aa1e7a576dbd9bf139456845070f5",
+  "attrs": {
+    "Công báo": "165 + 166",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM - BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "17/01/2014",
+    "Ngày hiệu lực": "05/03/2014",
+    "Người ký": "ĐẶNG THANH BÌNH - ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "03/2014/TTLT-BTP-NHNNVN",
+    "Trích yếu": "hướng dẫn việc xác minh điều kiện thi hành án của Thừa phát lại tại các tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/165-166-4137.htm",
+  "cong_bao_title": "Công báo số 165 + 166 ngày 2014-02-03",
+  "files": [
+    {
+      "name": "2014_165 + 166-03_2014_TTLT-BTP-NHNNVN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6fP_mt92gJQ-JCYZt8ngBuzmQkx5g8f7UKenxhiMtYePJbNvwGKji9kOm-KHsjktaWVuPK6-S6MTejp3pw1hvw~~&file_name=2014_165+%2b+166-03_2014_TTLT-BTP-NHNNVN.pdf",
+      "path": "raw/congbao/4142/2014_165---166-03_2014_TTLT-BTP-NHNNVN.pdf",
+      "sha256": "fdf9bd8bb635bec3bcc7b214ebc5ca833ea80d4550b3c206e189736ff1440247",
+      "bytes": 297013,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470109",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-98-2026-tt-bca-470109.htm",
+  "fetched_at": "2026-12-14T04:25:05.964661975Z",
+  "page_sha256": "29144ea626987c9594824d043f87ed0fd8569d6c8867f8d7cc0ec8b7eb07bb81",
+  "attrs": {
+    "Công báo": "449",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/06/2026",
+    "Ngày hiệu lực": "01/07/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "98/2026/TT-BCA",
+    "Trích yếu": "Quy định trình tự, thủ tục nhận xét, đánh giá và xếp loại chấp hành án phạt tù cho phạm nhân"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-47378.htm",
+  "cong_bao_title": "Công báo số 449 ngày 2026-07-28",
+  "files": [
+    {
+      "name": "2026_449_98/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB8Po6FcV1IByJhAA70jSSeIxjNfdvPvj_2X7BfXMZJR2oZWmZ8seU1Umn0CMIcnMHRyA-fiQ43oSdlKWkqy8Dw~~&file_name=2026_449_98%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/470109/2026_449_98-2026-TT-BCA.docx",
+      "sha256": "60c2046c609bcfc292e27bae9bb1da24c66876acf1ddf0cd1da7ef0b9edf0e21",
+      "bytes": 64418,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_449_98/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwB8Po6FcV1IByJhAA70jSScmyBy2ptylgjsfo1jYY0vIA7HfW1UV1BE3nbGkQiqEElkU5tqCO9c1KwcIDXxFqdQ~~&file_name=2026_449_98%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

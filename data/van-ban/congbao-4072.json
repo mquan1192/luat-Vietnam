@@ -46,5 +46,25 @@
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "11/2013/TT"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "34/2010/NĐ-CP"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "71/2012/NĐ-CP",
+      "id": "congbao-3343"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

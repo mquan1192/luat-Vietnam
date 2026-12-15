@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46806",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2025-tt-bct-46806.htm",
+  "fetched_at": "2026-12-14T04:44:08.657383009Z",
+  "page_sha256": "759f8223772582a567905ef99e005e596872b0364348cdc8f0df8bc3dbbd6515",
+  "attrs": {
+    "Công báo": "1717 + 1718",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/12/2025",
+    "Ngày hiệu lực": "01/06/2026",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "59/2025/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về Công trình thủy điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1717-1718-46803.htm",
+  "cong_bao_title": "Công báo số 1717 + 1718 ngày 2025-12-25",
+  "files": [
+    {
+      "name": "2025_1717 + 1718_59-2025-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvmPKXvgqJrttd1MbAeIkj1REE7A0REzvdAqJ8r0GoLbJnG8Vpolt1lg4DoltLDrvawQnT7UOZE6f8nbPoc6T8Q~~&file_name=2025_1717+%2b+1718_59-2025-TT-BCT.pdf"
+    },
+    {
+      "name": "2025_1717 + 1718_59-2025-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvmPKXvgqJrttd1MbAeIkj2fiwR06BptQaSHVCxLkbN2juLGBqTDSopax-fYG9aciUGu8oRzQps4Wn4MxjUJKfQ~~&file_name=2025_1717+%2b+1718_59-2025-TT-BCT.doc",
+      "path": "raw/congbao/46806/2025_1717---1718_59-2025-TT-BCT.doc",
+      "sha256": "c3de6705ea7ab433cb91dcdc948909db48de683dcb11be910efa6f5eb300b18e",
+      "bytes": 1835520,
+      "content_type": "application/msword"
+    }
+  ]
+}

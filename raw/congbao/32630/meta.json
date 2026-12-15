@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32630",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2020-tt-tandtc-32630.htm",
+  "fetched_at": "2026-12-14T06:56:11.608752899Z",
+  "page_sha256": "78e3d5d2ca8ad2052f96208318d98cd00053c6d1f61ef7fca1e0abce0139c65f",
+  "attrs": {
+    "Công báo": "1177 + 1178",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "02/2020/TT-TANDTC",
+    "Trích yếu": "quy định chi tiết về trách nhiệm của Tòa án nhân dân trong hoạt động hòa giải, đối thoại tại Tòa án."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1177-1178-32628.htm",
+  "cong_bao_title": "Công báo số 1177 + 1178 ngày 2020-12-22",
+  "files": [
+    {
+      "name": "2020_1177 + 1178_02-2020-TT-TANDTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJkWSdfrh8px36anNGrLnBkxyVhQu39dP39pAxa-OEsqX697R84aNw54b_KVyqHxKuhTSpUMPIMtBQuqvtAo7cw~~&file_name=2020_1177+%2b+1178_02-2020-TT-TANDTC.pdf"
+    },
+    {
+      "name": "2020_1177 + 1178_02-2020-TT-TANDTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJkWSdfrh8px36anNGrLnBiUgTrNCpQN-v2IpbwQqM9FLdB5E_6BMSLx7e8M3F0ofNAES5nXLb4_QBh_CqKmOxQ~~&file_name=2020_1177+%2b+1178_02-2020-TT-TANDTC.doc",
+      "path": "raw/congbao/32630/2020_1177---1178_02-2020-TT-TANDTC.doc",
+      "sha256": "941a7d72127ac332a1f48d22e81f8d56e2daa37fd96b33b08a95d59b5496f8a6",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

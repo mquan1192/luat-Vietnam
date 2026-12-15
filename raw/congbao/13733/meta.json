@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13733",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-175-2011-tt-btc-13733.htm",
+  "fetched_at": "2026-12-14T13:58:31.190745213Z",
+  "page_sha256": "bcb04014b61a931c6a0a336e98e0a99dae47ba80493210f0d638187f47f1c069",
+  "attrs": {
+    "Công báo": "647 + 648",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2011",
+    "Ngày hiệu lực": "19/01/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "175/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn kế toán áp dụng đối với Doanh nghiệp môi giới bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/647-648-13722.htm",
+  "cong_bao_title": "Công báo số 647 + 648 ngày 2011-12-25",
+  "files": [
+    {
+      "name": "2011_647 + 648-175_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2KJk8djmCPas76i-Lf-xozjnKlBzIK5W9vvte-f__lX6hGl-DSag3dHiLPK5IstBGK1-lJWosM9OVWWt-PRvCw~~&file_name=2011_647+%2b+648-175_2011_TT-BTC.pdf",
+      "path": "raw/congbao/13733/2011_647---648-175_2011_TT-BTC.pdf",
+      "sha256": "d21eb1d9a01a761f7d20c74a46b074c96779cf77a3bbd202b5cef1363715c0cd",
+      "bytes": 769868,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

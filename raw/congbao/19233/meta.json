@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19233",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2016-tt-nhnn-19233.htm",
+  "fetched_at": "2026-12-14T11:30:52.367430084Z",
+  "page_sha256": "bb9afa4c8e25924f5a45602c1f1675ccfbdd3b691e4f6520d47165d4029a367d",
+  "attrs": {
+    "Công báo": "239 + 240",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/02/2016",
+    "Ngày hiệu lực": "15/04/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "03/2016/TT-NHNN",
+    "Trích yếu": "hướng dẫn một số nội dung về quản lý ngoại hối đối với việc vay, trả nợ nước ngoài của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/239-240-19232.htm",
+  "cong_bao_title": "Công báo số 239 + 240 ngày 2016-03-21",
+  "files": [
+    {
+      "name": "03_2016_TT-NHNN(13779).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbhrGeYBM1RSFrTmLYQfLRztEb4eKo1MYj6Ehod-nk7MzJmcGKtrWa6g2dox-6xWt&file_name=03_2016_TT-NHNN(13779).pdf",
+      "path": "raw/congbao/19233/03_2016_TT-NHNN-13779-.pdf",
+      "sha256": "5083a7fc7662039fde42c0fac2cbfa962c4fb111273310e03db7d9a344253aa4",
+      "bytes": 666741,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

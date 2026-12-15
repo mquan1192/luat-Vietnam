@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4877",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2012-tt-btc-4877.htm",
+  "fetched_at": "2026-12-14T12:25:01.501291502Z",
+  "page_sha256": "d480a311052a9f332a2a62f34764f875d458239bddb3c1fdc25d6883827c17fe",
+  "attrs": {
+    "Công báo": "169 + 170",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2012",
+    "Ngày hiệu lực": "01/04/2012",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "15/2012/TT-BTC",
+    "Trích yếu": "ban hành mẫu tờ khai hàng hóa xuất khẩu, nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/169-170-14594.htm",
+  "cong_bao_title": "Công báo số 169 + 170 ngày 2012-02-23",
+  "files": [
+    {
+      "name": "2012_169 + 170-15_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbvheQxpBv91HBBIyXhqs2V0iPhsYqdZqnRLcvULFWt41m-sf8uAUHVHN-NPh2NN_&file_name=2012_169+%2b+170-15_2012_TT-BTC.pdf",
+      "path": "raw/congbao/4877/2012_169---170-15_2012_TT-BTC.pdf",
+      "sha256": "80b9e8deb420a4c8110cac8c7fb2df05148d535a60d55120b7fd42d0a600235e",
+      "bytes": 499992,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

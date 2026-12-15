@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "2429",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2014-tt-bkhcn-2429.htm",
+  "fetched_at": "2026-12-14T12:43:59.886758621Z",
+  "page_sha256": "d080771c24aeada48a9eccfbf1088b4b6ea190acec892b30ec6131a4da369ace",
+  "attrs": {
+    "Công báo": "03 + 04 , 05 + 06",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/11/2014",
+    "Ngày hiệu lực": "20/12/2014",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "33/2014/TT-BKHCN",
+    "Trích yếu": "Ban hành quy chế quản lý nhiệm vụ khoa học và công nghệ cấp Bộ của Bộ Khoa học và Công nghệ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-2425.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2015-01-02",
+  "files": [
+    {
+      "name": "2015_03 + 04-33_2014_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5xzonUFeNessslY9FOQD7tu-827qGzm-tnc2e9SMkThfdkyhMycSEwAXv6b6aebR&file_name=2015_03+%2b+04-33_2014_TT-BKHCN.pdf",
+      "path": "raw/congbao/2429/2015_03---04-33_2014_TT-BKHCN.pdf",
+      "sha256": "2162068fa5bcd309b07b0bb77dfada6f23cb5d53cc191aad17dba2b9d1318860",
+      "bytes": 1631309,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_05 + 06-33_2014_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuOTcDhPOrZux3YxSfVIB4zoyJmlycjZNoUqD0KPM8wCVcc7cUnD1HeBScbHuYv1X&file_name=2015_05+%2b+06-33_2014_TT-BKHCN.pdf",
+      "path": "raw/congbao/2429/2015_05---06-33_2014_TT-BKHCN.pdf",
+      "sha256": "58255b1c869837c538cbc05cf808d99ea07cbd72bc5f1efff496760745be566d",
+      "bytes": 1456386,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

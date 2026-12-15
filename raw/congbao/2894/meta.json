@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2894",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2012-tt-bgddt-2894.htm",
+  "fetched_at": "2026-12-14T12:28:28.342244516Z",
+  "page_sha256": "25ea9eb08ac1dee180e1e237f8e5a6db4a6151ef49e3ab0dee5153c82c80259c",
+  "attrs": {
+    "Công báo": "265 + 266",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/03/2012",
+    "Ngày hiệu lực": "20/04/2012",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "10/2012/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế thi tốt nghiệp trung học phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/265-266-15093.htm",
+  "cong_bao_title": "Công báo số 265 + 266 ngày 2012-03-19",
+  "files": [
+    {
+      "name": "2012_265 + 266-10_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk4Did4ngmrRv6I2AdJEijOt8Aza5XUTJAhpvROUwzfYBB8lzb8nMwOVyu28tyGTgS-PTtRaNq67xRep3P43lAA~~&file_name=2012_265+%2b+266-10_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/2894/2012_265---266-10_2012_TT-BGDĐT.pdf",
+      "sha256": "a7c1f614276531a44c3eebfed19a0ab4c9cd1a68b88c0bba66d467f16476d3e3",
+      "bytes": 546293,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

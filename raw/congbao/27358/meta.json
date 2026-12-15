@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27358",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2018-tt-byt-27358.htm",
+  "fetched_at": "2026-12-14T07:54:32.291313497Z",
+  "page_sha256": "8ad95c168b6b00f3ea1a342ef22024092cc478e392b93de4b1a9a9bdb807adfe",
+  "attrs": {
+    "Công báo": "953 + 954",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/09/2018",
+    "Ngày hiệu lực": "01/11/2018",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "23/2018/TT-BYT",
+    "Trích yếu": "quy định việc thu hồi và xử lý thực phẩm không bảo đảm an toàn thuộc thẩm quyền quản lý của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/953-954-27355.htm",
+  "cong_bao_title": "Công báo số 953 + 954 ngày 2018-10-05",
+  "files": [
+    {
+      "name": "2018_953 + 954_23-2018-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnlMglCPcy96aaaXs3qjEGRxbyYu5_ATdEJcpHk9wgxNmd8p5WjOZ6TRxuiBrj_Erys77kIaLuB9fZJUsmYaB6w~~&file_name=2018_953+%2b+954_23-2018-TT-BYT.pdf"
+    },
+    {
+      "name": "2018_953 + 954_23-2018-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnlMglCPcy96aaaXs3qjEGfy1UFC-_IxBcePie635wgWBQsU4EwiMW97hHxqZsFGp7uMDezifLsNuClU7dDaqQQ~~&file_name=2018_953+%2b+954_23-2018-TT-BYT.doc",
+      "path": "raw/congbao/27358/2018_953---954_23-2018-TT-BYT.doc",
+      "sha256": "17cdcd5bccbba9245789c361e4348bf3e01be73783954d82bd39c4cc18a28ba2",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2412",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-68-2013-tt-bca-2412.htm",
+  "fetched_at": "2026-12-14T13:09:36.616704491Z",
+  "page_sha256": "e6c9d3b0214035156305c77a256a2e0107951b083885dd6a9d9f8bdb1c1d2822",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2013",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "ĐẠI TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "68/2013/TT-BCA",
+    "Trích yếu": "hướng dẫn xử lý khiếu nại, kiến nghị, phản ánh; giải quyết khiếu nại và quản lý công tác giải quyết khiếu nại trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-2391.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2014-01-14",
+  "files": [
+    {
+      "name": "2014_105 + 106-68_2013_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyVFhg04wGTXmqHjxyo6Xj_zsYIR0AmpRg8ot-PV4Is_7LxUTKXo_RQBQYgKodr3y&file_name=2014_105+%2b+106-68_2013_TT-BCA.pdf",
+      "path": "raw/congbao/2412/2014_105---106-68_2013_TT-BCA.pdf",
+      "sha256": "3233571935b62670431692ffcece05f3e2b55accd610bbb7e20308fd2b88c24d",
+      "bytes": 385316,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

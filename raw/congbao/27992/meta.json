@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27992",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2018-tt-nhnn-27992.htm",
+  "fetched_at": "2026-12-14T07:39:56.068131665Z",
+  "page_sha256": "94fe0ac2f06306147f6cc1000b8e0951dab3a2c4b8fd68f15e8a5826f2e16611",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "41/2018/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 19/2016/TT-NHNN ngày 30 tháng 6 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về hoạt động thẻ ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-27989.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2019-01-09",
+  "files": [
+    {
+      "name": "2019_33 + 34_41-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZK0HaAaW3_dsttWZvxZCQZDfOtEhO72YiG02n9Q3opu_i-JvClSUDiOkMSxC7Q5tUBJpVLQtSO5Hez6QmNpNRg~~&file_name=2019_33+%2b+34_41-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_33 + 34_41-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZK0HaAaW3_dsttWZvxZCQbM4hiB6HmQrx7zwO2wPqtMeLp1gU9Mos6Mv4DXL_kAowrGf-a7HxJe74GBFCs_0fA~~&file_name=2019_33+%2b+34_41-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27992/2019_33---34_41-2018-TT-NHNN.doc",
+      "sha256": "9d106e386cfa87e7a7dc511df3fc3ae89b4cdf2dcfd653af1b862c9a26212de0",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

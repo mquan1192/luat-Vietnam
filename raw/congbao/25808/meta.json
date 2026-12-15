@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25808",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2017-tt-bldtbxh-25808.htm",
+  "fetched_at": "2026-12-14T08:21:57.356107561Z",
+  "page_sha256": "7976865229b716758a20ad95c2cdb43c0258ff4b515cfdd7dd477b90e6b7a421",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "12/02/2018",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "36/2017/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Danh mục ngành, nghề học nặng nhọc, độc hại, nguy hiểm trình độ trung cấp, trình độ cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-25807.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2018-02-07",
+  "files": [
+    {
+      "name": "2018_351 + 352_36-2017-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY4VGegE_EmnWtWD-7CPS3tDMO5dkhRF4U6KoilscNrnLVzDlI9FlmFKRJpLPWTEclEpxrcO46u-YmZ5GLVaOyA~~&file_name=2018_351+%2b+352_36-2017-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2018_351 + 352_36-2017-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRY4VGegE_EmnWtWD-7CPS3tnoGmecr-6kTTTgkt0-zn3Y2N7f6aZx4BizckWILLx0aPpHUWL4jYWWyHgKfHJjQQ~~&file_name=2018_351+%2b+352_36-2017-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/25808/2018_351---352_36-2017-TT-BLĐTBXH.doc",
+      "sha256": "e17a52c4439cc681a6d1fd484495ba43edeb8896103e9b0e40462edf0e24871b",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

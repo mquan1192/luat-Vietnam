@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32914",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2020-tt-nhnn-32914.htm",
+  "fetched_at": "2026-12-14T06:45:39.319577682Z",
+  "page_sha256": "667f332d6cc791830ffb98d8ca0cbeaf9eae307494f9c3fdbdb105c3e51b75e9",
+  "attrs": {
+    "Công báo": "63 + 64",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "01/04/2021",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "21/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 37/2016/TT-NHNN ngày 30 tháng 12 năm 2016 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về việc quản lý, vận hành và sử dụng Hệ thống Thanh toán điện tử liên ngân hàng Quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/63-64-32912.htm",
+  "cong_bao_title": "Công báo số 63 + 64 ngày 2021-01-17",
+  "files": [
+    {
+      "name": "2021_63 + 64_21-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ3kFy5XQ7-TPtU0jjLrKkROIcfDev8StYJ_YW3JdU2_i5xJxXm4bDtd4vAZaA06qUFrVlQuB-y_YdTTLJDHGFg~~&file_name=2021_63+%2b+64_21-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2021_63 + 64_21-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ3kFy5XQ7-TPtU0jjLrKkbYdxQxPNU0IyyuEWxDLyNzeA2FGrk5kn2DiZkZw8tf4-KuXm7MSABL7MOF0Vi2KTA~~&file_name=2021_63+%2b+64_21-2020-TT-NHNN.doc",
+      "path": "raw/congbao/32914/2021_63---64_21-2020-TT-NHNN.doc",
+      "sha256": "8e359670567c33716e77cadf72fb992fcd012a7f8eaf70fc0abafd690b2ab8c7",
+      "bytes": 1064960,
+      "content_type": "application/msword"
+    }
+  ]
+}

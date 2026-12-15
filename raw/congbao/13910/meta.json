@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13910",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2015-tt-nhnn-13910.htm",
+  "fetched_at": "2026-12-14T12:03:05.439469008Z",
+  "page_sha256": "68bed1bee4ff7bc45712f0d10fdb4ee0212e8893257758d9d98b9fd2704ce54e",
+  "attrs": {
+    "Công báo": "657 + 658",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2015",
+    "Ngày hiệu lực": "09/08/2015",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "07/2015/TT-NHNN",
+    "Trích yếu": "quy định về bảo lãnh ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/657-658-13894.htm",
+  "cong_bao_title": "Công báo số 657 + 658 ngày 2015-07-08",
+  "files": [
+    {
+      "name": "2015_657 + 658-07_2015_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3E4kEcqNBInqViKZJZ8gCn8anhas8Ad5KAo-gdh_52_u-ZPnvqGBuEaYXubik2D_rS3FT2T-aEC4rR8m90PSYQ~~&file_name=2015_657+%2b+658-07_2015_TT-NHNN.pdf",
+      "path": "raw/congbao/13910/2015_657---658-07_2015_TT-NHNN.pdf",
+      "sha256": "bbc1847392aaec9052aceb2b28a3afdfbea5c8035e5c48361eeb52bc2847e0ff",
+      "bytes": 402912,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19651",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2016-tt-bct-19651.htm",
+  "fetched_at": "2026-12-14T11:29:15.009105465Z",
+  "page_sha256": "b034a1c3ce1deaf80adc0a7d535d2cd95dc2f0f47604a027c509b1617444b301",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/05/2016",
+    "Ngày hiệu lực": "15/05/2016",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "03/2016/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 19/2016/NĐ-CP ngày 22 tháng 3 năm 2016 của Chính phủ về kinh doanh khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-19650.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2016-05-24",
+  "files": [
+    {
+      "name": "03_2016_TT-BCT(14161).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBOWl7BTkLPneuvD6bUtVVmzOe4u4bfJWY2p4gNrvURpgMiznRn-3hKvI1Wcdx94i&file_name=03_2016_TT-BCT(14161).pdf",
+      "path": "raw/congbao/19651/03_2016_TT-BCT-14161-.pdf",
+      "sha256": "fa0b342cde6d30c431f52eafc1296370180c3cf1ce71ebc9f40b768f2e7cd45b",
+      "bytes": 486220,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

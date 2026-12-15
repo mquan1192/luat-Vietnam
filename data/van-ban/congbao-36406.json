@@ -612,5 +612,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "115/2018/NĐ-CP",
+      "id": "congbao-27230"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "117/2020/NĐ-CP",
+      "id": "congbao-32160"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

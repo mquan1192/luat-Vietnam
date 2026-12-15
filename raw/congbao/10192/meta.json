@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10192",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2011-tt-btnmt-10192.htm",
+  "fetched_at": "2026-12-14T14:30:29.563692418Z",
+  "page_sha256": "56d63ea1ec3f13d0edd6e1bfcb9fbae6da4a7c7df6c0c89a3a591d9d1baa587f",
+  "attrs": {
+    "Công báo": "289 + 290",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/04/2011",
+    "Ngày hiệu lực": "10/06/2011",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "11/2011/TT-BTNMT",
+    "Trích yếu": "sửa đổi, bổ sung Quy chế giao nộp, lưu trữ, bảo quản, khai thác tư liệu khí tượng thủy văn; Quy chế quản lý chất lượng phương tiện đo chuyên ngành khí tượng thủy văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/289-290-10178.htm",
+  "cong_bao_title": "Công báo số 289 + 290 ngày 2011-05-18",
+  "files": [
+    {
+      "name": "2011_289 + 290-11_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjJzWXqO095NvCiEVEqry7XP5ZQBoX2uPf-T_W3_fRebm7CDHrVNRCHUecYSti_TjQQOfQQcC-BhCwZg9bZ8zWg~~&file_name=2011_289+%2b+290-11_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/10192/2011_289---290-11_2011_TT-BTNMT.pdf",
+      "sha256": "85b7ccf524b9daeae286eb40161b9faf164b6a38559f5a490669a02a90e48670",
+      "bytes": 349019,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

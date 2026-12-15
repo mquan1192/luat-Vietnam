@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "5779",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2014-tt-btnmt-5779.htm",
+  "fetched_at": "2026-12-14T13:06:11.532757856Z",
+  "page_sha256": "26753ac103457fa1800ad6f4e9367edbfdd85657e68380f88c63a63d78fa03d6",
+  "attrs": {
+    "Công báo": "239 + 240 , 241 + 242 , 243 + 244",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/01/2014",
+    "Ngày hiệu lực": "10/03/2014",
+    "Người ký": "CHU PHẠM NGỌC HIỂN",
+    "Số, ký hiệu": "02/2014/TT-BTNMT",
+    "Trích yếu": "quy định Chế độ báo cáo thống kê ngành tài nguyên và môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/239-240-5778.htm",
+  "cong_bao_title": "Công báo số 239 + 240 ngày 2014-03-02",
+  "files": [
+    {
+      "name": "2014_239 + 240-02_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRibPxGVc3Ng3VvX1Wng1ExXo0XtV_dpzDFYYD2KNw6zSfGx5TOYEt0CPD54RoKapJnGYbaC4X0mobYdsUQnGjhw~~&file_name=2014_239+%2b+240-02_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5779/2014_239---240-02_2014_TT-BTNMT.pdf",
+      "sha256": "82fca653c5604e663ce6d419d6a24b4a8b046d8d9244937910431f53958a7685",
+      "bytes": 1785754,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_241 + 242-02_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyvIKhEkHm3Rx0Jo9IsJ514R3XuhUGyXL2DTXyJ-c1h8wX9lg-b4ZOHVH3CmDRTa5qbXDsLmthB2We2LgOmqNmg~~&file_name=2014_241+%2b+242-02_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5779/2014_241---242-02_2014_TT-BTNMT.pdf",
+      "sha256": "b46ae9002909f4e43429e46d64fe8a3ee45f596b933746e848d7225ef3aba89d",
+      "bytes": 1676241,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2014_243 + 244-02_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnXY8O3C-GDWZvr6IscgUuxyZSCpRpR4jPnTL6HnQV13vIaX7JZ9_HEqBDwZgzTfHrjjN-2miI8jWyXnAi_0e_Q~~&file_name=2014_243+%2b+244-02_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/5779/2014_243---244-02_2014_TT-BTNMT.pdf",
+      "sha256": "883f7f96357704fcf03819f7e43a60edcce7b7798268f02f1e32ebfdcb9abe4b",
+      "bytes": 1409045,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25364",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2017-tt-bxd-25364.htm",
+  "fetched_at": "2026-12-14T08:26:13.914921238Z",
+  "page_sha256": "9c3470d8396f8965f339419a2558a740aaeddc3cff1864133702661344abe2e8",
+  "attrs": {
+    "Công báo": "01 + 02",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "13/2017/TT-BXD",
+    "Trích yếu": "quy định sử dụng vật liệu xây không nung trong các công trình xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/01-02-25360.htm",
+  "cong_bao_title": "Công báo số 01 + 02 ngày 2018-01-01",
+  "files": [
+    {
+      "name": "2018_01 + 02_13-2017-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0xGU9t5pUk4iB80YH2pIj0LGVixO9n1IoluzMzuzwA1ZYiMzFrj34XBgZMIQhNGNTEZGMZI6pbyzTsE0vhSwqw~~&file_name=2018_01+%2b+02_13-2017-TT-BXD.pdf"
+    },
+    {
+      "name": "2018_01 + 02_13-2017-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0xGU9t5pUk4iB80YH2pIjxMchODhL3saV4BiPQVhEiBcUzbqHPJhK52ZywMMitubu2G7qaUu22D6BIeU7i3W9g~~&file_name=2018_01+%2b+02_13-2017-TT-BXD.doc",
+      "path": "raw/congbao/25364/2018_01---02_13-2017-TT-BXD.doc",
+      "sha256": "667c0bccc3316447a9f11f13a40ab56e14cfa0090fc3fc0ec4aa06b6763fe4f8",
+      "bytes": 2752512,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -2048,5 +2048,17 @@
         "1. Công tác triển khai dự án: (tóm tắt các kết quả chính và tinh hình giải ngân của dự án đã thực hiện đến thời điểm báo cáo)"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài chính, thuế, ngân hàng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "29/2021/NĐ-CP",
+      "id": "congbao-33531"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

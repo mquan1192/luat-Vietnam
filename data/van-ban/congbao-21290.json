@@ -251,5 +251,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "13/2006/QĐ-TT"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "09/2024/NĐ-CP",
+      "id": "congbao-41241"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "40/2022/NĐ-CP",
+      "id": "congbao-37386"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

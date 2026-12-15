@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6167",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1010-qd-ttg-6167.htm",
+  "fetched_at": "2026-12-14T13:24:49.593600598Z",
+  "page_sha256": "49de878b2149514e4e9dfe87c4cedac69424882a11f1da5996349b742692716e",
+  "attrs": {
+    "Công báo": "489 + 490",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "01/08/2012",
+    "Ngày hiệu lực": "01/08/2012",
+    "Người ký": "VŨ VĂN NINH",
+    "Số, ký hiệu": "1010/QĐ-TTg",
+    "Trích yếu": "về việc công nhận các đơn vị hành chính thuộc vùng khó khăn, tỉnh Đắk Lắk."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/489-490-16490.htm",
+  "cong_bao_title": "Công báo số 489 + 490 ngày 2012-08-12",
+  "files": [
+    {
+      "name": "2012_489 + 490-1010_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnYQiT9jzEUZXYMj5BLRHmV2tY__oNkFs8aIwiova0tC03r6_GmJCv1ZdpTFLq39A&file_name=2012_489+%2b+490-1010_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/6167/2012_489---490-1010_QĐ-TTg.pdf",
+      "sha256": "1a5d1815a38b715227523450ff5126e7f92b4a84792434e6b8b357c3b581b29a",
+      "bytes": 245544,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

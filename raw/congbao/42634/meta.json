@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42634",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2024-tt-bct-42634.htm",
+  "fetched_at": "2026-12-14T05:26:11.415743788Z",
+  "page_sha256": "361edb7560c66c17cf2aa096f06926a17e177f267a4208a9b38ce103ab079e50",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/08/2024",
+    "Ngày hiệu lực": "01/10/2024",
+    "Người ký": "Phan Thị Thắng",
+    "Số, ký hiệu": "14/2024/TT-BCT",
+    "Trích yếu": "quy định chế độ báo cáo định kỳ về cụm công nghiệp, cơ sở dữ liệu cụm công nghiệp cả nước và một số mẫu văn bản về quản lý, phát triển cụm công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-42633.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2024-09-01",
+  "files": [
+    {
+      "name": "2024_1023 + 1024_14-2024-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyQkGmHIzDBDB4h9IGkyip39ivhl-22zkCMMPEqmdljLLC2A4afUJl6T1kMYfAJGdf0T3rnXGIORTtjPFjPpQvg~~&file_name=2024_1023+%2b+1024_14-2024-TT-BCT.pdf"
+    },
+    {
+      "name": "2024_1023 + 1024_14-2024-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRyQkGmHIzDBDB4h9IGkyip669Iv90rZdLcvvyvkAdQwaIXeEMps_YlgCAASR5yNI7VBNEyeM_9eM2ioeM1vzcbA~~&file_name=2024_1023+%2b+1024_14-2024-TT-BCT.doc",
+      "path": "raw/congbao/42634/2024_1023---1024_14-2024-TT-BCT.doc",
+      "sha256": "7ad88c5553a871b3b0b7ac76af3ffed57275f1c3d9f65097c3e000e2952e3fe2",
+      "bytes": 327680,
+      "content_type": "application/msword"
+    }
+  ]
+}

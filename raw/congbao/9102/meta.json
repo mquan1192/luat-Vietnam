@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9102",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2014-tt-bgtvt-9102.htm",
+  "fetched_at": "2026-12-14T13:02:14.734679627Z",
+  "page_sha256": "e0b0bb0a6abf94b4752fd8c4c2d178251f329a5f710f32cbde3c739901692492",
+  "attrs": {
+    "Công báo": "449 + 450",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/03/2014",
+    "Ngày hiệu lực": "15/05/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "04/2014/TT-BGTVT",
+    "Trích yếu": "quy định điều kiện và thủ tục cấp Giấy phép nhập khẩu pháo hiệu cho an toàn hàng hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/449-450-9096.htm",
+  "cong_bao_title": "Công báo số 449 + 450 ngày 2014-04-17",
+  "files": [
+    {
+      "name": "2014_449 + 450-04_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsy9fNKeTKgC5bpCuhD_ZObKzkN4Zx-DxFgM9vfZpAX0IJHof6DikGsrS8lm3OrIEd7K0Wo6KKEX6oIMl1hyIfQ~~&file_name=2014_449+%2b+450-04_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/9102/2014_449---450-04_2014_TT-BGTVT.pdf",
+      "sha256": "8e5046aec72335f60b11f59e98e3e07c4f62bd0e394432b8513b8cf2fda4bbe2",
+      "bytes": 322769,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

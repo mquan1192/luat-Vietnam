@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2977",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-73-2014-qd-ttg-2977.htm",
+  "fetched_at": "2026-12-14T08:54:45.851277346Z",
+  "page_sha256": "b8be5c4e2e3e11da91a3ff6cd9e19fe855b0c209c2e08f9a0e39a927cfb1ba22",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "19/12/2014",
+    "Ngày hiệu lực": "05/02/2015",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "73/2014/QĐ-TTg",
+    "Trích yếu": "quy đinh danh mục phế liệu được phép nhập khẩu từ nước ngoài làm nguyên liệu sản xuất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-2976.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2015-01-07",
+  "files": [
+    {
+      "name": "2015_27 + 28-73_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJ-RraJklkUaTL6CUNU6_rRIDWVe1_C_UcVMVqexhqfaiCFLuP6XmuJwK8W1MdGLU&file_name=2015_27+%2b+28-73_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/2977/2015_27---28-73_2014_QĐ-TTg.pdf",
+      "sha256": "48abdceb12173bc175aa5623b4c9287b9611be66b203f1f69bb0c438ca225ed7",
+      "bytes": 298480,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

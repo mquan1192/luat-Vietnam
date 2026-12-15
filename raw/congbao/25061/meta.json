@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25061",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2017-tt-bgtvt-25061.htm",
+  "fetched_at": "2026-12-14T08:29:10.786964018Z",
+  "page_sha256": "24ed36276521923fb02123d5bf682e058b1f9d32812d4ef662bda837c196c358",
+  "attrs": {
+    "Công báo": "853 + 854",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "NGUYỄN VĂN THỂ",
+    "Số, ký hiệu": "41/2017/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý thu gom và xử lý chất thải từ tàu thuyền trong vùng nước cảng biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/853-854-25060.htm",
+  "cong_bao_title": "Công báo số 853 + 854 ngày 2017-11-29",
+  "files": [
+    {
+      "name": "2017_853 + 854_41-2017-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdTMN14wqJxLs5PZ5vpLcsmFfjmgehW5DsSjALI2XyDiwDaU_KbcwuJMxkcYpFWBECZOH4YkdrbO9uM8pnEvWlQ~~&file_name=2017_853+%2b+854_41-2017-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2017_853 + 854_41-2017-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdTMN14wqJxLs5PZ5vpLcsigFy48GmwusYkUAYEUjFFBzynYZbqiuZvz-lqUuBqRlRiiGIwqk4Rb1axCh6H2RbA~~&file_name=2017_853+%2b+854_41-2017-TT-BGTVT.doc",
+      "path": "raw/congbao/25061/2017_853---854_41-2017-TT-BGTVT.doc",
+      "sha256": "6a18f01f7b810ebaed2df10cbb8c0b052d34464214e2ffe56e2c286e94e54299",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

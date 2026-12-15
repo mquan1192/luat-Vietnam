@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19999",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-84-2016-tt-btc-19999.htm",
+  "fetched_at": "2026-12-14T09:09:33.832010234Z",
+  "page_sha256": "e68aa01e0ce72c295ce3b3f973a8c9c805eae2929400774c91d8af7d110852c6",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/06/2016",
+    "Ngày hiệu lực": "01/08/2016",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "84/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn thủ tục thu nộp ngân sách nhà nước đối với các khoản thuế và thu nội địa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-19990.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2016-07-10",
+  "files": [
+    {
+      "name": "84_2016_TT-BTC(14470).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2dY999Fs1mMeiTJZqCq-7A5JZueq5jwS0erWa0sXzYINaVNjN91XD3PDIB5-S68N&file_name=84_2016_TT-BTC(14470).pdf",
+      "path": "raw/congbao/19999/84_2016_TT-BTC-14470-.pdf",
+      "sha256": "ef2024b5f11002420dce710e338c3e3140c3899e1df7ae5e753167b6179a2cc8",
+      "bytes": 685998,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

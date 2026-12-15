@@ -1703,5 +1703,38 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "50/2014/QH13",
+      "id": "congbao-6862"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "207/2026/NĐ-CP",
+      "id": "congbao-469769"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "209/2026/NĐ-CP",
+      "id": "congbao-469771"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "210/2026/NĐ-CP",
+      "id": "congbao-469772"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "217/2026/NĐ-CP",
+      "id": "congbao-469819"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

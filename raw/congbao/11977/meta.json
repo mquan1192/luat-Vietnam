@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11977",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2011-tt-byt-11977.htm",
+  "fetched_at": "2026-12-14T14:07:17.943857900Z",
+  "page_sha256": "abfdce90e11439291e9c9c512f5010cf4afe08c6dcc9fea23f68f1b7c3554094",
+  "attrs": {
+    "Công báo": "457 + 458",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/06/2011",
+    "Ngày hiệu lực": "01/09/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "26/2011/TT-BYT",
+    "Trích yếu": "ban hành Danh mục bệnh truyền nhiễm, phạm vi và đối tượng phải sử dụng vắc xin, sinh phẩm y tế bắt buộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/457-458-11967.htm",
+  "cong_bao_title": "Công báo số 457 + 458 ngày 2011-08-18",
+  "files": [
+    {
+      "name": "2011_457 + 458-26_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMCACmQMunJApEM4AYDRcgooxDs-Ym3T8glKFsPxigcYcn_snfEBRl1rfSeXlP9ZY&file_name=2011_457+%2b+458-26_2011_TT-BYT.pdf",
+      "path": "raw/congbao/11977/2011_457---458-26_2011_TT-BYT.pdf",
+      "sha256": "6257d70557ec9918bcc5028f4aeda69e8a31d049f7b04ce4a141ea60c3914e60",
+      "bytes": 314528,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

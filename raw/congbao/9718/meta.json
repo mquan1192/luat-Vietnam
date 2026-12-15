@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9718",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-52-2011-tt-bgddt-9718.htm",
+  "fetched_at": "2026-12-14T12:59:42.820063356Z",
+  "page_sha256": "2f64e5c1c024aed00c4eaebd3daae359c51de625f70215e73f84003c116486ed",
+  "attrs": {
+    "Công báo": "599 + 600",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2011",
+    "Ngày hiệu lực": "26/12/2011",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "52/2011/TT-BGDĐT",
+    "Trích yếu": "quy định về điều kiện, hồ sơ, quy trình mở ngành đào tạo, đình chỉ tuyển sinh, thu hồi quyết định mở ngành đào tạo trình độ trung cấp chuyên nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/599-600-13338.htm",
+  "cong_bao_title": "Công báo số 599 + 600 ngày 2011-11-26",
+  "files": [
+    {
+      "name": "2011_599 + 600-52_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRX8Dp4_JUpmqgve0CPX_L4v3_sb3HbFY3sWXP5zPDk3UgUf_brWXpCmxBL2rkCyPGHbVpLArwSzk6C7U91n49uQ~~&file_name=2011_599+%2b+600-52_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/9718/2011_599---600-52_2011_TT-BGDĐT.pdf",
+      "sha256": "21ee5372ce391754415d8a7c39b42bc66c57a4ea3ddff6eab20650c102fa1d2f",
+      "bytes": 475634,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36415",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-112-2021-tt-btc-36415.htm",
+  "fetched_at": "2026-12-14T06:25:48.750296534Z",
+  "page_sha256": "eb7f9e6a170e5915f0cc0a7236eca90f8c6b16c063dbf95fb7a5ef9f0eeea46a",
+  "attrs": {
+    "Công báo": "47 + 48",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2021",
+    "Ngày hiệu lực": "01/02/2022",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "112/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực quản lý nuôi trồng thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/47-48-36414.htm",
+  "cong_bao_title": "Công báo số 47 + 48 ngày 2022-01-10",
+  "files": [
+    {
+      "name": "2022_47 + 48_112-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXffwIr3a5MdHpARMbgr-R8dRdjxKlGqFRezMiUpskOtv3WlYsZymqfeHNsiu1jh3bCcdTjLydf5k3tLsayXNZA~~&file_name=2022_47+%2b+48_112-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_47 + 48_112-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXffwIr3a5MdHpARMbgr-R3NkhozGgl4788X8Bs4v4rOCknBTC1Hog6N3FHefuNgargI5ulJpAdPBdE8vqv9z0w~~&file_name=2022_47+%2b+48_112-2021-TT-BTC.doc",
+      "path": "raw/congbao/36415/2022_47---48_112-2021-TT-BTC.doc",
+      "sha256": "0a88054f6f72142ae220eb5e88427a5daeefd231d5ade090f5f4a393ba10f3e8",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

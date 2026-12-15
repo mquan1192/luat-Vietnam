@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19988",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2016-tt-bnnptnt-19988.htm",
+  "fetched_at": "2026-12-14T11:27:13.262014245Z",
+  "page_sha256": "df8f7a619d53dc39c316425a0218fcb834ee2dd34c11cb7002bec52041ad8a55",
+  "attrs": {
+    "Công báo": "463 + 464",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/06/2016",
+    "Ngày hiệu lực": "18/07/2016",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "11/2016/TT-BNNPTNT",
+    "Trích yếu": "quy định trang phục, phù hiệu, cấp hiệu, biển hiệu, thẻ kiểm dịch động vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/463-464-19981.htm",
+  "cong_bao_title": "Công báo số 463 + 464 ngày 2016-07-09",
+  "files": [
+    {
+      "name": "11_2016_TT-BNNPTNT(14460).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdnM45DLBcL8dBxfChnypd0_6m8pcZCccbJKGg7U-iE0w_MeXMWVsqZzJuVWNu31N&file_name=11_2016_TT-BNNPTNT(14460).pdf",
+      "path": "raw/congbao/19988/11_2016_TT-BNNPTNT-14460-.pdf",
+      "sha256": "c2a4321e4e010570240d3171329f3594cf806b4080aeb16c93fd65a26c40094c",
+      "bytes": 1378041,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

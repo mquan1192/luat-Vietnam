@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "27966",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2018-tt-btttt-27966.htm",
+  "fetched_at": "2026-12-14T07:42:59.280692328Z",
+  "page_sha256": "dc2d911a295a2a3b06f64a1f74fd73f0a5c25e854f57c7bc4f446b0b897731ce",
+  "attrs": {
+    "Công báo": "17 + 18 , 19 + 20",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2018",
+    "Ngày hiệu lực": "28/01/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "17/2018/TT-BTTTT",
+    "Trích yếu": "về Quy hoạch phân kênh tần số cho nghiệp vụ Cố định và Di động mặt đất băng tần 30-30000 MHz."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-27963.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2019-01-05",
+  "files": [
+    {
+      "name": "2019_17 + 18_17-2018-TT-BTTTT..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1r3L2sEDrFyNAwZOrHrgL-cJwQogrtLWkpaRTx4zIrc0FhExvoNLVIGOW9RTtxwv1DZBqwlBb5pmVTpefsNTIA~~&file_name=2019_17+%2b+18_17-2018-TT-BTTTT..pdf"
+    },
+    {
+      "name": "2019_17 + 18_17-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1r3L2sEDrFyNAwZOrHrgLyFqA_6iMVrdCO-VUOm9DeRXl7_gpveYIyOBHDcV9ThPg9T2pa0jcvcpbo7y3GurEw~~&file_name=2019_17+%2b+18_17-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/27966/2019_17---18_17-2018-TT-BTTTT.doc",
+      "sha256": "3c38f1222407af7fef7ccd398e04b4bcd8e5bc3dacd9980dcfb851e696ece3ea",
+      "bytes": 1490944,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2019_19 + 20_17-2018-TT-BTTTT..pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1r3L2sEDrFyNAwZOrHrgL_2xamCWeSL3-oHxtftOyQvpzJuA64mx_3XKM-rFBFPoAqR3DixWw0tiiW_kBqH4Xw~~&file_name=2019_19+%2b+20_17-2018-TT-BTTTT..pdf"
+    },
+    {
+      "name": "2019_19 + 20_17-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1r3L2sEDrFyNAwZOrHrgL02x-JoG1BZN5yW_oACR4XeZ7GAgyQt2EhwXbAQOK1s22m2j7YKVghXnulUZuTkL6A~~&file_name=2019_19+%2b+20_17-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/27966/2019_19---20_17-2018-TT-BTTTT.doc",
+      "sha256": "9837573fb4ca8dcd32b1b2ebb927ceda602c56293d6c179124c7229ebdc9645c",
+      "bytes": 2834432,
+      "content_type": "application/msword"
+    }
+  ]
+}

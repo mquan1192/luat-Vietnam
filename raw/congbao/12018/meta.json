@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12018",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2011-tt-bldtbxh-12018.htm",
+  "fetched_at": "2026-12-14T14:05:24.602207571Z",
+  "page_sha256": "66bc66116fc8426a4148c00a5829ad4e2c8711be99c1f54df7f314a5c0d48ea8",
+  "attrs": {
+    "Công báo": "465 + 466",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/08/2011",
+    "Ngày hiệu lực": "01/10/2011",
+    "Người ký": "PHẠM MINH HUÂN",
+    "Số, ký hiệu": "22/2011/TT-BLĐTBXH",
+    "Trích yếu": "hướng dẫn chế độ tiền lương đối với công nhân, viên chức xây dựng công trình thủy điện do Việt Nam đầu tư tại Cộng hòa dân chủ nhân dân Lào."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/465-466-12015.htm",
+  "cong_bao_title": "Công báo số 465 + 466 ngày 2011-08-26",
+  "files": [
+    {
+      "name": "2011_465 + 466-22_2011_TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxLlGs-xW2e9yaCdOLvI44BAQj-rF4G_HTxLEtCBPE3Hv5F6SskjQ0UYDxWuM88Mbwx_Ze77XUlHzRsv7aXcn3g~~&file_name=2011_465+%2b+466-22_2011_TT-BL%c4%90TBXH.pdf",
+      "path": "raw/congbao/12018/2011_465---466-22_2011_TT-BLĐTBXH.pdf",
+      "sha256": "2a1c2adac3d0b7a2366ad309bc908410135d2c44fd387063f116951efb148f68",
+      "bytes": 304784,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

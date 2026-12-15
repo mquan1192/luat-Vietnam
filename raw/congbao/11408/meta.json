@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11408",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2015-tt-btttt-11408.htm",
+  "fetched_at": "2026-12-14T12:22:31.637176317Z",
+  "page_sha256": "f56eba761eee9fa39f07d9dc696549f9351b6eb7e62693622bcd71b57ae60f41",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/04/2015",
+    "Ngày hiệu lực": "15/06/2015",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "10/2015/TT-BTTTT",
+    "Trích yếu": "quy định giá cước kết nối dịch vụ nhắn tin đến Cổng thông tin điện tử nhân đạo Quốc gia (Cổng 1400)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-11403.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2015-05-22",
+  "files": [
+    {
+      "name": "2015_559 + 560-10_2015_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtVSuSgFSvquGp2W2EbIuKETeka4vOWM6FJpNBubH8mkPKEHdZuXsp2newAgds9nWwWyg2UAeKtrlHK2j2N0Xqg~~&file_name=2015_559+%2b+560-10_2015_TT-BTTTT.pdf",
+      "path": "raw/congbao/11408/2015_559---560-10_2015_TT-BTTTT.pdf",
+      "sha256": "2d58d1e74637b1770da107500e823ad8c335a32f630af8ad9e464448680d18b6",
+      "bytes": 284305,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

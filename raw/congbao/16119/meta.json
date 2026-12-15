@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16119",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2012-tt-btttt-16119.htm",
+  "fetched_at": "2026-12-14T09:20:29.526311289Z",
+  "page_sha256": "1ac4f31f4a789c3e1635e1c9ac7d06d495c7ba0ecb58213f4826dae0fc728135",
+  "attrs": {
+    "Công báo": "399 + 400",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/06/2012",
+    "Ngày hiệu lực": "01/08/2012",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "06/2012/TT-BTTTT",
+    "Trích yếu": "quy định về quản lý nhiệm vụ khoa học và công nghệ cấp Bộ trong lĩnh vực thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/399-400-16113.htm",
+  "cong_bao_title": "Công báo số 399 + 400 ngày 2012-06-21",
+  "files": [
+    {
+      "name": "2012_399 + 400-06_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRub4jegt0CSw8_b-1uKIuK41XUGapmT9GMgxQCQ4PzSLjQBQJNDrwmlzNIT6vhyD2krEkaDJhQs6Q4Pjz2914Jw~~&file_name=2012_399+%2b+400-06_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/16119/2012_399---400-06_2012_TT-BTTTT.pdf",
+      "sha256": "e4de9b2703e960910d451216da11a45a8bab52a27f3992293c2914e83a6a5897",
+      "bytes": 364927,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

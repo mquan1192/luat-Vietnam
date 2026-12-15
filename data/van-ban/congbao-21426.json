@@ -116,5 +116,12 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "150/2006/NĐ-CP"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

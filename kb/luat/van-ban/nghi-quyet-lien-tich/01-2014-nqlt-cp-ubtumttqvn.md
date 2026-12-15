@@ -7,6 +7,8 @@ ngay_ban_hanh: 2014-11-18
 ngay_hieu_luc: 2015-01-10
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-lien-tich-so-01-2014-nqlt-cp-ubtumttqvn-14822.htm
 fetched_at: 2026-12-13T14:53:38.289684650+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Nghị quyết liên tịch số 01/2014/NQLT-CP-UBTƯMTTQVN: hướng dẫn phối hợp thực hiện một số quy định của pháp luật về hòa giải ở cơ sở.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T14:53:38.289684650+00:00
 | Ngày hiệu lực | 10/01/2015 |
 | Người ký | NGUYỄN TẤN DŨNG - NGUYỄN THIỆN NHÂN |
 | Trích yếu | hướng dẫn phối hợp thực hiện một số quy định của pháp luật về hòa giải ở cơ sở. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

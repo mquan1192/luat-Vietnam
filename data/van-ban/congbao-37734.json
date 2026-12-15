@@ -750,5 +750,33 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "quan_he": [
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "60/2020/NĐ-CP",
+      "id": "congbao-31454"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "73/2018/NĐ-CP",
+      "id": "congbao-26561"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "90/2024/NĐ-CP",
+      "id": "congbao-42369"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "28/2026/NĐ-CP",
+      "id": "congbao-468827"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

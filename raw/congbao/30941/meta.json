@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30941",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2019-tt-bkhcn-30941.htm",
+  "fetched_at": "2026-12-14T07:14:30.032639921Z",
+  "page_sha256": "dacdb411c624c54298abfb05cc446833d63d42645bf17494edaee61751b536d8",
+  "attrs": {
+    "Công báo": "321 + 322",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2019",
+    "Ngày hiệu lực": "01/04/2020",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "29/2019/TT-BKHCN",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Khoa học và Công nghệ ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/321-322-30940.htm",
+  "cong_bao_title": "Công báo số 321 + 322 ngày 2020-03-30",
+  "files": [
+    {
+      "name": "2020_321 + 322_29-2019-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjOqrQ-uRoa8Xs-sYp68wzwYw4zKagzWULsLmYFV6z3UDa_vNq8vpFRPPfqaqt-RZ7weEc-txfxAwz3s320vz9w~~&file_name=2020_321+%2b+322_29-2019-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2020_321 + 322_29-2019-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjOqrQ-uRoa8Xs-sYp68wz5lRPoZkKnL0spmpEHmY0lf3tzjs1qsy6LgHzsJBaIh0v_jkFBlehyjucZbdm3m9cg~~&file_name=2020_321+%2b+322_29-2019-TT-BKHCN.doc",
+      "path": "raw/congbao/30941/2020_321---322_29-2019-TT-BKHCN.doc",
+      "sha256": "fe0ff41d971534f1a8f189b0359977e1b9c6e0aa7d03d8892d854322efffcb81",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

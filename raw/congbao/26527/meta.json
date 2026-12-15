@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26527",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2018-tt-btc-26527.htm",
+  "fetched_at": "2026-12-14T08:18:27.265713639Z",
+  "page_sha256": "a1d8ed725507427c383a21f65bb1191d8e8c09461b349dc0fd60f3821c780bff",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2018",
+    "Ngày hiệu lực": "02/04/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "21/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ quản lý tài chính đối với kỳ thi Vật lý Châu Á lần thứ 19 năm 2018 tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-26525.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2018-06-02",
+  "files": [
+    {
+      "name": "2018_665 + 666_21-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2VlSqfIilu_HX9dpz94qZyHYcEOM1vZDbFAXUC_14K2cBchoefwxQ3nZLYK78grbY2rf-5SpOtO5NLRQDO6fRg~~&file_name=2018_665+%2b+666_21-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_665 + 666_21-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2VlSqfIilu_HX9dpz94qZ8NTpSkSpDkgHMHnqFQJ4j1cYeCIPJTAFrqtyn21uUaMhzV1_6wBI1PjN9YDeg3z-g~~&file_name=2018_665+%2b+666_21-2018-TT-BTC.doc",
+      "path": "raw/congbao/26527/2018_665---666_21-2018-TT-BTC.doc",
+      "sha256": "9dcd751f438957e8701e5eebd708f2611e4d3105abaf6b700e533a1b30ecc6e4",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

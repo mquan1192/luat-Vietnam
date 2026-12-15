@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-31
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-95-vbhn-vpqh-469270.htm
 fetched_at: 2026-12-13T05:39:17.196274852+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài chính, thuế, ngân hàng"]
 ---
 
 # Văn bản hợp nhất số 95/VBHN-VPQH: hợp nhất Nghị quyết Quy định về nguyên tắc, tiêu chí và định mức phân bổ vốn đầu tư công nguồn ngân sách nhà nước giai đoạn 2026 - 2030
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:39:17.196274852+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Nghị quyết Quy định về nguyên tắc, tiêu chí và định mức phân bổ vốn đầu tư công nguồn ngân sách nhà nước giai đoạn 2026 - 2030 |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

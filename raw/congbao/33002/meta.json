@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33002",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-147-2020-tt-bca-33002.htm",
+  "fetched_at": "2026-12-14T06:45:04.668628046Z",
+  "page_sha256": "440b0bfc4f2d275a09f61784eb61d6d8380e8cd8aa4251b4229248993519c28f",
+  "attrs": {
+    "Công báo": "121 + 122",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "20/02/2021",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "147/2020/TT-BCA",
+    "Trích yếu": "quy định biện pháp bảo đảm an toàn phòng cháy, chữa cháy và cứu nạn, cứu hộ đối với cơ sở kinh doanh dịch vụ karaoke, dịch vụ vũ trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/121-122-32999.htm",
+  "cong_bao_title": "Công báo số 121 + 122 ngày 2021-01-27",
+  "files": [
+    {
+      "name": "2021_121 + 122_147-2020-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn8fzO1XM0j6CNWV-zF8bOa8qkyg2YRglyPqOUrUf6ZXl51Lqbapdo3yiOVUQ88I7wXjzbLyB-s728kzD34bT-w~~&file_name=2021_121+%2b+122_147-2020-TT-BCA.pdf"
+    },
+    {
+      "name": "2021_121 + 122_147-2020-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRn8fzO1XM0j6CNWV-zF8bOfcRAzUiaBpcA0cjQixSvvieQwMm7ZJP-GO1v2ETrpfSQZ9MhFPgX7N5IFhvPlXogA~~&file_name=2021_121+%2b+122_147-2020-TT-BCA.doc",
+      "path": "raw/congbao/33002/2021_121---122_147-2020-TT-BCA.doc",
+      "sha256": "a06e0e30be2e401267b969913f8a52434b19557745f3d2a8adc44b9dae0fb990",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

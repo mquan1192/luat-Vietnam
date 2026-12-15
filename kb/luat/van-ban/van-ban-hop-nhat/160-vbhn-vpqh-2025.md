@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-09-09
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-160-vbhn-vpqh-46216.htm
 fetched_at: 2026-12-13T05:43:08.935553370+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 160/VBHN-VPQH: hợp nhất Nghị quyết quy định về bậc, điều kiện của từng bậc, việc nâng bậc và số lượng, cơ cấu tỷ lệ các bậc Thẩm phán Tòa án nhân dân.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:43:08.935553370+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Phạm Minh Chính - Lê Quang Tùng |
 | Trích yếu | hợp nhất Nghị quyết quy định về bậc, điều kiện của từng bậc, việc nâng bậc và số lượng, cơ cấu tỷ lệ các bậc Thẩm phán Tòa án nhân dân. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

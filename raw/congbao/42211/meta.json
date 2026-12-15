@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42211",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2024-tt-nhnn-42211.htm",
+  "fetched_at": "2026-12-14T05:29:09.598315866Z",
+  "page_sha256": "9bdd953d62e2517e87e5cf078dd6cb5fa633773831aa9fe817be547dde9730f0",
+  "attrs": {
+    "Công báo": "801 + 802",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "26/2024/TT-NHNN",
+    "Trích yếu": "quy định về hoạt động cho thuê tài chính của công ty tài chính tổng hợp, công ty cho thuê tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/801-802-42209.htm",
+  "cong_bao_title": "Công báo số 801 + 802 ngày 2024-07-17",
+  "files": [
+    {
+      "name": "2024_801 + 802_26-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsaBHZkX9-YJgliuVX0RgwcutGrdd-Q8CXhNbAn60XKcXh0Qn0smZN1FM5FkSas11ctL2miYi7NLOJQoUcZHZXA~~&file_name=2024_801+%2b+802_26-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_801 + 802_26-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsaBHZkX9-YJgliuVX0RgwbsSIn1jmR3m-go7S2Jk4sxuQo5Qg3EtbsNcqoinjckbpRGp1OorJRFdOJQ9AcqojQ~~&file_name=2024_801+%2b+802_26-2024-TT-NHNN.doc",
+      "path": "raw/congbao/42211/2024_801---802_26-2024-TT-NHNN.doc",
+      "sha256": "718fd52fc329164749c16df844eb79abb89b64e902e5da7bac9e4c1484355f7a",
+      "bytes": 196608,
+      "content_type": "application/msword"
+    }
+  ]
+}

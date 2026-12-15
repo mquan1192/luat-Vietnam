@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31651",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-64-2020-tt-btc-31651.htm",
+  "fetched_at": "2026-12-14T07:03:43.843963447Z",
+  "page_sha256": "9e7139c0e5e76ed324e9ec6beadfdadf5ab6a12402deb5e180873d5901ff9964",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/07/2020",
+    "Ngày hiệu lực": "08/07/2020",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "64/2020/TT-BTC",
+    "Trích yếu": "quy định mức thu, nộp phí trong lĩnh vực y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-31643.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2020-07-22",
+  "files": [
+    {
+      "name": "2020_707 + 708_64-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhVvjGMS2PRFnST5-8LL7rjuG2NEHQoqNiOItby4GSQNwpIyqGn9q94mM2jZCwLy7h0DVYxj2ulVwZkv1t8ApHw~~&file_name=2020_707+%2b+708_64-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_707 + 708_64-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhVvjGMS2PRFnST5-8LL7rgEdvHpSctUhTG-gU3SPr2YHZ_WhVH9PVesvI4QhCnXYOR1NcDLlXCC2SL54lETZwg~~&file_name=2020_707+%2b+708_64-2020-TT-BTC.doc",
+      "path": "raw/congbao/31651/2020_707---708_64-2020-TT-BTC.doc",
+      "sha256": "f95d89ddb81b1e3fc9143fd0309c0a9b30ba6f80342bb33a94dd2abe1f788479",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

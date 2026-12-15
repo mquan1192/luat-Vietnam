@@ -7,6 +7,8 @@ ngay_ban_hanh: 2022-12-29
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-39014.htm
 fetched_at: 2026-12-13T05:55:17.674803817+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng", "Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 23/VBHN-VPQH: hợp nhất Luật Thuế tài nguyên.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:55:17.674803817+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Thuế tài nguyên. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng; Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

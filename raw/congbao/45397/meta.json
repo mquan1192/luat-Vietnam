@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "45397",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-btc-45397.htm",
+  "fetched_at": "2026-12-14T04:57:53.109055570Z",
+  "page_sha256": "bbe3ad02b644b3a02a68066d11bd498a9868bad55ef82e2714496e292152734e",
+  "attrs": {
+    "Công báo": "909 + 910 , 911 + 912",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2025",
+    "Ngày hiệu lực": "09/08/2025",
+    "Người ký": "Lê Tấn Cận",
+    "Số, ký hiệu": "56/2025/TT-BTC",
+    "Trích yếu": "hướng dẫn xây dựng dự toán ngân sách nhà nước năm 2026 và kế hoạch tài chính - ngân sách nhà nước 03 năm 2026 - 2028."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/909-910-45393.htm",
+  "cong_bao_title": "Công báo số 909 + 910 ngày 2025-07-17",
+  "files": [
+    {
+      "name": "2025_909 + 910_56-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQy50tnt1-kw2xyOqEkWE7-ObAJkaSGyDgXf8F1YBgvXSRVe7PS7sei8uh7HGlYB_pOoYTaYsL9AsOxUa6zPwCg~~&file_name=2025_909+%2b+910_56-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_909 + 910_56-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQy50tnt1-kw2xyOqEkWE7wPiFG-Zd7sTYSFFMRx6PbdnZuSTuGS24HPKBeUvdangSNPGAXb9j1XeuE1CM-nX1Q~~&file_name=2025_909+%2b+910_56-2025-TT-BTC.doc",
+      "path": "raw/congbao/45397/2025_909---910_56-2025-TT-BTC.doc",
+      "sha256": "2004a1342fa1ad9e7155c5b43f6a6c4d91ede5edcb83890a90079acc782818ee",
+      "bytes": 679936,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_911 + 912_56-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQy50tnt1-kw2xyOqEkWE77o6Da7p_RHvV5WjVEyee-DS0WKSZFWEbuzr8q_AZQrq7LqvMrJN46IMEPycNwYzdA~~&file_name=2025_911+%2b+912_56-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_911 + 912_56-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQy50tnt1-kw2xyOqEkWE79RPVo-OL8jwsS6rHTRBaFFgDht1c2kMh3-fh5GZ6_bs2hAGvF7rvXobV1BPqjJN6g~~&file_name=2025_911+%2b+912_56-2025-TT-BTC.doc",
+      "path": "raw/congbao/45397/2025_911---912_56-2025-TT-BTC.doc",
+      "sha256": "cb759930c4fee4dbb526e0f1accc4685d92e2d2ad406824b20ece04109dd4c31",
+      "bytes": 57497088,
+      "content_type": "application/msword"
+    }
+  ]
+}

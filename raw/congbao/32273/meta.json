@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32273",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2020-tt-bgddt-32273.htm",
+  "fetched_at": "2026-12-14T06:58:36.897279278Z",
+  "page_sha256": "daf782444f7dd994cf2feb1e63f9a134f5ab6e2e77d4842d3f5ef8be36f75faf",
+  "attrs": {
+    "Công báo": "1003 + 1004",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/10/2020",
+    "Ngày hiệu lực": "25/11/2020",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "39/2020/TT-BGDĐT",
+    "Trích yếu": "quy định về tiêu chuẩn đánh giá chất lượng chương trình đào tạo từ xa trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1003-1004-32272.htm",
+  "cong_bao_title": "Công báo số 1003 + 1004 ngày 2020-10-28",
+  "files": [
+    {
+      "name": "2020_1003 + 1004_39-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnzKNqgX_x_vy4nmaZrHLpfSv7v0R6sW7JGVl1gD3HOKvuB_DRU1SykCw0_hRrjVC5IRDJIz8-j2Gl8sHMqmihA~~&file_name=2020_1003+%2b+1004_39-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_1003 + 1004_39-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnzKNqgX_x_vy4nmaZrHLpZePUGW33ULK8Yb-tFsiIWxG-HVsl1M2jxu5P2iu1VmxlIAh3jR7rxFMHQr7lqgyZw~~&file_name=2020_1003+%2b+1004_39-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32273/2020_1003---1004_39-2020-TT-BGDĐT.doc",
+      "sha256": "b18cf2d56fac2c2ccdf5776de54dd9e23ac4d46e5c70bfb63e6435ea6ba6d269",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

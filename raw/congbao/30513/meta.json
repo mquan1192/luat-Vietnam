@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30513",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2019-tt-bxd-30513.htm",
+  "fetched_at": "2026-12-14T07:15:46.812282847Z",
+  "page_sha256": "0133c77c89cc1b033c3dcd41eeb2ffab19d7a3358b76e785aa1d8df2e805ec59",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2019",
+    "Ngày hiệu lực": "15/02/2020",
+    "Người ký": "BÙI PHẠM KHÁNH",
+    "Số, ký hiệu": "13/2019/TT-BXD",
+    "Trích yếu": "quy định việc quản lý chi phí đầu tư xây dựng các công trình xây dựng thuộc Chương trình mục tiêu quốc gia giảm nghèo bền vững, Chương trình mục tiêu quốc gia về xây dựng nông thôn mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-30512.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2020-01-27",
+  "files": [
+    {
+      "name": "2020_105 + 106_13-2019-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-ZN3mz7GxxvZme_Vi-ZpYQuKpo3taZEfqdpc0RGfWARJOUyhRMHRYzpGar_c8MDUvxJN4biL0Bk42TCGe4L75Q~~&file_name=2020_105+%2b+106_13-2019-TT-BXD.pdf"
+    },
+    {
+      "name": "2020_105 + 106_13-2019-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-ZN3mz7GxxvZme_Vi-ZpYSq-jx2uQ7M4Mq-ZiZP7NGfLhT-lVX0tkkRRWB62BZHvC8iq4kEGVEE9zJMh1DUiIA~~&file_name=2020_105+%2b+106_13-2019-TT-BXD.doc",
+      "path": "raw/congbao/30513/2020_105---106_13-2019-TT-BXD.doc",
+      "sha256": "b1f60d2ab7dff2d6dc5ef462954d0319babf13862c197a17ce6cb53977fd44e0",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

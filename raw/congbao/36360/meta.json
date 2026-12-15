@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36360",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-114-2021-tt-btc-36360.htm",
+  "fetched_at": "2026-12-14T06:25:30.648864092Z",
+  "page_sha256": "27682e82ada9f38a2b5087f63fa715d798b1296c08db26157bcf247f0e8a9967",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/12/2021",
+    "Ngày hiệu lực": "01/02/2022",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "114/2021/TT-BTC",
+    "Trích yếu": "bãi bỏ Thông tư số 146/2014/TT-BTC ngày 06/10/2014 của Bộ trưởng Bộ Tài chính hướng dẫn chế độ tài chính đối với công ty chứng khoán, công ty quản lý quỹ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-36353.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2022-01-03",
+  "files": [
+    {
+      "name": "2022_11 + 12_114-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7t-BcotdoL-bLXxzJx2LRK7onaxQk9cSCs5kde1zR__0G21_JHbJnqAWUqfUKkj0GYhzS8gibMIib9ywknUYLg~~&file_name=2022_11+%2b+12_114-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_11 + 12_114-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7t-BcotdoL-bLXxzJx2LROYcjuGQVzWT-css4IIE00zbnjnBHLBbeN0gHm6SPqxRkSO8dqFZ9ExeBllyoBWS-g~~&file_name=2022_11+%2b+12_114-2021-TT-BTC.doc",
+      "path": "raw/congbao/36360/2022_11---12_114-2021-TT-BTC.doc",
+      "sha256": "201ff9d16c794cc6b28acc8970866bd2ec4c016caaaff4e941a57ac814719a1b",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

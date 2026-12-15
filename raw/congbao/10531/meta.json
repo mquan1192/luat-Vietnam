@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10531",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2015-tt-nhnn-10531.htm",
+  "fetched_at": "2026-12-14T12:24:10.425469624Z",
+  "page_sha256": "2f87f2efd6326f7dadc76d23199ce4ac3f2cc586736a077895fde77e59ff5371",
+  "attrs": {
+    "Công báo": "525 + 526",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "04/2015/TT-NHNN",
+    "Trích yếu": "quy định về quỹ tín dụng nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/525-526-10518.htm",
+  "cong_bao_title": "Công báo số 525 + 526 ngày 2015-04-26",
+  "files": [
+    {
+      "name": "2015_525 + 526-04_2015_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1blUbwDL7k7axh-10YfQxo9sd56Lh9BuXdQjmqavxRqQko45nk5gZUZhK-XmzksrkpgGBeQJkOyfTKS6jxbR3Q~~&file_name=2015_525+%2b+526-04_2015_TT-NHNN.pdf",
+      "path": "raw/congbao/10531/2015_525---526-04_2015_TT-NHNN.pdf",
+      "sha256": "7c6e8ade3dd8dc0dc41cc8a39805ed4c3a0b36e570f20db91ba26ecd0835ac2c",
+      "bytes": 638489,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

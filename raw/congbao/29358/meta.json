@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29358",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2019-tt-nhnn-29358.htm",
+  "fetched_at": "2026-12-14T07:30:33.518206472Z",
+  "page_sha256": "5142f7f7ee91414a329d3bb858810821f7a809b3f8a1acf597ff35800c300ea1",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/06/2019",
+    "Ngày hiệu lực": "06/09/2019",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "06/2019/TT-NHNN",
+    "Trích yếu": "hướng dẫn về quản lý ngoại hối đối với hoạt động đầu tư trực tiếp nước ngoài vào Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-29350.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2019-08-03",
+  "files": [
+    {
+      "name": "2019_611 + 612_06-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdO38uSjgkVWD4CK_xHwaWgdVVDrz3ctgNmm64Ua5NLwftWF6vhplrtAByAOtdFR0btNT1LdSOy6gvL96yO7A-w~~&file_name=2019_611+%2b+612_06-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_611 + 612_06-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdO38uSjgkVWD4CK_xHwaWuf69NW22KeS-hmek9PbHpWdlbcGWMQGXj3V_KNYGj0NsnM5vBSg8c7hF4tEAS7LXA~~&file_name=2019_611+%2b+612_06-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29358/2019_611---612_06-2019-TT-NHNN.doc",
+      "sha256": "9251ae8bf26104fcc9eadce2e077a79a5376d586a1aa94fc338505d874c40fff",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

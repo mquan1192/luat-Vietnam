@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3784",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-155-2010-tt-btc-3784.htm",
+  "fetched_at": "2026-12-14T14:03:36.487881639Z",
+  "page_sha256": "e2611b6896ea4f9dbc5c127d7b43ffa597f3ca4c24f4b88983f3636a00ae8e67",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/10/2010",
+    "Ngày hiệu lực": "25/11/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "155/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn mức thu, chế độ thu, nộp và quản lý sử dụng lệ phí cấp giấy phép hoạt động khoáng sản, lệ phí độc quyền thăm dò khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-3779.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2010-10-26",
+  "files": [
+    {
+      "name": "2010_605 + 606-155_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtxHGMVvJSNLLOKLVfDRwnzLADaTQsW2JbSCndumHIDMTZlnc_7xSLSyuFfSO4XfH_Frdf-JaqDmutIRwb_n5mg~~&file_name=2010_605+%2b+606-155_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3784/2010_605---606-155_2010_TT-BTC.pdf",
+      "sha256": "8187b8764e27f327bf0da731ef0e3e0d205fa3dda368466d0ba51c62d5d53f90",
+      "bytes": 326231,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

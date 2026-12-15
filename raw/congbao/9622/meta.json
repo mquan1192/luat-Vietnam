@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9622",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-30-2014-qd-ttg-9622.htm",
+  "fetched_at": "2026-12-14T11:42:33.366887383Z",
+  "page_sha256": "e89919c90cfea6234da64e9c100f22d78c75f00667052adf5c32b3ff0b7ca254",
+  "attrs": {
+    "Công báo": "483 + 484",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "26/04/2014",
+    "Ngày hiệu lực": "15/06/2014",
+    "Người ký": "VŨ ĐỨC ĐAM",
+    "Số, ký hiệu": "30/2014/QĐ-TTg",
+    "Trích yếu": "về việc quản lý, vận hành và khai thác vệ tinh quan sát trái đất đầu tiên của Việt Nam VNREDSat-1."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/483-484-9621.htm",
+  "cong_bao_title": "Công báo số 483 + 484 ngày 2014-05-10",
+  "files": [
+    {
+      "name": "2014_483 + 484-30_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRldhxSKkpHkhIH-UkAw2iH0XnrQEXcBfBQR_JrTVS_EIuBf3r1u_-XOg1BZT7bUJy&file_name=2014_483+%2b+484-30_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9622/2014_483---484-30_2014_QĐ-TTg.pdf",
+      "sha256": "8e48e942bac71e4306066df6f3063de5b343102331745f7ea0dfc8dd5ac2e101",
+      "bytes": 297488,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

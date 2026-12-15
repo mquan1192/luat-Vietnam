@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12392",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2014-tt-nhnn-12392.htm",
+  "fetched_at": "2026-12-14T12:53:25.402591633Z",
+  "page_sha256": "d53ead260eb8ecbe50733dd70e9aeae6bf193480d51d862c9a80e9bcf08bb55f",
+  "attrs": {
+    "Công báo": "771 + 772",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/08/2014",
+    "Ngày hiệu lực": "15/09/2014",
+    "Người ký": "LÊ MINH HƯNG",
+    "Số, ký hiệu": "16/2014/TT-NHNN",
+    "Trích yếu": "hướng dẫn sử dụng tài khoản ngoại tệ, tài khoản đồng Việt Nam của người cư trú, người không cư trú tại ngân hàng được phép."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/771-772-12387.htm",
+  "cong_bao_title": "Công báo số 771 + 772 ngày 2014-08-18",
+  "files": [
+    {
+      "name": "2014_771 + 772-16_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDj5esnPgz8EswKLAjdXTIjJRINUs77ExEC3z38ReT796BxFZoz3AQGWzegfWHG5SXiZAkENR6ho7n5hlvzKCnQ~~&file_name=2014_771+%2b+772-16_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/12392/2014_771---772-16_2014_TT-NHNN.pdf",
+      "sha256": "6f4903052dec9bf36471c30c69cc34b36b000d0d51d493b2890ce4183b5c7529",
+      "bytes": 355059,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

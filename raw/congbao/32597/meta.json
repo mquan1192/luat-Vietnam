@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32597",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-103-2020-tt-btc-32597.htm",
+  "fetched_at": "2026-12-14T06:55:29.662081093Z",
+  "page_sha256": "1a9b1c6cfd91d7f9ef68001a39f0fd8bdcc4a07f4d089ce73513d76a8eace600",
+  "attrs": {
+    "Công báo": "1157 + 1158",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2020",
+    "Ngày hiệu lực": "10/01/2021",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "103/2020/TT-BTC",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Tài chính ban hành và liên tịch ban hành trong lĩnh vực thuế, quản lý tài sản công và quản lý nợ công."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1157-1158-32594.htm",
+  "cong_bao_title": "Công báo số 1157 + 1158 ngày 2020-12-16",
+  "files": [
+    {
+      "name": "2020_1157 + 1158_103-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8EXNSBOlr9DiWisYY-m6mBjh-NURtWzvZrU0wumEUM4I85TIPOFFIuFDz7xIuckMuV4TQxdmiSIb1IIL4xIoSA~~&file_name=2020_1157+%2b+1158_103-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1157 + 1158_103-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8EXNSBOlr9DiWisYY-m6mCSd-xt8-VtHjNtIp21SUtDksbVhrV2OgF8fbTnH55FwpfVXj7TOIpy6sn7NeQbx1w~~&file_name=2020_1157+%2b+1158_103-2020-TT-BTC.doc",
+      "path": "raw/congbao/32597/2020_1157---1158_103-2020-TT-BTC.doc",
+      "sha256": "3ab79a3f7030ab7a72e1b659c4d9cf471a1b4fa4253677effe161c2e20b3e575",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

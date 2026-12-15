@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6146",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2010-tt-bgddt-6146.htm",
+  "fetched_at": "2026-12-14T08:37:48.211495608Z",
+  "page_sha256": "27b08be891fc17c592ac75edc41a0b76f361b46843487bfda055dd929ae94c53",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2010",
+    "Ngày hiệu lực": "22/01/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "34/2010/TT-BGDĐT",
+    "Trích yếu": "quy định nội dung và hình thức thi nâng ngạch từ ngạch giáo viên trung học lên ngạch giáo viên trung học cao cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-6142.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2010-12-27",
+  "files": [
+    {
+      "name": "2010_735 + 736-34_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbvznYqMs1ItlpjRxRGc74bRIKBFdlS12yZhqN47NI79h029KT4fpaF1vOcLMa5S6CBaha80AEKRdOzA_PFCSoA~~&file_name=2010_735+%2b+736-34_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/6146/2010_735---736-34_2010_TT-BGDĐT.pdf",
+      "sha256": "6fd30d8b2b55671b89966d6efb9f213d32d27b234e4dad5e4fb534d1370a7b63",
+      "bytes": 326512,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

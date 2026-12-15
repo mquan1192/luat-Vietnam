@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21213",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2016-tt-bgddt-21213.htm",
+  "fetched_at": "2026-12-14T09:35:17.641638348Z",
+  "page_sha256": "e288a6b23222ce3cfc9548c17deb2923d08b7987e3057e3c01d910819b067aff",
+  "attrs": {
+    "Công báo": "1159+1160",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/10/2016",
+    "Ngày hiệu lực": "28/11/2016",
+    "Người ký": "PHẠM MẠNH HÙNG",
+    "Số, ký hiệu": "23/2016/TT-BGDĐT",
+    "Trích yếu": "quy định về tổ chức và hoạt động thanh tra các kỳ thi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11591160-21206.htm",
+  "cong_bao_title": "Công báo số 1159+1160 ngày 2016-11-06",
+  "files": [
+    {
+      "name": "23_2016_TT-BGDĐT(15733).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8etEqX6neGXUCnSpTO9mpvk2vV9qKlbvCj8R6u5PlEJDTAPccN7mbE52RE5ksqhZ&file_name=23_2016_TT-BGD%c4%90T(15733).pdf",
+      "path": "raw/congbao/21213/23_2016_TT-BGDĐT-15733-.pdf",
+      "sha256": "5432f23e2512c82e77d341bcf6f4b9e145b2c66853d77c7c408c0a85eee3275a",
+      "bytes": 397947,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

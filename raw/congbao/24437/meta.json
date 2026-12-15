@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24437",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2017-tt-bgddt-24437.htm",
+  "fetched_at": "2026-12-14T08:41:02.307505765Z",
+  "page_sha256": "3239b1ffd057923b25f8c615b8572bed89c090d2cfcfba076b41383b3acab1cf",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/07/2017",
+    "Ngày hiệu lực": "12/09/2017",
+    "Người ký": "PHẠM MẠNH HÙNG",
+    "Số, ký hiệu": "19/2017/TT-BGDĐT",
+    "Trích yếu": "ban hành Hệ thống chỉ tiêu thống kê ngành giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-24436.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2017-08-21",
+  "files": [
+    {
+      "name": "2017_605 + 606_19-2017-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3rmvLRIAR9nnEAXDx3AKZy29yCIzKoubzX05ho7tPeqLiYEsdizq8NNUS6XV7hvJ5ricvKaqgmKOxxIXxQmrMA~~&file_name=2017_605+%2b+606_19-2017-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2017_605 + 606_19-2017-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3rmvLRIAR9nnEAXDx3AKZ604lBcjhpqfTvs-q9tAGqlAKEj7zRR0-Wv9P9MVqXYgvwgI205kDqlva5zR6Qr43w~~&file_name=2017_605+%2b+606_19-2017-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/24437/2017_605---606_19-2017-TT-BGDĐT.doc",
+      "sha256": "6a41c650323675772ded9a1ce121fb95ef9b71cd144169b5bb1432872954e58c",
+      "bytes": 950272,
+      "content_type": "application/msword"
+    }
+  ]
+}

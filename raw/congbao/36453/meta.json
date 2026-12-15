@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36453",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2021-tt-bnnptnt-36453.htm",
+  "fetched_at": "2026-12-14T06:24:21.497146817Z",
+  "page_sha256": "8862c928a8b3e1e67576e5adf907589f7f340d65b01c4362c9fb45f2064d9d2d",
+  "attrs": {
+    "Công báo": "65 + 66",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2021",
+    "Ngày hiệu lực": "11/02/2022",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "20/2021/TT-BNNPTNT",
+    "Trích yếu": "quy định hồ sơ nghiệp vụ kiểm dịch thực vật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/65-66-36452.htm",
+  "cong_bao_title": "Công báo số 65 + 66 ngày 2022-01-16",
+  "files": [
+    {
+      "name": "2022_65 + 66_20-2021-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxUWlFRsPYgtKMpd6DiaLP4tZl-dRYClGHPmWsnQULNjJj3vElowaiNqQlQAu9F0dkyHdNgz_fsTPAzIQSYdYQw~~&file_name=2022_65+%2b+66_20-2021-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2022_65 + 66_20-2021-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxUWlFRsPYgtKMpd6DiaLP9Z3c3NsgyBUIdjYWEmGIoSvQsaZXy-V4Wri51BjwOYovJKCPfJf9VsRELVPFjNd9g~~&file_name=2022_65+%2b+66_20-2021-TT-BNNPTNT.doc",
+      "path": "raw/congbao/36453/2022_65---66_20-2021-TT-BNNPTNT.doc",
+      "sha256": "cc7fcaf3b17a666a2b5c91123b13aee79efbc2ceab4acf68802750b7fbf3d334",
+      "bytes": 1097728,
+      "content_type": "application/msword"
+    }
+  ]
+}

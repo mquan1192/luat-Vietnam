@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28277",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2018-tt-btnmt-28277.htm",
+  "fetched_at": "2026-12-14T07:39:00.103887345Z",
+  "page_sha256": "e872ddfa22635ea497c2d078f30e92376b235169bcc63a36dc1d5ae3cc47e65b",
+  "attrs": {
+    "Công báo": "149 + 150",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "11/02/2019",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "35/2018/TT-BTNMT",
+    "Trích yếu": "quy định tiêu chí xác định và ban hành Danh mục loài ngoại lai xâm hại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/149-150-28276.htm",
+  "cong_bao_title": "Công báo số 149 + 150 ngày 2019-02-06",
+  "files": [
+    {
+      "name": "2019_149 + 150_35-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwISJi31srfBKwqgg9rLNhmMuuM1zzb41ZRs3CT1CVqOmjySrvIh2IZolF4f1szh1qTNKq5_pKjgHIW3vc0KEfg~~&file_name=2019_149+%2b+150_35-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_149 + 150_35-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwISJi31srfBKwqgg9rLNhksPQW4htn7BNhc2X0my78ugKi8L8DTq9ratxyIxU-F31HY9oBoFB8a1Q00kcBdR6g~~&file_name=2019_149+%2b+150_35-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28277/2019_149---150_35-2018-TT-BTNMT.doc",
+      "sha256": "8c8b6c13e64e01ae4f466b1d92c6b7bbf3231e1aec7c1c19c15ec8485b924ca9",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

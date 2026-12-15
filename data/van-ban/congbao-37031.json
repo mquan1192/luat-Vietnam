@@ -507,5 +507,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "47/2011/NĐ-CP",
+      "id": "congbao-226"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "49/2010/QH12",
+      "id": "congbao-58"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3515",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2013-tt-btc-3515.htm",
+  "fetched_at": "2026-12-14T09:26:42.645522215Z",
+  "page_sha256": "436e3385709a8180390a185b11d6d192cb63b70ee5f12d42b1b5f7573f706ae5",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/03/2013",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "24/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện thu điều tiết đối với sản phẩm lọc dầu và hóa dầu tiêu thụ trong nước của Công ty trách nhiệm hữu hạn Nhà nước một thành viên lọc hóa dầu Bình Sơn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-3504.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2013-03-26",
+  "files": [
+    {
+      "name": "2013_171 + 172-24_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRksG-dt8guGZ-CEVnDmCQdjsQApBLgR0JwBZaoF7GuVkmV_TrnkT9-ADEdQUEbWi4&file_name=2013_171+%2b+172-24_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3515/2013_171---172-24_2013_TT-BTC.pdf",
+      "sha256": "44ad1160bd41ea3c27ad5e94c60378b9e5276283ab3aa4689f4239a77407c732",
+      "bytes": 491096,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

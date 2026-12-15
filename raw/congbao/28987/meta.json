@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28987",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2019-tt-bgddt-28987.htm",
+  "fetched_at": "2026-12-14T07:32:44.501859191Z",
+  "page_sha256": "6f3d15f5df73aadf7b3fafd2e0913be308d7c3ef30e3bba46b5b521bdb3796ff",
+  "attrs": {
+    "Công báo": "431 + 432",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/05/2019",
+    "Ngày hiệu lực": "17/06/2019",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "08/2019/TT-BGDĐT",
+    "Trích yếu": "quy định mã số, tiêu chuẩn chức danh nghề nghiệp và xếp lương nhân viên thiết bị, thí nghiệm trong các trường trung học và trường chuyên biệt công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/431-432-28985.htm",
+  "cong_bao_title": "Công báo số 431 + 432 ngày 2019-05-12",
+  "files": [
+    {
+      "name": "2019_431 + 432_08-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR85UlHUlDNm_sNnmacLxLvd2oSvDxbN7WAUAeTXjhViGOjUjsQsB--v8laLAnniNbDDlqjDK3PFjUvBxNbk6-RA~~&file_name=2019_431+%2b+432_08-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_431 + 432_08-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR85UlHUlDNm_sNnmacLxLvZC7K1RO4pYc02C3x7DVx7v6INq6DDY8exim0woiYKiORd11Bg_GJ1wZ5UDJlKEzdw~~&file_name=2019_431+%2b+432_08-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/28987/2019_431---432_08-2019-TT-BGDĐT.doc",
+      "sha256": "2398a42858c2fa938cb9cace45f28ff98b37e015947565d6424c2f8632f4728d",
+      "bytes": 592896,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17040",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2012-tt-btttt-17040.htm",
+  "fetched_at": "2026-12-14T13:42:45.459246479Z",
+  "page_sha256": "00b4d76cf1061d2d776fe6b4f3afb78c35c2a4f862e2edb7f231aefbbc1e5157",
+  "attrs": {
+    "Công báo": "643 + 644",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/10/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "14/2012/TT-BTTTT",
+    "Trích yếu": "quy định giá cước dịch vụ thông tin di động mặt đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/643-644-17014.htm",
+  "cong_bao_title": "Công báo số 643 + 644 ngày 2012-11-01",
+  "files": [
+    {
+      "name": "2012_643 + 644-14_2012_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1l70jr-affQ_Ru_a4lFYgdUYl7BUKUpq8w7L9kmsi3P2AtmrNV9dAsNhtx0OE6nwd_WTaAABdoBPck-llktQGQ~~&file_name=2012_643+%2b+644-14_2012_TT-BTTTT.pdf",
+      "path": "raw/congbao/17040/2012_643---644-14_2012_TT-BTTTT.pdf",
+      "sha256": "d877b9f3ee0ed0d335b9262cdf54620405e10a36001db2927b993187f8cc8ebd",
+      "bytes": 235229,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

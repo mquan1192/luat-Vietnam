@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7913",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-118-2013-tt-btc-7913.htm",
+  "fetched_at": "2026-12-14T13:20:39.732384020Z",
+  "page_sha256": "c404874857c04d3b70e1a4f68f26ffed8e7b37181b6a8b2e0cccf40f0a89e07d",
+  "attrs": {
+    "Công báo": "569 + 570",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/08/2013",
+    "Ngày hiệu lực": "09/10/2013",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "118/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính vốn vay ODA của Chính phủ Nhật Bản cho Dự án Phục hồi và quản lý bền vững rừng phòng hộ (Dự án JICA2)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/569-570-7908.htm",
+  "cong_bao_title": "Công báo số 569 + 570 ngày 2013-09-16",
+  "files": [
+    {
+      "name": "2013_569 + 570-118_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3Z2U5N55gOaywJcjYCS_JBTAhLmKpOzfrYRIXpQQuI7RD-lmDeNQtPXhKY3-2zMd&file_name=2013_569+%2b+570-118_2013_TT-BTC.pdf",
+      "path": "raw/congbao/7913/2013_569---570-118_2013_TT-BTC.pdf",
+      "sha256": "25e682e7415ae66548e444de219d6e348feadd3162c6d3748a80bc9aa48e3f8e",
+      "bytes": 510679,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

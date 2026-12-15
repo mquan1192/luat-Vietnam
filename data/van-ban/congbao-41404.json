@@ -205,5 +205,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "33/2018/QH14",
+      "id": "congbao-27798"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "61/2019/NĐ-CP",
+      "id": "congbao-29240"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "82/2016/NĐ-CP",
+      "id": "congbao-20311"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

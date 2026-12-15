@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18488",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-185-2015-tt-btc-18488.htm",
+  "fetched_at": "2026-12-14T09:33:57.780856946Z",
+  "page_sha256": "5032e80e276bb471c59a87e90416919c9683fb4da80fbbdcd288bdf1b86052b9",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/11/2015",
+    "Ngày hiệu lực": "01/01/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "185/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn đăng ký, cấp và sử dụng mã số đơn vị có quan hệ với ngân sách."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-18485.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2016-01-02",
+  "files": [
+    {
+      "name": "185_2015_TT-BTC(13119).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0aLzesnoB963WJdzmHHDv8EjVt_ABxsGUPNOG_XVHYxos6LaTq5HBJWqWpuzuQ8O&file_name=185_2015_TT-BTC(13119).pdf",
+      "path": "raw/congbao/18488/185_2015_TT-BTC-13119-.pdf",
+      "sha256": "36ac8a042093e33bd4d0fd49b1b87b813d2210b218f7475f368e2c16b3046aad",
+      "bytes": 597591,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

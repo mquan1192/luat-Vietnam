@@ -278,5 +278,21 @@
         "| 11 | Các nhà máy điện hạt nhân | Bộ Công Thương | Các bộ và địa phương liên quan | X | X | X | X |  |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "252/2025/QH15"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "81/2023/QH15",
+      "id": "congbao-38739"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

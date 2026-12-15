@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18228",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2015-tt-bct-18228.htm",
+  "fetched_at": "2026-12-14T09:27:00.548926511Z",
+  "page_sha256": "527809ac9b6b67f3848e1b188d3c43502771ccabb73295e4ff4285f8ff39eb3c",
+  "attrs": {
+    "Công báo": "1197+1198",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2015",
+    "Ngày hiệu lực": "18/01/2016",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "39/2015/TT-BCT",
+    "Trích yếu": "quy định hệ thống điện phân phối."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11971198-18227.htm",
+  "cong_bao_title": "Công báo số 1197+1198 ngày 2015-12-16",
+  "files": [
+    {
+      "name": "39_2015_TT-BCT(12820).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQtZVtqGQo7s89T1S9FPnil5mfnSMDuXmrpCs88PavonzxXELxr4jxVidDwuqZAGi&file_name=39_2015_TT-BCT(12820).pdf",
+      "path": "raw/congbao/18228/39_2015_TT-BCT-12820-.pdf",
+      "sha256": "eedef57fd8450f0998fa191af1c3c5e5e3e173ed034505061beee3a0eae23b9f",
+      "bytes": 1034465,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

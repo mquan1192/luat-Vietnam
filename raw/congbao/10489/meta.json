@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10489",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2015-tt-btnmt-10489.htm",
+  "fetched_at": "2026-12-14T12:24:14.798543594Z",
+  "page_sha256": "78936b42eefbd057bac480ef5af0c2c2633cd84e12e086fd7caaa2dd72e70737",
+  "attrs": {
+    "Công báo": "521 + 522",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "12/2015/TT-BTNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/521-522-10484.htm",
+  "cong_bao_title": "Công báo số 521 + 522 ngày 2015-04-23",
+  "files": [
+    {
+      "name": "2015_521 + 522-12_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJq9Y_ODcesRp-p1EBrLnXqIfOXBHY8LdvB-4vMAPh5wPrqwDxgrpQmz0V722bn1MrAfn19dyu5971WcljheNVg~~&file_name=2015_521+%2b+522-12_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/10489/2015_521---522-12_2015_TT-BTNMT.pdf",
+      "sha256": "d283db87332bfd40bb9604e9acca38571f6f4aeb00b04382fce591bbd30e64af",
+      "bytes": 468253,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

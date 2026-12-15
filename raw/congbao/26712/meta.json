@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26712",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2018-tt-nhnn-26712.htm",
+  "fetched_at": "2026-12-14T08:02:39.592123342Z",
+  "page_sha256": "0958ec65d27e3ff36bd4936de2e03fab9d0c87beffd590ac2b9d540c276ea3b1",
+  "attrs": {
+    "Công báo": "711 + 712",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/05/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "13/2018/TT-NHNN",
+    "Trích yếu": "quy định về hệ thống kiểm soát nội bộ của ngân hàng thương mại, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/711-712-26710.htm",
+  "cong_bao_title": "Công báo số 711 + 712 ngày 2018-06-17",
+  "files": [
+    {
+      "name": "2018_711 + 712_13-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQNmwmSkrBmz7e_3_NSb6cmH16CZ8uaTT9eLz0vjLZmWJKODEIHyRPcZYi4pnp_quCR2Ojv4G8_a_iZbu7HoGpA~~&file_name=2018_711+%2b+712_13-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_711 + 712_13-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQNmwmSkrBmz7e_3_NSb6ckvWJQeZ-gY5x99JJsdz0v0e-hupqtJu9dry7nudF9GlSyzchv6y_l0PweUhiTsWDA~~&file_name=2018_711+%2b+712_13-2018-TT-NHNN.doc",
+      "path": "raw/congbao/26712/2018_711---712_13-2018-TT-NHNN.doc",
+      "sha256": "3d4ef32a79281b0ffa2b7ca27c96cd1d19c2f1000e4da0024a82c9016a338d3a",
+      "bytes": 1048576,
+      "content_type": "application/msword"
+    }
+  ]
+}

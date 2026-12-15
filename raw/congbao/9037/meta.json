@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9037",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-11-2011-ttlt-byt-bnv-9037.htm",
+  "fetched_at": "2026-12-14T15:03:56.061303075Z",
+  "page_sha256": "89bf4e898d743e4c213bd80d505ef5aee6d3f6df74769f3f03d6a3743f711bde",
+  "attrs": {
+    "Công báo": "201 + 202",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "28/02/2011",
+    "Ngày hiệu lực": "15/04/2011",
+    "Người ký": "NGUYỄN DUY THĂNG - NGUYỄN BÁ THỦY",
+    "Số, ký hiệu": "11/2011/TTLT-BYT-BNV",
+    "Trích yếu": "Hướng dẫn việc chuyển xếp ngạch và xếp lương đối với viên chức ngạch kỹ thuật y học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/201-202-9030.htm",
+  "cong_bao_title": "Công báo số 201 + 202 ngày 2011-04-16",
+  "files": [
+    {
+      "name": "2011_201 + 202-11_2011_TTLT-BYT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBFRgaqBFVyMESMfd1dl87uXWMgwPaJNiIjfnnPXvmf7HS9J6v-3vDYK2E6gk9cts60M1O9jxfmt2Z9C9w43yQQ~~&file_name=2011_201+%2b+202-11_2011_TTLT-BYT-BNV.pdf",
+      "path": "raw/congbao/9037/2011_201---202-11_2011_TTLT-BYT-BNV.pdf",
+      "sha256": "04f33a046d5fad69173034a88a226d39d98b7a4fd3d392d1f237b568d067fc18",
+      "bytes": 271300,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

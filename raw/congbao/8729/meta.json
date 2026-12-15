@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8729",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2011-tt-btc-8729.htm",
+  "fetched_at": "2026-12-14T11:39:23.883185896Z",
+  "page_sha256": "fd121c9e5db756380b045147feb38e88e6851047dc9813a97e662ac3d871a526",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/03/2011",
+    "Ngày hiệu lực": "28/04/2011",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "34/2011/TT-BTC",
+    "Trích yếu": "sửa đổi Thông tư số 228/2009/TT-BTC ngày 07 tháng 12 năm 2009 của Bộ Tài chính hướng dẫn chế độ trích lập và sử dụng các khoản dư phòng giảm giá hàng tồn kho, tổn thất các khoản đầu tư tài chính, nợ phải thu khó đòi và bảo hành sản phẩm, hàng hóa, công trình xây lắp tại doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-8723.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2011-03-31",
+  "files": [
+    {
+      "name": "2011_163 + 164-34_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3KCziqDa28ft9BaAQF5rc4lHtFpq-uc966Mm5lt1F05b3WSc4RrAIzqIcaHOOMFp&file_name=2011_163+%2b+164-34_2011_TT-BTC.pdf",
+      "path": "raw/congbao/8729/2011_163---164-34_2011_TT-BTC.pdf",
+      "sha256": "99620f90fe82c2fbe1a1d7cd24b9373cb552274c7166bd34be121f1c6dcfd64e",
+      "bytes": 2034646,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

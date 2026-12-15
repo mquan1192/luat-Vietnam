@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22512",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-312-qd-nhnn-22512.htm",
+  "fetched_at": "2026-12-14T09:14:06.424354692Z",
+  "page_sha256": "744ec73c99be63d8f5c64a98c376730b3ad5da9669ca1ff7985f1c7a0748d9a2",
+  "attrs": {
+    "Công báo": "213 + 214",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "14/03/2017",
+    "Ngày hiệu lực": "15/03/2017",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "312/QĐ-NHNN",
+    "Trích yếu": "về việc đính chính Thông tư số 39/2016/TT-NHNN ngày 30/12/2016 của Thống đốc Ngân hàng Nhà nước quy định về hoạt động cho vay của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/213-214-22509.htm",
+  "cong_bao_title": "Công báo số 213 + 214 ngày 2017-03-29",
+  "files": [
+    {
+      "name": "312_QĐ-NHNN(17028).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3HHmEqgvhr7Uae1pLhU40U4i9bjAeJZ58c3_nmrVRwMQU5H0-hlYgPJXnACYdmZD&file_name=312_Q%c4%90-NHNN(17028).pdf",
+      "path": "raw/congbao/22512/312_QĐ-NHNN-17028-.pdf",
+      "sha256": "7e4d1a1b63d14e7f6af63087a34bb3f4b07d4d04c07e68ecde22954ed4e488fd",
+      "bytes": 641606,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

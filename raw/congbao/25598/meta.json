@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25598",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2017-tt-btttt-25598.htm",
+  "fetched_at": "2026-12-14T08:22:43.168300829Z",
+  "page_sha256": "348b81d6029c519cbe1073d4d927f2f952125000cd9480b37eb27a762cb1bb58",
+  "attrs": {
+    "Công báo": "205 + 206",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "15/02/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "45/2017/TT-BTTTT",
+    "Trích yếu": "quy định tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành công nghệ thông tin."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/205-206-25592.htm",
+  "cong_bao_title": "Công báo số 205 + 206 ngày 2018-01-26",
+  "files": [
+    {
+      "name": "2018_205 + 206_45-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_5l3v-Ioc7P2UIsUg3qryozpmxDC6KATSzrLGNa_vEZzGXFtT8OLmzoVB1q0dIyLdm1YSY1nLBsEgKa0UVrKFg~~&file_name=2018_205+%2b+206_45-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_205 + 206_45-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_5l3v-Ioc7P2UIsUg3qrylt6fxFkECVK_mDyE8u4IubAIomQX9VRXZdVuGYABylVd9pCDgquylL3u9xQsnE6PA~~&file_name=2018_205+%2b+206_45-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25598/2018_205---206_45-2017-TT-BTTTT.doc",
+      "sha256": "510e13d05d1f1f6733116419908dd3a2fe49b93bbb455656fd458e8b86392ba2",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

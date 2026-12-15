@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1198",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-148-2012-tt-bqp-1198.htm",
+  "fetched_at": "2026-12-14T13:35:45.032878433Z",
+  "page_sha256": "7a9adc535669ec4afa903f18f5313f4e8db89d92b02e3653794fce19f945083f",
+  "attrs": {
+    "Công báo": "49 + 50",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "20/02/2013",
+    "Người ký": "ĐÔ ĐỐC NGUYỄN VĂN HIẾN",
+    "Số, ký hiệu": "148/2012/TT-BQP",
+    "Trích yếu": "ban hành Quy chế tổ chức, hoạt động, quản lý, sử dụng Quỹ vì Trường Sa thân yêu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-1195.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2013-01-25",
+  "files": [
+    {
+      "name": "2013_49 + 50-148_2012_TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRusm6MbFo0GmsKvPUYquP25bKlZwqOrgiej_fzhYizRzb4xDwci6BbjWACDapU5lU&file_name=2013_49+%2b+50-148_2012_TT-BQP.pdf",
+      "path": "raw/congbao/1198/2013_49---50-148_2012_TT-BQP.pdf",
+      "sha256": "5eac19bfe99b7e1df1a273e9b518498eb364398c2cefb2c7457b273a18414ed2",
+      "bytes": 258727,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

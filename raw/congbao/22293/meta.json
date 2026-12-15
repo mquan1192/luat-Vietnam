@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22293",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-46-2016-tt-byt-22293.htm",
+  "fetched_at": "2026-12-14T09:13:55.241158621Z",
+  "page_sha256": "bfb54c08a83043eb092b80c44d0a3c612ab8c6b94fb7fcff5264b1940eedb43c",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2016",
+    "Ngày hiệu lực": "01/03/2017",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "46/2016/TT-BYT",
+    "Trích yếu": "ban hành Danh mục bệnh cần chữa trị dài ngày."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-22282.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2017-02-26",
+  "files": [
+    {
+      "name": "46_2016_TT-BYT(16815).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMkLNv4ReGqi_u7bQ6L8isulaLucDKy-M7eZnnYuuUQa_XMm13VtqzIYSM15E5_Dk&file_name=46_2016_TT-BYT(16815).pdf",
+      "path": "raw/congbao/22293/46_2016_TT-BYT-16815-.pdf",
+      "sha256": "d1f1b925938118a7a7d96cb758e83602b2c3f1526b118f73eb2bb269c2a6159d",
+      "bytes": 424130,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17471",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-51-2015-ttlt-bgtvt-btc-17471.htm",
+  "fetched_at": "2026-12-14T12:59:47.071540093Z",
+  "page_sha256": "9c52a084e1687c7630b68cdb6c99400fd8a525ace4410b76d46acb897854b8c9",
+  "attrs": {
+    "Công báo": "1027+1028",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH - BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "24/09/2015",
+    "Ngày hiệu lực": "10/11/2015",
+    "Người ký": "NGUYỄN VĂN CÔNG - TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "51/2015/TTLT-BGTVT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, sử dụng nguồn kinh phí sự nghiệp kinh tế hàng hải để đặt hàng dịch vụ công ích thông tin duyên hải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10271028-17469.htm",
+  "cong_bao_title": "Công báo số 1027+1028 ngày 2015-10-05",
+  "files": [
+    {
+      "name": "2015_1027+1028-51_2015_TTLT-BGTVT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjyQ5V_1PG09Zctb6ajUftvLiLL3GnkRBsNHT7tURW0wkOCghN7y0JulATwyxmgw5QfZ7yP9_mA4OZ92M8X3I4w~~&file_name=2015_1027%2b1028-51_2015_TTLT-BGTVT-BTC.pdf",
+      "path": "raw/congbao/17471/2015_1027-1028-51_2015_TTLT-BGTVT-BTC.pdf",
+      "sha256": "4d689489902e68e90bf6772eb5b6160cadc1f80c5264694d11e6f29a49afda48",
+      "bytes": 355312,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

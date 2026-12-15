@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10981",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2012-tt-bkhcn-10981.htm",
+  "fetched_at": "2026-12-14T12:57:34.742773089Z",
+  "page_sha256": "731519e66e6abd06c8859f37b6ac2b7416f3b85c5de10183c557c16c2438ef5e",
+  "attrs": {
+    "Công báo": "471 + 472",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/04/2012",
+    "Ngày hiệu lực": "17/05/2012",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "09/2012/TT-BKHCN",
+    "Trích yếu": "về việc tuyển chọn, giao trực tiếp tổ chức, cá nhân chủ trì thực hiện nhiệm vụ nghiên cứu khoa học xã hội và nhân văn cấp nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/471-472-16403.htm",
+  "cong_bao_title": "Công báo số 471 + 472 ngày 2012-08-03",
+  "files": [
+    {
+      "name": "2012_471 + 472-09_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRezlwjOuPNJiuETcItjTakN4U64cd-tHjJKC6RFTei377DGWkM903CFIMYFWu-WKgERQtuzvcJQQ-WH4G7hWruA~~&file_name=2012_471+%2b+472-09_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/10981/2012_471---472-09_2012_TT-BKHCN.pdf",
+      "sha256": "73f77b0a4e323def49a236ca8dc046deeff5da8ae55cf3621a6014528c59b0f5",
+      "bytes": 1144240,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

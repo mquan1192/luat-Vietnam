@@ -293,5 +293,21 @@
         "|  | CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Đất đai, xây dựng, giao thông",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "47/2024/QH15",
+      "id": "congbao-43579"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "1/2025/NQ-CP"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -7,6 +7,7 @@ ngay_ban_hanh: 2025-02-26
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-27-vbhn-vpqh-44476.htm
 fetched_at: 2026-12-13T05:48:53.843319271+00:00
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 27/VBHN-VPQH: hợp nhất Luật xử lý vi phạm hành chính.
@@ -20,6 +21,8 @@ fetched_at: 2026-12-13T05:48:53.843319271+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật xử lý vi phạm hành chính. |
+| Lĩnh vực (tự phân loại) | chưa phân loại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

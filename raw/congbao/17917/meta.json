@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "17917",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2015-tt-nhnn-17917.htm",
+  "fetched_at": "2026-12-14T11:52:35.083242132Z",
+  "page_sha256": "b37861fffa79e19335cd46c5eda945358e91320fe428b046abf979dd7f0c5a3d",
+  "attrs": {
+    "Công báo": "1109+1110 , 1111+1112",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/10/2015",
+    "Ngày hiệu lực": "01/12/2015",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "19/2015/TT-NHNN",
+    "Trích yếu": "quy định Hệ thống tài khoản kế toán Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11091110-17908.htm",
+  "cong_bao_title": "Công báo số 1109+1110 ngày 2015-11-10",
+  "files": [
+    {
+      "name": "19_2015_TT-NHNN(12561).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9WtDmabW6ILIqJMd18xEH6NtogZpZA4u0ekPAUdlodHgNH_2ZaAOqVJwsh7-WoqT&file_name=19_2015_TT-NHNN(12561).pdf",
+      "path": "raw/congbao/17917/19_2015_TT-NHNN-12561-.pdf",
+      "sha256": "69e5288f449fd2ee149cb52173ffe92f2c60d56c7c2ad0e12dd43d1a7cdff9fe",
+      "bytes": 1501038,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "19_2015_TT-NHNN(12563).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9WtDmabW6ILIqJMd18xEH-P33qKBePUIa_bzKQNRJWybc_1qXG0vTQOPrQ8h5xar&file_name=19_2015_TT-NHNN(12563).pdf",
+      "path": "raw/congbao/17917/19_2015_TT-NHNN-12563-.pdf",
+      "sha256": "b0464a7b27e07d8bfc34c6c707bb5829d9ea154d0ea6273fc402a4d9e2505155",
+      "bytes": 700076,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

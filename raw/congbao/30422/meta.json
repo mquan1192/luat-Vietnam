@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30422",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2019-tt-bnnptnt-30422.htm",
+  "fetched_at": "2026-12-14T07:14:34.378816345Z",
+  "page_sha256": "09812b723e4e75fa7ce9aff6f8e070ff840dfaff75b459823a79c26465d0e932",
+  "attrs": {
+    "Công báo": "53 + 54",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2019",
+    "Ngày hiệu lực": "10/02/2020",
+    "Người ký": "LÊ QUỐC DOANH",
+    "Số, ký hiệu": "26/2019/TT-BNNPTNT",
+    "Trích yếu": "quy định về lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/53-54-30421.htm",
+  "cong_bao_title": "Công báo số 53 + 54 ngày 2020-01-19",
+  "files": [
+    {
+      "name": "2020_53 + 54_26-2019-TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgqP37LbFp2iNDddCL4uwT5qFdWh9EmVhuyybYmpTAqdPsAJ6Df7TEvPYbVwQBY7D7aEaUB-kbCwVIoOE21c5WA~~&file_name=2020_53+%2b+54_26-2019-TT-BNNPTNT.pdf"
+    },
+    {
+      "name": "2020_53 + 54_26-2019-TT-BNNPTNT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgqP37LbFp2iNDddCL4uwT3GFCqn3n9U66JUC71imspe_uN4TgviscEanNf1XurP82CJ4FKTLvmlHlaj6FmEq6w~~&file_name=2020_53+%2b+54_26-2019-TT-BNNPTNT.doc",
+      "path": "raw/congbao/30422/2020_53---54_26-2019-TT-BNNPTNT.doc",
+      "sha256": "753f67dabd317a5a2f4ae510af33ea2962f8283f8b11ff530254d96e620ed370",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

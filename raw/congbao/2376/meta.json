@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2376",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2010-tt-bnv-2376.htm",
+  "fetched_at": "2026-12-14T14:38:29.371761575Z",
+  "page_sha256": "034d5d51c135431cf5ae3ccd7c9cbc8ec5458641ec0e97df011be21240c6d9f2",
+  "attrs": {
+    "Công báo": "536 + 537",
+    "Cơ quan ban hành": "BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/08/2010",
+    "Ngày hiệu lực": "09/10/2010",
+    "Người ký": "TRẦN VĂN TUẤN",
+    "Số, ký hiệu": "08/2010/TT-BNV",
+    "Trích yếu": "ban hành chức danh, mã số các ngạch viên chức công tác xã hội."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/536-537-2357.htm",
+  "cong_bao_title": "Công báo số 536 + 537 ngày 2010-09-08",
+  "files": [
+    {
+      "name": "2010_536 + 537-08_2010_TT-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBuDsIhy0Tbc70DnYZSlHPgTMhxPxFdKGe1tRCePUu9PNOC155n9Jr-0Vx0cQtAyp&file_name=2010_536+%2b+537-08_2010_TT-BNV.pdf",
+      "path": "raw/congbao/2376/2010_536---537-08_2010_TT-BNV.pdf",
+      "sha256": "da35eeb22ab0178eb7099fb2d3c4f331e249250533c5511843394531b28bc45d",
+      "bytes": 285374,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

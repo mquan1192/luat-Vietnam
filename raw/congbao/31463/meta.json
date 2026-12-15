@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31463",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-bgddt-31463.htm",
+  "fetched_at": "2026-12-14T07:06:54.715005229Z",
+  "page_sha256": "8a0493332c377bb83decfc37f3c801879562c128890fa01789adac67b4cc6d89",
+  "attrs": {
+    "Công báo": "639 + 640",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/05/2020",
+    "Ngày hiệu lực": "11/07/2020",
+    "Người ký": "BÙI BÁ BỔNG",
+    "Số, ký hiệu": "13/2020/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định tiêu chuẩn cơ sở vật chất các trường mầm non, tiểu học, trung học cơ sở, trung học phổ thông và trường phổ thông có nhiều cấp học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/639-640-31460.htm",
+  "cong_bao_title": "Công báo số 639 + 640 ngày 2020-06-14",
+  "files": [
+    {
+      "name": "2020_639 + 640_13-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxze6j-qm2Wpw0wzvm5R08yigxW1VqXdIr75tFMpFsIspAWeQnvghcgcu3k91ZnI33C7OvEuTwtztOwFy2L8o9w~~&file_name=2020_639+%2b+640_13-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_639 + 640_13-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxze6j-qm2Wpw0wzvm5R089Y8yhIPmk5r8w_icS5OLbRBAwlGAcrbDtjZTpVjWiUdpM79_oBvpMou4OmVsG13WQ~~&file_name=2020_639+%2b+640_13-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/31463/2020_639---640_13-2020-TT-BGDĐT.doc",
+      "sha256": "5398d8af68271b9300fa7ee463363056aca47b31db36c821b47d7ddeb174e350",
+      "bytes": 851968,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16877",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2012-tt-bxd-16877.htm",
+  "fetched_at": "2026-12-14T13:43:32.058524753Z",
+  "page_sha256": "e8d5cc5748e54ab15b02501bb9ff28ce840da6db0ff025002b8b0e860396264d",
+  "attrs": {
+    "Công báo": "621 + 622",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/09/2012",
+    "Ngày hiệu lực": "06/11/2012",
+    "Người ký": "NGUYỄN TRẦN NAM",
+    "Số, ký hiệu": "04/2012/TT-BXD",
+    "Trích yếu": "hướng dẫn xuất khẩu khoáng sản làm vật liệu xây dựng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/621-622-16867.htm",
+  "cong_bao_title": "Công báo số 621 + 622 ngày 2012-10-08",
+  "files": [
+    {
+      "name": "2012_621 + 622-04_2012_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRD6GU1zF1CLpwm3lnNRSE2zUf4XPxu7-HVaO_0ba7DG4IPWPdE1MN872AbHh3h2CVlefALzSsEDkXx4uF4BcBaQ~~&file_name=2012_621+%2b+622-04_2012_TT-BXD.pdf",
+      "path": "raw/congbao/16877/2012_621---622-04_2012_TT-BXD.pdf",
+      "sha256": "e3a38457a880885f7db45f7543861c0908382dbf933904ca3164e42690712d8d",
+      "bytes": 289250,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42311",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2024-tt-btttt-42311.htm",
+  "fetched_at": "2026-12-14T05:27:48.427792038Z",
+  "page_sha256": "5f38ebc0c1c32fda4b3ac1ef8f40bbd694804283d1aaa060cf1354d0acd5bfed",
+  "attrs": {
+    "Công báo": "859 + 860",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/07/2024",
+    "Ngày hiệu lực": "23/08/2024",
+    "Người ký": "Nguyễn Huy Dũng",
+    "Số, ký hiệu": "08/2024/TT-BTTTT",
+    "Trích yếu": "quy định chi tiết hoạt động bán buôn trong viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/859-860-42309.htm",
+  "cong_bao_title": "Công báo số 859 + 860 ngày 2024-07-26",
+  "files": [
+    {
+      "name": "2024_859 + 860_08-2024-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGHsx1bntAsOPAiUPwwcwc_hGLtLId4TUwOWWnfYibKoCcVTGkevM1S7fUxtDqjERfzRyvyW6lN0etqQwdS3blw~~&file_name=2024_859+%2b+860_08-2024-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2024_859 + 860_08-2024-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGHsx1bntAsOPAiUPwwcwc_xqtR6I-qP34EAh6R7O649JVhxzP0Jw9ZDK9ZlFXXloRQcJ49d8fSrWI3TJ2TUJGg~~&file_name=2024_859+%2b+860_08-2024-TT-BTTTT.doc",
+      "path": "raw/congbao/42311/2024_859---860_08-2024-TT-BTTTT.doc",
+      "sha256": "69a8b8439cb06daf6acb326e083882b1e539e24e95caea177ae578174798cdad",
+      "bytes": 114688,
+      "content_type": "application/msword"
+    }
+  ]
+}

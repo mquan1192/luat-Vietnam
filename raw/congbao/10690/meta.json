@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10690",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-33-2012-qd-ttg-10690.htm",
+  "fetched_at": "2026-12-14T13:12:28.686192685Z",
+  "page_sha256": "848f1ea1a834bb80e73137d5bdc9b242c05f85284e7c43d6fc7571216aa0c124",
+  "attrs": {
+    "Công báo": "499 + 500",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "06/08/2012",
+    "Ngày hiệu lực": "01/10/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "33/2012/QĐ-TTg",
+    "Trích yếu": "ban hành Quy chế Phối hợp tìm kiếm, cứu nạn hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-16525.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2012-08-19",
+  "files": [
+    {
+      "name": "2012_499 + 500-33_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR4IVsCs5dmFI8yWe8XybPppFttC3V1kxQN2Shmado4s5m8RG0XIUY1m0MhYmlH-t5sdKSLhJEGCV4lE0PCf5TRA~~&file_name=2012_499+%2b+500-33_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/10690/2012_499---500-33_2012_QĐ-TTg.pdf",
+      "sha256": "efdaa8b6d2c5c1aebe2b6abe3da55c21277537de5342dff54b4f033da6dcf242",
+      "bytes": 314134,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

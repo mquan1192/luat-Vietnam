@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3611",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2014-tt-btc-3611.htm",
+  "fetched_at": "2026-12-14T11:37:47.164908872Z",
+  "page_sha256": "53da7db0f119b97701c162250be0a85b755f926450531c162fa897aad2c420dd",
+  "attrs": {
+    "Công báo": "155 + 156",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/01/2014",
+    "Ngày hiệu lực": "16/02/2014",
+    "Người ký": "PHẠM SỸ DANH",
+    "Số, ký hiệu": "04/2014/TT-BTC",
+    "Trích yếu": "quy định Quy trình Thẩm tra quyết toán dự án hoàn thành đối với các dự án sử dụng vốn Ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/155-156-3601.htm",
+  "cong_bao_title": "Công báo số 155 + 156 ngày 2014-01-28",
+  "files": [
+    {
+      "name": "2014_155 + 156-04_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZXxbPujo4aytPLWre4rkLB_W8KRZj1mDgPi5U4fhQGA3zPmVaDoAZOX9DPH8N2Y7&file_name=2014_155+%2b+156-04_2014_TT-BTC.pdf",
+      "path": "raw/congbao/3611/2014_155---156-04_2014_TT-BTC.pdf",
+      "sha256": "e913951d117f6380a0c485cccfeae3441426e452874a476e605d3cf28bfe8783",
+      "bytes": 413000,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

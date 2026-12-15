@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13254",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2011-tt-bgddt-13254.htm",
+  "fetched_at": "2026-12-14T14:00:44.191687376Z",
+  "page_sha256": "1fa01d45a505acdedea1842ffcee1cc7c4ce6392a36bcf19778c28606c57d346",
+  "attrs": {
+    "Công báo": "591+ 592",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/11/2011",
+    "Ngày hiệu lực": "19/12/2011",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "51/2011/TT-BGDĐT",
+    "Trích yếu": "quy định về đánh giá định kỳ quốc gia kết quả học tập của học sinh trong các cơ sở giáo dục phổ thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-13247.htm",
+  "cong_bao_title": "Công báo số 591+ 592 ngày 2011-11-19",
+  "files": [
+    {
+      "name": "2011_591+ 592-51_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsbqyidow_yHaxCWCTRqBNYHSOhSUFP0orS1usxsC0-Vopa8darsgcR9244-czObL3GiurJdUADwnJumJ4NAemA~~&file_name=2011_591%2b+592-51_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/13254/2011_591--592-51_2011_TT-BGDĐT.pdf",
+      "sha256": "a9da74a4f16c9f46019213b419b8ba60443487dfecb864c659ae867921077a70",
+      "bytes": 236412,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

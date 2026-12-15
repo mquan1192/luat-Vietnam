@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5433",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-186-2010-tt-btc-5433.htm",
+  "fetched_at": "2026-12-14T13:48:32.481513649Z",
+  "page_sha256": "ce771f3ac83c305aee6b38ed7f0cc59cecc3e42eecca50f9a12a222ff66785d3",
+  "attrs": {
+    "Công báo": "713 + 714",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2010",
+    "Ngày hiệu lực": "02/01/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "186/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện việc chuyển lợi nhuận ra nước ngoài của các tổ chức, cá nhân nước ngoài có lợi nhuận từ việc đầu tư trực tiếp tại Việt Nam theo quy định của Luật Đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/713-714-5422.htm",
+  "cong_bao_title": "Công báo số 713 + 714 ngày 2010-12-04",
+  "files": [
+    {
+      "name": "2010_713 + 714-186_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJrJBqxKq-KMHDFSuZoPhNhfqBZUDJiund1z_iNWBbc9PXApvL92ETm_BlNVVXWnWN2mNpAub4o_LvLuvYJcqsg~~&file_name=2010_713+%2b+714-186_2010_TT-BTC.pdf",
+      "path": "raw/congbao/5433/2010_713---714-186_2010_TT-BTC.pdf",
+      "sha256": "51ea4922cbe390ec8aef4dfd12861deedb565048d2c998f2e894c11372af387a",
+      "bytes": 288771,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

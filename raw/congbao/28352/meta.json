@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28352",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2018-tt-btnmt-28352.htm",
+  "fetched_at": "2026-12-14T07:40:46.364061360Z",
+  "page_sha256": "df7a5b068e3d5fa75961251f0f6359a455299ecad04c4be6f73ecdbccae17490",
+  "attrs": {
+    "Công báo": "179 + 180",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/12/2018",
+    "Ngày hiệu lực": "10/02/2019",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "31/2018/TT-BTNMT",
+    "Trích yếu": "quy định nội dung, biểu mẫu báo cáo tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/179-180-28350.htm",
+  "cong_bao_title": "Công báo số 179 + 180 ngày 2019-02-13",
+  "files": [
+    {
+      "name": "2019_179 + 180_31-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBSFdZi_6VuutjiM8uy-nHhMJmMIGyeQ9yp6kRFzKIPckf5IDozIHlj9gLbsaw02Nc97-dhUz9RhmrBChYPnUfA~~&file_name=2019_179+%2b+180_31-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_179 + 180_31-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBSFdZi_6VuutjiM8uy-nHlLoG0pmU8VZAjD5JsSFqzlOMet0DBCiYrG6GWtYKjdjfYqTbafwd8i5RsN2Pab_9A~~&file_name=2019_179+%2b+180_31-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/28352/2019_179---180_31-2018-TT-BTNMT.doc",
+      "sha256": "5733fcd1958c54df4fc929bc72f30458dba4cd606828bcfb05c3ddd1588f7b41",
+      "bytes": 1196032,
+      "content_type": "application/msword"
+    }
+  ]
+}

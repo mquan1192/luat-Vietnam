@@ -114,5 +114,21 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "108/2014/NĐ-CP",
+      "id": "congbao-8170"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "113/2018/NĐ-CP",
+      "id": "congbao-27222"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

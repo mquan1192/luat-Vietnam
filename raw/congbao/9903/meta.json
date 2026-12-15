@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "9903",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2013-tt-bct-9903.htm",
+  "fetched_at": "2026-12-14T09:38:42.447703629Z",
+  "page_sha256": "d7fd7f5319514ebe63d44c77b1f7695851a02914b10f2948288fac61335e9543",
+  "attrs": {
+    "Công báo": "847 + 848 , 849 + 850",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN CẨM TÚ",
+    "Số, ký hiệu": "26/2013/TT-BCT",
+    "Trích yếu": "quy định về mẫu biên bản, quyết định sử dụng trong hoạt động kiểm tra và xử phạt vi phạm hành chính của Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/847-848-9897.htm",
+  "cong_bao_title": "Công báo số 847 + 848 ngày 2013-12-02",
+  "files": [
+    {
+      "name": "2013_847 + 848-26_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSZphrN82BBDQFj_E0YaaXpA5KgqrQu-_igR19b_yzAg-JqwQ-nc0mDgt2jnChAF_&file_name=2013_847+%2b+848-26_2013_TT-BCT.pdf",
+      "path": "raw/congbao/9903/2013_847---848-26_2013_TT-BCT.pdf",
+      "sha256": "151c17743a9fc7fb4ca04766b7e0ee6d15e6c56b9c26a7a091a2f719f994804d",
+      "bytes": 5849383,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_849 + 850-26_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSZphrN82BBDQFj_E0YaaXi3D0AJStwuSgA_yzMZPCRAthwDrIdV3eecW-Ah0r_Ip&file_name=2013_849+%2b+850-26_2013_TT-BCT.pdf",
+      "path": "raw/congbao/9903/2013_849---850-26_2013_TT-BCT.pdf",
+      "sha256": "5da5981d626ab258fa1b35f2105e69a6925836a059bbd4e3c757360adac2fe60",
+      "bytes": 7067208,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

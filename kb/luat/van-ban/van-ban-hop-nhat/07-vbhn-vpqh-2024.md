@@ -7,6 +7,8 @@ ngay_ban_hanh: 2024-09-16
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-07-vbhn-vpqh-42928.htm
 fetched_at: 2026-12-13T05:51:51.028118206+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 07/VBHN-VPQH: hợp nhất Luật Đường sắt.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:51:51.028118206+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Đường sắt. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

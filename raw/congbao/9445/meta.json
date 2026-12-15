@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9445",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-nhnn-9445.htm",
+  "fetched_at": "2026-12-14T14:30:43.224803825Z",
+  "page_sha256": "8f5fdb8561707d8dc67ac9ae23a137e2ca3841515a451901c950232c46fed3dc",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/04/2011",
+    "Ngày hiệu lực": "22/05/2011",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "08/2011/TT-NHNN",
+    "Trích yếu": "quy định chi tiết về tín dụng kinh doanh xuất khẩu gạo theo Nghị định số 109/2010/ NĐ-CP ngày 04/11/2010 cua Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-9421.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2011-04-26",
+  "files": [
+    {
+      "name": "2011_225 + 226-08_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjb6VAvt1JjkwHNVlC4l7OD2uCp57DJmF5Rq2-USoMFl1bMz-bj9T142beiVB3rWN&file_name=2011_225+%2b+226-08_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/9445/2011_225---226-08_2011_TT-NHNN.pdf",
+      "sha256": "a216c5bf8894d929ae07a440dfe0d9d5eabbb4bc38df184178449ccfcfb21b83",
+      "bytes": 336908,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

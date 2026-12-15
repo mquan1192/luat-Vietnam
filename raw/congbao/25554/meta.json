@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25554",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2017-tt-nhnn-25554.htm",
+  "fetched_at": "2026-12-14T08:22:57.733139642Z",
+  "page_sha256": "4ab6cae5943fc7010b591182811a957e95160376b7846e1211777ec8991fe498",
+  "attrs": {
+    "Công báo": "157 + 158",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "01/04/2018",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "22/2017/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Hệ thống tài khoản kế toán các tổ chức tín dụng ban hành kèm theo Quyết định số 479/2004/QĐ-NHNN ngày 29/4/2004 và Chế độ báo cáo tài chính đối với các tổ chức tín dụng ban hành kèm theo Quyết định số 16/2007/ QĐ-NHNN ngày 18/4/2007 của Thống đốc Ngân hàng Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/157-158-25552.htm",
+  "cong_bao_title": "Công báo số 157 + 158 ngày 2018-01-23",
+  "files": [
+    {
+      "name": "2018_157 + 158_22-2017-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO75wveBx8j1Q5CLOY8G6wlcIh5BdGAPKgKGr2xjRCLHtbP7Cj7NiPOdytLY6UB3PwG4ikMuiz2sKl4dFwWGxdQ~~&file_name=2018_157+%2b+158_22-2017-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_157 + 158_22-2017-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO75wveBx8j1Q5CLOY8G6wv--ElSb4D7igIwvy2Ho11Ck2U7P2y9Qe5CLsZG5KDuKKVRYsgvnmIoBl_brurJjeA~~&file_name=2018_157+%2b+158_22-2017-TT-NHNN.doc",
+      "path": "raw/congbao/25554/2018_157---158_22-2017-TT-NHNN.doc",
+      "sha256": "2cc4d36137146f252353a0528538fc2ac9724197c48c1766ed052f8efd74b994",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

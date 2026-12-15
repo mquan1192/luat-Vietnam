@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20883",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-124-2016-tt-bqp-20883.htm",
+  "fetched_at": "2026-12-14T09:39:15.768029568Z",
+  "page_sha256": "0928eeb42f95bac74d98ca10a3b19e0c0fafad26d87cd5688b8e43e63423609d",
+  "attrs": {
+    "Công báo": "991 + 992",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "124/2016/TT-BQP",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn đối với trục cáp vận chuyển thuốc phóng, thuốc nổ sử dụng trong Bộ Quốc phòng (QTKĐ 08:2016/BQP)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/991-992-20879.htm",
+  "cong_bao_title": "Công báo số 991 + 992 ngày 2016-09-25",
+  "files": [
+    {
+      "name": "124_2016_TT-BQP(15389).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmho5wmyyhxgWj2FX4ubqmCVUNhZmEVS53uJyo9_tiKBPPI_rHK0QJbma2arsACkX&file_name=124_2016_TT-BQP(15389).pdf",
+      "path": "raw/congbao/20883/124_2016_TT-BQP-15389-.pdf",
+      "sha256": "9db57e9342eefaca0e3b628d9a991ea1777b4ef4edb15599dfbf06376b26f6de",
+      "bytes": 11301728,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46095",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2025-tt-bnnmt-46095.htm",
+  "fetched_at": "2026-12-14T04:52:38.272885881Z",
+  "page_sha256": "89df84a31f1d35b67b6547244f59b7acf76eaa6e22b70aef3bb24da53049e246",
+  "attrs": {
+    "Công báo": "1313 + 1314",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/08/2025",
+    "Ngày hiệu lực": "16/02/2026",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "47/2025/TT-BNNMT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về bản đồ địa hình quốc gia tỷ lệ 1:10.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1313-1314-46093.htm",
+  "cong_bao_title": "Công báo số 1313 + 1314 ngày 2025-09-12",
+  "files": [
+    {
+      "name": "2025_1313 + 1314_47-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw-4pyVV-DyjAlpH2CidOvUTlhlNkoB5LS36EyI8RnVXVBd0lF5w5QycjgocGIKhOpy8m1rbGa8j14wHeI3-rrA~~&file_name=2025_1313+%2b+1314_47-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1313 + 1314_47-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw-4pyVV-DyjAlpH2CidOvRJpi57ArQ9-4buzLhBOTXs2eWX9uIv1dxGaHjGaSQlecUIuxuNG270TKS-J73qI1w~~&file_name=2025_1313+%2b+1314_47-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/46095/2025_1313---1314_47-2025-TT-BNNMT.doc",
+      "sha256": "0a163d17323fbbbcce759b0075e1d03151ba9754a37893e982fc2319d4217ef9",
+      "bytes": 39884288,
+      "content_type": "application/msword"
+    }
+  ]
+}

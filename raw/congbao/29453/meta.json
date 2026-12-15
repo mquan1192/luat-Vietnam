@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29453",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2019-tt-nhnn-29453.htm",
+  "fetched_at": "2026-12-14T07:27:09.327686329Z",
+  "page_sha256": "1a6677912d23c7fda8252481ac3dd76b6f3c056082ec0252e5b0a00bacac8c40",
+  "attrs": {
+    "Công báo": "653 + 654",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/08/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "12/2019/TT-NHNN",
+    "Trích yếu": "quy định chức danh, mã số ngạch, tiêu chuẩn nghiệp vụ và cách xếp lương các ngạch công chức ngành Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/653-654-29450.htm",
+  "cong_bao_title": "Công báo số 653 + 654 ngày 2019-08-28",
+  "files": [
+    {
+      "name": "2019_653 + 654_12-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsqXuL0rX1XBSDrPbLB-doHkvfPc_njZ1xP-IL-JVdxh0VFTc8p0IuF446a14vMCMOkEMoATFP0DzNmVLM0sTAg~~&file_name=2019_653+%2b+654_12-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_653 + 654_12-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsqXuL0rX1XBSDrPbLB-doPEVvHKQWaXSPSUWXd81butQzrdMI5t_xi0Uyf81IQrDYpnoc0xUd2s4dVuYUqcXfA~~&file_name=2019_653+%2b+654_12-2019-TT-NHNN.doc",
+      "path": "raw/congbao/29453/2019_653---654_12-2019-TT-NHNN.doc",
+      "sha256": "2b2984021ea8fc26664c337bfc3a6621eb50aac0cb532f2f470623ef0ddae1b7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

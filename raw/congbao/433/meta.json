@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "433",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2010-tt-bgtvt-433.htm",
+  "fetched_at": "2026-12-14T09:43:16.748205433Z",
+  "page_sha256": "002d4613f1576a60cde730793f0479b1a1164ede71d7c0e12b9b1c6767646104",
+  "attrs": {
+    "Công báo": "441 + 442",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2010",
+    "Ngày hiệu lực": "14/08/2010",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "16/2010/TT-BGTVT",
+    "Trích yếu": "quy định chi tiết về quản lý, khai thác cảng hàng không, sân bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/441-442-1167.htm",
+  "cong_bao_title": "Công báo số 441 + 442 ngày 2010-08-03",
+  "files": [
+    {
+      "name": "2010_441+ 442-16_2010_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQUs3wNcDg65gD1vBPCWzCg2OzcBiNyUYSPoYO5m3KVcbRI2f803ywlFaZk639pfR&file_name=2010_441%2b+442-16_2010_TT-BGTVT.pdf",
+      "path": "raw/congbao/433/2010_441--442-16_2010_TT-BGTVT.pdf",
+      "sha256": "85f3b464eb5f9d51cfa60d171564aa063c74d674dab3a57363644b73865172c8",
+      "bytes": 697810,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

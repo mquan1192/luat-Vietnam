@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32285",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-85-2020-tt-btc-32285.htm",
+  "fetched_at": "2026-12-14T06:58:46.020538839Z",
+  "page_sha256": "252786378002164446530078e03f8bb9a98918392a03b2fb41a3af98d2f327ed",
+  "attrs": {
+    "Công báo": "1009 + 1010",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/10/2020",
+    "Ngày hiệu lực": "01/12/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "85/2020/TT-BTC",
+    "Trích yếu": "quy định việc quản lý, sử dụng kinh phí phục vụ hoạt động của Ban Chỉ đạo Trung ương về phòng, chống thiên tai và Ban Chỉ huy phòng, chống thiên tai và tìm kiếm cứu nạn các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1009-1010-32283.htm",
+  "cong_bao_title": "Công báo số 1009 + 1010 ngày 2020-10-31",
+  "files": [
+    {
+      "name": "2020_1009 + 1010_85-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR11LG6IplzwFGGx3Ggcdbe8fQF9JyAJgCQAl7-utDAkIsd57mFo9TLjahdwj_wjMvSOjNt8kbqWlHj5mAfGhV4w~~&file_name=2020_1009+%2b+1010_85-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_1009 + 1010_85-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR11LG6IplzwFGGx3Ggcdbez134xySMQ6AvH1w9doYM1IA2wCmBZPv4t3CAI6Wf6Umuo69Rv0zq6SfJPQyGOhTXQ~~&file_name=2020_1009+%2b+1010_85-2020-TT-BTC.doc",
+      "path": "raw/congbao/32285/2020_1009---1010_85-2020-TT-BTC.doc",
+      "sha256": "5d5a90da63db60f4ea3c626429cc65af1feabc3f76c3f1074606cb81d72b27fe",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

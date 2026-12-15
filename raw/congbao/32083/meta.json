@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32083",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2020-tt-btttt-32083.htm",
+  "fetched_at": "2026-12-14T07:01:09.923415952Z",
+  "page_sha256": "20d0125c370ff0b32d0602977fb29f53e3ed988cd54497ff2e49e031ed7aa590",
+  "attrs": {
+    "Công báo": "899 + 900",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2020",
+    "Ngày hiệu lực": "25/10/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "24/2020/TT-BTTTT",
+    "Trích yếu": "quy định về công tác triển khai, giám sát công tác triển khai và nghiệm thu dự án đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/899-900-32080.htm",
+  "cong_bao_title": "Công báo số 899 + 900 ngày 2020-09-27",
+  "files": [
+    {
+      "name": "2020_899 + 900_24-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVp1xNBOdtpf4z5jgDv8SeJo8XSd59t-6Bbsy4mESSwzt-nqvxf2KBLx0DZ22LrI3dtIaUbQOeP6F8BpcP5OLEA~~&file_name=2020_899+%2b+900_24-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_899 + 900_24-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVp1xNBOdtpf4z5jgDv8SeNQmHP-y5HV5ueSQQTpYXegeyeutKMVwBsLzU5-_ZPsKG1LoT3tDGn2l50A4u4h9NQ~~&file_name=2020_899+%2b+900_24-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32083/2020_899---900_24-2020-TT-BTTTT.doc",
+      "sha256": "a95d9d254a7eafc61e0a72e2533f28895dd194e1025f8ceb57d61eaae4d8851e",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

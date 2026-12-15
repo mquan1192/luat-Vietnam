@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26700",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2018-tt-bct-26700.htm",
+  "fetched_at": "2026-12-14T08:02:30.194410674Z",
+  "page_sha256": "18a5d8a80ee40b97f0a50d568021a5072bf3c424cc8bf25ad4083564e334c0d4",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/05/2018",
+    "Ngày hiệu lực": "09/07/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "09/2018/TT-BCT",
+    "Trích yếu": "quy định tiêu chuẩn chuyên môn, nghiệp vụ các ngạch công chức Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-26699.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2018-06-16",
+  "files": [
+    {
+      "name": "2018_707 + 708_09-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2tKR4fRBrNCjcgNNjZITODx1mKLkgZ_EC8Y2gZgctLJQp9KcP7QlcHctlPowztQJuVWLZ9usx07D_Kl6_asA7Q~~&file_name=2018_707+%2b+708_09-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_707 + 708_09-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2tKR4fRBrNCjcgNNjZITOLsFTJXeRYWCHBQpLnvew2qfrtU1oZXQt2px7Otv61IRy98DOniyWu40IzFFmWC_Tw~~&file_name=2018_707+%2b+708_09-2018-TT-BCT.doc",
+      "path": "raw/congbao/26700/2018_707---708_09-2018-TT-BCT.doc",
+      "sha256": "8ab9797629442f5dd0c2f56784ccca99ae02fe1aa13dc4b957a2ac65453106bc",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

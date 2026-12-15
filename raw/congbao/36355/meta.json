@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36355",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2021-tt-bgtvt-36355.htm",
+  "fetched_at": "2026-12-14T06:25:32.848884540Z",
+  "page_sha256": "47518ee38161f2a40cfe86c3596cd0c3017ec3bb4a4adfd2e35b3845c23db3c7",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "34/2021/TT-BGTVT",
+    "Trích yếu": "quy định về quản lý, hoạt động của Trạm kiểm tra tải trọng xe trên đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-36353.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2022-01-03",
+  "files": [
+    {
+      "name": "2022_11 + 12_34-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_dx2PpJGcS3hxlu9YXKE7QBGIAy7wAUHbkt6_jsTPqEJrrvWT7a2nxIWY-SoLzMMyvhYZkFyZRPZu4TR3DyUZg~~&file_name=2022_11+%2b+12_34-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_11 + 12_34-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_dx2PpJGcS3hxlu9YXKE7bbV1DRgSIOTi271WIhYW8Sf1LGJzMRWCJb_DljjVN1SMgK0GcmdLXD-3z4l4t20OA~~&file_name=2022_11+%2b+12_34-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/36355/2022_11---12_34-2021-TT-BGTVT.doc",
+      "sha256": "8f13268989fbe8f8685ec3c7395c22ff846498231cbea924fbd84819cfb81e0e",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38192",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2022-tt-bct-38192.htm",
+  "fetched_at": "2026-12-14T06:04:17.359565011Z",
+  "page_sha256": "b236a3a834e25278d2cb3eda05b92b76d82a2883621d6cfbd6bb879633f0130b",
+  "attrs": {
+    "Công báo": "857 + 858",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2022",
+    "Ngày hiệu lực": "01/07/2023",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "26/2022/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp -thuốc nổ Hexogen."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/857-858-38190.htm",
+  "cong_bao_title": "Công báo số 857 + 858 ngày 2022-11-22",
+  "files": [
+    {
+      "name": "2022_857 + 858_26-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPF4TnoD8nfXdpSONg4_u9sngdw3M7P1sxZEgKcJCOZapMPKHk5lNPQr0Ymdo0YIp9VnpOeYoWpUPLcw09-Iqew~~&file_name=2022_857+%2b+858_26-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_857 + 858_26-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPF4TnoD8nfXdpSONg4_u9gb8hODsE3f6__HOj-e0O-MWjTQW-ZAoecn8nVkdrlca8WXVuDbm63BaQmCMA6veOQ~~&file_name=2022_857+%2b+858_26-2022-TT-BCT.doc",
+      "path": "raw/congbao/38192/2022_857---858_26-2022-TT-BCT.doc",
+      "sha256": "224384858dea377ff0521c700fdd0258068829dba9d0d37862d792e4b37c9b6d",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

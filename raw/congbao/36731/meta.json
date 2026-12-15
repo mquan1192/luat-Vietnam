@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36731",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2021-tt-bgddt-36731.htm",
+  "fetched_at": "2026-12-14T06:21:17.052186129Z",
+  "page_sha256": "d732e1fbf10f102e887002e668074c55b796c1b3446c7b234d53d0cd49eb202b",
+  "attrs": {
+    "Công báo": "179 + 180",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "50/2021/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Quy định chuyển trường và tiếp nhận học sinh học tại các trường trung học cơ sở và trường trung học phổ thông ban hành kèm theo Quyết định số 51/2002/QĐ-BGDĐT ngày 25 tháng 12 năm 2002 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/179-180-36727.htm",
+  "cong_bao_title": "Công báo số 179 + 180 ngày 2022-01-31",
+  "files": [
+    {
+      "name": "2022_179 + 180_50-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmBvvXzHQBiPYkzgGTDBdgYgpzd663B6M0vH6gZAzKzf3nMk_t8ph-FiGuW7-12vBaT0afZqg1v1_yRlV2JOQQw~~&file_name=2022_179+%2b+180_50-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_179 + 180_50-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmBvvXzHQBiPYkzgGTDBdgXzYcwPOJNCWVw7RXVyPOE6cQWk5ulNARH9FG42J_IFCZmEuuczblVTZzSimDc7lPg~~&file_name=2022_179+%2b+180_50-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/36731/2022_179---180_50-2021-TT-BGDĐT.doc",
+      "sha256": "6d2db318da8ea5124ab3a736babcb396faeb5c56ad1df291c6bbb8114d340231",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

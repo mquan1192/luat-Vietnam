@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6524",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2010-tt-btnmt-6524.htm",
+  "fetched_at": "2026-12-14T14:37:01.495827577Z",
+  "page_sha256": "1ae1bc3449fc4c06ab67c786e07e9b9849cff39946736845f0b2972a3ca2ed01",
+  "attrs": {
+    "Công báo": "11 + 12",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2010",
+    "Ngày hiệu lực": "15/02/2011",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "38/2010/TT-BTNMT",
+    "Trích yếu": "quy định về Định mức kinh tế - kỹ thuât khảo sát điều tra tổng hợp tài nguyên và môi trường biển bằng tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11-12-6519.htm",
+  "cong_bao_title": "Công báo số 11 + 12 ngày 2011-01-04",
+  "files": [
+    {
+      "name": "2011_11 + 12-38_2010_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhfbrJvfNnY6uwG_7_8gnQSMU2ChgNw3_aP9CIlmx4QhP2N67UuJLMxX9COc_87Dv&file_name=2011_11+%2b+12-38_2010_TT-BTNMT.pdf",
+      "path": "raw/congbao/6524/2011_11---12-38_2010_TT-BTNMT.pdf",
+      "sha256": "1ecc246de525688757776e7733f8c4eb9fdf3ef310d1b2798fe006fd1b91e0bd",
+      "bytes": 965738,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

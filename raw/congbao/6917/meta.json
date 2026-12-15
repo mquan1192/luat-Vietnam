@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6917",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2013-tt-bct-6917.htm",
+  "fetched_at": "2026-12-14T09:26:28.835720391Z",
+  "page_sha256": "950c90584aff40f61b63a0056e4ef3d8ed094eacd04c8cec27b9b0024d3d5d72",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/07/2013",
+    "Ngày hiệu lực": "01/09/2013",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "14/2013/TT-BCT",
+    "Trích yếu": "quy định về điều kiện kinh doanh than."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-6902.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2013-07-27",
+  "files": [
+    {
+      "name": "2013_437 + 438-14_2013_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRa217agdCg5ZJmGbn3IcgY4dmpv8pxFYlWz96INH4kPgSscLUw23N2Dydri4kHMUk&file_name=2013_437+%2b+438-14_2013_TT-BCT.pdf",
+      "path": "raw/congbao/6917/2013_437---438-14_2013_TT-BCT.pdf",
+      "sha256": "5ae4da90caff4e79f334fb0c8bc008534c3cae5fa1e2787c4e8c8d226f8388f1",
+      "bytes": 345338,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

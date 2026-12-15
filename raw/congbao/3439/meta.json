@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3439",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-14-2013-qd-ttg-3439.htm",
+  "fetched_at": "2026-12-14T12:57:19.455816749Z",
+  "page_sha256": "de833fe3338ed644303dff596b213bfd30498bddcfa5515129edc980556c7d51",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "20/02/2013",
+    "Ngày hiệu lực": "15/04/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "14/2013/QĐ-TTg",
+    "Trích yếu": "Về việc thực hiện chế độ luân phiên có thời hạn đối với người hành nghề tại cơ sở khám bệnh, chữa bệnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-3438.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2013-03-01",
+  "files": [
+    {
+      "name": "2013_131 + 132-14_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRT9gb4W-CGBHjb9S5HABGJBDd5o7hB5O1K5CLWn3_Jr-IMEvKerUVlrW7xOgVKidB&file_name=2013_131+%2b+132-14_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/3439/2013_131---132-14_2013_QĐ-TTg.pdf",
+      "sha256": "d294d9894240e327ba0be65c24c2d5d20723730877222e923728106f9dc44671",
+      "bytes": 250718,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

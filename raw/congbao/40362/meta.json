@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40362",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-82-2023-tt-bqp-40362.htm",
+  "fetched_at": "2026-12-14T05:45:27.273623594Z",
+  "page_sha256": "0d61bfd8d0d225a6bf66d4a007a40694716f0a113ea8db6e4614f8a295966b5d",
+  "attrs": {
+    "Công báo": "1139 + 1140",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/11/2023",
+    "Ngày hiệu lực": "19/12/2023",
+    "Người ký": "Thượng tướng Vũ Hải Sản",
+    "Số, ký hiệu": "82/2023/TT-BQP",
+    "Trích yếu": "quy định điều chỉnh trợ cấp hằng tháng đối với quân nhân, người làm công tác cơ yếu hưởng lương như đối với quân nhân đã phục viên, xuất ngũ, thôi việc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1139-1140-40359.htm",
+  "cong_bao_title": "Công báo số 1139 + 1140 ngày 2023-11-19",
+  "files": [
+    {
+      "name": "2023_1139 + 1140_82-2023-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsnHF_4javBHY8qVRbW9FOdK05gZtCdPHe1b6RukIEmVDRz7WgOa5sfoqRXuWVkeVsbup6bY1LR6FAh0NnqzIvg~~&file_name=2023_1139+%2b+1140_82-2023-TT-BQP.pdf"
+    },
+    {
+      "name": "2023_1139 + 1140_82-2023-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsnHF_4javBHY8qVRbW9FOdqBVaCyzshzHsBd0Gt18P7Dv7bczL2G2ltlHPtA7AjXbtbxpF85uGxxJ8FpcGtHtA~~&file_name=2023_1139+%2b+1140_82-2023-TT-BQP.doc",
+      "path": "raw/congbao/40362/2023_1139---1140_82-2023-TT-BQP.doc",
+      "sha256": "301d1a1c7206606ba58c8fa316ca1553bc90b9445d130336fd7cf71f1f0ea4dd",
+      "bytes": 3473408,
+      "content_type": "application/msword"
+    }
+  ]
+}

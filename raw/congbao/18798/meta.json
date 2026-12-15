@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18798",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2015-tt-btnmt-18798.htm",
+  "fetched_at": "2026-12-14T11:46:50.585158052Z",
+  "page_sha256": "ea52dc9e04726651ab2d32f6c89755fbb45bc573b72eb7d5000e82d9d8bcc0c0",
+  "attrs": {
+    "Công báo": "117 + 118",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/11/2015",
+    "Ngày hiệu lực": "11/01/2016",
+    "Người ký": "NGUYỄN MINH QUANG",
+    "Số, ký hiệu": "51/2015/TT-BTNMT",
+    "Trích yếu": "hướng dẫn một số nội dung thanh tra chuyên ngành khoáng sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/117-118-18794.htm",
+  "cong_bao_title": "Công báo số 117 + 118 ngày 2016-01-26",
+  "files": [
+    {
+      "name": "51_2015_TT-BTNMT(13393).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_F01KQegU9jj7lSo5Tk2NiKBXxgwhX84mRswa3WwMi1VMmMesNafxDTgQBv0Cl5R&file_name=51_2015_TT-BTNMT(13393).pdf",
+      "path": "raw/congbao/18798/51_2015_TT-BTNMT-13393-.pdf",
+      "sha256": "3c065a80f747126ccdf0e83572458bc168a91275b9e55ecb31fccfbe3b707ad5",
+      "bytes": 380204,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3695",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2013-tt-nhnn-3695.htm",
+  "fetched_at": "2026-12-14T12:34:49.728117801Z",
+  "page_sha256": "cdbe0f169487efb55c2a7c72276379ddd0afdf1a608b8a4a93d2c17987959abe",
+  "attrs": {
+    "Công báo": "913 + 914",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "29/2013/TT-NHNN",
+    "Trích yếu": "quy định cho vay bằng ngoại tệ của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng vay là người cư trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/913-914-10687.htm",
+  "cong_bao_title": "Công báo số 913 + 914 ngày 2013-12-20",
+  "files": [
+    {
+      "name": "2013_913 + 914-29_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8jvtFYzhgHOTxip3oVWNms5R_1yb1mtC7_FZ8nxzw-RjKD3QNcjjR00BxQJO-DwOrfJkjLdGL_grVEFkx4gAkg~~&file_name=2013_913+%2b+914-29_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/3695/2013_913---914-29_2013_TT-NHNN.pdf",
+      "sha256": "322164474d42812e03880c9343caf8e0f416c9356b19d366244ce1c7fbb700b4",
+      "bytes": 378451,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

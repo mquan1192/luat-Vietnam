@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "23937",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2017-tt-byt-23937.htm",
+  "fetched_at": "2026-12-14T09:01:59.270921355Z",
+  "page_sha256": "38a6d0ab2804bfc062cbc10bdc5aa1f1696c64055e5a066bc306ffa4c99bc4bf",
+  "attrs": {
+    "Công báo": "439 + 440",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/05/2017",
+    "Ngày hiệu lực": "01/07/2017",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "22/2017/TT-BYT",
+    "Trích yếu": "quy định tiêu chuẩn sức khỏe của thuyền viên làm việc trên tàu biển Việt Nam và công bố cơ sở khám sức khỏe cho thuyền viên."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/439-440-23932.htm",
+  "cong_bao_title": "Công báo số 439 + 440 ngày 2017-06-12",
+  "files": [
+    {
+      "name": "2017_439 + 440_22-2017-TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAXpLvWbG77xaR47HJ3QusZ3nGirCP5ynplSyYULdRKfxgwqdMFH2bVU1a4AQFYKxPEZ72zI6Vnk00xXcKJKSjg~~&file_name=2017_439+%2b+440_22-2017-TT-BYT.pdf"
+    },
+    {
+      "name": "2017_439 + 440_22-2017-TT-BYT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAXpLvWbG77xaR47HJ3QusRutero6way6l3bTGkQ7VqRJawc7mPnH7TgHnsI1lkkFbwLS8yMPf9rOit8fjKbHNg~~&file_name=2017_439+%2b+440_22-2017-TT-BYT.doc",
+      "path": "raw/congbao/23937/2017_439---440_22-2017-TT-BYT.doc",
+      "sha256": "a6ccdaa9c948ee6cfe4d25ede84839ecd407ef91920a526f33907730251aee03",
+      "bytes": 36421632,
+      "content_type": "application/msword"
+    }
+  ]
+}

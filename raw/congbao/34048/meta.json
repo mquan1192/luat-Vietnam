@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "34048",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2021-tt-bkhcn-34048.htm",
+  "fetched_at": "2026-12-14T06:39:27.798467008Z",
+  "page_sha256": "fa7442aa641fd0f0cd5d75d40dd91b9850af88e4a0deb771fd935357a05e811b",
+  "attrs": {
+    "Công báo": "685 + 686",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2021",
+    "Ngày hiệu lực": "01/08/2021",
+    "Người ký": "LÊ XUÂN ĐỊNH",
+    "Số, ký hiệu": "04/2021/TT-BKHCN",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về mũ bảo hiểm cho người đi mô tô, xe máy”"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/685-686-34046.htm",
+  "cong_bao_title": "Công báo số 685 + 686 ngày 2021-07-31",
+  "files": [
+    {
+      "name": "2021_685 + 686_04-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaXwHglb5IMwXo8gTgQBODueQapvauAz5bfXhVrY1tywgtXX0WX4ZNKlycMKy1yQFLBhsmd87cL2MTajEb5tgPg~~&file_name=2021_685+%2b+686_04-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2021_685 + 686_04-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaXwHglb5IMwXo8gTgQBODuDb9MXkRxAfjH4dIH8idOB6ZPeT5weGwPB-Gyc65ap3UnNYpoiZwVzpQi-4EXzrrg~~&file_name=2021_685+%2b+686_04-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/34048/2021_685---686_04-2021-TT-BKHCN.doc",
+      "sha256": "a81a3659d731a0cee9ece99fe99c1096c94c4dd5d3710b490d86935a08cd381e",
+      "bytes": 1507328,
+      "content_type": "application/msword"
+    }
+  ]
+}

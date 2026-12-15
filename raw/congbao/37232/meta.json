@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37232",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2022-tt-bgtvt-37232.htm",
+  "fetched_at": "2026-12-14T06:17:31.326305654Z",
+  "page_sha256": "a18e678673802a224fffd4b66bdec49862a1684c1771a053d3f8f638b0a000f7",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/05/2022",
+    "Ngày hiệu lực": "25/05/2022",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "05/2022/TT-BGTVT",
+    "Trích yếu": "bãi bỏ một số quy định liên quan đến cấp, cấp lại, thu hồi giấy phép của các Thông tư về vận tải đường bộ quốc tế do Bộ trưởng Bộ Giao thông vận tải ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-37228.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2022-06-09",
+  "files": [
+    {
+      "name": "2022_395 + 396_05-2022-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAL6LaGZAqGLxZSpTZGGs1JM9zulQH-wOI4f_pvbIzB-mizBIWwsYACYRMWGlrpm5V8JdwgqklH3wThQ14Jn1Rg~~&file_name=2022_395+%2b+396_05-2022-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_395 + 396_05-2022-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAL6LaGZAqGLxZSpTZGGs1HzkBlxhh6HYPXVwigESljtvJiBwBCfmA0he6BvFHCYcz8MfOpvNfuEGsEXqZ8GMlg~~&file_name=2022_395+%2b+396_05-2022-TT-BGTVT.doc",
+      "path": "raw/congbao/37232/2022_395---396_05-2022-TT-BGTVT.doc",
+      "sha256": "71ab589c3bedc7ef17a596b66b34463015d64e5832b6fb65c68ee020a2f5038f",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

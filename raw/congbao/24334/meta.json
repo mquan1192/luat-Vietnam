@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24334",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2017-tt-btttt-24334.htm",
+  "fetched_at": "2026-12-14T08:54:12.819027643Z",
+  "page_sha256": "37645fe790c2a720b504455b0ebea4b83f962e27e4d86d625cf135998a8946f9",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "01/09/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "11/2017/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 08/2013/TT-BTTTT ngày 26 tháng 3 năm 2013 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về quản lý chất lượng dịch vụ viễn thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-24332.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2017-08-02",
+  "files": [
+    {
+      "name": "2017_557 + 558_11-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkU-OHGjyj5yukA8SM3pzKbE-hK8nEHe5L7223ZM66ImZoyw59LHwWW5TPDauI3nPlCXTMoHhX5aWQO2NCkX8Kg~~&file_name=2017_557+%2b+558_11-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_557 + 558_11-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkU-OHGjyj5yukA8SM3pzKUVl1kaeKLPRz1ic4g1zh9sG4s9nDsa-O8eOmnsnCxDB2K4UBB5FbJj6MrPYTSTiLw~~&file_name=2017_557+%2b+558_11-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24334/2017_557---558_11-2017-TT-BTTTT.doc",
+      "sha256": "ea6103af67bcae1adf009f2a7522c9357e149217fad8087762ec05d8867f24e0",
+      "bytes": 819200,
+      "content_type": "application/msword"
+    }
+  ]
+}

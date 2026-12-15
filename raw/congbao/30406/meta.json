@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30406",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2019-tt-btttt-30406.htm",
+  "fetched_at": "2026-12-14T07:17:25.268365318Z",
+  "page_sha256": "e8161e1fec74d844cb0584ade42f27e811ece0a0b905a2ea70d82f4843b14fbb",
+  "attrs": {
+    "Công báo": "39 + 40",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2019",
+    "Ngày hiệu lực": "16/02/2020",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "19/2019/TT-BTTTT",
+    "Trích yếu": "quy hoạch băng tần 694-806MHz cho hệ thống thông tin di động IMT của Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/39-40-30402.htm",
+  "cong_bao_title": "Công báo số 39 + 40 ngày 2020-01-15",
+  "files": [
+    {
+      "name": "2020_39 + 40_19-2019-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzLTA5N8ieB1yPaHi9TJ-KNiJsisG_Rcc98IRGRlrzmZ4i-PLubNsANqy5y2A99V7sgbqHVZp96tio4ZW-whoqQ~~&file_name=2020_39+%2b+40_19-2019-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_39 + 40_19-2019-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzLTA5N8ieB1yPaHi9TJ-KBNmPodmlv3s15wlDOSvvdsV2mX5Uty3YR8ExiOaHyGe0nybEKl_iARLFuN-OfoKJA~~&file_name=2020_39+%2b+40_19-2019-TT-BTTTT.doc",
+      "path": "raw/congbao/30406/2020_39---40_19-2019-TT-BTTTT.doc",
+      "sha256": "5d94d4b0bf169004cdf4fc25e9984b3883a8015a0c8c3bbc5cdda06deefcf27a",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

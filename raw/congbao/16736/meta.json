@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16736",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-119-2015-tt-btc-16736.htm",
+  "fetched_at": "2026-12-14T11:58:45.248251444Z",
+  "page_sha256": "03c82de1865f1ab231a2f246982db6cdbac2f263372f4740c107cda70017bf23",
+  "attrs": {
+    "Công báo": "987 + 988",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/08/2015",
+    "Ngày hiệu lực": "01/10/2015",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "119/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn cơ chế quản lý tài chính đối với Quỹ Phát triển doanh nghiệp nhỏ và vừa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/987-988-16734.htm",
+  "cong_bao_title": "Công báo số 987 + 988 ngày 2015-09-17",
+  "files": [
+    {
+      "name": "2015_987 + 988-119_2015_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7urxfuun1Dl5Tlk0Gh3P5S0iOw9vE7iLxg2s_AltjKXJAf7lVoxYaJbWlOBxMzJ1RF5hVl9P3pzgawTg2kHugQ~~&file_name=2015_987+%2b+988-119_2015_TT-BTC.pdf",
+      "path": "raw/congbao/16736/2015_987---988-119_2015_TT-BTC.pdf",
+      "sha256": "8e0b9d770bb21c5be1a18114382a4c635c014ada9e9790965d507984569a840e",
+      "bytes": 475616,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

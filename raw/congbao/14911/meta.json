@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14911",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-160-2014-ttlt-btc-btnmt-14911.htm",
+  "fetched_at": "2026-12-14T09:11:39.845269312Z",
+  "page_sha256": "fa22c0a5f4e6c7e2d8f18ce4a210c2375c88e2525398caf1fafc6af41134f61c",
+  "attrs": {
+    "Công báo": "1035+1036",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "29/10/2014",
+    "Ngày hiệu lực": "15/12/2014",
+    "Người ký": "BÙI CÁCH TUYẾN - TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "160/2014/TTLT-BTC-BTNMT",
+    "Trích yếu": "hướng dẫn quản lý, sử dụng và quyết toán kinh phí chi thường xuyên từ ngân sách nhà nước thực hiện các nhiệm vụ, dự án theo Chiến lược quốc gia về đa dạng sinh học đến năm 2020, tầm nhìn đến năm 2030."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10351036-14908.htm",
+  "cong_bao_title": "Công báo số 1035+1036 ngày 2014-12-08",
+  "files": [
+    {
+      "name": "2014_1035+1036-160_2014_TTLT-BTC-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDO33ov1r0kATI3_XcyIVPW8Ii51HSJLiFxDYPd0D8IwHthpbU0GXrQlShtM2ivzJ67qzW8g6v_UgDh1hHIgKIw~~&file_name=2014_1035%2b1036-160_2014_TTLT-BTC-BTNMT.pdf",
+      "path": "raw/congbao/14911/2014_1035-1036-160_2014_TTLT-BTC-BTNMT.pdf",
+      "sha256": "5cd07b550201c45f31363f9d47b33f9dc76f75dff95e2af39506341e3dc8404a",
+      "bytes": 340668,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1049,5 +1049,21 @@
         "… (2) … : Trường hợp có nhiều người đại diện theo pháp luật đề nghị liệt kê đầy đủ."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "71/2025/QH15",
+      "id": "congbao-45555"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "71/2007/NĐ-CP"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

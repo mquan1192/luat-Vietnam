@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10913",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2015-tt-bgddt-10913.htm",
+  "fetched_at": "2026-12-14T12:23:13.870838213Z",
+  "page_sha256": "27c69e941449132d7d89eab5a74c523f8aa95822fdffaeb808dffca95c3cd528",
+  "attrs": {
+    "Công báo": "539 + 540",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/04/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "PHẠM VŨ LUẬN",
+    "Số, ký hiệu": "07/2015/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp đối với mỗi trình độ đào tạo của giáo dục đại học và quy trình xây dựng, thẩm định, ban hành chương trình đào tạo trình độ đại học, thạc sĩ, tiến sĩ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/539-540-10909.htm",
+  "cong_bao_title": "Công báo số 539 + 540 ngày 2015-05-06",
+  "files": [
+    {
+      "name": "2015_539 + 540-07_2015_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0b-EZ4uda0jV86wYmQI-wZ8hAFvbDRm4DESUjPIRcoPf9poDFROrJwG8pQLM5TRz73NP-8vYrXY6ezKWMF4G4g~~&file_name=2015_539+%2b+540-07_2015_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/10913/2015_539---540-07_2015_TT-BGDĐT.pdf",
+      "sha256": "c907a88d48d661ce050454bbce531be3e6686335b2ace25151fc48a8ec249cde",
+      "bytes": 467979,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

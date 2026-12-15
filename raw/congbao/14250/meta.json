@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14250",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2011-tt-bgtvt-14250.htm",
+  "fetched_at": "2026-12-14T11:50:51.736840987Z",
+  "page_sha256": "daaa321d9ae1e6cd7f8be035b9c03c75d8524402b951b7dfd094fa2595092485",
+  "attrs": {
+    "Công báo": "137 + 138",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "30/06/2012",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "72/2011/TT-BGTVT",
+    "Trích yếu": "ban hành \"Quy chuẩn kỹ thuật Quốc gia về kiểm tra và chế tạo công ten nơ vận chuyển trên các phương tiện vận tải\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/137-138-14244.htm",
+  "cong_bao_title": "Công báo số 137 + 138 ngày 2012-01-29",
+  "files": [
+    {
+      "name": "2012_137 + 138-72_2011_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK6wwd_bB7Hp4qFhWfvxDoxz3La5Sieg9RtyljDwxCNnsGec-1HSFU0yi8pmMRjllI35wutrTWNHkez1K8UFgJg~~&file_name=2012_137+%2b+138-72_2011_TT-BGTVT.pdf",
+      "path": "raw/congbao/14250/2012_137---138-72_2011_TT-BGTVT.pdf",
+      "sha256": "457678f6ce9144de0d345218ed2a761bfe0cfd10c37cf07e9272389f08e1d980",
+      "bytes": 930633,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

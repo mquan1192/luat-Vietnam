@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40104",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2023-tt-btc-40104.htm",
+  "fetched_at": "2026-12-14T05:48:25.892257770Z",
+  "page_sha256": "d0ae79cadb5480edb1a6271f9967c5b7f4fe0230da7ee68f37e77e95cb79fb67",
+  "attrs": {
+    "Công báo": "1023 + 1024",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2023",
+    "Ngày hiệu lực": "16/10/2023",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "59/2023/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1023-1024-40102.htm",
+  "cong_bao_title": "Công báo số 1023 + 1024 ngày 2023-09-22",
+  "files": [
+    {
+      "name": "2023_1023 + 1024_59-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlZnTTz53jlT09lJGQcq_vRCXi_OH4z2x29qsuN1kbahelCO7f4fDcoJ7hx8DYJqnJxXcDTCuXKEku0nRppYDpw~~&file_name=2023_1023+%2b+1024_59-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_1023 + 1024_59-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlZnTTz53jlT09lJGQcq_vR7osJTo5SFJ2ZF2sESy4tpl7Ael7FsRwwqu6zhRZMuNIoLPGLmWwYFwEUQgKnjjHA~~&file_name=2023_1023+%2b+1024_59-2023-TT-BTC.doc",
+      "path": "raw/congbao/40104/2023_1023---1024_59-2023-TT-BTC.doc",
+      "sha256": "8aa8f5f01b24e79ac9bbfbbe9f3b9d5e7d863b0c4884a3feb02d6c3487f91bd8",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

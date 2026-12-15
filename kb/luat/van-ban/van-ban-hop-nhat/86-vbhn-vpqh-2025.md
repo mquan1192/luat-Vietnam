@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-20
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-86-vbhn-vpqh-45911.htm
 fetched_at: 2026-12-13T05:46:21.115812156+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 86/VBHN-VPQH: hợp nhất Nghị quyết ban hành Quy chế làm việc của Ủy ban Thường vụ Quốc hội.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:46:21.115812156+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Nghị quyết ban hành Quy chế làm việc của Ủy ban Thường vụ Quốc hội. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

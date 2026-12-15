@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21200",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2016-tt-bct-21200.htm",
+  "fetched_at": "2026-12-14T09:37:49.366995856Z",
+  "page_sha256": "1eb62d16b8e3c458c846c45cc159f728c8dd51d8bad4cde5ec847952a7158635",
+  "attrs": {
+    "Công báo": "1157+1158",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/09/2016",
+    "Ngày hiệu lực": "01/11/2016",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "19/2016/TT-BCT",
+    "Trích yếu": "quy định định mức tiêu hao năng lượng trong ngành công nghiệp sản xuất bia và nước giải khát."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11571158-21195.htm",
+  "cong_bao_title": "Công báo số 1157+1158 ngày 2016-11-06",
+  "files": [
+    {
+      "name": "19_2016_TT-BCT(15725).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH675E4H9ua8hqAakKa_NUast0V9bGXnmrVaMd-6-oa7J28wqF23-yzCsWdj_dPiV&file_name=19_2016_TT-BCT(15725).pdf",
+      "path": "raw/congbao/21200/19_2016_TT-BCT-15725-.pdf",
+      "sha256": "ad47c2638cee5450f1667236bd684c5ab5f55c9a4ac6deba55347401877c3a43",
+      "bytes": 451402,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18131",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-120-2015-tt-bqp-18131.htm",
+  "fetched_at": "2026-12-14T11:51:13.056505061Z",
+  "page_sha256": "832f1f5b71246d0143aa728dc7f60536db5f708572f1cf638a04cc21ed40bf68",
+  "attrs": {
+    "Công báo": "1165+1166",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/10/2015",
+    "Ngày hiệu lực": "18/12/2015",
+    "Người ký": "THƯỢNG TƯỚNG LÊ HỮU ĐỨC",
+    "Số, ký hiệu": "120/2015/TT-BQP",
+    "Trích yếu": "quy định chế độ quản lý, tính hao mòn và chế độ báo cáo tài sản cố định là tài sản chuyên dùng, tài sản phục vụ công tác quản lý tại các đơn vị thuộc Bộ Quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11651166-18127.htm",
+  "cong_bao_title": "Công báo số 1165+1166 ngày 2015-12-04",
+  "files": [
+    {
+      "name": "120_2015_TT-BQP(12733).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR38Gzobe9tyl_FYJ3y5YrSw70NLUE6WytORhsrljBYLt7J3nAKmOaDs0Wmk5YNVgD&file_name=120_2015_TT-BQP(12733).pdf",
+      "path": "raw/congbao/18131/120_2015_TT-BQP-12733-.pdf",
+      "sha256": "653e0b54e3e5e5b9a4999d34476dad8ee2e3f84daf1ad4959d87412c14e2761d",
+      "bytes": 27927871,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

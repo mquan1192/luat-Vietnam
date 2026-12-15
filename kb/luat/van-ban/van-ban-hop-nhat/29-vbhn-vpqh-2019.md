@@ -7,6 +7,8 @@ ngay_ban_hanh: 2019-12-16
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-29-vbhn-vpqh-31026.htm
 fetched_at: 2026-12-13T05:59:26.822071252+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 29/VBHN-VPQH: hợp nhất Luật Kiểm toán nhà nước.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:59:26.822071252+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Kiểm toán nhà nước. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

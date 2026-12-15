@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11189",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2015-tt-bkhdt-11189.htm",
+  "fetched_at": "2026-12-14T12:23:11.502059568Z",
+  "page_sha256": "1ef026f15105f2c74ce916a41b9c2423f933f0ac1f02153f1718d89f1a6f7cac",
+  "attrs": {
+    "Công báo": "547 + 548",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/04/2015",
+    "Ngày hiệu lực": "22/06/2015",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "02/2015/TT-BKHĐT",
+    "Trích yếu": "hướng dẫn về việc công bố thông tin của công ty trách nhiệm hữu hạn một thành viên do Nhà nước làm chủ sở hữu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/547-548-11184.htm",
+  "cong_bao_title": "Công báo số 547 + 548 ngày 2015-05-14",
+  "files": [
+    {
+      "name": "2015_547 + 548-02_2015_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHbipNhpTjm407q8SF9SzkgfMlqXTpHu4xHUDrnO6ifBo46gWCW-_uh-ddfkJJV_x9aQr8KKUHDL-JdHyvMMfag~~&file_name=2015_547+%2b+548-02_2015_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/11189/2015_547---548-02_2015_TT-BKHĐT.pdf",
+      "sha256": "c25894ec84c66e932ac41a780fbc653c41b358c6d891d7339bb194a82be128d2",
+      "bytes": 551209,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

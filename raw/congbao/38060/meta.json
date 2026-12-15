@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38060",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2022-tt-vpcp-38060.htm",
+  "fetched_at": "2026-12-14T06:05:30.055689714Z",
+  "page_sha256": "46ccbc53fc460bd3de89a08fa48950f28fdd463c537bb69149e908fbc15c690e",
+  "attrs": {
+    "Công báo": "797 + 798",
+    "Cơ quan ban hành": "VĂN PHÒNG CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/10/2022",
+    "Ngày hiệu lực": "05/12/2022",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "02/2022/TT-VPCP",
+    "Trích yếu": "bãi bỏ một phần Thông tư số 01/2017/TT-VPCP ngày 31 tháng 3 năm 2017 hướng dẫn thực hiện quy định về Công báo tại Nghị định số 34/2016/NĐ-CP ngày 14 tháng 5 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Ban hành văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/797-798-38059.htm",
+  "cong_bao_title": "Công báo số 797 + 798 ngày 2022-10-27",
+  "files": [
+    {
+      "name": "2022_797 + 798_02-2022-TT-VPCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGX0veZFwXapANaqeOybKB_ycX-bM0L4I3s3BYj9NC0sRWSQGeGwCgXPbQoczLbuX_dmNE2ojth5AoS4BHjzw0A~~&file_name=2022_797+%2b+798_02-2022-TT-VPCP.pdf"
+    },
+    {
+      "name": "2022_797 + 798_02-2022-TT-VPCP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGX0veZFwXapANaqeOybKB8_dYHZJhIvzexLygXVzRPOxGvYKapFOOgFKb0VmgRZdtjUBGdtb3kLAeeET-FJqxg~~&file_name=2022_797+%2b+798_02-2022-TT-VPCP.doc",
+      "path": "raw/congbao/38060/2022_797---798_02-2022-TT-VPCP.doc",
+      "sha256": "77aa8d42989e1ef35d6f07314d700c1d47340e1456f047b72bd3479984d8bf46",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

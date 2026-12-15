@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8222",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-24-2014-qd-ttg-8222.htm",
+  "fetched_at": "2026-12-14T11:45:34.419871935Z",
+  "page_sha256": "eecd56f2c50378ebf45ad5643079794a1efb4e90552c3cb41507828bc02d7e20",
+  "attrs": {
+    "Công báo": "415 + 416",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/03/2014",
+    "Ngày hiệu lực": "10/05/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "24/2014/QĐ-TTg",
+    "Trích yếu": "về cơ chế hỗ trợ phát triển các dự án điện sinh khối tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/415-416-8219.htm",
+  "cong_bao_title": "Công báo số 415 + 416 ngày 2014-04-04",
+  "files": [
+    {
+      "name": "2014_415 + 416-24_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5rGT9R8y0bQiY1HyFn_rpV5E_lIts1CryuBVVWhip0P7rguxs1YiDBnyCWRWdQXz&file_name=2014_415+%2b+416-24_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8222/2014_415---416-24_2014_QĐ-TTg.pdf",
+      "sha256": "c232e92be7c68a40113495c6b8acd0105fc09b8e6697ea84f985f0e0d817131c",
+      "bytes": 325677,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40204",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2023-tt-bgtvt-40204.htm",
+  "fetched_at": "2026-12-14T05:47:51.413006472Z",
+  "page_sha256": "53a80e4552720a5663ffd21c35460d6f092b4a968e8f8d0d5cf01d7b99a3abc2",
+  "attrs": {
+    "Công báo": "1063 + 1064",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2023",
+    "Ngày hiệu lực": "01/12/2023",
+    "Người ký": "Nguyễn Danh Huy",
+    "Số, ký hiệu": "29/2023/TT-BGTVT",
+    "Trích yếu": "quy định về đường ngang và cấp giấy phép xây dựng công trình thiết yếu trong phạm vi đất dành cho đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-40203.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2023-10-17",
+  "files": [
+    {
+      "name": "2023_1063 + 1064_29-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROeAzeyLwff6VQd0WWhVDKlIjYK-Q4u9XMMg30bAlYab4aXFTH_AjFqyTg2uKmUBqTmt6xpCgxlCB2vfugHEv-w~~&file_name=2023_1063+%2b+1064_29-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_1063 + 1064_29-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROeAzeyLwff6VQd0WWhVDKh1lbnCxDyMPmU6d8ItrHcms4l6AZUbXGHLtgVx4jHSIw-rlk4IPMxstAFyukxI6Pw~~&file_name=2023_1063+%2b+1064_29-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/40204/2023_1063---1064_29-2023-TT-BGTVT.doc",
+      "sha256": "292bc3ba134bb39b9895625c12b20b7d694ecd7b36bfa101e700347dac6bf50f",
+      "bytes": 1425408,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "70",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2012-tt-nhnn-70.htm",
+  "fetched_at": "2026-12-14T13:36:36.753930890Z",
+  "page_sha256": "cab39c5828d3d0d6931fbd8550ac4bb42fd938e56f5c55807424478a8c34f81b",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/05/2012",
+    "Ngày hiệu lực": "08/05/2012",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "14/2012/TT-NHNN",
+    "Trích yếu": "quy định lãi suất cho vay ngắn hạn tối đa bằng đồng Việt Nam của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài đối với khách hàng vay để đáp ứng nhu cầu vốn phục vụ một số lĩnh vực, ngành kinh tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-15862.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2012-05-19",
+  "files": [
+    {
+      "name": "2012_369 + 370-14_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR11RhlTiOSmC-J6jp0rlm41kxwyGqz-NkNBg8klHJZLEx5O12S1y6xTpJvyTVe7r3&file_name=2012_369+%2b+370-14_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/70/2012_369---370-14_2012_TT-NHNN.pdf",
+      "sha256": "f8460ea9344e3f27a0cd6c380397e4a70fa27b6aea2638daca845a58849546ba",
+      "bytes": 223410,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

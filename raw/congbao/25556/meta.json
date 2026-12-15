@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25556",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2017-tt-btttt-25556.htm",
+  "fetched_at": "2026-12-14T08:22:54.202148225Z",
+  "page_sha256": "a3f1c9ec5c7643733b2425798c9d5ede098775403deec75f03dc9a03ffb6d8c9",
+  "attrs": {
+    "Công báo": "159 + 160",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/12/2017",
+    "Ngày hiệu lực": "01/03/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "42/2017/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 23/2014/TT-BTTTT ngày 29 tháng 12 năm 2014 của Bộ trưởng Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn thi hành một số điều của Luật Xuất bản và Nghị định số 195/2013/NĐ-CP ngày 21 tháng 11 năm 2013 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Xuất bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/159-160-25555.htm",
+  "cong_bao_title": "Công báo số 159 + 160 ngày 2018-01-24",
+  "files": [
+    {
+      "name": "2018_159 + 160_42-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjDT8QYn-I6-81e9XiIaSHMjW8Cqm636KtjKLyRG1LvvwCvxNVt2X_wyxKYKmYBMbzMIxUJq3wxKomuQa6faLAw~~&file_name=2018_159+%2b+160_42-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_159 + 160_42-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjDT8QYn-I6-81e9XiIaSHNfzS1B2DO8YVkJ8Umh4ruJm9Bh0CVn2TremIAfmlgY5dJswFTm1qnFOx5VXR9GS0A~~&file_name=2018_159+%2b+160_42-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25556/2018_159---160_42-2017-TT-BTTTT.doc",
+      "sha256": "89605639dc04f13652f1b6822ab3fd2ae76cfe858a272df46033b2c7b0d084cb",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

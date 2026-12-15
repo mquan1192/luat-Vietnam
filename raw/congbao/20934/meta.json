@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20934",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-117-2016-tt-bqp-20934.htm",
+  "fetched_at": "2026-12-14T09:38:59.940135820Z",
+  "page_sha256": "562a7d7729c2e61328619b1cb19c5834687560e948d6821d068ba839cfc9fdea",
+  "attrs": {
+    "Công báo": "1011+1012",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2016",
+    "Ngày hiệu lực": "15/10/2016",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "117/2016/TT-BQP",
+    "Trích yếu": "ban hành quy trình kiểm định kỹ thuật an toàn đối với nồi gia nhiệt dầu sử dụng trong Bộ Quốc phòng (QTKĐ 01:2016/BQP)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10111012-20928.htm",
+  "cong_bao_title": "Công báo số 1011+1012 ngày 2016-09-28",
+  "files": [
+    {
+      "name": "117_2016_TT-BQP(15443).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2FtRL_8889rDIYO7cRtP14SEyiUgqEM5JhOxaMI0K8tGe1Pds2eb-plBRdWuxbDS&file_name=117_2016_TT-BQP(15443).pdf",
+      "path": "raw/congbao/20934/117_2016_TT-BQP-15443-.pdf",
+      "sha256": "d4ddb8cd8a6d59ce58f5926533f89623b3b55e6b0e447a35cb6e437e03686dc1",
+      "bytes": 6849474,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8534",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-136-2013-tt-btc-8534.htm",
+  "fetched_at": "2026-12-14T07:30:49.986000789Z",
+  "page_sha256": "ffacd75fe14278a43b5e166d6c0761726d7112b9dd5ce00fda9da173b4fc190e",
+  "attrs": {
+    "Công báo": "665 + 666",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/10/2013",
+    "Ngày hiệu lực": "01/12/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "136/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn hoạt động kinh doanh xổ số tự chọn số điện toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/665-666-8529.htm",
+  "cong_bao_title": "Công báo số 665 + 666 ngày 2013-10-19",
+  "files": [
+    {
+      "name": "2013_665 + 666-136_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRNBKXMg9OBX3BaMotXq7IIKMdz5C35LfexC11en5BnO98Y4U9ZOSg2EOcFry_3_1KhRqUSTC-bue8jFe79fyXeg~~&file_name=2013_665+%2b+666-136_2013_TT-BTC.pdf",
+      "path": "raw/congbao/8534/2013_665---666-136_2013_TT-BTC.pdf",
+      "sha256": "0a5aca9de4d45c8e4d20b8f8c0f6d365c28c4b9ff446b92131acb6ca180fe8c8",
+      "bytes": 509236,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

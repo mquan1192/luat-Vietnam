@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31066",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2020-tt-nhnn-31066.htm",
+  "fetched_at": "2026-12-14T07:08:59.031811631Z",
+  "page_sha256": "d2adca105ccfe61ef750a5a437016600b7b2d184393e4002c2406cfe4f499428",
+  "attrs": {
+    "Công báo": "355 + 356",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2020",
+    "Ngày hiệu lực": "01/01/1900",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "04/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 26/2013/TT-NHNN ngày 05 tháng 12 năm 2013 của Ngân hàng Nhà nước Việt Nam ban hành Biểu phí dịch vụ thanh toán qua Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/355-356-31065.htm",
+  "cong_bao_title": "Công báo số 355 + 356 ngày 2020-04-11",
+  "files": [
+    {
+      "name": "2020_355 + 356_04-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZYZTaEmCrShgkkcgZiB4fBfSrvzhth-o28tiuz0aokZWG01EXsrL5PD5PQ-wgTGTTUDSUMflME3ltvU5a7WVSQ~~&file_name=2020_355+%2b+356_04-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_355 + 356_04-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZYZTaEmCrShgkkcgZiB4fPVHRQzP1J2_vn-hxlHlfTusdx38LVbQKGnu6B1isxjLxapDTdYVI2Ds84Uoo7bBlA~~&file_name=2020_355+%2b+356_04-2020-TT-NHNN.doc",
+      "path": "raw/congbao/31066/2020_355---356_04-2020-TT-NHNN.doc",
+      "sha256": "64155636cf54d6b8b3e64984219b0c99ba3edf0494acaabad97a1233515fb951",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

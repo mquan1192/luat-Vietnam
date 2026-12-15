@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25341",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-126-2017-tt-btc-25341.htm",
+  "fetched_at": "2026-12-14T08:27:17.817817275Z",
+  "page_sha256": "932c87663278435cfeb439eaaa233ec57506d8473e3a53e168df18700d3f96ca",
+  "attrs": {
+    "Công báo": "1067 + 1068",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "126/2017/TT-BTC",
+    "Trích yếu": "về chế độ báo cáo và công khai thông tin về nợ công và nợ nước ngoài của quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1067-1068-25337.htm",
+  "cong_bao_title": "Công báo số 1067 + 1068 ngày 2017-12-31",
+  "files": [
+    {
+      "name": "2017_1067 + 1068_126-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSy_U7zuQEkurzRU5fAIeC8CsnqhCDUhPqK6oZvkqmLcMEej9lEtlSb5guSz-7KIMCqjBBGUDPu0-rUChJljuUQ~~&file_name=2017_1067+%2b+1068_126-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_1067 + 1068_126-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSy_U7zuQEkurzRU5fAIeC5-6GBstil__kpDjr5QrM9TpI2QyYKzVh0aDadTQEi0wPe8HsnTki5LtUWB29W6e6Q~~&file_name=2017_1067+%2b+1068_126-2017-TT-BTC.doc",
+      "path": "raw/congbao/25341/2017_1067---1068_126-2017-TT-BTC.doc",
+      "sha256": "fddb89eeff23a4b5c80999e87d7764a5695252638431cb9266c3fe3b3ddca786",
+      "bytes": 1966080,
+      "content_type": "application/msword"
+    }
+  ]
+}

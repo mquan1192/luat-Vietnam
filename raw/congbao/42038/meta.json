@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42038",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2024-tt-nhnn-42038.htm",
+  "fetched_at": "2026-12-14T05:30:48.795691780Z",
+  "page_sha256": "be78ca96ac53497a9cfbe682f8085ab6d19ec3b71024067a50f7d919dc73b4d2",
+  "attrs": {
+    "Công báo": "731 + 732",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/06/2024",
+    "Ngày hiệu lực": "22/07/2024",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "05/2024/TT-NHNN",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Thống đốc Ngân hàng Nhà nước Việt Nam ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/731-732-42036.htm",
+  "cong_bao_title": "Công báo số 731 + 732 ngày 2024-06-19",
+  "files": [
+    {
+      "name": "2024_731 + 732_05-2024-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVVGLrUIVvj0JszzT8dBfXHjFkOfzPdnNxsXEt_kHU5_S822Xwk3wEmc5NMi9Kwtq2QzWAEIJQqvFRHFMbWLRVA~~&file_name=2024_731+%2b+732_05-2024-TT-NHNN.pdf"
+    },
+    {
+      "name": "2024_731 + 732_05-2024-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVVGLrUIVvj0JszzT8dBfXDkx6nt6lhtSY7cJ4_SPGsPKdl_I5joIPEq5xwgy6Fm3xOFJ1nHwx-OfK4fxPkh7jQ~~&file_name=2024_731+%2b+732_05-2024-TT-NHNN.doc",
+      "path": "raw/congbao/42038/2024_731---732_05-2024-TT-NHNN.doc",
+      "sha256": "f7113f00045684f2c4e06bf8dbfd1e2f2055db4fc9d9640fc8e4cc31424129f0",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

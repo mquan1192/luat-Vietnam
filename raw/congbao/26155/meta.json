@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26155",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2018-tt-btc-26155.htm",
+  "fetched_at": "2026-12-14T08:18:33.614132811Z",
+  "page_sha256": "17c022e6d77a334b2d3323be1c17b0533d687631b736e80986e2012c32373881",
+  "attrs": {
+    "Công báo": "477 + 478",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/02/2018",
+    "Ngày hiệu lực": "29/03/2018",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "19/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn một số điều về chế độ tài chính đối với Ngân hàng Hợp tác xã Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/477-478-26152.htm",
+  "cong_bao_title": "Công báo số 477 + 478 ngày 2018-03-25",
+  "files": [
+    {
+      "name": "2018_477 + 478_19-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLAMa8MvV9sdv_5rrWmiaAxiHDjo79WGjkD4Ae1iZ9GG3O3g5IBfmzaOhqnzwvlrFkBNl5KJ4ejIbz2cKn0E9Xw~~&file_name=2018_477+%2b+478_19-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_477 + 478_19-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLAMa8MvV9sdv_5rrWmiaA0PIMFd-e0Re-WYPSCuso3bxViDzwJlM4IqD-nvSoDZjqOJYfSwhr45tmV1oqbSnlQ~~&file_name=2018_477+%2b+478_19-2018-TT-BTC.doc",
+      "path": "raw/congbao/26155/2018_477---478_19-2018-TT-BTC.doc",
+      "sha256": "f2f9f1c1ce63a88e56f45b15ff61a2dec8f66b502ef6785574a253c57ea94659",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

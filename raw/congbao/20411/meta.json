@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20411",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2016-tt-nhnn-20411.htm",
+  "fetched_at": "2026-12-14T09:44:37.833124516Z",
+  "page_sha256": "6e05171857ed56847083803e132ec16ca95cd0dc6838cfcb7696c81387c6f976",
+  "attrs": {
+    "Công báo": "803 + 804",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "22/2016/TT-NHNN",
+    "Trích yếu": "quy định việc tổ chức tín dụng, chi nhánh ngân hàng nước ngoài mua trái phiếu doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/803-804-20407.htm",
+  "cong_bao_title": "Công báo số 803 + 804 ngày 2016-08-02",
+  "files": [
+    {
+      "name": "22_2016_TT-NHNN(14972).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbjAG2tt7lEW7Aa5RwDcDnSj8OjzhmiQHvMCWJeV594_0vcLpUoc9tZrptF0HpB_R&file_name=22_2016_TT-NHNN(14972).pdf",
+      "path": "raw/congbao/20411/22_2016_TT-NHNN-14972-.pdf",
+      "sha256": "d2675d09375b1ecb2e41c9e3bdb27c60d22f797456894bc7215e739f8f8abb81",
+      "bytes": 328014,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9136",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2014-tt-byt-9136.htm",
+  "fetched_at": "2026-12-14T13:02:35.573085096Z",
+  "page_sha256": "ce4fe688828597641d5b04daec7b26903bfa4e57134aa94c4979ee4aeaba9bfa",
+  "attrs": {
+    "Công báo": "451 + 452",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/03/2014",
+    "Ngày hiệu lực": "01/06/2014",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "11/2014/TT-BYT",
+    "Trích yếu": "quy định quản lý bộ xét nghiệm nhanh thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-9123.htm",
+  "cong_bao_title": "Công báo số 451 + 452 ngày 2014-04-19",
+  "files": [
+    {
+      "name": "2014_451 + 452-11_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3pAmaJT-ACvBbrrtT7nypCuAdZx7C7rjBX3-S6IgkWFHwNwkPDbLl2Ssr83-y4yH&file_name=2014_451+%2b+452-11_2014_TT-BYT.pdf",
+      "path": "raw/congbao/9136/2014_451---452-11_2014_TT-BYT.pdf",
+      "sha256": "444eea7ad923be7c0b92a66c657a2c8f8c17335968b4e1bdcde0cfe86c6caee3",
+      "bytes": 425223,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30324",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2019-tt-nhnn-30324.htm",
+  "fetched_at": "2026-12-14T07:14:40.617891315Z",
+  "page_sha256": "ab209e22e76f027a3d91db2d4a29ecd56e8a26db60912954059ed3adc2922e81",
+  "attrs": {
+    "Công báo": "17 + 18",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2019",
+    "Ngày hiệu lực": "12/02/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "29/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 16/2012/TT-NHNN ngày 25 tháng 5 năm 2012 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn một số điều của Nghị định số 24/2012/NĐ-CP ngày 03 tháng 4 năm 2012 của Chính phủ về quản lý hoạt động kinh doanh vàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/17-18-30323.htm",
+  "cong_bao_title": "Công báo số 17 + 18 ngày 2020-01-05",
+  "files": [
+    {
+      "name": "2020_17 + 18_29-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREsjVAzwiiMLsWwZg46nKEnTmf0p_ydyq2GyNEBwsfj6UX-fOVBLZ3G7s_29v-FzuDqonFixT1kKgxo1nJ6bUIQ~~&file_name=2020_17+%2b+18_29-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_17 + 18_29-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREsjVAzwiiMLsWwZg46nKEsFbqeIlaq3p5b9FoQwsfs7KSkhwKb0G22PffIEdfoHbrDc2ddQ6vojdXf_pEcBn3Q~~&file_name=2020_17+%2b+18_29-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30324/2020_17---18_29-2019-TT-NHNN.doc",
+      "sha256": "a665a34cde63ec7c5829123311d84789c7589f62b8bbb32258efe0d12beb8966",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

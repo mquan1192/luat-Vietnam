@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "17531",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2015-tt-bct-17531.htm",
+  "fetched_at": "2026-12-14T11:55:53.681329160Z",
+  "page_sha256": "b8971d9e31b2de0b3060a79938db157754a661b042acefecaf663617761342df",
+  "attrs": {
+    "Công báo": "1029+1030 , 1031+1032 , 1033+1034 , 1035+1036",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/09/2015",
+    "Ngày hiệu lực": "01/10/2015",
+    "Người ký": "TRẦN QUỐC KHÁNH",
+    "Số, ký hiệu": "31/2015/TT-BCT",
+    "Trích yếu": "quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN - Úc - Niu di lân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10291030-17529.htm",
+  "cong_bao_title": "Công báo số 1029+1030 ngày 2015-10-07",
+  "files": [
+    {
+      "name": "2015_1029+1030-31_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF7TXMLuuONd2zSXlrxEzIP5hXZhdxkryQUiTX6fzcTcGaplrU8Qogag-6wG84Gz3VYJN51pBki-DFyssKuh2PA~~&file_name=2015_1029%2b1030-31_2015_TT-BCT.pdf",
+      "path": "raw/congbao/17531/2015_1029-1030-31_2015_TT-BCT.pdf",
+      "sha256": "41d73918bf83f60448d234e262bcad9c0252b2b8d145adb0841dff7a62ae1c49",
+      "bytes": 1770678,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_1031+1032-31_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF7TXMLuuONd2zSXlrxEzICsXqwqXOhFePJ12tDhfyaAIUUXdFokkydR28G7S9ZJKv871-vq6Cl248tBPsMRqJw~~&file_name=2015_1031%2b1032-31_2015_TT-BCT.pdf",
+      "path": "raw/congbao/17531/2015_1031-1032-31_2015_TT-BCT.pdf",
+      "sha256": "16c35da3caa6a404bf08291ef9892251dc51997362dc26ec70b71f9050691211",
+      "bytes": 1948000,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_1033+1034-31_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF7TXMLuuONd2zSXlrxEzIGXBXqWvOKGtSUP6DqF4MBG57bA--wMdHZfmeWBa48x8D9cOnnUE9PnZbFIBLR5Ejg~~&file_name=2015_1033%2b1034-31_2015_TT-BCT.pdf",
+      "path": "raw/congbao/17531/2015_1033-1034-31_2015_TT-BCT.pdf",
+      "sha256": "c681f3854d1f63979a5dbbfc7b1b85346bcefc2bfa3ec9a208548a37c16851a4",
+      "bytes": 1400762,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_1035+1036-31_2015_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRF7TXMLuuONd2zSXlrxEzIELiwGJFEc1o0mQaEU0Veze2O5li6xFq7dZfpMPfGCRVZCQ1b4y_jKw4Fboz0pVk5A~~&file_name=2015_1035%2b1036-31_2015_TT-BCT.pdf",
+      "path": "raw/congbao/17531/2015_1035-1036-31_2015_TT-BCT.pdf",
+      "sha256": "5072d37da160c213c57c34d9af899bfcb50accd9d4e93c878c3e87a98a935518",
+      "bytes": 2033133,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

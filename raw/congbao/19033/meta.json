@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19033",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-215-2015-tt-btc-19033.htm",
+  "fetched_at": "2026-12-14T11:38:56.967064749Z",
+  "page_sha256": "dba2c20f7570877875401b273d5ddde41adba19a9732785dee6edb4b0152cb0d",
+  "attrs": {
+    "Công báo": "181 + 182",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2015",
+    "Ngày hiệu lực": "20/02/2016",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "215/2015/TT-BTC",
+    "Trích yếu": "hướng dẫn về lập dự toán, chấp hành và quyết toán kinh phí ngân sách nhà nước bảo đảm hoạt động trưng cầu giám định, định giá, triệu tập người làm chứng, người phiên dịch của cơ quan tiến hành tố tụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/181-182-19028.htm",
+  "cong_bao_title": "Công báo số 181 + 182 ngày 2016-02-15",
+  "files": [
+    {
+      "name": "215_2015_TT-BTC(13612).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpSUp_gyFIKc94nhgvR8Uh26p4aL8vmBSTWsi_4W4vV3FAzJyHi8b_H1iwTecbthp&file_name=215_2015_TT-BTC(13612).pdf",
+      "path": "raw/congbao/19033/215_2015_TT-BTC-13612-.pdf",
+      "sha256": "3f85cb3df16ca22c75f9ba7748d38337ce452c2ee349c75db939d7c7f011cb11",
+      "bytes": 2251881,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5069",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-18-2011-ttlt-btp-bnv-5069.htm",
+  "fetched_at": "2026-12-14T14:55:22.107268321Z",
+  "page_sha256": "6bbcfcef0082f4429b6a68cd06de3961922843958325abfb055af3a5db6bdafe",
+  "attrs": {
+    "Công báo": "573 + 574",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "19/10/2011",
+    "Ngày hiệu lực": "03/12/2011",
+    "Người ký": "TRẦN ANH TUẤN - ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "18/2011/TTLT-BTP-BNV",
+    "Trích yếu": "hướng dẫn nhiệm vụ, quyền hạn, tổ chức và biên chế của Sở Tư pháp thuộc Ủy ban nhân dân cấp tỉnh và Phòng Tư pháp thuộc Ủy ban nhân dân cấp huyện về bồi thường nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/573-574-13065.htm",
+  "cong_bao_title": "Công báo số 573 + 574 ngày 2011-11-06",
+  "files": [
+    {
+      "name": "2011_573 + 574-18_2011_TTLT-BTP-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsZ5pqzM_kRGU6lxRfnl28zjXF77d4hHRgB6kpXlQN689ysm0zcRxgkvCGwK5oxNwiwe-P9kq5f67x_0UabzoJQ~~&file_name=2011_573+%2b+574-18_2011_TTLT-BTP-BNV.pdf",
+      "path": "raw/congbao/5069/2011_573---574-18_2011_TTLT-BTP-BNV.pdf",
+      "sha256": "88c3f88c5c90a987aa5ef26ae0a640d7a1f7de9edc9daf1f82850cf2ec57f5a2",
+      "bytes": 220166,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

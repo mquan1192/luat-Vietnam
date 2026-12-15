@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36619",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2021-tt-btttt-36619.htm",
+  "fetched_at": "2026-12-14T06:22:14.676874706Z",
+  "page_sha256": "cfe76d89f4c630cfa8dee2e2d0d157e508627a06eae6934e02d007dcbca3610b",
+  "attrs": {
+    "Công báo": "143 + 144",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "29/2021/TT-BTTTT",
+    "Trích yếu": "quy hoạch băng tần 2300 - 2400 MHz cho hệ thống thông tin di động IMT của Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/143-144-36616.htm",
+  "cong_bao_title": "Công báo số 143 + 144 ngày 2022-01-25",
+  "files": [
+    {
+      "name": "2022_143 + 144_29-2021-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKaQO5_6x329Oy8CiEKiVN4KOZ3Q7SKscM1wIFWuByTu8LXSdkS65jlFIg20H363NV6Za2qLcPZySR9gl1-4rOA~~&file_name=2022_143+%2b+144_29-2021-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2022_143 + 144_29-2021-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKaQO5_6x329Oy8CiEKiVN6q4kZy6ylTXgkHvLxz_pVTmbHVoOfLChLGn_VfmbwhOJtSu2SA9GXZ9KhboyQBX5g~~&file_name=2022_143+%2b+144_29-2021-TT-BTTTT.doc",
+      "path": "raw/congbao/36619/2022_143---144_29-2021-TT-BTTTT.doc",
+      "sha256": "bbf10894146cda31b9bf1102aba1179cf77c5636119b98750023731a3d9e1114",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

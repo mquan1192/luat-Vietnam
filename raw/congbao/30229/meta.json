@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30229",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2019-tt-bkhcn-30229.htm",
+  "fetched_at": "2026-12-14T07:21:22.263632677Z",
+  "page_sha256": "c3b4cbe80c6353e4e19ea3f9f1bb22cbe337b2f0240d92b167148d27ca7912d9",
+  "attrs": {
+    "Công báo": "991 + 992",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2019",
+    "Ngày hiệu lực": "01/01/2020",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "13/2019/TT-BKHCN",
+    "Trích yếu": "ban hành “Quy chuẩn kỹ thuật quốc gia về thép làm cốt bê tông”."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/991-992-30227.htm",
+  "cong_bao_title": "Công báo số 991 + 992 ngày 2019-12-25",
+  "files": [
+    {
+      "name": "2019_991 + 992_13-2019-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRATRDPBav00Aqb6NqqlB3lfCRbJxi-aw8yZY0VwYWZO5l9ODauns55YRDb_82C1ctGtEUjTt4g6pNZpEaJ65-dQ~~&file_name=2019_991+%2b+992_13-2019-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2019_991 + 992_13-2019-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRATRDPBav00Aqb6NqqlB3lQCxFsjbvAojomq9jlktg-dVVLdY8NA7g1UxqiY3frlwcDaFqWp0HeHF2h2u6hnCgA~~&file_name=2019_991+%2b+992_13-2019-TT-BKHCN.doc",
+      "path": "raw/congbao/30229/2019_991---992_13-2019-TT-BKHCN.doc",
+      "sha256": "22433054a71cd445ffc7fbc36240e296e4e8d08c874706ef6941aaf4731290e0",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

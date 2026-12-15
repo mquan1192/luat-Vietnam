@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28379",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2019-tt-btc-28379.htm",
+  "fetched_at": "2026-12-14T07:37:25.707853983Z",
+  "page_sha256": "f4d5cb0f3295e2eee895cc96a80ebc04578130dbbd416a2c8553b8d8198738b6",
+  "attrs": {
+    "Công báo": "195 + 196",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/01/2019",
+    "Ngày hiệu lực": "16/02/2019",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "01/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 50/2017/TT-BTC ngày 15 tháng 5 năm 2017 của Bộ Tài chính hướng dẫn thi hành Nghị định số 73/2016/ NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định chi tiết thi hành Luật Kinh doanh bảo hiểm và Luật sửa đổi, bổ sung một số điều của Luật Kinh doanh bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/195-196-28378.htm",
+  "cong_bao_title": "Công báo số 195 + 196 ngày 2019-02-15",
+  "files": [
+    {
+      "name": "2019_195 + 196_01-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR-U-EjgWBTRPEg6qhLVvn24CDN5LTCVhmzSGxSpZFBGQge_gY3SU9faSVIqh56CQ0XQy9isjJy1CxQrjVWHUJQ~~&file_name=2019_195+%2b+196_01-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_195 + 196_01-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRR-U-EjgWBTRPEg6qhLVvn-swZjQ1aEhrvntawr8tHp-n3GLyAMEstlpWIN4QG9ufkeIrxXT9M06ZpBLJhW8Caw~~&file_name=2019_195+%2b+196_01-2019-TT-BTC.doc",
+      "path": "raw/congbao/28379/2019_195---196_01-2019-TT-BTC.doc",
+      "sha256": "09d8f30f4781ea6b811731de7c3ce9f12c98ec5a487f0693942f1bd0310ec3f1",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

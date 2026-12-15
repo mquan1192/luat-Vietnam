@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38589",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2022-tt-btttt-38589.htm",
+  "fetched_at": "2026-12-14T05:57:56.272511406Z",
+  "page_sha256": "45a3f79f6673dc147435b0b6b3e72e037700dae1c1c50cb3c8a808cf6dbb8c23",
+  "attrs": {
+    "Công báo": "105 + 106",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2022",
+    "Ngày hiệu lực": "15/02/2023",
+    "Người ký": "Phạm Đức Long",
+    "Số, ký hiệu": "25/2022/TT-BTTTT",
+    "Trích yếu": "quy định việc xác định nguyên liệu, vật tư, linh kiện nhập khẩu được miễn thuế nhập khẩu phục vụ trực tiếp cho hoạt động sản xuất sản phẩm công nghệ thông tin, nội dung số, phần mềm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/105-106-38588.htm",
+  "cong_bao_title": "Công báo số 105 + 106 ngày 2023-01-26",
+  "files": [
+    {
+      "name": "2023_105 + 106_25-2022-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8c5sRBgm32YYOiR_S5jss71bK9Ps9TJ6J9-0_VJcGD6OYUO8xe_-lzfdjaDeTwAXko5U1tMW3FXcfZhqKQxkOw~~&file_name=2023_105+%2b+106_25-2022-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2023_105 + 106_25-2022-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8c5sRBgm32YYOiR_S5jss6CJeZvlZXYas5DbVXWS6ciL_JGs_xD8zFm4o_1IQ3RkZKGtWr_ShSeE0wlnAb2YfQ~~&file_name=2023_105+%2b+106_25-2022-TT-BTTTT.doc",
+      "path": "raw/congbao/38589/2023_105---106_25-2022-TT-BTTTT.doc",
+      "sha256": "3bd9e587d4567bdafaaa9b09edae27e5deb162f4068c8656a14b9c49eb2a3c9c",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

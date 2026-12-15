@@ -394,5 +394,22 @@
         "| Xác nhận của Công đoàn cơ sở hoặc Công đoàn cấp trên nơi phân cấp thu kinh phí công đoàn trực tiếp , ngày…tháng…năm… Chủ tịch công đoàn (Ký tên và đóng dấu) | ,ngày.... tháng... năm... Thủ trưởng đơn vị (Ký tên và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Tài chính, thuế, ngân hàng",
+    "Lao động, việc làm, an sinh xã hội"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "50/2024/QH15",
+      "id": "congbao-43589"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "191/2013/NĐ-CP",
+      "id": "congbao-10240"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

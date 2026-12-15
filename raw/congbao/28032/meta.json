@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28032",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-29-2018-tt-bct-28032.htm",
+  "fetched_at": "2026-12-14T07:52:42.099812736Z",
+  "page_sha256": "34bd926c58a0f1103101e9843f1511bfa15a3112e05f221db698dcfcbd26f3bf",
+  "attrs": {
+    "Công báo": "57 + 58",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/09/2018",
+    "Ngày hiệu lực": "12/11/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "29/2018/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số Thông tư quy định chế độ báo cáo định kỳ trong lĩnh vực Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/57-58-28029.htm",
+  "cong_bao_title": "Công báo số 57 + 58 ngày 2019-01-16",
+  "files": [
+    {
+      "name": "2019_57 + 58_29-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRMp5xZkqYon1dyYSXZum_6PtgtdPmW5TyRZZxMoBHA-Jup3NMuhH9nUXqz19a77eF0qe4AmmuNlGxXMNcqlmJA~~&file_name=2019_57+%2b+58_29-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_57 + 58_29-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRMp5xZkqYon1dyYSXZum_1P5Rndh6pN0sQ1W4kTMGM4v4YpXNnUoXLIzrxTy3VhAAe0_KvC7eBDl5SU8bMhoNg~~&file_name=2019_57+%2b+58_29-2018-TT-BCT.doc",
+      "path": "raw/congbao/28032/2019_57---58_29-2018-TT-BCT.doc",
+      "sha256": "08b5a33e480a51368e65b7a974bb6f47b512f1fff5f54ad5554dcef48969b1c3",
+      "bytes": 3047424,
+      "content_type": "application/msword"
+    }
+  ]
+}

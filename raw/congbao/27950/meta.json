@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27950",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2018-tt-nhnn-27950.htm",
+  "fetched_at": "2026-12-14T07:42:06.336184338Z",
+  "page_sha256": "94a76bb3d59eef6c0468ba34e06346e218154ae795a2098ab9f5ad718c89b79d",
+  "attrs": {
+    "Công báo": "13 + 14",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/12/2018",
+    "Ngày hiệu lực": "01/03/2019",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "34/2018/TT-NHNN",
+    "Trích yếu": "quy định quản lý và sử dụng mạng máy tính của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/13-14-27945.htm",
+  "cong_bao_title": "Công báo số 13 + 14 ngày 2019-01-04",
+  "files": [
+    {
+      "name": "2019_13 + 14_34-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkWO9iCQijwEN5CrqIJOXSFR4aNw02eFcR07V3lkmGGMjYBsBalaNQmiu2H6HrRzDLzgs9exWwyGFJjB5Wk1lnQ~~&file_name=2019_13+%2b+14_34-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_13 + 14_34-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRkWO9iCQijwEN5CrqIJOXSIv5w8bbUgXhPFd8vF2lrQUW5yNvBwyZObyvWINO4OISGU5xQfKylSImVDuRsH_SmQ~~&file_name=2019_13+%2b+14_34-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27950/2019_13---14_34-2018-TT-NHNN.doc",
+      "sha256": "68209edd0c12ed42eb7a13f5f9dd016dfe2c6e63739ef40c279c41e14590b701",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

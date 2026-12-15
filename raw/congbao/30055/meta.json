@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30055",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2019-tt-btp-30055.htm",
+  "fetched_at": "2026-12-14T07:21:02.392567155Z",
+  "page_sha256": "e869b95ea142acec89f58ee59cde6181fee08cd93838861d3e7c386c9049eabb",
+  "attrs": {
+    "Công báo": "935 + 936",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/11/2019",
+    "Ngày hiệu lực": "05/01/2020",
+    "Người ký": "LÊ THÀNH LONG",
+    "Số, ký hiệu": "06/2019/TT-BTP",
+    "Trích yếu": "quy định Chế độ báo cáo thống kê thi hành án dân sự, theo dõi thi hành án hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/935-936-30052.htm",
+  "cong_bao_title": "Công báo số 935 + 936 ngày 2019-12-09",
+  "files": [
+    {
+      "name": "2019_935 + 936_06-2019-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcdQA1KbTNXgN5yJlhWLDbzXgGp4xC6No-rb3DvcLSmzqUd5Exj9f1O5VcvbctVUA0dNzhnUfLjD7D8OrigTSxA~~&file_name=2019_935+%2b+936_06-2019-TT-BTP.pdf"
+    },
+    {
+      "name": "2019_935 + 936_06-2019-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcdQA1KbTNXgN5yJlhWLDb0qqgrFVWZK1G3ER-j-JegVLhyZMGbaks0nvEVqJx8c9dlGloOiuqBRwwqIHS2c4EA~~&file_name=2019_935+%2b+936_06-2019-TT-BTP.doc",
+      "path": "raw/congbao/30055/2019_935---936_06-2019-TT-BTP.doc",
+      "sha256": "571c2bd3ccad833e491572dca144966b0c464564e416a3a5b77d65c8585f9d6f",
+      "bytes": 2031616,
+      "content_type": "application/msword"
+    }
+  ]
+}

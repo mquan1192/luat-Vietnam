@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1499",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-85-2012-tt-btc-1499.htm",
+  "fetched_at": "2026-12-14T13:49:54.229741015Z",
+  "page_sha256": "6142fe7c63c1cbd565c24a6967b2c3bac401d9dcfdd87e55b82dcd0657137e97",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/05/2012",
+    "Ngày hiệu lực": "10/07/2012",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "85/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ quản lý tài chính đối với Quỹ Bảo vệ và phát triển rừng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-16045.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2012-06-12",
+  "files": [
+    {
+      "name": "2012_389 + 390-85_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtTHUkXNt5u7CmTuszR8abaJ76ml_oNm4wWDj5JAoUUgWWKNWjmctkVoD2R4NPf7m&file_name=2012_389+%2b+390-85_2012_TT-BTC.pdf",
+      "path": "raw/congbao/1499/2012_389---390-85_2012_TT-BTC.pdf",
+      "sha256": "192531ea45a13b2c1be8f26180641c94ff83b9d0877722dac7483ef1915b9ad5",
+      "bytes": 266359,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

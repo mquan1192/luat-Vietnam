@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40690",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2023-tt-bgddt-40690.htm",
+  "fetched_at": "2026-12-14T05:43:13.589000327Z",
+  "page_sha256": "1d53289235c0adb536b47e268135119848ab7387309ea9ef6f0eb282a58b589d",
+  "attrs": {
+    "Công báo": "1329 + 1330",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2023",
+    "Ngày hiệu lực": "23/01/2024",
+    "Người ký": "NGÔ THỊ MINH",
+    "Số, ký hiệu": "23/2023/TT-BGDĐT",
+    "Trích yếu": "quy định về việc dạy và học tiếng Việt cho trẻ em là người dân tộc thiểu số trước khi vào lớp Một."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1329-1330-40689.htm",
+  "cong_bao_title": "Công báo số 1329 + 1330 ngày 2023-12-22",
+  "files": [
+    {
+      "name": "2023_1329 + 1330_23-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaXWITEs4OxbTt2miZCoepv1jAVc7Bz8QStkpoDQLl0mJiTHyU4FKLzJj8s9FKIDmrkHGcC0yRqYlhVPwoDqCTA~~&file_name=2023_1329+%2b+1330_23-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_1329 + 1330_23-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaXWITEs4OxbTt2miZCoepio1bi3-CzvsRf6DzkPTA0VQQAtHIDYXt5qVLRUifiHIss0W-flIoumDVJVS4cFnmQ~~&file_name=2023_1329+%2b+1330_23-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/40690/2023_1329---1330_23-2023-TT-BGDĐT.doc",
+      "sha256": "8bdd684c225277aec000698c168cdef2b22b621942547a62d90bfce114cb652e",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

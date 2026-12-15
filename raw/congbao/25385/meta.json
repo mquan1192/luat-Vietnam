@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25385",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-131-2017-tt-btc-25385.htm",
+  "fetched_at": "2026-12-14T08:25:41.528832263Z",
+  "page_sha256": "799f906d115604e30fd3cd8acb69689374748c9c896de987d505ca37811da0d1",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2017",
+    "Ngày hiệu lực": "01/02/2018",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "131/2017/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 315/2016/TT-BTC ngày 30 tháng 11 năm 2016 của Bộ Tài chính quy định về quản lý và sử dụng tài khoản của Kho bạc Nhà nước mở tại Ngân hàng Nhà nước Việt Nam và các ngân hàng thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-25384.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2018-01-04",
+  "files": [
+    {
+      "name": "2018_07 + 08_131-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoD09SwoRn7mnWgLI3mOiksL8ps4RaW8tswhhHcPvYKSlvo3r36WsxRBtGmvAosm336Y_C18OHYiKVe0jbBDGkg~~&file_name=2018_07+%2b+08_131-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_07 + 08_131-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoD09SwoRn7mnWgLI3mOikqUWMEiGD0VTBI5b47fos_58e1Rf0fiTntj7PouPDWWZJ96K9_1T_99-uuGVp-BOlg~~&file_name=2018_07+%2b+08_131-2017-TT-BTC.doc",
+      "path": "raw/congbao/25385/2018_07---08_131-2017-TT-BTC.doc",
+      "sha256": "cc8de5eb51e28958a110b4b7f6ae043cf99347af14f410d7a0fcef915dc9a8d1",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

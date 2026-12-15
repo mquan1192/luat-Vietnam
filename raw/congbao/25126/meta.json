@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25126",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2017-tt-btttt-25126.htm",
+  "fetched_at": "2026-12-14T08:29:04.232581263Z",
+  "page_sha256": "82f2eab6a44478bff8da23104ec9d0122e32a366968b7c3f76c458a94a05631c",
+  "attrs": {
+    "Công báo": "881 + 882",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2017",
+    "Ngày hiệu lực": "01/01/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "30/2017/TT-BTTTT",
+    "Trích yếu": "quy định việc lắp đặt thùng thư công cộng tại khu đô thị, khu dân cư tập trung và hộp thư tập trung tại nhà chung cư, tòa nhà văn phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/881-882-25123.htm",
+  "cong_bao_title": "Công báo số 881 + 882 ngày 2017-12-07",
+  "files": [
+    {
+      "name": "2017_881 + 882_30-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO3h8rQSz6aDk_0-8in2aLDP8x9GIGHneUy9PLw-6_miXnYdo3maJkpSFp-ZHDLnmfofMJDWUSOi04c9S2a9kjA~~&file_name=2017_881+%2b+882_30-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_881 + 882_30-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRO3h8rQSz6aDk_0-8in2aLO9219V9C-YxPUAqV5zant8VA2C5qvu8egfbzrSuY7OxbC_Tr0F7m2W_8qZPvoFRrw~~&file_name=2017_881+%2b+882_30-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/25126/2017_881---882_30-2017-TT-BTTTT.doc",
+      "sha256": "87dc913c411cc1e8f37c58f0a21b012a929b085bc2c9de63ba2f23db47ff606e",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

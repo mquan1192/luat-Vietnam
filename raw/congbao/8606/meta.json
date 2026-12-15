@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8606",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2011-tt-btnmt-8606.htm",
+  "fetched_at": "2026-12-14T13:18:07.033870432Z",
+  "page_sha256": "bd11a9db04efe8a2c1151330eb01f39827ec8cdaf489925027932305a9dde9cd",
+  "attrs": {
+    "Công báo": "133 + 134",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "47/2011/TT-BTNMT",
+    "Trích yếu": "quy định quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/133-134-14191.htm",
+  "cong_bao_title": "Công báo số 133 + 134 ngày 2012-01-28",
+  "files": [
+    {
+      "name": "2012_133 + 134-47_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5oqVa0I9JtCXeu7EODBsopOTAswVbuagJznK8eKJy4WQpS3wlyRaWuxyFHuL8tPTxKSkhbok7XRjmI28TpahDg~~&file_name=2012_133+%2b+134-47_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/8606/2012_133---134-47_2011_TT-BTNMT.pdf",
+      "sha256": "7ec75f4e96b327fd9974045412da5dfa19aff13af1464f8bb81d93a3b00d637f",
+      "bytes": 320510,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

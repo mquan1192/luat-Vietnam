@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3440",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-05-2013-ttlt-byt-bct-3440.htm",
+  "fetched_at": "2026-12-14T11:44:56.526287859Z",
+  "page_sha256": "c1447a65e7e7cde7e1d4f5a52f04c8056945be393ff60e77ad49adc0f3bc1346",
+  "attrs": {
+    "Công báo": "131 + 132",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG - BỘ Y TẾ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "08/02/2013",
+    "Ngày hiệu lực": "01/05/2013",
+    "Người ký": "NGUYỄN NAM HẢI - NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "05/2013/TTLT-BYT-BCT",
+    "Trích yếu": "hướng dẫn việc ghi nhãn, in cảnh báo sức khỏe trên bao bì thuốc lá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/131-132-3438.htm",
+  "cong_bao_title": "Công báo số 131 + 132 ngày 2013-03-01",
+  "files": [
+    {
+      "name": "2013_131 + 132-05_2013_TTLT-BYT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_3i8GxyY_MG8PIBc97Ne6rWlKajIYG4M535ZpTDLAIAOdKLnBfNVobOxgCTDQgjjPiJi_7es0VwoLA_C6UuT-Q~~&file_name=2013_131+%2b+132-05_2013_TTLT-BYT-BCT.pdf",
+      "path": "raw/congbao/3440/2013_131---132-05_2013_TTLT-BYT-BCT.pdf",
+      "sha256": "10c8a4b6097b7b9c21d6e7312c8634aa8ab04408dd46ff8e950d0524a66016f5",
+      "bytes": 5965562,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

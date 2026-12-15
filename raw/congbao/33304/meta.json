@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33304",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2020-tt-bldtbxh-33304.htm",
+  "fetched_at": "2026-12-14T06:50:36.073642835Z",
+  "page_sha256": "2475a3f52384a819fd20777e18410118faab77bc2ecf599bf8a7968444c77ca7",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "ĐÀO NGỌC DUNG",
+    "Số, ký hiệu": "22/2020/TT-BLĐTBXH",
+    "Trích yếu": "bãi bỏ văn bản quy phạm pháp luật do Bộ trưởng Bộ Lao động - Thương binh và Xã hội ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-33302.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2021-01-31",
+  "files": [
+    {
+      "name": "2021_135 + 136_22-2020-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuvxYQOfwwi1GTxEu3rwK2uu6VBqfyY_vuaITdofsktDyQTcNXpjc5TdGWNTP9ivJQrrxRuMxSsC1g8AygTZtiw~~&file_name=2021_135+%2b+136_22-2020-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2021_135 + 136_22-2020-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuvxYQOfwwi1GTxEu3rwK2rGwXTK6VqiLCh78F0dCCJkrh6Dqadr4eWxo9BW2yB8bOgs0wDW2Y4zGV52SSwdGzQ~~&file_name=2021_135+%2b+136_22-2020-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/33304/2021_135---136_22-2020-TT-BLĐTBXH.doc",
+      "sha256": "268ac10b4ac47cb5d61e0e6b49517fb0d7d4753ff7618da5c944467d3ce6175a",
+      "bytes": 524288,
+      "content_type": "application/msword"
+    }
+  ]
+}

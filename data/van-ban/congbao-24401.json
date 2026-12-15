@@ -1202,5 +1202,28 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "15/2003/QH11",
+      "id": "vanban-80079"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "122/2018/NĐ-CP",
+      "id": "congbao-27324"
+    },
+    {
+      "loai": "thay_the",
+      "so_ky_hieu": "98/2023/NĐ-CP",
+      "id": "congbao-41047"
+    }
+  ],
+  "tinh_trang": "het_hieu_luc"
 }

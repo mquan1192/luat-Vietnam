@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "45879",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2025-tt-bnnmt-45879.htm",
+  "fetched_at": "2026-12-14T04:52:22.395140865Z",
+  "page_sha256": "3fdb32547ac7a600959f340720d61f6e43b7b0babfcdc0b5bbc80aa86a7b8d1d",
+  "attrs": {
+    "Công báo": "1113 + 1114",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/08/2025",
+    "Ngày hiệu lực": "03/10/2025",
+    "Người ký": "TRẦN QUÝ KIÊN",
+    "Số, ký hiệu": "49/2025/TT-BNNMT",
+    "Trích yếu": "quy định kỹ thuật điều tra, đánh giá khoáng sản cát, sỏi lòng sông, lòng hồ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1113-1114-45877.htm",
+  "cong_bao_title": "Công báo số 1113 + 1114 ngày 2025-08-31",
+  "files": [
+    {
+      "name": "2025_1113 + 1114_49-2025-TT-BNNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREpyrslJ6O-9fyxxn7LL5OPrd9qX9ZIqv8ylRDp97e7lgvGg0HEygckmfqEpCvUqhdqtt0vJctJPx6KgUJ8EpLw~~&file_name=2025_1113+%2b+1114_49-2025-TT-BNNMT.pdf"
+    },
+    {
+      "name": "2025_1113 + 1114_49-2025-TT-BNNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREpyrslJ6O-9fyxxn7LL5OPRzYZ7YhXn8O4BskPm2W_GMwTxzLq2rslQMG5F1sDfOCZ4dcNSmoR6vVludVFCHSg~~&file_name=2025_1113+%2b+1114_49-2025-TT-BNNMT.doc",
+      "path": "raw/congbao/45879/2025_1113---1114_49-2025-TT-BNNMT.doc",
+      "sha256": "0048375b78ff29f11b97049696ea14c6acd1cb531d377e7978a89c48b4bf4d24",
+      "bytes": 741376,
+      "content_type": "application/msword"
+    }
+  ]
+}

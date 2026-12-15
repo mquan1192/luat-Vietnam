@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14335",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2012-tt-bct-14335.htm",
+  "fetched_at": "2026-12-14T09:10:07.295093063Z",
+  "page_sha256": "214dc532faaeefe06bba4c92f741f70b172827d6ed8f9cc5a8f9d4fe9bab5166",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/01/2012",
+    "Ngày hiệu lực": "05/03/2012",
+    "Người ký": "HOÀNG QUỐC VƯỢNG",
+    "Số, ký hiệu": "03/2012/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 14/2010/TT-BCT ngày 15 tháng 4 năm 2010 của Bộ Công Thương quy định phương pháp lập, trình tự, thủ tục xây dựng, ban hành và quản lý giá truyền tải điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-14333.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2012-02-01",
+  "files": [
+    {
+      "name": "2012_147 + 148-03_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM6FHQukheMjj0tVdfGs4lcxJ4pdFgGPTILN48BZWfVwa1-1np7KNuU9BzWRivbpq&file_name=2012_147+%2b+148-03_2012_TT-BCT.pdf",
+      "path": "raw/congbao/14335/2012_147---148-03_2012_TT-BCT.pdf",
+      "sha256": "4ce70e86874e123543bec81775d74138c979f7dd200564a6c41aa60dcd3222bf",
+      "bytes": 303596,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

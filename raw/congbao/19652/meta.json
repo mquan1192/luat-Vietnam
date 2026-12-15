@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19652",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2016-tt-btnmt-19652.htm",
+  "fetched_at": "2026-12-14T11:29:53.243118465Z",
+  "page_sha256": "4373cb8d1dbb33ea7531d2bbd7f75bf66b18c7870d2b332b742a5d8c59dda480",
+  "attrs": {
+    "Công báo": "349 + 350",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/04/2016",
+    "Ngày hiệu lực": "15/06/2016",
+    "Người ký": "VÕ TUẤN NHÂN",
+    "Số, ký hiệu": "04/2016/TT-BTNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/349-350-19650.htm",
+  "cong_bao_title": "Công báo số 349 + 350 ngày 2016-05-24",
+  "files": [
+    {
+      "name": "04_2016_TT-BTNMT(14162).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRcwHy0jTC5GuXuQZaTjcUoJiHGBkKnxut1DL1mcGzgdNK2h-z9cqM-LO7iWy1Rpc0&file_name=04_2016_TT-BTNMT(14162).pdf",
+      "path": "raw/congbao/19652/04_2016_TT-BTNMT-14162-.pdf",
+      "sha256": "ac3a988fa9e8da4f5864454772d821316f9e6573fadae9b77fbbe4f4aa7ddc30",
+      "bytes": 470772,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

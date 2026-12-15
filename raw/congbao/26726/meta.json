@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26726",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2018-tt-btc-26726.htm",
+  "fetched_at": "2026-12-14T08:04:23.294013085Z",
+  "page_sha256": "d85fa10395c394b0b17429122a34196fac21e2fdaa12a3fc32bd622a89237701",
+  "attrs": {
+    "Công báo": "717 + 718",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/05/2018",
+    "Ngày hiệu lực": "02/07/2018",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "45/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ quản lý, tính hao mòn, khấu hao tài sản cố định tại cơ quan, tổ chức, đơn vị và tài sản cố định do Nhà nước giao cho doanh nghiệp quản lý không tính thành phần vốn nhà nước tại doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/717-718-26724.htm",
+  "cong_bao_title": "Công báo số 717 + 718 ngày 2018-06-20",
+  "files": [
+    {
+      "name": "2018_717 + 718_45-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROZjBqJCyrZxSdFGQ-pryAe97J2dY1yRalE72kgbSHVMnJDh8ZibNlq9rNp0OMUkVvboSBOE4bTSCxvzhvgGrcQ~~&file_name=2018_717+%2b+718_45-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_717 + 718_45-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROZjBqJCyrZxSdFGQ-pryAbFSZXvy23gRLKeXReIg2WHriJvA2iWBf3ovap74p98b8oXV94MqWoB1YXaIQJZ3qw~~&file_name=2018_717+%2b+718_45-2018-TT-BTC.doc",
+      "path": "raw/congbao/26726/2018_717---718_45-2018-TT-BTC.doc",
+      "sha256": "3b49c02247c13fe86c786b20dec8324246d06384570662e052ca41ace2829096",
+      "bytes": 1310720,
+      "content_type": "application/msword"
+    }
+  ]
+}

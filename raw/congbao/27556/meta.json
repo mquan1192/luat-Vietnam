@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27556",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2018-tt-bxd-27556.htm",
+  "fetched_at": "2026-12-14T07:52:09.670139362Z",
+  "page_sha256": "c44ee6ca5448673e0e2b3f02d9edc7000fca07bea4989d6521371dc66636154b",
+  "attrs": {
+    "Công báo": "1025 + 1026",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/10/2018",
+    "Ngày hiệu lực": "20/11/2018",
+    "Người ký": "LÊ QUANG HÙNG",
+    "Số, ký hiệu": "08/2018/TT-BXD",
+    "Trích yếu": "hướng dẫn một số nội dung về chứng chỉ hành nghề hoạt động xây dựng, chứng chỉ năng lực hoạt động xây dựng và quản lý nhà thầu nước ngoài hoạt động xây dựng tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1025-1026-27552.htm",
+  "cong_bao_title": "Công báo số 1025 + 1026 ngày 2018-11-06",
+  "files": [
+    {
+      "name": "2018_1025 + 1026_08-2018-TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPh9s6JrZvGyeFMUcdNt0sCllcRP3CRfuM3a1B7Af6-oCwWKuZ5QTePsUWNTTBtHY5ar8DofxCl_QOTeaPSZZjg~~&file_name=2018_1025+%2b+1026_08-2018-TT-BXD.pdf"
+    },
+    {
+      "name": "2018_1025 + 1026_08-2018-TT-BXD.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPh9s6JrZvGyeFMUcdNt0sL5QeukVZIKJnbvRP74bEc6607xMxQjgsETY00ZR1q27-a4GOnWTOl9gEoRL9gTVPg~~&file_name=2018_1025+%2b+1026_08-2018-TT-BXD.doc",
+      "path": "raw/congbao/27556/2018_1025---1026_08-2018-TT-BXD.doc",
+      "sha256": "8db9a2fbcf7da9986c90748014de72a5b006db954504270f2154b78d576def8a",
+      "bytes": 573440,
+      "content_type": "application/msword"
+    }
+  ]
+}

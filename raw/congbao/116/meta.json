@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "116",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2012-tt-bgddt-116.htm",
+  "fetched_at": "2026-12-14T12:22:56.343027753Z",
+  "page_sha256": "14794ec9c05b3ec2d41a1e8999b2c3b4fbab8834ddd7c3ee1c3f9c004091a96a",
+  "attrs": {
+    "Công báo": "03 + 04",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2012",
+    "Ngày hiệu lực": "07/02/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "55/2012/TT-BGDĐT",
+    "Trích yếu": "quy định đào tạo liên thông trình độ cao đẳng, đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/03-04-94.htm",
+  "cong_bao_title": "Công báo số 03 + 04 ngày 2013-01-03",
+  "files": [
+    {
+      "name": "2013_03 + 04-55_2012_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6-mRDMqk4ANyj8LEQg5Es4f34H4qSw8tbGQ9l8RStiTsh54MIhJnkppzxl85k1fH&file_name=2013_03+%2b+04-55_2012_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/116/2013_03---04-55_2012_TT-BGDĐT.pdf",
+      "sha256": "4a266b919b65386444b3f38ad2ec8fc10a94e710485b3ef77762d66c6d1f0d1b",
+      "bytes": 273880,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

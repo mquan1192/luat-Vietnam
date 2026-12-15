@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38452",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-tandtc-38452.htm",
+  "fetched_at": "2026-12-14T06:01:45.892333489Z",
+  "page_sha256": "0e861778d4a9c25b7d81d397506bcc003e2ad6d672744677195f940907276c9b",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "TÒA ÁN NHÂN DÂN TỐI CAO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2022",
+    "Ngày hiệu lực": "01/02/2023",
+    "Người ký": "NGUYỄN HÒA BÌNH",
+    "Số, ký hiệu": "01/2022/TT-TANDTC",
+    "Trích yếu": "quy định việc phân công Thẩm phán giải quyết, xét xử vụ án, vụ việc thuộc thẩm quyền của Tòa án."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-38447.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2023-01-14",
+  "files": [
+    {
+      "name": "2023_15 + 16_01-2022-TT-TANDTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRurhSeZ44zJIBqXt1cxcrtjJ_HOXHNndgNkMdzVKMtvCZeVhOqibslTajmscxqwxsixmQXtdmz-11NQRHmH30BQ~~&file_name=2023_15+%2b+16_01-2022-TT-TANDTC.pdf"
+    },
+    {
+      "name": "2023_15 + 16_01-2022-TT-TANDTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRurhSeZ44zJIBqXt1cxcrtqW_QFC12SSJT7lIfdy5QU2Uw-1Ls3pgC3gKe_0fLcrkzVhWWTSWaHlUm5jeRy4m7Q~~&file_name=2023_15+%2b+16_01-2022-TT-TANDTC.doc",
+      "path": "raw/congbao/38452/2023_15---16_01-2022-TT-TANDTC.doc",
+      "sha256": "bc00de516961c4527def0c6484f054e7826a98e7b92f35730e0c10f147cabe43",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

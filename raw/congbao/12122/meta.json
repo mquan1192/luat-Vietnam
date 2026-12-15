@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12122",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2014-tt-bgddt-12122.htm",
+  "fetched_at": "2026-12-14T12:54:13.795224769Z",
+  "page_sha256": "1d9e05a7665fce7db80182d6966903f4691ce14ea0953bd79aa82d64e37f74ee",
+  "attrs": {
+    "Công báo": "735 + 736",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/07/2014",
+    "Ngày hiệu lực": "01/09/2014",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "23/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định về đào tạo chất lượng cao trình độ đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/735-736-12116.htm",
+  "cong_bao_title": "Công báo số 735 + 736 ngày 2014-08-05",
+  "files": [
+    {
+      "name": "2014_735 + 736-23_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL3eSfXQNndZuc0sjbDFwOJGwapTL8ktvHPd0ieVxbOrGb0DXSMFAC2GO53Moi4aYq5GjP9X9PN8CCNaQp4DAuA~~&file_name=2014_735+%2b+736-23_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/12122/2014_735---736-23_2014_TT-BGDĐT.pdf",
+      "sha256": "287311905c5533caf8a46a7905333d723c51c57d4652b98b24fd909e5791d139",
+      "bytes": 501938,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

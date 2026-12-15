@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "750",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2012-tt-nhnn-750.htm",
+  "fetched_at": "2026-12-14T09:34:59.232532227Z",
+  "page_sha256": "27385799fb59e82590dd12606ca0b036e2a34e565edf2586dbad57fda4b93c53",
+  "attrs": {
+    "Công báo": "19 + 20",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "NGUYỄN TOÀN THẮNG",
+    "Số, ký hiệu": "36/2012/TT-NHNN",
+    "Trích yếu": "quy định về trang bị, quản lý, vận hành và đảm bảo an toàn hoạt động của máy giao dịch tự động ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/19-20-740.htm",
+  "cong_bao_title": "Công báo số 19 + 20 ngày 2013-01-15",
+  "files": [
+    {
+      "name": "2013_19 + 20-36_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRi5PfPZIoJa777FOrfCKOnWpqPEtjadV931V6--ZJXpHyqzRgEECfVYX241PyQQWO&file_name=2013_19+%2b+20-36_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/750/2013_19---20-36_2012_TT-NHNN.pdf",
+      "sha256": "9bb71222fec03db55f30d24e4bd55d8fe11cb9ce9aaad74b95a768656cd3f092",
+      "bytes": 303093,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

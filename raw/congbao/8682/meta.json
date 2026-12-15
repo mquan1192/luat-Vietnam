@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8682",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2011-tt-btnmt-8682.htm",
+  "fetched_at": "2026-12-14T14:06:36.010549319Z",
+  "page_sha256": "941ffc7c60c06edd6b6f85fbf280cefc3ed45b01c9d9e85d42c2bdfe054e2f21",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "22/2011/TT-BTNMT",
+    "Trích yếu": "quy định tiêu chí xác định loài ngoại lai xâm hại và ban hành Danh mục loài ngoại lai xâm hại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-11507.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2011-07-18",
+  "files": [
+    {
+      "name": "2011_407 + 408-22_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAErD8bIXcBRM4xRiAktyALDFPoxW1S6eW4AKkv9F4E0HJEPIpxJiDHcjImbtgFMc4zL1uVPIngP4kEPHSM7Q0A~~&file_name=2011_407+%2b+408-22_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/8682/2011_407---408-22_2011_TT-BTNMT.pdf",
+      "sha256": "25fbfe4adb837fa39d6ca205ad8a4724a9ea46e0cfc2b691d3911b992627e3f7",
+      "bytes": 332551,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

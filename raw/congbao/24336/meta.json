@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24336",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2017-tt-btttt-24336.htm",
+  "fetched_at": "2026-12-14T08:54:08.195947431Z",
+  "page_sha256": "00d660b5cf873fa2798dbdd4e4edd223460806569483f2efb1a901fa9b58c32c",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/06/2017",
+    "Ngày hiệu lực": "10/08/2017",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "13/2017/TT-BTTTT",
+    "Trích yếu": "quy định các yêu cầu kỹ thuật về kết nối các hệ thống thông tin, cơ sở dữ liệu với cơ sở dữ liệu quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-24332.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2017-08-02",
+  "files": [
+    {
+      "name": "2017_557 + 558_13-2017-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR19LfMRXtL4jiyhgMmqHGqjlizxMmKWFV_FHnvWAX8-9FspzGg698AZQrCq4OODtRHD-FTwQ_KCpio8GsDZnAaA~~&file_name=2017_557+%2b+558_13-2017-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2017_557 + 558_13-2017-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR19LfMRXtL4jiyhgMmqHGqkTJDtUIOi-VK8wEYsKliCwLGxKYpYPysCQaVwzUojUNeZy6sQtMi6p3KyCYEq20Cg~~&file_name=2017_557+%2b+558_13-2017-TT-BTTTT.doc",
+      "path": "raw/congbao/24336/2017_557---558_13-2017-TT-BTTTT.doc",
+      "sha256": "6768caa5c1076bd6b3978a678114ece19b0b30067e3788800c814f44f7833262",
+      "bytes": 671744,
+      "content_type": "application/msword"
+    }
+  ]
+}

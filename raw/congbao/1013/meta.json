@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1013",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-07-2013-qd-ttg-1013.htm",
+  "fetched_at": "2026-12-14T12:08:37.273565331Z",
+  "page_sha256": "abb4a9a4316cbc7e0ca12368d278e5b1d660b129fe83696894e335ac22be1e5d",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "24/01/2013",
+    "Ngày hiệu lực": "15/03/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "07/2013/QĐ-TTg",
+    "Trích yếu": "về chế độ tài chính của Ngân hàng Nhà nước Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-1823.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2013-02-07",
+  "files": [
+    {
+      "name": "2013_83 + 84-07_2013_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoKkjkq5gg6kQ7Y00tFVpsMu-l55c2o2jaCqUOWj1p1WJDEUxNDdMKH_ajBqGl5ye&file_name=2013_83+%2b+84-07_2013_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/1013/2013_83---84-07_2013_QĐ-TTg.pdf",
+      "sha256": "9fe722bcdb14e8869c3b0663118a9ed83d00fa15c108a9a2c6ccdfa9cdb520cd",
+      "bytes": 263257,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

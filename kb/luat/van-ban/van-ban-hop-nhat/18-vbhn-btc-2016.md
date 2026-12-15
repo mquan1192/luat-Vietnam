@@ -6,6 +6,7 @@ co_quan: "BỘ TÀI CHÍNH"
 ngay_ban_hanh: 2016-10-21
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-18-vbhn-btc-21261.htm
 fetched_at: 2026-12-13T14:24:24.201838706+00:00
+linh_vuc: ["Tài chính, thuế, ngân hàng"]
 ---
 
 # Văn bản hợp nhất số 18/VBHN-BTC: hợp nhất Nghị định quy định chi tiết và hướng dẫn thi hành một số Điều của Luật thuế tiêu thụ đặc biệt và Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt.
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T14:24:24.201838706+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | VŨ THỊ MAI |
 | Trích yếu | hợp nhất Nghị định quy định chi tiết và hướng dẫn thi hành một số Điều của Luật thuế tiêu thụ đặc biệt và Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt. |
+| Lĩnh vực (tự phân loại) | Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

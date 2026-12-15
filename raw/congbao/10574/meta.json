@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10574",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2011-tt-bca-10574.htm",
+  "fetched_at": "2026-12-14T14:29:45.554555470Z",
+  "page_sha256": "815094271ade4c83fd260380747767dc909eb3ac88491fa3b4b2b3e590442cf2",
+  "attrs": {
+    "Công báo": "345 + 346",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/04/2011",
+    "Ngày hiệu lực": "10/06/2011",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "21/2011/TT-BCA",
+    "Trích yếu": "quy định về trình tự, thủ tục thực hiện các quyết định chưa cho nhập cảnh, chưa được xuất cảnh, tạm hoãn xuất cảnh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/345-346-10572.htm",
+  "cong_bao_title": "Công báo số 345 + 346 ngày 2011-05-31",
+  "files": [
+    {
+      "name": "2011_345 + 346-21_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtqXBwRgrPN6ukQRC-7S3DropSvQDYQMrTuRb2faUk2vSn9C_hoKnK12WFcJxZJ7V&file_name=2011_345+%2b+346-21_2011_TT-BCA.pdf",
+      "path": "raw/congbao/10574/2011_345---346-21_2011_TT-BCA.pdf",
+      "sha256": "18b081bc27f5fa39a6547658716cc3273923456aa408428a61b2e8004d5e2e1f",
+      "bytes": 297795,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

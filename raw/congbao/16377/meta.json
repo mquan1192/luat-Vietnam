@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16377",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-02-2015-ttlt-bvhttdl-bnv-16377.htm",
+  "fetched_at": "2026-12-14T13:03:41.915648905Z",
+  "page_sha256": "3fd4d7236a8b58ed1510c65c0c84e2d979512cbec6127f15584149846e74ac8c",
+  "attrs": {
+    "Công báo": "971 + 972",
+    "Cơ quan ban hành": "BỘ NỘI VỤ - BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "19/05/2015",
+    "Ngày hiệu lực": "15/07/2015",
+    "Người ký": "TRẦN ANH TUẤN - LÊ KHÁNH HẢI",
+    "Số, ký hiệu": "02/2015/TTLT-BVHTTDL-BNV",
+    "Trích yếu": "quy định mã số và tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành thư viện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/971-972-16375.htm",
+  "cong_bao_title": "Công báo số 971 + 972 ngày 2015-09-06",
+  "files": [
+    {
+      "name": "2015_971 + 972-02_2015_TTLT-BVHTTDL-BNV.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdH1BNxAppBkaKwi-I7biW12CoPPhgYDKuTkhyVUAa7sszuRIqvHJGgaoX_7VgKsh_fzas12z6z5H8HNZuSWeng~~&file_name=2015_971+%2b+972-02_2015_TTLT-BVHTTDL-BNV.pdf",
+      "path": "raw/congbao/16377/2015_971---972-02_2015_TTLT-BVHTTDL-BNV.pdf",
+      "sha256": "040a1e2a5cfd91b519efb8289f31d4fda4b9f6d5fabae86de975aeb0b721d8e2",
+      "bytes": 410681,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

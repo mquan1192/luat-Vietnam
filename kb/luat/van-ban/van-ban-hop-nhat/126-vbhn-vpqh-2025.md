@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-27
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-126-vbhn-vpqh-46086.htm
 fetched_at: 2026-12-13T05:44:44.757505286+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 126/VBHN-VPQH: hợp nhất Luật Đấu thầu.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:44:44.757505286+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Vũ Mạnh Hà - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Đấu thầu. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

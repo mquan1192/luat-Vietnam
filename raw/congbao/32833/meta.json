@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32833",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-33-2020-tt-bgtvt-32833.htm",
+  "fetched_at": "2026-12-14T06:53:24.542546320Z",
+  "page_sha256": "63daed5a811f0c1023a58ec2fbdceb2072b3b27f8d702a563c517b9c9f4ba03e",
+  "attrs": {
+    "Công báo": "29 + 30",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "33/2020/TT-BGTVT",
+    "Trích yếu": "ban hành sửa đổi 01:2020 QCVN 86:2015/BGTVT quy chuẩn kỹ thuật quốc gia về khí thải mức 4 đối với xe ô tô sản xuất, lắp ráp và nhập khẩu mới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/29-30-32832.htm",
+  "cong_bao_title": "Công báo số 29 + 30 ngày 2021-01-08",
+  "files": [
+    {
+      "name": "2021_29 + 30_33-2020-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRooL76O0r6u5f9JVNA6YLtFSeOmiIShTeYufZgLPuZrEf6fYiicbjI-nRS79-pCk31zizfE0OUZs1713LmmuTtQ~~&file_name=2021_29+%2b+30_33-2020-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2021_29 + 30_33-2020-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRooL76O0r6u5f9JVNA6YLtGEi0mdtJdOMkH0hX00AuX-WVad51LdOUANVxZnO-fT79bTMkj5oxOaNYa4XHysyMw~~&file_name=2021_29+%2b+30_33-2020-TT-BGTVT.doc",
+      "path": "raw/congbao/32833/2021_29---30_33-2020-TT-BGTVT.doc",
+      "sha256": "770b0c1b7949c871d0debdfa0f4ffb17fae6f5c8e5e14633e6bacefac9334ce1",
+      "bytes": 3096576,
+      "content_type": "application/msword"
+    }
+  ]
+}

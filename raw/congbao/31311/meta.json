@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31311",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2020-tt-btc-31311.htm",
+  "fetched_at": "2026-12-14T07:08:24.593668116Z",
+  "page_sha256": "28cd8867ae9b52693e94640b621f043a53943d3d2226b73d29ff5079c0a871b3",
+  "attrs": {
+    "Công báo": "581 + 582",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/04/2020",
+    "Ngày hiệu lực": "29/05/2020",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "26/2020/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số nội dung của Thông tư số 111/2007/TT-BTC ngày 12 tháng 9 năm 2007 hướng dẫn thực hiện quy chế quản lý tài chính đối với Ngân hàng Phát triển Việt Nam và Thông tư số 67/2016/TT-BTC ngày 29 tháng 4 năm 2016 sửa đổi, bổ sung một số nội dung của Thông tư số 111/2007/TT-BTC ngày 12 tháng 9 năm 2007 hướng dẫn thực hiện quy chế quản lý tài chính đối với Ngân hàng Phát triển Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/581-582-31305.htm",
+  "cong_bao_title": "Công báo số 581 + 582 ngày 2020-05-09",
+  "files": [
+    {
+      "name": "2020_581 + 582_26-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR37XDgRCB5zYH07WJDH--AaiOTPu-bo3HdrctPFa6Gf1nvV4Jw0tH0H02pFEfb1EHRJ2WphQBf77btROvm1CF9g~~&file_name=2020_581+%2b+582_26-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_581 + 582_26-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR37XDgRCB5zYH07WJDH--ATcDmSrmxEQPX6tRdSarswL_ZwhFt2f4LuaiCVyNa69mCoIQ1H_TfOtC0WzKgEAleg~~&file_name=2020_581+%2b+582_26-2020-TT-BTC.doc",
+      "path": "raw/congbao/31311/2020_581---582_26-2020-TT-BTC.doc",
+      "sha256": "2102a06d1565fbf1c087256baa99eb777aeff6d6c128af048dc0f9b523e59593",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

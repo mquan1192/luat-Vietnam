@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37210",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2022-tt-nhnn-37210.htm",
+  "fetched_at": "2026-12-14T06:17:44.320308631Z",
+  "page_sha256": "02576dc33f54032b2ba5796df42045e15fbda2e96ec0d03455f321229c0d314d",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2022",
+    "Ngày hiệu lực": "20/05/2022",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "03/2022/TT-NHNN",
+    "Trích yếu": "hướng dẫn ngân hàng thương mại thực hiện hỗ trợ lãi suất theo Nghị định số 31/2022/NĐ-CP ngày 20 tháng 5 năm 2022 của Chính phủ về hỗ trợ lãi suất từ ngân sách nhà nước đối với khoản vay của doanh nghiệp, hợp tác xã, hộ kinh doanh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-37205.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2022-06-01",
+  "files": [
+    {
+      "name": "2022_389 + 390_03-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHNiXYK_2iPEne91eeCNOmRlixdf1pO3smhgZ42jNHAPIPIub8BSrxb9rZyo7xbLyb9JgTwvUxbzFHNLjVbuP9Q~~&file_name=2022_389+%2b+390_03-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_389 + 390_03-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHNiXYK_2iPEne91eeCNOmUmQBw-qWZGbpz6A9-U_LKintdPn3Pt02EYJ8Go6uE-atzfzBznmeY8keo7cdInQFw~~&file_name=2022_389+%2b+390_03-2022-TT-NHNN.doc",
+      "path": "raw/congbao/37210/2022_389---390_03-2022-TT-NHNN.doc",
+      "sha256": "91ffa865c2c47078c8688c3303cd23e0560b6c82090ec0cda136e360875ea601",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32163",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2020-tt-btc-32163.htm",
+  "fetched_at": "2026-12-14T07:01:37.777237639Z",
+  "page_sha256": "da8896101210fe0913caff841795061ddcd2d5dfe4c5fd7ad6b2bc6de9a54149",
+  "attrs": {
+    "Công báo": "941 + 942",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/09/2020",
+    "Ngày hiệu lực": "19/10/2020",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "80/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn phương thức gửi báo cáo của doanh nghiệp kinh doanh dịch vụ xếp hạng tín nhiệm, nhà tạo lập thị trường công cụ nợ của Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/941-942-32161.htm",
+  "cong_bao_title": "Công báo số 941 + 942 ngày 2020-10-09",
+  "files": [
+    {
+      "name": "2020_941 + 942_80-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCPJXIpNOrbi34gQtKCf0I13vjDxgxpiIpid5LrrCtM7LdbD9eO1gCAjXFf0Uf4KD3bHmfnurYbNcHsH6clvTAw~~&file_name=2020_941+%2b+942_80-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_941 + 942_80-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCPJXIpNOrbi34gQtKCf0I5FaIlUsu5Ag2W5NXKcL-CiZZPB-zzkISY3ZUyBn59oEu2lSltohEMl0HmgQH1nsWA~~&file_name=2020_941+%2b+942_80-2020-TT-BTC.doc",
+      "path": "raw/congbao/32163/2020_941---942_80-2020-TT-BTC.doc",
+      "sha256": "8d895f7ef051fc9633d1c877d0933c9b566b94e23d32e10e599844c411194a45",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

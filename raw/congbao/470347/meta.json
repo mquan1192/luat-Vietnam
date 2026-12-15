@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470347",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-106-2026-tt-btc-470347.htm",
+  "fetched_at": "2026-12-14T04:19:47.116264522Z",
+  "page_sha256": "b607887899a543fcccc8635a9afc7ffcbe50a1ebae1a72ca702c02ee6bbbb489",
+  "attrs": {
+    "Công báo": "502",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/07/2026",
+    "Ngày hiệu lực": "22/07/2026",
+    "Người ký": "Nguyễn Đức Tâm",
+    "Số, ký hiệu": "106/2026/TT-BTC",
+    "Trích yếu": "Về đăng ký hoạt động của Ngân hàng Chính sách xã hội"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/502-47441.htm",
+  "cong_bao_title": "Công báo số 502 ngày 2026-09-08",
+  "files": [
+    {
+      "name": "2026_502_106/2026/TT-BTC.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDKMvFRRnpDtuPfJWc2sOJ7mrCxZcJMF-CGd8bfEatfAJo9sJmv6Qn_l8CUEBJrCxzIacgyXecWjhiT0uJdN-yA~~&file_name=2026_502_106%2f2026%2fTT-BTC.docx",
+      "path": "raw/congbao/470347/2026_502_106-2026-TT-BTC.docx",
+      "sha256": "018f9c47926f2c957bab1b6ece79d9ccd6595f070beb946a23de56dba34e5ba2",
+      "bytes": 283750,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_502_106/2026/TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwDKMvFRRnpDtuPfJWc2sOJ-JstKEnK_ZhKe3k7powk2qcCWFSbOL3v3BwHmtTeWw-98OId_VQrIcWrxR7ynGLgQ~~&file_name=2026_502_106%2f2026%2fTT-BTC.pdf"
+    }
+  ]
+}

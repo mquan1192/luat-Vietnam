@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468657",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-82-2025-tt-nhnn-468657.htm",
+  "fetched_at": "2026-12-14T04:39:33.863021283Z",
+  "page_sha256": "92561d3ddab2ee1520bb2a59ce70862d39591e0ee1f9ad2d486a5a6b3ed99d72",
+  "attrs": {
+    "Công báo": "46",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2025",
+    "Ngày hiệu lực": "12/02/2026",
+    "Người ký": "Phạm Quang Dũng",
+    "Số, ký hiệu": "82/2025/TT-NHNN",
+    "Trích yếu": "Quy định về trạng thái vàng của các tổ chức tín dụng"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/46-46944.htm",
+  "cong_bao_title": "Công báo số 46 ngày 2026-01-23",
+  "files": [
+    {
+      "name": "2026_46_82/2025/TT-NHNN.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwJFarjwPlxzlLrwfwP2aO2_641av5rA33PEi3Ryj0rBYvk1VFuFILkHJK67ufFiKb&file_name=2026_46_82%2f2025%2fTT-NHNN.docx",
+      "path": "raw/congbao/468657/2026_46_82-2025-TT-NHNN.docx",
+      "sha256": "828615883e0c83304ac60928373047fb261d066e49105a54e9866940a5830081",
+      "bytes": 49575,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_46_82/2025/TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwMAlxvAslXTZfFFpr988mxQb7r4xzY9XHe6vAZzdw3BksoADpP0NDwdo3m4LwZTQK&file_name=2026_46_82%2f2025%2fTT-NHNN.pdf"
+    }
+  ]
+}

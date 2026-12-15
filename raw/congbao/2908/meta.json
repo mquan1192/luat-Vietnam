@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2908",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2014-tt-nhnn-2908.htm",
+  "fetched_at": "2026-12-14T12:53:16.067099631Z",
+  "page_sha256": "36819ef62e892eee965db1ae4df62a95a15d2442ac1d44785bd107185b0f4777",
+  "attrs": {
+    "Công báo": "123 +124",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/01/2014",
+    "Ngày hiệu lực": "20/02/2014",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "01/2014/TT-NHNN",
+    "Trích yếu": "quy định về giao nhận, bảo quản, vận chuyên tiền mặt, tài sản quý, giây tờ có giá."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/123-124-2903.htm",
+  "cong_bao_title": "Công báo số 123 +124 ngày 2014-01-22",
+  "files": [
+    {
+      "name": "2014_123 +124-01_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReu5qzKG-xsN6qY4d58vIbhNahOnO42xelqaKBDn_Of8iVllG5hAdEfsWDoIipkYE&file_name=2014_123+%2b124-01_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/2908/2014_123--124-01_2014_TT-NHNN.pdf",
+      "sha256": "65c42e38eafe69432e532e5e0fcf7c5bc08288eb3a89a6785b9c2eefc8fadeaa",
+      "bytes": 475472,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

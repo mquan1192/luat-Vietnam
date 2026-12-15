@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7820",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-78-2011-tt-btc-7820.htm",
+  "fetched_at": "2026-12-14T13:21:00.736728245Z",
+  "page_sha256": "81b13996b86be08d8272151be0bc3f0a27afbd6cb15eb7087bda4b13f500db26",
+  "attrs": {
+    "Công báo": "379 + 380",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/06/2011",
+    "Ngày hiệu lực": "23/07/2011",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "78/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn không tính vào thu nhập chịu thuế thu nhập cá nhân đối với khoản hỗ trợ khám chữa bệnh hiểm nghèo cho người lao động và thân nhân của người lao động từ nguồn thu nhập sau thuế thu nhập doanh nghiệp; quỹ phúc lợi, quỹ khen thưởng của doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/379-380-11137.htm",
+  "cong_bao_title": "Công báo số 379 + 380 ngày 2011-06-26",
+  "files": [
+    {
+      "name": "2011_379 + 380-78_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwevkwrNVoC8ZDUfypNCiVqj0ow2lBKxTn59oVGQBbqOQeNRxhTLUWZ79ZZF7NRmB&file_name=2011_379+%2b+380-78_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7820/2011_379---380-78_2011_TT-BTC.pdf",
+      "sha256": "a7b6e6db0ad2d1f1489d19a50c2b0509cf179cd5fb2666dc69e792df8a9ed699",
+      "bytes": 296385,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

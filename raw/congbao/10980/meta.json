@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10980",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2014-tt-bgddt-10980.htm",
+  "fetched_at": "2026-12-14T12:58:20.936092646Z",
+  "page_sha256": "e478af4362e3f455fbd5daca1e9fae8e6fc2fe89611783b90f4de28fa0633bf9",
+  "attrs": {
+    "Công báo": "611 + 612",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/05/2014",
+    "Ngày hiệu lực": "11/07/2014",
+    "Người ký": "TRẦN QUANG QUÝ",
+    "Số, ký hiệu": "17/2014/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế quản lý việc ra nước ngoài của cán bộ, công chức và viên chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-612-10978.htm",
+  "cong_bao_title": "Công báo số 611 + 612 ngày 2014-06-23",
+  "files": [
+    {
+      "name": "2014_611 + 612-17_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwoWBoY9WPRjABi13q1yHWqbXQeH69-46HaCifjUmgQqpcjzabn28ARZsjM8dK9PbJpuTSxzVY1DSRbwFEPXNgA~~&file_name=2014_611+%2b+612-17_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/10980/2014_611---612-17_2014_TT-BGDĐT.pdf",
+      "sha256": "8dd3b032cd74d540bb79b3816a9e7da19b63849d3f6c00c70d52788a0c8af63d",
+      "bytes": 405347,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

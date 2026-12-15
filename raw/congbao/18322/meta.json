@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "18322",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-78-2015-tt-bgtvt-18322.htm",
+  "fetched_at": "2026-12-14T11:45:36.586360533Z",
+  "page_sha256": "8337553ae8fe9942504fc516e14ccee15fe87b1bd79421bcdba3bd978e5ae163",
+  "attrs": {
+    "Công báo": "1219+1220",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/12/2015",
+    "Ngày hiệu lực": "01/02/2016",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "78/2015/TT-BGTVT",
+    "Trích yếu": "quy định về xây dựng, ban hành, công bố công lệnh tải trọng, công lệnh tốc độ, biểu đồ chạy tàu trên đường sắt quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12191220-18306.htm",
+  "cong_bao_title": "Công báo số 1219+1220 ngày 2015-12-23",
+  "files": [
+    {
+      "name": "78_2015_TT-BGTVT(12890).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRTH9rk_EyO9P6ooCOblPiRDzeyC-vJvat1VXFDNa89-gHSBbQB8JRraiQL4chyM8_&file_name=78_2015_TT-BGTVT(12890).pdf",
+      "path": "raw/congbao/18322/78_2015_TT-BGTVT-12890-.pdf",
+      "sha256": "0a1f80a0bdc633c252eaa41316c197a2a9ecb01779d21f4125227a56bff110d2",
+      "bytes": 341555,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

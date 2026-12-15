@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32035",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2020-tt-bgddt-32035.htm",
+  "fetched_at": "2026-12-14T07:01:35.592682070Z",
+  "page_sha256": "cf17e071e790097320f460735a7fa4bc5bba98214cee6b52623818b4035ecc50",
+  "attrs": {
+    "Công báo": "883 + 884",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/09/2020",
+    "Ngày hiệu lực": "20/10/2020",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "27/2020/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định đánh giá học sinh tiểu học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/883-884-32032.htm",
+  "cong_bao_title": "Công báo số 883 + 884 ngày 2020-09-20",
+  "files": [
+    {
+      "name": "2020_883 + 884_27-2020-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwg4Sw_CYKcjwigIttmUBwIRswuYIRviFFpTFcfALFnMTX0hEAw0881RqjTPkCwHMx2ebLwf5kkmzIuaJfkEnKg~~&file_name=2020_883+%2b+884_27-2020-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2020_883 + 884_27-2020-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwg4Sw_CYKcjwigIttmUBwBddE9LSjB6GEXmJQJpQFgW7sYfAnfInMfjJETvXwmac8eAR7Bf9sdOSa_Jsc1nqfw~~&file_name=2020_883+%2b+884_27-2020-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/32035/2020_883---884_27-2020-TT-BGDĐT.doc",
+      "sha256": "ab554b763995d34efefa2795b852980ce3a5541946409b0e79280679d2dddd8c",
+      "bytes": 1785856,
+      "content_type": "application/msword"
+    }
+  ]
+}

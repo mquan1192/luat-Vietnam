@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27553",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2018-tt-bct-27553.htm",
+  "fetched_at": "2026-12-14T07:51:17.542665759Z",
+  "page_sha256": "f627e2cf0b72bede2355b7fd3f4f10dfd6f4ede1728d0c2f134c80a6e731ee90",
+  "attrs": {
+    "Công báo": "1025 + 1026",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/10/2018",
+    "Ngày hiệu lực": "26/11/2018",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "35/2018/TT-BCT",
+    "Trích yếu": "quy định về nội dung, trình tự, thủ tục hoạt động kiểm tra, xử lý vi phạm hành chính và các biện pháp nghiệp vụ của lực lượng Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1025-1026-27552.htm",
+  "cong_bao_title": "Công báo số 1025 + 1026 ngày 2018-11-06",
+  "files": [
+    {
+      "name": "2018_1025 + 1026_35-2018-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6mZBacHUNNLEicgkwu6pxnTlFuNduuoOAcRO6w9h0qki0__Zs3SLz8-rtxaWif0ydV8iM9LjAllKoO1aDRo8lg~~&file_name=2018_1025+%2b+1026_35-2018-TT-BCT.pdf"
+    },
+    {
+      "name": "2018_1025 + 1026_35-2018-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6mZBacHUNNLEicgkwu6pxp1xuwId1OTMoVjAm-UjUT9aXeMEMX2jY6nfzovWxRFOEsL8VWIGoS5mV2X-r5x8fA~~&file_name=2018_1025+%2b+1026_35-2018-TT-BCT.doc",
+      "path": "raw/congbao/27553/2018_1025---1026_35-2018-TT-BCT.doc",
+      "sha256": "a228c85cfcc3e42fae9d1d995127a681bc95963e0f3560f54732dbad02eff85c",
+      "bytes": 722432,
+      "content_type": "application/msword"
+    }
+  ]
+}

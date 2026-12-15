@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28584",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2019-tt-nhnn-28584.htm",
+  "fetched_at": "2026-12-14T07:35:10.152261344Z",
+  "page_sha256": "2e8333be7e07b1968c127191da19b3376a2a08f08fcd69fe95c3fedc3afad53e",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/02/2019",
+    "Ngày hiệu lực": "01/03/2019",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "02/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 23/2014/TT-NHNN ngày 19/8/2014 của Ngân hàng Nhà nước Việt Nam hướng dẫn việc mở và sử dụng tài khoản thanh toán tại tổ chức cung ứng dịch vụ thanh toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-28583.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2019-03-11",
+  "files": [
+    {
+      "name": "2019_293 + 294_02-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1hVjjgmO9yH9c2qIP93w7tnNc4miDgQwXztwLETMES4v9ylzMau5qJ3bJ0L6XFodEVJh70s8pvb2wZhuXwd-IA~~&file_name=2019_293+%2b+294_02-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_293 + 294_02-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1hVjjgmO9yH9c2qIP93w7gExew7d4ADW2tmAwzA4fZt6rm4v9TORr1ffAex1-85hdjUVGxMRZ6S2BsOyzzIe3g~~&file_name=2019_293+%2b+294_02-2019-TT-NHNN.doc",
+      "path": "raw/congbao/28584/2019_293---294_02-2019-TT-NHNN.doc",
+      "sha256": "40f5391427d4270f352ba4e7d74209e56a07e89a3bc5a5630b1f24978ddf67c6",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

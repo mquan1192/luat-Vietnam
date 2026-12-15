@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-07-24
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-53-vbhn-vpqh-45697.htm
 fetched_at: 2026-12-13T05:47:37.600385875+00:00
+linh_vuc: ["Dân sự, gia đình, tư pháp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 53/VBHN-VPQH: hợp nhất Luật quốc tịch Việt Nam.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:47:37.600385875+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật quốc tịch Việt Nam. |
+| Lĩnh vực (tự phân loại) | Dân sự, gia đình, tư pháp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

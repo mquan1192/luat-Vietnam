@@ -6,6 +6,7 @@ co_quan: "VĂN PHÒNG QUỐC HỘI"
 ngay_ban_hanh: 2026-03-23
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-60-vbhn-vpqh-469190.htm
 fetched_at: 2026-12-13T05:40:32.208072372+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại"]
 ---
 
 # Văn bản hợp nhất số 60/VBHN-VPQH: hợp nhất Luật Quản lý và đầu tư vốn nhà nước tại doanh nghiệp
@@ -19,6 +20,8 @@ fetched_at: 2026-12-13T05:40:32.208072372+00:00
 | Ngày hiệu lực | không nêu |
 | Người ký | Lê Quang Mạnh |
 | Trích yếu | hợp nhất Luật Quản lý và đầu tư vốn nhà nước tại doanh nghiệp |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại |
+| Tình trạng (theo dữ liệu trong kho) | Chưa rõ |
 
 ## Nguồn
 

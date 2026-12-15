@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30023",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2019-tt-nhnn-30023.htm",
+  "fetched_at": "2026-12-14T07:20:52.928019761Z",
+  "page_sha256": "9127fec35884d61c9d73c0ca1b58dbe46b72ef1b29a0709c00172c8729231332",
+  "attrs": {
+    "Công báo": "927 + 928",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2019",
+    "Ngày hiệu lực": "07/01/2020",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "23/2019/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 39/2014/TT-NHNN ngày 11 tháng 12 năm 2014 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn về dịch vụ trung gian thanh toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/927-928-30021.htm",
+  "cong_bao_title": "Công báo số 927 + 928 ngày 2019-12-05",
+  "files": [
+    {
+      "name": "2019_927 + 928_23-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK6DmQnO1rf68ZuaK1Tnvv8inGOYndDCSnrDCvvFlHub7lEKZRgl-cOzv6jKm7aOol0Mq-7M7b4Ov5aGT_7b8Gw~~&file_name=2019_927+%2b+928_23-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_927 + 928_23-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK6DmQnO1rf68ZuaK1Tnvv270ZXJ6-ofnMmdFzvv7y6flSHCKwf_io-tGlv316rauVI0JyQsDgFdwpDeGhBjevw~~&file_name=2019_927+%2b+928_23-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30023/2019_927---928_23-2019-TT-NHNN.doc",
+      "sha256": "34616ce399b60634dfff98753e1784996a787449caafd534c2659963c184b117",
+      "bytes": 917504,
+      "content_type": "application/msword"
+    }
+  ]
+}

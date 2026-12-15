@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9137",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-493-qd-ttg-9137.htm",
+  "fetched_at": "2026-12-14T09:30:26.670154618Z",
+  "page_sha256": "2fd84c5788293210d43c9d223ea31bfb495fba63b608b7a752e6d9f9c3b954c1",
+  "attrs": {
+    "Công báo": "451 + 452",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "08/04/2014",
+    "Ngày hiệu lực": "08/04/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "493/QĐ-TTg",
+    "Trích yếu": "ban hành Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Phòng cháy và Chữa cháy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-9123.htm",
+  "cong_bao_title": "Công báo số 451 + 452 ngày 2014-04-19",
+  "files": [
+    {
+      "name": "2014_451 + 452-493_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxhYXjsMX8guhs7m8Dy0ZDCSoXqLW7klbkBYGAdbi2LpEpsk_quokIOPEx2xfkbUZ&file_name=2014_451+%2b+452-493_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/9137/2014_451---452-493_QĐ-TTg.pdf",
+      "sha256": "81a960d5443f9988f0cf827384954f08e556e5998f1252b48ee5393dbf6a125f",
+      "bytes": 658725,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

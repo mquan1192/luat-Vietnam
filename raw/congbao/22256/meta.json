@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22256",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-320-2016-tt-btc-22256.htm",
+  "fetched_at": "2026-12-14T09:24:43.048582417Z",
+  "page_sha256": "7265fc93ab325b5d9ef79d6c5124a9b60bbe3d7f475a5d9b6232bf286084b2d1",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/12/2016",
+    "Ngày hiệu lực": "01/02/2017",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "320/2016/TT-BTC",
+    "Trích yếu": "quy định chế độ bồi dưỡng đối với người làm nhiệm vụ tiếp công dân, xử lý đơn khiếu nại, tố cáo, kiến nghị, phản ánh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-22246.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2017-02-19",
+  "files": [
+    {
+      "name": "320_2016_TT-BTC(16782).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2dj0L0moEuHvEgOFae2ptQWwwRxeyS_C1TKxnCxzFXLHRxK4wVlUmIxBPcNy3r3_&file_name=320_2016_TT-BTC(16782).pdf",
+      "path": "raw/congbao/22256/320_2016_TT-BTC-16782-.pdf",
+      "sha256": "a2ed625293c85539134e3f4539e0ef64a135c18b6f91ee4fc48ffa4a70901739",
+      "bytes": 305685,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

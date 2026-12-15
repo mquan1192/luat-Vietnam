@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2346",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2010-tt-bgtvt-2346.htm",
+  "fetched_at": "2026-12-14T14:09:17.082140950Z",
+  "page_sha256": "c60522795127178bdfecb9d0315d1f0792eb55f0dcde2d5c545985eb3dd7250d",
+  "attrs": {
+    "Công báo": "532 + 533",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/07/2010",
+    "Ngày hiệu lực": "13/09/2010",
+    "Người ký": "HỒ NGHĨA DŨNG",
+    "Số, ký hiệu": "19/2010/TT-BGTVT",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 23/2009/TT-BGTVT ngày 15 tháng 10 năm 2009 của Bộ trưởng Bộ Giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/532-533-2344.htm",
+  "cong_bao_title": "Công báo số 532 + 533 ngày 2010-09-04",
+  "files": [
+    {
+      "name": "2010_532 + 533-19_2010_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5Fr8uC2jblwZLjBgT4pFKL2bJ0RzyLcbEsjrM24B_dOU63xc1oD3nGEA5iThi602&file_name=2010_532+%2b+533-19_2010_TT-BGTVT.pdf",
+      "path": "raw/congbao/2346/2010_532---533-19_2010_TT-BGTVT.pdf",
+      "sha256": "2810456e648054458363da385be9592c20c83f4c219c4ab47dfb3155531b370d",
+      "bytes": 427472,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

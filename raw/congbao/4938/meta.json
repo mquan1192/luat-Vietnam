@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4938",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2013-tt-bgddt-4938.htm",
+  "fetched_at": "2026-12-14T13:29:35.346002925Z",
+  "page_sha256": "631acc073b1672d9cbc6ee62cffae75b743df3f9da00aee35524b89ccda54b17",
+  "attrs": {
+    "Công báo": "289 + 290",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/04/2013",
+    "Ngày hiệu lực": "16/06/2013",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "12/2013/TT-BGDĐT",
+    "Trích yếu": "ban hành chương trình bồi dưỡng nghiệp vụ sư phạm cho giảng viên trong cơ sở giáo dục đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/289-290-4934.htm",
+  "cong_bao_title": "Công báo số 289 + 290 ngày 2013-05-29",
+  "files": [
+    {
+      "name": "2013_289 + 290-12_2013_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRL7Og1iamb6ayUDL1J-WMshn-g4Pcz_FBn5hYxskyn-pT71itz-SODlVsP8otDzkX_emj9fZEnge001kAan0JWw~~&file_name=2013_289+%2b+290-12_2013_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/4938/2013_289---290-12_2013_TT-BGDĐT.pdf",
+      "sha256": "bd738adf6c9ede984e6365064c28004746d8993cdbb3bd3914aa97a0d5dfa09e",
+      "bytes": 266804,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

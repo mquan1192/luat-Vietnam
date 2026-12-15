@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "46486",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2025-tt-nhnn-46486.htm",
+  "fetched_at": "2026-12-14T04:47:55.145835027Z",
+  "page_sha256": "b0095998c98f359843273e525b3d7873193ed259351d1e8519bb82ee2000b736",
+  "attrs": {
+    "Công báo": "1547 + 1548 , 1549 + 1550",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/10/2025",
+    "Ngày hiệu lực": "29/12/2025",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "36/2025/TT-NHNN",
+    "Trích yếu": "hướng dẫn vị trí việc làm công chức nghiệp vụ chuyên ngành Ngân hàng trong tổ chức hành chính thuộc ngành, lĩnh vực Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1547-1548-46484.htm",
+  "cong_bao_title": "Công báo số 1547 + 1548 ngày 2025-11-09",
+  "files": [
+    {
+      "name": "2025_1547 + 1548_36-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsHAecICRCAWB-9dC7cR7KdjDJRc28EOyziHuZrShv8cyZTDbzolfB8iWcP7IrHWGfVzMthoZJdz1pNfWcn_Abg~~&file_name=2025_1547+%2b+1548_36-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1547 + 1548_36-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsHAecICRCAWB-9dC7cR7KavjC6N5xnVcRemlc0oQriuB6IQi4QCK4Aln_3g6TaATY6FNm-_HXwqHBkHQki2XVg~~&file_name=2025_1547+%2b+1548_36-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46486/2025_1547---1548_36-2025-TT-NHNN.doc",
+      "sha256": "3614d5189c64bc52fc3fcc7a2e95772a1d36a1b9ef4094a4acee8497aa273199",
+      "bytes": 1743872,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2025_1549 + 1550_36-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsHAecICRCAWB-9dC7cR7KSiE2KGc0jiyJlp-pAMVxRRa1MdcJiQocBYZA68NYUjeJSNd6Rf7Cc95z_BYl60xZw~~&file_name=2025_1549+%2b+1550_36-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1549 + 1550_36-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsHAecICRCAWB-9dC7cR7KVKOpV1_JGtXX_A8JPKvQu0u6nBkIAgM06vo2bm8obOMEfwS8WfqBJLXNyxO9uOKHw~~&file_name=2025_1549+%2b+1550_36-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46486/2025_1549---1550_36-2025-TT-NHNN.doc",
+      "sha256": "d5370398ce0afae1eec94f33031bb7b7007ece2d74215410b2d082d341ff5a20",
+      "bytes": 1165824,
+      "content_type": "application/msword"
+    }
+  ]
+}

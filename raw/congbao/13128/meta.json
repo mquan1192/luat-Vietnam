@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13128",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-81-2011-tt-bca-13128.htm",
+  "fetched_at": "2026-12-14T12:49:08.864727035Z",
+  "page_sha256": "f38a180ffe25cd5b5c51f04ab30478c17efce90ef477f4c70bd7c3a7a4a74641",
+  "attrs": {
+    "Công báo": "135 + 136",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2011",
+    "Ngày hiệu lực": "08/02/2012",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "81/2011/TT-BCA",
+    "Trích yếu": "quy định về biểu mẫu được sử dụng trong đăng ký, quản lý cư trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/135-136-14207.htm",
+  "cong_bao_title": "Công báo số 135 + 136 ngày 2012-01-29",
+  "files": [
+    {
+      "name": "2012_135 + 136-81_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsgHsbsFJxjmnyv3CDonfUbO1DrZRYfFuBwn8OX97dGT8jz324oapvFUGXonZtkDIt0VwmD3brZ6pNfKe2O-7-Q~~&file_name=2012_135+%2b+136-81_2011_TT-BCA.pdf",
+      "path": "raw/congbao/13128/2012_135---136-81_2011_TT-BCA.pdf",
+      "sha256": "5f1502e189a5ffd94d47df5f5ac588613bba289dcf2de7a7245d686bbe738c0c",
+      "bytes": 1175712,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

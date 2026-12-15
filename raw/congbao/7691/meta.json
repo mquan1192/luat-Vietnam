@@ -1,0 +1,53 @@
+{
+  "source": "congbao",
+  "id": "7691",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2013-tt-bnnptnt-7691.htm",
+  "fetched_at": "2026-12-14T13:21:12.448828388Z",
+  "page_sha256": "fa6294d3afd21a15bdeeb4789f06696acdf6f38d50ab79dc493e301ae18188be",
+  "attrs": {
+    "Công báo": "529 + 530 , 531 + 532 , 533 + 534 , 535 + 536",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/08/2013",
+    "Ngày hiệu lực": "27/10/2013",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "39/2013/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung, sửa đổi thức ăn thủy sản; sản phẩm xử lý, cải tạo môi trường nuôi trồng thủy sản được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/529-530-7690.htm",
+  "cong_bao_title": "Công báo số 529 + 530 ngày 2013-09-08",
+  "files": [
+    {
+      "name": "2013_529 + 530-39_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbHuMUj4Vu50sU317b9x_3gUEq_tS1nY6NV65s6H_1r1Hfg7MHYixwNCMbN6RfDOAxFL2IpmOoVJq6W552wyRFg~~&file_name=2013_529+%2b+530-39_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/7691/2013_529---530-39_2013_TT-BNNPTNT.pdf",
+      "sha256": "068369d3f9cc8059d2511da3436e44dee21ddd6f283537cddb90c539cb71cdd1",
+      "bytes": 1407700,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_531 + 532-39_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQpdNl3vr_77xB5SucVI2i571SMSjTD4WQgxHoDLAk4GzC7zQmAPsGG6H8gbE__F2g38vV4vSnY3jNTMKGw9tJg~~&file_name=2013_531+%2b+532-39_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/7691/2013_531---532-39_2013_TT-BNNPTNT.pdf",
+      "sha256": "387d0ea4b0c9ff5778ca6d34c00fae3352678473f7bd37a9d901e83e76d229e5",
+      "bytes": 1310475,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_533 + 534-39_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUZON1kDYq_ux8ENJrgX1a-aWubSGScH9EwZmo1GccxhpMAA1t4IYKjEx3nXSHIUse25D3EMndJDUra7bOPBwcA~~&file_name=2013_533+%2b+534-39_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/7691/2013_533---534-39_2013_TT-BNNPTNT.pdf",
+      "sha256": "91ad1168ce21ed2f77cd49f28428146c7c0b116e633e9e0a79da5e9ac802abc3",
+      "bytes": 1242935,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_535 + 536-39_2013_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRsvewmgNMGcmciYdbqvaUoY4IRCQzNRvbsyrSSw_wIlDd2Dwj7NDlqRPdceUFBibdgMjZLCj3dKdo7Yi0JkS4DA~~&file_name=2013_535+%2b+536-39_2013_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/7691/2013_535---536-39_2013_TT-BNNPTNT.pdf",
+      "sha256": "50400ecd849a2917467804140fbc3c610f5ad99347bc337267b6b218582f6b0b",
+      "bytes": 1288962,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

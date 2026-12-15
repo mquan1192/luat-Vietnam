@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30320",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-84-2019-tt-btc-30320.htm",
+  "fetched_at": "2026-12-14T07:20:36.432851494Z",
+  "page_sha256": "b30f47cbc6afb1eb7224733a9f33f251d5ca08987d5a98e08e0fccf0c7dcc1cf",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/11/2019",
+    "Ngày hiệu lực": "15/01/2020",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "84/2019/TT-BTC",
+    "Trích yếu": "quy định nội dung, mức chi cho công tác hỗ trợ nạn nhân và nội dung, mức chi chế độ hỗ trợ nạn nhân quy định tại Nghị định số 09/2013/NĐ-CP ngày 11/01/2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật phòng, chống mua bán người."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-30319.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2020-01-04",
+  "files": [
+    {
+      "name": "2020_15 + 16_84-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg9IiZ3p6tRqFv42m5lN2oD_Tg_GZYiG6HXEwpQQHBvgahRSvEtF1X9fV-5njmewXIjQVcS7RjKiuX3fdt442aQ~~&file_name=2020_15+%2b+16_84-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_15 + 16_84-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg9IiZ3p6tRqFv42m5lN2oMRpx2Vxz16uq2qMaO0uSr98ULkSnnvgHVSmEHwNwAYBT1R8HPiufc7SiV9C5pd4ZA~~&file_name=2020_15+%2b+16_84-2019-TT-BTC.doc",
+      "path": "raw/congbao/30320/2020_15---16_84-2019-TT-BTC.doc",
+      "sha256": "6bf28fc5b10ef074fa51aed2200629486cd9cf2f4bfe4330b2f73f2bb1930f1d",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

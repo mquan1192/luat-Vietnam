@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24958",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-94-2017-tt-btc-24958.htm",
+  "fetched_at": "2026-12-14T08:33:49.557153260Z",
+  "page_sha256": "3919c038bd88c3342ac319700077a17a04b3d33a1bef88cf58aecc04030c93a8",
+  "attrs": {
+    "Công báo": "811 + 812",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/09/2017",
+    "Ngày hiệu lực": "10/11/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "94/2017/TT-BTC",
+    "Trích yếu": "về Quy chuẩn kỹ thuật quốc gia đối với máy phát điện dự trữ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/811-812-24954.htm",
+  "cong_bao_title": "Công báo số 811 + 812 ngày 2017-11-05",
+  "files": [
+    {
+      "name": "2017_811 + 812_94-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpJ4LurqKRH_6nOHP_aU0YMXCLJkIN3A8Rz6jhy92aSlUfOR6tOUcG6iLHpA1wAWW_M_vtTvF4grapFu9iY1nag~~&file_name=2017_811+%2b+812_94-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_811 + 812_94-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpJ4LurqKRH_6nOHP_aU0YOFI7eRF1XkBUuBNpfXdXrMQXdRvRLG-uN8Ga4ASzRFCoIoDt5tzx-4BRETELiUghA~~&file_name=2017_811+%2b+812_94-2017-TT-BTC.doc",
+      "path": "raw/congbao/24958/2017_811---812_94-2017-TT-BTC.doc",
+      "sha256": "5635d1ebd5437136578cf0ffed79b0ce8ff4b8f057684442f1e2ee2656eb75d1",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

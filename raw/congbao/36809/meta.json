@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36809",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-45-2021-tt-bgtvt-36809.htm",
+  "fetched_at": "2026-12-14T06:21:01.050126414Z",
+  "page_sha256": "4560c9457c9df4362dd2636f6ad5529e0b8cd8f4a0e7576410a6b7cda334781e",
+  "attrs": {
+    "Công báo": "241 + 242",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "31/03/2022",
+    "Người ký": "LÊ ĐÌNH THỌ",
+    "Số, ký hiệu": "45/2021/TT-BGTVT",
+    "Trích yếu": "quy định về hoạt động trạm thu phí đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/241-242-36808.htm",
+  "cong_bao_title": "Công báo số 241 + 242 ngày 2022-02-22",
+  "files": [
+    {
+      "name": "2022_241 + 242_45-2021-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhJlz1li9sE7EpAuPKQt8ex6IgFQNeOwFNn9EUb5LXSCG2H7xJbndTUkNaYLBfcskVE-D5UKNLTl7B40ipi142g~~&file_name=2022_241+%2b+242_45-2021-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2022_241 + 242_45-2021-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhJlz1li9sE7EpAuPKQt8e805s8_55VctSrvk4lz37hjnHguxjmtoFaPAWXWZ8LEawlV8aGMzYeZXs2S0xOFitQ~~&file_name=2022_241+%2b+242_45-2021-TT-BGTVT.doc",
+      "path": "raw/congbao/36809/2022_241---242_45-2021-TT-BGTVT.doc",
+      "sha256": "01a6c4e569ff7f1e843899fc6973e39f4ec89a0c4c899a0ea402cd9be5523696",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    }
+  ]
+}

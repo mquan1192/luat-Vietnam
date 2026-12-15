@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26052",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2018-tt-btp-26052.htm",
+  "fetched_at": "2026-12-14T08:18:18.471697625Z",
+  "page_sha256": "ca894e9c949cf81b78078c2b2d8ba270fe5e2ac464bd4ffe70e1d37be543e0e5",
+  "attrs": {
+    "Công báo": "439 + 440",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/02/2018",
+    "Ngày hiệu lực": "20/04/2018",
+    "Người ký": "TRẦN TIẾN DŨNG",
+    "Số, ký hiệu": "02/2018/TT-BTP",
+    "Trích yếu": "ban hành và hướng dẫn sử dụng một số biểu mẫu về tổ chức và hoạt động hòa giải thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/439-440-26050.htm",
+  "cong_bao_title": "Công báo số 439 + 440 ngày 2018-03-16",
+  "files": [
+    {
+      "name": "2018_439 + 440_02-2018-TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBJC1EmYJO7pcxmkvhWP5thnkesA9XrlC-u0VkWBJXYkyIgSqPMI7v-ieXn_wYa4RyuRWrVt1gHW5OJiEwOhOiA~~&file_name=2018_439+%2b+440_02-2018-TT-BTP.pdf"
+    },
+    {
+      "name": "2018_439 + 440_02-2018-TT-BTP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBJC1EmYJO7pcxmkvhWP5tgm0N0eWjXLBK2041wXkzer8jduOlfmc8WAPRiXsgOkdshdg1pKjqZz3H3QBpP--7Q~~&file_name=2018_439+%2b+440_02-2018-TT-BTP.doc",
+      "path": "raw/congbao/26052/2018_439---440_02-2018-TT-BTP.doc",
+      "sha256": "0474c72e36eb3e5f3fcbb8e94c9cffabcd508098fdb64a254e90552420e2317b",
+      "bytes": 1015808,
+      "content_type": "application/msword"
+    }
+  ]
+}

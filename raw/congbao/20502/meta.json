@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20502",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-3181-qd-byt-20502.htm",
+  "fetched_at": "2026-12-14T11:28:59.409401104Z",
+  "page_sha256": "3e3efbc579d6810c1b05c31486e998a4105e62d60d92ed7145967e05906536ff",
+  "attrs": {
+    "Công báo": "837 + 838",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "29/06/2016",
+    "Ngày hiệu lực": "29/06/2016",
+    "Người ký": "PHẠM LÊ TUẤN",
+    "Số, ký hiệu": "3181/QĐ-BYT",
+    "Trích yếu": "về việc đính chính Thông tư số 11/2016/TT-BYT ngày 11 tháng 5 năm 2016 của Bộ trưởng Bộ Y tế quy định việc đấu thầu thuốc tại các cơ sở y tế công lập."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/837-838-20494.htm",
+  "cong_bao_title": "Công báo số 837 + 838 ngày 2016-08-05",
+  "files": [
+    {
+      "name": "3181_QĐ-BYT(15046).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFqHDaAWIFy_YKf1o8Ou2rP3wX7Z4m-QyFvZShmLyiP2kkiTim-HwqnfeG5TiPV0Z&file_name=3181_Q%c4%90-BYT(15046).pdf",
+      "path": "raw/congbao/20502/3181_QĐ-BYT-15046-.pdf",
+      "sha256": "3dcbbb3c493561189e1d72c6046bd41946c5bd526a3b3123ad680b0ae54381e1",
+      "bytes": 621835,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

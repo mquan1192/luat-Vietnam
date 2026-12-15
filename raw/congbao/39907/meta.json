@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39907",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2023-tt-bca-39907.htm",
+  "fetched_at": "2026-12-14T05:50:55.924101421Z",
+  "page_sha256": "d04227dd429e3c3071951977703bb3815fa7b10d12dbc9e71652ef4d693fe482",
+  "attrs": {
+    "Công báo": "887 + 888",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/07/2023",
+    "Ngày hiệu lực": "15/08/2023",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "24/2023/TT-BCA",
+    "Trích yếu": "quy định về cấp, thu hồi đăng ký, biển số xe cơ giới."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/887-888-39906.htm",
+  "cong_bao_title": "Công báo số 887 + 888 ngày 2023-08-04",
+  "files": [
+    {
+      "name": "2023_887 + 888_24-2023-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQOH40YteVdnJi6OUF8ve13SJlqK52l1uWR9NQ8ALf7Mi_ZHU65_uBhxTy_Biad6NZYE6InW5x1BzonoEh2JtOw~~&file_name=2023_887+%2b+888_24-2023-TT-BCA.pdf"
+    },
+    {
+      "name": "2023_887 + 888_24-2023-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQOH40YteVdnJi6OUF8ve14HD_5_husfTrUK-f38mIGSGYuZ4Mp8ScSnEjqdgofOciz0n4bhUMzHJeD70DAPyDQ~~&file_name=2023_887+%2b+888_24-2023-TT-BCA.doc",
+      "path": "raw/congbao/39907/2023_887---888_24-2023-TT-BCA.doc",
+      "sha256": "1e9ab1a559d638a1822ed3c4321ecad6d0ca86620c1f9921d104f5f2c6bf56ae",
+      "bytes": 5029888,
+      "content_type": "application/msword"
+    }
+  ]
+}

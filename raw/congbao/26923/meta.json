@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26923",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2018-tt-btc-26923.htm",
+  "fetched_at": "2026-12-14T08:00:39.557701802Z",
+  "page_sha256": "2563eda3e27f6dd3015edd9031ed77608d84765464555eef368cab79fe985bfd",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/06/2018",
+    "Ngày hiệu lực": "10/08/2018",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "55/2018/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của 07 Thông tư của Bộ trưởng Bộ Tài chính quy định thu phí trong lĩnh lực tài nguyên, môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-26918.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2018-07-17",
+  "files": [
+    {
+      "name": "2018_783 + 784_55-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjLZFTTNh_6vMdEAbp0HKSAGSgfF_bsOvFlZ_7isQq-zoai2mziTX9WUXpHXndVfAQHKGxJAZQanDm4yupEwFlg~~&file_name=2018_783+%2b+784_55-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_783 + 784_55-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjLZFTTNh_6vMdEAbp0HKSLmHczRB6eeiYSNzDqDQU4lkYo7Qfw7lMpk0bDP7gzITEBDtlTECOuRUsB_g82HgMw~~&file_name=2018_783+%2b+784_55-2018-TT-BTC.doc",
+      "path": "raw/congbao/26923/2018_783---784_55-2018-TT-BTC.doc",
+      "sha256": "19d53a3f3b3f5e948b54d8efff06f3545a3c78a69805e80ee74ea1e0836ced1f",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

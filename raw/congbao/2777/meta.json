@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2777",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2011-tt-bgddt-2777.htm",
+  "fetched_at": "2026-12-14T13:08:18.639635758Z",
+  "page_sha256": "b4ca9f04933f5129a44db3f130c6ca5f577206a0be74c10dcdc2ea786a9f1b47",
+  "attrs": {
+    "Công báo": "381 + 382",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/06/2011",
+    "Ngày hiệu lực": "28/07/2011",
+    "Người ký": "BÙI VĂN GA",
+    "Số, ký hiệu": "24/2011/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của trường dự bị đại học."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/381-382-11173.htm",
+  "cong_bao_title": "Công báo số 381 + 382 ngày 2011-06-27",
+  "files": [
+    {
+      "name": "2011_381 + 382-24_2011_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_7AprlkaM12MoMskpxh6BG8_Vk8GhENItA88XrL6B1z4ouew96Y3NosBx--3qHVo_YIObWDt1_N-EUFSCoVRAw~~&file_name=2011_381+%2b+382-24_2011_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/2777/2011_381---382-24_2011_TT-BGDĐT.pdf",
+      "sha256": "1b8edd4d412e907b1fca57f4a2794deb13c6ce2c197627c78dc8c6f971ca3770",
+      "bytes": 349065,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

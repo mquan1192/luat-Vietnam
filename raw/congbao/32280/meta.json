@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32280",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2020-tt-bct-32280.htm",
+  "fetched_at": "2026-12-14T06:59:04.089810506Z",
+  "page_sha256": "6ff16d41b4b351619eab54a8acbb38b6e11141fb899158dfd5cdaac7e22179b2",
+  "attrs": {
+    "Công báo": "1007 + 1008",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2020",
+    "Ngày hiệu lực": "01/12/2020",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "27/2020/TT-BCT",
+    "Trích yếu": "quy định về nội dung, trình tự, thủ tục hoạt động kiểm tra, xử lý vi phạm hành chính và thực hiện các biện pháp nghiệp vụ của lực lượng Quản lý thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1007-1008-32279.htm",
+  "cong_bao_title": "Công báo số 1007 + 1008 ngày 2020-10-30",
+  "files": [
+    {
+      "name": "2020_1007 + 1008_27-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP6uFHc5Rkkn7ak7dxb-ZdoLFCEmFOKExlgqG8_0N-lqfQKCyOPsVxyzUf2vqEAqZy4zs_7c7Dw_qiazH6xh0vQ~~&file_name=2020_1007+%2b+1008_27-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_1007 + 1008_27-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP6uFHc5Rkkn7ak7dxb-ZdkA1t8pUp4yfV4VOclz7JpO2OREoEBkFn2mIr3T5AK455w5NG7Axa4lZbhMz31xmKg~~&file_name=2020_1007+%2b+1008_27-2020-TT-BCT.doc",
+      "path": "raw/congbao/32280/2020_1007---1008_27-2020-TT-BCT.doc",
+      "sha256": "2403e2da16bb8bdf83c62b40bfbe161e1dd194b6eaa8fef4a612494fdf27c1dc",
+      "bytes": 737280,
+      "content_type": "application/msword"
+    }
+  ]
+}

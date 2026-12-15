@@ -1028,5 +1028,25 @@
         "|  | Tổng cộng: |  |  |  |  |  |  |"
       ]
     }
-  ]
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "03/2025/NĐ-CP",
+      "id": "congbao-43948"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "403/2026/NĐ-CP",
+      "id": "congbao-470951"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "403/2026/NĐ-CP",
+      "id": "congbao-470951"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

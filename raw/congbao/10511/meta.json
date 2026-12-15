@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10511",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2015-tt-btnmt-10511.htm",
+  "fetched_at": "2026-12-14T12:24:12.664748992Z",
+  "page_sha256": "f66ad898ee46a7c139b5c2ad618366f84e7a260ad82f061d710f5557eca9f25b",
+  "attrs": {
+    "Công báo": "523 + 524",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/03/2015",
+    "Ngày hiệu lực": "01/06/2015",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "13/2015/TT-BTNMT",
+    "Trích yếu": "ban hành quy chuẩn kỹ thuật quốc gia về môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/523-524-10508.htm",
+  "cong_bao_title": "Công báo số 523 + 524 ngày 2015-04-24",
+  "files": [
+    {
+      "name": "2015_523 + 524-13_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRdVZZ8r17Nw3PmAre1REbGFQJVA6xE4qSaiHDSpdk9Z6rErAVEQedSKl6Z8tYBtXmyuWwpvYtTgdW70DK_vAwlQ~~&file_name=2015_523+%2b+524-13_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/10511/2015_523---524-13_2015_TT-BTNMT.pdf",
+      "sha256": "8603ffd0ae61f3736d34e8ecc1cb8b1c9111ed979c3ee6c87c3b61019f8fb3e9",
+      "bytes": 485439,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

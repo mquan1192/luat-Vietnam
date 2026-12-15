@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5522",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2013-tt-btnmt-5522.htm",
+  "fetched_at": "2026-12-14T13:26:39.240826768Z",
+  "page_sha256": "b3fcf9cf6c473685cb00ba57895927abad525510505c766e48874b54e6c4ecf2",
+  "attrs": {
+    "Công báo": "297 + 298",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2013",
+    "Ngày hiệu lực": "01/07/2013",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "08/2013/TT-BTNMT",
+    "Trích yếu": "quy định trình tự, thủ tục cấp và thu hồi Giấy chứng nhận an toàn sinh học đối với cây trồng biến đổi gen."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/297-298-5519.htm",
+  "cong_bao_title": "Công báo số 297 + 298 ngày 2013-06-04",
+  "files": [
+    {
+      "name": "2013_297 + 298-08_2013_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRacTrDTld82VsWUOXQl4KA9Lqi65awCXRHcMk1LWYROB7oybyzKRE0o8Qp_EHyeUMXQbYK-GA76MFJw8pJRFFQ~~&file_name=2013_297+%2b+298-08_2013_TT-BTNMT.pdf",
+      "path": "raw/congbao/5522/2013_297---298-08_2013_TT-BTNMT.pdf",
+      "sha256": "3eb33f81c933b7460aaac94696b12eb1995ec36484621fa94b6a82222b1e9fd5",
+      "bytes": 1023284,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

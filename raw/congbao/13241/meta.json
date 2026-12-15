@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13241",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2011-tt-byt-13241.htm",
+  "fetched_at": "2026-12-14T14:01:50.968716635Z",
+  "page_sha256": "7893a8b2b35bf0ae0400f28022830a8f68551985cd281326de11ff4d9dbfae94",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2011",
+    "Ngày hiệu lực": "01/12/2011",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "35/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn thực hiện chăm sóc sức khỏe người cao tuổi."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-13227.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2011-11-17",
+  "files": [
+    {
+      "name": "2011_589 + 590-35_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRE-TwiYRkAzSCIfxKjSJ-z4bYLpxqerfyL4_UPTZcjMSZSlRksrzo8KvSAjYkZcLoTwM2u3S536Td0mcHt62RTg~~&file_name=2011_589+%2b+590-35_2011_TT-BYT.pdf",
+      "path": "raw/congbao/13241/2011_589---590-35_2011_TT-BYT.pdf",
+      "sha256": "0733058d2ea02eb3721aa7e5f9d42ed6fad99c6698f1cc21bdaa971990de1a2f",
+      "bytes": 238817,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

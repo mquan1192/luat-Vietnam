@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15517",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2014-tt-byt-15517.htm",
+  "fetched_at": "2026-12-14T12:37:07.816013066Z",
+  "page_sha256": "a6df086e7e65fd5742be3f9fd6d0294fa439a9d1f044e91075743666971b506f",
+  "attrs": {
+    "Công báo": "1165+1166",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/12/2014",
+    "Ngày hiệu lực": "15/02/2015",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "47/2014/TT-BYT",
+    "Trích yếu": "hướng dẫn quản lý an toàn thực phẩm đối với cơ sở kinh doanh dịch vụ ăn uống."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11651166-15513.htm",
+  "cong_bao_title": "Công báo số 1165+1166 ngày 2014-12-29",
+  "files": [
+    {
+      "name": "2014_1165+1166-47_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKtVENasIycx__K7lcFs-YxbnjSGilXCYtQXU1boKuk-lOlUGeAG0hCRA1dukqv1wCRnotXoznjkLuWK0cZArjg~~&file_name=2014_1165%2b1166-47_2014_TT-BYT.pdf",
+      "path": "raw/congbao/15517/2014_1165-1166-47_2014_TT-BYT.pdf",
+      "sha256": "0283278622f269c902950a9ce337c26adbfb75969f065e0b8feca7bbcb6d2ec6",
+      "bytes": 402088,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19185",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-10-2016-qd-ttg-19185.htm",
+  "fetched_at": "2026-12-14T09:07:03.483421950Z",
+  "page_sha256": "e8af67be8965db18adf8d13a82c06d50af096419b7fcf7aa0855441254592550",
+  "attrs": {
+    "Công báo": "223 + 224",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "03/03/2016",
+    "Ngày hiệu lực": "18/04/2016",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "10/2016/QĐ-TTg",
+    "Trích yếu": "về thực hiện thủ tục biên phòng điện tử cảng biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/223-224-19182.htm",
+  "cong_bao_title": "Công báo số 223 + 224 ngày 2016-03-14",
+  "files": [
+    {
+      "name": "10_2016_QĐ-TTg(13730).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC409dK7Ukz3k_MOxKxMnCVyjMyoeWJstyMf4C2eiUZs5bqGH3-BHFhVqNjhCdyoC&file_name=10_2016_Q%c4%90-TTg(13730).pdf",
+      "path": "raw/congbao/19185/10_2016_QĐ-TTg-13730-.pdf",
+      "sha256": "a0b6921c90798d13cc0f05a7b3c2ad2f759e2eafd0e6d021b175f5fc1a3f0a18",
+      "bytes": 345961,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

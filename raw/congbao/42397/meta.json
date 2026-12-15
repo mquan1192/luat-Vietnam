@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42397",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2024-tt-btnmt-42397.htm",
+  "fetched_at": "2026-12-14T05:31:31.456011177Z",
+  "page_sha256": "c0b5d1ac5d0a9b8f1233cca0085fe3637e442e06eab7e9184d8388dec07c3ff5",
+  "attrs": {
+    "Công báo": "893 + 894",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/05/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "05/2024/TT-BTNMT",
+    "Trích yếu": "quy định việc di chuyển, thay đổi vị trí, giải thể trạm quan trắc tài nguyên nước dưới đất."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/893-894-42394.htm",
+  "cong_bao_title": "Công báo số 893 + 894 ngày 2024-08-04",
+  "files": [
+    {
+      "name": "2024_893 + 894_05-2024-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiDSCcuo0sF4u_e782UglNYzsJxJcqr6LB_8LOuceL79aUAR1Q_Z_t14hMHsLE1lk4GCD1SkLk2VX93Xh98d0xA~~&file_name=2024_893+%2b+894_05-2024-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2024_893 + 894_05-2024-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiDSCcuo0sF4u_e782UglNfItoEkyVp1PoYnFR60yuNLUYYSzBcscC3twzHC8EvyEHwWzdftc9yyWRffIu-oi6w~~&file_name=2024_893+%2b+894_05-2024-TT-BTNMT.doc",
+      "path": "raw/congbao/42397/2024_893---894_05-2024-TT-BTNMT.doc",
+      "sha256": "37767fd32006d9594efbe4285689ec946355454d8aa9568cd143aaa405e129ed",
+      "bytes": 196608,
+      "content_type": "application/msword"
+    }
+  ]
+}

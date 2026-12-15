@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14338",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-49-2011-tt-byt-14338.htm",
+  "fetched_at": "2026-12-14T13:55:22.080662919Z",
+  "page_sha256": "7255f452fe334c043b1996b289903fe30c720cbf4d7c7435f7e964275b95ccd7",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2011",
+    "Ngày hiệu lực": "01/02/2012",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "49/2011/TT-BYT",
+    "Trích yếu": "ban hành và hướng dẫn áp dụng tỷ lệ hư hao đối với các vị thuốc y học cổ truyền trong chế biến, bảo quản và cân chia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-14333.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2012-02-01",
+  "files": [
+    {
+      "name": "2012_147 + 148-49_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhXN1XofeFWqQee7zVjSUCCTcW0udh0Z5tTQEUTC9aJGA4thYt7KEPyAqNVRIdaaIDDOWYDIwbAFHwPBAUNaY5Q~~&file_name=2012_147+%2b+148-49_2011_TT-BYT.pdf",
+      "path": "raw/congbao/14338/2012_147---148-49_2011_TT-BYT.pdf",
+      "sha256": "351e372d62b4a0f7aadc54a61e37ae670e3ab052f6a84e6652dc493288de7d64",
+      "bytes": 666363,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

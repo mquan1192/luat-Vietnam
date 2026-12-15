@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32607",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2020-tt-bct-32607.htm",
+  "fetched_at": "2026-12-14T06:54:26.283144221Z",
+  "page_sha256": "0f6e983b595d235a0574ba7b6a655c0bedcaa220d45fd84f50a496a1458fe6c0",
+  "attrs": {
+    "Công báo": "1161 + 1162",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2020",
+    "Ngày hiệu lực": "01/07/2021",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "38/2020/TT-BCT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về an toàn đối với máy phát điện phòng nổ sử dụng trong mỏ hầm lò."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1161-1162-32604.htm",
+  "cong_bao_title": "Công báo số 1161 + 1162 ngày 2020-12-17",
+  "files": [
+    {
+      "name": "2020_1161 + 1162_38-2020-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU1wPGmq9EczwPefjQOe7airr1yPLRoE8I2nI3QD_pwGIt-2PDe13kx_t9OvK_GNsovyV6F5baw8-OSHDmT_9KA~~&file_name=2020_1161+%2b+1162_38-2020-TT-BCT.pdf"
+    },
+    {
+      "name": "2020_1161 + 1162_38-2020-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRU1wPGmq9EczwPefjQOe7aqLo7LO8Rb0v3zlTM9_9hPz4HQ7zASTgyemebk_EPzfOwiC-mrdOqTUZhAZArOM01A~~&file_name=2020_1161+%2b+1162_38-2020-TT-BCT.doc",
+      "path": "raw/congbao/32607/2020_1161---1162_38-2020-TT-BCT.doc",
+      "sha256": "1a6c0a351a92c0985085f03762da23551b6b400fa838c99e19be294e51e6858c",
+      "bytes": 1949696,
+      "content_type": "application/msword"
+    }
+  ]
+}

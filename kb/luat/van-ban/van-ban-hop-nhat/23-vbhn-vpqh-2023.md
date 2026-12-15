@@ -7,6 +7,8 @@ ngay_ban_hanh: 2023-08-02
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-vbhn-vpqh-40465.htm
 fetched_at: 2026-12-13T05:54:15.067995680+00:00
+linh_vuc: ["Hình sự, an ninh, quốc phòng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 23/VBHN-VPQH: hợp nhất Luật Quốc phòng.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:54:15.067995680+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Bùi Văn Cường |
 | Trích yếu | hợp nhất Luật Quốc phòng. |
+| Lĩnh vực (tự phân loại) | Hình sự, an ninh, quốc phòng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

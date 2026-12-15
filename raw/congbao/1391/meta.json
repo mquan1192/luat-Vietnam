@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1391",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-233-2012-tt-btc-1391.htm",
+  "fetched_at": "2026-12-14T11:54:58.090882830Z",
+  "page_sha256": "0f525dfb0c8bad8a3dfd046430b177e63d8de311440e5429e8b97921b6279ca7",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "233/2012/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí BOT và trạm chuyển giao quyền thu phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-1352.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2013-01-27",
+  "files": [
+    {
+      "name": "2013_55 + 56-233_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM4Zc3le_YHyI1sLjJGKtGDFIXEtdtLWHnBwaMeO0i5LJEu7Sjw2rDK62ZIhY86Yb&file_name=2013_55+%2b+56-233_2012_TT-BTC.pdf",
+      "path": "raw/congbao/1391/2013_55---56-233_2012_TT-BTC.pdf",
+      "sha256": "22661896604e0c46b5720ecf4e4e5bf0b4bd63a0076e0078a6813a6812b8a42e",
+      "bytes": 233427,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

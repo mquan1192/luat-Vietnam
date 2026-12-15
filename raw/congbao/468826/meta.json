@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "468826",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2026-tt-bca-468826.htm",
+  "fetched_at": "2026-12-14T04:37:16.617343063Z",
+  "page_sha256": "aebbb056b7e23c3f7bb0a48254b16200c53bf500604679953b3c33e843f4cf53",
+  "attrs": {
+    "Công báo": "82",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/01/2026",
+    "Ngày hiệu lực": "12/01/2026",
+    "Người ký": "Đại tướng Lương Tam Quang",
+    "Số, ký hiệu": "06/2026/TT-BCA",
+    "Trích yếu": "Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Công an"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/82-46980.htm",
+  "cong_bao_title": "Công báo số 82 ngày 2026-02-04",
+  "files": [
+    {
+      "name": "2026_82_06/2026/TT-BCA.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwJ0Gb5JAd-_w-vB0iTwewANbmeIUUDo-N4sRWz7s9lhhspH2NQcLxLbxWTcGLf7Mi&file_name=2026_82_06%2f2026%2fTT-BCA.docx",
+      "path": "raw/congbao/468826/2026_82_06-2026-TT-BCA.docx",
+      "sha256": "787979ff0a00d9f1876050b966b5618bd85a49ff3be85309f546fb15f6362f54",
+      "bytes": 38487,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_82_06/2026/TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwrdRGqyYIiWvjSBtk2v9CMGKfibY9NufhIwsCxaB0pXID8Iw4o3hMe-fFvwS96dz7&file_name=2026_82_06%2f2026%2fTT-BCA.pdf"
+    }
+  ]
+}

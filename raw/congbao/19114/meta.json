@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19114",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2016-tt-btc-19114.htm",
+  "fetched_at": "2026-12-14T09:30:13.995048760Z",
+  "page_sha256": "452a0ea4b9eee270745ffd7fa26b72247b477d406702a3b87f1d63357df95a56",
+  "attrs": {
+    "Công báo": "201 + 202",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/01/2016",
+    "Ngày hiệu lực": "15/03/2016",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "15/2016/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 183/2011/TT-BTC ngày 16 tháng 12 năm 2011 hướng dẫn về việc thành lập và quản lý quỹ mở."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/201-202-19109.htm",
+  "cong_bao_title": "Công báo số 201 + 202 ngày 2016-02-28",
+  "files": [
+    {
+      "name": "15_2016_TT-BTC(13668).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRDzc7y4x37XC67Z6IDZYO-xQGf4dbAQibYpIYm47U6XDT0A3GJBNKJQLeVVzcE8bj&file_name=15_2016_TT-BTC(13668).pdf",
+      "path": "raw/congbao/19114/15_2016_TT-BTC-13668-.pdf",
+      "sha256": "d831cfda8ac9f1bd05f1c618256be76dfe4ae502644352f1f7c06261278e4f12",
+      "bytes": 5534571,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

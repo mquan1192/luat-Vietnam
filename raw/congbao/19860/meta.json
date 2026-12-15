@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19860",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2016-tt-bnnptnt-19860.htm",
+  "fetched_at": "2026-12-14T11:21:22.636077690Z",
+  "page_sha256": "ad35b1429ce6d6e378a48c5645cab483ebfe3ae0236f67c8f4554e6b832c8f88",
+  "attrs": {
+    "Công báo": "369 + 370",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "04/2016/TT-BNNPTNT",
+    "Trích yếu": "quy định về phòng, chống dịch bệnh động vật thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/369-370-19858.htm",
+  "cong_bao_title": "Công báo số 369 + 370 ngày 2016-05-31",
+  "files": [
+    {
+      "name": "04_2016_TT-BNNPTNT(14331).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0YOekPy46FNyHOFTEyVaT48M3rzPt4LPFiQDvh1N5Ypb2LsdOVJZR0q3GK6S5J0V&file_name=04_2016_TT-BNNPTNT(14331).pdf",
+      "path": "raw/congbao/19860/04_2016_TT-BNNPTNT-14331-.pdf",
+      "sha256": "be3e9252acf17055dacc2c01d49011356abbe2ef5663f60069cd3962ba5b7e0b",
+      "bytes": 1162575,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19692",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2016-tt-byt-19692.htm",
+  "fetched_at": "2026-12-14T11:29:25.943041708Z",
+  "page_sha256": "623bff93be44247dfa2aca5dd812c3dbad4cbc9d33f8c25a8fe91d03caef5a35",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/05/2016",
+    "Ngày hiệu lực": "01/07/2016",
+    "Người ký": "NGUYỄN VIẾT TIẾN",
+    "Số, ký hiệu": "10/2016/TT-BYT",
+    "Trích yếu": "ban hành Danh mục thuốc sản xuất trong nước đáp ứng yêu cầu về điều trị, giá thuốc và khả năng cung cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-19690.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2016-05-28",
+  "files": [
+    {
+      "name": "10_2016_TT-BYT(14193).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReNgxxuMUZwswT4XhvJNJ4iYKNnh9woOltnlObSTF0jYtwylpUy2Q2AUFKVtSVULz&file_name=10_2016_TT-BYT(14193).pdf",
+      "path": "raw/congbao/19692/10_2016_TT-BYT-14193-.pdf",
+      "sha256": "60e73d535356e28473de26238d1b13cbb22a78641efdb0e34ddf209173a633c8",
+      "bytes": 450816,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

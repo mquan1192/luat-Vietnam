@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11800",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2011-tt-bxd-11800.htm",
+  "fetched_at": "2026-12-14T11:34:33.329476727Z",
+  "page_sha256": "cdfcb055b71ec779235547515a8523dea42b7ca524857e742c522ddfea2b4900",
+  "attrs": {
+    "Công báo": "445 + 446",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2011",
+    "Ngày hiệu lực": "15/08/2011",
+    "Người ký": "TRẦN VĂN SƠN",
+    "Số, ký hiệu": "09/2011/TT-BXD",
+    "Trích yếu": "hướng dẫn mẫu hợp đồng thi công xây dựng công trình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/445-446-11794.htm",
+  "cong_bao_title": "Công báo số 445 + 446 ngày 2011-08-09",
+  "files": [
+    {
+      "name": "2011_445 + 446-09_2011_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIKP45llOvxRHeIMEvUUe48AlHcKHJcuT8PGYVhdiYQden5yJhDK0_fYiaytVRdIo&file_name=2011_445+%2b+446-09_2011_TT-BXD.pdf",
+      "path": "raw/congbao/11800/2011_445---446-09_2011_TT-BXD.pdf",
+      "sha256": "8ea38afb143dbf00a269b0fcbe24ba2e36b345d546a269ae44d785579934b31b",
+      "bytes": 520124,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

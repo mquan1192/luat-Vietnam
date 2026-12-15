@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5989",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2010-tt-btp-5989.htm",
+  "fetched_at": "2026-12-14T11:52:47.793932628Z",
+  "page_sha256": "62dc808313bbb5cf61273baf740b6d16dc67bdc22a141b41624ed25dc0958aec",
+  "attrs": {
+    "Công báo": "719 + 720",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2010",
+    "Ngày hiệu lực": "15/01/2011",
+    "Người ký": "ĐINH TRUNG TỤNG",
+    "Số, ký hiệu": "20/2010/TT-BTP",
+    "Trích yếu": "quy định chi tiết thi hành một số điều của Nghị định số 40/2010/NĐ-CP ngày 12/4/2010 của Chính phủ về kiểm tra và xử lý văn bản quy phạm pháp luật."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/719-720-5976.htm",
+  "cong_bao_title": "Công báo số 719 + 720 ngày 2010-12-14",
+  "files": [
+    {
+      "name": "2010_719 + 720-20_2010_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUcjuwZUjRF0jQO0iocrula-uutwR27ZDp3_OlK0TL1QxzFB81GKdjbqbvcaa8u6x&file_name=2010_719+%2b+720-20_2010_TT-BTP.pdf",
+      "path": "raw/congbao/5989/2010_719---720-20_2010_TT-BTP.pdf",
+      "sha256": "71f16ce379183b581e9e4cd7b8a8179b1fa2063f86048e7f49847307d24a947c",
+      "bytes": 364025,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

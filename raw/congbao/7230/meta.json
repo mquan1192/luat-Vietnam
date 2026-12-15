@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7230",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2013-tt-ttcp-7230.htm",
+  "fetched_at": "2026-12-14T13:22:13.457466270Z",
+  "page_sha256": "570beafad6b270569744aedbaeccb1e6bfda0d1be41935455d72e1edd8ed220a",
+  "attrs": {
+    "Công báo": "479 + 480",
+    "Cơ quan ban hành": "THANH TRA CHÍNH PHỦ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/07/2013",
+    "Ngày hiệu lực": "15/09/2013",
+    "Người ký": "HUỲNH PHONG TRANH",
+    "Số, ký hiệu": "05/2013/TT-TTCP",
+    "Trích yếu": "quy định thẩm quyền, nội dung thanh tra trách nhiệm thực hiện pháp luật về tố cáo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/479-480-7228.htm",
+  "cong_bao_title": "Công báo số 479 + 480 ngày 2013-08-15",
+  "files": [
+    {
+      "name": "2013_479 + 480-05_2013_TT-TTCP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUTAOaBWCT5LloZaJmCSwbOsEIYpbSkJjK4ZrotOKpCFOICH2Q-SvWRu6sFWr18HC&file_name=2013_479+%2b+480-05_2013_TT-TTCP.pdf",
+      "path": "raw/congbao/7230/2013_479---480-05_2013_TT-TTCP.pdf",
+      "sha256": "50a9e584fe6d053bfdc1f8bfb4a952898c0ac01fe8c2ed846faaa74d79a94a96",
+      "bytes": 361403,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

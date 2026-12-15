@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14336",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2011-tt-bvhttdl-14336.htm",
+  "fetched_at": "2026-12-14T13:56:20.086332840Z",
+  "page_sha256": "ec90d52d690f9b1d68dd14006fadb3945a90e4dd26eb9b1d721dc378421d5a22",
+  "attrs": {
+    "Công báo": "147 + 148",
+    "Cơ quan ban hành": "BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2011",
+    "Ngày hiệu lực": "15/02/2012",
+    "Người ký": "HOÀNG TUẤN ANH",
+    "Số, ký hiệu": "21/2011/TT-BVHTTDL",
+    "Trích yếu": "quy định điều kiện hoạt động của cơ sở thể thao tổ chức hoạt động Taekwondo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/147-148-14333.htm",
+  "cong_bao_title": "Công báo số 147 + 148 ngày 2012-02-01",
+  "files": [
+    {
+      "name": "2012_147 + 148-21_2011_TT-BVHTTDL.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqfN_z98jJfhW5eCr6j2Z2l16X0fLAgJHRhU5NZbHO6oRJ1ZPk7NnuENH0O3A3MTO-c-HOb4L076BW2gTcBCmBA~~&file_name=2012_147+%2b+148-21_2011_TT-BVHTTDL.pdf",
+      "path": "raw/congbao/14336/2012_147---148-21_2011_TT-BVHTTDL.pdf",
+      "sha256": "68642224232b545c3e176bfb1bddbabdbfb41ee5f6769d69352fafd60c1ed15f",
+      "bytes": 237335,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

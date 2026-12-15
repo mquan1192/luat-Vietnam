@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470687",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2026-tt-bct-470687.htm",
+  "fetched_at": "2026-12-14T04:14:06.832395366Z",
+  "page_sha256": "ab95272cfb8bb93bfa733aaa1c2cd22d47308f8b34129094a736ce3f08fbe75d",
+  "attrs": {
+    "Công báo": "554",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/09/2026",
+    "Ngày hiệu lực": "15/11/2026",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "63/2026/TT-BCT",
+    "Trích yếu": "Quy định về cơ sở dữ liệu thực phẩm thuộc phạm vi quản lý của Bộ Công Thương"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/554-47555.htm",
+  "cong_bao_title": "Công báo số 554 ngày 2026-10-16",
+  "files": [
+    {
+      "name": "2026_554_63/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVS580jg-xhGFsZ1B688CuFdgyyzHF48p01li7v9jLb4w7zPCP-c9tArcvWbgXmUkmW74mPSuK_8E8pzuJ63f-Q~~&file_name=2026_554_63%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/470687/2026_554_63-2026-TT-BCT.docx",
+      "sha256": "c097d5356e01218b606fd6af8bd6601c1b284a5039f0fe7d352c9399125b495b",
+      "bytes": 73804,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_554_63/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwVS580jg-xhGFsZ1B688CuB3e4P_KjJeY0jU3s1ySRVb8mgWqdGYqPLzqYGWvj9vYli6QJo0KrLBcCUJMJBMAmQ~~&file_name=2026_554_63%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

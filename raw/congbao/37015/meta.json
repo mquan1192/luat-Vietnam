@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37015",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2021-tt-bkhcn-37015.htm",
+  "fetched_at": "2026-12-14T06:35:12.780910443Z",
+  "page_sha256": "9864ad9c78df777895f6da695b667dce9f11463f67a452351aae5bd9304a5fa5",
+  "attrs": {
+    "Công báo": "309 + 310",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/08/2021",
+    "Ngày hiệu lực": "01/11/2021",
+    "Người ký": "TRẦN VĂN TÙNG",
+    "Số, ký hiệu": "07/2021/TT-BKHCN",
+    "Trích yếu": "hướng dẫn quản lý hoạt động của Quỹ Đổi mới công nghệ quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/309-310-37014.htm",
+  "cong_bao_title": "Công báo số 309 + 310 ngày 2022-04-20",
+  "files": [
+    {
+      "name": "2022_309 + 310_07-2021-TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRPNDFkWD6rrtNSAxdAoWVU5DsgWF0pE8nijxBtiu8YnxGBo1-dKVJYUERGAeEJl9WCL20uic_tJQpcAtOQFngA~~&file_name=2022_309+%2b+310_07-2021-TT-BKHCN.pdf"
+    },
+    {
+      "name": "2022_309 + 310_07-2021-TT-BKHCN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRPNDFkWD6rrtNSAxdAoWVYFHz4iN1r20It2UuiTt9SFy04JaqaITEfiyJEYgYiiCsrAGyOnA9jiBvgTbmeVznw~~&file_name=2022_309+%2b+310_07-2021-TT-BKHCN.doc",
+      "path": "raw/congbao/37015/2022_309---310_07-2021-TT-BKHCN.doc",
+      "sha256": "0a1a76ce97cfe95165b82ded2269ecc29c389ad002d6b7b6d0ebb05e9ebb87e4",
+      "bytes": 802816,
+      "content_type": "application/msword"
+    }
+  ]
+}

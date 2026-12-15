@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "39226",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2023-tt-bgddt-39226.htm",
+  "fetched_at": "2026-12-14T05:55:17.031084099Z",
+  "page_sha256": "79e26934efadd7a56e3b6f3e1620bee499c51f7a78b42d3566faf2f8b5720055",
+  "attrs": {
+    "Công báo": "683 + 684",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/04/2023",
+    "Ngày hiệu lực": "03/06/2023",
+    "Người ký": "NGÔ THỊ MINH",
+    "Số, ký hiệu": "09/2023/TT-BGDĐT",
+    "Trích yếu": "ban hành quy định việc tổ chức đào tạo, bồi dưỡng và cấp chứng chỉ tiếng dân tộc thiểu số."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/683-684-39223.htm",
+  "cong_bao_title": "Công báo số 683 + 684 ngày 2023-04-28",
+  "files": [
+    {
+      "name": "2023_683 + 684_09-2023-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRetHiK0_SUv3-gdNN0Na1QZPWyqosq2uV_yT4QcyJY6TTfQ8APY8_wzQeAsUcMjmm3Bp3NC99KofFcuKPXE04YA~~&file_name=2023_683+%2b+684_09-2023-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2023_683 + 684_09-2023-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRetHiK0_SUv3-gdNN0Na1QUXsV-8SG8Q-xy5bO6VdroWdrPveziqPyZtrgWLgOUALXKDnwCav8eJDV6Wou09AXQ~~&file_name=2023_683+%2b+684_09-2023-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/39226/2023_683---684_09-2023-TT-BGDĐT.doc",
+      "sha256": "e123fc15e74fed1902ad84c38c8bcdeda9c9fed3396f98d98238061d5de944d7",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

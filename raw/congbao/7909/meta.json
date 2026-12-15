@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7909",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-bgtvt-7909.htm",
+  "fetched_at": "2026-12-14T09:15:45.779238884Z",
+  "page_sha256": "67fb889033ef1c47ced171808a0429b12fc70d1ca6da98750f1e881ae1af9076",
+  "attrs": {
+    "Công báo": "569 + 570",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/08/2013",
+    "Ngày hiệu lực": "01/11/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "22/2013/TT-BGTVT",
+    "Trích yếu": "quy định về bảo trì công trình hàng không dân dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/569-570-7908.htm",
+  "cong_bao_title": "Công báo số 569 + 570 ngày 2013-09-16",
+  "files": [
+    {
+      "name": "2013_569 + 570-22_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRA2_y3qKQC6Wxwsy4hcISyAnr5h2kS6_c2abNWXr69R77_dgXqqy31Y1sz9Z83K8__4VRzsWKSHf3WGSuMk63pA~~&file_name=2013_569+%2b+570-22_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/7909/2013_569---570-22_2013_TT-BGTVT.pdf",
+      "sha256": "fb241a8491d3875354b095fb1b9f456409c639248c92fb95ce35f20b60788e7b",
+      "bytes": 466189,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3844",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-79-2014-tt-bgtvt-3844.htm",
+  "fetched_at": "2026-12-14T12:34:35.144110616Z",
+  "page_sha256": "2aa1e9bdb320834eba8fde38f4a888a4051657a1a5ab17d58f66061bcf5dc3d1",
+  "attrs": {
+    "Công báo": "55 + 56",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2014",
+    "Ngày hiệu lực": "01/07/2015",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "79/2014/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về quy phạm phân cấp và đóng phương tiện thủy nội địa vỏ gỗ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/55-56-3842.htm",
+  "cong_bao_title": "Công báo số 55 + 56 ngày 2015-01-15",
+  "files": [
+    {
+      "name": "2015_55 + 56-79_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRiCzGiEejduIBcgyVhF6kvp6gXLNk4waUgZetr1hHuRW9vWaS6drqgBkaVXcNX0OV&file_name=2015_55+%2b+56-79_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/3844/2015_55---56-79_2014_TT-BGTVT.pdf",
+      "sha256": "32b620f81ede69a9c199c3a4551d428a3b218679663996d66b4f8b52095f3fdb",
+      "bytes": 910442,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

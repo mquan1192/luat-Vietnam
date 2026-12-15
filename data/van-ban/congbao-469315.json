@@ -642,5 +642,17 @@
         "Đầu mối liên hệ (họ tên, chức vụ, điện thoại, địa chỉ thư điện tử)."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "134/2026/NĐ-CP",
+      "id": "congbao-469388"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

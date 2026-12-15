@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10901",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2011-tt-btnmt-10901.htm",
+  "fetched_at": "2026-12-14T12:58:54.026898291Z",
+  "page_sha256": "aeb4569c59111c081a4caf40430dfe1c9171b652e665212bbe0b1f4e7aabe297",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/05/2011",
+    "Ngày hiệu lực": "05/07/2011",
+    "Người ký": "NGUYỄN MẠNH HIỂN",
+    "Số, ký hiệu": "16/2011/TT-BTNMT",
+    "Trích yếu": "quy định sửa đổi, bổ sung một số nội dung liên quan đến thủ tục hành chính về lĩnh vực đất đai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-10890.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2011-06-12",
+  "files": [
+    {
+      "name": "2011_363 + 364-16_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-igue26e5GFQbYPM_QvUT3CM0aw3-nNBIgjoATrvde454kMRl2UoMPmeRJgiA0gOIJgsK8nmiq3sa86D6VxUxg~~&file_name=2011_363+%2b+364-16_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/10901/2011_363---364-16_2011_TT-BTNMT.pdf",
+      "sha256": "b689a6b540e33453efd20686aabbc46bdb622ac5abf96f8ee61ee3de4e504208",
+      "bytes": 312912,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

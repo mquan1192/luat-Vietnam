@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21379",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-163-2016-tt-btc-21379.htm",
+  "fetched_at": "2026-12-14T09:33:47.492652030Z",
+  "page_sha256": "aa549976815a2127bedf57cd673a582786d618e5fd5b0273a7d1c548ed49c2c1",
+  "attrs": {
+    "Công báo": "1209+1210",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/10/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "163/2016/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thăm quan Bảo tàng Lịch sử quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/12091210-21370.htm",
+  "cong_bao_title": "Công báo số 1209+1210 ngày 2016-11-27",
+  "files": [
+    {
+      "name": "163_2016_TT-BTC(15913).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRExPEF1Z0p57uRj6tahWoZtodvcFOZm3RMsZELguRFhOIfzgBGwkBN1PmZhdGk5KF&file_name=163_2016_TT-BTC(15913).pdf",
+      "path": "raw/congbao/21379/163_2016_TT-BTC-15913-.pdf",
+      "sha256": "3efe2e0d58d81501bd583e38f93119d4d65453f68a2254bf0b86aa64414690e6",
+      "bytes": 332411,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

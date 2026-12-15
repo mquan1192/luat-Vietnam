@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7976",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2015-tt-b-7976.htm",
+  "fetched_at": "2026-12-14T12:27:56.769967995Z",
+  "page_sha256": "c869f8940c4645bb4b59df569cf828d000974c6d02c89c3bc053e2aeb538fa64",
+  "attrs": {
+    "Công báo": "363 + 364",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/02/2015",
+    "Ngày hiệu lực": "15/04/2015",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "01/2015/TT-B",
+    "Trích yếu": "YT hướng dẫn tư vấn phòng, chống HIV/AIDS tại cơ sở y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/363-364-7953.htm",
+  "cong_bao_title": "Công báo số 363 + 364 ngày 2015-03-20",
+  "files": [
+    {
+      "name": "2015_363 + 364-01_2015_TT-B.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5TYoked0qLV2ITnN3sCzIkOsz6jOS5XGY3iiSBrauJDgAairusee4mjoGlhEGKp5&file_name=2015_363+%2b+364-01_2015_TT-B.pdf",
+      "path": "raw/congbao/7976/2015_363---364-01_2015_TT-B.pdf",
+      "sha256": "f1479fdad9bb97e178624d3b4e1c5106ba7e6ef5297ded3ab6f9c170b6a4f3ed",
+      "bytes": 369612,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

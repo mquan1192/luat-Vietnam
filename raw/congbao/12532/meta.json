@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12532",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-44-2014-qd-ttg-12532.htm",
+  "fetched_at": "2026-12-14T09:22:08.488364336Z",
+  "page_sha256": "3507ecb4c7c6d37085b5ab00a9c5904e31089b3cd5f3cccbb51ec07848dc4948",
+  "attrs": {
+    "Công báo": "791 + 792",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "15/08/2014",
+    "Ngày hiệu lực": "01/10/2014",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "44/2014/QĐ-TTg",
+    "Trích yếu": "quy định chi tiết về cấp độ rủi ro thiên tai."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/791-792-12531.htm",
+  "cong_bao_title": "Công báo số 791 + 792 ngày 2014-08-29",
+  "files": [
+    {
+      "name": "2014_791 + 792-44_2014_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRnjNbabGI5_uBQq4lVIcRYQdv4po9hdBwA4_7CU5Uu3ilJL_aQJA8kZ2NGXi28ad5&file_name=2014_791+%2b+792-44_2014_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/12532/2014_791---792-44_2014_QĐ-TTg.pdf",
+      "sha256": "86366b864ac949ae295dfdbcf2dfe47f01b6dad454ba89b09b78ef57c18c00cd",
+      "bytes": 351916,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

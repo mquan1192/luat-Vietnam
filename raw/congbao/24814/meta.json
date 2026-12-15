@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24814",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-224-2017-tt-bqp-24814.htm",
+  "fetched_at": "2026-12-14T08:34:11.885541275Z",
+  "page_sha256": "25ae16015ff9009a168161dc7aa1ec9e6e018ed937326e73621dfe002494cbff",
+  "attrs": {
+    "Công báo": "753 + 754",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "13/09/2017",
+    "Ngày hiệu lực": "28/10/2017",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐƠN",
+    "Số, ký hiệu": "224/2017/TT-BQP",
+    "Trích yếu": "hướng dẫn thực hiện chế độ phụ cấp thâm niên đối với sĩ quan, quân nhân chuyên nghiệp, công nhân quốc phòng và viên chức quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-24812.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2017-10-04",
+  "files": [
+    {
+      "name": "2017_753 + 754_224-2017-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuSuZYaTOYLE9I_7v2fGuKiseahsyf1bYNLjJMy95tVQ1x018tQWruD0ylF_urcSq5OPZpBDHOOK0drGoPY5oHw~~&file_name=2017_753+%2b+754_224-2017-TT-BQP.pdf"
+    },
+    {
+      "name": "2017_753 + 754_224-2017-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuSuZYaTOYLE9I_7v2fGuKg_53Uv6oWLRaqJUFxdtNreyrUgFbdNHXgrFNMAcYmPh_RNOSxgSE3ISgihbHpovdQ~~&file_name=2017_753+%2b+754_224-2017-TT-BQP.doc",
+      "path": "raw/congbao/24814/2017_753---754_224-2017-TT-BQP.doc",
+      "sha256": "107eb92ac1d26bd7ea95a84c4ac7722cfd19761d2dfbb2deb7c127d49a01a1aa",
+      "bytes": 20512768,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9308",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2011-tt-bct-9308.htm",
+  "fetched_at": "2026-12-14T14:31:27.083262958Z",
+  "page_sha256": "6d4c7545fb0fd0f59f54d6fd425a101e3f93722beb0fd269791dcd23cffde738",
+  "attrs": {
+    "Công báo": "217 + 218",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2011",
+    "Ngày hiệu lực": "15/05/2011",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "14/2011/TT-BCT",
+    "Trích yếu": "sửa đổi, bổ sung quy định về thủ tục hành chính tại Quy chế Quản lý kỹ thuật an toàn đối với các máy, thiết bị, hóa chất độc hại có yêu cầu an toàn đặc thù chuyên ngành công nghiệp ban hành kèm theo Quyết định số 136/2004/QĐ-BCN ngày 19 tháng 11 năm 2004 của Bộ trưởng Bộ Công nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/217-218-9301.htm",
+  "cong_bao_title": "Công báo số 217 + 218 ngày 2011-04-22",
+  "files": [
+    {
+      "name": "2011_217 + 218-14_2011_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYS4n3Mgi-sczwG3TgPl2qHa_A1TeuWVtwG-7P4-z2xgUWnVGxXpY8Bcko-Ot417p&file_name=2011_217+%2b+218-14_2011_TT-BCT.pdf",
+      "path": "raw/congbao/9308/2011_217---218-14_2011_TT-BCT.pdf",
+      "sha256": "6b6ecdabfa4b4f6abfd8975f14ca55edb2be7d77e3f88150923e1537b71611ce",
+      "bytes": 269765,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

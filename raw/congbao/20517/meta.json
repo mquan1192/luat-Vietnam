@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20517",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-93-2016-tt-bqp-20517.htm",
+  "fetched_at": "2026-12-14T09:49:52.603660931Z",
+  "page_sha256": "0b6ff88aa0a39dedad135f90589f8feb9520f32e0659a6da2ced80638432e4d2",
+  "attrs": {
+    "Công báo": "841 + 842",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/06/2016",
+    "Ngày hiệu lực": "10/08/2016",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "93/2016/TT-BQP",
+    "Trích yếu": "quy định về đào tạo, sát hạch, cấp giấy phép lái xe quân sự."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/841-842-20511.htm",
+  "cong_bao_title": "Công báo số 841 + 842 ngày 2016-08-06",
+  "files": [
+    {
+      "name": "93_2016_TT-BQP(15056).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR-SfYaDNH9EX5fi83vdD72ptn6sy6cTa1-H7JKn0epyHG7WiflBo4FFFggu7o6XLL&file_name=93_2016_TT-BQP(15056).pdf",
+      "path": "raw/congbao/20517/93_2016_TT-BQP-15056-.pdf",
+      "sha256": "dae25bf2bbe10b6c7d4383ede9e6bcab203f43db75bb0c8051f48103d7d022fc",
+      "bytes": 25284149,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

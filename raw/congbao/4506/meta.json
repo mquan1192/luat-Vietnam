@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4506",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1210-qd-ttg-4506.htm",
+  "fetched_at": "2026-12-14T15:00:14.153272680Z",
+  "page_sha256": "5823ee943c2dc0b82d64e837fb906e3ec08104f1876319f38f7ce9d25a778ae4",
+  "attrs": {
+    "Công báo": "591 + 592",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "05/09/2012",
+    "Ngày hiệu lực": "05/09/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "1210/QĐ-TTg",
+    "Trích yếu": "phê duyệt Chương trình mục tiêu quốc gia giáo dục và đào tạo giai đoạn 2012-2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-16682.htm",
+  "cong_bao_title": "Công báo số 591 + 592 ngày 2012-09-12",
+  "files": [
+    {
+      "name": "2012_591 + 592-1210_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFLT4dU5zgMsDOYniS8RUARB0SO9OBijQ3LCVkgNxYFtMfMXACVgwV_pruxo127-p&file_name=2012_591+%2b+592-1210_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/4506/2012_591---592-1210_QĐ-TTg.pdf",
+      "sha256": "155e44895bcce5ba27286fbf9ae55deded6cd91013f3dfefcc7c3da86cfcaa37",
+      "bytes": 249448,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

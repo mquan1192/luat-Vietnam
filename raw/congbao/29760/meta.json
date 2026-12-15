@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29760",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2019-tt-bct-29760.htm",
+  "fetched_at": "2026-12-14T07:25:09.345004196Z",
+  "page_sha256": "0072ff3ed19ed59fa2edf61febc25adea6ea89bbb57a54db79d871741b09e353",
+  "attrs": {
+    "Công báo": "817 + 818",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/09/2019",
+    "Ngày hiệu lực": "05/11/2019",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "17/2019/TT-BCT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Công Thương ban hành, liên tịch ban hành."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/817-818-29758.htm",
+  "cong_bao_title": "Công báo số 817 + 818 ngày 2019-10-08",
+  "files": [
+    {
+      "name": "2019_817 + 818_17-2019-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHOeuw2tigOUe6Vq2ZzSCIcpGlElnpBnXMI3w-64RHVhu8F92QW-DRP_vn93OfKLFclqhbL4zzNCcZoIlTybiig~~&file_name=2019_817+%2b+818_17-2019-TT-BCT.pdf"
+    },
+    {
+      "name": "2019_817 + 818_17-2019-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHOeuw2tigOUe6Vq2ZzSCIQYbzfiGjZtQYhz544iO-7A-fYsAc1amQo7h6nIz9pqFddo346RZ-l52hdJHtxa9GQ~~&file_name=2019_817+%2b+818_17-2019-TT-BCT.doc",
+      "path": "raw/congbao/29760/2019_817---818_17-2019-TT-BCT.doc",
+      "sha256": "a6dcdc8d0b658662e502db130e38bbc424fad13ca4b4a1a26ae4e99536833c27",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

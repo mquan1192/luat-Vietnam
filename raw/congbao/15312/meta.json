@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15312",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2012-tt-bct-15312.htm",
+  "fetched_at": "2026-12-14T13:50:05.337725402Z",
+  "page_sha256": "214462b1203bf164eb3ae0174b9d877eab411a0ea9302d33ab4201862bb96076",
+  "attrs": {
+    "Công báo": "293 + 294",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/03/2012",
+    "Ngày hiệu lực": "17/02/2012",
+    "Người ký": "NGUYỄN THÀNH BIÊN",
+    "Số, ký hiệu": "05/2012/TT-BCT",
+    "Trích yếu": "quy định việc nhập khẩu theo hạn ngạch thuế quan năm 2012 và 2013 với thuế suất thuế nhập khẩu 0% đối với hàng hóa có xuất xứ Campuchia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/293-294-15302.htm",
+  "cong_bao_title": "Công báo số 293 + 294 ngày 2012-04-03",
+  "files": [
+    {
+      "name": "2012_293 + 294-05_2012_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRsuCggj-rFzDS_kkNfsOMx0e_bZ-nyqOd9DGYFKuzzXl-L6dMgdSlP5fcBngdOc5xSrWZdsJLLrvAcIBrBo5Nw~~&file_name=2012_293+%2b+294-05_2012_TT-BCT.pdf",
+      "path": "raw/congbao/15312/2012_293---294-05_2012_TT-BCT.pdf",
+      "sha256": "4ddeb3e27c6ad2ab2d198132bba90cae06c0f1d585f459f9e93a9467c8f59eab",
+      "bytes": 247909,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

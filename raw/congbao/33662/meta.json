@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33662",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2021-tt-btc-33662.htm",
+  "fetched_at": "2026-12-14T06:41:41.215675867Z",
+  "page_sha256": "c98aaab8a9e3e5d35a0405835529b3c7c6aeebc31c21a7bdab18b65b0b6769dc",
+  "attrs": {
+    "Công báo": "567 + 568",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/04/2021",
+    "Ngày hiệu lực": "22/05/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "25/2021/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực xuất cảnh, nhập cảnh, quá cảnh, cư trú tại Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/567-568-33657.htm",
+  "cong_bao_title": "Công báo số 567 + 568 ngày 2021-04-30",
+  "files": [
+    {
+      "name": "2021_567 + 568_25-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaBF8vTL5P0sB3-mfdCwTMXMPegJ9HuuHgXP2oEB1IvSxi7uM9qBBjC8Pq2zFau2w8KYUUnfkl8NpH68fL0iHmQ~~&file_name=2021_567+%2b+568_25-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_567 + 568_25-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRaBF8vTL5P0sB3-mfdCwTMb1-O8Z1AjQWzUfSYJ6cHRykHBlINZxhAmvYoAmTzHsApWtkxbnl6NpYH1NWgKM2-A~~&file_name=2021_567+%2b+568_25-2021-TT-BTC.doc",
+      "path": "raw/congbao/33662/2021_567---568_25-2021-TT-BTC.doc",
+      "sha256": "2d70aed558d1c4137bc1a8bca33172c78fab6ecc9493a68703daaaacd580d7e7",
+      "bytes": 688128,
+      "content_type": "application/msword"
+    }
+  ]
+}

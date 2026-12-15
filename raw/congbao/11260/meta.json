@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11260",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-19-2014-tt-byt-11260.htm",
+  "fetched_at": "2026-12-14T09:02:23.899360640Z",
+  "page_sha256": "c9bd1a3254f4aaf9f0bb7c5202e75df1ac5c830f632d3146e6ba481aaba9d7ee",
+  "attrs": {
+    "Công báo": "633 + 634",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/06/2014",
+    "Ngày hiệu lực": "15/07/2014",
+    "Người ký": "NGUYỄN THỊ KIM TIẾN",
+    "Số, ký hiệu": "19/2014/TT-BYT",
+    "Trích yếu": "quy định quản lý thuốc gây nghiện, thuốc hướng tâm thần và tiền chất dùng làm thuốc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/633-634-11255.htm",
+  "cong_bao_title": "Công báo số 633 + 634 ngày 2014-07-01",
+  "files": [
+    {
+      "name": "2014_633 + 634-19_2014_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLXbI0-3bzjK2oy_vSs64Y2m2MhPOzvLTZRfTpHdVWxM8EaKI078CbGFy46FVA6Ny&file_name=2014_633+%2b+634-19_2014_TT-BYT.pdf",
+      "path": "raw/congbao/11260/2014_633---634-19_2014_TT-BYT.pdf",
+      "sha256": "ddd23a403a1e64a4b3ec6c0f7e5aef8ec733dfff93211a6bda58972fbc6cf7e5",
+      "bytes": 816161,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

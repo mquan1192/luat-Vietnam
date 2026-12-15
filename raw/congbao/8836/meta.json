@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8836",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1549-qd-ttg-8836.htm",
+  "fetched_at": "2026-12-14T13:17:17.026724428Z",
+  "page_sha256": "44edc04ff23df3ce591419c45f6af249ec0437f4380ee9a9504695b7bb16b880",
+  "attrs": {
+    "Công báo": "637 + 638",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/10/2012",
+    "Ngày hiệu lực": "16/10/2012",
+    "Người ký": "NGUYỄN XUÂN PHÚC",
+    "Số, ký hiệu": "1549/QĐ-TTg",
+    "Trích yếu": "ban hành kế hoạch triển khai thi hành Luật giám định tư pháp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/637-638-16965.htm",
+  "cong_bao_title": "Công báo số 637 + 638 ngày 2012-10-27",
+  "files": [
+    {
+      "name": "2012_637 + 638-1549_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqxYS7ufnnPSf9uVJRCX9msYu-i9drPBofpbTE60GkilAHqaP7xQ8YhwOb1RFf8Rd&file_name=2012_637+%2b+638-1549_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8836/2012_637---638-1549_QĐ-TTg.pdf",
+      "sha256": "fee4e751915943844f8d2be04762be07802ad7869e8a1049d66ec56a69ba25dd",
+      "bytes": 262519,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

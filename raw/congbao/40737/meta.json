@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40737",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2023-tt-nhnn-40737.htm",
+  "fetched_at": "2026-12-14T05:41:21.992661425Z",
+  "page_sha256": "25ca5c07506a6a78b46e910711e714122c5431127172244c5ce707dc2931e3bf",
+  "attrs": {
+    "Công báo": "1353 + 1354",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/12/2023",
+    "Ngày hiệu lực": "08/02/2024",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "17/2023/TT-NHNN",
+    "Trích yếu": "quy định về kiểm tra việc chấp hành chính sách, pháp luật về tiền tệ và ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1353-1354-40735.htm",
+  "cong_bao_title": "Công báo số 1353 + 1354 ngày 2023-12-30",
+  "files": [
+    {
+      "name": "2023_1353 + 1354_17-2023-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN-eIRjmHd2z0wEUyOqeMoO1jRx0DjvyVsbaBdBokNcU0oGssiprnsWgkQmh0lYz_kalvpmd5BpAFxK5_20JDww~~&file_name=2023_1353+%2b+1354_17-2023-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_1353 + 1354_17-2023-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN-eIRjmHd2z0wEUyOqeMoLZTs65Rm37ajPTAMumKn7XO0IzkOaDuVinPKmAGhysC_01mlrOsndO48k44_vbAhw~~&file_name=2023_1353+%2b+1354_17-2023-TT-NHNN.doc",
+      "path": "raw/congbao/40737/2023_1353---1354_17-2023-TT-NHNN.doc",
+      "sha256": "79a4db46be07acb07e8561417f5f2e44e62ddb304f36e9648f8ff8c6ec1ce9b5",
+      "bytes": 835584,
+      "content_type": "application/msword"
+    }
+  ]
+}

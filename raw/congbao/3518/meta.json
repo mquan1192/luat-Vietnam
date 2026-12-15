@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3518",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2013-tt-btc-3518.htm",
+  "fetched_at": "2026-12-14T13:31:04.690119191Z",
+  "page_sha256": "156f3cca01c4b1ce417a11bb4f1731807543a1b019e5ea4e8283ce0c57adfd0e",
+  "attrs": {
+    "Công báo": "171 + 172",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/03/2013",
+    "Ngày hiệu lực": "25/04/2013",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "26/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn giải ngân và cơ chế tài chính đối với nguồn vốn tín dụng và viện trợ của Chính phủ Liên bang Nga cho Dự án Xây dựng nhà máy Điện hạt nhân Ninh Thuận 1."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/171-172-3504.htm",
+  "cong_bao_title": "Công báo số 171 + 172 ngày 2013-03-26",
+  "files": [
+    {
+      "name": "2013_171 + 172-26_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRtwvgBsKEf0yr1dQXqSTVC-wLXj7ifo7GpsVQNyvu2AfXidDIbO7XaHzVNqXaYEEC&file_name=2013_171+%2b+172-26_2013_TT-BTC.pdf",
+      "path": "raw/congbao/3518/2013_171---172-26_2013_TT-BTC.pdf",
+      "sha256": "a9514eab8501cf321c360a8ba79c214db4bac1f44cc3701f5f11f4b7113278f8",
+      "bytes": 253529,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

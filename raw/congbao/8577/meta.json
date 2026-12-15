@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8577",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-43-2012-qd-ttg-8577.htm",
+  "fetched_at": "2026-12-14T09:02:43.678590892Z",
+  "page_sha256": "ac0874349b967a02025320c920b97aa476d5aaa7387160bab59cfd4a9b4d0b1d",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "12/10/2012",
+    "Ngày hiệu lực": "01/12/2012",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "43/2012/QĐ-TTg",
+    "Trích yếu": "về việc sửa đổi tên gọi và sửa đổi, bổ sung Điều 1 của Quyết định số 234/2005/QĐ-TTg ngày 26 tháng 9 năm 2005 của Thủ tướng Chính phủ về chế độ đặc thù đối với công nhân, nhân viên, viên chức một số ngành, nghề trong công ty nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-16946.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2012-10-25",
+  "files": [
+    {
+      "name": "2012_635 + 636-43_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRg8JWx3i1rEY6JvOCmpf31uad8CsnYk4YPVcCNDk-gJYwqKJvtjlaINOv7ifWGlDk5rbAWqEdYL-DbUSmu3v0Tg~~&file_name=2012_635+%2b+636-43_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/8577/2012_635---636-43_2012_QĐ-TTg.pdf",
+      "sha256": "e05679ce18235d7ea36818c425cf9ef94a6829f0592c409648963058cd10fcff",
+      "bytes": 249533,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

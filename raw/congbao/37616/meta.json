@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37616",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2022-tt-bgddt-37616.htm",
+  "fetched_at": "2026-12-14T06:13:25.037437428Z",
+  "page_sha256": "ea086a08328dd2d2060aab3d94705d1be1a46da7dfe20a7b9fcb7d3c47128d8b",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/07/2022",
+    "Ngày hiệu lực": "10/09/2022",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "11/2022/TT-BGDĐT",
+    "Trích yếu": "quy định về liên kết tổ chức thi cấp chứng chỉ năng lực ngoại ngữ của nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-37614.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2022-08-06",
+  "files": [
+    {
+      "name": "2022_651 + 652_11-2022-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWL-9zBx2CS6G8pJthv9bTcAfZo5yWeA5dzW4_p5AGYD5rQNviT42WETwJR4D5YiqYoPDfNVUTi5uMLU-Dm1Qgg~~&file_name=2022_651+%2b+652_11-2022-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_651 + 652_11-2022-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWL-9zBx2CS6G8pJthv9bTSjdm6-IoiKeV1z3r8VPh5CE0k6X9DXcWJoSzB2--Wkn-C-aBJVPcaFwvEW0hV6z6A~~&file_name=2022_651+%2b+652_11-2022-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/37616/2022_651---652_11-2022-TT-BGDĐT.doc",
+      "sha256": "943afd32e168ee7b9e6b0456ec87ef72d3c07ee6d71d5a62bf2aae58d2eba310",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

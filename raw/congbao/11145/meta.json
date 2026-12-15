@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11145",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2011-tt-btnmt-11145.htm",
+  "fetched_at": "2026-12-14T14:08:06.861256090Z",
+  "page_sha256": "ddfe27c8434a4c09c8c199ed096a2930753d77cdd911d5fc38b3f3d8faf40f6c",
+  "attrs": {
+    "Công báo": "379 + 380",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/06/2011",
+    "Ngày hiệu lực": "01/08/2011",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "17/2011/TT-BTNMT",
+    "Trích yếu": "quy định về Quy trình kỹ thuật thành lập bản đồ môi trường (không khí, nước mặt lục địa, nước biển)."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/379-380-11137.htm",
+  "cong_bao_title": "Công báo số 379 + 380 ngày 2011-06-26",
+  "files": [
+    {
+      "name": "2011_379 + 380-17_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRBOBsHqeFiT0kTjqc1Ot-OMeQ6a3mSImSUKam6WWcbsIgG6PMuGjq2xBOKTmXi8x90DhQVhncd8xGf8xAK_Tb5w~~&file_name=2011_379+%2b+380-17_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/11145/2011_379---380-17_2011_TT-BTNMT.pdf",
+      "sha256": "3eb28926c5c23576f63751b0909dd53cdc4a566432733c308b23e707926471da",
+      "bytes": 362121,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

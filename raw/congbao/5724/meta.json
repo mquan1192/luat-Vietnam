@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5724",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-77-2013-tt-btc-5724.htm",
+  "fetched_at": "2026-12-14T12:51:48.380917503Z",
+  "page_sha256": "ca218760470c8e482da45967f91d98f0e4d7ed43afb2f82cdc056c4e1b319d4b",
+  "attrs": {
+    "Công báo": "335 + 336",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/06/2013",
+    "Ngày hiệu lực": "04/06/2013",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "77/2013/TT-BTC",
+    "Trích yếu": "về việc quy định lãi suất cho vay tín dụng đầu tư, tín dụng xuất khẩu của Nhà nước và mức chênh lệch lãi suất được tính hỗ trợ sau đầu tư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/335-336-5721.htm",
+  "cong_bao_title": "Công báo số 335 + 336 ngày 2013-06-18",
+  "files": [
+    {
+      "name": "2013_335 + 336-77_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRFzeevc1w1jHobnD4C7LHDT2Av-VWSBqpJGPkc4dR75I18qKu0bBpCkY5zne3MddX&file_name=2013_335+%2b+336-77_2013_TT-BTC.pdf",
+      "path": "raw/congbao/5724/2013_335---336-77_2013_TT-BTC.pdf",
+      "sha256": "445e11d89f774574ba4e0e91dc24fab23d02604445e08229984338ae15cf97a7",
+      "bytes": 316323,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

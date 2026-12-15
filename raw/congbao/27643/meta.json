@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27643",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2018-tt-nhnn-27643.htm",
+  "fetched_at": "2026-12-14T07:46:57.687981434Z",
+  "page_sha256": "45f026199ef077bec7d61c77063930f504f0f5bb54b26dfca46ba296dbdfd820",
+  "attrs": {
+    "Công báo": "1063 + 1064",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/11/2018",
+    "Ngày hiệu lực": "31/12/2018",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "26/2018/TT-NHNN",
+    "Trích yếu": "quy định về điều tra thống kê tiền tệ, ngân hàng và ngoại hối ngoài Chương trình điều tra thống kê quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1063-1064-27640.htm",
+  "cong_bao_title": "Công báo số 1063 + 1064 ngày 2018-11-28",
+  "files": [
+    {
+      "name": "2018_1063 + 1064_26-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZKsJzmJX5LJGaIab3x7vd8LJoBpRitLJRfrqRq0Nbggwe3zATPNNcftEqbVut8H5arX1Xo87GKaV0yNXNRrL_A~~&file_name=2018_1063+%2b+1064_26-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2018_1063 + 1064_26-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRZKsJzmJX5LJGaIab3x7vd8FFWTLmZMWLdxwsxy079srH_HaajfDx8_vKSWiuWg8eCsDaCZRW6cZtHwVtc6yRyQ~~&file_name=2018_1063+%2b+1064_26-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27643/2018_1063---1064_26-2018-TT-NHNN.doc",
+      "sha256": "47fb18125e77037d7fc37fc40c0b2d6d7da55b8a11c19be1c969d8312985ed0a",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

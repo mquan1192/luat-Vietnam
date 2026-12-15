@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "1524",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2012-tt-bgtvt-1524.htm",
+  "fetched_at": "2026-12-14T13:35:36.023255689Z",
+  "page_sha256": "65933baab1e8d9653608c0991f7c5b400ea1a1fa5a2aebc8c8a9fba537ab0b7e",
+  "attrs": {
+    "Công báo": "61 + 62 , 63 + 64",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2012",
+    "Ngày hiệu lực": "01/03/2013",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "58/2012/TT-BGTVT",
+    "Trích yếu": "ban hành định mức vật tư cho một chu kỳ bảo trì kết cấu hạ tầng đường sắt quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/61-62-1521.htm",
+  "cong_bao_title": "Công báo số 61 + 62 ngày 2013-01-29",
+  "files": [
+    {
+      "name": "2013_61 + 62-58_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8ft6sgZR6JW1levUh5qZ36jPRC8laMTEPGL7VH3hI1QlZJEz3BBO1YK02ts_yuq_&file_name=2013_61+%2b+62-58_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/1524/2013_61---62-58_2012_TT-BGTVT.pdf",
+      "sha256": "81d9179651da69130b221a60e21c1c2ff1e285c04e1df45025b43e186abeb282",
+      "bytes": 1751549,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_63 + 64-58_2012_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRAKx3tm2ADBiFNSzSV3l6hbCmvFpMKii6TyZDK4jKQ2RheIHqXt88nh61B5N6O7Oe&file_name=2013_63+%2b+64-58_2012_TT-BGTVT.pdf",
+      "path": "raw/congbao/1524/2013_63---64-58_2012_TT-BGTVT.pdf",
+      "sha256": "5cd7a0a229f9f1711080f066e28d01cb7905873c323228924dfb37575d2f4f06",
+      "bytes": 2193940,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

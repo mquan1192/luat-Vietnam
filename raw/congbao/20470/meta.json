@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20470",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2016-tt-byt-20470.htm",
+  "fetched_at": "2026-12-14T09:44:10.145496320Z",
+  "page_sha256": "0d922fa6ab5529f328148c0c2514c05ac4f82614cd6d03dcf71ff20d92fdb981",
+  "attrs": {
+    "Công báo": "819 + 820",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/06/2016",
+    "Ngày hiệu lực": "15/08/2016",
+    "Người ký": "NGUYỄN THANH LONG",
+    "Số, ký hiệu": "17/2016/TT-BYT",
+    "Trích yếu": "quy định việc thu hồi và xử lý thực phẩm không bảo đảm an toàn thuộc thẩm quyền quản lý của Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/819-820-20465.htm",
+  "cong_bao_title": "Công báo số 819 + 820 ngày 2016-08-04",
+  "files": [
+    {
+      "name": "17_2016_TT-BYT(15021).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGPaGLNNuUXIZBuwMY2xmvlOWeDTPfThloCh0DrfZFp7LUkBrr4ZFMKeAftC0TiKe&file_name=17_2016_TT-BYT(15021).pdf",
+      "path": "raw/congbao/20470/17_2016_TT-BYT-15021-.pdf",
+      "sha256": "1166b96b93e3362cc0fbe82cb839247fde69d3598f4279933a9bbf7dc8b13e84",
+      "bytes": 388204,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

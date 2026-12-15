@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-09-09
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-156-vbhn-vpqh-46221.htm
 fetched_at: 2026-12-13T05:43:07.573817128+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 156/VBHN-VPQH: hợp nhất Luật Chất lượng sản phẩm, hàng hóa.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:43:07.573817128+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN TẤN DŨNG - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Chất lượng sản phẩm, hàng hóa. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30500",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-87-2019-tt-btc-30500.htm",
+  "fetched_at": "2026-12-14T07:18:52.812235574Z",
+  "page_sha256": "f895adf182f9f5e94613ad2676fc03cec16265c6958e3cf7f6c9ce272826c00b",
+  "attrs": {
+    "Công báo": "95 + 96",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/12/2019",
+    "Ngày hiệu lực": "01/02/2020",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "87/2019/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện xử phạt vi phạm hành chính trong lĩnh vực kho bạc nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/95-96-30499.htm",
+  "cong_bao_title": "Công báo số 95 + 96 ngày 2020-01-25",
+  "files": [
+    {
+      "name": "2020_95 + 96_87-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2Q0KB3DBwhq8hdER-_Kn5aLBu_N_U8ihgIA4NLsI2ik21xJZHQIWFJXol2BpkvnLxGSrgeh6UVj0GxXzEENl6g~~&file_name=2020_95+%2b+96_87-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_95 + 96_87-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2Q0KB3DBwhq8hdER-_Kn5aYTI8JSxivzUaW3c-O5pwYLutXvkfx40tt8bbHBKxHssJ9mc9JZzE9_O2G1Lr4G1Q~~&file_name=2020_95+%2b+96_87-2019-TT-BTC.doc",
+      "path": "raw/congbao/30500/2020_95---96_87-2019-TT-BTC.doc",
+      "sha256": "dda794bad9ed892679a8775a4ed99e198375552881252486ef61156840fda50e",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

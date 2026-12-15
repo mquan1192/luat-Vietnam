@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14723",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2014-tt-nhnn-14723.htm",
+  "fetched_at": "2026-12-14T09:00:18.962575853Z",
+  "page_sha256": "561d6cda4326b6f3e4b8f9f8b4a5ebe3e70d35f3f2934f5df667903e26118b39",
+  "attrs": {
+    "Công báo": "995 + 996",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/11/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "NGUYỄN PHƯỚC THANH",
+    "Số, ký hiệu": "30/2014/TT-NHNN",
+    "Trích yếu": "quy định về ủy thác và nhận ủy thác của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/995-996-14713.htm",
+  "cong_bao_title": "Công báo số 995 + 996 ngày 2014-11-22",
+  "files": [
+    {
+      "name": "2014_995 + 996-30_2014_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREB2dF-7BpJMk7UiMYE-vWhkxC_9YKaRyRq-d0CYtBrnkLJriuhtZKpin24ywdfcwIjdQHJ0Dtmla1_7bwD9yfQ~~&file_name=2014_995+%2b+996-30_2014_TT-NHNN.pdf",
+      "path": "raw/congbao/14723/2014_995---996-30_2014_TT-NHNN.pdf",
+      "sha256": "e39c065c93aadb30fb250d3576e94c5b1c95c0819e2c8fa76c80a90e949497fa",
+      "bytes": 376668,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

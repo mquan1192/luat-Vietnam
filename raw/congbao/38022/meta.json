@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38022",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2022-tt-btc-38022.htm",
+  "fetched_at": "2026-12-14T06:06:29.330572113Z",
+  "page_sha256": "bdf1c359dc55f495e5c510ec042643f53c13007656d7eabe094714f01e795b81",
+  "attrs": {
+    "Công báo": "777 + 778",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "29/09/2022",
+    "Ngày hiệu lực": "01/10/2022",
+    "Người ký": "Võ Thành Hưng",
+    "Số, ký hiệu": "59/2022/TT-BTC",
+    "Trích yếu": "quy định mức thu một số khoản phí, lệ phí nhằm hỗ trợ khó khăn cho hoạt động kinh doanh vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/777-778-38020.htm",
+  "cong_bao_title": "Công báo số 777 + 778 ngày 2022-10-17",
+  "files": [
+    {
+      "name": "2022_777 + 778_59-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLJdNDMPM_YF73grgBau9gOMFnWnyrBDa2tn8_mgK_Apf-jQmG4HMMjP36-Et938LbXxj21OqRJfY3xwuQaG49A~~&file_name=2022_777+%2b+778_59-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_777 + 778_59-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRLJdNDMPM_YF73grgBau9gCz6RZreZJbU2vMoSLX9JJjbTE5iYAMMbi9UNgoQHGnMC67S4erV5vT3fiMaR63bSg~~&file_name=2022_777+%2b+778_59-2022-TT-BTC.doc",
+      "path": "raw/congbao/38022/2022_777---778_59-2022-TT-BTC.doc",
+      "sha256": "fb86361d4ee4b48ab4919d3924ebb405ed0010a57a94fc2273be7f255d740787",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

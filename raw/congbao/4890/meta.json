@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4890",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2014-tt-bct-4890.htm",
+  "fetched_at": "2026-12-14T11:41:31.717733679Z",
+  "page_sha256": "3326ae2e046d51eabc2fe852e264ac16d2afbca5fce8071c30c18fb9272d4998",
+  "attrs": {
+    "Công báo": "949 + 950",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/10/2014",
+    "Ngày hiệu lực": "18/11/2014",
+    "Người ký": "CAO QUỐC HƯNG",
+    "Số, ký hiệu": "30/2014/TT-BCT",
+    "Trích yếu": "quy định vận hành thị trường phát điện cạnh tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/949-950-14307.htm",
+  "cong_bao_title": "Công báo số 949 + 950 ngày 2014-10-24",
+  "files": [
+    {
+      "name": "2014_949 + 950-30_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuc6Vpnv-splcXHLX8_vzlvtOMHYM2coNC1Bw6rbAkkFRppQoERaRxNY3TC1EDJB5&file_name=2014_949+%2b+950-30_2014_TT-BCT.pdf",
+      "path": "raw/congbao/4890/2014_949---950-30_2014_TT-BCT.pdf",
+      "sha256": "00debb08dba2fe0b98c3effa23499b6743bfe6b77d004d590ade876749910f5c",
+      "bytes": 1093986,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

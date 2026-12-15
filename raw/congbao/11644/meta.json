@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11644",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-50-2011-tt-bca-11644.htm",
+  "fetched_at": "2026-12-14T14:06:15.888848995Z",
+  "page_sha256": "c31544249293f156cd8fae106a33f9cc9ce1db01dc7e89cd9fd0cead9ef781ba",
+  "attrs": {
+    "Công báo": "425 + 426",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/07/2011",
+    "Ngày hiệu lực": "11/09/2011",
+    "Người ký": "ĐẠI TƯỚNG LÊ HỒNG ANH",
+    "Số, ký hiệu": "50/2011/TT-BCA",
+    "Trích yếu": "quy định tiếp công dân đến khiếu nại, tố cáo, kiến nghị, phản ánh trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/425-426-11641.htm",
+  "cong_bao_title": "Công báo số 425 + 426 ngày 2011-07-28",
+  "files": [
+    {
+      "name": "2011_425 + 426-50_2011_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC5TGmaoJyuxB99rolvZzGLx6qsvtW5xiEiJPDo0Wp-6r_rz40uWw1rzsenM3nYRd&file_name=2011_425+%2b+426-50_2011_TT-BCA.pdf",
+      "path": "raw/congbao/11644/2011_425---426-50_2011_TT-BCA.pdf",
+      "sha256": "144bf7534ee1a4f8c3ae82fc0c7ee4b34b3270f329861c45d74283d03cb98bf8",
+      "bytes": 357083,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

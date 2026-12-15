@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27994",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2018-tt-nhnn-27994.htm",
+  "fetched_at": "2026-12-14T07:39:51.660621968Z",
+  "page_sha256": "ae10e73676c410ce783d48b42c91a0b6c5e3dc25557c2971079897c4fd5a23ca",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2018",
+    "Ngày hiệu lực": "18/02/2019",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "43/2018/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 16/2010/TT-NHNN ngày 25 tháng 6 năm 2010 của Thống đốc Ngân hàng Nhà nước Việt Nam hướng dẫn thi hành Nghị định số 10/2010/NĐ-CP ngày 12 tháng 02 năm 2010 của Chính phủ về hoạt động thông tin tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-27989.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2019-01-09",
+  "files": [
+    {
+      "name": "2019_33 + 34_43-2018-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfToRSnNH04L-RuY89eH3opODQH_brWo_EOhmWEbLyVYLNHomrOX09K7S1DwXivB8rVhVVAlH6qoEKI8PIqoaNw~~&file_name=2019_33+%2b+34_43-2018-TT-NHNN.pdf"
+    },
+    {
+      "name": "2019_33 + 34_43-2018-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfToRSnNH04L-RuY89eH3on6qoB-vzOkwC9NQHWcgqn6NDj3abm-BL1514bibqLzKyBI3R6DCneom8nnxLGUm8g~~&file_name=2019_33+%2b+34_43-2018-TT-NHNN.doc",
+      "path": "raw/congbao/27994/2019_33---34_43-2018-TT-NHNN.doc",
+      "sha256": "03839e6cf33e0c29ffa9da55ac111a0c087f538eeb08241b3af633876b6809c8",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

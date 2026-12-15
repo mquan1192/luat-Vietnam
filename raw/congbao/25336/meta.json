@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "25336",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2017-tt-bkhdt-25336.htm",
+  "fetched_at": "2026-12-14T08:27:06.866904690Z",
+  "page_sha256": "e0d563bf20898ef1b5546c26b0d0f76c2aa0431b0ecd1e63df64235d553d2fd1",
+  "attrs": {
+    "Công báo": "1065 + 1066",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2017",
+    "Ngày hiệu lực": "15/01/2018",
+    "Người ký": "NGUYỄN CHÍ DŨNG",
+    "Số, ký hiệu": "05/2017/TT-BKHĐT",
+    "Trích yếu": "ban hành hệ thống chỉ tiêu thống kê ngành Kế hoạch, Đầu tư và Thống kê."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1065-1066-25335.htm",
+  "cong_bao_title": "Công báo số 1065 + 1066 ngày 2017-12-31",
+  "files": [
+    {
+      "name": "2017_1065 + 1066_05-2017-TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8N4eUzy4-FXRrWEorf4GALFCwNbT5fifoK8PTU6fLYyhlGX6a1ZjaIXRLumZIjtEMQ-bskQLtD7Lr0y4ieY48Q~~&file_name=2017_1065+%2b+1066_05-2017-TT-BKH%c4%90T.pdf"
+    },
+    {
+      "name": "2017_1065 + 1066_05-2017-TT-BKHĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8N4eUzy4-FXRrWEorf4GAHUM7uhfDdG6PCyhOm0H1MRGslb118ae_kJZ-cz6-KD7uJzHDw26OhjckLsjofq7tw~~&file_name=2017_1065+%2b+1066_05-2017-TT-BKH%c4%90T.doc",
+      "path": "raw/congbao/25336/2017_1065---1066_05-2017-TT-BKHĐT.doc",
+      "sha256": "84673328b5eabde672fdf6d6893fae45584976ce11e5fe9d5533c9a1a567026e",
+      "bytes": 1256448,
+      "content_type": "application/msword"
+    }
+  ]
+}

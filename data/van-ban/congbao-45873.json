@@ -77,5 +77,27 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Giáo dục, khoa học, thông tin"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "09/2022/QH15",
+      "id": "congbao-38288"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "42/2009/QH12",
+      "id": "vanban-92521"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "63/2023/NĐ-CP",
+      "id": "congbao-40014"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

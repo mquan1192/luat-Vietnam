@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3890",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2010-tt-bct-3890.htm",
+  "fetched_at": "2026-12-14T14:40:03.035487438Z",
+  "page_sha256": "ea22281c652272906efdb6d74a9d344f655d446dbe9bade5a7543bbd464c53c6",
+  "attrs": {
+    "Công báo": "609 + 610",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/10/2010",
+    "Ngày hiệu lực": "26/11/2010",
+    "Người ký": "LÊ DƯƠNG QUANG",
+    "Số, ký hiệu": "34/2010/TT-BCT",
+    "Trích yếu": "quy định về quản lý an toàn đập của công trình thủy điện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/609-610-3879.htm",
+  "cong_bao_title": "Công báo số 609 + 610 ngày 2010-10-28",
+  "files": [
+    {
+      "name": "2010_609 + 610-34_2010_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWGOyz8w8vG2RfRdxr8ohohx3qeRTnqi0LN8cIkX_5EJV77yazY0hq0OIdcw5STEB&file_name=2010_609+%2b+610-34_2010_TT-BCT.pdf",
+      "path": "raw/congbao/3890/2010_609---610-34_2010_TT-BCT.pdf",
+      "sha256": "39d2ee07d18cd3d8fe1ec4bedef9afb5edec07ccbf2ecc7ac0aec264eed89f2a",
+      "bytes": 353012,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

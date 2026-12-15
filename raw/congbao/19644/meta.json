@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "19644",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2016-tt-bldtbxh-19644.htm",
+  "fetched_at": "2026-12-14T11:30:06.058243540Z",
+  "page_sha256": "90918068e1d40e81d36d84c9305f93b25293f6ef3c0b143fc298ee37c3a60734",
+  "attrs": {
+    "Công báo": "347 + 348",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/04/2016",
+    "Ngày hiệu lực": "15/06/2016",
+    "Người ký": "NGUYỄN TRỌNG ĐÀM",
+    "Số, ký hiệu": "04/2016/TT-BLĐTBXH",
+    "Trích yếu": "ban hành Khung chương trình đào tạo về tư vấn điều trị nghiện ma túy."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/347-348-19642.htm",
+  "cong_bao_title": "Công báo số 347 + 348 ngày 2016-05-23",
+  "files": [
+    {
+      "name": "04_2016_TT-BLĐTBXH(14153).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvZLNn2RV8w3y50EDmD45c2rrIzeAP9y9Nf003DGat4ZlI3WBXjqPWjLpdmKN7Jk0&file_name=04_2016_TT-BL%c4%90TBXH(14153).pdf",
+      "path": "raw/congbao/19644/04_2016_TT-BLĐTBXH-14153-.pdf",
+      "sha256": "c125f980a47a3cdc0b5e2463093fe73fc95e0e5d993db601d4dc76e5162eb949",
+      "bytes": 765645,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

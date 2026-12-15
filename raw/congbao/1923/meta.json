@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1923",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2010-tt-bgddt-1923.htm",
+  "fetched_at": "2026-12-14T11:45:16.674984Z",
+  "page_sha256": "f070ff455c96bcfee4b313d439e205410b7beb49933e63b4403946fdd2a2afce",
+  "attrs": {
+    "Công báo": "499 + 500",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "02/08/2010",
+    "Ngày hiệu lực": "17/09/2010",
+    "Người ký": "NGUYỄN THỊ NGHĨA",
+    "Số, ký hiệu": "24/2010/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy chế tổ chức và hoạt động của trường phổ thông dân tộc bán trú."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/499-500-1921.htm",
+  "cong_bao_title": "Công báo số 499 + 500 ngày 2010-08-21",
+  "files": [
+    {
+      "name": "2010_499 + 500-24_2010_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrre32WZ-hOMIhRe85xil93dCN_1lH0SQKFtSthZgw14pY_6ZKmbGN7vVOE5Z42cV&file_name=2010_499+%2b+500-24_2010_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/1923/2010_499---500-24_2010_TT-BGDĐT.pdf",
+      "sha256": "6c43ad8fcb441f7414f97053b3226f23b390b1afc9ce8e9df0fec9ebb8155317",
+      "bytes": 338085,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

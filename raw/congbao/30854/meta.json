@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30854",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2020-tt-btc-30854.htm",
+  "fetched_at": "2026-12-14T07:10:57.246992053Z",
+  "page_sha256": "3d1c1f7073e98f6cd1a50c8a2b12338c03a1afc89d1a49423a363423c951a230",
+  "attrs": {
+    "Công báo": "281 + 282",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/02/2020",
+    "Ngày hiệu lực": "20/03/2020",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "07/2020/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý tài chính, tài sản đối với Cơ quan Việt Nam ở nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/281-282-30853.htm",
+  "cong_bao_title": "Công báo số 281 + 282 ngày 2020-03-16",
+  "files": [
+    {
+      "name": "2020_281 + 282_07-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7E49l95s3WAklYnPSB6qdmok2yiEUOd1lf2kzAE2cMALaRQIWRZ2_fklq_3wHdwOQD1r6K3Aj1wGLaQbwWiAsA~~&file_name=2020_281+%2b+282_07-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_281 + 282_07-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR7E49l95s3WAklYnPSB6qdkml2NeUXTxg2V5fRS2EKDwsvFATC4fOcfcJy8hXdu-PrL27BRtSj1CbU_ZAgAe_KA~~&file_name=2020_281+%2b+282_07-2020-TT-BTC.doc",
+      "path": "raw/congbao/30854/2020_281---282_07-2020-TT-BTC.doc",
+      "sha256": "208e84fa43a9069e00fe158bdfa74e9ebbeafdecf5d56f619ce5ee5bf9b5632b",
+      "bytes": 2146304,
+      "content_type": "application/msword"
+    }
+  ]
+}

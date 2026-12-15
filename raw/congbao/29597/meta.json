@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29597",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2019-tt-btnmt-29597.htm",
+  "fetched_at": "2026-12-14T07:27:16.971305788Z",
+  "page_sha256": "ecc6f92a98ff6c57a9808fde536ed9980d748081e7f763a6b2719b9ac29aa5f0",
+  "attrs": {
+    "Công báo": "737 + 738",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/08/2019",
+    "Ngày hiệu lực": "01/10/2019",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "14/2019/TT-BTNMT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật đo đạc trực tiếp phục vụ thành lập bản đồ địa hình tỷ lệ 1:500, 1:1.000 và bản đồ địa hình quốc gia tỷ lệ 1:2.000, 1:5.000."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/737-738-29596.htm",
+  "cong_bao_title": "Công báo số 737 + 738 ngày 2019-09-07",
+  "files": [
+    {
+      "name": "2019_737 + 738_14-2019-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGbo_GID4kbZBSLehrMeKtjfMCP_tARkZq7fTxqVmG5uuz3LwUxpZy0kQ78Z04p4EvpPBzbFNVcKIVS4yTrL11Q~~&file_name=2019_737+%2b+738_14-2019-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2019_737 + 738_14-2019-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGbo_GID4kbZBSLehrMeKth7D_6_VHIstVyIShLpqMQGJH8tCafwBwN3jGU6FKnGubrVHulIFo2FE8AkIBi5VPw~~&file_name=2019_737+%2b+738_14-2019-TT-BTNMT.doc",
+      "path": "raw/congbao/29597/2019_737---738_14-2019-TT-BTNMT.doc",
+      "sha256": "2b2179cb851e299991d22a558c94fdb203235a4cae1781645c55b4b30b2b8c22",
+      "bytes": 2162688,
+      "content_type": "application/msword"
+    }
+  ]
+}

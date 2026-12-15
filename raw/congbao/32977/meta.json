@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "32977",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2020-tt-btttt-32977.htm",
+  "fetched_at": "2026-12-14T06:45:19.686179982Z",
+  "page_sha256": "f5578fb012d63fd38616fff9d68563ee2a82d8a34fc1e4347c8ad856f020fe7b",
+  "attrs": {
+    "Công báo": "109 + 110 , 111 + 112",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2020",
+    "Ngày hiệu lực": "15/02/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "42/2020/TT-BTTTT",
+    "Trích yếu": "ban hành Định mức kinh tế - kỹ thuật hoạt động xuất bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-32975.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2021-01-23",
+  "files": [
+    {
+      "name": "2021_109 + 110_42-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP0Mg6uIDD8CA048BBRFK4mfvYRYR86f-gzESLGrhvXYfMVboaIzzvb0_iaVUVLvRfFRMLbqqcFJGR2pLZSAGSw~~&file_name=2021_109+%2b+110_42-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_109 + 110_42-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP0Mg6uIDD8CA048BBRFK4tj8XQZQRsNgwd7sWBs0MUMPgY0wHeE4xKxRexsUfzzGeBM2BsuY_jkRTim2fX-8Aw~~&file_name=2021_109+%2b+110_42-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32977/2021_109---110_42-2020-TT-BTTTT.doc",
+      "sha256": "fe7473da459b7f1816b9c84bf65142ad2853d6e691d3e7c4ea62051b0b9c5053",
+      "bytes": 1622016,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2021_111 + 112_42-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP0Mg6uIDD8CA048BBRFK4hUodmW8jMTp1NHjTupFNVUsiESjUEECqgOgGAcxG5D525Oe107F7ipFlcsEtFskqw~~&file_name=2021_111+%2b+112_42-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2021_111 + 112_42-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRP0Mg6uIDD8CA048BBRFK4jnnmy19QTU0qzhdm5oegjRJf5k6FeWxq96Y5cgmj9YZj3fNHktGyxTjk_3sBIGReQ~~&file_name=2021_111+%2b+112_42-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32977/2021_111---112_42-2020-TT-BTTTT.doc",
+      "sha256": "df7d9bc54c608ba49d79bc1cf2a5eb004896e3a0b391b0ebd0c14fc538c2b7cb",
+      "bytes": 1277952,
+      "content_type": "application/msword"
+    }
+  ]
+}

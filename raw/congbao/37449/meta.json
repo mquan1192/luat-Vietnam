@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37449",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2022-tt-btc-37449.htm",
+  "fetched_at": "2026-12-14T06:15:36.308520413Z",
+  "page_sha256": "9753b493764d3121ee9f4e1889ffc28099c019775a2f1d5802a244dc5ca10bb7",
+  "attrs": {
+    "Công báo": "557 + 558",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2022",
+    "Ngày hiệu lực": "30/07/2022",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "35/2022/TT-BTC",
+    "Trích yếu": "quy định chế độ quản lý, tính hao mòn tài sản kết cấu hạ tầng giao thông đường bộ là tài sản cố định."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/557-558-37448.htm",
+  "cong_bao_title": "Công báo số 557 + 558 ngày 2022-07-08",
+  "files": [
+    {
+      "name": "2022_557 + 558_35-2022-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWGxqTzcyntWa5e-IdTGCdP0OohvL-lOUqs-8bzSV4beQH7rTPCMqlYLPm9hm6cHvb93YkJVbVOfXjTTymnNAvg~~&file_name=2022_557+%2b+558_35-2022-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_557 + 558_35-2022-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWGxqTzcyntWa5e-IdTGCdBEQBgjfz1WisUiCOZGP9sNbJ6M0xBhP3dEipUeUqEuHBjosHkR3Jp0lU4r6DPUc9g~~&file_name=2022_557+%2b+558_35-2022-TT-BTC.doc",
+      "path": "raw/congbao/37449/2022_557---558_35-2022-TT-BTC.doc",
+      "sha256": "8259d66ebb3cc7fa9d75781753a46521261fca659eaccdfc40400ea92a8c4c99",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6204",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2015-tt-btp-6204.htm",
+  "fetched_at": "2026-12-14T12:31:01.203522674Z",
+  "page_sha256": "053ab72de8444493f096e46986c9d6b2c53e72fcb66f4143e21f589f4f560ba8",
+  "attrs": {
+    "Công báo": "243 + 244",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/01/2015",
+    "Ngày hiệu lực": "05/03/2015",
+    "Người ký": "NGUYỄN THÚY HIỀN",
+    "Số, ký hiệu": "02/2015/TT-BTP",
+    "Trích yếu": "quy định một số mẫu giấy tờ về luật sư và hành nghề luật sư."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/243-244-6191.htm",
+  "cong_bao_title": "Công báo số 243 + 244 ngày 2015-02-16",
+  "files": [
+    {
+      "name": "2015_243 + 244-02_2015_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy94DftQnp7PgYMFpHk4qIoMuV2wexUK51z2VOBuAOIYfdu9xma4xvEgHrwuy8PWu&file_name=2015_243+%2b+244-02_2015_TT-BTP.pdf",
+      "path": "raw/congbao/6204/2015_243---244-02_2015_TT-BTP.pdf",
+      "sha256": "dfb7de23eebf7d14a4cf1bc1f1a58ce1022f98d40e8bbb9679244e886060bc1f",
+      "bytes": 500852,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31041",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2020-tt-btc-31041.htm",
+  "fetched_at": "2026-12-14T07:09:16.756041033Z",
+  "page_sha256": "4d8fa06262e06d2a4b5786a20c985c64246a2cb33c64a1094ccbba5508a2a89a",
+  "attrs": {
+    "Công báo": "351 + 352",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/03/2020",
+    "Ngày hiệu lực": "07/05/2020",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "15/2020/TT-BTC",
+    "Trích yếu": "hướng dẫn việc in, phát hành, quản lý và sử dụng tem đối với rượu sản xuất để tiêu thụ trong nước và rượu nhập khẩu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/351-352-31037.htm",
+  "cong_bao_title": "Công báo số 351 + 352 ngày 2020-04-07",
+  "files": [
+    {
+      "name": "2020_351 + 352_15-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj5fps93j-9sl5fw8MBGEh_Yoyfs4KuOQ3auVBzz9ugWtYWu1-l81z-2e4lHG1-Tfr_OTs89lLQjh7mFijIjXog~~&file_name=2020_351+%2b+352_15-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2020_351 + 352_15-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj5fps93j-9sl5fw8MBGEh2-Zq9KXoX154VFGCA04fgkEw1g-S6A27n5nHBpkeT01uVx0XcjqyUiUCWt0TfmZmA~~&file_name=2020_351+%2b+352_15-2020-TT-BTC.doc",
+      "path": "raw/congbao/31041/2020_351---352_15-2020-TT-BTC.doc",
+      "sha256": "b9058bd41a39be46bebb58302be3462844c015c7bfd8c5a2ad7e33939716b3e2",
+      "bytes": 2572288,
+      "content_type": "application/msword"
+    }
+  ]
+}

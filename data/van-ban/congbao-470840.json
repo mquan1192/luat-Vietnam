@@ -137,5 +137,22 @@
         "|  | TM. CHÍNH PHỦ KT. THỦ TƯỚNG PHÓ THỦ TƯỚNG Nguyễn Văn Thắng |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "232/2025/NĐ-CP",
+      "id": "congbao-46028"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "24/2012/NĐ-CP",
+      "id": "congbao-754"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10946",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2013-tt-bgtvt-10946.htm",
+  "fetched_at": "2026-12-14T13:11:33.142763Z",
+  "page_sha256": "3dab10764e7212ef27495c9c8ae1a9f20debc2bc538cf446407826bd66e71c42",
+  "attrs": {
+    "Công báo": "993 + 994",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/12/2013",
+    "Ngày hiệu lực": "01/03/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "48/2013/TT-BGTVT",
+    "Trích yếu": "ban hành Quy chuẩn kỹ thuật quốc gia về quản lý an toàn và ngăn ngừa ô nhiễm trong khai thác tàu biển."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/993-994-10945.htm",
+  "cong_bao_title": "Công báo số 993 + 994 ngày 2013-12-27",
+  "files": [
+    {
+      "name": "2013_993 + 994-48_2013_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpqf3z_fWaowYI_6__pgGNPnC_-_RXKOPmLrgPoUtH8YTZVla5p3cDZebXILATdSsXQeBfV48I24O-a1V5yq0TQ~~&file_name=2013_993+%2b+994-48_2013_TT-BGTVT.pdf",
+      "path": "raw/congbao/10946/2013_993---994-48_2013_TT-BGTVT.pdf",
+      "sha256": "d046b96595760f5f4d3a15d082a7d748be019900aa0d2410a24658858838fe31",
+      "bytes": 592101,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

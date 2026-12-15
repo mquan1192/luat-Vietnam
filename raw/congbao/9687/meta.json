@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9687",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2014-tt-bgddt-9687.htm",
+  "fetched_at": "2026-12-14T13:00:44.728131806Z",
+  "page_sha256": "20c36c2a3423fce6903b3709e3f4596e8090f2c1c5bd371e3807e249e95f37db",
+  "attrs": {
+    "Công báo": "495 + 496",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/04/2014",
+    "Ngày hiệu lực": "02/06/2014",
+    "Người ký": "NGUYỄN VINH HIỂN",
+    "Số, ký hiệu": "12/2014/TT-BGDĐT",
+    "Trích yếu": "sửa đổi, bổ sung Điều 23 và Điều 24 Quy chế tổ chức và hoạt động của trường trung học phổ thông chuyên ban hành kèm theo Thông tư số 06/2012/TT-BGDĐT ngày 15 tháng 02 năm 2012 của Bộ trưởng Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/495-496-9681.htm",
+  "cong_bao_title": "Công báo số 495 + 496 ngày 2014-05-13",
+  "files": [
+    {
+      "name": "2014_495 + 496-12_2014_TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9DuuHNBJnmnxisL6vMaQgSObMuTz1Zo4h7oclw2NJ7sJrT5nnEFdlsB5eOjWTPfnPifpVod8ZY9EXdvB4DQDjg~~&file_name=2014_495+%2b+496-12_2014_TT-BGD%c4%90T.pdf",
+      "path": "raw/congbao/9687/2014_495---496-12_2014_TT-BGDĐT.pdf",
+      "sha256": "e591934c0dfe9225364a97eb0a848f615eb6b25d500ab53d761f98018c11469b",
+      "bytes": 288877,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40220",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-62-2023-tt-btc-40220.htm",
+  "fetched_at": "2026-12-14T05:47:09.410128095Z",
+  "page_sha256": "8a3979d10bb0675ea2233dc6e97f77256915de95bc5139e6e20929c09b1cfe97",
+  "attrs": {
+    "Công báo": "1067 + 1068",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "03/10/2023",
+    "Ngày hiệu lực": "18/11/2023",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "62/2023/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 25/2021/TT-BTC ngày 07 tháng 4 năm 2021 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực xuất cảnh, nhập cảnh, quá cảnh, cư trú tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1067-1068-40218.htm",
+  "cong_bao_title": "Công báo số 1067 + 1068 ngày 2023-10-21",
+  "files": [
+    {
+      "name": "2023_1067 + 1068_62-2023-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRATFoagQ4ggJuxmb-ddvQXRyq0U1zalSIbOqb_zUgT7nEDnwYJKUmRIKP2KynWtAUzWIoAuiJkVA_B07GS9URlw~~&file_name=2023_1067+%2b+1068_62-2023-TT-BTC.pdf"
+    },
+    {
+      "name": "2023_1067 + 1068_62-2023-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRATFoagQ4ggJuxmb-ddvQXSFQy-NFwj8aqJzx6A9gF8uNgqeKQZPAZOzF986Ny8DymB_PQz8lxOSNDfgHfxaypg~~&file_name=2023_1067+%2b+1068_62-2023-TT-BTC.doc",
+      "path": "raw/congbao/40220/2023_1067---1068_62-2023-TT-BTC.doc",
+      "sha256": "811d59e1cff3a9f0faaa7a8fb0c9b92b2c248e555d96e2cfa7ef2c64a534c2b5",
+      "bytes": 606208,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5888",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-77-2011-tt-bnnptnt-5888.htm",
+  "fetched_at": "2026-12-14T13:25:49.068242064Z",
+  "page_sha256": "98552b4054448f6aa8f879ab6cb71d9317d85169387de7a99ccba5aeb841cb02",
+  "attrs": {
+    "Công báo": "597 + 598",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/11/2011",
+    "Ngày hiệu lực": "19/12/2011",
+    "Người ký": "DIỆP KỈNH TẦN",
+    "Số, ký hiệu": "77/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành Danh mục bổ sung thuốc thú y, vắc xin, chế phẩm sinh học, vi sinh vật, hóa chất dùng trong thú y được phép lưu hành tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/597-598-13330.htm",
+  "cong_bao_title": "Công báo số 597 + 598 ngày 2011-11-24",
+  "files": [
+    {
+      "name": "2011_597 + 598-77_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_kkMTVJJ4n1UdVqucH4S6rhVq0jfoi5U6BbHoon_kPHnj7ax8b8AalFoEuY5P-FGhNHMi0s2iqTTM_buyKaB4w~~&file_name=2011_597+%2b+598-77_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/5888/2011_597---598-77_2011_TT-BNNPTNT.pdf",
+      "sha256": "dc72256627d19eb3984d2628cca3fc0e2ccb60fcd83f69ab71b3f5a8ee5214ec",
+      "bytes": 1937284,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

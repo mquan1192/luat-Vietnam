@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21101",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2016-tt-btnmt-21101.htm",
+  "fetched_at": "2026-12-14T09:37:58.174731198Z",
+  "page_sha256": "720f8265f944972141010e2473d820771ef256ab3e6cefc175029e5608ca0fcf",
+  "attrs": {
+    "Công báo": "1131+1132",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "09/09/2016",
+    "Ngày hiệu lực": "25/10/2016",
+    "Người ký": "CHU PHẠM NGỌC HIỀN",
+    "Số, ký hiệu": "24/2016/TT-BTNMT",
+    "Trích yếu": "quy định việc xác định và công bố vùng bảo hộ vệ sinh khu vực lấy nước sinh hoạt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11311132-21085.htm",
+  "cong_bao_title": "Công báo số 1131+1132 ngày 2016-10-18",
+  "files": [
+    {
+      "name": "24_2016_TT-BTNMT(15633).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRmLa1ZtDIJBVKcp7cYlGSNKty_lOgFkx6DPgSos1mUNVyu6SawOMo5AcsI9dFN_KT&file_name=24_2016_TT-BTNMT(15633).pdf",
+      "path": "raw/congbao/21101/24_2016_TT-BTNMT-15633-.pdf",
+      "sha256": "e60573468e69738c6b372d40b76a2727b45a5def29c3f8f682291772f54b5a08",
+      "bytes": 301953,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

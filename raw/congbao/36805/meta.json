@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36805",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2022-tt-nhnn-36805.htm",
+  "fetched_at": "2026-12-14T06:19:51.428929225Z",
+  "page_sha256": "3eeacc5e3beda8e527639740333cadcb05aff969e065f6fdb3f03f7cacdbe73d",
+  "attrs": {
+    "Công báo": "239 + 240",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/01/2022",
+    "Ngày hiệu lực": "15/03/2022",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "01/2022/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 21/2013/TT-NHNN ngày 09 tháng 9 năm 2013 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về mạng lưới hoạt động của ngân hàng thương mại."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/239-240-36801.htm",
+  "cong_bao_title": "Công báo số 239 + 240 ngày 2022-02-20",
+  "files": [
+    {
+      "name": "2022_239 + 240_01-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVEobTaYM5MGyvE-GdNmo1yQWcqNDH8zBjYS7wFvbTUiA6vW0_LP6li4pMgaiLfPqhhvdUXhNWpzNUhboo_nf7A~~&file_name=2022_239+%2b+240_01-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2022_239 + 240_01-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVEobTaYM5MGyvE-GdNmo19Q5Kml-h24kRLSAd8J0p92t-cgO7UkOgFV_z8Mk0Jplx0NskwnPz9BiS1cA7lRehQ~~&file_name=2022_239+%2b+240_01-2022-TT-NHNN.doc",
+      "path": "raw/congbao/36805/2022_239---240_01-2022-TT-NHNN.doc",
+      "sha256": "a7abf87ee6609f7d55792a1a596717daf2a65ff314611cf0137d7967f324f1ae",
+      "bytes": 753664,
+      "content_type": "application/msword"
+    }
+  ]
+}

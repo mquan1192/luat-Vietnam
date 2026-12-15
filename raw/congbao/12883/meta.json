@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12883",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2011-tt-byt-12883.htm",
+  "fetched_at": "2026-12-14T11:43:31.988341559Z",
+  "page_sha256": "5181f6de757fb827b4879af400c797759794d5b6a6118518ff712622bcb34c42",
+  "attrs": {
+    "Công báo": "535 + 536",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/04/2011",
+    "Ngày hiệu lực": "01/06/2011",
+    "Người ký": "TRỊNH QUÂN HUẤN",
+    "Số, ký hiệu": "14/2011/TT-BYT",
+    "Trích yếu": "hướng dẫn chung về lấy mẫu thực phẩm phục vụ thanh tra, kiểm tra chất lượng, vệ sinh an toàn thực phẩm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/535-536-12875.htm",
+  "cong_bao_title": "Công báo số 535 + 536 ngày 2011-10-25",
+  "files": [
+    {
+      "name": "2011_535 + 536-14_2011_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRe8RfXaGGqJj46K0gCXtXeX6_sAR9TqBDmKxwaBaEvxcTYs35uHl21NcHS_dEtD9o&file_name=2011_535+%2b+536-14_2011_TT-BYT.pdf",
+      "path": "raw/congbao/12883/2011_535---536-14_2011_TT-BYT.pdf",
+      "sha256": "c672bf512034b3b20395e1448edaf1ff74a380ae5d86761d6defea1263afb070",
+      "bytes": 381825,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

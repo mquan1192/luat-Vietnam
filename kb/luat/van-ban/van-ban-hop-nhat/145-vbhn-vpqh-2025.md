@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-09-05
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-145-vbhn-vpqh-46189.htm
 fetched_at: 2026-12-13T05:43:39.404647842+00:00
+linh_vuc: ["Tài nguyên, môi trường, nông nghiệp"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 145/VBHN-VPQH: hợp nhất Pháp lệnh Thủ tục bắt giữ tàu biển.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:43:39.404647842+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Phạm Minh Chính - Lê Quang Tùng |
 | Trích yếu | hợp nhất Pháp lệnh Thủ tục bắt giữ tàu biển. |
+| Lĩnh vực (tự phân loại) | Tài nguyên, môi trường, nông nghiệp |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

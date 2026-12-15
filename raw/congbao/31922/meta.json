@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "31922",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2020-tt-nhnn-31922.htm",
+  "fetched_at": "2026-12-14T07:02:32.161341675Z",
+  "page_sha256": "aefd1a5ff2540d203f666224033a07d5be42ada6523ce32c887bc5935d9c1bc4",
+  "attrs": {
+    "Công báo": "839 + 840",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/08/2020",
+    "Ngày hiệu lực": "01/10/2020",
+    "Người ký": "ĐOÀN THÁI SƠN",
+    "Số, ký hiệu": "08/2020/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 22/2019/TT-NHNN ngày 15 tháng 11 năm 2019 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định các giới hạn, tỷ lệ bảo đảm an toàn trong hoạt động của ngân hàng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/839-840-31919.htm",
+  "cong_bao_title": "Công báo số 839 + 840 ngày 2020-08-26",
+  "files": [
+    {
+      "name": "2020_839 + 840_08-2020-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj6J3gon1ekmfXsLZ5QMeByeG9Xw5_E1ck4uKrq3kYhggjrFqL30tM6StycTrUybosW05TLm0t_goTuymcUgL-w~~&file_name=2020_839+%2b+840_08-2020-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_839 + 840_08-2020-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRj6J3gon1ekmfXsLZ5QMeBwkfWGg8zNHtZOz6Iq4wo8wkUodmvaX1O3-XLi6ybKcAoTOE0UXNbtAUMV3FHlIaEQ~~&file_name=2020_839+%2b+840_08-2020-TT-NHNN.doc",
+      "path": "raw/congbao/31922/2020_839---840_08-2020-TT-NHNN.doc",
+      "sha256": "26500b0476728a32c2e1533cc48e34f11797a69082e12a866ce656bd28c2e413",
+      "bytes": 491520,
+      "content_type": "application/msword"
+    }
+  ]
+}

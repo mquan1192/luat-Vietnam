@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "890",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2012-tt-byt-890.htm",
+  "fetched_at": "2026-12-14T13:36:43.117692963Z",
+  "page_sha256": "8d12cd2300693c22f0ef4e6f4b7a3cc0db3f9599b154c67408f27f03eae2690d",
+  "attrs": {
+    "Công báo": "35 + 36",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "20/12/2012",
+    "Ngày hiệu lực": "04/02/2013",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "31/2012/TT-BYT",
+    "Trích yếu": "hướng dẫn hoạt động dược lâm sàng trong bệnh viện."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/35-36-873.htm",
+  "cong_bao_title": "Công báo số 35 + 36 ngày 2013-01-21",
+  "files": [
+    {
+      "name": "2013_35 + 36-31_2012_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRycQM1l0iU3ymWwH6koqNmXmMIPCErvCODrdfyAxA8-4E-L0Z7d8FAv2Dkm26Fp91&file_name=2013_35+%2b+36-31_2012_TT-BYT.pdf",
+      "path": "raw/congbao/890/2013_35---36-31_2012_TT-BYT.pdf",
+      "sha256": "a0c8bad2613d3a9c44d1db862c484f8bf4cba2440f6e06b46e3ca66a7536e106",
+      "bytes": 324279,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

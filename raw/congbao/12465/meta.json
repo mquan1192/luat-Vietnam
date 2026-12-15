@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12465",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2014-tt-bgtvt-12465.htm",
+  "fetched_at": "2026-12-14T12:53:27.799656417Z",
+  "page_sha256": "5e8a3087f9106652d24d914d49e4a9151a6ad90f22ffea43ab89edf4587d2cb5",
+  "attrs": {
+    "Công báo": "783 + 784",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/07/2014",
+    "Ngày hiệu lực": "15/09/2014",
+    "Người ký": "ĐINH LA THĂNG",
+    "Số, ký hiệu": "30/2014/TT-BGTVT",
+    "Trích yếu": "quy định về cấp Chứng chỉ an toàn đối với doanh nghiệp kinh doanh đường sắt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/783-784-12464.htm",
+  "cong_bao_title": "Công báo số 783 + 784 ngày 2014-08-25",
+  "files": [
+    {
+      "name": "2014_783 + 784-30_2014_TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRivqT95YkRAuCXtztM275gfePstE_XVak_3fa_3ftx5ZXLxzTPdnYo8IAKpN-nTmlcYEZCeFKo7UaouvrMKueeg~~&file_name=2014_783+%2b+784-30_2014_TT-BGTVT.pdf",
+      "path": "raw/congbao/12465/2014_783---784-30_2014_TT-BGTVT.pdf",
+      "sha256": "7f9206b9c9a405dd5e9038dbfada50fb05b1ec7b03917f991b76ac7a737a20e3",
+      "bytes": 521122,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1465",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2012-tt-btc-1465.htm",
+  "fetched_at": "2026-12-14T11:59:27.716200468Z",
+  "page_sha256": "7bf5fd2666d2aa2046e914993265330066b93a5df4e46065a86e0636f1acfa4a",
+  "attrs": {
+    "Công báo": "249 + 250",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/02/2012",
+    "Ngày hiệu lực": "26/03/2012",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "17/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn phát hành trái phiếu Chính phủ tại thị trường trong nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/249-250-14998.htm",
+  "cong_bao_title": "Công báo số 249 + 250 ngày 2012-03-11",
+  "files": [
+    {
+      "name": "2012_249 + 250-17_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvXYHi1CIMF3W3CIZMY7jnes_WEb_bhACiKw-zkjGDdfYPHH5XnrNMnO_6iURya0L&file_name=2012_249+%2b+250-17_2012_TT-BTC.pdf",
+      "path": "raw/congbao/1465/2012_249---250-17_2012_TT-BTC.pdf",
+      "sha256": "6f077e55bdcb17697c943f47ef12472193ae8e928e3b6498947bb296f9557737",
+      "bytes": 859061,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

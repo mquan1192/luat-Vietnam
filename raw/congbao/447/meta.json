@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "447",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2010-tt-bkhcn-447.htm",
+  "fetched_at": "2026-12-14T12:46:46.267514722Z",
+  "page_sha256": "8f48e6549fe83f7d154a46d5bdc118e2568188fa5de56dca2bc5e8ac1af10396",
+  "attrs": {
+    "Công báo": "493 + 494",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/07/2010",
+    "Ngày hiệu lực": "05/09/2010",
+    "Người ký": "LÊ ĐÌNH TIẾN",
+    "Số, ký hiệu": "08/2010/TT-BKHCN",
+    "Trích yếu": "hướng dẫn về việc khai báo, cấp giấy phép tiến hành công việc bức xạ và cấp chứng chỉ nhân viên bức xạ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/493-494-1783.htm",
+  "cong_bao_title": "Công báo số 493 + 494 ngày 2010-08-17",
+  "files": [
+    {
+      "name": "2010_493 + 494-08_2010_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3EisfhT96__Xi4tpTf2t_MCfQ4tLiBIdtVxQaD5R_Lf-hzn2krT9ixz-6G2jOH61&file_name=2010_493+%2b+494-08_2010_TT-BKHCN.pdf",
+      "path": "raw/congbao/447/2010_493---494-08_2010_TT-BKHCN.pdf",
+      "sha256": "cf7c6cba33dd97e6410bd105a901900d5311567369af551b068913c8e9490835",
+      "bytes": 1883588,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

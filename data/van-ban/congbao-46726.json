@@ -4758,5 +4758,25 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "142/2018/NĐ-CP",
+      "id": "congbao-27433"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "23/2016/QĐ-TT"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "45/2024/QH15",
+      "id": "congbao-43550"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

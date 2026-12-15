@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "15733",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-159-2010-tt-btc-15733.htm",
+  "fetched_at": "2026-12-14T14:02:26.393107210Z",
+  "page_sha256": "8203379fac6a8c94aa3cc601d8b77f0a04fe85f7fbb40650b24d03a98047a1f4",
+  "attrs": {
+    "Công báo": "611",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/10/2010",
+    "Ngày hiệu lực": "29/11/2010",
+    "Người ký": "TRƯƠNG CHÍ TRUNG",
+    "Số, ký hiệu": "159/2010/TT-BTC",
+    "Trích yếu": "quy định công tác quản lý tài chính đối với việc xây dựng, áp dụng và duy trì hệ thống quản lý chất lượng theo tiêu chuẩn quốc gia TCVN ISO 9001: 2008 vào hoạt động của các cơ quan hành chính nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/611-17752.htm",
+  "cong_bao_title": "Công báo số 611 ngày 2010-10-31",
+  "files": [
+    {
+      "name": "2010_611-159_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGxpLIZLu0F1cQriNTzj0DV8dgAoNbagZc17mRG8krmtJFuk69zuaQLaNoqrsQJqH&file_name=2010_611-159_2010_TT-BTC.pdf",
+      "path": "raw/congbao/15733/2010_611-159_2010_TT-BTC.pdf",
+      "sha256": "c8dec5be1151656728f7e1699e40f95d18e605749ba2c05129e89f1d47ed71b5",
+      "bytes": 1546571,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

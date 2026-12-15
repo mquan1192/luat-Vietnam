@@ -1930,5 +1930,29 @@
         "2. Học viên đạt yêu cầu về mức độ tham gia chương trình và kết quả bài kiểm tra kiến thức và kỹ năng thực hành giám định được cấp Giấy chứng nhận hoàn thành chương trình đào tạo nghiệp vụ giám định quyền đối với giống cây trồng."
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Doanh nghiệp, đầu tư, thương mại"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "15/2026/NĐ-C"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "33/2026/NĐ-C"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "50/2005/QH11",
+      "id": "vanban-30015"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2023/NĐ-C"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

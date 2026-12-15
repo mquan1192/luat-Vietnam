@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7267",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-52-2012-qd-ttg-7267.htm",
+  "fetched_at": "2026-12-14T14:59:35.859966064Z",
+  "page_sha256": "4016ab6e8fbc42127caf7f98456bf83f87beaebaedf3355a8fdf4639a39a2550",
+  "attrs": {
+    "Công báo": "671 + 672",
+    "Cơ quan ban hành": "THỦ TƯỚNG CHÍNH PHỦ",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "16/11/2012",
+    "Ngày hiệu lực": "01/01/2013",
+    "Người ký": "NGUYỄN TẤN DŨNG",
+    "Số, ký hiệu": "52/2012/QĐ-TTg",
+    "Trích yếu": "về chính sách hỗ trợ giải quyết việc làm và đào tạo nghề cho người lao động bị thu hồi đất nông nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/671-672-17206.htm",
+  "cong_bao_title": "Công báo số 671 + 672 ngày 2012-11-28",
+  "files": [
+    {
+      "name": "2012_671 + 672-52_2012_QĐ-TTg.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjqABbUzH3hLM9xiGtgdiejoGR637zPnfTCsuuHc_AxliZkmLfC1LaZQa2urWn9B-QI1N4EKC_3UrQWXx2am5rA~~&file_name=2012_671+%2b+672-52_2012_Q%c4%90-TTg.pdf",
+      "path": "raw/congbao/7267/2012_671---672-52_2012_QĐ-TTg.pdf",
+      "sha256": "59d075915ca6073bfcbf39439e672578ad94084982aa2012c84aed3e7cb7159c",
+      "bytes": 228778,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

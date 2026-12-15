@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12281",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-58-2011-tt-bnnptnt-12281.htm",
+  "fetched_at": "2026-12-14T12:02:04.379343386Z",
+  "page_sha256": "86063f8379ff7d202070507aec16fd097fc7a251aa08d93bc3c6f90489f17a83",
+  "attrs": {
+    "Công báo": "497 + 498",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/08/2011",
+    "Ngày hiệu lực": "08/10/2011",
+    "Người ký": "DIỆP KỈNH TẦN",
+    "Số, ký hiệu": "58/2011/TT-BNNPTNT",
+    "Trích yếu": "ban hành \"Danh mục bổ sung giống vật nuôi được phép sản xuât, kinh doanh tại Việt Nam\"."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/497-498-12272.htm",
+  "cong_bao_title": "Công báo số 497 + 498 ngày 2011-09-09",
+  "files": [
+    {
+      "name": "2011_497 + 498-58_2011_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRhHU6QvNs6djUnYUa11YS6qGZ8zmlkQTtJCgd_Wgt2u_sKO5K7ulocwQDwxRuaXn0vZQO8D0yRi5Ti7Qd9qXPGw~~&file_name=2011_497+%2b+498-58_2011_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/12281/2011_497---498-58_2011_TT-BNNPTNT.pdf",
+      "sha256": "1f6132f4f88b404e0e02b2618d4517c51ec75daaff46bc9720e1c16cfcc44932",
+      "bytes": 214847,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

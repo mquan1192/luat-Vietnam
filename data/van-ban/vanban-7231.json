@@ -750,5 +750,30 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode."
+  "ghi_chu": "Nguồn chỉ có bản .rtf; nội dung trích từ bản chuyển sang .docx bằng LibreOffice. File gốc gõ bằng phông TCVN3 (.VnTime), đã chuyển sang Unicode.",
+  "linh_vuc": [
+    "Hình sự, an ninh, quốc phòng"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "19/2008/QH12",
+      "id": "vanban-73977"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "52/2024/QH15",
+      "id": "congbao-43567"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "52/2025/NĐ-CP",
+      "id": "congbao-44505"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "72/2014/QH13",
+      "id": "congbao-15720"
+    }
+  ]
 }

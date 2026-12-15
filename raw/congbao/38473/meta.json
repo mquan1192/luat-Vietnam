@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38473",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2022-tt-nhnn-38473.htm",
+  "fetched_at": "2026-12-14T06:00:03.772439283Z",
+  "page_sha256": "3afdecb0f238e4146666780013b1289498a095adc72f148028cad7d1ac6724af",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/12/2022",
+    "Ngày hiệu lực": "01/03/2023",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "21/2022/TT-NHNN",
+    "Trích yếu": "hướng dẫn vị trí việc làm lãnh đạo, quản lý và chức danh nghề nghiệp chuyên ngành trong các đơn vị sự nghiệp công lập thuộc lĩnh vực Ngân hàng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-38472.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2023-01-16",
+  "files": [
+    {
+      "name": "2023_27 + 28_21-2022-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3JrF3cCuXysrkzFagkNNjQ4SQfcCvDqqzaprPsXoL6VGB1UR2zdtKLB4R9uMMumFlliJc4hiZzHtrWl7XQ165w~~&file_name=2023_27+%2b+28_21-2022-TT-NHNN.pdf"
+    },
+    {
+      "name": "2023_27 + 28_21-2022-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR3JrF3cCuXysrkzFagkNNjeL5mU6Ts9oJRyQzjK0P0pgXs9fzco4cheLeW6SQXY-T5WXjiz00pALMEli47ehm8w~~&file_name=2023_27+%2b+28_21-2022-TT-NHNN.doc",
+      "path": "raw/congbao/38473/2023_27---28_21-2022-TT-NHNN.doc",
+      "sha256": "5d88cde99e0d8ae34516d6f4056c345aac915161557786a1e4211628e15be43c",
+      "bytes": 1409024,
+      "content_type": "application/msword"
+    }
+  ]
+}

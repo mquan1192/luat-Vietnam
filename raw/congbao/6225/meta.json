@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6225",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2014-tt-btnmt-6225.htm",
+  "fetched_at": "2026-12-14T13:04:26.715210493Z",
+  "page_sha256": "8f4dadc7b595cb03fa5700c9b99e6a1ba478b1cc854950b8e80c20bd636bef17",
+  "attrs": {
+    "Công báo": "283 + 284",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/02/2014",
+    "Ngày hiệu lực": "07/04/2014",
+    "Người ký": "NGUYỄN THÁI LAI",
+    "Số, ký hiệu": "12/2014/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật điều tra, đánh giá tài nguyên nước mặt."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/283-284-6224.htm",
+  "cong_bao_title": "Công báo số 283 + 284 ngày 2014-03-10",
+  "files": [
+    {
+      "name": "2014_283 + 284-12_2014_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRPrlTajzA4Rkye9CnrYC0nCyhiJnTSX7tM1o-ldDrzyvOW0XjaUZ_cBF-aIpObTSSGyOxWnaSrJXSKQjcwlPHtQ~~&file_name=2014_283+%2b+284-12_2014_TT-BTNMT.pdf",
+      "path": "raw/congbao/6225/2014_283---284-12_2014_TT-BTNMT.pdf",
+      "sha256": "3aa830b5ff41ba4877a19ea17b3059dd2b55d07c27915763ceb5684e11a6126f",
+      "bytes": 8640167,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

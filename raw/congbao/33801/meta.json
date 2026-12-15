@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "33801",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2021-tt-btc-33801.htm",
+  "fetched_at": "2026-12-14T06:40:27.978793105Z",
+  "page_sha256": "b08d1f410941c67f8b4a023ac62d29194ed1176f2de567098d97fa4ce4687a4c",
+  "attrs": {
+    "Công báo": "635 + 636",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "19/05/2021",
+    "Ngày hiệu lực": "05/07/2021",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "34/2021/TT-BTC",
+    "Trích yếu": "quy định việc lập dự toán, quản lý, sử dụng và quyết toán kinh phí chuẩn bị và tổ chức Đại hội Thể thao Đông Nam Á lần thứ 31 và Đại hội thể thao người khuyết tật Đông Nam Á lần thứ 11 năm 2021 tại Việt Nam"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/635-636-33798.htm",
+  "cong_bao_title": "Công báo số 635 + 636 ngày 2021-06-12",
+  "files": [
+    {
+      "name": "2021_635 + 636_34-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRexof69AxCPbXmyzmtP-YAekvKjiDDfdmQlPrx4gHOQ7rbMmuCcsfgiIIptekigyHp5ROc6XGYjG7X-zUijfomw~~&file_name=2021_635+%2b+636_34-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_635 + 636_34-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRexof69AxCPbXmyzmtP-YAcxabYaSwhM_M1UbOFzU7zsRCn6z_erfk-yIduhfBrlETR6jww1IpoQARv5TSyIePw~~&file_name=2021_635+%2b+636_34-2021-TT-BTC.doc",
+      "path": "raw/congbao/33801/2021_635---636_34-2021-TT-BTC.doc",
+      "sha256": "2125cb4979fc4ae5c37f5857cca30453bee2336717455d28a1c78c20a0c61601",
+      "bytes": 655360,
+      "content_type": "application/msword"
+    }
+  ]
+}

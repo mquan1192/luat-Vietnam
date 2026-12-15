@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "14815",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-158-2014-tt-btc-14815.htm",
+  "fetched_at": "2026-12-14T12:45:02.049717644Z",
+  "page_sha256": "65f65087d3e8101560fda313cf6cf7f38758273c1e339b0f699c9db17ccd193c",
+  "attrs": {
+    "Công báo": "1013+1014",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/10/2014",
+    "Ngày hiệu lực": "01/01/2015",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "158/2014/TT-BTC",
+    "Trích yếu": "ban hành Tiêu chuẩn thẩm định giá Việt Nam số 01, 02, 03 và 04."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/10131014-14810.htm",
+  "cong_bao_title": "Công báo số 1013+1014 ngày 2014-11-29",
+  "files": [
+    {
+      "name": "2014_1013+1014-158_2014_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKXQFqwzLeV3ik0_5Atv5EDhiF7NwKwRE8MwsupjQUhMNhORCH760I18qyiqEEAN7exix5HQT0FBSciNE53s9pA~~&file_name=2014_1013%2b1014-158_2014_TT-BTC.pdf",
+      "path": "raw/congbao/14815/2014_1013-1014-158_2014_TT-BTC.pdf",
+      "sha256": "5c92e7fae8841b30babf42010ad7857e661e64a5538dd4296ba087c0853a7d20",
+      "bytes": 456123,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

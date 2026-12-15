@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22100",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-292-2016-tt-btc-22100.htm",
+  "fetched_at": "2026-12-14T09:28:24.521534681Z",
+  "page_sha256": "75062c2318350bc94adbe3eba14987d889d1cb88e9a989e52ff68601d149afa2",
+  "attrs": {
+    "Công báo": "101 + 102",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2016",
+    "Ngày hiệu lực": "01/01/2017",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "292/2016/TT-BTC",
+    "Trích yếu": "hướng dẫn cập nhật kiến thức hàng năm cho kế toán viên hành nghề và người đăn ký hành nghề dịch vụ kế toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/101-102-22095.htm",
+  "cong_bao_title": "Công báo số 101 + 102 ngày 2017-01-29",
+  "files": [
+    {
+      "name": "292_2016_TT-BTC(16643).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRm5o0lhVtwaYxQk4_lQeT1mLcxV11Vbs3QrbsOuWlV7hiGkrmVZfeedG58bCZ0VHa&file_name=292_2016_TT-BTC(16643).pdf",
+      "path": "raw/congbao/22100/292_2016_TT-BTC-16643-.pdf",
+      "sha256": "6025fdd5cdbfd12fbee06cea03f4f7115cec4c888d39cbd5bdcfc5cb9a8c3828",
+      "bytes": 614384,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

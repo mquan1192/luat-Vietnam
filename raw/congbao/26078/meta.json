@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26078",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2018-tt-bca-26078.htm",
+  "fetched_at": "2026-12-14T08:19:10.496911072Z",
+  "page_sha256": "869e88f3f22e99ed465b332b1c075f6823b107e24bac8dd8a23ffcaeb605bc34",
+  "attrs": {
+    "Công báo": "453 + 454",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/02/2018",
+    "Ngày hiệu lực": "26/03/2018",
+    "Người ký": "THƯỢNG TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "05/2018/TT-BCA",
+    "Trích yếu": "quy định việc thu thập tài liệu, lập hồ sơ đề nghị áp dụng biện pháp xử lý hành chính đưa vào cơ sở cai nghiện bắt buộc."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/453-454-26076.htm",
+  "cong_bao_title": "Công báo số 453 + 454 ngày 2018-03-19",
+  "files": [
+    {
+      "name": "2018_453 + 454_05-2018-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0c0i8_gLtm2M7LpqCU5oEPNfJoBqiIRlJdXMtGrD6CuWdroWsElvDQpliscaBF4bBJvCUKS9Bm2Q_tJdxAO1gg~~&file_name=2018_453+%2b+454_05-2018-TT-BCA.pdf"
+    },
+    {
+      "name": "2018_453 + 454_05-2018-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0H_lOb_eNHeqVy_thuDubdLmyqIqVuaJ2VBSkh2XKDvjBa9I32vbKrFyYGv--__6sy4FItA_VhGoOiYxZ9d5bw~~&file_name=2018_453+%2b+454_05-2018-TT-BCA.doc",
+      "path": "raw/congbao/26078/2018_453---454_05-2018-TT-BCA.doc",
+      "sha256": "88df27ac4c0cfe1ac11ebcc4f7901a29b79b7e8acfe9c75ef6658c07ef7568c3",
+      "bytes": 25444352,
+      "content_type": "application/msword"
+    }
+  ]
+}

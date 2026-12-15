@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "38071",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2022-tt-bgddt-38071.htm",
+  "fetched_at": "2026-12-14T06:05:39.929124703Z",
+  "page_sha256": "ba22fe1e6c094d1821fa8597d196a2a00d7c91304a12c92e39138af8ad82e1b1",
+  "attrs": {
+    "Công báo": "799 + 800",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/10/2022",
+    "Ngày hiệu lực": "25/11/2022",
+    "Người ký": "Hoàng Minh Sơn",
+    "Số, ký hiệu": "14/2022/TT-BGDĐT",
+    "Trích yếu": "quy định về kiểm định viên giáo dục đại học và cao đẳng sư phạm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/799-800-38065.htm",
+  "cong_bao_title": "Công báo số 799 + 800 ngày 2022-10-30",
+  "files": [
+    {
+      "name": "2022_799 + 800_14-2022-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGQOyuZL-pZRYL4f2jxqYa-eD0vEv3YZas5cFIvkCSQHOB7jScD798I1UURsZwvuZSerT1aVFY4p98FGoRoSEIQ~~&file_name=2022_799+%2b+800_14-2022-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_799 + 800_14-2022-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRGQOyuZL-pZRYL4f2jxqYa9sSuC30FzDgPv75JLcXAUOjhjhkL2MNoi9w-sjvr8_CWMFXDyczjPS-orICvCwfxw~~&file_name=2022_799+%2b+800_14-2022-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/38071/2022_799---800_14-2022-TT-BGDĐT.doc",
+      "sha256": "1e4c86cdaf692fb7682cf2d362ce5b5cab8489968b44089361cef50c93c477ac",
+      "bytes": 868352,
+      "content_type": "application/msword"
+    }
+  ]
+}

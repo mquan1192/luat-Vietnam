@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3982",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2013-tt-nhnn-3982.htm",
+  "fetched_at": "2026-12-14T13:24:36.322333898Z",
+  "page_sha256": "e2dd4c2de82cd0bece227b87bc41d160e3717b01a1a93e64af1dbefb340b8b8a",
+  "attrs": {
+    "Công báo": "183 + 184",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/03/2013",
+    "Ngày hiệu lực": "26/03/2013",
+    "Người ký": "NGUYỄN ĐỒNG TIẾN",
+    "Số, ký hiệu": "08/2013/TT-NHNN",
+    "Trích yếu": "quy định lãi suất tối đa đối với tiền gửi bằng đồng Việt Nam của tổ chức, cá nhân tại tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/183-184-3977.htm",
+  "cong_bao_title": "Công báo số 183 + 184 ngày 2013-04-05",
+  "files": [
+    {
+      "name": "2013_183 + 184-08_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR375E2gEXzlE4HPenkGwANtgU3iaxIHLgmYClarbKMBHTdS2tPHAOZO3D04gktAnT&file_name=2013_183+%2b+184-08_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/3982/2013_183---184-08_2013_TT-NHNN.pdf",
+      "sha256": "55e6656eb347a555d68fed5fbd58a5e4a90a0f4de652201c29601999b7ac9476",
+      "bytes": 222660,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

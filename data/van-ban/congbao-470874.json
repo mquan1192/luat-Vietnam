@@ -405,5 +405,31 @@
         "|  | (Địa danh), ngày ........ tháng ........ năm ........ TM. CƠ QUAN/TỔ CHỨC (Đại diện cơ quan, tổ chức ký, ghi rõ họ tên, chức vụ và đóng dấu) |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "06/2022/NĐ-CP",
+      "id": "congbao-36560"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "112/2026/NĐ-CP",
+      "id": "congbao-469277"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "119/2025/NĐ-CP",
+      "id": "congbao-45046"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "83/2026/NĐ-CP",
+      "id": "congbao-469161"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -7,6 +7,8 @@ ngay_ban_hanh: 2020-07-15
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-16-vbhn-vpqh-32399.htm
 fetched_at: 2026-12-13T05:58:18.240760890+00:00
+linh_vuc: ["Đất đai, xây dựng, giao thông"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 16/VBHN-VPQH: hợp nhất Luật Quy hoạch đô thị.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:58:18.240760890+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN HẠNH PHÚC |
 | Trích yếu | hợp nhất Luật Quy hoạch đô thị. |
+| Lĩnh vực (tự phân loại) | Đất đai, xây dựng, giao thông |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

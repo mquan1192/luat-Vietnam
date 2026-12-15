@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "3916",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2010-tt-byt-3916.htm",
+  "fetched_at": "2026-12-14T14:42:45.639601835Z",
+  "page_sha256": "1c8a2e9b94bc5948d31e6482f6d5b33de215a83bc99628464a13eefce28e6504",
+  "attrs": {
+    "Công báo": "614 + 615 , 616 + 617",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/08/2010",
+    "Ngày hiệu lực": "15/10/2010",
+    "Người ký": "NGUYỄN QUỐC TRIỆU",
+    "Số, ký hiệu": "37/2010/TT-BYT",
+    "Trích yếu": "quy định về quản lý đề tài nghiên cứu khoa học và dự án sản xuất thử nghiệm cấp Bộ Y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/614-615-3908.htm",
+  "cong_bao_title": "Công báo số 614 + 615 ngày 2010-11-03",
+  "files": [
+    {
+      "name": "2010_614 + 615-37_2010_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRXBMZtsHdCb6hgS3yRr4Gxp7BGxQKt-URfMo3h8d5rz1-_P0ZpD_kksEVvLXtEwsm&file_name=2010_614+%2b+615-37_2010_TT-BYT.pdf",
+      "path": "raw/congbao/3916/2010_614---615-37_2010_TT-BYT.pdf",
+      "sha256": "a7b9e14aed040629903b4e54444364ad6e7a82c578c664ca04bf6eebc62477e1",
+      "bytes": 2375252,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2010_616 + 617-37_2010_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR6GF6ejAozmpH3-XZtHVEutEChiOhpynMdRRQ_nHN2KNVyTjxQNK40lQqnELfGz7o&file_name=2010_616+%2b+617-37_2010_TT-BYT.pdf",
+      "path": "raw/congbao/3916/2010_616---617-37_2010_TT-BYT.pdf",
+      "sha256": "8085ae0a7b2a0247413ff36f1e9ec1d3a027ab7a5da576aa7e177e0078b1b937",
+      "bytes": 1966297,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

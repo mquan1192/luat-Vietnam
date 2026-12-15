@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5112",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2011-tt-nhnn-5112.htm",
+  "fetched_at": "2026-12-14T12:32:45.023268364Z",
+  "page_sha256": "5ef0cf2ee43175f26ff3b4c0703d218fab535170de35fc6226ddf8f1194dd1bb",
+  "attrs": {
+    "Công báo": "605 + 606",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2011",
+    "Ngày hiệu lực": "01/04/2012",
+    "Người ký": "NGUYỄN VĂN BÌNH",
+    "Số, ký hiệu": "35/2011/TT-NHNN",
+    "Trích yếu": "quy định việc công bố và cung cấp thông tin của Ngân hàng Nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/605-606-13356.htm",
+  "cong_bao_title": "Công báo số 605 + 606 ngày 2011-11-29",
+  "files": [
+    {
+      "name": "2011_605 + 606-35_2011_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbF1P28aehkRWyrJMQJb4iTj-MXekwU2_bpysP8FE_JXAv_mdm6KSD7M3PhtBEzku1weo62NKAdiMP7o_ZQLh_g~~&file_name=2011_605+%2b+606-35_2011_TT-NHNN.pdf",
+      "path": "raw/congbao/5112/2011_605---606-35_2011_TT-NHNN.pdf",
+      "sha256": "58d491611b1c3c0ee101d0c717889958f0b2aa59959a16e2f9a414f9f2f86713",
+      "bytes": 446438,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

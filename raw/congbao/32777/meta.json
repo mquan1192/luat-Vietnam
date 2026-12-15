@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32777",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-106-2020-tt-btc-32777.htm",
+  "fetched_at": "2026-12-14T06:53:45.645137902Z",
+  "page_sha256": "cf29d07770f2c84c6b433a05c4f88cd7bfcc0556156c1cabc47499d2595f3bd7",
+  "attrs": {
+    "Công báo": "07 + 08",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/12/2020",
+    "Ngày hiệu lực": "22/01/2021",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "106/2020/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định cấp giấy phép hoạt động điện lực."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/07-08-32776.htm",
+  "cong_bao_title": "Công báo số 07 + 08 ngày 2021-01-03",
+  "files": [
+    {
+      "name": "2021_07 + 08_106-2020-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_JNIv3JF954DfhGsO5X5wPm6BzLN3D4xWKZI6C9R_aWdbCLYyopvr2MCOUN9kD-M-2ErUQAnWrH68v5o_6inYg~~&file_name=2021_07+%2b+08_106-2020-TT-BTC.pdf"
+    },
+    {
+      "name": "2021_07 + 08_106-2020-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_JNIv3JF954DfhGsO5X5wIvZTKoQ9MqQDqCGvpQBo-oKhTr0abiyOKw_F1vMmBMoOaUxwwIYDWY0TGT8VS8JLQ~~&file_name=2021_07+%2b+08_106-2020-TT-BTC.doc",
+      "path": "raw/congbao/32777/2021_07---08_106-2020-TT-BTC.doc",
+      "sha256": "789d5f3cdce7b22cea259bfddbb2e0e5ac5051b748105640d253ccadc7845fb3",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

@@ -141,5 +141,29 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng."
+  "ghi_chu": "Nguồn chỉ có bản PDF; nội dung trích bằng pdftotext, có thể lệch xuống dòng hoặc bảng.",
+  "linh_vuc": [
+    "Văn hóa, thể thao, du lịch, dân tộc, tôn giáo",
+    "Bộ máy nhà nước, cán bộ, công chức"
+  ],
+  "quan_he": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "63/2022/NĐ-CP",
+      "id": "congbao-37872"
+    },
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "66/2022/NĐ-CP",
+      "id": "congbao-37915"
+    }
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "114/2025/NĐ-CP",
+      "id": "congbao-44989"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

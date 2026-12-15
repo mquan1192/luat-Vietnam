@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30376",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2019-tt-nhnn-30376.htm",
+  "fetched_at": "2026-12-14T07:13:30.038577423Z",
+  "page_sha256": "59e4ae1646a99d14ddf264c982b16e3e0c6212d756e60f4036a5246002057585",
+  "attrs": {
+    "Công báo": "33 + 34",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2019",
+    "Ngày hiệu lực": "02/03/2020",
+    "Người ký": "NGUYỄN THỊ HỒNG",
+    "Số, ký hiệu": "37/2019/TT-NHNN",
+    "Trích yếu": "hướng dẫn hoạt động đại lý bảo hiểm của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài cho doanh nghiệp bảo hiểm."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/33-34-30375.htm",
+  "cong_bao_title": "Công báo số 33 + 34 ngày 2020-01-12",
+  "files": [
+    {
+      "name": "2020_33 + 34_37-2019-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfumXmAaQFpU9qvtMXZKnbjPLliwbY59lQvYIM8qbbLJDXEiRS1e8wYB9PCjOKlfHEbUk9-f6Kz8SdKyxQrXLNA~~&file_name=2020_33+%2b+34_37-2019-TT-NHNN.pdf"
+    },
+    {
+      "name": "2020_33 + 34_37-2019-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfumXmAaQFpU9qvtMXZKnbg03heIy1flHXzUb-fqXGN5GXgTvrL9gWrFswzRbrCiH-XIho0lio-3q6IcNqCcMOw~~&file_name=2020_33+%2b+34_37-2019-TT-NHNN.doc",
+      "path": "raw/congbao/30376/2020_33---34_37-2019-TT-NHNN.doc",
+      "sha256": "d5326bc23fbcadfd79f03e3bbea54cce8b1c0f2c10dbf449329b1fb6345ab483",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

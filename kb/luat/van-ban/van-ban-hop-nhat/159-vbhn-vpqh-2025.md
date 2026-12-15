@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-09-09
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-159-vbhn-vpqh-46206.htm
 fetched_at: 2026-12-13T05:43:15.486665609+00:00
+linh_vuc: ["Giáo dục, khoa học, thông tin"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 159/VBHN-VPQH: hợp nhất Luật Chuyển giao công nghệ.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:43:15.486665609+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | NGUYỄN TẤN DŨNG - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Chuyển giao công nghệ. |
+| Lĩnh vực (tự phân loại) | Giáo dục, khoa học, thông tin |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

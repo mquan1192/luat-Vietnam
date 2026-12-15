@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "41480",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2024-tt-btc-41480.htm",
+  "fetched_at": "2026-12-14T05:35:12.480393385Z",
+  "page_sha256": "441def8203e74ce92bd4f018df683a8bb38c09ec84bb2fafe505af1a140c70c5",
+  "attrs": {
+    "Công báo": "439 + 440",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/03/2024",
+    "Ngày hiệu lực": "25/04/2024",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "16/2024/TT-BTC",
+    "Trích yếu": "bãi bỏ các Quyết định của Bộ trưởng Bộ Tài chính ban hành quy trình về công tác thanh tra tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/439-440-41479.htm",
+  "cong_bao_title": "Công báo số 439 + 440 ngày 2024-03-27",
+  "files": [
+    {
+      "name": "2024_439 + 440_16-2024-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy8g_eo4tYsLCk4fVbaus1a1sJj7vw0vBTN5X9hPoWkIhlCE_5NF7rH8uuo83Vm2wnPo8MwwQDrrhdcacdcP7KA~~&file_name=2024_439+%2b+440_16-2024-TT-BTC.pdf"
+    },
+    {
+      "name": "2024_439 + 440_16-2024-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRy8g_eo4tYsLCk4fVbaus1XueccPC7hE6tjP0RUHlxhac4OiVkNleOHxuXkWJT6yGFBT1KgKolcJhnz6mD9OgKA~~&file_name=2024_439+%2b+440_16-2024-TT-BTC.doc",
+      "path": "raw/congbao/41480/2024_439---440_16-2024-TT-BTC.doc",
+      "sha256": "18dd1bd4233923dfba1fed4a82ee37b1af3a69d09d69fc32a3e7704e9e243df3",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

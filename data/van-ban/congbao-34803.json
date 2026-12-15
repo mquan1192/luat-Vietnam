@@ -42,5 +42,21 @@
       ]
     }
   ],
-  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn."
+  "ghi_chu": "File của nguồn không chứa toàn văn (chỉ có trang đầu hoặc lệnh công bố); đối chiếu bản PDF tại nguồn.",
+  "linh_vuc": [
+    "Y tế, dược, thực phẩm"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "04/2025/NĐ-CP",
+      "id": "congbao-43877"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "07/2023/NĐ-CP",
+      "id": "congbao-39053"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

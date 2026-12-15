@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16861",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2012-tt-nhnn-16861.htm",
+  "fetched_at": "2026-12-14T13:43:25.967462478Z",
+  "page_sha256": "f7aa7ac10f9b4c6ca44c1eb867013b73edcee1a9c565b28a978711f95d2059e8",
+  "attrs": {
+    "Công báo": "619 + 620",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/09/2012",
+    "Ngày hiệu lực": "09/11/2012",
+    "Người ký": "ĐÀO MINH TÚ",
+    "Số, ký hiệu": "27/2012/TT-NHNN",
+    "Trích yếu": "quy định về tiêu hủy tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/619-620-16849.htm",
+  "cong_bao_title": "Công báo số 619 + 620 ngày 2012-10-04",
+  "files": [
+    {
+      "name": "2012_619 + 620-27_2012_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRYuVTainKXsc8A9mVLefPh3rVSoURYE_a2yEBilZuOEbjuBI84MzYV5Pcd_XYp-TXJdC6JXlgFK6ITiz8UdY76g~~&file_name=2012_619+%2b+620-27_2012_TT-NHNN.pdf",
+      "path": "raw/congbao/16861/2012_619---620-27_2012_TT-NHNN.pdf",
+      "sha256": "6c17cf16e79bacf65f5fd3c7eb5f24209d316fc0503a85bcc5f5062dd34d5f1d",
+      "bytes": 277129,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3634",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2013-tt-nhnn-3634.htm",
+  "fetched_at": "2026-12-14T13:30:56.076930892Z",
+  "page_sha256": "f1549d4525b66d526ecae62b9711ec320ed69ad503c5d7b8f87fdb6c55c250d9",
+  "attrs": {
+    "Công báo": "177 + 178",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/03/2013",
+    "Ngày hiệu lực": "27/04/2013",
+    "Người ký": "ĐẶNG THANH BÌNH",
+    "Số, ký hiệu": "07/2013/TT-NHNN",
+    "Trích yếu": "quy đinh về việc kiểm soát đặc biệt đối với tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/177-178-3622.htm",
+  "cong_bao_title": "Công báo số 177 + 178 ngày 2013-03-29",
+  "files": [
+    {
+      "name": "2013_177 + 178-07_2013_TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRc4YzhzTujD22Zv8HBSzUT0EaPbTfN9o40Aws2pYNfzsQE5eiRA6mieq3iPUc2lJE&file_name=2013_177+%2b+178-07_2013_TT-NHNN.pdf",
+      "path": "raw/congbao/3634/2013_177---178-07_2013_TT-NHNN.pdf",
+      "sha256": "56cfff1fe0bee5229ba4c8806b805ab204eac141ee5dba59e6362333cd10a2ac",
+      "bytes": 293423,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

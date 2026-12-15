@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20711",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2016-tt-bct-20711.htm",
+  "fetched_at": "2026-12-14T09:40:29.230530604Z",
+  "page_sha256": "4e5718cd340862d06f45438383e8a193480a90d30b1ebf638917ef8f57fc40ba",
+  "attrs": {
+    "Công báo": "907 + 908",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "10/08/2016",
+    "Ngày hiệu lực": "25/09/2016",
+    "Người ký": "TRẦN TUẤN ANH",
+    "Số, ký hiệu": "15/2016/TT-BCT",
+    "Trích yếu": "hướng dẫn một số quy định về thanh tra chuyên ngành Công Thương."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/907-908-20707.htm",
+  "cong_bao_title": "Công báo số 907 + 908 ngày 2016-09-06",
+  "files": [
+    {
+      "name": "15_2016_TT-BCT(15228).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR5WVOsqdeWYXW6kuCxPsFoAhvWEwjWYB1ygxL1TqwlJaZ9GT_kjzL7toQMSwfoxCz&file_name=15_2016_TT-BCT(15228).pdf",
+      "path": "raw/congbao/20711/15_2016_TT-BCT-15228-.pdf",
+      "sha256": "54f7eb5e82e97630b29af311428b724d72b94d46a9be1250f41402890887e1a1",
+      "bytes": 447187,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

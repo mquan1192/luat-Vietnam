@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10948",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-144-2013-tt-btc-10948.htm",
+  "fetched_at": "2026-12-14T13:16:40.715674840Z",
+  "page_sha256": "a927c88c9e6c2ea2e260f1f8f54143cd85c9196811122e0058a3139a63bc1b2d",
+  "attrs": {
+    "Công báo": "993 + 994",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/10/2013",
+    "Ngày hiệu lực": "25/12/2013",
+    "Người ký": "NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "144/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn quản lý, sử dụng ngân sách nhà nước thực hiện xuất bản, phát hành “Báo ảnh Dân tộc và Miền núi” song ngữ giai đoạn 2013 - 2015."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/993-994-10945.htm",
+  "cong_bao_title": "Công báo số 993 + 994 ngày 2013-12-27",
+  "files": [
+    {
+      "name": "2013_993 + 994-144_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRIEsVDDlDNmk1xdgRsBF5tSAkHygiGL8l36SHJHyE3ojRNteHiY6nyDQWVNDV8YvVHSj-_8QuptwAVUljLr5TuA~~&file_name=2013_993+%2b+994-144_2013_TT-BTC.pdf",
+      "path": "raw/congbao/10948/2013_993---994-144_2013_TT-BTC.pdf",
+      "sha256": "c904d476c7674c52545a3b5449d79b1522113ee0789f75af2feb294f05497f02",
+      "bytes": 329698,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

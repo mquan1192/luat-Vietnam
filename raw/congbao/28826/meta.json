@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28826",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2019-tt-bgddt-28826.htm",
+  "fetched_at": "2026-12-14T07:33:30.505280301Z",
+  "page_sha256": "8fc8ff41219b200cd53eabe9b698dc775f5947d5c5d391d6777ea0cc3b1b3515",
+  "attrs": {
+    "Công báo": "389 + 390",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/04/2019",
+    "Ngày hiệu lực": "21/05/2019",
+    "Người ký": "NGUYỄN HỮU ĐỘ",
+    "Số, ký hiệu": "05/2019/TT-BGDĐT",
+    "Trích yếu": "ban hành Danh mục thiết bị dạy học tối thiểu lớp 1."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/389-390-28824.htm",
+  "cong_bao_title": "Công báo số 389 + 390 ngày 2019-04-18",
+  "files": [
+    {
+      "name": "2019_389 + 390_05-2019-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqXvPhwpcjPzElv35PZ3OGO14c75POWfwLjFsmMpcd_nOrijpS1U_1lMGuMxIRHxnMmQxrWf813NY8r78Xp21fA~~&file_name=2019_389+%2b+390_05-2019-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2019_389 + 390_05-2019-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRqXvPhwpcjPzElv35PZ3OGGEAHnIGNM8n3e1x4jdUFm4MF15WTTTYTzfQXvyjwzhYUYCGP5bbunNWpN4_VXjxeQ~~&file_name=2019_389+%2b+390_05-2019-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/28826/2019_389---390_05-2019-TT-BGDĐT.doc",
+      "sha256": "83b2a2f89a02777c6d4e43f62e4425d298f1a08c34aea0e2fac4338842f8d7f4",
+      "bytes": 901120,
+      "content_type": "application/msword"
+    }
+  ]
+}

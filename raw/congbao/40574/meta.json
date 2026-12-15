@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40574",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-25-2023-tt-bct-40574.htm",
+  "fetched_at": "2026-12-14T05:44:01.481499997Z",
+  "page_sha256": "59fd0514bf5aa6a854c95315e64b4db3aac076f2dd270e8059c2ee696f43d787",
+  "attrs": {
+    "Công báo": "1285 + 1286",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/11/2023",
+    "Ngày hiệu lực": "20/01/2024",
+    "Người ký": "Nguyễn Sinh Nhật Tân",
+    "Số, ký hiệu": "25/2023/TT-BCT",
+    "Trích yếu": "quy định số hiệu công chức làm việc tại cơ quan Quản lý thị trường các cấp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1285-1286-40570.htm",
+  "cong_bao_title": "Công báo số 1285 + 1286 ngày 2023-12-06",
+  "files": [
+    {
+      "name": "2023_1285 + 1286_25-2023-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrX8L1_v57eftpcUpHVVFw7FwQLrfnRn8XABvnXjYjq7HdGHSBvm9imwql1dmcKunuy19axCVfaRo-QFrbuYggg~~&file_name=2023_1285+%2b+1286_25-2023-TT-BCT.pdf"
+    },
+    {
+      "name": "2023_1285 + 1286_25-2023-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrX8L1_v57eftpcUpHVVFwyTN_lPTAx4UsHl0EPQV7VXdF3Fs5UUUEXhKzv_PjdP1WyNrquclpP08aNOmCtmmrg~~&file_name=2023_1285+%2b+1286_25-2023-TT-BCT.doc",
+      "path": "raw/congbao/40574/2023_1285---1286_25-2023-TT-BCT.doc",
+      "sha256": "3a97cf6df27e3e1f8e22e9fa45dd9fa6107f168f0794a1945a96048f870c86fd",
+      "bytes": 557056,
+      "content_type": "application/msword"
+    }
+  ]
+}

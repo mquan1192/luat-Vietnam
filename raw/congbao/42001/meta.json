@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "42001",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-16-2024-tt-bca-42001.htm",
+  "fetched_at": "2026-12-14T05:32:13.854452242Z",
+  "page_sha256": "c7d19af705250acd6f46bfcf3a313497d4cfb81527bdc3b643476c7626a96615",
+  "attrs": {
+    "Công báo": "707 + 708",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/05/2024",
+    "Ngày hiệu lực": "01/07/2024",
+    "Người ký": "ĐẠI TƯỚNG TÔ LÂM",
+    "Số, ký hiệu": "16/2024/TT-BCA",
+    "Trích yếu": "quy định về mẫu thẻ căn cước, mẫu giấy chứng nhận căn cước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/707-708-42000.htm",
+  "cong_bao_title": "Công báo số 707 + 708 ngày 2024-06-13",
+  "files": [
+    {
+      "name": "2024_707 + 708_16-2024-TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwDia8qJow7oxJ1_TPXKLpumP1BI40LcAZTr0e7vce6LYCgz2cKaS9oxfVFGgv6ghfa8ZhX0E3gk7j-SO9OucTg~~&file_name=2024_707+%2b+708_16-2024-TT-BCA.pdf"
+    },
+    {
+      "name": "2024_707 + 708_16-2024-TT-BCA.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwDia8qJow7oxJ1_TPXKLpnbTWzmn9UJeAizf9Emq6n7uv-PO1HACstmI7gv5da_aBburAAocGlOlbcE0aLXVow~~&file_name=2024_707+%2b+708_16-2024-TT-BCA.doc",
+      "path": "raw/congbao/42001/2024_707---708_16-2024-TT-BCA.doc",
+      "sha256": "4e2aefe1ff6b9e33c22395d6216e7f0b74e68322554aadcfad0cc36ec51a4231",
+      "bytes": 2752512,
+      "content_type": "application/msword"
+    }
+  ]
+}

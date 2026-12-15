@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36548",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2021-tt-bgddt-36548.htm",
+  "fetched_at": "2026-12-14T06:22:28.925965778Z",
+  "page_sha256": "3472ae41a57c4f180624b226764005da1451257086c9531909e66d5b812f7e1c",
+  "attrs": {
+    "Công báo": "125 + 126",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/12/2021",
+    "Ngày hiệu lực": "15/02/2022",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "47/2021/TT-BGDĐT",
+    "Trích yếu": "bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Giáo dục và Đào tạo ban hành trong lĩnh vực giáo dục."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/125-126-36547.htm",
+  "cong_bao_title": "Công báo số 125 + 126 ngày 2022-01-22",
+  "files": [
+    {
+      "name": "2022_125 + 126_47-2021-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM4xfVgd4a3guaMXRBEPcUkA-fC8LGCldVWsymZ2SaTR1WjXB0HlfVndLMoWwni7N5eqm7SXyPrYQQrdyELBXWw~~&file_name=2022_125+%2b+126_47-2021-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2022_125 + 126_47-2021-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRM4xfVgd4a3guaMXRBEPcUiUQ-GLmX1-D4tiPMzJJkphVdjYS5-fEHvG2r8Ezvdz4FOJYuZ2IImDmRggdbz-49A~~&file_name=2022_125+%2b+126_47-2021-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/36548/2022_125---126_47-2021-TT-BGDĐT.doc",
+      "sha256": "80cdd3785fd7a6e462b1ea0e66f74aaf369c9ef7522ccf6e117e8041395dfe3d",
+      "bytes": 540672,
+      "content_type": "application/msword"
+    }
+  ]
+}

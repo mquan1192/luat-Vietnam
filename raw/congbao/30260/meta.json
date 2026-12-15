@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30260",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-185-2019tt-bqp-30260.htm",
+  "fetched_at": "2026-12-14T07:19:32.609656661Z",
+  "page_sha256": "2576865d6319a4954a47c57d66bc37929772937a4edc06f0b6b5eaecd4aae739",
+  "attrs": {
+    "Công báo": "1001 + 1002",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2019",
+    "Ngày hiệu lực": "18/02/2020",
+    "Người ký": "ĐẠI TƯỚNG NGÔ XUÂN LỊCH",
+    "Số, ký hiệu": "185/2019TT-BQP",
+    "Trích yếu": "hướng dẫn việc cung cấp, quản lý, sử dụng dịch vụ chứng thực chữ ký số chuyên dùng Chính phủ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1001-1002-30259.htm",
+  "cong_bao_title": "Công báo số 1001 + 1002 ngày 2019-12-28",
+  "files": [
+    {
+      "name": "2019_1001 + 1002_185-2019TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpr377RHr50QNJtwa9Cf_A7eh96BXC-dbXGrmlrVw24_dT2EcFMCCaW63srR3Jg2RT1mjSp22QhJT5RFvkxrMmg~~&file_name=2019_1001+%2b+1002_185-2019TT-BQP.pdf"
+    },
+    {
+      "name": "2019_1001 + 1002_185-2019TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpr377RHr50QNJtwa9Cf_A-87rcGoyEY77sy2X711cvycAdaSS6AC3QZK9-jRBX-QN67hVEqsD8EgUvvsw1EV4w~~&file_name=2019_1001+%2b+1002_185-2019TT-BQP.doc",
+      "path": "raw/congbao/30260/2019_1001---1002_185-2019TT-BQP.doc",
+      "sha256": "42e6d017f9d498d75d88883fe34e0d70d2effcb4d4f6ca481c922fe8b9af5f4f",
+      "bytes": 2752512,
+      "content_type": "application/msword"
+    }
+  ]
+}

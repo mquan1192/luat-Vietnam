@@ -210,5 +210,17 @@
         "| 6 | Nghiên cứu, tham mưu, đề xuất sửa đổi chính sách, văn bản quy phạm pháp luật liên quan đến minh bạch, trách nhiệm giải trình của các cơ quan kiểm tra, thanh tra. | Thanh tra Chính phủ | Các bộ, ngành, địa phương liên quan | Năm 2026 |"
       ]
     }
-  ]
+  ],
+  "linh_vuc": [
+    "Doanh nghiệp, đầu tư, thương mại",
+    "Tài nguyên, môi trường, nông nghiệp"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "61/NQ-CP",
+      "id": "congbao-12554"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

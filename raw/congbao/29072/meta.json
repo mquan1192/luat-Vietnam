@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "29072",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-27-2019-tt-btc-29072.htm",
+  "fetched_at": "2026-12-14T07:32:23.060397903Z",
+  "page_sha256": "63007777676e2b459b41a947b40a46729ba24c11f67e2e27be8bc5dc73038bbb",
+  "attrs": {
+    "Công báo": "481 + 482",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/05/2019",
+    "Ngày hiệu lực": "01/07/2019",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "27/2019/TT-BTC",
+    "Trích yếu": "sửa đổi, bổ sung một số điều của Thông tư số 246/2016/TT-BTC ngày 11 tháng 11 năm 2016 quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí kiểm tra, đánh giá, cấp giấy chứng nhận quốc tế về an ninh tàu biển và Thông tư số 247/2016/TT-BTC ngày 11 tháng 11 năm 2016 quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí nhượng quyền khai thác cảng hàng không, sân bay."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/481-482-29071.htm",
+  "cong_bao_title": "Công báo số 481 + 482 ngày 2019-06-14",
+  "files": [
+    {
+      "name": "2019_481 + 482_27-2019-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKCKkVwV0WW55CWg6dGeKeYIaaCcNZi8AXR_uoaqQEH5bKxqvOHO7XcGkERlRkE0loYZ65PWXccfOOy4DpGDlzQ~~&file_name=2019_481+%2b+482_27-2019-TT-BTC.pdf"
+    },
+    {
+      "name": "2019_481 + 482_27-2019-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKCKkVwV0WW55CWg6dGeKeXGsAkh3Z1m56S0ZNfxkR5xD-200EJgPXnoXCEQ90ujnbsBWxWNC6llNTHUEcg0iaQ~~&file_name=2019_481+%2b+482_27-2019-TT-BTC.doc",
+      "path": "raw/congbao/29072/2019_481---482_27-2019-TT-BTC.doc",
+      "sha256": "b984b90d1c8aebc22a0cf58bc493a8359e0051a1ce9e708d5757f9f1907d6dd8",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

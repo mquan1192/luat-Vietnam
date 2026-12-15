@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4900",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2014-tt-bct-4900.htm",
+  "fetched_at": "2026-12-14T11:20:38.786414534Z",
+  "page_sha256": "0b8d35fd86b0aef0542fa7bbdc1fb76f6b654f9e5275e24bb9fff76a9d8708af",
+  "attrs": {
+    "Công báo": "143 + 144",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2014",
+    "Ngày hiệu lực": "01/03/2015",
+    "Người ký": "HỒ THỊ KIM THOA",
+    "Số, ký hiệu": "60/2014/TT-BCT",
+    "Trích yếu": "quy định chi tiết một số điều của Nghị định số 94/2012/NĐ-CP ngày 12 tháng 11 năm 2012 của Chính phủ về sản xuất, kinh doanh rượu."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/143-144-4899.htm",
+  "cong_bao_title": "Công báo số 143 + 144 ngày 2015-01-23",
+  "files": [
+    {
+      "name": "2015_143 + 144-60_2014_TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRRkCAOorJWStwnI-clQdEUoMP44LCLBYsekHtqX88Bqw9ztA8ojnbcJ4oQnyC1FlG&file_name=2015_143+%2b+144-60_2014_TT-BCT.pdf",
+      "path": "raw/congbao/4900/2015_143---144-60_2014_TT-BCT.pdf",
+      "sha256": "949023dd0fe17c66da95ae1b77bd393875d22f647d5e3c6ecd304879f3e4a12b",
+      "bytes": 1294795,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

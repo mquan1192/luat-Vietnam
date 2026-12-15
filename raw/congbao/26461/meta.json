@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26461",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-04-2018-tt-btttt-26461.htm",
+  "fetched_at": "2026-12-14T08:04:21.247540650Z",
+  "page_sha256": "c2ce67aef3f70829987271e17e78bab9afcf2b09cd561afe75f53ea8e9eb0923",
+  "attrs": {
+    "Công báo": "629 + 630",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "08/05/2018",
+    "Ngày hiệu lực": "01/07/2018",
+    "Người ký": "TRƯƠNG MINH TUẤN",
+    "Số, ký hiệu": "04/2018/TT-BTTTT",
+    "Trích yếu": "quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Thông tin và Truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/629-630-26460.htm",
+  "cong_bao_title": "Công báo số 629 + 630 ngày 2018-05-25",
+  "files": [
+    {
+      "name": "2018_629 + 630_04-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzWuSA_ocQzt8AVI7hQTA_SEdD_viD0ECtSW3dV2yE1kecMPX_h_I3tV2gL97LG16fiE_6HYD1rpS2v54zZkTRw~~&file_name=2018_629+%2b+630_04-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_629 + 630_04-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRzWuSA_ocQzt8AVI7hQTA_TmhfAxoUsV0EPwOJAKEMRorMy1hepUKcfb3gvU0oWZ-7gdoYk3nTVHtyA98RkUVyg~~&file_name=2018_629+%2b+630_04-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/26461/2018_629---630_04-2018-TT-BTTTT.doc",
+      "sha256": "ed02af4f3a3b33ebd883e7a265a6e7761634be779e22224a90ee1ff9522e52ba",
+      "bytes": 704512,
+      "content_type": "application/msword"
+    }
+  ]
+}

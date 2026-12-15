@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6771",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-197-2010-ttlt-btc-btnmt-6771.htm",
+  "fetched_at": "2026-12-14T15:04:12.362605141Z",
+  "page_sha256": "2eaa8346a4ff9eb0962a0edbc9e103db0ca6310f754106552650bf0f921b5652",
+  "attrs": {
+    "Công báo": "31 + 32",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "08/12/2010",
+    "Ngày hiệu lực": "31/01/2011",
+    "Người ký": "BÙI CÁCH TUYẾN - ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "197/2010/TTLT-BTC-BTNMT",
+    "Trích yếu": "hướng dẫn việc thu, nộp tiền phạt, quản lý và sử dụng tiền thu từ xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/31-32-6769.htm",
+  "cong_bao_title": "Công báo số 31 + 32 ngày 2011-01-10",
+  "files": [
+    {
+      "name": "2011_31 + 32-197_2010_TTLT-BTC-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoSVh2Suub1K-g8jDv5i-U6KXQKaZMKGPk5SsKU_AH73SkpABYRo4mUvXS-Y_sxoBGZPC1vGbyUYYRu2lliKtfg~~&file_name=2011_31+%2b+32-197_2010_TTLT-BTC-BTNMT.pdf",
+      "path": "raw/congbao/6771/2011_31---32-197_2010_TTLT-BTC-BTNMT.pdf",
+      "sha256": "aec5ce29efe453ecae276505e07f27024e2bdf6029e9c6ae3271cb7588835583",
+      "bytes": 300961,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

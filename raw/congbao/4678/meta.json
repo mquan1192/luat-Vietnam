@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "4678",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-03-2013-tt-bkhcn-4678.htm",
+  "fetched_at": "2026-12-14T12:26:49.546121105Z",
+  "page_sha256": "bbbcc2cd36f86d2967bf87390935cb8dbe4d044c96ec8136fdee5f451aa25e6d",
+  "attrs": {
+    "Công báo": "423 + 424 , 425 + 426",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/01/2013",
+    "Ngày hiệu lực": "16/03/2013",
+    "Người ký": "CHU NGỌC ANH",
+    "Số, ký hiệu": "03/2013/TT-BKHCN",
+    "Trích yếu": "hướng dẫn xác định, tuyển chọn, thẩm định và giao trực tiếp thực hiện nhiệm vụ khoa học và công nghệ thuộc Chương trình đổi mới công nghệ quốc gia đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/423-424-6487.htm",
+  "cong_bao_title": "Công báo số 423 + 424 ngày 2013-07-18",
+  "files": [
+    {
+      "name": "2013_423 + 424-03_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRH5de3wAoURunKa7MmUITCvoSMGopRew7j-NYMQjvKT8GXe_yI9YKt_rsgelmSs3XPYq8a4YPuQC4s3aMw7VzFA~~&file_name=2013_423+%2b+424-03_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/4678/2013_423---424-03_2013_TT-BKHCN.pdf",
+      "sha256": "c9aafbfc0e56e45c8ae1a4013c2d6572540f998a448db495f503138f4a6b2131",
+      "bytes": 1426240,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2013_425 + 426-03_2013_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRl2EDtLFDRxElv_CS4lzl-CWDyewt55tWO30kZuiURqUoYm4ZJReZih6JnAH_I_Umn0-gX9N03e9d5xl09iCM1Q~~&file_name=2013_425+%2b+426-03_2013_TT-BKHCN.pdf",
+      "path": "raw/congbao/4678/2013_425---426-03_2013_TT-BKHCN.pdf",
+      "sha256": "217e7755e9b3246246401d911b190ed281bc686b73649cc33b9e22d2612b93d8",
+      "bytes": 654574,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

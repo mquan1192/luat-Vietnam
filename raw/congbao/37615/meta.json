@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "37615",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-12-2022-tt-bct-37615.htm",
+  "fetched_at": "2026-12-14T06:13:26.485274795Z",
+  "page_sha256": "5b4d99354e605126cb0a4cab74d62c99384d1acfd15282cfe91c854dccac22ac",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "25/07/2022",
+    "Ngày hiệu lực": "09/09/2022",
+    "Người ký": "ĐẶNG HOÀNG AN",
+    "Số, ký hiệu": "12/2022/TT-BCT",
+    "Trích yếu": "quy định về thời giờ làm việc, thời giờ nghỉ ngơi đối với người lao động làm công việc vận hành, bảo dưỡng, sửa chữa hệ thống đường ống phân phối khí và các công trình khí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-37614.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2022-08-06",
+  "files": [
+    {
+      "name": "2022_651 + 652_12-2022-TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJd9M6NBmyfufmP6eKa2JPy07Z0khsjtSTSDiyMkWZolA-R72BrNFkKkNwfEjRSSrlqoWDZq6ZTilDcgPOBDofQ~~&file_name=2022_651+%2b+652_12-2022-TT-BCT.pdf"
+    },
+    {
+      "name": "2022_651 + 652_12-2022-TT-BCT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJd9M6NBmyfufmP6eKa2JP5I8TAaQfZm3n3uMHlFmnw-rIWPAyPAD7Rslmqs9kotXsUfP8971Mz6tSGh5mNfNBg~~&file_name=2022_651+%2b+652_12-2022-TT-BCT.doc",
+      "path": "raw/congbao/37615/2022_651---652_12-2022-TT-BCT.doc",
+      "sha256": "da8c45f44427385467676977784681abcfefa027b752bb75d67bd2acc1c95d63",
+      "bytes": 589824,
+      "content_type": "application/msword"
+    }
+  ]
+}

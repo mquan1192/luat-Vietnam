@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13214",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2011-tt-btttt-13214.htm",
+  "fetched_at": "2026-12-14T09:46:29.345295604Z",
+  "page_sha256": "371342df6cc9513874529ee49c064922a4fa463be2abc2e93895d357d6b7bfa5",
+  "attrs": {
+    "Công báo": "585 + 586",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "21/10/2011",
+    "Ngày hiệu lực": "15/12/2011",
+    "Người ký": "ĐỖ QUÝ DOÃN",
+    "Số, ký hiệu": "28/2011/TT-BTTTT",
+    "Trích yếu": "ban hành các mẫu Tờ khai đăng ký, mẫu Đơn đề nghị cấp phép, mẫu Chứng nhận đăng ký và mẫu Giấy phép quy định tại Quy chế quản lý hoạt động truyền hình trả tiền."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/585-586-13207.htm",
+  "cong_bao_title": "Công báo số 585 + 586 ngày 2011-11-14",
+  "files": [
+    {
+      "name": "2011_585 + 586-28_2011_TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRrVvMqqmWGqVuJvOJReJoPR6pj6vVVvyVyGSTIb-WSRuPqmA_3RqmcfMQHKeOsB0GBRWjXqSHRWs9jWxU8rAr8A~~&file_name=2011_585+%2b+586-28_2011_TT-BTTTT.pdf",
+      "path": "raw/congbao/13214/2011_585---586-28_2011_TT-BTTTT.pdf",
+      "sha256": "1d72cb94d1f43242cb4656cb3a2e11ea8d1037144b2a14534f3747ac6d441286",
+      "bytes": 429090,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "9426",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-01-2011-ttlt-bnv-bkhcn-9426.htm",
+  "fetched_at": "2026-12-14T15:03:51.559806486Z",
+  "page_sha256": "1bad5fc2ac2a077ee630e9b54938da8017a61483fa90d0f58dffc53946633802",
+  "attrs": {
+    "Công báo": "225 + 226",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ - BỘ NỘI VỤ",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "07/04/2011",
+    "Ngày hiệu lực": "22/05/2011",
+    "Người ký": "NGUYỄN QUÂN - NGUYỄN DUY THĂNG",
+    "Số, ký hiệu": "01/2011/TTLT-BNV-BKHCN",
+    "Trích yếu": "hướng dẫn việc chuyển xếp ngách và xếp lương đối với công chức chuyên ngành kiểm soát chất lượng sản phẩm, hàng hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/225-226-9421.htm",
+  "cong_bao_title": "Công báo số 225 + 226 ngày 2011-04-26",
+  "files": [
+    {
+      "name": "2011_225 + 226-01_2011_TTLT-BNV-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpqLYINHKQQ7Jp2YNJPCuXE2qvTNnU1yZuQhxWOgJ8hqYbo16JGJ1X7CMsuf8tEhMA9ps4H6jpqBIT-iIfFCNPQ~~&file_name=2011_225+%2b+226-01_2011_TTLT-BNV-BKHCN.pdf",
+      "path": "raw/congbao/9426/2011_225---226-01_2011_TTLT-BNV-BKHCN.pdf",
+      "sha256": "bd7a073d8f873e80309e79ce67817a73b29945fad23003d77a0e2e4c8d290e55",
+      "bytes": 286367,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

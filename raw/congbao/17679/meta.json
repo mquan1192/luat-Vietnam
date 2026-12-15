@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "17679",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-101-2010-tt-btc-17679.htm",
+  "fetched_at": "2026-12-14T14:44:17.899424251Z",
+  "page_sha256": "1a67ea46def3273427b818b075abaddc9c57d531d4ceb2400e7cb5660d110c18",
+  "attrs": {
+    "Công báo": "438",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/07/2010",
+    "Ngày hiệu lực": "28/08/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "101/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn việc miễn thuế nhập khẩu theo quy định tại Nghị định số 04/2009/NĐ-CP ngày 14/01/2009 của Chính phủ về ưu đãi, hỗ trợ hoạt động bảo vệ môi trường"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/438-17663.htm",
+  "cong_bao_title": "Công báo số 438 ngày 2010-07-31",
+  "files": [
+    {
+      "name": "2010_438-101_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjjBZF-izcpOpVrBzHgU-GlndW6KKfXvXqJYCkblxYKyVZsFBKItJtO8iIdtVgMUg&file_name=2010_438-101_2010_TT-BTC.pdf",
+      "path": "raw/congbao/17679/2010_438-101_2010_TT-BTC.pdf",
+      "sha256": "51c2bc6062a5cdd5af21b896457be573608e2ecb941282093126c1c1fef603d9",
+      "bytes": 1574047,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

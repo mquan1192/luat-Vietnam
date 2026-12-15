@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30417",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-195-2019-tt-bqp-30417.htm",
+  "fetched_at": "2026-12-14T07:14:36.581816288Z",
+  "page_sha256": "e4a661531865e2a90d394f5d90d1c020a12885badaf50d69a330c6ba7d882607",
+  "attrs": {
+    "Công báo": "49 + 50",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/12/2019",
+    "Ngày hiệu lực": "11/02/2020",
+    "Người ký": "THƯỢNG TƯỚNG PHAN VĂN GIANG",
+    "Số, ký hiệu": "195/2019/TT-BQP",
+    "Trích yếu": "quy định chi tiết một số điều và biện pháp thi hành Nghị định số 18/2019/NĐ-CP ngày 01 tháng 02 năm 2019 của Chính phủ về quản lý và thực hiện hoạt động khắc phục hậu quả bom mìn vật nổ sau chiến tranh."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/49-50-30416.htm",
+  "cong_bao_title": "Công báo số 49 + 50 ngày 2020-01-18",
+  "files": [
+    {
+      "name": "2020_49 + 50_195-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHt-BQly6R7c1JWWlXiukXdDx1c5v2ebczOf2AfHuwW1-md2CPJdcUkiXDslWxCikHQHqtlKgf4vzNCxbvsCReg~~&file_name=2020_49+%2b+50_195-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2020_49 + 50_195-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRHt-BQly6R7c1JWWlXiukXaYcXwN17XFx-hzPMkSf6gFk28rk3bScah2l5ljwbJBEelLH9Bj_hO9-bumQ0gSqWw~~&file_name=2020_49+%2b+50_195-2019-TT-BQP.doc",
+      "path": "raw/congbao/30417/2020_49---50_195-2019-TT-BQP.doc",
+      "sha256": "95c955fd1db7c889f4840c610ce27a7c179573ef6dfd3de875e418f36fd14e11",
+      "bytes": 6766592,
+      "content_type": "application/msword"
+    }
+  ]
+}

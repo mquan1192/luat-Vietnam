@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1435",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-102-2010-ttlt-btc-nhnn-1435.htm",
+  "fetched_at": "2026-12-14T15:04:57.438205993Z",
+  "page_sha256": "9a8712f97ebadcf7eb06eb1b99276becc74d8d4afe9b0c8803f47ef87c811273",
+  "attrs": {
+    "Công báo": "451+ 452",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "14/07/2010",
+    "Ngày hiệu lực": "28/08/2010",
+    "Người ký": "NGUYỄN TOÀN THẮNG - ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "102/2010/TTLT-BTC-NHNN",
+    "Trích yếu": "hướng dẫn về việc trao đổi, cung cấp thông tin giữa cơ quan quản lý thuế và các tổ chức tín dụng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/451-452-1427.htm",
+  "cong_bao_title": "Công báo số 451+ 452 ngày 2010-08-09",
+  "files": [
+    {
+      "name": "2010_451+ 452-102_2010_TTLT-BTC-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR44SGc0FfkX_LWQo4hqv0KY2w-YplHOvcs9ROf_NHvNPJFrV14qLUXk6wjcxPsilk1UWBPPNpFXurhNqQiwOlBA~~&file_name=2010_451%2b+452-102_2010_TTLT-BTC-NHNN.pdf",
+      "path": "raw/congbao/1435/2010_451--452-102_2010_TTLT-BTC-NHNN.pdf",
+      "sha256": "8499a2fc11e489f3d68ea63133fdec9cf6bc3b833e3294f4090d348c45893f8e",
+      "bytes": 328535,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

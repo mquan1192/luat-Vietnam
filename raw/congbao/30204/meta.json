@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "30204",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-184-2019-tt-bqp-30204.htm",
+  "fetched_at": "2026-12-14T07:19:37.013776343Z",
+  "page_sha256": "a406a9e5e61aa9c9e2ba547cc744b58901c74b4bcf8569619e87788c6411b0bf",
+  "attrs": {
+    "Công báo": "981 + 982",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "04/12/2019",
+    "Ngày hiệu lực": "22/01/2020",
+    "Người ký": "THƯỢNG TƯỚNG LÊ CHIÊM",
+    "Số, ký hiệu": "184/2019/TT-BQP",
+    "Trích yếu": "quy định đồ vật cấm và việc thu giữ, xử lý đồ vật cấm đưa vào nơi chấp hành án phạt tù."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/981-982-30201.htm",
+  "cong_bao_title": "Công báo số 981 + 982 ngày 2019-12-22",
+  "files": [
+    {
+      "name": "2019_981 + 982_184-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbjJuq9gUYZtUxgXH1IUwhGAP2ZUmMlIbzBryt6gq5KKX3_6ytH1lfIB1tjEUpzm7dFF8dneagGnruhlIPwDBvQ~~&file_name=2019_981+%2b+982_184-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_981 + 982_184-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRbjJuq9gUYZtUxgXH1IUwhPdZQSzW8nfu2Gcfdid1TM9qNjE1QhyCIVQ5NO2-kEshMcgtHaOALQMxle_YlPupsQ~~&file_name=2019_981+%2b+982_184-2019-TT-BQP.doc",
+      "path": "raw/congbao/30204/2019_981---982_184-2019-TT-BQP.doc",
+      "sha256": "6e201fa8a84dcc6f40cb14027f298cbdb04be06a9a164a25f784564f1fb6be37",
+      "bytes": 1081344,
+      "content_type": "application/msword"
+    }
+  ]
+}

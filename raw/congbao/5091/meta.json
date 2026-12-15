@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "5091",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2014-tt-btp-5091.htm",
+  "fetched_at": "2026-12-14T12:03:03.302049665Z",
+  "page_sha256": "c35795eb657fca14824c6769272574bd33786eccc4f52074c3090373ab4e3eb5",
+  "attrs": {
+    "Công báo": "343 + 344",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/02/2014",
+    "Ngày hiệu lực": "15/04/2014",
+    "Người ký": "HÀ HÙNG CƯỜNG",
+    "Số, ký hiệu": "07/2014/TT-BTP",
+    "Trích yếu": "hướng dẫn việc đánh giá tác động của thủ tục hành chính và rà soát, đánh giá thủ tục hành chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/343-344-7105.htm",
+  "cong_bao_title": "Công báo số 343 + 344 ngày 2014-03-22",
+  "files": [
+    {
+      "name": "2014_343 + 344-07_2014_TT-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRByxaVjrOULHdlU3xyXLS3tRrHd1csr-MqDCISNjb1Lq57bAZ9wP3I4Ix6qNHISMV&file_name=2014_343+%2b+344-07_2014_TT-BTP.pdf",
+      "path": "raw/congbao/5091/2014_343---344-07_2014_TT-BTP.pdf",
+      "sha256": "e6967fbdfb8a9ec1a5b55a3df09108ee7dd7a251612057c545f95fe1e8e02795",
+      "bytes": 1280294,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

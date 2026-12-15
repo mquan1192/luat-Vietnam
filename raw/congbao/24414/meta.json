@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "24414",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2017-tt-btc-24414.htm",
+  "fetched_at": "2026-12-14T08:54:56.562666485Z",
+  "page_sha256": "02433aad575f8aeef1628da4d6ac8d2a3d826d40d684768d6246ef6e24e51548",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/06/2017",
+    "Ngày hiệu lực": "01/08/2017",
+    "Người ký": "TRẦN XUÂN HÀ",
+    "Số, ký hiệu": "60/2017/TT-BTC",
+    "Trích yếu": "hướng dẫn chế độ quản lý, sử dụng, thanh toán và quyết toán kinh phí quản lý, bảo trì đường bộ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-24411.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2017-08-16",
+  "files": [
+    {
+      "name": "2017_589 + 590_60-2017-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0QHcSET3-qqtOeUYrHGMJXQJuDcvyRwcxh3WdRZd8du49awU9pYwEKi-fxBMGQl_2cp9ZU2365WpztXDPQ0XsQ~~&file_name=2017_589+%2b+590_60-2017-TT-BTC.pdf"
+    },
+    {
+      "name": "2017_589 + 590_60-2017-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR0QHcSET3-qqtOeUYrHGMJfY6p224nxQ865QMh_UMRtvBfQbE0X6mJ1q5_7ohkC0MD1VX6m30MzakA5af-_bhAg~~&file_name=2017_589+%2b+590_60-2017-TT-BTC.doc",
+      "path": "raw/congbao/24414/2017_589---590_60-2017-TT-BTC.doc",
+      "sha256": "ec01ce2e37e1142f5c1e1d55b9fbcb48c0d37bf73e38071ce445c9ee90566a73",
+      "bytes": 638976,
+      "content_type": "application/msword"
+    }
+  ]
+}

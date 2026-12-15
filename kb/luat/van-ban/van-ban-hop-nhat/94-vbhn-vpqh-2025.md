@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-08-22
 ngay_hieu_luc: 1900-01-01
 nguon: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-94-vbhn-vpqh-45996.htm
 fetched_at: 2026-12-13T05:46:04.118531589+00:00
+linh_vuc: ["Doanh nghiệp, đầu tư, thương mại", "Tài chính, thuế, ngân hàng"]
+tinh_trang: con_hieu_luc
 ---
 
 # Văn bản hợp nhất số 94/VBHN-VPQH: hợp nhất Luật Thuế xuất khẩu, thuế nhập khẩu.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T05:46:04.118531589+00:00
 | Ngày hiệu lực | 01/01/1900 |
 | Người ký | Lê Đức - Lê Quang Tùng |
 | Trích yếu | hợp nhất Luật Thuế xuất khẩu, thuế nhập khẩu. |
+| Lĩnh vực (tự phân loại) | Doanh nghiệp, đầu tư, thương mại; Tài chính, thuế, ngân hàng |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

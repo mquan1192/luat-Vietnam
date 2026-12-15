@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27302",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-83-2018-tt-btc-27302.htm",
+  "fetched_at": "2026-12-14T07:55:35.759074737Z",
+  "page_sha256": "558b60db1315e0760d8d28a504766ca1174b5a06cbc949c4113e5fd4d2b2e60e",
+  "attrs": {
+    "Công báo": "937 + 938",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/08/2018",
+    "Ngày hiệu lực": "15/10/2018",
+    "Người ký": "HUỲNH QUANG HẢI",
+    "Số, ký hiệu": "83/2018/TT-BTC",
+    "Trích yếu": "hướng dẫn việc chuyển giao quyền đại diện chủ sở hữu nhà nước tại Tổng công ty Đầu tư và Kinh doanh vốn nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/937-938-27299.htm",
+  "cong_bao_title": "Công báo số 937 + 938 ngày 2018-09-27",
+  "files": [
+    {
+      "name": "2018_937 + 938_83-2018-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCIw_g5QNzMDavHHML4jrPD9n4twNHUEi1gcDb-YQ4fTUooi3jZKzAY34gaACM_72zpzTac9U3beM-udl1o1AKA~~&file_name=2018_937+%2b+938_83-2018-TT-BTC.pdf"
+    },
+    {
+      "name": "2018_937 + 938_83-2018-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRCIw_g5QNzMDavHHML4jrPFh8aykgcXeG5F1Wp2pBcPXoipEvpOc3qaks139j-lzpds78WUn5m2S-kWqqwC3CEA~~&file_name=2018_937+%2b+938_83-2018-TT-BTC.doc",
+      "path": "raw/congbao/27302/2018_937---938_83-2018-TT-BTC.doc",
+      "sha256": "34e5e0906c1114c414a8b4da62a92cb3876f2be625510e080cc95a45c7068b15",
+      "bytes": 790528,
+      "content_type": "application/msword"
+    }
+  ]
+}

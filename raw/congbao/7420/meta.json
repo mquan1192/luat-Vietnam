@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7420",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2011-tt-btc-7420.htm",
+  "fetched_at": "2026-12-14T13:57:29.802808923Z",
+  "page_sha256": "40193a1e366006c2e1cc7133f2a302efcdb82cf4fd246ad769f9377003204202",
+  "attrs": {
+    "Công báo": "83 + 84",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/01/2011",
+    "Ngày hiệu lực": "28/02/2011",
+    "Người ký": "NGUYỄN HỮU CHÍ",
+    "Số, ký hiệu": "08/2011/TT-BTC",
+    "Trích yếu": "về việc sửa đổi, bổ sung Quyết định số 86/2008/QĐ-BTC ngày 20/10/2008 về việc ban hành định mức bảo quản thóc đổ rời trong điều kiện áp suất thấp do Cục Dự trữ quốc gia trực tiếp quản lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/83-84-7411.htm",
+  "cong_bao_title": "Công báo số 83 + 84 ngày 2011-02-02",
+  "files": [
+    {
+      "name": "2011_83 + 84-08_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSa0XI7W5XcGxgkg2YpGXC_26aSRrmMsvp3U9h0TB93JiyQiGbZzTUO85hzPcbWbk&file_name=2011_83+%2b+84-08_2011_TT-BTC.pdf",
+      "path": "raw/congbao/7420/2011_83---84-08_2011_TT-BTC.pdf",
+      "sha256": "017dba4d86f33e7eb37bc74e0dace47958615e4d162f7175c15daa79ecd208a7",
+      "bytes": 268978,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

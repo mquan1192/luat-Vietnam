@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21844",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-34-2016-tt-nhnn-21844.htm",
+  "fetched_at": "2026-12-14T09:18:52.763031969Z",
+  "page_sha256": "8f72b163775b21ba37f671e26da88ebd8de131a961c18b1c1495a4ada769d223",
+  "attrs": {
+    "Công báo": "41 + 42",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2016",
+    "Ngày hiệu lực": "14/02/2017",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "34/2016/TT-NHNN",
+    "Trích yếu": "quy định việc cung cấp thông tin giữa Ngân hàng Nhà nước Việt Nam và Bảo hiểm tiền gửi Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/41-42-21841.htm",
+  "cong_bao_title": "Công báo số 41 + 42 ngày 2017-01-13",
+  "files": [
+    {
+      "name": "34_2016_TT-NHNN(16322).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR9eKKo4mBeL4CHr1Ut8TCDN3294KmGWWqb9YJU7DhDCgYvVqsw0NlGatWtrxFYoQj&file_name=34_2016_TT-NHNN(16322).pdf",
+      "path": "raw/congbao/21844/34_2016_TT-NHNN-16322-.pdf",
+      "sha256": "0621cbec1a58686ec93bc7a5cbd5e3b190faa8e5fb3ef8b4e465e0f4c2abe3f2",
+      "bytes": 1540138,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

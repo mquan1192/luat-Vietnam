@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46596",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-39-2025-tt-nhnn-46596.htm",
+  "fetched_at": "2026-12-14T04:47:37.224178807Z",
+  "page_sha256": "4adec7f1cc8effa6c6931574440b8d5b4d2b676111bef5c35aff83cc1658c51a",
+  "attrs": {
+    "Công báo": "1615 + 1616",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/10/2025",
+    "Ngày hiệu lực": "15/12/2025",
+    "Người ký": "Phạm Thanh Hà",
+    "Số, ký hiệu": "39/2025/TT-NHNN",
+    "Trích yếu": "quy định việc mở và sử dụng tài khoản ngoại tệ ở nước ngoài của người cư trú là tổ chức."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1615-1616-46595.htm",
+  "cong_bao_title": "Công báo số 1615 + 1616 ngày 2025-11-25",
+  "files": [
+    {
+      "name": "2025_1615 + 1616_39-2025-TT-NHNN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReKNW6BhHHv9I__EufUEUfqklTx9-tIV-wH6Eb4B2hsXzCzH0RYfvJPmI6E2CNawQDhp2c3kuYdUR_3n8j0eQCw~~&file_name=2025_1615+%2b+1616_39-2025-TT-NHNN.pdf"
+    },
+    {
+      "name": "2025_1615 + 1616_39-2025-TT-NHNN.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbReKNW6BhHHv9I__EufUEUfpjS0eA35IESFo2i2G7Hlc4kDfApczHQAq6btubzEhquNu7vpf10v2Rfrf7MOBRFFA~~&file_name=2025_1615+%2b+1616_39-2025-TT-NHNN.doc",
+      "path": "raw/congbao/46596/2025_1615---1616_39-2025-TT-NHNN.doc",
+      "sha256": "4b2711fb7be9612b22eaac5f5922b2fb4c9436125651b861dbafbd4e21823beb",
+      "bytes": 652288,
+      "content_type": "application/msword"
+    }
+  ]
+}

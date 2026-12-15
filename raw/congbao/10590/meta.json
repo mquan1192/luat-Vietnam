@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10590",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-180-2012-tt-btc-10590.htm",
+  "fetched_at": "2026-12-14T13:01:36.845072159Z",
+  "page_sha256": "90001e65e29321dc7883595b7f185a01d4ea5648c3ad543474d3a98d3081899c",
+  "attrs": {
+    "Công báo": "651 + 652",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "24/10/2012",
+    "Ngày hiệu lực": "10/12/2012",
+    "Người ký": "TRẦN VĂN HIẾU",
+    "Số, ký hiệu": "180/2012/TT-BTC",
+    "Trích yếu": "hướng dẫn xử lý tài chính về chi trợ cấp mất việc làm cho người lao động tại doanh nghiệp."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/651-652-17105.htm",
+  "cong_bao_title": "Công báo số 651 + 652 ngày 2012-11-11",
+  "files": [
+    {
+      "name": "2012_651 + 652-180_2012_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRVR9_BPsVFJrd8F23qT97Zef74lzQbN_SaAQBG-sCtR0_hH3M67eRpYF07oopYo1mdjxD5uj3NDk0YkfCx6wAIw~~&file_name=2012_651+%2b+652-180_2012_TT-BTC.pdf",
+      "path": "raw/congbao/10590/2012_651---652-180_2012_TT-BTC.pdf",
+      "sha256": "0aaa798a6fee19498c62f5ff78fe0ad6377c7d588ab17808088d0b954d525869",
+      "bytes": 221617,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

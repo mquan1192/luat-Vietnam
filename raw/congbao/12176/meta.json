@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "12176",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2012-tt-bxd-12176.htm",
+  "fetched_at": "2026-12-14T09:33:25.969583999Z",
+  "page_sha256": "2a8e76f77a0f00c93eb72ce489956f3777ce797bb8df93d8c4ef520510326215",
+  "attrs": {
+    "Công báo": "407 + 408",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/06/2012",
+    "Ngày hiệu lực": "01/08/2012",
+    "Người ký": "TRỊNH ĐÌNH DŨNG",
+    "Số, ký hiệu": "02/2012/TT-BXD",
+    "Trích yếu": "hướng dẫn một số nội dung về bảo trì công trình dân dụng, công trình công nghiệp vật liệu xây dựng và công trình hạ tầng kỹ thuật đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/407-408-16169.htm",
+  "cong_bao_title": "Công báo số 407 + 408 ngày 2012-06-29",
+  "files": [
+    {
+      "name": "2012_407 + 408-02_2012_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRlyXXYufmRUjssc_vBGksMqGWkSaCNUXgAD67jUKkEYw-Eru3RdY0AyWEg2--qMzuRkcxe90iFDeRO10gbmfmyg~~&file_name=2012_407+%2b+408-02_2012_TT-BXD.pdf",
+      "path": "raw/congbao/12176/2012_407---408-02_2012_TT-BXD.pdf",
+      "sha256": "bc0c29d5ea72cb20a55358681e8262489f972211d3df645151f7c2c43ca6fd46",
+      "bytes": 287740,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

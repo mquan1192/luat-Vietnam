@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "24816",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2017-tt-btnmt-24816.htm",
+  "fetched_at": "2026-12-14T08:34:38.614693231Z",
+  "page_sha256": "16737c6dd650a3a2b819e8f5f3a8fa6838adfd67711394f85e6bccb48281a28a",
+  "attrs": {
+    "Công báo": "753 + 754 , 755 + 756",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/09/2017",
+    "Ngày hiệu lực": "26/10/2017",
+    "Người ký": "NGUYỄN LINH NGỌC",
+    "Số, ký hiệu": "30/2017/TT-BTNMT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật điều tra, đánh giá tài nguyên nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/753-754-24812.htm",
+  "cong_bao_title": "Công báo số 753 + 754 ngày 2017-10-04",
+  "files": [
+    {
+      "name": "2017_753 + 754_30-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUeMKaSVQu6duT82OYCa4JSZ01LPu1n2trPdDGwByYCIg6bCzFd3M5z0-e5kFMyu_7NHAm4azA2a2QZaJP2JQsg~~&file_name=2017_753+%2b+754_30-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_753 + 754_30-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUeMKaSVQu6duT82OYCa4JW56j9u9_3lq0XmuvxmZP6yTlcEBeEbGbTWJmhskr16uYlmVTI0lrb9iWqeThPGL4g~~&file_name=2017_753+%2b+754_30-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24816/2017_753---754_30-2017-TT-BTNMT.doc",
+      "sha256": "321a4fb056d32102d24c742f97e29103e2306b4c7cbdf06ed242ebb360407bdd",
+      "bytes": 1032192,
+      "content_type": "application/msword"
+    },
+    {
+      "name": "2017_755 + 756_30-2017-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUeMKaSVQu6duT82OYCa4JSWu6fIPVN-G1kFhKsAeqSjtbFYpEQtxr7Wq4r8WoV0pknqh1p2y5vuATiD7tuBOtw~~&file_name=2017_755+%2b+756_30-2017-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2017_755 + 756_30-2017-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRUeMKaSVQu6duT82OYCa4Jc8SjqF69eLRDiIK5I3V1P0rO1aHPN61JiiUU4beslq8bgZy9iFWZe2S_jDxchOg5Q~~&file_name=2017_755+%2b+756_30-2017-TT-BTNMT.doc",
+      "path": "raw/congbao/24816/2017_755---756_30-2017-TT-BTNMT.doc",
+      "sha256": "b9dc852e9ffdf693cdfe744993e72a1b0b0fb219771b5c9573869f812a183121",
+      "bytes": 1998848,
+      "content_type": "application/msword"
+    }
+  ]
+}

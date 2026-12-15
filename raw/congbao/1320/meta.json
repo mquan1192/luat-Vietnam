@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1320",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-209-2012-ttlt-btc-btp-1320.htm",
+  "fetched_at": "2026-12-14T11:54:48.536758322Z",
+  "page_sha256": "81e8f9202f0b7648f832a9bec9c8bf78f37d2291eb52e3f637074472e5d37591",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ TƯ PHÁP - BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư liên tịch",
+    "Ngày ban hành": "30/11/2012",
+    "Ngày hiệu lực": "15/01/2013",
+    "Người ký": "NGUYỄN THÚY HIỀN - NGUYỄN THỊ MINH",
+    "Số, ký hiệu": "209/2012/TTLT-BTC-BTP",
+    "Trích yếu": "hướng dẫn viêc lập, quản lý, sử dụng và quyết toán kinh phí bảo đảm hoạt động của cơ quan, tổ chức trợ giúp pháp lý nhà nước."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-1308.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2013-01-26",
+  "files": [
+    {
+      "name": "2013_51 + 52-209_2012_TTLT-BTC-BTP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfW44O5SDK0QoB_Lq6dL4LHZYqCtIrQTA0ujpWk_jHbwHEXq-8KjEq7LNfSfHNKWGGkgQz58wKKnQ-GUrj5frgA~~&file_name=2013_51+%2b+52-209_2012_TTLT-BTC-BTP.pdf",
+      "path": "raw/congbao/1320/2013_51---52-209_2012_TTLT-BTC-BTP.pdf",
+      "sha256": "27a704ea55e2d2e8bffdcc6f4bcd56362d9b27181de52491258e227bb86e3a69",
+      "bytes": 311936,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

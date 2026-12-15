@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27957",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2018-tt-bldtbxh-27957.htm",
+  "fetched_at": "2026-12-14T07:53:31.377810413Z",
+  "page_sha256": "33a66e1b43f79e955ade33e54f68d6d0038291d6c64b7b43c88617d75cfa6926",
+  "attrs": {
+    "Công báo": "15 + 16",
+    "Cơ quan ban hành": "BỘ LAO ĐỘNG - THƯƠNG BINH VÀ XÃ HỘI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/09/2018",
+    "Ngày hiệu lực": "15/11/2018",
+    "Người ký": "LÊ QUÂN",
+    "Số, ký hiệu": "11/2018/TT-BLĐTBXH",
+    "Trích yếu": "ban hành chương trình môn học Tin học thuộc khối các môn học chung trong chương trình đào tạo trình độ trung cấp, trình độ cao đẳng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/15-16-27955.htm",
+  "cong_bao_title": "Công báo số 15 + 16 ngày 2019-01-04",
+  "files": [
+    {
+      "name": "2019_15 + 16_11-2018-TT-BLĐTBXH.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw_aZTgY0WuWZF_OEYIHwYUX1NMwiUDhDH9UIDOOSBsYTvwaf5QrfntLztTTr3hbrLWAsRCr-0QJMiKykKrf7Dw~~&file_name=2019_15+%2b+16_11-2018-TT-BL%c4%90TBXH.pdf"
+    },
+    {
+      "name": "2019_15 + 16_11-2018-TT-BLĐTBXH.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw_aZTgY0WuWZF_OEYIHwYWyhZ8UU6Zpt1KWIwwV8YVGDAaCzN6ZeMTFegBYHXvfAWpxNtWtGX6EqpoJbGey73Q~~&file_name=2019_15+%2b+16_11-2018-TT-BL%c4%90TBXH.doc",
+      "path": "raw/congbao/27957/2019_15---16_11-2018-TT-BLĐTBXH.doc",
+      "sha256": "8c18e400949a1c3726cd07d40e760250379e706a1c2b898c8d2caa23b9f7b342",
+      "bytes": 720896,
+      "content_type": "application/msword"
+    }
+  ]
+}

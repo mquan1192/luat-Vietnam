@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16106",
+  "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-1375-qd-btc-16106.htm",
+  "fetched_at": "2026-12-14T13:51:03.754051418Z",
+  "page_sha256": "11ccd16b4e3c25b7bbc52728c2eec436d76d162b6dda808e96e0cba3a8a34d8e",
+  "attrs": {
+    "Công báo": "395 + 396",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Quyết định",
+    "Ngày ban hành": "31/05/2012",
+    "Ngày hiệu lực": "31/05/2012",
+    "Người ký": "NGUYỄN ĐỨC CHI",
+    "Số, ký hiệu": "1375/QĐ-BTC",
+    "Trích yếu": "về việc đính chính Thông tư số 67/2012/TT-BTC ngày 27/4/2012 của Bộ Tài chính."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/395-396-16084.htm",
+  "cong_bao_title": "Công báo số 395 + 396 ngày 2012-06-17",
+  "files": [
+    {
+      "name": "2012_395 + 396-1375_QĐ-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKP0SSZUbgES_Ei-x6lyovic3-fOl-wAstW6roIZH9RFIaFupfTpUO9zV--JYMDVd&file_name=2012_395+%2b+396-1375_Q%c4%90-BTC.pdf",
+      "path": "raw/congbao/16106/2012_395---396-1375_QĐ-BTC.pdf",
+      "sha256": "b58c22fc9d3b9ff85f3fd7d7df2675ace076148c9de12f02aa070b5609168888",
+      "bytes": 250882,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

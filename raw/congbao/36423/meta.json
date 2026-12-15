@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "36423",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-96-2021-tt-btc-36423.htm",
+  "fetched_at": "2026-12-14T06:28:09.914017697Z",
+  "page_sha256": "f5ac4d846d37295f408dd9b0f5de33e43840161181bd984efd64be5182a192a3",
+  "attrs": {
+    "Công báo": "51 + 52",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2021",
+    "Ngày hiệu lực": "01/01/2022",
+    "Người ký": "TẠ ANH TUẤN",
+    "Số, ký hiệu": "96/2021/TT-BTC",
+    "Trích yếu": "quy định về hệ thống mẫu biểu sử dụng trong công tác quyết toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/51-52-36420.htm",
+  "cong_bao_title": "Công báo số 51 + 52 ngày 2022-01-12",
+  "files": [
+    {
+      "name": "2022_51 + 52_96-2021-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw0Tk7VBEuc7cGQGurhR37Eu5pYR4kE-E5n8N5E4RMtX2Yj_qpgjZAimIeI-IHEY8d0I7kk1yk01lCLHrTzIbXA~~&file_name=2022_51+%2b+52_96-2021-TT-BTC.pdf"
+    },
+    {
+      "name": "2022_51 + 52_96-2021-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRw0Tk7VBEuc7cGQGurhR37DreJFNg9AjaVXSJTS6oGukHHn74VJEtonkX8cr25AxOLoQEjcU83bfZ2TJRBwpR2g~~&file_name=2022_51+%2b+52_96-2021-TT-BTC.doc",
+      "path": "raw/congbao/36423/2022_51---52_96-2021-TT-BTC.doc",
+      "sha256": "c6424f7fa2776f4c15a794c95e798ba0ca6cf238407a55caad2410617e976c1c",
+      "bytes": 3309568,
+      "content_type": "application/msword"
+    }
+  ]
+}

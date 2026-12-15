@@ -1,0 +1,37 @@
+{
+  "source": "congbao",
+  "id": "19472",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2016-tt-btttt-19472.htm",
+  "fetched_at": "2026-12-14T11:32:59.319642558Z",
+  "page_sha256": "78ab880a75ca21edee53c71d0891e8070e07bc9736b4449c95ef850efd7f0459",
+  "attrs": {
+    "Công báo": "295 + 296 , 297 + 298",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "30/03/2016",
+    "Ngày hiệu lực": "15/05/2016",
+    "Người ký": "NGUYỄN BẮC SON",
+    "Số, ký hiệu": "08/2016/TT-BTTTT",
+    "Trích yếu": "hướng dẫn thực hiện Chương trình cung cấp dịch vụ viễn thông công ích đến năm 2020."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/295-296-19469.htm",
+  "cong_bao_title": "Công báo số 295 + 296 ngày 2016-04-22",
+  "files": [
+    {
+      "name": "08_2016_TT-BTTTT(13992).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJjWQCMw2uR6TkOIrDEu1nqVdnYrzsQ3SB151sxsKLAf9uKIvomc0NX4mEofFjXBG&file_name=08_2016_TT-BTTTT(13992).pdf",
+      "path": "raw/congbao/19472/08_2016_TT-BTTTT-13992-.pdf",
+      "sha256": "513dc1f5340863fb88d07c6a15ecd948b93fd802d4c287f55b24177bfd7bb268",
+      "bytes": 1152484,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "08_2016_TT-BTTTT(13994).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRJjWQCMw2uR6TkOIrDEu1nvVUCzjBXKPTVwO_LVeI0rFxiy7hbZsv6U3ysbWNMv-M&file_name=08_2016_TT-BTTTT(13994).pdf",
+      "path": "raw/congbao/19472/08_2016_TT-BTTTT-13994-.pdf",
+      "sha256": "c86869963532e83ba474ccaf6a0f36db784da9f17467dd0069d587b049d2732c",
+      "bytes": 578271,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

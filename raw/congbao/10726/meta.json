@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "10726",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-17-2015-tt-btnmt-10726.htm",
+  "fetched_at": "2026-12-14T12:23:51.328062383Z",
+  "page_sha256": "aa7c980d894e5babcce6218c3fd395191d1675a829e8e9d135fc7e04dff00649",
+  "attrs": {
+    "Công báo": "537 + 538",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "06/04/2015",
+    "Ngày hiệu lực": "22/05/2015",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "17/2015/TT-BTNMT",
+    "Trích yếu": "quy định việc xây dựng và thực hiện dự án theo Cơ chế tín chỉ chung trong khuôn khổ hợp tác Việt Nam và Nhật Bản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/537-538-10725.htm",
+  "cong_bao_title": "Công báo số 537 + 538 ngày 2015-05-04",
+  "files": [
+    {
+      "name": "2015_537 + 538-17_2015_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROpxYj42C3yRj21znrAxv3klpDY0RXM8p9oR3Gfd3vdY16miZYVqMtsyTxRtuStB9hbLRX5Hnf-sfuHRZ82dzpQ~~&file_name=2015_537+%2b+538-17_2015_TT-BTNMT.pdf",
+      "path": "raw/congbao/10726/2015_537---538-17_2015_TT-BTNMT.pdf",
+      "sha256": "13bccaff001188511660a90e1d6a8ede5c8fc9dc25efae10564b2a5a32900583",
+      "bytes": 1236733,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16667",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2012-tt-btnmt-16667.htm",
+  "fetched_at": "2026-12-14T13:44:48.753258190Z",
+  "page_sha256": "c4ec96d75e9b5704a4bcf351f8e73551b1f8ea79e050dcac8480923971436f2d",
+  "attrs": {
+    "Công báo": "589 + 590",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/08/2012",
+    "Ngày hiệu lực": "08/10/2012",
+    "Người ký": "BÙI CÁCH TUYẾN",
+    "Số, ký hiệu": "09/2012/TT-BTNMT",
+    "Trích yếu": "quy định về cung cấp, trao đổi thông tin và dữ liệu về sinh vật biến đổi gen."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/589-590-16662.htm",
+  "cong_bao_title": "Công báo số 589 + 590 ngày 2012-09-10",
+  "files": [
+    {
+      "name": "2012_589 + 590-09_2012_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRElae3YHu3DxcrRk9klL6MtbPgF8lBIIjSpftMVeH5DbNSt6VvPBluoonaH2HRDIlzFEXaFkMtUQypgJpPep0Mg~~&file_name=2012_589+%2b+590-09_2012_TT-BTNMT.pdf",
+      "path": "raw/congbao/16667/2012_589---590-09_2012_TT-BTNMT.pdf",
+      "sha256": "34d38dc06df981137143911d959e71aeaa195003732573ef956ca0ad5321b1aa",
+      "bytes": 236376,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

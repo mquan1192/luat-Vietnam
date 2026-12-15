@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "40134",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-24-2023-tt-bgtvt-40134.htm",
+  "fetched_at": "2026-12-14T05:48:02.807295492Z",
+  "page_sha256": "0de308972a6754cdc16b0a013eef3c92f85f168b203ac3d653a8b7784e510f50",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2023",
+    "Ngày hiệu lực": "15/11/2023",
+    "Người ký": "Nguyễn Duy Lâm",
+    "Số, ký hiệu": "24/2023/TT-BGTVT",
+    "Trích yếu": "hướng dẫn về Hội đồng quản lý và tiêu chuẩn, điều kiện bổ nhiệm, miễn nhiệm thành viên Hội đồng quản lý trong đơn vị sự nghiệp công lập thuộc ngành, lĩnh vực giao thông vận tải."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-40130.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2023-10-02",
+  "files": [
+    {
+      "name": "2023_1033 + 1034_24-2023-TT-BGTVT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2CyOfIVyachoqzWt4gFCXvHlCQHTdJATyl-oFQBR-Wl63Az_UasGuErJoXdLeSRTzk1r2eZx-VODFNsynPj4Cw~~&file_name=2023_1033+%2b+1034_24-2023-TT-BGTVT.pdf"
+    },
+    {
+      "name": "2023_1033 + 1034_24-2023-TT-BGTVT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2CyOfIVyachoqzWt4gFCXq5hUlkKCl-BqNlbFcr6dkjR88gUP9vsbiK7Uc6jUOaxifSLAHc6lbJd5HpkPQbzfg~~&file_name=2023_1033+%2b+1034_24-2023-TT-BGTVT.doc",
+      "path": "raw/congbao/40134/2023_1033---1034_24-2023-TT-BGTVT.doc",
+      "sha256": "5264f633974f07162183366cee55159a52aa4cf2da299740fd349eb133f0587b",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

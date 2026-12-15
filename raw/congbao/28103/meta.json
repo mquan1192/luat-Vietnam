@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "28103",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2019-tt-bqp-28103.htm",
+  "fetched_at": "2026-12-14T07:37:09.467158180Z",
+  "page_sha256": "99b4b365b4dc3ddb4ad996c2308de69f628da380cb47e46ed07a008dbb5fe4de",
+  "attrs": {
+    "Công báo": "75 + 76",
+    "Cơ quan ban hành": "BỘ QUỐC PHÒNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "07/01/2019",
+    "Ngày hiệu lực": "25/02/2019",
+    "Người ký": "THƯỢNG TƯỚNG BẾ XUÂN TRƯỜNG",
+    "Số, ký hiệu": "02/2019/TT-BQP",
+    "Trích yếu": "quy định về hoạt động đo lường trong lĩnh vực quân sự, quốc phòng."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/75-76-28101.htm",
+  "cong_bao_title": "Công báo số 75 + 76 ngày 2019-01-22",
+  "files": [
+    {
+      "name": "2019_75 + 76_02-2019-TT-BQP.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWhmK57t2bjoqlpaIrwZ2Z6284_cC_Cw_0HZ1_THKO8NEY2TPe1THlqJJpcPheh_P3rVDuM7cDE4uiesib09Wjw~~&file_name=2019_75+%2b+76_02-2019-TT-BQP.pdf"
+    },
+    {
+      "name": "2019_75 + 76_02-2019-TT-BQP.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRWhmK57t2bjoqlpaIrwZ2Zz2d-KheVCRDZ5ofPrNjk8aNnLScINQ0Gve9lWpzymcidtm-QKCtjeY-HRToMEWwUw~~&file_name=2019_75+%2b+76_02-2019-TT-BQP.doc",
+      "path": "raw/congbao/28103/2019_75---76_02-2019-TT-BQP.doc",
+      "sha256": "f61b6a47bc7a176b9b5440bd89c6b6989975cef8d27a678977ee3519fe732852",
+      "bytes": 13946368,
+      "content_type": "application/msword"
+    }
+  ]
+}

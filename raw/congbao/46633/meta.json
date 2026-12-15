@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "46633",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-109-2025-tt-btc-46633.htm",
+  "fetched_at": "2026-12-14T04:45:59.136824686Z",
+  "page_sha256": "ddbf5841f03dd33c5a230296b2a7a18960b46d92ff2b7928a09f27144e18d67f",
+  "attrs": {
+    "Công báo": "1633 + 1634",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/11/2025",
+    "Ngày hiệu lực": "20/11/2025",
+    "Người ký": "CAO ANH TUẤN",
+    "Số, ký hiệu": "109/2025/TT-BTC",
+    "Trích yếu": "quy định mức thu, chế độ thu, nộp lệ phí cấp Chứng chỉ hành nghề môi giới bất động sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1633-1634-46627.htm",
+  "cong_bao_title": "Công báo số 1633 + 1634 ngày 2025-11-30",
+  "files": [
+    {
+      "name": "2025_1633 + 1634_109-2025-TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgiIWx7iK9Yn0kgRo6gaDzsVTLNhu20JLOFk35tbDxOHfaw3wUoT7G9y-p_9Aacp4bxkys3t-NRnzV9k2f23icw~~&file_name=2025_1633+%2b+1634_109-2025-TT-BTC.pdf"
+    },
+    {
+      "name": "2025_1633 + 1634_109-2025-TT-BTC.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRgiIWx7iK9Yn0kgRo6gaDzqKe61-vkWcpa5EgljiQcqPgCnETD-JCxEqKpEDmyo5nX8A4MAj9UNnRa1KAdrxxJg~~&file_name=2025_1633+%2b+1634_109-2025-TT-BTC.doc",
+      "path": "raw/congbao/46633/2025_1633---1634_109-2025-TT-BTC.doc",
+      "sha256": "018299269ac57299393edfdc201ab4daba24b72d15446ea616566fb10f988c90",
+      "bytes": 527360,
+      "content_type": "application/msword"
+    }
+  ]
+}

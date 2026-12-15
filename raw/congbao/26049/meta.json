@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "26049",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2018-tt-bgddt-26049.htm",
+  "fetched_at": "2026-12-14T08:20:11.009849523Z",
+  "page_sha256": "8b6ae5abf5b8b4afcfb497b2b2b1e438590d282d29f178b6dc4c3c7f19908fba",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "BỘ GIÁO DỤC VÀ ĐÀO TẠO",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "26/01/2018",
+    "Ngày hiệu lực": "14/03/2018",
+    "Người ký": "NGUYỄN VĂN PHÚC",
+    "Số, ký hiệu": "02/2018/TT-BGDĐT",
+    "Trích yếu": "ban hành Quy định về quản lý dự án sản xuất thử nghiệm cấp bộ của Bộ Giáo dục và Đào tạo."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-26048.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2018-03-15",
+  "files": [
+    {
+      "name": "2018_437 + 438_02-2018-TT-BGDĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk-CfpPsRiiYepzGUsJfGN-ex7cUdSsZO3cKDsNVXnPmENUTcfSA8qlGhNfI-TuJPaT9zNftEWzUJVOsxv0Tb9w~~&file_name=2018_437+%2b+438_02-2018-TT-BGD%c4%90T.pdf"
+    },
+    {
+      "name": "2018_437 + 438_02-2018-TT-BGDĐT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRk-CfpPsRiiYepzGUsJfGN_IB5Sj24HzThETBBEIhA_wnYfFb8cyISAuhuD1_fg94ZKG05mSCoDfkvWpQEshpkg~~&file_name=2018_437+%2b+438_02-2018-TT-BGD%c4%90T.doc",
+      "path": "raw/congbao/26049/2018_437---438_02-2018-TT-BGDĐT.doc",
+      "sha256": "51635371fc9086f984727260eb4b6eae12b65016f5228afc1986c56ba598b996",
+      "bytes": 1556480,
+      "content_type": "application/msword"
+    }
+  ]
+}

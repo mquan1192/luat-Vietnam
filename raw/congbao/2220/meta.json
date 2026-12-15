@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "2220",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2010-tt-bxd-2220.htm",
+  "fetched_at": "2026-12-14T13:27:03.062724838Z",
+  "page_sha256": "4028bf1660d234c88d73601ebc7e8e0a7e43a3c008d968e0685cabe748c64f8c",
+  "attrs": {
+    "Công báo": "522 + 523",
+    "Cơ quan ban hành": "BỘ XÂY DỰNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/08/2010",
+    "Ngày hiệu lực": "20/09/2010",
+    "Người ký": "NGUYỄN ĐÌNH TOÀN",
+    "Số, ký hiệu": "10/2010/TT-BXD",
+    "Trích yếu": "quy định hồ sơ của từng loại quy hoạch đô thị."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/522-523-2213.htm",
+  "cong_bao_title": "Công báo số 522 + 523 ngày 2010-09-01",
+  "files": [
+    {
+      "name": "2010_522 + 523-10_2010_TT-BXD.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSIBThkZqhb3NkdfF7Ii49HV-qUYsuWPHebERPYZqygrdy9A4xGcZQM3V9aEdvbzt&file_name=2010_522+%2b+523-10_2010_TT-BXD.pdf",
+      "path": "raw/congbao/2220/2010_522---523-10_2010_TT-BXD.pdf",
+      "sha256": "bc57a13a9d0b8016f2f3044ea39358df348a9509640b717e9996c9b74715cc25",
+      "bytes": 490745,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

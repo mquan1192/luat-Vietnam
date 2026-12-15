@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "470564",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-53-2026-tt-bct-470564.htm",
+  "fetched_at": "2026-12-14T04:15:30.313586393Z",
+  "page_sha256": "536ab4e8d4810130f9054f79348f2976f9a682806822ff7ff059146ab39e7814",
+  "attrs": {
+    "Công báo": "533",
+    "Cơ quan ban hành": "BỘ CÔNG THƯƠNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/09/2026",
+    "Ngày hiệu lực": "15/09/2026",
+    "Người ký": "Trương Thanh Hoài",
+    "Số, ký hiệu": "53/2026/TT-BCT",
+    "Trích yếu": "Quy định nội dung điều tra cơ bản địa chất, điều tra địa chất về khoáng sản"
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/533-47501.htm",
+  "cong_bao_title": "Công báo số 533 ngày 2026-10-05",
+  "files": [
+    {
+      "name": "2026_533_53/2026/TT-BCT.docx",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFJJy5P_UVnYTuF0QaauGgrdthkyjxuw3HUvNWZV86TvrIFisj3U9mmAJnlmKTvBbnRY6DRMUu9XQ6w4YERiCag~~&file_name=2026_533_53%2f2026%2fTT-BCT.docx",
+      "path": "raw/congbao/470564/2026_533_53-2026-TT-BCT.docx",
+      "sha256": "9fb0cdfc652fcd662598d39aa542c6b4019cf34c11dd147493bb3736e61bb5d9",
+      "bytes": 68204,
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    },
+    {
+      "name": "2026_533_53/2026/TT-BCT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAaHMpvrqWaeHuYm7lW3HNfzTzww8Myg35dDL_fJB4izwFJJy5P_UVnYTuF0QaauGgq49OdYtbGPFnMWm4le0VyNOUeMsUixzQ9mNOMKY_4LFEhqGZhal5Bz5AQtA1WDTug~~&file_name=2026_533_53%2f2026%2fTT-BCT.pdf"
+    }
+  ]
+}

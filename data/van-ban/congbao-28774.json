@@ -90,5 +90,22 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Bộ máy nhà nước, cán bộ, công chức",
+    "Đất đai, xây dựng, giao thông"
+  ],
+  "quan_he": [
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "65/2014/QH13",
+      "id": "congbao-15594"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "99/2015/NĐ-CP",
+      "id": "congbao-17921"
+    }
+  ],
+  "tinh_trang": "con_hieu_luc"
 }

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "3501",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-149-2010-tt-btc-3501.htm",
+  "fetched_at": "2026-12-14T14:40:45.571183057Z",
+  "page_sha256": "192ce388542e24b7f2ffa6c30f0dbf7b6bf98ccf9f68a99d6538b6a096ea35a3",
+  "attrs": {
+    "Công báo": "591+ 592",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "27/09/2010",
+    "Ngày hiệu lực": "11/11/2010",
+    "Người ký": "ĐỖ HOÀNG ANH TUẤN",
+    "Số, ký hiệu": "149/2010/TT-BTC",
+    "Trích yếu": "hướng dẫn về thuế giá trị gia tăng và quản lý hải quan đối với hàng hóa, dịch vụ bán tại khu cách ly."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/591-592-3490.htm",
+  "cong_bao_title": "Công báo số 591+ 592 ngày 2010-10-15",
+  "files": [
+    {
+      "name": "2010_591+ 592-149_2010_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR13_VBAcyL33nLnFM8Nd8jIWsVAx5TNGCjBemM8pgiwii2mv-0nuaGmjo_zG8J6-u&file_name=2010_591%2b+592-149_2010_TT-BTC.pdf",
+      "path": "raw/congbao/3501/2010_591--592-149_2010_TT-BTC.pdf",
+      "sha256": "d27c2370ca4988ce9abca7e27e70a76eb1f60a2308e1845b0f6b2fd1105832a6",
+      "bytes": 276948,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "722",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2012-tt-bkhcn-722.htm",
+  "fetched_at": "2026-12-14T08:54:54.305752651Z",
+  "page_sha256": "6082f182398d011ee75088271a783dd212881341d0b0b8a812f822f65f9012ff",
+  "attrs": {
+    "Công báo": "21 + 22",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "12/12/2012",
+    "Ngày hiệu lực": "27/01/2013",
+    "Người ký": "TRẦN VIỆT THANH",
+    "Số, ký hiệu": "26/2012/TT-BKHCN",
+    "Trích yếu": "quy định việc kiểm tra nhà nước về chất lượng hàng hóa lưu thông trên thị trường."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/21-22-712.htm",
+  "cong_bao_title": "Công báo số 21 + 22 ngày 2013-01-16",
+  "files": [
+    {
+      "name": "2013_21 + 22-26_2012_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRKr0espqgoFnssY-84ygLhG1XuBajuPbDZvp47OAxgmX8QVXa9vGEYVZ7naYgIZqu&file_name=2013_21+%2b+22-26_2012_TT-BKHCN.pdf",
+      "path": "raw/congbao/722/2013_21---22-26_2012_TT-BKHCN.pdf",
+      "sha256": "5d383a8d0d918b7a6241c88f795abb48e5afd5a08b74a12cb7e633a61654d435",
+      "bytes": 383401,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

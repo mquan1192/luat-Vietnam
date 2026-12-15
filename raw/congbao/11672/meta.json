@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "11672",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-106-2011-tt-btc-11672.htm",
+  "fetched_at": "2026-12-14T14:06:05.969087798Z",
+  "page_sha256": "40b1f328f7711684bfb06d4563ca933c6a3c68949d9cf0de376cecaab0b02c69",
+  "attrs": {
+    "Công báo": "429 + 430",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/07/2011",
+    "Ngày hiệu lực": "28/08/2011",
+    "Người ký": "NGUYỄN CÔNG NGHIỆP",
+    "Số, ký hiệu": "106/2011/TT-BTC",
+    "Trích yếu": "hướng dẫn việc quản lý, sử dụng kinh phí quản lý thực hiện chính sách hỗ trợ hộ nghèo về nhà ở theo Quyết định số 67/2010/QĐ-TTg ngày 29/10/2010 về việc sửa đổi, bổ sung một số điều của Quyết định số 167/2008/QĐ-TTg của Thủ tướng Chính phủ về chính sách hỗ trợ nghèo ở Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/429-430-11667.htm",
+  "cong_bao_title": "Công báo số 429 + 430 ngày 2011-07-31",
+  "files": [
+    {
+      "name": "2011_429 + 430-106_2011_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR2uzzuYt4uFPIiEtVj-yi6E96FhWnaYsI3aYmI4zbQKY3c3NI4VGN9fK--nYHlEVkPlX_JYt38OjlLE0EHE1IRg~~&file_name=2011_429+%2b+430-106_2011_TT-BTC.pdf",
+      "path": "raw/congbao/11672/2011_429---430-106_2011_TT-BTC.pdf",
+      "sha256": "0e7d2b8f322355397f9aa2a3a7a9ab8e0d0fe2b8f4ac04e0f2fe0997795ed34c",
+      "bytes": 298958,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

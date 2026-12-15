@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "20100",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2016-tt-bgtvt-20100.htm",
+  "fetched_at": "2026-12-14T09:49:28.242636209Z",
+  "page_sha256": "5b1559aaf12c010c53f2c689713943710cb39f9e1df5c9367facef5602fafb63",
+  "attrs": {
+    "Công báo": "559 + 560",
+    "Cơ quan ban hành": "BỘ GIAO THÔNG VẬN TẢI",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/06/2016",
+    "Ngày hiệu lực": "20/08/2016",
+    "Người ký": "TRƯƠNG QUANG NGHĨA",
+    "Số, ký hiệu": "14/2016/TT-BGTVT",
+    "Trích yếu": "hướng dẫn thực hiện việc cân xác nhận khối lượng toàn bộ công-te-nơ vận tải biển tuyến quốc tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/559-560-20097.htm",
+  "cong_bao_title": "Công báo số 559 + 560 ngày 2016-07-16",
+  "files": [
+    {
+      "name": "14_2016_TT-BGTVT(14600).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRxyjDXL9w-j5-ikXRLnfb98aHSh92ldA3Uqzd4Fi1ELJtxQWDdIDvhKN0uFdDgW-H&file_name=14_2016_TT-BGTVT(14600).pdf",
+      "path": "raw/congbao/20100/14_2016_TT-BGTVT-14600-.pdf",
+      "sha256": "8b6e8bc4fea42408422f0c06cdf0cc3ca603be62860160a468cc6d26b7ac0528",
+      "bytes": 339952,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

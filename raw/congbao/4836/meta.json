@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "4836",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-35-2011-tt-btnmt-4836.htm",
+  "fetched_at": "2026-12-14T13:28:25.164403149Z",
+  "page_sha256": "ef43e5eaf1916b7f46b110582329e81e41cbdfb08aafbb5219cdd5c5ae1cd5fc",
+  "attrs": {
+    "Công báo": "507 + 508",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "31/08/2011",
+    "Ngày hiệu lực": "15/10/2011",
+    "Người ký": "TRẦN HỒNG HÀ",
+    "Số, ký hiệu": "35/2011/TT-BTNMT",
+    "Trích yếu": "quy định chi tiết thực hiện Quy chế báo áp thấp nhiệt đới, bão, lũ."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/507-508-12365.htm",
+  "cong_bao_title": "Công báo số 507 + 508 ngày 2011-09-21",
+  "files": [
+    {
+      "name": "2011_507 + 508-35_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRMI2nxNh1GDhHF34OKSiGFu9Ud9QjhFusdeJVYSckHMl0j0pnjyvrOOnp5I62WsKurgW5eFA-bcNGLiGeEfgofg~~&file_name=2011_507+%2b+508-35_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/4836/2011_507---508-35_2011_TT-BTNMT.pdf",
+      "sha256": "074bfeafba37daff50d0e1422dbeb643e73d4228b774a809ff6055b4dee94593",
+      "bytes": 539080,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "7014",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2010-tt-byt-7014.htm",
+  "fetched_at": "2026-12-14T12:08:17.256061744Z",
+  "page_sha256": "2d93a8b6298ecbbf91c08c93eb5509510dc9090a2bbf11f4f5ace183fb7227ec",
+  "attrs": {
+    "Công báo": "59 + 60",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/12/2010",
+    "Ngày hiệu lực": "29/01/2011",
+    "Người ký": "CAO MINH QUANG",
+    "Số, ký hiệu": "42/2010/TT-BYT",
+    "Trích yếu": "ban hành Danh mục hoạt chất thuốc và dược liệu được đăng ký quảng cáo trên phát thanh, truyền hình."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/59-60-6998.htm",
+  "cong_bao_title": "Công báo số 59 + 60 ngày 2011-01-18",
+  "files": [
+    {
+      "name": "2011_59 + 60-42_2010_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1KClIKfVHDWd8A9Fl2LAgHUes3KrbsDWdVlQgqL2a22iH_raWn2UZlnGr5cRCisf&file_name=2011_59+%2b+60-42_2010_TT-BYT.pdf",
+      "path": "raw/congbao/7014/2011_59---60-42_2010_TT-BYT.pdf",
+      "sha256": "63eb439e13e37e50cf9de5f0e66bc95f537b076b7c10b34ed7177305cc2e3346",
+      "bytes": 372809,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

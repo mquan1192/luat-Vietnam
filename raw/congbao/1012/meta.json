@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "1012",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-186-2013-tt-btc-1012.htm",
+  "fetched_at": "2026-12-14T12:48:53.736198882Z",
+  "page_sha256": "950d5e4b1c76584efffdb32b338d5f43221e18ab72e45dbbd70cb88ed3d7cc42",
+  "attrs": {
+    "Công báo": "27 + 28",
+    "Cơ quan ban hành": "BỘ TÀI CHÍNH",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "05/12/2013",
+    "Ngày hiệu lực": "20/01/2014",
+    "Người ký": "VŨ THỊ MAI",
+    "Số, ký hiệu": "186/2013/TT-BTC",
+    "Trích yếu": "hướng dẫn thực hiện xử phạt vi phạm hành chính trong lĩnh vực quản lý phí, lệ phí."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/27-28-998.htm",
+  "cong_bao_title": "Công báo số 27 + 28 ngày 2014-01-06",
+  "files": [
+    {
+      "name": "2014_27 + 28-186_2013_TT-BTC.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbROO7zoVeTlQk3r1JQ5tyHDOg_f86wRHmSfCCmnCotgCziGi23qFkuhk3tY1XiwlSV&file_name=2014_27+%2b+28-186_2013_TT-BTC.pdf",
+      "path": "raw/congbao/1012/2014_27---28-186_2013_TT-BTC.pdf",
+      "sha256": "b1c72016eab365424a4c4e95c17b2264a2a1f787566724bd99a05fd3e8715f64",
+      "bytes": 347652,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

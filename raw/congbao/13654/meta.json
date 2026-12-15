@@ -1,0 +1,45 @@
+{
+  "source": "congbao",
+  "id": "13654",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2015-tt-bkhdt-13654.htm",
+  "fetched_at": "2026-12-14T12:04:31.297789092Z",
+  "page_sha256": "3be5c9ce88e65b544297a1c7b36979cd829b705dcb39c292834ebdaa6f3dc984",
+  "attrs": {
+    "Công báo": "645 + 646 , 647 + 648 , 649 + 650",
+    "Cơ quan ban hành": "BỘ KẾ HOẠCH VÀ ĐẦU TƯ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/06/2015",
+    "Ngày hiệu lực": "01/08/2015",
+    "Người ký": "BÙI QUANG VINH",
+    "Số, ký hiệu": "05/2015/TT-BKHĐT",
+    "Trích yếu": "quy định chi tiết lập hồ sơ mời thầu mua sắm hàng hóa."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/645-646-13653.htm",
+  "cong_bao_title": "Công báo số 645 + 646 ngày 2015-07-03",
+  "files": [
+    {
+      "name": "2015_645 + 646-05_2015_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC9YI0QdispUhc5M-fEgjDl5gzIjjg1EJYnzWw15GTqE4i4J7jNC6inAB0001M2HgapoG1oqOyb_J1z4cQ4MwJg~~&file_name=2015_645+%2b+646-05_2015_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/13654/2015_645---646-05_2015_TT-BKHĐT.pdf",
+      "sha256": "462565ceccf76cfb927bf1bb61811434888810611b3904b556a42a3e7a85e474",
+      "bytes": 1254161,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_647 + 648-05_2015_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRC9YI0QdispUhc5M-fEgjDtw8vDYWRFumPvbAHD-SiCKXWg-wlvrWs8XTZ0YhJXg6Y54YiXm44WPpf-Ne2yzvuQ~~&file_name=2015_647+%2b+648-05_2015_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/13654/2015_647---648-05_2015_TT-BKHĐT.pdf",
+      "sha256": "c5f4224baa1a9a169cb8d6d0f1d6d40fd68381a85775a08600702da41f76e89f",
+      "bytes": 1300209,
+      "content_type": "application/octet-stream"
+    },
+    {
+      "name": "2015_649 + 650-05_2015_TT-BKHĐT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRjYGXzZir8f-zcaQD_-wtm2opQTA3cQr_sqdjfe6bUcGp6rw0rV5OMV-NmC929EqWN5rU71XX73btJ70uruZkEg~~&file_name=2015_649+%2b+650-05_2015_TT-BKH%c4%90T.pdf",
+      "path": "raw/congbao/13654/2015_649---650-05_2015_TT-BKHĐT.pdf",
+      "sha256": "f359649fa25b167b15bd2b5feb7ee2ca6caba3e7b0e3094353279d76c0183608",
+      "bytes": 1348272,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

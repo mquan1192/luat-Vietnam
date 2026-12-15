@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27588",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2018-tt-btnmt-27588.htm",
+  "fetched_at": "2026-12-14T07:50:41.282749287Z",
+  "page_sha256": "651540282336f09b1022a524baead79c9eb1b20e8ab3cb97eff83592df9015d7",
+  "attrs": {
+    "Công báo": "1033 + 1034",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "18/10/2018",
+    "Ngày hiệu lực": "03/12/2018",
+    "Người ký": "LÊ CÔNG THÀNH",
+    "Số, ký hiệu": "14/2018/TT-BTNMT",
+    "Trích yếu": "quy định kỹ thuật về quy trình công tác thông tin, dữ liệu khí tượng thủy văn."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1033-1034-27583.htm",
+  "cong_bao_title": "Công báo số 1033 + 1034 ngày 2018-11-12",
+  "files": [
+    {
+      "name": "2018_1033 + 1034_14-2018-TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8RJLpyEpk3Hd32Yg1ek97n_Bic31imQxcmOYA8408Ov0pXG77IeLJgTIhJo-c3C9PRpv3YOkNGxPZzn0ed-Cww~~&file_name=2018_1033+%2b+1034_14-2018-TT-BTNMT.pdf"
+    },
+    {
+      "name": "2018_1033 + 1034_14-2018-TT-BTNMT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8RJLpyEpk3Hd32Yg1ek97qSrePHECqOBpjGurMLD-xLtOQOvkitMtnH-K5UBfMYevwgQk0IBCm2MpJuLrSBwZQ~~&file_name=2018_1033+%2b+1034_14-2018-TT-BTNMT.doc",
+      "path": "raw/congbao/27588/2018_1033---1034_14-2018-TT-BTNMT.doc",
+      "sha256": "45a5d2d1320159c2f43b174c45fe30950eca9673ce2ef24d09f735ac02e9a85e",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

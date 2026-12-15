@@ -7,6 +7,8 @@ ngay_ban_hanh: 2025-11-21
 ngay_hieu_luc: 2025-11-18
 nguon: https://congbao.chinhphu.vn/van-ban/nghi-quyet-so-1908-nq-ubtvqh15-46682.htm
 fetched_at: 2026-12-13T22:39:20.250290495+00:00
+linh_vuc: ["Bộ máy nhà nước, cán bộ, công chức"]
+tinh_trang: con_hieu_luc
 ---
 
 # Nghị quyết số 1908/NQ-UBTVQH15: phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Hà Tĩnh khóa XVIII, nhiệm kỳ 2021 - 2026.
@@ -20,6 +22,8 @@ fetched_at: 2026-12-13T22:39:20.250290495+00:00
 | Ngày hiệu lực | 18/11/2025 |
 | Người ký | Nguyễn Thị Thanh |
 | Trích yếu | phê chuẩn kết quả bầu Phó Chủ tịch Hội đồng nhân dân tỉnh Hà Tĩnh khóa XVIII, nhiệm kỳ 2021 - 2026. |
+| Lĩnh vực (tự phân loại) | Bộ máy nhà nước, cán bộ, công chức |
+| Tình trạng (theo dữ liệu trong kho) | Còn hiệu lực |
 
 ## Nguồn
 

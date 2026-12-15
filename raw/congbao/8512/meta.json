@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8512",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2014-tt-bnnptnt-8512.htm",
+  "fetched_at": "2026-12-14T13:02:01.799641946Z",
+  "page_sha256": "83f7f06c6b1797e00dc924de4dfc35a6af1d508fd18ee59d12c5989edd164765",
+  "attrs": {
+    "Công báo": "437 + 438",
+    "Cơ quan ban hành": "BỘ NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "01/04/2014",
+    "Ngày hiệu lực": "14/05/2014",
+    "Người ký": "VŨ VĂN TÁM",
+    "Số, ký hiệu": "11/2014/TT-BNNPTNT",
+    "Trích yếu": "sửa đổi, bổ sung Phụ lục 4 ban hành kèm theo Thông tư số 26/2013/TT-BNNPTNT ngày 22 tháng 5 năm 2013 về quản lý giống thủy sản."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/437-438-8511.htm",
+  "cong_bao_title": "Công báo số 437 + 438 ngày 2014-04-14",
+  "files": [
+    {
+      "name": "2014_437 + 438-11_2014_TT-BNNPTNT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRinJRrjukQmk-47aIYtyOY7anhtBZh889i5jW2hADOUCCyWM4xw6fBJAOgAirKJcuinffaqazVi4dR1VQjeh6Cw~~&file_name=2014_437+%2b+438-11_2014_TT-BNNPTNT.pdf",
+      "path": "raw/congbao/8512/2014_437---438-11_2014_TT-BNNPTNT.pdf",
+      "sha256": "41bc8ecb751f5c51b63879f53ba1f013b74a7c7647f980fec9612621c00bb908",
+      "bytes": 276444,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "6622",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2013-tt-byt-6622.htm",
+  "fetched_at": "2026-12-14T11:29:06.272583141Z",
+  "page_sha256": "a665b6b64a97ae7daaabe6a0e097ca8081a168ea39fcddfcb2699ef529b3f41b",
+  "attrs": {
+    "Công báo": "315 + 316",
+    "Cơ quan ban hành": "BỘ Y TẾ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "11/11/2013",
+    "Ngày hiệu lực": "01/01/2014",
+    "Người ký": "NGUYỄN THỊ XUYÊN",
+    "Số, ký hiệu": "37/2013/TT-BYT",
+    "Trích yếu": "hướng dẫn lập Hồ sơ mời thầu mua thuốc trong các cơ sở y tế."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/315-316-6618.htm",
+  "cong_bao_title": "Công báo số 315 + 316 ngày 2014-03-14",
+  "files": [
+    {
+      "name": "2014_315 + 316-37_2013_TT-BYT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRvZUwtRKLhO7bR0HAsuk5-oFtsG5IZxg7BoaXhNtAR8A-w7Pq0SYO-JM0ED1LPT90&file_name=2014_315+%2b+316-37_2013_TT-BYT.pdf",
+      "path": "raw/congbao/6622/2014_315---316-37_2013_TT-BYT.pdf",
+      "sha256": "cb3938d63914e763ce01e698bfce5db08c268c10ed8648dbbd230f95d85939fc",
+      "bytes": 847947,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

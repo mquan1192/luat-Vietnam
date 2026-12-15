@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "32175",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-26-2020-tt-btttt-32175.htm",
+  "fetched_at": "2026-12-14T06:59:22.907243144Z",
+  "page_sha256": "c7d0c22d243ead3f08432d033689b06a7ebde252df61d332f21f37661fbbc41e",
+  "attrs": {
+    "Công báo": "943 + 944",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "23/09/2020",
+    "Ngày hiệu lực": "01/01/2021",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "26/2020/TT-BTTTT",
+    "Trích yếu": "quy định việc áp dụng tiêu chuẩn, công nghệ hỗ trợ người khuyết tật tiếp cận, sử dụng sản phẩm, dịch vụ thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/943-944-32170.htm",
+  "cong_bao_title": "Công báo số 943 + 944 ngày 2020-10-11",
+  "files": [
+    {
+      "name": "2020_943 + 944_26-2020-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpLiKUHZgYlDF6f51i7xfg0hw5txukrsQpL6IYuB6ZmqcmztWJIeX1j07zSbek2riEzNWBm5Ro3Xp7muzNQLs-w~~&file_name=2020_943+%2b+944_26-2020-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2020_943 + 944_26-2020-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRpLiKUHZgYlDF6f51i7xfg2V8uB3IPXPwl9iMTKRATy4NCAkL-N982mbCjpAy-or4dY-bgzwslf6TSClyf_miRA~~&file_name=2020_943+%2b+944_26-2020-TT-BTTTT.doc",
+      "path": "raw/congbao/32175/2020_943---944_26-2020-TT-BTTTT.doc",
+      "sha256": "6296986a2e63757c8cb82ee8af410c3941d60dbe41a01992899160ac7948d8a8",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

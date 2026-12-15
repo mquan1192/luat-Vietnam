@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "21299",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-30-2016-tt-nhnn-21299.htm",
+  "fetched_at": "2026-12-14T09:34:43.435587683Z",
+  "page_sha256": "8c87b16292a6f25d0b1b19244e3cd615546876e130d12a416a9541c73265eb22",
+  "attrs": {
+    "Công báo": "1181+1182",
+    "Cơ quan ban hành": "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "14/10/2016",
+    "Ngày hiệu lực": "28/11/2016",
+    "Người ký": "NGUYỄN KIM ANH",
+    "Số, ký hiệu": "30/2016/TT-NHNN",
+    "Trích yếu": "sửa đổi, bổ sung một số Thông tư quy định về hoạt động cung ứng dịch vụ thanh toán và dịch vụ trung gian thanh toán."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/11811182-21286.htm",
+  "cong_bao_title": "Công báo số 1181+1182 ngày 2016-11-17",
+  "files": [
+    {
+      "name": "30_2016_TT-NHNN(15814).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRSaBK_5OmNXqXOSRPSkJY3yH7h9Z0_opatoxltIXgnvvM0PyuhWx-pSnHJzu_CcCu&file_name=30_2016_TT-NHNN(15814).pdf",
+      "path": "raw/congbao/21299/30_2016_TT-NHNN-15814-.pdf",
+      "sha256": "5c3ddb909355cccbc28055ed2a9baaad5a46a3de3be7852bc589f2e6b4f166cd",
+      "bytes": 700817,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

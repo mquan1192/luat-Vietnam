@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "13500",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2011-tt-btnmt-13500.htm",
+  "fetched_at": "2026-12-14T13:59:03.547501991Z",
+  "page_sha256": "9506df2ecc25d343358158ae6b61ae0c66029f8fea1190e58e8ddda131e535f7",
+  "attrs": {
+    "Công báo": "615 + 616",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "22/11/2011",
+    "Ngày hiệu lực": "06/01/2012",
+    "Người ký": "NGUYỄN VĂN ĐỨC",
+    "Số, ký hiệu": "40/2011/TT-BTNMT",
+    "Trích yếu": "quy định về Định mức kinh tế - kỹ thuật xây dựng cơ sở dữ liệu nền địa lý."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/615-616-13495.htm",
+  "cong_bao_title": "Công báo số 615 + 616 ngày 2011-12-09",
+  "files": [
+    {
+      "name": "2011_615 + 616-40_2011_TT-BTNMT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR_vd09-KNov8-1RndQ6QhqezpBv3ooxPPrCYW6nFT1Jcd0J08dEu0pNgSqhr2QZ_KNyFFfKkujkV9idhlacWP6Q~~&file_name=2011_615+%2b+616-40_2011_TT-BTNMT.pdf",
+      "path": "raw/congbao/13500/2011_615---616-40_2011_TT-BTNMT.pdf",
+      "sha256": "49e45f077cfd278415642f7f9b76d9f95c9b0a3b966ed29d1b72f5899e6d7d9a",
+      "bytes": 1956575,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

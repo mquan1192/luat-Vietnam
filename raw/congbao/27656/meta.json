@@ -1,0 +1,33 @@
+{
+  "source": "congbao",
+  "id": "27656",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2018-tt-btttt-27656.htm",
+  "fetched_at": "2026-12-14T07:48:30.116681479Z",
+  "page_sha256": "bd534ce7333d2a642d92b11565d6ceceab04d97ff44282c23d39b63036fd8260",
+  "attrs": {
+    "Công báo": "1067 + 1068",
+    "Cơ quan ban hành": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "15/11/2018",
+    "Ngày hiệu lực": "01/01/2019",
+    "Người ký": "NGUYỄN MẠNH HÙNG",
+    "Số, ký hiệu": "15/2018/TT-BTTTT",
+    "Trích yếu": "sửa đổi, bổ sung một số nội dung của Thông tư số 30/2011/TT-BTTTT ngày 31 tháng 10 năm 2011 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên ngành công nghệ thông tin và truyền thông."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/1067-1068-27653.htm",
+  "cong_bao_title": "Công báo số 1067 + 1068 ngày 2018-12-01",
+  "files": [
+    {
+      "name": "2018_1067 + 1068_15-2018-TT-BTTTT.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8s7Ny6I9ppQ1aX_WfywdIxNwBGKIq1DSOoLiL9XQvwvDaoIFsWEvf3SG7oJygQNGyJhuRqaeVjffGhYWcNxpCg~~&file_name=2018_1067+%2b+1068_15-2018-TT-BTTTT.pdf"
+    },
+    {
+      "name": "2018_1067 + 1068_15-2018-TT-BTTTT.doc",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR8s7Ny6I9ppQ1aX_WfywdI_bT3DPqrtDlDyDWkcv0Cq-vlBJinoBKbLFXL9HmGXQKRbnHqnWYOXqIwwcWiMa4uQ~~&file_name=2018_1067+%2b+1068_15-2018-TT-BTTTT.doc",
+      "path": "raw/congbao/27656/2018_1067---1068_15-2018-TT-BTTTT.doc",
+      "sha256": "cc57a1df9367f9e0572eea7bec32afc768d5abb22669df306784e1ceeaf8f77e",
+      "bytes": 622592,
+      "content_type": "application/msword"
+    }
+  ]
+}

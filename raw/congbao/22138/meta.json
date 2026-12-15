@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "22138",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-47-2016-tt-btnmt-22138.htm",
+  "fetched_at": "2026-12-14T09:18:13.639827018Z",
+  "page_sha256": "39be547eb872fc497664fd2287c0fcb88edbce10d887247d678c35e8bcc67f8e",
+  "attrs": {
+    "Công báo": "109 + 110",
+    "Cơ quan ban hành": "BỘ TÀI NGUYÊN VÀ MÔI TRƯỜNG",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "28/12/2016",
+    "Ngày hiệu lực": "15/02/2017",
+    "Người ký": "NGUYỄN THỊ PHƯƠNG HOA",
+    "Số, ký hiệu": "47/2016/TT-BTNMT",
+    "Trích yếu": "ban hành định mức kinh tế - kỹ thuật lưới trọng lực quốc gia."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/109-110-22132.htm",
+  "cong_bao_title": "Công báo số 109 + 110 ngày 2017-02-02",
+  "files": [
+    {
+      "name": "47_2016_TT-BTNMT(16677).pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRosTrCZZD0lFmPe_F-BZHW9VbilCiZV1dRMJG_SKOO68QESGZxipf5_IYIjvLccXF&file_name=47_2016_TT-BTNMT(16677).pdf",
+      "path": "raw/congbao/22138/47_2016_TT-BTNMT-16677-.pdf",
+      "sha256": "f506482185b678e5198239da6c0f0f81c2db5decb9c267b59d7cba0cfb783d05",
+      "bytes": 1112033,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

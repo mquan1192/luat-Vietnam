@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "16820",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-55-2012-tt-bca-16820.htm",
+  "fetched_at": "2026-12-14T13:43:41.957011221Z",
+  "page_sha256": "c0ae526a135ed07ced6b9d1875fc61a20c2a0eb50dd1379688c29ffbd60c35af",
+  "attrs": {
+    "Công báo": "615 + 616",
+    "Cơ quan ban hành": "BỘ CÔNG AN",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "17/09/2012",
+    "Ngày hiệu lực": "05/11/2012",
+    "Người ký": "THƯỢNG TƯỚNG TRẦN ĐẠI QUANG",
+    "Số, ký hiệu": "55/2012/TT-BCA",
+    "Trích yếu": "quy định trách nhiệm quản lý nhà nước về công tác bồi thường trong Công an nhân dân."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/615-616-16817.htm",
+  "cong_bao_title": "Công báo số 615 + 616 ngày 2012-09-30",
+  "files": [
+    {
+      "name": "2012_615 + 616-55_2012_TT-BCA.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbR1ZMQ4QJ16loeBqRXOv8EAvtrXXaPuQXnwC6GCq3lO8fpHyVQIkWvdZdJmx1zkxn3eB2881d80uzXoFcJ50BpEg~~&file_name=2012_615+%2b+616-55_2012_TT-BCA.pdf",
+      "path": "raw/congbao/16820/2012_615---616-55_2012_TT-BCA.pdf",
+      "sha256": "3b4ed4e6b7bf9fa422320aaa055553e19af97d405e731ca8d2aeb615ceba5eec",
+      "bytes": 236607,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

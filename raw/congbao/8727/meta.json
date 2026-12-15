@@ -1,0 +1,29 @@
+{
+  "source": "congbao",
+  "id": "8727",
+  "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2011-tt-bkhcn-8727.htm",
+  "fetched_at": "2026-12-14T13:02:06.896423351Z",
+  "page_sha256": "a509f8ef6ac76c19bfe5d42333f95aad99215c43c3d3d28bb7f1519f00917d8e",
+  "attrs": {
+    "Công báo": "163 + 164",
+    "Cơ quan ban hành": "BỘ KHOA HỌC VÀ CÔNG NGHỆ",
+    "Loại văn bản": "Thông tư",
+    "Ngày ban hành": "16/03/2011",
+    "Ngày hiệu lực": "30/04/2011",
+    "Người ký": "NGUYỄN QUÂN",
+    "Số, ký hiệu": "01/2011/TT-BKHCN",
+    "Trích yếu": "hướng dẫn thành lập và đăng ký hoạt động của tổ chức khoa học và công nghệ có vốn đầu tư nước ngoài, văn phòng đại diện, chi nhánh của tổ chức khoa học và công nghệ nước ngoài tại Việt Nam."
+  },
+  "cong_bao_url": "https://congbao.chinhphu.vn/cong-bao/163-164-8723.htm",
+  "cong_bao_title": "Công báo số 163 + 164 ngày 2011-03-31",
+  "files": [
+    {
+      "name": "2011_163 + 164-01_2011_TT-BKHCN.pdf",
+      "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRuDGJNgMaM-FxQsJOAMBBAu6TY7YGAf96seuzMXKWdhan03rEuGxAMlp_gtbY7A5aQoYwCpS6wCli-LZgRVC4jA~~&file_name=2011_163+%2b+164-01_2011_TT-BKHCN.pdf",
+      "path": "raw/congbao/8727/2011_163---164-01_2011_TT-BKHCN.pdf",
+      "sha256": "8d1682f3649dfe670923c7856c92be6b716fc6fa6543c685841affc2dadbd02c",
+      "bytes": 1497403,
+      "content_type": "application/octet-stream"
+    }
+  ]
+}

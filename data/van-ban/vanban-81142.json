@@ -814,5 +814,61 @@
       ]
     }
   ],
-  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice."
+  "ghi_chu": "Nguồn chỉ có bản .doc (Word 97); nội dung trích từ bản chuyển sang .docx bằng LibreOffice.",
+  "linh_vuc": [
+    "Lao động, việc làm, an sinh xã hội",
+    "Y tế, dược, thực phẩm"
+  ],
+  "bi_tac_dong": [
+    {
+      "loai": "bai_bo_mot_phan",
+      "so_ky_hieu": "97/2015/QH13",
+      "id": "congbao-18431"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "105/2014/NĐ-CP",
+      "id": "congbao-2442"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "146/2018/NĐ-CP",
+      "id": "congbao-27525"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "188/2025/NĐ-CP",
+      "id": "congbao-45593"
+    },
+    {
+      "loai": "huong_dan",
+      "so_ky_hieu": "70/2015/NĐ-CP",
+      "id": "congbao-16714"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "02/2025/NĐ-CP",
+      "id": "congbao-43802"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "46/2014/QH13",
+      "id": "congbao-3045"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "51/2024/QH15",
+      "id": "congbao-43559"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "74/2025/NĐ-CP",
+      "id": "congbao-44712"
+    },
+    {
+      "loai": "sua_doi",
+      "so_ky_hieu": "75/2023/NĐ-CP",
+      "id": "congbao-40269"
+    }
+  ]
 }
